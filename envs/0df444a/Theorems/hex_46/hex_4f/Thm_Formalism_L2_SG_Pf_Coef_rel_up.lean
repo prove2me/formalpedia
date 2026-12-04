@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4f.Thm_Formalism_L2_SG_Pf_Coef_rel_up
 -- name    : Formalism.L2.SG.Pf.Coef.rel_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:25.592348+00:00
 -- url     : https://prove2.me/theorems/464f7c2b-5fc3-54e5-925c-30c8259e51eb

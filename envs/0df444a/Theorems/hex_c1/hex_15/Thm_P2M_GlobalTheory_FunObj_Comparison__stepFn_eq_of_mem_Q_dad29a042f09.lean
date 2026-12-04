@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_15.Thm_P2M_GlobalTheory_FunObj_Comparison__stepFn_eq_of_mem_Q_dad29a042f09
 -- name    : P2M_GlobalTheory_FunObj_Comparison__stepFn_eq_of_mem_Q_dad29a042f09
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:23.775495+00:00
 -- url     : https://prove2.me/theorems/c1154576-940a-581a-8547-7d3adf8eef4d

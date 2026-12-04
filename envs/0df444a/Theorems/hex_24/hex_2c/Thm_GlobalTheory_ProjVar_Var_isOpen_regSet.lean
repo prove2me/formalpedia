@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2c.Thm_GlobalTheory_ProjVar_Var_isOpen_regSet
 -- name    : GlobalTheory.ProjVar.Var.isOpen_regSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:54:24.325322+00:00
 -- url     : https://prove2.me/theorems/242c37b6-f2a0-5242-b2ec-994cd10cea9f

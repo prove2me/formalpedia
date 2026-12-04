@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fc.Thm_GlobalTheory_GapAmpTK_exists_kFinCoef_torus_ne
 -- name    : GlobalTheory.GapAmpTK.exists_kFinCoef_torus_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:29.167249+00:00
 -- url     : https://prove2.me/theorems/40fc08e8-72bf-5825-8189-c9c852549191

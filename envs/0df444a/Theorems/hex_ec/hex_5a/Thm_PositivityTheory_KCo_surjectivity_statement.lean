@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5a.Thm_PositivityTheory_KCo_surjectivity_statement
 -- name    : PositivityTheory.KCo.surjectivity_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:15:07.235935+00:00
 -- url     : https://prove2.me/theorems/ec5a1817-2320-54ea-ba50-adbb989e83ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f8.Thm_GlobalTheory_BSP_exists_discCoeff
 -- name    : GlobalTheory.BSP.exists_discCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:20:22.766779+00:00
 -- url     : https://prove2.me/theorems/fbf86b00-a201-5a7a-accb-c7f075d9a661

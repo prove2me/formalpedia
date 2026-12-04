@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_53.Thm_GlobalTheory_T_lagrangianStabilizer_normalizes_frameUnipotent
 -- name    : GlobalTheory.T.lagrangianStabilizer_normalizes_frameUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:53.492097+00:00
 -- url     : https://prove2.me/theorems/02538696-a44b-5525-8ae1-3cd732ea5bd4

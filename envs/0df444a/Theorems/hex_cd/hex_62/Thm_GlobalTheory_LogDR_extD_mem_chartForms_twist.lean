@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_62.Thm_GlobalTheory_LogDR_extD_mem_chartForms_twist
 -- name    : GlobalTheory.LogDR.extD_mem_chartForms_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:40:52.387479+00:00
 -- url     : https://prove2.me/theorems/cd62a1e4-6977-5b9f-8eca-642a542d535c

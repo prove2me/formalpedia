@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_7b.Thm_GlobalTheory_Mem_R3_StdModel_matEq_unique
 -- name    : GlobalTheory.Mem.R3.StdModel.matEq_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:40.519486+00:00
 -- url     : https://prove2.me/theorems/717b416f-55c2-5c6c-a3f5-1fca4c7cb011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b0.Thm_GlobalTheory_TwTrLevel_avgOp_mem
 -- name    : GlobalTheory.TwTrLevel.avgOp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:52.080482+00:00
 -- url     : https://prove2.me/theorems/9ab0ca42-9884-530f-8bf1-dcad14f8b680

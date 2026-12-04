@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8f.Thm_GlobalTheory_T_exists_bilinear_position_middle_vertex
 -- name    : GlobalTheory.T.exists_bilinear_position_middle_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:18:17.726753+00:00
 -- url     : https://prove2.me/theorems/1c8f50c8-6470-514b-b177-b5a229e35f36

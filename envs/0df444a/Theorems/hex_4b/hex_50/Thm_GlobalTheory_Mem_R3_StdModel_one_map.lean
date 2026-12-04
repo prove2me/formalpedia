@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_50.Thm_GlobalTheory_Mem_R3_StdModel_one_map
 -- name    : GlobalTheory.Mem.R3.StdModel.one_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:06.98293+00:00
 -- url     : https://prove2.me/theorems/4b5086d8-4c9f-5dd2-9e15-d1dabb2c3380

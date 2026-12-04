@@ -45204,12 +45204,12 @@
 {"parent": "Formalism.L2.Th1.B.Van.phi_mem_of_closed", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_TwoAdicScalarConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.B.Van.phi_mem_of_closed", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_StatementE", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.B.Van.phi_mem_of_closed", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_StatementI", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeierstrassModelUnitDiscriminantAwayFromPStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeierstrassModelUnitDiscriminantAwayFromP", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["statement"]}
+{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeierstrassModelUnitDiscriminantAwayFromPStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeierstrassModelUnitDiscriminantAwayFromP", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.HTLinear.dualMap_epsMul", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CharacterSectionTangentFunctional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.HTLinear.dualMap_epsMul", "child": "GlobalTheory.CompanionTheory.Ar.BT.TanLift.dualMap_epsMul", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.HTLinear.dualMap_epsMul", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsUniqueTangentDualNumberStatement", "via": ["solution", "statement"]}
@@ -56234,14 +56234,14 @@
 {"parent": "Formalism.L2.SG.Pf.NcS.LT.WSp.dl_apply", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcSGLP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcS.LT.WSp.dl_apply", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcSWSp", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.NcS.LT.WSp.dl_apply", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NcSSplS", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ValEqSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ValEqSelfStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ValEqSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ValEqSelfStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.valEqSelfSt_of_hyps", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RegularizedHodgeHeightLimit", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PositionPot", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RegularizedHodgeHeightLimit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RegularizedHodgeHeightLimit", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MixedIntegralModelFormulaStatement", "via": ["statement"]}
@@ -56931,18 +56931,18 @@
 {"parent": "Formalism_SharpRestriction_Divisibility_InnerProductFormulaField", "child": "Formalism_SharpRestriction_ParamsHeightRankConstant", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_Divisibility_InnerProductFormulaField", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_Divisibility_InnerProductFormulaField", "child": "Formalism_LocalRingCardinality_DataTheta", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcSingleTypeBound", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcPropositionAlternative", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsExponentLeAndLiftsAtArc", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthTwoCaseDown", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseD", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism.MainNotions.LocalSituation.TBeAt.len", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThinLetterTypeBis", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseB", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsLiftsAtArcOfOfUpEqFalse", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseC", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseC", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcSingleTypeBound", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcPropositionAlternative", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsExponentLeAndLiftsAtArc", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthTwoCaseDown", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseD", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism.MainNotions.LocalSituation.TBeAt.len", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThinLetterTypeBis", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseB", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsLiftsAtArcOfOfUpEqFalse", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthThreeCaseC", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthOneOrTwoCaseC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.ChA.exists_closest", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExistsMinNorm", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.ChA.exists_closest", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_EmbComb", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBH.castM_N", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OrbitalIntegralAeConvergenceContinuity", "via": ["solution", "statement"]}
@@ -59610,18 +59610,18 @@
 {"parent": "GlobalTheory.Amp.ExtPow.Dj_eq", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.StepA.herm_smul_r", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.AcycPf.H_X", "child": "Development_EtaleCohomology_TateTwists_LeafAcycPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.AcycPf.H_X", "child": "Development_EtaleCohomology_TateTwists_EtalePrismAlexanderWhitneyHomotopyOfRelations", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcPropositionAlternative", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsGaloisExtendingAlgHom", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthBoundTheorem", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_SumPadicValIntWindowLe", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcStructuresThreeHold", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_JumpsOfSurjectiveLatticeMap", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLenLeOneOfNoThick", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LogbHBNonneg", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThickLetterType", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_CocycleClassesExponent", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcSetupTheorem", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_IsAdicCompleteOfIdealPowLe", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcPropositionAlternative", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsGaloisExtendingAlgHom", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLengthBoundTheorem", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_SumPadicValIntWindowLe", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcStructuresThreeHold", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_JumpsOfSurjectiveLatticeMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcLenLeOneOfNoThick", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LogbHBNonneg", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LiftsAtThickLetterType", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_CocycleClassesExponent", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcSetupTheorem", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.sum_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_IsAdicCompleteOfIdealPowLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TameFixedLift.root_fix", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_ResidualConstruction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TameFixedLift.root_fix", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TameFixedLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TameFixedLift.root_fix", "child": "Formalism_FrobeniusOrbits_RealSubfieldLeCompositum", "via": ["solution", "statement"]}
@@ -69688,14 +69688,14 @@
 {"parent": "PositivityTheory.Xgn.ModelPushforward.powMonomial_notMem", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFiniteBirationalLength", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.ModelPushforward.powMonomial_notMem", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_FlagMinor", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgn.ModelPushforward.powMonomial_notMem", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivCycleFiniteSupport", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaloisStableTorsionFamilyKerStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubeValuationEqDiscriminant", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaloisStableLatticePointsSymmetricMemStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeierstrassPSubTwoMulUnitStatement", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaloisStableTorsionFamilyKerStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubeValuationEqDiscriminant", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaloisStableLatticePointsSymmetricMemStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeierstrassPSubTwoMulUnitStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.free_rank_model_of_free_action", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_ValuationClassTranslateMem", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.free_rank_model_of_free_action", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticePropsOfModel", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.free_rank_model_of_free_action", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedLatticeOfRankSlopeLength", "via": ["solution", "statement"]}

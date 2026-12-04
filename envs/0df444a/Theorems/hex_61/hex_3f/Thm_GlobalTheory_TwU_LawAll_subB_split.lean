@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3f.Thm_GlobalTheory_TwU_LawAll_subB_split
 -- name    : GlobalTheory.TwU.LawAll.subB_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:34.128577+00:00
 -- url     : https://prove2.me/theorems/613f386d-1b01-59d2-a33a-d78933724b1c

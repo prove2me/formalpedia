@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6f.Thm_GlobalTheory_StdSumFix_mat_inv_mul
 -- name    : GlobalTheory.StdSumFix.mat_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:19.373372+00:00
 -- url     : https://prove2.me/theorems/fc6f3151-64d4-51b8-8b43-140f129000c9

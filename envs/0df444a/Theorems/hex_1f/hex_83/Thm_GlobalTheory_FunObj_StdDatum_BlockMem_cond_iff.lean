@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_83.Thm_GlobalTheory_FunObj_StdDatum_BlockMem_cond_iff
 -- name    : GlobalTheory.FunObj.StdDatum.BlockMem.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:12.161678+00:00
 -- url     : https://prove2.me/theorems/1f838e0b-c7d2-54a0-9d52-3e9236750780

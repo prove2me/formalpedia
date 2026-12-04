@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_00.Thm_Formalism_L2_KerInert_AlgP_coefInMv_comp_lin
 -- name    : Formalism.L2.KerInert.AlgP.coefInMv_comp_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:41.909999+00:00
 -- url     : https://prove2.me/theorems/160007db-b30b-5e05-89fc-cd24b300e1e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0a.Thm_GlobalTheory_CurveDegreesCompare_finrank_genericPoint
 -- name    : GlobalTheory.CurveDegreesCompare.finrank_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:31:12.783241+00:00
 -- url     : https://prove2.me/theorems/cd0ae94a-acb7-55a0-aaa0-1eb827b2732e

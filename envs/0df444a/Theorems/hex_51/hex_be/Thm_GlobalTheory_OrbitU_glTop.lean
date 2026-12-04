@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_be.Thm_GlobalTheory_OrbitU_glTop
 -- name    : GlobalTheory.OrbitU.glTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:43:46.923895+00:00
 -- url     : https://prove2.me/theorems/51be80c6-1542-5f77-8994-3eb5e505b639

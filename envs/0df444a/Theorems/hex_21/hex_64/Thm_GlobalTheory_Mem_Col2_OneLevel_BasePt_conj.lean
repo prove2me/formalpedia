@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_64.Thm_GlobalTheory_Mem_Col2_OneLevel_BasePt_conj
 -- name    : GlobalTheory.Mem.Col2.OneLevel.BasePt.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:38.448704+00:00
 -- url     : https://prove2.me/theorems/2164d366-9cf9-5a89-8753-44128ace7717

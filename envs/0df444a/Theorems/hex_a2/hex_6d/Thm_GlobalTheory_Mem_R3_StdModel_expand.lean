@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6d.Thm_GlobalTheory_Mem_R3_StdModel_expand
 -- name    : GlobalTheory.Mem.R3.StdModel.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:40:19.039824+00:00
 -- url     : https://prove2.me/theorems/a26d6c52-2929-58f3-8148-82475754602d

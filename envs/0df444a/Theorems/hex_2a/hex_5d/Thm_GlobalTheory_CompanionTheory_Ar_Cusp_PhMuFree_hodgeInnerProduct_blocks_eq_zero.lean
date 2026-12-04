@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_PhMuFree_hodgeInnerProduct_blocks_eq_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.PhMuFree.hodgeInnerProduct_blocks_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:17:10.593009+00:00
 -- url     : https://prove2.me/theorems/2a5d77c0-b4f9-55ff-a333-5d56527adfa3

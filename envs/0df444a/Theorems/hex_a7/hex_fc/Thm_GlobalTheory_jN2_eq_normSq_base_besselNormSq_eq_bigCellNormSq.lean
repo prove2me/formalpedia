@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fc.Thm_GlobalTheory_jN2_eq_normSq_base_besselNormSq_eq_bigCellNormSq
 -- name    : GlobalTheory.jN2_eq_normSq_base.besselNormSq_eq_bigCellNormSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:14.682477+00:00
 -- url     : https://prove2.me/theorems/a7fccc29-021a-5f86-a957-41f8c781451b

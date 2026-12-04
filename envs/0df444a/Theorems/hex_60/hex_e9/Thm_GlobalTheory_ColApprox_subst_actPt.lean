@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e9.Thm_GlobalTheory_ColApprox_subst_actPt
 -- name    : GlobalTheory.ColApprox.subst_actPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:48:31.438154+00:00
 -- url     : https://prove2.me/theorems/60e9c9f6-5807-550f-b8c5-cacc082ed682

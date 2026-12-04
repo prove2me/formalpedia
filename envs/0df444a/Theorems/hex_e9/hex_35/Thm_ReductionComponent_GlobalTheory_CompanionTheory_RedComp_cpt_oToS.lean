@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_35.Thm_ReductionComponent_GlobalTheory_CompanionTheory_RedComp_cpt_oToS
 -- name    : ReductionComponent.GlobalTheory.CompanionTheory.RedComp.cpt_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:53.332557+00:00
 -- url     : https://prove2.me/theorems/e9358d03-0b5c-5209-8a79-a67e2ac20490

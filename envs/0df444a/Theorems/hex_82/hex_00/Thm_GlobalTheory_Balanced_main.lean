@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_00.Thm_GlobalTheory_Balanced_main
 -- name    : GlobalTheory.Balanced.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:25:54.393485+00:00
 -- url     : https://prove2.me/theorems/82002f40-6f0d-53d5-b7fa-9d5f82f2200a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d5.Thm_GlobalTheory_T_shintani_formula_alt
 -- name    : GlobalTheory.T.shintani_formula_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:43:05.046165+00:00
 -- url     : https://prove2.me/theorems/ead5042d-2c9e-58d9-aa26-487261a68bb8

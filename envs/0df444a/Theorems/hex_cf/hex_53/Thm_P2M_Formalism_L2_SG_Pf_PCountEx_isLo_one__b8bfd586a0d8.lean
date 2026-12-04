@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_53.Thm_P2M_Formalism_L2_SG_Pf_PCountEx_isLo_one__b8bfd586a0d8
 -- name    : P2M_Formalism_L2_SG_Pf_PCountEx_isLo_one__b8bfd586a0d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:31.805927+00:00
 -- url     : https://prove2.me/theorems/cf539226-cc10-565d-bd5d-a65fac184d01

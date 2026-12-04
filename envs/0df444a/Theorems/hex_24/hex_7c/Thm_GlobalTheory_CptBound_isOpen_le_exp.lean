@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_7c.Thm_GlobalTheory_CptBound_isOpen_le_exp
 -- name    : GlobalTheory.CptBound.isOpen_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:04.649485+00:00
 -- url     : https://prove2.me/theorems/247cc3ea-0843-5acf-9af3-65d07c41568c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ce.Thm_GlobalTheory_LevelTypeProj_cptRep_mem_orbitSpan
 -- name    : GlobalTheory.LevelTypeProj.cptRep_mem_orbitSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:40:35.7628+00:00
 -- url     : https://prove2.me/theorems/0ace1a1d-d21d-59c4-8de3-375f2d54096a

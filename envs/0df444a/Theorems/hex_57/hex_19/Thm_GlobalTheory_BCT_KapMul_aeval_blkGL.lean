@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_19.Thm_GlobalTheory_BCT_KapMul_aeval_blkGL
 -- name    : GlobalTheory.BCT.KapMul.aeval_blkGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:04:41.882845+00:00
 -- url     : https://prove2.me/theorems/57199cd0-ea12-55c1-a434-021936c8596c

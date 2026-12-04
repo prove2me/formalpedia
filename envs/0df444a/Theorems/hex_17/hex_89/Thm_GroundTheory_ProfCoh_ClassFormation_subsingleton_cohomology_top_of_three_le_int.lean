@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_89.Thm_GroundTheory_ProfCoh_ClassFormation_subsingleton_cohomology_top_of_three_le_int
 -- name    : GroundTheory.ProfCoh.ClassFormation.subsingleton_cohomology_top_of_three_le_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:42:36.991056+00:00
 -- url     : https://prove2.me/theorems/17892ab8-129b-5d0d-a4a4-4d25c5487f55

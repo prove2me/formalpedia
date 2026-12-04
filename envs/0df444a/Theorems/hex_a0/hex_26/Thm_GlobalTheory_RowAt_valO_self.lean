@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_26.Thm_GlobalTheory_RowAt_valO_self
 -- name    : GlobalTheory.RowAt.valO_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:43:27.874401+00:00
 -- url     : https://prove2.me/theorems/a0263c61-b6ab-59e7-9473-828d78495320

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b8.Thm_GlobalTheory_FactorDepth_nuFacC_chart_indep
 -- name    : GlobalTheory.FactorDepth.nuFacC_chart_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:50:38.655692+00:00
 -- url     : https://prove2.me/theorems/37b88892-3c95-5117-b5b9-0b957c83e062

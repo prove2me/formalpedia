@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ca.Thm_GlobalTheory_HolDict_GelfScalar_pow_adjoint
 -- name    : GlobalTheory.HolDict.GelfScalar.pow_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:09.065474+00:00
 -- url     : https://prove2.me/theorems/3ccad6a9-f906-5489-8a83-948c7b2bbbdc

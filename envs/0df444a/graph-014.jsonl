@@ -24984,15 +24984,15 @@
 {"parent": "GlobalTheory.PosOneCell.app_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsClosedEmbeddingAffPtUncurry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOneCell.app_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OpEOmTargetUnipotent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOneCell.app_zero", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FourierJacobiAverage.app_coe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ToOneSucc", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsQuotIntCellsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_QuotIntPosOne", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EntriesWellDefined", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EventuallyCompSideMulEq", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralCompBlocks", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsClosedEmbeddingAffPtUncurry", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OpEOmTargetUnipotent", "via": ["statement"]}
-{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FourierJacobiAverage.app_coe", "via": ["statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ToOneSucc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsQuotIntCellsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_QuotIntPosOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EntriesWellDefined", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EventuallyCompSideMulEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralCompBlocks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsClosedEmbeddingAffPtUncurry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OpEOmTargetUnipotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PosOneCell.quotInt_posOne", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FourierJacobiAverage.app_coe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOneSpherical.toOne_spherical", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ToOneSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOneSpherical.toOne_spherical", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ToOneSpherical", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PosOneSpherical.toOne_spherical", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField", "via": ["solution", "statement"]}
@@ -58689,17 +58689,17 @@
 {"parent": "GlobalTheory.RowLaw.ge_zero_sg1_of_ty_ne", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.ge_zero_sg1_of_ty_ne", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.ge_zero_sg1_of_ty_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLawStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugedFormalGroupKernelSmallOfSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GermsDerivKernelOfFormal", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_IntegralGermsIndependentOfCurveSystemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_IsIntegralGaugedFormalGroupLawPairDataStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugeDerivEqPairingOfIntegralGaugedLawStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GaugedFormalGroupKernelSmallOfSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_GermsDerivKernelOfFormal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_IntegralGermsIndependentOfCurveSystemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_IsIntegralGaugedFormalGroupLawPairDataStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_BlockAdmissibleChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_NegMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_NondegenerateCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RowLaw.germs_deriv_kernel_of_formal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.good_pairing_mem_max", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_HasTeich", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.good_pairing_mem_max", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AddCurveStableOfIntegralGaugedFormalGroupLaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowLaw.good_pairing_mem_max", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AdjointEndPairMemGaugedCurveLogarithms", "via": ["solution", "statement"]}

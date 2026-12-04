@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_06.Thm_GlobalTheory_RowReal_realLine_of_periodsOnLine
 -- name    : GlobalTheory.RowReal.realLine_of_periodsOnLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:47:21.743649+00:00
 -- url     : https://prove2.me/theorems/240604fb-a309-59d9-917b-788ea3b5328b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ae.Thm_GlobalTheory_FunObj_StdDatum_mul_mem_hatId
 -- name    : GlobalTheory.FunObj.StdDatum.mul_mem_hatId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:41.935531+00:00
 -- url     : https://prove2.me/theorems/deaeaff1-d194-5802-9d8f-02653e16f5f1

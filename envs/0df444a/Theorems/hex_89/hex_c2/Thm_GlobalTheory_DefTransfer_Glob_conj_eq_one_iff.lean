@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c2.Thm_GlobalTheory_DefTransfer_Glob_conj_eq_one_iff
 -- name    : GlobalTheory.DefTransfer.Glob.conj_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:43.214273+00:00
 -- url     : https://prove2.me/theorems/89c23692-a1d0-5fd8-aeaf-08ce23324c13

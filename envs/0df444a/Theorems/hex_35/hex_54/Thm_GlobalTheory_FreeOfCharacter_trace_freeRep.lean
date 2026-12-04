@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_54.Thm_GlobalTheory_FreeOfCharacter_trace_freeRep
 -- name    : GlobalTheory.FreeOfCharacter.trace_freeRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:42:41.423162+00:00
 -- url     : https://prove2.me/theorems/35543a0c-af51-51ac-94db-fade407b1616

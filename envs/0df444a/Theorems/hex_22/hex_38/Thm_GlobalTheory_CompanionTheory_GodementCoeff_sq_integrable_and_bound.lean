@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_38.Thm_GlobalTheory_CompanionTheory_GodementCoeff_sq_integrable_and_bound
 -- name    : GlobalTheory.CompanionTheory.GodementCoeff.sq_integrable_and_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:03.823559+00:00
 -- url     : https://prove2.me/theorems/22387dba-596b-52c4-9a4a-aeefb7d50262

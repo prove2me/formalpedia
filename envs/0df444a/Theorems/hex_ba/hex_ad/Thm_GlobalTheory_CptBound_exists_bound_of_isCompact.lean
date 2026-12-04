@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ad.Thm_GlobalTheory_CptBound_exists_bound_of_isCompact
 -- name    : GlobalTheory.CptBound.exists_bound_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:03.446026+00:00
 -- url     : https://prove2.me/theorems/baad126d-b652-5cb1-bee0-f7cb8750894c

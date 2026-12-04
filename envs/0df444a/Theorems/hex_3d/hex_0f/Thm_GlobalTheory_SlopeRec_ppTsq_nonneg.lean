@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0f.Thm_GlobalTheory_SlopeRec_ppTsq_nonneg
 -- name    : GlobalTheory.SlopeRec.ppTsq_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:39.627488+00:00
 -- url     : https://prove2.me/theorems/3d0f1738-a346-50f4-90df-303b4d2d6ca5

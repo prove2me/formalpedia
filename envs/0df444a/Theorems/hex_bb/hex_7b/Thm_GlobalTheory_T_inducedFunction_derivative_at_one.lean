@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7b.Thm_GlobalTheory_T_inducedFunction_derivative_at_one
 -- name    : GlobalTheory.T.inducedFunction_derivative_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:25:49.241916+00:00
 -- url     : https://prove2.me/theorems/bb7bf69f-7eaa-5d7c-84fc-46ce7c2b5e93

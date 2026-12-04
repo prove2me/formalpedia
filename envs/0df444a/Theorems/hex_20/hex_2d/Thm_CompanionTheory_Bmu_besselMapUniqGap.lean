@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2d.Thm_CompanionTheory_Bmu_besselMapUniqGap
 -- name    : CompanionTheory.Bmu.besselMapUniqGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:17:18.242346+00:00
 -- url     : https://prove2.me/theorems/202dac62-e2c8-55e6-9fd3-b65e81aec0f4

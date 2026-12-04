@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f1.Thm_GlobalTheory_BotTripleUnr_under_eq_of_isConjPl
 -- name    : GlobalTheory.BotTripleUnr.under_eq_of_isConjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:41:36.842163+00:00
 -- url     : https://prove2.me/theorems/2df1997e-a5be-5f57-b3ef-795c684b51f2

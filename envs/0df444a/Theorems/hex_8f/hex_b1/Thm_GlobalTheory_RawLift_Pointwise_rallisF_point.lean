@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b1.Thm_GlobalTheory_RawLift_Pointwise_rallisF_point
 -- name    : GlobalTheory.RawLift.Pointwise.rallisF_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:36.686088+00:00
 -- url     : https://prove2.me/theorems/8fb180d7-f5ad-52dd-a814-439b015eef09

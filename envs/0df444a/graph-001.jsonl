@@ -96400,9 +96400,9 @@
 {"parent": "BarrierTR_Global_AlgorithmII", "child": "BarrierTR_Global_AlgorithmI", "via": ["statement"]}
 {"parent": "Bartholdi.card_wordBall_le_exp_mul_rpow_alpha0", "child": "ErschlerZheng.existsUnique_pos_root_and_alpha0_approx_and_charpoly_matrixM", "via": ["solution"]}
 {"parent": "Bartholdi.card_wordBall_le_exp_mul_rpow_alpha0", "child": "ErschlerZheng_Grigorchuk", "via": ["solution", "statement"]}
-{"parent": "BartlettBousquetMendelson.LocalRad.lemma_3_8", "child": "BartlettBousquetMendelson_LocalRad_empMean", "via": ["statement"]}
-{"parent": "BartlettBousquetMendelson.LocalRad.lemma_3_8", "child": "BartlettBousquetMendelson_LocalRad_tildeClass", "via": ["statement"]}
-{"parent": "BartlettBousquetMendelson.LocalRad.lemma_3_8", "child": "BartlettBousquetMendelson_LocalRad_weightedClass", "via": ["statement"]}
+{"parent": "BartlettBousquetMendelson.LocalRad.lemma_3_8", "child": "BartlettBousquetMendelson_LocalRad_empMean", "via": ["solution", "statement"]}
+{"parent": "BartlettBousquetMendelson.LocalRad.lemma_3_8", "child": "BartlettBousquetMendelson_LocalRad_tildeClass", "via": ["solution", "statement"]}
+{"parent": "BartlettBousquetMendelson.LocalRad.lemma_3_8", "child": "BartlettBousquetMendelson_LocalRad_weightedClass", "via": ["solution", "statement"]}
 {"parent": "BartlettBousquetMendelson.LocalRad.lemma_A_4", "child": "BartlettBousquetMendelson_LocalRad_IsPointwiseMeasurableClass", "via": ["statement"]}
 {"parent": "BartlettBousquetMendelson.LocalRad.lemma_A_4", "child": "BartlettBousquetMendelson_LocalRad_empRademacher", "via": ["statement"]}
 {"parent": "BartlettBousquetMendelson.LocalRad.lemma_A_4", "child": "BartlettBousquetMendelson_LocalRad_rademacherAvg", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d6.Thm_GroundTheory_Global_Elliptic_galClassOf_apply_j
 -- name    : GroundTheory.Global.Elliptic.galClassOf_apply_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:23.362621+00:00
 -- url     : https://prove2.me/theorems/5dd651b3-e227-5dda-a395-840bb0d50884

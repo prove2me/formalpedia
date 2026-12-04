@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e6.Thm_P2M_GlobalTheory_WachPlace_wach_q__eq_bd9808347e8e
 -- name    : P2M_GlobalTheory_WachPlace_wach_q__eq_bd9808347e8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:13.470716+00:00
 -- url     : https://prove2.me/theorems/08e6e6c4-f28b-5c5d-b035-e4985aac9315

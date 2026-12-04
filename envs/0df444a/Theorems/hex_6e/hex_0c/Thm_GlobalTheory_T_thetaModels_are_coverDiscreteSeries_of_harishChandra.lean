@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0c.Thm_GlobalTheory_T_thetaModels_are_coverDiscreteSeries_of_harishChandra
 -- name    : GlobalTheory.T.thetaModels_are_coverDiscreteSeries_of_harishChandra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:36:38.366584+00:00
 -- url     : https://prove2.me/theorems/6e0c99a6-2904-5bbf-bcf6-b4d72cbf8a17

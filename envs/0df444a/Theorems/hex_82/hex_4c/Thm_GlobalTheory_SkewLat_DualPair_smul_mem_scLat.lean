@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4c.Thm_GlobalTheory_SkewLat_DualPair_smul_mem_scLat
 -- name    : GlobalTheory.SkewLat.DualPair.smul_mem_scLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:55.448122+00:00
 -- url     : https://prove2.me/theorems/824cedb3-6b11-5678-9529-d0de5059b64b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ce.Thm_PositivityTheory_UnitaryDecomposition_DecB_unitary_decomposition_exists
 -- name    : PositivityTheory.UnitaryDecomposition.DecB.unitary_decomposition_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:39:04.407012+00:00
 -- url     : https://prove2.me/theorems/51cea4d8-c1c1-5523-a352-a13eb6b42a30

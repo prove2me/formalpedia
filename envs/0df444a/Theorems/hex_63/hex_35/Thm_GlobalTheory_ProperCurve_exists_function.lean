@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_35.Thm_GlobalTheory_ProperCurve_exists_function
 -- name    : GlobalTheory.ProperCurve.exists_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:26.036482+00:00
 -- url     : https://prove2.me/theorems/63359354-0b0e-5216-b712-b95edf6c8fd8

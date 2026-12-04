@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_67.Thm_GlobalTheory_WachPlace_wachMap_comp_coeff
 -- name    : GlobalTheory.WachPlace.wachMap_comp_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:08.67025+00:00
 -- url     : https://prove2.me/theorems/94678a82-eafd-577e-9b48-13b8eb08d4ba

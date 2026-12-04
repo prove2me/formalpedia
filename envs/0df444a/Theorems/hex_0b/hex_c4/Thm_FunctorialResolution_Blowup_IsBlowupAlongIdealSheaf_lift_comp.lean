@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c4.Thm_FunctorialResolution_Blowup_IsBlowupAlongIdealSheaf_lift_comp
 -- name    : FunctorialResolution.Blowup.IsBlowupAlongIdealSheaf.lift_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:15.371487+00:00
 -- url     : https://prove2.me/theorems/0bc495de-b558-570d-9da2-c4ddce4417a5

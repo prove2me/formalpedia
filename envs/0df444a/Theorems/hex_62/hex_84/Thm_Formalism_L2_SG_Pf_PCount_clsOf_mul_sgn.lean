@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_84.Thm_Formalism_L2_SG_Pf_PCount_clsOf_mul_sgn
 -- name    : Formalism.L2.SG.Pf.PCount.clsOf_mul_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:10.530489+00:00
 -- url     : https://prove2.me/theorems/6284836e-d5c9-5222-a8cd-48379c5ad086

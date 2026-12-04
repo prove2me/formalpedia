@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_df.Thm_GlobalTheory_AdIsom_eq_of_sameAt
 -- name    : GlobalTheory.AdIsom.eq_of_sameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:45.201067+00:00
 -- url     : https://prove2.me/theorems/d0df0856-6cf3-5cdf-89b2-a97864e3276d

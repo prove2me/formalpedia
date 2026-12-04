@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dd.Thm_GlobalTheory_T_globalHermitianFrames_terms_orbits_local
 -- name    : GlobalTheory.T.globalHermitianFrames_terms_orbits_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:49:33.824801+00:00
 -- url     : https://prove2.me/theorems/3bdd78e1-52d5-46e2-8155-0e831e87824d

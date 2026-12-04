@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fa.Thm_GlobalTheory_Mem_R3_StdModel_isWtOfPar_unique
 -- name    : GlobalTheory.Mem.R3.StdModel.isWtOfPar_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:49.98155+00:00
 -- url     : https://prove2.me/theorems/a1fabf3b-c0e0-525a-b3dd-8e25c18554e9

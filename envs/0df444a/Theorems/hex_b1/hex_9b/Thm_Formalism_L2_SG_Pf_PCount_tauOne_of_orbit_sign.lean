@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9b.Thm_Formalism_L2_SG_Pf_PCount_tauOne_of_orbit_sign
 -- name    : Formalism.L2.SG.Pf.PCount.tauOne_of_orbit_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:35:10.958291+00:00
 -- url     : https://prove2.me/theorems/b19b7039-ce19-5a23-b2a7-b8a0f7c38c2c

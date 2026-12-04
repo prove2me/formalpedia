@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f2.Thm_Formalism_L2_SG_Pf_FibQ_map_cj_mul
 -- name    : Formalism.L2.SG.Pf.FibQ.map_cj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:38:26.977619+00:00
 -- url     : https://prove2.me/theorems/32f29966-6f13-58d8-98c3-3e6056b30757

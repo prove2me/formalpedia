@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_31.Thm_GroundTheory_Automorphic_GJGlobal_exists_bound_GL
 -- name    : GroundTheory.Automorphic.GJGlobal.exists_bound_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:55:24.133484+00:00
 -- url     : https://prove2.me/theorems/8f3194ad-3b54-5bf0-a4ff-a918a8746a49

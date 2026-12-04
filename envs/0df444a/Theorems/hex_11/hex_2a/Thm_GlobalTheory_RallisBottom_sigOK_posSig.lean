@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2a.Thm_GlobalTheory_RallisBottom_sigOK_posSig
 -- name    : GlobalTheory.RallisBottom.sigOK_posSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:42.536495+00:00
 -- url     : https://prove2.me/theorems/112aa504-2a41-5ae7-85f8-bdf733b0cf10

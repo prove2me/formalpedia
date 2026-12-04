@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f2.Thm_GlobalTheory_T_hermitian_split_rank_one
 -- name    : GlobalTheory.T.hermitian_split_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:04:02.596163+00:00
 -- url     : https://prove2.me/theorems/1ef24897-7799-5a1a-9b8a-db776abcabef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1c.Thm_GlobalTheory_MeanPeriodGenerator_mean_logMet_eq
 -- name    : GlobalTheory.MeanPeriodGenerator.mean_logMet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:01.512294+00:00
 -- url     : https://prove2.me/theorems/e21cd5c5-cbd5-5aaa-8517-08c4557d406e

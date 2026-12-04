@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8f.Thm_GlobalTheory_BCT_continuous_toSub
 -- name    : GlobalTheory.BCT.continuous_toSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:17.606904+00:00
 -- url     : https://prove2.me/theorems/a58fa260-5326-57d9-8b3e-26edb0faa7d5

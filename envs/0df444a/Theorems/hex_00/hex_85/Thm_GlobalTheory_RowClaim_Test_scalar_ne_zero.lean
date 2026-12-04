@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_85.Thm_GlobalTheory_RowClaim_Test_scalar_ne_zero
 -- name    : GlobalTheory.RowClaim.Test.scalar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:22.41934+00:00
 -- url     : https://prove2.me/theorems/0085ef91-bcd1-586d-b340-3d6ef4176b94

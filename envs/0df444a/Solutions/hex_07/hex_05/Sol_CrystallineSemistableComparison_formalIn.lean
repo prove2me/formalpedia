@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.formalIn
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T15:05:02.455563+00:00
+-- url     : https://prove2.me/submissions/9719e5ee-f663-4770-905b-f46b314a6b8d
+
+import Mathlib
+import Definitions.hex_a2.hex_7d.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_EtProps
+import Definitions.hex_ef.hex_9e.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_Inputs
+import Definitions.hex_26.hex_77.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuasiIsoHypercohomologyBijective
+import Definitions.hex_1c.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCohomologyCoefficientLongExactSequence
+import Definitions.hex_48.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCohomologyNegativeVanishingDegreeZero
+import Definitions.hex_ec.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCohomologyBijectiveOfSupportBijective
+import Definitions.hex_e5.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupProductGradedCommRingAxiomsHold
+import Definitions.hex_c0.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupChernKummerPullbackNaturality
+import Definitions.hex_b5.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCohomologyCoefficientRingInvariance
+import Definitions.hex_a6.hex_00.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_Formal
+import Theorems.hex_22.hex_d8.Thm_CrystallineSemistableComparison_E_etIn
+import Theorems.hex_f3.hex_a6.Thm_GlobalTheory_EtC_a10
+import Theorems.hex_d1.hex_af.Thm_GlobalTheory_EtC_a6nat_holds
+import Theorems.hex_97.hex_0c.Thm_GlobalTheory_EtC_a6ring_holds
+import Theorems.hex_41.hex_38.Thm_GlobalTheory_EtC_a8
+import Theorems.hex_df.hex_f3.Thm_GlobalTheory_EtC_coefSeq_exact
+import Theorems.hex_29.hex_7e.Thm_GlobalTheory_EtC_etale_cohomology_vanishing_negative_degree_zero
+import Theorems.hex_64.hex_77.Thm_P2M_GlobalTheory_EtC_quasiIso_hypercohomology_bijective__3fc3b3935226
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry TensorProduct
+open CrystallineSemistableComparison
+namespace CrystallineSemistableComparison
+theorem _root_.solution : FormalIn :=
+  ⟨GlobalTheory.EtC.quasiIso_hypercohomology_bijective', GlobalTheory.EtC.a6nat_holds, GlobalTheory.EtC.a6ring_holds, GlobalTheory.EtC.coefSeq_exact, GlobalTheory.EtC.a8,
+    GlobalTheory.EtC.etale_cohomology_vanishing_negative_degree_zero, GlobalTheory.EtC.a10,
+    E.etIn⟩
+end CrystallineSemistableComparison

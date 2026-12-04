@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_57.Thm_GlobalTheory_CompanionTheory_Godement_norm_sq_integral_smul_le
 -- name    : GlobalTheory.CompanionTheory.Godement.norm_sq_integral_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:38.519212+00:00
 -- url     : https://prove2.me/theorems/f45744b7-fbe8-5b0f-8177-bca1f944c26e

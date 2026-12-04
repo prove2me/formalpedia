@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_77.Thm_GlobalTheory_KerStd_UnitaryMat_norm_cmTypeEmbeddingPadic_le_one_of_mem_baseIdeal
 -- name    : GlobalTheory.KerStd.UnitaryMat.norm_cmTypeEmbeddingPadic_le_one_of_mem_baseIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:01.382589+00:00
 -- url     : https://prove2.me/theorems/5677c5c1-3865-515e-92eb-db65be864660

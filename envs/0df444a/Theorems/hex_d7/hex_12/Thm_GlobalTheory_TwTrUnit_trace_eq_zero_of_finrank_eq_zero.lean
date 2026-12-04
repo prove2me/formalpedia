@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_12.Thm_GlobalTheory_TwTrUnit_trace_eq_zero_of_finrank_eq_zero
 -- name    : GlobalTheory.TwTrUnit.trace_eq_zero_of_finrank_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:11.310687+00:00
 -- url     : https://prove2.me/theorems/d7121220-dc0a-5140-be6d-b68837845cf0

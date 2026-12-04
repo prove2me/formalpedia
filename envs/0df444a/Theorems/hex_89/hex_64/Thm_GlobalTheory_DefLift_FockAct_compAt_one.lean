@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_64.Thm_GlobalTheory_DefLift_FockAct_compAt_one
 -- name    : GlobalTheory.DefLift.FockAct.compAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:14.922508+00:00
 -- url     : https://prove2.me/theorems/89643422-9569-5045-a9c7-a17657bcf501

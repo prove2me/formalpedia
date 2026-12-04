@@ -7300,10 +7300,10 @@
 {"parent": "GlobalTheory.WeylCell.WeylUnipotentShell.Volume.three_out", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConvUAbsU", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeylCell.WeylUnipotentShell.Volume.three_out", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarMeasureWeylCellOddUnitary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeylCell.WeylUnipotentShell.Volume.three_out", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemShellUIffDepth", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.KSIso.der_eq", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.gll_t_pos", "child": "Formalism_LocalToGlobal_Columns_TiedGlMat", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.gll_t_pos", "child": "Formalism_LocalToGlobal_Columns_TiedGlLev", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.gll_t_pos", "child": "Formalism_LocalToGlobal_Columns_RecLevelDiv", "via": ["solution", "statement"]}
@@ -32092,12 +32092,12 @@
 {"parent": "Formalism.L2.Ker.hwB_prod_zero", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_WeylDim", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.hwB_prod_zero", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_InterlaceDifferenceShiftInvariant", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.hwB_prod_zero", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Numeric", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Formalism.MainNotions.WeightFamilies.AdmFK.toF", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Formalism.MainNotions.WeightFamilies.MeanLogSupLowerBoundFamilyGivenPolynomial.toF", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Formalism.MainNotions.WeightFamilies.AdmFK.toF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLocalRingTrivSqZeroExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsVert.der_eq", "child": "Formalism.MainNotions.WeightFamilies.MeanLogSupLowerBoundFamilyGivenPolynomial.toF", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalPointsGenerate", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemClosureUnitary", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalPointsGenerate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBoundUnitary", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalPointsGenerate", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksDefs", "via": ["statement"]}
@@ -91863,9 +91863,9 @@
 {"parent": "GlobalTheory.Fc.Row.map", "child": "Formalism_SharpRestriction_SmoothDesignExistence_DGamSmooth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Fc.Row.map", "child": "Development_AutomorphicArithmetic_PrimeDiscriminants_Scales", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Fc.Row.map", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ValidForConstructedPointClassesEventuallyWorking", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.ptie_levTransportHer_of", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PtieLevTransportHerOf", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.ptie_levTransportHer_of", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermMulVecMulVec", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.ptie_levTransportHer_of", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelTransport", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.ptie_levTransportHer_of", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PtieLevTransportHerOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.ptie_levTransportHer_of", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermMulVecMulVec", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.ptie_levTransportHer_of", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelTransport", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k4049", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BlockPoly.blockMul_apply", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_EvalAtOneExtremalMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BlockPoly.blockMul_apply", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsPiTensorMvPolynomialEquivBlocks", "via": ["solution", "statement"]}
@@ -99948,10 +99948,10 @@
 {"parent": "GlobalTheory.ThetaMove.LiftTranslate.mem_mulLat_iff", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SignedLiftWEq", "via": ["statement"]}
 {"parent": "GlobalTheory.ThetaMove.LiftTranslate.mem_mulLat_iff", "child": "Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_IndexExponentDegree", "via": ["statement"]}
 {"parent": "StrictBoundedRuns.strictBinaryFinitePath_charging", "child": "collatzStrictBoundedRunsBinary", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTSSConst", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRadAdj", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTConnReal", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTSSAdjH", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTSSConst", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTRadAdj", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTConnReal", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_reality_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTSSAdjH", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k1973", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.slope_line_le_neg_log", "child": "Formalism_MeanHeightDescent_AverageDegreeBounds_SpanMuMin", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.slope_line_le_neg_log", "child": "Formalism_LocalToGlobal_Columns_BrzoPairAtZeroRight", "via": ["solution", "statement"]}

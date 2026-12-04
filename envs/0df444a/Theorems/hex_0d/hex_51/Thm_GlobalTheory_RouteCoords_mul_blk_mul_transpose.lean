@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_51.Thm_GlobalTheory_RouteCoords_mul_blk_mul_transpose
 -- name    : GlobalTheory.RouteCoords.mul_blk_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:15:08.772798+00:00
 -- url     : https://prove2.me/theorems/0d51c74b-c449-5442-a1d0-583d2935c1be

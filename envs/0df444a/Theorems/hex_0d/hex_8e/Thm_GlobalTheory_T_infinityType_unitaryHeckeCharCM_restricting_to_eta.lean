@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8e.Thm_GlobalTheory_T_infinityType_unitaryHeckeCharCM_restricting_to_eta
 -- name    : GlobalTheory.T.infinityType_unitaryHeckeCharCM_restricting_to_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:22.179932+00:00
 -- url     : https://prove2.me/theorems/0d8ef25c-4418-53e4-8cc9-966f12c0825e

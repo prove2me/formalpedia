@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_46.Thm_ConjugatePlaceIntegrality_GlobalTheory_CompanionTheory_ConjPlaceInt_sg_mem_OA
 -- name    : ConjugatePlaceIntegrality.GlobalTheory.CompanionTheory.ConjPlaceInt.sg_mem_OA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:00.081684+00:00
 -- url     : https://prove2.me/theorems/9c4606fa-f224-58ba-a317-0e656f672b15

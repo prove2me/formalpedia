@@ -56149,19 +56149,19 @@
 {"parent": "KempeCloning.cloneState_fidelity", "child": "KempeCloning_relFreqA1", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.cloneState_normalized", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.cloneState_normalized", "child": "KempeCloning_normSq", "via": ["solution", "statement"]}
-{"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_cloneState", "via": ["statement"]}
-{"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_evolve", "via": ["statement"]}
-{"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_initState", "via": ["statement"]}
-{"parent": "KempeCloning.ham_cloneState", "child": "KempeCloning_cloneState", "via": ["statement"]}
-{"parent": "KempeCloning.ham_cloneState", "child": "KempeCloning_ham", "via": ["statement"]}
-{"parent": "KempeCloning.ham_mem_span", "child": "KempeCloning_cloneState", "via": ["statement"]}
-{"parent": "KempeCloning.ham_mem_span", "child": "KempeCloning_ham", "via": ["statement"]}
+{"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_evolve", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.evolve_series_superposition", "child": "KempeCloning_initState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.ham_cloneState", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.ham_cloneState", "child": "KempeCloning_ham", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.ham_mem_span", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.ham_mem_span", "child": "KempeCloning_ham", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.initState_eq_cloneState_zero", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.initState_eq_cloneState_zero", "child": "KempeCloning_initState", "via": ["solution", "statement"]}
-{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_cloneState", "via": ["statement"]}
-{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_evolve", "via": ["statement"]}
-{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_normSq", "via": ["statement"]}
-{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_relFreqA1", "via": ["statement"]}
+{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_cloneState", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_evolve", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_normSq", "via": ["solution", "statement"]}
+{"parent": "KempeCloning.optimal_cloning", "child": "KempeCloning_relFreqA1", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.sector_invariant", "child": "KempeCloning_ham", "via": ["solution", "statement"]}
 {"parent": "KempeCloning.sector_invariant", "child": "KempeCloning_sectorIndex", "via": ["solution", "statement"]}
 {"parent": "KempeCloning_FockIndex", "child": "KempeCloning_Mode", "via": ["statement"]}
@@ -61048,7 +61048,7 @@
 {"parent": "KramerSaglam.lemma_A_2", "child": "KramerSaglam_Model", "via": ["statement"]}
 {"parent": "KramerSaglam.lemma_A_2", "child": "KramerSaglam_PairSetup", "via": ["statement"]}
 {"parent": "KramerSaglam.lemma_A_2", "child": "KramerSaglam_Scalars", "via": ["statement"]}
-{"parent": "KramerSaglam.lemma_B_1", "child": "KramerSaglam_Scalars", "via": ["statement"]}
+{"parent": "KramerSaglam.lemma_B_1", "child": "KramerSaglam_Scalars", "via": ["solution", "statement"]}
 {"parent": "KramerSaglam.theorem_1_1", "child": "KramerSaglam_Conditional", "via": ["statement"]}
 {"parent": "KramerSaglam.theorem_1_1", "child": "KramerSaglam_Model", "via": ["statement"]}
 {"parent": "KramerSaglam.theorem_1_1", "child": "KramerSaglam_PairSetup", "via": ["statement"]}
@@ -77277,7 +77277,7 @@
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_factor", "child": "Kyprianou.Ch08.StageB.source_result81_upper_exit_ratio", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_factor", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_comparison", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_regeneration", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_regeneration", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_exit_ratio", "child": "Kyprianou.Ch08.StageB.p2m810_inf_reset_ratio_limit", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_exit_ratio", "child": "Kyprianou.Ch08.StageB.p2m810_inf_reset_sandwich", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_inf_exit_ratio", "child": "Kyprianou.Ch08.StageB.p2m810_inf_reset_squeeze", "via": ["solution"]}

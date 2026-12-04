@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a4.Thm_GlobalTheory_HolDict_GelfScalar_opM_eq
 -- name    : GlobalTheory.HolDict.GelfScalar.opM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:03.075176+00:00
 -- url     : https://prove2.me/theorems/dca4cfaa-ae98-5bd5-b461-8441f40fa1e2

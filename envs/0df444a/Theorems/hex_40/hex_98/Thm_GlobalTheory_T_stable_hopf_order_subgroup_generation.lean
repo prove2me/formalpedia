@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_98.Thm_GlobalTheory_T_stable_hopf_order_subgroup_generation
 -- name    : GlobalTheory.T.stable_hopf_order_subgroup_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:48:41.377422+00:00
 -- url     : https://prove2.me/theorems/40985583-497d-5267-ab61-970a5d64c736

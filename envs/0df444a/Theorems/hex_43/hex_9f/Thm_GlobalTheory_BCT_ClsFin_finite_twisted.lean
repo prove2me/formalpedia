@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9f.Thm_GlobalTheory_BCT_ClsFin_finite_twisted
 -- name    : GlobalTheory.BCT.ClsFin.finite_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:27.27465+00:00
 -- url     : https://prove2.me/theorems/439f31ba-dab9-597b-96dc-585057598d9d

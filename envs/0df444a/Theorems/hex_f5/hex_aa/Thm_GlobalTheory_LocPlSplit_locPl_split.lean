@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_aa.Thm_GlobalTheory_LocPlSplit_locPl_split
 -- name    : GlobalTheory.LocPlSplit.locPl_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:29.386616+00:00
 -- url     : https://prove2.me/theorems/f5aaf043-521e-52c0-a4b5-72a96ebda30e

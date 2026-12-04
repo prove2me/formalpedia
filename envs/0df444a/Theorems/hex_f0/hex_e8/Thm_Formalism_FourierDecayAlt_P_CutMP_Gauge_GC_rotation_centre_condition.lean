@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e8.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_rotation_centre_condition
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.rotation_centre_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:59.735704+00:00
 -- url     : https://prove2.me/theorems/f0e84a0f-1ddf-576d-9151-740a57351ced

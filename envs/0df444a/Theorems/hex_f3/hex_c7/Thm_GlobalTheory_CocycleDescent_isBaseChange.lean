@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c7.Thm_GlobalTheory_CocycleDescent_isBaseChange
 -- name    : GlobalTheory.CocycleDescent.isBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:13:01.432423+00:00
 -- url     : https://prove2.me/theorems/f3c79c7b-f3d5-5729-8210-a2463a0249cc

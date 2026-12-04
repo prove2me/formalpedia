@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cb.Thm_GlobalTheory_FibreCut_cT_corner
 -- name    : GlobalTheory.FibreCut.cT_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:18.532591+00:00
 -- url     : https://prove2.me/theorems/85cba79a-d32a-5e30-b166-71c838df628f

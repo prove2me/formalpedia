@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_19.Thm_ReciprocityTheory_ChartRestriction_L1_level_le
 -- name    : ReciprocityTheory.ChartRestriction.L1.level_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:20:17.224488+00:00
 -- url     : https://prove2.me/theorems/fa19bb22-3c45-4afc-b959-559daf3d1c3d

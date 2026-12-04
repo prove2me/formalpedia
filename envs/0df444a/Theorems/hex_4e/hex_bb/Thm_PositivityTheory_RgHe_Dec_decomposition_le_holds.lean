@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bb.Thm_PositivityTheory_RgHe_Dec_decomposition_le_holds
 -- name    : PositivityTheory.RgHe.Dec.decomposition_le_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:40:11.641205+00:00
 -- url     : https://prove2.me/theorems/4ebbcd20-b924-5aa5-8b41-fa83347d5d99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a3.Thm_GlobalTheory_HaarConj_cA_incA
 -- name    : GlobalTheory.HaarConj.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:32.157863+00:00
 -- url     : https://prove2.me/theorems/38a3b991-371f-5441-8785-e8bb3d09e2e7

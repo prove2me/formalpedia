@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b5.Thm_GlobalTheory_T_theta_multiplier_quadratic_character
 -- name    : GlobalTheory.T.theta_multiplier_quadratic_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:19:00.800529+00:00
 -- url     : https://prove2.me/theorems/5bb57690-f7a9-5c44-a9a0-0da704e9cdf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3e.Thm_GlobalTheory_Core_Int_Model_perGeOn_of
 -- name    : GlobalTheory.Core.Int.Model.perGeOn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:18:25.006602+00:00
 -- url     : https://prove2.me/theorems/4d3e0b0d-d93d-5108-88f8-30793f3b2920

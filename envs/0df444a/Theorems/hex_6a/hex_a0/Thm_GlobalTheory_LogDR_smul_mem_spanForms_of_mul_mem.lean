@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a0.Thm_GlobalTheory_LogDR_smul_mem_spanForms_of_mul_mem
 -- name    : GlobalTheory.LogDR.smul_mem_spanForms_of_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:04.250664+00:00
 -- url     : https://prove2.me/theorems/6aa0d95d-a635-5e75-85f3-5e8e10a011d3

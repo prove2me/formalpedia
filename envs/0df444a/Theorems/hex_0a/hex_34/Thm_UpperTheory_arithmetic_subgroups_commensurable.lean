@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_34.Thm_UpperTheory_arithmetic_subgroups_commensurable
 -- name    : UpperTheory.arithmetic_subgroups_commensurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:03:17.438787+00:00
 -- url     : https://prove2.me/theorems/0a34a296-f4c2-5fad-8dfe-1f98cacccc66

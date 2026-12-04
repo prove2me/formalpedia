@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_be.Thm_GlobalTheory_BCT_RegVan_eventually_toSub_mem
 -- name    : GlobalTheory.BCT.RegVan.eventually_toSub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:36:30.902607+00:00
 -- url     : https://prove2.me/theorems/ddbe5446-b10c-5586-923f-d57f775ddf1b

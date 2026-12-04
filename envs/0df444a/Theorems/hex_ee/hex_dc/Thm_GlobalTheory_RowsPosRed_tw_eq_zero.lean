@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_dc.Thm_GlobalTheory_RowsPosRed_tw_eq_zero
 -- name    : GlobalTheory.RowsPosRed.tw_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:59.368291+00:00
 -- url     : https://prove2.me/theorems/eedcc792-16e8-57f9-b7f6-9fcd3354cbe8

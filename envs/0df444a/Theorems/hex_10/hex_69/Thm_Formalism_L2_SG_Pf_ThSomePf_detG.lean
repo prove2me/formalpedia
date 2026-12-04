@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_69.Thm_Formalism_L2_SG_Pf_ThSomePf_detG
 -- name    : Formalism.L2.SG.Pf.ThSomePf.detG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:19:07.822572+00:00
 -- url     : https://prove2.me/theorems/10699f8d-15f6-57f8-ae87-2c4a43c8f8c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_55.Thm_GlobalTheory_LevRange_tens_e_mul
 -- name    : GlobalTheory.LevRange.tens_e_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:44.759488+00:00
 -- url     : https://prove2.me/theorems/d855db74-958d-5f63-9ea7-0787be8ab134

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cd.Thm_GlobalTheory_AlgGroup_exists_abelianScheme_of_tower
 -- name    : GlobalTheory.AlgGroup.exists_abelianScheme_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:31:44.368297+00:00
 -- url     : https://prove2.me/theorems/91cd7753-4360-5785-be04-fc883063e8e2

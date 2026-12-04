@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a7.Thm_GlobalTheory_EtC_cechAug_eqv_of_isIntegralHom_of_strictlyHenselian
 -- name    : GlobalTheory.EtC.cechAug_eqv_of_isIntegralHom_of_strictlyHenselian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:42:37.912519+00:00
 -- url     : https://prove2.me/theorems/87a7cb39-40c6-55c5-ba9a-092867e1b56a

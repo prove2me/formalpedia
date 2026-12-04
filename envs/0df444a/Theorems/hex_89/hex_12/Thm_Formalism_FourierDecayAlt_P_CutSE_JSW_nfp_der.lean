@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_Formalism_FourierDecayAlt_P_CutSE_JSW_nfp_der
 -- name    : Formalism.FourierDecayAlt.P.CutSE.JSW.nfp_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:05:03.146981+00:00
 -- url     : https://prove2.me/theorems/89124d9c-7ff3-5ca1-bcc8-38a2ce74bbbb

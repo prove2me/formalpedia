@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2b.Thm_GlobalTheory_CptBesselPairing_waveG_cptCoef
 -- name    : GlobalTheory.CptBesselPairing.waveG_cptCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:10:39.347283+00:00
 -- url     : https://prove2.me/theorems/5e2b60e4-460f-5286-b0fb-cce243afab65

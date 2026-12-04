@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_05.Thm_GlobalTheory_FibreCut_pLoc_sIdem_of_mem
 -- name    : GlobalTheory.FibreCut.pLoc_sIdem_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:43:04.986122+00:00
 -- url     : https://prove2.me/theorems/2c05510b-691d-52ca-aeac-4bf519ce96b1

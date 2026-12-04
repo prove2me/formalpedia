@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_06.Thm_GlobalTheory_HL_ProdStruct_term_of_LRel
 -- name    : GlobalTheory.HL.ProdStruct.term_of_LRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:54:31.901429+00:00
 -- url     : https://prove2.me/theorems/cb0682e8-f0da-5cc5-b77a-f407efd25d06

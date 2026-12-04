@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_67.Thm_GlobalTheory_CompRatModel_pt_wC
 -- name    : GlobalTheory.CompRatModel.pt_wC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:21.626485+00:00
 -- url     : https://prove2.me/theorems/146743a2-e7f9-5760-a9a7-a9518eab8993

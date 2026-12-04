@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ea.Thm_GlobalTheory_frames_compatible_eventually_of_germ
 -- name    : GlobalTheory.frames_compatible_eventually_of_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:20:09.892562+00:00
 -- url     : https://prove2.me/theorems/33eac18c-4114-53c3-904e-b9339b76d138

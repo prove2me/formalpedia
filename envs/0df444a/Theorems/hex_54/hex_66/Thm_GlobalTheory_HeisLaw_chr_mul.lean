@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_66.Thm_GlobalTheory_HeisLaw_chr_mul
 -- name    : GlobalTheory.HeisLaw.chr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:23:31.107481+00:00
 -- url     : https://prove2.me/theorems/54665161-34fb-5960-b6a3-2eaf610cd1ad

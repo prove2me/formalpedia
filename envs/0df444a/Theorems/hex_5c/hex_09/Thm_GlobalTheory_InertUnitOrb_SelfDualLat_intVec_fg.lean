@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_09.Thm_GlobalTheory_InertUnitOrb_SelfDualLat_intVec_fg
 -- name    : GlobalTheory.InertUnitOrb.SelfDualLat.intVec_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:27.540782+00:00
 -- url     : https://prove2.me/theorems/5c09f274-3e8e-5ac3-9edd-620688ae8646

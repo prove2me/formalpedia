@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fc.Thm_GlobalTheory_DefLift_FockAct_pureTensorO_mul_mul
 -- name    : GlobalTheory.DefLift.FockAct.pureTensorO_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:08.073842+00:00
 -- url     : https://prove2.me/theorems/fcfc114b-be40-5c44-998f-2e2b21b67bf8

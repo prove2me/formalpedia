@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_dc.Thm_GlobalTheory_IsoPull_continuous_cAd
 -- name    : GlobalTheory.IsoPull.continuous_cAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:16.218482+00:00
 -- url     : https://prove2.me/theorems/c2dcb66d-548d-5c23-8571-f3616e730f64

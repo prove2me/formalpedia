@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_33.Thm_GlobalTheory_T_restrictsToQuadraticSignPow_of_restrictsToQuadraticCharPow
 -- name    : GlobalTheory.T.restrictsToQuadraticSignPow_of_restrictsToQuadraticCharPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:34.704658+00:00
 -- url     : https://prove2.me/theorems/633335f1-1b75-5ea3-af52-831870a62957

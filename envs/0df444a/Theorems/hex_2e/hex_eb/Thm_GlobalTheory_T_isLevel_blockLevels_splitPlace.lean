@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_eb.Thm_GlobalTheory_T_isLevel_blockLevels_splitPlace
 -- name    : GlobalTheory.T.isLevel_blockLevels_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:07.466071+00:00
 -- url     : https://prove2.me/theorems/2eebbf5f-ae8b-560a-8fcd-37c0c15121aa

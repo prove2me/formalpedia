@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_75.Thm_GlobalTheory_VB_IsProperCurve_isProjCurve
 -- name    : GlobalTheory.VB.IsProperCurve.isProjCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:27:35.572079+00:00
 -- url     : https://prove2.me/theorems/5a75f8ce-f5c7-5d3a-9df0-0c33e08449bb

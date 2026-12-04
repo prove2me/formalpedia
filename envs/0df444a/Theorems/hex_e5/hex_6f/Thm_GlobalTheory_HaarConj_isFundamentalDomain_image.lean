@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6f.Thm_GlobalTheory_HaarConj_isFundamentalDomain_image
 -- name    : GlobalTheory.HaarConj.isFundamentalDomain_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:25.615656+00:00
 -- url     : https://prove2.me/theorems/e56ffa31-7aac-5219-a298-7323aa1768df

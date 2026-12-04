@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a8.Thm_GlobalTheory_GeoActCompare_TameConj_isInvTame_of_half
 -- name    : GlobalTheory.GeoActCompare.TameConj.isInvTame_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:00:31.900224+00:00
 -- url     : https://prove2.me/theorems/d9a8bb72-8954-5e9d-a2d4-048a6567787f

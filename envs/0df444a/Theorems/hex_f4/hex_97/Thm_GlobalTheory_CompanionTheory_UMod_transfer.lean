@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_97.Thm_GlobalTheory_CompanionTheory_UMod_transfer
 -- name    : GlobalTheory.CompanionTheory.UMod.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:43:03.341143+00:00
 -- url     : https://prove2.me/theorems/f497fb5b-12d4-5f34-ad67-e225b76eb71c

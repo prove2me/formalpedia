@@ -247,8 +247,8 @@
 {"parent": "GlobalTheory.HeckeParts.inner_hecke", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOnAtTau", "via": ["statement"]}
 {"parent": "GlobalTheory.HeckeParts.inner_hecke", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplicativeInnerProductModel", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k3910", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.LinearODE.finiteDimensional_solSpace", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.LinearODE.finiteDimensional_solSpace", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShifts", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.LinearODE.finiteDimensional_solSpace", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_CuspInvariantsFinite_CuspInvFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.LinearODE.finiteDimensional_solSpace", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LinearOdeValueDeterminedByShifts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.InertChar.ord_eq_ordL", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["statement"]}
 {"parent": "GlobalTheory.BCT.InertChar.ord_eq_ordL", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryHeckeCharCMLocKNonsplitEqNegOnePow", "via": ["statement"]}
 {"parent": "GlobalTheory.BCT.InertChar.ord_eq_ordL", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
@@ -54265,12 +54265,6 @@
 {"parent": "Formalism.L2.KerInert.ie_yy_pull", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["solution"]}
 {"parent": "Formalism.L2.KerInert.ie_yy_pull", "child": "Formalism.L2.Th1.A.dLDR_apply", "via": ["solution"]}
 {"parent": "Formalism.L2.KerInert.ie_yy_pull", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_xchacha20_poly1305", "child": "ChachaPolyBoringssl.publicOkAll_queries", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_xchacha20_poly1305", "child": "ChachaPolyBoringssl.nonVacuous", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_xchacha20_poly1305", "child": "ChachaPolyBoringssl.publicOkAll_ERR_get_error_clear_error_initOk", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_xchacha20_poly1305", "child": "ChachaPolyBoringssl.publicOkAll_lifecycle", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_xchacha20_poly1305", "child": "ChachaPolyBoringssl.publicOk_open_family", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_xchacha20_poly1305", "child": "ChachaPolyBoringssl.publicOk_seal_family", "via": ["solution"]}
 {"parent": "GlobalTheory.IntTerm.up_inv_mul", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.IntTerm.up_inv_mul", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c", "via": ["solution"]}
 {"parent": "GlobalTheory.IntTerm.up_inv_mul", "child": "GlobalTheory.IntTerm.up_det", "via": ["solution"]}
@@ -77869,10 +77863,6 @@
 {"parent": "PositivityTheory.Rg.Sw.HSt.CRSec.locSec", "child": "PositivityTheory.Rg.Sw.HSt.CRSec.reP_herm", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.HSt.CRSec.locSec", "child": "PositivityTheory.Rg.Sw.HSt.CRSec.reP_add_imP", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.HSt.CRSec.locSec", "child": "P2M_PositivityTheory_Rg_Sw_HSt_CRSec_contDiffAt_mul__5588fe3e59fb", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.codeOk_poly_hash_ad_internal", "child": "ChachaPolyBoringssl_AeadPlacedObj", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.codeOk_poly_hash_ad_internal", "child": "Arm64_ISA_Semantics", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.codeOk_poly_hash_ad_internal", "child": "ChachaPolyBoringssl_Rfc8439", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.codeOk_poly_hash_ad_internal", "child": "ChachaPolyBoringssl_XChacha", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.density_congruence_holds", "child": "Formalism.GaloisIrreducibility.BorderedIndexCases.bord_succ_zero", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.density_congruence_holds", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.density_congruence_holds", "child": "P2M_Formalism_MainNotions_BridgeLemma__c3eqv_Carry_symm_8d5f0ee26747", "via": ["solution"]}
@@ -89274,13 +89264,6 @@
 {"parent": "GlobalTheory.PMon.exists_ratForm", "child": "Reformulated.AutPerF.Bst.polynomialEquiv_X", "via": ["solution"]}
 {"parent": "GlobalTheory.PMon.exists_ratForm", "child": "Reformulated.AutPerF.PFlat.twist_div_self", "via": ["solution"]}
 {"parent": "GlobalTheory.PMon.exists_ratForm", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "ChachaPolyBoringssl.internalOkAll_ERR_put_error", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "Arm64V2_Isa", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "ChachaPolyBoringssl_AeadPlacedObj", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "ChachaPolyBoringssl.internalOkAll_OPENSSL_malloc_free", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "ChachaPolyBoringssl_Rfc8439", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "ChachaPolyBoringssl_XChacha", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_lifecycle", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.LPositivity.param_star_of_inert", "child": "GlobalTheory.LGrp.checkFun_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.LPositivity.param_star_of_inert", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.LPositivity.param_star_of_inert", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution"]}

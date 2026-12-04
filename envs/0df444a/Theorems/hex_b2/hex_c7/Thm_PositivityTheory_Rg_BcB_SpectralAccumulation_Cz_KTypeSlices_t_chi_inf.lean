@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c7.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_t_chi_inf
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.t_chi_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:20.487999+00:00
 -- url     : https://prove2.me/theorems/b2c784cf-5a82-5c00-b058-b7cc1817e17f

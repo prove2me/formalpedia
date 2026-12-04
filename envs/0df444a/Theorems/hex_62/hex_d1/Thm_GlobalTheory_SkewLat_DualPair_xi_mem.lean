@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d1.Thm_GlobalTheory_SkewLat_DualPair_xi_mem
 -- name    : GlobalTheory.SkewLat.DualPair.xi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:34.357345+00:00
 -- url     : https://prove2.me/theorems/62d1af9e-a6c5-56dc-b522-e4a41980a7de

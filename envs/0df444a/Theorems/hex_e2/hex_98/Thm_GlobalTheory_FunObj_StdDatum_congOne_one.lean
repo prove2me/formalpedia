@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_98.Thm_GlobalTheory_FunObj_StdDatum_congOne_one
 -- name    : GlobalTheory.FunObj.StdDatum.congOne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:03.781079+00:00
 -- url     : https://prove2.me/theorems/e2983d3b-7667-5b37-a15b-eee6a02cfff0

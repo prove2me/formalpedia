@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6b.Thm_P2M_GlobalTheory_WachPlace_wach____X_8193df762956
 -- name    : P2M_GlobalTheory_WachPlace_wach____X_8193df762956
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:07.965409+00:00
 -- url     : https://prove2.me/theorems/396bdf06-aea6-5370-83de-27f5d3efc798

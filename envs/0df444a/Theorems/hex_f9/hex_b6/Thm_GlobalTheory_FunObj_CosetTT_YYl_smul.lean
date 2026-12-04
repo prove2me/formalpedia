@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_GlobalTheory_FunObj_CosetTT_YYl_smul
 -- name    : GlobalTheory.FunObj.CosetTT.YYl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:24.736829+00:00
 -- url     : https://prove2.me/theorems/f9b648b1-0f28-5855-9e00-170e70ae5240

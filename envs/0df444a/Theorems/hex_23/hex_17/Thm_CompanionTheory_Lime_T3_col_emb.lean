@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_17.Thm_CompanionTheory_Lime_T3_col_emb
 -- name    : CompanionTheory.Lime.T3.col_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:31.047743+00:00
 -- url     : https://prove2.me/theorems/2317b15f-0d5f-5e16-9889-0658a0937688

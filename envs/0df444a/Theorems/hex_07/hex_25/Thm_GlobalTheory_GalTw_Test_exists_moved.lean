@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_25.Thm_GlobalTheory_GalTw_Test_exists_moved
 -- name    : GlobalTheory.GalTw.Test.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:15:46.645629+00:00
 -- url     : https://prove2.me/theorems/07256494-6576-5c5b-91f6-a7fbea8fd2ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8d.Thm_GlobalTheory_RowEx_AllIn_numbersIn
 -- name    : GlobalTheory.RowEx.AllIn.numbersIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:45.936674+00:00
 -- url     : https://prove2.me/theorems/1c8d9e7e-027d-5f72-8bc1-f414f68d40a3

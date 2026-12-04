@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8c.Thm_GlobalTheory_StepLiftPf_main
 -- name    : GlobalTheory.StepLiftPf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:32:18.127917+00:00
 -- url     : https://prove2.me/theorems/ac8ca595-d556-55cd-aef1-230e8ef2362c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4b.Thm_GlobalTheory_T_ambientFiltration_every_declaration
 -- name    : GlobalTheory.T.ambientFiltration_every_declaration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:40:56.114727+00:00
 -- url     : https://prove2.me/theorems/8d4ba0fd-4425-52a8-ac38-bed6be0b6310

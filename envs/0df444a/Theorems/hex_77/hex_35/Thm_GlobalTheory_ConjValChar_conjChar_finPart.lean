@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_35.Thm_GlobalTheory_ConjValChar_conjChar_finPart
 -- name    : GlobalTheory.ConjValChar.conjChar_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:18.959803+00:00
 -- url     : https://prove2.me/theorems/77355183-852e-5d6c-9e95-6fb807e416f5

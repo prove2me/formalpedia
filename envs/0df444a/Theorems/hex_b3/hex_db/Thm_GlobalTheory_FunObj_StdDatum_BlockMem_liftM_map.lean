@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_db.Thm_GlobalTheory_FunObj_StdDatum_BlockMem_liftM_map
 -- name    : GlobalTheory.FunObj.StdDatum.BlockMem.liftM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:34.809179+00:00
 -- url     : https://prove2.me/theorems/b3dbde0e-85c8-50b9-aadd-cd2a255eb2ad

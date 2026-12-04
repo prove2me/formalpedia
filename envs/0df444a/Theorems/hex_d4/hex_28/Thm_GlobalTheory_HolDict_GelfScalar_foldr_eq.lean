@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_28.Thm_GlobalTheory_HolDict_GelfScalar_foldr_eq
 -- name    : GlobalTheory.HolDict.GelfScalar.foldr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:43:06.827201+00:00
 -- url     : https://prove2.me/theorems/d428bb0e-b53d-5fd1-953f-e70383e1245b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_57.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_smooth_word_of_adm_791daad81f1e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_smooth_word_of_adm_791daad81f1e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:07:23.070743+00:00
 -- url     : https://prove2.me/theorems/8a577acd-aa08-54bb-9616-41f79dde868e

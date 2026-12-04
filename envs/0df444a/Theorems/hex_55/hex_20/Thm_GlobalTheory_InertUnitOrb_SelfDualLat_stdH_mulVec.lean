@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_20.Thm_GlobalTheory_InertUnitOrb_SelfDualLat_stdH_mulVec
 -- name    : GlobalTheory.InertUnitOrb.SelfDualLat.stdH_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:28.936745+00:00
 -- url     : https://prove2.me/theorems/55208d26-7697-5af5-8b60-7f7992b09062

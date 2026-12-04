@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_01.Thm_GlobalTheory_InertSign_model_pow
 -- name    : GlobalTheory.InertSign.model_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:56.20664+00:00
 -- url     : https://prove2.me/theorems/3901f99b-0734-5d7a-8a55-8914bfc48080

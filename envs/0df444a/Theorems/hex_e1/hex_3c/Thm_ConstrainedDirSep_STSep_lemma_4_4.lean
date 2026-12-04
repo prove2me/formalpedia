@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3c.Thm_ConstrainedDirSep_STSep_lemma_4_4
 -- name    : ConstrainedDirSep.STSep.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:05:16.000735+00:00
 -- url     : https://prove2.me/theorems/e13ca090-14a0-42b8-8b09-35bd0ae0c18c

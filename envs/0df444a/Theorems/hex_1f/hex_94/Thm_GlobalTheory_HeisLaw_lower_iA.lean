@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_94.Thm_GlobalTheory_HeisLaw_lower_iA
 -- name    : GlobalTheory.HeisLaw.lower_iA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:23:50.906665+00:00
 -- url     : https://prove2.me/theorems/1f94ea43-1056-5e68-a08e-38d791450d89

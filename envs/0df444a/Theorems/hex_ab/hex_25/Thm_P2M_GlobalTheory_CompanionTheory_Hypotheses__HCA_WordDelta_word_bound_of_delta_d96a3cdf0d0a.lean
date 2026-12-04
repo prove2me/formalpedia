@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_25.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordDelta_word_bound_of_delta_d96a3cdf0d0a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_WordDelta_word_bound_of_delta_d96a3cdf0d0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:05:40.73956+00:00
 -- url     : https://prove2.me/theorems/ab257657-d517-5293-8f87-2abe9aba7013

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_59.Thm_GlobalTheory_RepsObj_exists_cover_of_compact
 -- name    : GlobalTheory.RepsObj.exists_cover_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:36:51.240979+00:00
 -- url     : https://prove2.me/theorems/26599fe0-5664-5b19-8d03-9c855c693de5

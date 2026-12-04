@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_db.Thm_GlobalTheory_Mem_R3_GamDvd_gamDvd
 -- name    : GlobalTheory.Mem.R3.GamDvd.gamDvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:35:41.148744+00:00
 -- url     : https://prove2.me/theorems/70db888a-7368-5ce3-89fc-80478201e28e

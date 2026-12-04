@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_49.Thm_GlobalTheory_DefiniteClassSum_classSumIntegral
 -- name    : GlobalTheory.DefiniteClassSum.classSumIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:04.156294+00:00
 -- url     : https://prove2.me/theorems/de493d57-1256-5930-b79a-beafd28d28b5

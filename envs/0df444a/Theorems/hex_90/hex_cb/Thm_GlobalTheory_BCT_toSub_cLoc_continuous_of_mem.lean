@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_GlobalTheory_BCT_toSub_cLoc_continuous_of_mem
 -- name    : GlobalTheory.BCT.toSub_cLoc_continuous_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:26.359332+00:00
 -- url     : https://prove2.me/theorems/90cbb866-c28d-57a1-bab4-94159e955204

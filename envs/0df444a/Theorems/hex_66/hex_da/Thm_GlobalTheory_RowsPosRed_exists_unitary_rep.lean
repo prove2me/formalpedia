@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_da.Thm_GlobalTheory_RowsPosRed_exists_unitary_rep
 -- name    : GlobalTheory.RowsPosRed.exists_unitary_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:01.495468+00:00
 -- url     : https://prove2.me/theorems/66da7d18-c77b-523f-afab-778bbbb59cce

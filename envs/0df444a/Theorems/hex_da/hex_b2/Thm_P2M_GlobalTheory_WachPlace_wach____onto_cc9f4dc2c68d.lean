@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b2.Thm_P2M_GlobalTheory_WachPlace_wach____onto_cc9f4dc2c68d
 -- name    : P2M_GlobalTheory_WachPlace_wach____onto_cc9f4dc2c68d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:35:46.976223+00:00
 -- url     : https://prove2.me/theorems/dab2be88-779c-57b9-b1ce-a7d632b9aa41

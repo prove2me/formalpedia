@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f6.Thm_GlobalTheory_EtCoordBasis_kaehler_map_bijective
 -- name    : GlobalTheory.EtCoordBasis.kaehler_map_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:44:36.605483+00:00
 -- url     : https://prove2.me/theorems/baf6097c-819c-5f05-aa6b-f48ccee38c8c

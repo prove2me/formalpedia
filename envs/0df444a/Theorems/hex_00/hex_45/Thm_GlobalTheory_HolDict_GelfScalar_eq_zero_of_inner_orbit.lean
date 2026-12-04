@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_45.Thm_GlobalTheory_HolDict_GelfScalar_eq_zero_of_inner_orbit
 -- name    : GlobalTheory.HolDict.GelfScalar.eq_zero_of_inner_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:43:11.101545+00:00
 -- url     : https://prove2.me/theorems/0045bce1-fec6-5fa6-8b24-2f0a6b471f66

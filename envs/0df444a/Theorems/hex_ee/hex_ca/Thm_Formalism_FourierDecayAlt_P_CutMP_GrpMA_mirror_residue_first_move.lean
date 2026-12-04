@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ca.Thm_Formalism_FourierDecayAlt_P_CutMP_GrpMA_mirror_residue_first_move
 -- name    : Formalism.FourierDecayAlt.P.CutMP.GrpMA.mirror_residue_first_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:39:54.073848+00:00
 -- url     : https://prove2.me/theorems/eecaae04-2bfd-506b-82f0-b69886e6aef8

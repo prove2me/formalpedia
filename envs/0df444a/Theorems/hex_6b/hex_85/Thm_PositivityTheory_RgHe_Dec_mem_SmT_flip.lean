@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_85.Thm_PositivityTheory_RgHe_Dec_mem_SmT_flip
 -- name    : PositivityTheory.RgHe.Dec.mem_SmT_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:34:21.939673+00:00
 -- url     : https://prove2.me/theorems/6b85c00e-c6fe-5ad4-bbab-e4682c529d86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_25.Thm_Formalism_L2_SG_Pf_scalKind_of
 -- name    : Formalism.L2.SG.Pf.scalKind_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:26:44.146613+00:00
 -- url     : https://prove2.me/theorems/7d2577bf-3bdd-5269-b500-b1086e4c845e

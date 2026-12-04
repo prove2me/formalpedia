@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ff.Thm_Formalism_FourierDecayAlt_P_CutBP_norm_prod_map_le
 -- name    : Formalism.FourierDecayAlt.P.CutBP.norm_prod_map_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:32.162486+00:00
 -- url     : https://prove2.me/theorems/f0ffe8e1-852e-51de-8001-eff89f0337eb

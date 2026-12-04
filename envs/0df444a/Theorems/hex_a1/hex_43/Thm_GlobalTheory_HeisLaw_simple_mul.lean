@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_43.Thm_GlobalTheory_HeisLaw_simple_mul
 -- name    : GlobalTheory.HeisLaw.simple_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:24:26.542684+00:00
 -- url     : https://prove2.me/theorems/a143925f-97d9-5335-a552-d467e552a6ea

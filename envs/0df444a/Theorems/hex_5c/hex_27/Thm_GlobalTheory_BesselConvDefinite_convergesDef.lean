@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_27.Thm_GlobalTheory_BesselConvDefinite_convergesDef
 -- name    : GlobalTheory.BesselConvDefinite.convergesDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:29:51.417595+00:00
 -- url     : https://prove2.me/theorems/5c2714a0-f9c7-597b-aa50-66b452e1b176

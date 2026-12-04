@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_94.Thm_GlobalTheory_FunObj_NormLevel_absNorm_eq_under_of_idemAt
 -- name    : GlobalTheory.FunObj.NormLevel.absNorm_eq_under_of_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:35.028143+00:00
 -- url     : https://prove2.me/theorems/01940bda-fda7-569a-8638-ba482bd7fee1

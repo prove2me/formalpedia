@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_55.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_word_of_delta_a5e1556726b3
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_word_of_delta_a5e1556726b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:06:40.055511+00:00
 -- url     : https://prove2.me/theorems/6255737e-6a2b-5193-9182-9a7f94530bc7

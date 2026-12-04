@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_58.Thm_GlobalTheory_BesselMapOne_frame_perp
 -- name    : GlobalTheory.BesselMapOne.frame_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:11:50.103116+00:00
 -- url     : https://prove2.me/theorems/3e58d09c-cf8d-5d21-b07b-8c7d34fdbf2e

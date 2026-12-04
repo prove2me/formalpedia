@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bb.Thm_GlobalTheory_GraphLocal_MaxGen_map_eq_zero_of_gens
 -- name    : GlobalTheory.GraphLocal.MaxGen.map_eq_zero_of_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:21.134365+00:00
 -- url     : https://prove2.me/theorems/8dbbecb8-836c-545d-8287-11e1d608933b

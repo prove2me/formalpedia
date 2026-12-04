@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockResolutionMetricPair_full_39200ff6d2fd
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockResolutionMetricPair_full_39200ff6d2fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:46:36.227987+00:00
 -- url     : https://prove2.me/theorems/faabf78a-1182-5fea-8588-3713ac776ea9

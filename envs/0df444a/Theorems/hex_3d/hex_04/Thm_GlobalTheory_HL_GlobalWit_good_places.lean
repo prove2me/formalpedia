@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_04.Thm_GlobalTheory_HL_GlobalWit_good_places
 -- name    : GlobalTheory.HL.GlobalWit.good_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T09:46:29.26613+00:00
 -- url     : https://prove2.me/theorems/3d043826-2d33-4758-95c8-4a849b12e91d

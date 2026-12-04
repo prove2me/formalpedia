@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d2.Thm_GlobalTheory_ProjVar_Var_holoOn_val
 -- name    : GlobalTheory.ProjVar.Var.holoOn_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:53:38.173329+00:00
 -- url     : https://prove2.me/theorems/88d27a1c-ff94-5ccf-bbdb-fe68eaba57da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_72.Thm_GlobalTheory_LogDR_StabD_dK_mem_frame
 -- name    : GlobalTheory.LogDR.StabD.dK_mem_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:29.218804+00:00
 -- url     : https://prove2.me/theorems/1572339d-aada-55db-9474-c28c79a67e2b

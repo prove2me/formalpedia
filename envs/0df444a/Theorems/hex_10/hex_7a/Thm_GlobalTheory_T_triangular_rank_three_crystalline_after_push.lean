@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7a.Thm_GlobalTheory_T_triangular_rank_three_crystalline_after_push
 -- name    : GlobalTheory.T.triangular_rank_three_crystalline_after_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:15:42.974493+00:00
 -- url     : https://prove2.me/theorems/107a0b41-b02a-5547-bfc4-c90942dbd96f

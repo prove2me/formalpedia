@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fd.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_unipotent_lattice_fixer_props
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.unipotent_lattice_fixer_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:02:58.80494+00:00
 -- url     : https://prove2.me/theorems/3bfda514-5287-523a-84e3-7b28a87c2c2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f2.Thm_GlobalTheory_WigSh_exists_shifted_types_lower_bound
 -- name    : GlobalTheory.WigSh.exists_shifted_types_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:23:10.922937+00:00
 -- url     : https://prove2.me/theorems/89f259a1-801d-5f0d-a355-f7724dd32bcc

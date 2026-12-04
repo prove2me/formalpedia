@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2e.Thm_Formalism_L2_KerInert_IntTens_span_bB
 -- name    : Formalism.L2.KerInert.IntTens.span_bB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:37:33.008502+00:00
 -- url     : https://prove2.me/theorems/f42e4827-ce03-5119-bf85-a06fb5b59ada

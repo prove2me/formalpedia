@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bd.Thm_GlobalTheory_T_card_filter_parahoric_cosets_eq_schur_count
 -- name    : GlobalTheory.T.card_filter_parahoric_cosets_eq_schur_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:42:07.388379+00:00
 -- url     : https://prove2.me/theorems/71bd3b3f-75d3-50d5-bc07-7170c6985e6b

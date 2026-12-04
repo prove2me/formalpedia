@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6b.Thm_GlobalTheory_FinTypesRows_minf_sesq
 -- name    : GlobalTheory.FinTypesRows.minf_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:51:44.096874+00:00
 -- url     : https://prove2.me/theorems/be6bc14c-740f-544b-9451-37238d0124c0

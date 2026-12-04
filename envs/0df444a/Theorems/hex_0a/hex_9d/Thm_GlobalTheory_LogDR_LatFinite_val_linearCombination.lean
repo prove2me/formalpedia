@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9d.Thm_GlobalTheory_LogDR_LatFinite_val_linearCombination
 -- name    : GlobalTheory.LogDR.LatFinite.val_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:26.34077+00:00
 -- url     : https://prove2.me/theorems/0a9dc950-127e-5f16-a917-5076127d7ef2

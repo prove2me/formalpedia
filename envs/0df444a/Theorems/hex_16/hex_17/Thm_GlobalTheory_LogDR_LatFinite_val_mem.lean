@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_17.Thm_GlobalTheory_LogDR_LatFinite_val_mem
 -- name    : GlobalTheory.LogDR.LatFinite.val_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:40.341178+00:00
 -- url     : https://prove2.me/theorems/1617a99a-ab26-5c15-9ca6-079f9179e873

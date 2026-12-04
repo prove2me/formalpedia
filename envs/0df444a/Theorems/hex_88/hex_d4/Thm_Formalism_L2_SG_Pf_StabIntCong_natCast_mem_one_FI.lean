@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d4.Thm_Formalism_L2_SG_Pf_StabIntCong_natCast_mem_one_FI
 -- name    : Formalism.L2.SG.Pf.StabIntCong.natCast_mem_one_FI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:40:17.44194+00:00
 -- url     : https://prove2.me/theorems/88d44261-a911-52a0-87e4-c6eb37cc4066

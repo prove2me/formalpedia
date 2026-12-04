@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_66.Thm_GlobalTheory_ConjUTransport_continuous_conjUInv
 -- name    : GlobalTheory.ConjUTransport.continuous_conjUInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:41:36.136748+00:00
 -- url     : https://prove2.me/theorems/fd660159-7e73-541a-809a-5c43aaddabfd

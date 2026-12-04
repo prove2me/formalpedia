@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_63.Thm_GlobalTheory_RealType_unitaryEmbedding_mul
 -- name    : GlobalTheory.RealType.unitaryEmbedding_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:40:13.391942+00:00
 -- url     : https://prove2.me/theorems/16639d02-8e62-5948-a895-f02cb4290231

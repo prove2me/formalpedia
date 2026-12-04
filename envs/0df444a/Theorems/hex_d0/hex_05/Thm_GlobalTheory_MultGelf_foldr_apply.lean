@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_05.Thm_GlobalTheory_MultGelf_foldr_apply
 -- name    : GlobalTheory.MultGelf.foldr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:41.005559+00:00
 -- url     : https://prove2.me/theorems/d0057945-a36a-5eb9-9bff-380d2bab1f61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1b.Thm_GlobalTheory_CartanBlocks_blk_conjTranspose
 -- name    : GlobalTheory.CartanBlocks.blk_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:39:31.505597+00:00
 -- url     : https://prove2.me/theorems/241b2c0a-be8e-5adf-ae5b-985239cd16d7

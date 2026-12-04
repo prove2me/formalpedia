@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_14.Thm_GlobalTheory_T_relIndex_eq_relIndex_inf_of_mulEquiv_subgroup
 -- name    : GlobalTheory.T.relIndex_eq_relIndex_inf_of_mulEquiv_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:44:04.565465+00:00
 -- url     : https://prove2.me/theorems/87140bec-e70c-50f1-a8d5-ab2c990ed588

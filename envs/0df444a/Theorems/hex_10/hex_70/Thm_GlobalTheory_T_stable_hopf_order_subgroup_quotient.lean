@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_70.Thm_GlobalTheory_T_stable_hopf_order_subgroup_quotient
 -- name    : GlobalTheory.T.stable_hopf_order_subgroup_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:44:20.447202+00:00
 -- url     : https://prove2.me/theorems/10700627-c60f-5b11-97ba-834d13c2723d

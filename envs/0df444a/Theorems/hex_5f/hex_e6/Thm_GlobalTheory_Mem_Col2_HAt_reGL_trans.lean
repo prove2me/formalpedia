@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e6.Thm_GlobalTheory_Mem_Col2_HAt_reGL_trans
 -- name    : GlobalTheory.Mem.Col2.HAt.reGL_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:13.173736+00:00
 -- url     : https://prove2.me/theorems/5fe6b5cd-a5c1-5cfe-b498-c62b543b9079

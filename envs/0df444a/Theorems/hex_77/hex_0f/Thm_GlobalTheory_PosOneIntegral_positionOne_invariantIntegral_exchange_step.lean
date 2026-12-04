@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0f.Thm_GlobalTheory_PosOneIntegral_positionOne_invariantIntegral_exchange_step
 -- name    : GlobalTheory.PosOneIntegral.positionOne_invariantIntegral_exchange_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:54:52.93828+00:00
 -- url     : https://prove2.me/theorems/770f554d-33fb-58b1-bdee-450b0b6a316e

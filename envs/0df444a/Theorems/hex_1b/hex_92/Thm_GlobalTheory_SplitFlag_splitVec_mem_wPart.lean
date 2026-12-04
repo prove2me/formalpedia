@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_92.Thm_GlobalTheory_SplitFlag_splitVec_mem_wPart
 -- name    : GlobalTheory.SplitFlag.splitVec_mem_wPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:07.974328+00:00
 -- url     : https://prove2.me/theorems/1b92fe39-4086-51e7-9004-472397d52ea3

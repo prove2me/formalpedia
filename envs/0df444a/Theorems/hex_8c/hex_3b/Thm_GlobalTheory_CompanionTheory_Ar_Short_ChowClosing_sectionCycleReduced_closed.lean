@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3b.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_sectionCycleReduced_closed
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.sectionCycleReduced_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:40:28.944261+00:00
 -- url     : https://prove2.me/theorems/8c3b0cc0-d341-57c2-b11a-9e8a5738d1ba

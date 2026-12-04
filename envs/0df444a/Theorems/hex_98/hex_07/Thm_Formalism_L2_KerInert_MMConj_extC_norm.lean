@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_07.Thm_Formalism_L2_KerInert_MMConj_extC_norm
 -- name    : Formalism.L2.KerInert.MMConj.extC_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:16:10.527579+00:00
 -- url     : https://prove2.me/theorems/9807a829-0a14-5a3a-84fc-9a6fb5276c12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c5.Thm_CompanionTheory_Lime_T3_colSq_le_hs
 -- name    : CompanionTheory.Lime.T3.colSq_le_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:33.265719+00:00
 -- url     : https://prove2.me/theorems/a0c5a5b6-9fbd-5e27-8171-a2906822a4f7

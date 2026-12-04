@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2b.Thm_GlobalTheory_HilbertSamuel_Data_sum_Ra
 -- name    : GlobalTheory.HilbertSamuel.Data.sum_Ra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:06:13.031004+00:00
 -- url     : https://prove2.me/theorems/0d2bd77f-acae-5f6a-89d8-70aba13c5383

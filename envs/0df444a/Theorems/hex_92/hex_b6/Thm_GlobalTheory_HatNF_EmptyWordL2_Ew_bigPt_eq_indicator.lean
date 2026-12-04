@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b6.Thm_GlobalTheory_HatNF_EmptyWordL2_Ew_bigPt_eq_indicator
 -- name    : GlobalTheory.HatNF.EmptyWordL2.Ew_bigPt_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:02:20.554583+00:00
 -- url     : https://prove2.me/theorems/92b63f33-b8d2-518b-b3e2-c0824c99c3fb

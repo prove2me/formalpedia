@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_79.Thm_GivenDegreeSeq_MeanPolytope_gradient_fy
 -- name    : GivenDegreeSeq.MeanPolytope.gradient_fy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:46.456042+00:00
 -- url     : https://prove2.me/theorems/d379d77c-ce8b-459c-9342-875880df419f

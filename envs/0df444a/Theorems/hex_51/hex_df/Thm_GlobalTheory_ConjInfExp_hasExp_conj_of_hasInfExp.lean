@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_df.Thm_GlobalTheory_ConjInfExp_hasExp_conj_of_hasInfExp
 -- name    : GlobalTheory.ConjInfExp.hasExp_conj_of_hasInfExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:29.760497+00:00
 -- url     : https://prove2.me/theorems/51dfff87-52f3-51a5-b217-2a7368f9323e

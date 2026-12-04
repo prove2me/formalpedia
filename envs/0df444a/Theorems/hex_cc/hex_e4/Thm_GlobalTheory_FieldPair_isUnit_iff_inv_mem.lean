@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e4.Thm_GlobalTheory_FieldPair_isUnit_iff_inv_mem
 -- name    : GlobalTheory.FieldPair.isUnit_iff_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:42:41.776868+00:00
 -- url     : https://prove2.me/theorems/cce430c1-9276-5f21-ae5e-bd2a0aac9474

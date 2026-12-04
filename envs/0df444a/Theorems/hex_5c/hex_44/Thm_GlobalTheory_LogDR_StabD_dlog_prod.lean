@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_44.Thm_GlobalTheory_LogDR_StabD_dlog_prod
 -- name    : GlobalTheory.LogDR.StabD.dlog_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:44.599311+00:00
 -- url     : https://prove2.me/theorems/5c44b037-f114-5e47-be5b-2b32b3033964

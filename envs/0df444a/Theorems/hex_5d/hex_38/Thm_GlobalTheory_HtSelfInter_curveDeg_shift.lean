@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_38.Thm_GlobalTheory_HtSelfInter_curveDeg_shift
 -- name    : GlobalTheory.HtSelfInter.curveDeg_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:18:12.386577+00:00
 -- url     : https://prove2.me/theorems/5d38a846-21fc-5b46-9750-71a25e1863cc

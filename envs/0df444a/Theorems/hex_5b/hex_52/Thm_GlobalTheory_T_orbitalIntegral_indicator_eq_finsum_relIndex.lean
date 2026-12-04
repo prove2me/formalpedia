@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_52.Thm_GlobalTheory_T_orbitalIntegral_indicator_eq_finsum_relIndex
 -- name    : GlobalTheory.T.orbitalIntegral_indicator_eq_finsum_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:06.403548+00:00
 -- url     : https://prove2.me/theorems/5b527f20-e71a-5d58-a53f-26498edcef42

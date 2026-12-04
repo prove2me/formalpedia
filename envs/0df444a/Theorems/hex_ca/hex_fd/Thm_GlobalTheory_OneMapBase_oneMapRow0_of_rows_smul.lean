@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fd.Thm_GlobalTheory_OneMapBase_oneMapRow0_of_rows_smul
 -- name    : GlobalTheory.OneMapBase.oneMapRow0_of_rows_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:17:47.558653+00:00
 -- url     : https://prove2.me/theorems/cafd13bb-c958-51d2-a601-cd7a9ec3f339

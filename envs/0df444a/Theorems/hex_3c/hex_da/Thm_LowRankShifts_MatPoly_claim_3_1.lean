@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_da.Thm_LowRankShifts_MatPoly_claim_3_1
 -- name    : LowRankShifts.MatPoly.claim_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:57:22.425197+00:00
 -- url     : https://prove2.me/theorems/3cdacec7-ee68-4c52-810b-24cf14b76f95

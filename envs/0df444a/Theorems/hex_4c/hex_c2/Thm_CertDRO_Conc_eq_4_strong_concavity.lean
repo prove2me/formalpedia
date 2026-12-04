@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c2.Thm_CertDRO_Conc_eq_4_strong_concavity
 -- name    : CertDRO.Conc.eq_4_strong_concavity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:09:29.707162+00:00
 -- url     : https://prove2.me/theorems/4cc20362-a1d0-444e-9844-34e894308862

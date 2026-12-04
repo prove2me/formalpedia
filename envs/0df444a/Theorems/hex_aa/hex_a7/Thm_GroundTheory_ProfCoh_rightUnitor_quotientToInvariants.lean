@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a7.Thm_GroundTheory_ProfCoh_rightUnitor_quotientToInvariants
 -- name    : GroundTheory.ProfCoh.rightUnitor_quotientToInvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:53.504401+00:00
 -- url     : https://prove2.me/theorems/aaa7e1b4-75f7-51a3-b20d-a3dc7d4a7ae2

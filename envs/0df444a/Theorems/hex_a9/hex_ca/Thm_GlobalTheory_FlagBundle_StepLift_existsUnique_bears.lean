@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ca.Thm_GlobalTheory_FlagBundle_StepLift_existsUnique_bears
 -- name    : GlobalTheory.FlagBundle.StepLift.existsUnique_bears
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:24:42.424483+00:00
 -- url     : https://prove2.me/theorems/a9ca3221-51e1-546e-8707-517f7f9919a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_70.Thm_GlobalTheory_StdSumFix_add_mem_TT
 -- name    : GlobalTheory.StdSumFix.add_mem_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:44.753411+00:00
 -- url     : https://prove2.me/theorems/0770151b-fa71-5af9-a1ff-c6cc4fcc2918

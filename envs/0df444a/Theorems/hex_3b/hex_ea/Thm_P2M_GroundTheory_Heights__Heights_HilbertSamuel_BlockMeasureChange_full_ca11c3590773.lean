@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ea.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockMeasureChange_full_ca11c3590773
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockMeasureChange_full_ca11c3590773
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:27.098523+00:00
 -- url     : https://prove2.me/theorems/3beaf5ea-19a1-59ca-aff1-5d035ad3acbd

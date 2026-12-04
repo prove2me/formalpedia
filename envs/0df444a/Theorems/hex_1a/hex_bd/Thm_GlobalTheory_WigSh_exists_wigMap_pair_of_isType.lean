@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bd.Thm_GlobalTheory_WigSh_exists_wigMap_pair_of_isType
 -- name    : GlobalTheory.WigSh.exists_wigMap_pair_of_isType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:47:55.456063+00:00
 -- url     : https://prove2.me/theorems/1abdc7d0-47a6-5343-8d87-afced5b15c06

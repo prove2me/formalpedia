@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_16.Thm_Formalism_L2_SG_Pf_LocOrbCut_local_phase_orbit_eq
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.local_phase_orbit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:58:12.261597+00:00
 -- url     : https://prove2.me/theorems/f816177c-cdd5-5719-966a-103b21419fdb

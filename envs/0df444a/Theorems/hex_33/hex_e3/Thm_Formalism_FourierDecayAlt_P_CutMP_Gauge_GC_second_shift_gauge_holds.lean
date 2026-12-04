@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e3.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_second_shift_gauge_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.second_shift_gauge_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:18:00.767484+00:00
 -- url     : https://prove2.me/theorems/33e3ec45-da62-5011-a6a6-3e54ff7cb997

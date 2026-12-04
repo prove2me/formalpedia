@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8e.Thm_GlobalTheory_T_trace_dualWeylModule_inv_rationalPoint_eq_conj_charAt
 -- name    : GlobalTheory.T.trace_dualWeylModule_inv_rationalPoint_eq_conj_charAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:04.872694+00:00
 -- url     : https://prove2.me/theorems/778e0007-5bb7-5985-b150-74861e8a42d9

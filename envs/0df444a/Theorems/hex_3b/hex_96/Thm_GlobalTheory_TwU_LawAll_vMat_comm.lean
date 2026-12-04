@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_96.Thm_GlobalTheory_TwU_LawAll_vMat_comm
 -- name    : GlobalTheory.TwU.LawAll.vMat_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:36.978278+00:00
 -- url     : https://prove2.me/theorems/3b9670ba-f2bf-54f1-ba07-927f47b99709

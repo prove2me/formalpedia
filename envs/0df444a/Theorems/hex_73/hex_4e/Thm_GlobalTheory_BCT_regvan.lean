@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4e.Thm_GlobalTheory_BCT_regvan
 -- name    : GlobalTheory.BCT.regvan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:27.579715+00:00
 -- url     : https://prove2.me/theorems/734e8388-ab3d-59a0-9db5-693591aa66b4

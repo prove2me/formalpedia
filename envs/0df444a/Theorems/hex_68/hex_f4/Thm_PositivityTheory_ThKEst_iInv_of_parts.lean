@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f4.Thm_PositivityTheory_ThKEst_iInv_of_parts
 -- name    : PositivityTheory.ThKEst.iInv_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:33.88739+00:00
 -- url     : https://prove2.me/theorems/68f40c59-9aef-5510-960e-de459e5647bd

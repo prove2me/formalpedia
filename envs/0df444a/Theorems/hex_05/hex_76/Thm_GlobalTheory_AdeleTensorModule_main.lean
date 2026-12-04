@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_76.Thm_GlobalTheory_AdeleTensorModule_main
 -- name    : GlobalTheory.AdeleTensorModule.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:38:58.336491+00:00
 -- url     : https://prove2.me/theorems/05766e79-d922-517c-a208-057715ca486c

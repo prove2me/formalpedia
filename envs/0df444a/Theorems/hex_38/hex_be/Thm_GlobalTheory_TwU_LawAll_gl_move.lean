@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_be.Thm_GlobalTheory_TwU_LawAll_gl_move
 -- name    : GlobalTheory.TwU.LawAll.gl_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:52.069459+00:00
 -- url     : https://prove2.me/theorems/38be1b5c-ba7f-546f-8568-27be364b3f53

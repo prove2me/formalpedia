@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a6.Thm_GlobalTheory_BCT_ClsFin_classes_finite
 -- name    : GlobalTheory.BCT.ClsFin.classes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:05.862013+00:00
 -- url     : https://prove2.me/theorems/a5a632f4-a5f1-5402-a2bb-224cb56c494f

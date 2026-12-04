@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_25.Thm_GlobalTheory_crysOnCond_all
 -- name    : GlobalTheory.crysOnCond_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:34:32.092671+00:00
 -- url     : https://prove2.me/theorems/3d251c54-1a28-5b36-b830-e218249d2773

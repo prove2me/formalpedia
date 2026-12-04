@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_00.Thm_GlobalTheory_FormInner_classSum_of_read
 -- name    : GlobalTheory.FormInner.classSum_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:52:18.483802+00:00
 -- url     : https://prove2.me/theorems/6000c4a2-4907-5d46-b284-23b4fa3b7fbb

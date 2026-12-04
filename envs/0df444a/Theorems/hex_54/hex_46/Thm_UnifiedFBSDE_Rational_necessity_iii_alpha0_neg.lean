@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_46.Thm_UnifiedFBSDE_Rational_necessity_iii_alpha0_neg
 -- name    : UnifiedFBSDE.Rational.necessity_iii_alpha0_neg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:14:13.907435+00:00
 -- url     : https://prove2.me/theorems/5446865f-5d28-47ee-9867-80883b883fc2

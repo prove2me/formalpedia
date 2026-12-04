@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_40.Thm_GlobalTheory_DSFlip_vNormSq_not
 -- name    : GlobalTheory.DSFlip.vNormSq_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:25.303492+00:00
 -- url     : https://prove2.me/theorems/6540ee58-8e82-5db3-9e91-fe4d59bf5ab3

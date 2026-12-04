@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5a.Thm_Formalism_L2_SG_Pf_PCount_uInt_holds
 -- name    : Formalism.L2.SG.Pf.PCount.uInt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:35:23.75792+00:00
 -- url     : https://prove2.me/theorems/cf5af47a-b6d3-5d6d-81af-fef87e82fc85

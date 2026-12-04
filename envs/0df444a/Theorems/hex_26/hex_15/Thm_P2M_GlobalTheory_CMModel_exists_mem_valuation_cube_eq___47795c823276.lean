@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_15.Thm_P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276
 -- name    : P2M_GlobalTheory_CMModel_exists_mem_valuation_cube_eq___47795c823276
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:05:29.556666+00:00
 -- url     : https://prove2.me/theorems/2615e36a-891c-5c2f-9c65-878ba1975834

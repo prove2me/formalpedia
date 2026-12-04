@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_45.Thm_GlobalTheory_GKPort_Closure_kType_exists
 -- name    : GlobalTheory.GKPort.Closure.kType_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:24:10.573379+00:00
 -- url     : https://prove2.me/theorems/8f4523b8-56d9-5e3a-af62-0bed1fccff9e

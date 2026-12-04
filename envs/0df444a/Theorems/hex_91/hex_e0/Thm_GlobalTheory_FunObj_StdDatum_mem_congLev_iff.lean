@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e0.Thm_GlobalTheory_FunObj_StdDatum_mem_congLev_iff
 -- name    : GlobalTheory.FunObj.StdDatum.mem_congLev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:04.766223+00:00
 -- url     : https://prove2.me/theorems/91e057d6-4e7d-5af2-9522-fa6c23cd4f6b

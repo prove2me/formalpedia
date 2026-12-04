@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_34.Thm_Formalism_MainStatements_RankOne_one_bessel_torus_bound
 -- name    : Formalism.MainStatements.RankOne.one_bessel_torus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:46:21.340044+00:00
 -- url     : https://prove2.me/theorems/bc3403e8-bab0-5d69-a3dd-627e8b365eaf

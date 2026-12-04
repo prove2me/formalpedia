@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2e.Thm_GlobalTheory_ConjValChar_sigma_modF
 -- name    : GlobalTheory.ConjValChar.sigma_modF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:35.083182+00:00
 -- url     : https://prove2.me/theorems/d12e7c41-5d9d-54ac-952b-38d7f1684202

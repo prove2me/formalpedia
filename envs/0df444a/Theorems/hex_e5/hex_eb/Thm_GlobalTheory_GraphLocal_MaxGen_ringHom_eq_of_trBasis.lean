@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_eb.Thm_GlobalTheory_GraphLocal_MaxGen_ringHom_eq_of_trBasis
 -- name    : GlobalTheory.GraphLocal.MaxGen.ringHom_eq_of_trBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:36.484477+00:00
 -- url     : https://prove2.me/theorems/e5ebc3a8-b71c-5ce7-acab-5d6d1fe910ed

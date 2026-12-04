@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_ea.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_StandardBasesHyperbolicPairOrthonormal
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_StandardBasesHyperbolicPairOrthonormal
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-04T14:31:04.072455+00:00
+-- url     : https://prove2.me/theorems/eac196ed-d77b-59aa-8268-aa33670ff7cf
+-- title:
+--   Standard Bases Hyperbolic Pair Orthonormal
+-- statement:
+--   Definitions and structural lemmas for Standard Bases Hyperbolic Pair Orthonormal, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/StandardBasesHyperbolicPairOrthonormal.lean
+
+import Mathlib
+import Definitions.hex_ec.hex_0b.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_StdBases
+import Definitions.hex_82.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_BeData
+import Definitions.hex_ee.hex_a4.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsConstantCoeffOne
+import Definitions.hex_44.hex_84.Def_Formalism_LocalRingCardinality_CoeNeZeroOfNotMem
+import Definitions.hex_0f.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsRingHomRhoK
+import Definitions.hex_3b.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_FrobeniusLiftMovesLetterCoordinatesStatement
+import Definitions.hex_e4.hex_55.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_OrthonormalLocalBasisCoordinatesDualStatement
+import Definitions.hex_62.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LambdaTauOrthonormalBasisSumCoordinatesStatement
+import Definitions.hex_1a.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_NormLocalBasisStandardCoordLeOneInertStatement
+import Definitions.hex_5a.hex_71.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HyperbolicCoordinatesIntegralSigmaSqFixedStatement
+import Definitions.hex_75.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HyperbolicCoordinatesIsotropicStatement
+import Definitions.hex_e3.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HyperbolicCoordinatesDualStatement
+import Definitions.hex_d9.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TraceDualExpansionOrbitLengthStatement
+import Definitions.hex_d2.hex_22.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LinearFormsHyperbolicCoordinatesEqTargetStatement
+import Definitions.hex_b5.hex_58.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_StandardSeriesScaledEqOrthonormalBasisSeriesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.TaylorLogMetric GlobalTheory.KerStd Classical
+open Formalism.L2.Th1.CM (MaximalUnramifiedExtension)
+open Formalism.L2.Th1.D (F1 F2 OwOK TrDual phFF)
+open Formalism.InvariantFactorPaths.G7 (UnrOK IsLawOfLog cob)
+
+

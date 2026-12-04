@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b7.Thm_PositivityTheory_ThKR_tele
 -- name    : PositivityTheory.ThKR.tele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:31.064335+00:00
 -- url     : https://prove2.me/theorems/42b777d8-42a9-59ce-8272-612913ea708d

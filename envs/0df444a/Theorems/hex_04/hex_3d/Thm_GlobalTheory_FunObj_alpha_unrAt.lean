@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3d.Thm_GlobalTheory_FunObj_alpha_unrAt
 -- name    : GlobalTheory.FunObj.alpha_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:40.359652+00:00
 -- url     : https://prove2.me/theorems/043df42d-12e5-5ed9-9571-7cfa4c7cfbfd

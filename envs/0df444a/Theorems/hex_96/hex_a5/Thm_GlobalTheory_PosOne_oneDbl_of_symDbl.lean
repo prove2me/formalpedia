@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a5.Thm_GlobalTheory_PosOne_oneDbl_of_symDbl
 -- name    : GlobalTheory.PosOne.oneDbl_of_symDbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:49:22.688673+00:00
 -- url     : https://prove2.me/theorems/96a55ae4-5c09-5e55-a83a-f3a89f21fab3

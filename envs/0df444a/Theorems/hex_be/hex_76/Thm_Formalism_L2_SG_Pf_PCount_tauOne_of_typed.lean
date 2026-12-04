@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_Formalism_L2_SG_Pf_PCount_tauOne_of_typed
 -- name    : Formalism.L2.SG.Pf.PCount.tauOne_of_typed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:39:22.854479+00:00
 -- url     : https://prove2.me/theorems/be761616-7583-567f-bf05-14ac444f1201

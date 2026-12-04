@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_eb.Thm_GlobalTheory_TypeSum_GKCoef_map_K
 -- name    : GlobalTheory.TypeSum.GKCoef.map_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:35:23.977484+00:00
 -- url     : https://prove2.me/theorems/43ebde9a-ef77-5b55-ab37-5dc61e1f5f73

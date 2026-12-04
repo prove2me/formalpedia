@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_72.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_single_type_bound
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_single_type_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:45:05.100852+00:00
 -- url     : https://prove2.me/theorems/9972b595-f61c-4bdd-bf93-edea208f78dc

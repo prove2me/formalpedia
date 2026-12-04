@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_1d.hex_e5.Thm_GlobalTheory_InertUnitNorm_mem_maximalIdeal_iff_valued_lt_one
+-- name    : GlobalTheory.InertUnitNorm.mem_maximalIdeal_iff_valued_lt_one
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-04T16:33:07.593822+00:00
+-- url     : https://prove2.me/theorems/1de5c1d3-140a-5f27-b939-f68366a6e153
+-- title:
+--   Inert Unit Norm: mem maximal Ideal iff valued lt one
+-- statement:
+--   The Inert Unit Norm construction uses the mem maximal Ideal iff valued lt one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitEqNormCompletionTensorOfIsInertAt.lean#L183-L191
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitEqNormCompletionTensorOfIsInertAt.lean#L183-L191
+
+import Mathlib
+import Definitions.hex_bd.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinMapsOfForall
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_be.hex_6a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweDualityGL_c4f3064dc8a43034
+import Definitions.hex_f3.hex_6b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityUnitary_04890ad4cb16f96d
+import Definitions.hex_56.hex_8a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ComplementaryThetaInert_f980e4d7288fd492
+import Definitions.hex_03.hex_90.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsAdicCompleteAndCardQuotientAdicCompletionInteg
+import Definitions.hex_c7.hex_48.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsFieldAdicCompletionTensorOfInert
+import Definitions.hex_19.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitEqNormCompletionTensorOfIsInertAt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.KFinLoc
+open scoped TensorProduct Matrix
+open GlobalTheory GlobalTheory.InertUnitNorm
+open IsDedekindDomain.HeightOneSpectrum Polynomial
+
+theorem GlobalTheory.InertUnitNorm.mem_maximalIdeal_iff_valued_lt_one {F : Type} [Field F] [NumberField F]
+    (v : HeightOneSpectrum (𝓞 F)) (x : v.adicCompletionIntegers F) :
+    x ∈ IsLocalRing.maximalIdeal (v.adicCompletionIntegers F) ↔
+      Valued.v (x : v.adicCompletion F) < 1 := by sorry

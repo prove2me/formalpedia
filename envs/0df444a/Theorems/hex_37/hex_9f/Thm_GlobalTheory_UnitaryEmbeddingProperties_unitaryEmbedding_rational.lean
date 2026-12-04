@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9f.Thm_GlobalTheory_UnitaryEmbeddingProperties_unitaryEmbedding_rational
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.unitaryEmbedding_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:25.610841+00:00
 -- url     : https://prove2.me/theorems/379f9ddc-9efb-5856-922f-ce245b4a01e0

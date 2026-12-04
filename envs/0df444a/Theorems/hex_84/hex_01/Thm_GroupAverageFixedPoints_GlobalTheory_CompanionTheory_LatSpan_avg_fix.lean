@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_01.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_avg_fix
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.avg_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:38:52.882748+00:00
 -- url     : https://prove2.me/theorems/8401e3e3-d83a-57de-9129-df1cdafc11e8

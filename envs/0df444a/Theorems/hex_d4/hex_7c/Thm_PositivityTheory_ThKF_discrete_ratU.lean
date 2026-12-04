@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7c.Thm_PositivityTheory_ThKF_discrete_ratU
 -- name    : PositivityTheory.ThKF.discrete_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:40.30196+00:00
 -- url     : https://prove2.me/theorems/d47c1d82-5a78-5b04-a448-d4ce3b17570c

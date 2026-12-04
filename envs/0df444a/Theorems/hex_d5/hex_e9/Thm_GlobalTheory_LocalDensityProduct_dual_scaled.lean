@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e9.Thm_GlobalTheory_LocalDensityProduct_dual_scaled
 -- name    : GlobalTheory.LocalDensityProduct.dual_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:41:51.937928+00:00
 -- url     : https://prove2.me/theorems/d5e9ae5d-aa73-5f37-a0ca-c42224754335

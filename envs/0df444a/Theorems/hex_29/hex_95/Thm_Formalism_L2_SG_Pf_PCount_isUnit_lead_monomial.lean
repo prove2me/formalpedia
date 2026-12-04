@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_95.Thm_Formalism_L2_SG_Pf_PCount_isUnit_lead_monomial
 -- name    : Formalism.L2.SG.Pf.PCount.isUnit_lead_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:28.785199+00:00
 -- url     : https://prove2.me/theorems/29955ad3-5641-5937-82c4-0161217a6dfc

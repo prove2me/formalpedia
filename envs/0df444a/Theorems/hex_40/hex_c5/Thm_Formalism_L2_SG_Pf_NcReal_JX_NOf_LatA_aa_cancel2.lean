@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c5.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_aa_cancel2
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.aa_cancel2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:55:04.575362+00:00
 -- url     : https://prove2.me/theorems/40c5e82e-29c0-5267-af7c-fc655576d778

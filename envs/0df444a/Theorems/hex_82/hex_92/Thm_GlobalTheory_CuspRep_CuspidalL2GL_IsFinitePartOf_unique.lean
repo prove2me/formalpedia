@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_92.Thm_GlobalTheory_CuspRep_CuspidalL2GL_IsFinitePartOf_unique
 -- name    : GlobalTheory.CuspRep.CuspidalL2GL.IsFinitePartOf.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:31:54.939954+00:00
 -- url     : https://prove2.me/theorems/8292380e-59c4-544d-9243-f0e5630d7498

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_81.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_mulVec_inj
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.mulVec_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:46.28752+00:00
 -- url     : https://prove2.me/theorems/2981e427-416e-5e02-9f6a-b686141c474b

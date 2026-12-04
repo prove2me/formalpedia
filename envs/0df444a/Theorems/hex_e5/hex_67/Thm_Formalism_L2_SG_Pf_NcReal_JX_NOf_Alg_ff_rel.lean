@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_67.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_ff_rel
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.ff_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:29.536362+00:00
 -- url     : https://prove2.me/theorems/e5672145-3389-568e-9949-29bddca16b80

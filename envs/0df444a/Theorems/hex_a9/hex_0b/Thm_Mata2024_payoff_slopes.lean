@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0b.Thm_Mata2024_payoff_slopes
 -- name    : Mata2024.payoff_slopes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T13:08:33.165574+00:00
 -- url     : https://prove2.me/theorems/a90b3728-137b-59f7-a770-44993cf02a32

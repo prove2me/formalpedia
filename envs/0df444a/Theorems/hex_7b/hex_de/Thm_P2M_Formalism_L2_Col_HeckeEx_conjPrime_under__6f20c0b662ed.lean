@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_de.Thm_P2M_Formalism_L2_Col_HeckeEx_conjPrime_under__6f20c0b662ed
 -- name    : P2M_Formalism_L2_Col_HeckeEx_conjPrime_under__6f20c0b662ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:43:02.301863+00:00
 -- url     : https://prove2.me/theorems/7bde1cff-bdb1-5f29-98b0-6d7b060d3aa6

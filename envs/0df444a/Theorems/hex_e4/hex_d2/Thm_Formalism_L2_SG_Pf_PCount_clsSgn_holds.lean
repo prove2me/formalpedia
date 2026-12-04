@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d2.Thm_Formalism_L2_SG_Pf_PCount_clsSgn_holds
 -- name    : Formalism.L2.SG.Pf.PCount.clsSgn_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:31.695811+00:00
 -- url     : https://prove2.me/theorems/e4d25a1d-ec81-5356-b399-ccb508fee8b6

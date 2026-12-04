@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bc.Thm_Formalism_L2_SG_Pf_PCount_tauOne_of_xi
 -- name    : Formalism.L2.SG.Pf.PCount.tauOne_of_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:35:10.615845+00:00
 -- url     : https://prove2.me/theorems/06bc37ba-b838-5f40-85d8-12c63368ada2

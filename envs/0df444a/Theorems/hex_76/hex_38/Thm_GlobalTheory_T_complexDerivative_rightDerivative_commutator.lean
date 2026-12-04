@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_38.Thm_GlobalTheory_T_complexDerivative_rightDerivative_commutator
 -- name    : GlobalTheory.T.complexDerivative_rightDerivative_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:36:18.86058+00:00
 -- url     : https://prove2.me/theorems/7638e88c-bdec-5202-ae27-f692c1c06463

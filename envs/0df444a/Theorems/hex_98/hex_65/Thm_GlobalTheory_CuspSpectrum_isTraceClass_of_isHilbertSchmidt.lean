@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_65.Thm_GlobalTheory_CuspSpectrum_isTraceClass_of_isHilbertSchmidt
 -- name    : GlobalTheory.CuspSpectrum.isTraceClass_of_isHilbertSchmidt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:36:38.306933+00:00
 -- url     : https://prove2.me/theorems/9865f8f0-cac2-5bf8-98e4-b9fb738b9142

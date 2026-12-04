@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_18.Thm_GlobalTheory_LogDR_latModel_map_and_unique
 -- name    : GlobalTheory.LogDR.latModel_map_and_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:09.187656+00:00
 -- url     : https://prove2.me/theorems/2418c451-da5f-50af-9265-c2fda9aafef5

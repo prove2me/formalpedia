@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5f.Thm_GlobalTheory_TwistFactorProof_weil_ratio
 -- name    : GlobalTheory.TwistFactorProof.weil_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:34.984649+00:00
 -- url     : https://prove2.me/theorems/135f16c9-1cec-5efe-b7a7-6b283393bc34

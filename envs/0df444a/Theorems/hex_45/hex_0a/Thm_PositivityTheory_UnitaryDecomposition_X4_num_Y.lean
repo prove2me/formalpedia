@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0a.Thm_PositivityTheory_UnitaryDecomposition_X4_num_Y
 -- name    : PositivityTheory.UnitaryDecomposition.X4.num_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:14.360678+00:00
 -- url     : https://prove2.me/theorems/450a6bc6-6afb-51d2-b3fd-ccdcc629bc1e

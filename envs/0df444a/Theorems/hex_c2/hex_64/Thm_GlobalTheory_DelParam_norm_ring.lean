@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_64.Thm_GlobalTheory_DelParam_norm_ring
 -- name    : GlobalTheory.DelParam.norm_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:39:11.584676+00:00
 -- url     : https://prove2.me/theorems/c2642ee6-096c-56dc-8a19-eaa382d14768

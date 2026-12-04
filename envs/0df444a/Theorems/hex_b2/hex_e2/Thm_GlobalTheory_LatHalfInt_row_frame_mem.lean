@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e2.Thm_GlobalTheory_LatHalfInt_row_frame_mem
 -- name    : GlobalTheory.LatHalfInt.row_frame_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:05.66681+00:00
 -- url     : https://prove2.me/theorems/b2e283dc-d6d0-5782-a069-89e2a1e89f96

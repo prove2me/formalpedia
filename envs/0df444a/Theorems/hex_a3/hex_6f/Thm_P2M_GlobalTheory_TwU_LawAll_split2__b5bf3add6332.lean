@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6f.Thm_P2M_GlobalTheory_TwU_LawAll_split2__b5bf3add6332
 -- name    : P2M_GlobalTheory_TwU_LawAll_split2__b5bf3add6332
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:42:32.680482+00:00
 -- url     : https://prove2.me/theorems/a36f5819-8f55-5103-9338-b7f28ed51f66

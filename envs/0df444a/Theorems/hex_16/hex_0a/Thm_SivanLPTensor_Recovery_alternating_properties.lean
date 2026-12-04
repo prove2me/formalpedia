@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0a.Thm_SivanLPTensor_Recovery_alternating_properties
 -- name    : SivanLPTensor.Recovery.alternating_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:32:59.442754+00:00
 -- url     : https://prove2.me/theorems/160a59af-7b26-4ced-9a92-8a71236e4462

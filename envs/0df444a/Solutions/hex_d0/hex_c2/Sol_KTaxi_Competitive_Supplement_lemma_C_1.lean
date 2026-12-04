@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for KTaxi.Competitive.Supplement.lemma_C_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-26T22:08:28.561328+00:00
 -- url     : https://prove2.me/submissions/0d572e75-0d59-4a75-964b-529fd0109e42
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_33.hex_17.Def_KTaxi_Competitive_Supplement_Memoryless

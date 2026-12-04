@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_46.Thm_Formalism_L2_SG_Pf_FibQ_cq_mul_right
 -- name    : Formalism.L2.SG.Pf.FibQ.cq_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:44.656042+00:00
 -- url     : https://prove2.me/theorems/cf46c74d-07f5-5541-8dab-de6ecbc57242

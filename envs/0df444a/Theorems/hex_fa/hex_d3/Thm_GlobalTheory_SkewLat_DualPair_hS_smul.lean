@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d3.Thm_GlobalTheory_SkewLat_DualPair_hS_smul
 -- name    : GlobalTheory.SkewLat.DualPair.hS_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:28.559696+00:00
 -- url     : https://prove2.me/theorems/fad3155b-bc93-5317-8851-55b15694b6ee

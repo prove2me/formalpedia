@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4f.Thm_GlobalTheory_T_tate_iso_datum_exists
 -- name    : GlobalTheory.T.tate_iso_datum_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:18:31.101103+00:00
 -- url     : https://prove2.me/theorems/8c4fd099-649b-5d43-8ac6-21ef6ad6648f

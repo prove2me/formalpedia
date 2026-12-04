@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4b.Thm_GlobalTheory_RealType_Emb_fin
 -- name    : GlobalTheory.RealType.Emb_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:39:17.839481+00:00
 -- url     : https://prove2.me/theorems/414b0fb1-90b6-5df6-b6a6-edb01f611752

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_53.Thm_LefebvreVariations_emc_five_thirds_k_two
 -- name    : LefebvreVariations.emc_five_thirds_k_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T08:10:08.69504+00:00
 -- url     : https://prove2.me/theorems/ca53f11a-cf27-49a9-a0b8-98247c8f9436

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_51.Thm_GlobalTheory_RedHalfDrop_redM_sub_smul
 -- name    : GlobalTheory.RedHalfDrop.redM_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:13.535864+00:00
 -- url     : https://prove2.me/theorems/d5515941-18c7-5584-b36f-9520d57f0736

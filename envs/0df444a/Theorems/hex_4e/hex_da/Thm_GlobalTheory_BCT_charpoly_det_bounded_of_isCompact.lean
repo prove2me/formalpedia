@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_da.Thm_GlobalTheory_BCT_charpoly_det_bounded_of_isCompact
 -- name    : GlobalTheory.BCT.charpoly_det_bounded_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:53.468213+00:00
 -- url     : https://prove2.me/theorems/4eda43ac-c098-5aa2-92ed-fb9fdd39bea9

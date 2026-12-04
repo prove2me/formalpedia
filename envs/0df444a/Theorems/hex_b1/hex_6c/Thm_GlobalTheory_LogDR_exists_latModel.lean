@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6c.Thm_GlobalTheory_LogDR_exists_latModel
 -- name    : GlobalTheory.LogDR.exists_latModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:42.158388+00:00
 -- url     : https://prove2.me/theorems/b16c104c-5369-5934-b8b0-f8b729cfe930

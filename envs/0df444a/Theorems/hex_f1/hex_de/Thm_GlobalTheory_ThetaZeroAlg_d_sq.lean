@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_de.Thm_GlobalTheory_ThetaZeroAlg_d_sq
 -- name    : GlobalTheory.ThetaZeroAlg.d_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:18.158484+00:00
 -- url     : https://prove2.me/theorems/f1de4962-58b8-5101-99cb-0aea401afcbf

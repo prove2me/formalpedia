@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_dc.Thm_EmulationResponseTimes_best_recorded_deadline
 -- name    : EmulationResponseTimes.best_recorded_deadline
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-04T00:23:27.872808+00:00
 -- url     : https://prove2.me/theorems/eddc64ce-6468-5392-9fc8-57a156134623

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_90.Thm_GlobalTheory_InertUnitOrb_SelfDualLat_single_mem_intVec
 -- name    : GlobalTheory.InertUnitOrb.SelfDualLat.single_mem_intVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:27.535028+00:00
 -- url     : https://prove2.me/theorems/529060a3-9c71-5b16-a246-def327e2f64c

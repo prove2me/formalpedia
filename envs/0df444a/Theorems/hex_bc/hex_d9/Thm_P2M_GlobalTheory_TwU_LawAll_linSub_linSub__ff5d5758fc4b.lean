@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d9.Thm_P2M_GlobalTheory_TwU_LawAll_linSub_linSub__ff5d5758fc4b
 -- name    : P2M_GlobalTheory_TwU_LawAll_linSub_linSub__ff5d5758fc4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:06.625967+00:00
 -- url     : https://prove2.me/theorems/bcd99f53-7aba-54f2-9a9c-b2cc81488c07

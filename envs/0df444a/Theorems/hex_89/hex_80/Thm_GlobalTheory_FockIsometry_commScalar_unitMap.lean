@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_80.Thm_GlobalTheory_FockIsometry_commScalar_unitMap
 -- name    : GlobalTheory.FockIsometry.commScalar_unitMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:40.886137+00:00
 -- url     : https://prove2.me/theorems/898092cf-b955-5ae7-9a0d-ad85d754d90f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_2a.Thm_FastCLO_LowerBound_theorem_7
 -- name    : FastCLO.LowerBound.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:24:00.748507+00:00
 -- url     : https://prove2.me/theorems/cc2a96e7-4b82-4b29-8d2a-6e912b6bf3a5

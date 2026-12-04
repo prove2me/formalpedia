@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a8.Thm_GlobalTheory_BCT_Peel_exists_factor
 -- name    : GlobalTheory.BCT.Peel.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:22.742317+00:00
 -- url     : https://prove2.me/theorems/38a82195-3637-5362-95f2-68ece2e6b260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_07.Thm_GlobalTheory_cechZero_latSec_iff_subsingleton_coh
 -- name    : GlobalTheory.cechZero_latSec_iff_subsingleton_coh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:00.652255+00:00
 -- url     : https://prove2.me/theorems/8b074ee6-368c-54ec-84a1-598ca0274ec4

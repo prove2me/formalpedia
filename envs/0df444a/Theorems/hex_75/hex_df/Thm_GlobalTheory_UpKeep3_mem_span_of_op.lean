@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_df.Thm_GlobalTheory_UpKeep3_mem_span_of_op
 -- name    : GlobalTheory.UpKeep3.mem_span_of_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:40.618966+00:00
 -- url     : https://prove2.me/theorems/75df34ce-14b0-5f05-b50d-3354abdef01f

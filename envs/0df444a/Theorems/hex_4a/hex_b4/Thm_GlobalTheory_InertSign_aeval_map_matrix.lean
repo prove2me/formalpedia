@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b4.Thm_GlobalTheory_InertSign_aeval_map_matrix
 -- name    : GlobalTheory.InertSign.aeval_map_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:06.325708+00:00
 -- url     : https://prove2.me/theorems/4ab43f61-7c31-588f-a892-9194e4d9d63a

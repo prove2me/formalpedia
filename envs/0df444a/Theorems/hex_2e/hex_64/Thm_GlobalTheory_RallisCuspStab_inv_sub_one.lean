@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_64.Thm_GlobalTheory_RallisCuspStab_inv_sub_one
 -- name    : GlobalTheory.RallisCuspStab.inv_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:28.785228+00:00
 -- url     : https://prove2.me/theorems/2e64d6fd-b486-5c90-9aa4-525886751496

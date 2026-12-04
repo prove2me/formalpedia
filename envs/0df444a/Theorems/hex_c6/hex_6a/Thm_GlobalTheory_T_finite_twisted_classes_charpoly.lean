@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6a.Thm_GlobalTheory_T_finite_twisted_classes_charpoly
 -- name    : GlobalTheory.T.finite_twisted_classes_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:43:35.330015+00:00
 -- url     : https://prove2.me/theorems/c66a605c-8c0f-594a-af60-d526c6289b14

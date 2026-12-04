@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f1.Thm_Formalism_FourierDecayAlt_P_CutBP_LimitNormalForms_radM
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LimitNormalForms.radM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:50:09.936985+00:00
 -- url     : https://prove2.me/theorems/b5f1f37b-1caf-5c92-a409-fe1b232bc0fa

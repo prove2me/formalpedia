@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_43.Thm_GlobalTheory_Corev_CmTwoClosing_cmGoodModel_of_globalArtinReciprocity
 -- name    : GlobalTheory.Corev.CmTwoClosing.cmGoodModel_of_globalArtinReciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:21:28.190158+00:00
 -- url     : https://prove2.me/theorems/a9439f39-954a-569e-a461-b53787f75e96

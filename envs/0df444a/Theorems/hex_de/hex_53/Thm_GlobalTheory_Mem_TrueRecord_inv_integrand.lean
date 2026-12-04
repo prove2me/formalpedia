@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_53.Thm_GlobalTheory_Mem_TrueRecord_inv_integrand
 -- name    : GlobalTheory.Mem.TrueRecord.inv_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:25:13.516385+00:00
 -- url     : https://prove2.me/theorems/de538b51-3d5b-5237-8b89-e3c02f87006f

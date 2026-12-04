@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a8.Thm_GlobalTheory_KerStd_UnitaryMat_IntIn_smul
 -- name    : GlobalTheory.KerStd.UnitaryMat.IntIn.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:03.004954+00:00
 -- url     : https://prove2.me/theorems/1ea84305-65df-5b03-8a72-c98a362ba6ec

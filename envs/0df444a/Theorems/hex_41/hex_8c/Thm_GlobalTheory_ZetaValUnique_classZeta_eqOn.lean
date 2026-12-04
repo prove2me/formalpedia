@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8c.Thm_GlobalTheory_ZetaValUnique_classZeta_eqOn
 -- name    : GlobalTheory.ZetaValUnique.classZeta_eqOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:05.059637+00:00
 -- url     : https://prove2.me/theorems/418c9a04-bbc5-5e7e-a0b6-d102145631f5

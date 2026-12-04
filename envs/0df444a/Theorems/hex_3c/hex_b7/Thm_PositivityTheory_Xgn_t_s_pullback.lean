@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b7.Thm_PositivityTheory_Xgn_t_s_pullback
 -- name    : PositivityTheory.Xgn.t_s_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:42:30.865378+00:00
 -- url     : https://prove2.me/theorems/3cb763df-5e1f-5a8f-a8a9-527f7120f94b

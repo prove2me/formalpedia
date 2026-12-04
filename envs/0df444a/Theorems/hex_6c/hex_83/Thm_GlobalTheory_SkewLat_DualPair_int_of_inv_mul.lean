@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_83.Thm_GlobalTheory_SkewLat_DualPair_int_of_inv_mul
 -- name    : GlobalTheory.SkewLat.DualPair.int_of_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:30.69218+00:00
 -- url     : https://prove2.me/theorems/6c830a00-b4c7-58d0-8f4e-c33c6e045e5d

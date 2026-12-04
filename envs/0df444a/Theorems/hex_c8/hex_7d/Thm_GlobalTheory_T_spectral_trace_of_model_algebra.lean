@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7d.Thm_GlobalTheory_T_spectral_trace_of_model_algebra
 -- name    : GlobalTheory.T.spectral_trace_of_model_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:27.674306+00:00
 -- url     : https://prove2.me/theorems/c87d3f1d-9dff-5854-8067-66a4cc7ebad4

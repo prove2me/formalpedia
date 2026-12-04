@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ce.Thm_GlobalTheory_T_norm_complexEmbedding_entry_definiteUnitaryRational_le_one
 -- name    : GlobalTheory.T.norm_complexEmbedding_entry_definiteUnitaryRational_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:31.120158+00:00
 -- url     : https://prove2.me/theorems/f1cecf44-36e9-5416-8917-c81a14e99ad2

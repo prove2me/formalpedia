@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b1.Thm_GlobalTheory_LatCech_toFam_inCech
 -- name    : GlobalTheory.LatCech.toFam_inCech
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:44.864784+00:00
 -- url     : https://prove2.me/theorems/9eb1ce94-9abd-5eb0-b951-95095788817e

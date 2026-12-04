@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_aa.Thm_GlobalTheory_ConjValChar_exists_conj_valChar
 -- name    : GlobalTheory.ConjValChar.exists_conj_valChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:04.095934+00:00
 -- url     : https://prove2.me/theorems/a2aa1160-a260-5efb-91da-8fb84795f993

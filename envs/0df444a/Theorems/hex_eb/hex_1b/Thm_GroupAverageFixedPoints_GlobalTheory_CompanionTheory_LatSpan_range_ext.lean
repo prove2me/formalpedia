@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1b.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_range_ext
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.range_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:02.834591+00:00
 -- url     : https://prove2.me/theorems/eb1b78a2-f6f4-5309-a4d4-7b75a27bbe59

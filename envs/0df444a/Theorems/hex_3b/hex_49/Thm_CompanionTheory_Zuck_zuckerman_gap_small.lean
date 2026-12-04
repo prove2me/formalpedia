@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_49.Thm_CompanionTheory_Zuck_zuckerman_gap_small
 -- name    : CompanionTheory.Zuck.zuckerman_gap_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T17:27:24.916543+00:00
 -- url     : https://prove2.me/theorems/3b491a6c-d17b-5a86-8afd-348ab1f398f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_31.Thm_BartlettBousquetMendelson_LocalRad_lemma_3_8
 -- name    : BartlettBousquetMendelson.LocalRad.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:05:39.156552+00:00
 -- url     : https://prove2.me/theorems/b93142b2-3f51-4a75-b157-1d3409d32b5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_GR_flagConcl_directFactor_of_subquotient
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.flagConcl_directFactor_of_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:33:21.129029+00:00
 -- url     : https://prove2.me/theorems/453feacb-8cd6-5391-b669-af20932d9a74

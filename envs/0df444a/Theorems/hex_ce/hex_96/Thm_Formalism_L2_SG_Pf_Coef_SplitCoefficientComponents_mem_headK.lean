@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_96.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_mem_headK
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.mem_headK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:09.58889+00:00
 -- url     : https://prove2.me/theorems/ce96f809-35b4-5c15-a662-bcfca31942d7

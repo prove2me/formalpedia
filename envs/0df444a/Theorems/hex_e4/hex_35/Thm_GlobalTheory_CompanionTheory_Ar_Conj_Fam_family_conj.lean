@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_Conj_Fam_family_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:48:39.573212+00:00
 -- url     : https://prove2.me/theorems/e435f1a0-2cc3-5c3c-a0bd-65361b50c0f4

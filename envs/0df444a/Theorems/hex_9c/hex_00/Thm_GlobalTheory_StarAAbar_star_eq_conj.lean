@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_00.Thm_GlobalTheory_StarAAbar_star_eq_conj
 -- name    : GlobalTheory.StarAAbar.star_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:55.209969+00:00
 -- url     : https://prove2.me/theorems/9c00359c-8ce7-5600-8468-5dbc43c37def

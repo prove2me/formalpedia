@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_98.Thm_GlobalTheory_UAut_adjA_mat
 -- name    : GlobalTheory.UAut.adjA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:20:19.539365+00:00
 -- url     : https://prove2.me/theorems/4b98e990-d82a-59e2-9d07-4ea760424a23

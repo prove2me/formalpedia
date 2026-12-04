@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f5.Thm_Formalism_FourierDecayAlt_P_CutMP_hat_quadratic_operator_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.hat_quadratic_operator_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:50:52.212644+00:00
 -- url     : https://prove2.me/theorems/b1f595dd-1e82-5665-8e55-44f687ac9d7d

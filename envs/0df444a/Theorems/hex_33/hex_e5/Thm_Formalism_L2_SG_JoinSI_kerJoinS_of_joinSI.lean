@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e5.Thm_Formalism_L2_SG_JoinSI_kerJoinS_of_joinSI
 -- name    : Formalism.L2.SG.JoinSI.kerJoinS_of_joinSI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:04:20.654026+00:00
 -- url     : https://prove2.me/theorems/33e5630f-72df-5367-b84d-e81c85464770

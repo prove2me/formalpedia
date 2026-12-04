@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_29.Thm_GlobalTheory_LatHalfInt_idemAt_mul_mem
 -- name    : GlobalTheory.LatHalfInt.idemAt_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:54.257887+00:00
 -- url     : https://prove2.me/theorems/4129fd5f-1e2b-51d2-a25c-2b7ad5d5ea54

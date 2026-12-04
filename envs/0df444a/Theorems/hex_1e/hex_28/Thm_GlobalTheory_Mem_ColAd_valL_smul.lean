@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_28.Thm_GlobalTheory_Mem_ColAd_valL_smul
 -- name    : GlobalTheory.Mem.ColAd.valL_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:34:24.261493+00:00
 -- url     : https://prove2.me/theorems/1e2809e4-ab4d-5b72-ba02-7345bc05fda7

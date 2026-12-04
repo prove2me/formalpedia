@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_41.Thm_Formalism_L2_SG_Pf_Coef_rhoA_gl_mul
 -- name    : Formalism.L2.SG.Pf.Coef.rhoA_gl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:42:32.136491+00:00
 -- url     : https://prove2.me/theorems/ba41bf51-56cd-536c-a5ec-e969dd6e21f2

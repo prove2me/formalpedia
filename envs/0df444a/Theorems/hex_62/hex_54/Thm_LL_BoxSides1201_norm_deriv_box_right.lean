@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_54.Thm_LL_BoxSides1201_norm_deriv_box_right
 -- name    : LL_BoxSides1201.norm_deriv_box_right
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T08:57:14.214166+00:00
 -- url     : https://prove2.me/theorems/6254261d-feb6-5230-965f-93cab12a3e33

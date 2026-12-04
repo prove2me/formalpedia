@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_81.Thm_GlobalTheory_tri_crys
 -- name    : GlobalTheory.tri_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:14:53.498811+00:00
 -- url     : https://prove2.me/theorems/93818e11-f414-5e58-af61-dbc98d765b1d

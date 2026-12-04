@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f9.Thm_PositivityTheory_RgHe_Dec_mem_smoothVecs_flip
 -- name    : PositivityTheory.RgHe.Dec.mem_smoothVecs_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:34:27.104484+00:00
 -- url     : https://prove2.me/theorems/3ef95a6c-137c-581c-a66a-8fa15511ec4e

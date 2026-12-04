@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8b.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_liftsAt_thick_letter_type
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.liftsAt_thick_letter_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:00:09.715212+00:00
 -- url     : https://prove2.me/theorems/808b4604-0686-5bfc-89cb-ac5060f64b85

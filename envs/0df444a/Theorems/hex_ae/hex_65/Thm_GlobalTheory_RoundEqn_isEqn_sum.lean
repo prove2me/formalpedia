@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_65.Thm_GlobalTheory_RoundEqn_isEqn_sum
 -- name    : GlobalTheory.RoundEqn.isEqn_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:23.768206+00:00
 -- url     : https://prove2.me/theorems/ae65fa21-c740-5efb-ab4f-f45dd9a4dbe8

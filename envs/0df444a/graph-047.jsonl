@@ -16067,7 +16067,7 @@
 {"parent": "SilverRateLB.lemma_3_5", "child": "SilverRateLB_V", "via": ["solution", "statement"]}
 {"parent": "SilverRateLB.lemma_3_5", "child": "SilverRateLB_pSil", "via": ["solution", "statement"]}
 {"parent": "SilverRateLB.lemma_B_1", "child": "SilverRateLB_V", "via": ["statement"]}
-{"parent": "SilverRateLB.lemma_B_2", "child": "SilverRateLB_pSil", "via": ["statement"]}
+{"parent": "SilverRateLB.lemma_B_2", "child": "SilverRateLB_pSil", "via": ["solution", "statement"]}
 {"parent": "SilverRateLB.sec_A_3_chain_properties", "child": "KatyushaNs_IsConvexLSmooth", "via": ["statement"]}
 {"parent": "SilverRateLB.sec_A_3_chain_properties", "child": "SilverRateLB_IsLocalHard", "via": ["statement"]}
 {"parent": "SilverRateLB.sec_A_3_chain_properties", "child": "SilverRateLB_aOf", "via": ["statement"]}
@@ -17172,7 +17172,7 @@
 {"parent": "SimpleSSA_Monotone_Basic", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "SimplexProj.Condat.condat_algorithm_correct", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["solution", "statement"]}
 {"parent": "SimplexProj.Condat.condat_algorithm_correct", "child": "SimplexProj_Condat_condatAlgorithm", "via": ["solution", "statement"]}
-{"parent": "SimplexProj.Condat.entry_minus_radius_le_threshold", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["statement"]}
+{"parent": "SimplexProj.Condat.entry_minus_radius_le_threshold", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["solution", "statement"]}
 {"parent": "SimplexProj.Condat.l1_projection_from_simplex", "child": "SimplexProj_Condat_IsL1Projection", "via": ["statement"]}
 {"parent": "SimplexProj.Condat.l1_projection_from_simplex", "child": "SimplexProj_Condat_IsSimplexProjection", "via": ["statement"]}
 {"parent": "SimplexProj.Condat.projections_exist_unique", "child": "SimplexProj_Condat_IsL1Projection", "via": ["solution", "statement"]}
@@ -18676,7 +18676,7 @@
 {"parent": "SionMinimax.KneserFan.theorem_4_2_prime", "child": "SionMinimax_KneserFan_Concavelike", "via": ["solution", "statement"]}
 {"parent": "SivanLPTensor.Recovery.adapted_contraction", "child": "SivanLPTensor_Recovery_geometryModel", "via": ["statement"]}
 {"parent": "SivanLPTensor.Recovery.algorithmic_lp", "child": "SivanLPTensor_Recovery_algorithmModel", "via": ["statement"]}
-{"parent": "SivanLPTensor.Recovery.alternating_properties", "child": "SivanLPTensor_Recovery_geometryModel", "via": ["statement"]}
+{"parent": "SivanLPTensor.Recovery.alternating_properties", "child": "SivanLPTensor_Recovery_geometryModel", "via": ["solution", "statement"]}
 {"parent": "SivanLPTensor.Recovery.computational_form", "child": "SivanLPTensor_Recovery_computationModel", "via": ["statement"]}
 {"parent": "SivanLPTensor.Recovery.generic_section", "child": "SivanLPTensor_Recovery_geometryModel", "via": ["statement"]}
 {"parent": "SivanLPTensor.Recovery.lovasz_generic_section", "child": "SivanLPTensor_Recovery_geometryModel", "via": ["statement"]}
@@ -56436,7 +56436,7 @@
 {"parent": "SubcubicBA.PlainPKI.theorem_4", "child": "SubcubicBA_PlainPKI_Model", "via": ["statement"]}
 {"parent": "SubcubicBA.PlainPKI.theorem_4", "child": "SubcubicBA_PlainPKI_ProofCreation", "via": ["statement"]}
 {"parent": "SubcubicBA.PlainPKI.theorem_4", "child": "SubcubicBA_PlainPKI_Proofs", "via": ["statement"]}
-{"parent": "SubcubicBA.PlainPKI.theorem_9", "child": "SubcubicBA_PlainPKI_Recurrences", "via": ["statement"]}
+{"parent": "SubcubicBA.PlainPKI.theorem_9", "child": "SubcubicBA_PlainPKI_Recurrences", "via": ["solution", "statement"]}
 {"parent": "SubcubicBA_PlainPKI_CommitteeBroadcast", "child": "SubcubicBA_PlainPKI_Model", "via": ["statement"]}
 {"parent": "SubcubicBA_PlainPKI_CommitteeBroadcast", "child": "SubcubicBA_PlainPKI_Proofs", "via": ["statement"]}
 {"parent": "SubcubicBA_PlainPKI_Compose", "child": "SubcubicBA_PlainPKI_Model", "via": ["statement"]}
@@ -69317,7 +69317,7 @@
 {"parent": "SurelyBetter_CLB_Supplement_SupportConfig", "child": "SurelyBetter_CLB_Model", "via": ["statement"]}
 {"parent": "SurelyBetter_CLB_Supplement_SupportConfig", "child": "SurelyBetter_CLB_Supplement_Family", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.eq_11_bellman", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
-{"parent": "SurgeAppt.FirstAvail.eq_18_iff_eq_13", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
+{"parent": "SurgeAppt.FirstAvail.eq_18_iff_eq_13", "child": "SurgeAppt_FirstAvail_Model", "via": ["solution", "statement"]}
 {"parent": "SurgeAppt.FirstAvail.eq_18_suffices", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.eq_8_cost_bounded", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}
 {"parent": "SurgeAppt.FirstAvail.policy_evaluation", "child": "SurgeAppt_FirstAvail_Model", "via": ["statement"]}

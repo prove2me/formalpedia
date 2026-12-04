@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3e.Thm_Formalism_FourierDecayAlt_P_CutSE_one_letter_density_estimate
 -- name    : Formalism.FourierDecayAlt.P.CutSE.one_letter_density_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:20:29.485779+00:00
 -- url     : https://prove2.me/theorems/a23e6e56-f196-514a-8a42-f34da7014382

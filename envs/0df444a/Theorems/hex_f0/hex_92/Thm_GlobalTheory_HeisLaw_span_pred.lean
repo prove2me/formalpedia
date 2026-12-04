@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_92.Thm_GlobalTheory_HeisLaw_span_pred
 -- name    : GlobalTheory.HeisLaw.span_pred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:23:22.059577+00:00
 -- url     : https://prove2.me/theorems/f0926846-87d0-5da6-88c8-dd3909676e39

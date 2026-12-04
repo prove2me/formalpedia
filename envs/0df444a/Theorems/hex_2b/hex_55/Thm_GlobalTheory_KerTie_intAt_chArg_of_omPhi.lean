@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_55.Thm_GlobalTheory_KerTie_intAt_chArg_of_omPhi
 -- name    : GlobalTheory.KerTie.intAt_chArg_of_omPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:29.637495+00:00
 -- url     : https://prove2.me/theorems/2b551860-8820-5353-acd8-e0823d30ae48

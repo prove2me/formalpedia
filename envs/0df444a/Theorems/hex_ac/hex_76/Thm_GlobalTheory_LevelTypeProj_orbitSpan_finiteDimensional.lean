@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_76.Thm_GlobalTheory_LevelTypeProj_orbitSpan_finiteDimensional
 -- name    : GlobalTheory.LevelTypeProj.orbitSpan_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:12.619741+00:00
 -- url     : https://prove2.me/theorems/ac763cf1-500b-5089-8370-4d21105581fd

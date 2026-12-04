@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_70.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_second_shift_adjoint_pointwise
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.second_shift_adjoint_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:33:18.915481+00:00
 -- url     : https://prove2.me/theorems/97705a5d-5bd5-5e07-bfe9-3c4237f8796b

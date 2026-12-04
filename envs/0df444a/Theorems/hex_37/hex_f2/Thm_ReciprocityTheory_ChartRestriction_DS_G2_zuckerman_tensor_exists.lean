@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f2.Thm_ReciprocityTheory_ChartRestriction_DS_G2_zuckerman_tensor_exists
 -- name    : ReciprocityTheory.ChartRestriction.DS.G2.zuckerman_tensor_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:25:22.323085+00:00
 -- url     : https://prove2.me/theorems/37f24a2e-93c5-592f-92ad-b14cfb2139bc

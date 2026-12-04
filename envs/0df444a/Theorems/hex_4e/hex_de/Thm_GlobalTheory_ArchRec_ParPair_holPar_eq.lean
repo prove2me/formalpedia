@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_de.Thm_GlobalTheory_ArchRec_ParPair_holPar_eq
 -- name    : GlobalTheory.ArchRec.ParPair.holPar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:03.74028+00:00
 -- url     : https://prove2.me/theorems/4ede87ac-50ab-51c5-a43e-cca1aacb27e9

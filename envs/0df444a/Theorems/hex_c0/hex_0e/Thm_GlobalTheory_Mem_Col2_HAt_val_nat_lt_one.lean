@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0e.Thm_GlobalTheory_Mem_Col2_HAt_val_nat_lt_one
 -- name    : GlobalTheory.Mem.Col2.HAt.val_nat_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:59.939116+00:00
 -- url     : https://prove2.me/theorems/c00e4fb2-cb5d-5444-909b-ac35d57cc6ca

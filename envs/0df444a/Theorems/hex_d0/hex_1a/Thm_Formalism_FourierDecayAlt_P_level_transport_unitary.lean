@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1a.Thm_Formalism_FourierDecayAlt_P_level_transport_unitary
 -- name    : Formalism.FourierDecayAlt.P.level_transport_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:57:20.202838+00:00
 -- url     : https://prove2.me/theorems/d01a6b4a-e803-5681-ae6d-69bfcce31086

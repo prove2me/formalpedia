@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_43.Thm_GlobalTheory_Adopt_conj_place_integer_mem
 -- name    : GlobalTheory.Adopt.conj_place_integer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:27.215692+00:00
 -- url     : https://prove2.me/theorems/2c43fb03-2e37-5517-af42-670dccea8375

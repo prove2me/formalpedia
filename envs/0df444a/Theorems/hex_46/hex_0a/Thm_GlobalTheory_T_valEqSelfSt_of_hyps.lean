@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0a.Thm_GlobalTheory_T_valEqSelfSt_of_hyps
 -- name    : GlobalTheory.T.valEqSelfSt_of_hyps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:05:40.097331+00:00
 -- url     : https://prove2.me/theorems/460a4402-5d66-47aa-8de1-c4bafc3c456b

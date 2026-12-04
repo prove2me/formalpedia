@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c1.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_isOpen_detKer
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.isOpen_detKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:36.665746+00:00
 -- url     : https://prove2.me/theorems/67c15acf-04b4-5956-9ec4-6773bb3390cc

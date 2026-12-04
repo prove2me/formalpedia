@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_44.Thm_GlobalTheory_FunObj_NormLevel_absNorm_w
 -- name    : GlobalTheory.FunObj.NormLevel.absNorm_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:25.824489+00:00
 -- url     : https://prove2.me/theorems/54443a40-8cc7-5cea-8aad-12e72050f93d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fe.Thm_GlobalTheory_ThetaLiftBound_bound_mul
 -- name    : GlobalTheory.ThetaLiftBound.bound_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:01.693375+00:00
 -- url     : https://prove2.me/theorems/2bfe7f08-6bf2-59c7-afa2-6771d1bb551f

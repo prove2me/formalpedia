@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cd.Thm_GlobalTheory_T_valuation_bounded_frame
 -- name    : GlobalTheory.T.valuation_bounded_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T12:04:46.328817+00:00
 -- url     : https://prove2.me/theorems/1dcdd2b7-e37f-5be9-a9e3-ce11202404af

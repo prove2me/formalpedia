@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_64.Thm_GlobalTheory_T_hermitianLattice_mass_eq_finprod_local
 -- name    : GlobalTheory.T.hermitianLattice_mass_eq_finprod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:52.362311+00:00
 -- url     : https://prove2.me/theorems/9364df2e-feaa-5ba0-8779-5ebfaa7e562d

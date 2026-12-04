@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a3.Thm_GlobalTheory_GraphLocal_MaxGen_inl_const
 -- name    : GlobalTheory.GraphLocal.MaxGen.inl_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:33.338758+00:00
 -- url     : https://prove2.me/theorems/77a32948-12d9-566c-a4f5-50dcb6b6919c

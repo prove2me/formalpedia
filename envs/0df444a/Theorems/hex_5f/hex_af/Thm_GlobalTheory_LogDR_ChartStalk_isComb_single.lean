@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_af.Thm_GlobalTheory_LogDR_ChartStalk_isComb_single
 -- name    : GlobalTheory.LogDR.ChartStalk.isComb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:57.961482+00:00
 -- url     : https://prove2.me/theorems/5faff9ed-addf-5a87-a904-bf763f278338

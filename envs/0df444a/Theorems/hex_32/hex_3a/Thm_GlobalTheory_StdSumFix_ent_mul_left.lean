@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3a.Thm_GlobalTheory_StdSumFix_ent_mul_left
 -- name    : GlobalTheory.StdSumFix.ent_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:01.999499+00:00
 -- url     : https://prove2.me/theorems/323a9cfd-3970-50bc-94d2-75c895d406e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_04.Thm_GlobalTheory_T_twoDimLocalModel_primePlaces_along_parameters
 -- name    : GlobalTheory.T.twoDimLocalModel_primePlaces_along_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:47:27.863653+00:00
 -- url     : https://prove2.me/theorems/4f043d00-5e31-5ba7-8157-c428491add86

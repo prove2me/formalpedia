@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_41.Thm_CorrKClust_BalancedPivot_lemma_3_1
 -- name    : CorrKClust.BalancedPivot.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:45:53.670257+00:00
 -- url     : https://prove2.me/theorems/6b4195b1-20a8-4ff8-afd6-35b39b205261

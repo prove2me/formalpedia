@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a2.Thm_GlobalTheory_WeilDetermined_weilDatumDetermined
 -- name    : GlobalTheory.WeilDetermined.weilDatumDetermined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:57.505505+00:00
 -- url     : https://prove2.me/theorems/9ea25f2c-8a3c-570a-b9d4-771c452b01cc

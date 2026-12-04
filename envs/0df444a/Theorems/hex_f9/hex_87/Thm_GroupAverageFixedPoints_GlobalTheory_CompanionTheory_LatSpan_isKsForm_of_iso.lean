@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_87.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_isKsForm_of_iso
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.isKsForm_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:21.685756+00:00
 -- url     : https://prove2.me/theorems/f987a1b0-db37-5eab-a723-d60152e12539

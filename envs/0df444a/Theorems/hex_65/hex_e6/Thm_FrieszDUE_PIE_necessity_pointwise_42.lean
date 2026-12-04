@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e6.Thm_FrieszDUE_PIE_necessity_pointwise_42
 -- name    : FrieszDUE.PIE.necessity_pointwise_42
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T07:19:14.485257+00:00
 -- url     : https://prove2.me/theorems/65e6eb87-4257-4ce9-b882-cb716a7582be

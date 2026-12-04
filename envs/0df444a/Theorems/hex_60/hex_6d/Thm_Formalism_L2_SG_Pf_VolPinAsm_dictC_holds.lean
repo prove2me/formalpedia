@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6d.Thm_Formalism_L2_SG_Pf_VolPinAsm_dictC_holds
 -- name    : Formalism.L2.SG.Pf.VolPinAsm.dictC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:33:29.54948+00:00
 -- url     : https://prove2.me/theorems/606d5802-0823-5d37-bf39-703f8bdb20b1

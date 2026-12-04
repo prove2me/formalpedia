@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_79.Thm_GlobalTheory_T_crystallineDeformation_amalgamate_over_fibre_product_cover
 -- name    : GlobalTheory.T.crystallineDeformation_amalgamate_over_fibre_product_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:46:09.324792+00:00
 -- url     : https://prove2.me/theorems/1d79ca69-5e7f-5a5c-99ad-07806737a4d7

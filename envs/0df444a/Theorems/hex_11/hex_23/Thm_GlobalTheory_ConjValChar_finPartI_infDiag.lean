@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_23.Thm_GlobalTheory_ConjValChar_finPartI_infDiag
 -- name    : GlobalTheory.ConjValChar.finPartI_infDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:04.856485+00:00
 -- url     : https://prove2.me/theorems/11236e90-5d4b-5635-98e7-defde1bfcc2b

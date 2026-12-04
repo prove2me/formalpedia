@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6b.Thm_GlobalTheory_RedHalfDrop_resS_eq_zero_of_mul
 -- name    : GlobalTheory.RedHalfDrop.resS_eq_zero_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:01.506754+00:00
 -- url     : https://prove2.me/theorems/a16b25e1-dd0d-5280-970c-5232c71b6ef1

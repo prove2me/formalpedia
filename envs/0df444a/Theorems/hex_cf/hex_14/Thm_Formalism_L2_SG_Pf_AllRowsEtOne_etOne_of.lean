@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_14.Thm_Formalism_L2_SG_Pf_AllRowsEtOne_etOne_of
 -- name    : Formalism.L2.SG.Pf.AllRowsEtOne.etOne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:50:15.266724+00:00
 -- url     : https://prove2.me/theorems/cf143881-2e96-5521-a4e4-92e33f8372e8

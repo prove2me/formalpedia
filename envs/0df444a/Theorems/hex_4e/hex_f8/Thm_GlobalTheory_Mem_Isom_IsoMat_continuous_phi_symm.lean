@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f8.Thm_GlobalTheory_Mem_Isom_IsoMat_continuous_phi_symm
 -- name    : GlobalTheory.Mem.Isom.IsoMat.continuous_phi_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:11:20.929027+00:00
 -- url     : https://prove2.me/theorems/4ef8e6ab-fded-5e1f-ab7e-b81762196e21

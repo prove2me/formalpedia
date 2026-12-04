@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_60.Thm_Formalism_L2_SG_Pf_PCount_vc_up
 -- name    : Formalism.L2.SG.Pf.PCount.vc_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:35:24.063153+00:00
 -- url     : https://prove2.me/theorems/82605aa4-31b0-56bd-9e40-a07a98309573

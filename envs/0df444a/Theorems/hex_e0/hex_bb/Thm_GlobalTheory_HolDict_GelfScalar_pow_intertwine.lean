@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bb.Thm_GlobalTheory_HolDict_GelfScalar_pow_intertwine
 -- name    : GlobalTheory.HolDict.GelfScalar.pow_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:42:45.722241+00:00
 -- url     : https://prove2.me/theorems/e0bbbe52-08e6-51f4-99fa-2c80e1f1d38b

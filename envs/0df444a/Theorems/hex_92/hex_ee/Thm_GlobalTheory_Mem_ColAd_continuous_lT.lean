@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ee.Thm_GlobalTheory_Mem_ColAd_continuous_lT
 -- name    : GlobalTheory.Mem.ColAd.continuous_lT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:34:01.7302+00:00
 -- url     : https://prove2.me/theorems/92eeddca-166e-514b-bc77-35fd3d604233

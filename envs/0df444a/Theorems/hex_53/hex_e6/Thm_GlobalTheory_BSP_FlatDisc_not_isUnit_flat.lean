@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e6.Thm_GlobalTheory_BSP_FlatDisc_not_isUnit_flat
 -- name    : GlobalTheory.BSP.FlatDisc.not_isUnit_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:51.261626+00:00
 -- url     : https://prove2.me/theorems/53e63b38-3238-58ac-9bf8-37a8e73a8a92

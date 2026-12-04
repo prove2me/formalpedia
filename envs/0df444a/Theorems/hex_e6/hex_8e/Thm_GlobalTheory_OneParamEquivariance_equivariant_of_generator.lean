@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8e.Thm_GlobalTheory_OneParamEquivariance_equivariant_of_generator
 -- name    : GlobalTheory.OneParamEquivariance.equivariant_of_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:48.241697+00:00
 -- url     : https://prove2.me/theorems/e68e0a5f-4df8-5b1b-9654-34db0d4b2c0b

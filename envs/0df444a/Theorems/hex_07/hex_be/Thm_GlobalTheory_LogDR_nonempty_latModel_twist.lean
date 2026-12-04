@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_be.Thm_GlobalTheory_LogDR_nonempty_latModel_twist
 -- name    : GlobalTheory.LogDR.nonempty_latModel_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:02.464603+00:00
 -- url     : https://prove2.me/theorems/07be0603-d68f-57af-a4ce-e7e5fca8b654

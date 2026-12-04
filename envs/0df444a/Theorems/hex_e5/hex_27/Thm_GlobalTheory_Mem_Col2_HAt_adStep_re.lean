@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_27.Thm_GlobalTheory_Mem_Col2_HAt_adStep_re
 -- name    : GlobalTheory.Mem.Col2.HAt.adStep_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:37.325453+00:00
 -- url     : https://prove2.me/theorems/e5276370-fbe2-5973-8e97-202d7f386beb

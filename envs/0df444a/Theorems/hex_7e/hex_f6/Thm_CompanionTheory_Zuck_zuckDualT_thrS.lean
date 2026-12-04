@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f6.Thm_CompanionTheory_Zuck_zuckDualT_thrS
 -- name    : CompanionTheory.Zuck.zuckDualT_thrS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T17:26:25.747183+00:00
 -- url     : https://prove2.me/theorems/7ef65a0c-e61c-55a1-847c-4f7d5c4df953

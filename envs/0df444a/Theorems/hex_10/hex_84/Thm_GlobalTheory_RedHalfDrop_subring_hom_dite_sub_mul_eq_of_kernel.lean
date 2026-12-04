@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_84.Thm_GlobalTheory_RedHalfDrop_subring_hom_dite_sub_mul_eq_of_kernel
 -- name    : GlobalTheory.RedHalfDrop.subring_hom_dite_sub_mul_eq_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:06.03956+00:00
 -- url     : https://prove2.me/theorems/1084cc56-ca8f-56ce-a2da-31aec897c116

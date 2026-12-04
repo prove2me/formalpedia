@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_Sl_Unimod_frame_unimodular
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.Unimod.frame_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:20:17.548174+00:00
 -- url     : https://prove2.me/theorems/4ee842ae-976c-51ab-8f32-c5b4e7883c4c

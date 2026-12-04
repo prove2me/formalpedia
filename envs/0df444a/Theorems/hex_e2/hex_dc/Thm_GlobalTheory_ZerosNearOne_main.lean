@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_dc.Thm_GlobalTheory_ZerosNearOne_main
 -- name    : GlobalTheory.ZerosNearOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:41:08.320149+00:00
 -- url     : https://prove2.me/theorems/e2dc5da2-9690-5941-8850-59a5cff0d170

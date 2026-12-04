@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f5.Thm_GlobalTheory_LocHat_locL_le
 -- name    : GlobalTheory.LocHat.locL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:32.524988+00:00
 -- url     : https://prove2.me/theorems/cef55462-efe4-5b42-bc3d-fd8bbfcbd108

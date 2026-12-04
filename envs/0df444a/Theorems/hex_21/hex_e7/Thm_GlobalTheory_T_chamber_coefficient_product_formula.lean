@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e7.Thm_GlobalTheory_T_chamber_coefficient_product_formula
 -- name    : GlobalTheory.T.chamber_coefficient_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:53.064545+00:00
 -- url     : https://prove2.me/theorems/21e7bcbb-e785-5947-9c02-ac5df9668563

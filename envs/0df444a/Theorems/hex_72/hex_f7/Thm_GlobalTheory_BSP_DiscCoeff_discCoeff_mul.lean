@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_GlobalTheory_BSP_DiscCoeff_discCoeff_mul
 -- name    : GlobalTheory.BSP.DiscCoeff.discCoeff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:35.917479+00:00
 -- url     : https://prove2.me/theorems/72f7421d-4730-5a5a-9fb2-7cb21d03a2a8

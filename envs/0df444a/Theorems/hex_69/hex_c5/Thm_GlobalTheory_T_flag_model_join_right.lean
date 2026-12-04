@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c5.Thm_GlobalTheory_T_flag_model_join_right
 -- name    : GlobalTheory.T.flag_model_join_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:55:13.371595+00:00
 -- url     : https://prove2.me/theorems/69c5cac3-0d0a-5299-b60c-b836378784b2

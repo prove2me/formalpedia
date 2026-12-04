@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_2e.hex_f9.Thm_PositivityTheory_Sph_M2_ZC_conj_le
+-- name    : PositivityTheory.Sph.M2.ZC.conj_le
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-04T15:12:26.334321+00:00
+-- url     : https://prove2.me/theorems/2ef9c4a1-eff1-55ac-bf35-733772c8d1c2
+-- title:
+--   ZC: conj le
+-- statement:
+--   The ZC construction uses the conj le property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/SphericalLattices/IntMFromBlocks.lean#L171-L186
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/SphericalLattices/IntMFromBlocks.lean#L171-L186
+
+import Definitions.hex_be.hex_da.Def_Development_WeilBound_ThetaLifts_SphericalLattices_IndexComapOfCover
+import Definitions.hex_1c.hex_bc.Def_Development_WeilBound_ThetaLifts_SphericalLattices_IntMFromBlocks
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.Sph PositivityTheory.Sph.M2 PositivityTheory.Sph.M2.ZC
+open Matrix Formalism.UG GlobalTheory.CompanionTheory.VacLoc.BigCellLocal
+variable {L : Type} [Field L] [Valued L (WithZero (Multiplicative ℤ))] {ϖ : L} {c : L →+* L} {q : ℕ} {m : ℕ}
+
+theorem PositivityTheory.Sph.M2.ZC.conj_le (h : IsUnramInv ϖ c q) {x : Lˣ} (hx : (x : L) = ϖ) :
+    (KPW L c m).map (MulAut.conj (zW L m x)).toMonoidHom ≤ KPW L c m := by sorry

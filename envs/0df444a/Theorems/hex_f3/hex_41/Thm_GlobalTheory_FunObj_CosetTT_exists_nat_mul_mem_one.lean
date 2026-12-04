@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_GlobalTheory_FunObj_CosetTT_exists_nat_mul_mem_one
 -- name    : GlobalTheory.FunObj.CosetTT.exists_nat_mul_mem_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:30.645558+00:00
 -- url     : https://prove2.me/theorems/f34199e2-30a2-5d6d-87d8-d6eef902ed75

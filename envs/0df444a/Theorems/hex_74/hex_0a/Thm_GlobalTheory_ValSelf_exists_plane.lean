@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0a.Thm_GlobalTheory_ValSelf_exists_plane
 -- name    : GlobalTheory.ValSelf.exists_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:19:24.578129+00:00
 -- url     : https://prove2.me/theorems/740a013b-5ff1-5270-ab43-369a7cab3525

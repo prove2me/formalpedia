@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1e.Thm_GlobalTheory_LevelsProd_k_pos
 -- name    : GlobalTheory.LevelsProd.k_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:01.72797+00:00
 -- url     : https://prove2.me/theorems/5c1ef346-4d81-5d98-a5fa-181f26357bfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a7.Thm_GlobalTheory_ConjValChar_finPartI_local
 -- name    : GlobalTheory.ConjValChar.finPartI_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:43:53.990668+00:00
 -- url     : https://prove2.me/theorems/50a79117-23b1-564b-a0aa-4e23454121af

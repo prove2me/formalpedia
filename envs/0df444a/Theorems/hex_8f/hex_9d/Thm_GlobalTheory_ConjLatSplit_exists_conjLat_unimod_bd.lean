@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9d.Thm_GlobalTheory_ConjLatSplit_exists_conjLat_unimod_bd
 -- name    : GlobalTheory.ConjLatSplit.exists_conjLat_unimod_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:43:29.907286+00:00
 -- url     : https://prove2.me/theorems/8f9d7753-ae4d-557f-82b1-e98acf96e41e

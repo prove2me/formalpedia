@@ -88721,7 +88721,7 @@
 {"parent": "ProductSupport.PBCFirstBest.equation_B41", "child": "ProductSupport_PBCFirstBest_Model", "via": ["statement"]}
 {"parent": "ProductSupport.PBCFirstBest.equation_B42", "child": "ProductSupport_PBCFirstBest_Model", "via": ["statement"]}
 {"parent": "ProductSupport.PBCFirstBest.equation_B43", "child": "ProductSupport_PBCFirstBest_Model", "via": ["statement"]}
-{"parent": "ProductSupport.PBCFirstBest.fb_upper_bound", "child": "ProductSupport_PBCFirstBest_Model", "via": ["statement"]}
+{"parent": "ProductSupport.PBCFirstBest.fb_upper_bound", "child": "ProductSupport_PBCFirstBest_Model", "via": ["solution", "statement"]}
 {"parent": "ProductSupport.PBCFirstBest.proposition_1_pbc", "child": "ProductSupport_PBCFirstBest_Model", "via": ["statement"]}
 {"parent": "ProductSupport.PBCFirstBest.proposition_5_i", "child": "ProductSupport_PBCFirstBest_Model", "via": ["solution", "statement"]}
 {"parent": "ProgCorrMFG.Approx.claim_6_4", "child": "ProgCorrMFG_Approx_Coupling", "via": ["statement"]}
@@ -93591,7 +93591,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.extraction_iid_secondOrder", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.extraction_oneShot", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.finiteBlock_bounds", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Advance50.P02.hayashiNagaoka", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Advance50.P02.hayashiNagaoka", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.iid_classicalSpectrum", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.minEntropy_classical_processing", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Advance50.P02.minEntropy_isometry", "child": "QAlgorithms_Papers_Independent_Advance50_P02", "via": ["statement"]}

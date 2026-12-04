@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8e.Thm_GlobalTheory_Mem_Col2_HAt_reGL_rfl
 -- name    : GlobalTheory.Mem.Col2.HAt.reGL_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:55.920861+00:00
 -- url     : https://prove2.me/theorems/dc8eaf97-45c9-5e9a-856e-f9a1542bf560

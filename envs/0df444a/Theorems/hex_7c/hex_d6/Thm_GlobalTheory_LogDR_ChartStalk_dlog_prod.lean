@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d6.Thm_GlobalTheory_LogDR_ChartStalk_dlog_prod
 -- name    : GlobalTheory.LogDR.ChartStalk.dlog_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:12.63294+00:00
 -- url     : https://prove2.me/theorems/7cd63a14-1d78-5213-b5c3-007e1cf9caa8

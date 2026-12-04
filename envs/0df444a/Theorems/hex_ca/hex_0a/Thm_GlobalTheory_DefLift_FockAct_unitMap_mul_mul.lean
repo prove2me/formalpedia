@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0a.Thm_GlobalTheory_DefLift_FockAct_unitMap_mul_mul
 -- name    : GlobalTheory.DefLift.FockAct.unitMap_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:09.225581+00:00
 -- url     : https://prove2.me/theorems/ca0a85d3-c266-566b-9a5e-08589a7cabd7

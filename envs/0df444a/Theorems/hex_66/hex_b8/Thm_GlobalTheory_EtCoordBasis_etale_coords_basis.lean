@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b8.Thm_GlobalTheory_EtCoordBasis_etale_coords_basis
 -- name    : GlobalTheory.EtCoordBasis.etale_coords_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:42:36.869646+00:00
 -- url     : https://prove2.me/theorems/66b8c4ec-4554-579b-a7ea-d1f0365bf371

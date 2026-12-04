@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e8.Thm_GlobalTheory_FunObj_SqNum_NuCond_val_le_of_mem_pow
 -- name    : GlobalTheory.FunObj.SqNum.NuCond.val_le_of_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:59.661456+00:00
 -- url     : https://prove2.me/theorems/48e8b5ab-e865-51fa-be7f-7f3b1794c1f6

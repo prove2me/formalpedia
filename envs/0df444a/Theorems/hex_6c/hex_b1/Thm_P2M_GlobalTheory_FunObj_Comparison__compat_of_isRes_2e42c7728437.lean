@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b1.Thm_P2M_GlobalTheory_FunObj_Comparison__compat_of_isRes_2e42c7728437
 -- name    : P2M_GlobalTheory_FunObj_Comparison__compat_of_isRes_2e42c7728437
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:02.435905+00:00
 -- url     : https://prove2.me/theorems/6cb13cd6-2a18-5633-a3f6-fac6a540fe58

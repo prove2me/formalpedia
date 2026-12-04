@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a2.Thm_GlobalTheory_Katz_lazard_mod_p_frac
 -- name    : GlobalTheory.Katz.lazard_mod_p_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:45.397042+00:00
 -- url     : https://prove2.me/theorems/cda292b8-b76d-5003-ba67-e322fa78e17a

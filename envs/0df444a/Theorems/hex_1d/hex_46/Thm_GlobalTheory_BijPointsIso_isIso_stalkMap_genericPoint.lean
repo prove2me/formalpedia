@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_46.Thm_GlobalTheory_BijPointsIso_isIso_stalkMap_genericPoint
 -- name    : GlobalTheory.BijPointsIso.isIso_stalkMap_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:09.997603+00:00
 -- url     : https://prove2.me/theorems/1d4651e8-f95f-5d29-a4c2-f2ed189ad071

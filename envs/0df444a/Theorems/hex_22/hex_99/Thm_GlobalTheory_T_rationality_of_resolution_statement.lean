@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_99.Thm_GlobalTheory_T_rationality_of_resolution_statement
 -- name    : GlobalTheory.T.rationality_of_resolution_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:19:25.798303+00:00
 -- url     : https://prove2.me/theorems/22994888-c03e-5b3a-a44a-75c81e128634

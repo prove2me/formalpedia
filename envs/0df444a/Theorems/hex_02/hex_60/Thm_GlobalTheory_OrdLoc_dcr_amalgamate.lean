@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_60.Thm_GlobalTheory_OrdLoc_dcr_amalgamate
 -- name    : GlobalTheory.OrdLoc.dcr_amalgamate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:34:28.871375+00:00
 -- url     : https://prove2.me/theorems/0260ee28-a95e-5dc3-9dcc-c838e39fb178

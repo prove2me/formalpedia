@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_08.Thm_GlobalTheory_UnipLevi_ct_smul
 -- name    : GlobalTheory.UnipLevi.ct_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:52.20808+00:00
 -- url     : https://prove2.me/theorems/b308cb2c-4dc7-5d71-8208-6d0eba17fc8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d2.Thm_GlobalTheory_T_finrank_eq_card_mul_and_trace_eq_zero_of_free_values_alt
 -- name    : GlobalTheory.T.finrank_eq_card_mul_and_trace_eq_zero_of_free_values_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:20.665112+00:00
 -- url     : https://prove2.me/theorems/81d2995a-29cb-5297-ac98-37873032ede0

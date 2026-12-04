@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_18.Thm_GlobalTheory_tri_crys_push
 -- name    : GlobalTheory.tri_crys_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:36:30.453398+00:00
 -- url     : https://prove2.me/theorems/97183dbb-9ad5-588d-8f5d-2710962b8fab

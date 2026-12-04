@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_GlobalTheory_DSFlip_isKTypeOf_not
 -- name    : GlobalTheory.DSFlip.isKTypeOf_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:46.675865+00:00
 -- url     : https://prove2.me/theorems/be76a905-dbc2-5d51-9d7b-f2ad680f4179

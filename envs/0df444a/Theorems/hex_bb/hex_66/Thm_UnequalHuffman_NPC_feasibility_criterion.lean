@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_UnequalHuffman_NPC_feasibility_criterion
 -- name    : UnequalHuffman.NPC.feasibility_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:44:10.202904+00:00
 -- url     : https://prove2.me/theorems/bb66ce26-9dfa-470c-ad4c-d6928bf38e09

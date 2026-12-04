@@ -49399,7 +49399,7 @@
 {"parent": "CertDRO.Conc.cover_implication", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.deviation_lipschitz", "child": "CertDRO_Conc_model", "via": ["statement"]}
 {"parent": "CertDRO.Conc.eq_16_transport_lipschitz", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
-{"parent": "CertDRO.Conc.eq_4_strong_concavity", "child": "CertDRO_Conc_model", "via": ["statement"]}
+{"parent": "CertDRO.Conc.eq_4_strong_concavity", "child": "CertDRO_Conc_model", "via": ["solution", "statement"]}
 {"parent": "CertDRO.Conc.hoeffding_fixed", "child": "CertDRO_Conc_model", "via": ["statement"]}
 {"parent": "CertDRO.Conc.lemma_5", "child": "CertDRO_Conc_model", "via": ["statement"]}
 {"parent": "CertDRO.Conc.tail_bound", "child": "CertDRO_Conc_model", "via": ["statement"]}
@@ -71987,7 +71987,7 @@
 {"parent": "ClassicalShadow.Linear.eq_S5", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
 {"parent": "ClassicalShadow.Linear.lemma_1", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
 {"parent": "ClassicalShadow.Linear.measChannelInv_selfAdjoint", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
-{"parent": "ClassicalShadow.Linear.measChannel_isUnit", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
+{"parent": "ClassicalShadow.Linear.measChannel_isUnit", "child": "ClassicalShadow_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "ClassicalShadow.Linear.median_of_means", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
 {"parent": "ClassicalShadow.Linear.per_feature_bound", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}
 {"parent": "ClassicalShadow.Linear.shadow_trace_unbiased", "child": "ClassicalShadow_Linear_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cf.Thm_UpperTheory_V_Af_satEig_conj
 -- name    : UpperTheory.V.Af.satEig_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:17:48.118005+00:00
 -- url     : https://prove2.me/theorems/05cf8d64-208c-53f5-95de-f4fda81c1dc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ff.Thm_GlobalTheory_KerStd_UnitaryMat_subst_lin
 -- name    : GlobalTheory.KerStd.UnitaryMat.subst_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:06.512203+00:00
 -- url     : https://prove2.me/theorems/55fffe90-6f6e-5b52-b559-6405639eb1f0

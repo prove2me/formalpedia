@@ -35104,7 +35104,7 @@
 {"parent": "ConstrainedCorrelationRepulsion_Main_Units", "child": "ConstrainedCorrelationRepulsion_Main_Instance", "via": ["statement"]}
 {"parent": "ConstrainedDirSep.STSep.lemma_4_2", "child": "ConstrainedDirSep_STSep_Quadrant", "via": ["solution", "statement"]}
 {"parent": "ConstrainedDirSep.STSep.lemma_4_3", "child": "ConstrainedDirSep_STSep_Quadrant", "via": ["solution", "statement"]}
-{"parent": "ConstrainedDirSep.STSep.lemma_4_4", "child": "ForestBackdoorFPT_IsDegenerate", "via": ["statement"]}
+{"parent": "ConstrainedDirSep.STSep.lemma_4_4", "child": "ForestBackdoorFPT_IsDegenerate", "via": ["solution", "statement"]}
 {"parent": "ConstrainedDirSep.STSep.lemma_4_6", "child": "ConstrainedDirSep_STSep_BinaryCSP", "via": ["statement"]}
 {"parent": "ConstrainedDirSep.STSep.lemma_4_6", "child": "ConstrainedDirSep_STSep_ChainCSP", "via": ["statement"]}
 {"parent": "ConstrainedDirSep.STSep.lemma_4_6", "child": "ConstrainedDirSep_STSep_Encoding", "via": ["statement"]}
@@ -37800,7 +37800,7 @@
 {"parent": "CorrKClust.BalancedPivot.equation_29", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
 {"parent": "CorrKClust.BalancedPivot.hypergeometric_chernoff", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
 {"parent": "CorrKClust.BalancedPivot.large_u_contribution", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
-{"parent": "CorrKClust.BalancedPivot.lemma_3_1", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
+{"parent": "CorrKClust.BalancedPivot.lemma_3_1", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["solution", "statement"]}
 {"parent": "CorrKClust.BalancedPivot.lemma_3_4_lower", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
 {"parent": "CorrKClust.BalancedPivot.lemma_7_10", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
 {"parent": "CorrKClust.BalancedPivot.lemma_7_4", "child": "CorrKClust_BalancedPivot_Analysis", "via": ["statement"]}
@@ -93051,7 +93051,7 @@
 {"parent": "CvitanicKaratzas92.Existence.theorem_12_4", "child": "CvitanicKaratzas92_Existence_Dual", "via": ["statement"]}
 {"parent": "CvitanicKaratzas92.Existence.theorem_13_1", "child": "CvitanicKaratzas92_Existence_Dual", "via": ["statement"]}
 {"parent": "CvitanicKaratzas92.Optimality.eq_3_6", "child": "CvitanicKaratzas92_Optimality_Conditions", "via": ["statement"]}
-{"parent": "CvitanicKaratzas92.Optimality.eq_5_5_5_6", "child": "CvitanicKaratzas92_Optimality_Utility", "via": ["statement"]}
+{"parent": "CvitanicKaratzas92.Optimality.eq_5_5_5_6", "child": "CvitanicKaratzas92_Optimality_Utility", "via": ["solution", "statement"]}
 {"parent": "CvitanicKaratzas92.Optimality.eq_8_14", "child": "CvitanicKaratzas92_Optimality_Conditions", "via": ["statement"]}
 {"parent": "CvitanicKaratzas92.Optimality.eq_9_4", "child": "CvitanicKaratzas92_Optimality_Conditions", "via": ["statement"]}
 {"parent": "CvitanicKaratzas92.Optimality.lemma_7_2", "child": "CvitanicKaratzas92_Optimality_Conditions", "via": ["statement"]}

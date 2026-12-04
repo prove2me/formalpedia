@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_30.Thm_GlobalTheory_EtC_RedCoef_a11
 -- name    : GlobalTheory.EtC.RedCoef.a11
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:39:27.624189+00:00
 -- url     : https://prove2.me/theorems/a6305582-b823-5213-b3d8-9b2dd1848b9d

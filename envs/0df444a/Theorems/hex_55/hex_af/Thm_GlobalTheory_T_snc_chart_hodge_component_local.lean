@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_af.Thm_GlobalTheory_T_snc_chart_hodge_component_local
 -- name    : GlobalTheory.T.snc_chart_hodge_component_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:18:55.635612+00:00
 -- url     : https://prove2.me/theorems/55af18b6-b7d9-586b-bf63-6b9a6e03f116

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_87.Thm_GlobalTheory_T_l2_inner_product_hermitian_form
 -- name    : GlobalTheory.T.l2_inner_product_hermitian_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:26:15.332247+00:00
 -- url     : https://prove2.me/theorems/6d8702d7-104c-527a-84a3-d5b65f9d7c29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_af.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_skew
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:08:47.566602+00:00
 -- url     : https://prove2.me/theorems/51afc9bc-4aa2-5f01-8ee7-42bb16e4e64a

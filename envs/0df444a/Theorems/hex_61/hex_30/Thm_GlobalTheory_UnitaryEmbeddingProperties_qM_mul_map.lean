@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_30.Thm_GlobalTheory_UnitaryEmbeddingProperties_qM_mul_map
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.qM_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:44.654627+00:00
 -- url     : https://prove2.me/theorems/61308623-0e7d-5c1a-afa6-173903fa7701

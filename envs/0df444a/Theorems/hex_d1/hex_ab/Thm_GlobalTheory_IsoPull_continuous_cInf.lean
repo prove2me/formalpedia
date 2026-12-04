@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ab.Thm_GlobalTheory_IsoPull_continuous_cInf
 -- name    : GlobalTheory.IsoPull.continuous_cInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:45:55.394331+00:00
 -- url     : https://prove2.me/theorems/d1abdc43-6640-59de-aa96-fa7d6548371b

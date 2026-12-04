@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d7.Thm_GlobalTheory_RowsNonzero_AtTypePrimes_offAt
 -- name    : GlobalTheory.RowsNonzero.AtTypePrimes.offAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:41:31.372578+00:00
 -- url     : https://prove2.me/theorems/83d7490b-ba89-5c07-92f0-b9b6423dd748

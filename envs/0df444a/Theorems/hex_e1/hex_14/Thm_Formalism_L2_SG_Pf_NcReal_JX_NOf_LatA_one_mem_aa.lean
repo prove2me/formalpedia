@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_14.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_one_mem_aa
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.one_mem_aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:52.850656+00:00
 -- url     : https://prove2.me/theorems/e1141d7d-8b0b-53f6-899f-ee1dc40a74ad

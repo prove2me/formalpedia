@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_11.Thm_Formalism_L2_SG_LsDatumA_integralClosureRank_and_residueTrdegLe
 -- name    : Formalism.L2.SG.LsDatumA.integralClosureRank_and_residueTrdegLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T16:48:16.18336+00:00
 -- url     : https://prove2.me/theorems/af11593a-c108-5af9-a0ce-c16128186e72

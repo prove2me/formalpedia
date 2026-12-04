@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6b.Thm_GlobalTheory_GramJacobi_jacobi_minor
 -- name    : GlobalTheory.GramJacobi.jacobi_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:42:58.657592+00:00
 -- url     : https://prove2.me/theorems/4c6b5d9d-6b78-5401-a310-93f8479d5af1

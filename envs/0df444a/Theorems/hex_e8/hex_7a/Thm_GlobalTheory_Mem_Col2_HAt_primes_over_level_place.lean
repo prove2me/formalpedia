@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7a.Thm_GlobalTheory_Mem_Col2_HAt_primes_over_level_place
 -- name    : GlobalTheory.Mem.Col2.HAt.primes_over_level_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:49.919489+00:00
 -- url     : https://prove2.me/theorems/e87a21f8-b8fe-5dca-a894-18d246ab40a5

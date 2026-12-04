@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Num_PairNumberPullback_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.PairNumberPullback.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T01:43:44.780432+00:00
 -- url     : https://prove2.me/theorems/8e5383ed-c87f-5df5-8a38-dad8d9df8202

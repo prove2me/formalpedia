@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_05.Thm_GlobalTheory_StdSumFix_ent_mul_right
 -- name    : GlobalTheory.StdSumFix.ent_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:20.672182+00:00
 -- url     : https://prove2.me/theorems/c905071e-cb15-5219-b27f-8101e6117f53

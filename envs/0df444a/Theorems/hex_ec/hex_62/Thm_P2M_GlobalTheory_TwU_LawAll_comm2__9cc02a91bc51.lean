@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_62.Thm_P2M_GlobalTheory_TwU_LawAll_comm2__9cc02a91bc51
 -- name    : P2M_GlobalTheory_TwU_LawAll_comm2__9cc02a91bc51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:43:41.818713+00:00
 -- url     : https://prove2.me/theorems/ec62e19a-9e17-5c01-8205-73f5b990d4e4

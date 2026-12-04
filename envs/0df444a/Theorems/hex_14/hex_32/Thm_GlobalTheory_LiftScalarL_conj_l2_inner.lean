@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_32.Thm_GlobalTheory_LiftScalarL_conj_l2_inner
 -- name    : GlobalTheory.LiftScalarL.conj_l2_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:44.832194+00:00
 -- url     : https://prove2.me/theorems/1432870e-a441-5edd-a8c8-9621cb9bc75b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8d.Thm_LowRankMisspec_RankOne_rounding_claim
 -- name    : LowRankMisspec.RankOne.rounding_claim
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:18:01.107059+00:00
 -- url     : https://prove2.me/theorems/518d3ee3-faa0-48ea-8cd5-c13398a0e310

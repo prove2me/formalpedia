@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6d.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_act_cancel
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.act_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:50:42.313489+00:00
 -- url     : https://prove2.me/theorems/776db234-862b-5921-a65c-082b1a9469eb

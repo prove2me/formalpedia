@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ac.Thm_GlobalTheory_BaseFrameUnimod_isDefUnimod_of_isBaseFrame
 -- name    : GlobalTheory.BaseFrameUnimod.isDefUnimod_of_isBaseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:47:15.716911+00:00
 -- url     : https://prove2.me/theorems/96ac8783-23b5-5d23-bec2-fdc148baf031

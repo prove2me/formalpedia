@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f1.Thm_GlobalTheory_SmallRoute_theta_of_matched
 -- name    : GlobalTheory.SmallRoute.theta_of_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:34.783483+00:00
 -- url     : https://prove2.me/theorems/57f13893-fb91-5b27-a78a-0678f01b3ab2

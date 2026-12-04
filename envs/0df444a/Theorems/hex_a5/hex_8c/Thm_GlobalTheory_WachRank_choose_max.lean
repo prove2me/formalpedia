@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8c.Thm_GlobalTheory_WachRank_choose_max
 -- name    : GlobalTheory.WachRank.choose_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:13.635591+00:00
 -- url     : https://prove2.me/theorems/a58cc2bc-487f-5faa-b3f9-dcc33f810c88

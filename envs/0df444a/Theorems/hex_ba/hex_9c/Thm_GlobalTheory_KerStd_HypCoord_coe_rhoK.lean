@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9c.Thm_GlobalTheory_KerStd_HypCoord_coe_rhoK
 -- name    : GlobalTheory.KerStd.HypCoord.coe_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:35:27.830484+00:00
 -- url     : https://prove2.me/theorems/ba9c624a-905e-5e5a-915c-9fe80e6c72e9

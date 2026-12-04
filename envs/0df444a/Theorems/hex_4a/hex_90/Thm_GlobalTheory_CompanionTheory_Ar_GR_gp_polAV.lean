@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_GR_gp_polAV
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.gp_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:45:57.97455+00:00
 -- url     : https://prove2.me/theorems/4a900e46-29e8-56bc-8201-5b9c0ed4655c

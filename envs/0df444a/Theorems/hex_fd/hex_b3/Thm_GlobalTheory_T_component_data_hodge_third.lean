@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b3.Thm_GlobalTheory_T_component_data_hodge_third
 -- name    : GlobalTheory.T.component_data_hodge_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:28:52.170885+00:00
 -- url     : https://prove2.me/theorems/fdb3bc45-2d3a-55ac-b61f-d425a930d9e5

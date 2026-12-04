@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5e.Thm_GlobalTheory_EigConcrete_main
 -- name    : GlobalTheory.EigConcrete.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:11.903759+00:00
 -- url     : https://prove2.me/theorems/5a5e61b1-6325-5816-88f0-b71fa35d7f9d

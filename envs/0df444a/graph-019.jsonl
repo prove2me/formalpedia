@@ -29198,7 +29198,7 @@
 {"parent": "LNChannels.RateBounds.symmetric_cost", "child": "LNChannels_RateBounds_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "LNChannels.RateBounds.theorem_2_i", "child": "LNChannels_RateBounds_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "LNChannels.RateBounds.theorem_2_ii", "child": "LNChannels_RateBounds_ClosedForms", "via": ["statement"]}
-{"parent": "LNChannels.RateBounds.uni_rewrite", "child": "LNChannels_RateBounds_ClosedForms", "via": ["statement"]}
+{"parent": "LNChannels.RateBounds.uni_rewrite", "child": "LNChannels_RateBounds_ClosedForms", "via": ["solution", "statement"]}
 {"parent": "LNChannels.SmallRate.alpha_small_rate", "child": "LNChannels_Exact_alphaMinus", "via": ["solution", "statement"]}
 {"parent": "LNChannels.SmallRate.alpha_small_rate", "child": "LNChannels_Exact_alphaPlus", "via": ["solution", "statement"]}
 {"parent": "LNChannels.SmallRate.symmetric_cost", "child": "LNChannels_RateBounds_ClosedForms", "via": ["solution", "statement"]}
@@ -97581,7 +97581,7 @@
 {"parent": "LefebvreVariations.eight_ball_obstruction_dim4", "child": "SymplecticBallPacking", "via": ["statement"]}
 {"parent": "LefebvreVariations.emcMax_one", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.emc_five_thirds_k_three", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["statement"]}
-{"parent": "LefebvreVariations.emc_five_thirds_k_two", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["statement"]}
+{"parent": "LefebvreVariations.emc_five_thirds_k_two", "child": "FranklKupavskii2022_EMC_emcMax", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.fano_not_gf_representable_of_odd", "child": "TenChallenges_MatroidRepresentability", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.five_ball_obstruction_dim4", "child": "BallPacking", "via": ["statement"]}
 {"parent": "LefebvreVariations.five_ball_obstruction_dim4", "child": "SymplecticBallPacking", "via": ["statement"]}
@@ -97613,7 +97613,7 @@
 {"parent": "LefebvreVariations.klee_walkup_five_ten_diameter_le_five", "child": "KleeWalkup67.FiveStep.remark_3_4_one_dm2_one", "via": ["solution"]}
 {"parent": "LefebvreVariations.klee_walkup_five_ten_diameter_le_five", "child": "KleeWalkup67.FiveStep.theorem_2_8_bounded", "via": ["solution"]}
 {"parent": "LefebvreVariations.klee_walkup_five_ten_diameter_le_five", "child": "KleeWalkup67_FiveStep_Polyhedra", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.ktaxi_discrepancy_upper_bound", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["statement"]}
+{"parent": "LefebvreVariations.ktaxi_discrepancy_upper_bound", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.kunen_inconsistency_zfc_nonempty", "child": "CH_SetTheoryLanguage", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.kunen_inconsistency_zfc_nonempty", "child": "CH_ZFC", "via": ["solution"]}
 {"parent": "LefebvreVariations.kunen_inconsistency_zfc_nonempty", "child": "KunenZF.nontrivial_moves_ordinal_nonempty", "via": ["solution"]}
@@ -97666,7 +97666,7 @@
 {"parent": "LefebvreVariations.ramsey_three_eight_ge_28", "child": "Erdos77_asymmetric_ramsey", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ramsey_three_seven_ge_23", "child": "Erdos77_asymmetric_ramsey", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ramsey_three_six_ge_18", "child": "Erdos77_asymmetric_ramsey", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.rudin_squares_q3_q4_q5", "child": "RudinSquares_Defs", "via": ["statement"]}
+{"parent": "LefebvreVariations.rudin_squares_q3_q4_q5", "child": "RudinSquares_Defs", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ryser_three_intersecting", "child": "TenChallenges_Hypergraph", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.seven_ball_obstruction_dim4", "child": "BallPacking", "via": ["statement"]}
 {"parent": "LefebvreVariations.seven_ball_obstruction_dim4", "child": "SymplecticBallPacking", "via": ["statement"]}

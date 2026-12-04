@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_13.Thm_GlobalTheory_KFinAvg_abs_re_trace_le
 -- name    : GlobalTheory.KFinAvg.abs_re_trace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:17.857963+00:00
 -- url     : https://prove2.me/theorems/3f13d66a-4e52-5e2c-bee2-d1435c462f18

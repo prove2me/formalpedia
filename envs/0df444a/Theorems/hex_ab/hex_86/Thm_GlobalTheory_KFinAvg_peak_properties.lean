@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_86.Thm_GlobalTheory_KFinAvg_peak_properties
 -- name    : GlobalTheory.KFinAvg.peak_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:12.042037+00:00
 -- url     : https://prove2.me/theorems/ab864221-3461-5a5a-93d5-14877f2e53c7

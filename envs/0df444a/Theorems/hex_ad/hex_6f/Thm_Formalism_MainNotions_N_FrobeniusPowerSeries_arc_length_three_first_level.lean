@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6f.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_first_level
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_first_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:52:31.529496+00:00
 -- url     : https://prove2.me/theorems/ad6f0b74-b231-5799-b7f4-6bf4340fc4c8

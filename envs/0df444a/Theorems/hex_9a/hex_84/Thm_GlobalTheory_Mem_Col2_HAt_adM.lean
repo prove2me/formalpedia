@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_84.Thm_GlobalTheory_Mem_Col2_HAt_adM
 -- name    : GlobalTheory.Mem.Col2.HAt.adM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:39.688151+00:00
 -- url     : https://prove2.me/theorems/9a849016-408d-5ff1-b394-248944173033

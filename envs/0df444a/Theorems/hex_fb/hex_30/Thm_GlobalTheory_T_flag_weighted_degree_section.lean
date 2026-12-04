@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_30.Thm_GlobalTheory_T_flag_weighted_degree_section
 -- name    : GlobalTheory.T.flag_weighted_degree_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:32:45.276891+00:00
 -- url     : https://prove2.me/theorems/fb306652-d1b7-5218-8367-81791015b235

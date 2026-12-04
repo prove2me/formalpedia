@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c3.Thm_GlobalTheory_WachRank_rank_map_inj
 -- name    : GlobalTheory.WachRank.rank_map_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:13.174312+00:00
 -- url     : https://prove2.me/theorems/5ac3e3ac-1958-53d6-849c-bccc837eb5c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cb.Thm_Formalism_MainStatements_RankOne_rankOneTor_of_kDense
 -- name    : Formalism.MainStatements.RankOne.rankOneTor_of_kDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:45:04.105535+00:00
 -- url     : https://prove2.me/theorems/a4cb5ba1-6cea-5afe-a92e-2971785a7793

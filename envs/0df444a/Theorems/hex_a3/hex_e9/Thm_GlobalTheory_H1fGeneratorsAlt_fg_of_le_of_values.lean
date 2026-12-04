@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e9.Thm_GlobalTheory_H1fGeneratorsAlt_fg_of_le_of_values
 -- name    : GlobalTheory.H1fGeneratorsAlt.fg_of_le_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:01:50.345694+00:00
 -- url     : https://prove2.me/theorems/a3e9582c-976d-51f6-b7d7-9732e38bcf70

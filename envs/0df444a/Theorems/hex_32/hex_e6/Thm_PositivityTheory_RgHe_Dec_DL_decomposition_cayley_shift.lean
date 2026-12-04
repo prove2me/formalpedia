@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e6.Thm_PositivityTheory_RgHe_Dec_DL_decomposition_cayley_shift
 -- name    : PositivityTheory.RgHe.Dec.DL.decomposition_cayley_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:40:11.631581+00:00
 -- url     : https://prove2.me/theorems/32e68aff-04cd-595b-8b4c-0140ba4ce620

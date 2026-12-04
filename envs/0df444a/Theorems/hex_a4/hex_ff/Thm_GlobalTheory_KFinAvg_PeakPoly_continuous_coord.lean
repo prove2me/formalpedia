@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ff.Thm_GlobalTheory_KFinAvg_PeakPoly_continuous_coord
 -- name    : GlobalTheory.KFinAvg.PeakPoly.continuous_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:22.327049+00:00
 -- url     : https://prove2.me/theorems/a4fff9e9-e496-5e8e-8acb-02d4f126d8cd

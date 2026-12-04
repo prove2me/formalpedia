@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2d.Thm_GlobalTheory_T_breuilKisin_period_isUnit_and_ainf_saturated
 -- name    : GlobalTheory.T.breuilKisin_period_isUnit_and_ainf_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:07.892539+00:00
 -- url     : https://prove2.me/theorems/432d4176-2d37-5c36-a4e2-166b2ae65ea9

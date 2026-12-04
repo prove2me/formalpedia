@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_66.Thm_GlobalTheory_RealType_frC_on
 -- name    : GlobalTheory.RealType.frC_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:01.4336+00:00
 -- url     : https://prove2.me/theorems/2b66935f-affd-50cf-9925-c09aff5a606c

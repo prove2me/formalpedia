@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e3.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegProd_curve_deg
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegProd.curve_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:55:12.484108+00:00
 -- url     : https://prove2.me/theorems/fbe39a82-5dfe-544e-94c9-ab24f2dd76b6

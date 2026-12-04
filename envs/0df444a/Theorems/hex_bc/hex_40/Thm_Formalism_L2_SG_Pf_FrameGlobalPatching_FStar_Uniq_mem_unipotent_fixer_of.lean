@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_40.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_mem_unipotent_fixer_of
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.mem_unipotent_fixer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:55.120508+00:00
 -- url     : https://prove2.me/theorems/bc40a9ed-70c2-5768-877d-c88e4037fbbb

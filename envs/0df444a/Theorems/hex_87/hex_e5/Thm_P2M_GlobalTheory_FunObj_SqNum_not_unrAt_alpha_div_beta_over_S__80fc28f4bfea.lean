@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e5.Thm_P2M_GlobalTheory_FunObj_SqNum_not_unrAt_alpha_div_beta_over_S__80fc28f4bfea
 -- name    : P2M_GlobalTheory_FunObj_SqNum_not_unrAt_alpha_div_beta_over_S__80fc28f4bfea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:14.159896+00:00
 -- url     : https://prove2.me/theorems/87e5ad7f-ffff-519d-a9e3-b18c1b1811db

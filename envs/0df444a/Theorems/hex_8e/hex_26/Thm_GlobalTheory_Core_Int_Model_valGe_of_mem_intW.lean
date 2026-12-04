@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_26.Thm_GlobalTheory_Core_Int_Model_valGe_of_mem_intW
 -- name    : GlobalTheory.Core.Int.Model.valGe_of_mem_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:05:21.926292+00:00
 -- url     : https://prove2.me/theorems/8e26d470-d0f4-5bdf-a1cc-6d6aa6d46a4a

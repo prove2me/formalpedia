@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b3.Thm_GlobalTheory_ConjValChar_exists_perm
 -- name    : GlobalTheory.ConjValChar.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:43:39.261071+00:00
 -- url     : https://prove2.me/theorems/81b3db47-d88c-5663-b422-a8db6f45523a

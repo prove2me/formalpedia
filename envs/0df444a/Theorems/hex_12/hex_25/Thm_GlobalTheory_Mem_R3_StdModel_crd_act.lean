@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_25.Thm_GlobalTheory_Mem_R3_StdModel_crd_act
 -- name    : GlobalTheory.Mem.R3.StdModel.crd_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:17.746478+00:00
 -- url     : https://prove2.me/theorems/1225f647-1ba1-5dd2-836d-2a5282e94ec1

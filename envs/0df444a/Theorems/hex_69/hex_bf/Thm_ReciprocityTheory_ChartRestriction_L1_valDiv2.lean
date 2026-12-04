@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bf.Thm_ReciprocityTheory_ChartRestriction_L1_valDiv2
 -- name    : ReciprocityTheory.ChartRestriction.L1.valDiv2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:02:15.177833+00:00
 -- url     : https://prove2.me/theorems/69bfc2dc-4530-5058-8a4a-773abe52f3d0

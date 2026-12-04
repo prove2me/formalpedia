@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7c.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_inj_span_of_carries
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.inj_span_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:31.717375+00:00
 -- url     : https://prove2.me/theorems/b47c7c7a-9aaf-5a7a-9d6e-d0c69e41b683

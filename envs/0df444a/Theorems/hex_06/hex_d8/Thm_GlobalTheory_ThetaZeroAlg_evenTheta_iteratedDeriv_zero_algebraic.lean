@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d8.Thm_GlobalTheory_ThetaZeroAlg_evenTheta_iteratedDeriv_zero_algebraic
 -- name    : GlobalTheory.ThetaZeroAlg.evenTheta_iteratedDeriv_zero_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:44:59.117575+00:00
 -- url     : https://prove2.me/theorems/06d80291-186f-5a8e-b90d-32971e813363

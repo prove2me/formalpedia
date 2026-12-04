@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5d.Thm_Formalism_L2_PairingIndexBounds_Eq_SqG_eqP_all
 -- name    : Formalism.L2.PairingIndexBounds.Eq.SqG.eqP_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:42:01.473477+00:00
 -- url     : https://prove2.me/theorems/f15d155f-fe26-580e-b583-8aee57425b02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b7.Thm_GlobalTheory_LevRange_ranges
 -- name    : GlobalTheory.LevRange.ranges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:44.24098+00:00
 -- url     : https://prove2.me/theorems/feb75222-67be-5340-aa6c-a99a03fbcd25

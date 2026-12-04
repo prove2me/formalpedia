@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fd.Thm_Formalism_L2_SG_Pf_StabIntCong_mem_qd_of_qq
 -- name    : Formalism.L2.SG.Pf.StabIntCong.mem_qd_of_qq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:52.651516+00:00
 -- url     : https://prove2.me/theorems/e8fdbdd1-d9ea-5ed2-a01d-77a5e4d813fe

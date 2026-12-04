@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4f.Thm_GlobalTheory_TestConstTerm_tensor_eq_mul_update
 -- name    : GlobalTheory.TestConstTerm.tensor_eq_mul_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:10.424392+00:00
 -- url     : https://prove2.me/theorems/104fb5a8-cc90-521f-ade2-85dde723b66f

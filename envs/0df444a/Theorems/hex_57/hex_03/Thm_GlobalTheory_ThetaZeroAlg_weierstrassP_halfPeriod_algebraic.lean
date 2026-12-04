@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_03.Thm_GlobalTheory_ThetaZeroAlg_weierstrassP_halfPeriod_algebraic
 -- name    : GlobalTheory.ThetaZeroAlg.weierstrassP_halfPeriod_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:32.710736+00:00
 -- url     : https://prove2.me/theorems/57034428-35cf-5778-9927-f7016fcbaee4

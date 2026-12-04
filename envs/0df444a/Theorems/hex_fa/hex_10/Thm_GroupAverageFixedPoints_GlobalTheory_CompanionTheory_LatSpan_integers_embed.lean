@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_10.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_integers_embed
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.integers_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:40:53.84331+00:00
 -- url     : https://prove2.me/theorems/fa107537-9e57-5663-a0b2-f6353d4f68c6

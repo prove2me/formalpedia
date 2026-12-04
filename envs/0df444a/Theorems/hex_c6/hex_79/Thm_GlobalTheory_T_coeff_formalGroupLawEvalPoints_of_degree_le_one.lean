@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_79.Thm_GlobalTheory_T_coeff_formalGroupLawEvalPoints_of_degree_le_one
 -- name    : GlobalTheory.T.coeff_formalGroupLawEvalPoints_of_degree_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:48.550042+00:00
 -- url     : https://prove2.me/theorems/c679e2d1-0d14-5c28-92b0-74dc5d3b7377

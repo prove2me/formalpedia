@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_GlobalTheory_FieldPair_isIntegrallyClosed_of_isEtTower
 -- name    : GlobalTheory.FieldPair.isIntegrallyClosed_of_isEtTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:42:43.166249+00:00
 -- url     : https://prove2.me/theorems/c01411e6-45ba-511d-9fe5-b1aa9bfb4460

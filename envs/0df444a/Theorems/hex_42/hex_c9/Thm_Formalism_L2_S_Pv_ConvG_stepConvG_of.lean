@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c9.Thm_Formalism_L2_S_Pv_ConvG_stepConvG_of
 -- name    : Formalism.L2.S.Pv.ConvG.stepConvG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:18:01.209286+00:00
 -- url     : https://prove2.me/theorems/42c97bbb-77bf-5cf5-a9c6-d3d9316674bb

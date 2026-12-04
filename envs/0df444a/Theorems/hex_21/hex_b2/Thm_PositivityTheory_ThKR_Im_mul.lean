@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b2.Thm_PositivityTheory_ThKR_Im_mul
 -- name    : PositivityTheory.ThKR.Im.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:20.099464+00:00
 -- url     : https://prove2.me/theorems/21b24fbf-7ccf-525a-abdf-7a72631a3b02

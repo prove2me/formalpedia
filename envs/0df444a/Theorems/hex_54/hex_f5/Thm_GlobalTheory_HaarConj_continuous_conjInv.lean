@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f5.Thm_GlobalTheory_HaarConj_continuous_conjInv
 -- name    : GlobalTheory.HaarConj.continuous_conjInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:53.324713+00:00
 -- url     : https://prove2.me/theorems/54f5f64f-a753-5c1b-9355-08f34629b3a4

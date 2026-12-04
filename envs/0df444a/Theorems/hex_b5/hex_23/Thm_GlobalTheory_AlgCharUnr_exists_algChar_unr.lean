@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_23.Thm_GlobalTheory_AlgCharUnr_exists_algChar_unr
 -- name    : GlobalTheory.AlgCharUnr.exists_algChar_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:04:35.577487+00:00
 -- url     : https://prove2.me/theorems/b5237671-b96a-5c57-a14f-c1c61225171d

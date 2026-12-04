@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3a.Thm_GlobalTheory_FactorDepth_detDepth_le_of_charts
 -- name    : GlobalTheory.FactorDepth.detDepth_le_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:51:13.863245+00:00
 -- url     : https://prove2.me/theorems/393a6e74-fc35-5f15-b432-edbd1a04d9cd

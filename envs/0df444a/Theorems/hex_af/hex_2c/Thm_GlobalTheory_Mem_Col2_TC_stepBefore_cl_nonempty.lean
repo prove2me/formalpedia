@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2c.Thm_GlobalTheory_Mem_Col2_TC_stepBefore_cl_nonempty
 -- name    : GlobalTheory.Mem.Col2.TC.stepBefore_cl_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:45.728483+00:00
 -- url     : https://prove2.me/theorems/af2cb876-fc65-5e47-adf4-95f68d72fd7e

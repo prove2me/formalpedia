@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c0.Thm_GlobalTheory_CompanionTheory_Published_Rd_PurityModel_norm_chiInf_unit
 -- name    : GlobalTheory.CompanionTheory.Published.Rd.PurityModel.norm_chiInf_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:05.523512+00:00
 -- url     : https://prove2.me/theorems/b2c05325-005d-560e-a177-dfb4537915ec

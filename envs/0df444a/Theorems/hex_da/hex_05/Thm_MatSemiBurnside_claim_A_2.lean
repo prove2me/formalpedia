@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_05.Thm_MatSemiBurnside_claim_A_2
 -- name    : MatSemiBurnside.claim_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:38:11.470748+00:00
 -- url     : https://prove2.me/theorems/da050763-1fa1-4126-b045-566c60e4bcfb

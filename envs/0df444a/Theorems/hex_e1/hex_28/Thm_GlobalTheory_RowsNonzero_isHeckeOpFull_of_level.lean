@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_28.Thm_GlobalTheory_RowsNonzero_isHeckeOpFull_of_level
 -- name    : GlobalTheory.RowsNonzero.isHeckeOpFull_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:41:54.772689+00:00
 -- url     : https://prove2.me/theorems/e128a6ff-7916-5b45-9983-15d0ab168c20

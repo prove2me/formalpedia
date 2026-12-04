@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b5.Thm_GlobalTheory_LevelsProd_rx_conj
 -- name    : GlobalTheory.LevelsProd.rx_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:14.791915+00:00
 -- url     : https://prove2.me/theorems/95b5c6a9-2b44-5162-8e82-4f7f8786f3ca

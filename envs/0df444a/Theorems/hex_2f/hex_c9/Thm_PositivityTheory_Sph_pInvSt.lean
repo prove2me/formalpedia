@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c9.Thm_PositivityTheory_Sph_pInvSt
 -- name    : PositivityTheory.Sph.pInvSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:32.524546+00:00
 -- url     : https://prove2.me/theorems/2fc991e2-22bc-55f6-a975-e728bb1ebb90

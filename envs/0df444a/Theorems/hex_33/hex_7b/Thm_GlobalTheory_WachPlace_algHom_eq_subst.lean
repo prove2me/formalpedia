@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7b.Thm_GlobalTheory_WachPlace_algHom_eq_subst
 -- name    : GlobalTheory.WachPlace.algHom_eq_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:34.715929+00:00
 -- url     : https://prove2.me/theorems/337b33b6-80f5-53fc-b78a-290b1f2ed754

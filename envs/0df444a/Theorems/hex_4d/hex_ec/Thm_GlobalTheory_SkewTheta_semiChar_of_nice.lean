@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ec.Thm_GlobalTheory_SkewTheta_semiChar_of_nice
 -- name    : GlobalTheory.SkewTheta.semiChar_of_nice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:21.923898+00:00
 -- url     : https://prove2.me/theorems/4decbad9-5f15-5886-a4ec-53f5cc9a4db1

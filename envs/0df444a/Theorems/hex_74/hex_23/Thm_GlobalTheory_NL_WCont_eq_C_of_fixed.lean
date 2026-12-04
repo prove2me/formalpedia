@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_23.Thm_GlobalTheory_NL_WCont_eq_C_of_fixed
 -- name    : GlobalTheory.NL.WCont.eq_C_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:25.575954+00:00
 -- url     : https://prove2.me/theorems/74231699-7e1a-5244-8b51-d231ea88ac9c

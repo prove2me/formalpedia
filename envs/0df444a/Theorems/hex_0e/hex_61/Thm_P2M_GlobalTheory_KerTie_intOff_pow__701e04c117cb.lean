@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_P2M_GlobalTheory_KerTie_intOff_pow__701e04c117cb
 -- name    : P2M_GlobalTheory_KerTie_intOff_pow__701e04c117cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:29.972563+00:00
 -- url     : https://prove2.me/theorems/0e61c5f7-7ce0-511d-bc74-7d8dc1fd6485

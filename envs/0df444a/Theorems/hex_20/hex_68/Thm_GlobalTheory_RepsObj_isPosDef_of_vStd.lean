@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_68.Thm_GlobalTheory_RepsObj_isPosDef_of_vStd
 -- name    : GlobalTheory.RepsObj.isPosDef_of_vStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:13.515584+00:00
 -- url     : https://prove2.me/theorems/20687551-3732-5862-b68f-b272d114001c

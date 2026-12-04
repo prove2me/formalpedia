@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_70.Thm_Formalism_L2_KerInert_PullbackComparison_RP_comp
 -- name    : Formalism.L2.KerInert.PullbackComparison.RP_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:42:48.207035+00:00
 -- url     : https://prove2.me/theorems/6f7080d3-44f6-5547-9f2c-c304b19a3244

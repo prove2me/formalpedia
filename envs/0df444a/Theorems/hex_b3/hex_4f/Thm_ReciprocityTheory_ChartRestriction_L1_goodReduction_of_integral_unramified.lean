@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4f.Thm_ReciprocityTheory_ChartRestriction_L1_goodReduction_of_integral_unramified
 -- name    : ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:49:39.19159+00:00
 -- url     : https://prove2.me/theorems/b34f05bc-ddb9-57e2-96a7-f72a2f319527

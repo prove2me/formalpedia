@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_ProductSupport_PBCFirstBest_fb_upper_bound
 -- name    : ProductSupport.PBCFirstBest.fb_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:56.16805+00:00
 -- url     : https://prove2.me/theorems/7919aca2-7109-49e7-9607-38fddd987524

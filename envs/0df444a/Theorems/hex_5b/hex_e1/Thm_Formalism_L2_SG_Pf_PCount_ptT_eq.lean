@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e1.Thm_Formalism_L2_SG_Pf_PCount_ptT_eq
 -- name    : Formalism.L2.SG.Pf.PCount.ptT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:42:24.838646+00:00
 -- url     : https://prove2.me/theorems/5be13466-c6ba-48dd-a25d-36f6b622d3d8

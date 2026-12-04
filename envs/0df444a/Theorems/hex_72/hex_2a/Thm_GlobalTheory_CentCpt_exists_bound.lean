@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2a.Thm_GlobalTheory_CentCpt_exists_bound
 -- name    : GlobalTheory.CentCpt.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:41.175091+00:00
 -- url     : https://prove2.me/theorems/722a2356-42e9-5e67-8013-6c912236064c

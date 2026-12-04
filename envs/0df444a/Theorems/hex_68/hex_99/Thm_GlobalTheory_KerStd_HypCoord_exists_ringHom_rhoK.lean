@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_99.Thm_GlobalTheory_KerStd_HypCoord_exists_ringHom_rhoK
 -- name    : GlobalTheory.KerStd.HypCoord.exists_ringHom_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:33.399483+00:00
 -- url     : https://prove2.me/theorems/6899a0b4-4684-596c-ad67-9e1c9d13fe83

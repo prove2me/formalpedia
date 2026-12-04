@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_87.Thm_GlobalTheory_DefU_LocRet_localProj_unitaryAdelicLocalRetractionEnd_of_under_eq
 -- name    : GlobalTheory.DefU.LocRet.localProj_unitaryAdelicLocalRetractionEnd_of_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:07:04.96887+00:00
 -- url     : https://prove2.me/theorems/3e879cbb-c0c7-54e8-8d97-debbd8afa439

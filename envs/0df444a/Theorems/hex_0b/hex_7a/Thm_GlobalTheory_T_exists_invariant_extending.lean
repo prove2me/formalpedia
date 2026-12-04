@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7a.Thm_GlobalTheory_T_exists_invariant_extending
 -- name    : GlobalTheory.T.exists_invariant_extending
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:27:30.231685+00:00
 -- url     : https://prove2.me/theorems/0b7ad229-2b5d-5898-8210-a76e28048054

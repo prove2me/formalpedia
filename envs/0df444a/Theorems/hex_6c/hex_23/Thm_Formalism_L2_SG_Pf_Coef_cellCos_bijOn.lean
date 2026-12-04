@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_23.Thm_Formalism_L2_SG_Pf_Coef_cellCos_bijOn
 -- name    : Formalism.L2.SG.Pf.Coef.cellCos_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:41:06.129053+00:00
 -- url     : https://prove2.me/theorems/6c238ca0-1144-593c-b23b-2814e38511ad

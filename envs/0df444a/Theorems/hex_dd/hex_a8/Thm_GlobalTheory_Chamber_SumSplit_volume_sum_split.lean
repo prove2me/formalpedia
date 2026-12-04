@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a8.Thm_GlobalTheory_Chamber_SumSplit_volume_sum_split
 -- name    : GlobalTheory.Chamber.SumSplit.volume_sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:42:57.507911+00:00
 -- url     : https://prove2.me/theorems/dda8c093-53bd-5335-b940-59439bc3f5c2

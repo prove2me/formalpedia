@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2a.Thm_GlobalTheory_TestConstTerm_isClosed_locIn
 -- name    : GlobalTheory.TestConstTerm.isClosed_locIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:58.952815+00:00
 -- url     : https://prove2.me/theorems/2c2aa261-b0ab-5507-89d8-05464993e913

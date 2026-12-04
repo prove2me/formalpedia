@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cc.Thm_GlobalTheory_BCT_FinCentComm_commute_of_commute_map_separable
 -- name    : GlobalTheory.BCT.FinCentComm.commute_of_commute_map_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:28.779757+00:00
 -- url     : https://prove2.me/theorems/16cc967d-019d-565e-b44d-bdd65006b051

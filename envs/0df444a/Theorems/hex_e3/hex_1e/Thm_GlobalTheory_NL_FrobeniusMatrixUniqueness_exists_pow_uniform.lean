@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_e3.hex_1e.Thm_GlobalTheory_NL_FrobeniusMatrixUniqueness_exists_pow_uniform
+-- name    : GlobalTheory.NL.FrobeniusMatrixUniqueness.exists_pow_uniform
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-04T14:50:45.911486+00:00
+-- url     : https://prove2.me/theorems/e31e5285-47aa-531f-a2d2-1cd50d6f7f36
+-- title:
+--   Frobenius Matrix Uniqueness: exists pow uniform
+-- statement:
+--   The Frobenius Matrix Uniqueness construction uses the exists pow uniform property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachModuleUniquenessCharacterisation.lean#L40-L46
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachModuleUniquenessCharacterisation.lean#L40-L46
+
+import Mathlib
+import Definitions.hex_2f.hex_f3.Def_Formalism_SharpRestriction_LevelLetterCocycles_UsedLocalConclusion
+import Definitions.hex_49.hex_df.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot
+import Definitions.hex_7f.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NBasisLoc
+import Definitions.hex_33.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachInclusionXQFrobenius
+import Definitions.hex_ae.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MapConstantCoeffEqOne
+import Definitions.hex_a4.hex_17.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachFreeLatticeEqWachLatticeInvertXStatement
+import Definitions.hex_b5.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleUniquenessCharacterisation
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.BasicNotions.Loc TensorProduct GlobalTheory.NL Formalism.MainNotions.DeltaInvariantLattices
+noncomputable section
+open GlobalTheory GlobalTheory.NL GlobalTheory.NL.FrobeniusMatrixUniqueness
+variable {R M : Type*} [CommRing R] [AddCommGroup M] [Module R M] {r : ℕ}
+
+theorem GlobalTheory.NL.FrobeniusMatrixUniqueness.exists_pow_uniform {S : Submodule R M} (q : R) (w : Fin r → M) (h : ∀ k, ∃ e : ℕ, q ^ e • w k ∈ S) :
+    ∃ e : ℕ, ∀ k, q ^ e • w k ∈ S := by sorry

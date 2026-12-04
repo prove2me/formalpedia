@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_14.Thm_GlobalTheory_Mem_Col2_HAt_redM_eq_one
 -- name    : GlobalTheory.Mem.Col2.HAt.redM_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:11.130665+00:00
 -- url     : https://prove2.me/theorems/e01434c7-6506-5b87-8311-b240220b930d

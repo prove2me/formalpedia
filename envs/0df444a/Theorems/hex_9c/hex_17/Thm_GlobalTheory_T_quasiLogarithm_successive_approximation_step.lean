@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_17.Thm_GlobalTheory_T_quasiLogarithm_successive_approximation_step
 -- name    : GlobalTheory.T.quasiLogarithm_successive_approximation_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:40:07.002566+00:00
 -- url     : https://prove2.me/theorems/9c175dce-504d-5ff7-84f4-6ad5348c5372

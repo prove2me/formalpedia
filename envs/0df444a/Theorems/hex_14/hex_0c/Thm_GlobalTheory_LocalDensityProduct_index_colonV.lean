@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0c.Thm_GlobalTheory_LocalDensityProduct_index_colonV
 -- name    : GlobalTheory.LocalDensityProduct.index_colonV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:41:24.287604+00:00
 -- url     : https://prove2.me/theorems/140c98e2-6c2c-520e-9d93-4c6b03b8f6fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_38.Thm_GlobalTheory_LocCore_kappa_integral_at
 -- name    : GlobalTheory.LocCore.kappa_integral_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:43:39.873139+00:00
 -- url     : https://prove2.me/theorems/2a387c62-0a50-56d2-a66f-5f6e4b64fce2

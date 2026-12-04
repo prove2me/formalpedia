@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1b.Thm_GlobalTheory_RallisCuspStab_ni_prop
 -- name    : GlobalTheory.RallisCuspStab.ni_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:58.747603+00:00
 -- url     : https://prove2.me/theorems/c71b3ec9-5150-580e-80d9-504bdf7a06e1

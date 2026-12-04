@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8e.Thm_GlobalTheory_T_centralizer_regular_rationalPoint_finiteAdelic_comm
 -- name    : GlobalTheory.T.centralizer_regular_rationalPoint_finiteAdelic_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:46.177721+00:00
 -- url     : https://prove2.me/theorems/768e3357-bd3e-53fb-9a53-9b65ae576cb8

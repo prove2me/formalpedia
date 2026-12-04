@@ -64596,33 +64596,33 @@
 {"parent": "GlobalTheory.Mem.CoordForms.emb_single", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.CoordForms.emb_single", "child": "Formalism_LocalToGlobal_Divisibility_RowSideTie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.CoordForms.emb_single", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFormsTieOLatTie", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUniqueIsTanFrameOfIsEmpty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.ArcWit.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IsQuasiRegularSeq.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.GtBaseChange.HasWeight.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsChartPull", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsChartPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.KerPow.LocGen.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsNormalFormArcDatumFramedPointRootOfUnity", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsChernExistsUniqueAndIso", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_IsLocallyNoetherian", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsNormalFormArcDatumFramedPointRootOfUnity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsChernExistsUniqueAndIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_IsLocallyNoetherian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HLatMove.bc_map_bc_inclR", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HLatMove.bc_map_bc_inclR", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HLatMove.bc_map_bc_inclR", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinCongMemLevEnv", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f8.Thm_GlobalTheory_FunObj_CosetTT_la_skew_nsmul
 -- name    : GlobalTheory.FunObj.CosetTT.la_skew_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:41:25.87945+00:00
 -- url     : https://prove2.me/theorems/24f83b92-1210-589e-8303-0e749c0f1e0a

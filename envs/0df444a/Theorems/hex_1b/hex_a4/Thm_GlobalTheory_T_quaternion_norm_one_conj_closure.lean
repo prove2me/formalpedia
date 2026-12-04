@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a4.Thm_GlobalTheory_T_quaternion_norm_one_conj_closure
 -- name    : GlobalTheory.T.quaternion_norm_one_conj_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:27:45.316761+00:00
 -- url     : https://prove2.me/theorems/1ba45054-1187-5ff9-b6c4-31d817c0cc13

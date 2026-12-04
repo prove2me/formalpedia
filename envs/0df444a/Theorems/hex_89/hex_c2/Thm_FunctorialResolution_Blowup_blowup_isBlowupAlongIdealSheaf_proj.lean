@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c2.Thm_FunctorialResolution_Blowup_blowup_isBlowupAlongIdealSheaf_proj
 -- name    : FunctorialResolution.Blowup.blowup.isBlowupAlongIdealSheaf_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:14.86107+00:00
 -- url     : https://prove2.me/theorems/89c2d717-a29a-5ec9-aba9-26dab040a691

@@ -93243,7 +93243,7 @@
 {"parent": "Exchangeability_DeFinetti_ViaKoopman_DirectingKernel", "child": "Exchangeability_PathSpace_Shift", "via": ["statement"]}
 {"parent": "Exchangeability_DeFinetti_ViaKoopman_DirectingKernel", "child": "Exchangeability_Ergodic_ShiftInvariantSigma", "via": ["statement"]}
 {"parent": "Exchangeability_PathSpace_CylinderHelpers", "child": "Exchangeability_PathSpace_Shift", "via": ["statement"]}
-{"parent": "ContinuousRectangleTilings.classification", "child": "ContinuousRectangleTilings20261201", "via": ["statement"]}
+{"parent": "ContinuousRectangleTilings.classification", "child": "ContinuousRectangleTilings20261201", "via": ["solution", "statement"]}
 {"parent": "Exchangeability_Ergodic_ShiftInvariantSigma", "child": "Exchangeability_PathSpace_Shift", "via": ["statement"]}
 {"parent": "Exchangeability_DeFinetti_ViaMartingale_FutureFiltration", "child": "Exchangeability_Util_StrictMono", "via": ["statement"]}
 {"parent": "Exchangeability_DeFinetti_ViaMartingale_FutureFiltration", "child": "Exchangeability_PathSpace_CylinderHelpers", "via": ["statement"]}

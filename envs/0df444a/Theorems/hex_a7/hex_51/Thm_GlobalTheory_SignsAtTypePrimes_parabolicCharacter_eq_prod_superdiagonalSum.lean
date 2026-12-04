@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_51.Thm_GlobalTheory_SignsAtTypePrimes_parabolicCharacter_eq_prod_superdiagonalSum
 -- name    : GlobalTheory.SignsAtTypePrimes.parabolicCharacter_eq_prod_superdiagonalSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:14.560315+00:00
 -- url     : https://prove2.me/theorems/a751fbea-97fd-5dd9-b7b0-f24abf91ec7f

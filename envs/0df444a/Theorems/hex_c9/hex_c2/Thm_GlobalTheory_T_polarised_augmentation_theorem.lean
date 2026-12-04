@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c2.Thm_GlobalTheory_T_polarised_augmentation_theorem
 -- name    : GlobalTheory.T.polarised_augmentation_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:07:02.32669+00:00
 -- url     : https://prove2.me/theorems/c9c2861d-b85a-5520-adea-1737de64c8c7

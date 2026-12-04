@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_13.Thm_GlobalTheory_CoverModel_modelsAreCoverSeries_all
 -- name    : GlobalTheory.CoverModel.modelsAreCoverSeries_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:26:04.746485+00:00
 -- url     : https://prove2.me/theorems/a41370f2-39ac-57f1-8e1f-0846c0dae840

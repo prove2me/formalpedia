@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4c.Thm_GlobalTheory_PosOne_oneDbl_iff_sum
 -- name    : GlobalTheory.PosOne.oneDbl_iff_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:51.734164+00:00
 -- url     : https://prove2.me/theorems/974c3073-9a09-5f84-8c4c-58ff0c375e74

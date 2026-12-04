@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0b.Thm_GlobalTheory_T_unitary_model_holds
 -- name    : GlobalTheory.T.unitary_model_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:02.01497+00:00
 -- url     : https://prove2.me/theorems/5a0b6e75-1e36-5654-9fac-db3898ce77c6

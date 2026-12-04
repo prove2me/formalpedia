@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d2.Thm_GlobalTheory_RawLift_Move_ratMul_eq_actO
 -- name    : GlobalTheory.RawLift.Move.ratMul_eq_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:13.248487+00:00
 -- url     : https://prove2.me/theorems/f5d2fa89-7ade-5a55-841e-352cfc76d9c0

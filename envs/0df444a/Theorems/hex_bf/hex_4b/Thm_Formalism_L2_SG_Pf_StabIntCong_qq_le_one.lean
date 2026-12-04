@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4b.Thm_Formalism_L2_SG_Pf_StabIntCong_qq_le_one
 -- name    : Formalism.L2.SG.Pf.StabIntCong.qq_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:59.706948+00:00
 -- url     : https://prove2.me/theorems/bf4b3cca-3c3c-5226-9a81-1a01890ec4ea

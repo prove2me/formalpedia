@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_0f.Thm_Formalism_MainNotions_G_ChF_epsU_ph
 -- name    : Formalism.MainNotions.G.ChF.epsU_ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:12:48.429185+00:00
 -- url     : https://prove2.me/theorems/b60f7ccb-56fc-5a53-98de-35f9a3437c06

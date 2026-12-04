@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9c.Thm_PositivityTheory_UnitaryDecomposition_X4_continuous_hs
 -- name    : PositivityTheory.UnitaryDecomposition.X4.continuous_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:48.766014+00:00
 -- url     : https://prove2.me/theorems/7b9c0433-bef7-59d6-ad8f-ac5afa639875

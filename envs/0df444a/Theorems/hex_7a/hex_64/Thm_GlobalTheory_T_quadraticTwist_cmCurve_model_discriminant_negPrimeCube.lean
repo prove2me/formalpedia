@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_64.Thm_GlobalTheory_T_quadraticTwist_cmCurve_model_discriminant_negPrimeCube
 -- name    : GlobalTheory.T.quadraticTwist_cmCurve_model_discriminant_negPrimeCube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:08:14.043122+00:00
 -- url     : https://prove2.me/theorems/7a6422c0-99ac-5d23-8c80-dc8eee76dce6

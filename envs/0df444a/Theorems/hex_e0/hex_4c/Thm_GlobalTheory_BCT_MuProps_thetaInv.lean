@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4c.Thm_GlobalTheory_BCT_MuProps_thetaInv
 -- name    : GlobalTheory.BCT.MuProps.thetaInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:29:41.449224+00:00
 -- url     : https://prove2.me/theorems/e04c1cff-fe40-57b9-be95-7121c09c729c

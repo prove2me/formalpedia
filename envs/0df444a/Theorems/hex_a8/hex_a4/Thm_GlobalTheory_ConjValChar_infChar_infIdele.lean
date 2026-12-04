@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a4.Thm_GlobalTheory_ConjValChar_infChar_infIdele
 -- name    : GlobalTheory.ConjValChar.infChar_infIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:13.305274+00:00
 -- url     : https://prove2.me/theorems/a8a40647-29f5-51c9-ab50-e60fecc0d820

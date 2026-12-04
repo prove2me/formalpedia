@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_da.Thm_PositivityTheory_ThKG_Tow_modelEx
 -- name    : PositivityTheory.ThKG.Tow.modelEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:38.892524+00:00
 -- url     : https://prove2.me/theorems/abdafcf9-d53b-53f5-912a-2fb7b33ca5bf

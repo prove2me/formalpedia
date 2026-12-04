@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b3.Thm_GlobalTheory_T_exists_finiteAdelicUnitaryPoint_of_local_family
 -- name    : GlobalTheory.T.exists_finiteAdelicUnitaryPoint_of_local_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:28.178768+00:00
 -- url     : https://prove2.me/theorems/bdb31097-5e95-55f6-99fd-3bf649121d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_93.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_jfSmoothBuilt_of_rest
 -- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.jfSmoothBuilt_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:56:25.681329+00:00
 -- url     : https://prove2.me/theorems/7093cf47-f75f-5817-9e02-074e08bf7bd2

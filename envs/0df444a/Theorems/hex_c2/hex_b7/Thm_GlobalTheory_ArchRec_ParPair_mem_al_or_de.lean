@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b7.Thm_GlobalTheory_ArchRec_ParPair_mem_al_or_de
 -- name    : GlobalTheory.ArchRec.ParPair.mem_al_or_de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:56.745503+00:00
 -- url     : https://prove2.me/theorems/c2b798c7-8241-53eb-95c5-04e447e1a8c8

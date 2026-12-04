@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a1.Thm_GlobalTheory_T_compactAverage_smoothFamily_closedUnderDerivatives
 -- name    : GlobalTheory.T.compactAverage_smoothFamily_closedUnderDerivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:42:49.419734+00:00
 -- url     : https://prove2.me/theorems/5ba1a2cf-a84b-5f94-b740-80695e1ba46d

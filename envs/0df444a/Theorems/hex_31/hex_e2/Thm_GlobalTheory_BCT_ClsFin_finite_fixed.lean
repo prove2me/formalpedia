@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e2.Thm_GlobalTheory_BCT_ClsFin_finite_fixed
 -- name    : GlobalTheory.BCT.ClsFin.finite_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:49.449067+00:00
 -- url     : https://prove2.me/theorems/31e267bf-43b4-5cb7-a8b7-ac3f96a5ee5e

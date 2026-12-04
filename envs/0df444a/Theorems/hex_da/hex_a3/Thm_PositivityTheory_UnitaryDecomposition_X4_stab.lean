@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_PositivityTheory_UnitaryDecomposition_X4_stab
 -- name    : PositivityTheory.UnitaryDecomposition.X4.stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:32:49.28343+00:00
 -- url     : https://prove2.me/theorems/daa3ffb6-1a6b-5abf-a52d-93d2ecd5decb

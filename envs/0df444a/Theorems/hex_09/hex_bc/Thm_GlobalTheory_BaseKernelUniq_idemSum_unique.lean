@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_bc.Thm_GlobalTheory_BaseKernelUniq_idemSum_unique
 -- name    : GlobalTheory.BaseKernelUniq.idemSum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:16.96992+00:00
 -- url     : https://prove2.me/theorems/09bc6672-9331-5b44-8b99-875712cc4230

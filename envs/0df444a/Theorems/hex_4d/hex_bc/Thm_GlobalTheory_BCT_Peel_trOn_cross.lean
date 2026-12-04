@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bc.Thm_GlobalTheory_BCT_Peel_trOn_cross
 -- name    : GlobalTheory.BCT.Peel.trOn_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:23.566402+00:00
 -- url     : https://prove2.me/theorems/4dbcfd9e-ad23-5010-b305-215e7b65cc71

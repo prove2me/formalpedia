@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_92.Thm_GlobalTheory_BotFrames_isStd_B_eq
 -- name    : GlobalTheory.BotFrames.isStd_B_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:01.529582+00:00
 -- url     : https://prove2.me/theorems/a492914f-8f9a-54ef-9cb8-6b04f6ce466a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9a.Thm_UpperTheory_V_Af_Sep_hasSatGL
 -- name    : UpperTheory.V.Af.Sep.hasSatGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:07:09.443311+00:00
 -- url     : https://prove2.me/theorems/3c9abfb2-a64c-57c4-94b1-049215039707

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_44.Thm_GlobalTheory_UnitaryFactor_prod_glue
 -- name    : GlobalTheory.UnitaryFactor.prod_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:37.539577+00:00
 -- url     : https://prove2.me/theorems/26445599-ebdd-5a71-a3f6-377dac31f082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_smooth_bracket_a7aef5b457cc
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_smooth_bracket_a7aef5b457cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:05:37.054479+00:00
 -- url     : https://prove2.me/theorems/b4fb586d-090e-5efc-b8ce-4882c4343ead

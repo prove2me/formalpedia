@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3d.Thm_GlobalTheory_T_pair_number_pullback
 -- name    : GlobalTheory.T.pair_number_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:44:38.540103+00:00
 -- url     : https://prove2.me/theorems/4a3d1127-866f-5f5d-9b24-e3e495e0b32b

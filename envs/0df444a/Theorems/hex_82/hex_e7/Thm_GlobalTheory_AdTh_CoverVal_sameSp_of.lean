@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e7.Thm_GlobalTheory_AdTh_CoverVal_sameSp_of
 -- name    : GlobalTheory.AdTh.CoverVal.sameSp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:19.071839+00:00
 -- url     : https://prove2.me/theorems/82e77321-5f92-5d73-b522-152010720c5e

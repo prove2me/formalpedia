@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e9.Thm_IteratedIwahori_GlobalTheory_CompanionTheory_IterJ_reGL_mem_KO_iff
 -- name    : IteratedIwahori.GlobalTheory.CompanionTheory.IterJ.reGL_mem_KO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:40.429664+00:00
 -- url     : https://prove2.me/theorems/07e920b2-8ab5-5a15-a510-f01176ba139b

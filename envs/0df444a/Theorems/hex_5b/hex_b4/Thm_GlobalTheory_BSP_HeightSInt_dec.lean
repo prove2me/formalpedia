@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b4.Thm_GlobalTheory_BSP_HeightSInt_dec
 -- name    : GlobalTheory.BSP.HeightSInt.dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:01.133834+00:00
 -- url     : https://prove2.me/theorems/5bb47e7a-88b2-5f9f-952d-2e32271277f7

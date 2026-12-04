@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6e.Thm_GlobalTheory_BCT_Peel_schur
 -- name    : GlobalTheory.BCT.Peel.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:41:40.693267+00:00
 -- url     : https://prove2.me/theorems/3f6edcfe-1ab0-5b19-8c01-22d62184d99e

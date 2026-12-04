@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ed.Thm_GlobalTheory_BCT_cLoc_fin_continuous
 -- name    : GlobalTheory.BCT.cLoc_fin_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:04.078246+00:00
 -- url     : https://prove2.me/theorems/63ed3e32-80be-57e2-b54b-b0a92e5428e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_62.Thm_GlobalTheory_CompanionTheory_EisDict_dict
 -- name    : GlobalTheory.CompanionTheory.EisDict.dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:56.923654+00:00
 -- url     : https://prove2.me/theorems/4a629825-a990-5aa3-8f2d-98e0f7459225

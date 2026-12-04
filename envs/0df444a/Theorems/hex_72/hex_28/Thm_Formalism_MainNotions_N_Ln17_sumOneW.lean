@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_Formalism_MainNotions_N_Ln17_sumOneW
 -- name    : Formalism.MainNotions.N.Ln17.sumOneW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:25:52.191903+00:00
 -- url     : https://prove2.me/theorems/72283325-37e4-5d72-a2c8-4879d6121673

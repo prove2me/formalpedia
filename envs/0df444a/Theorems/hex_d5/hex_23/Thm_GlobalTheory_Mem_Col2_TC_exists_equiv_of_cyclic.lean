@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_23.Thm_GlobalTheory_Mem_Col2_TC_exists_equiv_of_cyclic
 -- name    : GlobalTheory.Mem.Col2.TC.exists_equiv_of_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:37.980578+00:00
 -- url     : https://prove2.me/theorems/d523e37b-f505-5566-8318-92bfe664e308

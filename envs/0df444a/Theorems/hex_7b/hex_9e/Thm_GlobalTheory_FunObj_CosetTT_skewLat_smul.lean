@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9e.Thm_GlobalTheory_FunObj_CosetTT_skewLat_smul
 -- name    : GlobalTheory.FunObj.CosetTT.skewLat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:41.257979+00:00
 -- url     : https://prove2.me/theorems/7b9ec93f-8cdd-5093-b127-1935ef7787d3

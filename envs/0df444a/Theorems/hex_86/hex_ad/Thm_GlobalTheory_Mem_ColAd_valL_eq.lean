@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ad.Thm_GlobalTheory_Mem_ColAd_valL_eq
 -- name    : GlobalTheory.Mem.ColAd.valL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:34.981558+00:00
 -- url     : https://prove2.me/theorems/86ad1aa5-4f1a-5ebc-8ced-40ec54cec2c2

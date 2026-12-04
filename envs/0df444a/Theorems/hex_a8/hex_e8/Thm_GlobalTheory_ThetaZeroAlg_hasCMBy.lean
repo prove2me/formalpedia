@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e8.Thm_GlobalTheory_ThetaZeroAlg_hasCMBy
 -- name    : GlobalTheory.ThetaZeroAlg.hasCMBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:39:02.685642+00:00
 -- url     : https://prove2.me/theorems/a8e8c066-a696-53bb-8406-84bc2382309a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_be.Thm_Formalism_L2_SG_AmpOrbClosed_ampOrbNV
 -- name    : Formalism.L2.SG.AmpOrbClosed.ampOrbNV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:10:07.097381+00:00
 -- url     : https://prove2.me/theorems/69be6629-a000-57f0-81bc-f199975c3a2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f4.Thm_GlobalTheory_FunObj_CosetTT_wd_mem_TT_of_nsmul
 -- name    : GlobalTheory.FunObj.CosetTT.wd_mem_TT_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:15.704114+00:00
 -- url     : https://prove2.me/theorems/a0f48a6f-327f-5f0f-a492-f7fc1396fcd7

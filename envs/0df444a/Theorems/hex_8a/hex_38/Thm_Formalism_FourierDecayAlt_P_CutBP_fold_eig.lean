@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_38.Thm_Formalism_FourierDecayAlt_P_CutBP_fold_eig
 -- name    : Formalism.FourierDecayAlt.P.CutBP.fold_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:04.864033+00:00
 -- url     : https://prove2.me/theorems/8a385de1-7506-5ce9-be5c-a4cd4ff6a3a2

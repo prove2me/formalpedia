@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d1.Thm_GlobalTheory_GreenSeries_green_series
 -- name    : GlobalTheory.GreenSeries.green_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:23:52.743506+00:00
 -- url     : https://prove2.me/theorems/c4d13f60-c027-5410-86b5-1452568b5db1

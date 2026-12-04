@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2f.Thm_GlobalTheory_ConjValChar_conjChar_levelLe_iff
 -- name    : GlobalTheory.ConjValChar.conjChar_levelLe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:17.552622+00:00
 -- url     : https://prove2.me/theorems/c82f31a6-a828-571c-91a0-6d25266f4a9d

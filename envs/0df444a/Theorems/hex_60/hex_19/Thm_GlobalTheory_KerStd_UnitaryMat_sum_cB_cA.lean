@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_KerStd_UnitaryMat_sum_cB_cA
 -- name    : GlobalTheory.KerStd.UnitaryMat.sum_cB_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:18.336922+00:00
 -- url     : https://prove2.me/theorems/6019a02a-3eec-51fc-bfd2-48612830913c

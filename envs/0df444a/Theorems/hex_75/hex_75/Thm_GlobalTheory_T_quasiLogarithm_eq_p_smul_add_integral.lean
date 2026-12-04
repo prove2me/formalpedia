@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_75.Thm_GlobalTheory_T_quasiLogarithm_eq_p_smul_add_integral
 -- name    : GlobalTheory.T.quasiLogarithm_eq_p_smul_add_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:39:50.862486+00:00
 -- url     : https://prove2.me/theorems/7575d5b7-247d-5670-baab-3bbb7430e57b

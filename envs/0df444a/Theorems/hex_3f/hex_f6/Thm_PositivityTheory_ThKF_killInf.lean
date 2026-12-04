@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f6.Thm_PositivityTheory_ThKF_killInf
 -- name    : PositivityTheory.ThKF.killInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:00:19.762627+00:00
 -- url     : https://prove2.me/theorems/3ff6e134-d1d6-5792-bf17-f605865b3754

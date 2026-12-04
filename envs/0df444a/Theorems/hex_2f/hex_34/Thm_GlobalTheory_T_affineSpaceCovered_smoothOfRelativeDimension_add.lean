@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_34.Thm_GlobalTheory_T_affineSpaceCovered_smoothOfRelativeDimension_add
 -- name    : GlobalTheory.T.affineSpaceCovered_smoothOfRelativeDimension_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:29:24.262485+00:00
 -- url     : https://prove2.me/theorems/2f345424-1a1d-55be-ac3b-98b5c03df819

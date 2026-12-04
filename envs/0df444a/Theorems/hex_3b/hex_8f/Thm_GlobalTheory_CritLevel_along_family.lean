@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8f.Thm_GlobalTheory_CritLevel_along_family
 -- name    : GlobalTheory.CritLevel.along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:26:28.179385+00:00
 -- url     : https://prove2.me/theorems/3b8fefe7-a2ae-5ad4-a74b-7558018a4e19

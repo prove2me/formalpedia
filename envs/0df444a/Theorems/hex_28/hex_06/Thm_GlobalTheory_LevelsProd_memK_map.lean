@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_06.Thm_GlobalTheory_LevelsProd_memK_map
 -- name    : GlobalTheory.LevelsProd.memK_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:20.807169+00:00
 -- url     : https://prove2.me/theorems/2806d8cf-7780-5314-803a-66582a75c305

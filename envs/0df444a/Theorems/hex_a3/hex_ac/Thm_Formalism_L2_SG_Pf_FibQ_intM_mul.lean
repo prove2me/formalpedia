@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ac.Thm_Formalism_L2_SG_Pf_FibQ_intM_mul
 -- name    : Formalism.L2.SG.Pf.FibQ.intM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:26.17024+00:00
 -- url     : https://prove2.me/theorems/a3ac91ad-6ae0-5d9d-9bdb-bb050a7a8d09

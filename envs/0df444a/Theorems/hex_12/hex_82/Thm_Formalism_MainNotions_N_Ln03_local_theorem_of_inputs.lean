@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_82.Thm_Formalism_MainNotions_N_Ln03_local_theorem_of_inputs
 -- name    : Formalism.MainNotions.N.Ln03.local_theorem_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:45:20.155539+00:00
 -- url     : https://prove2.me/theorems/12829856-6c0b-5fb9-a000-6a661eab3714

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ea.Thm_GlobalTheory_LogDR_LatFinite_isFrame
 -- name    : GlobalTheory.LogDR.LatFinite.isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:48.003322+00:00
 -- url     : https://prove2.me/theorems/7bea2db7-dc00-5aad-9af8-dfb7b669c995

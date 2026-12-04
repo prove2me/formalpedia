@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1e.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_finite_split
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TorsRat.finite_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:16.269516+00:00
 -- url     : https://prove2.me/theorems/361e4170-6b76-51ce-bd54-52b60066a3b2

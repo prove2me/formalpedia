@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_91.Thm_GlobalTheory_NuCharNorm_chi_norm_one
 -- name    : GlobalTheory.NuCharNorm.chi_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:32.560595+00:00
 -- url     : https://prove2.me/theorems/ac918911-19d1-5f28-9ecb-a069790d61ac

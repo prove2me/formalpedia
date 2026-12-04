@@ -56483,7 +56483,7 @@
 {"parent": "DynFairDiv.Uniform.theorem_4", "child": "DynFairDiv.Uniform.ffa_realizes", "via": ["solution"]}
 {"parent": "DynFairDiv.Uniform.theorem_4", "child": "DynFairDiv.Uniform.theorem_1", "via": ["solution"]}
 {"parent": "DynFairDiv.Uniform.theorem_4", "child": "DynFairDiv_Uniform_Model", "via": ["solution", "statement"]}
-{"parent": "DynHaussler.eq_107", "child": "DynHaussler_hypClass", "via": ["statement"]}
+{"parent": "DynHaussler.eq_107", "child": "DynHaussler_hypClass", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.eq_112", "child": "DynHaussler_hypClass", "via": ["statement"]}
 {"parent": "DynHaussler.eq_112", "child": "DynHaussler_rho", "via": ["statement"]}
 {"parent": "DynHaussler.lemma_10", "child": "NondualOpt_sfat", "via": ["solution", "statement"]}

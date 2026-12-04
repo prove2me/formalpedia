@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b4.Thm_Formalism_L2_PairingIndexBounds_Eq_SqG_eulerProduct_eq_of_curve_ideal
 -- name    : Formalism.L2.PairingIndexBounds.Eq.SqG.eulerProduct_eq_of_curve_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:15:48.910481+00:00
 -- url     : https://prove2.me/theorems/92b4423d-cbb2-558a-9623-a64c5f74fc10

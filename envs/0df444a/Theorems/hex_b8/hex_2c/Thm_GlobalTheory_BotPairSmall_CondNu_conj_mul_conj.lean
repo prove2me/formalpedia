@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2c.Thm_GlobalTheory_BotPairSmall_CondNu_conj_mul_conj
 -- name    : GlobalTheory.BotPairSmall.CondNu.conj_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:18.998484+00:00
 -- url     : https://prove2.me/theorems/b82c8412-bb12-5591-b45e-1f80b829ec38

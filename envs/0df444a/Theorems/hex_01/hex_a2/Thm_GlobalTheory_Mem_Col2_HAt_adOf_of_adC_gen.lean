@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a2.Thm_GlobalTheory_Mem_Col2_HAt_adOf_of_adC_gen
 -- name    : GlobalTheory.Mem.Col2.HAt.adOf_of_adC_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:36.341035+00:00
 -- url     : https://prove2.me/theorems/01a24605-3607-570f-a467-28d020cdc580

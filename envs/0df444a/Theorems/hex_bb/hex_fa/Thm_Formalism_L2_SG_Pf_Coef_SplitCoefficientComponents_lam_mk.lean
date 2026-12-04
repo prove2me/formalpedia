@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fa.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_lam_mk
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.lam_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:34.332644+00:00
 -- url     : https://prove2.me/theorems/bbfafe20-6497-5c18-8d2a-e5b81607ed8e

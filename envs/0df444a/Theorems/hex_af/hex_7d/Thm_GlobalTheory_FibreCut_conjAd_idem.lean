@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7d.Thm_GlobalTheory_FibreCut_conjAd_idem
 -- name    : GlobalTheory.FibreCut.conjAd_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:42:36.8028+00:00
 -- url     : https://prove2.me/theorems/af7d244b-b68d-5044-91d7-7ad20fe7040a

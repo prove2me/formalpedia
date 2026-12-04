@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d4.Thm_GlobalTheory_T_rankMaximal_rawSelf_of_ndg
 -- name    : GlobalTheory.T.rankMaximal_rawSelf_of_ndg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:47:59.762986+00:00
 -- url     : https://prove2.me/theorems/23d43870-7536-5319-8fc7-05fbd1de6844

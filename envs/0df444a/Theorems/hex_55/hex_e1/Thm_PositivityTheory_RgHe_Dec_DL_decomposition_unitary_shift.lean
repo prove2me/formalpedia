@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e1.Thm_PositivityTheory_RgHe_Dec_DL_decomposition_unitary_shift
 -- name    : PositivityTheory.RgHe.Dec.DL.decomposition_unitary_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:40:11.79822+00:00
 -- url     : https://prove2.me/theorems/55e1e1fd-8ecf-507c-8a31-28e41c4ca43f

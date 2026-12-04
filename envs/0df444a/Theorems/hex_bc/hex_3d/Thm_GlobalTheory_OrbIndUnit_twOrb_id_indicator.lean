@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3d.Thm_GlobalTheory_OrbIndUnit_twOrb_id_indicator
 -- name    : GlobalTheory.OrbIndUnit.twOrb_id_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:42:57.856489+00:00
 -- url     : https://prove2.me/theorems/bc3d3ff5-656b-52ac-869b-57a10dc57326

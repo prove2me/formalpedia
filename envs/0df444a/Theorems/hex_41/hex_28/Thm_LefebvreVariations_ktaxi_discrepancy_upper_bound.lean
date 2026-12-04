@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_28.Thm_LefebvreVariations_ktaxi_discrepancy_upper_bound
 -- name    : LefebvreVariations.ktaxi_discrepancy_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:55:52.003826+00:00
 -- url     : https://prove2.me/theorems/412863e5-fd14-4230-b2c0-f9e8c44317a6

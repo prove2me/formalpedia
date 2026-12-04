@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_30.Thm_GlobalTheory_T_exists_conj_same_separable_charpoly_split_place
 -- name    : GlobalTheory.T.exists_conj_same_separable_charpoly_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:18.364239+00:00
 -- url     : https://prove2.me/theorems/6c3016be-74a9-50c9-a8ab-c5712492e968

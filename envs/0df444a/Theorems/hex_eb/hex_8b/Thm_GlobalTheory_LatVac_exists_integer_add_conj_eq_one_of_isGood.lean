@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8b.Thm_GlobalTheory_LatVac_exists_integer_add_conj_eq_one_of_isGood
 -- name    : GlobalTheory.LatVac.exists_integer_add_conj_eq_one_of_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:30.081148+00:00
 -- url     : https://prove2.me/theorems/eb8b395a-b174-5086-adf1-a319c43d20a8

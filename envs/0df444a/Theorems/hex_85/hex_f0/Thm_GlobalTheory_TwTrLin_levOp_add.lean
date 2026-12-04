@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f0.Thm_GlobalTheory_TwTrLin_levOp_add
 -- name    : GlobalTheory.TwTrLin.levOp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:24.6487+00:00
 -- url     : https://prove2.me/theorems/85f0c03d-0e27-5c07-b4b4-214859886d8c

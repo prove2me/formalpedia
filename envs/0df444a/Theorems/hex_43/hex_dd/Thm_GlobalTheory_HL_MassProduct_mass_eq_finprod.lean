@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_dd.Thm_GlobalTheory_HL_MassProduct_mass_eq_finprod
 -- name    : GlobalTheory.HL.MassProduct.mass_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T13:42:19.146898+00:00
 -- url     : https://prove2.me/theorems/43dd8db0-7ea5-5ad4-b7ca-b620374423b5

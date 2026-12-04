@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c3.Thm_GlobalTheory_StdSumFix_Om_sum
 -- name    : GlobalTheory.StdSumFix.Om_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:04.251481+00:00
 -- url     : https://prove2.me/theorems/57c3cd21-4fbd-5da1-9dc1-36bc647301d5

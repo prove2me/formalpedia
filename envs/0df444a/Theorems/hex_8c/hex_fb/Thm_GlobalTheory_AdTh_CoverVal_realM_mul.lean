@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fb.Thm_GlobalTheory_AdTh_CoverVal_realM_mul
 -- name    : GlobalTheory.AdTh.CoverVal.realM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:39:16.801621+00:00
 -- url     : https://prove2.me/theorems/8cfb0dcc-5e29-5851-86e3-e1b57af7c768

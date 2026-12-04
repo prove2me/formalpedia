@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_99.Thm_GroundTheory_ProfCoh_ClassFormation_exists_cupH_quot
 -- name    : GroundTheory.ProfCoh.ClassFormation.exists_cupH_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:53.472349+00:00
 -- url     : https://prove2.me/theorems/6899d62b-3cb4-5f4c-961a-051607460910

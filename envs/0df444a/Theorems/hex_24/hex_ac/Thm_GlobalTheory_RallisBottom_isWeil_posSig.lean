@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ac.Thm_GlobalTheory_RallisBottom_isWeil_posSig
 -- name    : GlobalTheory.RallisBottom.isWeil_posSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:16.786482+00:00
 -- url     : https://prove2.me/theorems/24ac9568-8bbe-56cd-bf51-3773591ff742

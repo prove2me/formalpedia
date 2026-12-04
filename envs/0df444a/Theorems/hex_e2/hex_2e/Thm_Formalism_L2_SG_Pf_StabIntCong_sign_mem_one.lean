@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2e.Thm_Formalism_L2_SG_Pf_StabIntCong_sign_mem_one
 -- name    : Formalism.L2.SG.Pf.StabIntCong.sign_mem_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:02.136768+00:00
 -- url     : https://prove2.me/theorems/e22e5f53-0367-557a-88a4-26c97dc77903

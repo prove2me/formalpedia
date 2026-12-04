@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d7.Thm_GlobalTheory_RoundEqn_prod_elim_pow
 -- name    : GlobalTheory.RoundEqn.prod_elim_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:28.73012+00:00
 -- url     : https://prove2.me/theorems/27d7dde4-fffe-578b-b1b2-088825772695

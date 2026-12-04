@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3c.Thm_GlobalTheory_T_chartValues_bound_products_on_planes
 -- name    : GlobalTheory.T.chartValues_bound_products_on_planes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:21:34.057131+00:00
 -- url     : https://prove2.me/theorems/0a3cc197-a54c-5c81-95e6-d3376c564df7

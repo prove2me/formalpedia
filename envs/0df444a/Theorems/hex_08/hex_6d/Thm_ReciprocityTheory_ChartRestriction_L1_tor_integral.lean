@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6d.Thm_ReciprocityTheory_ChartRestriction_L1_tor_integral
 -- name    : ReciprocityTheory.ChartRestriction.L1.tor_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:36:04.673128+00:00
 -- url     : https://prove2.me/theorems/086da77f-1c38-45cf-b3d9-811d624043d2

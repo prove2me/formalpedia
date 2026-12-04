@@ -79270,7 +79270,7 @@
 {"parent": "OptQJunta.Supplement.theorem_6_3", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
 {"parent": "OptQJunta.corollary_4_6", "child": "OptQJunta_infl", "via": ["statement"]}
 {"parent": "OptQJunta.corollary_4_6", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
-{"parent": "OptQJunta.fact_4_4", "child": "OptQJunta_infl", "via": ["statement"]}
+{"parent": "OptQJunta.fact_4_4", "child": "OptQJunta_infl", "via": ["solution", "statement"]}
 {"parent": "OptQJunta.lemma_2_21", "child": "OptQJunta_IsFar", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_2_21", "child": "OptQJunta_infl", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_2_31", "child": "OptQJunta_SamplerAlg", "via": ["statement"]}

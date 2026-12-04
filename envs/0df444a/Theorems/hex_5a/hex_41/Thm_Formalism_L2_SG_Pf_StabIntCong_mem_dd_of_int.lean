@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_41.Thm_Formalism_L2_SG_Pf_StabIntCong_mem_dd_of_int
 -- name    : Formalism.L2.SG.Pf.StabIntCong.mem_dd_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:03.429851+00:00
 -- url     : https://prove2.me/theorems/5a417476-bb28-52f2-8268-82fced4f092e

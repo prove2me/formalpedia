@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c4.Thm_GlobalTheory_UnitaryEmbeddingProperties_continuous_unitaryEmbedding
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.continuous_unitaryEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:39:28.696483+00:00
 -- url     : https://prove2.me/theorems/d7c43587-a067-5702-98fa-339cac7dfcc4

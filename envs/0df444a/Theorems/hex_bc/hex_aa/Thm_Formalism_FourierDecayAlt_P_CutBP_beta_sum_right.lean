@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_aa.Thm_Formalism_FourierDecayAlt_P_CutBP_beta_sum_right
 -- name    : Formalism.FourierDecayAlt.P.CutBP.beta_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:45.714637+00:00
 -- url     : https://prove2.me/theorems/bcaa7869-35a9-5444-826e-4288e017fced

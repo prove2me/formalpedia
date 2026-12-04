@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_28.Thm_GlobalTheory_BSP_BK_prime_unif
 -- name    : GlobalTheory.BSP.BK.prime_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:15:20.365589+00:00
 -- url     : https://prove2.me/theorems/3928b1ce-bc9b-58f6-a4ed-d07d43ad5535

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d0.Thm_GlobalTheory_RepsObj_exists_isAdReps
 -- name    : GlobalTheory.RepsObj.exists_isAdReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:07.698429+00:00
 -- url     : https://prove2.me/theorems/44d0c511-4351-5b07-889d-990d5013cb9b

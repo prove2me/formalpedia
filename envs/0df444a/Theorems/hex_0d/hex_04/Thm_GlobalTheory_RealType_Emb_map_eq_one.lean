@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_04.Thm_GlobalTheory_RealType_Emb_map_eq_one
 -- name    : GlobalTheory.RealType.Emb_map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:25.356899+00:00
 -- url     : https://prove2.me/theorems/0d048493-8df2-5463-a8f6-eadd46f41c26

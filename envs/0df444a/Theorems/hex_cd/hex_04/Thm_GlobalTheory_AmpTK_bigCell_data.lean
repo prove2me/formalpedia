@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_04.Thm_GlobalTheory_AmpTK_bigCell_data
 -- name    : GlobalTheory.AmpTK.bigCell_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:18.70207+00:00
 -- url     : https://prove2.me/theorems/cd04dde9-5e4d-5253-829f-8b3e7122e48e

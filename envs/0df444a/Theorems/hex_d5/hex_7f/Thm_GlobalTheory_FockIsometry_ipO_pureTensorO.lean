@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7f.Thm_GlobalTheory_FockIsometry_ipO_pureTensorO
 -- name    : GlobalTheory.FockIsometry.ipO_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:55.926238+00:00
 -- url     : https://prove2.me/theorems/d57f21ff-0bcf-5ff3-b68f-ffbb9b957ec1

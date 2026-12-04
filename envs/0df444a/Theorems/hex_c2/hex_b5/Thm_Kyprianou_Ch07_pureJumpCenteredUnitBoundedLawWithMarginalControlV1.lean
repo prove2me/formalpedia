@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b5.Thm_Kyprianou_Ch07_pureJumpCenteredUnitBoundedLawWithMarginalControlV1
 -- name    : Kyprianou.Ch07.pureJumpCenteredUnitBoundedLawWithMarginalControlV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T12:43:15.569205+00:00
 -- url     : https://prove2.me/theorems/c2b52166-2b69-5725-bc3f-63941fd2cb88

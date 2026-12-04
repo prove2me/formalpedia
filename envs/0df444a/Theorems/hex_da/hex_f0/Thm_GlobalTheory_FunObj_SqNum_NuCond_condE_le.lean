@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f0.Thm_GlobalTheory_FunObj_SqNum_NuCond_condE_le
 -- name    : GlobalTheory.FunObj.SqNum.NuCond.condE_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:14.806487+00:00
 -- url     : https://prove2.me/theorems/daf0c3a2-0eb6-583f-823d-afbcda32ece4

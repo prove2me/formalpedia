@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_dd.Thm_GlobalTheory_GraphLocal_MaxGen_exists_extension
 -- name    : GlobalTheory.GraphLocal.MaxGen.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:26.47851+00:00
 -- url     : https://prove2.me/theorems/f6dd9a85-9e2a-58ad-b17f-e1e0843989af

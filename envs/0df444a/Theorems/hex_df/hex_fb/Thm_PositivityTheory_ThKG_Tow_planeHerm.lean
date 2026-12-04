@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fb.Thm_PositivityTheory_ThKG_Tow_planeHerm
 -- name    : PositivityTheory.ThKG.Tow.planeHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:29:42.144404+00:00
 -- url     : https://prove2.me/theorems/dffbe12d-b4db-5abf-b351-202558665d0c

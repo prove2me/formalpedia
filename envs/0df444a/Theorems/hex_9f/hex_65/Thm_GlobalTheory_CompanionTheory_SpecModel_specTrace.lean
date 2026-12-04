@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_65.Thm_GlobalTheory_CompanionTheory_SpecModel_specTrace
 -- name    : GlobalTheory.CompanionTheory.SpecModel.specTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:43:35.288591+00:00
 -- url     : https://prove2.me/theorems/9f65dd99-0313-57d0-9b1a-41b2677b492b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_56.Thm_GlobalTheory_DefU_LocRet_exists_ret
 -- name    : GlobalTheory.DefU.LocRet.exists_ret
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:06:52.401341+00:00
 -- url     : https://prove2.me/theorems/5c564c69-e73e-5785-bab4-9ef824bb41a0

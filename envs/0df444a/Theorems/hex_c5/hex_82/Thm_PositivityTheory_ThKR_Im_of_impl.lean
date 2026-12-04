@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_82.Thm_PositivityTheory_ThKR_Im_of_impl
 -- name    : PositivityTheory.ThKR.Im.of_impl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:23.280307+00:00
 -- url     : https://prove2.me/theorems/c582b5d9-0905-5dcb-9af7-01ecb8420854

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_92.Thm_Formalism_L2_SG_Pf_StabIntCong_absNorm_mem_ideal
 -- name    : Formalism.L2.SG.Pf.StabIntCong.absNorm_mem_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:38:23.615784+00:00
 -- url     : https://prove2.me/theorems/ee92c8fd-15ac-5cbf-9373-dfce6d2169ce

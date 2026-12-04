@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_38.Thm_Formalism_FourierDecayAlt_P_CutMP_jDOpR_of_invFn
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jDOpR_of_invFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:50:38.831569+00:00
 -- url     : https://prove2.me/theorems/633863bd-3a0c-50d7-9e96-b449e99f73f9

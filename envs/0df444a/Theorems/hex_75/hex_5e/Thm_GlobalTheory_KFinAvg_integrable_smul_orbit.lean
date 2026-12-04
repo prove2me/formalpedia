@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_5e.Thm_GlobalTheory_KFinAvg_integrable_smul_orbit
 -- name    : GlobalTheory.KFinAvg.integrable_smul_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:35:56.885646+00:00
 -- url     : https://prove2.me/theorems/755ed48f-e6b7-5bcf-b09d-76374d50517b

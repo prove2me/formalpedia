@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b9.Thm_Formalism_L2_SG_Pf_PCount_det_of_corner
 -- name    : Formalism.L2.SG.Pf.PCount.det_of_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:47.90349+00:00
 -- url     : https://prove2.me/theorems/f0b90547-d258-58ab-9c24-e4581f9f5c13

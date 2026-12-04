@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_32.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmL_isUnit_zhat_fg
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.isUnit_zhat_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:43:01.625982+00:00
 -- url     : https://prove2.me/theorems/ef32be92-b726-53be-97d2-aefe3324682d

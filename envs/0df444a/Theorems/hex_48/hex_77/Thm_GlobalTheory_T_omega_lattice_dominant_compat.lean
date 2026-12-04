@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_77.Thm_GlobalTheory_T_omega_lattice_dominant_compat
 -- name    : GlobalTheory.T.omega_lattice_dominant_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:20:56.177195+00:00
 -- url     : https://prove2.me/theorems/4877d48a-d943-57a9-94c9-5224eb8b2e46

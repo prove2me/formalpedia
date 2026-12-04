@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3b.Thm_GlobalTheory_RealType_exists_realFr_eq
 -- name    : GlobalTheory.RealType.exists_realFr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:23.409488+00:00
 -- url     : https://prove2.me/theorems/be3b9701-cdd7-5bc1-b351-da1bc79cd678

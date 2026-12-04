@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_68.Thm_GlobalTheory_LatCech_delta_toFam
 -- name    : GlobalTheory.LatCech.delta_toFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:30.337949+00:00
 -- url     : https://prove2.me/theorems/5868d4bf-48cf-5327-bcff-3837c0df1596

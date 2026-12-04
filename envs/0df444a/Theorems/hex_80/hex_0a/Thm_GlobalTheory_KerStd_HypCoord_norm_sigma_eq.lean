@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0a.Thm_GlobalTheory_KerStd_HypCoord_norm_sigma_eq
 -- name    : GlobalTheory.KerStd.HypCoord.norm_sigma_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:57.225737+00:00
 -- url     : https://prove2.me/theorems/800ad5fc-ac1e-59ca-a202-c57398abd9e1

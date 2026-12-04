@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7c.Thm_Formalism_L2_SG_Pf_PCount_zzPlus_second_projection
 -- name    : Formalism.L2.SG.Pf.PCount.zzPlus_second_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:05.697115+00:00
 -- url     : https://prove2.me/theorems/107c03fb-c27a-52e2-8dba-60e0cf5b5f23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a0.Thm_GlobalTheory_LogDR_StabD_dlog_twist
 -- name    : GlobalTheory.LogDR.StabD.dlog_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:49.368258+00:00
 -- url     : https://prove2.me/theorems/59a08217-a973-5214-aa0a-95c9e46a785d

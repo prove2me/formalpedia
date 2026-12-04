@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_4a.Thm_GlobalTheory_CurveField_exists_coeff_curveOver
 -- name    : GlobalTheory.CurveField.exists_coeff_curveOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:24:20.890719+00:00
 -- url     : https://prove2.me/theorems/024ad0a0-0708-55b8-97c8-fbf577e76a98

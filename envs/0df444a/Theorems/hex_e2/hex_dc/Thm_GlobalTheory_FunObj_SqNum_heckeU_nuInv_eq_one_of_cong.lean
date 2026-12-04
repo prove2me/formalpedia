@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_dc.Thm_GlobalTheory_FunObj_SqNum_heckeU_nuInv_eq_one_of_cong
 -- name    : GlobalTheory.FunObj.SqNum.heckeU_nuInv_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:10.2139+00:00
 -- url     : https://prove2.me/theorems/e2dc7a32-44f1-56a1-82b6-9d128903d991

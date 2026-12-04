@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_GR_ordinaryCurve_of_hodgeTate
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.ordinaryCurve_of_hodgeTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:10:02.779448+00:00
 -- url     : https://prove2.me/theorems/b0edf1fd-d80c-45cf-8583-9f555f45d5e4

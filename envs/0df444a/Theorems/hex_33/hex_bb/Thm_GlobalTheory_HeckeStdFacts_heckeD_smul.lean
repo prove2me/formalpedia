@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_bb.Thm_GlobalTheory_HeckeStdFacts_heckeD_smul
 -- name    : GlobalTheory.HeckeStdFacts.heckeD_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:23:53.155085+00:00
 -- url     : https://prove2.me/theorems/33bb5799-b443-5125-883c-55dfbb775cb9

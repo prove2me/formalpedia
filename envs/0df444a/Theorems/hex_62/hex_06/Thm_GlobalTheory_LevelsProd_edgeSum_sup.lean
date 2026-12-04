@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_06.Thm_GlobalTheory_LevelsProd_edgeSum_sup
 -- name    : GlobalTheory.LevelsProd.edgeSum_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:06.254733+00:00
 -- url     : https://prove2.me/theorems/6206c8a9-ed78-5de9-88fb-8ae71375ab1a

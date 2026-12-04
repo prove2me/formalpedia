@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_19.Thm_Formalism_L2_SG_Pf_realObj_inInfinityX_ofG
 -- name    : Formalism.L2.SG.Pf.realObj_inInfinityX_ofG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:57:01.167732+00:00
 -- url     : https://prove2.me/theorems/49199cd5-c1a4-504f-b6b2-cc560c97da06

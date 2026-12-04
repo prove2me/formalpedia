@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7a.Thm_GlobalTheory_Mem_R3_StdModel_not_sign
 -- name    : GlobalTheory.Mem.R3.StdModel.not_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:27.198122+00:00
 -- url     : https://prove2.me/theorems/4e7a6d72-eb5c-5145-b0ea-85573a141f1a

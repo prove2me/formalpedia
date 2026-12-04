@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_83.Thm_Formalism_L2_SG_Pf_StabIntCong_mul_mem_qq
 -- name    : Formalism.L2.SG.Pf.StabIntCong.mul_mem_qq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:04.506135+00:00
 -- url     : https://prove2.me/theorems/28830ceb-a6aa-5b4a-9236-549b01154100

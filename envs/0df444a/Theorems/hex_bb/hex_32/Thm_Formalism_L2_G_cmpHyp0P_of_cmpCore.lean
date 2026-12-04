@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_32.Thm_Formalism_L2_G_cmpHyp0P_of_cmpCore
 -- name    : Formalism.L2.G.cmpHyp0P_of_cmpCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:32:39.36781+00:00
 -- url     : https://prove2.me/theorems/bb324f4a-7de9-534e-902f-0127a11831f4

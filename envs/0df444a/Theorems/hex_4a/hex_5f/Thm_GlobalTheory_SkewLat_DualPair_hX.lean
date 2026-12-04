@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5f.Thm_GlobalTheory_SkewLat_DualPair_hX
 -- name    : GlobalTheory.SkewLat.DualPair.hX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:29.677405+00:00
 -- url     : https://prove2.me/theorems/4a5fdc93-479e-58b8-882a-131eeae29706

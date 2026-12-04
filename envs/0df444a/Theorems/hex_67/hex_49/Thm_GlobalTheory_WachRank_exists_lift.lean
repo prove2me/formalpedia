@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_49.Thm_GlobalTheory_WachRank_exists_lift
 -- name    : GlobalTheory.WachRank.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:13.007745+00:00
 -- url     : https://prove2.me/theorems/67496234-5cd0-5cae-af83-2f49cd5e750f

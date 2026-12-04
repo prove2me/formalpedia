@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_02.Thm_GlobalTheory_StepLiftPf_liftFam_of_eq
 -- name    : GlobalTheory.StepLiftPf.liftFam_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:13:11.516262+00:00
 -- url     : https://prove2.me/theorems/dd02bc3c-5b94-51a3-84b0-8eaf8cb6b84a

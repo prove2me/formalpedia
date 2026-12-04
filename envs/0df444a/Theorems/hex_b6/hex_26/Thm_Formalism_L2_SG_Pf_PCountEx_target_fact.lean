@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_26.Thm_Formalism_L2_SG_Pf_PCountEx_target_fact
 -- name    : Formalism.L2.SG.Pf.PCountEx.target_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:35:14.920093+00:00
 -- url     : https://prove2.me/theorems/b6262f89-86f2-5c21-a99e-7bf5a75bdc4c

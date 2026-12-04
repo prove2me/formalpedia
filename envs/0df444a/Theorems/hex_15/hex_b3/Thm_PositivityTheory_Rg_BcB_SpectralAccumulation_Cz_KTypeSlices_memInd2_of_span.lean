@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b3.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_memInd2_of_span
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.memInd2_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:36:35.301458+00:00
 -- url     : https://prove2.me/theorems/15b3f47c-8d5b-5106-8547-dfa3a3a3096c

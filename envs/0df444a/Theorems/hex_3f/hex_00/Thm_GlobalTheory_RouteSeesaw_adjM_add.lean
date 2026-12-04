@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_00.Thm_GlobalTheory_RouteSeesaw_adjM_add
 -- name    : GlobalTheory.RouteSeesaw.adjM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:53.368121+00:00
 -- url     : https://prove2.me/theorems/3f001048-d9d8-5025-8cd8-76947a15f558

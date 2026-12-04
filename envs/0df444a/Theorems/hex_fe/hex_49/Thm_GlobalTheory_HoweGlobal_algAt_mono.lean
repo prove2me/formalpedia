@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_49.Thm_GlobalTheory_HoweGlobal_algAt_mono
 -- name    : GlobalTheory.HoweGlobal.algAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:02.986033+00:00
 -- url     : https://prove2.me/theorems/fe49be66-8a54-579c-8f44-53d1648d8e4f

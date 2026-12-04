@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_08.Thm_Formalism_L2_KerInert_Rep_combAt_scalar
 -- name    : Formalism.L2.KerInert.Rep.combAt_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:47.910487+00:00
 -- url     : https://prove2.me/theorems/330804d2-6f44-5214-9e90-d6ecf84c3200

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_59.Thm_GlobalTheory_PosOneIntegral_isQuotInt_toOne
 -- name    : GlobalTheory.PosOneIntegral.isQuotInt_toOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:54:52.613125+00:00
 -- url     : https://prove2.me/theorems/a259dde3-d4f4-52a4-8b0f-52a6fd2d8292

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2b.Thm_PositivityTheory_Rg_BcB_F_Fok_Mu3Aux1_valuation_eq_uniformizer
 -- name    : PositivityTheory.Rg.BcB.F.Fok.Mu3Aux1.valuation_eq_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:50.480456+00:00
 -- url     : https://prove2.me/theorems/e92b58aa-8618-5656-85ea-d67b8aecc234

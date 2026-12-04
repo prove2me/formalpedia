@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e8.Thm_RhoArbitrage_display_2_1
 -- name    : RhoArbitrage.display_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:25:32.753904+00:00
 -- url     : https://prove2.me/theorems/e0e8cec8-170b-4820-8e21-73d467451dde

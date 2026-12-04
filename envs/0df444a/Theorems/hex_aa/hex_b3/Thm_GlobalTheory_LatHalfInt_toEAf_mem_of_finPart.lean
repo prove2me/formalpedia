@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b3.Thm_GlobalTheory_LatHalfInt_toEAf_mem_of_finPart
 -- name    : GlobalTheory.LatHalfInt.toEAf_mem_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:41:04.812517+00:00
 -- url     : https://prove2.me/theorems/aab306df-240f-5161-8076-82e7f3904a7f

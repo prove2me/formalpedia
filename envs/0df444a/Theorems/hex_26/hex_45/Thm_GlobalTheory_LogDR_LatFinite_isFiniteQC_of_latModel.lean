@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_45.Thm_GlobalTheory_LogDR_LatFinite_isFiniteQC_of_latModel
 -- name    : GlobalTheory.LogDR.LatFinite.isFiniteQC_of_latModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:25.892398+00:00
 -- url     : https://prove2.me/theorems/26450db3-6e38-5093-919b-cc5d29d584f7

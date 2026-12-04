@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ba.Thm_GlobalTheory_KerStd_UnitaryMat_intIn_of_locBasis
 -- name    : GlobalTheory.KerStd.UnitaryMat.intIn_of_locBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:29.52234+00:00
 -- url     : https://prove2.me/theorems/66ba4209-6807-5bf0-a01b-9dae2841c674

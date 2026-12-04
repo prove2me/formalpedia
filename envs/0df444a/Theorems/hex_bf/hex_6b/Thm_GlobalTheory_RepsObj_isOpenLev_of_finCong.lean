@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6b.Thm_GlobalTheory_RepsObj_isOpenLev_of_finCong
 -- name    : GlobalTheory.RepsObj.isOpenLev_of_finCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:56.520268+00:00
 -- url     : https://prove2.me/theorems/bf6bfa21-2998-5dcf-836d-1cae1c067028

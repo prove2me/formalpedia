@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_53.Thm_GlobalTheory_Mem_Col2_HAt_exists_int_isDia
 -- name    : GlobalTheory.Mem.Col2.HAt.exists_int_isDia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:56.254588+00:00
 -- url     : https://prove2.me/theorems/45538143-44a5-5732-b210-4a9f0360aa9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_de.Thm_GlobalTheory_CM_FamCompare_typings_agree
 -- name    : GlobalTheory.CM.FamCompare.typings_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:04:23.485222+00:00
 -- url     : https://prove2.me/theorems/7ade62b5-6404-57f7-8a41-edb5f7484c0e

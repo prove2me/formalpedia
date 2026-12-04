@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8f.Thm_GlobalTheory_ChiGrid_rankV_add_lt_two_e_add_two_cen
 -- name    : GlobalTheory.ChiGrid.rankV_add_lt_two_e_add_two_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:57.386614+00:00
 -- url     : https://prove2.me/theorems/da8f707e-175f-5c31-87e7-632214d0e669

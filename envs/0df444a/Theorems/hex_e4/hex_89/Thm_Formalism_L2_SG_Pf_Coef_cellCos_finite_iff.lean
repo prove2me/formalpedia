@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_89.Thm_Formalism_L2_SG_Pf_Coef_cellCos_finite_iff
 -- name    : Formalism.L2.SG.Pf.Coef.cellCos_finite_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:41:41.913783+00:00
 -- url     : https://prove2.me/theorems/e489bc26-5a9d-50ee-926f-147b8c416d1a

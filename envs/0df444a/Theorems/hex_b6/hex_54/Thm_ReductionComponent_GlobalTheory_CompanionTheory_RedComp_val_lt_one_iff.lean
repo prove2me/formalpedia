@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_54.Thm_ReductionComponent_GlobalTheory_CompanionTheory_RedComp_val_lt_one_iff
 -- name    : ReductionComponent.GlobalTheory.CompanionTheory.RedComp.val_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:37.536618+00:00
 -- url     : https://prove2.me/theorems/b65437bb-af93-59d7-be0e-577e078ac0b6

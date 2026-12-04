@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8b.Thm_GlobalTheory_LevelsProd_levels_prod
 -- name    : GlobalTheory.LevelsProd.levels_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:59.249978+00:00
 -- url     : https://prove2.me/theorems/d58b6c49-d26d-5ef8-9934-8e39aae9efce

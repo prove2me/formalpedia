@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7b.Thm_Formalism_L2_G_RelativeIndexFlags_restLatW_of
 -- name    : Formalism.L2.G.RelativeIndexFlags.restLatW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:15:03.122574+00:00
 -- url     : https://prove2.me/theorems/fe7bf44a-19ca-5a43-8959-0697e7dcc898

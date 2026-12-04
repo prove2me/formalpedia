@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_98.Thm_P2M_Formalism_L2_SG_Pf_PCount_permSign_mul_self__38c49d9f77cd
 -- name    : P2M_Formalism_L2_SG_Pf_PCount_permSign_mul_self__38c49d9f77cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:09.58454+00:00
 -- url     : https://prove2.me/theorems/2c98c966-ee0b-503e-b024-48a9d5585514

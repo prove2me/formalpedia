@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0d.Thm_PositivityTheory_RgHe_Dec_casT_flip
 -- name    : PositivityTheory.RgHe.Dec.casT_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:34:43.950948+00:00
 -- url     : https://prove2.me/theorems/d60d4014-9b38-5eb6-9428-261f24feab64

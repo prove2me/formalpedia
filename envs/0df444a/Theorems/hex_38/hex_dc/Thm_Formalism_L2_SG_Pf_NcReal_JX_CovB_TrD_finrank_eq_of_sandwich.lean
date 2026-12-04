@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_dc.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_finrank_eq_of_sandwich
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.finrank_eq_of_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:14:10.198045+00:00
 -- url     : https://prove2.me/theorems/38dc23c3-8798-5257-add7-c5cf44ae50f9

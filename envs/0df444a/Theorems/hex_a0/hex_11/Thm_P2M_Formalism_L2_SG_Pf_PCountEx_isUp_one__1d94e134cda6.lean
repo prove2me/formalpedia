@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_11.Thm_P2M_Formalism_L2_SG_Pf_PCountEx_isUp_one__1d94e134cda6
 -- name    : P2M_Formalism_L2_SG_Pf_PCountEx_isUp_one__1d94e134cda6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:10.306647+00:00
 -- url     : https://prove2.me/theorems/a011a00d-fb0d-58ef-82c2-36cc065fbc5e

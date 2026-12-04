@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2c.Thm_CompanionTheory_Lime_T3_nG_le_embG
 -- name    : CompanionTheory.Lime.T3.nG_le_embG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:08.075682+00:00
 -- url     : https://prove2.me/theorems/f02cf5e2-d5c4-547c-bd76-1ce19085c45f

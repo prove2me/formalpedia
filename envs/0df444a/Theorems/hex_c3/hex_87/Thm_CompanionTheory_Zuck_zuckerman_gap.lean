@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_87.Thm_CompanionTheory_Zuck_zuckerman_gap
 -- name    : CompanionTheory.Zuck.zuckerman_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T17:27:16.123435+00:00
 -- url     : https://prove2.me/theorems/c387366d-b4c3-5949-8b64-a5b547a57b5c

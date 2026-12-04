@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a0.Thm_Formalism_L2_SG_Pf_FibQ_intM_map_cj
 -- name    : Formalism.L2.SG.Pf.FibQ.intM_map_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:27.934984+00:00
 -- url     : https://prove2.me/theorems/4ea04000-edc3-5c46-bd11-92674c2418c1

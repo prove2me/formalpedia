@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a9.Thm_P2M_PositivityTheory_UnitaryDecomposition_X4_hs_mul_le__4c7e12c1c9f5
 -- name    : P2M_PositivityTheory_UnitaryDecomposition_X4_hs_mul_le__4c7e12c1c9f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:56.918995+00:00
 -- url     : https://prove2.me/theorems/6aa973da-c22a-544b-bb00-a309d8270bff

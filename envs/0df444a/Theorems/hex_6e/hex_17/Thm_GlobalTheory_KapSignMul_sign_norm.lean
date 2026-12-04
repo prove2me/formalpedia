@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_17.Thm_GlobalTheory_KapSignMul_sign_norm
 -- name    : GlobalTheory.KapSignMul.sign_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:42:40.006835+00:00
 -- url     : https://prove2.me/theorems/6e1704b4-1c81-53bc-8f82-f213376587c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_36.Thm_GlobalTheory_QLog_OpLin_coeff_op_of_degree_le_one
 -- name    : GlobalTheory.QLog.OpLin.coeff_op_of_degree_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:27:47.425358+00:00
 -- url     : https://prove2.me/theorems/143662bb-0420-5b3a-ac1e-444a1c72a0e2

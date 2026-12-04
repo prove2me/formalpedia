@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5e.Thm_GlobalTheory_LatOpenCpt_main
 -- name    : GlobalTheory.LatOpenCpt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:53:54.739801+00:00
 -- url     : https://prove2.me/theorems/b85e89b9-800c-52a6-aa18-1d6d73d84235

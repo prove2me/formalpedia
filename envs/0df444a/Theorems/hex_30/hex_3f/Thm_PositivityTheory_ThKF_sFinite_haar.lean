@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3f.Thm_PositivityTheory_ThKF_sFinite_haar
 -- name    : PositivityTheory.ThKF.sFinite_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:22.175289+00:00
 -- url     : https://prove2.me/theorems/303f6b04-fbc5-5525-827f-5d9fcf9c0e9e

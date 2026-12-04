@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_22.Thm_GlobalTheory_T_wedge_raising_scalar_sq_mul_degree_ratio_le
 -- name    : GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:24:55.959537+00:00
 -- url     : https://prove2.me/theorems/6022ede3-3aa6-5a94-bf7c-03323626199e

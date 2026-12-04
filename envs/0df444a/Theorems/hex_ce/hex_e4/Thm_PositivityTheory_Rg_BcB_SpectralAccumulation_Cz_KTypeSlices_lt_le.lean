@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_lt_le
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.lt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:25.100135+00:00
 -- url     : https://prove2.me/theorems/cee446db-68db-5d48-a306-2d01787bf2d8

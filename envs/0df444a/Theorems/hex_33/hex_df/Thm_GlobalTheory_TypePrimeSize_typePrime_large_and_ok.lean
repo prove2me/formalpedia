@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_df.Thm_GlobalTheory_TypePrimeSize_typePrime_large_and_ok
 -- name    : GlobalTheory.TypePrimeSize.typePrime_large_and_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:17.732494+00:00
 -- url     : https://prove2.me/theorems/33dfaa0a-f1d8-5e75-91a1-9243fd6a52c6

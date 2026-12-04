@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6c.Thm_GlobalTheory_HeisLaw_lower
 -- name    : GlobalTheory.HeisLaw.lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:23:41.309392+00:00
 -- url     : https://prove2.me/theorems/776c75a0-5493-5a77-88a3-fbfcab0b671f

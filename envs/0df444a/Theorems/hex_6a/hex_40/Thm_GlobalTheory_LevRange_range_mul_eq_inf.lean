@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_40.Thm_GlobalTheory_LevRange_range_mul_eq_inf
 -- name    : GlobalTheory.LevRange.range_mul_eq_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:28.580488+00:00
 -- url     : https://prove2.me/theorems/6a40dea3-b300-5323-975e-a8e84671c67b

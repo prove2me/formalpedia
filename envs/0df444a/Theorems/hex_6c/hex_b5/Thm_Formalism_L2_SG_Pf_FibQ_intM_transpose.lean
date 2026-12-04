@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b5.Thm_Formalism_L2_SG_Pf_FibQ_intM_transpose
 -- name    : Formalism.L2.SG.Pf.FibQ.intM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:22.894023+00:00
 -- url     : https://prove2.me/theorems/6cb57905-1660-5b7e-bf95-062e75abd25c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9b.Thm_GlobalTheory_KerStd_HypCoord_coe_toKur
 -- name    : GlobalTheory.KerStd.HypCoord.coe_toKur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:52.999198+00:00
 -- url     : https://prove2.me/theorems/4c9b575d-9cb7-5583-8212-5a582abb10f1

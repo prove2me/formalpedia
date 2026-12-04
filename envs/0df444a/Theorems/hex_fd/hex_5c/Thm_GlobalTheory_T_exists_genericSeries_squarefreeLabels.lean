@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5c.Thm_GlobalTheory_T_exists_genericSeries_squarefreeLabels
 -- name    : GlobalTheory.T.exists_genericSeries_squarefreeLabels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:59.326727+00:00
 -- url     : https://prove2.me/theorems/fd5c5e7b-f80a-542b-adb2-d98ebd895346

@@ -170,7 +170,7 @@
 {"parent": "GreedyUniformity.mixedSpiderCenterOrderCertificate_iff_firstRelevant", "child": "GreedyUniformity_MixedSpiderFibreCount", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.Bridges.survivingTailMonoV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0443", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s12", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s12", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0485", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0732", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "BSDDeuring.a_p_eq_zero", "child": "BSDDeuring", "via": ["solution", "statement"]}
@@ -721,7 +721,7 @@
 {"parent": "APSCounting893.Main.characteristic_free_generic_fiber_dimension", "child": "APSCounting893_Main_Geometry", "via": ["solution", "statement"]}
 {"parent": "APSCounting893.Main.characteristic_free_generic_fiber_dimension", "child": "APSCounting893_Main_GenericFiberCoordinate", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4198", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s26", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s26", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_s71", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s04", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4418", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -24053,16 +24053,16 @@
 {"parent": "P2M_GroundTheory_Automorphic_UnitaryAdmissible_map___of_equivariant_97c0b9ccfffb", "child": "GroundTheory_AutomorphicForms_UnitaryAdmissible_Scalar", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Automorphic_UnitaryAdmissible_map___of_equivariant_97c0b9ccfffb", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableLaplacian", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Automorphic_UnitaryAdmissible_map___of_equivariant_97c0b9ccfffb", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_GKTensor", "via": ["solution", "statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NeZeroOfDvd", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplitting", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistReductionResolutionMapGenerator", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSec", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernClassTateTwistCocycleUniqueNaturalAddi", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothSurjectiveCechDescentCohomology", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_Inputs", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistResolutionPairingSpecAndCupUnique", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EvExt", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGenerated", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NeZeroOfDvd", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplitting", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistReductionResolutionMapGenerator", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSec", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernClassTateTwistCocycleUniqueNaturalAddi", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothSurjectiveCechDescentCohomology", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_Inputs", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistResolutionPairingSpecAndCupUnique", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EvExt", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.etIn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGenerated", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k0022", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3595", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k0616", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -25535,16 +25535,16 @@
 {"parent": "GlobalTheory.CompanionTheory.Untilt.pow_pow_of_compatible", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SharpSurjectiveKerSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Untilt.pow_pow_of_compatible", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UntiltAdicCompleteStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Untilt.pow_pow_of_compatible", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_GaloisTwistIdentitySection", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ThetaFunctionEvenBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "P2M_UpperTheory_Reformulated_B_CardEmbeddingsRestrict_card_embeddings_restrict__3e5c16d106ca", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ThetaFunctionEvenBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "P2M_UpperTheory_Reformulated_B_DYla1_main__4c524b73bdcb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ThetaFunctionEvenBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "P2M_UpperTheory_Reformulated_B_CardEmbeddingsRestrict_card_embeddings_restrict__3e5c16d106ca", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ThetaFunctionEvenBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_function_even_bound", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k1446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OAI.DefocusingNLS.radialMatchedSpectralMode_re_lt_four", "child": "OAIQ533NLSB007", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_ExistsPhiNormSq", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PeriodDecompositionNearBoundary", "via": ["statement"]}
@@ -46114,39 +46114,39 @@
 {"parent": "Development_WeilBound_CoreStatements_VolumeEquality_BallVolModel", "child": "Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_RmulScalOne", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_VolumeEquality_BallVolModel", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SkewHermitianFormExists", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_VolumeEquality_BallVolModel", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsLatticeEmbeddingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFunctionalBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelFiniteBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OmegaLatticeDominantCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GermStalkClosedPointToBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateLatticeLeOmegaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsLieModel", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapStalkMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieLatticeDominantCompatStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongGroupPullbackStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_AdelicGroupAlgebraActionInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapFromSpecStalk", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelBaseChangeMapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsHodgeTateFunctionalStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFunctionalBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelFiniteBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OmegaLatticeDominantCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GermStalkClosedPointToBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateLatticeLeOmegaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsLieModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapStalkMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieLatticeDominantCompatStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongGroupPullbackStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_AdelicGroupAlgebraActionInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapFromSpecStalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelBaseChangeMapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsHodgeTateFunctionalStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "GlobalTheory.CompanionTheory.Ar.LiePull.main", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongBaseChangeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongBaseChangeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "GlobalTheory.CompanionTheory.Ar.LieMove.main", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushInvertible", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongOrderDividesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "GlobalTheory.CompanionTheory.Ar.BT.CharMul.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RegAtFractionNoetherianClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_QuasiFiniteGroupFiniteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFunctionalUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHTFormOver", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsBaseChangeGroupStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelExistsUniqueEquivStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelPullbackCorrespondence", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "PositivityTheory.HtPt.Htat.SeparatedTensorPullback.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongUniqueUpToIsoStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushInvertible", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongOrderDividesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "GlobalTheory.CompanionTheory.Ar.BT.CharMul.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RegAtFractionNoetherianClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_QuasiFiniteGroupFiniteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFunctionalUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHTFormOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsBaseChangeGroupStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelExistsUniqueEquivStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelPullbackCorrespondence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "PositivityTheory.HtPt.Htat.SeparatedTensorPullback.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.HTPull.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionAlongUniqueUpToIsoStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k4543", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GroundTheory_ProfiniteCohomology_CompactSupportCohomology_CompactCupEqCompactCupRight", "child": "GroundTheory_ProfiniteCohomology_CompactSupportCohomology", "via": ["statement"]}
 {"parent": "GroundTheory_ProfiniteCohomology_CompactSupportCohomology_CompactCupEqCompactCupRight", "child": "GroundTheory_ProfiniteCohomology_CompactSupportCohomology_CupLeibniz", "via": ["statement"]}
@@ -46383,17 +46383,17 @@
 {"parent": "SquareMaximality.ClosedWalk.centralLogGenerating_eq_closedForm_one", "child": "SquareMaximality_ClosedWalk_Series", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.ClosedWalk.centralLogGenerating_eq_closedForm_one", "child": "SquareMaximality_ClosedWalk_EntropySeries", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.ClosedWalk.centralLogGenerating_eq_closedForm_one", "child": "SquareMaximality_Boundary_DeterminantReduction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "GlobalTheory.CompanionTheory.Ar.BT.CharMul.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHTFormOver", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_AdelicGroupAlgebraActionInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OmegaLatticeDominantCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OmegaLatticeDominantCompatStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "PositivityTheory.HtPt.Htat.SeparatedTensorPullback.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushInvertible", "via": ["statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "GlobalTheory.CompanionTheory.Ar.BT.CharMul.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHTFormOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_AdelicGroupAlgebraActionInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OmegaLatticeDominantCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OmegaLatticeDominantCompatStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "PositivityTheory.HtPt.Htat.SeparatedTensorPullback.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.omega_lattice_dominant_compat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushInvertible", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k2478", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "MarshallHall.GeneralGrushko.BinaryLabelling.symmPathLabels_cast", "child": "MarshallHall_GrushkoFold", "via": ["solution", "statement"]}
 {"parent": "MarshallHall.GeneralGrushko.BinaryLabelling.symmPathLabels_cast", "child": "MarshallHall_GrushkoGraph", "via": ["solution", "statement"]}
@@ -60336,12 +60336,12 @@
 {"parent": "GlobalTheory.CompanionTheory.KummerPrimitive.cechTriple_face_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CechTripleSubfaceZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KummerPrimitive.cechTriple_face_one", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_FirstChernCompatibleSystem", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k3767", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["statement"]}
-{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosure", "via": ["statement"]}
-{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionConjugateApproximationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionClassNumberFiniteStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionConjugateApproximationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.quaternion_norm_one_conj_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionClassNumberFiniteStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.lcRes_id", "child": "BuildAid_D3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.lcRes_id", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EtaleComparisonMapOfFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.lcRes_id", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeomPtGeomMap", "via": ["solution", "statement"]}
@@ -76255,11 +76255,11 @@
 {"parent": "HKOT23.GKKT.abs_pure_trace_pairing_le", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave55_chunk385", "child": "syracuseSevenMod32New32Step18Wave55Chunk385Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave55_chunk385", "child": "syracuseStep", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SideFam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Formalism.FourierDecayAlt.P.BetaSesquilinearity.Hsq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SumIoPr", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FamilySetupMomentClosureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FamilySetupMomentClosure", "via": ["statement"]}
+{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SideFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Formalism.FourierDecayAlt.P.BetaSesquilinearity.Hsq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SumIoPr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FamilySetupMomentClosureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.wedge_raising_scalar_sq_mul_degree_ratio_le", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_FamilySetupMomentClosure", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.signed_cases_Tail323G1S2", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s1", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.signed_cases_Tail323G1S2", "child": "HlawkaSchatten.DiagonalCutoff4.ordered_majorant", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.signed_cases_Tail323G1S2", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s9", "via": ["solution", "statement"]}
@@ -77482,9 +77482,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3643", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2123", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k0319", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.HTChartExists_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HTChartExistsHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.T.HTChartExists_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HTChartExistsHoldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.HTChartExists_holds", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HTChartExists", "via": ["statement"]}
+{"parent": "GlobalTheory.T.HTChartExists_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HTChartExistsHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.HTChartExists_holds", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HTChartExistsHoldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.HTChartExists_holds", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HTChartExists", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k1466", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1865", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1575", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -84745,16 +84745,16 @@
 {"parent": "GlobalTheory.GaugeSquare.rowPairing_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUniqueUnitaryTwoStepPairMeasureStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaugeSquare.rowPairing_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicTwoStepMeasureOrthogonalBasesPlaneCompareStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaugeSquare.rowPairing_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnitaryStabilizerMeasureIndependentOfPath", "via": ["solution", "statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NeZeroOfDvd", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplitting", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistReductionResolutionMapGenerator", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSec", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernClassTateTwistCocycleUniqueNaturalAddi", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothSurjectiveCechDescentCohomology", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_Inputs", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistResolutionPairingSpecAndCupUnique", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EvExt", "via": ["statement"]}
-{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGenerated", "via": ["statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NeZeroOfDvd", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplitting", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistReductionResolutionMapGenerator", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSec", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernClassTateTwistCocycleUniqueNaturalAddi", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothSurjectiveCechDescentCohomology", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_Inputs", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistResolutionPairingSpecAndCupUnique", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EvExt", "via": ["solution", "statement"]}
+{"parent": "CrystallineSemistableComparison.E.reduced_coefficient_facts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGenerated", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave9_chunk146", "child": "syracuseSevenMod32New28Step14Wave9Chunk146Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave9_chunk146", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2895", "child": "GoldbachSieve", "via": ["solution", "statement"]}

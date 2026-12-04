@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f7.Thm_GlobalTheory_GridJoin_exists_isMeas
 -- name    : GlobalTheory.GridJoin.exists_isMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:02:10.947788+00:00
 -- url     : https://prove2.me/theorems/0af75942-9d82-5c6d-b1cd-56a6fcd3bfec

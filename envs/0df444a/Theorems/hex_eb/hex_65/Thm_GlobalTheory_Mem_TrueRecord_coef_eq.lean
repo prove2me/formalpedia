@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_65.Thm_GlobalTheory_Mem_TrueRecord_coef_eq
 -- name    : GlobalTheory.Mem.TrueRecord.coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:24:58.676333+00:00
 -- url     : https://prove2.me/theorems/eb655137-eb45-5130-b06b-55e38e8439fe

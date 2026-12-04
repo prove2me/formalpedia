@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_39.Thm_GlobalTheory_CompanionTheory_CuspNbhd_real_mul_level_mem_nhds
 -- name    : GlobalTheory.CompanionTheory.CuspNbhd.real_mul_level_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:06.623708+00:00
 -- url     : https://prove2.me/theorems/1a3913f6-6dd8-5d4c-a73a-0b5093ef0466

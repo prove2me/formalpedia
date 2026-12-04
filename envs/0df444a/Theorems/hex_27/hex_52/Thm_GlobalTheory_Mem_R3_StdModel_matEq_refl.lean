@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_52.Thm_GlobalTheory_Mem_R3_StdModel_matEq_refl
 -- name    : GlobalTheory.Mem.R3.StdModel.matEq_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:18.210478+00:00
 -- url     : https://prove2.me/theorems/2752efe7-9427-53ee-bdfd-270a6d72df24

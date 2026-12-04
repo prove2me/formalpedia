@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_6f.hex_e2.Thm_Formalism_L2_Th1_Top_KernelEveryInt_proof
+-- name    : Formalism.L2.Th1.Top.KernelEveryInt_proof
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-04T15:21:53.121982+00:00
+-- url     : https://prove2.me/theorems/6fe2f144-ca4b-5b13-be32-f53af6011351
+-- title:
+--   Top: Kernel Every Int proof
+-- statement:
+--   The Top construction uses the Kernel Every Int proof property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/TorsionIntegrality/UniformGaussModels/OrthogonalGaussModels/OneLetterGaussEveryIntProof.lean#L21-L21
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/TorsionIntegrality/UniformGaussModels/OrthogonalGaussModels/OneLetterGaussEveryIntProof.lean#L21-L21
+
+import Definitions.hex_5e.hex_f4.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_StatementA
+import Definitions.hex_92.hex_01.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SingleLetterBiextensionRelation
+import Definitions.hex_f5.hex_3a.Def_Formalism_LocalToGlobal_TorsionIntegrality_CMGoodModels_CmAll
+import Definitions.hex_89.hex_ae.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_OrthogonalGaussModels_OneLetterGaussEveryIntProof
+import Theorems.hex_71.hex_dd.Thm_Formalism_L2_Th1_CM_cm2
+import Theorems.hex_5b.hex_ff.Thm_Formalism_L2_Th1_CM_cm3
+import Theorems.hex_00.hex_61.Thm_Formalism_L2_Th1_CM_cm4
+import Theorems.hex_00.hex_c8.Thm_ReciprocityTheory_ChartRestriction_L1_cm2
+import Theorems.hex_5d.hex_b8.Thm_ReciprocityTheory_ChartRestriction_L1_cm3
+import Theorems.hex_21.hex_d5.Thm_ReciprocityTheory_ChartRestriction_L1_cm4
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.Top
+open Formalism.L2.Th1.CM (cm2 cm3 cm4)
+
+theorem Formalism.L2.Th1.Top.KernelEveryInt_proof : KernelEveryInt := by sorry

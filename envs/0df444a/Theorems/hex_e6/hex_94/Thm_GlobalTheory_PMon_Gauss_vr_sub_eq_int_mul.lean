@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_94.Thm_GlobalTheory_PMon_Gauss_vr_sub_eq_int_mul
 -- name    : GlobalTheory.PMon.Gauss.vr_sub_eq_int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:19:46.599752+00:00
 -- url     : https://prove2.me/theorems/e69471c2-4b4c-598b-83b5-ca1091eeeb8b

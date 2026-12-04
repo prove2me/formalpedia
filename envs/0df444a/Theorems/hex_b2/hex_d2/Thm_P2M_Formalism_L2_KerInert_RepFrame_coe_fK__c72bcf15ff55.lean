@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d2.Thm_P2M_Formalism_L2_KerInert_RepFrame_coe_fK__c72bcf15ff55
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_coe_fK__c72bcf15ff55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:53.476481+00:00
 -- url     : https://prove2.me/theorems/b2d25457-a110-5d08-a519-67dda130ac9f

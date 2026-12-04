@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_75.Thm_PositivityTheory_ThKG_Tow_planeSkew
 -- name    : PositivityTheory.ThKG.Tow.planeSkew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:00.711226+00:00
 -- url     : https://prove2.me/theorems/dd750fca-d2dd-55e9-8d4b-fb057ea6600d

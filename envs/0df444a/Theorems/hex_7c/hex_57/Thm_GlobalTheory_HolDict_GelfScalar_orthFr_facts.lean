@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_57.Thm_GlobalTheory_HolDict_GelfScalar_orthFr_facts
 -- name    : GlobalTheory.HolDict.GelfScalar.orthFr_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:42:28.207569+00:00
 -- url     : https://prove2.me/theorems/7c578700-f2a0-5f54-b62e-e31f549afddf

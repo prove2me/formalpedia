@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_27.Thm_GlobalTheory_HeckeSup_nval_nonneg_of_int
 -- name    : GlobalTheory.HeckeSup.nval_nonneg_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:42:48.278479+00:00
 -- url     : https://prove2.me/theorems/652714c3-85e7-5b48-b916-69988dcd96c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_05.Thm_GlobalTheory_Published_cycleHeights_of_arCalc
 -- name    : GlobalTheory.Published.cycleHeights_of_arCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:02:32.955593+00:00
 -- url     : https://prove2.me/theorems/77053fa1-12b1-5646-995e-817bb6e96436

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bb.Thm_Formalism_FourierDecayAlt_P_CutSE_leibnizCls_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutSE.leibnizCls_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:31.079767+00:00
 -- url     : https://prove2.me/theorems/80bb2c1d-565e-5749-bb08-9a7f61a8ebc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0e.Thm_GlobalTheory_ConstBound_mIdx_dvd
 -- name    : GlobalTheory.ConstBound.mIdx_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:42.330733+00:00
 -- url     : https://prove2.me/theorems/ee0e9b4d-47b1-503a-857e-757c9eb78302

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_Formalism_L2_SG_JoinSI_admissible_of_join
 -- name    : Formalism.L2.SG.JoinSI.admissible_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:59:31.688484+00:00
 -- url     : https://prove2.me/theorems/476037d7-01c7-5c5b-a7db-897afeb973be

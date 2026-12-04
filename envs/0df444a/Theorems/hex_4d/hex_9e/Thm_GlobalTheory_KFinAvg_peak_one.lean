@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9e.Thm_GlobalTheory_KFinAvg_peak_one
 -- name    : GlobalTheory.KFinAvg.peak_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:24.874558+00:00
 -- url     : https://prove2.me/theorems/4d9e97a9-a369-59fe-b68e-8d4c54686687

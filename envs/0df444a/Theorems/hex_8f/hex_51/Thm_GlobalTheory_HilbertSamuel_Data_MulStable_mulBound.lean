@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_51.Thm_GlobalTheory_HilbertSamuel_Data_MulStable_mulBound
 -- name    : GlobalTheory.HilbertSamuel.Data.MulStable.mulBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:05.373625+00:00
 -- url     : https://prove2.me/theorems/8f51169f-1d2e-5332-b29c-c2de37b82bf8

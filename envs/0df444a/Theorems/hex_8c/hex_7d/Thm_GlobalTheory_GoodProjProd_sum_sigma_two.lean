@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7d.Thm_GlobalTheory_GoodProjProd_sum_sigma_two
 -- name    : GlobalTheory.GoodProjProd.sum_sigma_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:42:52.763906+00:00
 -- url     : https://prove2.me/theorems/8c7de0d0-a521-5d57-a187-e0ee1d9597a3

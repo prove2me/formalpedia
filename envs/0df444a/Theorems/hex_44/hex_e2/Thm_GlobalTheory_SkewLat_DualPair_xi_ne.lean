@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e2.Thm_GlobalTheory_SkewLat_DualPair_xi_ne
 -- name    : GlobalTheory.SkewLat.DualPair.xi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:33.371539+00:00
 -- url     : https://prove2.me/theorems/44e21d47-ba03-5274-8bbf-5c49ee1fad11

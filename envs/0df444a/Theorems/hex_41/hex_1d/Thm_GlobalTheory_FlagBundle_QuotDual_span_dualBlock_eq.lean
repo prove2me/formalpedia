@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1d.Thm_GlobalTheory_FlagBundle_QuotDual_span_dualBlock_eq
 -- name    : GlobalTheory.FlagBundle.QuotDual.span_dualBlock_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:21:54.951507+00:00
 -- url     : https://prove2.me/theorems/411d1538-fb4a-57f8-b533-eaed306aaa81

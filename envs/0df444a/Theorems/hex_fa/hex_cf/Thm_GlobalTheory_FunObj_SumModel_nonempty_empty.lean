@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cf.Thm_GlobalTheory_FunObj_SumModel_nonempty_empty
 -- name    : GlobalTheory.FunObj.SumModel.nonempty_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:15:52.351576+00:00
 -- url     : https://prove2.me/theorems/facfebd5-3467-52a6-b965-12268f8fa228

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_aa.Thm_GlobalTheory_EtUnit_unit_mul_monomial_iff
 -- name    : GlobalTheory.EtUnit.unit_mul_monomial_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:19.654318+00:00
 -- url     : https://prove2.me/theorems/a1aa0845-1fe1-55a1-bf97-67dfb8b96b3e

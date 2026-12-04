@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_37.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Glue_shape_pos_one
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Glue.shape_pos_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:43:53.561293+00:00
 -- url     : https://prove2.me/theorems/4a3716c1-1f6e-5a17-bc1c-cc2d0da44f56

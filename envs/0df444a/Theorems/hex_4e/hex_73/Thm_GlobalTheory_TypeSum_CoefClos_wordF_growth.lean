@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_73.Thm_GlobalTheory_TypeSum_CoefClos_wordF_growth
 -- name    : GlobalTheory.TypeSum.CoefClos.wordF_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:42.364013+00:00
 -- url     : https://prove2.me/theorems/4e732e99-1c0a-56e5-8d34-ec2de12f77d5

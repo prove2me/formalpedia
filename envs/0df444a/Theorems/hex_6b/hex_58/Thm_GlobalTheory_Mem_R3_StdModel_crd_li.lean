@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_58.Thm_GlobalTheory_Mem_R3_StdModel_crd_li
 -- name    : GlobalTheory.Mem.R3.StdModel.crd_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:54.597328+00:00
 -- url     : https://prove2.me/theorems/6b58da72-8d7c-5a56-9f96-d5d3df67555e

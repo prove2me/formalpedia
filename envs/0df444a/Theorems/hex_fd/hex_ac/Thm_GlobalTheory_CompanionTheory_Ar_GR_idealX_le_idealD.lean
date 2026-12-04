@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_GR_idealX_le_idealD
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:00:15.617427+00:00
 -- url     : https://prove2.me/theorems/fdac9114-1b2c-593b-9b17-5738ffbabdae

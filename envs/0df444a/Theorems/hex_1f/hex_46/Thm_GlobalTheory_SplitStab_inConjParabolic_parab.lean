@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_46.Thm_GlobalTheory_SplitStab_inConjParabolic_parab
 -- name    : GlobalTheory.SplitStab.inConjParabolic_parab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:43:21.097546+00:00
 -- url     : https://prove2.me/theorems/1f46b98d-4b57-5849-bc61-53cd3db399f5

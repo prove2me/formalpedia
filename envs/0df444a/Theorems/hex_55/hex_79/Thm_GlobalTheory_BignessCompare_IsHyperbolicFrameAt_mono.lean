@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_79.Thm_GlobalTheory_BignessCompare_IsHyperbolicFrameAt_mono
 -- name    : GlobalTheory.BignessCompare.IsHyperbolicFrameAt.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:41:30.379208+00:00
 -- url     : https://prove2.me/theorems/55791d84-dc65-573f-bd61-0faee6194be7

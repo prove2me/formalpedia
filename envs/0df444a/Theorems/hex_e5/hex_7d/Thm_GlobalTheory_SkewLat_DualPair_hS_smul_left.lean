@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7d.Thm_GlobalTheory_SkewLat_DualPair_hS_smul_left
 -- name    : GlobalTheory.SkewLat.DualPair.hS_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:56.895205+00:00
 -- url     : https://prove2.me/theorems/e57d3429-5e7a-57b4-b0f2-c96e2921846e

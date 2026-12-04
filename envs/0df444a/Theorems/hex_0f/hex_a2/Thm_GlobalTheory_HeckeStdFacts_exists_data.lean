@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a2.Thm_GlobalTheory_HeckeStdFacts_exists_data
 -- name    : GlobalTheory.HeckeStdFacts.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:01:05.805188+00:00
 -- url     : https://prove2.me/theorems/0fa21262-a7a1-55f3-8115-bbf3667b7633

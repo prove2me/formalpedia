@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1d.Thm_GlobalTheory_EtUnit_unit_mul_monomial_of_forall_height_one
 -- name    : GlobalTheory.EtUnit.unit_mul_monomial_of_forall_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:42:42.86559+00:00
 -- url     : https://prove2.me/theorems/891da882-8e56-5420-b507-a6fcf4d15880

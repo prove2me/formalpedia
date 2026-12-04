@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_88.Thm_GlobalTheory_T_positionOne_of_symmetricDoubleIntegral_finite
 -- name    : GlobalTheory.T.positionOne_of_symmetricDoubleIntegral_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:42.524489+00:00
 -- url     : https://prove2.me/theorems/f6884e18-953a-5265-8a90-548657176819

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ac.Thm_GlobalTheory_ChartLevels_prim_map_eq
 -- name    : GlobalTheory.ChartLevels.prim_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:08.507002+00:00
 -- url     : https://prove2.me/theorems/baac7cd1-0000-50fa-a0c8-6d3e220c779a

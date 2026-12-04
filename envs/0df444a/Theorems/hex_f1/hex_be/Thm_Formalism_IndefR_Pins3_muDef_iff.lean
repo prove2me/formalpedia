@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_be.Thm_Formalism_IndefR_Pins3_muDef_iff
 -- name    : Formalism.IndefR.Pins3.muDef_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:50.238561+00:00
 -- url     : https://prove2.me/theorems/f1beddf7-e90a-54d0-bc63-254f255ac10f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cb.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_fStarC_of_route2
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.fStarC_of_route2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:03:48.247807+00:00
 -- url     : https://prove2.me/theorems/35cbf372-d6a0-5fb8-b7db-5f2d78df4752

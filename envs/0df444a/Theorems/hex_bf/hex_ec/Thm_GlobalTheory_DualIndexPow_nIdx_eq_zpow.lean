@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ec.Thm_GlobalTheory_DualIndexPow_nIdx_eq_zpow
 -- name    : GlobalTheory.DualIndexPow.nIdx_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:28.590558+00:00
 -- url     : https://prove2.me/theorems/bfeceb21-4977-5291-9bb8-a9c6bab709c2

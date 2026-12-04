@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f1.Thm_GlobalTheory_BCT_MuProps_main
 -- name    : GlobalTheory.BCT.MuProps.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:28:11.763518+00:00
 -- url     : https://prove2.me/theorems/2af1dc15-009b-5e4c-b857-9bd745db9c35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6e.Thm_LL_WindowLineGrid1201_line_deriv_five
 -- name    : LL_WindowLineGrid1201.line_deriv_five
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:55:41.705549+00:00
 -- url     : https://prove2.me/theorems/296eb764-5957-5e38-a41a-e6d16f88cb34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_28.Thm_GlobalTheory_HolDict_GelfScalar_glRel_opM
 -- name    : GlobalTheory.HolDict.GelfScalar.glRel_opM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:43:23.503429+00:00
 -- url     : https://prove2.me/theorems/da283d34-c28d-5102-81d3-d9006599d0a6

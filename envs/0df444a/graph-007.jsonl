@@ -50954,7 +50954,7 @@
 {"parent": "ExtraConsensus.Linear.eq_3_5", "child": "ExtraConsensus_Linear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Linear.lemma_3_2", "child": "ExtraConsensus_Linear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Linear.theorem_3_7", "child": "ExtraConsensus_Linear_Model", "via": ["solution", "statement"]}
-{"parent": "ExtraConsensus.Sublinear.eq_3_10", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
+{"parent": "ExtraConsensus.Sublinear.eq_3_10", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_17", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_19", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
 {"parent": "ExtraConsensus.Sublinear.eq_3_20", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
@@ -50968,7 +50968,7 @@
 {"parent": "ExtraConsensus.Sublinear.proposition_3_4", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus.Sublinear.theorem_3_3", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
 {"parent": "ExtraConsensus.Sublinear.theorem_3_5", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
-{"parent": "ExtraConsensus.Sublinear.upsilon_bound", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
+{"parent": "ExtraConsensus.Sublinear.upsilon_bound", "child": "ExtraConsensus_Sublinear_Model", "via": ["solution", "statement"]}
 {"parent": "ExtraConsensus_Linear_Model", "child": "ExtraConsensus_Sublinear_Model", "via": ["statement"]}
 {"parent": "Extra_Zeta23_Analytic_RectangleLogDeriv", "child": "Zeta23_FromPNTPlus_Rectangle", "via": ["statement"]}
 {"parent": "Extra_Zeta23_Analytic_RectangleLogDeriv", "child": "Zeta23_FromPNTPlus_ResidueCalcOnRectangles", "via": ["statement"]}
@@ -56605,7 +56605,7 @@
 {"parent": "FairFacilityLoc.Supplement.theorem_4_1_lower_bound", "child": "FairFacilityLoc_alpha", "via": ["statement"]}
 {"parent": "FairFacilityLoc.Supplement.theorem_E_3", "child": "FairFacilityLoc_Supplement_epsilonEffect", "via": ["statement"]}
 {"parent": "FairFacilityLoc.lemma_3_2", "child": "FairFacilityLoc_cutOutput", "via": ["statement"]}
-{"parent": "FairFacilityLoc.lemma_3_21", "child": "FairFacilityLoc_hbar", "via": ["statement"]}
+{"parent": "FairFacilityLoc.lemma_3_21", "child": "FairFacilityLoc_hbar", "via": ["solution", "statement"]}
 {"parent": "FairFacilityLoc.lemma_3_22", "child": "FairFacilityLoc_IsNormalized", "via": ["statement"]}
 {"parent": "FairFacilityLoc.lemma_3_22", "child": "FairFacilityLoc_hbar", "via": ["statement"]}
 {"parent": "FairFacilityLoc.lemma_3_22", "child": "FairFacilityLoc_penalty", "via": ["statement"]}
@@ -61919,9 +61919,9 @@
 {"parent": "FastCLO.LowerBound.eq_25", "child": "FastCLO_LowerBound_Rho", "via": ["solution", "statement"]}
 {"parent": "FastCLO.LowerBound.rho_pos", "child": "FastCLO_LowerBound_Model", "via": ["solution", "statement"]}
 {"parent": "FastCLO.LowerBound.rho_pos", "child": "FastCLO_LowerBound_Rho", "via": ["solution", "statement"]}
-{"parent": "FastCLO.LowerBound.theorem_7", "child": "FastCLO_LowerBound_Model", "via": ["statement"]}
-{"parent": "FastCLO.LowerBound.theorem_7", "child": "FastCLO_LowerBound_NatShatters", "via": ["statement"]}
-{"parent": "FastCLO.LowerBound.theorem_7", "child": "FastCLO_LowerBound_Rho", "via": ["statement"]}
+{"parent": "FastCLO.LowerBound.theorem_7", "child": "FastCLO_LowerBound_Model", "via": ["solution", "statement"]}
+{"parent": "FastCLO.LowerBound.theorem_7", "child": "FastCLO_LowerBound_NatShatters", "via": ["solution", "statement"]}
+{"parent": "FastCLO.LowerBound.theorem_7", "child": "FastCLO_LowerBound_Rho", "via": ["solution", "statement"]}
 {"parent": "FastCLO_ERM_ERM", "child": "FastCLO_ERM_Model", "via": ["statement"]}
 {"parent": "FastCLO_ERM_Instance", "child": "FastCLO_ERM_Polytope", "via": ["statement"]}
 {"parent": "FastCLO_ERM_Model", "child": "FastCLO_ERM_Instance", "via": ["statement"]}

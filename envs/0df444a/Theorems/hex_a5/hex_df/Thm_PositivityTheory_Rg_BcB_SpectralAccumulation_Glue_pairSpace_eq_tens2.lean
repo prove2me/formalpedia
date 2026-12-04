@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_df.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Glue_pairSpace_eq_tens2
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Glue.pairSpace_eq_tens2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:43:44.149578+00:00
 -- url     : https://prove2.me/theorems/a5df4a35-eb90-572c-a6fb-d8cb50f473d4

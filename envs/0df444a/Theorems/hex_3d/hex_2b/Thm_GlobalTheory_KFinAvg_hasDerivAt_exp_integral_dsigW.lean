@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_2b.Thm_GlobalTheory_KFinAvg_hasDerivAt_exp_integral_dsigW
 -- name    : GlobalTheory.KFinAvg.hasDerivAt_exp_integral_dsigW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:05.463988+00:00
 -- url     : https://prove2.me/theorems/3d2b7bce-d24b-5a92-b13a-e47a8f047093

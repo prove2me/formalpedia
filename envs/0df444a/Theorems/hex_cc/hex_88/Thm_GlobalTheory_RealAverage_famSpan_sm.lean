@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_88.Thm_GlobalTheory_RealAverage_famSpan_sm
 -- name    : GlobalTheory.RealAverage.famSpan_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:32.729026+00:00
 -- url     : https://prove2.me/theorems/cc88e760-5879-5b79-ba97-b1017c8db3c0

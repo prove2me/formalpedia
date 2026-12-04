@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_58.Thm_UpperTheory_V_Loc_ordEq
 -- name    : UpperTheory.V.Loc.ordEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:19.679491+00:00
 -- url     : https://prove2.me/theorems/6e58583b-6054-5aa9-8f03-eed454c0fd0a

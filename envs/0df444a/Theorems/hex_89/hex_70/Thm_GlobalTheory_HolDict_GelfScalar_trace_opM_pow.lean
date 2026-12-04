@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_70.Thm_GlobalTheory_HolDict_GelfScalar_trace_opM_pow
 -- name    : GlobalTheory.HolDict.GelfScalar.trace_opM_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:12.212487+00:00
 -- url     : https://prove2.me/theorems/8970fd72-923b-5d2f-b290-27bdcc35ae22

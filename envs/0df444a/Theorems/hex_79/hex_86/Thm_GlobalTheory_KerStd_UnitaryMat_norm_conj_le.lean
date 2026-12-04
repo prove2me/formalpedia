@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_86.Thm_GlobalTheory_KerStd_UnitaryMat_norm_conj_le
 -- name    : GlobalTheory.KerStd.UnitaryMat.norm_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:43:41.750786+00:00
 -- url     : https://prove2.me/theorems/79863a3e-93b0-5526-9bea-0a0342c763d6

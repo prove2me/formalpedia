@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_dc.Thm_GlobalTheory_T_exists_shifted_types_lower_bound_alt
 -- name    : GlobalTheory.T.exists_shifted_types_lower_bound_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:32:21.428077+00:00
 -- url     : https://prove2.me/theorems/7edc1a72-ed52-557d-800b-071ade4f0857

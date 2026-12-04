@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9e.Thm_GlobalTheory_CompanionTheory_ExSubLeaf_isSolvable_ine_quot
 -- name    : GlobalTheory.CompanionTheory.ExSubLeaf.isSolvable_ine_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:56.650816+00:00
 -- url     : https://prove2.me/theorems/839e2add-a587-56d0-a96d-692d8784ab86

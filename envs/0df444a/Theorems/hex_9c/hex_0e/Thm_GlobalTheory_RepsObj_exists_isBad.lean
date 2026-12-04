@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0e.Thm_GlobalTheory_RepsObj_exists_isBad
 -- name    : GlobalTheory.RepsObj.exists_isBad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:35.728765+00:00
 -- url     : https://prove2.me/theorems/9c0ee427-53c5-54db-989a-4c3f914ab57f

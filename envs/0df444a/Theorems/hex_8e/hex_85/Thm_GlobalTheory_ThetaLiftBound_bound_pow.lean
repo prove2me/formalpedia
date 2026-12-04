@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_85.Thm_GlobalTheory_ThetaLiftBound_bound_pow
 -- name    : GlobalTheory.ThetaLiftBound.bound_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:03.705487+00:00
 -- url     : https://prove2.me/theorems/8e85ca89-79e2-5094-a08a-e7dfe776f3d6

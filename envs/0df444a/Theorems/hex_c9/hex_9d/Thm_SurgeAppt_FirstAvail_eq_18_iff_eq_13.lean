@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9d.Thm_SurgeAppt_FirstAvail_eq_18_iff_eq_13
 -- name    : SurgeAppt.FirstAvail.eq_18_iff_eq_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:41:47.004742+00:00
 -- url     : https://prove2.me/theorems/c99d5c6e-6ff4-40b4-a469-6a3fe716f1ea

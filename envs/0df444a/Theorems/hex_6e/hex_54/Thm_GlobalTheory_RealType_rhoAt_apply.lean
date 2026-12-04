@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_54.Thm_GlobalTheory_RealType_rhoAt_apply
 -- name    : GlobalTheory.RealType.rhoAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:42.675436+00:00
 -- url     : https://prove2.me/theorems/6e54cfc9-49d1-506b-82a8-f371dabfdeb4

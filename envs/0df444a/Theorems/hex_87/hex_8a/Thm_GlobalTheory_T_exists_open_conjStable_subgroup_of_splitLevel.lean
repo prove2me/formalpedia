@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8a.Thm_GlobalTheory_T_exists_open_conjStable_subgroup_of_splitLevel
 -- name    : GlobalTheory.T.exists_open_conjStable_subgroup_of_splitLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:50.511491+00:00
 -- url     : https://prove2.me/theorems/878adc35-b9e0-5e11-9b8e-69648178773a

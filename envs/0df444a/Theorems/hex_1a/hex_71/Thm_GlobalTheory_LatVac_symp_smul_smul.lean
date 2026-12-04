@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_71.Thm_GlobalTheory_LatVac_symp_smul_smul
 -- name    : GlobalTheory.LatVac.symp_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:28:21.308644+00:00
 -- url     : https://prove2.me/theorems/1a710a77-d1da-5d11-a251-c219ecceb68e

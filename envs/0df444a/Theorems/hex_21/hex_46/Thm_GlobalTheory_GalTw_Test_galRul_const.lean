@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_46.Thm_GlobalTheory_GalTw_Test_galRul_const
 -- name    : GlobalTheory.GalTw.Test.galRul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:15:05.07228+00:00
 -- url     : https://prove2.me/theorems/2146cd71-538f-5dc9-8b34-16940d5539cc

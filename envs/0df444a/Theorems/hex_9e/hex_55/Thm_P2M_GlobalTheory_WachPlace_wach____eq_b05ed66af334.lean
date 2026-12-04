@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_55.Thm_P2M_GlobalTheory_WachPlace_wach____eq_b05ed66af334
 -- name    : P2M_GlobalTheory_WachPlace_wach____eq_b05ed66af334
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:36:20.213929+00:00
 -- url     : https://prove2.me/theorems/9e55f7b2-f6bd-563b-8be7-8f4601006c37

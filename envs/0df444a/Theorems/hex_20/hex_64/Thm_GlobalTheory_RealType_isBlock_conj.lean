@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_64.Thm_GlobalTheory_RealType_isBlock_conj
 -- name    : GlobalTheory.RealType.isBlock_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:01.620598+00:00
 -- url     : https://prove2.me/theorems/2064ed10-5241-5481-8b96-8b11026d0fa2

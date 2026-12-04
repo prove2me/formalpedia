@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2a.Thm_GlobalTheory_TripleSpace_star_gram
 -- name    : GlobalTheory.TripleSpace.star_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:52.36516+00:00
 -- url     : https://prove2.me/theorems/ba2aad27-bb89-5eae-80ff-68b2ec4984cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_21.Thm_GlobalTheory_Mem_Col2_HAt_clsP_hermitian
 -- name    : GlobalTheory.Mem.Col2.HAt.clsP_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:45.649482+00:00
 -- url     : https://prove2.me/theorems/b021e7e6-de6d-5dc8-93af-3b2f39917239

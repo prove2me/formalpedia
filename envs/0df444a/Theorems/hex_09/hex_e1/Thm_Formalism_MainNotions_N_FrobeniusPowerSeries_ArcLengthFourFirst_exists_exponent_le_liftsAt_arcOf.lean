@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e1.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthFourFirst_exists_exponent_le_liftsAt_arcOf
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.ArcLengthFourFirst.exists_exponent_le_liftsAt_arcOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:13:46.074936+00:00
 -- url     : https://prove2.me/theorems/09e1deee-2a5f-5de0-ba8c-383917394c71

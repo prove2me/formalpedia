@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9e.Thm_Formalism_L2_SG_Pf_FibQ_cq_map_cj
 -- name    : Formalism.L2.SG.Pf.FibQ.cq_map_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:00.716096+00:00
 -- url     : https://prove2.me/theorems/ed9ecc29-a495-5b3c-b711-14462038f682

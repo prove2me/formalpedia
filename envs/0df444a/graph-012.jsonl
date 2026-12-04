@@ -18452,17 +18452,17 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealD_pow_mem", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupLength", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealD_pow_mem", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_PowCongr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealD_pow_mem", "child": "ReciprocityTheory_DualLattices_CotangentSurjective", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CharacterIdealPrincipalEigenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FundamentalIdealFrobeniusProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HopfOrderIdealsEqTopStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupGeneration", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupLengthStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupQuotientStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupTranslationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_TeichmullerCharacterOrderGeneratesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "ReciprocityTheory_DualLattices_CotangentSurjective", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CharacterIdealPrincipalEigenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FundamentalIdealFrobeniusProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HopfOrderIdealsEqTopStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupGeneration", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupLengthStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupQuotientStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupTranslationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_TeichmullerCharacterOrderGeneratesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.idealX_le_idealD", "child": "ReciprocityTheory_DualLattices_CotangentSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.lens_exist", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.lens_exist", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.lens_exist", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AugmentationLengthsExist", "via": ["solution", "statement"]}

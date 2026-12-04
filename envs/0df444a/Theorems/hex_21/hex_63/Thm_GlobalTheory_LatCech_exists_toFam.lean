@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_63.Thm_GlobalTheory_LatCech_exists_toFam
 -- name    : GlobalTheory.LatCech.exists_toFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:42.525699+00:00
 -- url     : https://prove2.me/theorems/2163b438-6c13-5591-bea6-c424f69def22

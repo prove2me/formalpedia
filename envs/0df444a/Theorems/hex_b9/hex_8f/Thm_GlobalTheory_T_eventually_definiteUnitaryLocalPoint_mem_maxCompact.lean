@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8f.Thm_GlobalTheory_T_eventually_definiteUnitaryLocalPoint_mem_maxCompact
 -- name    : GlobalTheory.T.eventually_definiteUnitaryLocalPoint_mem_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:49.442726+00:00
 -- url     : https://prove2.me/theorems/b98f9b0a-405c-5325-9060-9a3d3a6c20a2

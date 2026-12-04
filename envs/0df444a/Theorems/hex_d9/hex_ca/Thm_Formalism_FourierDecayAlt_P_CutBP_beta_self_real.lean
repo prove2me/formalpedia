@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ca.Thm_Formalism_FourierDecayAlt_P_CutBP_beta_self_real
 -- name    : Formalism.FourierDecayAlt.P.CutBP.beta_self_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:34.436232+00:00
 -- url     : https://prove2.me/theorems/d9ca2407-1e42-5478-b01b-0bdec13878d8

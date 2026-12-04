@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6a.Thm_GlobalTheory_T_flag_comparison_theorem
 -- name    : GlobalTheory.T.flag_comparison_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:32:02.331027+00:00
 -- url     : https://prove2.me/theorems/f86add29-22e4-52bf-9b93-60703312783e

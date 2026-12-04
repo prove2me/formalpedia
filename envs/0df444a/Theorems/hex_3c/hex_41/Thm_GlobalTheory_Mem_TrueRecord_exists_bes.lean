@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_41.Thm_GlobalTheory_Mem_TrueRecord_exists_bes
 -- name    : GlobalTheory.Mem.TrueRecord.exists_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:25:00.128486+00:00
 -- url     : https://prove2.me/theorems/3c41c1d6-328b-5a4b-bad3-20455df22141

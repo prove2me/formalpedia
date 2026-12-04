@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6d.Thm_GlobalTheory_LatVac_psiAt_apply
 -- name    : GlobalTheory.LatVac.psiAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:32:02.034585+00:00
 -- url     : https://prove2.me/theorems/5a6d63c4-d77c-5c2d-8541-0771d3e10cd2

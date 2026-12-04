@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_22.Thm_GlobalTheory_WachPlace_wach_torsion_mem_mu
 -- name    : GlobalTheory.WachPlace.wach_torsion_mem_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:24.577932+00:00
 -- url     : https://prove2.me/theorems/d122bca5-4207-5417-92fe-e5ac0015083e

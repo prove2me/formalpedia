@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_81.Thm_GlobalTheory_CommonReps_common_reps_of
 -- name    : GlobalTheory.CommonReps.common_reps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:13:05.485777+00:00
 -- url     : https://prove2.me/theorems/e481080c-acfe-599f-b226-2eaacfb6059a

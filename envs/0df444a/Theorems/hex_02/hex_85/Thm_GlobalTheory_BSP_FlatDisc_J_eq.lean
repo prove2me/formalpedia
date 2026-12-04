@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_85.Thm_GlobalTheory_BSP_FlatDisc_J_eq
 -- name    : GlobalTheory.BSP.FlatDisc.J_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:58.209483+00:00
 -- url     : https://prove2.me/theorems/028551ea-1398-51ee-8e91-fbeb034dcb0c

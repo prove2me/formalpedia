@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9c.Thm_GlobalTheory_Vert_chiLenPic_shortExact
 -- name    : GlobalTheory.Vert.chiLenPic_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:17.134029+00:00
 -- url     : https://prove2.me/theorems/d59cefe0-ba83-5824-b43e-61e5bcbd6ec1

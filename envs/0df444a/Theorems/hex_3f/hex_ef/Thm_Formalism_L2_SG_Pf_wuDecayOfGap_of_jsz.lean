@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ef.Thm_Formalism_L2_SG_Pf_wuDecayOfGap_of_jsz
 -- name    : Formalism.L2.SG.Pf.wuDecayOfGap_of_jsz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:20:49.979818+00:00
 -- url     : https://prove2.me/theorems/3fef7c57-efbb-574e-8e2f-b7c259a12fd4

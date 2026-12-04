@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9c.Thm_GlobalTheory_KerStd_UnitaryMat_rho_conj_yy
 -- name    : GlobalTheory.KerStd.UnitaryMat.rho_conj_yy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:56.002208+00:00
 -- url     : https://prove2.me/theorems/a89cfbd1-5eb4-59e5-9953-a27c1f2161bb

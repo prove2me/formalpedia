@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_02.Thm_GlobalTheory_Katz_quasiLog_approx_step
 -- name    : GlobalTheory.Katz.quasiLog_approx_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:20:11.092755+00:00
 -- url     : https://prove2.me/theorems/ab02e8cb-737f-5d75-90b5-d9d256fca611

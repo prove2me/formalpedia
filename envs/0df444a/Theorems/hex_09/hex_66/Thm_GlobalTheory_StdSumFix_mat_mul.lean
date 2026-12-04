@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_66.Thm_GlobalTheory_StdSumFix_mat_mul
 -- name    : GlobalTheory.StdSumFix.mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:12.218203+00:00
 -- url     : https://prove2.me/theorems/0966f6a7-d1a0-5195-b605-c7b11abccea3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_55.Thm_GlobalTheory_DegAsm_trip_of_terms
 -- name    : GlobalTheory.DegAsm.trip_of_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:45:35.098891+00:00
 -- url     : https://prove2.me/theorems/49552a22-be9c-53ea-b396-eab627209e34

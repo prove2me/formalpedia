@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e6.Thm_GlobalTheory_BCT_finCent_comm
 -- name    : GlobalTheory.BCT.finCent_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:43:08.578938+00:00
 -- url     : https://prove2.me/theorems/bae6902d-e8a8-5aa2-a281-2da774006d1b

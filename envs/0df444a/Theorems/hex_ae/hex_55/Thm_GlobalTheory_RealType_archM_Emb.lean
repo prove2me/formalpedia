@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_55.Thm_GlobalTheory_RealType_archM_Emb
 -- name    : GlobalTheory.RealType.archM_Emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:39:38.490135+00:00
 -- url     : https://prove2.me/theorems/ae550370-7fdc-54ca-b8ff-485c3ccf66b1

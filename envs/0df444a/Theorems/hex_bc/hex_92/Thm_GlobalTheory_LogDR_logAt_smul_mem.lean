@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_92.Thm_GlobalTheory_LogDR_logAt_smul_mem
 -- name    : GlobalTheory.LogDR.logAt_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:32.406893+00:00
 -- url     : https://prove2.me/theorems/bc92ecb7-07f7-52cb-a36e-53274db7b8d9

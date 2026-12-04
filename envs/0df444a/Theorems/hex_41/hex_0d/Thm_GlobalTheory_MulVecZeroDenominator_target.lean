@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0d.Thm_GlobalTheory_MulVecZeroDenominator_target
 -- name    : GlobalTheory.MulVecZeroDenominator.target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:28.02248+00:00
 -- url     : https://prove2.me/theorems/410d5506-54f1-5498-9271-c6da956b493e

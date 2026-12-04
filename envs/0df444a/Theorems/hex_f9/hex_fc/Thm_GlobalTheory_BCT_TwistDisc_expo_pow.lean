@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fc.Thm_GlobalTheory_BCT_TwistDisc_expo_pow
 -- name    : GlobalTheory.BCT.TwistDisc.expo_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:37:49.864903+00:00
 -- url     : https://prove2.me/theorems/f9fc5e4a-7d78-5c25-be35-af57ee4b051f

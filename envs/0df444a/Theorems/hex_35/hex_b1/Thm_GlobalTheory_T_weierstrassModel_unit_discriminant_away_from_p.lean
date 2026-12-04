@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b1.Thm_GlobalTheory_T_weierstrassModel_unit_discriminant_away_from_p
 -- name    : GlobalTheory.T.weierstrassModel_unit_discriminant_away_from_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:53:59.35596+00:00
 -- url     : https://prove2.me/theorems/35b10725-d52f-5a39-a773-286a879debc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a2.Thm_GlobalTheory_T_witt_to_acris_isDPMorphism
 -- name    : GlobalTheory.T.witt_to_acris_isDPMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:24.870804+00:00
 -- url     : https://prove2.me/theorems/e7a2aff8-d8db-5e9b-a901-2ed1fc589e30

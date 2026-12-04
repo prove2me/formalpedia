@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1d.Thm_GlobalTheory_Mem_Col2_HAt_mem_Uloc_of_princ
 -- name    : GlobalTheory.Mem.Col2.HAt.mem_Uloc_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:43.16299+00:00
 -- url     : https://prove2.me/theorems/f51dd577-f0f1-5c71-88ce-7fa1ea28758e

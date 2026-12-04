@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a5.Thm_GlobalTheory_KerStd_UnitaryMat_norm_sigma_lt
 -- name    : GlobalTheory.KerStd.UnitaryMat.norm_sigma_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:46.271829+00:00
 -- url     : https://prove2.me/theorems/84a50c83-14bc-5be6-ba0d-015c34ded05a

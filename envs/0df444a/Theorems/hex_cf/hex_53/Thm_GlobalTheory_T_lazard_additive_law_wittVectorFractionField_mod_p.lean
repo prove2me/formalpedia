@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_53.Thm_GlobalTheory_T_lazard_additive_law_wittVectorFractionField_mod_p
 -- name    : GlobalTheory.T.lazard_additive_law_wittVectorFractionField_mod_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:40:31.457512+00:00
 -- url     : https://prove2.me/theorems/cf53d7ee-c2d8-5f72-ab08-570f5f3b6da2

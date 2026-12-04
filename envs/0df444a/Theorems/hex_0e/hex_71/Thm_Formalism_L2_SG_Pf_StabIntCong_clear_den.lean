@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_71.Thm_Formalism_L2_SG_Pf_StabIntCong_clear_den
 -- name    : Formalism.L2.SG.Pf.StabIntCong.clear_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:38:19.009928+00:00
 -- url     : https://prove2.me/theorems/0e718f2f-aa26-50f4-b268-c13650f89bb1

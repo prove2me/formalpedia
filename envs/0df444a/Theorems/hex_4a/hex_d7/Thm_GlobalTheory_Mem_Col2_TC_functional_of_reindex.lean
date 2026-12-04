@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d7.Thm_GlobalTheory_Mem_Col2_TC_functional_of_reindex
 -- name    : GlobalTheory.Mem.Col2.TC.functional_of_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:58.303108+00:00
 -- url     : https://prove2.me/theorems/4ad75470-ce8f-5025-8ade-c9cd5409624f

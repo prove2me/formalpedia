@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2e.Thm_GlobalTheory_KerStd_HostInert_jacobi_of_class
 -- name    : GlobalTheory.KerStd.HostInert.jacobi_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:21.836298+00:00
 -- url     : https://prove2.me/theorems/422ecd0d-9425-5d53-a6e4-9cb9d0bef071

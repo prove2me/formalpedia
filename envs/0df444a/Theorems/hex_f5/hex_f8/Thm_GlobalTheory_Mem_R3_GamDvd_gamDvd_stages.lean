@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f8.Thm_GlobalTheory_Mem_R3_GamDvd_gamDvd_stages
 -- name    : GlobalTheory.Mem.R3.GamDvd.gamDvd_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:33.136786+00:00
 -- url     : https://prove2.me/theorems/f5f8a2fe-0605-526d-b685-d7d4f1773bc9

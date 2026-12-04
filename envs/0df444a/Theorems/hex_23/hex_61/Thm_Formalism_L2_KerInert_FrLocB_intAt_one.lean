@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_61.Thm_Formalism_L2_KerInert_FrLocB_intAt_one
 -- name    : Formalism.L2.KerInert.FrLocB.intAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:21:57.169047+00:00
 -- url     : https://prove2.me/theorems/23616964-61f3-56f1-a58e-71de0786e622

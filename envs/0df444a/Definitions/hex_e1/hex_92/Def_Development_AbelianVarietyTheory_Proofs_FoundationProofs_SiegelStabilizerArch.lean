@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_e1.hex_92.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SiegelStabilizerArch
+-- name    : Development_AbelianVarietyTheory_Proofs_FoundationProofs_SiegelStabilizerArch
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-04T16:32:42.297362+00:00
+-- url     : https://prove2.me/theorems/e1925c48-201f-534a-80e9-d924d217e072
+-- title:
+--   Siegel Stabilizer Arch
+-- statement:
+--   Definitions and structural lemmas for Siegel Stabilizer Arch, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SiegelStabilizerArch.lean
+
+import Mathlib
+import Definitions.hex_0f.hex_8b.Def_Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_SingularValueFrame
+import Definitions.hex_81.hex_38.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDoubledHermitianSpaceRealPlace
+import Definitions.hex_93.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingHeightAtRealPlaceLeOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped ComplexConjugate Matrix NNReal TensorProduct ComplexOrder
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.L2.Pj Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField
+open Formalism.UG GlobalTheory.AutomorphicL2Unitary GlobalTheory.Cusp GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont GlobalTheory.IndefiniteRowSideFullHecke.RealRankSubgroupMembership
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Core.Rk.IP GlobalTheory.Core.Rk.HgtArch
+namespace GlobalTheory.Core.Rk.GraphGram
+open Matrix
+section Complex
+variable {n : ℕ}
+end Complex
+section Place
+end Place
+end GlobalTheory.Core.Rk.GraphGram
+
+

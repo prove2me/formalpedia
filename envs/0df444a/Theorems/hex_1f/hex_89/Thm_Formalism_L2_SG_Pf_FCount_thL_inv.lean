@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_89.Thm_Formalism_L2_SG_Pf_FCount_thL_inv
 -- name    : Formalism.L2.SG.Pf.FCount.thL_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:35:00.33422+00:00
 -- url     : https://prove2.me/theorems/1f891dda-4e55-5135-afd9-0443a5514b24

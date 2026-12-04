@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b5.Thm_GlobalTheory_relAmple_kTriv_of_descent_family
 -- name    : GlobalTheory.relAmple_kTriv_of_descent_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:37.523495+00:00
 -- url     : https://prove2.me/theorems/feb52723-2b58-530c-a56d-c2b25c0f3ab2

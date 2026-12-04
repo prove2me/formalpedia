@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f3.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_fd_Wf
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.fd_Wf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:36:39.153212+00:00
 -- url     : https://prove2.me/theorems/75f3c7ee-5beb-51bc-9c0c-2028dfb31724

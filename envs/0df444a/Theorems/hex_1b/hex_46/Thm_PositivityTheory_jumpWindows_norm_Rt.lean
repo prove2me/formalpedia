@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_46.Thm_PositivityTheory_jumpWindows_norm_Rt
 -- name    : PositivityTheory.jumpWindows.norm_Rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:22.910554+00:00
 -- url     : https://prove2.me/theorems/1b462b50-3bb4-554e-8edc-dc49fec9a429

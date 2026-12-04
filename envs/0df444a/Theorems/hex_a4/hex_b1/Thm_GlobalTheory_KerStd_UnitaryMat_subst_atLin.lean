@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b1.Thm_GlobalTheory_KerStd_UnitaryMat_subst_atLin
 -- name    : GlobalTheory.KerStd.UnitaryMat.subst_atLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:32.473113+00:00
 -- url     : https://prove2.me/theorems/a4b1c4fe-9f95-5c06-ae45-259cc3a8dec7

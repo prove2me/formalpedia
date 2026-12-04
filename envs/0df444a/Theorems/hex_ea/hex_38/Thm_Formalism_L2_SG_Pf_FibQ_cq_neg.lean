@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_38.Thm_Formalism_L2_SG_Pf_FibQ_cq_neg
 -- name    : Formalism.L2.SG.Pf.FibQ.cq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:21.637057+00:00
 -- url     : https://prove2.me/theorems/ea383915-b624-551d-91f2-97638520051a

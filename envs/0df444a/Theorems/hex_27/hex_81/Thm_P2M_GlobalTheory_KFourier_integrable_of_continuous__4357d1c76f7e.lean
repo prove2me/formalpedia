@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_81.Thm_P2M_GlobalTheory_KFourier_integrable_of_continuous__4357d1c76f7e
 -- name    : P2M_GlobalTheory_KFourier_integrable_of_continuous__4357d1c76f7e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:33.124224+00:00
 -- url     : https://prove2.me/theorems/27815ff4-c88d-5a32-ac8a-b64e31abec7d

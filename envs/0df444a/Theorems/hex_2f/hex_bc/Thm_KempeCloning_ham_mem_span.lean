@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bc.Thm_KempeCloning_ham_mem_span
 -- name    : KempeCloning.ham_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:25:22.87107+00:00
 -- url     : https://prove2.me/theorems/2fbc750b-1d64-4b23-9dfb-c75aa73abf26

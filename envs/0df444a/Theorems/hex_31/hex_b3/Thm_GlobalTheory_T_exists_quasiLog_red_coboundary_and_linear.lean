@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b3.Thm_GlobalTheory_T_exists_quasiLog_red_coboundary_and_linear
 -- name    : GlobalTheory.T.exists_quasiLog_red_coboundary_and_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:39:50.377483+00:00
 -- url     : https://prove2.me/theorems/31b3896b-9ac7-525d-8c94-2f6a8c35689d

@@ -77835,7 +77835,6 @@
 {"parent": "GroundTheory.ProfCoh.apply_completionEmbeddingOfAlgHom_of_forall", "child": "GroundTheory.Global.ideleClassEquiv_refl", "via": ["solution"]}
 {"parent": "GroundTheory.ProfCoh.apply_completionEmbeddingOfAlgHom_of_forall", "child": "GroundTheory.LocalField.unitsEquivResidueProd_symm_apply", "via": ["solution"]}
 {"parent": "GroundTheory.ProfCoh.apply_completionEmbeddingOfAlgHom_of_forall", "child": "GroundTheory.Global.ideleNorm_ideleEquiv", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.O128.cinv_ok_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "PositivityTheory.HtPt.Ge.TwDer.hasValues_cst", "child": "PositivityTheory.HtPt.Ge.TwDer.valAt_cst", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.ChernPoly.inter_add_nsmul_polynomial", "child": "GlobalTheory.TopForm.formMap_dForm", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.ChernPoly.inter_add_nsmul_polynomial", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["solution"]}
@@ -88304,9 +88303,6 @@
 {"parent": "P2M_PositivityTheory_HtPt_Ge_TwDer_valAt_add__ec698da9b872", "child": "GlobalTheory.powFn_secPow", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.GJGlobal.norm_thetaPairing_le", "child": "GroundTheory.Automorphic.GJGlobal.measure_fundamentalDomain_rationalGLOne_lt_top", "via": ["solution"]}
 {"parent": "GlobalTheory.Proof.ModelAtPrimeToLevel.primeToLevel_iff_and", "child": "GlobalTheory.IndefiniteRowSideFullHecke.UniformizationClosedSplit.PrimeToLevel.not_mem_M", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_init_bsslPolyRep", "child": "Poly1305Boringssl_Rfc8439", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_init_bsslPolyRep", "child": "ChachaPolyBoringssl_AeadSpec", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_init_bsslPolyRep", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.CompHt.Test.isShortGen_std", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.CompHt.Test.isShortGen_std", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "GlobalTheory.CompHt.Test.isShortGen_std", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["solution"]}
@@ -90055,7 +90051,6 @@
 {"parent": "Formalism.IndefR.Eqv.Act.gaL_comm", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["solution"]}
 {"parent": "Formalism.IndefR.Eqv.Act.gaL_comm", "child": "Reformulated.AutPerF.Bst.map_id", "via": ["solution"]}
 {"parent": "Formalism.IndefR.Eqv.Act.gaL_comm", "child": "Formalism.IndefR.Eqv.Act.levelGroupAction_mul_of_lifts", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.TL.tail128_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.FieldPair.exists_locModel_at_point", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution"]}
 {"parent": "GlobalTheory.FieldPair.exists_locModel_at_point", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution"]}
 {"parent": "GlobalTheory.FieldPair.exists_locModel_at_point", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution"]}
@@ -98033,10 +98028,6 @@
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_spMap_comp__1c297755c595", "child": "GlobalTheory.WeierstrassCurve.originMap_originZ", "via": ["solution"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_spMap_comp__1c297755c595", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["solution"]}
 {"parent": "P2M_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_spMap_comp__1c297755c595", "child": "GlobalTheory.powFn_secPow", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_finish_bsslPolyRep", "child": "ChachaPolyBoringssl.internalOkAll_poly1305_blocks", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_finish_bsslPolyRep", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_finish_bsslPolyRep", "child": "ChachaPolyBoringssl_AeadSpec", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_poly1305_finish_bsslPolyRep", "child": "Arm64V2_Isa", "via": ["solution"]}
 {"parent": "PositivityTheory.RL.Up.expand", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "PositivityTheory.RL.Up.expand", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "PositivityTheory.RL.Up.expand", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}

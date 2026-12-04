@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_19.Thm_Formalism_L2_SG_Pf_PCount_adj_mem_R
 -- name    : Formalism.L2.SG.Pf.PCount.adj_mem_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:35:29.95086+00:00
 -- url     : https://prove2.me/theorems/b119b0de-c283-5c64-8990-1c0bc8e2c22f

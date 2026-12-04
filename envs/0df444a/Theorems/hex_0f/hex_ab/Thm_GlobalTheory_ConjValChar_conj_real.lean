@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ab.Thm_GlobalTheory_ConjValChar_conj_real
 -- name    : GlobalTheory.ConjValChar.conj_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:11.777532+00:00
 -- url     : https://prove2.me/theorems/0fab1e05-c72e-56d6-8f4b-34de5ae2f092

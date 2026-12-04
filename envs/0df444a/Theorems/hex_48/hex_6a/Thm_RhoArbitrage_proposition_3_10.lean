@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6a.Thm_RhoArbitrage_proposition_3_10
 -- name    : RhoArbitrage.proposition_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:27:30.995893+00:00
 -- url     : https://prove2.me/theorems/486a84e4-1e8e-4311-a436-4205d45c1aac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ff.Thm_GlobalTheory_FunObj_SqNum_NuCond_levelLe_mono
 -- name    : GlobalTheory.FunObj.SqNum.NuCond.levelLe_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:52.787726+00:00
 -- url     : https://prove2.me/theorems/73ff7b85-590b-5ef4-b553-ec24c907fa78

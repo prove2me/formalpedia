@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_52.Thm_GlobalTheory_WachPlace_mem_mu_of_isOfFinOrder
 -- name    : GlobalTheory.WachPlace.mem_mu_of_isOfFinOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:09.490929+00:00
 -- url     : https://prove2.me/theorems/67527a7d-83e4-5b8d-befa-71ccc93b4776

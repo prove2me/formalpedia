@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_82.Thm_GlobalTheory_KerStd_UnitaryMat_tauEmb_eq
 -- name    : GlobalTheory.KerStd.UnitaryMat.tauEmb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:11.619162+00:00
 -- url     : https://prove2.me/theorems/6082119f-3dfd-5c5d-b8d5-566f0f67daa0

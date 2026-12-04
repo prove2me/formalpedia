@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f7.Thm_GlobalTheory_Mem_Col2_TC_frLat_of_reindex
 -- name    : GlobalTheory.Mem.Col2.TC.frLat_of_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:04.751488+00:00
 -- url     : https://prove2.me/theorems/50f7b421-959b-5296-ae40-fdea656c0a90

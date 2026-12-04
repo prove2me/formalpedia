@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.jfSmoothBuilt_of_rest
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-04T14:38:02.708477+00:00
+-- url     : https://prove2.me/submissions/5fb97e52-20ba-409b-808f-71cd8bac1136
+
+import Definitions.hex_83.hex_8c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RightTypeAction0
+import Definitions.hex_71.hex_2c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_JfSmoothBuiltOfLeaves
+import Definitions.hex_3e.hex_86.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieBasisHolds
+import Definitions.hex_d4.hex_63.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CayleyAlgebraicHolds
+import Definitions.hex_86.hex_03.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GroupVectorSpace
+import Definitions.hex_47.hex_3e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CayleySmoothnessHolds
+import Definitions.hex_66.hex_53.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PositiveDomainIsDomain
+import Definitions.hex_ae.hex_a1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RightTypeActionHolds
+import Definitions.hex_d0.hex_16.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeActionHolds
+import Definitions.hex_a3.hex_51.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ClassicalToWeakSolution
+import Definitions.hex_8f.hex_c1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StabilizerFixesTailCoords
+import Definitions.hex_b3.hex_06.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJfSSymbolLevi
+import Definitions.hex_ea.hex_10.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_JfSmoothBuiltOfRest
+import Theorems.hex_9e.hex_02.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_group_chart_holds
+import Theorems.hex_9e.hex_7b.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_unitary_capelli_holds
+import Theorems.hex_c3.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_symbol_nilpotent_holds
+import Theorems.hex_a3.hex_ff.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_classical_to_weak_solution
+import Theorems.hex_25.hex_37.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_jfSmoothBuilt_of_leaves
+import Theorems.hex_5f.hex_be.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_lie_stabilizer_splitting
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity
+namespace Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity
+theorem _root_.solution (hN : NDiff) (hP : GEqsPost) (hC : SmoothOfCoeffs) (hE : ChartEqs) (hR : EllRegW) :
+    JfSmoothBuilt :=
+  jfSmoothBuilt_of_leaves hN unitary_capelli_holds hP hC group_chart_holds hE classical_to_weak_solution hR JfS.symbol_nilpotent_holds lie_stabilizer_splitting
+end Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity

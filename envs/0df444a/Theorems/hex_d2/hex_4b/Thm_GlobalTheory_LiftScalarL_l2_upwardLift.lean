@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4b.Thm_GlobalTheory_LiftScalarL_l2_upwardLift
 -- name    : GlobalTheory.LiftScalarL.l2_upwardLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:39:09.048735+00:00
 -- url     : https://prove2.me/theorems/d24b8916-6172-5471-a66a-b740de2cea3e

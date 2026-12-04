@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_79.Thm_GlobalTheory_CompanionTheory_Godement_inner_orbit
 -- name    : GlobalTheory.CompanionTheory.Godement.inner_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:46.665755+00:00
 -- url     : https://prove2.me/theorems/2f797911-6792-59d5-b483-41089674f26e

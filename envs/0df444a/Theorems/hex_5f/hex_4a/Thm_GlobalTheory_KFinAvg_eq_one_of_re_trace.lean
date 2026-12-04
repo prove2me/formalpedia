@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4a.Thm_GlobalTheory_KFinAvg_eq_one_of_re_trace
 -- name    : GlobalTheory.KFinAvg.eq_one_of_re_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:17.667235+00:00
 -- url     : https://prove2.me/theorems/5f4a7553-3aab-550d-980c-5055eddcefb2

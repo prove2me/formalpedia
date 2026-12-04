@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_66.Thm_GroundTheory_ProfCoh_ClassFormation_subsingleton_cohomology_of_three_le_int
 -- name    : GroundTheory.ProfCoh.ClassFormation.subsingleton_cohomology_of_three_le_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:35:05.481421+00:00
 -- url     : https://prove2.me/theorems/506612b5-17a7-576e-9fc9-101cb93eb5a9

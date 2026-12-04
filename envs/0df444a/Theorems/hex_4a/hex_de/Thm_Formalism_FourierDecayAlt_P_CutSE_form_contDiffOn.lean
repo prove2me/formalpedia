@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_de.Thm_Formalism_FourierDecayAlt_P_CutSE_form_contDiffOn
 -- name    : Formalism.FourierDecayAlt.P.CutSE.form_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:55:34.240653+00:00
 -- url     : https://prove2.me/theorems/4ade94d2-a0bf-5d78-92bc-1bd06a62216c

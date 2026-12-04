@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d9.Thm_GlobalTheory_CartanBlocks_posDef_fromBlocks_diag
 -- name    : GlobalTheory.CartanBlocks.posDef_fromBlocks_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:43:19.182697+00:00
 -- url     : https://prove2.me/theorems/c3d91131-4363-5191-98ab-8a4a59e10904

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f3.Thm_GlobalTheory_CentTorusModel_cent_equiv_torus
 -- name    : GlobalTheory.CentTorusModel.cent_equiv_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:41:26.332563+00:00
 -- url     : https://prove2.me/theorems/9ff3a64b-12a2-5fd8-93d4-ae2d36f642de

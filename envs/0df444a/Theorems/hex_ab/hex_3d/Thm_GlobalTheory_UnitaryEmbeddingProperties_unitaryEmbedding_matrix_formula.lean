@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3d.Thm_GlobalTheory_UnitaryEmbeddingProperties_unitaryEmbedding_matrix_formula
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.unitaryEmbedding_matrix_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:24.405561+00:00
 -- url     : https://prove2.me/theorems/ab3db12c-fd27-547c-b03c-5224bb8b9911

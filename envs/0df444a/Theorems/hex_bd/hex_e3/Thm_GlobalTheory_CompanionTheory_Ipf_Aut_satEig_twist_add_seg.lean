@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e3.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_satEig_twist_add_seg
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.satEig_twist_add_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:51.65215+00:00
 -- url     : https://prove2.me/theorems/bde31bd0-261c-562d-ab34-9f8c50ea8b5b

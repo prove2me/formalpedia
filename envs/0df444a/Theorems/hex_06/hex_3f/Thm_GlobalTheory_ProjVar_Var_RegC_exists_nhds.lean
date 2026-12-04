@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3f.Thm_GlobalTheory_ProjVar_Var_RegC_exists_nhds
 -- name    : GlobalTheory.ProjVar.Var.RegC.exists_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:54:26.929571+00:00
 -- url     : https://prove2.me/theorems/063f1249-a4f2-5000-a2e9-ee23d9c2208b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4b.Thm_GlobalTheory_CompanionTheory_PlaneSA_ConjStep_exists_conj_mem_closure
 -- name    : GlobalTheory.CompanionTheory.PlaneSA.ConjStep.exists_conj_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:24:23.440796+00:00
 -- url     : https://prove2.me/theorems/b04b3a5f-0385-5ddd-a770-9fa0dcd3e2e4

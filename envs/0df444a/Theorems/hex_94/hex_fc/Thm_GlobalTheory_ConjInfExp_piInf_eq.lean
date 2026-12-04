@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fc.Thm_GlobalTheory_ConjInfExp_piInf_eq
 -- name    : GlobalTheory.ConjInfExp.piInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:03.05842+00:00
 -- url     : https://prove2.me/theorems/94fc10be-31eb-5f3f-9e09-d1026b15a967

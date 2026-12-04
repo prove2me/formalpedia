@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d0.Thm_GlobalTheory_T_derived_action_commutator
 -- name    : GlobalTheory.T.derived_action_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T08:03:09.830479+00:00
 -- url     : https://prove2.me/theorems/8dd0b833-42ab-572a-8e21-d8975ef6f6e9

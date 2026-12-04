@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d7.Thm_GlobalTheory_GoodProjProd_sum_good
 -- name    : GlobalTheory.GoodProjProd.sum_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:42:48.015379+00:00
 -- url     : https://prove2.me/theorems/38d70027-2bb1-507f-8922-b407825ca6fa

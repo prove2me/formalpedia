@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3f.Thm_GlobalTheory_T_abelian_factor_tight_field_action
 -- name    : GlobalTheory.T.abelian_factor_tight_field_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:34:20.772525+00:00
 -- url     : https://prove2.me/theorems/683f2fcd-e2f9-57c1-a23f-7e1813a89706

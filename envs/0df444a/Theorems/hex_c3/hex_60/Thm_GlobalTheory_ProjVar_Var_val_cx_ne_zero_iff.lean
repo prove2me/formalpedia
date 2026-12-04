@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_60.Thm_GlobalTheory_ProjVar_Var_val_cx_ne_zero_iff
 -- name    : GlobalTheory.ProjVar.Var.val_cx_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:54:25.367507+00:00
 -- url     : https://prove2.me/theorems/c36011e2-ad1d-5073-9e52-49d667066011

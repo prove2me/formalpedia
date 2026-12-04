@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7e.Thm_LNChannels_RateBounds_uni_rewrite
 -- name    : LNChannels.RateBounds.uni_rewrite
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:03:08.197679+00:00
 -- url     : https://prove2.me/theorems/707e4a99-fcb7-4b48-9b03-d15c590f1f5f

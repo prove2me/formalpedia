@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_84.Thm_GlobalTheory_PlaceOrbit_frob_eq_mul
 -- name    : GlobalTheory.PlaceOrbit.frob_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:14:15.190263+00:00
 -- url     : https://prove2.me/theorems/ca840d91-1720-59a5-95ff-55035b3b78b5

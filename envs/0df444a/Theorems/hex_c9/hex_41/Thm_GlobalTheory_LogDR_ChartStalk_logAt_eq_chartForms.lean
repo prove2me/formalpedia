@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_41.Thm_GlobalTheory_LogDR_ChartStalk_logAt_eq_chartForms
 -- name    : GlobalTheory.LogDR.ChartStalk.logAt_eq_chartForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:04.754367+00:00
 -- url     : https://prove2.me/theorems/c941d587-e2da-5dbf-b50a-e8be764d12bd

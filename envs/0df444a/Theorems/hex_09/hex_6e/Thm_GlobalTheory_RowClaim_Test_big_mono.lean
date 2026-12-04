@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6e.Thm_GlobalTheory_RowClaim_Test_big_mono
 -- name    : GlobalTheory.RowClaim.Test.big_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:39:56.654224+00:00
 -- url     : https://prove2.me/theorems/096e4fa1-eede-5c45-bd16-05650dca87a8

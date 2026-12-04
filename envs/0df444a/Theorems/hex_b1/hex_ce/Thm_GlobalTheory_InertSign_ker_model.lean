@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ce.Thm_GlobalTheory_InertSign_ker_model
 -- name    : GlobalTheory.InertSign.ker_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:58.935416+00:00
 -- url     : https://prove2.me/theorems/b1ce6a94-1e6e-54f8-a27d-1a29c63e9fd4

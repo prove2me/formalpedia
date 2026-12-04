@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_22.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_sobolev_second_order
 -- name    : Formalism.FourierDecayAlt.P.CutSE.spectral_sobolev_second_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:05:16.968033+00:00
 -- url     : https://prove2.me/theorems/b9226e1f-39ee-5f58-b9b2-a7e1d26d2cb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d7.Thm_GlobalTheory_Dict_anFib_point_eq
 -- name    : GlobalTheory.Dict.anFib_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:15:50.535714+00:00
 -- url     : https://prove2.me/theorems/aad7755a-285e-5547-840a-1449479fd759

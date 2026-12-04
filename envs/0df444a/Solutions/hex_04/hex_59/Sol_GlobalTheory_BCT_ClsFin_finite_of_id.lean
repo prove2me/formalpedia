@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for GlobalTheory.BCT.ClsFin.finite_of_id
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T15:30:11.273672+00:00
+-- url     : https://prove2.me/submissions/73934b83-7946-4f09-a916-426648ce9785
+
+import Mathlib
+import Definitions.hex_c2.hex_40.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GaloisRepOfPolarizedCuspidal
+import Definitions.hex_2b.hex_69.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsAevalEqOfSeparable
+import Definitions.hex_e7.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsNormalisedThetaSub
+import Definitions.hex_85.hex_34.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnitsModSqFiniteOfFields
+import Definitions.hex_ce.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteSqEqOneOfFiniteAlgebra
+import Definitions.hex_3f.hex_95.Def_GroundTheory_GlobalFields_LocalFieldAtPlace
+import Definitions.hex_0c.hex_c8.Def_GroundTheory_LocalFields_FiniteExtension
+import Definitions.hex_82.hex_f9.Def_GroundTheory_LocalFields_UnitsPowers
+import Definitions.hex_25.hex_93.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteTwistedClassesCharpoly
+import Theorems.hex_85.hex_92.Thm_GlobalTheory_BCT_ClsFin_mk_rep
+import Theorems.hex_4d.hex_7a.Thm_Formalism_L2_DIV_mk_rep
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Matrix Polynomial Filter GlobalTheory.CuspRep GlobalTheory.PRep Formalism.UG Formalism.BasicNotions GlobalTheory.UnitaryBC GlobalTheory.BCT
+open scoped Classical TensorProduct
+open GlobalTheory GlobalTheory.BCT GlobalTheory.BCT.ClsFin
+variable {G : Type} [Group G]
+namespace GlobalTheory.BCT.ClsFin
+theorem _root_.solution (θ : G →* G) (hθ : ∀ g, θ g = g) (P : G → Prop)
+    (hP : ∀ a b, P a → P b → ∃ g, b = g⁻¹ * a * g) : {c : TwCl θ | P c.rep}.Finite := by
+  refine Set.Subsingleton.finite fun a ha b hb => ?_
+  obtain ⟨g, hg⟩ := hP _ _ ha hb
+  rw [← mk_rep a, ← mk_rep b]
+  exact Quot.sound ⟨g, by rw [hθ]; exact hg⟩
+end GlobalTheory.BCT.ClsFin

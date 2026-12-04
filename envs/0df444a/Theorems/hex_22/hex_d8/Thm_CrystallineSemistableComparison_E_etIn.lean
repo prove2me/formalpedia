@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d8.Thm_CrystallineSemistableComparison_E_etIn
 -- name    : CrystallineSemistableComparison.E.etIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T12:58:03.337941+00:00
 -- url     : https://prove2.me/theorems/22d884c7-20c9-587c-b433-527a8aff6729

@@ -14485,20 +14485,20 @@
 {"parent": "GlobalTheory.T.globalHermitianFrames_good_almost_all_places", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnitEntries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.globalHermitianFrames_good_almost_all_places", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.globalHermitianFrames_good_almost_all_places", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesRationalWitnessesPhase", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesRationalWitnessesPhaseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesTermsOrbitsLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesTermsOrbitsLocalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesRationalWitnessesPhase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesRationalWitnessesPhaseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesTermsOrbitsLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_GlobalHermitianFramesTermsOrbitsLocalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.globalHermitianFrames_terms_orbits_local", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.globalOneFormFrame_coordinates_constant", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_IsScalarTowerOfAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.globalOneFormFrame_coordinates_constant", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_AxesVanishingStructureSheafDegOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.globalOneFormFrame_coordinates_constant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GlobalOneFormFrameCoordinatesConstant", "via": ["solution", "statement"]}

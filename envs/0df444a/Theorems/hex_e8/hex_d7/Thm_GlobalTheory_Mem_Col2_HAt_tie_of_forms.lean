@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d7.Thm_GlobalTheory_Mem_Col2_HAt_tie_of_forms
 -- name    : GlobalTheory.Mem.Col2.HAt.tie_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:55.340847+00:00
 -- url     : https://prove2.me/theorems/e8d73996-d143-5ed2-9393-ea3d3b1b7560

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_05.Thm_Formalism_FourierDecayAlt_P_CutSE_OneLetterPf_act_letter_lc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.OneLetterPf.act_letter_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:18.907693+00:00
 -- url     : https://prove2.me/theorems/3605353a-8b1a-5435-a7b3-7ce1d97cd055

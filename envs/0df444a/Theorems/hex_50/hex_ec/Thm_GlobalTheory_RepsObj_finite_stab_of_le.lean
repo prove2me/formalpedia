@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ec.Thm_GlobalTheory_RepsObj_finite_stab_of_le
 -- name    : GlobalTheory.RepsObj.finite_stab_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:14.375118+00:00
 -- url     : https://prove2.me/theorems/50eccea0-6356-5ba0-8d47-8121c349876c

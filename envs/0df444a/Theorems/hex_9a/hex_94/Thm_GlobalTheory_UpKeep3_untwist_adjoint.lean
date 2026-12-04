@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_94.Thm_GlobalTheory_UpKeep3_untwist_adjoint
 -- name    : GlobalTheory.UpKeep3.untwist_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:14.560796+00:00
 -- url     : https://prove2.me/theorems/9a94c56f-5ec4-50b7-8a44-d9f07296a2d1

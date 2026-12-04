@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_43.Thm_GlobalTheory_SchrLoc_eq_atPlace_of_at
 -- name    : GlobalTheory.SchrLoc.eq_atPlace_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:25.10153+00:00
 -- url     : https://prove2.me/theorems/fd43c2c5-0ca7-5d08-8c19-181280541c5e

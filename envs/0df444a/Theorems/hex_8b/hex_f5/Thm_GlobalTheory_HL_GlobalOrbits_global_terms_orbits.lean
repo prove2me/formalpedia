@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f5.Thm_GlobalTheory_HL_GlobalOrbits_global_terms_orbits
 -- name    : GlobalTheory.HL.GlobalOrbits.global_terms_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:39:45.782554+00:00
 -- url     : https://prove2.me/theorems/8bf53585-0123-4cd9-8db4-d15c53f112ae

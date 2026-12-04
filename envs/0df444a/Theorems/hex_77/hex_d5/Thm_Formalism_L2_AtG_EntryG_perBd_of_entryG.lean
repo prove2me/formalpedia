@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d5.Thm_Formalism_L2_AtG_EntryG_perBd_of_entryG
 -- name    : Formalism.L2.AtG.EntryG.perBd_of_entryG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:51.335344+00:00
 -- url     : https://prove2.me/theorems/77d55423-892b-5570-8682-f5702dd26d00

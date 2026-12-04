@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d8.Thm_GlobalTheory_ConjValChar_finPartI_infIdele
 -- name    : GlobalTheory.ConjValChar.finPartI_infIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:09.457147+00:00
 -- url     : https://prove2.me/theorems/63d8733d-7fb9-5ba3-aae5-8113956184c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e1.Thm_P2M_GlobalTheory_ThetaZeroAlg_g__g__mem_Qbar_63af60997f46
 -- name    : P2M_GlobalTheory_ThetaZeroAlg_g__g__mem_Qbar_63af60997f46
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:34.432744+00:00
 -- url     : https://prove2.me/theorems/d1e13d8a-cd4e-5c51-8f8f-ab71edec6c16

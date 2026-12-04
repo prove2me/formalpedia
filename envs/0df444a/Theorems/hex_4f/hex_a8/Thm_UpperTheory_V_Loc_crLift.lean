@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a8.Thm_UpperTheory_V_Loc_crLift
 -- name    : UpperTheory.V.Loc.crLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:22:51.285341+00:00
 -- url     : https://prove2.me/theorems/4fa817e2-3c93-5149-807a-5006d2248371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d3.Thm_Formalism_FourierDecayAlt_P5_HerD_thmPActualCpt_of_stepExp0
 -- name    : Formalism.FourierDecayAlt.P5.HerD.thmPActualCpt_of_stepExp0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:20:08.077515+00:00
 -- url     : https://prove2.me/theorems/b6d379ef-978b-55c1-a9bf-58b630ad1f8b

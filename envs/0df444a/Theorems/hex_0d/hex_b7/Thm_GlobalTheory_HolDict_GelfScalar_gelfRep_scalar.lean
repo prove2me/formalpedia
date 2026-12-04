@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b7.Thm_GlobalTheory_HolDict_GelfScalar_gelfRep_scalar
 -- name    : GlobalTheory.HolDict.GelfScalar.gelfRep_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:43:19.111983+00:00
 -- url     : https://prove2.me/theorems/0db7c2cb-606c-5def-b74b-2ed1777169e3

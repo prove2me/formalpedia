@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_43.Thm_FixedMachinePrec_grouped_strict_child_bounds
 -- name    : FixedMachinePrec.grouped_strict_child_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-12-04T12:25:56.764481+00:00
 -- url     : https://prove2.me/theorems/744364cd-ace0-571c-85b1-9c52ee5d8a57

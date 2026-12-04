@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0a.Thm_GlobalTheory_FlagTan_IsDef_der_shift_frame
 -- name    : GlobalTheory.FlagTan.IsDef.der_shift_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:22.978157+00:00
 -- url     : https://prove2.me/theorems/e00afbf6-51a0-5da9-a37d-556ed2a6069a

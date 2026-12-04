@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e8.Thm_GlobalSinkhorn_eq_26
 -- name    : GlobalSinkhorn.eq_26
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T04:22:33.720201+00:00
 -- url     : https://prove2.me/theorems/d0e8722f-67aa-4334-80f1-ebf21ed3ad2e

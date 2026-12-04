@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a4.Thm_P2M_Formalism_FourierDecayAlt_P_CutBP_beta_zero_left__41a2d3eb7fea
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutBP_beta_zero_left__41a2d3eb7fea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:03.463005+00:00
 -- url     : https://prove2.me/theorems/55a4029d-53ad-597b-ba7f-3fb4b0299072

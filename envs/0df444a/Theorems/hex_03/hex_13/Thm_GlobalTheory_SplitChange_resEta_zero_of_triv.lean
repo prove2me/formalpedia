@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_13.Thm_GlobalTheory_SplitChange_resEta_zero_of_triv
 -- name    : GlobalTheory.SplitChange.resEta_zero_of_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:50.58471+00:00
 -- url     : https://prove2.me/theorems/0313718e-90b2-5dbb-b2c3-aaddddac608f

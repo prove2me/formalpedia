@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_91.Thm_GlobalTheory_TypeSum_measurable_derFam_comp
 -- name    : GlobalTheory.TypeSum.measurable_derFam_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:40.425633+00:00
 -- url     : https://prove2.me/theorems/5791c26a-7adb-5082-8e19-72e58d484f6b

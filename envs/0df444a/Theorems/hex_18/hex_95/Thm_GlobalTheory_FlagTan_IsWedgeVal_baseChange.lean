@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_95.Thm_GlobalTheory_FlagTan_IsWedgeVal_baseChange
 -- name    : GlobalTheory.FlagTan.IsWedgeVal.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:38.581275+00:00
 -- url     : https://prove2.me/theorems/1895d563-24fd-5a79-8eeb-a81f539de871

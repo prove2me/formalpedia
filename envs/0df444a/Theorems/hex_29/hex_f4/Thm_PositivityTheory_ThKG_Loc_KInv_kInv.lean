@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f4.Thm_PositivityTheory_ThKG_Loc_KInv_kInv
 -- name    : PositivityTheory.ThKG.Loc.KInv.kInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:59:19.913714+00:00
 -- url     : https://prove2.me/theorems/29f4a658-3bc2-5364-9254-8812f5d9a3e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f0.Thm_LefebvreVariations_rudin_squares_q3_q4_q5
 -- name    : LefebvreVariations.rudin_squares_q3_q4_q5
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:33:47.591879+00:00
 -- url     : https://prove2.me/theorems/88f05687-a07c-5971-87d0-c8bf2483e41d

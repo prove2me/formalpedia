@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a1.Thm_GlobalTheory_HolDict_smFn_and_killedFn_of_holFn
 -- name    : GlobalTheory.HolDict.smFn_and_killedFn_of_holFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:33.480472+00:00
 -- url     : https://prove2.me/theorems/c5a1a547-ad15-51ba-b764-4ca0259d4f40

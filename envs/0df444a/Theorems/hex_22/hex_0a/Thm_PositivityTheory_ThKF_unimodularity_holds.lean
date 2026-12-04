@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0a.Thm_PositivityTheory_ThKF_unimodularity_holds
 -- name    : PositivityTheory.ThKF.unimodularity_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:12:46.34183+00:00
 -- url     : https://prove2.me/theorems/220a2168-377e-5585-8c29-4084ee055e98

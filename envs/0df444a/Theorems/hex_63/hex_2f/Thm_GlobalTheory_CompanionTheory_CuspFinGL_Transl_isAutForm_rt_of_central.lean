@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2f.Thm_GlobalTheory_CompanionTheory_CuspFinGL_Transl_isAutForm_rt_of_central
 -- name    : GlobalTheory.CompanionTheory.CuspFinGL.Transl.isAutForm_rt_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:47.015811+00:00
 -- url     : https://prove2.me/theorems/632f8670-0b21-570e-8f01-2a8c0c6203ad

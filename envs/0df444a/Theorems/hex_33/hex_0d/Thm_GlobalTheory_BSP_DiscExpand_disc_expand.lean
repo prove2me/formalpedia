@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0d.Thm_GlobalTheory_BSP_DiscExpand_disc_expand
 -- name    : GlobalTheory.BSP.DiscExpand.disc_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:28.101475+00:00
 -- url     : https://prove2.me/theorems/330d222e-3c87-53c5-a9af-65ee98528529

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_70.Thm_GlobalTheory_Pass_cutBound_of_steps
 -- name    : GlobalTheory.Pass.cutBound_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:23:00.871109+00:00
 -- url     : https://prove2.me/theorems/34701d0d-a103-5536-891e-68ed08b2dd5f

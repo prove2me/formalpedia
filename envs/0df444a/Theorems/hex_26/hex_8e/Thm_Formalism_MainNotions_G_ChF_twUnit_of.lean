@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8e.Thm_Formalism_MainNotions_G_ChF_twUnit_of
 -- name    : Formalism.MainNotions.G.ChF.twUnit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:01:43.95991+00:00
 -- url     : https://prove2.me/theorems/268ee7f0-4ad9-5c71-a8a2-00c764fc4eb2

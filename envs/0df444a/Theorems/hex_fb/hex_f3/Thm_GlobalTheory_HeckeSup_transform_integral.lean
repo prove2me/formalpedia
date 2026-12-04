@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f3.Thm_GlobalTheory_HeckeSup_transform_integral
 -- name    : GlobalTheory.HeckeSup.transform_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:42:44.622854+00:00
 -- url     : https://prove2.me/theorems/fbf376f0-26c7-5b5f-a146-74a73aa87a4e

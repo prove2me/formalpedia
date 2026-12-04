@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c9.Thm_GlobalTheory_SplitFlag_flagChain_zero
 -- name    : GlobalTheory.SplitFlag.flagChain_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:53.438549+00:00
 -- url     : https://prove2.me/theorems/5dc91934-4837-5940-b1ce-89d41dab61a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_16.Thm_GlobalTheory_SkewLat_PairLatLattice_prod_span_eq_top
 -- name    : GlobalTheory.SkewLat.PairLatLattice.prod_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:26.334958+00:00
 -- url     : https://prove2.me/theorems/a116261f-164b-51ef-a8b2-7a9c68a736d3

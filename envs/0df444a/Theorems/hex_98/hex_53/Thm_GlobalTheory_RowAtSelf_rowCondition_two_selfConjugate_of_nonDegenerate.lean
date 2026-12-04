@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_53.Thm_GlobalTheory_RowAtSelf_rowCondition_two_selfConjugate_of_nonDegenerate
 -- name    : GlobalTheory.RowAtSelf.rowCondition_two_selfConjugate_of_nonDegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:43:51.518047+00:00
 -- url     : https://prove2.me/theorems/98536084-040d-5088-bd37-0cf1241e24e2

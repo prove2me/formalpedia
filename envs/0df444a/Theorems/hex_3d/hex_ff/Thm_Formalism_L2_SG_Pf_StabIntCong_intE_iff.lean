@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ff.Thm_Formalism_L2_SG_Pf_StabIntCong_intE_iff
 -- name    : Formalism.L2.SG.Pf.StabIntCong.intE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:02.663866+00:00
 -- url     : https://prove2.me/theorems/3dff9407-30ac-519b-803e-2638eefafbb3

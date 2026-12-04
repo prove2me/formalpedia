@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b5.Thm_GlobalTheory_GraphLocal_MaxGen_tensEquiv_tmul
 -- name    : GlobalTheory.GraphLocal.MaxGen.tensEquiv_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:24.180479+00:00
 -- url     : https://prove2.me/theorems/16b500b4-5b41-5af5-8321-10af164219b2

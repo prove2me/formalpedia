@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_49.Thm_GlobalTheory_Published_CycleHeights_height_pull
 -- name    : GlobalTheory.Published.CycleHeights.height_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:10.31373+00:00
 -- url     : https://prove2.me/theorems/9a49e3c8-db8d-5702-89aa-1fd8c4abaca2

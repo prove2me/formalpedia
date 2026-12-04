@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_83.Thm_ReductionComponent_GlobalTheory_CompanionTheory_RedComp_v_algebraMap_lt_one_iff
 -- name    : ReductionComponent.GlobalTheory.CompanionTheory.RedComp.v_algebraMap_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:20.778673+00:00
 -- url     : https://prove2.me/theorems/f683491c-91d9-5ff0-8610-11044f85dfa7

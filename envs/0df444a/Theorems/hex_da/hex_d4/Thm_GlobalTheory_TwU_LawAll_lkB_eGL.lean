@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d4.Thm_GlobalTheory_TwU_LawAll_lkB_eGL
 -- name    : GlobalTheory.TwU.LawAll.lkB_eGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:40.681652+00:00
 -- url     : https://prove2.me/theorems/dad4db25-abda-50de-bc34-253d423d736b

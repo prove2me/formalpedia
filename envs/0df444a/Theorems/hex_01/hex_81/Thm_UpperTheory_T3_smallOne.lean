@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_81.Thm_UpperTheory_T3_smallOne
 -- name    : UpperTheory.T3.smallOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:17:50.88156+00:00
 -- url     : https://prove2.me/theorems/0181414d-e406-5c69-afdb-ba063fc40b46

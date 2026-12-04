@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_35.Thm_Formalism_L2_SG_Pf_PCount_zzOrbT_of
 -- name    : Formalism.L2.SG.Pf.PCount.zzOrbT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:35:10.465758+00:00
 -- url     : https://prove2.me/theorems/c435985a-7091-596b-9641-94be7b4215cd

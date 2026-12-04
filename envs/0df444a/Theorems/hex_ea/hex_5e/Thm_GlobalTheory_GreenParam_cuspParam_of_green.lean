@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5e.Thm_GlobalTheory_GreenParam_cuspParam_of_green
 -- name    : GlobalTheory.GreenParam.cuspParam_of_green
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:43:00.026043+00:00
 -- url     : https://prove2.me/theorems/ea5e4510-6845-52b6-b376-5a8478105ce0

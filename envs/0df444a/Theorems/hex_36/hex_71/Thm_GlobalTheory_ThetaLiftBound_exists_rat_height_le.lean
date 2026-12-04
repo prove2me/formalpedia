@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_71.Thm_GlobalTheory_ThetaLiftBound_exists_rat_height_le
 -- name    : GlobalTheory.ThetaLiftBound.exists_rat_height_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:22.595583+00:00
 -- url     : https://prove2.me/theorems/36712fdb-2357-59c5-be6f-6110369e5c1f

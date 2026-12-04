@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a6.Thm_GlobalTheory_BotTripleUnr_unramAt_mu
 -- name    : GlobalTheory.BotTripleUnr.unramAt_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:25.592842+00:00
 -- url     : https://prove2.me/theorems/c3a67ff5-215c-50d3-a826-f1b905271a35

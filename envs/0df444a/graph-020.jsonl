@@ -24585,7 +24585,7 @@
 {"parent": "LocalOccupancyIS_Glauber_Supplement_BlockDynamics", "child": "LocalOccupancyIS_Glauber_Parameters", "via": ["statement"]}
 {"parent": "LocalOccupancyIS_Glauber_Supplement_Correspondence", "child": "LocalOccupancyIS_Glauber_Supplement_AppendixParameters", "via": ["statement"]}
 {"parent": "LocalOccupancyIS_Glauber_Supplement_MadParameters", "child": "LocalOccupancyIS_Glauber_Parameters", "via": ["statement"]}
-{"parent": "LocalPF.Block.lemma_4_1", "child": "LocalPF_Block_Setting", "via": ["statement"]}
+{"parent": "LocalPF.Block.lemma_4_1", "child": "LocalPF_Block_Setting", "via": ["solution", "statement"]}
 {"parent": "LocalPF.Block.lemma_4_19", "child": "LocalPF_Block_Setting", "via": ["statement"]}
 {"parent": "LocalPF.Block.lemma_4_2", "child": "LocalPF_Block_Setting", "via": ["statement"]}
 {"parent": "LocalPF.Block.lemma_4_20", "child": "LocalPF_Block_Setting", "via": ["statement"]}
@@ -27941,8 +27941,8 @@
 {"parent": "LowRankMisspec.RankOne.proposition_A_7", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.proposition_A_9", "child": "LowRankMisspec_RankOne_Rank", "via": ["solution", "statement"]}
-{"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
-{"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Rounding", "via": ["statement"]}
+{"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Laws", "via": ["solution", "statement"]}
+{"parent": "LowRankMisspec.RankOne.rounding_claim", "child": "LowRankMisspec_RankOne_Rounding", "via": ["solution", "statement"]}
 {"parent": "LowRankMisspec.RankOne.theorem_5_1", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.theorem_5_1", "child": "LowRankMisspec_RankOne_Machine", "via": ["statement"]}
 {"parent": "LowRankMisspec.RankOne.theorem_5_1", "child": "LowRankMisspec_RankOne_Rank", "via": ["statement"]}
@@ -27953,7 +27953,7 @@
 {"parent": "LowRankMisspec_RankOne_Machine", "child": "PrefixMixLearn_Proper_Machine", "via": ["statement"]}
 {"parent": "LowRankMisspec_RankOne_Rank", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
 {"parent": "LowRankMisspec_RankOne_Rounding", "child": "LowRankMisspec_RankOne_Laws", "via": ["statement"]}
-{"parent": "LowRankShifts.MatPoly.claim_3_1", "child": "LowRankShifts_MatPoly_Fourier", "via": ["statement"]}
+{"parent": "LowRankShifts.MatPoly.claim_3_1", "child": "LowRankShifts_MatPoly_Fourier", "via": ["solution", "statement"]}
 {"parent": "LowRankShifts.MatPoly.corollary_2_12", "child": "LowRankShifts_MatPoly_Inputs", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.corollary_2_12", "child": "LowRankShifts_MatPoly_Machine", "via": ["statement"]}
 {"parent": "LowRankShifts.MatPoly.corollary_2_12", "child": "LowRankShifts_MatPoly_MatPoly", "via": ["statement"]}

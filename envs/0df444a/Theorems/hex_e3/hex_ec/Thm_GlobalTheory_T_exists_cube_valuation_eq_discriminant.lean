@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ec.Thm_GlobalTheory_T_exists_cube_valuation_eq_discriminant
 -- name    : GlobalTheory.T.exists_cube_valuation_eq_discriminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:44:36.299511+00:00
 -- url     : https://prove2.me/theorems/e3ecb0e5-d539-4478-ac76-e01e5c5ed59a

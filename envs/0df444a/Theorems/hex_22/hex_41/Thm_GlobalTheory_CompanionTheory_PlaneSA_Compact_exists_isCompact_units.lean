@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_41.Thm_GlobalTheory_CompanionTheory_PlaneSA_Compact_exists_isCompact_units
 -- name    : GlobalTheory.CompanionTheory.PlaneSA.Compact.exists_isCompact_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:05:25.362758+00:00
 -- url     : https://prove2.me/theorems/2241e837-b22d-59e3-8bea-2a6c05f3558e

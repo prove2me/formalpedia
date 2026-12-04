@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_05.Thm_CompanionTheory_Lime_T3_uMat_embG
 -- name    : CompanionTheory.Lime.T3.uMat_embG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:38.952663+00:00
 -- url     : https://prove2.me/theorems/09051b66-0410-5f59-8453-9633453ebf01

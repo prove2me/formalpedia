@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_90.Thm_GlobalTheory_FunObj_CosetTT_cosetV_mem_TT
 -- name    : GlobalTheory.FunObj.CosetTT.cosetV_mem_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:57.957034+00:00
 -- url     : https://prove2.me/theorems/39907dbb-5bde-56be-b4d7-cb26262f072f

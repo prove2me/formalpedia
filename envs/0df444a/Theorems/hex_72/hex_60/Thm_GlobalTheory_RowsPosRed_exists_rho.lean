@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_60.Thm_GlobalTheory_RowsPosRed_exists_rho
 -- name    : GlobalTheory.RowsPosRed.exists_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:45.064725+00:00
 -- url     : https://prove2.me/theorems/7260036c-0520-58a1-ab84-08180b73fa65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5c.Thm_PositivityTheory_ThKCT_Unf_parEx
 -- name    : PositivityTheory.ThKCT.Unf.parEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:49:52.913667+00:00
 -- url     : https://prove2.me/theorems/d15c40a1-4393-51cd-8e8f-737a3e4b9f65

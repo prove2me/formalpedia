@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_41.Thm_GlobalTheory_SkewLat_DualPair_one_mem_AA_mul
 -- name    : GlobalTheory.SkewLat.DualPair.one_mem_AA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:27.094473+00:00
 -- url     : https://prove2.me/theorems/3341b7c9-aa6e-57b2-b197-9f734f0c8071

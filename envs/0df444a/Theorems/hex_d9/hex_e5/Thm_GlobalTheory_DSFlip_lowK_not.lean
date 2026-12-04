@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e5.Thm_GlobalTheory_DSFlip_lowK_not
 -- name    : GlobalTheory.DSFlip.lowK_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:57:12.88949+00:00
 -- url     : https://prove2.me/theorems/d9e56c43-2786-549a-8e10-a327f0576007

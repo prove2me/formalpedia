@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cb.Thm_GlobalTheory_AdTh_CoverVal_marked_congr
 -- name    : GlobalTheory.AdTh.CoverVal.marked_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:18.198553+00:00
 -- url     : https://prove2.me/theorems/20cb5ef3-8fdc-551d-b65c-70454b262806

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b4.Thm_GlobalTheory_RowClaim_Test_guard
 -- name    : GlobalTheory.RowClaim.Test.guard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:41.421108+00:00
 -- url     : https://prove2.me/theorems/5db47ef8-a051-5d35-b325-950bdb4964f3

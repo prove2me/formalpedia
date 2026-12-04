@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f3.Thm_GlobalTheory_T_acrisValuation_sub_eq_int_mul_radius
 -- name    : GlobalTheory.T.acrisValuation_sub_eq_int_mul_radius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:54.570987+00:00
 -- url     : https://prove2.me/theorems/53f377c4-db04-5b57-8786-bcf7e7c519d7

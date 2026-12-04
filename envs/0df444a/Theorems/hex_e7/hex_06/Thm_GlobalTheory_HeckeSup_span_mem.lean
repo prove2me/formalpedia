@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_06.Thm_GlobalTheory_HeckeSup_span_mem
 -- name    : GlobalTheory.HeckeSup.span_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:42:38.605563+00:00
 -- url     : https://prove2.me/theorems/e706ec16-221d-544d-9a0d-2dd10670dd50

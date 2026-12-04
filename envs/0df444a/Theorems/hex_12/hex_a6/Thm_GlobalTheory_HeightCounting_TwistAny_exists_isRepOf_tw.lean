@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a6.Thm_GlobalTheory_HeightCounting_TwistAny_exists_isRepOf_tw
 -- name    : GlobalTheory.HeightCounting.TwistAny.exists_isRepOf_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:27.093527+00:00
 -- url     : https://prove2.me/theorems/12a63abf-c508-5e18-a236-0f2fb06ea899

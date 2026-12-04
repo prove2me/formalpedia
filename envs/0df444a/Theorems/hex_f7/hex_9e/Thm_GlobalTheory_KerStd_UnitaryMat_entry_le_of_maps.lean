@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9e.Thm_GlobalTheory_KerStd_UnitaryMat_entry_le_of_maps
 -- name    : GlobalTheory.KerStd.UnitaryMat.entry_le_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:30.726857+00:00
 -- url     : https://prove2.me/theorems/f79e9ef5-15bc-5348-b948-289b29b9430f

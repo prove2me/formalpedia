@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_59.Thm_GlobalTheory_Mem_R3_GamDvd_card_stab_dvd
 -- name    : GlobalTheory.Mem.R3.GamDvd.card_stab_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:34:20.806209+00:00
 -- url     : https://prove2.me/theorems/71595c3f-8cc6-55aa-b69d-fe4fe3c4b945

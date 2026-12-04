@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_18.Thm_GlobalTheory_GoodProjProd_goodProjector_coeff_eq_prod_at_two_typePrimes
 -- name    : GlobalTheory.GoodProjProd.goodProjector_coeff_eq_prod_at_two_typePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:43:29.175677+00:00
 -- url     : https://prove2.me/theorems/f7187ddd-c396-5444-a1c4-e1d2e8f088ee

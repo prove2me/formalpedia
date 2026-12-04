@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4f.Thm_Formalism_L2_SG_JoinSI_fnorm_cjv
 -- name    : Formalism.L2.SG.JoinSI.fnorm_cjv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:04:09.387282+00:00
 -- url     : https://prove2.me/theorems/6c4f1327-41de-52a4-b5af-a29b80c3639e

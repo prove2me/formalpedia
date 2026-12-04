@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_26.Thm_GlobalTheory_ConjValChar_conjChar_trivOnF
 -- name    : GlobalTheory.ConjValChar.conjChar_trivOnF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:02.488914+00:00
 -- url     : https://prove2.me/theorems/8f2696ea-a95a-5e7b-bf3b-201310f8b7c9

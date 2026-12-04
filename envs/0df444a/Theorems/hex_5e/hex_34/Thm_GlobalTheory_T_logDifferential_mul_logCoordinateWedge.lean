@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_34.Thm_GlobalTheory_T_logDifferential_mul_logCoordinateWedge
 -- name    : GlobalTheory.T.logDifferential_mul_logCoordinateWedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:51.900299+00:00
 -- url     : https://prove2.me/theorems/5e34ece7-ce93-545e-a45f-fc3c3aee7538

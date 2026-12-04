@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fd.Thm_GlobalTheory_T_totallyIsotropic_dim_bounds_oddRank
 -- name    : GlobalTheory.T.totallyIsotropic_dim_bounds_oddRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:04.530502+00:00
 -- url     : https://prove2.me/theorems/b3fd7778-6a2f-5684-a5a2-1770a75a5d6d

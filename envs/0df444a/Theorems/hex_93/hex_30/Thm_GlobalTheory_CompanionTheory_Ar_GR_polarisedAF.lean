@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_30.Thm_GlobalTheory_CompanionTheory_Ar_GR_polarisedAF
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.polarisedAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:30:42.823392+00:00
 -- url     : https://prove2.me/theorems/9330fa85-5f73-554d-af8b-d0a7012f6ed4

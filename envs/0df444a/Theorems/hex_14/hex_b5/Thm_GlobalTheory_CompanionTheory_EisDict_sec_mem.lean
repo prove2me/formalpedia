@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b5.Thm_GlobalTheory_CompanionTheory_EisDict_sec_mem
 -- name    : GlobalTheory.CompanionTheory.EisDict.sec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:28.494291+00:00
 -- url     : https://prove2.me/theorems/14b5f825-ac1b-5682-94ac-29d5139776b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f5.Thm_YangMills_strong_coupling_thermodynamic_limit
 -- name    : YangMills.strong_coupling_thermodynamic_limit
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-09-13T13:01:26.364231+00:00
 -- url     : https://prove2.me/theorems/19f55fb1-0a0e-4528-ad6f-e5fcdef57c71

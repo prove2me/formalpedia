@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5f.Thm_GlobalTheory_WachRank_exists_psi
 -- name    : GlobalTheory.WachRank.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:09.522076+00:00
 -- url     : https://prove2.me/theorems/705f9900-31c5-58bd-851b-9c87904ec129

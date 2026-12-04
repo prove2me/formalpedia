@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_05.Thm_CrystallineSemistableComparison_formalIn
 -- name    : CrystallineSemistableComparison.formalIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T02:33:53.592535+00:00
 -- url     : https://prove2.me/theorems/0705599a-8163-5e29-b1db-f2ab68692642

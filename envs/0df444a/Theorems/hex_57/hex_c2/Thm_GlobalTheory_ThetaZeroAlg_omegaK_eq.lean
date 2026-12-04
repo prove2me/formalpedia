@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c2.Thm_GlobalTheory_ThetaZeroAlg_omegaK_eq
 -- name    : GlobalTheory.ThetaZeroAlg.omegaK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:16.119584+00:00
 -- url     : https://prove2.me/theorems/57c2fee1-fc32-502e-a8d2-df98d72e34be

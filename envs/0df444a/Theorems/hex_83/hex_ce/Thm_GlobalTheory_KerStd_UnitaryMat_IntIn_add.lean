@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ce.Thm_GlobalTheory_KerStd_UnitaryMat_IntIn_add
 -- name    : GlobalTheory.KerStd.UnitaryMat.IntIn.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:31.461831+00:00
 -- url     : https://prove2.me/theorems/83cea3a2-3cc7-5766-a21a-0b6e04e00646

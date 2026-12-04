@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c8.Thm_GlobalTheory_RouteCoords_submatrix_mul_blk_inr
 -- name    : GlobalTheory.RouteCoords.submatrix_mul_blk_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:16:58.148952+00:00
 -- url     : https://prove2.me/theorems/66c88918-a56c-5a97-8e44-dd04ca751383

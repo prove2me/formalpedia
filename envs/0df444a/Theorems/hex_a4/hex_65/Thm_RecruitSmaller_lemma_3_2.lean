@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_65.Thm_RecruitSmaller_lemma_3_2
 -- name    : RecruitSmaller.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:14:40.959275+00:00
 -- url     : https://prove2.me/theorems/a465de8c-f176-4d59-a157-549125aa44a1

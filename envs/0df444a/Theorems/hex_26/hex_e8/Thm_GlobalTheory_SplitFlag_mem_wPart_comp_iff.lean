@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e8.Thm_GlobalTheory_SplitFlag_mem_wPart_comp_iff
 -- name    : GlobalTheory.SplitFlag.mem_wPart_comp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:54.836199+00:00
 -- url     : https://prove2.me/theorems/26e8d729-778f-599c-8611-07689d561e97

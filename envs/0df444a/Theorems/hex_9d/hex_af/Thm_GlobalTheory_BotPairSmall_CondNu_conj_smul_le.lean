@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_af.Thm_GlobalTheory_BotPairSmall_CondNu_conj_smul_le
 -- name    : GlobalTheory.BotPairSmall.CondNu.conj_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:09.613581+00:00
 -- url     : https://prove2.me/theorems/9dafa2a1-01bf-5b28-9fe7-346d2ddd65b9

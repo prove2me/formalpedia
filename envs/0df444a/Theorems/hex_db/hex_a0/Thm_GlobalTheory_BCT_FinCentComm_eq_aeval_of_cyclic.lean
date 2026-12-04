@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a0.Thm_GlobalTheory_BCT_FinCentComm_eq_aeval_of_cyclic
 -- name    : GlobalTheory.BCT.FinCentComm.eq_aeval_of_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:42:17.544692+00:00
 -- url     : https://prove2.me/theorems/dba04b4c-b5e8-5c8c-96f3-5ae7155eb935

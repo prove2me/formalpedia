@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1c.Thm_GlobalTheory_StarAAbar_coe_smul
 -- name    : GlobalTheory.StarAAbar.coe_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:03.760763+00:00
 -- url     : https://prove2.me/theorems/6e1ce003-cdd4-58d9-98ba-a62e4992e7ca

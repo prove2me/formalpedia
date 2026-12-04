@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_43.Thm_GlobalTheory_BotPairSmall_CondNu_sgA_mem_hatId
 -- name    : GlobalTheory.BotPairSmall.CondNu.sgA_mem_hatId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:38.371022+00:00
 -- url     : https://prove2.me/theorems/054332c4-8847-5001-94b5-17bc418beb2b

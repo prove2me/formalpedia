@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a5.Thm_GlobalTheory_LevelsProd_mem_unip_memK
 -- name    : GlobalTheory.LevelsProd.mem_unip_memK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:43.321815+00:00
 -- url     : https://prove2.me/theorems/51a51e1c-ba62-59c1-8e14-3976c856e292

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6c.Thm_GlobalTheory_CptBesselPairing_integrable_bigCell_of_cpt
 -- name    : GlobalTheory.CptBesselPairing.integrable_bigCell_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:06:56.44358+00:00
 -- url     : https://prove2.me/theorems/f46cdced-4e03-5074-b4a1-83068f261ea6

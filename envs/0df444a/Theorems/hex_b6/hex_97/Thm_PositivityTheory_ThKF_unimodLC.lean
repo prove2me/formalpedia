@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_97.Thm_PositivityTheory_ThKF_unimodLC
 -- name    : PositivityTheory.ThKF.unimodLC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:20.737149+00:00
 -- url     : https://prove2.me/theorems/b697e636-00e4-5251-9485-706e1d219abd

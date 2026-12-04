@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.L2.Th1.Top.frameExistsH
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-04T15:41:12.588487+00:00
+-- url     : https://prove2.me/submissions/78578dbc-5b7c-483c-b834-715533ef2c9e
+
+import Definitions.hex_dd.hex_44.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_OneLetterGaussSharpTranslateHolds
+import Definitions.hex_21.hex_1a.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_StatementK
+import Definitions.hex_8b.hex_a9.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_StatementL
+import Mathlib
+import Definitions.hex_0d.hex_c8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_DyadicStableLattices_HalfMain
+import Definitions.hex_57.hex_fc.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_DyadicStableLattices_TwoIsogenyDiscriminantRatioCubic
+import Definitions.hex_db.hex_2c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_DyadicStableLattices_ChainPC
+import Definitions.hex_0d.hex_39.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_DyadicStableLattices_ExistsNormEqTwoPow
+import Definitions.hex_1e.hex_b5.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_QuadraticSemicharacterIdentityReformulated
+import Definitions.hex_bf.hex_33.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_OrthogonalGaussModels_HermitianBlockFrames_HermFrameHolds
+import Definitions.hex_0b.hex_f8.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_QuadraticSemicharacterIdentityReformulated2
+import Definitions.hex_ff.hex_58.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete
+import Definitions.hex_6f.hex_63.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_FinalFree
+import Theorems.hex_0b.hex_14.Thm_Formalism_L2_Th1_H_kappaExists
+import Theorems.hex_6d.hex_5e.Thm_Formalism_L2_Th1_H_localStandard
+import Theorems.hex_df.hex_03.Thm_Formalism_L2_Th1_Top_FrP_hermFrame_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.Top
+open Formalism.L2.Th1.H (localStandard kappaExists)
+namespace Formalism.L2.Th1.Top
+theorem _root_.solution : FrameExistsH := FrP.hermFrame_holds
+end Formalism.L2.Th1.Top

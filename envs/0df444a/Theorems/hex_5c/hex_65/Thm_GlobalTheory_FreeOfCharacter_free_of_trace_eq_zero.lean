@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_GlobalTheory_FreeOfCharacter_free_of_trace_eq_zero
 -- name    : GlobalTheory.FreeOfCharacter.free_of_trace_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:42:39.36402+00:00
 -- url     : https://prove2.me/theorems/5c659619-4628-57ef-8922-8c5583f5d52f

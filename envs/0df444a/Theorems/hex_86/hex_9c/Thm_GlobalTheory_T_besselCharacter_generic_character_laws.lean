@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9c.Thm_GlobalTheory_T_besselCharacter_generic_character_laws
 -- name    : GlobalTheory.T.besselCharacter_generic_character_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:10:21.903948+00:00
 -- url     : https://prove2.me/theorems/869ce2b8-e281-5575-84f9-b39569af012b

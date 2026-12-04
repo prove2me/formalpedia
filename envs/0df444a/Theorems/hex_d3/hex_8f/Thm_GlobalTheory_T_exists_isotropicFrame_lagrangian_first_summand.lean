@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8f.Thm_GlobalTheory_T_exists_isotropicFrame_lagrangian_first_summand
 -- name    : GlobalTheory.T.exists_isotropicFrame_lagrangian_first_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:29.394553+00:00
 -- url     : https://prove2.me/theorems/d38fbc69-f2a0-54a7-82e2-7525ac8cc0fe

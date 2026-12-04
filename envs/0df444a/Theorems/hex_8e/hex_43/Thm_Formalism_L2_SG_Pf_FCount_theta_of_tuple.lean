@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_43.Thm_Formalism_L2_SG_Pf_FCount_theta_of_tuple
 -- name    : Formalism.L2.SG.Pf.FCount.theta_of_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:23.826263+00:00
 -- url     : https://prove2.me/theorems/8e4380d6-fa83-5517-ba3a-1a8ba2d28baf

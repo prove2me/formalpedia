@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_23.Thm_GlobalTheory_RedHalfDrop_frMapO_smul_eq
 -- name    : GlobalTheory.RedHalfDrop.frMapO_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:09.563149+00:00
 -- url     : https://prove2.me/theorems/e92374eb-3e1c-5a42-b9f9-ba07583b5248

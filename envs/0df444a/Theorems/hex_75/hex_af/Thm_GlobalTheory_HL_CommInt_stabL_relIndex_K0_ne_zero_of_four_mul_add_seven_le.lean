@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_af.Thm_GlobalTheory_HL_CommInt_stabL_relIndex_K0_ne_zero_of_four_mul_add_seven_le
 -- name    : GlobalTheory.HL.CommInt.stabL_relIndex_K0_ne_zero_of_four_mul_add_seven_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:53:41.834894+00:00
 -- url     : https://prove2.me/theorems/75afecba-9bf8-5618-89a1-c9d4a74f26f8

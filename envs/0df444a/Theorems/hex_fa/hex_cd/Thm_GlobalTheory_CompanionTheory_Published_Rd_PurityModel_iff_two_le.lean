@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cd.Thm_GlobalTheory_CompanionTheory_Published_Rd_PurityModel_iff_two_le
 -- name    : GlobalTheory.CompanionTheory.Published.Rd.PurityModel.iff_two_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:54.677691+00:00
 -- url     : https://prove2.me/theorems/facd1904-5762-5547-9177-3084e7ef953e

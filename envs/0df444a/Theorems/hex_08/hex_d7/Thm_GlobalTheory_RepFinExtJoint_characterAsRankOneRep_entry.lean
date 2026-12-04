@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d7.Thm_GlobalTheory_RepFinExtJoint_characterAsRankOneRep_entry
 -- name    : GlobalTheory.RepFinExtJoint.characterAsRankOneRep_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:17.152287+00:00
 -- url     : https://prove2.me/theorems/08d717c9-1352-5173-a390-eca266f3da9c

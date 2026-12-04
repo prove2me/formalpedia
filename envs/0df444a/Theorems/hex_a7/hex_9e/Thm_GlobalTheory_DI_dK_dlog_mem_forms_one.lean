@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9e.Thm_GlobalTheory_DI_dK_dlog_mem_forms_one
 -- name    : GlobalTheory.DI.dK_dlog_mem_forms_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:42:31.557569+00:00
 -- url     : https://prove2.me/theorems/a79e432f-97a4-565f-bd91-f8ec47430199

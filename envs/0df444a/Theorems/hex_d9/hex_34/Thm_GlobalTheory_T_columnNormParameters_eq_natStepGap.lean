@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_34.Thm_GlobalTheory_T_columnNormParameters_eq_natStepGap
 -- name    : GlobalTheory.T.columnNormParameters_eq_natStepGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:16:33.982364+00:00
 -- url     : https://prove2.me/theorems/d934ca7e-5c69-58c1-89e9-44d8b5258dc4

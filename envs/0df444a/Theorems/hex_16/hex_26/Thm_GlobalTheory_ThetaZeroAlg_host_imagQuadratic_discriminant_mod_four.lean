@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_26.Thm_GlobalTheory_ThetaZeroAlg_host_imagQuadratic_discriminant_mod_four
 -- name    : GlobalTheory.ThetaZeroAlg.host_imagQuadratic_discriminant_mod_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:04.444512+00:00
 -- url     : https://prove2.me/theorems/1626fff5-1e7b-5223-8115-4bfd17e0aa38

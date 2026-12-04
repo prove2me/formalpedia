@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_UnrWitt_norm_l_Om
 -- name    : GlobalTheory.UnrWitt.norm_l_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:15:49.552738+00:00
 -- url     : https://prove2.me/theorems/98f7440b-59b7-5635-8dbd-cd59b4581600

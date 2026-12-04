@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ff.Thm_GlobalTheory_CptBesselPairing_planeWave_top
 -- name    : GlobalTheory.CptBesselPairing.planeWave_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:33.278753+00:00
 -- url     : https://prove2.me/theorems/3affebb0-d5a4-58cd-9c04-2348a9e426d4

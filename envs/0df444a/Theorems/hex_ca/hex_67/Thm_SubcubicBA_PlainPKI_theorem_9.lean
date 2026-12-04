@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_67.Thm_SubcubicBA_PlainPKI_theorem_9
 -- name    : SubcubicBA.PlainPKI.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:42:52.753631+00:00
 -- url     : https://prove2.me/theorems/ca67fd06-92b5-4ca1-a8e4-d2d85cdb1848

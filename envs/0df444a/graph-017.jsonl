@@ -12304,7 +12304,7 @@
 {"parent": "HaagerupReduction.Dyadic.theorem_2_1", "child": "HaagerupReduction_Dyadic_Model", "via": ["statement"]}
 {"parent": "HaagerupReduction_Dyadic_Model", "child": "BoundedRecovery", "via": ["statement"]}
 {"parent": "HaahQSP.Decomp.eq_6_det_leading", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
-{"parent": "HaahQSP.Decomp.eq_7_leading_orth", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
+{"parent": "HaahQSP.Decomp.eq_7_leading_orth", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.eq_8_reduce_degree", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
 {"parent": "HaahQSP.Decomp.induction_step_unique", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
 {"parent": "HaahQSP.Decomp.leading_ne_zero_iff", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}

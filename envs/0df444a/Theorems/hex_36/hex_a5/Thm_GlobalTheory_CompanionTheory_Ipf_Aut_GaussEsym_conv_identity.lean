@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a5.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_GaussEsym_conv_identity
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.GaussEsym.conv_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:56:40.801662+00:00
 -- url     : https://prove2.me/theorems/36a5135f-3b6c-5153-b28a-2aa5f16de9a3

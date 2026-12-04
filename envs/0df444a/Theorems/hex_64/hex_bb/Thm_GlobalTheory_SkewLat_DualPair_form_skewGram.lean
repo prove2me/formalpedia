@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bb.Thm_GlobalTheory_SkewLat_DualPair_form_skewGram
 -- name    : GlobalTheory.SkewLat.DualPair.form_skewGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:47.389207+00:00
 -- url     : https://prove2.me/theorems/64bbe91f-0e64-5946-9103-e95584a79935

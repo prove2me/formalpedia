@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6e.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_coe_mulVec
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.coe_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:58.944433+00:00
 -- url     : https://prove2.me/theorems/e56e947d-9c2d-5230-a962-98bc151c16e0

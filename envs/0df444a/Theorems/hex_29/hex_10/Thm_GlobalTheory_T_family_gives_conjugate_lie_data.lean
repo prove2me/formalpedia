@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_10.Thm_GlobalTheory_T_family_gives_conjugate_lie_data
 -- name    : GlobalTheory.T.family_gives_conjugate_lie_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:27:49.24378+00:00
 -- url     : https://prove2.me/theorems/2910f2cc-1868-5453-99f5-15351d600412

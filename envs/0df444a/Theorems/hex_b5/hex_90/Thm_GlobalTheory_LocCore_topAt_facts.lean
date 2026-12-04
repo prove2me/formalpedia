@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_90.Thm_GlobalTheory_LocCore_topAt_facts
 -- name    : GlobalTheory.LocCore.topAt_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:44:19.65548+00:00
 -- url     : https://prove2.me/theorems/b59035cc-3385-5a75-a452-82949f963ac0

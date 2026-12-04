@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_30.Thm_GlobalTheory_MeanPeriodGenerator_ellT_eq_span
 -- name    : GlobalTheory.MeanPeriodGenerator.ellT_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:10.483838+00:00
 -- url     : https://prove2.me/theorems/de306b47-9ba4-5d78-bcba-7492f7d3370f

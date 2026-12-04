@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a0.Thm_GlobalTheory_ThetaJetMean_theta_jet_le_l2_norm
 -- name    : GlobalTheory.ThetaJetMean.theta_jet_le_l2_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:58:06.936411+00:00
 -- url     : https://prove2.me/theorems/a0a0a85d-2a67-503e-8be9-153868c8c4a2

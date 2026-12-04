@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c7.Thm_GlobalTheory_LogDR_dlog_mul_logWedge
 -- name    : GlobalTheory.LogDR.dlog_mul_logWedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:43:11.204883+00:00
 -- url     : https://prove2.me/theorems/3fc7b0b0-034c-593e-828a-85385bb338a3

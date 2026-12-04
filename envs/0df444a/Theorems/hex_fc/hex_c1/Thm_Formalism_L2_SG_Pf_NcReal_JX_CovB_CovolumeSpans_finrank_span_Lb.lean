@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c1.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_finrank_span_Lb
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.CovolumeSpans.finrank_span_Lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:13:31.688828+00:00
 -- url     : https://prove2.me/theorems/fcc1fef9-f6b2-5581-a39f-370cce52a209

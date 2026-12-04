@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7b.Thm_GlobalTheory_CompanionTheory_ExSubLeaf_exSub
 -- name    : GlobalTheory.CompanionTheory.ExSubLeaf.exSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:11:08.870775+00:00
 -- url     : https://prove2.me/theorems/a27bddcf-03c9-52ff-895a-d1263afda0e9

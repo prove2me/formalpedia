@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ba.Thm_NoStretch1PRS_lemma_3_6
 -- name    : NoStretch1PRS.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T04:05:29.500821+00:00
 -- url     : https://prove2.me/theorems/80ba57ae-ff04-4073-b145-a7e09b1db1aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_19.Thm_GlobalTheory_InertSign_ker_transport
 -- name    : GlobalTheory.InertSign.ker_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:10.882229+00:00
 -- url     : https://prove2.me/theorems/a5199c17-104c-5686-9e7d-b1724fe5163f

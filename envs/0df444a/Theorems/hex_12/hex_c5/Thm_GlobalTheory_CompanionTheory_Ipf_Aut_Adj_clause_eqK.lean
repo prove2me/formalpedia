@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c5.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_clause_eqK
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.clause_eqK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:48:49.859936+00:00
 -- url     : https://prove2.me/theorems/12c51d6f-faed-5dd2-864d-da166b82aae6

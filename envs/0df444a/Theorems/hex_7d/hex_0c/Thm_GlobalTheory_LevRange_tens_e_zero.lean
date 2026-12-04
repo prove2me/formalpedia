@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0c.Thm_GlobalTheory_LevRange_tens_e_zero
 -- name    : GlobalTheory.LevRange.tens_e_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:17.690525+00:00
 -- url     : https://prove2.me/theorems/7d0c82c5-7523-5cea-96c1-434ec11830e7

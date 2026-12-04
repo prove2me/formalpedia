@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_83.Thm_GlobalTheory_CompRatModel_fixesCurve_zero_iff
 -- name    : GlobalTheory.CompRatModel.fixesCurve_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:44.442484+00:00
 -- url     : https://prove2.me/theorems/3583ea38-2fa1-574d-9ff6-77ee1662b288

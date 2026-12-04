@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b2.Thm_GlobalTheory_SkewLat_DualPair_AAbar_ne
 -- name    : GlobalTheory.SkewLat.DualPair.AAbar_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:23.037249+00:00
 -- url     : https://prove2.me/theorems/b6b2cb98-e621-5f63-a7e1-f902b1f75c12

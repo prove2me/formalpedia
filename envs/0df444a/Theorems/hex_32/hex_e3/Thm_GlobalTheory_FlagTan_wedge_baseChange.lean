@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e3.Thm_GlobalTheory_FlagTan_wedge_baseChange
 -- name    : GlobalTheory.FlagTan.wedge_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:05:37.006126+00:00
 -- url     : https://prove2.me/theorems/32e329a3-87ce-5ce7-b3b2-414fbe6d5fe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ea.Thm_GlobalTheory_SplitChange_chrTh_tup
 -- name    : GlobalTheory.SplitChange.chrTh_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:37.566491+00:00
 -- url     : https://prove2.me/theorems/66ea1403-d943-5ce6-8299-50eca4a48c45

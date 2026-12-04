@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e2.Thm_GlobalTheory_RowsNonzero_exists_rational
 -- name    : GlobalTheory.RowsNonzero.exists_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:41:42.061824+00:00
 -- url     : https://prove2.me/theorems/f4e2431f-8136-5f96-b6fa-5982edc2a14a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d5.Thm_GlobalTheory_LatCech_toFam_injective
 -- name    : GlobalTheory.LatCech.toFam_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:51.208946+00:00
 -- url     : https://prove2.me/theorems/cad59b76-d375-5f7a-9742-458056fe3994

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_untw
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.untw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:58.988181+00:00
 -- url     : https://prove2.me/theorems/e66f4ca9-a6c2-5074-a0c9-159ad541c101

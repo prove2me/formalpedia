@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_64.Thm_GlobalTheory_LevNorm_loc_inert
 -- name    : GlobalTheory.LevNorm.loc_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:36:22.822239+00:00
 -- url     : https://prove2.me/theorems/846459f2-d419-5465-8dda-ff6147b6ec76

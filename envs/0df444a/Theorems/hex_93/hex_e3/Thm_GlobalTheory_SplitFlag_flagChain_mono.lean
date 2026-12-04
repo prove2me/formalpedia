@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e3.Thm_GlobalTheory_SplitFlag_flagChain_mono
 -- name    : GlobalTheory.SplitFlag.flagChain_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:37.388555+00:00
 -- url     : https://prove2.me/theorems/93e3186e-2158-598d-b87c-0412a75802d2

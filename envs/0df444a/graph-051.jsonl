@@ -865,7 +865,7 @@
 {"parent": "UnderstandingML_SGD", "child": "UnderstandingML_Convex", "via": ["statement"]}
 {"parent": "UnderstandingML_SVM", "child": "UnderstandingML_Convex", "via": ["statement"]}
 {"parent": "UnderstandingML_VC", "child": "UnderstandingML_Framework", "via": ["statement"]}
-{"parent": "UnequalHuffman.NPC.feasibility_criterion", "child": "UnequalHuffman_NPC_Trees", "via": ["statement"]}
+{"parent": "UnequalHuffman.NPC.feasibility_criterion", "child": "UnequalHuffman_NPC_Trees", "via": ["solution", "statement"]}
 {"parent": "UnequalHuffman.NPC.lemma_3_2", "child": "UnequalHuffman_NPC_GraphCode", "via": ["statement"]}
 {"parent": "UnequalHuffman.NPC.lemma_3_2", "child": "UnequalHuffman_NPC_LeafProfile", "via": ["statement"]}
 {"parent": "UnequalHuffman.NPC.lemma_3_2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
@@ -1079,10 +1079,10 @@
 {"parent": "UnifiedFBSDE.Rational.eq_5_8", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
 {"parent": "UnifiedFBSDE.Rational.lemma_5_1", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
 {"parent": "UnifiedFBSDE.Rational.necessity_i_alpha_pos", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
-{"parent": "UnifiedFBSDE.Rational.necessity_i_bound", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
-{"parent": "UnifiedFBSDE.Rational.necessity_iii_alpha0_neg", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
+{"parent": "UnifiedFBSDE.Rational.necessity_i_bound", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
+{"parent": "UnifiedFBSDE.Rational.necessity_iii_alpha0_neg", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
 {"parent": "UnifiedFBSDE.Rational.necessity_iii_alpha0_zero", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
-{"parent": "UnifiedFBSDE.Rational.necessity_iii_bound", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
+{"parent": "UnifiedFBSDE.Rational.necessity_iii_bound", "child": "UnifiedFBSDE_Rational_Setting", "via": ["solution", "statement"]}
 {"parent": "UnifiedFBSDE.Rational.necessity_iii_explicit", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
 {"parent": "UnifiedFBSDE.Rational.sufficiency_i_alpha3", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}
 {"parent": "UnifiedFBSDE.Rational.sufficiency_i_zero", "child": "UnifiedFBSDE_Rational_Setting", "via": ["statement"]}

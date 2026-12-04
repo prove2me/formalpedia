@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ce.Thm_GlobalTheory_LatVac_at_liftV
 -- name    : GlobalTheory.LatVac.at_liftV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:27:12.756559+00:00
 -- url     : https://prove2.me/theorems/fbce05e5-797a-5002-ab62-68b6421ba13d

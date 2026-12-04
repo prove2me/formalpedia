@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fe.Thm_GlobalTheory_SkewLat_pairLat_trace_selfDual
 -- name    : GlobalTheory.SkewLat.pairLat_trace_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:51.279395+00:00
 -- url     : https://prove2.me/theorems/b5febe14-3913-5847-93cb-e8cca38ddf84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0e.Thm_GlobalTheory_CuspSpectrum_isDiscreteSum_of_repOp
 -- name    : GlobalTheory.CuspSpectrum.isDiscreteSum_of_repOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:35:39.499648+00:00
 -- url     : https://prove2.me/theorems/650e01af-3097-5e55-b975-0711c9330b22

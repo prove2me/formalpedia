@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_06.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_TrD_free_sub
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.TrD.free_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:35.101811+00:00
 -- url     : https://prove2.me/theorems/6306a53b-7dfc-5422-9cd4-b3b8f5d1ab87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b4.Thm_Formalism_L2_KerInert_ie_La_pull
 -- name    : Formalism.L2.KerInert.ie_La_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:15:59.491525+00:00
 -- url     : https://prove2.me/theorems/0ab428b8-7efb-53a8-8e8f-957b1f7ef99a

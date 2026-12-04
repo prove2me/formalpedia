@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f7.Thm_GlobalTheory_FunObj_CosetTT_homL_smul
 -- name    : GlobalTheory.FunObj.CosetTT.homL_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:11.571897+00:00
 -- url     : https://prove2.me/theorems/34f7b3bb-ac76-58fd-9484-6ba1a5db1447

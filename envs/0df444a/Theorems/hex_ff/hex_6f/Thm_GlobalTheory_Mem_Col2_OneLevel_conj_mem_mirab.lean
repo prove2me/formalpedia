@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6f.Thm_GlobalTheory_Mem_Col2_OneLevel_conj_mem_mirab
 -- name    : GlobalTheory.Mem.Col2.OneLevel.conj_mem_mirab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:42:59.870206+00:00
 -- url     : https://prove2.me/theorems/ff6fe702-f691-5a09-80a2-a6df36da8922

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fb.Thm_GlobalTheory_Vert_chiLen_shortExact
 -- name    : GlobalTheory.Vert.chiLen_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:07.321485+00:00
 -- url     : https://prove2.me/theorems/42fbd904-73bc-5d5b-ae0e-2eddc57401c9

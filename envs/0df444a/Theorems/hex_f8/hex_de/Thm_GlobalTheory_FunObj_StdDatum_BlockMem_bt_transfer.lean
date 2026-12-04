@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_de.Thm_GlobalTheory_FunObj_StdDatum_BlockMem_bt_transfer
 -- name    : GlobalTheory.FunObj.StdDatum.BlockMem.bt_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:49.933383+00:00
 -- url     : https://prove2.me/theorems/f8de773a-df9d-5dc0-9a0b-4feabbdc2d15

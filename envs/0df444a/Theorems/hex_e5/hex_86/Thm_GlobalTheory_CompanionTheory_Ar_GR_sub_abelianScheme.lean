@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_86.Thm_GlobalTheory_CompanionTheory_Ar_GR_sub_abelianScheme
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.sub_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:08:43.215983+00:00
 -- url     : https://prove2.me/theorems/e586ca23-a8ef-49c7-b021-84fe49625f36

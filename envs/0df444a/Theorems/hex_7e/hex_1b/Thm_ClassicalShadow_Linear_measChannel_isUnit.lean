@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1b.Thm_ClassicalShadow_Linear_measChannel_isUnit
 -- name    : ClassicalShadow.Linear.measChannel_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:45.674984+00:00
 -- url     : https://prove2.me/theorems/7e1ba230-2c78-4135-9a3a-3f1d680b5539

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_33.Thm_Formalism_L2_Col_mtWtOf_hw_dual
 -- name    : Formalism.L2.Col.mtWtOf_hw_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:31:33.409756+00:00
 -- url     : https://prove2.me/theorems/e533a51d-ab8e-534b-92a2-060f50b76dba

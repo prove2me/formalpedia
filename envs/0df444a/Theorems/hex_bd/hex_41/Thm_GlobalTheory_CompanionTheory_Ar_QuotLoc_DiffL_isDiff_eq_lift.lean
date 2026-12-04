@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_DiffL_isDiff_eq_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.DiffL.isDiff_eq_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:55:23.21719+00:00
 -- url     : https://prove2.me/theorems/bd418e7f-64e2-5f20-bf86-5a0db5fb0bd5

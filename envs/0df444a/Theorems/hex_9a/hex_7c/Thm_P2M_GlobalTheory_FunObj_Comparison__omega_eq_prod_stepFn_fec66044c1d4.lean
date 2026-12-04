@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7c.Thm_P2M_GlobalTheory_FunObj_Comparison__omega_eq_prod_stepFn_fec66044c1d4
 -- name    : P2M_GlobalTheory_FunObj_Comparison__omega_eq_prod_stepFn_fec66044c1d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:31:22.04756+00:00
 -- url     : https://prove2.me/theorems/9a7c466a-f39b-5814-98c3-ece527aa6da0

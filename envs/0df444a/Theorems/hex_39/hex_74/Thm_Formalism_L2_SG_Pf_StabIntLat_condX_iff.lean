@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_74.Thm_Formalism_L2_SG_Pf_StabIntLat_condX_iff
 -- name    : Formalism.L2.SG.Pf.StabIntLat.condX_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:34.860408+00:00
 -- url     : https://prove2.me/theorems/39744e95-53a9-5f48-8a4d-89d39e2758db

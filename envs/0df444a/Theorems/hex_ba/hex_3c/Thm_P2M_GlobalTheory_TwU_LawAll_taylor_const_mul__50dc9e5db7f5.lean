@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3c.Thm_P2M_GlobalTheory_TwU_LawAll_taylor_const_mul__50dc9e5db7f5
 -- name    : P2M_GlobalTheory_TwU_LawAll_taylor_const_mul__50dc9e5db7f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:41:27.098481+00:00
 -- url     : https://prove2.me/theorems/ba3c87df-194e-580e-97a4-eac036551c4f

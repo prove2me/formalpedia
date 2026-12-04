@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_66.Thm_GlobalTheory_ProperCurve_isProjOver_of_isProper
 -- name    : GlobalTheory.ProperCurve.isProjOver_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:25:35.945652+00:00
 -- url     : https://prove2.me/theorems/69669670-639a-542a-ad3b-d1f1ecff9f29

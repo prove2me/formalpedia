@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_eb.Thm_GlobalTheory_StdSumFix_congOne_inv
 -- name    : GlobalTheory.StdSumFix.congOne_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:53.652523+00:00
 -- url     : https://prove2.me/theorems/7aeb4603-38d2-5cbc-9353-fd4334a70346

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_91.Thm_GlobalTheory_RatAut_IsRat_unitary
 -- name    : GlobalTheory.RatAut.IsRat.unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:58.417393+00:00
 -- url     : https://prove2.me/theorems/f091c8e9-e313-5396-9570-29569f201078

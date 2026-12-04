@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8c.Thm_GlobalTheory_GramJacobi_det_eq_of_cols_unit
 -- name    : GlobalTheory.GramJacobi.det_eq_of_cols_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:42:58.462143+00:00
 -- url     : https://prove2.me/theorems/3c8cc3d7-e981-56a6-9588-2eb72fadde5b

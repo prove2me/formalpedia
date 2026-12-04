@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_14.Thm_GlobalTheory_SchrLoc_schr_tens_of_at
 -- name    : GlobalTheory.SchrLoc.schr_tens_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:38:18.490479+00:00
 -- url     : https://prove2.me/theorems/d71476a1-0269-5033-b0e7-2922181a1980

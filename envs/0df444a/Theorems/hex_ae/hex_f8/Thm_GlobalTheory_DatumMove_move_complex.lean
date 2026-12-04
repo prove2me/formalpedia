@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f8.Thm_GlobalTheory_DatumMove_move_complex
 -- name    : GlobalTheory.DatumMove.move_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:18:20.502426+00:00
 -- url     : https://prove2.me/theorems/aef8486d-b0de-5258-beff-035dfc2308cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_39.Thm_P2M_GlobalTheory_FunObj_Comparison__isRed_54b31a86eb84
 -- name    : P2M_GlobalTheory_FunObj_Comparison__isRed_54b31a86eb84
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:19.013487+00:00
 -- url     : https://prove2.me/theorems/b93926ac-2ede-5513-b0d4-b8e4e5230c55

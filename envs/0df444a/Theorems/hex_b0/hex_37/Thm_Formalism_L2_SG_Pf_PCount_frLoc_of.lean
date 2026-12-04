@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_37.Thm_Formalism_L2_SG_Pf_PCount_frLoc_of
 -- name    : Formalism.L2.SG.Pf.PCount.frLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:43:32.14807+00:00
 -- url     : https://prove2.me/theorems/b0370095-59cf-5346-a01b-e35a311f78f4

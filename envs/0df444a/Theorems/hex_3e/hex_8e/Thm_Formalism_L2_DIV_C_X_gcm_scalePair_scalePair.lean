@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_3e.hex_8e.Thm_Formalism_L2_DIV_C_X_gcm_scalePair_scalePair
+-- name    : Formalism.L2.DIV.C.X.gcm_scalePair_scalePair
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-04T16:38:38.718484+00:00
+-- url     : https://prove2.me/theorems/3e8e597f-d419-5bef-8909-f1412b44d469
+-- title:
+--   X: gcm scale Pair scale Pair
+-- statement:
+--   The X construction uses the gcm scale Pair scale Pair property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/Divisibility/JetBounds/JetCounting/ScaledNorms/GcmHostPf.lean#L190-L197
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/Divisibility/JetBounds/JetCounting/ScaledNorms/GcmHostPf.lean#L190-L197
+
+import Definitions.hex_f1.hex_a3.Def_Formalism_LocalToGlobal_Divisibility_JetBounds_JetCounting_PlaceSeriesJetsOneLetterOrbits
+import Definitions.hex_de.hex_cf.Def_Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral
+import Definitions.hex_0b.hex_f8.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_QuadraticSemicharacterIdentityReformulated2
+import Definitions.hex_32.hex_46.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_QuadraticSemicharactersFactTer
+import Definitions.hex_e0.hex_37.Def_Formalism_LocalToGlobal_Divisibility_JetBounds_JetCounting_ScaledNorms_GcmHostPf
+import Theorems.hex_02.hex_ee.Thm_Formalism_ELL_FormalGroupQuadraticJets_hb
+import Theorems.hex_a5.hex_79.Thm_Formalism_L2_Th1_H_IsQuadFn_pow4
+import Theorems.hex_0e.hex_1e.Thm_Formalism_L2_Th1_Top_frameExistsH
+import Theorems.hex_d7.hex_05.Thm_Formalism_L2_Th1_Top_kappa_integral
+import Theorems.hex_f3.hex_a8.Thm_Formalism_L2_Th1_Top_local_kappa_shape_holds
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped BigOperators ComplexConjugate
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.DIV Formalism.L2.DIV.C Formalism.L2.DIV.C.X
+open Formalism.L2.DIV Formalism.L2.DIV.C
+open Formalism.L2.Th1.H (Sesq IsHerm IsSemiChar altE opU alphaQ qOf fixedBy dualLat IsReps sumU inter relIdx imgLat pow4
+  slice stdH stdLat matH blk4 F0 prodFn kernel4 tens4 Th IsSelfDual IsIsom cmL)
+open Formalism.L2.Th1.F (scalePair)
+open Formalism.L2.Th1.Top (kappa_integral local_kappa_shape_holds frameExistsH)
+
+theorem Formalism.L2.DIV.C.X.gcm_scalePair_scalePair (L : PeriodPair) (a b : ℂ) (ha : a ≠ 0) (hb : b ≠ 0) :
+    scalePair (scalePair L a ha) b hb = scalePair L (a * b) (mul_ne_zero ha hb) := by sorry

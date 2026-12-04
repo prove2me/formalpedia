@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1c.Thm_GlobalTheory_FieldSize_WeberRay_weberSet_subset_ray
 -- name    : GlobalTheory.FieldSize.WeberRay.weberSet_subset_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:26.880054+00:00
 -- url     : https://prove2.me/theorems/5d1c1ccd-e02f-5ceb-a44d-043308e098c0

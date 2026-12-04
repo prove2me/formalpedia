@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e8.Thm_GlobalTheory_SkewLat_DualPair_fwd
 -- name    : GlobalTheory.SkewLat.DualPair.fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:54.821194+00:00
 -- url     : https://prove2.me/theorems/d2e85b34-2651-5922-8c60-59340a58b303

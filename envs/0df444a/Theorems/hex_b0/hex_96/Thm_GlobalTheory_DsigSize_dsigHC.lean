@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_96.Thm_GlobalTheory_DsigSize_dsigHC
 -- name    : GlobalTheory.DsigSize.dsigHC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:43:55.27349+00:00
 -- url     : https://prove2.me/theorems/b0962917-9672-50ef-b3ac-39695acfa34f

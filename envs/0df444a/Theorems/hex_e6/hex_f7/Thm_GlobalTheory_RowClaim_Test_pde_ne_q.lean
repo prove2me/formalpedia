@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f7.Thm_GlobalTheory_RowClaim_Test_pde_ne_q
 -- name    : GlobalTheory.RowClaim.Test.pde_ne_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:15.497011+00:00
 -- url     : https://prove2.me/theorems/e6f75a6e-0f63-52a6-a087-abeac35709ab

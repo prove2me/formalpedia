@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_73.Thm_GlobalTheory_ThetaZeroAlg_kernelBase_periodLattice_sigmaTwo_algebraic
 -- name    : GlobalTheory.ThetaZeroAlg.kernelBase_periodLattice_sigmaTwo_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:51.208575+00:00
 -- url     : https://prove2.me/theorems/847387fe-9af8-5b2a-b4cc-8845d6d2210d

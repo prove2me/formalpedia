@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f7.Thm_GlobalTheory_Katz_exists_quasiLog_red
 -- name    : GlobalTheory.Katz.exists_quasiLog_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:55.535016+00:00
 -- url     : https://prove2.me/theorems/87f71e22-4e43-56ae-84b6-a441bb5a09a8

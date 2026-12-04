@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_78.Thm_GlobalTheory_CompanionTheory_ModelS_FFin_Kf_wf
 -- name    : GlobalTheory.CompanionTheory.ModelS.FFin.Kf_wf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:23:04.023029+00:00
 -- url     : https://prove2.me/theorems/6078f492-10da-55ac-9cea-e81db15487d6

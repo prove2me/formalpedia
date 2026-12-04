@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6b.Thm_GlobalTheory_KerStd_UnitaryMat_chgB_eq
 -- name    : GlobalTheory.KerStd.UnitaryMat.chgB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:09.854638+00:00
 -- url     : https://prove2.me/theorems/f16bde25-db55-582b-a8bd-1f5754c196e7

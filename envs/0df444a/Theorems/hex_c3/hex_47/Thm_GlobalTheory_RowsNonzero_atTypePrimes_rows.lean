@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_47.Thm_GlobalTheory_RowsNonzero_atTypePrimes_rows
 -- name    : GlobalTheory.RowsNonzero.atTypePrimes_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:40:55.865241+00:00
 -- url     : https://prove2.me/theorems/c347d0f0-8e99-5cd7-b20f-d3177f7dbfc0

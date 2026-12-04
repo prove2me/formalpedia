@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5f.Thm_GlobalTheory_LevelsProd_edgeSum_sym
 -- name    : GlobalTheory.LevelsProd.edgeSum_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:38.363066+00:00
 -- url     : https://prove2.me/theorems/8a5f4243-2fc3-53bf-8340-914bf5d1a647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7d.Thm_Formalism_L2_GenusGluing_Gen_shiftOne_holds
 -- name    : Formalism.L2.GenusGluing.Gen.shiftOne_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:13.000917+00:00
 -- url     : https://prove2.me/theorems/3c7df53d-8483-566b-b5bb-069aa20ca01a

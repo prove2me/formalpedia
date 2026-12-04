@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fb.Thm_Formalism_L2_AtG_EntryG_val2AtG_concrete
 -- name    : Formalism.L2.AtG.EntryG.val2AtG_concrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:15:29.57906+00:00
 -- url     : https://prove2.me/theorems/d7fbf636-1667-553a-8553-70fd617ec91a

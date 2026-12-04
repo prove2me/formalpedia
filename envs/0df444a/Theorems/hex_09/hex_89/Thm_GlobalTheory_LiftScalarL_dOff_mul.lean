@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_89.Thm_GlobalTheory_LiftScalarL_dOff_mul
 -- name    : GlobalTheory.LiftScalarL.dOff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:19.774943+00:00
 -- url     : https://prove2.me/theorems/09890c5a-368b-5da9-8289-891424bf6f20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_07.Thm_GlobalTheory_RawLift_Move_heisO_eval_zero
 -- name    : GlobalTheory.RawLift.Move.heisO_eval_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:25.304011+00:00
 -- url     : https://prove2.me/theorems/f2070fe3-7534-5a8b-922b-a4251f1dc616

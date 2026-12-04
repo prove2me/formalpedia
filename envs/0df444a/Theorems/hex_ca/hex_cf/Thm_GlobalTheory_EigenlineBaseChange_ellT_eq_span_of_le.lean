@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cf.Thm_GlobalTheory_EigenlineBaseChange_ellT_eq_span_of_le
 -- name    : GlobalTheory.EigenlineBaseChange.ellT_eq_span_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:30:15.505727+00:00
 -- url     : https://prove2.me/theorems/cacf6407-fb8a-5fdc-b973-a63b5fe04cf3

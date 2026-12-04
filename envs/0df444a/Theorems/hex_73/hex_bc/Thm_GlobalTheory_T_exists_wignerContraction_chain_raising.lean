@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bc.Thm_GlobalTheory_T_exists_wignerContraction_chain_raising
 -- name    : GlobalTheory.T.exists_wignerContraction_chain_raising
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:32:01.157397+00:00
 -- url     : https://prove2.me/theorems/73bcf772-d35c-557e-b4f2-884f4e691d00

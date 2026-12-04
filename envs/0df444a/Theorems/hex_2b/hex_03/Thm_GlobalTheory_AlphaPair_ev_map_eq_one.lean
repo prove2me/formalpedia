@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_03.Thm_GlobalTheory_AlphaPair_ev_map_eq_one
 -- name    : GlobalTheory.AlphaPair.ev_map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:28:31.819462+00:00
 -- url     : https://prove2.me/theorems/2b03dd7b-78af-54f7-9fbc-2990d9c260d0

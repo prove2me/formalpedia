@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5b.Thm_GlobalTheory_Mem_R3_StdModel_inj_of_li
 -- name    : GlobalTheory.Mem.R3.StdModel.inj_of_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:45.13867+00:00
 -- url     : https://prove2.me/theorems/135b2a02-bfab-5446-9871-f42a48ce8fef

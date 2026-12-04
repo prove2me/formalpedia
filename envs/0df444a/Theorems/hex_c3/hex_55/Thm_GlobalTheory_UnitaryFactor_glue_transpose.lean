@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_55.Thm_GlobalTheory_UnitaryFactor_glue_transpose
 -- name    : GlobalTheory.UnitaryFactor.glue_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:51.721653+00:00
 -- url     : https://prove2.me/theorems/c355f809-8a64-5ac2-a6cc-6f3543ded890

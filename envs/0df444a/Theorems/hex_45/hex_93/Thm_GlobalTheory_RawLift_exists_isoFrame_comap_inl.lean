@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_RawLift_exists_isoFrame_comap_inl
 -- name    : GlobalTheory.RawLift.exists_isoFrame_comap_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:43:56.778985+00:00
 -- url     : https://prove2.me/theorems/45931f60-09f2-5798-b796-d9fd06656df7

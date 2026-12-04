@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a1.Thm_Formalism_L2_KerInert_transOne
 -- name    : Formalism.L2.KerInert.transOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:30:16.813484+00:00
 -- url     : https://prove2.me/theorems/5ea14963-62f4-53cb-87d8-30a4786ef3b2

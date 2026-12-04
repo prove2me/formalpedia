@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f1.Thm_GlobalTheory_RouteCoords_submatrix_mul_blk_inl
 -- name    : GlobalTheory.RouteCoords.submatrix_mul_blk_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:17:00.405564+00:00
 -- url     : https://prove2.me/theorems/91f1502c-8c87-5f32-9ef7-e9f129b5a0c5

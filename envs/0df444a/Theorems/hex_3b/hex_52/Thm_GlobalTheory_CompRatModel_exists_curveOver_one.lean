@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_52.Thm_GlobalTheory_CompRatModel_exists_curveOver_one
 -- name    : GlobalTheory.CompRatModel.exists_curveOver_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:07.158936+00:00
 -- url     : https://prove2.me/theorems/3b52f10b-4bea-5d79-b81f-2263de79396d

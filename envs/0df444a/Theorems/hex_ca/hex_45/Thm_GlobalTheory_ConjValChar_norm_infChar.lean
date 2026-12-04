@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_45.Thm_GlobalTheory_ConjValChar_norm_infChar
 -- name    : GlobalTheory.ConjValChar.norm_infChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:43.820767+00:00
 -- url     : https://prove2.me/theorems/ca45ffb9-9264-52f0-87a6-502db36f883a

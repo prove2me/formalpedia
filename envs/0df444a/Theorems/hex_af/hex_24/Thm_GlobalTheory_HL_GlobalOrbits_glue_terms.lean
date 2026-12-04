@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_24.Thm_GlobalTheory_HL_GlobalOrbits_glue_terms
 -- name    : GlobalTheory.HL.GlobalOrbits.glue_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T09:48:00.486176+00:00
 -- url     : https://prove2.me/theorems/af24fafc-7e56-4365-a255-5f2904b3ca86

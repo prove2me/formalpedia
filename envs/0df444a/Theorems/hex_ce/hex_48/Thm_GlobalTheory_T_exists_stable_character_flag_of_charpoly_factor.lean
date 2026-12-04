@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_48.Thm_GlobalTheory_T_exists_stable_character_flag_of_charpoly_factor
 -- name    : GlobalTheory.T.exists_stable_character_flag_of_charpoly_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:46:38.438296+00:00
 -- url     : https://prove2.me/theorems/ce48e91e-3167-5e3e-949e-23c3acc77129

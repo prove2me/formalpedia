@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bf.Thm_Formalism_L2_SG_Pf_PCount_zzplusOf_mul_up
 -- name    : Formalism.L2.SG.Pf.PCount.zzplusOf_mul_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:35:10.791567+00:00
 -- url     : https://prove2.me/theorems/62bff5fd-9e06-501f-bb60-fd4bd58bbd9f

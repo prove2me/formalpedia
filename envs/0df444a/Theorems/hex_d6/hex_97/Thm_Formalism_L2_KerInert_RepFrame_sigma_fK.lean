@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_97.Thm_Formalism_L2_KerInert_RepFrame_sigma_fK
 -- name    : Formalism.L2.KerInert.RepFrame.sigma_fK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:02:41.047214+00:00
 -- url     : https://prove2.me/theorems/d697043c-c110-5c16-b651-e5bb2c8ce28c

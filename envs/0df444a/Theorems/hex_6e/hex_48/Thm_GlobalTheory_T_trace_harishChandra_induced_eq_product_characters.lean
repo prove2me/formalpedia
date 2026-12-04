@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_48.Thm_GlobalTheory_T_trace_harishChandra_induced_eq_product_characters
 -- name    : GlobalTheory.T.trace_harishChandra_induced_eq_product_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:27:14.770773+00:00
 -- url     : https://prove2.me/theorems/6e485904-ed71-58ce-a3c2-90d550fe0489

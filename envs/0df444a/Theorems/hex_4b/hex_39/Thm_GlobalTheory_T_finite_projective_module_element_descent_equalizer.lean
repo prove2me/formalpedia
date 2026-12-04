@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_39.Thm_GlobalTheory_T_finite_projective_module_element_descent_equalizer
 -- name    : GlobalTheory.T.finite_projective_module_element_descent_equalizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:17:39.404182+00:00
 -- url     : https://prove2.me/theorems/4b39920d-dfcb-50f2-b666-e652fa88f001

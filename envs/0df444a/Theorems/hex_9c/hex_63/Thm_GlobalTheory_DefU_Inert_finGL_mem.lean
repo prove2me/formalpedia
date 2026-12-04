@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_63.Thm_GlobalTheory_DefU_Inert_finGL_mem
 -- name    : GlobalTheory.DefU.Inert.finGL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:37:25.846878+00:00
 -- url     : https://prove2.me/theorems/9c631b8e-e9db-5f9d-b139-32cd06b345ec

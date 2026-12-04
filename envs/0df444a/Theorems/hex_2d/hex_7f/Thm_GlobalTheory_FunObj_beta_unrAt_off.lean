@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7f.Thm_GlobalTheory_FunObj_beta_unrAt_off
 -- name    : GlobalTheory.FunObj.beta_unrAt_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:39.099892+00:00
 -- url     : https://prove2.me/theorems/2d7fd269-face-58ea-97bb-9e3aa5235816

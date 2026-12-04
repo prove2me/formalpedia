@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7a.Thm_Formalism_FourierDecayAlt_P_CutSE_densSmoothCls_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutSE.densSmoothCls_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:20:58.698154+00:00
 -- url     : https://prove2.me/theorems/9f7aef71-6ac1-5a62-88f8-ccc1445b8c14

@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_ab.hex_ce.Thm_GlobalTheory_AmpTKGapOne_oneBesselTor_of_gapHyp
+-- name    : GlobalTheory.AmpTKGapOne.oneBesselTor_of_gapHyp
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-04T15:33:00.592735+00:00
+-- url     : https://prove2.me/theorems/abce5bb8-5d93-5a20-8f74-b7facee33a1d
+-- title:
+--   Amp TKGap One: one Bessel Tor of gap Hyp
+-- statement:
+--   The Amp TKGap One construction uses the one Bessel Tor of gap Hyp property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/OneBesselTorusTranslatesLargeGap.lean#L34-L92
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/OneBesselTorusTranslatesLargeGap.lean#L34-L92
+
+import Definitions.hex_84.hex_7b.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_UniqGapOfUniq
+import Definitions.hex_b9.hex_ce.Def_Formalism_SharpRestriction_CuspSpanNormBounds_IsPtRepTrDat
+import Definitions.hex_6c.hex_a9.Def_Formalism_SharpRestriction_CuspSpanNormBounds_AbsoluteAmplitudeSecondOfSource
+import Definitions.hex_5d.hex_0b.Def_Formalism_SharpRestriction_CuspSpanNormBounds_PExtra
+import Definitions.hex_07.hex_6e.Def_Formalism_SharpRestriction_CuspSpanNormBounds_AmplitudeAndVolumeBounds
+import Definitions.hex_61.hex_1b.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BranchingAndRankConstants
+import Definitions.hex_93.hex_c8.Def_Formalism_SharpRestriction_CuspSpanNormBounds_MassAndBranchingHypotheses
+import Definitions.hex_b4.hex_d0.Def_Formalism_SharpRestriction_CuspSpanNormBounds_SBridge
+import Definitions.hex_a7.hex_dc.Def_Formalism_LocalRingCardinality_DataTies
+import Definitions.hex_00.hex_d8.Def_Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS
+import Definitions.hex_cd.hex_92.Def_Development_AbelianVarietyTheory_Definitions_Jets_SideFam
+import Definitions.hex_ed.hex_72.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8
+import Definitions.hex_c2.hex_c8.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_OnePlaceKF
+import Definitions.hex_77.hex_99.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_SumPlacesEqTrace
+import Definitions.hex_29.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OneBesselTorOfHyps
+import Definitions.hex_ee.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsBesselCellGapConstantStatement
+import Definitions.hex_df.hex_14.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BigCellTrivialStabiliserAndMeasuresStatement
+import Definitions.hex_91.hex_37.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_PairSpaceMajorantIntegrableBigCellStatement
+import Definitions.hex_73.hex_84.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_SmallCellRelevantPointsHaarQuotientMajorantStatement
+import Definitions.hex_86.hex_92.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselAmplitudeIdentityTranslatesKFiniteLargeGapStatement
+import Definitions.hex_74.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsBesselMapsLargeGapPeriodIdentitiesStatement
+import Definitions.hex_d8.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_KFiniteCoefAndTorusTranslateIsBesselCoefLargeGapStatement
+import Definitions.hex_c8.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsKFinCoefTorusNe
+import Definitions.hex_85.hex_92.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OneBesselTorusTranslatesLargeGap
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix
+open scoped InnerProductSpace ENNReal
+noncomputable section
+open GlobalTheory GlobalTheory.AmpTKGapOne
+open Formalism.BasicNotions Formalism.QuantumDeterminants Formalism.MainNotions.S BranchingSupport GlobalTheory.CellAmp GlobalTheory.AmpTK
+
+theorem GlobalTheory.AmpTKGapOne.oneBesselTor_of_gapHyp : GlobalTheory.GapIn.Hyp → ∃ Cgf : ℝ, ∀ D : D7, Formalism.MainNotions.FrameBoundFromBesselTorus.OneBesselTor D Cgf := by sorry

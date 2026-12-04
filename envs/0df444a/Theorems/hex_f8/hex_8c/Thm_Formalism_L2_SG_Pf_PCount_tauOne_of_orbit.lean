@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8c.Thm_Formalism_L2_SG_Pf_PCount_tauOne_of_orbit
 -- name    : Formalism.L2.SG.Pf.PCount.tauOne_of_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:35:10.472485+00:00
 -- url     : https://prove2.me/theorems/f88c327c-7f4e-58ae-a545-3f337deaa221

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_77.Thm_GlobalTheory_CompanionTheory_UMod_uModel
 -- name    : GlobalTheory.CompanionTheory.UMod.uModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:43:11.46949+00:00
 -- url     : https://prove2.me/theorems/4377b773-44b0-598e-86a0-b48f6e8cf2f1

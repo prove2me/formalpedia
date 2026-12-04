@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_58.Thm_GlobalTheory_PosOne_quotInt_one_comb
 -- name    : GlobalTheory.PosOne.quotInt_one_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:50.706571+00:00
 -- url     : https://prove2.me/theorems/e458d90f-f2ba-5b03-9d00-eefe7a640be9

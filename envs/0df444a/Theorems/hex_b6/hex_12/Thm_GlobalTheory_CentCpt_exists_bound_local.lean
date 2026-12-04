@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_12.Thm_GlobalTheory_CentCpt_exists_bound_local
 -- name    : GlobalTheory.CentCpt.exists_bound_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:43:29.557786+00:00
 -- url     : https://prove2.me/theorems/b61232fe-9250-578a-8ac4-f1c36b0bfd78

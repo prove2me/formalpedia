@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_15.Thm_Formalism_L2_SG_Pf_StabIntCong_gS_mem_qqE
 -- name    : Formalism.L2.SG.Pf.StabIntCong.gS_mem_qqE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:26.746026+00:00
 -- url     : https://prove2.me/theorems/2715a9a3-7988-54a5-991f-57f10a1b6a2f

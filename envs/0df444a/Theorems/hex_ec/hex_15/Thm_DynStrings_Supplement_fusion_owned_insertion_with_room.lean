@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_15.Thm_DynStrings_Supplement_fusion_owned_insertion_with_room
 -- name    : DynStrings.Supplement.fusion_owned_insertion_with_room
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-04T13:29:09.003041+00:00
 -- url     : https://prove2.me/theorems/ec15557b-70cb-53c6-bf20-8b5169f2f81f

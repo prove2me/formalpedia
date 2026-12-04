@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_db.Thm_ExtraConsensus_Sublinear_upsilon_bound
 -- name    : ExtraConsensus.Sublinear.upsilon_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:18:04.499977+00:00
 -- url     : https://prove2.me/theorems/9cdb8a9d-fb4e-41f5-8a7e-522d63529f35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_09.Thm_Formalism_L2_SG_Pf_PCount_blkMod_isUnit
 -- name    : Formalism.L2.SG.Pf.PCount.blkMod_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:34.990789+00:00
 -- url     : https://prove2.me/theorems/71092ea8-ba32-5f19-b257-f70851d5c1e0

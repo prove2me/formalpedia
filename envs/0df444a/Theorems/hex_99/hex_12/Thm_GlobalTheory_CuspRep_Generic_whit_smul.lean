@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_12.Thm_GlobalTheory_CuspRep_Generic_whit_smul
 -- name    : GlobalTheory.CuspRep.Generic.whit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:38.271555+00:00
 -- url     : https://prove2.me/theorems/9912d609-b4f8-515d-ad43-d89dbae437de

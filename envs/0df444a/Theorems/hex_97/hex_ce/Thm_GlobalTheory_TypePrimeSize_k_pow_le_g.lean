@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ce.Thm_GlobalTheory_TypePrimeSize_k_pow_le_g
 -- name    : GlobalTheory.TypePrimeSize.k_pow_le_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:32.486286+00:00
 -- url     : https://prove2.me/theorems/97ceef6b-958d-5bd5-8975-1bcc9e1d4e2f

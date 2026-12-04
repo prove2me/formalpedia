@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b0.Thm_Formalism_L2_SG_Pf_Coef_rel_low
 -- name    : Formalism.L2.SG.Pf.Coef.rel_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:41:42.457742+00:00
 -- url     : https://prove2.me/theorems/f5b07786-0e64-5ba9-844f-6ce45e3974f3

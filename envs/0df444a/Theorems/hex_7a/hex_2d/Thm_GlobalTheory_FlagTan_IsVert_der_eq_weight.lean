@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2d.Thm_GlobalTheory_FlagTan_IsVert_der_eq_weight
 -- name    : GlobalTheory.FlagTan.IsVert.der_eq_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:32.307785+00:00
 -- url     : https://prove2.me/theorems/7a2d7848-92d6-5c7a-a101-c99bec14831d

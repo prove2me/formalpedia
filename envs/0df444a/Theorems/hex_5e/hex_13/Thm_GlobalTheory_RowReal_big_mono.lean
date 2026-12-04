@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_13.Thm_GlobalTheory_RowReal_big_mono
 -- name    : GlobalTheory.RowReal.big_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:40:26.346634+00:00
 -- url     : https://prove2.me/theorems/5e1317ca-50a2-5da2-8461-672e6e92622a

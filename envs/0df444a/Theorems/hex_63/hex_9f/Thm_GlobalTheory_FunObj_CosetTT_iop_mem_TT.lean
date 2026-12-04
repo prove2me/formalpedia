@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9f.Thm_GlobalTheory_FunObj_CosetTT_iop_mem_TT
 -- name    : GlobalTheory.FunObj.CosetTT.iop_mem_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:19.003058+00:00
 -- url     : https://prove2.me/theorems/639f8fa5-bb09-5e40-8ed3-6b4c1e90762a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c4.Thm_GlobalTheory_ChiUnit_unitOff_zpow
 -- name    : GlobalTheory.ChiUnit.unitOff_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:55:02.357578+00:00
 -- url     : https://prove2.me/theorems/c9c43359-b373-590b-b8b0-90663034c75d

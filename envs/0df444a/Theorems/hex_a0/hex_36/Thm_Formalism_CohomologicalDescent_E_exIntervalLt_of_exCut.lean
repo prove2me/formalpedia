@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_36.Thm_Formalism_CohomologicalDescent_E_exIntervalLt_of_exCut
 -- name    : Formalism.CohomologicalDescent.E.exIntervalLt_of_exCut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:09:58.772289+00:00
 -- url     : https://prove2.me/theorems/a03624ad-ad5a-5ad9-9e0f-d39a56dcc66b

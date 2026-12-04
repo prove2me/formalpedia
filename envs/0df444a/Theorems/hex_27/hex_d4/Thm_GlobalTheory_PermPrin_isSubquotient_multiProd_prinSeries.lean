@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d4.Thm_GlobalTheory_PermPrin_isSubquotient_multiProd_prinSeries
 -- name    : GlobalTheory.PermPrin.isSubquotient_multiProd_prinSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:21.079479+00:00
 -- url     : https://prove2.me/theorems/27d48c81-074b-5e11-b7e0-7cc5c22e3763

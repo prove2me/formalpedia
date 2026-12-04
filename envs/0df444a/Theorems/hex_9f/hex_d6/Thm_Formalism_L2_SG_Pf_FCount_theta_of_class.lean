@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d6.Thm_Formalism_L2_SG_Pf_FCount_theta_of_class
 -- name    : Formalism.L2.SG.Pf.FCount.theta_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:22.700649+00:00
 -- url     : https://prove2.me/theorems/9fd6c4e5-5c44-5090-8592-8aa060519d57

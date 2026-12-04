@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c7.Thm_GlobalTheory_SkewLat_DualPair_IntTr_add
 -- name    : GlobalTheory.SkewLat.DualPair.IntTr.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:06.193787+00:00
 -- url     : https://prove2.me/theorems/acc78e6d-5b0e-5284-9eb9-e50a8e63ae38

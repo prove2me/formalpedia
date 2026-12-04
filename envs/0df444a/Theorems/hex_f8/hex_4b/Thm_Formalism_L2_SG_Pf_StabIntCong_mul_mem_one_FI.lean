@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4b.Thm_Formalism_L2_SG_Pf_StabIntCong_mul_mem_one_FI
 -- name    : Formalism.L2.SG.Pf.StabIntCong.mul_mem_one_FI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:42.266166+00:00
 -- url     : https://prove2.me/theorems/f84b8f2e-1356-50d1-be94-bca880cdd283

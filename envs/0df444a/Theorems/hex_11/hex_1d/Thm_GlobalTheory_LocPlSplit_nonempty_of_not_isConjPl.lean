@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1d.Thm_GlobalTheory_LocPlSplit_nonempty_of_not_isConjPl
 -- name    : GlobalTheory.LocPlSplit.nonempty_of_not_isConjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:59.963228+00:00
 -- url     : https://prove2.me/theorems/111d3c2d-e43f-53d7-9929-9b58b53cce7b

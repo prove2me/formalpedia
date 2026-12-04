@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2b.Thm_GlobalTheory_LevelsProd_ofLocal_chi
 -- name    : GlobalTheory.LevelsProd.ofLocal_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:17.879039+00:00
 -- url     : https://prove2.me/theorems/a72b8f45-6c99-54f7-953e-d1a553956959

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e9.Thm_GlobalTheory_ConstBound_datum_free
 -- name    : GlobalTheory.ConstBound.datum_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:28.505742+00:00
 -- url     : https://prove2.me/theorems/0ce9edf2-167e-5c52-b59f-f1ed11b7c4c5

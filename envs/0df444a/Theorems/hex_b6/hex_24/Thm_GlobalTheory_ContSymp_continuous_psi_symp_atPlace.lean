@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_GlobalTheory_ContSymp_continuous_psi_symp_atPlace
 -- name    : GlobalTheory.ContSymp.continuous_psi_symp_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:44.407238+00:00
 -- url     : https://prove2.me/theorems/b62420f2-57ab-566d-aac5-d46893ac673f

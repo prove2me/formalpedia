@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f4.Thm_GlobalTheory_Vert_picForm_comap
 -- name    : GlobalTheory.Vert.picForm_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:10.797844+00:00
 -- url     : https://prove2.me/theorems/0bf47e8f-3aca-5dee-a988-e8fa9565954d

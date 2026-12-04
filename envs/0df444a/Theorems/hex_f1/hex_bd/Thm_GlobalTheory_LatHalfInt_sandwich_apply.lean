@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bd.Thm_GlobalTheory_LatHalfInt_sandwich_apply
 -- name    : GlobalTheory.LatHalfInt.sandwich_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:24.038041+00:00
 -- url     : https://prove2.me/theorems/f1bdc4ed-cab9-51ae-95a5-bfa2bb38785d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_72.Thm_Formalism_L2_SG_Pf_StabIntCong_ddS_eq
 -- name    : Formalism.L2.SG.Pf.StabIntCong.ddS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:56.588221+00:00
 -- url     : https://prove2.me/theorems/7b728fdb-66c0-5836-a6e2-e9055c24b253

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a5.Thm_GlobalTheory_StdSumFix_stdSum_fix_eig
 -- name    : GlobalTheory.StdSumFix.stdSum_fix_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:35.808509+00:00
 -- url     : https://prove2.me/theorems/00a59038-3609-5c2a-883b-a01963dda4f8

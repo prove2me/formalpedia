@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2c.Thm_Formalism_FourierDecayAlt_P_CutBP_lemB_one
 -- name    : Formalism.FourierDecayAlt.P.CutBP.lemB_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:08.574598+00:00
 -- url     : https://prove2.me/theorems/bd2c4543-1b68-5a3b-b5e8-6b8aaf88369c

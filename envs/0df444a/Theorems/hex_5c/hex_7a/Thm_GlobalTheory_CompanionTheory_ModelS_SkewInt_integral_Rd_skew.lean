@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7a.Thm_GlobalTheory_CompanionTheory_ModelS_SkewInt_integral_Rd_skew
 -- name    : GlobalTheory.CompanionTheory.ModelS.SkewInt.integral_Rd_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:23:05.698267+00:00
 -- url     : https://prove2.me/theorems/5c7aa539-85bc-5b23-a829-6d1cecbae42a

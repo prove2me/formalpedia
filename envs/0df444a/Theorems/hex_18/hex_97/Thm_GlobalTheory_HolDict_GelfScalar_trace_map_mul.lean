@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_97.Thm_GlobalTheory_HolDict_GelfScalar_trace_map_mul
 -- name    : GlobalTheory.HolDict.GelfScalar.trace_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:43:09.254175+00:00
 -- url     : https://prove2.me/theorems/189793ed-0ccf-55ad-a290-5208cf29548e

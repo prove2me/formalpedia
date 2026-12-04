@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c4.Thm_GlobalTheory_TripleSpace_form_neg_eq
 -- name    : GlobalTheory.TripleSpace.form_neg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:33.037898+00:00
 -- url     : https://prove2.me/theorems/5bc4ebdc-56c7-5c13-a447-89a8cc875e7c

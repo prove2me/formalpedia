@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c6.Thm_GlobalTheory_T_cuspParam_of_greenParametrisation
 -- name    : GlobalTheory.T.cuspParam_of_greenParametrisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:07.240188+00:00
 -- url     : https://prove2.me/theorems/1ec6d6ec-2ac7-5b32-a9e2-1aa52773e6a9

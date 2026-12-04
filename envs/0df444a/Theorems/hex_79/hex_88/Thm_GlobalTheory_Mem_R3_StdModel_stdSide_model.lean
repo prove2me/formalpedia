@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_88.Thm_GlobalTheory_Mem_R3_StdModel_stdSide_model
 -- name    : GlobalTheory.Mem.R3.StdModel.stdSide_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:35.848935+00:00
 -- url     : https://prove2.me/theorems/7988965a-a464-57d6-b26a-6253f2d335b1

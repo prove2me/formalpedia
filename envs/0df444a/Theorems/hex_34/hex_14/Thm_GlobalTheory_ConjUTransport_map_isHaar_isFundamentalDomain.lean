@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_14.Thm_GlobalTheory_ConjUTransport_map_isHaar_isFundamentalDomain
 -- name    : GlobalTheory.ConjUTransport.map_isHaar_isFundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:43.125223+00:00
 -- url     : https://prove2.me/theorems/341462f0-49df-5274-8321-e7c5c9e21e3e

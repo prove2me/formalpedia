@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c3.Thm_GlobalTheory_DelParam_trace_ring
 -- name    : GlobalTheory.DelParam.trace_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:34:42.676712+00:00
 -- url     : https://prove2.me/theorems/4dc34e35-cef6-5757-ac2d-5cc42deab707

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_57.Thm_GlobalTheory_T_heckeEigenspace_ne_bot_every_localisation_point
 -- name    : GlobalTheory.T.heckeEigenspace_ne_bot_every_localisation_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:24.300307+00:00
 -- url     : https://prove2.me/theorems/4957348b-608d-5373-9883-674611c71473

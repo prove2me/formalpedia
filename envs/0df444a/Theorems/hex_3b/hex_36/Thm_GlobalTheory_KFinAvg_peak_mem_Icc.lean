@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_36.Thm_GlobalTheory_KFinAvg_peak_mem_Icc
 -- name    : GlobalTheory.KFinAvg.peak_mem_Icc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:34.568189+00:00
 -- url     : https://prove2.me/theorems/3b36bcd3-afc3-5544-80a7-3f2e76b1d67c

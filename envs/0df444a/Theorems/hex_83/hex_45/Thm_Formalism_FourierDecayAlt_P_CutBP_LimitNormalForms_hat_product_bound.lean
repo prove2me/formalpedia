@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_45.Thm_Formalism_FourierDecayAlt_P_CutBP_LimitNormalForms_hat_product_bound
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LimitNormalForms.hat_product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:59.312486+00:00
 -- url     : https://prove2.me/theorems/83456675-27d0-583c-aa5d-042eafc1846b

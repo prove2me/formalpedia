@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_92.Thm_CompanionTheory_Lime_T3_lint_le
 -- name    : CompanionTheory.Lime.T3.lint_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:49.494722+00:00
 -- url     : https://prove2.me/theorems/6192ac10-ef87-5dc9-a6a3-3c8b5ee126b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5d.Thm_GlobalTheory_GreenParam_hasCuspLabel_iff
 -- name    : GlobalTheory.GreenParam.hasCuspLabel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:44:04.321992+00:00
 -- url     : https://prove2.me/theorems/525d828f-537d-546b-8099-dc881c1edb2e

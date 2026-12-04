@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_10.Thm_GlobalTheory_DefiniteOps_single_mem_adj
 -- name    : GlobalTheory.DefiniteOps.single_mem_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:48:04.447789+00:00
 -- url     : https://prove2.me/theorems/fe105b24-bd16-51d7-a925-4a781803875d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_20.Thm_GlobalTheory_RallisBottom_thetaFunO_posSig_iff
 -- name    : GlobalTheory.RallisBottom.thetaFunO_posSig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:34.737688+00:00
 -- url     : https://prove2.me/theorems/9b208cc2-be30-5e37-b678-4a2a06140288

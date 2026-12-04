@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_52.Thm_GlobalTheory_ArcPts_nonempty_holArc
 -- name    : GlobalTheory.ArcPts.nonempty_holArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:18:44.60996+00:00
 -- url     : https://prove2.me/theorems/0d52d4a2-ce3f-58f6-a5e4-09c9827f1057

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ba.Thm_GlobalTheory_NL_IoXQ_ioE_inj_inter
 -- name    : GlobalTheory.NL.IoXQ.ioE_inj_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:25.771611+00:00
 -- url     : https://prove2.me/theorems/31bae441-6c8a-5322-958a-78e34720198f

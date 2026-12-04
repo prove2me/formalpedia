@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6b.Thm_UnifiedFBSDE_Rational_necessity_i_bound
 -- name    : UnifiedFBSDE.Rational.necessity_i_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:14:43.704168+00:00
 -- url     : https://prove2.me/theorems/e16b5c18-4519-426d-8257-e78368ea763b

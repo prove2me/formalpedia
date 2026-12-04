@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_31.Thm_GlobalTheory_CompanionTheory_EisDict_sec_finPart
 -- name    : GlobalTheory.CompanionTheory.EisDict.sec_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:27.239483+00:00
 -- url     : https://prove2.me/theorems/a53134a2-3f17-52f8-b402-45d6d6e9e839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b3.Thm_RhoArbitrage_proposition_C_1
 -- name    : RhoArbitrage.proposition_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:25:49.586493+00:00
 -- url     : https://prove2.me/theorems/f2b350ed-75bf-42e5-a026-5343b1dd7a57

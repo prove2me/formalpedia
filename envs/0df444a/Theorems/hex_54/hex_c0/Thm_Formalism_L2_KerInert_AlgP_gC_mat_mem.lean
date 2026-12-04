@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c0.Thm_Formalism_L2_KerInert_AlgP_gC_mat_mem
 -- name    : Formalism.L2.KerInert.AlgP.gC_mat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:53.531752+00:00
 -- url     : https://prove2.me/theorems/54c07b36-0626-5faa-8e79-2b8331298019

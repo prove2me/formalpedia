@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5e.Thm_GlobalTheory_Katz_reductionMap
 -- name    : GlobalTheory.Katz.reductionMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:56.631619+00:00
 -- url     : https://prove2.me/theorems/5f5e4018-e48a-54c2-887e-9ee134b01565

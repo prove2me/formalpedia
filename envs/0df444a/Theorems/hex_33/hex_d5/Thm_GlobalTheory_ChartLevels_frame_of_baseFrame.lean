@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d5.Thm_GlobalTheory_ChartLevels_frame_of_baseFrame
 -- name    : GlobalTheory.ChartLevels.frame_of_baseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:37:32.759025+00:00
 -- url     : https://prove2.me/theorems/33d50a7d-0781-53cd-ab5d-62c156dda924

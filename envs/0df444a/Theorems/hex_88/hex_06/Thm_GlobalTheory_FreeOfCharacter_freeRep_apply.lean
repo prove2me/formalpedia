@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_06.Thm_GlobalTheory_FreeOfCharacter_freeRep_apply
 -- name    : GlobalTheory.FreeOfCharacter.freeRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:35:43.931407+00:00
 -- url     : https://prove2.me/theorems/8806e20e-e9a5-53a0-b2e1-1a8435a9a778

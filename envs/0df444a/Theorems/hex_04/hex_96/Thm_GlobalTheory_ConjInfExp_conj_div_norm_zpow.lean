@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_96.Thm_GlobalTheory_ConjInfExp_conj_div_norm_zpow
 -- name    : GlobalTheory.ConjInfExp.conj_div_norm_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:44:51.785073+00:00
 -- url     : https://prove2.me/theorems/04968278-72ae-5606-936f-0b41c47546a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_20.Thm_GlobalTheory_RealType_realFr_coe
 -- name    : GlobalTheory.RealType.realFr_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:23.748055+00:00
 -- url     : https://prove2.me/theorems/d920d521-14b8-5805-bdc4-59e8f0f6e178

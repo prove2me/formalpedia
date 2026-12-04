@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6e.Thm_GlobalTheory_ConstBound_isTorsionFree_int_of
 -- name    : GlobalTheory.ConstBound.isTorsionFree_int_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:49.566657+00:00
 -- url     : https://prove2.me/theorems/116ebf12-7b6d-515c-930a-4059d21126c5

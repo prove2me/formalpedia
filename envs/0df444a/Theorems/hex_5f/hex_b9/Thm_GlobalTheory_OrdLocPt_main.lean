@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b9.Thm_GlobalTheory_OrdLocPt_main
 -- name    : GlobalTheory.OrdLocPt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:38:04.607185+00:00
 -- url     : https://prove2.me/theorems/5fb90970-7280-5b00-a0b3-a291ad294aac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_08.Thm_GlobalTheory_ConjValChar_bijective_of_isCMType
 -- name    : GlobalTheory.ConjValChar.bijective_of_isCMType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:07.098966+00:00
 -- url     : https://prove2.me/theorems/35089ecc-5955-5c85-b487-927bcde55d3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e5.Thm_GlobalTheory_SingleDatum_exists_basis_integral_coords
 -- name    : GlobalTheory.SingleDatum.exists_basis_integral_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:22.950481+00:00
 -- url     : https://prove2.me/theorems/26e53eca-4499-5556-8051-c425e2be9258

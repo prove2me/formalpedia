@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1b.Thm_GlobalTheory_SplitChange_exists_twist
 -- name    : GlobalTheory.SplitChange.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:40:08.329488+00:00
 -- url     : https://prove2.me/theorems/941bdeba-42be-5159-b018-13c20900decd

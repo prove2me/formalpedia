@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d8.Thm_GlobalTheory_RealType_rhoFr_one
 -- name    : GlobalTheory.RealType.rhoFr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:39:02.64071+00:00
 -- url     : https://prove2.me/theorems/4bd8d4fc-80c3-5881-8ac9-7accb35cbf16

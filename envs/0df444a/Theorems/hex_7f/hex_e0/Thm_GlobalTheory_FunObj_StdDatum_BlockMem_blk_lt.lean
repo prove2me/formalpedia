@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e0.Thm_GlobalTheory_FunObj_StdDatum_BlockMem_blk_lt
 -- name    : GlobalTheory.FunObj.StdDatum.BlockMem.blk_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:05.446902+00:00
 -- url     : https://prove2.me/theorems/7fe08eb7-ed55-5798-a2e1-45394e8bf0c5

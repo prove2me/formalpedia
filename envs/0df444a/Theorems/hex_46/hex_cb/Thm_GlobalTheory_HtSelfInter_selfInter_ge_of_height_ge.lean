@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cb.Thm_GlobalTheory_HtSelfInter_selfInter_ge_of_height_ge
 -- name    : GlobalTheory.HtSelfInter.selfInter_ge_of_height_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:18:33.636246+00:00
 -- url     : https://prove2.me/theorems/46cb470a-bb43-5f58-9843-2c01b4d28dfc

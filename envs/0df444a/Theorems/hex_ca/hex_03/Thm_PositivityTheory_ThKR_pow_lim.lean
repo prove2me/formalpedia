@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_03.Thm_PositivityTheory_ThKR_pow_lim
 -- name    : PositivityTheory.ThKR.pow_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:31.616754+00:00
 -- url     : https://prove2.me/theorems/ca0392b2-441e-52a7-bbeb-39c1d9d61768

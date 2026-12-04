@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4f.Thm_GlobalTheory_RedHalfDrop_toEAf_cA_sig
 -- name    : GlobalTheory.RedHalfDrop.toEAf_cA_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:37.799663+00:00
 -- url     : https://prove2.me/theorems/ae4fc09b-1dc4-5538-9948-f037b36cd85f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a5.Thm_GlobalTheory_T_isQuotientInvariantIntegral_exchange_toPositionOne
 -- name    : GlobalTheory.T.isQuotientInvariantIntegral_exchange_toPositionOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:56:24.513792+00:00
 -- url     : https://prove2.me/theorems/23a5d97d-175b-5c05-a93a-4f5e5f953d82

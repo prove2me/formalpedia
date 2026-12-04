@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f6.Thm_GlobalTheory_Per_ThetaAut_isThetaFun_jacOp
 -- name    : GlobalTheory.Per.ThetaAut.isThetaFun_jacOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:03:48.680974+00:00
 -- url     : https://prove2.me/theorems/c5f62d2a-9af9-57eb-a717-e538b38e51c7

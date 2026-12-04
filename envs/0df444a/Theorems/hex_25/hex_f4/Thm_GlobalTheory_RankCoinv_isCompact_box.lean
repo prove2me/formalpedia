@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_25.hex_f4.Thm_GlobalTheory_RankCoinv_isCompact_box
+-- name    : GlobalTheory.RankCoinv.isCompact_box
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-04T16:34:20.979576+00:00
+-- url     : https://prove2.me/theorems/25f4b5fc-4aff-50ef-b146-9a256ff23c75
+-- title:
+--   Rank Coinv: is Compact box
+-- statement:
+--   The Rank Coinv construction uses the is Compact box property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SubMemTwistSpan.lean#L70-L72
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SubMemTwistSpan.lean#L70-L72
+
+import Mathlib
+import Definitions.hex_a2.hex_13.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MatchingOfParts
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_fa.hex_a7.Def_Development_AbelianVarietyTheory_Definitions_Divisors_RankEqCardIffExistsFrameMatrixFirstColumnBlock
+import Definitions.hex_d5.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SubMemTwistSpan
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ValuativeRel Matrix
+noncomputable section
+open GlobalTheory GlobalTheory.RankCoinv
+open GlobalTheory.SplitFlip GlobalTheory.SplitWeil
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+variable {A D : Type} [Fintype A] [DecidableEq A] [Fintype D] [DecidableEq D]
+omit [DecidableEq A] [DecidableEq D]
+
+theorem GlobalTheory.RankCoinv.isCompact_box (ϖ : kˣ) (C : Matrix A D k) (e : A → ℕ) : IsCompact (box ϖ C e) := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_27.Thm_GlobalTheory_ConstBound_const_dvd
 -- name    : GlobalTheory.ConstBound.const_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:47.580593+00:00
 -- url     : https://prove2.me/theorems/2d27f941-93de-523f-8d86-daaf2d0e45d4

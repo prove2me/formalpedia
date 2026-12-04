@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d3.Thm_GlobalTheory_nat_mul_div_bounds_rounded_multiples
 -- name    : GlobalTheory.nat_mul_div_bounds_rounded_multiples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:47.970043+00:00
 -- url     : https://prove2.me/theorems/2bd35b03-3c52-54d9-bfad-3dce51abb653

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c3.Thm_GlobalTheory_T_chart_forms_differential_closed
 -- name    : GlobalTheory.T.chart_forms_differential_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:35:35.198296+00:00
 -- url     : https://prove2.me/theorems/3ec3228f-d7cc-543d-9ce1-bbae9a07dd18

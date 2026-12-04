@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_23.Thm_GlobalTheory_T_katz_quasi_integral_criterion
 -- name    : GlobalTheory.T.katz_quasi_integral_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T05:39:52.440215+00:00
 -- url     : https://prove2.me/theorems/bd23d1e1-846b-5f69-8488-18aee04020c3

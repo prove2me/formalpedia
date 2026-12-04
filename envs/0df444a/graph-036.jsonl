@@ -572,7 +572,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P37.excited_atom_postselection", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P37.large_input_evolution", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P37.multilevel_schwinger", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P37.normalized_sector_fidelity", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P37.normalized_sector_fidelity", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P37.one_atom_exact", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P37.optimal_physical_photon_cloning", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P37.photon_qubit_bound", "child": "QAlgorithms_Papers_Independent_Intake100_P37", "via": ["statement"]}
@@ -1638,7 +1638,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P28.tv_upper_information", "child": "QAlgorithms_Papers_Independent_Intakenext100_P28", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P28.tv_upper_thresholds", "child": "QAlgorithms_Papers_Independent_Intakenext100_P28", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P28.typicality_exponent", "child": "QAlgorithms_Papers_Independent_Intakenext100_P28", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P30.arbitrary_preimage_sizes", "child": "QAlgorithms_Papers_Independent_Intakenext100_P30", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P30.arbitrary_preimage_sizes", "child": "QAlgorithms_Papers_Independent_Intakenext100_P30", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P30.asymptotic_private_rate", "child": "QAlgorithms_Papers_Independent_Intakenext100_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P30.asymptotic_public_rate", "child": "QAlgorithms_Papers_Independent_Intakenext100_P30", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P30.average_to_worst", "child": "QAlgorithms_Papers_Independent_Intakenext100_P30", "via": ["statement"]}
@@ -9040,8 +9040,8 @@
 {"parent": "QCopyMono.Supplement.theorem_3", "child": "QCopyMono_Supplement_IsPropTester", "via": ["statement"]}
 {"parent": "QCopyMono.amplify", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "QCopyMono.amplify", "child": "QCopyMono_IsMonoTester", "via": ["statement"]}
-{"parent": "QCopyMono.eq_2", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "QCopyMono.eq_2", "child": "QCopyMono_Influence", "via": ["statement"]}
+{"parent": "QCopyMono.eq_2", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "QCopyMono.eq_2", "child": "QCopyMono_Influence", "via": ["solution", "statement"]}
 {"parent": "QCopyMono.eq_3", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "QCopyMono.eq_3", "child": "QCopyMono_Influence", "via": ["statement"]}
 {"parent": "QCopyMono.eq_3", "child": "QCopyMono_IsMonoTester", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_04.Thm_GlobalTheory_HolDict_HolTo_killed_of_holFn
 -- name    : GlobalTheory.HolDict.HolTo.killed_of_holFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:30:25.969749+00:00
 -- url     : https://prove2.me/theorems/7204ef63-cd70-5ec1-b679-a7a1c1c03416

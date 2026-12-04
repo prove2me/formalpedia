@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1f.Thm_GlobalTheory_T_exists_common_integer_denominator_of_valuation_bounds
 -- name    : GlobalTheory.T.exists_common_integer_denominator_of_valuation_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:51.945764+00:00
 -- url     : https://prove2.me/theorems/541fc0f5-616d-593d-95c2-cb90661c7480

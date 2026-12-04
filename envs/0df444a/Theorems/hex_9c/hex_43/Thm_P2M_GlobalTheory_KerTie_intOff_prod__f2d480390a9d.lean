@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_43.Thm_P2M_GlobalTheory_KerTie_intOff_prod__f2d480390a9d
 -- name    : P2M_GlobalTheory_KerTie_intOff_prod__f2d480390a9d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:15.757665+00:00
 -- url     : https://prove2.me/theorems/9c43bdae-862c-5aeb-9d2e-20294096eb05

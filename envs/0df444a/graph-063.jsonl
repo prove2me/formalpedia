@@ -19672,39 +19672,39 @@
 {"parent": "GlobalTheory.Forms.smul_mem_level", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_MapSpanBaseChangeEquivSubmoduleOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Forms.smul_mem_level", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_MemSaturatedOrderIsoSubspaceSpanSymmApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Forms.smul_mem_level", "child": "Development_AbelianVarietyTheory_Definitions_ShimuraVarieties_GlActionMemBalFormsOfSemilinear", "via": ["solution", "statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TopoMuInv", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensFibInf", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExFDStabFin", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_VolStabFromSWOf", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ArchPosHolds", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_EventuallyStruct", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_NuNeLam", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_FibDis", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdDual", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_RestrProdAlt", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DetAdm", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensQ", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensFibV", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocExOf", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensVAll", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensInfAll", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_UnfoldFin", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExOmTOfSteps", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensSt", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensIdxF", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdTestInf", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExStabOrb", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_VolFromSW", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensHTop", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensVolDone", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_Assembly", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_PosTest", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TopoNuFin", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensCnt", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SWeqOm", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocPosV", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExChar", "via": ["statement"]}
-{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TensAll", "via": ["statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TopoMuInv", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensFibInf", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExFDStabFin", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_VolStabFromSWOf", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ArchPosHolds", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_EventuallyStruct", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_NuNeLam", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_FibDis", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdDual", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_RestrProdAlt", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DetAdm", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensQ", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensFibV", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocExOf", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensVAll", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensInfAll", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_UnfoldFin", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExOmTOfSteps", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensSt", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensIdxF", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SdTestInf", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExStabOrb", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_VolFromSW", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensHTop", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensVolDone", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_Assembly", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_PosTest", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TopoNuFin", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensCnt", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_SWeqOm", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocPosV", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ExChar", "via": ["solution", "statement"]}
+{"parent": "PI.VolStabSW.Assembly.volStabFromSW_of_cntAA", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_TensAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExG.Core.exists_unit_of_val_eq", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ValuationLatticeMatrixReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExG.Core.exists_unit_of_val_eq", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_EigCoordApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExG.Core.exists_unit_of_val_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DvrAlphaDeterminantOrder", "via": ["solution", "statement"]}
@@ -79526,12 +79526,12 @@
 {"parent": "GlobalTheory.GLp.ParLabel.res_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GroupAlgebraTraceIdempotentAndIrreducibleDegreeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLp.ParLabel.res_eq", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LabelDatum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLp.ParLabel.res_eq", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ArithmeticCylinders", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubeValuationEqDiscriminant", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubeValuationEqDiscriminantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubeValuationEqDiscriminant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddMonoidHomEqZeroOfEventually", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubeValuationEqDiscriminantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDiscreteValuationRingValuationSubringAtPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cube_valuation_eq_discriminant", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DatumOfIsIntegersLattice", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_phiJ_P_even", "child": "LeanNct_Auto_Reduction_TwistedAverages", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_phiJ_P_even", "child": "LeanNct_Auto_Reduction_WindowsAndPairs", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_phiJ_P_even", "child": "LeanNct_Auto_Preliminaries_MKernels", "via": ["solution", "statement"]}
@@ -85747,20 +85747,20 @@
 {"parent": "P2M_Formalism_MainNotions_BridgeLemma__gluing_mass_of_lift_transitivity_71c43f7d2521", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_CayleyDegreeNondegeneracy_FlagStabilizerMemIsotropic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Coc.QAlg.exists_const_add_dQ_mul", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TranslDiffEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Coc.QAlg.exists_const_add_dQ_mul", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_JetAugmentationOnePthPower", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaBetaIsomorphismTransportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_BetaEquivariantFrobeniusStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalHermitianActionPairingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FamilyGivesConjugateLieData", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualLatticeDegreeNeg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FrobeniusLatticeDegreeMulP", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaBetaAdjointExactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaEquivariantFrobeniusStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "ReciprocityTheory.PGsh.IsIntegralMat.mulVec", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalGroupActionRingHomStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_LocalMatrixCoprimeDecompositionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalDataBaseChangeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaBetaIsomorphismTransportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_BetaEquivariantFrobeniusStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalHermitianActionPairingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FamilyGivesConjugateLieData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_DualLatticeDegreeNeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FrobeniusLatticeDegreeMulP", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaBetaAdjointExactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaEquivariantFrobeniusStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "ReciprocityTheory.PGsh.IsIntegralMat.mulVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalGroupActionRingHomStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_LocalMatrixCoprimeDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Fam.family_conj", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalDataBaseChangeStatement", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.fullWeightedPassageSpatialIntegrableV1", "child": "Kyprianou_Ch05_ExponentialPassageMoments", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.fullWeightedPassageSpatialIntegrableV1", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LowestTypes.below_all", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsFockIPOfFockData", "via": ["solution", "statement"]}

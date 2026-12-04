@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c2.Thm_HaahQSP_Decomp_eq_7_leading_orth
 -- name    : HaahQSP.Decomp.eq_7_leading_orth
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:48.571475+00:00
 -- url     : https://prove2.me/theorems/dec2e478-12f0-4e82-a058-cb170126b664

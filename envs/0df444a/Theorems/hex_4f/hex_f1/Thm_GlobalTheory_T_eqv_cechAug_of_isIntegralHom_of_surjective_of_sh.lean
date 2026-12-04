@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f1.Thm_GlobalTheory_T_eqv_cechAug_of_isIntegralHom_of_surjective_of_sh
 -- name    : GlobalTheory.T.eqv_cechAug_of_isIntegralHom_of_surjective_of_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:41:19.387711+00:00
 -- url     : https://prove2.me/theorems/4ff1ac6e-3c12-5f73-ad3e-006ecc30ca46

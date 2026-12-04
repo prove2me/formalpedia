@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d7.Thm_GlobalTheory_FibreCut_exists_cut
 -- name    : GlobalTheory.FibreCut.exists_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:42:40.173376+00:00
 -- url     : https://prove2.me/theorems/ffd7e013-9148-59fc-808a-68ec3d467788

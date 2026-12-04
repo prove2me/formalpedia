@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_13.Thm_GlobalTheory_FlagMod_FlagCover_exists_coef
 -- name    : GlobalTheory.FlagMod.FlagCover.exists_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:37:37.068088+00:00
 -- url     : https://prove2.me/theorems/5b130b6c-a720-5c50-9726-93be2c3d32fe

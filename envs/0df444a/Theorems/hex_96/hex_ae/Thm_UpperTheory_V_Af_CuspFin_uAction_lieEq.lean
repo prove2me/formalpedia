@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ae.Thm_UpperTheory_V_Af_CuspFin_uAction_lieEq
 -- name    : UpperTheory.V.Af.CuspFin.uAction_lieEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:42.524488+00:00
 -- url     : https://prove2.me/theorems/96ae0d83-fdcd-586d-9c0d-4ab43d2fbabd

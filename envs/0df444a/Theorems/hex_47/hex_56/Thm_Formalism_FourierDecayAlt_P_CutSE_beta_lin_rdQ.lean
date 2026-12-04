@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_56.Thm_Formalism_FourierDecayAlt_P_CutSE_beta_lin_rdQ
 -- name    : Formalism.FourierDecayAlt.P.CutSE.beta_lin_rdQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:48:17.238775+00:00
 -- url     : https://prove2.me/theorems/4756af9e-d7cf-538e-857d-e17d336d9412

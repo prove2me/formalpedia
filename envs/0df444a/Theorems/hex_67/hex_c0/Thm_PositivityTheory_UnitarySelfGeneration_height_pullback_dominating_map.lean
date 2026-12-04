@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c0.Thm_PositivityTheory_UnitarySelfGeneration_height_pullback_dominating_map
 -- name    : PositivityTheory.UnitarySelfGeneration.height_pullback_dominating_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:09:16.700429+00:00
 -- url     : https://prove2.me/theorems/67c064e9-c66a-5a8e-ad5c-1ae05286d8c0

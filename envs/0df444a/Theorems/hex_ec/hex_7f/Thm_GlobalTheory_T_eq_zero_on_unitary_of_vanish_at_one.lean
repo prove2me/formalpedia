@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7f.Thm_GlobalTheory_T_eq_zero_on_unitary_of_vanish_at_one
 -- name    : GlobalTheory.T.eq_zero_on_unitary_of_vanish_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:25:32.756795+00:00
 -- url     : https://prove2.me/theorems/ec7fc262-43cc-56fa-a0f5-a66b3cf6e6a7

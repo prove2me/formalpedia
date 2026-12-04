@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b0.Thm_GlobalTheory_CompanionTheory_RealCountG_ExtMulti_exists_multi
 -- name    : GlobalTheory.CompanionTheory.RealCountG.ExtMulti.exists_multi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:25:35.943936+00:00
 -- url     : https://prove2.me/theorems/72b06238-905f-5527-bf8a-a7e6276a7917

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_97.Thm_GlobalTheory_ColumnFamilyMetric_famIpAt_nonneg
 -- name    : GlobalTheory.ColumnFamilyMetric.famIpAt_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:15:26.27254+00:00
 -- url     : https://prove2.me/theorems/1397a8df-434f-5d4f-abd9-ba652a8c8fa0

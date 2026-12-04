@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_44.Thm_GlobalTheory_FlagTan_IsVert_der_of_triangular
 -- name    : GlobalTheory.FlagTan.IsVert.der_of_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:50.055674+00:00
 -- url     : https://prove2.me/theorems/644446a4-7b97-592c-bbdf-c467aab42ace

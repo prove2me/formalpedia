@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bb.Thm_GlobalTheory_Mem_Col2_TC_zsmul_eq_zero_iff_of_card_prime
 -- name    : GlobalTheory.Mem.Col2.TC.zsmul_eq_zero_iff_of_card_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:37.282888+00:00
 -- url     : https://prove2.me/theorems/45bb62e0-ff71-5622-9105-729c6b622f29

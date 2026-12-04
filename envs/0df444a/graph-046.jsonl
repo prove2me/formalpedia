@@ -17584,9 +17584,9 @@
 {"parent": "RecruitSmaller.lemma_3_1", "child": "RecruitSmaller_I", "via": ["statement"]}
 {"parent": "RecruitSmaller.lemma_3_1", "child": "RecruitSmaller_OPT", "via": ["statement"]}
 {"parent": "RecruitSmaller.lemma_3_1", "child": "RecruitSmaller_STR", "via": ["statement"]}
-{"parent": "RecruitSmaller.lemma_3_2", "child": "RecruitSmaller_buyerOrd", "via": ["statement"]}
-{"parent": "RecruitSmaller.lemma_3_2", "child": "RecruitSmaller_sellerOrd", "via": ["statement"]}
-{"parent": "RecruitSmaller.lemma_3_2", "child": "RecruitSmaller_strEx", "via": ["statement"]}
+{"parent": "RecruitSmaller.lemma_3_2", "child": "RecruitSmaller_buyerOrd", "via": ["solution", "statement"]}
+{"parent": "RecruitSmaller.lemma_3_2", "child": "RecruitSmaller_sellerOrd", "via": ["solution", "statement"]}
+{"parent": "RecruitSmaller.lemma_3_2", "child": "RecruitSmaller_strEx", "via": ["solution", "statement"]}
 {"parent": "RecruitSmaller.lemma_3_3", "child": "RecruitSmaller_Delta", "via": ["statement"]}
 {"parent": "RecruitSmaller.lemma_3_3", "child": "RecruitSmaller_OPT", "via": ["statement"]}
 {"parent": "RecruitSmaller.lemma_3_3", "child": "RecruitSmaller_buyerOrd", "via": ["statement"]}
@@ -29002,9 +29002,9 @@
 {"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "MoreauProx_Characterization_GammaZero", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "RelaxedPRS_BestIter_Setting", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.BestIter.fact_1_1_part3", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["solution", "statement"]}
-{"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
-{"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "RelaxedPRS_BestIter_Setting", "via": ["statement"]}
-{"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["statement"]}
+{"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "MoreauProx_Characterization_GammaZero", "via": ["solution", "statement"]}
+{"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "RelaxedPRS_BestIter_Setting", "via": ["solution", "statement"]}
+{"parent": "RelaxedPRS.BestIter.fact_1_2_part5", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["solution", "statement"]}
 {"parent": "RelaxedPRS.BestIter.lemma_1_1", "child": "MoreauProx_Characterization_GammaZero", "via": ["statement"]}
 {"parent": "RelaxedPRS.BestIter.lemma_1_1", "child": "RelaxedPRS_BestIter_Setting", "via": ["statement"]}
 {"parent": "RelaxedPRS.BestIter.lemma_1_1", "child": "RelaxedPRS_Linear_Setting", "via": ["solution"]}
@@ -35426,48 +35426,48 @@
 {"parent": "RhinViola.weightedGeometricKernelENNRealTsum", "child": "RhinViola.weightedGeometricKernelHasSum", "via": ["solution", "statement"]}
 {"parent": "RhinViola.weightedGeometricKernelENNRealTsumIoc", "child": "RhinViola.weightedGeometricKernelENNRealTsum", "via": ["solution", "statement"]}
 {"parent": "RhinViola.zetaTwoBound_implies_piBound", "child": "PiIrrationality_UpperBound", "via": ["solution", "statement"]}
-{"parent": "RhoArbitrage.display_2_1", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.display_2_1", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.display_2_1", "child": "RhoArbitrage_rhoInf", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_HasFatouOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_IsSmallestPosHomMajorant", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_Market", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_Market_nuPlus", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_Market_rhoNu", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_rhoInf", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_IsSmallestPosHomMajorant", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_Market", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_Market_rhoNu", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_rhoInf", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_HasFatouOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_Market", "via": ["statement"]}
-{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_HasFatouOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_Market", "via": ["statement"]}
-{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_rhoInf", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_HasFatouOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_Market", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_Market_AdmitsArbitrage", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_Market_rhoNu", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_rhoInf", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_HasFatouOn", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_IsRieszL", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_IsRiskFunctional", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_Market", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_Market_rhoNu", "via": ["statement"]}
-{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["statement"]}
+{"parent": "RhoArbitrage.display_2_1", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.display_2_1", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.display_2_1", "child": "RhoArbitrage_rhoInf", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_HasFatouOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_IsSmallestPosHomMajorant", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_Market", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_Market_nuPlus", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_Market_rhoNu", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_10", "child": "RhoArbitrage_rhoInf", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_IsSmallestPosHomMajorant", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_Market", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_Market_rhoNu", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_3_9", "child": "RhoArbitrage_rhoInf", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_HasFatouOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.proposition_C_1", "child": "RhoArbitrage_Market", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_HasFatouOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_Market", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.rhoInf_fatou_sensitivity", "child": "RhoArbitrage_rhoInf", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_HasFatouOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_Market", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_Market_AdmitsArbitrage", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_Market_rhoNu", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_15", "child": "RhoArbitrage_rhoInf", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_HasFatouOn", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_IsRieszL", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_IsRiskFunctional", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_Market", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_Market_rhoNu", "via": ["solution", "statement"]}
+{"parent": "RhoArbitrage.theorem_3_8", "child": "RhoArbitrage_SensitiveToLargeExpectedLossesOn", "via": ["solution", "statement"]}
 {"parent": "RhoArbitrage_Market_AdmitsArbitrage", "child": "RhoArbitrage_Market", "via": ["statement"]}
 {"parent": "RhoArbitrage_Market_nuPlus", "child": "RhoArbitrage_Market_rhoNu", "via": ["statement"]}
 {"parent": "RhoArbitrage_Market_rhoNu", "child": "RhoArbitrage_Market", "via": ["statement"]}
@@ -45578,7 +45578,7 @@
 {"parent": "SLQSolv.MinSeq.weak_lsc", "child": "SLQSolv_MinSeq_Sequence", "via": ["statement"]}
 {"parent": "SLQSolv.MinSeq.zero_extension", "child": "SLQSolv_MinSeq_Sequence", "via": ["statement"]}
 {"parent": "SLQSolv.OpenNotClosed.eq_7_10", "child": "SLQSolv_OpenNotClosed_Examples", "via": ["statement"]}
-{"parent": "SLQSolv.OpenNotClosed.eq_7_3", "child": "SLQSolv_OpenNotClosed_Examples", "via": ["statement"]}
+{"parent": "SLQSolv.OpenNotClosed.eq_7_3", "child": "SLQSolv_OpenNotClosed_Examples", "via": ["solution", "statement"]}
 {"parent": "SLQSolv.OpenNotClosed.eq_7_6", "child": "SLQSolv_OpenNotClosed_Examples", "via": ["statement"]}
 {"parent": "SLQSolv.OpenNotClosed.eq_7_7", "child": "SLQSolv_OpenNotClosed_Examples", "via": ["solution", "statement"]}
 {"parent": "SLQSolv.OpenNotClosed.example_7_1", "child": "SLQSolv_OpenNotClosed_Examples", "via": ["statement"]}

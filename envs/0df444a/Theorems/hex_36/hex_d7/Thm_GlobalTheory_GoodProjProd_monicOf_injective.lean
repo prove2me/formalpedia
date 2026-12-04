@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d7.Thm_GlobalTheory_GoodProjProd_monicOf_injective
 -- name    : GlobalTheory.GoodProjProd.monicOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:43:18.10159+00:00
 -- url     : https://prove2.me/theorems/36d724e8-e988-5825-95ed-9511bd0c0546

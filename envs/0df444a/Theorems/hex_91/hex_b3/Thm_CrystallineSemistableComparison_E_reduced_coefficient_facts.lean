@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_CrystallineSemistableComparison_E_reduced_coefficient_facts
 -- name    : CrystallineSemistableComparison.E.reduced_coefficient_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T12:58:02.350846+00:00
 -- url     : https://prove2.me/theorems/91b3e2b8-df8e-562e-8452-2c3fd0ce0a32

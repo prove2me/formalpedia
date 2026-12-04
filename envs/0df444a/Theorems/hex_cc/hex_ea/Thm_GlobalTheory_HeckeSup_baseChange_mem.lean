@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_GlobalTheory_HeckeSup_baseChange_mem
 -- name    : GlobalTheory.HeckeSup.baseChange_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:24.47149+00:00
 -- url     : https://prove2.me/theorems/ccea78bf-70da-561b-816b-c7f311caa1f4

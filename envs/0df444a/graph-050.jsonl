@@ -44649,7 +44649,7 @@
 {"parent": "TightQLB.lemma_3_2", "child": "TightQLB_Experiment", "via": ["statement"]}
 {"parent": "TightQLB.lemma_3_2", "child": "TightQLB_NormalForm", "via": ["statement"]}
 {"parent": "TightQLB.lemma_4_1", "child": "TightQLB_Recording", "via": ["statement"]}
-{"parent": "TightQLB.lemma_4_2", "child": "TightQLB_Recording", "via": ["statement"]}
+{"parent": "TightQLB.lemma_4_2", "child": "TightQLB_Recording", "via": ["solution", "statement"]}
 {"parent": "TightQLB.lemma_4_3", "child": "TightQLB_RecordingState", "via": ["statement"]}
 {"parent": "TightQLB.lemma_4_4", "child": "TightQLB_RecordingState", "via": ["statement"]}
 {"parent": "TightQLB.theorem_4_5", "child": "TightQLB_Experiment", "via": ["statement"]}
@@ -56560,9 +56560,9 @@
 {"parent": "TrustIPM.lemma_5", "child": "TrustIPM_barrier", "via": ["statement"]}
 {"parent": "TrustIPM.lemma_6", "child": "TrustIPM_barrier", "via": ["statement"]}
 {"parent": "TrustIPM.lemma_7", "child": "TrustIPM_barrier", "via": ["statement"]}
-{"parent": "TrustIPM.lemma_8", "child": "TrustIPM_trsModel", "via": ["statement"]}
+{"parent": "TrustIPM.lemma_8", "child": "TrustIPM_trsModel", "via": ["solution", "statement"]}
 {"parent": "TrustIPM.lemma_9", "child": "TrustIPM_trsModel", "via": ["solution", "statement"]}
-{"parent": "TrustIPM.taylor_eq_4", "child": "TrustIPM_HasLipDerivOn", "via": ["statement"]}
+{"parent": "TrustIPM.taylor_eq_4", "child": "TrustIPM_HasLipDerivOn", "via": ["solution", "statement"]}
 {"parent": "TrustIPM.theorem_1", "child": "TrustIPM_IsTakeStep", "via": ["statement"]}
 {"parent": "TrustIPM_IsTakeStep", "child": "TrustIPM_barrier", "via": ["statement"]}
 {"parent": "TrustIPM_barrier", "child": "TrustIPM_HasLipDerivOn", "via": ["statement"]}

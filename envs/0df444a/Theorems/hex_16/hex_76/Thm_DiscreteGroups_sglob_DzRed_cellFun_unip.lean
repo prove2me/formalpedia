@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_76.Thm_DiscreteGroups_sglob_DzRed_cellFun_unip
 -- name    : DiscreteGroups.sglob.DzRed.cellFun_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:22.798234+00:00
 -- url     : https://prove2.me/theorems/1676bafd-c353-56ca-8229-027a426787fc

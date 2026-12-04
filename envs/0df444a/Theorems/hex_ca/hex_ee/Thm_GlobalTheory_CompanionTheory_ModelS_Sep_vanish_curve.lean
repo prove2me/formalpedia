@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ee.Thm_GlobalTheory_CompanionTheory_ModelS_Sep_vanish_curve
 -- name    : GlobalTheory.CompanionTheory.ModelS.Sep.vanish_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:23:42.385789+00:00
 -- url     : https://prove2.me/theorems/caee5b4d-0ae9-5220-8b36-78c92eb56c79

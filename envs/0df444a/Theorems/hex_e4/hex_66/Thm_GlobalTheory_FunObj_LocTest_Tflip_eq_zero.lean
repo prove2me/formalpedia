@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_66.Thm_GlobalTheory_FunObj_LocTest_Tflip_eq_zero
 -- name    : GlobalTheory.FunObj.LocTest.Tflip_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:23:44.01225+00:00
 -- url     : https://prove2.me/theorems/e466f08f-527f-516b-8fcc-86249327ecbb

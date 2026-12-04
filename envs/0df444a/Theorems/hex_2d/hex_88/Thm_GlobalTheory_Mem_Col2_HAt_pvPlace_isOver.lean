@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_88.Thm_GlobalTheory_Mem_Col2_HAt_pvPlace_isOver
 -- name    : GlobalTheory.Mem.Col2.HAt.pvPlace_isOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:58.954481+00:00
 -- url     : https://prove2.me/theorems/2d8853ce-03b7-5408-8e68-1464c52c18eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_44.Thm_GlobalTheory_TripleSpace_hasSig_neg_of_hasSignature
 -- name    : GlobalTheory.TripleSpace.hasSig_neg_of_hasSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:47.766866+00:00
 -- url     : https://prove2.me/theorems/48445712-1d96-5c25-906b-15533cb4f80f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0b.Thm_GlobalTheory_T_wigner_step_raising_unitary_complement
 -- name    : GlobalTheory.T.wigner_step_raising_unitary_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:57:00.670701+00:00
 -- url     : https://prove2.me/theorems/d80bb8e9-ddd5-5704-892d-9fd2da1e0418

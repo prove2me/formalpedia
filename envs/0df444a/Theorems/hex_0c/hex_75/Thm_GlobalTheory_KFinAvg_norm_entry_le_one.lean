@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_75.Thm_GlobalTheory_KFinAvg_norm_entry_le_one
 -- name    : GlobalTheory.KFinAvg.norm_entry_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:24.062724+00:00
 -- url     : https://prove2.me/theorems/0c758287-d5ad-5fe9-a5ee-4244ba930a93

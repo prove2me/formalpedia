@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7e.Thm_GlobalTheory_FlagChange_tri_of_unip
 -- name    : GlobalTheory.FlagChange.tri_of_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:58:18.425236+00:00
 -- url     : https://prove2.me/theorems/207e34a9-7365-573c-8bad-bac3b0ef3ac9

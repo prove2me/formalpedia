@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_03.Thm_GlobalTheory_Mem_TrueRecord_coef_left
 -- name    : GlobalTheory.Mem.TrueRecord.coef_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:25:13.644923+00:00
 -- url     : https://prove2.me/theorems/bb03e48e-d93f-5fcc-844a-ae1eb885eb19

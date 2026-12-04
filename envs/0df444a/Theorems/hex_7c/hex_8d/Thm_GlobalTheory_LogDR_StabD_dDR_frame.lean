@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8d.Thm_GlobalTheory_LogDR_StabD_dDR_frame
 -- name    : GlobalTheory.LogDR.StabD.dDR_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:35.434083+00:00
 -- url     : https://prove2.me/theorems/7c8d0f23-6670-5a0d-9b70-1742c3daed21

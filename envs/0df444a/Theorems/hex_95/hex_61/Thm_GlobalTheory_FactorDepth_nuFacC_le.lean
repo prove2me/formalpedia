@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_61.Thm_GlobalTheory_FactorDepth_nuFacC_le
 -- name    : GlobalTheory.FactorDepth.nuFacC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:50:27.612045+00:00
 -- url     : https://prove2.me/theorems/956111e3-04cf-54e4-b11c-31c79f6a0141

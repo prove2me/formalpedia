@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a1.Thm_GlobalTheory_Mem_Col2_HAt_toGLb_reindex
 -- name    : GlobalTheory.Mem.Col2.HAt.toGLb_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:57.422312+00:00
 -- url     : https://prove2.me/theorems/7fa10758-d372-5b85-aa62-79085dbf89cd

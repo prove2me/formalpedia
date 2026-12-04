@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8f.Thm_GlobalTheory_SplitFlag_wPart_mono
 -- name    : GlobalTheory.SplitFlag.wPart_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:31.63648+00:00
 -- url     : https://prove2.me/theorems/d08f5139-7be4-51c5-9fb9-1a0527a042fd

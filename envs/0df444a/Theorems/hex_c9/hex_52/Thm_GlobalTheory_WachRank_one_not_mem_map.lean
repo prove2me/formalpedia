@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_52.Thm_GlobalTheory_WachRank_one_not_mem_map
 -- name    : GlobalTheory.WachRank.one_not_mem_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:05.37677+00:00
 -- url     : https://prove2.me/theorems/c9520041-7b96-58fe-87b6-f9503f4099da

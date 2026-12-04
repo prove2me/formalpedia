@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9a.Thm_GlobalTheory_KFinAvg_PeakPoly_prod_expand
 -- name    : GlobalTheory.KFinAvg.PeakPoly.prod_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:20.169229+00:00
 -- url     : https://prove2.me/theorems/d69a9435-5221-5aa3-9a3e-1bc9c67bae51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_64.Thm_GlobalTheory_RawLift_Move_actO_one_left
 -- name    : GlobalTheory.RawLift.Move.actO_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:20.68658+00:00
 -- url     : https://prove2.me/theorems/4e640c9b-0785-52d6-990a-ab42b91f30ff

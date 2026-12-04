@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1d.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_w_levK_zero
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.w_levK_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:12.791547+00:00
 -- url     : https://prove2.me/theorems/7c1dcc6d-cb1c-55fa-9a36-50b50d14c185

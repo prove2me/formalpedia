@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_82.Thm_GlobalTheory_RowsNonzero_atTypePrimes_lift
 -- name    : GlobalTheory.RowsNonzero.atTypePrimes_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:29.858123+00:00
 -- url     : https://prove2.me/theorems/e2827305-c19a-5f67-a35e-726893e4aa53

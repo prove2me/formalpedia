@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f2.Thm_GlobalTheory_StarAAbar_bb_ne_bot
 -- name    : GlobalTheory.StarAAbar.bb_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:42.587568+00:00
 -- url     : https://prove2.me/theorems/02f2a52e-a44e-56b1-b7c6-34a4efc71f2c

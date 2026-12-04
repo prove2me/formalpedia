@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8e.Thm_GlobalTheory_FlagTan_IsVert_der_eq
 -- name    : GlobalTheory.FlagTan.IsVert.der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:05:24.577149+00:00
 -- url     : https://prove2.me/theorems/1b8e80c9-719d-51c9-9d41-07c4c243498a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c4.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_detGa__b442a8d70744
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_detGa__b442a8d70744
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:56:07.699486+00:00
 -- url     : https://prove2.me/theorems/24c44ba4-9525-5e3d-b6ed-a7605880a0e5

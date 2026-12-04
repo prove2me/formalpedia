@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_26.Thm_GlobalTheory_TwTrLin_levOp_mapsTo
 -- name    : GlobalTheory.TwTrLin.levOp_mapsTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:18.117573+00:00
 -- url     : https://prove2.me/theorems/7826f1ca-3162-5ca5-9156-7d07e0cc44c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5f.Thm_GlobalTheory_SplitFlag_perp_perp
 -- name    : GlobalTheory.SplitFlag.perp_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:27.434733+00:00
 -- url     : https://prove2.me/theorems/625f5cc0-59e1-5ed9-a0b6-1186b1eed22a

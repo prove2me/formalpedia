@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_42.Thm_GlobalTheory_ThetaZeroAlg_disc_one
 -- name    : GlobalTheory.ThetaZeroAlg.disc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:28.470126+00:00
 -- url     : https://prove2.me/theorems/f042626e-2f53-50c4-ba3a-530d3db73f57

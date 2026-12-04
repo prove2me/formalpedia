@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b8.Thm_GlobalTheory_KurApprox_finiteDimensional_adjRoots
 -- name    : GlobalTheory.KurApprox.finiteDimensional_adjRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:13.89549+00:00
 -- url     : https://prove2.me/theorems/eeb86702-72b2-52aa-8aee-faa81153eecf

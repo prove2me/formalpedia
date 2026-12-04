@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_95.Thm_GlobalTheory_RallisCuspStab_inv_fix
 -- name    : GlobalTheory.RallisCuspStab.inv_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:32.800493+00:00
 -- url     : https://prove2.me/theorems/bb95132d-ff71-517d-a4b0-177371ab11c2

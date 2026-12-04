@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9b.Thm_GlobalTheory_relIndex_ne_zero_of_isOpen_le_isCompact
 -- name    : GlobalTheory.relIndex_ne_zero_of_isOpen_le_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:53.342887+00:00
 -- url     : https://prove2.me/theorems/949b8482-b3f3-58eb-a81f-765b0a3f2220

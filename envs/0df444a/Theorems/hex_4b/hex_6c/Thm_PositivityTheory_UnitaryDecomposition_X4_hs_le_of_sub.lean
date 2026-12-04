@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6c.Thm_PositivityTheory_UnitaryDecomposition_X4_hs_le_of_sub
 -- name    : PositivityTheory.UnitaryDecomposition.X4.hs_le_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:31.993428+00:00
 -- url     : https://prove2.me/theorems/4b6ccb96-0d00-513f-86c8-411c3a0f18f8

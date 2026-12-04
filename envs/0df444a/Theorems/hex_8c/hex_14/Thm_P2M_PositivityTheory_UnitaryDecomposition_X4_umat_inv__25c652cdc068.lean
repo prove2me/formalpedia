@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_14.Thm_P2M_PositivityTheory_UnitaryDecomposition_X4_umat_inv__25c652cdc068
 -- name    : P2M_PositivityTheory_UnitaryDecomposition_X4_umat_inv__25c652cdc068
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:01.239249+00:00
 -- url     : https://prove2.me/theorems/8c14ab46-315d-593d-955e-ee3847c337c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ec.Thm_QAlgorithms_Papers_Independent_Intakenext100_P30_arbitrary_preimage_sizes
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P30.arbitrary_preimage_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T04:58:32.866541+00:00
 -- url     : https://prove2.me/theorems/1fecebf4-73d8-407f-9c6c-624c5fc69c4c

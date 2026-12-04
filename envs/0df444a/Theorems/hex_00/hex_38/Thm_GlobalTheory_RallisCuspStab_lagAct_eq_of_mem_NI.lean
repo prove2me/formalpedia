@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_38.Thm_GlobalTheory_RallisCuspStab_lagAct_eq_of_mem_NI
 -- name    : GlobalTheory.RallisCuspStab.lagAct_eq_of_mem_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:37.71148+00:00
 -- url     : https://prove2.me/theorems/0038a03c-dc10-57fa-abe0-8ec1e82e97e4

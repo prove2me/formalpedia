@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_de.Thm_GlobalTheory_KerStd_HostInert_inParamK_eq
 -- name    : GlobalTheory.KerStd.HostInert.inParamK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:23.230463+00:00
 -- url     : https://prove2.me/theorems/8bde43b1-e8ff-5280-9958-1a2e7ad0d3f3

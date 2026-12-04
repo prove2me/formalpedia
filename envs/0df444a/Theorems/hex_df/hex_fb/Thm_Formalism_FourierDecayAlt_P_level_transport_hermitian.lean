@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fb.Thm_Formalism_FourierDecayAlt_P_level_transport_hermitian
 -- name    : Formalism.FourierDecayAlt.P.level_transport_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:53:00.714395+00:00
 -- url     : https://prove2.me/theorems/dffb2ba0-a6ef-5ccf-bb44-e6dcdc93f768

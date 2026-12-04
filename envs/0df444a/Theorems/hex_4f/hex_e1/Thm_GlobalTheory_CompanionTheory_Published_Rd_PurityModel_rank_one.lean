@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_GlobalTheory_CompanionTheory_Published_Rd_PurityModel_rank_one
 -- name    : GlobalTheory.CompanionTheory.Published.Rd.PurityModel.rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:15.904162+00:00
 -- url     : https://prove2.me/theorems/4fe1fd90-652b-50ac-8e15-d53ae708d778

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_exists_ptEquiv
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TorsRat.exists_ptEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:08.357889+00:00
 -- url     : https://prove2.me/theorems/9f448cca-e986-546c-acce-d6cfae25aeb1

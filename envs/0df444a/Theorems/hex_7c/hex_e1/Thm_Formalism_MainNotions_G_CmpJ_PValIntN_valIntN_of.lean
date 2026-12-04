@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e1.Thm_Formalism_MainNotions_G_CmpJ_PValIntN_valIntN_of
 -- name    : Formalism.MainNotions.G.CmpJ.PValIntN.valIntN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:28:22.422529+00:00
 -- url     : https://prove2.me/theorems/7ce14745-4d41-574f-a0f9-7269f54e2c40

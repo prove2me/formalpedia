@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_88.Thm_GlobalTheory_InertSign_model_aeval
 -- name    : GlobalTheory.InertSign.model_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:02.607012+00:00
 -- url     : https://prove2.me/theorems/09884bc5-8c71-507c-89e2-e0fb67043d3d

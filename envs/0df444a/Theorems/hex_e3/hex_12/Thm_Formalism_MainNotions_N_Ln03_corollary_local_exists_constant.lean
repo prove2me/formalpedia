@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_12.Thm_Formalism_MainNotions_N_Ln03_corollary_local_exists_constant
 -- name    : Formalism.MainNotions.N.Ln03.corollary_local_exists_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:30:35.550484+00:00
 -- url     : https://prove2.me/theorems/e3121e07-8417-5886-8aec-2b3a075d7fb3

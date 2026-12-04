@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b5.Thm_Formalism_L2_SG_Pf_PCount_tauOne_of_vector
 -- name    : Formalism.L2.SG.Pf.PCount.tauOne_of_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:51.445234+00:00
 -- url     : https://prove2.me/theorems/a3b547c8-603d-5050-b0f9-bdfa9418b5bf

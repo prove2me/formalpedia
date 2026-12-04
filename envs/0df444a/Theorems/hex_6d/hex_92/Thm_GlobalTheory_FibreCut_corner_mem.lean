@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_92.Thm_GlobalTheory_FibreCut_corner_mem
 -- name    : GlobalTheory.FibreCut.corner_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:42:43.562344+00:00
 -- url     : https://prove2.me/theorems/6d92f6e8-03b3-5c60-a5a8-adcc9c771c73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2d.Thm_P2M_Formalism_L2_SG_Pf_Coef_rhoA_gl_inv__40ad60082c7a
 -- name    : P2M_Formalism_L2_SG_Pf_Coef_rhoA_gl_inv__40ad60082c7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:41:04.38054+00:00
 -- url     : https://prove2.me/theorems/102da73e-b842-5201-a198-1f15ffc2dbe9

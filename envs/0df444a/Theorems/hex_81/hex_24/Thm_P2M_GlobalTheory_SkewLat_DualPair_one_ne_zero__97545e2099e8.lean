@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_24.Thm_P2M_GlobalTheory_SkewLat_DualPair_one_ne_zero__97545e2099e8
 -- name    : P2M_GlobalTheory_SkewLat_DualPair_one_ne_zero__97545e2099e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:45.040484+00:00
 -- url     : https://prove2.me/theorems/8124df7f-8f57-5a7d-b20c-a2a651face0f

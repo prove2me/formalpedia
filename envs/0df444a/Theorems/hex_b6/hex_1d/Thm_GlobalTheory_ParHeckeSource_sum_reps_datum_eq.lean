@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1d.Thm_GlobalTheory_ParHeckeSource_sum_reps_datum_eq
 -- name    : GlobalTheory.ParHeckeSource.sum_reps_datum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:10:32.9348+00:00
 -- url     : https://prove2.me/theorems/b61dce75-cd82-57a5-bd53-86697c28ebe2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_91.Thm_GroundTheory_PAdicHodge_WAEval_exists_evalB_iota_eq_zpow
 -- name    : GroundTheory.PAdicHodge.WAEval.exists_evalB_iota_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:08:47.604866+00:00
 -- url     : https://prove2.me/theorems/2a91f466-a757-560b-9b21-30d897c45d2e

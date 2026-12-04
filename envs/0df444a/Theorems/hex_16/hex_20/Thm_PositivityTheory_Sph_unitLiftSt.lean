@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_20.Thm_PositivityTheory_Sph_unitLiftSt
 -- name    : PositivityTheory.Sph.unitLiftSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:47.289251+00:00
 -- url     : https://prove2.me/theorems/162021b5-bfa3-5faf-bc56-6c05b57a3f0f

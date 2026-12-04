@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_56.Thm_GlobalTheory_CompanionTheory_LinearODE_chain_zero
 -- name    : GlobalTheory.CompanionTheory.LinearODE.chain_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:10:00.175554+00:00
 -- url     : https://prove2.me/theorems/9b561e17-306a-541c-b548-ec0699d955c6

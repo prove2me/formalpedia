@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.centersContainNoComponent_ofMarkedSequence
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T16:07:31.256623+00:00
+-- url     : https://prove2.me/submissions/8ff232a2-677e-4dcb-a73d-8ea395e8b540
+
+import Mathlib
+import Definitions.hex_0b.hex_87.Def_Development_ResolutionOfSingularities_Foundations_Blowup_BlowupIsoOffCenter
+import Definitions.hex_a0.hex_79.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_CartierDivisorComponents
+import Definitions.hex_9b.hex_6f.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_BlowupSequenceBasic
+import Definitions.hex_95.hex_22.Def_Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform
+import Definitions.hex_59.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_16.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReductionProperties
+import Definitions.hex_29.hex_13.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_ComapSubschemeIso
+import Definitions.hex_dd.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_DivisorReductionSequence
+import Definitions.hex_d8.hex_82.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_BlowupSequenceData
+import Definitions.hex_c5.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_48.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IrreducibleComponentsAlongSequence
+import Theorems.hex_ef.hex_f3.Thm_FunctorialResolution_EmbeddedResolution_MarkedSequenceOfBlowups_nonzeroOnComponents_ideal_of_isAdmissible
+import Theorems.hex_2d.hex_b5.Thm_FunctorialResolution_EmbeddedResolution_MarkedIdealWithBoundary_SameNontrivialBoundary_trans
+import Theorems.hex_15.hex_e3.Thm_FunctorialResolution_EmbeddedResolution_mem_orderAtLeastLocus_one_iff
+import Theorems.hex_01.hex_f4.Thm_FunctorialResolution_EmbeddedResolution_nonzeroOnComponents_iff
+import Theorems.hex_2d.hex_8c.Thm_FunctorialResolution_EmbeddedResolution_orderAtLeastLocus_subset_of_le
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry TopologicalSpace
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+open FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups
+namespace FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups
+theorem _root_.solution (hcart : EffectiveCartierSupportContainsNoComponent.{u})
+    {T : MarkedIdealWithBoundary.{u}} (hT : T.IsAdmissible) (s : T.SequenceOfBlowups) :
+    (MarkedBlowupSequenceData.ofMarkedSequence s).toBlowupSequenceData.CentersContainNoComponent := by
+  intro i hi W hW hsub
+  have hlt : i < s.toSequenceOfBlowups.length := hi
+  have hnz := nonzeroOnComponents_ideal_of_isAdmissible hcart hT s i (Nat.le_of_lt hlt)
+  rw [nonzeroOnComponents_iff] at hnz
+  refine hnz W hW (hsub.trans ?_)
+  intro x hx
+  have h2 : x ∈ orderAtLeastLocus (s.ideal i) T.mult := s.center_order i hlt hx
+  exact (mem_orderAtLeastLocus_one_iff (s.ideal i) x).mp
+    (orderAtLeastLocus_subset_of_le (s.ideal i) hT.one_le_mult h2)
+end FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_20.Thm_GlobalTheory_RawLift_Move_mt_mul_eq
 -- name    : GlobalTheory.RawLift.Move.mt_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:56.86306+00:00
 -- url     : https://prove2.me/theorems/ca207d16-0646-5485-b873-8859fa275842

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_33.Thm_GlobalTheory_T_goodLabels_rank_part_parameter_cuspidal
 -- name    : GlobalTheory.T.goodLabels_rank_part_parameter_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:28:28.229944+00:00
 -- url     : https://prove2.me/theorems/3a33dabf-a942-5886-9f43-9d58f794086c

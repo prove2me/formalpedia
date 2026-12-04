@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2f.Thm_Formalism_L2_KerInert_coordTie_of_algZero
 -- name    : Formalism.L2.KerInert.coordTie_of_algZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:09:03.617141+00:00
 -- url     : https://prove2.me/theorems/2e2f490b-88e0-58f2-a73f-7c942b20321b

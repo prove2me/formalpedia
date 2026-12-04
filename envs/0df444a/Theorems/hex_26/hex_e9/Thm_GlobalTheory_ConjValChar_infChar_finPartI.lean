@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e9.Thm_GlobalTheory_ConjValChar_infChar_finPartI
 -- name    : GlobalTheory.ConjValChar.infChar_finPartI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:02.809867+00:00
 -- url     : https://prove2.me/theorems/26e9b9c7-7dcb-5e2f-956c-34dc5def7d14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b8.Thm_GlobalTheory_WachPlace_wach_card_isUnit
 -- name    : GlobalTheory.WachPlace.wach_card_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:05.453194+00:00
 -- url     : https://prove2.me/theorems/acb87291-3224-5e57-9341-11e243df4664

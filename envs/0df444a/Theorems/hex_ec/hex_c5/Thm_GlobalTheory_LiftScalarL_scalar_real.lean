@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c5.Thm_GlobalTheory_LiftScalarL_scalar_real
 -- name    : GlobalTheory.LiftScalarL.scalar_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:49.187551+00:00
 -- url     : https://prove2.me/theorems/ecc55091-fe33-5ae8-810a-3ad9dff8277a

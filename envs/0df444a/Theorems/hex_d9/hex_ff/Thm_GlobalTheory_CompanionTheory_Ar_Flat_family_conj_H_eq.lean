@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Flat_family_conj_H_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.family_conj_H_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:04:01.658597+00:00
 -- url     : https://prove2.me/theorems/d9ffcc16-2af0-5e5a-b4c4-1eff6cb6620f

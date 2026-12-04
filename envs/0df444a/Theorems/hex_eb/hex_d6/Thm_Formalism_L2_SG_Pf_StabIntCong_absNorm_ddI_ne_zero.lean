@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d6.Thm_Formalism_L2_SG_Pf_StabIntCong_absNorm_ddI_ne_zero
 -- name    : Formalism.L2.SG.Pf.StabIntCong.absNorm_ddI_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:39:22.976259+00:00
 -- url     : https://prove2.me/theorems/ebd64256-52b6-5d92-943b-fee5611d871b

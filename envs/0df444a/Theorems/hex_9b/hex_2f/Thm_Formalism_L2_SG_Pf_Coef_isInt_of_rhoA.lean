@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2f.Thm_Formalism_L2_SG_Pf_Coef_isInt_of_rhoA
 -- name    : Formalism.L2.SG.Pf.Coef.isInt_of_rhoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:41:30.80983+00:00
 -- url     : https://prove2.me/theorems/9b2fa972-cb5a-5179-92c0-078ffa5e3c38

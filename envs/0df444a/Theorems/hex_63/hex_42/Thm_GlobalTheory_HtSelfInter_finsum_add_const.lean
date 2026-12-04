@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_42.Thm_GlobalTheory_HtSelfInter_finsum_add_const
 -- name    : GlobalTheory.HtSelfInter.finsum_add_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:18:38.914494+00:00
 -- url     : https://prove2.me/theorems/6342fa52-9714-5ecb-8711-9999d270074f

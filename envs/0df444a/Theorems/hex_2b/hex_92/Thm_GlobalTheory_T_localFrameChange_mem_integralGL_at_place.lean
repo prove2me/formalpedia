@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_92.Thm_GlobalTheory_T_localFrameChange_mem_integralGL_at_place
 -- name    : GlobalTheory.T.localFrameChange_mem_integralGL_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:15.879795+00:00
 -- url     : https://prove2.me/theorems/2b926e42-3ea0-58c7-a5e3-d31c650f969b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f2.Thm_GlobalTheory_KurApprox_numberField_adjRoots
 -- name    : GlobalTheory.KurApprox.numberField_adjRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:17.371401+00:00
 -- url     : https://prove2.me/theorems/51f257af-3661-50f1-a3d4-65f394679571

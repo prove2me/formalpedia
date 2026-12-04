@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cf.Thm_Formalism_L2_SG_Pf_FCount_clsOf_mul
 -- name    : Formalism.L2.SG.Pf.FCount.clsOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:14.045492+00:00
 -- url     : https://prove2.me/theorems/52cffec4-0004-576f-8e5a-3dd7ad5ef384

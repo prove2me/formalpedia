@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_63.Thm_GlobalTheory_SkewLat_PairLatLattice_pairLat_isLattice
 -- name    : GlobalTheory.SkewLat.PairLatLattice.pairLat_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:50.887416+00:00
 -- url     : https://prove2.me/theorems/1863b52c-76a3-5dc0-b56d-da15f86f6c88

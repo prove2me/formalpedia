@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2d.Thm_GlobalTheory_FlagMove_mem_Xflag_iff
 -- name    : GlobalTheory.FlagMove.mem_Xflag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:13:58.122943+00:00
 -- url     : https://prove2.me/theorems/bc2d1d2c-1fbb-560c-9c7e-a68958693635

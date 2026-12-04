@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_80.Thm_GlobalTheory_RealType_isBlock_realAt
 -- name    : GlobalTheory.RealType.isBlock_realAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:51.146222+00:00
 -- url     : https://prove2.me/theorems/9d80f08c-daa0-57d2-95fe-d720308af07e

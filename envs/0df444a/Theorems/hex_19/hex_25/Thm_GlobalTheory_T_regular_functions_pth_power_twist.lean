@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_25.Thm_GlobalTheory_T_regular_functions_pth_power_twist
 -- name    : GlobalTheory.T.regular_functions_pth_power_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:21.441401+00:00
 -- url     : https://prove2.me/theorems/192553a3-c346-5b0d-974f-65adce23818d

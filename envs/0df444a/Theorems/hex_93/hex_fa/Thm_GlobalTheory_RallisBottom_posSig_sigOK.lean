@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fa.Thm_GlobalTheory_RallisBottom_posSig_sigOK
 -- name    : GlobalTheory.RallisBottom.posSig_sigOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:42.286154+00:00
 -- url     : https://prove2.me/theorems/93fae3b4-0298-52a2-864f-f71208464819

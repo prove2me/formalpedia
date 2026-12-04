@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ee.Thm_GlobalTheory_RowsPosRed_surj_of_upInj
 -- name    : GlobalTheory.RowsPosRed.surj_of_upInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:34.65598+00:00
 -- url     : https://prove2.me/theorems/e7ee6f11-536a-519e-9c7b-c15fcfbb9178

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_cd.Thm_GlobalTheory_HaarConj_incA_inj
 -- name    : GlobalTheory.HaarConj.incA_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:22.182719+00:00
 -- url     : https://prove2.me/theorems/76cd08af-9965-5770-ae35-127953b70564

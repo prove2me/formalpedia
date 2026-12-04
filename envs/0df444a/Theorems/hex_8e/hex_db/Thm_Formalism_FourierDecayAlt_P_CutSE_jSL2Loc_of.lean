@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_db.Thm_Formalism_FourierDecayAlt_P_CutSE_jSL2Loc_of
 -- name    : Formalism.FourierDecayAlt.P.CutSE.jSL2Loc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:57:21.237937+00:00
 -- url     : https://prove2.me/theorems/8edb81a1-ef04-5769-accb-3d49d39cd8fe

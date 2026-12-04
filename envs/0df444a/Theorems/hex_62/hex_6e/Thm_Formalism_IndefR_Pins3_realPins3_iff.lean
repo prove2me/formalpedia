@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6e.Thm_Formalism_IndefR_Pins3_realPins3_iff
 -- name    : Formalism.IndefR.Pins3.realPins3_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:38:19.003306+00:00
 -- url     : https://prove2.me/theorems/626e1986-4966-58a8-b75e-85f4b2824d9f

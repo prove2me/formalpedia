@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5c.Thm_GlobalTheory_TripleSpace_mem_starLat_iff_form
 -- name    : GlobalTheory.TripleSpace.mem_starLat_iff_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:24.911486+00:00
 -- url     : https://prove2.me/theorems/2e5c9879-d688-5ee6-b426-4c0017d548c1

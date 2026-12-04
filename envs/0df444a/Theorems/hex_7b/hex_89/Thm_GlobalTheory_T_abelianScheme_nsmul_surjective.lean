@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_89.Thm_GlobalTheory_T_abelianScheme_nsmul_surjective
 -- name    : GlobalTheory.T.abelianScheme_nsmul_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:46:18.678224+00:00
 -- url     : https://prove2.me/theorems/7b89782e-438f-5708-94c6-d1705a3cd56b

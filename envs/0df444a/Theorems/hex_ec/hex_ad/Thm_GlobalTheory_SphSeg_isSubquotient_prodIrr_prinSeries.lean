@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ad.Thm_GlobalTheory_SphSeg_isSubquotient_prodIrr_prinSeries
 -- name    : GlobalTheory.SphSeg.isSubquotient_prodIrr_prinSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:04.176901+00:00
 -- url     : https://prove2.me/theorems/ecadf21e-9233-5e33-8c67-e1a273bd4d58

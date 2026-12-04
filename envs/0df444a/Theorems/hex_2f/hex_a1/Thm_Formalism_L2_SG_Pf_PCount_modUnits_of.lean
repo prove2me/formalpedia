@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a1.Thm_Formalism_L2_SG_Pf_PCount_modUnits_of
 -- name    : Formalism.L2.SG.Pf.PCount.modUnits_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:41:45.339483+00:00
 -- url     : https://prove2.me/theorems/2fa174c1-812c-5d8c-92d4-31f2d45cf7f5

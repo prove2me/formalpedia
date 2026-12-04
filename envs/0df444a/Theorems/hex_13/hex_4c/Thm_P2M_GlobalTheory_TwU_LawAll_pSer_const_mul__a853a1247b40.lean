@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4c.Thm_P2M_GlobalTheory_TwU_LawAll_pSer_const_mul__a853a1247b40
 -- name    : P2M_GlobalTheory_TwU_LawAll_pSer_const_mul__a853a1247b40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:41:16.149482+00:00
 -- url     : https://prove2.me/theorems/134c2cae-fb08-5374-bd3b-a4528d704fd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_61.Thm_GlobalTheory_T_bessel_step_position_one_finite
 -- name    : GlobalTheory.T.bessel_step_position_one_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:40:45.950822+00:00
 -- url     : https://prove2.me/theorems/91618336-9f0c-5187-8439-344ad47ef8bc

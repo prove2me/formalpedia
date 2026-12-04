@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.hat_quadratic_operator_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-04T15:05:38.087653+00:00
+-- url     : https://prove2.me/submissions/dc4e68ae-58c7-4541-a695-fd002259a5fa
+
+import Definitions.hex_91.hex_f3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDCapRAsm
+import Definitions.hex_4c.hex_6c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDRvStepB
+import Definitions.hex_cc.hex_38.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDGaugeQQHatQQ
+import Definitions.hex_ab.hex_24.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatJDCapAAll
+import Definitions.hex_f9.hex_b7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatNodes
+import Definitions.hex_54.hex_d6.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatLagrange
+import Definitions.hex_69.hex_25.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_MirrorResidueSplittingHolds
+import Definitions.hex_64.hex_ed.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatPolyOK
+import Definitions.hex_d3.hex_1f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJDHatOpRFinal
+import Theorems.hex_55.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_residue_operator_holds
+import Theorems.hex_76.hex_58.Thm_Formalism_FourierDecayAlt_P_CutMP_capelli_minors_holds
+import Theorems.hex_70.hex_be.Thm_Formalism_FourierDecayAlt_P_CutMP_hat_lagrange_decay_holds
+import Theorems.hex_b9.hex_69.Thm_Formalism_FourierDecayAlt_P_CutMP_hat_nodes_decay_holds
+import Theorems.hex_cf.hex_ae.Thm_Formalism_FourierDecayAlt_P_CutMP_jDHatOpQQ_of_opA_opR_residue_splitting
+import Theorems.hex_80.hex_96.Thm_Formalism_FourierDecayAlt_P_CutMP_jDOpA_of_parts
+import Theorems.hex_31.hex_0e.Thm_Formalism_FourierDecayAlt_P_CutMP_mirror_residue_splitting_holds
+import Theorems.hex_f5.hex_f3.Thm_Formalism_FourierDecayAlt_P_CutMP_polynomial_decay_admissible
+import Theorems.hex_09.hex_19.Thm_Formalism_FourierDecayAlt_P_CutMP_residue_splitting_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.FourierDecayAlt
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP
+namespace Formalism.FourierDecayAlt.P.CutMP
+theorem _root_.solution : JDHatOpQQ :=
+  jDHatOpQQ_of_opA_opR_residue_splitting (jDOpA_of_parts polynomial_decay_admissible capelli_minors_holds) residue_operator_holds residue_splitting_holds
+    mirror_residue_splitting_holds hat_lagrange_decay_holds hat_nodes_decay_holds
+end Formalism.FourierDecayAlt.P.CutMP

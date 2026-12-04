@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fe.Thm_GlobalTheory_SgnFun_rder_sgn_true
 -- name    : GlobalTheory.SgnFun.rder_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:16.294093+00:00
 -- url     : https://prove2.me/theorems/b2fe3099-4c9b-5e78-8907-f88a025cace7

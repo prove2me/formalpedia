@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_58.Thm_Formalism_FourierDecayAlt_P_CutMP_capelli_minors_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.capelli_minors_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:20:41.2962+00:00
 -- url     : https://prove2.me/theorems/76580455-9f80-550d-91be-38a5687f96ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_dc.Thm_GlobalTheory_BotPairSmall_CondNu_vl_sub_le
 -- name    : GlobalTheory.BotPairSmall.CondNu.vl_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:59.772684+00:00
 -- url     : https://prove2.me/theorems/5fdcb012-e732-5742-baa8-fabfd750b98f

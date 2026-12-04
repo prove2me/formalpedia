@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_PositivityTheory_UnitaryDecomposition_X4_num_D
 -- name    : PositivityTheory.UnitaryDecomposition.X4.num_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:39.749707+00:00
 -- url     : https://prove2.me/theorems/06213289-6b5d-572b-afbc-f44c961316ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_39.Thm_GlobalTheory_UnipRed_eq_one_of_reduction_eq_one
 -- name    : GlobalTheory.UnipRed.eq_one_of_reduction_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:26.538955+00:00
 -- url     : https://prove2.me/theorems/d83986f6-6b7c-59c2-ae35-00e2a7141782

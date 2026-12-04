@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a1.Thm_YangMills_strong_coupling_exponential_clustering
 -- name    : YangMills.strong_coupling_exponential_clustering
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-09-13T13:10:49.493329+00:00
 -- url     : https://prove2.me/theorems/95a17fbb-6dc1-48fe-a56e-eec48326557d

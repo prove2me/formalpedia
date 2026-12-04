@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e5.Thm_Formalism_L2_GenusGluing_Gen_weakApproxAll_of
 -- name    : Formalism.L2.GenusGluing.Gen.weakApproxAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:11:51.597153+00:00
 -- url     : https://prove2.me/theorems/6ae50a3b-5829-59f0-9ed9-147424db50bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4c.Thm_P2M_GlobalTheory_FunObj_Comparison__compat_chi_0a669ffe29ef
 -- name    : P2M_GlobalTheory_FunObj_Comparison__compat_chi_0a669ffe29ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:19.25849+00:00
 -- url     : https://prove2.me/theorems/984cf5c0-80e8-5b1d-8912-466298c1b443

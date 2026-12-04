@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_33.Thm_GlobalTheory_ClsVal_exists_isometry
 -- name    : GlobalTheory.ClsVal.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:28.984552+00:00
 -- url     : https://prove2.me/theorems/e8338225-a7ac-5fe2-addd-d1b8ff4527c5

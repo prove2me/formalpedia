@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_70.Thm_GlobalTheory_ArchRec_FockCoef_phiFr_mul
 -- name    : GlobalTheory.ArchRec.FockCoef.phiFr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:14:41.885481+00:00
 -- url     : https://prove2.me/theorems/8b707131-156f-52d4-8510-1ddc69aac72a

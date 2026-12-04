@@ -17485,7 +17485,6 @@
 {"parent": "Formalism.IndefR.Eqv.KerDiag.sideYR_of", "child": "Formalism.IndefR.Fock.IoExist.cart_isCartanInv", "via": ["solution"]}
 {"parent": "Formalism.IndefR.Eqv.KerDiag.sideYR_of", "child": "Formalism.IndefR.Eqv.KerDiag.exists_onb", "via": ["solution"]}
 {"parent": "Formalism.IndefR.Eqv.KerDiag.sideYR_of", "child": "Formalism.IndefR.Eqv.KerDiag.isSelfDualC_of_base", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.TL.tail64_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.VolBridge.StabRead.single_mem_stdAt", "child": "GlobalTheory.VolBridge.StabRead.mem_stdAt_iff_int", "via": ["solution"]}
 {"parent": "GlobalTheory.Size.SupWord.ws_sum_le", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.Size.SupWord.ws_sum_le", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
@@ -26229,7 +26228,6 @@
 {"parent": "PositivityTheory.ThKG.CayleyTransformDarboux.single_J", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKG.CayleyTransformDarboux.single_J", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKG.CayleyTransformDarboux.single_J", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["solution"]}
-{"parent": "ChachaPolyKseal.t16_ok_ksl", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKEst.lineGen_of", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKEst.lineGen_of", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKEst.lineGen_of", "child": "GlobalTheory.NatMulMemUnitaryExistence.main", "via": ["solution"]}
@@ -33432,7 +33430,6 @@
 {"parent": "Formalism.L2.SG.Pf.StabIntLat.Xmat_coordX", "child": "Reformulated.AutPerF.Bst.map_id", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.StabIntLat.Xmat_coordX", "child": "Formalism.DoubleCosetMeasures.P.Phase.revF_revF", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.StabIntLat.Xmat_coordX", "child": "Formalism.FourierDecayAlt.P.A5x5.mv_apply", "via": ["solution"]}
-{"parent": "ChachaPolyKseal.tail_ok_ksl", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Krd.epsEx", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Krd.epsEx", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Krd.epsEx", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}
@@ -36654,7 +36651,6 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Afc.rat_of", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["solution"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Afc.rat_of", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Afc.rat_of", "child": "GlobalTheory.Doubling.val_leviOf", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.O128.loop_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.TypeSum.CasBasis.KOrth.kList_self", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.TypeSum.CasBasis.KOrth.kList_self", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "GlobalTheory.TypeSum.CasBasis.KOrth.kList_self", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}
@@ -38888,7 +38884,6 @@
 {"parent": "Formalism.L2.SG.LatBAsm.gS_odd", "child": "PI.TCS.UT.mul", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.LatBAsm.gS_odd", "child": "Formalism.GradedWeylDivisibility.CoeffHom.mul", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.LatBAsm.gS_odd", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.mul", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.ML.loop_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "PI.AprimeInfK.ker_meas", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "PI.AprimeInfK.ker_meas", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "PI.AprimeInfK.ker_meas", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}
@@ -59950,10 +59945,6 @@
 {"parent": "PositivityTheory.ThKW.SplitChar.exists_splitAt", "child": "GlobalTheory.SplitPlace.exists_root", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKW.SplitChar.exists_splitAt", "child": "GlobalTheory.SplitIdem.idem_tensor", "via": ["solution"]}
 {"parent": "PositivityTheory.ThKW.SplitChar.exists_splitAt", "child": "GlobalTheory.MovedSplit.exists_root", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.tail_ok_kop", "child": "ChachaPolyKopen.TL.tail128_kop", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.tail_ok_kop", "child": "ChachaPolyKopen.TL.tail64_kop", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.tail_ok_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.tail_ok_kop", "child": "ChachaPolyKopen.TL.loop192_kop", "via": ["solution"]}
 {"parent": "GlobalTheory.Unfold.Inter.X_orth_comb", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.Unfold.Inter.X_orth_comb", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution"]}
 {"parent": "GlobalTheory.Unfold.Inter.X_orth_comb", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537", "via": ["solution"]}
@@ -60739,7 +60730,6 @@
 {"parent": "GlobalTheory.CompanionTheory.KFin.GoodLocal.dual_mulVec", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.KFin.GoodLocal.dual_mulVec", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.KFin.GoodLocal.dual_mulVec", "child": "GlobalTheory.Doubling.val_leviOf", "via": ["solution"]}
-{"parent": "ChachaPolyKopen.T16.t16_ok_kop", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.offRow_maps_L", "child": "Formalism.L2.Col.rll_p_mul_pinv", "via": ["solution"]}
 {"parent": "GlobalTheory.offRow_maps_L", "child": "Formalism.L2.Col.rll_pinv_mul", "via": ["solution"]}
 {"parent": "GlobalTheory.offRow_maps_L", "child": "Formalism.L2.Col.rll_incl_int", "via": ["solution"]}

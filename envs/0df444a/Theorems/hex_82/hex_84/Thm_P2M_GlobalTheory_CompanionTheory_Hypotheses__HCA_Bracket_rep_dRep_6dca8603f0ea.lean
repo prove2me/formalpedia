@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_84.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_rep_dRep_6dca8603f0ea
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCA_Bracket_rep_dRep_6dca8603f0ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:05:59.746331+00:00
 -- url     : https://prove2.me/theorems/82845e14-7809-5ded-a361-de214fffe4a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f3.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_isLatIn_span
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.isLatIn_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:29.448586+00:00
 -- url     : https://prove2.me/theorems/56f35bca-1224-5034-ba25-71235b4f07c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ff.Thm_UpperTheory_V_Af_isOpen_KLev
 -- name    : UpperTheory.V.Af.isOpen_KLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:52:19.700482+00:00
 -- url     : https://prove2.me/theorems/30ffd9e9-f17b-53bc-b0d6-0740a1a02dba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a9.Thm_GlobalTheory_UnitaryEmbeddingProperties_ex_map
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.ex_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:58.858544+00:00
 -- url     : https://prove2.me/theorems/6ca92508-7ab7-52e1-86ad-524be0ca91d9

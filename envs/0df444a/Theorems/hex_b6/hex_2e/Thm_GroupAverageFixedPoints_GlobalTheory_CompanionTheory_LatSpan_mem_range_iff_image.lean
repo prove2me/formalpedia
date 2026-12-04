@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2e.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_mem_range_iff_image
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.mem_range_iff_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:35.735537+00:00
 -- url     : https://prove2.me/theorems/b62e9b0d-6903-5682-b27b-f640eab959ca

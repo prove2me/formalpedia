@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_37.Thm_GlobalTheory_SplitChange_exists_twist_root
 -- name    : GlobalTheory.SplitChange.exists_twist_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:20.929117+00:00
 -- url     : https://prove2.me/theorems/113769dc-a4d3-5421-bc40-0de4ac20cef6

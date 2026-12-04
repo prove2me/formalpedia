@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_IwahoriGroupOffset_GlobalTheory_CompanionTheory_StepGroupOff_mem_map_stepGroup_iff
 -- name    : IwahoriGroupOffset.GlobalTheory.CompanionTheory.StepGroupOff.mem_map_stepGroup_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:18.065299+00:00
 -- url     : https://prove2.me/theorems/653eda9c-9971-58f0-9d16-eac45ca6e00d

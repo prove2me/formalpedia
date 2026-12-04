@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_eb.Thm_GlobalTheory_FockLetters_tauPsi_apply
 -- name    : GlobalTheory.FockLetters.tauPsi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:13.253712+00:00
 -- url     : https://prove2.me/theorems/09eb6e03-5ad2-507d-ad9d-703a2737745e

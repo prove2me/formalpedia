@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_52.Thm_UpperTheory_V_InvT_fderiv_invTL_one
 -- name    : UpperTheory.V.InvT.fderiv_invTL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:08:30.206383+00:00
 -- url     : https://prove2.me/theorems/fb52f539-e236-5208-828f-f2e4f270b609

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c0.Thm_Formalism_L2_SG_Pf_NcReal_JX_FR_normSq_det_M
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.FR.normSq_det_M
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:40:31.543609+00:00
 -- url     : https://prove2.me/theorems/2ac0d4e7-8d25-5909-b5f2-824f0f0d2767

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a2.Thm_GroundTheory_PAdicHodge_WAEval_pow_mul_evalB_iota_mem_latticeQ
 -- name    : GroundTheory.PAdicHodge.WAEval.pow_mul_evalB_iota_mem_latticeQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:08:56.694945+00:00
 -- url     : https://prove2.me/theorems/91a2c9ec-c143-5f6d-8e8b-4c94af663afe

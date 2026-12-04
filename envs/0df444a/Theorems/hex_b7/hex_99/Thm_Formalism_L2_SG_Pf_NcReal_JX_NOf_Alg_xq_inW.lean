@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_99.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_xq_inW
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.xq_inW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:37:11.55308+00:00
 -- url     : https://prove2.me/theorems/b799b592-73d9-5149-9089-5743323807f4

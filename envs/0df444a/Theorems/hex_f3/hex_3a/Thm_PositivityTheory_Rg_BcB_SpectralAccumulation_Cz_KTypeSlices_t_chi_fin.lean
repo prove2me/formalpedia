@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_t_chi_fin
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.t_chi_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:10.110483+00:00
 -- url     : https://prove2.me/theorems/f33a01d9-d2d6-53a8-bff5-7189c73b7ebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_16.Thm_Formalism_L2_SG_Pf_StabIntCong_mem_Sint_iff
 -- name    : Formalism.L2.SG.Pf.StabIntCong.mem_Sint_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:46.644486+00:00
 -- url     : https://prove2.me/theorems/3616c497-37eb-58c4-9b34-7b32fd4d805e

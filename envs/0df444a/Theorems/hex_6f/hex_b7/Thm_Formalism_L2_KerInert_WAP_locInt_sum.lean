@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b7.Thm_Formalism_L2_KerInert_WAP_locInt_sum
 -- name    : Formalism.L2.KerInert.WAP.locInt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:55:23.596286+00:00
 -- url     : https://prove2.me/theorems/6fb71400-ebf4-5b16-9796-2e776eec977c

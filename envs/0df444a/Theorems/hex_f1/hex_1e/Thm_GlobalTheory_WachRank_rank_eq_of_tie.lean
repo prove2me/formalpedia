@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1e.Thm_GlobalTheory_WachRank_rank_eq_of_tie
 -- name    : GlobalTheory.WachRank.rank_eq_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:09.380514+00:00
 -- url     : https://prove2.me/theorems/f11e826b-0af9-58f9-8443-117ef5856f03

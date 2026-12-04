@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6f.Thm_GlobalTheory_T_red_c1_eq_c1_of_dvd
 -- name    : GlobalTheory.T.red_c1_eq_c1_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T02:29:53.749153+00:00
 -- url     : https://prove2.me/theorems/b96ffb8f-91f2-5388-aa8b-62a4ed34f63a

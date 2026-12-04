@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_70.Thm_GlobalTheory_T_ordIdeal_eq_bot_of_crystalline_deformation
 -- name    : GlobalTheory.T.ordIdeal_eq_bot_of_crystalline_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:17:50.432179+00:00
 -- url     : https://prove2.me/theorems/7470fdb0-b271-5b76-b8a0-2161048233f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a7.Thm_GlobalTheory_BotFrames_isStd_lat_eq
 -- name    : GlobalTheory.BotFrames.isStd_lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:34.371129+00:00
 -- url     : https://prove2.me/theorems/2fa738fa-5c7f-5a8e-933d-5f25347e9cbf

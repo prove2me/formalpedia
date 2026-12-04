@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ea.Thm_PI_VolStabSW_Assembly_volStabFromSW_of_open_vic
 -- name    : PI.VolStabSW.Assembly.volStabFromSW_of_open_vic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:38:46.974943+00:00
 -- url     : https://prove2.me/theorems/0fea5cba-a5bc-4602-a633-a7ec661c8a6b

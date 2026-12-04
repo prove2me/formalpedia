@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4e.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_bracket_levi_moduleBoundaryPart
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.bracket_levi_moduleBoundaryPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:38.466996+00:00
 -- url     : https://prove2.me/theorems/4e4e1241-b7d6-5108-9656-1a225e437a2a

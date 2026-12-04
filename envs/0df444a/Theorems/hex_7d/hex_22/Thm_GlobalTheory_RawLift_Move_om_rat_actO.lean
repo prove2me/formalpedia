@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_22.Thm_GlobalTheory_RawLift_Move_om_rat_actO
 -- name    : GlobalTheory.RawLift.Move.om_rat_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:32.406103+00:00
 -- url     : https://prove2.me/theorems/7d220f26-e29e-5de7-9a6e-44390e941d79

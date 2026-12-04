@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d5.Thm_Formalism_L2_KerInert_RepFrame_coe_fK
 -- name    : Formalism.L2.KerInert.RepFrame.coe_fK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:15:05.099923+00:00
 -- url     : https://prove2.me/theorems/70d589d5-e574-540a-900c-a02cc35932f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_29.Thm_GlobalTheory_SplitFlag_splitIncl_mem_extSub_iff
 -- name    : GlobalTheory.SplitFlag.splitIncl_mem_extSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:25.958403+00:00
 -- url     : https://prove2.me/theorems/b42905bb-01a1-562a-9b83-614574a3d92f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_24.Thm_PositivityTheory_Rg_BcB_F_Fok_Mu3Aux1_valued_eq_one
 -- name    : PositivityTheory.Rg.BcB.F.Fok.Mu3Aux1.valued_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:50.152368+00:00
 -- url     : https://prove2.me/theorems/6224b0f3-51fa-51e5-9c23-be0afde32c9b

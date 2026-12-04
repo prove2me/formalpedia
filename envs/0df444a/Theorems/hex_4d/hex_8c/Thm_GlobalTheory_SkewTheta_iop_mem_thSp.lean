@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8c.Thm_GlobalTheory_SkewTheta_iop_mem_thSp
 -- name    : GlobalTheory.SkewTheta.iop_mem_thSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:38:06.956518+00:00
 -- url     : https://prove2.me/theorems/4d8c4020-3135-50cb-9c9a-707030fa8a6a

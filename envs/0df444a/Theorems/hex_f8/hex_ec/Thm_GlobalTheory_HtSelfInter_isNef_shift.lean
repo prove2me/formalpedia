@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ec.Thm_GlobalTheory_HtSelfInter_isNef_shift
 -- name    : GlobalTheory.HtSelfInter.isNef_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:18:37.056892+00:00
 -- url     : https://prove2.me/theorems/f8ecaf36-61b3-5cf0-acba-ec3a9fae8c30

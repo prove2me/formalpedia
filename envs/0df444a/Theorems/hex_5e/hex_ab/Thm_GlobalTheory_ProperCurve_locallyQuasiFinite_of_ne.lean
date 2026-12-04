@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ab.Thm_GlobalTheory_ProperCurve_locallyQuasiFinite_of_ne
 -- name    : GlobalTheory.ProperCurve.locallyQuasiFinite_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:25:27.318922+00:00
 -- url     : https://prove2.me/theorems/5eabe903-b17c-543f-80bc-8823b4d389f3

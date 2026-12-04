@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_Flat_family_conj_H_lattices
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.family_conj_H_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:04:01.789989+00:00
 -- url     : https://prove2.me/theorems/12137eb0-4b34-5174-8228-c306117bbd69

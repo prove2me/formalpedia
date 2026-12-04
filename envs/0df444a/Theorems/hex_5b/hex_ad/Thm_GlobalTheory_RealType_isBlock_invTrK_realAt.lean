@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ad.Thm_GlobalTheory_RealType_isBlock_invTrK_realAt
 -- name    : GlobalTheory.RealType.isBlock_invTrK_realAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:39.191028+00:00
 -- url     : https://prove2.me/theorems/5bad94ba-08f5-59df-aca8-50c1cb354712

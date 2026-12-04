@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_52.Thm_GlobalTheory_ConjValChar_conjChar_apply
 -- name    : GlobalTheory.ConjValChar.conjChar_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:19.212577+00:00
 -- url     : https://prove2.me/theorems/ce523c45-f4cb-5b5a-9733-bbc47879d666

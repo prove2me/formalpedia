@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f2.Thm_GlobalTheory_FunObj_SqNum_NuCond_vl_le_of_mem_hatId
 -- name    : GlobalTheory.FunObj.SqNum.NuCond.vl_le_of_mem_hatId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:38.876052+00:00
 -- url     : https://prove2.me/theorems/83f2895b-98fc-5864-8276-cc74079597f8

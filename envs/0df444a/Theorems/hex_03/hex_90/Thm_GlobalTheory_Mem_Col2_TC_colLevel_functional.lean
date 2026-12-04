@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_90.Thm_GlobalTheory_Mem_Col2_TC_colLevel_functional
 -- name    : GlobalTheory.Mem.Col2.TC.colLevel_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:42.229534+00:00
 -- url     : https://prove2.me/theorems/0390b482-2a49-5302-9fae-e7e63fab675d

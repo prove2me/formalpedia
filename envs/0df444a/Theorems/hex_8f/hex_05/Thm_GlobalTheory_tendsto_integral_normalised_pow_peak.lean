@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_05.Thm_GlobalTheory_tendsto_integral_normalised_pow_peak
 -- name    : GlobalTheory.tendsto_integral_normalised_pow_peak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:29.894836+00:00
 -- url     : https://prove2.me/theorems/8f05dcff-2242-5271-8de6-439c20c057cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a1.Thm_Formalism_MainStatements_RankOne_be_rank_scale
 -- name    : Formalism.MainStatements.RankOne.be_rank_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:17:07.801564+00:00
 -- url     : https://prove2.me/theorems/4ca14c45-d2e8-5934-8a59-c67af2203653

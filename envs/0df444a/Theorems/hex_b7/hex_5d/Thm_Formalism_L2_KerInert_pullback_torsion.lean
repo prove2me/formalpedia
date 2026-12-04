@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5d.Thm_Formalism_L2_KerInert_pullback_torsion
 -- name    : Formalism.L2.KerInert.pullback_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:14:17.32848+00:00
 -- url     : https://prove2.me/theorems/b75d1efe-cda0-5b9b-8eb9-9ff0b0a25461

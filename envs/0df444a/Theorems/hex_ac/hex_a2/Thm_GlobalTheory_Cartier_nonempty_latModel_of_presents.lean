@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a2.Thm_GlobalTheory_Cartier_nonempty_latModel_of_presents
 -- name    : GlobalTheory.Cartier.nonempty_latModel_of_presents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:41:42.170803+00:00
 -- url     : https://prove2.me/theorems/aca2d8b7-ab85-5bc9-8760-65a3da4e504a

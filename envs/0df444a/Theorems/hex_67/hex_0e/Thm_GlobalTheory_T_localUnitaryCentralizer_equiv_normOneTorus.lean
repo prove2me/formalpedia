@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0e.Thm_GlobalTheory_T_localUnitaryCentralizer_equiv_normOneTorus
 -- name    : GlobalTheory.T.localUnitaryCentralizer_equiv_normOneTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:41.738095+00:00
 -- url     : https://prove2.me/theorems/670e2ec3-a559-57b9-90ce-da5db25735a4

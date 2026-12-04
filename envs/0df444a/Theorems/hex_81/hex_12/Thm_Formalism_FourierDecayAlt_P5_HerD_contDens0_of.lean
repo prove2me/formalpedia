@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_12.Thm_Formalism_FourierDecayAlt_P5_HerD_contDens0_of
 -- name    : Formalism.FourierDecayAlt.P5.HerD.contDens0_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:16:48.1081+00:00
 -- url     : https://prove2.me/theorems/81127796-bacf-568e-9568-85cd89436b25

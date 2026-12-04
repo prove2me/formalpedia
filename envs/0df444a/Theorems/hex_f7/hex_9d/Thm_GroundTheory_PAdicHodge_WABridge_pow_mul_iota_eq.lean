@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9d.Thm_GroundTheory_PAdicHodge_WABridge_pow_mul_iota_eq
 -- name    : GroundTheory.PAdicHodge.WABridge.pow_mul_iota_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:59.294172+00:00
 -- url     : https://prove2.me/theorems/f79ddb6e-069a-5c5f-a7b5-a02e54c5aaa8

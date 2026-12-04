@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_32.Thm_GlobalTheory_SquareAgree_IsDatum_fun_eq
 -- name    : GlobalTheory.SquareAgree.IsDatum.fun_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:23.537631+00:00
 -- url     : https://prove2.me/theorems/b5325a3f-7157-5b75-9e7a-c67c7f4fee1d

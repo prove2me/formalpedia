@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_52.Thm_QAlgorithms_Papers_Independent_Intake100_P37_normalized_sector_fidelity
 -- name    : QAlgorithms.Papers.Independent.Intake100.P37.normalized_sector_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:06:37.498975+00:00
 -- url     : https://prove2.me/theorems/3752cc82-c890-4434-86b3-f694a9abda88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5d.Thm_GlobalTheory_SkewLat_DualPair_main_of
 -- name    : GlobalTheory.SkewLat.DualPair.main_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:47:08.546483+00:00
 -- url     : https://prove2.me/theorems/cf5d8848-c53c-5d47-bdb9-9e0d97f4660a

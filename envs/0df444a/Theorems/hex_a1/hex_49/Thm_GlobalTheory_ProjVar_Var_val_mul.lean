@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_49.Thm_GlobalTheory_ProjVar_Var_val_mul
 -- name    : GlobalTheory.ProjVar.Var.val_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:53:36.516244+00:00
 -- url     : https://prove2.me/theorems/a1493d1c-3dfe-5d16-8752-4dafe8f2d12c

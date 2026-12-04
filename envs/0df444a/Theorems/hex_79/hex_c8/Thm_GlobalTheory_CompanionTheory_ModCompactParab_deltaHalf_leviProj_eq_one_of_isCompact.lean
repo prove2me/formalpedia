@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c8.Thm_GlobalTheory_CompanionTheory_ModCompactParab_deltaHalf_leviProj_eq_one_of_isCompact
 -- name    : GlobalTheory.CompanionTheory.ModCompactParab.deltaHalf_leviProj_eq_one_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:19.453803+00:00
 -- url     : https://prove2.me/theorems/79c8821e-fcc4-50ef-a523-f9ea4ed25bfc

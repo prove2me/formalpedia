@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5b.Thm_GlobalTheory_LogDR_ChartStalk_dlog_zpow
 -- name    : GlobalTheory.LogDR.ChartStalk.dlog_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:47.825591+00:00
 -- url     : https://prove2.me/theorems/8d5b6230-efba-5c94-a1e0-bac11fe29c87

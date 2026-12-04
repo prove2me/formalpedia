@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a7.Thm_Formalism_L2_SG_LsDatumA_modSideU_mode
 -- name    : Formalism.L2.SG.LsDatumA.modSideU_mode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:58:35.014458+00:00
 -- url     : https://prove2.me/theorems/8aa721da-441f-4b48-84d1-51790f0cf324

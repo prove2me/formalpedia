@@ -1424,9 +1424,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1812", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1591", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1434", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.flag_model_join_right", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelJoinRightStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_model_join_right", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelJoinRight", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_model_join_right", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ExSubAlt", "via": ["statement"]}
+{"parent": "GlobalTheory.T.flag_model_join_right", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelJoinRightStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.flag_model_join_right", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagModelJoinRight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.flag_model_join_right", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ExSubAlt", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_Corank", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_Corank", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_Corank", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ce.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_one_two_theorem
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_one_two_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:17:31.432946+00:00
 -- url     : https://prove2.me/theorems/15ce7784-2975-5eca-a060-350aa6df78e9

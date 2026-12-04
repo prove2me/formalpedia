@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c7.Thm_Formalism_L2_SG_Pf_PCount_intLow_inv
 -- name    : Formalism.L2.SG.Pf.PCount.intLow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:55.912789+00:00
 -- url     : https://prove2.me/theorems/24c7f37c-9911-5125-801b-542afc837273

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5a.Thm_GlobalTheory_KFinAvg_PeakPoly_coord_translate
 -- name    : GlobalTheory.KFinAvg.PeakPoly.coord_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:22.376828+00:00
 -- url     : https://prove2.me/theorems/295a3c31-9160-5aa9-8e67-8dcc102e28c0

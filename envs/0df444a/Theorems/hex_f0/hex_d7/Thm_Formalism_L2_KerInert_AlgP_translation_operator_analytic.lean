@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d7.Thm_Formalism_L2_KerInert_AlgP_translation_operator_analytic
 -- name    : Formalism.L2.KerInert.AlgP.translation_operator_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:35.469961+00:00
 -- url     : https://prove2.me/theorems/f0d778ba-9e85-5282-b480-c9e8a9d532e9

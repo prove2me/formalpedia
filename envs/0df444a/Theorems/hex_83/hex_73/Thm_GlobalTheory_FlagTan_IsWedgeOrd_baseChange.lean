@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_73.Thm_GlobalTheory_FlagTan_IsWedgeOrd_baseChange
 -- name    : GlobalTheory.FlagTan.IsWedgeOrd.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:43.203154+00:00
 -- url     : https://prove2.me/theorems/83738583-3856-5c03-9fcd-a2493cc9d85d

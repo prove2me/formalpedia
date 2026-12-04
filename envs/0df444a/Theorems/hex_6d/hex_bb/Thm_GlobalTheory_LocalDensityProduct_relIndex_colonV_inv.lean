@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bb.Thm_GlobalTheory_LocalDensityProduct_relIndex_colonV_inv
 -- name    : GlobalTheory.LocalDensityProduct.relIndex_colonV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:11.901879+00:00
 -- url     : https://prove2.me/theorems/6dbbfc91-50a1-50c5-80e4-fbaf8f1de387

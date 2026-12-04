@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a4.Thm_GlobalTheory_BSP_DiscBasic_norm_l_mul
 -- name    : GlobalTheory.BSP.DiscBasic.norm_l_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:51.121484+00:00
 -- url     : https://prove2.me/theorems/5ea4fa32-eb9b-5af3-b305-77307040f7c3

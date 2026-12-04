@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_01.Thm_PositivityTheory_ThKEst_iInv_of
 -- name    : PositivityTheory.ThKEst.iInv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:36.05649+00:00
 -- url     : https://prove2.me/theorems/c5013fb1-0bf3-571d-be47-f4b944c1bb2b

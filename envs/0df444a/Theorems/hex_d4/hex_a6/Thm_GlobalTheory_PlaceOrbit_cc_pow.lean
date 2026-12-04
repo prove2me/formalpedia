@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a6.Thm_GlobalTheory_PlaceOrbit_cc_pow
 -- name    : GlobalTheory.PlaceOrbit.cc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:08:52.146484+00:00
 -- url     : https://prove2.me/theorems/d4a680f7-843d-5282-87e6-02adf918cc0f

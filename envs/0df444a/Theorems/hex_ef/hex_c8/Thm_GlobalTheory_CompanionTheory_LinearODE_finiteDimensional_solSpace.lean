@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c8.Thm_GlobalTheory_CompanionTheory_LinearODE_finiteDimensional_solSpace
 -- name    : GlobalTheory.CompanionTheory.LinearODE.finiteDimensional_solSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:13.4497+00:00
 -- url     : https://prove2.me/theorems/efc8445f-6a8d-5d68-bda3-837f44dda9da

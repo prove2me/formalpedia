@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c3.Thm_PositivityTheory_ThKEnd_Grp_perpZero_of
 -- name    : PositivityTheory.ThKEnd.Grp.perpZero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:25.013355+00:00
 -- url     : https://prove2.me/theorems/c8c3dc4f-9cc7-51f8-b9f8-2a0c2e1b0094

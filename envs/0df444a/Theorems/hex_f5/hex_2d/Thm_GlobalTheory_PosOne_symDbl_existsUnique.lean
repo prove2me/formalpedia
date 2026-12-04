@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2d.Thm_GlobalTheory_PosOne_symDbl_existsUnique
 -- name    : GlobalTheory.PosOne.symDbl_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:48:42.43675+00:00
 -- url     : https://prove2.me/theorems/f52d0f65-11ca-5c12-b46b-663b45993c49

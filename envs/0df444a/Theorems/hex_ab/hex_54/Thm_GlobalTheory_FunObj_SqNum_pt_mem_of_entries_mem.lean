@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_54.Thm_GlobalTheory_FunObj_SqNum_pt_mem_of_entries_mem
 -- name    : GlobalTheory.FunObj.SqNum.pt_mem_of_entries_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:44.484428+00:00
 -- url     : https://prove2.me/theorems/ab54bec2-2d19-5406-88da-bb7560076f68

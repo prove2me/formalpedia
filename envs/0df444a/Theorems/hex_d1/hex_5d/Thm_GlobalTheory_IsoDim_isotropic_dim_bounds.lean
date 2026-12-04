@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5d.Thm_GlobalTheory_IsoDim_isotropic_dim_bounds
 -- name    : GlobalTheory.IsoDim.isotropic_dim_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:42:47.624869+00:00
 -- url     : https://prove2.me/theorems/d15d693b-4fa6-5cd9-b67e-a53ede9f51a6

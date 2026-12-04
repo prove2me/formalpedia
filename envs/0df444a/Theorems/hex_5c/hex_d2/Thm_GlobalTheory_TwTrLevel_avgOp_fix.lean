@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d2.Thm_GlobalTheory_TwTrLevel_avgOp_fix
 -- name    : GlobalTheory.TwTrLevel.avgOp_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:15.854157+00:00
 -- url     : https://prove2.me/theorems/5cd275cb-1efb-56e0-9451-a4142b497923

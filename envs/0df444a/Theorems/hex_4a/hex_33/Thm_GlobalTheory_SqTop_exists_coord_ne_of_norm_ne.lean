@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_33.Thm_GlobalTheory_SqTop_exists_coord_ne_of_norm_ne
 -- name    : GlobalTheory.SqTop.exists_coord_ne_of_norm_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:37.164755+00:00
 -- url     : https://prove2.me/theorems/4a3383a0-f406-5170-91e9-b3915eaeb647

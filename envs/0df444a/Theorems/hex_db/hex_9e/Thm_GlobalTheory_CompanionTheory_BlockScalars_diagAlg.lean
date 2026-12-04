@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9e.Thm_GlobalTheory_CompanionTheory_BlockScalars_diagAlg
 -- name    : GlobalTheory.CompanionTheory.BlockScalars.diagAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:42:15.718814+00:00
 -- url     : https://prove2.me/theorems/db9e6425-8f31-5420-8424-0787a6f309a5

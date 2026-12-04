@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_79.Thm_GlobalTheory_DefU_LocRet_ret_of_mem
 -- name    : GlobalTheory.DefU.LocRet.ret_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:20:21.386053+00:00
 -- url     : https://prove2.me/theorems/15797118-9b10-5dec-b8e5-f2017f0774d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fa.Thm_GlobalTheory_FreeOfCharacter_finrank_free
 -- name    : GlobalTheory.FreeOfCharacter.finrank_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:42:36.65455+00:00
 -- url     : https://prove2.me/theorems/07fa4010-ae9c-519f-9520-daf2fff3b82e

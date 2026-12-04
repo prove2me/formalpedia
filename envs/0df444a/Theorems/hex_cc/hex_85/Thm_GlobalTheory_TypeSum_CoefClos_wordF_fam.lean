@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_85.Thm_GlobalTheory_TypeSum_CoefClos_wordF_fam
 -- name    : GlobalTheory.TypeSum.CoefClos.wordF_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:19.839173+00:00
 -- url     : https://prove2.me/theorems/cc851789-3b10-5905-8f42-149bbe5292b5

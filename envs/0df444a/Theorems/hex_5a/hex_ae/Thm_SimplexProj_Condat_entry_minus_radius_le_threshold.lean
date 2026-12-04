@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ae.Thm_SimplexProj_Condat_entry_minus_radius_le_threshold
 -- name    : SimplexProj.Condat.entry_minus_radius_le_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-01T23:37:45.196828+00:00
 -- url     : https://prove2.me/theorems/5aaea52c-260f-4661-ab82-57ad222a0d6e

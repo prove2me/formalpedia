@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_11.Thm_GlobalTheory_FieldPair_Model_isEmpty_place_self
 -- name    : GlobalTheory.FieldPair.Model.isEmpty_place_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:16.609182+00:00
 -- url     : https://prove2.me/theorems/ea11714c-9331-5ec2-b82d-fb9f1c77d540

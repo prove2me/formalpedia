@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_be.Thm_Formalism_FourierDecayAlt_P_CutBP_LimitNormalForms_cap_R_bound
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LimitNormalForms.cap_R_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:55.922611+00:00
 -- url     : https://prove2.me/theorems/59be8cac-dc97-5dc7-88d8-2824784513aa

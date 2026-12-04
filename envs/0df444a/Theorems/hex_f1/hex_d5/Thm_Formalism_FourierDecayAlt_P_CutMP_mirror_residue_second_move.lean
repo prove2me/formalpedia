@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d5.Thm_Formalism_FourierDecayAlt_P_CutMP_mirror_residue_second_move
 -- name    : Formalism.FourierDecayAlt.P.CutMP.mirror_residue_second_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:28:37.414245+00:00
 -- url     : https://prove2.me/theorems/f1d55b2c-453a-5f3e-853b-b462d3818210

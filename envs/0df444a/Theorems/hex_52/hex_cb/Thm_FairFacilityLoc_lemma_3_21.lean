@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_cb.Thm_FairFacilityLoc_lemma_3_21
 -- name    : FairFacilityLoc.lemma_3_21
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T11:12:33.035362+00:00
 -- url     : https://prove2.me/theorems/52cbe372-f792-4bb9-bbf8-e9c6aebbf7ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_54.Thm_GlobalTheory_RowClaim_toPair_mul
 -- name    : GlobalTheory.RowClaim.toPair_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:41.353839+00:00
 -- url     : https://prove2.me/theorems/4354d68a-a58f-5c92-9621-72da13ef005f

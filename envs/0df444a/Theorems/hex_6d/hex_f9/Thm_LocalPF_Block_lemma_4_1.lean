@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f9.Thm_LocalPF_Block_lemma_4_1
 -- name    : LocalPF.Block.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:22.175984+00:00
 -- url     : https://prove2.me/theorems/6df9091e-097a-43fb-94c2-8ef96816f9e8

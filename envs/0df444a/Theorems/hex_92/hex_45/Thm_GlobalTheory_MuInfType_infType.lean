@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_45.Thm_GlobalTheory_MuInfType_infType
 -- name    : GlobalTheory.MuInfType.infType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:34:09.310508+00:00
 -- url     : https://prove2.me/theorems/92454c2c-a5c2-5bea-8724-ad86fdfe1baa

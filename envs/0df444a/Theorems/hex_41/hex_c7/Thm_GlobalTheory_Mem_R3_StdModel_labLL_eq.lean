@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c7.Thm_GlobalTheory_Mem_R3_StdModel_labLL_eq
 -- name    : GlobalTheory.Mem.R3.StdModel.labLL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:51.962704+00:00
 -- url     : https://prove2.me/theorems/41c70347-5d6d-5235-aa20-0b50a4c2d4fc

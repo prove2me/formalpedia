@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ad.Thm_GlobalTheory_DefFree_isOfFinOrder_of_conjIn_mem_St
 -- name    : GlobalTheory.DefFree.isOfFinOrder_of_conjIn_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:19.373099+00:00
 -- url     : https://prove2.me/theorems/49ad17a6-29f1-50c1-bc01-d43b24581fc0

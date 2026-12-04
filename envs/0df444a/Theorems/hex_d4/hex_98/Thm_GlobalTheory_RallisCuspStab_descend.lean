@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_98.Thm_GlobalTheory_RallisCuspStab_descend
 -- name    : GlobalTheory.RallisCuspStab.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:21.340149+00:00
 -- url     : https://prove2.me/theorems/d498584e-de83-5400-9a5b-da2bf7cc17b4

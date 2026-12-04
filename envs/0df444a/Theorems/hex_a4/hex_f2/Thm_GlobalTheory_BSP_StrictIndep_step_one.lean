@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f2.Thm_GlobalTheory_BSP_StrictIndep_step_one
 -- name    : GlobalTheory.BSP.StrictIndep.step_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:57.882648+00:00
 -- url     : https://prove2.me/theorems/a4f29bcc-2c20-5512-a07b-bb8926661d59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d1.Thm_GlobalTheory_KernelSeminorm_norm_mov_nsmul_le
 -- name    : GlobalTheory.KernelSeminorm.norm_mov_nsmul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:34:00.390587+00:00
 -- url     : https://prove2.me/theorems/25d1b5c8-53f5-519d-a2f5-c8fa482edb62

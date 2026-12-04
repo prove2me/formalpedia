@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2f.Thm_GlobalTheory_MultGelf_gelf_apply
 -- name    : GlobalTheory.MultGelf.gelf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:32:46.698171+00:00
 -- url     : https://prove2.me/theorems/712fc18f-af43-51d5-96fd-93c0a438328e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3c.Thm_Formalism_FourierDecayAlt_P_CutBP_good_finsum
 -- name    : Formalism.FourierDecayAlt.P.CutBP.good_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:10.162558+00:00
 -- url     : https://prove2.me/theorems/123c4a6c-73d0-5460-8ac4-b7b778c640b0

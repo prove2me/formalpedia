@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_24.Thm_GlobalTheory_ParPairArrows_a_le_of_le
 -- name    : GlobalTheory.ParPairArrows.a_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:53.954106+00:00
 -- url     : https://prove2.me/theorems/c2240afc-3c12-5e7b-8e53-a594b77bdb29

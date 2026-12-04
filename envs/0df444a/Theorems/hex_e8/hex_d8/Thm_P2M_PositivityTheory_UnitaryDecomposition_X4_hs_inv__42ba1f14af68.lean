@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d8.Thm_P2M_PositivityTheory_UnitaryDecomposition_X4_hs_inv__42ba1f14af68
 -- name    : P2M_PositivityTheory_UnitaryDecomposition_X4_hs_inv__42ba1f14af68
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:46.565634+00:00
 -- url     : https://prove2.me/theorems/e8d847b6-6f48-5efa-b9d3-d544b538cc89

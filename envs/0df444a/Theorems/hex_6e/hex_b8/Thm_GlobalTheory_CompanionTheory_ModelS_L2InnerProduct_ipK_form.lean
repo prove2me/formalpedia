@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b8.Thm_GlobalTheory_CompanionTheory_ModelS_L2InnerProduct_ipK_form
 -- name    : GlobalTheory.CompanionTheory.ModelS.L2InnerProduct.ipK_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:23:54.117489+00:00
 -- url     : https://prove2.me/theorems/6eb842c8-66f1-5dd1-a2b4-0d77fdf90f55

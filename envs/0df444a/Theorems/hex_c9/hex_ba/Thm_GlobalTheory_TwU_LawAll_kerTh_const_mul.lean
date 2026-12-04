@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ba.Thm_GlobalTheory_TwU_LawAll_kerTh_const_mul
 -- name    : GlobalTheory.TwU.LawAll.kerTh_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:39.72974+00:00
 -- url     : https://prove2.me/theorems/c9bac262-31e4-52b4-bfa5-ee64ffe810ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_exists_exponent_le_and_liftsAt_arc
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.exists_exponent_le_and_liftsAt_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:21:44.20803+00:00
 -- url     : https://prove2.me/theorems/483dfd5c-45db-5abe-8047-2393ceb4d498

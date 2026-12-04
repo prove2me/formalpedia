@@ -38403,13 +38403,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaIntegralVacuumIntertwinesSphericalHecke", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaIntegralVacuumIntertwinesSphericalHecke", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaIntegralVacuumIntertwinesSphericalHecke", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeightedNormSquareRows", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientGramPosSemidefAndNormAtPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DatFramedOfGramPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsClassSumPairingFormsLat", "via": ["statement"]}
-{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement", "via": ["statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeightedNormSquareRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoefficientGramPosSemidefAndNormAtPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DatFramedOfGramPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_OrthogonalNormSquareSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsClassSumPairingFormsLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColRows.evGSD_datFramed", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.exists_mem_mono_cutHom", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_FiniteCohPushforwardIffOfIsClosedImmersion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.exists_mem_mono_cutHom", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsGloballyGeneratedIffGeneratingSections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.exists_mem_mono_cutHom", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SecEqZeroAndHomEqOfThickenings", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ad.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_heq_cast
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.heq_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:40:06.500772+00:00
 -- url     : https://prove2.me/theorems/53ad4aa7-6a93-52c8-9cbe-1c5ea322c69c

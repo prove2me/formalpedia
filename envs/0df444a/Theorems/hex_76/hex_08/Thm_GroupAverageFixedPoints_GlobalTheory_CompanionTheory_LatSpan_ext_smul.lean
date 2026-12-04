@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_08.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_ext_smul
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.ext_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:16.071928+00:00
 -- url     : https://prove2.me/theorems/760896d9-7300-5194-b8a7-b0b7d5b773f6

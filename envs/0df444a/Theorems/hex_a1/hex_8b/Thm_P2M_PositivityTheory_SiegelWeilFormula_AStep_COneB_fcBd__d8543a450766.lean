@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8b.Thm_P2M_PositivityTheory_SiegelWeilFormula_AStep_COneB_fcBd__d8543a450766
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_AStep_COneB_fcBd__d8543a450766
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:09.018301+00:00
 -- url     : https://prove2.me/theorems/a18bbc05-d8ef-5b4c-9fd6-6a50629867fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_eb.Thm_GlobalTheory_IoInj_ioE_injective_saturated_inter
 -- name    : GlobalTheory.IoInj.ioE_injective_saturated_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:33.862147+00:00
 -- url     : https://prove2.me/theorems/13ebebf9-8e73-59c3-af4f-17b0278c7cfb

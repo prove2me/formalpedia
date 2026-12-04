@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b7.Thm_GlobalTheory_T_exists_heisenbergLifts_span_latticeClasses
 -- name    : GlobalTheory.T.exists_heisenbergLifts_span_latticeClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:49:55.671923+00:00
 -- url     : https://prove2.me/theorems/29b7fcc8-443b-51c7-888b-75736ba9d090

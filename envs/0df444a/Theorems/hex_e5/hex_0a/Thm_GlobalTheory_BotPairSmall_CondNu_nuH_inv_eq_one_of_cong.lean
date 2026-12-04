@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0a.Thm_GlobalTheory_BotPairSmall_CondNu_nuH_inv_eq_one_of_cong
 -- name    : GlobalTheory.BotPairSmall.CondNu.nuH_inv_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:27.889206+00:00
 -- url     : https://prove2.me/theorems/e50a1df7-a449-53d7-9177-edbffa64a0c8

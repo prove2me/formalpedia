@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_63.Thm_GlobalTheory_Cusp_constTermOn_eq_integral_semidirect
 -- name    : GlobalTheory.Cusp.constTermOn_eq_integral_semidirect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:06.211833+00:00
 -- url     : https://prove2.me/theorems/68631c15-b377-569c-afda-e6ab884c0c7d

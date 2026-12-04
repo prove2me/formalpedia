@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2d.Thm_GlobalTheory_LatCech_exact_iff_cechZero
 -- name    : GlobalTheory.LatCech.exact_iff_cechZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:43.2583+00:00
 -- url     : https://prove2.me/theorems/a02d81e3-3422-5ea6-8cd8-dc08cebbdda5

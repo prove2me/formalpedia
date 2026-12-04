@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f2.Thm_Formalism_FourierDecayAlt_P_CutSE_base_le_wave_operator
 -- name    : Formalism.FourierDecayAlt.P.CutSE.base_le_wave_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:32:01.312278+00:00
 -- url     : https://prove2.me/theorems/47f2c02b-9c74-5ef1-ab9d-cba338a053b4

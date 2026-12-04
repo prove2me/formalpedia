@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_SSReal_gauge_reality_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.SSReal.gauge_reality_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:43:33.339151+00:00
 -- url     : https://prove2.me/theorems/d9e120fe-2b16-59f8-9e46-c2e3efcbb78a

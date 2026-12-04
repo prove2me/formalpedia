@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_46.Thm_GlobalTheory_TwU_LawAll_frm_move
 -- name    : GlobalTheory.TwU.LawAll.frm_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:49.584727+00:00
 -- url     : https://prove2.me/theorems/6446bede-2019-536c-b122-778af2d9aef8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d4.Thm_GlobalTheory_GKUnitaryRankOne_value_rankOne
 -- name    : GlobalTheory.GKUnitaryRankOne.value_rankOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:56:25.818791+00:00
 -- url     : https://prove2.me/theorems/46d43e3d-6f4e-5610-8ffa-4fbd9a44a5f0

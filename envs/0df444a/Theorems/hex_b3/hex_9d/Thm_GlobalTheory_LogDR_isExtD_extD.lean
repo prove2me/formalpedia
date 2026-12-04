@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9d.Thm_GlobalTheory_LogDR_isExtD_extD
 -- name    : GlobalTheory.LogDR.isExtD_extD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:11.3623+00:00
 -- url     : https://prove2.me/theorems/b39dfbb5-f387-5292-84b6-295b0b026239

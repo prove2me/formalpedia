@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_04.Thm_GlobalTheory_FunObj_StdDatum_vacuum_int_root_of_unity
 -- name    : GlobalTheory.FunObj.StdDatum.vacuum_int_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:39:13.109293+00:00
 -- url     : https://prove2.me/theorems/6a04d3b4-ee09-593f-aade-443bd2a9bf0c

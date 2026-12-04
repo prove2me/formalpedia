@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d3.Thm_GlobalTheory_FlagTan_jac_baseChange
 -- name    : GlobalTheory.FlagTan.jac_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:04:55.57878+00:00
 -- url     : https://prove2.me/theorems/b1d380bb-449a-5622-9ccc-91bbf70ef40c

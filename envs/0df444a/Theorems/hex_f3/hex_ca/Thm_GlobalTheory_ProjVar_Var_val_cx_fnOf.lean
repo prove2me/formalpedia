@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ca.Thm_GlobalTheory_ProjVar_Var_val_cx_fnOf
 -- name    : GlobalTheory.ProjVar.Var.val_cx_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:53:46.689769+00:00
 -- url     : https://prove2.me/theorems/f3ca0cd7-4c55-5069-8834-496f1d65eb6d

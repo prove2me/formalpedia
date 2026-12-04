@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8b.Thm_GlobalTheory_BesselClosed_N_eq_and_isClosed
 -- name    : GlobalTheory.BesselClosed.N_eq_and_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:14:37.57434+00:00
 -- url     : https://prove2.me/theorems/fd8b824b-1464-59f2-8e66-64be64422387

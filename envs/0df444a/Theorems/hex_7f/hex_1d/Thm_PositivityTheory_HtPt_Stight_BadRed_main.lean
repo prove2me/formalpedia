@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1d.Thm_PositivityTheory_HtPt_Stight_BadRed_main
 -- name    : PositivityTheory.HtPt.Stight.BadRed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:33:50.495939+00:00
 -- url     : https://prove2.me/theorems/7f1d51cf-05dd-4103-9b7e-5773ad2c76a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f8.Thm_GlobalTheory_StdSumFix_zero_mem_TT
 -- name    : GlobalTheory.StdSumFix.zero_mem_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:03.031642+00:00
 -- url     : https://prove2.me/theorems/e0f848e0-1a7f-55e7-baab-af0d42d2ac76

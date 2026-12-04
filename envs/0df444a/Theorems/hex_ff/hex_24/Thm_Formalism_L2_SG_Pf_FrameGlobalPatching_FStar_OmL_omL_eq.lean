@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_24.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmL_omL_eq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.omL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:38.340042+00:00
 -- url     : https://prove2.me/theorems/ff242c7d-ce2f-537f-86e1-761045491c40

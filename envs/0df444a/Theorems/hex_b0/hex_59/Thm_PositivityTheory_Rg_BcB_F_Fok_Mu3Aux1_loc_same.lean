@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_59.Thm_PositivityTheory_Rg_BcB_F_Fok_Mu3Aux1_loc_same
 -- name    : PositivityTheory.Rg.BcB.F.Fok.Mu3Aux1.loc_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:27.40503+00:00
 -- url     : https://prove2.me/theorems/b0599406-9ca2-591b-973a-fbc7c71fe9c7

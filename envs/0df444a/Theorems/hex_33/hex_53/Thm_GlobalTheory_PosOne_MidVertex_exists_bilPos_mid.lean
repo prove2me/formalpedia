@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_53.Thm_GlobalTheory_PosOne_MidVertex_exists_bilPos_mid
 -- name    : GlobalTheory.PosOne.MidVertex.exists_bilPos_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:04:59.496921+00:00
 -- url     : https://prove2.me/theorems/33539c3d-756e-50db-811d-8bf049a38216

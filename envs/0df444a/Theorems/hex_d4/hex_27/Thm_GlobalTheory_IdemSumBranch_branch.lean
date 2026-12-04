@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_27.Thm_GlobalTheory_IdemSumBranch_branch
 -- name    : GlobalTheory.IdemSumBranch.branch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:43:01.205348+00:00
 -- url     : https://prove2.me/theorems/d42707e0-dd8a-5983-b2e4-3dc121d148e9

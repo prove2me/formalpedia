@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_59.Thm_volume_stabilizer_from_siegel_weil
 -- name    : volume_stabilizer_from_siegel_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:27:33.409907+00:00
 -- url     : https://prove2.me/theorems/9659d0fd-b60e-54c8-8fe8-6836e33e5aa6

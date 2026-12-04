@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f7.Thm_GlobalTheory_TwistRam_not_unrAt_alpha_div_beta
 -- name    : GlobalTheory.TwistRam.not_unrAt_alpha_div_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:38:34.20848+00:00
 -- url     : https://prove2.me/theorems/55f791e1-798f-5171-a38f-befd43370b71

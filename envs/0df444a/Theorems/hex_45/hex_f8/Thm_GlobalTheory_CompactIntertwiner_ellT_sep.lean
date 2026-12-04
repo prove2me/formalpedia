@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f8.Thm_GlobalTheory_CompactIntertwiner_ellT_sep
 -- name    : GlobalTheory.CompactIntertwiner.ellT_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:09:27.167626+00:00
 -- url     : https://prove2.me/theorems/45f8eea0-d081-598a-9b5f-2844e0280793

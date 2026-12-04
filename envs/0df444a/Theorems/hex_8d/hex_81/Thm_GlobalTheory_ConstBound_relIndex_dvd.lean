@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_81.Thm_GlobalTheory_ConstBound_relIndex_dvd
 -- name    : GlobalTheory.ConstBound.relIndex_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:06.403852+00:00
 -- url     : https://prove2.me/theorems/8d816585-5ec1-5902-8df1-36db8b09cff4

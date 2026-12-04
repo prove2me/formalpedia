@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_00.Thm_GlobalTheory_Mem_R3_StdModel_ad_eq
 -- name    : GlobalTheory.Mem.R3.StdModel.ad_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:02.925744+00:00
 -- url     : https://prove2.me/theorems/0200ac9f-dbe6-511d-af06-952093abf933

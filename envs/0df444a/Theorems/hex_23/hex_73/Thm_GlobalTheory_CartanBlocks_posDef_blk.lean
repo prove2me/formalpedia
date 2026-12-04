@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_73.Thm_GlobalTheory_CartanBlocks_posDef_blk
 -- name    : GlobalTheory.CartanBlocks.posDef_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:29.653644+00:00
 -- url     : https://prove2.me/theorems/23738c82-5407-5207-aef6-45f8ae062909

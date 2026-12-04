@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b9.Thm_GlobalTheory_RouteCoords_trace_second
 -- name    : GlobalTheory.RouteCoords.trace_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:55.140053+00:00
 -- url     : https://prove2.me/theorems/66b90fca-1601-5dbd-a35a-0cffac4832a6

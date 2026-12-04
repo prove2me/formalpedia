@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_38.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_RestB_LinkVecCoef_of
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.RestB.LinkVecCoef_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:20:44.627106+00:00
 -- url     : https://prove2.me/theorems/b338f823-4404-5c9c-8166-01e06428ce8e

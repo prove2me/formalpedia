@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ae.Thm_GlobalTheory_LevRange_prod_card_ne
 -- name    : GlobalTheory.LevRange.prod_card_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:35.138413+00:00
 -- url     : https://prove2.me/theorems/abaec817-5a4c-5012-b4c6-f7b5a0f0d03d

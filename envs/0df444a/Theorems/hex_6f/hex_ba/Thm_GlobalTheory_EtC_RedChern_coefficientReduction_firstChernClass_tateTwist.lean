@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ba.Thm_GlobalTheory_EtC_RedChern_coefficientReduction_firstChernClass_tateTwist
 -- name    : GlobalTheory.EtC.RedChern.coefficientReduction_firstChernClass_tateTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T02:28:54.035072+00:00
 -- url     : https://prove2.me/theorems/6fba052e-1d21-539a-a8c4-9122005cf862

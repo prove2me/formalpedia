@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9f.Thm_FixedMachinePrec_triggered_separator_endpoint
 -- name    : FixedMachinePrec.triggered_separator_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-12-04T12:25:53.146861+00:00
 -- url     : https://prove2.me/theorems/c09f9dff-6474-5891-aeca-ed9f3ea81e84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_06.Thm_PositivityTheory_ThKR_real_smul_L2_coe
 -- name    : PositivityTheory.ThKR.real_smul_L2_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:47:25.924578+00:00
 -- url     : https://prove2.me/theorems/70060ecc-7dfa-5711-a78e-d0d0ba547415

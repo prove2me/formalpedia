@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_34.Thm_GlobalTheory_KerStd_UnitaryMat_conj_yy
 -- name    : GlobalTheory.KerStd.UnitaryMat.conj_yy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:12.509482+00:00
 -- url     : https://prove2.me/theorems/c234ed67-7f91-589a-aa10-f55b1f740c17

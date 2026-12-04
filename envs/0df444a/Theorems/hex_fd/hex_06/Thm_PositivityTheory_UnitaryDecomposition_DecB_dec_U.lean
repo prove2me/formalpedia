@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_06.Thm_PositivityTheory_UnitaryDecomposition_DecB_dec_U
 -- name    : PositivityTheory.UnitaryDecomposition.DecB.dec_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T17:39:03.770713+00:00
 -- url     : https://prove2.me/theorems/fd063afc-7f37-5099-8f14-dffa176b7cc0

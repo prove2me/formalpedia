@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_64.Thm_Formalism_L2_SG_Pf_FibQ_cq_mul_left
 -- name    : Formalism.L2.SG.Pf.FibQ.cq_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:55.493484+00:00
 -- url     : https://prove2.me/theorems/1c64a063-4ddf-5919-b619-8ff6267bffbd

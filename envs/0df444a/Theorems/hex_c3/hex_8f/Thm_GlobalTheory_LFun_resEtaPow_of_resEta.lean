@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8f.Thm_GlobalTheory_LFun_resEtaPow_of_resEta
 -- name    : GlobalTheory.LFun.resEtaPow_of_resEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:27:36.22038+00:00
 -- url     : https://prove2.me/theorems/c38fec21-59b3-5823-bdcd-671c54b42c43

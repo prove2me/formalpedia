@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_80.Thm_GlobalTheory_CptBesselPairing_planeWave_of_parts
 -- name    : GlobalTheory.CptBesselPairing.planeWave_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:05.477942+00:00
 -- url     : https://prove2.me/theorems/6f804c7a-2423-55f6-902a-dba651132001

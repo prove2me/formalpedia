@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_38.Thm_GlobalTheory_ThetaMean_Model_isAniso_posSpace
 -- name    : GlobalTheory.ThetaMean.Model.isAniso_posSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:18.39796+00:00
 -- url     : https://prove2.me/theorems/2f38eb2a-91fc-59dc-9fbc-847016447c6e

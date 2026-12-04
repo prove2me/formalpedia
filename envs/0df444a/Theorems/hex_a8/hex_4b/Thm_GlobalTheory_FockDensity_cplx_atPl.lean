@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4b.Thm_GlobalTheory_FockDensity_cplx_atPl
 -- name    : GlobalTheory.FockDensity.cplx_atPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:47.238496+00:00
 -- url     : https://prove2.me/theorems/a84b5970-73e5-556e-b4bb-b734b12efd93

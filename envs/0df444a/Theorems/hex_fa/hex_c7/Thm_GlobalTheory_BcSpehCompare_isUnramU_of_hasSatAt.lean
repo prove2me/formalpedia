@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c7.Thm_GlobalTheory_BcSpehCompare_isUnramU_of_hasSatAt
 -- name    : GlobalTheory.BcSpehCompare.isUnramU_of_hasSatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:26.16673+00:00
 -- url     : https://prove2.me/theorems/fac7df39-ba91-54da-b8b5-7348289d2906

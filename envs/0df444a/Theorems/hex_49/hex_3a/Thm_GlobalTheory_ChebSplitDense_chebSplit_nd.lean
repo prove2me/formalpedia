@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3a.Thm_GlobalTheory_ChebSplitDense_chebSplit_nd
 -- name    : GlobalTheory.ChebSplitDense.chebSplit_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:27.51658+00:00
 -- url     : https://prove2.me/theorems/493a1be1-9404-58a5-9400-a2da86f7bb7d

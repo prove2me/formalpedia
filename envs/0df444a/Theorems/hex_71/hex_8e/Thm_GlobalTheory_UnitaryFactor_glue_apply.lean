@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8e.Thm_GlobalTheory_UnitaryFactor_glue_apply
 -- name    : GlobalTheory.UnitaryFactor.glue_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:54.49023+00:00
 -- url     : https://prove2.me/theorems/718e1261-e933-506c-bcfe-aa979dafd421

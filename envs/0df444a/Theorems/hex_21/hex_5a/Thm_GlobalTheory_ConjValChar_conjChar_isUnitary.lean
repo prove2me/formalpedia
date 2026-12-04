@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5a.Thm_GlobalTheory_ConjValChar_conjChar_isUnitary
 -- name    : GlobalTheory.ConjValChar.conjChar_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:36.863969+00:00
 -- url     : https://prove2.me/theorems/215a3d32-24df-5cc4-9777-faf39e2e925c

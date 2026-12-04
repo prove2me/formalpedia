@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_17.Thm_GlobalTheory_CompanionTheory_Published_Rd_PurityModel_hecke_pure
 -- name    : GlobalTheory.CompanionTheory.Published.Rd.PurityModel.hecke_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:40.225299+00:00
 -- url     : https://prove2.me/theorems/a6173f8b-e6b4-5245-a85b-32dc53d0a5b6

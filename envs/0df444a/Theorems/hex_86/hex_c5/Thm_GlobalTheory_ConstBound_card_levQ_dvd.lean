@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c5.Thm_GlobalTheory_ConstBound_card_levQ_dvd
 -- name    : GlobalTheory.ConstBound.card_levQ_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:23.645272+00:00
 -- url     : https://prove2.me/theorems/86c5df6d-a9d4-5206-836a-87afd0f8fe35

@@ -1,0 +1,34 @@
+-- Prove2me | solution 2 for PositivityTheory.Rg.Sw.HSt.locTau
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T14:31:43.887383+00:00
+-- url     : https://prove2.me/submissions/08ca8f8f-bd94-459d-84cb-9bfffcc71d5d
+
+import Definitions.hex_20.hex_64.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_DetSecondCayleyBlockNe
+import Definitions.hex_cd.hex_2b.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_LoweringDerivativeVacuum
+import Definitions.hex_fb.hex_b4.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_LamTrace
+import Definitions.hex_fa.hex_29.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_SingularTestsKillVacuum
+import Definitions.hex_28.hex_e5.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_Crux
+import Definitions.hex_53.hex_50.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_LocTau
+import Theorems.hex_6c.hex_3c.Thm_PositivityTheory_Rg_Sw_HSt_CompactCayleyBlocks_lt2
+import Theorems.hex_8a.hex_50.Thm_PositivityTheory_Rg_Sw_HSt_LoweringDerivative_asmLT
+import Theorems.hex_31.hex_c8.Thm_PositivityTheory_Rg_Sw_HSt_LoweringDerivative_lt1
+import Theorems.hex_17.hex_5f.Thm_PositivityTheory_Rg_Sw_HSt_asmLT
+import Theorems.hex_b3.hex_b4.Thm_PositivityTheory_Rg_Sw_HSt_crux
+import Theorems.hex_f4.hex_27.Thm_PositivityTheory_Rg_Sw_HSt_lt1
+import Theorems.hex_a0.hex_7f.Thm_PositivityTheory_Rg_Sw_HSt_lt2
+import Theorems.hex_4d.hex_57.Thm_PositivityTheory_Rg_Sw_HSt_lt3
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.HSt
+namespace PositivityTheory.Rg.Sw.HSt
+theorem _root_.solution : LocTau := asmLT lt1 lt2 lt3 crux
+end PositivityTheory.Rg.Sw.HSt

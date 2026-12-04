@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_65.Thm_GlobalTheory_CovDomGrp_orth_cond_iff_coord
 -- name    : GlobalTheory.CovDomGrp.orth_cond_iff_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:27:32.916124+00:00
 -- url     : https://prove2.me/theorems/23658f80-3230-51ca-bb9c-9bbed04e4ba4

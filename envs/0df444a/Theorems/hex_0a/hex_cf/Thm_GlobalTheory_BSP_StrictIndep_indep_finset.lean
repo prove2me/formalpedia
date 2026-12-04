@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cf.Thm_GlobalTheory_BSP_StrictIndep_indep_finset
 -- name    : GlobalTheory.BSP.StrictIndep.indep_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:48.29089+00:00
 -- url     : https://prove2.me/theorems/0acfa589-72cd-503d-ac6a-3fe0a1f01bdd

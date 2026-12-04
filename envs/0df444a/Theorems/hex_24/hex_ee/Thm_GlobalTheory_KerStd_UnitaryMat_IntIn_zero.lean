@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ee.Thm_GlobalTheory_KerStd_UnitaryMat_IntIn_zero
 -- name    : GlobalTheory.KerStd.UnitaryMat.IntIn.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:42.451122+00:00
 -- url     : https://prove2.me/theorems/24eefa10-d5d6-5f8b-a5e8-042ed4c427cf

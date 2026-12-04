@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_08.Thm_GlobalTheory_RallisBottom_isVacO_posSig
 -- name    : GlobalTheory.RallisBottom.isVacO_posSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:24.972766+00:00
 -- url     : https://prove2.me/theorems/bd080d3c-d11c-5532-bc67-09b89fea4250

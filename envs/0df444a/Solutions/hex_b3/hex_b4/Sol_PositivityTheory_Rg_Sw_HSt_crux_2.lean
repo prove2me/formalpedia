@@ -1,0 +1,35 @@
+-- Prove2me | solution 2 for PositivityTheory.Rg.Sw.HSt.crux
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-04T14:07:13.615287+00:00
+-- url     : https://prove2.me/submissions/d5dee308-161e-4b3f-847f-6bc4fa3d5b9f
+
+import Definitions.hex_3d.hex_de.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_VacuumNonvanishingOfFacts
+import Definitions.hex_be.hex_8f.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_DetUnitOfInK
+import Definitions.hex_2e.hex_7e.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_AnalyticAtInverseFirstBlock
+import Definitions.hex_b0.hex_28.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_SphU
+import Definitions.hex_dd.hex_93.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_FzSliceContDiffOn
+import Definitions.hex_f2.hex_f5.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_FdAnalytic
+import Definitions.hex_9b.hex_95.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_KsTraceSingle
+import Definitions.hex_28.hex_e5.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_Crux
+import Theorems.hex_c6.hex_98.Thm_PositivityTheory_Rg_Sw_HSt_djFd
+import Theorems.hex_c5.hex_6d.Thm_PositivityTheory_Rg_Sw_HSt_eRed
+import Theorems.hex_44.hex_10.Thm_PositivityTheory_Rg_Sw_HSt_fdProps
+import Theorems.hex_5c.hex_39.Thm_PositivityTheory_Rg_Sw_HSt_fzHol
+import Theorems.hex_2f.hex_95.Thm_PositivityTheory_Rg_Sw_HSt_kSplit
+import Theorems.hex_e3.hex_c4.Thm_PositivityTheory_Rg_Sw_HSt_sphU
+import Theorems.hex_63.hex_92.Thm_PositivityTheory_Rg_Sw_HSt_vacuum_nonvanishing_of_facts
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.HSt
+namespace PositivityTheory.Rg.Sw.HSt
+theorem _root_.solution : Crux := eRed (vacuum_nonvanishing_of_facts fdProps djFd kSplit sphU fzHol)
+end PositivityTheory.Rg.Sw.HSt

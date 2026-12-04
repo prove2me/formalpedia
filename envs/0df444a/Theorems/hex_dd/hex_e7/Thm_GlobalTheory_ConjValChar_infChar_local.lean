@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e7.Thm_GlobalTheory_ConjValChar_infChar_local
 -- name    : GlobalTheory.ConjValChar.infChar_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:44:26.585641+00:00
 -- url     : https://prove2.me/theorems/dde731d5-5579-5b00-8da7-bc6ef66fd183

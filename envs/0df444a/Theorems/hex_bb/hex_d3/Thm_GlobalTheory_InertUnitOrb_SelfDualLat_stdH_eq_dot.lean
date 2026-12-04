@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d3.Thm_GlobalTheory_InertUnitOrb_SelfDualLat_stdH_eq_dot
 -- name    : GlobalTheory.InertUnitOrb.SelfDualLat.stdH_eq_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:42.321259+00:00
 -- url     : https://prove2.me/theorems/bbd35d5b-61c0-5866-b6ad-987b00cdf837

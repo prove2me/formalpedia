@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b7.Thm_GlobalTheory_CompanionTheory_UMod_op_pow
 -- name    : GlobalTheory.CompanionTheory.UMod.op_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:42:15.712773+00:00
 -- url     : https://prove2.me/theorems/deb75287-652d-555e-9a26-4465fadf9875

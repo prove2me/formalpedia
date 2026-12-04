@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c9.Thm_P2M_Formalism_L2_KerInert_RepFrame_sigma_fK__5d95e47a119a
 -- name    : P2M_Formalism_L2_KerInert_RepFrame_sigma_fK__5d95e47a119a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:54.78761+00:00
 -- url     : https://prove2.me/theorems/44c988ab-448c-5804-a493-70b9147a4d86

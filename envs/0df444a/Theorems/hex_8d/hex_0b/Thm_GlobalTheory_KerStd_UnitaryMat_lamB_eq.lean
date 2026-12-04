@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0b.Thm_GlobalTheory_KerStd_UnitaryMat_lamB_eq
 -- name    : GlobalTheory.KerStd.UnitaryMat.lamB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:59.094836+00:00
 -- url     : https://prove2.me/theorems/8d0b125f-1958-592e-aac2-ade011706cae

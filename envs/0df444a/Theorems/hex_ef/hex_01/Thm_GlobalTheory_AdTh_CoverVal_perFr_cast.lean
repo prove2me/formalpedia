@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_01.Thm_GlobalTheory_AdTh_CoverVal_perFr_cast
 -- name    : GlobalTheory.AdTh.CoverVal.perFr_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:39:03.508487+00:00
 -- url     : https://prove2.me/theorems/ef017e01-c023-5fd1-adc7-8ae5490d7fc0

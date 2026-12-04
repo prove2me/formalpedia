@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_65.Thm_Formalism_L2_SG_JoinSI_kerJoinS_of_miT
 -- name    : Formalism.L2.SG.JoinSI.kerJoinS_of_miT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:59:29.253583+00:00
 -- url     : https://prove2.me/theorems/2765c6cf-44b1-517e-bbfd-d2a366040137

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c8.Thm_GlobalTheory_dsig_eq_fdegHC_of_gap
 -- name    : GlobalTheory.dsig_eq_fdegHC_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:28:20.094736+00:00
 -- url     : https://prove2.me/theorems/c6c807c1-fd33-51f4-8389-4da56760b1a4

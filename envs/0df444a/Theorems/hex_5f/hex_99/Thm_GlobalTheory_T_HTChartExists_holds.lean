@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_99.Thm_GlobalTheory_T_HTChartExists_holds
 -- name    : GlobalTheory.T.HTChartExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:21:47.055924+00:00
 -- url     : https://prove2.me/theorems/5f99fb16-e5d4-57fd-b430-5c2252bd0bd7

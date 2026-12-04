@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_21.Thm_GlobalTheory_BaseKernelUniq_thPVec_unique
 -- name    : GlobalTheory.BaseKernelUniq.thPVec_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:39:38.678937+00:00
 -- url     : https://prove2.me/theorems/7c21c18a-bef4-5760-b999-06b75d732566

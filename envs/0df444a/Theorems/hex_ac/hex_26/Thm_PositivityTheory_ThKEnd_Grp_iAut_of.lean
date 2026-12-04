@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_26.Thm_PositivityTheory_ThKEnd_Grp_iAut_of
 -- name    : PositivityTheory.ThKEnd.Grp.iAut_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:22.069098+00:00
 -- url     : https://prove2.me/theorems/ac261270-2b64-542f-8dda-a35c38325f65

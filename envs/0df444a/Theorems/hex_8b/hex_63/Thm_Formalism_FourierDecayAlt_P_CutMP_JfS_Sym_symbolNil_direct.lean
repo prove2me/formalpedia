@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_63.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_Sym_symbolNil_direct
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.Sym.symbolNil_direct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:28.382806+00:00
 -- url     : https://prove2.me/theorems/8b6332fa-9a41-51ce-950f-74c4e14e2f28

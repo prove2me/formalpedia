@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_da.Thm_GlobalTheory_RedHalfDrop_int_cA_idemAt
 -- name    : GlobalTheory.RedHalfDrop.int_cA_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:33.653937+00:00
 -- url     : https://prove2.me/theorems/34da7cc4-b296-5dc2-8110-1e8462da2784

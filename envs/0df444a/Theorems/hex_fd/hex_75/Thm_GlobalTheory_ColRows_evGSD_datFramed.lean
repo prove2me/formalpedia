@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_75.Thm_GlobalTheory_ColRows_evGSD_datFramed
 -- name    : GlobalTheory.ColRows.evGSD_datFramed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:58.484545+00:00
 -- url     : https://prove2.me/theorems/fd753745-9d28-582d-a17d-12ee68cd1579

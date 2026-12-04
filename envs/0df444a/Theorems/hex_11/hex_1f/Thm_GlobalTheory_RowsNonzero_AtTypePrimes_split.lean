@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1f.Thm_GlobalTheory_RowsNonzero_AtTypePrimes_split
 -- name    : GlobalTheory.RowsNonzero.AtTypePrimes.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:40:55.085709+00:00
 -- url     : https://prove2.me/theorems/111f447e-1a79-5ad3-babc-42f5cef3e309

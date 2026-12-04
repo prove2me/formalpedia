@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c6.Thm_P2M_GlobalTheory_TwU_LawAll_ren__04bf2dcad53f
 -- name    : P2M_GlobalTheory_TwU_LawAll_ren__04bf2dcad53f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:41:35.190814+00:00
 -- url     : https://prove2.me/theorems/bec67660-3344-58f5-83f6-3a73c39ffb5e

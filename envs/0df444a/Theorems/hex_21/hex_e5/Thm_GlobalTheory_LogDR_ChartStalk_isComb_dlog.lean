@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e5.Thm_GlobalTheory_LogDR_ChartStalk_isComb_dlog
 -- name    : GlobalTheory.LogDR.ChartStalk.isComb_dlog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:25.221718+00:00
 -- url     : https://prove2.me/theorems/21e5750f-bea4-5612-bf98-6760596137c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_05.Thm_GlobalTheory_RealType_realFr_toInf
 -- name    : GlobalTheory.RealType.realFr_toInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:01.259661+00:00
 -- url     : https://prove2.me/theorems/7305a204-5722-5475-99c8-2add55ca78ff

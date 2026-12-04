@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_47.Thm_PositivityTheory_ResPlug_BlowupCentre_mem_support_iff_forall_notMem_basicOpen
 -- name    : PositivityTheory.ResPlug.BlowupCentre.mem_support_iff_forall_notMem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:53.684401+00:00
 -- url     : https://prove2.me/theorems/51474324-11d1-5287-b855-a9bd2becf60e

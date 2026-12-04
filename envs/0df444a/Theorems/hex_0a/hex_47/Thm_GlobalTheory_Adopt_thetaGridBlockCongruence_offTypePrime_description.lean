@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_47.Thm_GlobalTheory_Adopt_thetaGridBlockCongruence_offTypePrime_description
 -- name    : GlobalTheory.Adopt.thetaGridBlockCongruence_offTypePrime_description
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:40:00.898614+00:00
 -- url     : https://prove2.me/theorems/0a47b48d-38ed-529e-8ee7-aba1d7b37681

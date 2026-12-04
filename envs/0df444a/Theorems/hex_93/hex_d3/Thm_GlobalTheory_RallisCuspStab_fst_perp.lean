@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d3.Thm_GlobalTheory_RallisCuspStab_fst_perp
 -- name    : GlobalTheory.RallisCuspStab.fst_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:52.254373+00:00
 -- url     : https://prove2.me/theorems/93d3acd2-7fae-5f8e-8dbc-8c57fbf2c2aa

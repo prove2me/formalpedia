@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_54.Thm_GlobalTheory_Mem_Col2_HAt_exists_isDia_steps
 -- name    : GlobalTheory.Mem.Col2.HAt.exists_isDia_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:03.734216+00:00
 -- url     : https://prove2.me/theorems/9b5421f3-7b8d-57e1-b35c-0f415356bb09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_15.Thm_GlobalTheory_OrdLoc_ordIdeal_eq_bot_of_inDcr
 -- name    : GlobalTheory.OrdLoc.ordIdeal_eq_bot_of_inDcr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:28.803439+00:00
 -- url     : https://prove2.me/theorems/fa156bef-8bc7-56ff-8e01-6b7820ad856b

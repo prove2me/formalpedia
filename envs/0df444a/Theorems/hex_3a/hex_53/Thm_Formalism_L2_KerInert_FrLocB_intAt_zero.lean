@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_53.Thm_Formalism_L2_KerInert_FrLocB_intAt_zero
 -- name    : Formalism.L2.KerInert.FrLocB.intAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:23.131243+00:00
 -- url     : https://prove2.me/theorems/3a53bc6f-4e1a-5410-b669-78908e7ea803

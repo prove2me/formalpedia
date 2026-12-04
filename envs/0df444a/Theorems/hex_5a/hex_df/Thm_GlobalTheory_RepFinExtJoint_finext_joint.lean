@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_df.Thm_GlobalTheory_RepFinExtJoint_finext_joint
 -- name    : GlobalTheory.RepFinExtJoint.finext_joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:36.455322+00:00
 -- url     : https://prove2.me/theorems/5adf37d5-93a0-5b9e-b502-6ba30ad74272

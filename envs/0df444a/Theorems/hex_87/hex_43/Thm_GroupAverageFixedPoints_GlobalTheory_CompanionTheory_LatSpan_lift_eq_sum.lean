@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_43.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_lift_eq_sum
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.lift_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:39:32.436468+00:00
 -- url     : https://prove2.me/theorems/874360f2-51d4-544b-bc1b-f1c6d7846db4

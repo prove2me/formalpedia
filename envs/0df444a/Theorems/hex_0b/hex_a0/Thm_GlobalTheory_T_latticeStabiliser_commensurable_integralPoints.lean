@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a0.Thm_GlobalTheory_T_latticeStabiliser_commensurable_integralPoints
 -- name    : GlobalTheory.T.latticeStabiliser_commensurable_integralPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:52:57.359982+00:00
 -- url     : https://prove2.me/theorems/0ba0bbee-c98f-5689-a513-f978f2a069f3

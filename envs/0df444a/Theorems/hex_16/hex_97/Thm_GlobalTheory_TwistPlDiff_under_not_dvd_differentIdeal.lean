@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_97.Thm_GlobalTheory_TwistPlDiff_under_not_dvd_differentIdeal
 -- name    : GlobalTheory.TwistPlDiff.under_not_dvd_differentIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:49.657481+00:00
 -- url     : https://prove2.me/theorems/16976247-417b-51c5-8808-697f91b060e4

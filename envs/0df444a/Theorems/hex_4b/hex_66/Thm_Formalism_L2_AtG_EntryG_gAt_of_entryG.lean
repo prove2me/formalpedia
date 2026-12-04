@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_66.Thm_Formalism_L2_AtG_EntryG_gAt_of_entryG
 -- name    : Formalism.L2.AtG.EntryG.gAt_of_entryG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:02.975147+00:00
 -- url     : https://prove2.me/theorems/4b66e5a3-0c42-5e58-9c31-06bc9266f513

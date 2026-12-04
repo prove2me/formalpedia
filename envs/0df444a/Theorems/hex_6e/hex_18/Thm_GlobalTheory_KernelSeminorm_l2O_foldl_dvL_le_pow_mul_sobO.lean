@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_18.Thm_GlobalTheory_KernelSeminorm_l2O_foldl_dvL_le_pow_mul_sobO
 -- name    : GlobalTheory.KernelSeminorm.l2O_foldl_dvL_le_pow_mul_sobO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:33:59.025299+00:00
 -- url     : https://prove2.me/theorems/6e181926-f3b0-597e-8fa6-31be4ab4fba7

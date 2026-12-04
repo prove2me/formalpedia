@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3a.Thm_GlobalTheory_Core_Int_Model_int_of_valGe
 -- name    : GlobalTheory.Core.Int.Model.int_of_valGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:22:26.250608+00:00
 -- url     : https://prove2.me/theorems/de3a1e4b-c719-5cb9-9d6f-c0a4464cf2b2

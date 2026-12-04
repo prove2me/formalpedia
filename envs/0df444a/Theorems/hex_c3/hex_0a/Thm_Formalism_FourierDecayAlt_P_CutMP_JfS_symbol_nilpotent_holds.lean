@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_symbol_nilpotent_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JfS.symbol_nilpotent_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:25:53.863477+00:00
 -- url     : https://prove2.me/theorems/c30a7a45-7119-543a-889c-5cc6dd4b4523

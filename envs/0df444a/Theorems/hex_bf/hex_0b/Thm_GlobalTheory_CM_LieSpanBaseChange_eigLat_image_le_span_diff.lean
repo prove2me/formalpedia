@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0b.Thm_GlobalTheory_CM_LieSpanBaseChange_eigLat_image_le_span_diff
 -- name    : GlobalTheory.CM.LieSpanBaseChange.eigLat_image_le_span_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:13:14.837204+00:00
 -- url     : https://prove2.me/theorems/bf0bee33-9617-5ff9-94c7-cd085340e26b

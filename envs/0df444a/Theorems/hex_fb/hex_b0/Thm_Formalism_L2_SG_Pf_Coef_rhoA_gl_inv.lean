@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b0.Thm_Formalism_L2_SG_Pf_Coef_rhoA_gl_inv
 -- name    : Formalism.L2.SG.Pf.Coef.rhoA_gl_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:17.357807+00:00
 -- url     : https://prove2.me/theorems/fbb0b93e-3515-5e85-b35f-f42223a90af4

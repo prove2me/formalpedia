@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a8.Thm_GlobalTheory_FlagTan_IsDef_der_shift
 -- name    : GlobalTheory.FlagTan.IsDef.der_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:16:24.287165+00:00
 -- url     : https://prove2.me/theorems/1fa8ea34-b079-5f60-aa85-df056485249c

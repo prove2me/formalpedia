@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7a.Thm_GlobalTheory_InertUnitLat_mulVec_int_iff
 -- name    : GlobalTheory.InertUnitLat.mulVec_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:03.146416+00:00
 -- url     : https://prove2.me/theorems/507aca92-761f-5963-ae1d-981eeb008e9c

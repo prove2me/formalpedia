@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_29.Thm_GlobalTheory_CompanionTheory_Relay_flagModel_frame_height_comparison
 -- name    : GlobalTheory.CompanionTheory.Relay.flagModel_frame_height_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:10:37.444221+00:00
 -- url     : https://prove2.me/theorems/8e2905cb-35d5-55ec-84cd-299ec5ec2d91

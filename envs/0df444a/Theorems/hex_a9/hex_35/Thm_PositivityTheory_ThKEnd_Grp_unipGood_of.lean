@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_35.Thm_PositivityTheory_ThKEnd_Grp_unipGood_of
 -- name    : PositivityTheory.ThKEnd.Grp.unipGood_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:49:51.349818+00:00
 -- url     : https://prove2.me/theorems/a93530cc-141f-5d79-9957-5bef4a35efaa

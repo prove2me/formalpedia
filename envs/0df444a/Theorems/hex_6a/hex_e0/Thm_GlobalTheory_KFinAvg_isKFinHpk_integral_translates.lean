@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e0.Thm_GlobalTheory_KFinAvg_isKFinHpk_integral_translates
 -- name    : GlobalTheory.KFinAvg.isKFinHpk_integral_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:01.937958+00:00
 -- url     : https://prove2.me/theorems/6ae05a5c-b9be-5a87-ae7c-87dda0ee09ed

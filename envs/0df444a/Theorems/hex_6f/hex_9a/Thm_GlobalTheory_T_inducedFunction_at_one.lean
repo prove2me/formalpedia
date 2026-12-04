@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_9a.Thm_GlobalTheory_T_inducedFunction_at_one
 -- name    : GlobalTheory.T.inducedFunction_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:25:18.593159+00:00
 -- url     : https://prove2.me/theorems/6f9adc8f-d455-54a7-be07-76a5542ce21a

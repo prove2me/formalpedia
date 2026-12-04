@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8d.Thm_GlobalTheory_UpKeep3_adjoint_mem_span
 -- name    : GlobalTheory.UpKeep3.adjoint_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:44.24914+00:00
 -- url     : https://prove2.me/theorems/a28dfdbd-2a0f-5dac-b81a-3cdcf96e49b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2c.Thm_GlobalTheory_LogDR_mem_logAt_add_iff
 -- name    : GlobalTheory.LogDR.mem_logAt_add_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:26.303898+00:00
 -- url     : https://prove2.me/theorems/1f2c2046-b992-58ee-9473-21e81b06b4a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_52.Thm_GlobalTheory_InertUnitOrb_SelfDualLat_intVec_eq_range
 -- name    : GlobalTheory.InertUnitOrb.SelfDualLat.intVec_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:27.320486+00:00
 -- url     : https://prove2.me/theorems/29529a3d-4e65-5863-b934-1b3b17cf54b6

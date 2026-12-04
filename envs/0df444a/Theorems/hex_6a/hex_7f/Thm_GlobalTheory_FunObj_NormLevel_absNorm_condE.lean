@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7f.Thm_GlobalTheory_FunObj_NormLevel_absNorm_condE
 -- name    : GlobalTheory.FunObj.NormLevel.absNorm_condE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:15.442489+00:00
 -- url     : https://prove2.me/theorems/6a7f87dd-ff4a-50ca-a87e-8855324ae352

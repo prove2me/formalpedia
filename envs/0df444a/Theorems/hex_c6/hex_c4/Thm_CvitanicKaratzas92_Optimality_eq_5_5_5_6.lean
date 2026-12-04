@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c4.Thm_CvitanicKaratzas92_Optimality_eq_5_5_5_6
 -- name    : CvitanicKaratzas92.Optimality.eq_5_5_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T09:12:31.595028+00:00
 -- url     : https://prove2.me/theorems/c6c4b89e-8c32-446f-be60-f52666abe04d

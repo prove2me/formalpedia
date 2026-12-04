@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3c.Thm_GlobalTheory_CentTorusModel_stdH_mulVec_iff
 -- name    : GlobalTheory.CentTorusModel.stdH_mulVec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:42:39.430364+00:00
 -- url     : https://prove2.me/theorems/663c8fc5-efee-5bf7-8808-c76b30049cd1

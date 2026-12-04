@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_49.Thm_CompanionTheory_Lime_T3_hs_block
 -- name    : CompanionTheory.Lime.T3.hs_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:03.836209+00:00
 -- url     : https://prove2.me/theorems/e3499948-a172-5c6c-b394-a7e247a5da9a

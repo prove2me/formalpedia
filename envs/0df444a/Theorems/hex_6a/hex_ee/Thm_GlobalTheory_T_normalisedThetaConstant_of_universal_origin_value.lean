@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ee.Thm_GlobalTheory_T_normalisedThetaConstant_of_universal_origin_value
 -- name    : GlobalTheory.T.normalisedThetaConstant_of_universal_origin_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:55:26.284496+00:00
 -- url     : https://prove2.me/theorems/6aee9b7c-1d2a-5b8d-89b6-28beb3780b99

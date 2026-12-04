@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_28.Thm_GlobalTheory_BSP_DiscCoeff_norm_discCoeff_le
 -- name    : GlobalTheory.BSP.DiscCoeff.norm_discCoeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:18.816261+00:00
 -- url     : https://prove2.me/theorems/6a282c22-6539-5a76-bd27-8ac82c11d4c4

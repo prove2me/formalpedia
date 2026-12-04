@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f0.Thm_PositivityTheory_jumpWindows_CharacterNondegenerate_polyBd
 -- name    : PositivityTheory.jumpWindows.CharacterNondegenerate.polyBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:21:45.196488+00:00
 -- url     : https://prove2.me/theorems/36f0c460-a96d-5504-aec4-aab97c26d400

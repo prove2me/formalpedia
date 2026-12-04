@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_05.Thm_GlobalTheory_Mem_R3_StdModel_ad_ne_zero
 -- name    : GlobalTheory.Mem.R3.StdModel.ad_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:40.796748+00:00
 -- url     : https://prove2.me/theorems/a805f2ba-8bed-524a-9c92-5eda3ac4e99b

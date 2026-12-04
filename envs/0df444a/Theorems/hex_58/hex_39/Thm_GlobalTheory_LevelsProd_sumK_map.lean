@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_39.Thm_GlobalTheory_LevelsProd_sumK_map
 -- name    : GlobalTheory.LevelsProd.sumK_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:16.139488+00:00
 -- url     : https://prove2.me/theorems/58391bcf-cb4e-59ca-9293-863e1d7009ab

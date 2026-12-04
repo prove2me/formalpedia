@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_59.Thm_GlobalTheory_BCT_ClsFin_finite_of_id
 -- name    : GlobalTheory.BCT.ClsFin.finite_of_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:14.47548+00:00
 -- url     : https://prove2.me/theorems/045916cb-6b38-521f-a3f5-df566af93376

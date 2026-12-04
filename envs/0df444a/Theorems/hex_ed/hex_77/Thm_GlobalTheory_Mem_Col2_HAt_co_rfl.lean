@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_77.Thm_GlobalTheory_Mem_Col2_HAt_co_rfl
 -- name    : GlobalTheory.Mem.Col2.HAt.co_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:46.391052+00:00
 -- url     : https://prove2.me/theorems/ed77a4e7-fab6-5e67-9c30-3106aed48d32

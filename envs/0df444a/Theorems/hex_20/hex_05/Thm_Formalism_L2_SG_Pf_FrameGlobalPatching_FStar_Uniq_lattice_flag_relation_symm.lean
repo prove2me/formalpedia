@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_05.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_lattice_flag_relation_symm
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.lattice_flag_relation_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:19.410089+00:00
 -- url     : https://prove2.me/theorems/2005e851-e7ad-54b8-afab-786f2a89cf9e

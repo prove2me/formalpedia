@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_76.Thm_GlobalTheory_KFinAvg_peak_continuous
 -- name    : GlobalTheory.KFinAvg.peak_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:29.440535+00:00
 -- url     : https://prove2.me/theorems/6a76cc19-0eb7-5df6-82e8-b973df8b3ba4

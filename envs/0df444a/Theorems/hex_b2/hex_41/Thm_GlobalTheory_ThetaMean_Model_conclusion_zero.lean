@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_41.Thm_GlobalTheory_ThetaMean_Model_conclusion_zero
 -- name    : GlobalTheory.ThetaMean.Model.conclusion_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:17.861366+00:00
 -- url     : https://prove2.me/theorems/b241d9df-1bf8-58c4-b7c8-1845b4858650

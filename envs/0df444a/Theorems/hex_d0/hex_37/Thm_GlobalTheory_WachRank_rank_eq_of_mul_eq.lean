@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_37.Thm_GlobalTheory_WachRank_rank_eq_of_mul_eq
 -- name    : GlobalTheory.WachRank.rank_eq_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:06.510835+00:00
 -- url     : https://prove2.me/theorems/d037a1dc-0c26-53d8-96a9-d5efe2c92bfd

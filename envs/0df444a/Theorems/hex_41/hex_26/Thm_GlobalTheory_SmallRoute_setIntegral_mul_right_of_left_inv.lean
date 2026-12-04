@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_SmallRoute_setIntegral_mul_right_of_left_inv
 -- name    : GlobalTheory.SmallRoute.setIntegral_mul_right_of_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:29.034194+00:00
 -- url     : https://prove2.me/theorems/41265af3-9687-5afb-a853-d3acb6affabc

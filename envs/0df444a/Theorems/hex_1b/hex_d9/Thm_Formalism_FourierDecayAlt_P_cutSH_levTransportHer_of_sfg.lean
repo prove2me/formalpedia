@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d9.Thm_Formalism_FourierDecayAlt_P_cutSH_levTransportHer_of_sfg
 -- name    : Formalism.FourierDecayAlt.P.cutSH_levTransportHer_of_sfg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:30.240179+00:00
 -- url     : https://prove2.me/theorems/1bd95020-23f9-5b41-8b88-891f5163673c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b2.Thm_GlobalTheory_SmallRoute_mem_support_tensT
 -- name    : GlobalTheory.SmallRoute.mem_support_tensT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:35.80269+00:00
 -- url     : https://prove2.me/theorems/5db26de5-ebe6-5abb-899f-2eb170ef2af0

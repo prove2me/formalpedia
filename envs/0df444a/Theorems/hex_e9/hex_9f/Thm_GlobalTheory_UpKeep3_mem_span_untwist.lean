@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9f.Thm_GlobalTheory_UpKeep3_mem_span_untwist
 -- name    : GlobalTheory.UpKeep3.mem_span_untwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:19.535599+00:00
 -- url     : https://prove2.me/theorems/e99f0b5b-4ee3-5962-a055-89abb4a58a21

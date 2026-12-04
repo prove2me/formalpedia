@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7c.Thm_GlobalTheory_KapSignMul_mul_sign
 -- name    : GlobalTheory.KapSignMul.mul_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:43:53.071013+00:00
 -- url     : https://prove2.me/theorems/057c19af-d8a6-507f-a7ab-a3b3e1928be2

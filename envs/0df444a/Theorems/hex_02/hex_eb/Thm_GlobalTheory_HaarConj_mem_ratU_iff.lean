@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_eb.Thm_GlobalTheory_HaarConj_mem_ratU_iff
 -- name    : GlobalTheory.HaarConj.mem_ratU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:48.405139+00:00
 -- url     : https://prove2.me/theorems/02eb5a68-f161-50d0-90ee-983a388700e4

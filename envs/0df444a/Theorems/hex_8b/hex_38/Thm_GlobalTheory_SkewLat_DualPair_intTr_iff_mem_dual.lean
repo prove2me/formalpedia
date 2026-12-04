@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_38.Thm_GlobalTheory_SkewLat_DualPair_intTr_iff_mem_dual
 -- name    : GlobalTheory.SkewLat.DualPair.intTr_iff_mem_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:59.079483+00:00
 -- url     : https://prove2.me/theorems/8b387d2f-f5b0-5926-8e0f-437dc6099c2b

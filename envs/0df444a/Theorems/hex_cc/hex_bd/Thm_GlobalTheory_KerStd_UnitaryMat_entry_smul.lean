@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bd.Thm_GlobalTheory_KerStd_UnitaryMat_entry_smul
 -- name    : GlobalTheory.KerStd.UnitaryMat.entry_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:34.316192+00:00
 -- url     : https://prove2.me/theorems/ccbd0355-fa77-59a4-a532-ef85e8f35ff1

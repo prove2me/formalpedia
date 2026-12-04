@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_79.Thm_GlobalTheory_UnitaryFactor_det_glue
 -- name    : GlobalTheory.UnitaryFactor.det_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:57.087493+00:00
 -- url     : https://prove2.me/theorems/3879c331-bd39-5bc8-b46f-f5ca29b2d223

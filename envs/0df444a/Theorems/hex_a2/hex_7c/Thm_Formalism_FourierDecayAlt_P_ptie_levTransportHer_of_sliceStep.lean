@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7c.Thm_Formalism_FourierDecayAlt_P_ptie_levTransportHer_of_sliceStep
 -- name    : Formalism.FourierDecayAlt.P.ptie_levTransportHer_of_sliceStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:19.350345+00:00
 -- url     : https://prove2.me/theorems/a27c90ae-1d1d-5f51-819c-18fff67b2daf

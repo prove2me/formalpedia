@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_47.Thm_GlobalTheory_BdRLatticeGens_inv_vec
 -- name    : GlobalTheory.BdRLatticeGens.inv_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:55:58.768898+00:00
 -- url     : https://prove2.me/theorems/cd47d51d-bc7b-57b3-ad1b-7ed4782dac1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_dd.Thm_GlobalTheory_HeckeSup_keeps_of
 -- name    : GlobalTheory.HeckeSup.keeps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:25.5145+00:00
 -- url     : https://prove2.me/theorems/45dd0211-743d-5d26-a83f-ce539ba126ff

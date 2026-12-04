@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3e.Thm_GlobalTheory_BesselConvDefinite_conj_mem_N
 -- name    : GlobalTheory.BesselConvDefinite.conj_mem_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:30:09.34163+00:00
 -- url     : https://prove2.me/theorems/663e14de-b0aa-505f-932c-a52cef968de6

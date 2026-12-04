@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2b.Thm_GroupAverageFixedPoints_GlobalTheory_CompanionTheory_LatSpan_ext_mul
 -- name    : GroupAverageFixedPoints.GlobalTheory.CompanionTheory.LatSpan.ext_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:19.569619+00:00
 -- url     : https://prove2.me/theorems/3a2b911a-22aa-5b9d-95ce-f614dd1e7b43

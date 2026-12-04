@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_37.Thm_GlobalTheory_T_theta_function_even_bound
 -- name    : GlobalTheory.T.theta_function_even_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:20:43.435908+00:00
 -- url     : https://prove2.me/theorems/03375fbb-3f7b-5249-bf45-b44a867c242d

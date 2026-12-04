@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_19.Thm_P2M_GlobalTheory_TwU_LawAll_serLaw__0c7efab6cb63
 -- name    : P2M_GlobalTheory_TwU_LawAll_serLaw__0c7efab6cb63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:41:35.26032+00:00
 -- url     : https://prove2.me/theorems/85195387-955d-5a00-885e-4d337b681856

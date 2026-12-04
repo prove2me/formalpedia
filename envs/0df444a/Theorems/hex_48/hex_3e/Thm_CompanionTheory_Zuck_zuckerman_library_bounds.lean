@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3e.Thm_CompanionTheory_Zuck_zuckerman_library_bounds
 -- name    : CompanionTheory.Zuck.zuckerman_library_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T17:26:26.435247+00:00
 -- url     : https://prove2.me/theorems/483e9d32-e7db-57ea-bff5-ff8a162cc9d1

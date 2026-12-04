@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f0.Thm_GlobalTheory_HeisLatVac_schr_vacFn
 -- name    : GlobalTheory.HeisLatVac.schr_vacFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:18.416068+00:00
 -- url     : https://prove2.me/theorems/a9f051e1-2727-5be0-a00a-2a07a6506aa0

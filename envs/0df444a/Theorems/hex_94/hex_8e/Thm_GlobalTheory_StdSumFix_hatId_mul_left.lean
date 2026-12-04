@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_StdSumFix_hatId_mul_left
 -- name    : GlobalTheory.StdSumFix.hatId_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:21.593655+00:00
 -- url     : https://prove2.me/theorems/948eb764-e466-5ef9-9a3e-ea0d0499c827

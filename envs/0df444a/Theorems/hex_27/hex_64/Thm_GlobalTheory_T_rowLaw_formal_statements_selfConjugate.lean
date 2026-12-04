@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_64.Thm_GlobalTheory_T_rowLaw_formal_statements_selfConjugate
 -- name    : GlobalTheory.T.rowLaw_formal_statements_selfConjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:49:17.464129+00:00
 -- url     : https://prove2.me/theorems/2764a3fa-cc4f-5336-a82c-305b43e3ddfb

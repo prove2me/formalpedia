@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_80.Thm_MenuPricing_lemma_C_3
 -- name    : MenuPricing.lemma_C_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:22:55.190965+00:00
 -- url     : https://prove2.me/theorems/6580eb33-ba35-4071-873a-f259a185da12

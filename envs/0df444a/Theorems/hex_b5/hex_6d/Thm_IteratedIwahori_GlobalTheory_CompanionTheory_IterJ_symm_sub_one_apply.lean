@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6d.Thm_IteratedIwahori_GlobalTheory_CompanionTheory_IterJ_symm_sub_one_apply
 -- name    : IteratedIwahori.GlobalTheory.CompanionTheory.IterJ.symm_sub_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:10.868909+00:00
 -- url     : https://prove2.me/theorems/b56d24c0-f8e3-5059-aa16-244f6141792d

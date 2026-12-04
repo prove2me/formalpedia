@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4e.Thm_GlobalTheory_StdSumFix_congOne_conj
 -- name    : GlobalTheory.StdSumFix.congOne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:03.53542+00:00
 -- url     : https://prove2.me/theorems/e84ea777-2f3d-51d3-b175-427e3781bcec

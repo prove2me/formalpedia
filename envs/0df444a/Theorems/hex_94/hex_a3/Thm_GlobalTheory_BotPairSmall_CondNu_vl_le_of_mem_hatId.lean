@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a3.Thm_GlobalTheory_BotPairSmall_CondNu_vl_le_of_mem_hatId
 -- name    : GlobalTheory.BotPairSmall.CondNu.vl_le_of_mem_hatId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:36:41.811965+00:00
 -- url     : https://prove2.me/theorems/94a300a9-b6ec-5ebc-ba5e-748210ed8e36

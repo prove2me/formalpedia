@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_62.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_Alg_row
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.Alg.row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:00.327055+00:00
 -- url     : https://prove2.me/theorems/49621301-efc8-5c50-a698-4353119fb6a1

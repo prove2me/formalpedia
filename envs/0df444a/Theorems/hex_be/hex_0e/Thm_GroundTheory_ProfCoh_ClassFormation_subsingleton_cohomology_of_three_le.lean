@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0e.Thm_GroundTheory_ProfCoh_ClassFormation_subsingleton_cohomology_of_three_le
 -- name    : GroundTheory.ProfCoh.ClassFormation.subsingleton_cohomology_of_three_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:54.088032+00:00
 -- url     : https://prove2.me/theorems/be0e8290-aa39-5cbc-9495-be763199d330

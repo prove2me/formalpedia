@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4f.Thm_GlobalTheory_LatVac_latAtV_at_stable
 -- name    : GlobalTheory.LatVac.latAtV_at_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:27:48.823474+00:00
 -- url     : https://prove2.me/theorems/3d4f7caa-b5a9-5bc2-8eb3-173d930da3a2

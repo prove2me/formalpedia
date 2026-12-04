@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c9.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_mu_add
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.mu_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:39.601832+00:00
 -- url     : https://prove2.me/theorems/0fc9109e-f4f3-5f66-8bab-a472c121c06d

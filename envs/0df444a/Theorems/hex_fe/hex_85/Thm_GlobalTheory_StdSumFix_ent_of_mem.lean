@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_85.Thm_GlobalTheory_StdSumFix_ent_of_mem
 -- name    : GlobalTheory.StdSumFix.ent_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:39:12.961058+00:00
 -- url     : https://prove2.me/theorems/fe85c6b1-1c1d-5317-9d91-e6946cfc6f26

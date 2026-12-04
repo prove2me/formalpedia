@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_87.Thm_GlobalTheory_ConjValChar_conjChar_hasInf
 -- name    : GlobalTheory.ConjValChar.conjChar_hasInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:20.444009+00:00
 -- url     : https://prove2.me/theorems/2a871137-7f69-54a9-a020-1bd472caa6c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ae.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_PH_PS_hA_fix
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.PH.PS.hA_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:02:31.768556+00:00
 -- url     : https://prove2.me/theorems/a8aedb43-323a-55af-b85c-e2e23bab0c21

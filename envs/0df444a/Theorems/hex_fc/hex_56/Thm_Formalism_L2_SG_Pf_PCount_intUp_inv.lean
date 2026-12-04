@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_56.Thm_Formalism_L2_SG_Pf_PCount_intUp_inv
 -- name    : Formalism.L2.SG.Pf.PCount.intUp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:35:11.525242+00:00
 -- url     : https://prove2.me/theorems/fc562a48-d9e9-521d-9527-c89516230ef3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e0.Thm_OptimalRLS_Minimax_proposition_6
 -- name    : OptimalRLS.Minimax.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T19:31:32.742182+00:00
 -- url     : https://prove2.me/theorems/d5e08057-1326-4aa3-989f-0b9892626105

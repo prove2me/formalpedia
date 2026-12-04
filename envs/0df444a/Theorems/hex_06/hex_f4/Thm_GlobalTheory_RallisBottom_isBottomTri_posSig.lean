@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f4.Thm_GlobalTheory_RallisBottom_isBottomTri_posSig
 -- name    : GlobalTheory.RallisBottom.isBottomTri_posSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:38:13.204858+00:00
 -- url     : https://prove2.me/theorems/06f40c00-21fc-5d72-9eb6-696c164111fe

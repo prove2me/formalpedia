@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_21.Thm_GlobalTheory_ProjVar_Var_HasVal_unique
 -- name    : GlobalTheory.ProjVar.Var.HasVal.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:54:39.766488+00:00
 -- url     : https://prove2.me/theorems/58212d33-af68-5ba3-b900-2a75fab401d6

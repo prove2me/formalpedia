@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ad.Thm_GlobalTheory_RealType_continuous_rhoFr
 -- name    : GlobalTheory.RealType.continuous_rhoFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:18.71601+00:00
 -- url     : https://prove2.me/theorems/2eadb409-e212-508a-8a47-ec60ca108729

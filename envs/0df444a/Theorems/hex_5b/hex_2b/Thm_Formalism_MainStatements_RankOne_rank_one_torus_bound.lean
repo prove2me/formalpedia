@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2b.Thm_Formalism_MainStatements_RankOne_rank_one_torus_bound
 -- name    : Formalism.MainStatements.RankOne.rank_one_torus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:44:33.491853+00:00
 -- url     : https://prove2.me/theorems/5b2b0dfc-6cb3-514c-aa42-9c174b7054c2

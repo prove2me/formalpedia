@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9d.Thm_GlobalTheory_LiftScalarL_tprod_split
 -- name    : GlobalTheory.LiftScalarL.tprod_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:03.161578+00:00
 -- url     : https://prove2.me/theorems/5c9db390-ad51-5405-8be5-65fc6c1b5ca0

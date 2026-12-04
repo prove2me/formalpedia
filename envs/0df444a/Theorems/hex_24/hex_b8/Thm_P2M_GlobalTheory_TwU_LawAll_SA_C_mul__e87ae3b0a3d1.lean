@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b8.Thm_P2M_GlobalTheory_TwU_LawAll_SA_C_mul__e87ae3b0a3d1
 -- name    : P2M_GlobalTheory_TwU_LawAll_SA_C_mul__e87ae3b0a3d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:43:41.666597+00:00
 -- url     : https://prove2.me/theorems/24b8b1e4-87ec-5792-b56f-6536ba2e7129

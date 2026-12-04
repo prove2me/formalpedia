@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_GlobalTheory_T_exists_algHom_endomorphism_of_span_intertwiners
 -- name    : GlobalTheory.T.exists_algHom_endomorphism_of_span_intertwiners
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:49:08.968406+00:00
 -- url     : https://prove2.me/theorems/4d311cf6-adea-5ff3-bc6d-5dae734f24c1

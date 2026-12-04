@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ea.Thm_GlobalTheory_Core_Int_Model_perIntOn_iff
 -- name    : GlobalTheory.Core.Int.Model.perIntOn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:18.897325+00:00
 -- url     : https://prove2.me/theorems/57ea1a41-ae71-594f-8015-4b39eed1ddbc

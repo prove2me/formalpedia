@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a9.Thm_GlobalTheory_CompRatModel_actsBy_one
 -- name    : GlobalTheory.CompRatModel.actsBy_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:47:24.339148+00:00
 -- url     : https://prove2.me/theorems/afa9bb67-155a-56d9-be1c-f5e92a5a5acd

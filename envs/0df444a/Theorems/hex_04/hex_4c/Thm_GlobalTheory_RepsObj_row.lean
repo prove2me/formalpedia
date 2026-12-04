@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4c.Thm_GlobalTheory_RepsObj_row
 -- name    : GlobalTheory.RepsObj.row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:25.904026+00:00
 -- url     : https://prove2.me/theorems/044c98d6-e39f-5a3c-af04-3fbd90d4362f

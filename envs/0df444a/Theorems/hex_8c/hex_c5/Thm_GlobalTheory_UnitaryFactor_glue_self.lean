@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c5.Thm_GlobalTheory_UnitaryFactor_glue_self
 -- name    : GlobalTheory.UnitaryFactor.glue_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:14.997981+00:00
 -- url     : https://prove2.me/theorems/8cc56164-6b49-52a0-896e-1630238de3c4

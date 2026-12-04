@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b3.Thm_GlobalTheory_CompanionTheory_BlockScalars_diagOp_apply
 -- name    : GlobalTheory.CompanionTheory.BlockScalars.diagOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:42:48.383379+00:00
 -- url     : https://prove2.me/theorems/1ab3a90a-407f-5ec4-a5ee-dc9728416f68

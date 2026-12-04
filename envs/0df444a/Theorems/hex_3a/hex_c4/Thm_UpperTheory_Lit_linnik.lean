@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c4.Thm_UpperTheory_Lit_linnik
 -- name    : UpperTheory.Lit.linnik
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:39:58.659541+00:00
 -- url     : https://prove2.me/theorems/3ac493d1-fd85-5ac7-a088-c1109b81b60e

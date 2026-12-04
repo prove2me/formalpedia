@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a7.Thm_GlobalTheory_AdTh_CoverVal_move_congr
 -- name    : GlobalTheory.AdTh.CoverVal.move_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:51.565861+00:00
 -- url     : https://prove2.me/theorems/91a7ca00-35ea-542f-a703-82c479cf2945

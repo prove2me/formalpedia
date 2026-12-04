@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_42.Thm_GlobalTheory_CompanionTheory_LinearODE_deriv_zero_eq_sum
 -- name    : GlobalTheory.CompanionTheory.LinearODE.deriv_zero_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:09:51.102581+00:00
 -- url     : https://prove2.me/theorems/5d42444c-b64f-5ba9-8de6-6e8b5b025ab1

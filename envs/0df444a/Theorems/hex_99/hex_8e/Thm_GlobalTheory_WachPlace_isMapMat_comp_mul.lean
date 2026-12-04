@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8e.Thm_GlobalTheory_WachPlace_isMapMat_comp_mul
 -- name    : GlobalTheory.WachPlace.isMapMat_comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:39.652191+00:00
 -- url     : https://prove2.me/theorems/998e4a80-03fd-5726-965a-08b0d59b2023

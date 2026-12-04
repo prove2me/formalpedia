@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4e.Thm_GlobalTheory_ArtinClassCM_good_model
 -- name    : GlobalTheory.ArtinClassCM.good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T15:56:57.515575+00:00
 -- url     : https://prove2.me/theorems/ba4e169e-33be-5ad8-9b0e-c1e3a416e35d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_95.Thm_GlobalTheory_SplitFlag_wPart_bot
 -- name    : GlobalTheory.SplitFlag.wPart_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:38.793861+00:00
 -- url     : https://prove2.me/theorems/0395604f-eb56-59b3-bec1-a0bdedef92f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_GR_flagStatement_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.flagStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:30:59.789451+00:00
 -- url     : https://prove2.me/theorems/e72a6795-eb7a-5386-8537-ce8f1f18476e

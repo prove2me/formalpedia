@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_08.Thm_GlobalTheory_FlagTan_IsJacOrd_baseChange
 -- name    : GlobalTheory.FlagTan.IsJacOrd.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:24:26.719247+00:00
 -- url     : https://prove2.me/theorems/5508b348-7bd2-5729-939d-90a0e3bb9f77

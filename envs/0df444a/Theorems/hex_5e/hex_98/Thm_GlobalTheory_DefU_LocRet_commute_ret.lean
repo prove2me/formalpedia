@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_98.Thm_GlobalTheory_DefU_LocRet_commute_ret
 -- name    : GlobalTheory.DefU.LocRet.commute_ret
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:06:53.475689+00:00
 -- url     : https://prove2.me/theorems/5e9886ae-852b-509c-9bcf-10ce37b93622

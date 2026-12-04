@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5a.Thm_GlobalTheory_InertSign_herm_fst
 -- name    : GlobalTheory.InertSign.herm_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:44:30.025283+00:00
 -- url     : https://prove2.me/theorems/db5af813-2a9d-5709-a723-1dc6b31f8040

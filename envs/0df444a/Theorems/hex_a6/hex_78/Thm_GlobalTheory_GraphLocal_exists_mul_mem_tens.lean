@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_78.Thm_GlobalTheory_GraphLocal_exists_mul_mem_tens
 -- name    : GlobalTheory.GraphLocal.exists_mul_mem_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:47:14.162494+00:00
 -- url     : https://prove2.me/theorems/a6785cab-a224-573b-91af-8e5e4717f0fa

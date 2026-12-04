@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_34.Thm_GlobalTheory_Mem_R3_StdModel_transport
 -- name    : GlobalTheory.Mem.R3.StdModel.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:39.339996+00:00
 -- url     : https://prove2.me/theorems/513477d3-caa7-57df-8198-a996afa03ad0

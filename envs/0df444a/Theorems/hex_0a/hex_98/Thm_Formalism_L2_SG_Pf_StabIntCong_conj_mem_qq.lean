@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_98.Thm_Formalism_L2_SG_Pf_StabIntCong_conj_mem_qq
 -- name    : Formalism.L2.SG.Pf.StabIntCong.conj_mem_qq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:56.325277+00:00
 -- url     : https://prove2.me/theorems/0a982f88-a260-5339-844a-44dbe5401c92

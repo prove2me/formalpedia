@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5d.Thm_GlobalTheory_AdjLawPf_conjT_gram
 -- name    : GlobalTheory.AdjLawPf.conjT_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:08.060795+00:00
 -- url     : https://prove2.me/theorems/135d8cdf-d9f5-5ef3-8baf-914bf7fcc5c9

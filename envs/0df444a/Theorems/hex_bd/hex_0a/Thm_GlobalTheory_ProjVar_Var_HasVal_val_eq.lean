@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0a.Thm_GlobalTheory_ProjVar_Var_HasVal_val_eq
 -- name    : GlobalTheory.ProjVar.Var.HasVal.val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:54:23.67642+00:00
 -- url     : https://prove2.me/theorems/bd0a12a1-1170-5a04-bf63-45c710338fdf

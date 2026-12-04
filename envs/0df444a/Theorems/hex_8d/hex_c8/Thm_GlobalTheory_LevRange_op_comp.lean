@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c8.Thm_GlobalTheory_LevRange_op_comp
 -- name    : GlobalTheory.LevRange.op_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:46.25649+00:00
 -- url     : https://prove2.me/theorems/8dc8552c-f1cc-58c6-9bd1-f20c8cccfbed

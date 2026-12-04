@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9d.Thm_GlobalTheory_T_abelian_scheme_torsion_augmentation
 -- name    : GlobalTheory.T.abelian_scheme_torsion_augmentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:14:52.709431+00:00
 -- url     : https://prove2.me/theorems/909d0638-7906-5e6e-bff0-baa2b9e58228

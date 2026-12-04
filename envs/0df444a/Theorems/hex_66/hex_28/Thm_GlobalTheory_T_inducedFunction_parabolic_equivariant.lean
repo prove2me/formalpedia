@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_28.Thm_GlobalTheory_T_inducedFunction_parabolic_equivariant
 -- name    : GlobalTheory.T.inducedFunction_parabolic_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:24:02.642244+00:00
 -- url     : https://prove2.me/theorems/6628495f-282c-555e-a988-613e9560e826

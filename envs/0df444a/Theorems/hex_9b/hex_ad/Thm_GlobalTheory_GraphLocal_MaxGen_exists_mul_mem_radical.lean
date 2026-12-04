@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ad.Thm_GlobalTheory_GraphLocal_MaxGen_exists_mul_mem_radical
 -- name    : GlobalTheory.GraphLocal.MaxGen.exists_mul_mem_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:36.528135+00:00
 -- url     : https://prove2.me/theorems/9bad36d4-8a47-5644-bc39-b44f4b0a1972

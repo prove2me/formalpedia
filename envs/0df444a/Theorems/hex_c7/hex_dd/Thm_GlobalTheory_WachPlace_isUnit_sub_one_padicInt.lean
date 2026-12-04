@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_dd.Thm_GlobalTheory_WachPlace_isUnit_sub_one_padicInt
 -- name    : GlobalTheory.WachPlace.isUnit_sub_one_padicInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:48.026772+00:00
 -- url     : https://prove2.me/theorems/c7dd5201-ae26-5104-9303-20f69025334a

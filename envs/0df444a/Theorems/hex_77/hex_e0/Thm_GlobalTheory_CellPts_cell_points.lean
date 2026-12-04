@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e0.Thm_GlobalTheory_CellPts_cell_points
 -- name    : GlobalTheory.CellPts.cell_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:42:53.112426+00:00
 -- url     : https://prove2.me/theorems/77e0c3a0-64c6-56c6-8c9d-86fdddd5b5ba

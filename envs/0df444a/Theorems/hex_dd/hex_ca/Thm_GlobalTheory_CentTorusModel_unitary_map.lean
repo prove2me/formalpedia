@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ca.Thm_GlobalTheory_CentTorusModel_unitary_map
 -- name    : GlobalTheory.CentTorusModel.unitary_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:42:39.652575+00:00
 -- url     : https://prove2.me/theorems/ddca5d9c-21bd-5ffd-a439-6a82f7ff8c73

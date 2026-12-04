@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e2.Thm_GlobalTheory_EmbTwo_exists_gal_eq
 -- name    : GlobalTheory.EmbTwo.exists_gal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:55.407178+00:00
 -- url     : https://prove2.me/theorems/70e2293b-9a6d-59b3-9128-0ecd5aa46a80

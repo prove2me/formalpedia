@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_64.Thm_GlobalTheory_ValSelf_valEqSelf
 -- name    : GlobalTheory.ValSelf.valEqSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:18:10.970555+00:00
 -- url     : https://prove2.me/theorems/7664151f-c66b-5155-be63-2a3f4feddb2d

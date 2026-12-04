@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a8.Thm_GlobalTheory_SqTop_squareBottomHalfRankSum_le_halfRank
 -- name    : GlobalTheory.SqTop.squareBottomHalfRankSum_le_halfRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:36.544484+00:00
 -- url     : https://prove2.me/theorems/61a87c31-ead4-5a5f-b9ed-5a48e3afd39f

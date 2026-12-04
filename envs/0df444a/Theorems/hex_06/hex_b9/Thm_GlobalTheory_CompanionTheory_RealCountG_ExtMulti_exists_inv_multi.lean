@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b9.Thm_GlobalTheory_CompanionTheory_RealCountG_ExtMulti_exists_inv_multi
 -- name    : GlobalTheory.CompanionTheory.RealCountG.ExtMulti.exists_inv_multi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:25:43.889765+00:00
 -- url     : https://prove2.me/theorems/06b966de-3f6a-5680-9867-8a32fd0cbce4

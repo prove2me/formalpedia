@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_32.Thm_GlobalTheory_TwTrUnit_isHecke_indicator
 -- name    : GlobalTheory.TwTrUnit.isHecke_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:03.309517+00:00
 -- url     : https://prove2.me/theorems/fd325a95-0b34-5751-ab88-c2bc2ba7af3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_68.Thm_GlobalTheory_HeisLaw_mem_NS
 -- name    : GlobalTheory.HeisLaw.mem_NS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:23:38.475386+00:00
 -- url     : https://prove2.me/theorems/53688949-ebce-52c9-86ca-c4fa42dc864b

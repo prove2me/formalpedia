@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e4.Thm_GlobalTheory_FunObj_CosetTT_sd_stdL
 -- name    : GlobalTheory.FunObj.CosetTT.sd_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:38.995225+00:00
 -- url     : https://prove2.me/theorems/a8e41443-77e2-538e-9df5-1636133a3afb

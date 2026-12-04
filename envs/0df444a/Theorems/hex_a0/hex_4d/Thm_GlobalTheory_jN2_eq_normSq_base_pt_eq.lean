@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4d.Thm_GlobalTheory_jN2_eq_normSq_base_pt_eq
 -- name    : GlobalTheory.jN2_eq_normSq_base.pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:33.059804+00:00
 -- url     : https://prove2.me/theorems/a04d6ea5-4b36-5324-b9f1-cea6111dfec3

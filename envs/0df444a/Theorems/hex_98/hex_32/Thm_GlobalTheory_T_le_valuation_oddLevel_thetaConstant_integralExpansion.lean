@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_32.Thm_GlobalTheory_T_le_valuation_oddLevel_thetaConstant_integralExpansion
 -- name    : GlobalTheory.T.le_valuation_oddLevel_thetaConstant_integralExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:36.840372+00:00
 -- url     : https://prove2.me/theorems/98328664-9b23-50b3-a9bd-7e547cd2fdef

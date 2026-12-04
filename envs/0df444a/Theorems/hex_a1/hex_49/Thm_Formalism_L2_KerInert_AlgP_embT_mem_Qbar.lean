@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_49.Thm_Formalism_L2_KerInert_AlgP_embT_mem_Qbar
 -- name    : Formalism.L2.KerInert.AlgP.embT_mem_Qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:50.4262+00:00
 -- url     : https://prove2.me/theorems/a149e176-ca7d-5847-98a6-75dfdf3ed431

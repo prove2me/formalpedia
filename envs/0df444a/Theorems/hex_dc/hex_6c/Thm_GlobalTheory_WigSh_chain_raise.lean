@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6c.Thm_GlobalTheory_WigSh_chain_raise
 -- name    : GlobalTheory.WigSh.chain_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:23:12.720061+00:00
 -- url     : https://prove2.me/theorems/dc6c3aed-6d81-55bc-a47a-7d5e88e4f4bd

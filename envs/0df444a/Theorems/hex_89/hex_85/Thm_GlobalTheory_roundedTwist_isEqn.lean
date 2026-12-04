@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_85.Thm_GlobalTheory_roundedTwist_isEqn
 -- name    : GlobalTheory.roundedTwist_isEqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:45:13.558403+00:00
 -- url     : https://prove2.me/theorems/8985b1b0-a5cc-5068-8b59-eb308ea433b8

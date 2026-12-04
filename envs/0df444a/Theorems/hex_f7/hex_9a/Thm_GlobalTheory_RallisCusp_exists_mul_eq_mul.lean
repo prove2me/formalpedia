@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9a.Thm_GlobalTheory_RallisCusp_exists_mul_eq_mul
 -- name    : GlobalTheory.RallisCusp.exists_mul_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:43:28.290084+00:00
 -- url     : https://prove2.me/theorems/f79aa8ff-7401-52fa-8fb8-4e6b2c55a412

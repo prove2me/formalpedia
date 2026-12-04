@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6d.Thm_FunctorialResolution_Blowup_IsBlowupAlongIdealSheaf_pullback_snd_of_isOpenImmersion
 -- name    : FunctorialResolution.Blowup.IsBlowupAlongIdealSheaf.pullback_snd_of_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:11.128252+00:00
 -- url     : https://prove2.me/theorems/126d3eba-1f1a-5f7c-9878-1a78980dd750

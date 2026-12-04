@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8d.Thm_P2M_GlobalTheory_WachRank_ioE__E_a60c8fc613b7
 -- name    : P2M_GlobalTheory_WachRank_ioE__E_a60c8fc613b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:05.730568+00:00
 -- url     : https://prove2.me/theorems/f58dbefd-0310-51cb-940e-0df2412a9340

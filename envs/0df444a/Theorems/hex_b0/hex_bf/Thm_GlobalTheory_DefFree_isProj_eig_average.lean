@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bf.Thm_GlobalTheory_DefFree_isProj_eig_average
 -- name    : GlobalTheory.DefFree.isProj_eig_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:21.672379+00:00
 -- url     : https://prove2.me/theorems/b0bfd26f-ff6b-5aea-927e-e302adbcc04e

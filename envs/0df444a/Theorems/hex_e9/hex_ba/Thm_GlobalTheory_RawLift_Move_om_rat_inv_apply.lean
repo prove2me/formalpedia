@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ba.Thm_GlobalTheory_RawLift_Move_om_rat_inv_apply
 -- name    : GlobalTheory.RawLift.Move.om_rat_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:45.006031+00:00
 -- url     : https://prove2.me/theorems/e9ba2214-f401-54a0-8d57-998a77d9c246

@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_8f.hex_b7.Thm_GlobalTheory_Core_Rk_TowerModel_cxp_le
+-- name    : GlobalTheory.Core.Rk.TowerModel.cxp_le
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-04T15:57:30.777762+00:00
+-- url     : https://prove2.me/theorems/8fb7f5b1-c816-53d4-a68b-51874b5fbd3a
+-- title:
+--   Tower Model: cxp le
+-- statement:
+--   The Tower Model construction uses the cxp le property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/LatticeFrames/OntoOfSurjectiveDescents.lean#L43-L43
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/LatticeFrames/OntoOfSurjectiveDescents.lean#L43-L43
+
+import Mathlib
+import Definitions.hex_d7.hex_91.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_StepsOnto
+import Definitions.hex_0a.hex_e4.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksLemmas
+import Definitions.hex_a7.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TopMultAndExtVInjective
+import Definitions.hex_b2.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsInfFamAndStdChar
+import Definitions.hex_e8.hex_c4.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_OntoOfSurjectiveDescents
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Lev Formalism.IndefR.Mult Formalism.IndefR.Datum
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.Core GlobalTheory.Core.Rk GlobalTheory.Core.Rk.TowerModel
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+variable (W : Tower D)
+
+theorem GlobalTheory.Core.Rk.TowerModel.cxp_le (P : W.Lv) : W.CXP P ≤ W.CX := by sorry

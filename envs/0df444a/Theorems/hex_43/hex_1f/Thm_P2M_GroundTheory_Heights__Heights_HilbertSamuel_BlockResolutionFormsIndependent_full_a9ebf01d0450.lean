@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockResolutionFormsIndependent_full_a9ebf01d0450
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_BlockResolutionFormsIndependent_full_a9ebf01d0450
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:14.110475+00:00
 -- url     : https://prove2.me/theorems/431f303a-a093-5fa6-8033-f86701f919f0

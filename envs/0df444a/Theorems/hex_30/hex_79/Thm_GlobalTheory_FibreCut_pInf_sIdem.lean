@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_79.Thm_GlobalTheory_FibreCut_pInf_sIdem
 -- name    : GlobalTheory.FibreCut.pInf_sIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:42:39.252947+00:00
 -- url     : https://prove2.me/theorems/3079a05e-ee4e-5a18-abfb-907112a474fc

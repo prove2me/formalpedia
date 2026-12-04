@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5d.Thm_P2M_GlobalTheory_RoundEqn_Eff_nsmul__97a49c6739d6
 -- name    : P2M_GlobalTheory_RoundEqn_Eff_nsmul__97a49c6739d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:36.883357+00:00
 -- url     : https://prove2.me/theorems/ed5d8101-bb46-5b61-8eca-4efd0814d1ee

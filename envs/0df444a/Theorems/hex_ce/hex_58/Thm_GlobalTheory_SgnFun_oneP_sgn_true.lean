@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_58.Thm_GlobalTheory_SgnFun_oneP_sgn_true
 -- name    : GlobalTheory.SgnFun.oneP_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:15.855519+00:00
 -- url     : https://prove2.me/theorems/ce5823cf-d072-551e-93b7-119e48c05d7f

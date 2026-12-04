@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8e.Thm_Formalism_MainStatements_RankOne_rankOne_core
 -- name    : Formalism.MainStatements.RankOne.rankOne_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:45:24.160678+00:00
 -- url     : https://prove2.me/theorems/368ebddd-5746-5859-8ffa-36eb5be5ebb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_20.Thm_GlobalTheory_CptBesselPairing_planeWave_below
 -- name    : GlobalTheory.CptBesselPairing.planeWave_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:07:35.371097+00:00
 -- url     : https://prove2.me/theorems/2a20a596-e706-5f43-93b8-fed0219306f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1b.Thm_GlobalTheory_Mem_ColAd_lT_mem
 -- name    : GlobalTheory.Mem.ColAd.lT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:33:32.726958+00:00
 -- url     : https://prove2.me/theorems/e61b8502-8b6d-59ee-b703-4949265eb7ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8f.Thm_GlobalTheory_WachPlace_ringFacts_of_caseA
 -- name    : GlobalTheory.WachPlace.ringFacts_of_caseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:50.037113+00:00
 -- url     : https://prove2.me/theorems/768fa3bf-ba33-5a0f-ae4b-af5b8178b8c0

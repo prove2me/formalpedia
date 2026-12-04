@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_5a.Thm_GlobalTheory_HoweGlobal_exists_algAt
 -- name    : GlobalTheory.HoweGlobal.exists_algAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:43.347831+00:00
 -- url     : https://prove2.me/theorems/975a7203-22bd-5677-8656-75d059df6eef

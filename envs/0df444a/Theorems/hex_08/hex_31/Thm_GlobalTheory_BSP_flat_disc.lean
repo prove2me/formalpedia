@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_31.Thm_GlobalTheory_BSP_flat_disc
 -- name    : GlobalTheory.BSP.flat_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:04.870722+00:00
 -- url     : https://prove2.me/theorems/083125a0-61f4-51c8-9f23-83f2636c7df0

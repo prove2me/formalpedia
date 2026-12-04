@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_65.Thm_GlobalTheory_CMModel_twist_modelAt_all
 -- name    : GlobalTheory.CMModel.twist_modelAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:05:04.591468+00:00
 -- url     : https://prove2.me/theorems/4b655a06-cd21-5594-b2f9-39fc46284cc0

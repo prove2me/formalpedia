@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c3.Thm_GlobalTheory_TypeSum_GKCoef_hasDerivAt_map
 -- name    : GlobalTheory.TypeSum.GKCoef.hasDerivAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:38:28.343672+00:00
 -- url     : https://prove2.me/theorems/d9c364c6-ba64-5617-a3d9-82d668aa7b8c

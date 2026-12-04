@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_6c.hex_18.Thm_GlobalTheory_TensorIrr_stable_map
+-- name    : GlobalTheory.TensorIrr.stable_map
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-04T13:55:53.454491+00:00
+-- url     : https://prove2.me/theorems/6c1812f4-b264-51eb-bf61-c3494a5c52da
+-- title:
+--   Tensor Irr: stable map
+-- statement:
+--   The Tensor Irr construction uses the stable map property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/PiTensorSubmoduleEqTopOfAbsolutelyIrreducibleSta.lean#L85-L108
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/PiTensorSubmoduleEqTopOfAbsolutelyIrreducibleSta.lean#L85-L108
+
+import Mathlib
+import Definitions.hex_75.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FiniteSupport
+import Definitions.hex_f6.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchurAndTensorSubmodule
+import Definitions.hex_09.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ScalarOfComm
+import Definitions.hex_5a.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PiTensorSubmoduleEqTopOfAbsolutelyIrreducibleSta
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Classical
+noncomputable section
+open GlobalTheory GlobalTheory.TensorIrr
+open GlobalTheory.Chain.IoLift
+variable {ι : Type} [Fintype ι] {K : ι → Type} [∀ i, AddCommGroup (K i)] [∀ i, Module ℂ (K i)]
+
+theorem GlobalTheory.TensorIrr.stable_map (N : Submodule ℂ (⨂[ℂ] j, K j))
+    (hN : ∀ i (f : Module.End ℂ (K i)), ∀ y ∈ N, intersection_update_fsHerm_neg_one i f y ∈ N) (f : ∀ i, Module.End ℂ (K i)) :
+    ∀ y ∈ N, PiTensorProduct.map f y ∈ N := by sorry

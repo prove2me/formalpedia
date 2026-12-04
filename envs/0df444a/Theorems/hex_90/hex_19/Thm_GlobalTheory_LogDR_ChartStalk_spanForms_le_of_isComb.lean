@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_19.Thm_GlobalTheory_LogDR_ChartStalk_spanForms_le_of_isComb
 -- name    : GlobalTheory.LogDR.ChartStalk.spanForms_le_of_isComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:28.170482+00:00
 -- url     : https://prove2.me/theorems/9019c748-35f7-5300-816a-74c418740979

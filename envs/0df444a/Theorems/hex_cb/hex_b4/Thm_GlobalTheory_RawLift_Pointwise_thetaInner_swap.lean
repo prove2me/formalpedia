@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b4.Thm_GlobalTheory_RawLift_Pointwise_thetaInner_swap
 -- name    : GlobalTheory.RawLift.Pointwise.thetaInner_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:10.757568+00:00
 -- url     : https://prove2.me/theorems/cbb4705c-a85e-554b-8f0c-ae645d7cd93e

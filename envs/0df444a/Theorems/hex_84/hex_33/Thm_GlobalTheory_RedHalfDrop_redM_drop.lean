@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_33.Thm_GlobalTheory_RedHalfDrop_redM_drop
 -- name    : GlobalTheory.RedHalfDrop.redM_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:31.413104+00:00
 -- url     : https://prove2.me/theorems/84333e07-1334-50ac-9901-cc08d6089b83

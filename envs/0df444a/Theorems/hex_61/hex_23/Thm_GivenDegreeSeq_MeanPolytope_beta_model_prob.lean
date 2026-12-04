@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_23.Thm_GivenDegreeSeq_MeanPolytope_beta_model_prob
 -- name    : GivenDegreeSeq.MeanPolytope.beta_model_prob
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:43:37.644432+00:00
 -- url     : https://prove2.me/theorems/6123893d-b814-447b-818a-a9804d447dd5

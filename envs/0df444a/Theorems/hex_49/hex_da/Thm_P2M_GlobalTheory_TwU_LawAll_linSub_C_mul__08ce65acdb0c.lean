@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_da.Thm_P2M_GlobalTheory_TwU_LawAll_linSub_C_mul__08ce65acdb0c
 -- name    : P2M_GlobalTheory_TwU_LawAll_linSub_C_mul__08ce65acdb0c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:40:56.847654+00:00
 -- url     : https://prove2.me/theorems/49dabdaf-0d1f-56d3-b1aa-a05e8e9b0165

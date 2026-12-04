@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_GlobalTheory_IdemSumBranch_conjPrime_ne
 -- name    : GlobalTheory.IdemSumBranch.conjPrime_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:42:43.935189+00:00
 -- url     : https://prove2.me/theorems/33adff6d-c3c3-5d1b-a803-e9dfdc1b8b0e

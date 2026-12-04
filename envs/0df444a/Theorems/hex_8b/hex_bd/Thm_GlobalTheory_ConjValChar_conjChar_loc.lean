@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bd.Thm_GlobalTheory_ConjValChar_conjChar_loc
 -- name    : GlobalTheory.ConjValChar.conjChar_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:19.973491+00:00
 -- url     : https://prove2.me/theorems/8bbd826d-b69f-58fc-b1b1-34cf4acdaedd

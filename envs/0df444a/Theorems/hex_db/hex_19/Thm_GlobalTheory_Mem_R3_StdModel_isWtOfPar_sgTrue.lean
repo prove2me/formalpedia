@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_19.Thm_GlobalTheory_Mem_R3_StdModel_isWtOfPar_sgTrue
 -- name    : GlobalTheory.Mem.R3.StdModel.isWtOfPar_sgTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:03.941089+00:00
 -- url     : https://prove2.me/theorems/db19f61c-5856-5c3e-ac46-f709c57358f8

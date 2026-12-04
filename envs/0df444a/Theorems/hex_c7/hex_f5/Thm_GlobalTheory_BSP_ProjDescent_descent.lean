@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f5.Thm_GlobalTheory_BSP_ProjDescent_descent
 -- name    : GlobalTheory.BSP.ProjDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:55:53.622751+00:00
 -- url     : https://prove2.me/theorems/c7f5f2e4-069d-5317-acf8-c7d5c4dcda36

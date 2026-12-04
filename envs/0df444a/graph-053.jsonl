@@ -16998,8 +16998,8 @@
 {"parent": "YangMills.jointExistence", "child": "YangMills.canonicalFamily_core", "via": ["solution"]}
 {"parent": "YangMills.jointExistence", "child": "YangMills.canonicalFamily_regular", "via": ["solution"]}
 {"parent": "YangMills.os_positivity_cauchy_schwarz", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
-{"parent": "YangMills.strong_coupling_exponential_clustering", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
-{"parent": "YangMills.strong_coupling_thermodynamic_limit", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
+{"parent": "YangMills.strong_coupling_exponential_clustering", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
+{"parent": "YangMills.strong_coupling_thermodynamic_limit", "child": "YangMills_Wilson_lattice", "via": ["solution", "statement"]}
 {"parent": "YangMills.suN_wilson_strong_coupling_area_law", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
 {"parent": "YangMills.wilson_action_reflection_positivity", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
 {"parent": "YangMills.yang_mills_existence_and_mass_gap", "child": "YangMills_Wilson_lattice", "via": ["statement"]}
@@ -20669,8 +20669,8 @@
 {"parent": "ZeroOneExpansion_crossGraph", "child": "ZeroOneExpansion_Pn", "via": ["statement"]}
 {"parent": "ZeroOneIALM.display_15", "child": "ZeroOneIALM_Prox", "via": ["solution", "statement"]}
 {"parent": "ZeroOneIALM.isCoercive_isBoundedBelow", "child": "ZeroOneIALM_Assumptions", "via": ["solution", "statement"]}
-{"parent": "ZeroOneIALM.lemma_3_ii", "child": "ZeroOneIALM_LocalMinimizer", "via": ["statement"]}
-{"parent": "ZeroOneIALM.lemma_3_ii", "child": "ZeroOneIALM_PStationary", "via": ["statement"]}
+{"parent": "ZeroOneIALM.lemma_3_ii", "child": "ZeroOneIALM_LocalMinimizer", "via": ["solution", "statement"]}
+{"parent": "ZeroOneIALM.lemma_3_ii", "child": "ZeroOneIALM_PStationary", "via": ["solution", "statement"]}
 {"parent": "ZeroOneIALM.lemma_4", "child": "ZeroOneIALM_Assumptions", "via": ["statement"]}
 {"parent": "ZeroOneIALM.lemma_4", "child": "ZeroOneIALM_Parameters", "via": ["statement"]}
 {"parent": "ZeroOneIALM.lemma_4", "child": "ZeroOneIALM_Run", "via": ["statement"]}
@@ -94348,11 +94348,11 @@
 {"parent": "PositivityTheory.RgUd.T.Nil.Asm.comp_sig_mem", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_NilpotentHypotheses_PiZLin", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.T.Nil.Asm.comp_sig_mem", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_NilpotentHypotheses_ContinuousLin", "via": ["solution", "statement"]}
 {"parent": "BrownianMotion_StochasticIntegral_DoobMeyer_F014", "child": "BrownianMotion_StochasticIntegral_DoobMeyer_F013", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsHodgeLatticeGermSystemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GermSys", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsHodgeLatticeGermSystem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsFlatAnIffIsConstMul", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsHodgeLatticeGermSystemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GermSys", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsHodgeLatticeGermSystem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsFlatAnIffIsConstMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_hodge_lattice_germ_system", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.FunctionField.Divisor.exists_indexOfSpeciality_pos", "child": "GroundTheory_FunctionField_Approximation", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.FunctionField.Divisor.exists_indexOfSpeciality_pos", "child": "GroundTheory_FunctionField_Divisor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.FunctionField.Divisor.exists_indexOfSpeciality_pos", "child": "GroundTheory_FunctionField_PlaceBasic", "via": ["solution", "statement"]}

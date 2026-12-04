@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c0.Thm_PositivityTheory_RgHe_Dec_dsigC_flip
 -- name    : PositivityTheory.RgHe.Dec.dsigC_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:34:53.036478+00:00
 -- url     : https://prove2.me/theorems/48c02ef5-58b7-55d1-85f0-da9230c1ea38

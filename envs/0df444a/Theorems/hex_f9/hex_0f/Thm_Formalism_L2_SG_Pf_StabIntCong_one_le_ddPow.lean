@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0f.Thm_Formalism_L2_SG_Pf_StabIntCong_one_le_ddPow
 -- name    : Formalism.L2.SG.Pf.StabIntCong.one_le_ddPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:24.460763+00:00
 -- url     : https://prove2.me/theorems/f90f6eeb-6496-54cb-8095-ed8a2f79e7c5

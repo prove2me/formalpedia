@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_84.Thm_GlobalTheory_UnitaryFactor_glue_mul
 -- name    : GlobalTheory.UnitaryFactor.glue_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:36.538374+00:00
 -- url     : https://prove2.me/theorems/5484ffc7-255b-5367-b9dc-b63a1da51448

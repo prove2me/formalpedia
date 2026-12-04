@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bf.Thm_GlobalTheory_CptBesselPairing_formConstOneCpt
 -- name    : GlobalTheory.CptBesselPairing.formConstOneCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:07:17.617907+00:00
 -- url     : https://prove2.me/theorems/16bf306d-34a7-5147-8a82-c58f40d18110

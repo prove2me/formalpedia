@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_84.Thm_GlobalTheory_T_family_hodge_lattice_data
 -- name    : GlobalTheory.T.family_hodge_lattice_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:19:22.213127+00:00
 -- url     : https://prove2.me/theorems/3d840892-74b0-4f46-abc3-3df668bdc761

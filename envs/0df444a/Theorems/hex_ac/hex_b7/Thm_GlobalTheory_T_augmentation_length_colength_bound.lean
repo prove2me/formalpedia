@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b7.Thm_GlobalTheory_T_augmentation_length_colength_bound
 -- name    : GlobalTheory.T.augmentation_length_colength_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:36.458121+00:00
 -- url     : https://prove2.me/theorems/acb75954-e8d9-55a1-96ee-05f559e023e4

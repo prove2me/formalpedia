@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_da.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_unipotent_frame_fixer_props
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.unipotent_frame_fixer_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:58.991493+00:00
 -- url     : https://prove2.me/theorems/6ada435b-6756-54ed-9fb2-9871bb88c09f

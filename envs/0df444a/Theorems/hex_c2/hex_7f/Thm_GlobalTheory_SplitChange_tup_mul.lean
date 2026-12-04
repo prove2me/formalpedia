@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7f.Thm_GlobalTheory_SplitChange_tup_mul
 -- name    : GlobalTheory.SplitChange.tup_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:54.598622+00:00
 -- url     : https://prove2.me/theorems/c27f2e92-5bf8-5dde-b57c-05174731f301

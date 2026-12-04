@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_08.Thm_Formalism_L2_KerInert_AlgP_exists_nf
 -- name    : Formalism.L2.KerInert.AlgP.exists_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:51.123195+00:00
 -- url     : https://prove2.me/theorems/94089575-09e4-54fc-bf7f-58784a0cbf9c

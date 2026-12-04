@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_56.Thm_GlobalTheory_RallisCusp_conj_mem_NI
 -- name    : GlobalTheory.RallisCusp.conj_mem_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:43:40.476901+00:00
 -- url     : https://prove2.me/theorems/9e56a9f9-bb07-5e67-b1a2-1d72bb668d5b

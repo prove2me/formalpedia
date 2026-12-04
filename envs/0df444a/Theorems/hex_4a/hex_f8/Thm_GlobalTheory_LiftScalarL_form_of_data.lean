@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f8.Thm_GlobalTheory_LiftScalarL_form_of_data
 -- name    : GlobalTheory.LiftScalarL.form_of_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:14.262483+00:00
 -- url     : https://prove2.me/theorems/4af83c70-5a71-5717-9116-90b8d6ca67ed

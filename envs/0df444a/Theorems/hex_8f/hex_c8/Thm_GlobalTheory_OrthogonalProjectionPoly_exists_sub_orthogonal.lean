@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c8.Thm_GlobalTheory_OrthogonalProjectionPoly_exists_sub_orthogonal
 -- name    : GlobalTheory.OrthogonalProjectionPoly.exists_sub_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:44:36.203826+00:00
 -- url     : https://prove2.me/theorems/8fc8b28b-0883-5469-9d0b-213ab5ae01d5

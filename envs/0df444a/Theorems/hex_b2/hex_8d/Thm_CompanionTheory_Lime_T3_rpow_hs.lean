@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8d.Thm_CompanionTheory_Lime_T3_rpow_hs
 -- name    : CompanionTheory.Lime.T3.rpow_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:05.60292+00:00
 -- url     : https://prove2.me/theorems/b28d7c0d-3ae2-5b9b-9fce-5da8c9554766

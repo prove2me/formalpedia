@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_99.Thm_GlobalTheory_SkewLat_DualPair_IntTr_mul_int
 -- name    : GlobalTheory.SkewLat.DualPair.IntTr.mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:39:04.314503+00:00
 -- url     : https://prove2.me/theorems/2599f070-a5a8-5332-a536-4be49cade175

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_95.Thm_PositivityTheory_Rg_BcN_F2_LocOpPf_finsum_quot_le
 -- name    : PositivityTheory.Rg.BcN.F2.LocOpPf.finsum_quot_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:34.421486+00:00
 -- url     : https://prove2.me/theorems/5b95dd65-ad61-5d29-8286-b1320fda0f11

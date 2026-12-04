@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_56.Thm_Formalism_L2_G_RelativeIndexFlags_restGramW_of
 -- name    : Formalism.L2.G.RelativeIndexFlags.restGramW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:14:46.703804+00:00
 -- url     : https://prove2.me/theorems/1056e8cb-9fbb-537d-9928-66c1341b321d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2c.Thm_GlobalTheory_LevelsProd_rS_add_k_lt
 -- name    : GlobalTheory.LevelsProd.rS_add_k_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:43:47.415985+00:00
 -- url     : https://prove2.me/theorems/962ced53-5b8b-5985-a040-c757d58a43b6

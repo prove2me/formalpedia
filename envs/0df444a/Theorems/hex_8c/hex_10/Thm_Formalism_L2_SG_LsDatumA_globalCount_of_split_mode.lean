@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_10.Thm_Formalism_L2_SG_LsDatumA_globalCount_of_split_mode
 -- name    : Formalism.L2.SG.LsDatumA.globalCount_of_split_mode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:50:51.670464+00:00
 -- url     : https://prove2.me/theorems/8c105e3b-b8ce-50b4-938f-b61f8902444b

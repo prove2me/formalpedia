@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bd.Thm_GlobalTheory_WeilDetermined_weilDatumTwist
 -- name    : GlobalTheory.WeilDetermined.weilDatumTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:09:06.098599+00:00
 -- url     : https://prove2.me/theorems/bcbdb5a0-46aa-5664-9af0-0b9472a6b7f6

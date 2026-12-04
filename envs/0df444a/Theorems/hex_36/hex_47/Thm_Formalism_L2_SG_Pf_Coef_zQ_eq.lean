@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_47.Thm_Formalism_L2_SG_Pf_Coef_zQ_eq
 -- name    : Formalism.L2.SG.Pf.Coef.zQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:27.243727+00:00
 -- url     : https://prove2.me/theorems/36478944-80d3-5d8d-979c-bebe956625ac

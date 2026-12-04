@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3d.Thm_GlobalTheory_StarAAbar_conj_conj
 -- name    : GlobalTheory.StarAAbar.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:20.478973+00:00
 -- url     : https://prove2.me/theorems/b93d1f2c-d5e1-5479-a333-671be2969701

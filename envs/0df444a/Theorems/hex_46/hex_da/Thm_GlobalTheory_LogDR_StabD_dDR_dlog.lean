@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_da.Thm_GlobalTheory_LogDR_StabD_dDR_dlog
 -- name    : GlobalTheory.LogDR.StabD.dDR_dlog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:36.370961+00:00
 -- url     : https://prove2.me/theorems/46dae037-b7f8-5ec2-ad8d-3419662143cf

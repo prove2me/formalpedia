@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_26.Thm_GlobalTheory_RowsPosRed_range_le_span_rat
 -- name    : GlobalTheory.RowsPosRed.range_le_span_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:46:28.57538+00:00
 -- url     : https://prove2.me/theorems/de2632ff-ab23-5811-b340-c741d23e3efa

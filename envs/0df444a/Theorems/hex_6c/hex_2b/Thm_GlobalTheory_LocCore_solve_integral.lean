@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_GlobalTheory_LocCore_solve_integral
 -- name    : GlobalTheory.LocCore.solve_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:44:19.205487+00:00
 -- url     : https://prove2.me/theorems/6c2bed22-9bfa-5deb-a8ec-9c846f8097e2

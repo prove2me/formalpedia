@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_17.Thm_Formalism_MainNotions_G_CmpJ_PValIntN_valIntN_rec
 -- name    : Formalism.MainNotions.G.CmpJ.PValIntN.valIntN_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:56:11.895968+00:00
 -- url     : https://prove2.me/theorems/241767a3-94fc-5292-a0c3-3260f4235624

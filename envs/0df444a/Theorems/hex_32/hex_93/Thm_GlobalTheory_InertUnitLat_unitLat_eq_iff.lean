@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_93.Thm_GlobalTheory_InertUnitLat_unitLat_eq_iff
 -- name    : GlobalTheory.InertUnitLat.unitLat_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:35:30.392407+00:00
 -- url     : https://prove2.me/theorems/3293201d-db8f-54fe-a764-188edf0b106c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_27.Thm_GlobalTheory_DefFree_card_mul_finrank_eig
 -- name    : GlobalTheory.DefFree.card_mul_finrank_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:43:06.78384+00:00
 -- url     : https://prove2.me/theorems/8327910d-f8a9-5137-94d6-139e51be2b12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_47.Thm_GlobalTheory_KerStd_UnitaryMat_bilin_of_inv
 -- name    : GlobalTheory.KerStd.UnitaryMat.bilin_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:07.396815+00:00
 -- url     : https://prove2.me/theorems/ae47d28a-8298-5c56-9d42-24f6d3e33ecd

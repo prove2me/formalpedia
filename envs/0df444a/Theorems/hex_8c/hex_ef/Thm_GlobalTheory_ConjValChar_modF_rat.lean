@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ef.Thm_GlobalTheory_ConjValChar_modF_rat
 -- name    : GlobalTheory.ConjValChar.modF_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:43:58.783308+00:00
 -- url     : https://prove2.me/theorems/8cefeb69-46a0-593f-94f5-de2961d90c2f

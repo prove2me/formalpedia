@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_60.Thm_GlobalTheory_LamT_isFrPoly_equiv_and_ne_zero
 -- name    : GlobalTheory.LamT.isFrPoly_equiv_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:26:59.158727+00:00
 -- url     : https://prove2.me/theorems/a960d8e2-87ea-54c8-b313-2ad04c2b921f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1e.Thm_Formalism_L2_SG_Pf_NcReal_JX_FR_frameRow_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.FR.frameRow_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:43:54.956146+00:00
 -- url     : https://prove2.me/theorems/191edf1d-4b8d-501a-8164-142ebe85e43a

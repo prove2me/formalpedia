@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a2.Thm_Formalism_L2_SG_Pf_PCount_vcTied_of
 -- name    : Formalism.L2.SG.Pf.PCount.vcTied_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:35:10.444287+00:00
 -- url     : https://prove2.me/theorems/49a2526c-9614-54c9-a236-96dbfb40e7e4

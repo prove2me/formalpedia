@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_95.Thm_GlobalTheory_WachPlace_wach_invariants
 -- name    : GlobalTheory.WachPlace.wach_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:25.847656+00:00
 -- url     : https://prove2.me/theorems/b99563cf-d75a-55fc-9e21-6b318a9a42ef

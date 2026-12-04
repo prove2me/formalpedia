@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_91.Thm_GlobalTheory_FlagTan_KSIso_der_eq
 -- name    : GlobalTheory.FlagTan.KSIso.der_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:30.970157+00:00
 -- url     : https://prove2.me/theorems/1a91c817-18d5-5ae3-adb3-6b5f5bfdd7d7

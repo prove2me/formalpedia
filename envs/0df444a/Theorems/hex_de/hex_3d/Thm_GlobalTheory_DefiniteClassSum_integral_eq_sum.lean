@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3d.Thm_GlobalTheory_DefiniteClassSum_integral_eq_sum
 -- name    : GlobalTheory.DefiniteClassSum.integral_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:36:12.503936+00:00
 -- url     : https://prove2.me/theorems/de3d06db-f162-508d-bfb3-a1de44983cc2

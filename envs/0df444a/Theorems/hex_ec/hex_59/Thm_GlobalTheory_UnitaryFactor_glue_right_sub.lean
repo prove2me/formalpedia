@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_59.Thm_GlobalTheory_UnitaryFactor_glue_right_sub
 -- name    : GlobalTheory.UnitaryFactor.glue_right_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:13.063631+00:00
 -- url     : https://prove2.me/theorems/ec59cff1-ac69-5364-b60c-55609d90ac5a

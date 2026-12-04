@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_80.Thm_GlobalTheory_TwistFactorProof_vac_ne_zero
 -- name    : GlobalTheory.TwistFactorProof.vac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:37:14.458028+00:00
 -- url     : https://prove2.me/theorems/0a80c369-95cd-56e0-90bd-532b5a1de47b

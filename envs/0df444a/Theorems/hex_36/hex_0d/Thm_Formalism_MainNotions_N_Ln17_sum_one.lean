@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0d.Thm_Formalism_MainNotions_N_Ln17_sum_one
 -- name    : Formalism.MainNotions.N.Ln17.sum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:26:21.323134+00:00
 -- url     : https://prove2.me/theorems/360dac79-dacc-5cb8-8ec9-1b64be7425fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_bf.Thm_GlobalTheory_BCT_MuProps_dchi_neg_star
 -- name    : GlobalTheory.BCT.MuProps.dchi_neg_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:29:32.984796+00:00
 -- url     : https://prove2.me/theorems/39bf85be-7f0e-5f37-a2c6-9cdb950b2338

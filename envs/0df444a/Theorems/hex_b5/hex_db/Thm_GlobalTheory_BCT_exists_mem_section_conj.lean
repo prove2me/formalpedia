@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_db.Thm_GlobalTheory_BCT_exists_mem_section_conj
 -- name    : GlobalTheory.BCT.exists_mem_section_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:32.028481+00:00
 -- url     : https://prove2.me/theorems/b5db79a5-58bb-5ae3-85d1-4da40c79f202

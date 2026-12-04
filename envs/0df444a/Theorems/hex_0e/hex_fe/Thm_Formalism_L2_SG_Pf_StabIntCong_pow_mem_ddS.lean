@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fe.Thm_Formalism_L2_SG_Pf_StabIntCong_pow_mem_ddS
 -- name    : Formalism.L2.SG.Pf.StabIntCong.pow_mem_ddS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:40:17.478351+00:00
 -- url     : https://prove2.me/theorems/0efe82e6-912e-59e4-aaff-4fe5865b47cd

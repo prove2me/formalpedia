@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8f.Thm_GlobalTheory_LogDR_logtwist
 -- name    : GlobalTheory.LogDR.logtwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:44:46.235598+00:00
 -- url     : https://prove2.me/theorems/a88fb3c7-7093-5788-9fd5-bb2077a2bdb4

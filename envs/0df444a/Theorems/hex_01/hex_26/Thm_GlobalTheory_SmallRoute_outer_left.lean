@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_26.Thm_GlobalTheory_SmallRoute_outer_left
 -- name    : GlobalTheory.SmallRoute.outer_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:45:53.485483+00:00
 -- url     : https://prove2.me/theorems/01261cd7-1d02-59d9-a627-c3fbbff3a5a4

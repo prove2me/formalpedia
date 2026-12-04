@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8a.Thm_GlobalTheory_T_harishChandra_formalDegree_compactDual_large_gaps
 -- name    : GlobalTheory.T.harishChandra_formalDegree_compactDual_large_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T17:14:51.201173+00:00
 -- url     : https://prove2.me/theorems/1d8ab575-1678-5233-ad76-11dab11b78c4

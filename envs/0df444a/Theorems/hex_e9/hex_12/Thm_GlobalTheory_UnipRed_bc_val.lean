@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_12.Thm_GlobalTheory_UnipRed_bc_val
 -- name    : GlobalTheory.UnipRed.bc_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:53.501315+00:00
 -- url     : https://prove2.me/theorems/e912d8ca-44cf-5b10-a137-05373d482245

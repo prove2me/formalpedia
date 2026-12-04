@@ -7265,10 +7265,6 @@
 {"parent": "GlobalTheory.SwapTwo.swap_two_equiv", "child": "GlobalTheory.SmGL.Model.evalOne_bijective", "via": ["solution"]}
 {"parent": "GlobalTheory.SwapTwo.swap_two_equiv", "child": "GlobalTheory.SwapTwo.not_equiv_twist_symm", "via": ["solution"]}
 {"parent": "GlobalTheory.VB.IsVB.of_iso", "child": "GlobalTheory.VB.IsFrame.map_iso", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_memcmp", "child": "ChachaPolyBoringssl_AeadPlacedObj", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_memcmp", "child": "Arm64_ISA_Semantics", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_memcmp", "child": "ChachaPolyBoringssl_Rfc8439", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_memcmp", "child": "ChachaPolyBoringssl_XChacha", "via": ["solution"]}
 {"parent": "GlobalTheory.HypLattice.star_mem_inv", "child": "GlobalTheory.HypLattice.star_mem_int", "via": ["solution"]}
 {"parent": "GlobalTheory.HypLattice.star_mem_inv", "child": "GlobalTheory.HypLattice.mem_one_iff_range", "via": ["solution"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.WeightFlagWeyl.IsFrameExtremalUnit.extremal", "child": "Formalism.MainNotions.Closed.imp", "via": ["solution"]}
@@ -23958,9 +23954,6 @@
 {"parent": "GlobalTheory.HL.LocalMove.main", "child": "GlobalTheory.HL.CoordInnerFst.transport", "via": ["solution"]}
 {"parent": "GlobalTheory.HL.LocalMove.main", "child": "GlobalTheory.HL.CoordTerm.isTermW_iff", "via": ["solution"]}
 {"parent": "GlobalTheory.HL.LocalMove.main", "child": "GlobalTheory.HL.CoordExist.exists_coord", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_thread_local_init", "child": "Arm64V2_Isa", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_thread_local_init", "child": "ChachaPolyBoringssl_AeadPlacedObj", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_thread_local_init", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.Mem.Col2.PerConj.polOf_cev", "child": "Formalism.L2.Col.polOf_fnOf", "via": ["solution"]}
 {"parent": "GlobalTheory.IncrZero.uniM_zero", "child": "GlobalTheory.EigenSplit.coe_eigenBaseChangeEquiv_tmul", "via": ["solution"]}
 {"parent": "GlobalTheory.IncrZero.uniM_zero", "child": "GlobalTheory.UU.mem_kSubgroup", "via": ["solution"]}
@@ -32374,12 +32367,6 @@
 {"parent": "GlobalTheory.GoodBaseChange.good_baseChange", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.pullCubComp", "via": ["solution"]}
 {"parent": "GlobalTheory.GoodBaseChange.good_baseChange", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution"]}
 {"parent": "GlobalTheory.GoodBaseChange.good_baseChange", "child": "GlobalTheory.FinEt.IsSplitOfRank.of_isPullback", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_chacha20_poly1305", "child": "ChachaPolyBoringssl.publicOkAll_queries", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_chacha20_poly1305", "child": "ChachaPolyBoringssl.nonVacuous", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_chacha20_poly1305", "child": "ChachaPolyBoringssl.publicOkAll_ERR_get_error_clear_error_initOk", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_chacha20_poly1305", "child": "ChachaPolyBoringssl.publicOkAll_lifecycle", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_chacha20_poly1305", "child": "ChachaPolyBoringssl.publicOk_open_family", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.goalOk_chacha20_poly1305", "child": "ChachaPolyBoringssl.publicOk_seal_family", "via": ["solution"]}
 {"parent": "GlobalTheory.FlagChange.Xa_coords", "child": "Formalism.GaloisIrreducibility.BorderedIndexCases.bord_succ_zero", "via": ["solution"]}
 {"parent": "GlobalTheory.FlagChange.Xa_coords", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.FlagChange.Xa_coords", "child": "Formalism.FourierDecayAlt.P.A5x5.mv_apply", "via": ["solution"]}
@@ -44390,10 +44377,6 @@
 {"parent": "PositivityTheory.RgBcC.gamTrace", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["solution"]}
 {"parent": "PositivityTheory.RgBcC.gamTrace", "child": "PositivityTheory.RgBcC.Cxi.Mt_eq_toMatrix", "via": ["solution"]}
 {"parent": "PositivityTheory.RgBcC.gamTrace", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_hchacha20", "child": "ChachaPolyBoringssl_AeadPlacedObj", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_hchacha20", "child": "ChachaPolyBoringssl_Rfc8439", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_hchacha20", "child": "ChachaPolyBoringssl_XChacha", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.internalOkAll_CRYPTO_hchacha20", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.Mem.DiagSp.pY_eq_N_add", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution"]}
 {"parent": "GlobalTheory.Mem.DiagSp.pY_eq_N_add", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c", "via": ["solution"]}
 {"parent": "GlobalTheory.Mem.DiagSp.pY_eq_N_add", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution"]}
@@ -54261,12 +54244,6 @@
 {"parent": "GlobalTheory.Jets.exists_gen_move_back", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gm_pull", "via": ["solution"]}
 {"parent": "GlobalTheory.Jets.exists_gen_move_back", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gm_self", "via": ["solution"]}
 {"parent": "GlobalTheory.Jets.exists_gen_move_back", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.mem_pull", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_queries", "child": "ChachaPolyBoringssl.internalOkAll_ERR_put_error", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_queries", "child": "Arm64V2_Isa", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_queries", "child": "ChachaPolyBoringssl_AeadPlacedObj", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_queries", "child": "ChachaPolyBoringssl_Rfc8439", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_queries", "child": "ChachaPolyBoringssl_XChacha", "via": ["solution"]}
-{"parent": "ChachaPolyBoringssl.publicOkAll_queries", "child": "Arm64Facts.steps_codeLoaded_v2", "via": ["solution"]}
 {"parent": "GlobalTheory.Hk3.ResWitt.sigK_invol", "child": "GlobalTheory.Hk3.ResWitt.sigK_residue", "via": ["solution"]}
 {"parent": "GlobalTheory.HeightCounting.HeckeLat.mem_span_solutions", "child": "GlobalTheory.LGrp.checkFun_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.HeightCounting.HeckeLat.mem_span_solutions", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution"]}

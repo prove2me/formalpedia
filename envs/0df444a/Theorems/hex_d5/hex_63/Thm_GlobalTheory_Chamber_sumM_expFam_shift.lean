@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_63.Thm_GlobalTheory_Chamber_sumM_expFam_shift
 -- name    : GlobalTheory.Chamber.sumM_expFam_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:42:35.053718+00:00
 -- url     : https://prove2.me/theorems/d56355a1-aa34-581d-b27f-29e3606aa280

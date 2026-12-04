@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c6.Thm_GlobalTheory_FunObj_StdDatum_mem_hatId_mul
 -- name    : GlobalTheory.FunObj.StdDatum.mem_hatId_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:15.14396+00:00
 -- url     : https://prove2.me/theorems/44c610b9-4ba6-5156-b4a9-4debe78864c9

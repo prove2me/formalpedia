@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_80.Thm_GlobalTheory_CompanionTheory_LinearODE_eq_zero_of_initial
 -- name    : GlobalTheory.CompanionTheory.LinearODE.eq_zero_of_initial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:12.136371+00:00
 -- url     : https://prove2.me/theorems/b7804bfa-63b5-5042-9f0e-0e0bbbb70c88

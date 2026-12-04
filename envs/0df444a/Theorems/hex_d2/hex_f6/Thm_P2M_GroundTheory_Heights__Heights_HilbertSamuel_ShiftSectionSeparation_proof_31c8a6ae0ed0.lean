@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ShiftSectionSeparation_proof_31c8a6ae0ed0
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ShiftSectionSeparation_proof_31c8a6ae0ed0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:44.01216+00:00
 -- url     : https://prove2.me/theorems/d2f61d70-ce00-554d-946c-c130fd66b8ee

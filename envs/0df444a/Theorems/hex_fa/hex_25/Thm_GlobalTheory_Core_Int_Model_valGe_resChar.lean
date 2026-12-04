@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_25.Thm_GlobalTheory_Core_Int_Model_valGe_resChar
 -- name    : GlobalTheory.Core.Int.Model.valGe_resChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:15:34.793384+00:00
 -- url     : https://prove2.me/theorems/fa251ac5-d64f-5e37-a6ef-3e84c90eb331

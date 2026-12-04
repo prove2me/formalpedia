@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b7.Thm_GlobalTheory_MoveUpLat_localization_dual_L_eq_localization_N
 -- name    : GlobalTheory.MoveUpLat.localization_dual_L_eq_localization_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:02.307864+00:00
 -- url     : https://prove2.me/theorems/deb704d2-e72f-5097-9f4c-b7e3f719bfbc

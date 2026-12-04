@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2f.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_exists_liftsAt_scalar_mul
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_exists_liftsAt_scalar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:00:05.188136+00:00
 -- url     : https://prove2.me/theorems/e72fc0a2-a667-5d93-820b-10b1ec070b26

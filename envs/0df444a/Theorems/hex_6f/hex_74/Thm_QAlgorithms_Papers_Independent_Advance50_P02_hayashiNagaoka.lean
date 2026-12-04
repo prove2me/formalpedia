@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_74.Thm_QAlgorithms_Papers_Independent_Advance50_P02_hayashiNagaoka
 -- name    : QAlgorithms.Papers.Independent.Advance50.P02.hayashiNagaoka
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:19:17.709583+00:00
 -- url     : https://prove2.me/theorems/6f745e90-aefe-46a3-a563-07e93b56172a

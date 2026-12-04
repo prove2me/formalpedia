@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7d.Thm_GlobalTheory_T_primesInProgressions_relativeError
 -- name    : GlobalTheory.T.primesInProgressions_relativeError
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:31:01.474414+00:00
 -- url     : https://prove2.me/theorems/df7d0812-80c3-5e8f-8f32-55b279f5076e

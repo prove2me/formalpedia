@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_22.Thm_Formalism_L2_SG_Pf_FibQ_cq_transpose
 -- name    : Formalism.L2.SG.Pf.FibQ.cq_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:26.412632+00:00
 -- url     : https://prove2.me/theorems/052289b7-ad22-54e8-9f83-875a8a090385

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9c.Thm_GlobalTheory_CompanionTheory_SiegelDecay_inv_le_of_ratio_le
 -- name    : GlobalTheory.CompanionTheory.SiegelDecay.inv_le_of_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:26.193391+00:00
 -- url     : https://prove2.me/theorems/ee9cc629-8f29-550c-bbc4-4dd7bcaa2e37

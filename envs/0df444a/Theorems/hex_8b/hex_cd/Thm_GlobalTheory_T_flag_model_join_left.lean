@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cd.Thm_GlobalTheory_T_flag_model_join_left
 -- name    : GlobalTheory.T.flag_model_join_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T04:43:59.160522+00:00
 -- url     : https://prove2.me/theorems/8bcd5a9e-5300-5e05-adc3-69cf2adff3d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_11.Thm_Formalism_L2_KerInert_AlgP_rootOfUnity_mem_Qbar
 -- name    : Formalism.L2.KerInert.AlgP.rootOfUnity_mem_Qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:49.786326+00:00
 -- url     : https://prove2.me/theorems/4f11d6e6-855e-5798-bc1e-1ff7a41988b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_68.Thm_GlobalTheory_RepFinExtJoint_exists_finExt_chars
 -- name    : GlobalTheory.RepFinExtJoint.exists_finExt_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:15.176984+00:00
 -- url     : https://prove2.me/theorems/b268a750-cb3c-55b9-bb51-0e224e452ec0

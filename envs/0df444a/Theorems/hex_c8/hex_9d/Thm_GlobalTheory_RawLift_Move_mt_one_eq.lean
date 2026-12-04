@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9d.Thm_GlobalTheory_RawLift_Move_mt_one_eq
 -- name    : GlobalTheory.RawLift.Move.mt_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:38:22.401224+00:00
 -- url     : https://prove2.me/theorems/c89dc004-b9df-5b71-9551-e51bb1198130

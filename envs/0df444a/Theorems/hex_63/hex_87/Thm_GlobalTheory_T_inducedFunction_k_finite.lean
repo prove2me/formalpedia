@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_87.Thm_GlobalTheory_T_inducedFunction_k_finite
 -- name    : GlobalTheory.T.inducedFunction_k_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:28:16.653228+00:00
 -- url     : https://prove2.me/theorems/6387898d-395f-586e-8f0f-2909b229d78b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a9.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_two_case_down
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_two_case_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:12:42.519743+00:00
 -- url     : https://prove2.me/theorems/5fa92981-9268-51a4-af2d-9d23690d5417

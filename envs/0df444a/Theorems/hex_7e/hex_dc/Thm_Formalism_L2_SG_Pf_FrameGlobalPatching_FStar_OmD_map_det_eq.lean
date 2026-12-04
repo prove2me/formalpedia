@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_dc.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmD_map_det_eq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmD.map_det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:46.132552+00:00
 -- url     : https://prove2.me/theorems/7edc7d74-9b9a-5213-9c16-3de96dd0a25a

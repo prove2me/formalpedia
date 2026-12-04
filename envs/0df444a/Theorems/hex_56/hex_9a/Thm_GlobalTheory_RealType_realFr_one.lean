@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9a.Thm_GlobalTheory_RealType_realFr_one
 -- name    : GlobalTheory.RealType.realFr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:26.772911+00:00
 -- url     : https://prove2.me/theorems/569a71f2-a14d-5201-966e-c79677d80374

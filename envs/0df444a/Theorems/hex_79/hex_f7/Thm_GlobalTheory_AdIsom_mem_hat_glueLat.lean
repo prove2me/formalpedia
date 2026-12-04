@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f7.Thm_GlobalTheory_AdIsom_mem_hat_glueLat
 -- name    : GlobalTheory.AdIsom.mem_hat_glueLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:47.774524+00:00
 -- url     : https://prove2.me/theorems/79f738f4-c31c-5019-8ec0-aebbd7fb185c

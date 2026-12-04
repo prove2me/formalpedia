@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c5.Thm_PI_VolStabSW_Assembly_volStabFromSW_holds
 -- name    : PI.VolStabSW.Assembly.volStabFromSW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:39:09.119562+00:00
 -- url     : https://prove2.me/theorems/cfc59747-54ee-4acd-a2c2-6fa2ecd46812

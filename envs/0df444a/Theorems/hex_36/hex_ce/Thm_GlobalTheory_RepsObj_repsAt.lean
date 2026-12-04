@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ce.Thm_GlobalTheory_RepsObj_repsAt
 -- name    : GlobalTheory.RepsObj.repsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:36:19.31371+00:00
 -- url     : https://prove2.me/theorems/36ce9d61-845b-5b89-af5a-873af8c7e55a

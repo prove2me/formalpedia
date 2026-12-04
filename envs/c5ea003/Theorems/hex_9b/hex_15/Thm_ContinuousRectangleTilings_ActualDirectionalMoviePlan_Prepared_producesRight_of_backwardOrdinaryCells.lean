@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_15.Thm_ContinuousRectangleTilings_ActualDirectionalMoviePlan_Prepared_producesRight_of_backwardOrdinaryCells
 -- name    : ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.producesRight_of_backwardOrdinaryCells
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-04T13:45:17.976833+00:00
 -- url     : https://prove2.me/theorems/9b15b96b-7e97-52d9-8986-e2b9bc1a3007

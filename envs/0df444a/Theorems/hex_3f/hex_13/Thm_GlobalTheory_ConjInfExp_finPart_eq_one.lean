@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_13.Thm_GlobalTheory_ConjInfExp_finPart_eq_one
 -- name    : GlobalTheory.ConjInfExp.finPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:39:21.970485+00:00
 -- url     : https://prove2.me/theorems/3f130e68-df7c-5c5f-be53-74b9b3909bfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_23.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_KTypeSlices_t_logNorm_finId
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.KTypeSlices.t_logNorm_finId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:53.787537+00:00
 -- url     : https://prove2.me/theorems/e7239bc6-ae4b-53ac-9155-79e2384b353e

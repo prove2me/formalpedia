@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ff.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_jABddKapQQ_of_shared
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.jABddKapQQ_of_shared
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:19:11.584661+00:00
 -- url     : https://prove2.me/theorems/7cff7f15-f4de-517a-97f9-0a10f00edf9b

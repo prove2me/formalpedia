@@ -1,0 +1,64 @@
+-- Prove2me | Definitions.hex_cb.hex_aa.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HypothesesX
+-- name    : Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HypothesesX
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-04T16:02:28.013613+00:00
+-- url     : https://prove2.me/theorems/cbaa4113-4253-5985-9e03-fdacb73434e8
+-- title:
+--   Hypotheses X
+-- statement:
+--   Definitions and structural lemmas for Hypotheses X, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/HypothesesX.lean
+
+import Mathlib
+import Definitions.hex_bb.hex_19.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47
+import Definitions.hex_59.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c
+import Definitions.hex_d1.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HtCard_dc8d0288cd3c1f6b
+import Definitions.hex_59.hex_d8.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleCoefficientsAnalytic
+import Definitions.hex_d2.hex_50.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916
+import Definitions.hex_4a.hex_12.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CuspDiscreteDecompositionOfTraceClass
+import Definitions.hex_cc.hex_a9.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_IsClosedEmbeddingOfLocallyCompact
+import Definitions.hex_9a.hex_ab.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsFactorisationCuspidal
+import Definitions.hex_91.hex_9c.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PseudoCoefficientUpqTrivial
+import Definitions.hex_a2.hex_70.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_DiscreteSeriesCharacter
+import Definitions.hex_99.hex_4f.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_LanglandsClassification
+import Definitions.hex_de.hex_56.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_LabesseWaldspurger
+import Definitions.hex_ba.hex_97.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_RadfordShufflePolynomialHolds
+import Definitions.hex_74.hex_fc.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeilSiegelFormulaUnitary
+import Definitions.hex_af.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_RegularisedSiegelWeilFirstTerm
+import Definitions.hex_aa.hex_82.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_EisRegularAtOfEisPoleLE
+import Definitions.hex_19.hex_d0.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell
+import Definitions.hex_64.hex_7b.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HeckeLPartialContinuationHolds
+import Theorems.hex_2a.hex_66.Thm_GlobalTheory_Doubling_IsMaj_dbl
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace GlobalTheory.NRows
+structure HypothesesX : Prop where
+  weil : GlobalTheory.Published.WeilRepresentationUnitaryPair
+  ds : GlobalTheory.Published.DiscreteSeriesExists
+  ana : GlobalTheory.Published.HarishChandraAnalyticity
+  dsc : GlobalTheory.Published.DiscreteSeriesClassification
+  trc : GlobalTheory.Published.CuspTraceClass
+  dm : GlobalTheory.Published.DixmierMalliavinFactorisation
+  flath : GlobalTheory.Published.FlathFactorisation
+  pc : GlobalTheory.Published.PseudoCoefficientUpq
+  hcc : GlobalTheory.Published.HarishChandraCharacters
+  lc : GlobalTheory.Published.LanglandsClassification
+  lw : GlobalTheory.Published.LabesseWaldspurger
+  sw : GlobalTheory.Published.WeilSiegelFormulaUnitary
+  ft : GlobalTheory.Published.RegularisedSiegelWeilFirstTerm
+  dbl : GlobalTheory.Published.DoublingMethod
+  udbl : GlobalTheory.Published.UnramifiedDoublingGL
+  hl : GlobalTheory.Published.HeckeLPartialContinuation
+  ht : GlobalTheory.HeightCounting.HtCard
+end GlobalTheory.NRows
+
+

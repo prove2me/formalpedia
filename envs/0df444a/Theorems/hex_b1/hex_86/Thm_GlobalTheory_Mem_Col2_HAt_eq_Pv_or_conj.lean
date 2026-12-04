@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_86.Thm_GlobalTheory_Mem_Col2_HAt_eq_Pv_or_conj
 -- name    : GlobalTheory.Mem.Col2.HAt.eq_Pv_or_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:08.953556+00:00
 -- url     : https://prove2.me/theorems/b186a6b4-5e49-55af-9600-dddb23f6044e

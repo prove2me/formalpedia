@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_79.Thm_GlobalTheory_UnitaryEmbeddingProperties_ex_one
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.ex_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:38:05.747991+00:00
 -- url     : https://prove2.me/theorems/15791abc-9b83-5582-bf35-5276ee9e2142

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e1.Thm_GlobalTheory_rounded_multiples_step
 -- name    : GlobalTheory.rounded_multiples_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:44:54.322915+00:00
 -- url     : https://prove2.me/theorems/99e12a70-7f45-5919-b989-682ab9967d1d

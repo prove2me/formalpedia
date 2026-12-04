@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e9.Thm_GlobalTheory_UnitaryFactor_one_mem_ohE
 -- name    : GlobalTheory.UnitaryFactor.one_mem_ohE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:08.152003+00:00
 -- url     : https://prove2.me/theorems/e6e92952-3613-5562-8238-7dc2fa22a41e

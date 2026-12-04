@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_af.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatA_shape_inv
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatA.shape_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:54:51.840484+00:00
 -- url     : https://prove2.me/theorems/a9af8cd4-7671-5e4b-91eb-e23981e0c3c4

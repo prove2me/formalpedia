@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0e.Thm_PositivityTheory_UnitaryDecomposition_X4_num_C
 -- name    : PositivityTheory.UnitaryDecomposition.X4.num_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:11.423919+00:00
 -- url     : https://prove2.me/theorems/470e1e6a-8089-5a05-8f39-7f5bad3927dd

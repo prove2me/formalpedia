@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d5.Thm_GlobalTheory_TripleSpace_isCartan_neg_conj
 -- name    : GlobalTheory.TripleSpace.isCartan_neg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:03.701555+00:00
 -- url     : https://prove2.me/theorems/34d5bb9a-86e6-534f-9b40-949f29d48900

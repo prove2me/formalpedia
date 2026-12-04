@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_88.Thm_PI_VolStabSW_Assembly_volStabFromSW_of_cntAA
 -- name    : PI.VolStabSW.Assembly.volStabFromSW_of_cntAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:37:55.728533+00:00
 -- url     : https://prove2.me/theorems/c2880efb-1d6d-452e-a2e3-fca37ead1a8a

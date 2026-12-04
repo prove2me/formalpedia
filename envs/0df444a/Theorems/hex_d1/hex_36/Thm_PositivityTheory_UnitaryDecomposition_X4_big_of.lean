@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_36.Thm_PositivityTheory_UnitaryDecomposition_X4_big_of
 -- name    : PositivityTheory.UnitaryDecomposition.X4.big_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:43:44.113626+00:00
 -- url     : https://prove2.me/theorems/d13678d5-8812-568f-ad7b-7e07723c075f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_53.Thm_GlobalTheory_star_mem_AA_of_mem_AAbar
 -- name    : GlobalTheory.star_mem_AA_of_mem_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:38:11.377232+00:00
 -- url     : https://prove2.me/theorems/d953544d-8a5e-5047-b403-881155113587

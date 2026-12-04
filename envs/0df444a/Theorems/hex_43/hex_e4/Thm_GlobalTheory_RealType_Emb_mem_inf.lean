@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e4.Thm_GlobalTheory_RealType_Emb_mem_inf
 -- name    : GlobalTheory.RealType.Emb_mem_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:25.496202+00:00
 -- url     : https://prove2.me/theorems/43e4d847-10d9-5ac9-b2c4-f0699ef919aa

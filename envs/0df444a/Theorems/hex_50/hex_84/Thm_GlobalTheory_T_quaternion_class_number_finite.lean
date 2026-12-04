@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_84.Thm_GlobalTheory_T_quaternion_class_number_finite
 -- name    : GlobalTheory.T.quaternion_class_number_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:08:20.967958+00:00
 -- url     : https://prove2.me/theorems/5084d327-cff2-5317-b937-beecb4b42055

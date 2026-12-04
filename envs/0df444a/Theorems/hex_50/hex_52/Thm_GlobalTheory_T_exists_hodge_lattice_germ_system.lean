@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_52.Thm_GlobalTheory_T_exists_hodge_lattice_germ_system
 -- name    : GlobalTheory.T.exists_hodge_lattice_germ_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:27:36.638899+00:00
 -- url     : https://prove2.me/theorems/5052185d-b6c1-5968-a616-1734d8ac755d

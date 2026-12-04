@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e7.Thm_GlobalTheory_StarAAbar_conj_bb_ne_bot
 -- name    : GlobalTheory.StarAAbar.conj_bb_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:41.709728+00:00
 -- url     : https://prove2.me/theorems/0de77c3a-3ac1-597e-9ffa-9ccbb591a818

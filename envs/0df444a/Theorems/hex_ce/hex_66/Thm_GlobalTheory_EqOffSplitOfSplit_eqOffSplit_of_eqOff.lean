@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_GlobalTheory_EqOffSplitOfSplit_eqOffSplit_of_eqOff
 -- name    : GlobalTheory.EqOffSplitOfSplit.eqOffSplit_of_eqOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:10:28.525604+00:00
 -- url     : https://prove2.me/theorems/ce66d9ef-3954-5903-8d96-9860a62ade04

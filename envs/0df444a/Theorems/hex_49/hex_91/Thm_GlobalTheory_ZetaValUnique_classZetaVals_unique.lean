@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_91.Thm_GlobalTheory_ZetaValUnique_classZetaVals_unique
 -- name    : GlobalTheory.ZetaValUnique.classZetaVals_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:40:24.236098+00:00
 -- url     : https://prove2.me/theorems/499170bd-afc9-5ccd-b634-bc105a51949d

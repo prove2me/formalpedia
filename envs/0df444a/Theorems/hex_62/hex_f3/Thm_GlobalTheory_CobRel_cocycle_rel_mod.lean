@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f3.Thm_GlobalTheory_CobRel_cocycle_rel_mod
 -- name    : GlobalTheory.CobRel.cocycle_rel_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:01:16.110878+00:00
 -- url     : https://prove2.me/theorems/62f38ad8-2e98-52e9-87ab-ab3a43cd57d5

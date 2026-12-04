@@ -14487,7 +14487,7 @@
 {"parent": "FrieszDUE.PIE.failure_set_pos_measure_46", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.PIE.lemma_2", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.near_min_set_pos_measure_47", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
-{"parent": "FrieszDUE.PIE.necessity_pointwise_42", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
+{"parent": "FrieszDUE.PIE.necessity_pointwise_42", "child": "FrieszDUE_PIE_Setting", "via": ["solution", "statement"]}
 {"parent": "FrieszDUE.PIE.shifted_mem_Lambda_50", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.PIE.theorem_2_necessity", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
 {"parent": "FrieszDUE.PIE.theorem_2_sufficiency", "child": "FrieszDUE_PIE_Setting", "via": ["statement"]}
@@ -42892,7 +42892,7 @@
 {"parent": "GaussLocalMaxColoring.Main.lemma_35", "child": "GaussLocalMaxColoring_Main_Bands", "via": ["solution", "statement"]}
 {"parent": "GaussLocalMaxColoring.Main.lemma_37", "child": "GaussLocalMaxColoring_Main_Bands", "via": ["solution", "statement"]}
 {"parent": "GaussLocalMaxColoring.Main.lemma_38", "child": "GaussLocalMaxColoring_Main_Bands", "via": ["statement"]}
-{"parent": "GaussLocalMaxColoring.Main.lemma_40", "child": "GaussLocalMaxColoring_Main_Section5", "via": ["statement"]}
+{"parent": "GaussLocalMaxColoring.Main.lemma_40", "child": "GaussLocalMaxColoring_Main_Section5", "via": ["solution", "statement"]}
 {"parent": "GaussLocalMaxColoring.Main.lemma_40_adaptive0seed25646_b4_part_0", "child": "GaussLocalMaxColoring_Main_Bands", "via": ["solution"]}
 {"parent": "GaussLocalMaxColoring.Main.lemma_40_adaptive0seed25646_b4_part_0", "child": "GaussLocalMaxColoring_Main_Section5", "via": ["solution", "statement"]}
 {"parent": "GaussLocalMaxColoring.Main.lemma_40_adaptive0seed25646_b4_part_1", "child": "GaussLocalMaxColoring_Main_Bands", "via": ["solution"]}
@@ -43558,7 +43558,7 @@
 {"parent": "GaussianGLOCC.sympSpec_mono", "child": "GaussianGLOCC_sympSpec", "via": ["statement"]}
 {"parent": "GaussianGLOCC.symplectic_spectrum_blocks_eq", "child": "GaussianGLOCC_PhaseSpace", "via": ["statement"]}
 {"parent": "GaussianGLOCC.symplectic_spectrum_blocks_eq", "child": "GaussianGLOCC_sympSpec", "via": ["statement"]}
-{"parent": "GaussianGLOCC.tmss_degrade_cm", "child": "GaussianGLOCC_Unilateral", "via": ["statement"]}
+{"parent": "GaussianGLOCC.tmss_degrade_cm", "child": "GaussianGLOCC_Unilateral", "via": ["solution", "statement"]}
 {"parent": "GaussianGLOCC.tmss_degrade_one_local", "child": "GaussianGLOCC_GLOCCReach", "via": ["statement"]}
 {"parent": "GaussianGLOCC.tmss_degrade_one_local", "child": "GaussianGLOCC_SqueezedStates", "via": ["statement"]}
 {"parent": "GaussianGLOCC.unilateral_transformation", "child": "GaussianGLOCC_Unilateral", "via": ["statement"]}
@@ -45650,8 +45650,8 @@
 {"parent": "GenTuranHard.lemma_3_4", "child": "GenTuranHard_cutR", "via": ["statement"]}
 {"parent": "GenTuranHard.lemma_3_4", "child": "GenTuranHard_exT", "via": ["statement"]}
 {"parent": "GenTuranHard.lemma_3_5", "child": "GenTuranHard_blowUp", "via": ["statement"]}
-{"parent": "GenTuranHard.lemma_4_1", "child": "GenTuranHard_leafAdd", "via": ["statement"]}
-{"parent": "GenTuranHard.lemma_4_1", "child": "GenTuranHard_quotGraph", "via": ["statement"]}
+{"parent": "GenTuranHard.lemma_4_1", "child": "GenTuranHard_leafAdd", "via": ["solution", "statement"]}
+{"parent": "GenTuranHard.lemma_4_1", "child": "GenTuranHard_quotGraph", "via": ["solution", "statement"]}
 {"parent": "GenTuranHard.lemma_4_2", "child": "GenTuranHard_quotGraph", "via": ["solution", "statement"]}
 {"parent": "GenTuranHard.lemma_4_3", "child": "GenTuranHard_leafAdd", "via": ["statement"]}
 {"parent": "GenTuranHard.lemma_4_3", "child": "GenTuranHard_validSeqs", "via": ["statement"]}
@@ -67392,12 +67392,12 @@
 {"parent": "GivenDegreeSeq.MLE.theorem_1_5", "child": "GivenDegreeSeq_FixedPoint_Basic", "via": ["solution"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_5", "child": "GivenDegreeSeq_MLE_Basic", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.x0_sub_x1_at_beta", "child": "GivenDegreeSeq_MLE_Basic", "via": ["solution", "statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.beta_model_prob", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.beta_model_prob", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.expected_degree_eq_g", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_hessian_bounded", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_nonpos", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.gradient_fy", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.gradient_fy", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.lemma_3_1", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.theorem_1_4", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
 {"parent": "GivenDegreeSeq_GraphLimit_EdgeModel", "child": "GivenDegreeSeq_FixedPoint_Basic", "via": ["statement"]}
@@ -68671,9 +68671,9 @@
 {"parent": "GlobalSinkhorn.cycle_identity", "child": "GlobalSinkhorn_Mw", "via": ["solution", "statement"]}
 {"parent": "GlobalSinkhorn.cycle_identity", "child": "GlobalSinkhorn_colNormalize", "via": ["solution", "statement"]}
 {"parent": "GlobalSinkhorn.cycle_identity", "child": "GlobalSinkhorn_rowNormalize", "via": ["solution", "statement"]}
-{"parent": "GlobalSinkhorn.eq_25", "child": "GlobalSinkhorn_s2", "via": ["statement"]}
-{"parent": "GlobalSinkhorn.eq_26", "child": "GlobalSinkhorn_avg", "via": ["statement"]}
-{"parent": "GlobalSinkhorn.eq_26", "child": "GlobalSinkhorn_s2", "via": ["statement"]}
+{"parent": "GlobalSinkhorn.eq_25", "child": "GlobalSinkhorn_s2", "via": ["solution", "statement"]}
+{"parent": "GlobalSinkhorn.eq_26", "child": "GlobalSinkhorn_avg", "via": ["solution", "statement"]}
+{"parent": "GlobalSinkhorn.eq_26", "child": "GlobalSinkhorn_s2", "via": ["solution", "statement"]}
 {"parent": "GlobalSinkhorn.eq_31", "child": "GlobalSinkhorn_avg", "via": ["solution", "statement"]}
 {"parent": "GlobalSinkhorn.eq_34", "child": "GlobalSinkhorn_Fw", "via": ["solution", "statement"]}
 {"parent": "GlobalSinkhorn.eq_34", "child": "GlobalSinkhorn_IsPosDiagScaling", "via": ["solution", "statement"]}

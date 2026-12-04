@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f7.Thm_GlobalTheory_KFinAvg_peak_pow_polynomial
 -- name    : GlobalTheory.KFinAvg.peak_pow_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:19.644354+00:00
 -- url     : https://prove2.me/theorems/b6f7c692-999f-5b2a-9743-20c4f7296f92

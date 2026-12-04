@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_95.Thm_Formalism_L2_SG_Pf_StabIntCong_ddS_pow_le_one
 -- name    : Formalism.L2.SG.Pf.StabIntCong.ddS_pow_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:39:15.658827+00:00
 -- url     : https://prove2.me/theorems/ec95cc7c-2863-5164-bb2e-8968677567e2

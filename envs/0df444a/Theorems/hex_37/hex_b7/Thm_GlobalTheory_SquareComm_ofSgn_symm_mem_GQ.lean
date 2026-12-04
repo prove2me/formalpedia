@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b7.Thm_GlobalTheory_SquareComm_ofSgn_symm_mem_GQ
 -- name    : GlobalTheory.SquareComm.ofSgn_symm_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:40:28.922494+00:00
 -- url     : https://prove2.me/theorems/37b7ca64-55cf-5dff-bbc7-fd46d65d8f3f

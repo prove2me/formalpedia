@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e8.Thm_GlobalTheory_RepFinExtJoint_exists_finExt_root_emb
 -- name    : GlobalTheory.RepFinExtJoint.exists_finExt_root_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:30.559768+00:00
 -- url     : https://prove2.me/theorems/cce8802a-3bc3-550c-90e3-0980cae201ba

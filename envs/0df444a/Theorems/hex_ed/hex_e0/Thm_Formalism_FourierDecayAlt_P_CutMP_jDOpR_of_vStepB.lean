@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e0.Thm_Formalism_FourierDecayAlt_P_CutMP_jDOpR_of_vStepB
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jDOpR_of_vStepB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:50:37.325408+00:00
 -- url     : https://prove2.me/theorems/ede04366-2508-53ca-861f-e338f35000e9

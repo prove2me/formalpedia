@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e3.Thm_GlobalTheory_Mem_R3_StdModel_lamLdef_eq
 -- name    : GlobalTheory.Mem.R3.StdModel.lamLdef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:56.418906+00:00
 -- url     : https://prove2.me/theorems/ede3e492-bf7e-5723-b9ab-a80403af0574

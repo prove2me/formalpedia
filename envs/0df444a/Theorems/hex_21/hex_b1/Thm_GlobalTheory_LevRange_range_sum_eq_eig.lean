@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b1.Thm_GlobalTheory_LevRange_range_sum_eq_eig
 -- name    : GlobalTheory.LevRange.range_sum_eq_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:44:52.387303+00:00
 -- url     : https://prove2.me/theorems/21b11d77-2dec-5bae-bc49-03d5c6698e3b

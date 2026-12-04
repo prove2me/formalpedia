@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b5.Thm_GlobalTheory_FixedAlgebraic_mem_of_forall_ringEquiv_fixed
 -- name    : GlobalTheory.FixedAlgebraic.mem_of_forall_ringEquiv_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:43:58.760939+00:00
 -- url     : https://prove2.me/theorems/80b54fac-e8c8-508e-a0b8-7df3d22d69bb

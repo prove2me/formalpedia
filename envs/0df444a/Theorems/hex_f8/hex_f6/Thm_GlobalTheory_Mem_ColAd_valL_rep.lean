@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f6.Thm_GlobalTheory_Mem_ColAd_valL_rep
 -- name    : GlobalTheory.Mem.ColAd.valL_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:33:54.045913+00:00
 -- url     : https://prove2.me/theorems/f8f6b21c-15b6-591a-842c-dabdcba2d90f

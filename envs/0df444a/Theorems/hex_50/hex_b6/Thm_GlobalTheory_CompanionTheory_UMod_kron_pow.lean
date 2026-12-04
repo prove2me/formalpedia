@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b6.Thm_GlobalTheory_CompanionTheory_UMod_kron_pow
 -- name    : GlobalTheory.CompanionTheory.UMod.kron_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:41:46.119404+00:00
 -- url     : https://prove2.me/theorems/50b690c5-b7c8-57c7-935d-69c2ff1081ae

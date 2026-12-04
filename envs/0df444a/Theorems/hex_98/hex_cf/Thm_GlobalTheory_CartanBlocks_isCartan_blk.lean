@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cf.Thm_GlobalTheory_CartanBlocks_isCartan_blk
 -- name    : GlobalTheory.CartanBlocks.isCartan_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:16.179566+00:00
 -- url     : https://prove2.me/theorems/98cfe562-7160-5fd6-b3c8-9c026579e382

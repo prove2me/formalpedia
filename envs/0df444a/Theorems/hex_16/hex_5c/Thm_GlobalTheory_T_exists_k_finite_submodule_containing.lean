@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5c.Thm_GlobalTheory_T_exists_k_finite_submodule_containing
 -- name    : GlobalTheory.T.exists_k_finite_submodule_containing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:25:55.848214+00:00
 -- url     : https://prove2.me/theorems/165c6907-fa9e-5f06-a333-4219206cf3aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c7.Thm_GlobalTheory_CompactIntertwiner_ellT_tprod
 -- name    : GlobalTheory.CompactIntertwiner.ellT_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:27:51.102575+00:00
 -- url     : https://prove2.me/theorems/4bc7db5e-db65-5cc4-be90-80c9ab43ee95

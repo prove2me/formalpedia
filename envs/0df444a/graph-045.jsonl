@@ -89882,11 +89882,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_xp", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_xp", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_xp", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Interface", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Norm1728EqOneOfFiveLe", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_NormWeierstrassCoeffSmallJ", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedModel", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedStatus", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Interface", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Norm1728EqOneOfFiveLe", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_NormWeierstrassCoeffSmallJ", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedModel", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.goodReduction_of_integral_unramified", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedStatus", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.good_lattice", "child": "Formalism.L2.Th1.A.IsDer.toDerivation_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.good_lattice", "child": "Formalism.L2.Th1.A.dLDR_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.good_lattice", "child": "Formalism.L2.Th1.A.dLD_apply", "via": ["solution"]}
@@ -91663,11 +91663,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.L1.unit_prod", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.unit_prod", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_TorsUnit2", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.unit_prod", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_TorsUnit3", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Norm1728EqOneOfFiveLe", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKerProd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKurOmega", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Norm1728EqOneOfFiveLe", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKerProd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKurOmega", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2_even_of_pows", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_Norm1728EqOneOfFiveLe", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2_even_of_pows", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKerProd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2_even_of_pows", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKurOmega", "via": ["solution", "statement"]}
@@ -91683,12 +91683,12 @@
 {"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2_norm_27", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKurOmega", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2_norm_27", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv2_norm_27", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValB", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_G2EqZeroOfHasCMByThree", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_NormWeierstrassCoeffSmallJ", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKerProd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKurOmega", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_G2EqZeroOfHasCMByThree", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_NormWeierstrassCoeffSmallJ", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKerProd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedKurOmega", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.valDiv3", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedValB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.veluNum_coprime", "child": "ReciprocityTheory.ChartRestriction.L1.rootPoly_eval_ne", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.veluNum_coprime", "child": "ReciprocityTheory.ChartRestriction.L1.veluNum_eval_mem", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.veluNum_coprime", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_RedDefs", "via": ["solution", "statement"]}

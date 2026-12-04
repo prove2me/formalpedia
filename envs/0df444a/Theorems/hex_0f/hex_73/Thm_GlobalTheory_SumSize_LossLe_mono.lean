@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_73.Thm_GlobalTheory_SumSize_LossLe_mono
 -- name    : GlobalTheory.SumSize.LossLe.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:37:18.347627+00:00
 -- url     : https://prove2.me/theorems/0f736c0c-41ae-5bea-8f96-9b0db83ccd7f

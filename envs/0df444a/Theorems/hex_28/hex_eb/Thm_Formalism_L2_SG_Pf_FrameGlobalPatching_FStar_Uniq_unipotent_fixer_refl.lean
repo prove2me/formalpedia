@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_eb.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Uniq_unipotent_fixer_refl
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Uniq.unipotent_fixer_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:25:22.637835+00:00
 -- url     : https://prove2.me/theorems/28eb0274-bf30-5d72-8764-116db760389e

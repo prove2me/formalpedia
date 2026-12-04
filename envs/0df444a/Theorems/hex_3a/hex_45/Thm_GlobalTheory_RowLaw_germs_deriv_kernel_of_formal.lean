@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_45.Thm_GlobalTheory_RowLaw_germs_deriv_kernel_of_formal
 -- name    : GlobalTheory.RowLaw.germs_deriv_kernel_of_formal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T06:16:29.51619+00:00
 -- url     : https://prove2.me/theorems/3a4504c8-8ba8-5d08-93e1-0d8615f2bee1

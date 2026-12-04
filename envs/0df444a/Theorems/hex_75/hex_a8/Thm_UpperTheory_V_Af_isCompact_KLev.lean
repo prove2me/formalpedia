@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a8.Thm_UpperTheory_V_Af_isCompact_KLev
 -- name    : UpperTheory.V.Af.isCompact_KLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:51:22.214376+00:00
 -- url     : https://prove2.me/theorems/75a82eb5-25a8-5b5c-9595-d72098ae7318

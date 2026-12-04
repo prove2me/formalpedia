@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c1.Thm_Formalism_L2_KerInert_PullbackComparison_taylor_comp
 -- name    : Formalism.L2.KerInert.PullbackComparison.taylor_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:47:47.170316+00:00
 -- url     : https://prove2.me/theorems/e5c12bc8-e50a-52e3-9700-8e982402a575

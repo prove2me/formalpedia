@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9e.Thm_GlobalTheory_CMModel_modelAt_one_of_sqProd_mem
 -- name    : GlobalTheory.CMModel.modelAt_one_of_sqProd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:42:11.056132+00:00
 -- url     : https://prove2.me/theorems/939eb345-6dc8-582d-8f26-2c3903b87773

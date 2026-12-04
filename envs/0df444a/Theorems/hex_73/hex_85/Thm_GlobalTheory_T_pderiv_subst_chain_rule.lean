@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_85.Thm_GlobalTheory_T_pderiv_subst_chain_rule
 -- name    : GlobalTheory.T.pderiv_subst_chain_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:56:33.045957+00:00
 -- url     : https://prove2.me/theorems/7385245c-defe-5a33-a38d-248abe03573d

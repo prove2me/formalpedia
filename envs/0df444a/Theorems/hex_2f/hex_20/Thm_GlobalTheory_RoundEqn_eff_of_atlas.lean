@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_20.Thm_GlobalTheory_RoundEqn_eff_of_atlas
 -- name    : GlobalTheory.RoundEqn.eff_of_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:44:22.651487+00:00
 -- url     : https://prove2.me/theorems/2f202d64-905e-5875-8f15-52e0ad33ebca

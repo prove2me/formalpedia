@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e0.Thm_Formalism_FourierDecayAlt_P_CutMP_jda_capelli_toda_mirror_proof
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jda_capelli_toda_mirror_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:20.921736+00:00
 -- url     : https://prove2.me/theorems/56e0c597-142b-5b98-b28a-42ac69ea3bf4

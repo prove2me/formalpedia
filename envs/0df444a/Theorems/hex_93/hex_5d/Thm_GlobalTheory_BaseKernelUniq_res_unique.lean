@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5d.Thm_GlobalTheory_BaseKernelUniq_res_unique
 -- name    : GlobalTheory.BaseKernelUniq.res_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:38.044601+00:00
 -- url     : https://prove2.me/theorems/935d8bd3-de0e-5433-811c-b0b54f6d67c4

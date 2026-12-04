@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4a.Thm_Formalism_FourierDecayAlt_P_CutBP_letters_of_admissible_word_are_points
 -- name    : Formalism.FourierDecayAlt.P.CutBP.letters_of_admissible_word_are_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:21.987112+00:00
 -- url     : https://prove2.me/theorems/6f4a0cb2-5c61-5902-8fc1-f3d893c3b6f7

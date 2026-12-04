@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_39.Thm_Formalism_L2_SG_Pf_StabIntCong_one_mem_one_FI
 -- name    : Formalism.L2.SG.Pf.StabIntCong.one_mem_one_FI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:37:43.851832+00:00
 -- url     : https://prove2.me/theorems/b9395190-ba6e-53b2-8564-2b85e9b67871

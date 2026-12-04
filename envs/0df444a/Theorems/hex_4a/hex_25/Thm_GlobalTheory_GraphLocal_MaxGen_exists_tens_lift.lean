@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_25.Thm_GlobalTheory_GraphLocal_MaxGen_exists_tens_lift
 -- name    : GlobalTheory.GraphLocal.MaxGen.exists_tens_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:23.819745+00:00
 -- url     : https://prove2.me/theorems/4a252515-0b08-5503-a096-7434e2666b92

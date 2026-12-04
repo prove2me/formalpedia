@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_43.Thm_GlobalTheory_T_globalHermitianFrames_rational_witnesses_phase
 -- name    : GlobalTheory.T.globalHermitianFrames_rational_witnesses_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:37:24.968399+00:00
 -- url     : https://prove2.me/theorems/ab4310eb-2a00-48e8-bc3a-4e703b9f91d2

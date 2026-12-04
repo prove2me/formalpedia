@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_31.Thm_GlobalTheory_CompanionTheory_ModelS_Sep_main
 -- name    : GlobalTheory.CompanionTheory.ModelS.Sep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:24:30.444219+00:00
 -- url     : https://prove2.me/theorems/61312145-43ef-551b-a3f1-040c84c22949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_16.Thm_GlobalTheory_BaseKernelUniq_omegaQ_congr
 -- name    : GlobalTheory.BaseKernelUniq.omegaQ_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:40.545265+00:00
 -- url     : https://prove2.me/theorems/cd16a67a-2a15-51c8-992b-6fb0e6c3082f

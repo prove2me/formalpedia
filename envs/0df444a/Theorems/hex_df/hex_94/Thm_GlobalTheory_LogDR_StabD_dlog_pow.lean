@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_94.Thm_GlobalTheory_LogDR_StabD_dlog_pow
 -- name    : GlobalTheory.LogDR.StabD.dlog_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:27.805023+00:00
 -- url     : https://prove2.me/theorems/df94632c-e4ce-5f80-9cac-ec95d0c38dfc

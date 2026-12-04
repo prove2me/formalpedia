@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_GlobalTheory_InertUnitOrb_SelfDualLat_unitLat_isLat_selfDual
 -- name    : GlobalTheory.InertUnitOrb.SelfDualLat.unitLat_isLat_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:43:20.906507+00:00
 -- url     : https://prove2.me/theorems/e246f9bc-452e-5725-bbe4-e9a2006948ea

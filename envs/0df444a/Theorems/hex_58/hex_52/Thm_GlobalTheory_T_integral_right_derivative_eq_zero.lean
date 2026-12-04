@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_52.Thm_GlobalTheory_T_integral_right_derivative_eq_zero
 -- name    : GlobalTheory.T.integral_right_derivative_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:25:34.118401+00:00
 -- url     : https://prove2.me/theorems/5852d199-255b-5b73-8450-03e987532f7b

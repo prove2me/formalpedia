@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_68.Thm_GlobalTheory_VacuumChar_InK_mul
 -- name    : GlobalTheory.VacuumChar.InK.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:02.06571+00:00
 -- url     : https://prove2.me/theorems/1a6882a9-4fca-50aa-9231-70b1ba0f2938

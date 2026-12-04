@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8e.Thm_GlobalTheory_ConjValChar_injective_of_isCMType
 -- name    : GlobalTheory.ConjValChar.injective_of_isCMType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:37:52.331309+00:00
 -- url     : https://prove2.me/theorems/a18ec197-dab8-56a9-ab9c-a8fea6abee30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_65.Thm_GlobalTheory_LiftScalarL_inner_HW
 -- name    : GlobalTheory.LiftScalarL.inner_HW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:33.046171+00:00
 -- url     : https://prove2.me/theorems/b4651e04-1020-5804-b23b-719a7309f95b

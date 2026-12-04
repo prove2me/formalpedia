@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_51.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_srLift_of_finMax
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.srLift_of_finMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:53.389664+00:00
 -- url     : https://prove2.me/theorems/c1510893-d978-5750-b24a-8f30a7e38135

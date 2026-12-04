@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f3.Thm_GlobalTheory_OneParamEquivariance_hasDerivAt_apply
 -- name    : GlobalTheory.OneParamEquivariance.hasDerivAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:03.581662+00:00
 -- url     : https://prove2.me/theorems/68f3be49-989c-5375-82d0-17852cce85d0

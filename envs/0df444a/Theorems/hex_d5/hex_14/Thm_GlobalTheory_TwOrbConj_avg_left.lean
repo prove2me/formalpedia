@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_14.Thm_GlobalTheory_TwOrbConj_avg_left
 -- name    : GlobalTheory.TwOrbConj.avg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:33.650127+00:00
 -- url     : https://prove2.me/theorems/d514277d-10ae-52f2-9c38-460671b6643b

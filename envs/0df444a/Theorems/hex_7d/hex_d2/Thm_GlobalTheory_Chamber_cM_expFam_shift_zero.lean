@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d2.Thm_GlobalTheory_Chamber_cM_expFam_shift_zero
 -- name    : GlobalTheory.Chamber.cM_expFam_shift_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:42:23.365294+00:00
 -- url     : https://prove2.me/theorems/7dd26f8b-c78b-55d7-8429-99b27444d4fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9b.Thm_GlobalTheory_MaximalIdealDividingNorm_exists_maximal_above_of_dvd_norm
 -- name    : GlobalTheory.MaximalIdealDividingNorm.exists_maximal_above_of_dvd_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:47:29.222597+00:00
 -- url     : https://prove2.me/theorems/5b9b58e5-c6bf-50d9-9e52-c45e28a20151

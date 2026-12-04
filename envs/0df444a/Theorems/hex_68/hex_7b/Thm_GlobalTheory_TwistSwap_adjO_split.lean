@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7b.Thm_GlobalTheory_TwistSwap_adjO_split
 -- name    : GlobalTheory.TwistSwap.adjO_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:01.899829+00:00
 -- url     : https://prove2.me/theorems/687bbb66-16c2-5ab4-9173-0640924240eb

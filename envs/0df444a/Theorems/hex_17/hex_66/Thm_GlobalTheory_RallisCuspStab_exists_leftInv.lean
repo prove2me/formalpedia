@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_66.Thm_GlobalTheory_RallisCuspStab_exists_leftInv
 -- name    : GlobalTheory.RallisCuspStab.exists_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:45:47.808586+00:00
 -- url     : https://prove2.me/theorems/176640a0-7493-533b-b7b3-e16415e420aa

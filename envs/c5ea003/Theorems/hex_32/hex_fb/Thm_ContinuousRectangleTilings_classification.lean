@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fb.Thm_ContinuousRectangleTilings_classification
 -- name    : ContinuousRectangleTilings.classification
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-01T10:34:18.129798+00:00
 -- url     : https://prove2.me/theorems/32fbb533-82dc-565c-ba93-67ab8e4a3110

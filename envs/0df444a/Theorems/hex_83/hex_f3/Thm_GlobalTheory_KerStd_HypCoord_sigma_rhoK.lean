@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f3.Thm_GlobalTheory_KerStd_HypCoord_sigma_rhoK
 -- name    : GlobalTheory.KerStd.HypCoord.sigma_rhoK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:53.499898+00:00
 -- url     : https://prove2.me/theorems/83f312a1-0cda-58e2-be7b-f2fff5cc861c

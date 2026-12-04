@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5e.Thm_GlobalTheory_StdSumFix_ent_inv_of_mem
 -- name    : GlobalTheory.StdSumFix.ent_inv_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:38:02.118783+00:00
 -- url     : https://prove2.me/theorems/e35e0ce2-b142-5036-a05b-ad33886ef8b6

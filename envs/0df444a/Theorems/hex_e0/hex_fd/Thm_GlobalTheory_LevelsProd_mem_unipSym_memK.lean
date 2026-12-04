@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fd.Thm_GlobalTheory_LevelsProd_mem_unipSym_memK
 -- name    : GlobalTheory.LevelsProd.mem_unipSym_memK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:29.98553+00:00
 -- url     : https://prove2.me/theorems/e0fdfa68-57f7-5b65-beae-fc23dc23036c

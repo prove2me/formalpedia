@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e7.Thm_GlobalTheory_TwU_LawAll_resV_linSub
 -- name    : GlobalTheory.TwU.LawAll.resV_linSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:43:22.464326+00:00
 -- url     : https://prove2.me/theorems/53e7d0d4-b9d1-5bf4-bf0f-f5d6edde201d

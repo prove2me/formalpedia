@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_12.Thm_GlobalTheory_LatCech_toFam_zero
 -- name    : GlobalTheory.LatCech.toFam_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:58.028584+00:00
 -- url     : https://prove2.me/theorems/671269b9-8070-5c14-9ec0-d6141557ccf1

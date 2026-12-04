@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5f.Thm_GlobalTheory_StdSumFix_congOne_mul
 -- name    : GlobalTheory.StdSumFix.congOne_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:09.450878+00:00
 -- url     : https://prove2.me/theorems/5f5f6044-0988-547f-8802-830c616cf9ea

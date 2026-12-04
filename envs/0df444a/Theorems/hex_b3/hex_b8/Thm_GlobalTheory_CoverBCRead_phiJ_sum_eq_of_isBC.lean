@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b8.Thm_GlobalTheory_CoverBCRead_phiJ_sum_eq_of_isBC
 -- name    : GlobalTheory.CoverBCRead.phiJ_sum_eq_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:28:15.97487+00:00
 -- url     : https://prove2.me/theorems/b3b8105f-443c-525f-b90d-b91ab51f91d5

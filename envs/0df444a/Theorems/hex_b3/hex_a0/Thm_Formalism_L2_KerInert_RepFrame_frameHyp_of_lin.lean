@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a0.Thm_Formalism_L2_KerInert_RepFrame_frameHyp_of_lin
 -- name    : Formalism.L2.KerInert.RepFrame.frameHyp_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:01.814485+00:00
 -- url     : https://prove2.me/theorems/b3a0b049-303a-5be4-9a9a-8d569255daa6

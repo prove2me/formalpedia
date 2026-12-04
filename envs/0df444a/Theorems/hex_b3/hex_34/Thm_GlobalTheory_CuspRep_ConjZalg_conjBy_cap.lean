@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_34.Thm_GlobalTheory_CuspRep_ConjZalg_conjBy_cap
 -- name    : GlobalTheory.CuspRep.ConjZalg.conjBy_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:02.273405+00:00
 -- url     : https://prove2.me/theorems/b334cee8-b9ff-53e6-be9a-02730b35a9ed

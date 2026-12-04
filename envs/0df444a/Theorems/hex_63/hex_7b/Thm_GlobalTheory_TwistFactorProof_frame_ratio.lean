@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7b.Thm_GlobalTheory_TwistFactorProof_frame_ratio
 -- name    : GlobalTheory.TwistFactorProof.frame_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:36:53.179068+00:00
 -- url     : https://prove2.me/theorems/637b1248-8646-57b5-bab2-d67de1a2378b

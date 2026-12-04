@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fd.Thm_GlobalTheory_CptBesselPairing_integrable_bigCell_of_radial
 -- name    : GlobalTheory.CptBesselPairing.integrable_bigCell_of_radial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:06:52.518662+00:00
 -- url     : https://prove2.me/theorems/5cfdae24-6cad-50ab-84c7-db229495c370

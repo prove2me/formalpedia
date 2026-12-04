@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9a.Thm_LL_ZetaWire1201_zeta_line_ne_zero_fourteen_height
 -- name    : LL_ZetaWire1201.zeta_line_ne_zero_fourteen_height
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T12:39:16.396151+00:00
 -- url     : https://prove2.me/theorems/4e9a9936-8d39-5226-b525-38b22bd61280

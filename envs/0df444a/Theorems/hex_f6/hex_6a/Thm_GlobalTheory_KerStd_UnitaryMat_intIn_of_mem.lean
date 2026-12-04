@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6a.Thm_GlobalTheory_KerStd_UnitaryMat_intIn_of_mem
 -- name    : GlobalTheory.KerStd.UnitaryMat.intIn_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:42.331247+00:00
 -- url     : https://prove2.me/theorems/f66ad2b7-1046-50eb-b851-975eb72d0c55

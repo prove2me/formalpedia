@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_06.Thm_GlobalTheory_RepsObj_exists_cover
 -- name    : GlobalTheory.RepsObj.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:36:12.859633+00:00
 -- url     : https://prove2.me/theorems/1a06d50e-768e-52a7-a6c7-0cfd85081807

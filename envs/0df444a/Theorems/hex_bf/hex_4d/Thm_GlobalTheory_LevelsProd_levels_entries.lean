@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4d.Thm_GlobalTheory_LevelsProd_levels_entries
 -- name    : GlobalTheory.LevelsProd.levels_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:04.423837+00:00
 -- url     : https://prove2.me/theorems/bf4d06a7-8ee8-58af-bb85-0f9f3594fdb6

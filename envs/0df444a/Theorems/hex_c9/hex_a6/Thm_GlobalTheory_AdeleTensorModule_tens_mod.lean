@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a6.Thm_GlobalTheory_AdeleTensorModule_tens_mod
 -- name    : GlobalTheory.AdeleTensorModule.tens_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:43.332563+00:00
 -- url     : https://prove2.me/theorems/c9a676bc-f4df-501c-9539-5e480ca949a8

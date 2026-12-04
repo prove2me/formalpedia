@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a2.Thm_GlobalTheory_LogDR_ChartStalk_dK_eq_frame
 -- name    : GlobalTheory.LogDR.ChartStalk.dK_eq_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:00.567314+00:00
 -- url     : https://prove2.me/theorems/38a29a4c-85e0-5367-ace9-aebfa7a67fa2

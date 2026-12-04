@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_GlobalTheory_RouteSeesaw_externalProductOnHermitianSum_add_left
 -- name    : GlobalTheory.RouteSeesaw.externalProductOnHermitianSum_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:38:35.849786+00:00
 -- url     : https://prove2.me/theorems/e38c40c5-88d4-5824-b1a4-79c241cc6cd8

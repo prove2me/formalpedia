@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5f.Thm_GlobalTheory_UnitaryEmbeddingProperties_unitaryEmbedding_mul
 -- name    : GlobalTheory.UnitaryEmbeddingProperties.unitaryEmbedding_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:38:05.39057+00:00
 -- url     : https://prove2.me/theorems/855fb6b0-d9c3-5e32-8ebf-3937ed972a1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_68.Thm_GlobalTheory_LatVac_evFin_liftV
 -- name    : GlobalTheory.LatVac.evFin_liftV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:27:28.449561+00:00
 -- url     : https://prove2.me/theorems/0e68ebfd-39f2-5405-b595-52a2176aaf7d

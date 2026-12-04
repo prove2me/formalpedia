@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutMP_residue_operator_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.residue_operator_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:50:29.579996+00:00
 -- url     : https://prove2.me/theorems/559a0bde-e6be-5a18-9031-1dcf06e66059
