@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_55.Thm_GlobalTheory_ThetaAllChar_isTheta_heis_real
 -- name    : GlobalTheory.ThetaAllChar.isTheta_heis_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:25.995326+00:00
 -- url     : https://prove2.me/theorems/6f557223-ae80-5028-99fc-ee002cde246b

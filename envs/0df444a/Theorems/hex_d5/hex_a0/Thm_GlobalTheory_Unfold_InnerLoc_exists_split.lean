@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a0.Thm_GlobalTheory_Unfold_InnerLoc_exists_split
 -- name    : GlobalTheory.Unfold.InnerLoc.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:38.058676+00:00
 -- url     : https://prove2.me/theorems/d5a0825d-bcca-541d-8bf6-d6e154a3ca68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_GlobalTheory_ConjRefChar_exists_transport_of_norm
 -- name    : GlobalTheory.ConjRefChar.exists_transport_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:14.951298+00:00
 -- url     : https://prove2.me/theorems/65ce3d90-3441-539e-b9ba-bf8b953de90c

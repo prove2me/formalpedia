@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_68.Thm_Formalism_L2_DIV_colFam_rows_ok
 -- name    : Formalism.L2.DIV.colFam_rows_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:25:34.155189+00:00
 -- url     : https://prove2.me/theorems/cf6830d6-0e60-5108-a0c7-d0fc32544298

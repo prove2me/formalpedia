@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_99.Thm_PI_AprimeInfAsm_aprime_infinite_real
 -- name    : PI.AprimeInfAsm.aprime_infinite_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:04:12.679614+00:00
 -- url     : https://prove2.me/theorems/3a99d218-1365-58c8-bdea-87a0892a902b

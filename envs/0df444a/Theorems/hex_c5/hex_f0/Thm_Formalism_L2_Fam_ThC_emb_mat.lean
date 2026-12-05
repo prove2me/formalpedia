@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f0.Thm_Formalism_L2_Fam_ThC_emb_mat
 -- name    : Formalism.L2.Fam.ThC.emb_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:02.390039+00:00
 -- url     : https://prove2.me/theorems/c5f03e0a-4bf9-5cb6-a39a-176bd08843a0

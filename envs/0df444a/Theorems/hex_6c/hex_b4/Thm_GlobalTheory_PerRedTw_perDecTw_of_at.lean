@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b4.Thm_GlobalTheory_PerRedTw_perDecTw_of_at
 -- name    : GlobalTheory.PerRedTw.perDecTw_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:27:01.180557+00:00
 -- url     : https://prove2.me/theorems/6cb44092-51cb-535d-99ee-eab178811f4b

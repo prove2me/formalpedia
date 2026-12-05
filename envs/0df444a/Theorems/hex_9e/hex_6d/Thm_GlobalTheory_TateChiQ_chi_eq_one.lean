@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6d.Thm_GlobalTheory_TateChiQ_chi_eq_one
 -- name    : GlobalTheory.TateChiQ.chi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:37.499091+00:00
 -- url     : https://prove2.me/theorems/9e6de4c1-6422-5a35-894d-b03595b68d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e5.Thm_GlobalTheory_realForm_spans
 -- name    : GlobalTheory.realForm_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:12.975053+00:00
 -- url     : https://prove2.me/theorems/24e50cb0-c1db-5fb6-8ca6-e637f18675ba

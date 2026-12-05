@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_79.Thm_GlobalTheory_NL_PhiSpanKer_mem_sum_form
 -- name    : GlobalTheory.NL.PhiSpanKer.mem_sum_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:39.678491+00:00
 -- url     : https://prove2.me/theorems/6879812e-873f-5ca0-8707-063f28563f3b

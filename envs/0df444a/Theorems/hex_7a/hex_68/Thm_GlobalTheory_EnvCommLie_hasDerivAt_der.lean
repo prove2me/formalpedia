@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_68.Thm_GlobalTheory_EnvCommLie_hasDerivAt_der
 -- name    : GlobalTheory.EnvCommLie.hasDerivAt_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:42.433415+00:00
 -- url     : https://prove2.me/theorems/7a6824db-bd98-5b35-9781-37396e2df8ef

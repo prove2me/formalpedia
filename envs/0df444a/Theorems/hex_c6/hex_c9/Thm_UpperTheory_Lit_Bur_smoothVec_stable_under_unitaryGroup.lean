@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c9.Thm_UpperTheory_Lit_Bur_smoothVec_stable_under_unitaryGroup
 -- name    : UpperTheory.Lit.Bur.smoothVec_stable_under_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:27.233561+00:00
 -- url     : https://prove2.me/theorems/c6c9e299-5665-5551-9ce1-dbeff3e5e908

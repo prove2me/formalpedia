@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9f.Thm_GlobalTheory_T_translateSum_vacuum_moved_by_adelicPair
 -- name    : GlobalTheory.T.translateSum_vacuum_moved_by_adelicPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:39:34.690589+00:00
 -- url     : https://prove2.me/theorems/6e9f777e-2113-5932-b0f4-7854f7efd711

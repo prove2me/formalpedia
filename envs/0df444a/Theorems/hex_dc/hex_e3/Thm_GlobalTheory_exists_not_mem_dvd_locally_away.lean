@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e3.Thm_GlobalTheory_exists_not_mem_dvd_locally_away
 -- name    : GlobalTheory.exists_not_mem_dvd_locally_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:06.118455+00:00
 -- url     : https://prove2.me/theorems/dce31ac5-40c3-5d2f-88ec-4f4ea9c113b4

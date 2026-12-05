@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_83.Thm_GlobalTheory_T_mediumInert_smallInert_lengthBound_tabX
 -- name    : GlobalTheory.T.mediumInert_smallInert_lengthBound_tabX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:52:43.095483+00:00
 -- url     : https://prove2.me/theorems/14831b24-0c59-5993-b1b5-e833a4c849b4

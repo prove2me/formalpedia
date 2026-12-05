@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_82.Thm_GlobalTheory_T_abs_originBoxValueExponent_le
 -- name    : GlobalTheory.T.abs_originBoxValueExponent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:26:22.49125+00:00
 -- url     : https://prove2.me/theorems/6f82b019-26a7-5ed7-9ea9-f70c87deb1a9

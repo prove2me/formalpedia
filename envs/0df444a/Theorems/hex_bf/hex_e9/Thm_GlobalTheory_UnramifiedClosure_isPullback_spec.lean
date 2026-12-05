@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e9.Thm_GlobalTheory_UnramifiedClosure_isPullback_spec
 -- name    : GlobalTheory.UnramifiedClosure.isPullback_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:37.248425+00:00
 -- url     : https://prove2.me/theorems/bfe90334-fd6e-53e9-9fef-7454163ec945

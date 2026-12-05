@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d1.Thm_GlobalTheory_SeriesCompare_onQ_of_inducedBy
 -- name    : GlobalTheory.SeriesCompare.onQ_of_inducedBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:23.513103+00:00
 -- url     : https://prove2.me/theorems/dad106c0-d200-5bfd-9a80-1a42cea9ee41

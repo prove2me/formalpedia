@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_05.Thm_GlobalTheory_CarHyp_Model_triv_contra
 -- name    : GlobalTheory.CarHyp.Model.triv_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:56:37.056489+00:00
 -- url     : https://prove2.me/theorems/e205426c-f54a-5555-a3b6-7fc82b03a3af

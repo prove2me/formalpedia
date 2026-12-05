@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7e.Thm_GlobalTheory_ThLoc_KapNonSplit_one_le_norm
 -- name    : GlobalTheory.ThLoc.KapNonSplit.one_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:23.315171+00:00
 -- url     : https://prove2.me/theorems/ab7ec27a-3d74-56de-a302-2112c19c9089

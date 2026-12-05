@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5e.Thm_GlobalTheory_TiedUnif_exists_lift_actW
 -- name    : GlobalTheory.TiedUnif.exists_lift_actW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:04.834666+00:00
 -- url     : https://prove2.me/theorems/e15e56b3-af22-5a2e-a5fb-c47082d5b4aa

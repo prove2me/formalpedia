@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ac.Thm_GlobalTheory_T_fundamental_domain_property
 -- name    : GlobalTheory.T.fundamental_domain_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:23:12.081681+00:00
 -- url     : https://prove2.me/theorems/d1ac0cba-d00e-54d3-909a-09175d4552e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7a.Thm_GlobalTheory_T_boundedEquivariantMap_smooth_continuous_seminorm_bound
 -- name    : GlobalTheory.T.boundedEquivariantMap_smooth_continuous_seminorm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:46.951932+00:00
 -- url     : https://prove2.me/theorems/d97a31e3-91a6-5c52-822b-ce09d804d03b

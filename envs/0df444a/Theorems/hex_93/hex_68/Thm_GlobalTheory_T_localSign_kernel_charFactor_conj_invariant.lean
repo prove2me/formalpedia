@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_68.Thm_GlobalTheory_T_localSign_kernel_charFactor_conj_invariant
 -- name    : GlobalTheory.T.localSign_kernel_charFactor_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:27.970715+00:00
 -- url     : https://prove2.me/theorems/9368639a-b464-5b1b-b1c5-c24e9ebfe59d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_23.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_place_formula
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.place_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:49.876398+00:00
 -- url     : https://prove2.me/theorems/2c23e499-67b8-5581-abe8-0b5d0d967947

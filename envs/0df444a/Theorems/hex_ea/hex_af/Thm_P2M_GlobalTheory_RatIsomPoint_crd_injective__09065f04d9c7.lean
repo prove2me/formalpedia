@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_af.Thm_P2M_GlobalTheory_RatIsomPoint_crd_injective__09065f04d9c7
 -- name    : P2M_GlobalTheory_RatIsomPoint_crd_injective__09065f04d9c7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:35.344545+00:00
 -- url     : https://prove2.me/theorems/eaaffdb2-be1f-5383-b60a-f9bfe67852c8

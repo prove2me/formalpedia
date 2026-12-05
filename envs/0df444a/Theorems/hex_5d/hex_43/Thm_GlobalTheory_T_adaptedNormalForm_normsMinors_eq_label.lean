@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_43.Thm_GlobalTheory_T_adaptedNormalForm_normsMinors_eq_label
 -- name    : GlobalTheory.T.adaptedNormalForm_normsMinors_eq_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:08:16.741032+00:00
 -- url     : https://prove2.me/theorems/5d435ff6-0ecf-57b2-9f76-6297f615beef

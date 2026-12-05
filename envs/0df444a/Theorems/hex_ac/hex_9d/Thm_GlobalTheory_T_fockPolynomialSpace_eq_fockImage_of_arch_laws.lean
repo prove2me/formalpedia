@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9d.Thm_GlobalTheory_T_fockPolynomialSpace_eq_fockImage_of_arch_laws
 -- name    : GlobalTheory.T.fockPolynomialSpace_eq_fockImage_of_arch_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:12:13.80456+00:00
 -- url     : https://prove2.me/theorems/ac9d17d3-1db5-5669-8e1a-8b0d824cf242

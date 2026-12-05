@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_50.Thm_GlobalTheory_KFourier_conv_mem
 -- name    : GlobalTheory.KFourier.conv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:55:42.654516+00:00
 -- url     : https://prove2.me/theorems/3a5020fc-821b-515e-abfa-4064e2ea49a0

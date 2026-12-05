@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_32.Thm_GlobalTheory_LevelSeries_thetaKO_flip
 -- name    : GlobalTheory.LevelSeries.thetaKO_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:40:56.986004+00:00
 -- url     : https://prove2.me/theorems/ca321c2a-8591-558b-81ec-d67b2ad4ed4d

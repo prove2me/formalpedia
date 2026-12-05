@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_41.Thm_GlobalTheory_T_breuilKisin_poly_eq_zero_of_disc_dvd
 -- name    : GlobalTheory.T.breuilKisin_poly_eq_zero_of_disc_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:22.035543+00:00
 -- url     : https://prove2.me/theorems/d7412a5f-48c1-5f94-a85a-fab330dfffb8

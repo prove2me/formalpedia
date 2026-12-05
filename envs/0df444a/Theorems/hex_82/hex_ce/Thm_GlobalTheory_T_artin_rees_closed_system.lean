@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ce.Thm_GlobalTheory_T_artin_rees_closed_system
 -- name    : GlobalTheory.T.artin_rees_closed_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:46:11.775173+00:00
 -- url     : https://prove2.me/theorems/82cec00a-4cb1-5597-8087-d46bd3272256

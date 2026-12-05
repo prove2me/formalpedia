@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_68.Thm_GlobalTheory_T_finite_diagonal_double_cosets
 -- name    : GlobalTheory.T.finite_diagonal_double_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:20:58.764847+00:00
 -- url     : https://prove2.me/theorems/3e68a8bb-091d-537e-85de-1caaabb93e56

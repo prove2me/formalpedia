@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f6.Thm_GlobalTheory_T_idempotent_part_completed_lattice_local_chart
 -- name    : GlobalTheory.T.idempotent_part_completed_lattice_local_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:46.732876+00:00
 -- url     : https://prove2.me/theorems/aef666cc-735e-5bf5-8464-3992964287a2

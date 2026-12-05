@@ -46492,7 +46492,7 @@
 {"parent": "SqrtAgreement.SRA.expE_concentration", "child": "SqrtAgreement_SRA_Model", "via": ["statement"]}
 {"parent": "SqrtAgreement.SRA.payoff_decomposition", "child": "SqrtAgreement_SRA_Model", "via": ["solution", "statement"]}
 {"parent": "SqrtAgreement.SRA.perm_payoff_equivalence", "child": "SqrtAgreement_SRA_Model", "via": ["solution", "statement"]}
-{"parent": "SqrtAgreement.SRA.proposition_5_1", "child": "SqrtAgreement_SRA_Model", "via": ["statement"]}
+{"parent": "SqrtAgreement.SRA.proposition_5_1", "child": "SqrtAgreement_SRA_Model", "via": ["solution", "statement"]}
 {"parent": "SqrtAgreement.SRA.theorem_1", "child": "SqrtAgreement_SRA_Model", "via": ["statement"]}
 {"parent": "SqrtAgreement.SRA.theorem_2", "child": "SqrtAgreement_SRA_Model", "via": ["statement"]}
 {"parent": "SqrtLogHier.Main.lemma_6_4", "child": "CentralStrQ_PLCPBitvector", "via": ["statement"]}
@@ -70476,7 +70476,7 @@
 {"parent": "SymPolyOpt.PowerSumUB.theorem_6_7", "child": "SymPolyOpt_PowerSumUB_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.Putinar.glinear_eq_average", "child": "SymPolyOpt_Putinar_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.Putinar.if_computation", "child": "SymPolyOpt_Putinar_Setting", "via": ["solution", "statement"]}
-{"parent": "SymPolyOpt.Putinar.invariant_of_integrals_eq", "child": "SymPolyOpt_Putinar_Setting", "via": ["statement"]}
+{"parent": "SymPolyOpt.Putinar.invariant_of_integrals_eq", "child": "SymPolyOpt_Putinar_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.Putinar.only_if_computation", "child": "SymPolyOpt_Putinar_Setting", "via": ["solution", "statement"]}
 {"parent": "SymPolyOpt.Putinar.theorem_2_2", "child": "SymPolyOpt_Putinar_Setting", "via": ["statement"]}
 {"parent": "SymPolyOpt.Putinar.theorem_3_2", "child": "SymPolyOpt_Putinar_Setting", "via": ["statement"]}

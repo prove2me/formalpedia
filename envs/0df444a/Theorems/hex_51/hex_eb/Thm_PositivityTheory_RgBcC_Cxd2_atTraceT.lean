@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_eb.Thm_PositivityTheory_RgBcC_Cxd2_atTraceT
 -- name    : PositivityTheory.RgBcC.Cxd2.atTraceT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:53:48.647139+00:00
 -- url     : https://prove2.me/theorems/51eb64a7-14e4-5e97-bda0-3864c98c8fbb

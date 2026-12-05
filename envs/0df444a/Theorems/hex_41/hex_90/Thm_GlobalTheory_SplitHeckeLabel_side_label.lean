@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_90.Thm_GlobalTheory_SplitHeckeLabel_side_label
 -- name    : GlobalTheory.SplitHeckeLabel.side_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:04.68188+00:00
 -- url     : https://prove2.me/theorems/419068d7-f2bd-5dde-898a-9c8eb22d5ac8

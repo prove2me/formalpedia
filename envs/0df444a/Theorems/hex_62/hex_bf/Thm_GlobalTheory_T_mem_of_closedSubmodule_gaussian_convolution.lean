@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bf.Thm_GlobalTheory_T_mem_of_closedSubmodule_gaussian_convolution
 -- name    : GlobalTheory.T.mem_of_closedSubmodule_gaussian_convolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:36:01.87791+00:00
 -- url     : https://prove2.me/theorems/62bf5d8c-8852-5b81-a113-405497c2b0e0

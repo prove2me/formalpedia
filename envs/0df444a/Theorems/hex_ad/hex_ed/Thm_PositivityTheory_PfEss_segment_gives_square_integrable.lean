@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ed.Thm_PositivityTheory_PfEss_segment_gives_square_integrable
 -- name    : PositivityTheory.PfEss.segment_gives_square_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:32.004452+00:00
 -- url     : https://prove2.me/theorems/adedc16a-cead-5cd0-832d-d341872f5fd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cb.Thm_GlobalTheory_PlaceInt_ShortTriv_sqN_eq_of_isUUOver
 -- name    : GlobalTheory.PlaceInt.ShortTriv.sqN_eq_of_isUUOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:34.439513+00:00
 -- url     : https://prove2.me/theorems/5ccbcb37-edcc-5272-a7de-74b85f819184

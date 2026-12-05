@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_db.Thm_GlobalTheory_VacConj_symplOH_neg
 -- name    : GlobalTheory.VacConj.symplOH_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:24:36.580999+00:00
 -- url     : https://prove2.me/theorems/58db8690-c503-5aaf-a35e-ed0d9d7aa4df

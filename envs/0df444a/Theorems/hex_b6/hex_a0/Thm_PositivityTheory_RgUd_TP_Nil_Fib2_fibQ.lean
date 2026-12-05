@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a0.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_fibQ
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.fibQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:06.311573+00:00
 -- url     : https://prove2.me/theorems/b6a00eb9-3378-514c-a6a4-acfc9cbfefb4

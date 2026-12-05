@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d5.Thm_GlobalTheory_T_mvPowerSeries_eval_trunc_subst_eq_sum
 -- name    : GlobalTheory.T.mvPowerSeries_eval_trunc_subst_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:34.022105+00:00
 -- url     : https://prove2.me/theorems/c5d5ef06-8ded-5d42-a0a6-3453e6901adf

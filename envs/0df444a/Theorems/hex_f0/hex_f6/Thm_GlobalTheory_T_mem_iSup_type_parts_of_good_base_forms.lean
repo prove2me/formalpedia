@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f6.Thm_GlobalTheory_T_mem_iSup_type_parts_of_good_base_forms
 -- name    : GlobalTheory.T.mem_iSup_type_parts_of_good_base_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:36.66802+00:00
 -- url     : https://prove2.me/theorems/f0f615dc-6095-5743-9f9d-60b97cd5abfc

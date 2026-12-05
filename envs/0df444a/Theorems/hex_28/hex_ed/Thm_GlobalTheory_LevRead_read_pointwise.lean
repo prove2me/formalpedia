@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ed.Thm_GlobalTheory_LevRead_read_pointwise
 -- name    : GlobalTheory.LevRead.read_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:20.286727+00:00
 -- url     : https://prove2.me/theorems/28ed5d9a-7f1b-55b7-a5aa-848a24c6c861

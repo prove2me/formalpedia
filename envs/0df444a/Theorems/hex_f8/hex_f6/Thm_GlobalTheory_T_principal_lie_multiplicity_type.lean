@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f6.Thm_GlobalTheory_T_principal_lie_multiplicity_type
 -- name    : GlobalTheory.T.principal_lie_multiplicity_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:36.064467+00:00
 -- url     : https://prove2.me/theorems/f8f625a4-31d9-508c-9d7e-c1ccb7d3751f

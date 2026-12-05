@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3d.Thm_GlobalTheory_ThA_TorusJac_circle_subgroup
 -- name    : GlobalTheory.ThA.TorusJac.circle_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:53.094028+00:00
 -- url     : https://prove2.me/theorems/c83d9ef8-a6ed-5a2e-9994-5fe673d863e1

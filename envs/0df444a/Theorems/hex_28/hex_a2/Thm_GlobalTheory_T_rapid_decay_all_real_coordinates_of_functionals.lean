@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a2.Thm_GlobalTheory_T_rapid_decay_all_real_coordinates_of_functionals
 -- name    : GlobalTheory.T.rapid_decay_all_real_coordinates_of_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:35.539647+00:00
 -- url     : https://prove2.me/theorems/28a2941e-8d14-50e2-ac41-0abcb4cf7576

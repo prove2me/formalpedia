@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ac.Thm_GlobalTheory_T_levelPrimeDiamond_representation
 -- name    : GlobalTheory.T.levelPrimeDiamond_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:40.368406+00:00
 -- url     : https://prove2.me/theorems/46acb811-0d4d-5171-aa36-1b0673893fbf

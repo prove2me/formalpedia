@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_62.Thm_GlobalTheory_jetBd_log_mean_le
 -- name    : GlobalTheory.jetBd_log_mean_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:46.738034+00:00
 -- url     : https://prove2.me/theorems/ca62b5f0-2a2f-588d-a12f-0ac2dc77f47f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0e.Thm_GlobalTheory_ThetaMove_PeriodComp_eq_homAt
 -- name    : GlobalTheory.ThetaMove.PeriodComp.eq_homAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:57.937161+00:00
 -- url     : https://prove2.me/theorems/0d0e218a-d6ec-5d68-8202-c76a37448489

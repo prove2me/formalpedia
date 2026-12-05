@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_54.Thm_GlobalTheory_TypeStep_lev_inv
 -- name    : GlobalTheory.TypeStep.lev_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:06.666538+00:00
 -- url     : https://prove2.me/theorems/8d5456ac-fd2d-5b41-8fc2-5f714edeff85

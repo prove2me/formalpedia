@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_46.Thm_GlobalTheory_T_cosine_count_of_hypotheses
 -- name    : GlobalTheory.T.cosine_count_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:12:11.919028+00:00
 -- url     : https://prove2.me/theorems/204685b6-ef17-51b4-bb83-eb83b395172b

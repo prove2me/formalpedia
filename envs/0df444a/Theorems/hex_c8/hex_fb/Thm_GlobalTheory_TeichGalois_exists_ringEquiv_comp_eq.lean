@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fb.Thm_GlobalTheory_TeichGalois_exists_ringEquiv_comp_eq
 -- name    : GlobalTheory.TeichGalois.exists_ringEquiv_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:41.513929+00:00
 -- url     : https://prove2.me/theorems/c8fbf059-5d48-5196-9118-79b647654389

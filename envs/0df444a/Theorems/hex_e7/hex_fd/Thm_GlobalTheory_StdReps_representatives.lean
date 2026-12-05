@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fd.Thm_GlobalTheory_StdReps_representatives
 -- name    : GlobalTheory.StdReps.representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:27.482937+00:00
 -- url     : https://prove2.me/theorems/e7fd920d-85c2-5f32-aaaa-9fc9a6f63f8e

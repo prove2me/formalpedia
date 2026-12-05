@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_14.Thm_GlobalTheory_SymBridge_PhiAgreeProof_symmetricLevelCharacter_rationalPoint_eq_residue
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.symmetricLevelCharacter_rationalPoint_eq_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:11.777234+00:00
 -- url     : https://prove2.me/theorems/7c14b068-4eac-5527-8aa3-3b6eca2f1821

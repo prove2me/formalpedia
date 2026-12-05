@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ba.Thm_GlobalTheory_T_siegelWeil_tsum_enorm_rational_invariant
 -- name    : GlobalTheory.T.siegelWeil_tsum_enorm_rational_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:19:57.945647+00:00
 -- url     : https://prove2.me/theorems/96ba59ab-5eed-5d91-9df8-f0bd3d9202e3

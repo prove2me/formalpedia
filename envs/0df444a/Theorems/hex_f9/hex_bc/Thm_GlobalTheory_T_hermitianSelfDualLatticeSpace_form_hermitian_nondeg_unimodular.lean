@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bc.Thm_GlobalTheory_T_hermitianSelfDualLatticeSpace_form_hermitian_nondeg_unimodular
 -- name    : GlobalTheory.T.hermitianSelfDualLatticeSpace_form_hermitian_nondeg_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:55:19.791693+00:00
 -- url     : https://prove2.me/theorems/f9bc1676-f6af-5cf4-94fd-3df27b05eb09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_15.Thm_GlobalTheory_SkewDetParity_exists_local_basis
 -- name    : GlobalTheory.SkewDetParity.exists_local_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:48:02.261435+00:00
 -- url     : https://prove2.me/theorems/b915e14b-ac5d-5193-977d-3b459af21f78

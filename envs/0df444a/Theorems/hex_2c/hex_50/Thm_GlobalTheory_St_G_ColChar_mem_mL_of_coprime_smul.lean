@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_50.Thm_GlobalTheory_St_G_ColChar_mem_mL_of_coprime_smul
 -- name    : GlobalTheory.St.G.ColChar.mem_mL_of_coprime_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:49.596103+00:00
 -- url     : https://prove2.me/theorems/2c5035ee-b7d4-5dfb-8525-047d7cd29967

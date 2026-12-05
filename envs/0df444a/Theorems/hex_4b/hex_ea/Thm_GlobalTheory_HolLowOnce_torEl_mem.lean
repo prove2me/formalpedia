@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ea.Thm_GlobalTheory_HolLowOnce_torEl_mem
 -- name    : GlobalTheory.HolLowOnce.torEl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:40.684181+00:00
 -- url     : https://prove2.me/theorems/4beadce6-9572-5a59-ab7d-be81b483a21f

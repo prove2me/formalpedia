@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_07.Thm_GlobalTheory_FlagPlucker_det_mul_eq_sum_fun
 -- name    : GlobalTheory.FlagPlucker.det_mul_eq_sum_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:07.137117+00:00
 -- url     : https://prove2.me/theorems/0e074e94-0d2d-5d5f-9dd5-97972e7289f3

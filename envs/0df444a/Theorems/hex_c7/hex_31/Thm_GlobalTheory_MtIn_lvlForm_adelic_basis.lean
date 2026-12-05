@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_31.Thm_GlobalTheory_MtIn_lvlForm_adelic_basis
 -- name    : GlobalTheory.MtIn.lvlForm_adelic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:04:13.809483+00:00
 -- url     : https://prove2.me/theorems/c731a9af-6d7e-54ed-a3d1-de4d14a526e0

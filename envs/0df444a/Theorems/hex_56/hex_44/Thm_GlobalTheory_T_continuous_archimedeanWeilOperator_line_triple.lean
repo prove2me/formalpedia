@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_44.Thm_GlobalTheory_T_continuous_archimedeanWeilOperator_line_triple
 -- name    : GlobalTheory.T.continuous_archimedeanWeilOperator_line_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:09:01.860474+00:00
 -- url     : https://prove2.me/theorems/564403e5-3362-5110-aeef-790d5fc4d62c

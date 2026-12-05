@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4d.Thm_PositivityTheory_RgBcC_rmHol
 -- name    : PositivityTheory.RgBcC.rmHol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:08:16.322684+00:00
 -- url     : https://prove2.me/theorems/264dbf09-d052-5431-8b77-86d6c742ac98

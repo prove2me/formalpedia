@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_df.Thm_GlobalTheory_SeeConjRead_DetUnit_det_unit
 -- name    : GlobalTheory.SeeConjRead.DetUnit.det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:20.68204+00:00
 -- url     : https://prove2.me/theorems/a4df5ecb-1d4e-5d74-8c75-cd8201564bb8

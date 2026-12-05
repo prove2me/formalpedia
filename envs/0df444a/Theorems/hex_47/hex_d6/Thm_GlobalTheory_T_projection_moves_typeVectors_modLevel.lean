@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d6.Thm_GlobalTheory_T_projection_moves_typeVectors_modLevel
 -- name    : GlobalTheory.T.projection_moves_typeVectors_modLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:43.026351+00:00
 -- url     : https://prove2.me/theorems/47d69b05-a5bb-5431-b781-3624d3d87de9

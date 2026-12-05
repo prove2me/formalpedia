@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e6.Thm_GlobalTheory_Chain_LiftConv_liftInteg_of_cuspRapidDecay
 -- name    : GlobalTheory.Chain.LiftConv.liftInteg_of_cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:32.651639+00:00
 -- url     : https://prove2.me/theorems/68e6d3ff-daec-56ef-9281-3b7855c15292

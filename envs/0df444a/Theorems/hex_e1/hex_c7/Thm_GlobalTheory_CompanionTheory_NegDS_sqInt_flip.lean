@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c7.Thm_GlobalTheory_CompanionTheory_NegDS_sqInt_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.sqInt_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:38.409685+00:00
 -- url     : https://prove2.me/theorems/e1c7d88f-0db9-5897-8f42-636c1817cce2

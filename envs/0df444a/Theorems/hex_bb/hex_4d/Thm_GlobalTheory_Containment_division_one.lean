@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4d.Thm_GlobalTheory_Containment_division_one
 -- name    : GlobalTheory.Containment.division_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:15:45.997975+00:00
 -- url     : https://prove2.me/theorems/bb4d6264-a2d1-51ea-9eb2-1c8b833f1e9f

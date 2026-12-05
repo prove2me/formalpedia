@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2e.Thm_GlobalTheory_CrisSec_lim
 -- name    : GlobalTheory.CrisSec.lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:27.591523+00:00
 -- url     : https://prove2.me/theorems/762e5fc7-2107-54bd-a10d-943600470db5

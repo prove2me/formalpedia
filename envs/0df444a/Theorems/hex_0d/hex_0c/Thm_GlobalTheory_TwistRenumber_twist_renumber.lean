@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0c.Thm_GlobalTheory_TwistRenumber_twist_renumber
 -- name    : GlobalTheory.TwistRenumber.twist_renumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:41.328167+00:00
 -- url     : https://prove2.me/theorems/0d0cfad9-92a9-5a3c-ad45-6f5a73175c65

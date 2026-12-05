@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cb.Thm_GlobalTheory_T_twistedPeriodDecomposition_of_classwiseTwistedPairingIntegral
 -- name    : GlobalTheory.T.twistedPeriodDecomposition_of_classwiseTwistedPairingIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:53:49.16357+00:00
 -- url     : https://prove2.me/theorems/5dcb1bd5-7080-5308-8958-9a578f3bb7d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_84.Thm_GlobalTheory_T_local_algebra_holds
 -- name    : GlobalTheory.T.local_algebra_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:22:37.556556+00:00
 -- url     : https://prove2.me/theorems/3d84faef-38c9-55b0-8a35-defbda0125a1

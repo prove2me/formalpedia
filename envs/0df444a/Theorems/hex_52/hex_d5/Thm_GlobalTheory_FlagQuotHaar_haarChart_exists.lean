@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d5.Thm_GlobalTheory_FlagQuotHaar_haarChart_exists
 -- name    : GlobalTheory.FlagQuotHaar.haarChart_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:47:22.703133+00:00
 -- url     : https://prove2.me/theorems/52d58469-9f04-5f43-b57d-5d34474fd0f1

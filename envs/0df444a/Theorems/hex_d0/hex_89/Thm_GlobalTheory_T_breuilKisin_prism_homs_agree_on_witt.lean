@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_89.Thm_GlobalTheory_T_breuilKisin_prism_homs_agree_on_witt
 -- name    : GlobalTheory.T.breuilKisin_prism_homs_agree_on_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:24:50.248231+00:00
 -- url     : https://prove2.me/theorems/d08922b5-a6b7-5cbc-a8a8-a30e9d185c61

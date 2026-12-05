@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f2.Thm_GlobalTheory_T_pDivGroup_dual_tangent_linear_kills_integral
 -- name    : GlobalTheory.T.pDivGroup_dual_tangent_linear_kills_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:13.841988+00:00
 -- url     : https://prove2.me/theorems/65f279b7-d640-57d9-9478-c7ca927947ff

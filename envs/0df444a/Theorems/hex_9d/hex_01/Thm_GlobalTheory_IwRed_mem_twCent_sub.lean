@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_01.Thm_GlobalTheory_IwRed_mem_twCent_sub
 -- name    : GlobalTheory.IwRed.mem_twCent_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:08.566751+00:00
 -- url     : https://prove2.me/theorems/9d01a319-ee10-599b-ad76-179d1bf0ce70

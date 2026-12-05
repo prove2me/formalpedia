@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0b.Thm_Formalism_L2_SG_Pf_NcVal_OmVSt_OmVZ_omV_holdsX
 -- name    : Formalism.L2.SG.Pf.NcVal.OmVSt.OmVZ.omV_holdsX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:31.416864+00:00
 -- url     : https://prove2.me/theorems/bd0bf69d-d21f-5d94-bdfb-841fe2ee4819

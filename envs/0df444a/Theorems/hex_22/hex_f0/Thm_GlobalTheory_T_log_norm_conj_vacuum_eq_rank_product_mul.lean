@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f0.Thm_GlobalTheory_T_log_norm_conj_vacuum_eq_rank_product_mul
 -- name    : GlobalTheory.T.log_norm_conj_vacuum_eq_rank_product_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:32:58.97718+00:00
 -- url     : https://prove2.me/theorems/22f04036-4266-5359-b872-3b842bfac96f

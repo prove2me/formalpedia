@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_78.Thm_GlobalTheory_selfDual_pair_nondeg
 -- name    : GlobalTheory.selfDual_pair_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:48.93198+00:00
 -- url     : https://prove2.me/theorems/4d788899-be68-5f99-96b2-083d92c4d66b

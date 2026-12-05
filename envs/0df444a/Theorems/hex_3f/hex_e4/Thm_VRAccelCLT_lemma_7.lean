@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e4.Thm_VRAccelCLT_lemma_7
 -- name    : VRAccelCLT.lemma_7
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-10-31T09:21:06.666672+00:00
 -- url     : https://prove2.me/theorems/3fe4bf34-ea9f-4f2c-9e2d-63380991cba2

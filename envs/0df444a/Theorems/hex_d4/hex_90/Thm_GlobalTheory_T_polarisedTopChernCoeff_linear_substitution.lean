@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_90.Thm_GlobalTheory_T_polarisedTopChernCoeff_linear_substitution
 -- name    : GlobalTheory.T.polarisedTopChernCoeff_linear_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:42.050168+00:00
 -- url     : https://prove2.me/theorems/d49094f9-e07a-53f9-aaf6-998feb94277b

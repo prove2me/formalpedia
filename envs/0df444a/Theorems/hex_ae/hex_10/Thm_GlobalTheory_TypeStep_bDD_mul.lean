@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_10.Thm_GlobalTheory_TypeStep_bDD_mul
 -- name    : GlobalTheory.TypeStep.bDD_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:36:08.573084+00:00
 -- url     : https://prove2.me/theorems/ae1085bb-9282-52a5-9876-6b8ed6f12caf

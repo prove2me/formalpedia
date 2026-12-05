@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b6.Thm_PositivityTheory_RL_Up_sympl_e
 -- name    : PositivityTheory.RL.Up.sympl_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:49:49.380723+00:00
 -- url     : https://prove2.me/theorems/73b6e3ef-806d-5f02-9636-fab0c46979c7

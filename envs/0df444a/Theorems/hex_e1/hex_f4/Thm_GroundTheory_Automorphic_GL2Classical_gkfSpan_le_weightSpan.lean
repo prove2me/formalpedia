@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f4.Thm_GroundTheory_Automorphic_GL2Classical_gkfSpan_le_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.gkfSpan_le_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:16:07.845479+00:00
 -- url     : https://prove2.me/theorems/e1f4c3b0-c288-5a42-8beb-584217bcb0de

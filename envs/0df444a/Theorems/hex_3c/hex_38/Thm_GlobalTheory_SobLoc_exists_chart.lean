@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_38.Thm_GlobalTheory_SobLoc_exists_chart
 -- name    : GlobalTheory.SobLoc.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:51.189658+00:00
 -- url     : https://prove2.me/theorems/3c384eea-5995-5fcc-adfe-08e5de302d12

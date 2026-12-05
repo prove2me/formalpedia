@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_19.Thm_Formalism_L2_DIV_nb_at_comm
 -- name    : Formalism.L2.DIV.nb_at_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:50:29.241292+00:00
 -- url     : https://prove2.me/theorems/1d199002-9fcc-434a-82fd-b065796c342b

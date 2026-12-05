@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_db.Thm_GlobalTheory_NLink_localBoundTable_rowsCD_admissible
 -- name    : GlobalTheory.NLink.localBoundTable_rowsCD_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:47.257189+00:00
 -- url     : https://prove2.me/theorems/65db112e-6cd3-5197-a9e7-c07a86d6b1e6

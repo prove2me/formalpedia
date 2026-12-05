@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_39.Thm_GlobalTheory_T_exists_X_pow_smul_mem_wachModule_of_frobenius
 -- name    : GlobalTheory.T.exists_X_pow_smul_mem_wachModule_of_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:42:29.826634+00:00
 -- url     : https://prove2.me/theorems/cf3923f3-310c-52f8-b600-e5241cd747cf

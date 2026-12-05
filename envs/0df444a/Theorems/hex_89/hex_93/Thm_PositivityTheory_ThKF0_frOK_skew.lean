@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_93.Thm_PositivityTheory_ThKF0_frOK_skew
 -- name    : PositivityTheory.ThKF0.frOK_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:02.30402+00:00
 -- url     : https://prove2.me/theorems/8993c065-2eb8-5610-a8b1-132af547a214

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fc.Thm_GlobalTheory_T_isGalois_rat_complexImage_rayClassField
 -- name    : GlobalTheory.T.isGalois_rat_complexImage_rayClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:04.307739+00:00
 -- url     : https://prove2.me/theorems/8efc1106-7104-5e5d-af61-6b2c66a834ed

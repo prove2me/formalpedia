@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_07.Thm_GlobalTheory_petersson_form_classSum_comparison
 -- name    : GlobalTheory.petersson_form_classSum_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:39.982255+00:00
 -- url     : https://prove2.me/theorems/7b072740-a340-58d3-b7c5-e1610b2db8fc

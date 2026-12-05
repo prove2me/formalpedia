@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f2.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_packet_of_frame_degree
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.packet_of_frame_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:10:28.707339+00:00
 -- url     : https://prove2.me/theorems/39f2f01a-b1c9-532d-b54d-404c59c901fe

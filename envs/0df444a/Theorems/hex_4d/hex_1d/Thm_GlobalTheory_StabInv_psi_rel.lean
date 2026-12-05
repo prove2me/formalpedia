@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1d.Thm_GlobalTheory_StabInv_psi_rel
 -- name    : GlobalTheory.StabInv.psi_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:49.622798+00:00
 -- url     : https://prove2.me/theorems/4d1dd599-369a-510e-a13b-25f63ed81515

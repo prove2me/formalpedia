@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_46.Thm_GlobalTheory_UnipRadNilp_orth_span
 -- name    : GlobalTheory.UnipRadNilp.orth_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:20.592169+00:00
 -- url     : https://prove2.me/theorems/df465188-ae7a-58db-a072-b88355ec13cd

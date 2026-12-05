@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ca.Thm_GlobalTheory_FiveClauseParts_parts_conj_five
 -- name    : GlobalTheory.FiveClauseParts.parts_conj_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:43.796174+00:00
 -- url     : https://prove2.me/theorems/3eca8a29-3cc3-50a5-9cfe-16884ffa879e

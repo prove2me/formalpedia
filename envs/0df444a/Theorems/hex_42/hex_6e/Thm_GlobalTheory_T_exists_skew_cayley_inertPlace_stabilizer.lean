@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_6e.Thm_GlobalTheory_T_exists_skew_cayley_inertPlace_stabilizer
 -- name    : GlobalTheory.T.exists_skew_cayley_inertPlace_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:37:10.603625+00:00
 -- url     : https://prove2.me/theorems/426e1336-f4a1-5b8e-ab4d-d8ed6eac4258

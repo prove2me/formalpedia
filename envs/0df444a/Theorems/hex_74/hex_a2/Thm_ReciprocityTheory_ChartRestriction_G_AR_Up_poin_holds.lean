@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a2.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_poin_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.poin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:15:30.296883+00:00
 -- url     : https://prove2.me/theorems/74a23135-29f2-4b96-9f96-4e58272bebcc

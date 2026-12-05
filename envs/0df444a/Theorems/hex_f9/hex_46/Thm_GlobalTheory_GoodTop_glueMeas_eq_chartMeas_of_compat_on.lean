@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_46.Thm_GlobalTheory_GoodTop_glueMeas_eq_chartMeas_of_compat_on
 -- name    : GlobalTheory.GoodTop.glueMeas_eq_chartMeas_of_compat_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:27:49.811366+00:00
 -- url     : https://prove2.me/theorems/f946f24b-b298-5349-bff4-700b7d7497b2

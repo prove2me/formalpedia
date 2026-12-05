@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d1.Thm_P2M_GlobalTheory_ThLoc_ModelThree___model_a9999424fc16
 -- name    : P2M_GlobalTheory_ThLoc_ModelThree___model_a9999424fc16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:25.958174+00:00
 -- url     : https://prove2.me/theorems/ced15ec0-0bfb-57d0-91f5-e52da2d9c06d

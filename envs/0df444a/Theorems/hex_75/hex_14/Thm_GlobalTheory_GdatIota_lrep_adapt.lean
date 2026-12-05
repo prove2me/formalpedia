@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_14.Thm_GlobalTheory_GdatIota_lrep_adapt
 -- name    : GlobalTheory.GdatIota.lrep_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:45:30.937154+00:00
 -- url     : https://prove2.me/theorems/75149b13-014f-5b89-b54a-8643ee5bc3e3

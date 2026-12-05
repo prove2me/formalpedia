@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ab.Thm_GlobalTheory_Mem_Col2_DiaRep_mv_smul_eq
 -- name    : GlobalTheory.Mem.Col2.DiaRep.mv_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:00.841562+00:00
 -- url     : https://prove2.me/theorems/f5abd909-8d59-5a0d-9594-28d16157d37f

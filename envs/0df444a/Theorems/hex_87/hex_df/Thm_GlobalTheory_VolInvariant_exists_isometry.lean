@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_df.Thm_GlobalTheory_VolInvariant_exists_isometry
 -- name    : GlobalTheory.VolInvariant.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:07.193519+00:00
 -- url     : https://prove2.me/theorems/87dfc68a-1c07-54b9-9e9f-ba13eaf6db8f

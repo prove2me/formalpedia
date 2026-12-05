@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0a.Thm_GlobalTheory_T_admFon_of_points
 -- name    : GlobalTheory.T.admFon_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:41.796969+00:00
 -- url     : https://prove2.me/theorems/650a306a-592e-5082-9bea-ed0bf7d6f4d6

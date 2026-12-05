@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ff.Thm_GlobalTheory_T_adelicPeriodic_continuous_eq_zero_of_fourier_coeff
 -- name    : GlobalTheory.T.adelicPeriodic_continuous_eq_zero_of_fourier_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:25:48.078485+00:00
 -- url     : https://prove2.me/theorems/8cffc712-0512-5e42-9bdf-3e8034bca0af

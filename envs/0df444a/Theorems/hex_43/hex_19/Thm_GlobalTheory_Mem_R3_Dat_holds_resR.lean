@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_19.Thm_GlobalTheory_Mem_R3_Dat_holds_resR
 -- name    : GlobalTheory.Mem.R3.Dat.holds_resR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:26:36.072085+00:00
 -- url     : https://prove2.me/theorems/43193c2b-0583-57b4-999c-8f5f01ea3cd0

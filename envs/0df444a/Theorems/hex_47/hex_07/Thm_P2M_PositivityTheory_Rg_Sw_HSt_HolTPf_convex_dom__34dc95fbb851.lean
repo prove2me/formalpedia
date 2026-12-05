@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_07.Thm_P2M_PositivityTheory_Rg_Sw_HSt_HolTPf_convex_dom__34dc95fbb851
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_HolTPf_convex_dom__34dc95fbb851
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:02.979159+00:00
 -- url     : https://prove2.me/theorems/47077cd0-2d3d-5b8c-9ea7-d6c043bd6ec9

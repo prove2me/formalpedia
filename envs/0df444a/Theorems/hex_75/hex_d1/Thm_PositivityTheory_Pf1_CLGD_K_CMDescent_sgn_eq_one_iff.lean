@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d1.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_sgn_eq_one_iff
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.sgn_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:51.636746+00:00
 -- url     : https://prove2.me/theorems/75d1b711-fbf5-5699-9dc4-a5ef64794e55

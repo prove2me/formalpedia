@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5f.Thm_CrystallineSemistableComparison_HT_RhoA_sub_trans
 -- name    : CrystallineSemistableComparison.HT.RhoA.sub_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:28.101482+00:00
 -- url     : https://prove2.me/theorems/465f271f-4170-553e-9da7-9b27cdc82ac7

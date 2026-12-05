@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_90.Thm_GlobalTheory_SteepMult_Filt_kstable_range
 -- name    : GlobalTheory.SteepMult.Filt.kstable_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:18.542554+00:00
 -- url     : https://prove2.me/theorems/4090884f-5e6c-51a8-bbd7-78a3cf8944a8

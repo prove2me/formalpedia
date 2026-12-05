@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_eb.Thm_GlobalTheory_UnramIdem_exists_hom_level
 -- name    : GlobalTheory.UnramIdem.exists_hom_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:18.806871+00:00
 -- url     : https://prove2.me/theorems/c8eb0e47-ac92-5f3a-b12a-8868f9f28c04

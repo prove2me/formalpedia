@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d0.Thm_GlobalTheory_ThK_Dbl_St_vec_bound
 -- name    : GlobalTheory.ThK.Dbl.St.vec_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:53.800648+00:00
 -- url     : https://prove2.me/theorems/a2d0d1d6-8f0a-5195-bde3-957f58875216

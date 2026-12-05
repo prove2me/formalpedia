@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c4.Thm_GlobalTheory_OriginBox_abs_boxSum_le
 -- name    : GlobalTheory.OriginBox.abs_boxSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:25:54.073371+00:00
 -- url     : https://prove2.me/theorems/d8c43719-8b11-565b-8e33-8e627ecb1d3f

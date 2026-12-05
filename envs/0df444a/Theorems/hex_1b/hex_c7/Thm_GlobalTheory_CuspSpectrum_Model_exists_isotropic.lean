@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c7.Thm_GlobalTheory_CuspSpectrum_Model_exists_isotropic
 -- name    : GlobalTheory.CuspSpectrum.Model.exists_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:17:10.092232+00:00
 -- url     : https://prove2.me/theorems/1bc7aeb1-c24c-5642-a2b5-d42101af7946

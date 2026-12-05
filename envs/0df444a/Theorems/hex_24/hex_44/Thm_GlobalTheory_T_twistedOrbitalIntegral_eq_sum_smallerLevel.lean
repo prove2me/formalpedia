@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_44.Thm_GlobalTheory_T_twistedOrbitalIntegral_eq_sum_smallerLevel
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_eq_sum_smallerLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:31.693751+00:00
 -- url     : https://prove2.me/theorems/2444919c-6d59-5f61-8e0b-cb4950c62809

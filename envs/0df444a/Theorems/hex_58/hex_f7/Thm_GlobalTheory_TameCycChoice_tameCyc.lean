@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f7.Thm_GlobalTheory_TameCycChoice_tameCyc
 -- name    : GlobalTheory.TameCycChoice.tameCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:48.112891+00:00
 -- url     : https://prove2.me/theorems/58f7528e-f8f5-5d1a-85c3-c93638719d30

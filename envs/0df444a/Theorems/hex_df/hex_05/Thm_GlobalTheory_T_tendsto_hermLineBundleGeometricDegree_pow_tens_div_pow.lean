@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_05.Thm_GlobalTheory_T_tendsto_hermLineBundleGeometricDegree_pow_tens_div_pow
 -- name    : GlobalTheory.T.tendsto_hermLineBundleGeometricDegree_pow_tens_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:14:51.784456+00:00
 -- url     : https://prove2.me/theorems/df058159-0e1f-5c98-856e-f01a6c8a4c42

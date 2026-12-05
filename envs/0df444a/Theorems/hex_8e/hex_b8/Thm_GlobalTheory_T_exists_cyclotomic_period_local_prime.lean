@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b8.Thm_GlobalTheory_T_exists_cyclotomic_period_local_prime
 -- name    : GlobalTheory.T.exists_cyclotomic_period_local_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:28:58.720491+00:00
 -- url     : https://prove2.me/theorems/8eb8ad95-f9d7-5ef0-9e0b-848b5c7ffd5a

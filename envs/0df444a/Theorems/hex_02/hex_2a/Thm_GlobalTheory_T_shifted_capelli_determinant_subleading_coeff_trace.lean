@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2a.Thm_GlobalTheory_T_shifted_capelli_determinant_subleading_coeff_trace
 -- name    : GlobalTheory.T.shifted_capelli_determinant_subleading_coeff_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:17.33232+00:00
 -- url     : https://prove2.me/theorems/022a77b9-d656-5710-ac73-21f8d5abb804

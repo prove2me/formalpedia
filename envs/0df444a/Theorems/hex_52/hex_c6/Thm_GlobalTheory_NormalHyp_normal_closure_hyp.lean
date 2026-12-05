@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c6.Thm_GlobalTheory_NormalHyp_normal_closure_hyp
 -- name    : GlobalTheory.NormalHyp.normal_closure_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:45.658527+00:00
 -- url     : https://prove2.me/theorems/52c6f9be-e8ba-53c5-a020-2f8a112c7fb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6a.Thm_GlobalTheory_TwistedZeta_twist_transport
 -- name    : GlobalTheory.TwistedZeta.twist_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:45.986478+00:00
 -- url     : https://prove2.me/theorems/936aba5d-66d0-560c-bfe3-af907541952b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_76.Thm_GlobalTheory_TypeStep_det_blocks
 -- name    : GlobalTheory.TypeStep.det_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:38:54.468477+00:00
 -- url     : https://prove2.me/theorems/0a764e37-6ecd-5531-a623-211310285df0

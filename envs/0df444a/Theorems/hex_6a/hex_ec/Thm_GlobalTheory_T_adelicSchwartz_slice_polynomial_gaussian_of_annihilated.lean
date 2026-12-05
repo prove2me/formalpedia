@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ec.Thm_GlobalTheory_T_adelicSchwartz_slice_polynomial_gaussian_of_annihilated
 -- name    : GlobalTheory.T.adelicSchwartz_slice_polynomial_gaussian_of_annihilated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:14.632767+00:00
 -- url     : https://prove2.me/theorems/6aec47df-2266-528c-b79c-b6cf837d24db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_66.Thm_GlobalTheory_LowerBoundCompare_supPTGe_rescale
 -- name    : GlobalTheory.LowerBoundCompare.supPTGe_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:18.734697+00:00
 -- url     : https://prove2.me/theorems/4a6667b7-1629-5c8d-a31b-14c83ce53f8b

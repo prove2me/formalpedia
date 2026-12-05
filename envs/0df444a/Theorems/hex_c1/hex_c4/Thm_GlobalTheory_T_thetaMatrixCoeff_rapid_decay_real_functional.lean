@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c4.Thm_GlobalTheory_T_thetaMatrixCoeff_rapid_decay_real_functional
 -- name    : GlobalTheory.T.thetaMatrixCoeff_rapid_decay_real_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:07:31.223275+00:00
 -- url     : https://prove2.me/theorems/c1c47a5a-6bf1-5d59-8a64-f686d1f70082

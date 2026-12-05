@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8a.Thm_Formalism_FourierDecayAlt_P_CutSE_leibnizCls_of_radLoc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.leibnizCls_of_radLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:39.325873+00:00
 -- url     : https://prove2.me/theorems/168ac2d2-6a78-5004-a8a4-e24f5d7ea241

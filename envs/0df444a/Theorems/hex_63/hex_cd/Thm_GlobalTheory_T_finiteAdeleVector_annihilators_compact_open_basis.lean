@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_cd.Thm_GlobalTheory_T_finiteAdeleVector_annihilators_compact_open_basis
 -- name    : GlobalTheory.T.finiteAdeleVector_annihilators_compact_open_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:51:17.016874+00:00
 -- url     : https://prove2.me/theorems/63cdf95c-4e35-59fc-9749-ed0c3715e56f

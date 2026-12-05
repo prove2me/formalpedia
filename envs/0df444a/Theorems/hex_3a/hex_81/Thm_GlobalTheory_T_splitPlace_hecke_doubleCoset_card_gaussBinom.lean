@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_81.Thm_GlobalTheory_T_splitPlace_hecke_doubleCoset_card_gaussBinom
 -- name    : GlobalTheory.T.splitPlace_hecke_doubleCoset_card_gaussBinom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:13.042506+00:00
 -- url     : https://prove2.me/theorems/3a815e21-7537-5517-a0a7-cb7039223c31

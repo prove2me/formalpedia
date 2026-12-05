@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_52.Thm_GlobalTheory_TrEll_trBase_perfect
 -- name    : GlobalTheory.TrEll.trBase_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:46.395719+00:00
 -- url     : https://prove2.me/theorems/8b52a67d-9d40-56ba-9f31-de528dcf3d3b

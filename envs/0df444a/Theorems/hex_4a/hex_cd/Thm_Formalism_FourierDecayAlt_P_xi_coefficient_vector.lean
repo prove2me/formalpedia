@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cd.Thm_Formalism_FourierDecayAlt_P_xi_coefficient_vector
 -- name    : Formalism.FourierDecayAlt.P.xi_coefficient_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:32:49.344024+00:00
 -- url     : https://prove2.me/theorems/4acdb2b3-7859-5139-8a24-1cbb50a03c5b

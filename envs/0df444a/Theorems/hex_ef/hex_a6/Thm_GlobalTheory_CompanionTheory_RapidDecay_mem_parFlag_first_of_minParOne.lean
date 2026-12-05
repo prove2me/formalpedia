@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a6.Thm_GlobalTheory_CompanionTheory_RapidDecay_mem_parFlag_first_of_minParOne
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.mem_parFlag_first_of_minParOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:10.990509+00:00
 -- url     : https://prove2.me/theorems/efa6064b-4cdd-5eb8-83ad-bc394290737c

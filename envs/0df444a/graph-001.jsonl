@@ -96254,7 +96254,7 @@
 {"parent": "BanditCovariates.SE.bound_2_2", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.bound_2_5", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.lemma_A_1", "child": "BanditCovariates_SE_MartingaleDifference", "via": ["statement"]}
-{"parent": "BanditCovariates.SE.maximal_azuma", "child": "BanditCovariates_SE_MartingaleDifference", "via": ["statement"]}
+{"parent": "BanditCovariates.SE.maximal_azuma", "child": "BanditCovariates_SE_MartingaleDifference", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.phi_bound", "child": "BanditCovariates_SE_Setting", "via": ["statement"]}
 {"parent": "BanditCovariates.SE.phi_variation", "child": "BanditCovariates_SE_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditCovariates.SE.theorem_2_1", "child": "BanditCovariates_SE_Setting", "via": ["statement"]}

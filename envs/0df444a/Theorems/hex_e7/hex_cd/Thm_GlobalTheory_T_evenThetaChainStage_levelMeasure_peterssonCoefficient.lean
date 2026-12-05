@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cd.Thm_GlobalTheory_T_evenThetaChainStage_levelMeasure_peterssonCoefficient
 -- name    : GlobalTheory.T.evenThetaChainStage_levelMeasure_peterssonCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:22.272678+00:00
 -- url     : https://prove2.me/theorems/e7cd7079-7002-5b26-8379-2dcc3778ce9f

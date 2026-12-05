@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_51.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_isTotallyReal_fixedField
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.isTotallyReal_fixedField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:37.722896+00:00
 -- url     : https://prove2.me/theorems/a9511936-d4af-56fd-a8db-424050730adf

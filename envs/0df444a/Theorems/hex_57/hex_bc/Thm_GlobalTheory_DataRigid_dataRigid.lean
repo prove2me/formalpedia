@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bc.Thm_GlobalTheory_DataRigid_dataRigid
 -- name    : GlobalTheory.DataRigid.dataRigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:11:53.767185+00:00
 -- url     : https://prove2.me/theorems/57bc23ff-bd12-596a-b4d8-1c5399cc4c90

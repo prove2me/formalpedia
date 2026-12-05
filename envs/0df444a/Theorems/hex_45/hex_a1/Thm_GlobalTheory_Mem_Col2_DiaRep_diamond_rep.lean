@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a1.Thm_GlobalTheory_Mem_Col2_DiaRep_diamond_rep
 -- name    : GlobalTheory.Mem.Col2.DiaRep.diamond_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:20.261564+00:00
 -- url     : https://prove2.me/theorems/45a10c6f-1944-54fa-9d8a-e64b21327646

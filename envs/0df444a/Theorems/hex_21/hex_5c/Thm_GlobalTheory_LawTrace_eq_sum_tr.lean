@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5c.Thm_GlobalTheory_LawTrace_eq_sum_tr
 -- name    : GlobalTheory.LawTrace.eq_sum_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:29.864289+00:00
 -- url     : https://prove2.me/theorems/215c5a78-9263-504a-8578-02522c18d8b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_93.Thm_GlobalTheory_T_idelicFrameTorusElement_matrix_eq
 -- name    : GlobalTheory.T.idelicFrameTorusElement_matrix_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:20.92811+00:00
 -- url     : https://prove2.me/theorems/9793b634-0aac-569f-ae5c-40a0e6adc0e0

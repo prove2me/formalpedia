@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_15.Thm_UpperTheory_Lit_Bur_SmoothTranslate_smoothVec_translate
 -- name    : UpperTheory.Lit.Bur.SmoothTranslate.smoothVec_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:11.515806+00:00
 -- url     : https://prove2.me/theorems/9515cc9b-b652-5093-9498-8464acfae0c0

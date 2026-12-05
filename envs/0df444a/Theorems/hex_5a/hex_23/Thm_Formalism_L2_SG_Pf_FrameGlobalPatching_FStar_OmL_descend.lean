@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_23.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmL_descend
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmL.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:49.937541+00:00
 -- url     : https://prove2.me/theorems/5a238df5-d2dc-5b88-b370-7074c18aaae1

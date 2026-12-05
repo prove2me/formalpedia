@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_dc.Thm_GlobalTheory_Mem_LatGood_step_gram_posDef
 -- name    : GlobalTheory.Mem.LatGood.step_gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:34:34.248154+00:00
 -- url     : https://prove2.me/theorems/d1dcadd3-8a42-53ca-acdb-df8b78bf862b

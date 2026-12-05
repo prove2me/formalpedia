@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_21.Thm_PositivityTheory_ThKF0_weil_rep_bounded_denominator
 -- name    : PositivityTheory.ThKF0.weil_rep_bounded_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:44.232789+00:00
 -- url     : https://prove2.me/theorems/e12167d8-4b86-55fe-8c5f-f3d9c38dc684

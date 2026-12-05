@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_13.Thm_GlobalTheory_T_degree_isometric_embedding_eq
 -- name    : GlobalTheory.T.degree_isometric_embedding_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:22.918481+00:00
 -- url     : https://prove2.me/theorems/12139c8b-4c29-5ac6-8148-124a05edd8f1

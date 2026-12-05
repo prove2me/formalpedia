@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_da.Thm_GlobalTheory_CrysCharJumps_hasJumps_prod
 -- name    : GlobalTheory.CrysCharJumps.hasJumps_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:45:15.777485+00:00
 -- url     : https://prove2.me/theorems/44dafa9f-13b6-51e4-adf1-7b419c44d629

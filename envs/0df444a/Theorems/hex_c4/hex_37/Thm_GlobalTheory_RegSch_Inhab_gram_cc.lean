@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_37.Thm_GlobalTheory_RegSch_Inhab_gram_cc
 -- name    : GlobalTheory.RegSch.Inhab.gram_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:00.765221+00:00
 -- url     : https://prove2.me/theorems/c43750c6-6f77-51dd-aaaa-d6bc787419aa

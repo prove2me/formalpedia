@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_WeilPull_comm_clause_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.WeilPull.comm_clause_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:46:29.156802+00:00
 -- url     : https://prove2.me/theorems/6d2d6449-6458-57e6-b6d0-51d62577f15e

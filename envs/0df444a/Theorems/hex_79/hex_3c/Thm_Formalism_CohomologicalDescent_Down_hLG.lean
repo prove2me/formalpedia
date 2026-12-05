@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3c.Thm_Formalism_CohomologicalDescent_Down_hLG
 -- name    : Formalism.CohomologicalDescent.Down.hLG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:16:31.881159+00:00
 -- url     : https://prove2.me/theorems/793cca93-5f7a-58d9-a443-e1cc761381b1

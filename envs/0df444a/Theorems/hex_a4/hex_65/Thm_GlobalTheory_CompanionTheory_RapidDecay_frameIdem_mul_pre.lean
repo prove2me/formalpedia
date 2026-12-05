@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_65.Thm_GlobalTheory_CompanionTheory_RapidDecay_frameIdem_mul_pre
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.frameIdem_mul_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:58.772089+00:00
 -- url     : https://prove2.me/theorems/a465b0ee-a798-5eab-9994-289ca2a7fdb1

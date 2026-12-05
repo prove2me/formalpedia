@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ce.Thm_Formalism_L2_Fam_ThC_perp_rel
 -- name    : Formalism.L2.Fam.ThC.perp_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:13.094032+00:00
 -- url     : https://prove2.me/theorems/d2ceb0a2-9a85-5f38-a40f-aa98656416e8

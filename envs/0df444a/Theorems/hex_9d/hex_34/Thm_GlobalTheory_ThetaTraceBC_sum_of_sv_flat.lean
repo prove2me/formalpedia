@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_GlobalTheory_ThetaTraceBC_sum_of_sv_flat
 -- name    : GlobalTheory.ThetaTraceBC.sum_of_sv_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:35.400129+00:00
 -- url     : https://prove2.me/theorems/9d344fad-ed44-5c16-8232-192cbdb66c3d

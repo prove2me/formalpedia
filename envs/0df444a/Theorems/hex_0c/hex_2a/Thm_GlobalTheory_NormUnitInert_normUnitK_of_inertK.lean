@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_GlobalTheory_NormUnitInert_normUnitK_of_inertK
 -- name    : GlobalTheory.NormUnitInert.normUnitK_of_inertK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:37.442484+00:00
 -- url     : https://prove2.me/theorems/0c2a70a7-7c48-5956-a97f-d8d8eae17f80

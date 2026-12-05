@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8c.Thm_GlobalTheory_SympGen_Sp_sInv
 -- name    : GlobalTheory.SympGen.Sp.sInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:31.454187+00:00
 -- url     : https://prove2.me/theorems/ae8cbffa-b081-5d62-8d63-4061c7e31759

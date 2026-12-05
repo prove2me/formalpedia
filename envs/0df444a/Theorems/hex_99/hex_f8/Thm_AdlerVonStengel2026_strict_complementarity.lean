@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f8.Thm_AdlerVonStengel2026_strict_complementarity
 -- name    : AdlerVonStengel2026.strict_complementarity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T07:37:45.27648+00:00
 -- url     : https://prove2.me/theorems/99f88fe6-9abd-55b1-92a9-533595a0c8b3

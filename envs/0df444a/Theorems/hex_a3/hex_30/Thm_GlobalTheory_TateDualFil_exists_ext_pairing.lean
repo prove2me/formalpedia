@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_30.Thm_GlobalTheory_TateDualFil_exists_ext_pairing
 -- name    : GlobalTheory.TateDualFil.exists_ext_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:42.932735+00:00
 -- url     : https://prove2.me/theorems/a3302c66-e49e-5b48-9a15-b5293be6103b

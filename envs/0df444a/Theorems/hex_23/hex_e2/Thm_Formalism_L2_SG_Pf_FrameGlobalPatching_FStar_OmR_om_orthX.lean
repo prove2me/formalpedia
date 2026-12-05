@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e2.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmR_om_orthX
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmR.om_orthX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:42:10.555036+00:00
 -- url     : https://prove2.me/theorems/23e2d72c-0723-592c-89a2-373d5a59b375

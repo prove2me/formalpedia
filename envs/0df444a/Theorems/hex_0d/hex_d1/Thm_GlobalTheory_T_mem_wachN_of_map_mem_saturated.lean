@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d1.Thm_GlobalTheory_T_mem_wachN_of_map_mem_saturated
 -- name    : GlobalTheory.T.mem_wachN_of_map_mem_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:16:52.985853+00:00
 -- url     : https://prove2.me/theorems/0dd12aaf-b8a9-5509-bb21-cd1217016b36

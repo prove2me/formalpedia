@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_29.Thm_GlobalTheory_T_realPointIdentification_leastSize_linear_growth
 -- name    : GlobalTheory.T.realPointIdentification_leastSize_linear_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:29:15.536755+00:00
 -- url     : https://prove2.me/theorems/5429952b-0378-5baf-9c5f-1dc3d6b2e7a3

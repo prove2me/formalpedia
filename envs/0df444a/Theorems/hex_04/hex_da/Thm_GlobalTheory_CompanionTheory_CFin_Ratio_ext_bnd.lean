@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_da.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_bnd
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:45.915476+00:00
 -- url     : https://prove2.me/theorems/04da2640-651a-5b57-a1b2-ac540537a1f7

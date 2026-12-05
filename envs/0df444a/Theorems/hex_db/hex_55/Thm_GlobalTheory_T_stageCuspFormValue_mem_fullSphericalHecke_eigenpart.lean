@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_55.Thm_GlobalTheory_T_stageCuspFormValue_mem_fullSphericalHecke_eigenpart
 -- name    : GlobalTheory.T.stageCuspFormValue_mem_fullSphericalHecke_eigenpart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:26:30.654208+00:00
 -- url     : https://prove2.me/theorems/db559fd7-6442-597b-9e0c-6f41abf89f32

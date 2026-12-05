@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_PolyLog_bounded_part_finite
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.bounded_part_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:15.233704+00:00
 -- url     : https://prove2.me/theorems/92460245-0459-5738-8f45-038f6467580b

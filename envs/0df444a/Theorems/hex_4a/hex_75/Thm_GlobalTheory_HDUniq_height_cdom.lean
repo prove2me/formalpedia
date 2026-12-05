@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_75.Thm_GlobalTheory_HDUniq_height_cdom
 -- name    : GlobalTheory.HDUniq.height_cdom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:18.929983+00:00
 -- url     : https://prove2.me/theorems/4a7516e6-bdf4-50b9-af10-4871bb1f90f3

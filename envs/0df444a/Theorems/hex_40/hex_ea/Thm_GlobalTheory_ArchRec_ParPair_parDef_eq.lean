@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ea.Thm_GlobalTheory_ArchRec_ParPair_parDef_eq
 -- name    : GlobalTheory.ArchRec.ParPair.parDef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:24.882068+00:00
 -- url     : https://prove2.me/theorems/40ea13a0-ae63-5caf-9733-4a21b38ef944

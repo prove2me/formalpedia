@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a6.Thm_GlobalTheory_T_prod_gamma_sub_jump_units_annihilates_quotient
 -- name    : GlobalTheory.T.prod_gamma_sub_jump_units_annihilates_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:53:28.085552+00:00
 -- url     : https://prove2.me/theorems/78a6f7b8-6f6e-5565-b75c-99427780c867

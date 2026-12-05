@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_01.Thm_SymPolyOpt_Putinar_invariant_of_integrals_eq
 -- name    : SymPolyOpt.Putinar.invariant_of_integrals_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:27:35.035222+00:00
 -- url     : https://prove2.me/theorems/53010c67-6c5b-40fe-aa0b-d738c247dae6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_29.Thm_GlobalTheory_UnitaryDense_skewRat_skew
 -- name    : GlobalTheory.UnitaryDense.skewRat_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:13.791479+00:00
 -- url     : https://prove2.me/theorems/3d29be83-d3ef-59c6-8a61-9ba8f4ad64ac

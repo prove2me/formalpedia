@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e5.Thm_GlobalTheory_CompanionTheory_GE_TwLim_twPow_complete
 -- name    : GlobalTheory.CompanionTheory.GE.TwLim.twPow_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:16.389684+00:00
 -- url     : https://prove2.me/theorems/29e51c26-8b1a-5322-bb94-6b62a4e38d7b

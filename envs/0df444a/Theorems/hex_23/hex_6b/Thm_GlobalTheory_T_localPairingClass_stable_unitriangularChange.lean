@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6b.Thm_GlobalTheory_T_localPairingClass_stable_unitriangularChange
 -- name    : GlobalTheory.T.localPairingClass_stable_unitriangularChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:57.561464+00:00
 -- url     : https://prove2.me/theorems/236b952d-22f8-5323-8565-81a49bdab83c

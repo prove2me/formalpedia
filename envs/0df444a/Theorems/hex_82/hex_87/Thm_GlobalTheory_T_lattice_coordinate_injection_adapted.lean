@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_87.Thm_GlobalTheory_T_lattice_coordinate_injection_adapted
 -- name    : GlobalTheory.T.lattice_coordinate_injection_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:57.035294+00:00
 -- url     : https://prove2.me/theorems/8287ff0e-ebdc-562d-8281-8103a4a51807

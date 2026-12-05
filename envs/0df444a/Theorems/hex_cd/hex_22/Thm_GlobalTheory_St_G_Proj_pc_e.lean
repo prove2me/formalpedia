@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_22.Thm_GlobalTheory_St_G_Proj_pc_e
 -- name    : GlobalTheory.St.G.Proj.pc_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:51.078919+00:00
 -- url     : https://prove2.me/theorems/cd224c20-a8ab-5846-8736-bf5f35dc2ada

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5c.Thm_Formalism_L2_Col_roundPk_dualP
 -- name    : Formalism.L2.Col.roundPk_dualP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:26:33.263328+00:00
 -- url     : https://prove2.me/theorems/375c8c1c-41f6-54b3-afe9-1d13f866593b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_35.Thm_GlobalTheory_StdFrameModel_smul_mem
 -- name    : GlobalTheory.StdFrameModel.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:09:00.47715+00:00
 -- url     : https://prove2.me/theorems/f43508a9-7f8b-5352-b22a-860064c8b7ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_00.Thm_GlobalTheory_T_heckeStableLocalLattice_of_rationalIntegrality
 -- name    : GlobalTheory.T.heckeStableLocalLattice_of_rationalIntegrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:26.927711+00:00
 -- url     : https://prove2.me/theorems/31004623-622d-5b1e-903b-37638127ffb0

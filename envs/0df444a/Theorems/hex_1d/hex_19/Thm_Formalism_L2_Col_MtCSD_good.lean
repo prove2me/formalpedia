@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_19.Thm_Formalism_L2_Col_MtCSD_good
 -- name    : Formalism.L2.Col.MtCSD_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:26:41.25974+00:00
 -- url     : https://prove2.me/theorems/1d19fdb3-440b-5678-ae5e-23251c78bae6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_03.Thm_GlobalTheory_CosToCoset_fr_half
 -- name    : GlobalTheory.CosToCoset.fr_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:03.937785+00:00
 -- url     : https://prove2.me/theorems/0b038c01-f3ce-5bce-816b-fbdd4d206b3d

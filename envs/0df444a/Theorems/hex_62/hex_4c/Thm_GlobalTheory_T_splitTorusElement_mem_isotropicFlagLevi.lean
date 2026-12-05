@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4c.Thm_GlobalTheory_T_splitTorusElement_mem_isotropicFlagLevi
 -- name    : GlobalTheory.T.splitTorusElement_mem_isotropicFlagLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:50.116523+00:00
 -- url     : https://prove2.me/theorems/624c1dc4-2af8-57dc-a7b7-0174a577c36b

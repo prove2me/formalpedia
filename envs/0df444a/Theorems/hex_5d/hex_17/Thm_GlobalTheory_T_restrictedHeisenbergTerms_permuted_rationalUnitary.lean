@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_17.Thm_GlobalTheory_T_restrictedHeisenbergTerms_permuted_rationalUnitary
 -- name    : GlobalTheory.T.restrictedHeisenbergTerms_permuted_rationalUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:06:56.114604+00:00
 -- url     : https://prove2.me/theorems/5d17f140-0ae7-5f3f-9c11-7422a38d2077

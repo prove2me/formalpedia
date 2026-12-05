@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f4.Thm_GlobalTheory_Mem_SProv_conjF_invol
 -- name    : GlobalTheory.Mem.SProv.conjF_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:23:51.713028+00:00
 -- url     : https://prove2.me/theorems/fff44688-ce3b-5d7f-96ff-0eb7511030a2

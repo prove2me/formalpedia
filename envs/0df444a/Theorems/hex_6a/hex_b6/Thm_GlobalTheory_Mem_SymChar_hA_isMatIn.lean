@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b6.Thm_GlobalTheory_Mem_SymChar_hA_isMatIn
 -- name    : GlobalTheory.Mem.SymChar.hA_isMatIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:55:22.039567+00:00
 -- url     : https://prove2.me/theorems/6ab678d4-9511-57cc-9782-73a110da76f1

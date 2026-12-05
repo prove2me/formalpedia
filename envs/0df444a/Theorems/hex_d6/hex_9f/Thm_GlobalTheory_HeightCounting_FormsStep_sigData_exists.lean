@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9f.Thm_GlobalTheory_HeightCounting_FormsStep_sigData_exists
 -- name    : GlobalTheory.HeightCounting.FormsStep.sigData_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:25:54.886571+00:00
 -- url     : https://prove2.me/theorems/d69f355e-904d-52b6-b5c3-5346a25af071

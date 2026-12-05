@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f7.Thm_GlobalTheory_FamilyTieProof_chiFac_mod1All
 -- name    : GlobalTheory.FamilyTieProof.chiFac_mod1All
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:07:06.441033+00:00
 -- url     : https://prove2.me/theorems/95f750a2-3864-5f42-8ce5-71db5b469a3c

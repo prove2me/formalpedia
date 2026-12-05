@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_78.Thm_P2M_PositivityTheory_ThKF0_dop_add__5d5070dc31e8
 -- name    : P2M_PositivityTheory_ThKF0_dop_add__5d5070dc31e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:26.942056+00:00
 -- url     : https://prove2.me/theorems/bf785f93-79ed-51c5-968c-2ad4f7e2042c

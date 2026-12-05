@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ab.Thm_GlobalTheory_BCT_OrbLev_finsum_orbits
 -- name    : GlobalTheory.BCT.OrbLev.finsum_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:12.398361+00:00
 -- url     : https://prove2.me/theorems/d5ab78af-9e10-52a3-a085-e9a24c55ecc8

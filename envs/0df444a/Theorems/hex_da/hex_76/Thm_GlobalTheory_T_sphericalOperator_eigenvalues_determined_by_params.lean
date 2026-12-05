@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_76.Thm_GlobalTheory_T_sphericalOperator_eigenvalues_determined_by_params
 -- name    : GlobalTheory.T.sphericalOperator_eigenvalues_determined_by_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:23:04.978496+00:00
 -- url     : https://prove2.me/theorems/da762074-b278-547a-ac71-d9f6b97d6a58

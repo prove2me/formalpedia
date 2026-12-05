@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8c.Thm_GlobalTheory_SteepMult_Equivariance_mul_prod_ofFn
 -- name    : GlobalTheory.SteepMult.Equivariance.mul_prod_ofFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:03.259164+00:00
 -- url     : https://prove2.me/theorems/da8ccc49-69b3-580f-a66e-3c9ab66287bd

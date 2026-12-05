@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9a.Thm_GlobalTheory_T_pair_multiplicity_generic_unitary
 -- name    : GlobalTheory.T.pair_multiplicity_generic_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:02:45.198926+00:00
 -- url     : https://prove2.me/theorems/699a1b49-7136-5cfd-8043-d08410acb109

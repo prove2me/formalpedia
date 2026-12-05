@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c4.Thm_GlobalTheory_CompanionTheory_GE_TwLim_twPow_sub_twSecs
 -- name    : GlobalTheory.CompanionTheory.GE.TwLim.twPow_sub_twSecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:09.17192+00:00
 -- url     : https://prove2.me/theorems/46c41d15-1d92-5af3-8b44-aadc106bbc76

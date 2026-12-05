@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_33.Thm_P2M_GlobalTheory_Mem_PsiTie_piChar_apply__1974814b1fe3
 -- name    : P2M_GlobalTheory_Mem_PsiTie_piChar_apply__1974814b1fe3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:59.222478+00:00
 -- url     : https://prove2.me/theorems/b233ea37-a363-5324-868f-2c30a2c6e4ee

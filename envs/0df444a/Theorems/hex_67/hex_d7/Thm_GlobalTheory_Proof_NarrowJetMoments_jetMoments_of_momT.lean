@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d7.Thm_GlobalTheory_Proof_NarrowJetMoments_jetMoments_of_momT
 -- name    : GlobalTheory.Proof.NarrowJetMoments.jetMoments_of_momT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:58.286963+00:00
 -- url     : https://prove2.me/theorems/67d779a8-50c2-5b6e-adde-c1881c1880e9

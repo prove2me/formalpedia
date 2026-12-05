@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_49.Thm_GlobalTheory_T_simpleRootCoef_eq_superdiagonal_sum_frames
 -- name    : GlobalTheory.T.simpleRootCoef_eq_superdiagonal_sum_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:36.818963+00:00
 -- url     : https://prove2.me/theorems/9e49f3aa-1e5c-5cf3-8081-efacf86cb564

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_df.Thm_GlobalTheory_TorFin_WordSpan_exists_wop_of_mem_adjoin
 -- name    : GlobalTheory.TorFin.WordSpan.exists_wop_of_mem_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:08.166982+00:00
 -- url     : https://prove2.me/theorems/c7dfe842-79c9-5aa9-b031-f2c6498d60a0

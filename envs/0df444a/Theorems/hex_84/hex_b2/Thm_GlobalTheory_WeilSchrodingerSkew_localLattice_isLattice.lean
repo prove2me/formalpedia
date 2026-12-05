@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b2.Thm_GlobalTheory_WeilSchrodingerSkew_localLattice_isLattice
 -- name    : GlobalTheory.WeilSchrodingerSkew.localLattice_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:01.673646+00:00
 -- url     : https://prove2.me/theorems/84b2b9e1-2f13-57da-bc32-ed010e4941d6

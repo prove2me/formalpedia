@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bc.Thm_GlobalTheory_CompanionTheory_UnipCocompact_unipMin_cocompact
 -- name    : GlobalTheory.CompanionTheory.UnipCocompact.unipMin_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:27.362149+00:00
 -- url     : https://prove2.me/theorems/0fbc6226-2893-5587-9a8a-dc4da91544c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f3.Thm_CrystallineSemistableComparison_HT_kill_MH
 -- name    : CrystallineSemistableComparison.HT.kill_MH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:30.020325+00:00
 -- url     : https://prove2.me/theorems/8ef3f90d-cc69-5d3d-83fb-02ed6b2b8b48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_61.Thm_GlobalTheory_LevelIndexCompare_compare
 -- name    : GlobalTheory.LevelIndexCompare.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:44:03.014136+00:00
 -- url     : https://prove2.me/theorems/7161fbcb-3e5d-538d-94bc-54e2689cbe7c

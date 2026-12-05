@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ee.Thm_GlobalTheory_WeightedFormPos_radialModuleForm_of_xiExists
 -- name    : GlobalTheory.WeightedFormPos.radialModuleForm_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:02.886835+00:00
 -- url     : https://prove2.me/theorems/36ee9f34-6811-5756-b574-2a7b618c5045

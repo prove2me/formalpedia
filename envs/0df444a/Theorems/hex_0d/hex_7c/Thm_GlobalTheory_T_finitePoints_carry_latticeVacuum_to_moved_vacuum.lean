@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7c.Thm_GlobalTheory_T_finitePoints_carry_latticeVacuum_to_moved_vacuum
 -- name    : GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:33:15.786513+00:00
 -- url     : https://prove2.me/theorems/0d7c3c70-0749-5e47-9124-9cee7da452e6

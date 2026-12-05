@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedProductNonneg_full_cc9034c065fa
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedProductNonneg_full_cc9034c065fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:18.861031+00:00
 -- url     : https://prove2.me/theorems/506d8c12-cbc5-54ca-8ab2-47db19928c11

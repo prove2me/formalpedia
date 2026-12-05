@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_02.Thm_Formalism_L2_KerInert_AlgTP_algT_of
 -- name    : Formalism.L2.KerInert.AlgTP.algT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:56:26.213377+00:00
 -- url     : https://prove2.me/theorems/cd029fc8-39e3-5d87-a631-d6f7ac7e5015

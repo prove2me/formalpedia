@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bb.Thm_GlobalTheory_TiedUnif_eq_smul_of_eval_eq
 -- name    : GlobalTheory.TiedUnif.eq_smul_of_eval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:34:14.601398+00:00
 -- url     : https://prove2.me/theorems/7cbbd205-9d2e-5441-8890-0c036186f15a

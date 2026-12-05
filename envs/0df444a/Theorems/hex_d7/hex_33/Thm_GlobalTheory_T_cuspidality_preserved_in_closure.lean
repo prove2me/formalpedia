@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_33.Thm_GlobalTheory_T_cuspidality_preserved_in_closure
 -- name    : GlobalTheory.T.cuspidality_preserved_in_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:55.504985+00:00
 -- url     : https://prove2.me/theorems/d733f79c-91e1-5a11-a6d0-ca8383cabb7b

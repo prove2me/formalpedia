@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_07.Thm_GlobalTheory_T_conjugatePrimeBound_pointKernel_of_coefficientKernel
 -- name    : GlobalTheory.T.conjugatePrimeBound_pointKernel_of_coefficientKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:18.451795+00:00
 -- url     : https://prove2.me/theorems/8507ba5e-7278-5431-9435-ff23756fd7f5

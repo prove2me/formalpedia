@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_67.Thm_GlobalTheory_KAvgDeriv_integral_conj_swap
 -- name    : GlobalTheory.KAvgDeriv.integral_conj_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:55:45.874603+00:00
 -- url     : https://prove2.me/theorems/16674da5-71b6-585d-a1e5-1d5fb8671ee0

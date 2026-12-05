@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ec.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_link_of_adjoint
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_of_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:37:41.893372+00:00
 -- url     : https://prove2.me/theorems/99ecd3f8-740d-55e3-9ef0-e6635a21eda5

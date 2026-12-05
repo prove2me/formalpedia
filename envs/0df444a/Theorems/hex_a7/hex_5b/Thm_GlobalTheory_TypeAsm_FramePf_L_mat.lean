@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5b.Thm_GlobalTheory_TypeAsm_FramePf_L_mat
 -- name    : GlobalTheory.TypeAsm.FramePf.L_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:55:22.639489+00:00
 -- url     : https://prove2.me/theorems/a75bac79-e47e-5798-b776-5f473ce9411e

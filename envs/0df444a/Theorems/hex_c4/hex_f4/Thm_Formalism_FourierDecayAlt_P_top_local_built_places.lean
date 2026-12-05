@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f4.Thm_Formalism_FourierDecayAlt_P_top_local_built_places
 -- name    : Formalism.FourierDecayAlt.P.top_local_built_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:15:21.350479+00:00
 -- url     : https://prove2.me/theorems/c4f4bb86-696a-52d8-9c97-7e91d070968e

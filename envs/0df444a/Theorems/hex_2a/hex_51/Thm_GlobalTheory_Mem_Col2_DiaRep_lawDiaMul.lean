@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_51.Thm_GlobalTheory_Mem_Col2_DiaRep_lawDiaMul
 -- name    : GlobalTheory.Mem.Col2.DiaRep.lawDiaMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:03.22369+00:00
 -- url     : https://prove2.me/theorems/2a5163bc-7981-5b7f-8095-a598c5563e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_70.Thm_GlobalTheory_T_lattice_coordinate_injection_darboux
 -- name    : GlobalTheory.T.lattice_coordinate_injection_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:18:14.170387+00:00
 -- url     : https://prove2.me/theorems/7770f98a-8c37-5e89-9ab8-06280423b342

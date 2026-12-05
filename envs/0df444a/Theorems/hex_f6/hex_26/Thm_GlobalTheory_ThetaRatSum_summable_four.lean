@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_26.Thm_GlobalTheory_ThetaRatSum_summable_four
 -- name    : GlobalTheory.ThetaRatSum.summable_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:39.068836+00:00
 -- url     : https://prove2.me/theorems/f6267e97-b3d0-5500-968b-7bc43b7808e8

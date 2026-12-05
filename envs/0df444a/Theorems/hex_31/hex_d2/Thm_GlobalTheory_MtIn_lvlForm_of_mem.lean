@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d2.Thm_GlobalTheory_MtIn_lvlForm_of_mem
 -- name    : GlobalTheory.MtIn.lvlForm_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:19.51001+00:00
 -- url     : https://prove2.me/theorems/31d2a5c9-a2cf-552e-8b51-4f8677f7ff04

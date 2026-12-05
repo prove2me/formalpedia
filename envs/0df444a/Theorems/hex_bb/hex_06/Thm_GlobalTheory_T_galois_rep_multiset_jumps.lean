@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_GlobalTheory_T_galois_rep_multiset_jumps
 -- name    : GlobalTheory.T.galois_rep_multiset_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:32.855491+00:00
 -- url     : https://prove2.me/theorems/bb0619ed-a77e-517a-a3fd-27e3fd5ed1de

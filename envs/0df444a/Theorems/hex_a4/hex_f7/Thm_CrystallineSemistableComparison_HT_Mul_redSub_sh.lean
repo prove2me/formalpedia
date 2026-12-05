@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f7.Thm_CrystallineSemistableComparison_HT_Mul_redSub_sh
 -- name    : CrystallineSemistableComparison.HT.Mul.redSub_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:05.21635+00:00
 -- url     : https://prove2.me/theorems/a4f7889d-e6bd-5624-8173-394b8c7b9991

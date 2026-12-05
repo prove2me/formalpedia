@@ -11,9 +11,9 @@
 --
 --   This is the form of Baker's theorem carried as the hypothesis `hB` by the nodes of this mission that need it (for example `DiazModulus.candidate_one_log_saturation` and `DiazModulus.no_algebraic_generalized_line`); the statement is exactly that hypothesis, so it can be passed to them. It is the case of two logarithms of `Schanuel.baker_linear_forms_in_logarithms`, Baker's theorem with a constant term, proved in this mission by Chapter 4 of Waldschmidt's book.
 --
---   **Novelty.** None: Baker (1966). The contribution of this node is the formal proof.
+--   **Novelty.** None: Baker (1966–67). The contribution of this node is the formal proof.
 -- source:
---   A. Baker, Linear forms in the logarithms of algebraic numbers I, Mathematika 13 (1966), 204–216; the proof follows M. Waldschmidt, Diophantine Approximation on Linear Algebraic Groups, Grundlehren 326, Springer, 2000, Chapter 4, after D. Bertrand and D. W. Masser, Linear forms in elliptic integrals, Invent. Math. 58 (1980), 283–288; D. W. Masser, A note on Baker's theorem, in Recent Progress in Analytic Number Theory, Vol. 2 (Durham, 1979), Academic Press, 1981, 153–158. Formal proof: Diaz modulus mission, 2 October 2026 (C. Perassi).
+--   A. Baker, Linear forms in the logarithms of algebraic numbers I–III, Mathematika 13 (1966), 204–216; 14 (1967), 102–107 and 220–228 (part III gives the constant term); the proof follows M. Waldschmidt, Diophantine Approximation on Linear Algebraic Groups, Grundlehren 326, Springer, 2000, Chapter 4, after D. Bertrand and D. W. Masser, Linear forms in elliptic integrals, Invent. Math. 58 (1980), 283–288; D. W. Masser, A note on Baker's theorem, in Recent Progress in Analytic Number Theory, Vol. 2 (Durham, 1979), Academic Press, 1981, 153–158. Formal proof: Diaz modulus mission, 2 October 2026 (C. Perassi).
 
 import Mathlib
 

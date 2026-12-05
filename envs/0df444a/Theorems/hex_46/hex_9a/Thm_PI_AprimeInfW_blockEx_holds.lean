@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9a.Thm_PI_AprimeInfW_blockEx_holds
 -- name    : PI.AprimeInfW.blockEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:02:50.983184+00:00
 -- url     : https://prove2.me/theorems/469ae535-aedf-5899-a4ed-7cfda0da8a00

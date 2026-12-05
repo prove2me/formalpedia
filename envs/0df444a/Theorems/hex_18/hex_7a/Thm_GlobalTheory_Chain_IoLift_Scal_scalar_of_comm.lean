@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7a.Thm_GlobalTheory_Chain_IoLift_Scal_scalar_of_comm
 -- name    : GlobalTheory.Chain.IoLift.Scal.scalar_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:32.84615+00:00
 -- url     : https://prove2.me/theorems/187ab7be-a18b-550d-8c77-e8c27e4a8d54

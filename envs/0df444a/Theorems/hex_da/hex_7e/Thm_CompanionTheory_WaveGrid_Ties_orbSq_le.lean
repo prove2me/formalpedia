@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7e.Thm_CompanionTheory_WaveGrid_Ties_orbSq_le
 -- name    : CompanionTheory.WaveGrid.Ties.orbSq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:21.84317+00:00
 -- url     : https://prove2.me/theorems/da7e8c7f-abc8-5ae9-addf-6ac17229335f

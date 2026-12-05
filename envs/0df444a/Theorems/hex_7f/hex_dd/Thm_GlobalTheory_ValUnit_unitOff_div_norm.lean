@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_dd.Thm_GlobalTheory_ValUnit_unitOff_div_norm
 -- name    : GlobalTheory.ValUnit.unitOff_div_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:56.41225+00:00
 -- url     : https://prove2.me/theorems/7fdd1a87-7502-5ccd-9c76-d911be234a78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_GlobalTheory_GrassModel_TopRead_toMultiset_sum_single
 -- name    : GlobalTheory.GrassModel.TopRead.toMultiset_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:13.9656+00:00
 -- url     : https://prove2.me/theorems/c992fcc8-de06-5ed7-a461-acd93a6393cf

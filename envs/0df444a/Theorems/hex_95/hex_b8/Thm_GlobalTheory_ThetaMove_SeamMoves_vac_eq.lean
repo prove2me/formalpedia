@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_GlobalTheory_ThetaMove_SeamMoves_vac_eq
 -- name    : GlobalTheory.ThetaMove.SeamMoves.vac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:22.544488+00:00
 -- url     : https://prove2.me/theorems/95b87d1d-c67f-53ca-a616-951f64049c7e

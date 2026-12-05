@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2b.Thm_GlobalTheory_KAvgDeriv_measurable_fam
 -- name    : GlobalTheory.KAvgDeriv.measurable_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:56:14.105981+00:00
 -- url     : https://prove2.me/theorems/3b2b6023-4bd1-5643-89c4-f39d4a1f98c9

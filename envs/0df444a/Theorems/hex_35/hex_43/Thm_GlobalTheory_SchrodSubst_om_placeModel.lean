@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_GlobalTheory_SchrodSubst_om_placeModel
 -- name    : GlobalTheory.SchrodSubst.om_placeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:37:22.74352+00:00
 -- url     : https://prove2.me/theorems/35437e71-b91f-5bd2-90ec-5f6fb814779f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_91.Thm_GlobalTheory_FrobSysCoef_main
 -- name    : GlobalTheory.FrobSysCoef.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:46.5137+00:00
 -- url     : https://prove2.me/theorems/51915aaf-4e98-5633-8f00-bf0f757a25b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0c.Thm_GlobalTheory_Grid_Sep_intersection_update_fsHerm_neg_one
 -- name    : GlobalTheory.Grid.Sep.intersection_update_fsHerm_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:02.109519+00:00
 -- url     : https://prove2.me/theorems/1a0c63bd-a76b-5b55-b8d5-893c92a50133

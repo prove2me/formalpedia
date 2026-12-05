@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_39.Thm_GlobalTheory_FinalJoin2_ReadTwist_exists_xiOK_xiTilde
 -- name    : GlobalTheory.FinalJoin2.ReadTwist.exists_xiOK_xiTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:49:19.982906+00:00
 -- url     : https://prove2.me/theorems/4839871a-99aa-517c-afcc-d03809cf253a

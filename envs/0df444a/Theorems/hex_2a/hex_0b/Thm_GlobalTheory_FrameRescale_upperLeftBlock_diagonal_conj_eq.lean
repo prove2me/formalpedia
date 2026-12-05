@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_GlobalTheory_FrameRescale_upperLeftBlock_diagonal_conj_eq
 -- name    : GlobalTheory.FrameRescale.upperLeftBlock_diagonal_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:05:37.265678+00:00
 -- url     : https://prove2.me/theorems/2a0bc888-bf66-5f10-959f-66dbdd4fe8a8

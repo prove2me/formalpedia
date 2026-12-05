@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_13.Thm_GlobalTheory_DownLift_GenSplit_relOff_factor
 -- name    : GlobalTheory.DownLift.GenSplit.relOff_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:32.059378+00:00
 -- url     : https://prove2.me/theorems/b413f872-0ebf-5ac5-84a0-a9843c736e59

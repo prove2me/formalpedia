@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a3.Thm_GlobalTheory_SgnIdent_atTau_sgn
 -- name    : GlobalTheory.SgnIdent.atTau_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:16.650098+00:00
 -- url     : https://prove2.me/theorems/fba31385-9841-5149-b8ec-01fefd5ab49d

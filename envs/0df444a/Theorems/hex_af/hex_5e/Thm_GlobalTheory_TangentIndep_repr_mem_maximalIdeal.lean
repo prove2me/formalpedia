@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5e.Thm_GlobalTheory_TangentIndep_repr_mem_maximalIdeal
 -- name    : GlobalTheory.TangentIndep.repr_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:58.142319+00:00
 -- url     : https://prove2.me/theorems/af5ea6f1-a99c-5b3c-ac7d-609eaa9e7e5f

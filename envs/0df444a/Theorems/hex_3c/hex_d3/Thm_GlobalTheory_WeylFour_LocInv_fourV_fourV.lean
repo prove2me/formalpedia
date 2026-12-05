@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d3.Thm_GlobalTheory_WeylFour_LocInv_fourV_fourV
 -- name    : GlobalTheory.WeylFour.LocInv.fourV_fourV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:40.950109+00:00
 -- url     : https://prove2.me/theorems/3cd317de-5b2a-5e71-a496-0a5119e5aa65

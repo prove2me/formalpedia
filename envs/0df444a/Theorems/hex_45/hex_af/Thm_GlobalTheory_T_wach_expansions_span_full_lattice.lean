@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_af.Thm_GlobalTheory_T_wach_expansions_span_full_lattice
 -- name    : GlobalTheory.T.wach_expansions_span_full_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:52:41.157894+00:00
 -- url     : https://prove2.me/theorems/45af2be8-c7ed-579b-9281-fa51a26c7182

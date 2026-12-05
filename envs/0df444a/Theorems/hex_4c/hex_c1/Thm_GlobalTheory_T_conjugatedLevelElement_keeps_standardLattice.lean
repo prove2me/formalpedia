@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c1.Thm_GlobalTheory_T_conjugatedLevelElement_keeps_standardLattice
 -- name    : GlobalTheory.T.conjugatedLevelElement_keeps_standardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:53:13.328508+00:00
 -- url     : https://prove2.me/theorems/4cc1248d-3613-5c6d-9cd0-0a61beed3270

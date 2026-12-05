@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e9.Thm_GlobalTheory_T_isBoundedPrimeToDenom_GL_and_inv_of_eq_one_off_finite
 -- name    : GlobalTheory.T.isBoundedPrimeToDenom_GL_and_inv_of_eq_one_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:02.337484+00:00
 -- url     : https://prove2.me/theorems/53e9fb43-d0fb-5c3c-a7e1-4c0865ad50b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_19.Thm_GlobalTheory_CompanionTheory_FlatLevel_flatL_Kt
 -- name    : GlobalTheory.CompanionTheory.FlatLevel.flatL_Kt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:29.114787+00:00
 -- url     : https://prove2.me/theorems/5a19d12c-12ad-527d-ab0e-4e6c6bd5d7a1

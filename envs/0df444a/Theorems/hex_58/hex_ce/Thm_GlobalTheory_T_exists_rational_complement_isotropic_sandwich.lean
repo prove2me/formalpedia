@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ce.Thm_GlobalTheory_T_exists_rational_complement_isotropic_sandwich
 -- name    : GlobalTheory.T.exists_rational_complement_isotropic_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:39.214819+00:00
 -- url     : https://prove2.me/theorems/58ce2376-ca8d-5e31-a8ff-dcd6125b2354

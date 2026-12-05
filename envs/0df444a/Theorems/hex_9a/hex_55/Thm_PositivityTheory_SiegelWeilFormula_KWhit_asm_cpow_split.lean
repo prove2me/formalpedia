@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_55.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_cpow_split
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_cpow_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:53.794148+00:00
 -- url     : https://prove2.me/theorems/9a551b16-04e4-5230-a56f-a6661e617c97

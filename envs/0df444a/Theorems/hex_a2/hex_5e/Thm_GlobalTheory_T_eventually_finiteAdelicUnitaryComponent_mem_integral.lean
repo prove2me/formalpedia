@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5e.Thm_GlobalTheory_T_eventually_finiteAdelicUnitaryComponent_mem_integral
 -- name    : GlobalTheory.T.eventually_finiteAdelicUnitaryComponent_mem_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:52.75187+00:00
 -- url     : https://prove2.me/theorems/a25ef54c-2798-57e1-8dd8-bfc990a8f372

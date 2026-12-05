@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_41.Thm_GlobalTheory_TwOrbLat_isCompact_closure_zpowers_mulGL_iff
 -- name    : GlobalTheory.TwOrbLat.isCompact_closure_zpowers_mulGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:05.237154+00:00
 -- url     : https://prove2.me/theorems/17411fa1-00f1-574d-b302-aefd3f448a3d

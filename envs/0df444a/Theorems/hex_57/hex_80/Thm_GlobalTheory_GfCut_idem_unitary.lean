@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_80.Thm_GlobalTheory_GfCut_idem_unitary
 -- name    : GlobalTheory.GfCut.idem_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:38:33.397309+00:00
 -- url     : https://prove2.me/theorems/5780753d-2744-5df6-8dd6-9ec83cef8d68

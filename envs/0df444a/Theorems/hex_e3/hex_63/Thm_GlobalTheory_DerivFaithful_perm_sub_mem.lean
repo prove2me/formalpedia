@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_63.Thm_GlobalTheory_DerivFaithful_perm_sub_mem
 -- name    : GlobalTheory.DerivFaithful.perm_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:01.799137+00:00
 -- url     : https://prove2.me/theorems/e3634d53-5c44-5c1f-8b6d-4dd855e4323b

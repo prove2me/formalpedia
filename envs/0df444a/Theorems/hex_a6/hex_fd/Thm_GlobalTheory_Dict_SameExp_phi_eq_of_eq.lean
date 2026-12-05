@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fd.Thm_GlobalTheory_Dict_SameExp_phi_eq_of_eq
 -- name    : GlobalTheory.Dict.SameExp.phi_eq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:35:12.054787+00:00
 -- url     : https://prove2.me/theorems/a6fdbb4f-6a20-5033-94ef-9347c94784d6

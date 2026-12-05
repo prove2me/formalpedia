@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2a.Thm_GlobalTheory_CmpB_comparison
 -- name    : GlobalTheory.CmpB.comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:13:45.632628+00:00
 -- url     : https://prove2.me/theorems/ca2a0949-8c31-58b2-bea0-a2830caa4c53

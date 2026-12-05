@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3f.Thm_Formalism_CohomologicalDescent_E_thin_exceptional
 -- name    : Formalism.CohomologicalDescent.E.thin_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:22:57.836551+00:00
 -- url     : https://prove2.me/theorems/163fd377-85a9-59ff-b343-a35e577a2f62

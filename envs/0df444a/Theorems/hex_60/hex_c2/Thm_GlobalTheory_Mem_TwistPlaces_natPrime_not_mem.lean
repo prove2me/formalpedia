@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c2.Thm_GlobalTheory_Mem_TwistPlaces_natPrime_not_mem
 -- name    : GlobalTheory.Mem.TwistPlaces.natPrime_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:36.308693+00:00
 -- url     : https://prove2.me/theorems/60c227db-4a4a-55f2-a2d4-2889da0e2ac1

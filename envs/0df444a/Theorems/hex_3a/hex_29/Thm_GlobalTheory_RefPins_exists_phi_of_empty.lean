@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_29.Thm_GlobalTheory_RefPins_exists_phi_of_empty
 -- name    : GlobalTheory.RefPins.exists_phi_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:48.742479+00:00
 -- url     : https://prove2.me/theorems/3a298e8a-5845-5ceb-a16c-84d577395a4e

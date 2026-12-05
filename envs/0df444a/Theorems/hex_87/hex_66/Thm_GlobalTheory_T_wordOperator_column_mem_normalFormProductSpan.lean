@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_66.Thm_GlobalTheory_T_wordOperator_column_mem_normalFormProductSpan
 -- name    : GlobalTheory.T.wordOperator_column_mem_normalFormProductSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:54.57272+00:00
 -- url     : https://prove2.me/theorems/8766281c-9c16-52db-8602-13279fa916be

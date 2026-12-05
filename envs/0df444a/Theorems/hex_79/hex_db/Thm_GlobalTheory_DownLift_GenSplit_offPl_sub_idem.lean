@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_db.Thm_GlobalTheory_DownLift_GenSplit_offPl_sub_idem
 -- name    : GlobalTheory.DownLift.GenSplit.offPl_sub_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:11.738853+00:00
 -- url     : https://prove2.me/theorems/79dbb572-214e-50a8-8d25-ae1bdc5ef919

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_GlobalTheory_exists_prov_prescribed_points
 -- name    : GlobalTheory.exists_prov_prescribed_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:22.006005+00:00
 -- url     : https://prove2.me/theorems/7f0073b6-a72d-575b-8d04-41a88ee69ca9

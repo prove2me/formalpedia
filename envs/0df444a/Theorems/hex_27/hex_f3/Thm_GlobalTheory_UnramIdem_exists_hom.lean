@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f3.Thm_GlobalTheory_UnramIdem_exists_hom
 -- name    : GlobalTheory.UnramIdem.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:14.249891+00:00
 -- url     : https://prove2.me/theorems/27f31ba0-3768-5808-a80e-a3ee876391e1

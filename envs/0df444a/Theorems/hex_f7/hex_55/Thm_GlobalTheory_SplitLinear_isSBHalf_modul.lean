@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_55.Thm_GlobalTheory_SplitLinear_isSBHalf_modul
 -- name    : GlobalTheory.SplitLinear.isSBHalf_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:26.534149+00:00
 -- url     : https://prove2.me/theorems/f7554757-9c92-5a05-8c08-217e0ee852fd

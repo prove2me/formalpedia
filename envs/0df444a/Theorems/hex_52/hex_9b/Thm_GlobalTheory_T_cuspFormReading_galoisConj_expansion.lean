@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9b.Thm_GlobalTheory_T_cuspFormReading_galoisConj_expansion
 -- name    : GlobalTheory.T.cuspFormReading_galoisConj_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:37.945099+00:00
 -- url     : https://prove2.me/theorems/529bcc76-1dbd-56dc-b564-3f68f77a5991

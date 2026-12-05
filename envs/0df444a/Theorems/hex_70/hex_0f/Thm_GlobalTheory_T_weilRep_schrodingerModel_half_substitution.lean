@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0f.Thm_GlobalTheory_T_weilRep_schrodingerModel_half_substitution
 -- name    : GlobalTheory.T.weilRep_schrodingerModel_half_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:44.840011+00:00
 -- url     : https://prove2.me/theorems/700f5b8e-df6e-5f63-a521-82e115fa1aea

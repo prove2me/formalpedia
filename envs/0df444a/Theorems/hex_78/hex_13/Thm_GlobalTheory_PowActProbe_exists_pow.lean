@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_13.Thm_GlobalTheory_PowActProbe_exists_pow
 -- name    : GlobalTheory.PowActProbe.exists_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:55:20.373582+00:00
 -- url     : https://prove2.me/theorems/7813936d-0729-598d-a4b9-11df000fad6c

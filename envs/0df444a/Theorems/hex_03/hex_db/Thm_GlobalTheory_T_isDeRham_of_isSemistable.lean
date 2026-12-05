@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_db.Thm_GlobalTheory_T_isDeRham_of_isSemistable
 -- name    : GlobalTheory.T.isDeRham_of_isSemistable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:29:00.502671+00:00
 -- url     : https://prove2.me/theorems/03db701b-e83a-5df0-bcba-4fab227627b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d4.Thm_GlobalTheory_T_doubling_zeta_value_at_eisenstein_holomorphic_point
 -- name    : GlobalTheory.T.doubling_zeta_value_at_eisenstein_holomorphic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:16:48.184685+00:00
 -- url     : https://prove2.me/theorems/bed47b55-bef5-573e-abed-7d5c4edafc73

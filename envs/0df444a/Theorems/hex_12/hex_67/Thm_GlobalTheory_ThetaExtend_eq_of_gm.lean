@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_67.Thm_GlobalTheory_ThetaExtend_eq_of_gm
 -- name    : GlobalTheory.ThetaExtend.eq_of_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:48.721647+00:00
 -- url     : https://prove2.me/theorems/12670258-fb50-5547-8c6b-1196905886b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_40.Thm_GlobalTheory_FlagQuotHaar_quotInt_eq_of_haarChart
 -- name    : GlobalTheory.FlagQuotHaar.quotInt_eq_of_haarChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:46:19.716605+00:00
 -- url     : https://prove2.me/theorems/cf40c0a6-160b-5d77-b670-c476b261d693

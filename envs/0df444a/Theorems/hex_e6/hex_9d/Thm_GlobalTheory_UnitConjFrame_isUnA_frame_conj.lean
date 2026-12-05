@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9d.Thm_GlobalTheory_UnitConjFrame_isUnA_frame_conj
 -- name    : GlobalTheory.UnitConjFrame.isUnA_frame_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:28.571704+00:00
 -- url     : https://prove2.me/theorems/e69d32e5-6a4d-58ec-a83f-bdb49ccc1ba0

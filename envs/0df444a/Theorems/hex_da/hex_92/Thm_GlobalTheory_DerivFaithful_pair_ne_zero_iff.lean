@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_92.Thm_GlobalTheory_DerivFaithful_pair_ne_zero_iff
 -- name    : GlobalTheory.DerivFaithful.pair_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:52.225478+00:00
 -- url     : https://prove2.me/theorems/da92e8a9-fbb1-50d3-b7aa-2a7b303d0e92

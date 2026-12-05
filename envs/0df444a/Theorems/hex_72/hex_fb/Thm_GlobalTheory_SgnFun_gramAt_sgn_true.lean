@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fb.Thm_GlobalTheory_SgnFun_gramAt_sgn_true
 -- name    : GlobalTheory.SgnFun.gramAt_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:39.499399+00:00
 -- url     : https://prove2.me/theorems/72fb853e-d640-5452-9842-d5f697c9e67f

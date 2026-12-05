@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_86.Thm_GlobalTheory_MemLoc_AwayT_away_and_inj
 -- name    : GlobalTheory.MemLoc.AwayT.away_and_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:08.116266+00:00
 -- url     : https://prove2.me/theorems/1686652d-5513-5c45-866a-d3f5f17ed48b

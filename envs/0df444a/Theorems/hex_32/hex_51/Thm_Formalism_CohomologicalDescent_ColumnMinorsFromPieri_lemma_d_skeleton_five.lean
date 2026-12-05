@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_51.Thm_Formalism_CohomologicalDescent_ColumnMinorsFromPieri_lemma_d_skeleton_five
 -- name    : Formalism.CohomologicalDescent.ColumnMinorsFromPieri.lemma_d_skeleton_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:16:01.315609+00:00
 -- url     : https://prove2.me/theorems/3251c405-c4b4-54e7-89df-bf32f65f517c

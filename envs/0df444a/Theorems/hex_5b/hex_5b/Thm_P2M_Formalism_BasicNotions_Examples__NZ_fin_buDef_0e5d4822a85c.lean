@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5b.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_buDef_0e5d4822a85c
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_buDef_0e5d4822a85c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:20:46.759197+00:00
 -- url     : https://prove2.me/theorems/5b5b32c8-a2a4-562a-a9cd-63631b0fa795

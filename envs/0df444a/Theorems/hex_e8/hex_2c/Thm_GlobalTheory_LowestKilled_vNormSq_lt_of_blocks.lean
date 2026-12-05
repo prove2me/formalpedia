@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2c.Thm_GlobalTheory_LowestKilled_vNormSq_lt_of_blocks
 -- name    : GlobalTheory.LowestKilled.vNormSq_lt_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:40.879485+00:00
 -- url     : https://prove2.me/theorems/e82ccd59-c51b-5196-989e-8068940a8ebf

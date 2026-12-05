@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_86.Thm_GlobalTheory_XiTopCoef_weightedLeadingTerm_split_zMinor
 -- name    : GlobalTheory.XiTopCoef.weightedLeadingTerm_split_zMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:23.200073+00:00
 -- url     : https://prove2.me/theorems/84865369-2ca3-51a9-8470-516ee16d3c96

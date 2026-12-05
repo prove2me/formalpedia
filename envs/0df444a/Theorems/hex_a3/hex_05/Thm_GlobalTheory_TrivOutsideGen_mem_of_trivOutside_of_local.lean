@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_05.Thm_GlobalTheory_TrivOutsideGen_mem_of_trivOutside_of_local
 -- name    : GlobalTheory.TrivOutsideGen.mem_of_trivOutside_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:37.201437+00:00
 -- url     : https://prove2.me/theorems/a305bcac-1fdf-5b21-9867-fa1df146de82

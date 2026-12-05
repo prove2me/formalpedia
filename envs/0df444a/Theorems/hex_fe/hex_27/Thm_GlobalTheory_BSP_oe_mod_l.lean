@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_27.Thm_GlobalTheory_BSP_oe_mod_l
 -- name    : GlobalTheory.BSP.oe_mod_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:28:11.915901+00:00
 -- url     : https://prove2.me/theorems/fe2726fc-68c0-52d5-ac2a-dd793947eea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e1.Thm_GlobalTheory_ThetaTraceTest_sec_eq_of_surjective
 -- name    : GlobalTheory.ThetaTraceTest.sec_eq_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:45:39.121959+00:00
 -- url     : https://prove2.me/theorems/a6e1b435-181b-5bd4-968f-bdfb783a692b

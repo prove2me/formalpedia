@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2a.Thm_GlobalTheory_BCT_TraceBlocks_eqvM_eq_finsum_secM
 -- name    : GlobalTheory.BCT.TraceBlocks.eqvM_eq_finsum_secM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:50.356459+00:00
 -- url     : https://prove2.me/theorems/232afba4-c2a7-54c5-89d4-7fa7c112ed75

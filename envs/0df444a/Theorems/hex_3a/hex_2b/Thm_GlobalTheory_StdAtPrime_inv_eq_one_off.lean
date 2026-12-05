@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2b.Thm_GlobalTheory_StdAtPrime_inv_eq_one_off
 -- name    : GlobalTheory.StdAtPrime.inv_eq_one_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:09.009367+00:00
 -- url     : https://prove2.me/theorems/3a2bfb7f-5e70-53f2-b1fa-b97ca2c4b8c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_31.Thm_GlobalTheory_CompanionTheory_GE_Close_toFunctions_mem_ker
 -- name    : GlobalTheory.CompanionTheory.GE.Close.toFunctions_mem_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:51.035011+00:00
 -- url     : https://prove2.me/theorems/0a31ba82-5e6e-5c64-b014-e9f522abc34a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NmSectionsRankBound_full_cfbc05052a95
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_NmSectionsRankBound_full_cfbc05052a95
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:49.01494+00:00
 -- url     : https://prove2.me/theorems/041a35d2-76ed-5c80-a460-7b85b227d3a4

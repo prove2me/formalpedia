@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_de.Thm_GlobalTheory_LvT_WtSign_wtSigns_of_le
 -- name    : GlobalTheory.LvT.WtSign.wtSigns_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:52.194396+00:00
 -- url     : https://prove2.me/theorems/51de3113-e8c3-57d5-a5f1-f6d7111a0742

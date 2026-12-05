@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fd.Thm_Kyprianou_Ch08_StageB_sourceInfimumUnrestrictedOccupationPositiveV1
 -- name    : Kyprianou.Ch08.StageB.sourceInfimumUnrestrictedOccupationPositiveV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T13:25:46.766678+00:00
 -- url     : https://prove2.me/theorems/49fdafaa-dc7b-5667-9904-71d45b180a0e

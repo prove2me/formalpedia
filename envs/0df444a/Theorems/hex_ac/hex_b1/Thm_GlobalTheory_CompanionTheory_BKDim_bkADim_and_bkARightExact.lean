@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b1.Thm_GlobalTheory_CompanionTheory_BKDim_bkADim_and_bkARightExact
 -- name    : GlobalTheory.CompanionTheory.BKDim.bkADim_and_bkARightExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:50:22.416433+00:00
 -- url     : https://prove2.me/theorems/acb111c5-dc40-508e-bf4b-0df82c9f1aea

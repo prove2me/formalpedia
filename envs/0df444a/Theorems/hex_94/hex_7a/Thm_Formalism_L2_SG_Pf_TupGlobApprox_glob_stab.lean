@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_7a.Thm_Formalism_L2_SG_Pf_TupGlobApprox_glob_stab
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.glob_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:08:26.180876+00:00
 -- url     : https://prove2.me/theorems/947a3d64-abac-5f92-898f-428a4a326082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2e.Thm_GlobalTheory_Unfold_Model_grel_equivalence
 -- name    : GlobalTheory.Unfold.Model.grel_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:57.963692+00:00
 -- url     : https://prove2.me/theorems/922e6651-47a3-53cd-bfa3-ab629b52f234

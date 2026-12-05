@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_69.Thm_GlobalTheory_T_smooth_vector_automorphic_derivatives
 -- name    : GlobalTheory.T.smooth_vector_automorphic_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:04.471045+00:00
 -- url     : https://prove2.me/theorems/e36975b0-5d92-56bf-b675-46b37911411c

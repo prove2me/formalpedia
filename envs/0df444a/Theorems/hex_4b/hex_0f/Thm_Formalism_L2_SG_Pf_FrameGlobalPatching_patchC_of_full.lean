@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0f.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_patchC_of_full
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.patchC_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:40.289864+00:00
 -- url     : https://prove2.me/theorems/4b0fd818-7fe0-5f51-bf6a-15d77ae3ae3e

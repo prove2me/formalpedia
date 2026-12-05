@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SpanStepHomog_full_9fa0171891fb
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SpanStepHomog_full_9fa0171891fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:23:04.920261+00:00
 -- url     : https://prove2.me/theorems/51e4e24e-4720-5321-9a02-19ca59bad989

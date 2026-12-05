@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1f.Thm_UpperTheory_Lit_Bur_SobConj_sobCont_conj
 -- name    : UpperTheory.Lit.Bur.SobConj.sobCont_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:26.813561+00:00
 -- url     : https://prove2.me/theorems/c51fb2d7-0458-5bb8-aa2d-bd09aa9c5b04

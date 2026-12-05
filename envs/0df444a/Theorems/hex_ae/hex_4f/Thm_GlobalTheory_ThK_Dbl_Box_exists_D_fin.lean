@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4f.Thm_GlobalTheory_ThK_Dbl_Box_exists_D_fin
 -- name    : GlobalTheory.ThK.Dbl.Box.exists_D_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:23:27.386238+00:00
 -- url     : https://prove2.me/theorems/ae4f1cb9-132a-56d5-bd7b-85b74222800c

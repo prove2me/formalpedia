@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_FunctorialResolution_EmbeddedResolution_comap_strictTransform_eq_strictTransformSubschemeLift
 -- name    : FunctorialResolution.EmbeddedResolution.comap_strictTransform_eq_strictTransformSubschemeLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:29.880085+00:00
 -- url     : https://prove2.me/theorems/cadb5bc9-0ab5-5058-9222-ed68b7cde772

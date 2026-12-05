@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1a.Thm_GlobalTheory_Mem_R3_reFace_scalars_errors_readings
 -- name    : GlobalTheory.Mem.R3.reFace_scalars_errors_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:27:51.168175+00:00
 -- url     : https://prove2.me/theorems/a21a250d-73f1-5005-ad53-5f6b5a981e13

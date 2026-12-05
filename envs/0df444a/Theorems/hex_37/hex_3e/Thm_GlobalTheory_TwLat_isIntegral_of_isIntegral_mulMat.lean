@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3e.Thm_GlobalTheory_TwLat_isIntegral_of_isIntegral_mulMat
 -- name    : GlobalTheory.TwLat.isIntegral_of_isIntegral_mulMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:42:09.545027+00:00
 -- url     : https://prove2.me/theorems/373e3095-9bca-536f-bfbe-a3bd9ae87850

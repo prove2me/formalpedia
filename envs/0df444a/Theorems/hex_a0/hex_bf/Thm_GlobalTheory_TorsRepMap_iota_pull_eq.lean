@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_bf.Thm_GlobalTheory_TorsRepMap_iota_pull_eq
 -- name    : GlobalTheory.TorsRepMap.iota_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:39.981566+00:00
 -- url     : https://prove2.me/theorems/a0bf8b43-c6b3-505a-8ad9-4c2ad19030ce

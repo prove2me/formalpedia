@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_80.Thm_GlobalTheory_Mem_Col2_TypeLev_exists_lam
 -- name    : GlobalTheory.Mem.Col2.TypeLev.exists_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:24:27.797881+00:00
 -- url     : https://prove2.me/theorems/7c80c9d3-41c5-532f-bb24-2d1c3a61cd3d

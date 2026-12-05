@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_87.Thm_UpperTheory_Lit_Bur_isFrame_exists_isotropic_dual_columns
 -- name    : UpperTheory.Lit.Bur.isFrame_exists_isotropic_dual_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:14.966685+00:00
 -- url     : https://prove2.me/theorems/ab8740b1-0ee6-5368-831a-7b3a31fcd93b

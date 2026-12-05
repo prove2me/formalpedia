@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_T_standardTraceAdelicAddChar_apply_eq_adelicChar
 -- name    : GlobalTheory.T.standardTraceAdelicAddChar_apply_eq_adelicChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:03:43.381779+00:00
 -- url     : https://prove2.me/theorems/00cbab0d-faaa-5903-a2bb-eed382d1c1de

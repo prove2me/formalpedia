@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d4.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_conv
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:28.811287+00:00
 -- url     : https://prove2.me/theorems/93d4b70f-1df4-591d-9199-85318a9e0701

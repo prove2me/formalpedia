@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4a.Thm_PI_AprimeInfW_stdDataEx_of
 -- name    : PI.AprimeInfW.stdDataEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:38.262483+00:00
 -- url     : https://prove2.me/theorems/8c4ad91f-3124-5e9b-9863-aab1518dec0f

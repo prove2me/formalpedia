@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d2.Thm_GlobalTheory_WeilSchrodingerHerm_main
 -- name    : GlobalTheory.WeilSchrodingerHerm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:21:12.45151+00:00
 -- url     : https://prove2.me/theorems/0dd2a4f2-0bce-5419-9f29-afe666adc06f

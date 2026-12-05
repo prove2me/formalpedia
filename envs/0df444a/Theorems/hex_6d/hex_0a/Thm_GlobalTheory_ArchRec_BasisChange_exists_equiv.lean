@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0a.Thm_GlobalTheory_ArchRec_BasisChange_exists_equiv
 -- name    : GlobalTheory.ArchRec.BasisChange.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:32.161618+00:00
 -- url     : https://prove2.me/theorems/6d0ab0c4-502b-5339-8059-7d1876422e9c

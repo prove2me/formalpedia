@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2a.Thm_HeightCancellation_stSing
 -- name    : HeightCancellation.stSing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:52:14.715557+00:00
 -- url     : https://prove2.me/theorems/902af1b2-b312-53ab-8fdf-153890587094

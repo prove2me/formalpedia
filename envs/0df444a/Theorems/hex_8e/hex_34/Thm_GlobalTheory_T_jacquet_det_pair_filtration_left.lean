@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_34.Thm_GlobalTheory_T_jacquet_det_pair_filtration_left
 -- name    : GlobalTheory.T.jacquet_det_pair_filtration_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:57.467921+00:00
 -- url     : https://prove2.me/theorems/8e34a9b9-359a-509c-9521-669118fce3ef

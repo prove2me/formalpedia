@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3d.Thm_GlobalTheory_T_exists_cmQuadratic_adjoin_sqrt_neg_nat
 -- name    : GlobalTheory.T.exists_cmQuadratic_adjoin_sqrt_neg_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:34.332624+00:00
 -- url     : https://prove2.me/theorems/db3d8b2c-ed41-5285-baa1-27ead7d64d19

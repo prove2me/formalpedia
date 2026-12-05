@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_00.Thm_GlobalTheory_T_adelic_fourierSeries_of_summable_coefficients
 -- name    : GlobalTheory.T.adelic_fourierSeries_of_summable_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:03:48.725498+00:00
 -- url     : https://prove2.me/theorems/6f00dd03-c704-5c97-9ad6-f5dd22d7652e

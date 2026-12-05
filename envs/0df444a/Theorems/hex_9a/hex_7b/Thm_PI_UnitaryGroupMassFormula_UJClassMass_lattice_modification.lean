@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7b.Thm_PI_UnitaryGroupMassFormula_UJClassMass_lattice_modification
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.lattice_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:45:08.795834+00:00
 -- url     : https://prove2.me/theorems/9a7b1292-8b43-4643-a5ec-512d8667bafc

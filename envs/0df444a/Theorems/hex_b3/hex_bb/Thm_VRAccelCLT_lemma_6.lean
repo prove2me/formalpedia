@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_bb.Thm_VRAccelCLT_lemma_6
 -- name    : VRAccelCLT.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:32.908069+00:00
 -- url     : https://prove2.me/theorems/b3bb1b3a-c09c-4143-aec9-fafcd22a3a26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1c.Thm_GlobalTheory_T_isSmoothAutomorphicFunction_compactFamily_average
 -- name    : GlobalTheory.T.isSmoothAutomorphicFunction_compactFamily_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:15:21.711667+00:00
 -- url     : https://prove2.me/theorems/931c4a22-c8cd-5eb4-b632-8eb2029b7ce3

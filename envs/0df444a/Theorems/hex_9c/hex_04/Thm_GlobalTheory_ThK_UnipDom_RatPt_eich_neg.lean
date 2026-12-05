@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_04.Thm_GlobalTheory_ThK_UnipDom_RatPt_eich_neg
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.eich_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:18:21.010911+00:00
 -- url     : https://prove2.me/theorems/9c04b89c-18f9-5c38-ba8b-db3510a10817

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bd.Thm_Formalism_L2_KerInert_AlgP_zero_value_algebraic
 -- name    : Formalism.L2.KerInert.AlgP.zero_value_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:40:43.299743+00:00
 -- url     : https://prove2.me/theorems/f1bd201c-20f3-53a3-ba87-a264ee29e8d3

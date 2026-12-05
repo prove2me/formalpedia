@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_37.Thm_GlobalTheory_T_integralFormLattice_eq_sum_localised_lattices
 -- name    : GlobalTheory.T.integralFormLattice_eq_sum_localised_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:39:47.296479+00:00
 -- url     : https://prove2.me/theorems/9437ce86-b94e-5002-8ce4-829b13ad092e

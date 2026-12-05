@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_68.Thm_GlobalTheory_PlaceLimit_tendsto_mix
 -- name    : GlobalTheory.PlaceLimit.tendsto_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:53.107404+00:00
 -- url     : https://prove2.me/theorems/f7686d5c-7a95-591d-bf7b-68d1b7a2a637

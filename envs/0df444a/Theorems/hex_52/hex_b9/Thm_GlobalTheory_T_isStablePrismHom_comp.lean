@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b9.Thm_GlobalTheory_T_isStablePrismHom_comp
 -- name    : GlobalTheory.T.isStablePrismHom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:00.607994+00:00
 -- url     : https://prove2.me/theorems/52b9a38d-28f2-56f0-a509-79e0d5f65cf8

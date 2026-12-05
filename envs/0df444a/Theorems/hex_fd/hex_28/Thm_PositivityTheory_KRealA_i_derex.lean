@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_28.Thm_PositivityTheory_KRealA_i_derex
 -- name    : PositivityTheory.KRealA.i_derex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:39:03.301672+00:00
 -- url     : https://prove2.me/theorems/fd28ef8e-ec96-5a60-8c34-65ead137728c

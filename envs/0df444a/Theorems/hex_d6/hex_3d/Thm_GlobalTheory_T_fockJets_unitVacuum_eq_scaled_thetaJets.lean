@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3d.Thm_GlobalTheory_T_fockJets_unitVacuum_eq_scaled_thetaJets
 -- name    : GlobalTheory.T.fockJets_unitVacuum_eq_scaled_thetaJets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:51:35.912494+00:00
 -- url     : https://prove2.me/theorems/d63db5c4-c1e8-5556-a062-976a321dfb7c

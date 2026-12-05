@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c8.Thm_GlobalTheory_CouplingCosets_finite_ncard_cosets
 -- name    : GlobalTheory.CouplingCosets.finite_ncard_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:19:57.985348+00:00
 -- url     : https://prove2.me/theorems/2ac81f16-41a3-52d4-b9af-e32e596e42eb

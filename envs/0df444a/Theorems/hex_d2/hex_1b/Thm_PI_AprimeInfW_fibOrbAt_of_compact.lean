@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_PI_AprimeInfW_fibOrbAt_of_compact
 -- name    : PI.AprimeInfW.fibOrbAt_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:58:35.582481+00:00
 -- url     : https://prove2.me/theorems/d21b75ab-1fc6-5382-8604-b29c1808037e

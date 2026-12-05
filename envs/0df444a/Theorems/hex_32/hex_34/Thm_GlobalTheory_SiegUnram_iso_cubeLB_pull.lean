@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_34.Thm_GlobalTheory_SiegUnram_iso_cubeLB_pull
 -- name    : GlobalTheory.SiegUnram.iso_cubeLB_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:38.44503+00:00
 -- url     : https://prove2.me/theorems/323457e7-fa62-583d-b144-dee42c7e0a8f

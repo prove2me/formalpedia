@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7f.Thm_GlobalTheory_ThK_Dbl_Dense_exists_real_structure
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_real_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:34:12.838936+00:00
 -- url     : https://prove2.me/theorems/617f0942-6754-5ced-9254-3997b93ee512

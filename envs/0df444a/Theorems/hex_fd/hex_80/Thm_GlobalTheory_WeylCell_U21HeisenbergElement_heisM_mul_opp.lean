@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_80.Thm_GlobalTheory_WeylCell_U21HeisenbergElement_heisM_mul_opp
 -- name    : GlobalTheory.WeylCell.U21HeisenbergElement.heisM_mul_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:24.078563+00:00
 -- url     : https://prove2.me/theorems/fd80ded0-9e7e-549b-9c0e-fd4e59a91051

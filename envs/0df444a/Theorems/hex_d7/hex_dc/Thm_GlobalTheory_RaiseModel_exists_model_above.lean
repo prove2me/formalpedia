@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_dc.Thm_GlobalTheory_RaiseModel_exists_model_above
 -- name    : GlobalTheory.RaiseModel.exists_model_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:03.8157+00:00
 -- url     : https://prove2.me/theorems/d7dca867-da69-5c95-b770-55d05c567c99

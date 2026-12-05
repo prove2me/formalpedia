@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a1.Thm_GlobalTheory_T_tendsto_slope_metaplecticLift_schwartz
 -- name    : GlobalTheory.T.tendsto_slope_metaplecticLift_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:08:15.506432+00:00
 -- url     : https://prove2.me/theorems/c1a127af-7b37-5c50-be52-16f3c9ef026d

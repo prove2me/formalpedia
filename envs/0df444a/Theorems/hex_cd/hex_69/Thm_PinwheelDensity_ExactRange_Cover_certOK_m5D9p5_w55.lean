@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_69.Thm_PinwheelDensity_ExactRange_Cover_certOK_m5D9p5_w55
 -- name    : PinwheelDensity.ExactRange.Cover.certOK_m5D9p5_w55
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T11:17:55.199306+00:00
 -- url     : https://prove2.me/theorems/cd69f124-3b68-5250-b382-20b58071e6d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_62.Thm_GlobalTheory_ClsStable_zhat_mem_clsLoc_of_chg
 -- name    : GlobalTheory.ClsStable.zhat_mem_clsLoc_of_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:50.805889+00:00
 -- url     : https://prove2.me/theorems/7862661c-f724-56ed-8740-a3eb80356313

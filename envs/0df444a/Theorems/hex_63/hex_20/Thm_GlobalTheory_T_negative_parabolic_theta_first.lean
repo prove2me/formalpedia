@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_20.Thm_GlobalTheory_T_negative_parabolic_theta_first
 -- name    : GlobalTheory.T.negative_parabolic_theta_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:26:37.93792+00:00
 -- url     : https://prove2.me/theorems/63207713-719f-57f5-881b-e3b76529d2fc

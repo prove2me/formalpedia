@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_PositivityTheory_ThKF0_exists_frOK
 -- name    : PositivityTheory.ThKF0.exists_frOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:22.138112+00:00
 -- url     : https://prove2.me/theorems/200812ad-cfa0-5516-9355-bc47a5833d34

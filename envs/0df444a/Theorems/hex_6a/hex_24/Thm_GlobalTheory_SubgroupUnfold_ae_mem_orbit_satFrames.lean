@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_24.Thm_GlobalTheory_SubgroupUnfold_ae_mem_orbit_satFrames
 -- name    : GlobalTheory.SubgroupUnfold.ae_mem_orbit_satFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:12.322893+00:00
 -- url     : https://prove2.me/theorems/6a248969-cdfb-5c95-9bcb-74e7bf3050e1

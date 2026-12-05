@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_61.Thm_GlobalTheory_CompanionTheory_RgEisSo_JIwaAd_det_kGL
 -- name    : GlobalTheory.CompanionTheory.RgEisSo.JIwaAd.det_kGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:24.428395+00:00
 -- url     : https://prove2.me/theorems/d76113ce-1e06-5cde-b574-3cface390d0d

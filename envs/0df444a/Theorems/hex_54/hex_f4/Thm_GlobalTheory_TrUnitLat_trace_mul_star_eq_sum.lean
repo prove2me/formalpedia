@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f4.Thm_GlobalTheory_TrUnitLat_trace_mul_star_eq_sum
 -- name    : GlobalTheory.TrUnitLat.trace_mul_star_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:48.029374+00:00
 -- url     : https://prove2.me/theorems/54f49ad0-5760-5bdc-8a9e-d870f42bb563

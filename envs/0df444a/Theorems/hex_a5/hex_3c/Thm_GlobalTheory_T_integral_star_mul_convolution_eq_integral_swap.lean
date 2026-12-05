@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3c.Thm_GlobalTheory_T_integral_star_mul_convolution_eq_integral_swap
 -- name    : GlobalTheory.T.integral_star_mul_convolution_eq_integral_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:30:40.964881+00:00
 -- url     : https://prove2.me/theorems/a53c42aa-53d8-53f8-a7f1-5eae59e3834b

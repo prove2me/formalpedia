@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c9.Thm_GlobalTheory_IntTerm_Term_rep_mk
 -- name    : GlobalTheory.IntTerm.Term.rep_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:05.780484+00:00
 -- url     : https://prove2.me/theorems/24c90410-1aa9-5beb-a76e-1acc94cbb9c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e5.Thm_GlobalTheory_TwV_LbB_fst_mem_span
 -- name    : GlobalTheory.TwV.LbB.fst_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:35.645661+00:00
 -- url     : https://prove2.me/theorems/2ae5a36b-0593-5b05-aa1c-d6a7c2e1175c

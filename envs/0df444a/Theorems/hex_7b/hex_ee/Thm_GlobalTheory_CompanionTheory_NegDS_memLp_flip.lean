@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ee.Thm_GlobalTheory_CompanionTheory_NegDS_memLp_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.memLp_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:36.374763+00:00
 -- url     : https://prove2.me/theorems/7beec849-b564-5283-9761-ababc8ef648f

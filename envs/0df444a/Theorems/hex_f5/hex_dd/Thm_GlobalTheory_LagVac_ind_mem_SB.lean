@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dd.Thm_GlobalTheory_LagVac_ind_mem_SB
 -- name    : GlobalTheory.LagVac.ind_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:33.064184+00:00
 -- url     : https://prove2.me/theorems/f5dd3b34-7282-5f78-9e79-2cf4ce304177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e1.Thm_GlobalTheory_T_fockActions_isHolomorphicProductKRepFamily
 -- name    : GlobalTheory.T.fockActions_isHolomorphicProductKRepFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:16:40.288574+00:00
 -- url     : https://prove2.me/theorems/60e15d4c-925c-56c7-a5b1-65927356d0b9

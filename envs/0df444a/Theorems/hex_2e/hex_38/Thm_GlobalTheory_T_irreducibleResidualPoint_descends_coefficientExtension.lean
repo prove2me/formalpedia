@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_38.Thm_GlobalTheory_T_irreducibleResidualPoint_descends_coefficientExtension
 -- name    : GlobalTheory.T.irreducibleResidualPoint_descends_coefficientExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:07:35.785866+00:00
 -- url     : https://prove2.me/theorems/2e387397-386d-5254-9c27-228728fa0e03

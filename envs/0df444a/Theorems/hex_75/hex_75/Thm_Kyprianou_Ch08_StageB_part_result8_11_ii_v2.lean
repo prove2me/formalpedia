@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_75.Thm_Kyprianou_Ch08_StageB_part_result8_11_ii_v2
 -- name    : Kyprianou.Ch08.StageB.part_result8_11_ii_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-18T11:21:32.106999+00:00
 -- url     : https://prove2.me/theorems/7575e55c-0af2-41ff-93ef-765d87e4ed30

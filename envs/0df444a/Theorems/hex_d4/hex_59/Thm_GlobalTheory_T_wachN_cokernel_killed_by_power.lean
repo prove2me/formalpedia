@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_59.Thm_GlobalTheory_T_wachN_cokernel_killed_by_power
 -- name    : GlobalTheory.T.wachN_cokernel_killed_by_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:17:03.442611+00:00
 -- url     : https://prove2.me/theorems/d45902f6-f284-5f5f-ba92-3c12bcb5599f

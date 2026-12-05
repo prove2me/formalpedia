@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ce.Thm_GlobalTheory_VacThetaIndep_vacuum_character_theta_indep
 -- name    : GlobalTheory.VacThetaIndep.vacuum_character_theta_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:14.567322+00:00
 -- url     : https://prove2.me/theorems/efce0343-acfa-5dd9-a678-e03952dc1517

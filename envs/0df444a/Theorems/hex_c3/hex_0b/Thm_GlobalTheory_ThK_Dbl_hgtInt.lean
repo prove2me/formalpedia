@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0b.Thm_GlobalTheory_ThK_Dbl_hgtInt
 -- name    : GlobalTheory.ThK.Dbl.hgtInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:33.090183+00:00
 -- url     : https://prove2.me/theorems/c30b403e-f3fc-5413-b1f2-3d823ff12a5b

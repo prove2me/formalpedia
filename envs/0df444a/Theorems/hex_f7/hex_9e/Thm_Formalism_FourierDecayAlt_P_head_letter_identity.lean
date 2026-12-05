@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9e.Thm_Formalism_FourierDecayAlt_P_head_letter_identity
 -- name    : Formalism.FourierDecayAlt.P.head_letter_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:46:58.674944+00:00
 -- url     : https://prove2.me/theorems/f79e7a7e-b7e1-5e7c-810d-c4a1c67e25da

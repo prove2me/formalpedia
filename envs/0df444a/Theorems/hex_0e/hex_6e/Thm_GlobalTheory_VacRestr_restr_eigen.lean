@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6e.Thm_GlobalTheory_VacRestr_restr_eigen
 -- name    : GlobalTheory.VacRestr.restr_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:49:59.494665+00:00
 -- url     : https://prove2.me/theorems/0e6ef924-c87e-5e5f-9443-4723c49e10f3

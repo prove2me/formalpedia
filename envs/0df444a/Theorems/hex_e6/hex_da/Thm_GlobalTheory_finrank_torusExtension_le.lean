@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_da.Thm_GlobalTheory_finrank_torusExtension_le
 -- name    : GlobalTheory.finrank_torusExtension_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:51.688187+00:00
 -- url     : https://prove2.me/theorems/e6dabcc1-dd27-51c3-9307-cb286ef60fdc

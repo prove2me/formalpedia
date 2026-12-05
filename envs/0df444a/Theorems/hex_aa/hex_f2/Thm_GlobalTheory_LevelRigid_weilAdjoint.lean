@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f2.Thm_GlobalTheory_LevelRigid_weilAdjoint
 -- name    : GlobalTheory.LevelRigid.weilAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:50.979622+00:00
 -- url     : https://prove2.me/theorems/aaf2e3ad-bb8d-5b5d-9ff3-4129b8f6fe88

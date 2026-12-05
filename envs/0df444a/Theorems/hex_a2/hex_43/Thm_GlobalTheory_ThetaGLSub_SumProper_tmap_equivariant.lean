@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_43.Thm_GlobalTheory_ThetaGLSub_SumProper_tmap_equivariant
 -- name    : GlobalTheory.ThetaGLSub.SumProper.tmap_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:50:30.42948+00:00
 -- url     : https://prove2.me/theorems/a243e9e2-ae7d-59ff-ae9d-36249f276e35

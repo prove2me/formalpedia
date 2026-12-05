@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_aa.Thm_GlobalTheory_SiegelDense_descend
 -- name    : GlobalTheory.SiegelDense.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:41.089161+00:00
 -- url     : https://prove2.me/theorems/e4aaa20c-3874-5a79-bb75-25eb89a61bfe

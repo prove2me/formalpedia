@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_08.Thm_GlobalTheory_CrisSec_map_one_smul
 -- name    : GlobalTheory.CrisSec.map_one_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:14.938749+00:00
 -- url     : https://prove2.me/theorems/70082939-af2b-5fff-a90c-d9da16027c59

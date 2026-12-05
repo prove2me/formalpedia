@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_07.Thm_PositivityTheory_ThKG_Loc_Cone_Id_ev_idem
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.ev_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:34.684683+00:00
 -- url     : https://prove2.me/theorems/d6074eae-1170-5ccf-b818-73e0a38b6a51

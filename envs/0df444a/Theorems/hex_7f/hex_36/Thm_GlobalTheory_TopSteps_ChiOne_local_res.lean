@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_36.Thm_GlobalTheory_TopSteps_ChiOne_local_res
 -- name    : GlobalTheory.TopSteps.ChiOne.local_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:03.14873+00:00
 -- url     : https://prove2.me/theorems/7f36d591-3826-590d-987a-c647a99b407b

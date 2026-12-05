@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f4.Thm_GlobalTheory_ZH_GoodOut_exists_unif
 -- name    : GlobalTheory.ZH.GoodOut.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:15.65765+00:00
 -- url     : https://prove2.me/theorems/3af45ed5-cfad-5b81-80a2-8e3dd0d0ded9

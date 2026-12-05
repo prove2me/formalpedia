@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6f.Thm_GlobalTheory_T_galois_family_hecke_compatible
 -- name    : GlobalTheory.T.galois_family_hecke_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:19.314772+00:00
 -- url     : https://prove2.me/theorems/956ff68f-a62c-5b14-a01d-50d636022474

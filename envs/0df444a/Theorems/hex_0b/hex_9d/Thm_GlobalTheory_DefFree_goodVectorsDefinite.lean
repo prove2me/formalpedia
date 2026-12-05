@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9d.Thm_GlobalTheory_DefFree_goodVectorsDefinite
 -- name    : GlobalTheory.DefFree.goodVectorsDefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:53:17.623872+00:00
 -- url     : https://prove2.me/theorems/0b9d7a9f-4e84-54b9-9c9c-bccd578918e9

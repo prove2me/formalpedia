@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_86.Thm_GlobalTheory_VacConj_heisO_conj
 -- name    : GlobalTheory.VacConj.heisO_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:56:01.277315+00:00
 -- url     : https://prove2.me/theorems/1186edf3-dc31-5fd7-b034-9290726ae3f5

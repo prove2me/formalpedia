@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bd.Thm_GlobalTheory_AdTh_reads_linear_injective_dom
 -- name    : GlobalTheory.AdTh.reads_linear_injective_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:57:06.899689+00:00
 -- url     : https://prove2.me/theorems/71bd2be6-44ac-5f3e-8c02-c2dbac2e998c

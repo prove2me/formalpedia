@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d8.Thm_GlobalTheory_T_localFactor_stable_unitaryGroupsAtPlace
 -- name    : GlobalTheory.T.localFactor_stable_unitaryGroupsAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:48:33.530184+00:00
 -- url     : https://prove2.me/theorems/5bd85204-3fb7-5c60-9727-19b047fe07a6

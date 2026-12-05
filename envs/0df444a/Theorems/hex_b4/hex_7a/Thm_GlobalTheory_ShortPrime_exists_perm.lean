@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7a.Thm_GlobalTheory_ShortPrime_exists_perm
 -- name    : GlobalTheory.ShortPrime.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:06.218812+00:00
 -- url     : https://prove2.me/theorems/b47a9746-7eea-575e-9ccb-5a74030bb734

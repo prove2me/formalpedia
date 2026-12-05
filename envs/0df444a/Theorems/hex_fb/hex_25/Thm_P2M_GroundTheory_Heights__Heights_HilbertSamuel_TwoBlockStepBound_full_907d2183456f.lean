@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_25.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockStepBound_full_907d2183456f
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockStepBound_full_907d2183456f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:21.275872+00:00
 -- url     : https://prove2.me/theorems/fb25f5cf-6f3d-5460-bbd3-d29598300a1e

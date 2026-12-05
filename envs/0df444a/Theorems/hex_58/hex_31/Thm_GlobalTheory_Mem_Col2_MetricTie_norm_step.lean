@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_31.Thm_GlobalTheory_Mem_Col2_MetricTie_norm_step
 -- name    : GlobalTheory.Mem.Col2.MetricTie.norm_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:23:37.582798+00:00
 -- url     : https://prove2.me/theorems/583129b7-5c4f-5193-be0c-bfca1fdd8dec

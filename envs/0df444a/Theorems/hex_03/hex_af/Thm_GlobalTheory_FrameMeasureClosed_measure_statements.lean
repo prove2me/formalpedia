@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_af.Thm_GlobalTheory_FrameMeasureClosed_measure_statements
 -- name    : GlobalTheory.FrameMeasureClosed.measure_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:09:56.815574+00:00
 -- url     : https://prove2.me/theorems/03af7441-7ae8-525e-a7d1-8bd6c45394c2

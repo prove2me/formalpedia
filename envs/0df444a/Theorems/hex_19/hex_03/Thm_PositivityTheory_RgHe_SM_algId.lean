@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_03.Thm_PositivityTheory_RgHe_SM_algId
 -- name    : PositivityTheory.RgHe.SM.algId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:38.113673+00:00
 -- url     : https://prove2.me/theorems/1903c7ea-3c09-51c0-8da5-6eae7ae14069

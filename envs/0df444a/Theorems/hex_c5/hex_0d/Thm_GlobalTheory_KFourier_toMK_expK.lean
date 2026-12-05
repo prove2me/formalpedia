@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0d.Thm_GlobalTheory_KFourier_toMK_expK
 -- name    : GlobalTheory.KFourier.toMK_expK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:38.771776+00:00
 -- url     : https://prove2.me/theorems/c50de048-954c-5f99-b648-18dbd920db10

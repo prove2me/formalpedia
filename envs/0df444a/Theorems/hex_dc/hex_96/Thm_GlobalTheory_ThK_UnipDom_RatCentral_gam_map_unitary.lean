@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_96.Thm_GlobalTheory_ThK_UnipDom_RatCentral_gam_map_unitary
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.gam_map_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:04.930714+00:00
 -- url     : https://prove2.me/theorems/dc968bc9-87c0-5c2c-9aa9-9d338c84eb97

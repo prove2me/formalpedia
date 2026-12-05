@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_92.Thm_GlobalTheory_TateDualFil_descend
 -- name    : GlobalTheory.TateDualFil.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:55.096662+00:00
 -- url     : https://prove2.me/theorems/3492c65a-93da-5f7e-8171-e2a034180b4b

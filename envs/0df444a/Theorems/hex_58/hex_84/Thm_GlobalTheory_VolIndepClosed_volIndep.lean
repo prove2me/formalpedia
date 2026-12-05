@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_84.Thm_GlobalTheory_VolIndepClosed_volIndep
 -- name    : GlobalTheory.VolIndepClosed.volIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:07:55.662486+00:00
 -- url     : https://prove2.me/theorems/5884a68e-25c3-55cf-9619-7a9508fda1a5

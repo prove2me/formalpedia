@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3d.Thm_GlobalTheory_ThA_TorusJac_circle_compact
 -- name    : GlobalTheory.ThA.TorusJac.circle_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:20.933321+00:00
 -- url     : https://prove2.me/theorems/093dc8ef-767f-548a-aebd-5d5779641238

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_Fl_CMGiven_exists_desc
 -- name    : GlobalTheory.CompanionTheory.Ar.Fl.CMGiven.exists_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:44:21.302225+00:00
 -- url     : https://prove2.me/theorems/33051c63-0ea9-5ca5-93f6-aa2088895419

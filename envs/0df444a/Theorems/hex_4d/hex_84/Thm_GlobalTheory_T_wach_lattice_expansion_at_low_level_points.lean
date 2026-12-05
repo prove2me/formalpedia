@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_84.Thm_GlobalTheory_T_wach_lattice_expansion_at_low_level_points
 -- name    : GlobalTheory.T.wach_lattice_expansion_at_low_level_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:04.40695+00:00
 -- url     : https://prove2.me/theorems/4d84a824-aa42-512a-832f-842ad282a1ef

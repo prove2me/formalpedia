@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_GlobalTheory_Transfer_const_diagSer
 -- name    : GlobalTheory.Transfer.const_diagSer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:31.467765+00:00
 -- url     : https://prove2.me/theorems/28c23c7e-d16a-5069-abf4-0ad4d46be439

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_53.Thm_GlobalTheory_TermRow_val_of_split
 -- name    : GlobalTheory.TermRow.val_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:51.423485+00:00
 -- url     : https://prove2.me/theorems/cc53304d-3e3a-5352-98d9-98aeb5ee4863

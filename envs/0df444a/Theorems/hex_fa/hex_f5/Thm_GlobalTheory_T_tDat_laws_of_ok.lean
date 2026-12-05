@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f5.Thm_GlobalTheory_T_tDat_laws_of_ok
 -- name    : GlobalTheory.T.tDat_laws_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:18.893848+00:00
 -- url     : https://prove2.me/theorems/faf5270b-c3b3-542b-ad72-708a681f6a6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_51.Thm_GlobalTheory_T_lowerBlockParameter_transfer_invariantPairing
 -- name    : GlobalTheory.T.lowerBlockParameter_transfer_invariantPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:26:10.372272+00:00
 -- url     : https://prove2.me/theorems/1951151e-6f80-5cf9-b207-24cfca39202c

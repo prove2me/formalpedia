@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_05.Thm_GlobalTheory_Mem_RowSides_majAt_eq_of_normAt
 -- name    : GlobalTheory.Mem.RowSides.majAt_eq_of_normAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:32.348374+00:00
 -- url     : https://prove2.me/theorems/ba055eec-4aa6-57ba-9320-5aa4f34397bc

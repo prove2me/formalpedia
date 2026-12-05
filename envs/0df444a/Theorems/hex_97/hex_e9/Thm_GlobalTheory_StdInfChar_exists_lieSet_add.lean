@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e9.Thm_GlobalTheory_StdInfChar_exists_lieSet_add
 -- name    : GlobalTheory.StdInfChar.exists_lieSet_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:02.438064+00:00
 -- url     : https://prove2.me/theorems/97e9f854-fd0b-5371-98bf-def8e5f4da1e

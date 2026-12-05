@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a5.Thm_GlobalTheory_StabUnfold_isPerp_at_place
 -- name    : GlobalTheory.StabUnfold.isPerp_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:46.162791+00:00
 -- url     : https://prove2.me/theorems/c4a5dc21-b6aa-5ffc-a33d-6ff056c90bca

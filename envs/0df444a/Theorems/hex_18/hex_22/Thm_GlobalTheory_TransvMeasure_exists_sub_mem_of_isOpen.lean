@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_22.Thm_GlobalTheory_TransvMeasure_exists_sub_mem_of_isOpen
 -- name    : GlobalTheory.TransvMeasure.exists_sub_mem_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:22.626781+00:00
 -- url     : https://prove2.me/theorems/1822ce4c-574d-5a27-ae51-13ca454ea1f5

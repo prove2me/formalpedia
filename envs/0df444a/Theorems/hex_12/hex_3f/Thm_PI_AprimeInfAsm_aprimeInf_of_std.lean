@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3f.Thm_PI_AprimeInfAsm_aprimeInf_of_std
 -- name    : PI.AprimeInfAsm.aprimeInf_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:28:16.245801+00:00
 -- url     : https://prove2.me/theorems/123fb64a-8573-5730-a754-bcb75e93dba7

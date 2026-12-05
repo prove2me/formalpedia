@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_8c.Thm_GlobalTheory_TypeAsm_gap_hypothesis_of_kernel_bound_large_constant
 -- name    : GlobalTheory.TypeAsm.gap_hypothesis_of_kernel_bound_large_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:20.367083+00:00
 -- url     : https://prove2.me/theorems/388cd9e3-2217-5b75-ad8e-20fbeaadace2

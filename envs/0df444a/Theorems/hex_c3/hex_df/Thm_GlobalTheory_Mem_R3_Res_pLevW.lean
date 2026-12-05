@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_df.Thm_GlobalTheory_Mem_R3_Res_pLevW
 -- name    : GlobalTheory.Mem.R3.Res.pLevW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:18.243467+00:00
 -- url     : https://prove2.me/theorems/c3dff898-cba0-53f1-aeda-8f034e5d9f9f

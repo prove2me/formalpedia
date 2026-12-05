@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_12.Thm_GlobalTheory_St_rat_unitary_fixing_mem_gam
 -- name    : GlobalTheory.St.rat_unitary_fixing_mem_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:28.568595+00:00
 -- url     : https://prove2.me/theorems/7012c719-eb3a-586f-8f30-d4d6d0fc7a5b

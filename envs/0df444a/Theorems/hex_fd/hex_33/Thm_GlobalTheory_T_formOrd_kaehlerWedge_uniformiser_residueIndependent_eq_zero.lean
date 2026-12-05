@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_33.Thm_GlobalTheory_T_formOrd_kaehlerWedge_uniformiser_residueIndependent_eq_zero
 -- name    : GlobalTheory.T.formOrd_kaehlerWedge_uniformiser_residueIndependent_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:23:22.835506+00:00
 -- url     : https://prove2.me/theorems/fd334685-af96-51f9-bb52-4c95c60ed542

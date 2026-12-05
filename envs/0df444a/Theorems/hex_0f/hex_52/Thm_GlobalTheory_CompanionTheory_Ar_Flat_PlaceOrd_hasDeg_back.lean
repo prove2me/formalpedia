@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_52.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_hasDeg_back
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.hasDeg_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:49.012241+00:00
 -- url     : https://prove2.me/theorems/0f52f3bf-4e02-5d67-bbc4-01a717018904

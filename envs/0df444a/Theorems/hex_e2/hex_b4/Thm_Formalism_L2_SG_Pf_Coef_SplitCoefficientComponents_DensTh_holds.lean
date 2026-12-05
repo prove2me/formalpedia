@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b4.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_DensTh_holds
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.DensTh_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:55:42.990568+00:00
 -- url     : https://prove2.me/theorems/e2b46110-e03d-5917-953a-b1f32eadc0fc

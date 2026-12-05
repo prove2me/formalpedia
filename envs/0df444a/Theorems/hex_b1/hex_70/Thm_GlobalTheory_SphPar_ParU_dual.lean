@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_70.Thm_GlobalTheory_SphPar_ParU_dual
 -- name    : GlobalTheory.SphPar.ParU.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:51.949518+00:00
 -- url     : https://prove2.me/theorems/b170586c-6c72-5fb8-80ad-2bece0258bc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_34.Thm_GlobalTheory_T_frameAdaptedIsometry_map_flagSpaces
 -- name    : GlobalTheory.T.frameAdaptedIsometry_map_flagSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:03:10.812283+00:00
 -- url     : https://prove2.me/theorems/5234e559-bc26-5d3c-949f-bf2f5d99507d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_25.Thm_GlobalTheory_UAut_TorusLevi_adele_ext
 -- name    : GlobalTheory.UAut.TorusLevi.adele_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:04:13.270551+00:00
 -- url     : https://prove2.me/theorems/732506f8-3a22-5baa-b156-14e8eabf1c0d

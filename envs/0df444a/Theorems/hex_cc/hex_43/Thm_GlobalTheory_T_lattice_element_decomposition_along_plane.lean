@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_43.Thm_GlobalTheory_T_lattice_element_decomposition_along_plane
 -- name    : GlobalTheory.T.lattice_element_decomposition_along_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:35.325862+00:00
 -- url     : https://prove2.me/theorems/cc435b75-6282-5e51-8912-41e928d40539

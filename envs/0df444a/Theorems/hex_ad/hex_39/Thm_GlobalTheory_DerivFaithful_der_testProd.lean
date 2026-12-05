@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_39.Thm_GlobalTheory_DerivFaithful_der_testProd
 -- name    : GlobalTheory.DerivFaithful.der_testProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:49.598075+00:00
 -- url     : https://prove2.me/theorems/ad39e01c-ef42-5562-bf7c-b2170b53ee84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1f.Thm_GlobalTheory_T_isFinSetSplitPlacesCoprimeConductor_twPl_under
 -- name    : GlobalTheory.T.isFinSetSplitPlacesCoprimeConductor_twPl_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:00:19.730807+00:00
 -- url     : https://prove2.me/theorems/ad1fdc30-841e-59a8-bbb0-0e4314f3d95c

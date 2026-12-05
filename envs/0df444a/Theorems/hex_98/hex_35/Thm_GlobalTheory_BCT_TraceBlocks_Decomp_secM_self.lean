@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_35.Thm_GlobalTheory_BCT_TraceBlocks_Decomp_secM_self
 -- name    : GlobalTheory.BCT.TraceBlocks.Decomp.secM_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:10.173164+00:00
 -- url     : https://prove2.me/theorems/98353ad1-2f91-5e0e-a4b2-27991055fb5e

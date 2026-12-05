@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4f.Thm_GlobalTheory_T_cm_theta_translates_prime_to_q_integral
 -- name    : GlobalTheory.T.cm_theta_translates_prime_to_q_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:40:31.798955+00:00
 -- url     : https://prove2.me/theorems/a34f79e0-d454-5b50-8c15-097e31d640d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_13.Thm_GlobalTheory_Mem_LatGood_lawGood
 -- name    : GlobalTheory.Mem.LatGood.lawGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:32.760055+00:00
 -- url     : https://prove2.me/theorems/3313ac59-b09a-5a8c-acd7-d5de21717b1e

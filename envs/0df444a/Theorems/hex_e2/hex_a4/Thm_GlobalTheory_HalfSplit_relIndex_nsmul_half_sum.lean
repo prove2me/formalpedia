@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a4.Thm_GlobalTheory_HalfSplit_relIndex_nsmul_half_sum
 -- name    : GlobalTheory.HalfSplit.relIndex_nsmul_half_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:45:14.764495+00:00
 -- url     : https://prove2.me/theorems/e2a4dc1e-dc11-546d-9629-e5e9fb3320a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e3.Thm_GlobalTheory_CompanionTheory_HeckeSub_isSatakeParameter_subquotient
 -- name    : GlobalTheory.CompanionTheory.HeckeSub.isSatakeParameter_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:19.644993+00:00
 -- url     : https://prove2.me/theorems/a0e39592-591d-527c-96f3-ccf928dafd9b

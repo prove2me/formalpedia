@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_99.Thm_GlobalTheory_FinZeta_eigen_heckeAlg
 -- name    : GlobalTheory.FinZeta.eigen_heckeAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:46:46.934083+00:00
 -- url     : https://prove2.me/theorems/81994f4f-9e9f-54e2-9273-0518e1e14610

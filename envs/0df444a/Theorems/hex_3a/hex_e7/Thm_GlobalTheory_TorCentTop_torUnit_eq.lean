@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e7.Thm_GlobalTheory_TorCentTop_torUnit_eq
 -- name    : GlobalTheory.TorCentTop.torUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:35.619112+00:00
 -- url     : https://prove2.me/theorems/3ae7dd68-77b2-566d-98ea-d5b22c703102

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_12.Thm_GlobalTheory_InterpolationClosed_kronHolPsi_interp_interpC
 -- name    : GlobalTheory.InterpolationClosed.kronHolPsi_interp_interpC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:14:55.266277+00:00
 -- url     : https://prove2.me/theorems/3f12c24a-f0d7-56bc-ba1a-ceb363222e36

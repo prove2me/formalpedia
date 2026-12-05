@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_52.Thm_GlobalTheory_deg_map_of_isometry
 -- name    : GlobalTheory.deg_map_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:19.731479+00:00
 -- url     : https://prove2.me/theorems/b352c6fb-b807-5b37-a58a-35e075d54f9e

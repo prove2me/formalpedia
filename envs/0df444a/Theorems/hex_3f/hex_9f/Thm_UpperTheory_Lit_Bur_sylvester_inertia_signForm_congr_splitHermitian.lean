@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9f.Thm_UpperTheory_Lit_Bur_sylvester_inertia_signForm_congr_splitHermitian
 -- name    : UpperTheory.Lit.Bur.sylvester_inertia_signForm_congr_splitHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:55.140338+00:00
 -- url     : https://prove2.me/theorems/3f9f3602-3086-54e4-8b0e-6deed7e5f4fe

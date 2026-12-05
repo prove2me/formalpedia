@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f4.Thm_OAI_MaximalSeshadri_Geometry_IntegralCurve_ample_degree_positive
 -- name    : OAI.MaximalSeshadri.Geometry.IntegralCurve.ample_degree_positive
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:05:23.909004+00:00
 -- url     : https://prove2.me/theorems/a6f441bb-e3f8-4bb3-b19f-808831f74d3e

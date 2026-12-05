@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7b.Thm_GlobalTheory_TiedUnif_equiv_of_values
 -- name    : GlobalTheory.TiedUnif.equiv_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:39:18.969145+00:00
 -- url     : https://prove2.me/theorems/dd7be30b-03fc-5e16-a6af-c29016f65876

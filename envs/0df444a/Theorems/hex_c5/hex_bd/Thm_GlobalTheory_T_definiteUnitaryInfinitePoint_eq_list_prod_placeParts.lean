@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bd.Thm_GlobalTheory_T_definiteUnitaryInfinitePoint_eq_list_prod_placeParts
 -- name    : GlobalTheory.T.definiteUnitaryInfinitePoint_eq_list_prod_placeParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:20:43.218195+00:00
 -- url     : https://prove2.me/theorems/c5bd9191-0c7d-5a09-b156-2c36df789914

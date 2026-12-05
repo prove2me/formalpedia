@@ -11,9 +11,9 @@
 --
 --   **Proof.** Choose a $\mathbb{Q}$-linearly independent $B \subseteq \mathcal{L}$ with the same $\mathbb{Q}$-span as $\mathcal{L}$; then $z = \sum c_\lambda\lambda$ over finitely many $\lambda \in B$ with $c_\lambda$ algebraic. If $z \neq 0$, Baker's theorem (`Schanuel.baker_linear_forms_in_logarithms`) with constant term $-z$ gives $-z + \sum c_\lambda\lambda \neq 0$, while this sum is $0$.
 --
---   **Novelty.** Not asserted: a direct consequence of Baker's theorem (1966).
+--   **Novelty.** Not asserted: a direct consequence of Baker's theorem (1966–67).
 -- source:
---   A consequence of A. Baker, Linear forms in the logarithms of algebraic numbers I, Mathematika 13 (1966), 204–216 (Schanuel.baker_linear_forms_in_logarithms). Formal proof: Diaz modulus mission, 8 October 2026 (C. Perassi).
+--   A consequence of A. Baker, Linear forms in the logarithms of algebraic numbers I–III, Mathematika 13 (1966), 204–216; 14 (1967), 102–107 and 220–228 (part III gives the constant term) (Schanuel.baker_linear_forms_in_logarithms). Formal proof: Diaz modulus mission, 8 October 2026 (C. Perassi).
 
 import Definitions.hex_38.hex_06.Def_DiazModulus
 

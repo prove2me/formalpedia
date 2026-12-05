@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_H0_eq_ker_frobenius_sub_one_524cd97fc765
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_H0_eq_ker_frobenius_sub_one_524cd97fc765
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:24.035347+00:00
 -- url     : https://prove2.me/theorems/eccd0e5c-c160-5f84-bf75-84dad0860b8a

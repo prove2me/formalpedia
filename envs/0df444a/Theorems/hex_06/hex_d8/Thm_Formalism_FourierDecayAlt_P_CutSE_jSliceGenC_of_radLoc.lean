@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d8.Thm_Formalism_FourierDecayAlt_P_CutSE_jSliceGenC_of_radLoc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.jSliceGenC_of_radLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:43.056663+00:00
 -- url     : https://prove2.me/theorems/06d8381e-5a57-579c-8e10-7b65dfd4afd7

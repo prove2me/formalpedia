@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2f.Thm_GlobalTheory_ShortTimesTheta_sum_new_columns
 -- name    : GlobalTheory.ShortTimesTheta.sum_new_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:54:25.192434+00:00
 -- url     : https://prove2.me/theorems/942f0d3d-d026-5f29-bd75-c88adae672cf

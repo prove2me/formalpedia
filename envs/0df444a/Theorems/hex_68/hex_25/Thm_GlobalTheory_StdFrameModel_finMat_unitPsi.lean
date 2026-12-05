@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_25.Thm_GlobalTheory_StdFrameModel_finMat_unitPsi
 -- name    : GlobalTheory.StdFrameModel.finMat_unitPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:30.868138+00:00
 -- url     : https://prove2.me/theorems/6825c1eb-54c2-546c-87bf-e3d7420fc21f

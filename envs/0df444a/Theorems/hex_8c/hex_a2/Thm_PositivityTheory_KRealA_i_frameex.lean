@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a2.Thm_PositivityTheory_KRealA_i_frameex
 -- name    : PositivityTheory.KRealA.i_frameex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:37:49.800266+00:00
 -- url     : https://prove2.me/theorems/8ca2b672-a716-5fdb-9140-4f6c625030a0

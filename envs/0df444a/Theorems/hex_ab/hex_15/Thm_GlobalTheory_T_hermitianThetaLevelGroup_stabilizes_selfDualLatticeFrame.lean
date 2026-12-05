@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_15.Thm_GlobalTheory_T_hermitianThetaLevelGroup_stabilizes_selfDualLatticeFrame
 -- name    : GlobalTheory.T.hermitianThetaLevelGroup_stabilizes_selfDualLatticeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:03:59.578843+00:00
 -- url     : https://prove2.me/theorems/ab152a30-9cb0-5603-830e-43a2c0fa7db2

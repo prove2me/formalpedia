@@ -323,12 +323,12 @@
 {"parent": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_NormEuclideanEmbeddingEqNetNorm", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_NormEuclideanEmbeddingEqNetNorm", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_NormEuclideanEmbeddingEqNetNorm", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTFinal", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePOActSelf", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePHStab", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePHStabSelf", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTClose", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTSelfEx", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTFinal", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePOActSelf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePHStab", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePHStabSelf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTClose", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTSelfEx", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QValPull.qVal_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExistsRosatiGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QValPull.qVal_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExistsValGenHasVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QValPull.qVal_pull", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_TraceFormTwistIsoOfPullback", "via": ["solution", "statement"]}

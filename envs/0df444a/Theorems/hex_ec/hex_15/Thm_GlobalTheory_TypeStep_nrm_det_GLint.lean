@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_15.Thm_GlobalTheory_TypeStep_nrm_det_GLint
 -- name    : GlobalTheory.TypeStep.nrm_det_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:07.359627+00:00
 -- url     : https://prove2.me/theorems/ec1576d4-c8f0-5540-9d5d-055a6e0e3055

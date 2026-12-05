@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b6.Thm_GlobalTheory_TorFin_RightTr_lineOf_zero
 -- name    : GlobalTheory.TorFin.RightTr.lineOf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:25.272896+00:00
 -- url     : https://prove2.me/theorems/38b6bea8-06bf-5ac3-9fd1-ffa8c7904c77

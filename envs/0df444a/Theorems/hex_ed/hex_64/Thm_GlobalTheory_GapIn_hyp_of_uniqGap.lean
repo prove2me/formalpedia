@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_64.Thm_GlobalTheory_GapIn_hyp_of_uniqGap
 -- name    : GlobalTheory.GapIn.hyp_of_uniqGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:33:05.848411+00:00
 -- url     : https://prove2.me/theorems/ed64523f-50be-5328-b338-900c4c5f446e

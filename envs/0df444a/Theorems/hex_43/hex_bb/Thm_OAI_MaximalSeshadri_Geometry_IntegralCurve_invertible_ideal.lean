@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bb.Thm_OAI_MaximalSeshadri_Geometry_IntegralCurve_invertible_ideal
 -- name    : OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:06:46.689203+00:00
 -- url     : https://prove2.me/theorems/43bb1711-d95c-48c8-bcf0-23601282b60b

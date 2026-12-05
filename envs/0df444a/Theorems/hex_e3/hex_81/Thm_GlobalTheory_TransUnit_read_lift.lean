@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_81.Thm_GlobalTheory_TransUnit_read_lift
 -- name    : GlobalTheory.TransUnit.read_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:35.656184+00:00
 -- url     : https://prove2.me/theorems/e381142d-c54a-53be-bdc4-efc8d2ec2f87

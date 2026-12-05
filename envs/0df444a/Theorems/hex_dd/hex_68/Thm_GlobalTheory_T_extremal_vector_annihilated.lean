@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_68.Thm_GlobalTheory_T_extremal_vector_annihilated
 -- name    : GlobalTheory.T.extremal_vector_annihilated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:26.232003+00:00
 -- url     : https://prove2.me/theorems/dd68d62a-d3c9-5eda-8f38-acb09d3c9885

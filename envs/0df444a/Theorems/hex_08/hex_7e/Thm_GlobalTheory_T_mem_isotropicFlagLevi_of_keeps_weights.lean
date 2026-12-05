@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7e.Thm_GlobalTheory_T_mem_isotropicFlagLevi_of_keeps_weights
 -- name    : GlobalTheory.T.mem_isotropicFlagLevi_of_keeps_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:41.568933+00:00
 -- url     : https://prove2.me/theorems/087e170a-cf19-5d5c-ac89-dc2db4e0c31d

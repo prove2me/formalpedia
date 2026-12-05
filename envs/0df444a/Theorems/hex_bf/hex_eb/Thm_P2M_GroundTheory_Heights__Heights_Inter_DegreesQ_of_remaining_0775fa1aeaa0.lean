@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_eb.Thm_P2M_GroundTheory_Heights__Heights_Inter_DegreesQ_of_remaining_0775fa1aeaa0
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DegreesQ_of_remaining_0775fa1aeaa0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:37:17.297605+00:00
 -- url     : https://prove2.me/theorems/bfebd609-b5da-5092-9049-144e86992417

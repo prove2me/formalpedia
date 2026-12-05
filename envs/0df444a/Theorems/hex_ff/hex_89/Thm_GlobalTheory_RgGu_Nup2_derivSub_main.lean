@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_89.Thm_GlobalTheory_RgGu_Nup2_derivSub_main
 -- name    : GlobalTheory.RgGu.Nup2.derivSub_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:35:09.023375+00:00
 -- url     : https://prove2.me/theorems/ff89605c-77c4-5b2b-9153-e8472e0113dd

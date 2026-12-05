@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_71.Thm_PositivityTheory_Pf1_CLGD_Bridge_chain_of_le
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.chain_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:35.996946+00:00
 -- url     : https://prove2.me/theorems/cc71bf4a-9086-5777-932d-51a9770662f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ca.Thm_GlobalTheory_HomLatIndex_det_inv_mul_eq
 -- name    : GlobalTheory.HomLatIndex.det_inv_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:04:16.278673+00:00
 -- url     : https://prove2.me/theorems/edcaba07-7d6d-5376-8811-394feee8d1f1

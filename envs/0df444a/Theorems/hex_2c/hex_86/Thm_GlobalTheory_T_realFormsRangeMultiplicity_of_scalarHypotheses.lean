@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_86.Thm_GlobalTheory_T_realFormsRangeMultiplicity_of_scalarHypotheses
 -- name    : GlobalTheory.T.realFormsRangeMultiplicity_of_scalarHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:08.620084+00:00
 -- url     : https://prove2.me/theorems/2c860cc3-0559-52b3-8cca-6374ecc8db49

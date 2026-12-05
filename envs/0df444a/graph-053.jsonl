@@ -4434,9 +4434,9 @@
 {"parent": "WilliamsonShmoys.maximal_planar_lower_edge_bound__p2m_e138972d_9fa2_4192_8bee_87ee7300d413_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_lower_edge_count__p2m_1a017428_1a43_436d_9208_530136878881_a1", "child": "WilliamsonShmoys.planar_triangulation_extension_edge_bound__p2m_3c9e368f_61fd_4a93_9244_4b323cc9e3bc_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_lower_edge_count__p2m_1a017428_1a43_436d_9208_530136878881_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_map_exists", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_map_exists", "child": "WilliamsonShmoys_PlanarIndependentSetRAM", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_map_exists", "child": "WilliamsonShmoys_TriangularMap", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_map_exists", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_map_exists", "child": "WilliamsonShmoys_PlanarIndependentSetRAM", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_map_exists", "child": "WilliamsonShmoys_TriangularMap", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_map_face_count", "child": "WilliamsonShmoys.maximal_planar_drawing_triangular_map_face_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_map_face_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_map_face_count", "child": "WilliamsonShmoys_PlanarIndependentSetRAM", "via": ["solution", "statement"]}
@@ -7821,7 +7821,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_euler_certificate_repair4_917de119", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_euler_certificate_repair4_917de119", "child": "WilliamsonShmoys.planar_edge_extension_of_disconnected_drawing", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_euler_certificate_repair4_917de119", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_euler_certificate_retry_917de119", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_euler_certificate_retry_917de119", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_euler_characteristic__p2m_47870a7b_cca6_4de2_8960_61ca392c7e1a_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_euler_characteristic__p2m_65ab6751_44c7_4f7b_9c23_635d7bea81b3_a2", "child": "WilliamsonShmoys_PlanarDrawingFaces__p2m_1080ccf9_69ad_46ce_852f_7faab6d5860a_a9", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_euler_characteristic__p2m_b664cddc_4710_40ab_ab7d_a96b7cb12f1c_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}

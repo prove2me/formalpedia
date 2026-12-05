@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_91.Thm_GlobalTheory_TwTrLevel_levOp_mem_fixed
 -- name    : GlobalTheory.TwTrLevel.levOp_mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:25.373204+00:00
 -- url     : https://prove2.me/theorems/39912821-83fb-5dfa-bd74-db47d3c83734

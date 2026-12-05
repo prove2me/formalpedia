@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bb.Thm_GlobalTheory_UnitaryAvg_integral_eq_lin
 -- name    : GlobalTheory.UnitaryAvg.integral_eq_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:55.748952+00:00
 -- url     : https://prove2.me/theorems/92bb79ae-1796-5ac8-9dd4-2c5e40b75d22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_24.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityMaximalSpectrum_of_remaining_0ab47678d9af
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityMaximalSpectrum_of_remaining_0ab47678d9af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:36:48.369781+00:00
 -- url     : https://prove2.me/theorems/8b24ee1c-5f3c-549e-a0db-f1a53b964ccf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_38.Thm_GlobalTheory_T_exists_local_matrix_chart_split_idempotent_completion
 -- name    : GlobalTheory.T.exists_local_matrix_chart_split_idempotent_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:01.292654+00:00
 -- url     : https://prove2.me/theorems/d338a21c-06f5-57c5-b7f3-052973b34a90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ef.Thm_GlobalTheory_T_termsOverRow_compatible
 -- name    : GlobalTheory.T.termsOverRow_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:16:39.302252+00:00
 -- url     : https://prove2.me/theorems/95efebf0-18eb-5525-a5bc-e337d8612a9f

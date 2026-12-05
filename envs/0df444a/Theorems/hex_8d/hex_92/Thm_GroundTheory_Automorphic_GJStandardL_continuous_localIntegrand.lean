@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_92.Thm_GroundTheory_Automorphic_GJStandardL_continuous_localIntegrand
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_localIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:01.361755+00:00
 -- url     : https://prove2.me/theorems/8d92dfa1-4a33-5553-a75d-f3e471732893

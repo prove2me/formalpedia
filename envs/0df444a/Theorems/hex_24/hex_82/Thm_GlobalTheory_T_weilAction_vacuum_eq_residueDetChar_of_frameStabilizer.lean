@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_82.Thm_GlobalTheory_T_weilAction_vacuum_eq_residueDetChar_of_frameStabilizer
 -- name    : GlobalTheory.T.weilAction_vacuum_eq_residueDetChar_of_frameStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:42.951571+00:00
 -- url     : https://prove2.me/theorems/2482d176-49fa-531b-b10d-2a123bbd2939

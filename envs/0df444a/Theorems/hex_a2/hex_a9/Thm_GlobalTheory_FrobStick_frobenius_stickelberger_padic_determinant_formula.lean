@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a9.Thm_GlobalTheory_FrobStick_frobenius_stickelberger_padic_determinant_formula
 -- name    : GlobalTheory.FrobStick.frobenius_stickelberger_padic_determinant_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:12.042361+00:00
 -- url     : https://prove2.me/theorems/a2a92eaf-e0b5-5e49-b83a-dcce29465eeb

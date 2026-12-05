@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_08.Thm_GlobalTheory_T_constant_multiplier_mirabolic
 -- name    : GlobalTheory.T.constant_multiplier_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:08.966353+00:00
 -- url     : https://prove2.me/theorems/d608ea72-671e-588e-b6c8-b1e03b06f700

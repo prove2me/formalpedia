@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e0.Thm_Formalism_L2_FormalSeriesBounds_cartFB_of_proj
 -- name    : Formalism.L2.FormalSeriesBounds.cartFB_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:10:02.139115+00:00
 -- url     : https://prove2.me/theorems/4ee0f956-c628-597e-bc40-8b45e141b094

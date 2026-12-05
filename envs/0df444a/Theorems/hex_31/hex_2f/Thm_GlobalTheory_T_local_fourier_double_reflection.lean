@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_2f.Thm_GlobalTheory_T_local_fourier_double_reflection
 -- name    : GlobalTheory.T.local_fourier_double_reflection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:27:06.207829+00:00
 -- url     : https://prove2.me/theorems/312ff474-0080-54c2-8b99-a87226be91a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_20.Thm_GlobalTheory_Mem_Col2_prV_eq_pi_mul
 -- name    : GlobalTheory.Mem.Col2.prV_eq_pi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:17:33.899412+00:00
 -- url     : https://prove2.me/theorems/a5204c2b-439a-547e-b51e-1c634c6ba732

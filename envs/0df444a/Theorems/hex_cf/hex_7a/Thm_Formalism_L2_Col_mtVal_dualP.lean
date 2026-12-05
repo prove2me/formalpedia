@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7a.Thm_Formalism_L2_Col_mtVal_dualP
 -- name    : Formalism.L2.Col.mtVal_dualP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:10:58.597903+00:00
 -- url     : https://prove2.me/theorems/cf7aa014-eb5b-516e-881e-ac23ffab2110

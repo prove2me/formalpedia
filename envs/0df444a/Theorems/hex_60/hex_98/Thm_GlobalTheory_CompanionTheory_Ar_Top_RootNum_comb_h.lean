@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_98.Thm_GlobalTheory_CompanionTheory_Ar_Top_RootNum_comb_h
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.RootNum.comb_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:30:49.828775+00:00
 -- url     : https://prove2.me/theorems/6098748b-4457-5c2c-8e89-02adc76ab3a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_85.Thm_P2M_GlobalTheory_LieVB_eigen__pullbackQuotIso_hom_d09c02cfba5f
 -- name    : P2M_GlobalTheory_LieVB_eigen__pullbackQuotIso_hom_d09c02cfba5f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:58.588459+00:00
 -- url     : https://prove2.me/theorems/818529a0-e502-5096-af10-7bb2b7659671

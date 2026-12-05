@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3f.Thm_GlobalTheory_GenMass_Fibre_finrank_eq
 -- name    : GlobalTheory.GenMass.Fibre.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:02.013509+00:00
 -- url     : https://prove2.me/theorems/813f36d1-47be-5975-8d50-95c6de5d2e20

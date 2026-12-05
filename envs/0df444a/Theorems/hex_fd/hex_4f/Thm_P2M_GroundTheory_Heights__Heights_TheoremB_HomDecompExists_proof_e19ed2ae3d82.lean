@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4f.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_HomDecompExists_proof_e19ed2ae3d82
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_HomDecompExists_proof_e19ed2ae3d82
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:55:37.99341+00:00
 -- url     : https://prove2.me/theorems/fd4fd9af-f1d9-5395-a15f-64a7ac343533

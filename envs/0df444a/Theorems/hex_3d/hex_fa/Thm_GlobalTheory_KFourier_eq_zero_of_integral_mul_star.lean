@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fa.Thm_GlobalTheory_KFourier_eq_zero_of_integral_mul_star
 -- name    : GlobalTheory.KFourier.eq_zero_of_integral_mul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:34.211159+00:00
 -- url     : https://prove2.me/theorems/3dfa63d6-ce17-5c1d-a7ed-afd16cd41f54

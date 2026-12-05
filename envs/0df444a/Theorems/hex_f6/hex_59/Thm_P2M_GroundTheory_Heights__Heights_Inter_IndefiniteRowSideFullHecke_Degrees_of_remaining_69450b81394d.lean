@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_59.Thm_P2M_GroundTheory_Heights__Heights_Inter_IndefiniteRowSideFullHecke_Degrees_of_remaining_69450b81394d
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_IndefiniteRowSideFullHecke_Degrees_of_remaining_69450b81394d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:36:45.948354+00:00
 -- url     : https://prove2.me/theorems/f659ef32-576a-5e91-b438-e358993e26bb

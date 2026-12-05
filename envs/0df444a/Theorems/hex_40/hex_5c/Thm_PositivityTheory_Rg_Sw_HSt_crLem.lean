@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5c.Thm_PositivityTheory_Rg_Sw_HSt_crLem
 -- name    : PositivityTheory.Rg.Sw.HSt.crLem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:32.398777+00:00
 -- url     : https://prove2.me/theorems/405c4d67-a35b-5823-b377-b1738cc6894a

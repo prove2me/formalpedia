@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f7.Thm_GlobalTheory_IntTerm_isFrame_recFrame
 -- name    : GlobalTheory.IntTerm.isFrame_recFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:48:13.947409+00:00
 -- url     : https://prove2.me/theorems/e2f7e534-9b26-5235-91e0-f7236ef9c80f

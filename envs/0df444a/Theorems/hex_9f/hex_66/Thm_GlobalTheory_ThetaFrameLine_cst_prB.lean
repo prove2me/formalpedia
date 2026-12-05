@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_66.Thm_GlobalTheory_ThetaFrameLine_cst_prB
 -- name    : GlobalTheory.ThetaFrameLine.cst_prB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:43.411483+00:00
 -- url     : https://prove2.me/theorems/9f66d9a5-02a9-552e-8cf7-2b27e1a9c563

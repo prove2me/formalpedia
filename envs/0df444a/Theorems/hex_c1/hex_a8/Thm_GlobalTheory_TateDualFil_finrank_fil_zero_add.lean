@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a8.Thm_GlobalTheory_TateDualFil_finrank_fil_zero_add
 -- name    : GlobalTheory.TateDualFil.finrank_fil_zero_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:55.034313+00:00
 -- url     : https://prove2.me/theorems/c1a87636-8f6a-52fd-93da-46675702b732

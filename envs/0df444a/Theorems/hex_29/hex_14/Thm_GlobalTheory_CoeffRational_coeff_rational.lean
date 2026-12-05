@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_14.Thm_GlobalTheory_CoeffRational_coeff_rational
 -- name    : GlobalTheory.CoeffRational.coeff_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:29:58.446745+00:00
 -- url     : https://prove2.me/theorems/2914cfb1-d9b6-5350-b9e8-ee485947cbf4

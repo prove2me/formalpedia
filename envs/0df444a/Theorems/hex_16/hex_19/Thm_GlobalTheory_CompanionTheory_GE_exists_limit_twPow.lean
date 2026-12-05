@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_19.Thm_GlobalTheory_CompanionTheory_GE_exists_limit_twPow
 -- name    : GlobalTheory.CompanionTheory.GE.exists_limit_twPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:58.609484+00:00
 -- url     : https://prove2.me/theorems/16193976-8bb4-5cc5-8a28-e90e8690670f

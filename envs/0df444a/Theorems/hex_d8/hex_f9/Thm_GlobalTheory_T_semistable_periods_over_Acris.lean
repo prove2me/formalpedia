@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f9.Thm_GlobalTheory_T_semistable_periods_over_Acris
 -- name    : GlobalTheory.T.semistable_periods_over_Acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:03.079409+00:00
 -- url     : https://prove2.me/theorems/d8f99422-2aeb-59c5-a26e-b37c503d856f

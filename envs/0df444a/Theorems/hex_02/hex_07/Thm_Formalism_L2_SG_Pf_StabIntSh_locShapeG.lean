@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_07.Thm_Formalism_L2_SG_Pf_StabIntSh_locShapeG
 -- name    : Formalism.L2.SG.Pf.StabIntSh.locShapeG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:16:36.997478+00:00
 -- url     : https://prove2.me/theorems/0207ad6e-5723-59d7-8c98-7556a20ef194

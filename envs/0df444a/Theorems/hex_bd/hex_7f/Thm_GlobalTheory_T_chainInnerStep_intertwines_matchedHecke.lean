@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7f.Thm_GlobalTheory_T_chainInnerStep_intertwines_matchedHecke
 -- name    : GlobalTheory.T.chainInnerStep_intertwines_matchedHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:28.460049+00:00
 -- url     : https://prove2.me/theorems/bd7fdf20-d76f-526b-817a-984701e8b0ff

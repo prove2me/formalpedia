@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_36.Thm_GlobalTheory_dsModel_of_onb_cart
 -- name    : GlobalTheory.dsModel_of_onb_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:20.227603+00:00
 -- url     : https://prove2.me/theorems/f436694c-2699-5121-8d59-f0803b72da53

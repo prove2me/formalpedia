@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_68.Thm_GlobalTheory_KAvgDeriv_toMK_expK_real
 -- name    : GlobalTheory.KAvgDeriv.toMK_expK_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:55:52.946741+00:00
 -- url     : https://prove2.me/theorems/276842e9-4a2b-59e0-8837-02ba8e26cf3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_35.Thm_GlobalTheory_SplitLinear_absFin_split
 -- name    : GlobalTheory.SplitLinear.absFin_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:16:37.042286+00:00
 -- url     : https://prove2.me/theorems/fc355b25-7b66-50f0-b116-fb7d98bdc9db

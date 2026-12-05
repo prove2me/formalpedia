@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f0.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_exists_ballH_sub
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.exists_ballH_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:40.809921+00:00
 -- url     : https://prove2.me/theorems/a3f0316d-a5b2-57a0-85d2-3cd6188113c1

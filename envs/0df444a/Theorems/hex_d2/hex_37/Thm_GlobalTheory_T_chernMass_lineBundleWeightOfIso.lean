@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_37.Thm_GlobalTheory_T_chernMass_lineBundleWeightOfIso
 -- name    : GlobalTheory.T.chernMass_lineBundleWeightOfIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:21:48.412583+00:00
 -- url     : https://prove2.me/theorems/d2377fe3-1a11-57d3-9435-bcd772737a8a

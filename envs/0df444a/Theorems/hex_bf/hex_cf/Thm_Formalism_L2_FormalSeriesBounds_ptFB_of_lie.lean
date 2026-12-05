@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_cf.Thm_Formalism_L2_FormalSeriesBounds_ptFB_of_lie
 -- name    : Formalism.L2.FormalSeriesBounds.ptFB_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:09:32.145307+00:00
 -- url     : https://prove2.me/theorems/bfcff9f3-852b-56ed-b432-e584f0577477

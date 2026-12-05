@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_96.Thm_GlobalTheory_PowBalanceProbe_premises_met_rank_one
 -- name    : GlobalTheory.PowBalanceProbe.premises_met_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:03:56.513352+00:00
 -- url     : https://prove2.me/theorems/f8966a03-0d97-505e-b712-fe7cdfa7f509

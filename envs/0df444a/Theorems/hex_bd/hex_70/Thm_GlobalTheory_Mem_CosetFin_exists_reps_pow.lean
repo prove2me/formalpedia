@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_70.Thm_GlobalTheory_Mem_CosetFin_exists_reps_pow
 -- name    : GlobalTheory.Mem.CosetFin.exists_reps_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:28.399505+00:00
 -- url     : https://prove2.me/theorems/bd706c86-c0c1-52db-8c26-daa54bcc172e

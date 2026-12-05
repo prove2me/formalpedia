@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b9.Thm_PositivityTheory_SiegelWeilFormula_Afc_afc_all
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.afc_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:32:58.021685+00:00
 -- url     : https://prove2.me/theorems/3eb9712a-2089-5d8c-ad0d-3fec96fa1824

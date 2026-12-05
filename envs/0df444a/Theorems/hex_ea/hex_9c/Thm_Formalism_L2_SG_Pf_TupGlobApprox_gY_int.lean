@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9c.Thm_Formalism_L2_SG_Pf_TupGlobApprox_gY_int
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.gY_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:25.370852+00:00
 -- url     : https://prove2.me/theorems/ea9c6ca5-2d63-5c0a-997f-5cc87ae6a58f

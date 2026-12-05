@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b4.Thm_GlobalTheory_T_model_dominated_of_map_to_baseModel
 -- name    : GlobalTheory.T.model_dominated_of_map_to_baseModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:30:53.258165+00:00
 -- url     : https://prove2.me/theorems/72b45795-eafd-53c8-ab48-88ff670eaa87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fd.Thm_GlobalTheory_T_enveloping_algebra_line_words
 -- name    : GlobalTheory.T.enveloping_algebra_line_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:33.125701+00:00
 -- url     : https://prove2.me/theorems/f7fd4cbc-8990-5678-ba5c-57ecf47bbc8a

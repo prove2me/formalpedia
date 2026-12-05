@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_33.Thm_GlobalTheory_T_exists_ainf_unit_frobenius_eq_mul
 -- name    : GlobalTheory.T.exists_ainf_unit_frobenius_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:36.075291+00:00
 -- url     : https://prove2.me/theorems/4c33b007-6bb7-53c1-9364-cb34f8d517b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bf.Thm_Formalism_FourierDecayAlt_P_CutSE_leibnizCls_of_jSliceC
 -- name    : Formalism.FourierDecayAlt.P.CutSE.leibnizCls_of_jSliceC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:01:17.708429+00:00
 -- url     : https://prove2.me/theorems/2bbf84e3-09f0-5f59-9d45-caf797381d4f

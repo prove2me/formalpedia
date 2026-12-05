@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ee.Thm_GlobalTheory_Mem_LastGrp_mem_JGsym_c
 -- name    : GlobalTheory.Mem.LastGrp.mem_JGsym_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:48.366078+00:00
 -- url     : https://prove2.me/theorems/e9eef633-b96a-51b3-9414-9dfe59221037

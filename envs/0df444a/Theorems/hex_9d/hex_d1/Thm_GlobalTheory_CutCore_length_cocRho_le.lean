@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d1.Thm_GlobalTheory_CutCore_length_cocRho_le
 -- name    : GlobalTheory.CutCore.length_cocRho_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:24:15.978486+00:00
 -- url     : https://prove2.me/theorems/9dd1b543-fca5-5489-95d4-1e1262022092

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fe.Thm_GlobalTheory_UnfoldSumBd_val_pow_le
 -- name    : GlobalTheory.UnfoldSumBd.val_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:53:00.188089+00:00
 -- url     : https://prove2.me/theorems/21fe7ff3-8289-546e-ba63-aa13adb1564d

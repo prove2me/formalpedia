@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I4_Contract_26500d8c3b56
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Closed_ReciprocityTheory_ChartRestriction_G_AI_I4_Contract_26500d8c3b56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:37:17.144496+00:00
 -- url     : https://prove2.me/theorems/ccb43874-b4ca-523d-b9c8-9206f4053c1f

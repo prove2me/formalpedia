@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_21.Thm_GlobalTheory_T_level_parabolic_determinant_abs_one
 -- name    : GlobalTheory.T.level_parabolic_determinant_abs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:47.796469+00:00
 -- url     : https://prove2.me/theorems/4821813a-121d-5d85-a0b7-8edadd7f9ebf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_87.Thm_GlobalTheory_KFourier_pairing_convolution_swap
 -- name    : GlobalTheory.KFourier.pairing_convolution_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:07:10.474041+00:00
 -- url     : https://prove2.me/theorems/4f87c710-b71b-5ad3-b2ab-6c5086733564

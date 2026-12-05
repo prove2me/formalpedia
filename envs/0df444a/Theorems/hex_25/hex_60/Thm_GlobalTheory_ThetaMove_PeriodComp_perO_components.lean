@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_60.Thm_GlobalTheory_ThetaMove_PeriodComp_perO_components
 -- name    : GlobalTheory.ThetaMove.PeriodComp.perO_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T11:28:28.065411+00:00
 -- url     : https://prove2.me/theorems/2560d974-f640-5780-8252-0ec2f36596fd

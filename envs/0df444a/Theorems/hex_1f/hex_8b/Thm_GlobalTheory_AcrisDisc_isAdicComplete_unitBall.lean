@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8b.Thm_GlobalTheory_AcrisDisc_isAdicComplete_unitBall
 -- name    : GlobalTheory.AcrisDisc.isAdicComplete_unitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:38.34121+00:00
 -- url     : https://prove2.me/theorems/1f8bf164-5e2c-5d52-b359-c0e983119b07

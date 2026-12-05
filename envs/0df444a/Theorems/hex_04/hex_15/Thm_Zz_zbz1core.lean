@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_15.Thm_Zz_zbz1core
 -- name    : Zz.zbz1core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:06.770586+00:00
 -- url     : https://prove2.me/theorems/0415be7b-f35d-5590-93c4-921911db4c85

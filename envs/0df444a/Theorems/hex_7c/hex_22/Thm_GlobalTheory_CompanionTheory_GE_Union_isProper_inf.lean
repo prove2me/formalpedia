@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_22.Thm_GlobalTheory_CompanionTheory_GE_Union_isProper_inf
 -- name    : GlobalTheory.CompanionTheory.GE.Union.isProper_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:34.458143+00:00
 -- url     : https://prove2.me/theorems/7c22b372-c4e4-5435-bb59-268594ae5669

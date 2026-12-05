@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1d.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_half_sum
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.half_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:45.048554+00:00
 -- url     : https://prove2.me/theorems/b81d2406-6c0f-5a3b-9214-722845f4b4a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c1.Thm_GlobalTheory_FieldPair_RingEquivTransport_isPrimeOf_place
 -- name    : GlobalTheory.FieldPair.RingEquivTransport.isPrimeOf_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:40.518229+00:00
 -- url     : https://prove2.me/theorems/c6c16525-2d41-58af-946d-fb81e5854c29

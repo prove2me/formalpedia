@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0b.Thm_GlobalTheory_FinTrig_int_mem
 -- name    : GlobalTheory.FinTrig.int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:08:13.679768+00:00
 -- url     : https://prove2.me/theorems/8f0bdebb-b6bb-585a-9ecc-299f4bf95aa7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_aa.Thm_GlobalTheory_RayNatGalois_exists_extension
 -- name    : GlobalTheory.RayNatGalois.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:18.86698+00:00
 -- url     : https://prove2.me/theorems/acaae6b5-94de-5ef4-89f6-e5188761e501

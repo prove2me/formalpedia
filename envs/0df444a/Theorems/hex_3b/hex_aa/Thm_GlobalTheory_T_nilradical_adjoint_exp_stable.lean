@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_aa.Thm_GlobalTheory_T_nilradical_adjoint_exp_stable
 -- name    : GlobalTheory.T.nilradical_adjoint_exp_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:41.654245+00:00
 -- url     : https://prove2.me/theorems/3baa1d71-f642-5717-ba5d-8d6abc1e622b

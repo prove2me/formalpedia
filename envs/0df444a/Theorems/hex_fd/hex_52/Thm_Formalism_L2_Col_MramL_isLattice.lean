@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_52.Thm_Formalism_L2_Col_MramL_isLattice
 -- name    : Formalism.L2.Col.MramL_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T12:56:00.092653+00:00
 -- url     : https://prove2.me/theorems/fd5279d4-e918-5bcd-a30f-9bac22891f55

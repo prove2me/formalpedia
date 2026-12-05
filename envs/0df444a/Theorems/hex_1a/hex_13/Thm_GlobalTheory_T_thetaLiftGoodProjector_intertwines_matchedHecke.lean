@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_13.Thm_GlobalTheory_T_thetaLiftGoodProjector_intertwines_matchedHecke
 -- name    : GlobalTheory.T.thetaLiftGoodProjector_intertwines_matchedHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:44:38.227974+00:00
 -- url     : https://prove2.me/theorems/1a131354-1476-5be2-b30e-9eb92dc1291c

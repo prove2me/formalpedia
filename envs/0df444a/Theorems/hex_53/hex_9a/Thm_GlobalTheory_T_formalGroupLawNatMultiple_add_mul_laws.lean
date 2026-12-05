@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9a.Thm_GlobalTheory_T_formalGroupLawNatMultiple_add_mul_laws
 -- name    : GlobalTheory.T.formalGroupLawNatMultiple_add_mul_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:25.102554+00:00
 -- url     : https://prove2.me/theorems/539a0099-fc1e-5c9f-b2ed-8237e5b59a37

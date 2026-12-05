@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ee.Thm_UpperTheory_Lit_Bur_hermitian_form_pos_congruent_identity
 -- name    : UpperTheory.Lit.Bur.hermitian_form_pos_congruent_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:04.352777+00:00
 -- url     : https://prove2.me/theorems/46ee7071-44ee-58d9-bb91-a6db9d1e35bd

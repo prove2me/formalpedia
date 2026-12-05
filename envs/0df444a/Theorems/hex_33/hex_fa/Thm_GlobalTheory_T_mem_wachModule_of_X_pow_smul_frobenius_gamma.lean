@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fa.Thm_GlobalTheory_T_mem_wachModule_of_X_pow_smul_frobenius_gamma
 -- name    : GlobalTheory.T.mem_wachModule_of_X_pow_smul_frobenius_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:43:55.734905+00:00
 -- url     : https://prove2.me/theorems/33fa56c8-13b7-54f5-b1bc-8bb33e7fe1d2

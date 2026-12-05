@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a4.Thm_GlobalTheory_CompanionTheory_GunrVol_volLat
 -- name    : GlobalTheory.CompanionTheory.GunrVol.volLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:55:19.748521+00:00
 -- url     : https://prove2.me/theorems/84a40e46-7598-53bd-ac86-ce72b4b58bb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_67.Thm_GlobalTheory_HeckeEx_hkLiftPt_mul
 -- name    : GlobalTheory.HeckeEx.hkLiftPt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:16:27.378484+00:00
 -- url     : https://prove2.me/theorems/16672a3c-9c70-5b42-8526-1f6612da8816

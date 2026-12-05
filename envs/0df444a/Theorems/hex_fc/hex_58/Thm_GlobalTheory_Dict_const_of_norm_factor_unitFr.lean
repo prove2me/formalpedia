@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_58.Thm_GlobalTheory_Dict_const_of_norm_factor_unitFr
 -- name    : GlobalTheory.Dict.const_of_norm_factor_unitFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:25:28.325016+00:00
 -- url     : https://prove2.me/theorems/fc58312d-adcc-533d-9a8a-789b0266a2f6

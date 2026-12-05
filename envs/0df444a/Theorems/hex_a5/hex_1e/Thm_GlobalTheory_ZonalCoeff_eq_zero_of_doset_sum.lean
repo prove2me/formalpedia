@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1e.Thm_GlobalTheory_ZonalCoeff_eq_zero_of_doset_sum
 -- name    : GlobalTheory.ZonalCoeff.eq_zero_of_doset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:59.063479+00:00
 -- url     : https://prove2.me/theorems/a51e0d80-09d8-531c-89c1-165c6443e88f

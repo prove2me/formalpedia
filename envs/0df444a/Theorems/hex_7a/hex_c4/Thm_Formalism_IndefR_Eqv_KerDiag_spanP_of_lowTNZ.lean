@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c4.Thm_Formalism_IndefR_Eqv_KerDiag_spanP_of_lowTNZ
 -- name    : Formalism.IndefR.Eqv.KerDiag.spanP_of_lowTNZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:12:56.527602+00:00
 -- url     : https://prove2.me/theorems/7ac4e698-9b13-5ea2-a504-d124efd79a87

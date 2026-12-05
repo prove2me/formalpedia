@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0e.Thm_P2M_GlobalTheory_MemLoc_PhiXiUnit__A_xi_sub_425e9b8660d6
 -- name    : P2M_GlobalTheory_MemLoc_PhiXiUnit__A_xi_sub_425e9b8660d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:25.663853+00:00
 -- url     : https://prove2.me/theorems/110e6954-fa8f-5f71-b706-8d5557de5e5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ad.Thm_GlobalTheory_T_symplectic_group_generated_by_elementary
 -- name    : GlobalTheory.T.symplectic_group_generated_by_elementary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:26:36.981601+00:00
 -- url     : https://prove2.me/theorems/e6adfc3b-525b-52f8-b031-62a06f3796db

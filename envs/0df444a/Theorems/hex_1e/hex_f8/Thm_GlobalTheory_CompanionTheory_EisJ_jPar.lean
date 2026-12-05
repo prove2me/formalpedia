@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f8.Thm_GlobalTheory_CompanionTheory_EisJ_jPar
 -- name    : GlobalTheory.CompanionTheory.EisJ.jPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:24.366952+00:00
 -- url     : https://prove2.me/theorems/1ef80df9-632c-5454-b9fc-e0862f89387d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ec.Thm_Formalism_L2_KerInert_basisInv_of_loc
 -- name    : Formalism.L2.KerInert.basisInv_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:24:43.227484+00:00
 -- url     : https://prove2.me/theorems/91ec9356-721b-59cf-bfa2-48507ea804be

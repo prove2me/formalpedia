@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_53.Thm_GlobalTheory_HL_TermPhase_om_eq_psi_mul_inv
 -- name    : GlobalTheory.HL.TermPhase.om_eq_psi_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:21.799522+00:00
 -- url     : https://prove2.me/theorems/675370be-1cf3-5fba-9c35-3d7e67a7b86d

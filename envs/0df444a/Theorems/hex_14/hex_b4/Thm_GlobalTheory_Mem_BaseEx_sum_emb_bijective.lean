@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b4.Thm_GlobalTheory_Mem_BaseEx_sum_emb_bijective
 -- name    : GlobalTheory.Mem.BaseEx.sum_emb_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:58:22.290703+00:00
 -- url     : https://prove2.me/theorems/14b4323e-4fb7-5fb8-89f8-eb7a675f38cf

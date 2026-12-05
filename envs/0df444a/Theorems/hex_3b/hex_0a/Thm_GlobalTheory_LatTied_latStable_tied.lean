@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0a.Thm_GlobalTheory_LatTied_latStable_tied
 -- name    : GlobalTheory.LatTied.latStable_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:47.046399+00:00
 -- url     : https://prove2.me/theorems/3b0a97cd-c9c2-5ba2-985f-a56c63603800

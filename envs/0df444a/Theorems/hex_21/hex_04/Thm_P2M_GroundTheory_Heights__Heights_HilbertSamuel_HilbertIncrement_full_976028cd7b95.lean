@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_04.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_HilbertIncrement_full_976028cd7b95
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_HilbertIncrement_full_976028cd7b95
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:17:48.957562+00:00
 -- url     : https://prove2.me/theorems/2104119f-242d-55e0-90b3-d5e6a97c40ac

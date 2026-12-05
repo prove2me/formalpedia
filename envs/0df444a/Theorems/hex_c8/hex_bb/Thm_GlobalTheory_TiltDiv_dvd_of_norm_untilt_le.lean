@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bb.Thm_GlobalTheory_TiltDiv_dvd_of_norm_untilt_le
 -- name    : GlobalTheory.TiltDiv.dvd_of_norm_untilt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:48.259434+00:00
 -- url     : https://prove2.me/theorems/c8bb1f66-6747-58b0-a85e-2e3e074392f5

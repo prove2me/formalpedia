@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_19.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_lattice_le_iterated_dual
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.lattice_le_iterated_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:36:31.521611+00:00
 -- url     : https://prove2.me/theorems/a1193a5d-ab54-4b91-9d2c-c10ef1152761

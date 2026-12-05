@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_50.Thm_GlobalTheory_NL_BaseField_jD_mem_sit
 -- name    : GlobalTheory.NL.BaseField.jD_mem_sit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:02:52.089484+00:00
 -- url     : https://prove2.me/theorems/48503f58-f05d-56e7-a9d6-5b1843fa572c

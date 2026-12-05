@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f6.Thm_GlobalTheory_CompanionTheory_QredFlat_flat_quo
 -- name    : GlobalTheory.CompanionTheory.QredFlat.flat_quo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:02:05.910947+00:00
 -- url     : https://prove2.me/theorems/d9f6021e-5b17-51ac-a3a4-6f8e18905498

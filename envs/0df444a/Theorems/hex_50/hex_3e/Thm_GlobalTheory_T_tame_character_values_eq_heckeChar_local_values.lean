@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3e.Thm_GlobalTheory_T_tame_character_values_eq_heckeChar_local_values
 -- name    : GlobalTheory.T.tame_character_values_eq_heckeChar_local_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:15:02.757156+00:00
 -- url     : https://prove2.me/theorems/503eb336-5149-53a4-ad32-6d1e49319de7

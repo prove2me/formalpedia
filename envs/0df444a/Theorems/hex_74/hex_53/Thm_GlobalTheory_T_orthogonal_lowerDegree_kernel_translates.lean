@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_53.Thm_GlobalTheory_T_orthogonal_lowerDegree_kernel_translates
 -- name    : GlobalTheory.T.orthogonal_lowerDegree_kernel_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:28:39.77464+00:00
 -- url     : https://prove2.me/theorems/745343b7-ef1d-53ef-ae30-1e282546fe54

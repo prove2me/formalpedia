@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f2.Thm_GlobalTheory_HolLowOnce_torus_wt
 -- name    : GlobalTheory.HolLowOnce.torus_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:06.093498+00:00
 -- url     : https://prove2.me/theorems/03f22f1c-0d1f-58ab-a0bc-2b459b71ea5e

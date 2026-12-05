@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_PB_CovMap_Deg_isDegreeOff_of_correspondence
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.CovMap.Deg.isDegreeOff_of_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:30:21.808217+00:00
 -- url     : https://prove2.me/theorems/1791f0cb-1218-54ed-aa87-8c35dbdaa8d8

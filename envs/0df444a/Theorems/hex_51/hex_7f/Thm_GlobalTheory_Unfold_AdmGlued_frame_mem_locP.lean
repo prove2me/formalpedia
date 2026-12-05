@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7f.Thm_GlobalTheory_Unfold_AdmGlued_frame_mem_locP
 -- name    : GlobalTheory.Unfold.AdmGlued.frame_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:28.893881+00:00
 -- url     : https://prove2.me/theorems/517f5065-8926-5ce6-b57f-452bb06ced79

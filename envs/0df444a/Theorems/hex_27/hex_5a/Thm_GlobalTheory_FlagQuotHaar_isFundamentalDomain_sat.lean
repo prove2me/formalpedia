@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5a.Thm_GlobalTheory_FlagQuotHaar_isFundamentalDomain_sat
 -- name    : GlobalTheory.FlagQuotHaar.isFundamentalDomain_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:46:18.240476+00:00
 -- url     : https://prove2.me/theorems/275acc1d-d2ed-5de4-98df-c66671ab9f16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3e.Thm_GlobalTheory_SplitIdx_LocIndex_zpow_mul_mem_iff
 -- name    : GlobalTheory.SplitIdx.LocIndex.zpow_mul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:14.730271+00:00
 -- url     : https://prove2.me/theorems/c93e110c-13b9-5034-9c64-6626f249011d

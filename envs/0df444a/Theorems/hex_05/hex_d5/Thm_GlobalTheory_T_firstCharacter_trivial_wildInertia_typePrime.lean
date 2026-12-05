@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d5.Thm_GlobalTheory_T_firstCharacter_trivial_wildInertia_typePrime
 -- name    : GlobalTheory.T.firstCharacter_trivial_wildInertia_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:36:22.893307+00:00
 -- url     : https://prove2.me/theorems/05d528c9-383c-5f59-a55a-1c1cfb90a36e

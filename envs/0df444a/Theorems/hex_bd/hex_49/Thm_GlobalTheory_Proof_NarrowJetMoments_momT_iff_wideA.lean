@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_49.Thm_GlobalTheory_Proof_NarrowJetMoments_momT_iff_wideA
 -- name    : GlobalTheory.Proof.NarrowJetMoments.momT_iff_wideA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:26.253337+00:00
 -- url     : https://prove2.me/theorems/bd492f00-4ea1-5858-acfb-95945a581c12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d5.Thm_GlobalTheory_T_exists_weilDatum_powers_unramifiedEtaTilde
 -- name    : GlobalTheory.T.exists_weilDatum_powers_unramifiedEtaTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:30.466656+00:00
 -- url     : https://prove2.me/theorems/23d5e177-1f04-559d-bf9e-5c5a8e300d39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a6.Thm_P2M_GlobalTheory_MemLoc_PhiXiUnit__A_mu_e72757c3f0aa
 -- name    : P2M_GlobalTheory_MemLoc_PhiXiUnit__A_mu_e72757c3f0aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:26.251896+00:00
 -- url     : https://prove2.me/theorems/10a69be1-759c-58fa-b131-49ef3ff3f90e

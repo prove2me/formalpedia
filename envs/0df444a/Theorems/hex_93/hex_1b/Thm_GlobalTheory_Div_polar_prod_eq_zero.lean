@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1b.Thm_GlobalTheory_Div_polar_prod_eq_zero
 -- name    : GlobalTheory.Div.polar_prod_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:04.426105+00:00
 -- url     : https://prove2.me/theorems/931bfcdf-1e46-5025-90cf-3bd93f7f972e

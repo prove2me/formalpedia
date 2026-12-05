@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_70.Thm_GroundTheory_Automorphic_GJStandardL_continuous_archIntegrand
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_archIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:52.427696+00:00
 -- url     : https://prove2.me/theorems/fd704665-604e-5145-9184-13741d67f857

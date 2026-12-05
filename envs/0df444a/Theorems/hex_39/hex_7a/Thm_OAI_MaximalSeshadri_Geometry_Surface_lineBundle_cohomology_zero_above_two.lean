@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7a.Thm_OAI_MaximalSeshadri_Geometry_Surface_lineBundle_cohomology_zero_above_two
 -- name    : OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:07:50.337615+00:00
 -- url     : https://prove2.me/theorems/397a5727-1560-4c37-84e1-c114984c9bb5

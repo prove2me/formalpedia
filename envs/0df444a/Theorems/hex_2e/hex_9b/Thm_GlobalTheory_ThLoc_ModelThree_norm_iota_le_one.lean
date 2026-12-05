@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9b.Thm_GlobalTheory_ThLoc_ModelThree_norm_iota_le_one
 -- name    : GlobalTheory.ThLoc.ModelThree.norm_iota_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:26.681148+00:00
 -- url     : https://prove2.me/theorems/2e9be767-3be3-5239-afb6-c6e4aa7007bb

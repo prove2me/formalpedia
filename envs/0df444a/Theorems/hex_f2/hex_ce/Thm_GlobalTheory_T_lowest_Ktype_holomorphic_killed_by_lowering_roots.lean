@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ce.Thm_GlobalTheory_T_lowest_Ktype_holomorphic_killed_by_lowering_roots
 -- name    : GlobalTheory.T.lowest_Ktype_holomorphic_killed_by_lowering_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:12.17256+00:00
 -- url     : https://prove2.me/theorems/f2ce0c64-4db9-5795-96e5-9eba2879fdfe

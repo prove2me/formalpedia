@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_31.Thm_GlobalTheory_T_open_restriction_functions_compatible
 -- name    : GlobalTheory.T.open_restriction_functions_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:21.726156+00:00
 -- url     : https://prove2.me/theorems/e231d9f9-7e1e-5291-9636-86e7c97b0c86

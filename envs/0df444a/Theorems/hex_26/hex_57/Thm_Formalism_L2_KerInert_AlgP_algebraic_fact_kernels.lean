@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_57.Thm_Formalism_L2_KerInert_AlgP_algebraic_fact_kernels
 -- name    : Formalism.L2.KerInert.AlgP.algebraic_fact_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:40:52.899486+00:00
 -- url     : https://prove2.me/theorems/2657fec5-af16-5a34-aaaf-bfe4dcd36c52

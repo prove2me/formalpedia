@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_46.Thm_GlobalTheory_T_valuation_le_one_of_integral_trace
 -- name    : GlobalTheory.T.valuation_le_one_of_integral_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:11.517713+00:00
 -- url     : https://prove2.me/theorems/9b4604be-8664-54b6-ab19-39f73c4577e6

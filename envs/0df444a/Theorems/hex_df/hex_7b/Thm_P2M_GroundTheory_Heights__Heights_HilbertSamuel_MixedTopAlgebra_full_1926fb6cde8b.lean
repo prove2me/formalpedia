@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_MixedTopAlgebra_full_1926fb6cde8b
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_MixedTopAlgebra_full_1926fb6cde8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:38.180184+00:00
 -- url     : https://prove2.me/theorems/df7b581e-1036-5e3d-a0f3-a6119bdc19c9

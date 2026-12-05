@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ad.Thm_GlobalTheory_T_rationalFrameStabiliser_normalises_unipotentRadical
 -- name    : GlobalTheory.T.rationalFrameStabiliser_normalises_unipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:53:50.127895+00:00
 -- url     : https://prove2.me/theorems/c9ad35dc-5fe0-5a2a-91ee-920e6ec8919e

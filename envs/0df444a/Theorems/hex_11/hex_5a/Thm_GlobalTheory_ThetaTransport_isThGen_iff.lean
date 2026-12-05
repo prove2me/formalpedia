@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5a.Thm_GlobalTheory_ThetaTransport_isThGen_iff
 -- name    : GlobalTheory.ThetaTransport.isThGen_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:50.334898+00:00
 -- url     : https://prove2.me/theorems/115ae188-823a-553c-86c5-6e17ef49af61

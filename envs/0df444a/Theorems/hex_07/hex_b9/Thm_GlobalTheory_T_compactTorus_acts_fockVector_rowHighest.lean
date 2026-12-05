@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b9.Thm_GlobalTheory_T_compactTorus_acts_fockVector_rowHighest
 -- name    : GlobalTheory.T.compactTorus_acts_fockVector_rowHighest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:01:06.170487+00:00
 -- url     : https://prove2.me/theorems/07b98717-42f9-57a1-bf92-8c46a0f19ffb

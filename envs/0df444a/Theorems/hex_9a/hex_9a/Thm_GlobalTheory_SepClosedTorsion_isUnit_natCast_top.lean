@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9a.Thm_GlobalTheory_SepClosedTorsion_isUnit_natCast_top
 -- name    : GlobalTheory.SepClosedTorsion.isUnit_natCast_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:48.185997+00:00
 -- url     : https://prove2.me/theorems/9a9a1a66-141f-5e9d-b8f4-7a3b672f4c36

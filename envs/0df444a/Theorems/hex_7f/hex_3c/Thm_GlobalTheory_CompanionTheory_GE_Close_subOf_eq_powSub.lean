@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3c.Thm_GlobalTheory_CompanionTheory_GE_Close_subOf_eq_powSub
 -- name    : GlobalTheory.CompanionTheory.GE.Close.subOf_eq_powSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:29.851494+00:00
 -- url     : https://prove2.me/theorems/7f3c985c-0dbb-5ab2-9e60-08852b725166

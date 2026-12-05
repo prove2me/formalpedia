@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cc.Thm_GlobalTheory_T_local_hecke_sum_preserves_principal_level_forms
 -- name    : GlobalTheory.T.local_hecke_sum_preserves_principal_level_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:17.946361+00:00
 -- url     : https://prove2.me/theorems/5eccf54f-2183-503e-a348-1cd1b278fe6b

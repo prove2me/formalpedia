@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4f.Thm_GlobalTheory_T_hasSum_cSU_power_differences
 -- name    : GlobalTheory.T.hasSum_cSU_power_differences
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:38.033485+00:00
 -- url     : https://prove2.me/theorems/504fd667-fcee-5586-bf26-450239508a97

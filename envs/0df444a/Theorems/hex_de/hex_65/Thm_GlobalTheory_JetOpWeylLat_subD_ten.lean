@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_65.Thm_GlobalTheory_JetOpWeylLat_subD_ten
 -- name    : GlobalTheory.JetOpWeylLat.subD_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:20.615488+00:00
 -- url     : https://prove2.me/theorems/de659d55-8b9f-5b4c-9a12-261125b6ef7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4e.Thm_GlobalTheory_T_generated_module_filtration_exhaustive
 -- name    : GlobalTheory.T.generated_module_filtration_exhaustive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:09.195734+00:00
 -- url     : https://prove2.me/theorems/2f4ec016-4743-52e7-aacf-506ef0e399f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4d.Thm_GlobalTheory_LvT_WtSign_wtSigns_of_lChosen
 -- name    : GlobalTheory.LvT.WtSign.wtSigns_of_lChosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:18:34.141084+00:00
 -- url     : https://prove2.me/theorems/b44ddc4d-b7a6-5ae6-b1d9-69d1e57f618b

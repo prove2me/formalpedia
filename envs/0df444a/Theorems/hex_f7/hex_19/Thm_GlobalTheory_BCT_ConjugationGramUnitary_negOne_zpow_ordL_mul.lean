@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_19.Thm_GlobalTheory_BCT_ConjugationGramUnitary_negOne_zpow_ordL_mul
 -- name    : GlobalTheory.BCT.ConjugationGramUnitary.negOne_zpow_ordL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:56:55.713688+00:00
 -- url     : https://prove2.me/theorems/f71903ce-1857-59f3-a84c-218c6cd00656

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_80.Thm_PositivityTheory_RL_Fock_exists_fock
 -- name    : PositivityTheory.RL.Fock.exists_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:05:45.734594+00:00
 -- url     : https://prove2.me/theorems/7980678c-2f8b-575c-af95-0763905373bf

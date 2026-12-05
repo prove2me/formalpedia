@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7e.Thm_PositivityTheory_ThKEst_umgSmooth_of
 -- name    : PositivityTheory.ThKEst.umgSmooth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:13:05.622885+00:00
 -- url     : https://prove2.me/theorems/917ecd72-1454-5ab0-a5fe-0a1d102ab69a

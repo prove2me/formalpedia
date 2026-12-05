@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_aa.Thm_GlobalTheory_CompanionTheory_EisSec_jSec_of_top
 -- name    : GlobalTheory.CompanionTheory.EisSec.jSec_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:25:17.282658+00:00
 -- url     : https://prove2.me/theorems/00aa248d-9b22-5019-a020-c0545b0c8c18

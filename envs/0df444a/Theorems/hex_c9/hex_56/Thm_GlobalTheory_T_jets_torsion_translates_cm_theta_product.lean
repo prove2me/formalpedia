@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_56.Thm_GlobalTheory_T_jets_torsion_translates_cm_theta_product
 -- name    : GlobalTheory.T.jets_torsion_translates_cm_theta_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:17:19.620412+00:00
 -- url     : https://prove2.me/theorems/c9564980-905f-554d-b7ce-82df7342778a

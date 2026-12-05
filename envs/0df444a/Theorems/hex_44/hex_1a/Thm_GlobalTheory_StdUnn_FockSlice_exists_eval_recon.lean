@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1a.Thm_GlobalTheory_StdUnn_FockSlice_exists_eval_recon
 -- name    : GlobalTheory.StdUnn.FockSlice.exists_eval_recon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:17.478722+00:00
 -- url     : https://prove2.me/theorems/441acbaf-9157-5e7b-8314-fdd024332d8f

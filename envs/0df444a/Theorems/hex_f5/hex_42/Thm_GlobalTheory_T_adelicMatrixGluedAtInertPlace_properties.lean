@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_42.Thm_GlobalTheory_T_adelicMatrixGluedAtInertPlace_properties
 -- name    : GlobalTheory.T.adelicMatrixGluedAtInertPlace_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:17.023674+00:00
 -- url     : https://prove2.me/theorems/f542ebac-ad28-500c-a5c8-6b5c46f976ec

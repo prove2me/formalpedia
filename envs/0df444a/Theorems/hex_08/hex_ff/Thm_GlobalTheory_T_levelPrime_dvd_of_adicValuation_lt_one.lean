@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ff.Thm_GlobalTheory_T_levelPrime_dvd_of_adicValuation_lt_one
 -- name    : GlobalTheory.T.levelPrime_dvd_of_adicValuation_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:59:25.302058+00:00
 -- url     : https://prove2.me/theorems/08ff70a5-a979-51d2-a7d2-1f2612854952

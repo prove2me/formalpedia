@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3e.Thm_P2M_PositivityTheory_Rg_Sw_HSt_Conv_continuous_phi__baf6a9682f43
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_Conv_continuous_phi__baf6a9682f43
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:54.180379+00:00
 -- url     : https://prove2.me/theorems/ab3e3aa4-fed9-5d00-836e-230f8b443f67

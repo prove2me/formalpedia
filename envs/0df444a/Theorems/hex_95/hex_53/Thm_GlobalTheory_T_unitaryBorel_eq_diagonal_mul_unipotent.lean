@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_53.Thm_GlobalTheory_T_unitaryBorel_eq_diagonal_mul_unipotent
 -- name    : GlobalTheory.T.unitaryBorel_eq_diagonal_mul_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:40.95338+00:00
 -- url     : https://prove2.me/theorems/95538b96-6f95-52a7-b2b7-b1e143bc6944

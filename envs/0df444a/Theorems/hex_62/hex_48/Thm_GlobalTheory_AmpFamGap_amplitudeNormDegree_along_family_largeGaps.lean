@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_48.Thm_GlobalTheory_AmpFamGap_amplitudeNormDegree_along_family_largeGaps
 -- name    : GlobalTheory.AmpFamGap.amplitudeNormDegree_along_family_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:03:01.78575+00:00
 -- url     : https://prove2.me/theorems/62489301-029e-50c3-8af0-75db12251e23

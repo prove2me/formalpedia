@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0c.Thm_PI_AprimeInfAsm_aprimeInf_of_grp
 -- name    : PI.AprimeInfAsm.aprimeInf_of_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:57.828262+00:00
 -- url     : https://prove2.me/theorems/d90c01d1-b7b8-5a9e-984f-49db701cd528

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fa.Thm_GlobalTheory_FunObj_isHC_grid
 -- name    : GlobalTheory.FunObj.isHC_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:03:30.255785+00:00
 -- url     : https://prove2.me/theorems/27fae59f-5dbc-5f9b-8721-f84956b94db1

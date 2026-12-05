@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_eb.Thm_GlobalTheory_DriftCovolume_finMu_unconditional
 -- name    : GlobalTheory.DriftCovolume.finMu_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T11:06:25.483075+00:00
 -- url     : https://prove2.me/theorems/07eb9f32-0e7b-5550-9d7d-452c4d5c14bb

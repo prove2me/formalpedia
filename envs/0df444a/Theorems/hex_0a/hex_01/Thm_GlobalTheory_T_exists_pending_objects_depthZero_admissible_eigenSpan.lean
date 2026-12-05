@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_01.Thm_GlobalTheory_T_exists_pending_objects_depthZero_admissible_eigenSpan
 -- name    : GlobalTheory.T.exists_pending_objects_depthZero_admissible_eigenSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:04.536701+00:00
 -- url     : https://prove2.me/theorems/0a018514-735b-565b-9a0d-1e2ea097c033

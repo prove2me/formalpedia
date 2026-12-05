@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_de.Thm_GlobalTheory_T_exists_weightPreservingPart_nonLowering_unit
 -- name    : GlobalTheory.T.exists_weightPreservingPart_nonLowering_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:04.471036+00:00
 -- url     : https://prove2.me/theorems/90dec048-bf0e-5581-893e-f4ba3e162091

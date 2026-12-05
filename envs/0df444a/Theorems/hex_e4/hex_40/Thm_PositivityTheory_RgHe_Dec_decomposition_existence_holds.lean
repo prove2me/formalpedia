@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_40.Thm_PositivityTheory_RgHe_Dec_decomposition_existence_holds
 -- name    : PositivityTheory.RgHe.Dec.decomposition_existence_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:34.51349+00:00
 -- url     : https://prove2.me/theorems/e440acf0-5040-5814-8ea9-d632cb87805d

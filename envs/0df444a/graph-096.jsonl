@@ -17906,12 +17906,12 @@
 {"parent": "GlobalTheory.T.log_period_statement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogPeriodStatementStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.log_period_statement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PullbackPullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.log_period_statement", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogPeriodStatement", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_Statement", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Interlace", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LFockbLemmas", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Numeric", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_BranchingLinkFamilyNormalised", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PLinks", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_Statement", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Interlace", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LFockbLemmas", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Numeric", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_BranchingLinkFamilyNormalised", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_PLinks", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3320", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0344", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Pb.homIdeal_ne_top", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BasicOpenNonemptyOfNeZeroStatement", "via": ["solution", "statement"]}
@@ -35283,16 +35283,16 @@
 {"parent": "GlobalTheory.T.flag_analytic_bad_locus_null", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticBadLocusNull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.flag_analytic_bad_locus_null", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BasePartFlagPt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.flag_analytic_bad_locus_null", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticBadLocusNullStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPreFamilyOfLatticeFamilyTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateNormComparison", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagOnHodge", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBoundAllPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyCoordIdealStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_LocalizationModelOverPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompRootModelPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumsVanishOfTrivialFlagsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPreFamilyOfLatticeFamilyTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateNormComparison", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_TrivFlagOnHodge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_HodgeLatticeFlagBoundAllPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyCoordIdealStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_LocalizationModelOverPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompRootModelPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PowerSumsVanishOfTrivialFlagsStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2279", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_chartLat_le_chartLatNm_d97e70c00811", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PMoriwakiBigCurve", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_chartLat_le_chartLatNm_d97e70c00811", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StatementsCurveCountLower", "via": ["solution", "statement"]}

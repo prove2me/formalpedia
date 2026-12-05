@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f7.Thm_GlobalTheory_T_relIndex_nsmul_half_orthogonal_idempotent_sum
 -- name    : GlobalTheory.T.relIndex_nsmul_half_orthogonal_idempotent_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:26:33.168187+00:00
 -- url     : https://prove2.me/theorems/eff7d7eb-7f6a-5e7f-a7a6-93c3d4c4ca9d

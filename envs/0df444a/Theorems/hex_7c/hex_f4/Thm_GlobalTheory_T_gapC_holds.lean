@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f4.Thm_GlobalTheory_T_gapC_holds
 -- name    : GlobalTheory.T.gapC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:11.439402+00:00
 -- url     : https://prove2.me/theorems/7cf4cd54-a815-509c-a9ff-57de5f6c9683

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e0.Thm_GlobalTheory_SplitLinear_sum_ite_reps
 -- name    : GlobalTheory.SplitLinear.sum_ite_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:20.052374+00:00
 -- url     : https://prove2.me/theorems/cfe09b70-77b8-5f85-b444-e285d0ee9167

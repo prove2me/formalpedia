@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_32.Thm_GlobalTheory_T_frobenius_galois_relation_frame_ainf
 -- name    : GlobalTheory.T.frobenius_galois_relation_frame_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:38.584146+00:00
 -- url     : https://prove2.me/theorems/4b329397-f842-5602-88f6-0cee08371fb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6a.Thm_GlobalTheory_lvl_consequence_one
 -- name    : GlobalTheory.lvl_consequence_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:20.312565+00:00
 -- url     : https://prove2.me/theorems/596a810c-4f26-59e8-b14a-5edc9a78060b

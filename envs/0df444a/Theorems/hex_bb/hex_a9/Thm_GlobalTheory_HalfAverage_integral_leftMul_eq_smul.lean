@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a9.Thm_GlobalTheory_HalfAverage_integral_leftMul_eq_smul
 -- name    : GlobalTheory.HalfAverage.integral_leftMul_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:20.905299+00:00
 -- url     : https://prove2.me/theorems/bba903ca-b307-5da2-abbe-8c151fa6ddad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8b.Thm_VRAccelCLT_theorem_2
 -- name    : VRAccelCLT.theorem_2
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-10-31T09:22:51.617306+00:00
 -- url     : https://prove2.me/theorems/0d8b0f0e-f312-4e5c-ac8d-51a30ee6b957

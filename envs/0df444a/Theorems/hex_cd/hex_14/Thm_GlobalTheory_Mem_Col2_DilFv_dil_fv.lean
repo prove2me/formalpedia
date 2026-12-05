@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_14.Thm_GlobalTheory_Mem_Col2_DilFv_dil_fv
 -- name    : GlobalTheory.Mem.Col2.DilFv.dil_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:15.674711+00:00
 -- url     : https://prove2.me/theorems/cd14fc93-9e99-5432-b795-81a89954f31a

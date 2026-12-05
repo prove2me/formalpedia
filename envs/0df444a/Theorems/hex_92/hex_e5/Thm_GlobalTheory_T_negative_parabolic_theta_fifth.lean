@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e5.Thm_GlobalTheory_T_negative_parabolic_theta_fifth
 -- name    : GlobalTheory.T.negative_parabolic_theta_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:17.67658+00:00
 -- url     : https://prove2.me/theorems/92e5df69-24e9-56cc-a53c-5d8eae067e96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_62.Thm_GlobalTheory_CompanionTheory_Polarisation_exists_perm_of_cnt_eq
 -- name    : GlobalTheory.CompanionTheory.Polarisation.exists_perm_of_cnt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:20.387422+00:00
 -- url     : https://prove2.me/theorems/f962b897-ebdf-531f-8dc5-8a3e8d0e7105

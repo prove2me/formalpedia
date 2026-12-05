@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3e.Thm_PositivityTheory_Rg_BcB_CV_LocalTorus_comm
 -- name    : PositivityTheory.Rg.BcB.CV.LocalTorus.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:33:22.006296+00:00
 -- url     : https://prove2.me/theorems/613e0386-538b-503e-af90-ae15d83a7929

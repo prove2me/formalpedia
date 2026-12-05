@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_67.Thm_GlobalTheory_TwU_restr_onePlace
 -- name    : GlobalTheory.TwU.restr_onePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:43.097219+00:00
 -- url     : https://prove2.me/theorems/8667ea4b-1861-5538-9873-2535ce736b38

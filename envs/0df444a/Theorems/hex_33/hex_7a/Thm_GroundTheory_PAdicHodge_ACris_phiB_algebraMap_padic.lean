@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7a.Thm_GroundTheory_PAdicHodge_ACris_phiB_algebraMap_padic
 -- name    : GroundTheory.PAdicHodge.ACris.phiB_algebraMap_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:31:54.405855+00:00
 -- url     : https://prove2.me/theorems/337a8f4f-528b-5af6-8ac9-5ba30ff05166

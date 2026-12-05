@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_79.Thm_GlobalTheory_SiegelWeilMean_measurable_term
 -- name    : GlobalTheory.SiegelWeilMean.measurable_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:50.045756+00:00
 -- url     : https://prove2.me/theorems/36795721-124a-5614-a060-53b1802f5439

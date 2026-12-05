@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NmSectionsFinite_full_2313d3373ec7
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_NmSectionsFinite_full_2313d3373ec7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:59.220257+00:00
 -- url     : https://prove2.me/theorems/7df197de-8f9d-5b07-8de6-ff64482f514a

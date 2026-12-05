@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7d.Thm_GlobalTheory_FixInertUnram_div_uniformizer_mem
 -- name    : GlobalTheory.FixInertUnram.div_uniformizer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:32:25.865769+00:00
 -- url     : https://prove2.me/theorems/7d7dcc13-cfe9-5c76-9eb6-2b95b7d0b0a7

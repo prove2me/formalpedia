@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_42.Thm_Formalism_L2_PairingIndexBounds_Ent_lattice_span_normal_holds
 -- name    : Formalism.L2.PairingIndexBounds.Ent.lattice_span_normal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:32.628135+00:00
 -- url     : https://prove2.me/theorems/5d42b06a-fab5-5e84-b09b-9c3dd7d21aa1

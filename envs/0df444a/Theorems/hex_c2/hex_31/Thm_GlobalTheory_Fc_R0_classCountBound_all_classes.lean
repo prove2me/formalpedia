@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_31.Thm_GlobalTheory_Fc_R0_classCountBound_all_classes
 -- name    : GlobalTheory.Fc.R0.classCountBound_all_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:17:51.682494+00:00
 -- url     : https://prove2.me/theorems/c23136cf-ab3e-5bbf-b269-056feff19a8b

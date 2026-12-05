@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_80.Thm_GlobalTheory_Mem_Col2_GStep_lawNorm
 -- name    : GlobalTheory.Mem.Col2.GStep.lawNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:49:44.330416+00:00
 -- url     : https://prove2.me/theorems/7380af68-5cc2-53df-840c-34d83def0f7b

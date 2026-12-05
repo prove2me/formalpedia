@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_99.Thm_GlobalTheory_KerWt_jet_in_vv_of_weight
 -- name    : GlobalTheory.KerWt.jet_in_vv_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:25.879085+00:00
 -- url     : https://prove2.me/theorems/0b99bad5-d4f4-5164-bb8f-a1e86d1f3908

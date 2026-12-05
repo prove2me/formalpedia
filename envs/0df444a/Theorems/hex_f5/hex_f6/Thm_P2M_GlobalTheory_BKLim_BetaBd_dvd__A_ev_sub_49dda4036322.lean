@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f6.Thm_P2M_GlobalTheory_BKLim_BetaBd_dvd__A_ev_sub_49dda4036322
 -- name    : P2M_GlobalTheory_BKLim_BetaBd_dvd__A_ev_sub_49dda4036322
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:03.671608+00:00
 -- url     : https://prove2.me/theorems/f5f67e58-9986-5017-a77f-32a42663f5d1

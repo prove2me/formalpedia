@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a3.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_packet_of_slope_max_class
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.packet_of_slope_max_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:56.708861+00:00
 -- url     : https://prove2.me/theorems/48a3e5cb-6f4b-5d09-981c-366d52f4af23

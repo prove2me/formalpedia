@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5a.Thm_GlobalTheory_RankOneReduction_j_rel
 -- name    : GlobalTheory.RankOneReduction.j_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:35.349596+00:00
 -- url     : https://prove2.me/theorems/295a94f6-0da2-5338-ad2d-e02f7739bbd8

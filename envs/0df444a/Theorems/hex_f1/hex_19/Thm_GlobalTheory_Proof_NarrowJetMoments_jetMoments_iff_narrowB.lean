@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_19.Thm_GlobalTheory_Proof_NarrowJetMoments_jetMoments_iff_narrowB
 -- name    : GlobalTheory.Proof.NarrowJetMoments.jetMoments_iff_narrowB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:20.360845+00:00
 -- url     : https://prove2.me/theorems/f119bea3-3c88-5b35-86bc-acefaa05ab57

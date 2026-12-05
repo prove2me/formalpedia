@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_78.Thm_PositivityTheory_ThKEnd_Cusp_places
 -- name    : PositivityTheory.ThKEnd.Cusp.places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:41.859393+00:00
 -- url     : https://prove2.me/theorems/7078e022-6f8d-58d6-b6f6-3dced6f5a438

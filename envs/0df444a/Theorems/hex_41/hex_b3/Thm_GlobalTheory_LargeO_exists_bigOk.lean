@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b3.Thm_GlobalTheory_LargeO_exists_bigOk
 -- name    : GlobalTheory.LargeO.exists_bigOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:44:17.390483+00:00
 -- url     : https://prove2.me/theorems/41b38724-7874-585c-9edd-3f95a7a08ea6

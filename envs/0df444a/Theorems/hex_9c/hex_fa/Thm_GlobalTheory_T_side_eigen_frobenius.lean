@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fa.Thm_GlobalTheory_T_side_eigen_frobenius
 -- name    : GlobalTheory.T.side_eigen_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:52.907261+00:00
 -- url     : https://prove2.me/theorems/9cfacf15-74cc-53f8-8760-94ea392c69ef

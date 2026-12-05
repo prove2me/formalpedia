@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_41.Thm_GlobalTheory_Eis_zetaHolValueAt_of_eisValueAt
 -- name    : GlobalTheory.Eis.zetaHolValueAt_of_eisValueAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:13:51.295675+00:00
 -- url     : https://prove2.me/theorems/d2418b0a-ea58-5320-8293-fca35d2f85e1

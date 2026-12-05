@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_99.Thm_GlobalTheory_T_exists_wach_prism_over_integers
 -- name    : GlobalTheory.T.exists_wach_prism_over_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:21:40.197214+00:00
 -- url     : https://prove2.me/theorems/5c99e1dd-16f7-5a20-9001-204e9c7164fb

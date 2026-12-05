@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ad.Thm_GroundTheory_Automorphic_GJStandardL_hasProd_compl_of_hasProd
 -- name    : GroundTheory.Automorphic.GJStandardL.hasProd_compl_of_hasProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:34.190326+00:00
 -- url     : https://prove2.me/theorems/9dad88c9-433b-5170-9d17-766032547fe4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3f.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_link_family_normalised
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_link_family_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:12:14.625159+00:00
 -- url     : https://prove2.me/theorems/133f579c-657f-5676-9f18-c4bb60641f06

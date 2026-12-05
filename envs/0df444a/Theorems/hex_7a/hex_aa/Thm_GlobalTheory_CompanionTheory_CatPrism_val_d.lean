@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_aa.Thm_GlobalTheory_CompanionTheory_CatPrism_val_d
 -- name    : GlobalTheory.CompanionTheory.CatPrism.val_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:56.146098+00:00
 -- url     : https://prove2.me/theorems/7aaadb44-307e-5704-87e4-311bf5077eb4

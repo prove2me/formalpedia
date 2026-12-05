@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_29.Thm_Formalism_L2_Col_Mu0H_good
 -- name    : Formalism.L2.Col.Mu0H_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:49:42.835155+00:00
 -- url     : https://prove2.me/theorems/de29fe57-d754-51f9-81c2-dd6ad9517351

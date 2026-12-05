@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_43.Thm_GlobalTheory_TransUnit_trU_laws
 -- name    : GlobalTheory.TransUnit.trU_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:05.293953+00:00
 -- url     : https://prove2.me/theorems/71436840-01e4-56c9-8490-a1602880e611

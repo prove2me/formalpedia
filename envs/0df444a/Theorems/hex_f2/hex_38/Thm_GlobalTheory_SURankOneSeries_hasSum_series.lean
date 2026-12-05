@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_38.Thm_GlobalTheory_SURankOneSeries_hasSum_series
 -- name    : GlobalTheory.SURankOneSeries.hasSum_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:03.255182+00:00
 -- url     : https://prove2.me/theorems/f23869c3-2f7b-57c3-a1ea-0137f51e3ce7

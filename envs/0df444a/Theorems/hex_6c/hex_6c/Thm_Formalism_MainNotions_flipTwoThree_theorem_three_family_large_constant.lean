@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6c.Thm_Formalism_MainNotions_flipTwoThree_theorem_three_family_large_constant
 -- name    : Formalism.MainNotions.flipTwoThree.theorem_three_family_large_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:20:47.075949+00:00
 -- url     : https://prove2.me/theorems/6c6ce37f-4fba-5bec-ae68-58df19479210

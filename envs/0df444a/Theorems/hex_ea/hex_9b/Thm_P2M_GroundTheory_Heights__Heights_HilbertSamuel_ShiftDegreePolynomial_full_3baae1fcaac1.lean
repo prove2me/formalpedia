@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ShiftDegreePolynomial_full_3baae1fcaac1
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ShiftDegreePolynomial_full_3baae1fcaac1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:13.967146+00:00
 -- url     : https://prove2.me/theorems/ea9b765c-45c1-57ec-9ea5-abd92c2763d8

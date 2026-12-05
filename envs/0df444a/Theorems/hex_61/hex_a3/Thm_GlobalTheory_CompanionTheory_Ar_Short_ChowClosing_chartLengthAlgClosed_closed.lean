@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_Short_ChowClosing_chartLengthAlgClosed_closed
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.ChowClosing.chartLengthAlgClosed_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:40:28.715978+00:00
 -- url     : https://prove2.me/theorems/61a3473d-02c1-5d29-a6ac-01051727cbd1

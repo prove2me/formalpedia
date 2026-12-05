@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bd.Thm_GlobalTheory_ShellSum_shellMass_nonneg
 -- name    : GlobalTheory.ShellSum.shellMass_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:39.453872+00:00
 -- url     : https://prove2.me/theorems/24bdc4d0-d25b-547a-b7f2-c3d90f439eaa

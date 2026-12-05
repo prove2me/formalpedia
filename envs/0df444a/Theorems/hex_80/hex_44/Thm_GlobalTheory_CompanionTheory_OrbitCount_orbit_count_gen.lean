@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_44.Thm_GlobalTheory_CompanionTheory_OrbitCount_orbit_count_gen
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.orbit_count_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:34.0204+00:00
 -- url     : https://prove2.me/theorems/80444fc2-5abf-5f6e-820d-2abcfb2484c0

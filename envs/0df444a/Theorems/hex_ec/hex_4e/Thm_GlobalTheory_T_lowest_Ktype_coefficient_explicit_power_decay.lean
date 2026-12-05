@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4e.Thm_GlobalTheory_T_lowest_Ktype_coefficient_explicit_power_decay
 -- name    : GlobalTheory.T.lowest_Ktype_coefficient_explicit_power_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:22.812512+00:00
 -- url     : https://prove2.me/theorems/ec4e1c6d-dc84-57ab-8899-dac9314336b7

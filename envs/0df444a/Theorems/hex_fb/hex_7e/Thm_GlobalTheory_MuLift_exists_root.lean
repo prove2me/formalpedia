@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7e.Thm_GlobalTheory_MuLift_exists_root
 -- name    : GlobalTheory.MuLift.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:15.621305+00:00
 -- url     : https://prove2.me/theorems/fb7e19ae-403a-5d50-8f02-a8f77e2b2e9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_06.Thm_GlobalTheory_T_latticeSpannedByGLColumns_eq_iff_GLint_coset
 -- name    : GlobalTheory.T.latticeSpannedByGLColumns_eq_iff_GLint_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:59.625538+00:00
 -- url     : https://prove2.me/theorems/4506be7b-f6c8-5910-b5c1-29a3966f48dc

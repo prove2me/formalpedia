@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_38.Thm_GlobalTheory_RegSch_Inhab_cols_gram
 -- name    : GlobalTheory.RegSch.Inhab.cols_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:50.976897+00:00
 -- url     : https://prove2.me/theorems/2b38b220-8e50-50aa-8536-bc8760cab707

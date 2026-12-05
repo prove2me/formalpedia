@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_GlobalTheory_HWL_Coord_exists_coord
 -- name    : GlobalTheory.HWL.Coord.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:10:33.874694+00:00
 -- url     : https://prove2.me/theorems/3d33ef0d-d69e-5df0-bf22-50202bdf0a99

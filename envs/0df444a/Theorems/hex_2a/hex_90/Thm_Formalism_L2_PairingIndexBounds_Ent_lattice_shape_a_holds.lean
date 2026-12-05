@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_90.Thm_Formalism_L2_PairingIndexBounds_Ent_lattice_shape_a_holds
 -- name    : Formalism.L2.PairingIndexBounds.Ent.lattice_shape_a_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:25.971411+00:00
 -- url     : https://prove2.me/theorems/2a907142-2e93-5120-874c-d413b0d2af0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_de.Thm_P2M_PI_UnitaryGroupMassFormula_UJClassMass_surjStep_of_herm__cff2303fdf32
 -- name    : P2M_PI_UnitaryGroupMassFormula_UJClassMass_surjStep_of_herm__cff2303fdf32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:01:39.034965+00:00
 -- url     : https://prove2.me/theorems/13de9d40-b898-41b6-b50a-3f887100f6d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_da.Thm_GlobalTheory_T_dictIsUnif_of_markingRule_dictionary
 -- name    : GlobalTheory.T.dictIsUnif_of_markingRule_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:00:50.659312+00:00
 -- url     : https://prove2.me/theorems/98daeec4-5415-5fed-a003-112eab9f35c8

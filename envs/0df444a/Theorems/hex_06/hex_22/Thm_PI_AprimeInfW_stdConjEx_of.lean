@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_22.Thm_PI_AprimeInfW_stdConjEx_of
 -- name    : PI.AprimeInfW.stdConjEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:47.155157+00:00
 -- url     : https://prove2.me/theorems/0622d2f0-206a-5cd0-9779-1bf5b1f4f6a8

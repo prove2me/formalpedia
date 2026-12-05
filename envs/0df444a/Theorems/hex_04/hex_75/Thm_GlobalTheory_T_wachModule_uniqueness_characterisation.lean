@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_75.Thm_GlobalTheory_T_wachModule_uniqueness_characterisation
 -- name    : GlobalTheory.T.wachModule_uniqueness_characterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:03:18.038935+00:00
 -- url     : https://prove2.me/theorems/04750385-2488-5eea-bd80-efd8ff6fa477

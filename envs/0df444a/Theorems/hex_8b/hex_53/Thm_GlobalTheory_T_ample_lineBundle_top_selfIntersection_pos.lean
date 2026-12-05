@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_53.Thm_GlobalTheory_T_ample_lineBundle_top_selfIntersection_pos
 -- name    : GlobalTheory.T.ample_lineBundle_top_selfIntersection_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:33.500944+00:00
 -- url     : https://prove2.me/theorems/8b53eef4-cf0a-5d31-a0f3-f4f5321d5944

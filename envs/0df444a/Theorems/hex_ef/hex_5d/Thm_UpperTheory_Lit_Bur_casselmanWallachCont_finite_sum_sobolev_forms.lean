@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5d.Thm_UpperTheory_Lit_Bur_casselmanWallachCont_finite_sum_sobolev_forms
 -- name    : UpperTheory.Lit.Bur.casselmanWallachCont_finite_sum_sobolev_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:40.354034+00:00
 -- url     : https://prove2.me/theorems/ef5d1742-7836-5615-9ad5-3a3af2c24df7

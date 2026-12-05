@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5c.Thm_P2M_GlobalTheory_IndCap_etr_succ_eq_gelfA__57709ea657d5
 -- name    : P2M_GlobalTheory_IndCap_etr_succ_eq_gelfA__57709ea657d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:05.333466+00:00
 -- url     : https://prove2.me/theorems/155c5fa8-d31e-5546-8b1d-34e90dd40620

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bd.Thm_GlobalTheory_CompanionTheory_GE_PSupp_cokernel_sections_eq_zero
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.cokernel_sections_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:33.766889+00:00
 -- url     : https://prove2.me/theorems/e0bd88ed-4b27-5b31-bcc5-5ce8dfc317ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2b.Thm_GlobalTheory_T_exists_inverse_preserving_adelicLatticeAtPlace
 -- name    : GlobalTheory.T.exists_inverse_preserving_adelicLatticeAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:16:20.24726+00:00
 -- url     : https://prove2.me/theorems/0f2bc088-71c9-54d2-a555-1be5078c6475

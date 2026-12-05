@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d3.Thm_GlobalTheory_ColClassNumber_classNumber_all
 -- name    : GlobalTheory.ColClassNumber.classNumber_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:19:46.198825+00:00
 -- url     : https://prove2.me/theorems/add30f23-0a4d-59e8-a298-65786eab1ee1

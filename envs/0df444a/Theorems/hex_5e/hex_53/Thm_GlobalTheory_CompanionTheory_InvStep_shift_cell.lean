@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_53.Thm_GlobalTheory_CompanionTheory_InvStep_shift_cell
 -- name    : GlobalTheory.CompanionTheory.InvStep.shift_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:59:00.877197+00:00
 -- url     : https://prove2.me/theorems/5e5341af-07a3-5ae6-b2f5-0b28e438d6a1

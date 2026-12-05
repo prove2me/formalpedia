@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e1.Thm_GlobalTheory_T_heisenberg_operator_pure_tensor_place_by_place
 -- name    : GlobalTheory.T.heisenberg_operator_pure_tensor_place_by_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:03.23196+00:00
 -- url     : https://prove2.me/theorems/0be1cb59-519b-58a1-86d2-e74a6cd1aaf4

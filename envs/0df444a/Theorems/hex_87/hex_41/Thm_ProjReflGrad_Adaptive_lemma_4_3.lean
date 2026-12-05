@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_41.Thm_ProjReflGrad_Adaptive_lemma_4_3
 -- name    : ProjReflGrad.Adaptive.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T09:15:22.890979+00:00
 -- url     : https://prove2.me/theorems/87415047-67f7-4faa-986b-bcf1b74781a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_37.Thm_GlobalTheory_T_mem_span_add_smul_lattice_of_frame_coeffs_zmod
 -- name    : GlobalTheory.T.mem_span_add_smul_lattice_of_frame_coeffs_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:57.709188+00:00
 -- url     : https://prove2.me/theorems/9e373385-bdcd-54c4-b1f6-29cd658a6d63

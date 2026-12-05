@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9d.Thm_GlobalTheory_T_disc_bounded_function_isPowerSeries
 -- name    : GlobalTheory.T.disc_bounded_function_isPowerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:52.478448+00:00
 -- url     : https://prove2.me/theorems/499db19a-c2ea-5570-b86b-69fe2bffcce8

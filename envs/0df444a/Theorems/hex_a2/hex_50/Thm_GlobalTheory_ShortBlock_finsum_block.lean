@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_50.Thm_GlobalTheory_ShortBlock_finsum_block
 -- name    : GlobalTheory.ShortBlock.finsum_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:54.672685+00:00
 -- url     : https://prove2.me/theorems/a25034ba-7289-5a47-a2b7-4226afe49618

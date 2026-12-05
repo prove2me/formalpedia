@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_66.Thm_PositivityTheory_Rg_BcB_E1_cellCover_holds
 -- name    : PositivityTheory.Rg.BcB.E1.cellCover_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:34:16.74265+00:00
 -- url     : https://prove2.me/theorems/5b660fa0-5b31-5c5a-8196-1ab55977b35a

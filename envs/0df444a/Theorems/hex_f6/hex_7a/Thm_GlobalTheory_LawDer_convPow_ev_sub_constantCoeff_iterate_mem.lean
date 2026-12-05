@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7a.Thm_GlobalTheory_LawDer_convPow_ev_sub_constantCoeff_iterate_mem
 -- name    : GlobalTheory.LawDer.convPow_ev_sub_constantCoeff_iterate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:20.645871+00:00
 -- url     : https://prove2.me/theorems/f67aa1ff-ebf6-5e9a-87e7-15a6899dc2df

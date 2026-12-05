@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4e.Thm_GlobalTheory_FrameStab_conj_unipotentRadical_kernelCondition_of_rationalFixed
 -- name    : GlobalTheory.FrameStab.conj_unipotentRadical_kernelCondition_of_rationalFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:57.68726+00:00
 -- url     : https://prove2.me/theorems/b94ebdf4-06b6-55f3-ba0c-fa25f4e12bf4

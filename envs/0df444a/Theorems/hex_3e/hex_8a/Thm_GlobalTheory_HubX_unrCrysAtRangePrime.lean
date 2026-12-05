@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8a.Thm_GlobalTheory_HubX_unrCrysAtRangePrime
 -- name    : GlobalTheory.HubX.unrCrysAtRangePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:12:02.344793+00:00
 -- url     : https://prove2.me/theorems/3e8ab1a8-25d0-5547-99f2-f8779c8d65dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fe.Thm_CompanionTheory_WaveGrid_Ties_energy_identity
 -- name    : CompanionTheory.WaveGrid.Ties.energy_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:44.280963+00:00
 -- url     : https://prove2.me/theorems/e7fecd09-5d41-58c5-854f-3ec394bb6020

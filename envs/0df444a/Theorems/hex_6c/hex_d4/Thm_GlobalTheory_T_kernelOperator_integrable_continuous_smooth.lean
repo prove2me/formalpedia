@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d4.Thm_GlobalTheory_T_kernelOperator_integrable_continuous_smooth
 -- name    : GlobalTheory.T.kernelOperator_integrable_continuous_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:49.211864+00:00
 -- url     : https://prove2.me/theorems/6cd47a4f-503c-5586-b8dc-5f8d5914ead4

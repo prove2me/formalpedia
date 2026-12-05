@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_eb.Thm_Formalism_L2_SG_Pf_LocalDenominators_denE
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.denE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:44.233687+00:00
 -- url     : https://prove2.me/theorems/47eb7458-0f8e-528e-ab92-dde0683f986f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a1.Thm_GlobalTheory_IdTorus_torusFrame_mul_diag
 -- name    : GlobalTheory.IdTorus.torusFrame_mul_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:31.952926+00:00
 -- url     : https://prove2.me/theorems/d4a1be71-25a6-5153-8f09-53b6ce3706e6

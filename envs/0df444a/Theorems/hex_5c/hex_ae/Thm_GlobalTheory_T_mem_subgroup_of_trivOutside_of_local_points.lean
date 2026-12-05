@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ae.Thm_GlobalTheory_T_mem_subgroup_of_trivOutside_of_local_points
 -- name    : GlobalTheory.T.mem_subgroup_of_trivOutside_of_local_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:20:42.036584+00:00
 -- url     : https://prove2.me/theorems/5cae122b-ba1a-57dd-b7a2-a3b3c48f212a

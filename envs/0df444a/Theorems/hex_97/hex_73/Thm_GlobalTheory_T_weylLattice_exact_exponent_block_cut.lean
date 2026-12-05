@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_73.Thm_GlobalTheory_T_weylLattice_exact_exponent_block_cut
 -- name    : GlobalTheory.T.weylLattice_exact_exponent_block_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:51.408559+00:00
 -- url     : https://prove2.me/theorems/97735688-4aac-515c-9b40-8556c6065ded

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_96.Thm_GlobalTheory_T_admG2_of_decomposition
 -- name    : GlobalTheory.T.admG2_of_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:23:52.653718+00:00
 -- url     : https://prove2.me/theorems/eb965d69-af16-5847-a101-47e651aac107

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f2.Thm_GlobalTheory_SlopeRec_facWith_mmax
 -- name    : GlobalTheory.SlopeRec.facWith_mmax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:06:48.0135+00:00
 -- url     : https://prove2.me/theorems/21f2db56-eeee-525e-ae19-070522498023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7d.Thm_GlobalTheory_ChernIso_chernInt_ofIso
 -- name    : GlobalTheory.ChernIso.chernInt_ofIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:20.292517+00:00
 -- url     : https://prove2.me/theorems/a47d3e3d-8a4b-554f-96dc-9d89db6dc98d

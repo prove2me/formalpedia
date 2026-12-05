@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_73.Thm_GlobalTheory_ConjAvg_levOp_id_mem
 -- name    : GlobalTheory.ConjAvg.levOp_id_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:37.105808+00:00
 -- url     : https://prove2.me/theorems/1873ef47-7346-5fc6-93a2-5cbf00994ffa

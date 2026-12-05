@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1b.Thm_GlobalTheory_Mem_SProv_exists_sStage_loc
 -- name    : GlobalTheory.Mem.SProv.exists_sStage_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:36.763431+00:00
 -- url     : https://prove2.me/theorems/a81bc8b8-ce83-5730-8e16-f9d4c032f128

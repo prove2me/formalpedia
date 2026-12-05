@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8f.Thm_GlobalTheory_HeightCounting_exists_wdSide
 -- name    : GlobalTheory.HeightCounting.exists_wdSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:27:08.670491+00:00
 -- url     : https://prove2.me/theorems/1c8fe77e-9173-5fc4-9c8e-f96fb1fa77d1

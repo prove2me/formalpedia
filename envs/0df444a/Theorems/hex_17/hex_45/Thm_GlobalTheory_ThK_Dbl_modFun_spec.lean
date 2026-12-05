@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_45.Thm_GlobalTheory_ThK_Dbl_modFun_spec
 -- name    : GlobalTheory.ThK.Dbl.modFun_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:43:11.350607+00:00
 -- url     : https://prove2.me/theorems/17455147-81f6-50b9-a740-3354babfff7f

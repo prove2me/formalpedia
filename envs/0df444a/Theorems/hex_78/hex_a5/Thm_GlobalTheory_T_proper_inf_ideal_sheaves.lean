@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a5.Thm_GlobalTheory_T_proper_inf_ideal_sheaves
 -- name    : GlobalTheory.T.proper_inf_ideal_sheaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:10.713218+00:00
 -- url     : https://prove2.me/theorems/78a56778-6f91-585a-9fcf-ff1e3f058369

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_IsoMove_lieModel_isoMove
 -- name    : GlobalTheory.CompanionTheory.Ar.IsoMove.lieModel_isoMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:00:04.11053+00:00
 -- url     : https://prove2.me/theorems/06ad8e9c-5205-57b1-94b5-6c539c8db346

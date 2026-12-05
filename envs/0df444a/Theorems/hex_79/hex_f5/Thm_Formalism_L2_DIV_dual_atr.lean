@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f5.Thm_Formalism_L2_DIV_dual_atr
 -- name    : Formalism.L2.DIV.dual_atr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:30:04.770259+00:00
 -- url     : https://prove2.me/theorems/79f57fcf-2f96-530e-8333-b6318a968bcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_55.Thm_VRAccelCLT_eq_46
 -- name    : VRAccelCLT.eq_46
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:08.212916+00:00
 -- url     : https://prove2.me/theorems/c6550583-5c09-4618-b505-de96c87c71bd

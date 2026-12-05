@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_07.Thm_GlobalTheory_St_G_FrameClose_transported_close
 -- name    : GlobalTheory.St.G.FrameClose.transported_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:22.719692+00:00
 -- url     : https://prove2.me/theorems/5607dde5-0514-5355-a81b-5d1a3109941a

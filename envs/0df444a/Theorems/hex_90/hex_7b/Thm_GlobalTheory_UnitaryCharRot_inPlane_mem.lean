@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7b.Thm_GlobalTheory_UnitaryCharRot_inPlane_mem
 -- name    : GlobalTheory.UnitaryCharRot.inPlane_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:44.227238+00:00
 -- url     : https://prove2.me/theorems/907b7ef5-c884-57e9-b74b-7c3f7e28badd

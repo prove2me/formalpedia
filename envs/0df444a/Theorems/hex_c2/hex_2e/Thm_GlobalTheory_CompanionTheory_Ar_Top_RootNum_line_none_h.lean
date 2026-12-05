@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_Top_RootNum_line_none_h
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.RootNum.line_none_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:30:23.255393+00:00
 -- url     : https://prove2.me/theorems/c22e2fa3-3a75-5455-861a-b066b59ba296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f9.Thm_GlobalTheory_T_adelicSphericalEigenfunction_local_heckeAlgebra_eigen
 -- name    : GlobalTheory.T.adelicSphericalEigenfunction_local_heckeAlgebra_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:50.505165+00:00
 -- url     : https://prove2.me/theorems/caf964b2-b8b3-58dc-a681-f143c62d8d43

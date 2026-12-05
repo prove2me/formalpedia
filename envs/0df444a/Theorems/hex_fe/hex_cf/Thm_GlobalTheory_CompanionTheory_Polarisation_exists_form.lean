@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_cf.Thm_GlobalTheory_CompanionTheory_Polarisation_exists_form
 -- name    : GlobalTheory.CompanionTheory.Polarisation.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:20.479837+00:00
 -- url     : https://prove2.me/theorems/fecf2b4f-3e76-5a2e-b807-6049a8687a46

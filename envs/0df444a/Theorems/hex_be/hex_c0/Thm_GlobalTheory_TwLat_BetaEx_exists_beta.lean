@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c0.Thm_GlobalTheory_TwLat_BetaEx_exists_beta
 -- name    : GlobalTheory.TwLat.BetaEx.exists_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:42:01.003411+00:00
 -- url     : https://prove2.me/theorems/bec01e4c-d693-587c-b1b3-f6c4309baacd

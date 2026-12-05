@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c3.Thm_GlobalTheory_SnPos_stepAnalyticGP_of
 -- name    : GlobalTheory.SnPos.stepAnalyticGP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:59:09.274951+00:00
 -- url     : https://prove2.me/theorems/11c3cd53-6df4-5cb9-86fe-80b68446ed89

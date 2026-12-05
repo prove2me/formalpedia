@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e4.Thm_GlobalTheory_AvgRestr_avg_pi
 -- name    : GlobalTheory.AvgRestr.avg_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:40.708571+00:00
 -- url     : https://prove2.me/theorems/8fe4e711-4cc2-5e47-9924-4790f7032cad

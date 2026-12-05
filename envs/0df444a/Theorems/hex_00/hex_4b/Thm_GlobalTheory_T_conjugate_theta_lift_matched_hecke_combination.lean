@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4b.Thm_GlobalTheory_T_conjugate_theta_lift_matched_hecke_combination
 -- name    : GlobalTheory.T.conjugate_theta_lift_matched_hecke_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:01:18.84203+00:00
 -- url     : https://prove2.me/theorems/004b2359-23a0-5ffe-9436-5bc7353a9936

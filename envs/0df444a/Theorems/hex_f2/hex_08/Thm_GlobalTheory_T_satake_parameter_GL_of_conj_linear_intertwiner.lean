@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_08.Thm_GlobalTheory_T_satake_parameter_GL_of_conj_linear_intertwiner
 -- name    : GlobalTheory.T.satake_parameter_GL_of_conj_linear_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:10.529669+00:00
 -- url     : https://prove2.me/theorems/f208732f-43d9-55b4-ae34-b1fcd0f824d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ce.Thm_GlobalTheory_T_mem_wach_of_frobenius_gamma
 -- name    : GlobalTheory.T.mem_wach_of_frobenius_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:17.883112+00:00
 -- url     : https://prove2.me/theorems/c4cebba5-b232-57b3-a125-a28d34f43073

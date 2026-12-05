@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_12.Thm_Formalism_L2_SG_Closed_volume_determined
 -- name    : Formalism.L2.SG.Closed.volume_determined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:31:46.443919+00:00
 -- url     : https://prove2.me/theorems/78129ca3-1612-5781-b377-22ffda977d4d

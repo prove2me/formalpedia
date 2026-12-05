@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_97.Thm_GlobalTheory_KerWt_WtInVV_core
 -- name    : GlobalTheory.KerWt.WtInVV_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:38.783513+00:00
 -- url     : https://prove2.me/theorems/c69713c5-f961-5885-b201-9f542e4143de

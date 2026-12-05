@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_80.Thm_GlobalTheory_LocTensor_tied_tensor_inj
 -- name    : GlobalTheory.LocTensor.tied_tensor_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:14.670256+00:00
 -- url     : https://prove2.me/theorems/9180b792-4868-558c-b0c1-ec94e2e2b471

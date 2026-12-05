@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_53.Thm_GlobalTheory_SteepSpan_filt_exhaustive
 -- name    : GlobalTheory.SteepSpan.filt_exhaustive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:45.262671+00:00
 -- url     : https://prove2.me/theorems/be53d524-6266-5e4c-973a-f179bb5d9194

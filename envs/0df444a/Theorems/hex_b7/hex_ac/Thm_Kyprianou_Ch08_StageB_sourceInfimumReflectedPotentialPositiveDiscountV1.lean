@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ac.Thm_Kyprianou_Ch08_StageB_sourceInfimumReflectedPotentialPositiveDiscountV1
 -- name    : Kyprianou.Ch08.StageB.sourceInfimumReflectedPotentialPositiveDiscountV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T13:20:07.890236+00:00
 -- url     : https://prove2.me/theorems/b7aca536-b205-59af-bb3a-9caab7357e09

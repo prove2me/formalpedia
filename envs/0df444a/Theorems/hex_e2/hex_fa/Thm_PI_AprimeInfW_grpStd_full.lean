@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fa.Thm_PI_AprimeInfW_grpStd_full
 -- name    : PI.AprimeInfW.grpStd_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:18:13.347757+00:00
 -- url     : https://prove2.me/theorems/e2fa2cc1-bbca-5e23-87c9-02b83e5cea24

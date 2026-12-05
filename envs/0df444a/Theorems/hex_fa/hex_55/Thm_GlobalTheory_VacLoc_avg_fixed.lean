@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_55.Thm_GlobalTheory_VacLoc_avg_fixed
 -- name    : GlobalTheory.VacLoc.avg_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:03.884568+00:00
 -- url     : https://prove2.me/theorems/fa552396-c798-544a-ab4e-252dd715234e

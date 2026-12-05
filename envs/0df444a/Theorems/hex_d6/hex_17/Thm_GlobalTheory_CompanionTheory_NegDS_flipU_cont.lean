@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_17.Thm_GlobalTheory_CompanionTheory_NegDS_flipU_cont
 -- name    : GlobalTheory.CompanionTheory.NegDS.flipU_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:13:59.207947+00:00
 -- url     : https://prove2.me/theorems/d61731dd-d991-5a22-be3b-f746a3c80463

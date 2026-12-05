@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7f.Thm_GlobalTheory_PMon_Gauss_RatioProp_gC_eq_of_vr
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.gC_eq_of_vr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:59.532225+00:00
 -- url     : https://prove2.me/theorems/d37f8c34-4c67-5647-a692-6b0ff8be9f11

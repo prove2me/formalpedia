@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f7.Thm_PI_OmVg_card_clsP
 -- name    : PI.OmVg.card_clsP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:03:00.677815+00:00
 -- url     : https://prove2.me/theorems/1bf78562-f18e-5b27-a80d-5e562fff64fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9b.Thm_GlobalTheory_ExtraWeight_exists_multiple_mem
 -- name    : GlobalTheory.ExtraWeight.exists_multiple_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:50:37.378373+00:00
 -- url     : https://prove2.me/theorems/f09b2a14-ded4-5940-a2c8-548447764f2d

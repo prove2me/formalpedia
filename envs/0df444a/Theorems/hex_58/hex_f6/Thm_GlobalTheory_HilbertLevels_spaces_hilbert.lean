@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f6.Thm_GlobalTheory_HilbertLevels_spaces_hilbert
 -- name    : GlobalTheory.HilbertLevels.spaces_hilbert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:17:47.060083+00:00
 -- url     : https://prove2.me/theorems/58f63ed4-830f-5819-ac9c-b67a1a4752f1

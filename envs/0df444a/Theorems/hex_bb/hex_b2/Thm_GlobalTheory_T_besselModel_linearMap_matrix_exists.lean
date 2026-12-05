@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b2.Thm_GlobalTheory_T_besselModel_linearMap_matrix_exists
 -- name    : GlobalTheory.T.besselModel_linearMap_matrix_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:27.185637+00:00
 -- url     : https://prove2.me/theorems/bbb2dd11-df2d-5813-b5ef-bea6d6b65547

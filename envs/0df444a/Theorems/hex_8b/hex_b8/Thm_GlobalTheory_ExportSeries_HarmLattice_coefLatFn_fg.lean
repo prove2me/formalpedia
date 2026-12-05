@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b8.Thm_GlobalTheory_ExportSeries_HarmLattice_coefLatFn_fg
 -- name    : GlobalTheory.ExportSeries.HarmLattice.coefLatFn_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:49:18.393426+00:00
 -- url     : https://prove2.me/theorems/8bb89348-72a5-5471-8066-98081125418e

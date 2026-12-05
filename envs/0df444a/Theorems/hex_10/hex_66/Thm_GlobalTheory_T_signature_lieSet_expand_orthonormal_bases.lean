@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_66.Thm_GlobalTheory_T_signature_lieSet_expand_orthonormal_bases
 -- name    : GlobalTheory.T.signature_lieSet_expand_orthonormal_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:27.311147+00:00
 -- url     : https://prove2.me/theorems/1066f8e9-8c7e-5040-a3b8-43f848b1b6a2

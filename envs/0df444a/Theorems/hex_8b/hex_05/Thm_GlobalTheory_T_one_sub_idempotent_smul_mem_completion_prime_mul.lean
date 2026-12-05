@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_05.Thm_GlobalTheory_T_one_sub_idempotent_smul_mem_completion_prime_mul
 -- name    : GlobalTheory.T.one_sub_idempotent_smul_mem_completion_prime_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:43.765801+00:00
 -- url     : https://prove2.me/theorems/8b05cc78-9e26-5965-9a91-bea3270d48ef

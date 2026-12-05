@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_32.Thm_GlobalTheory_CompanionTheory_DefiniteTransport_exists_toGLH
 -- name    : GlobalTheory.CompanionTheory.DefiniteTransport.exists_toGLH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:55:45.125742+00:00
 -- url     : https://prove2.me/theorems/06329af8-a4c3-56b0-a81f-a27efcefa0cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_02.Thm_GlobalTheory_SerreTwist_exists_fibre
 -- name    : GlobalTheory.SerreTwist.exists_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:16.458932+00:00
 -- url     : https://prove2.me/theorems/a102a6f9-55c2-5a6b-9e47-27d36f2e96da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cc.Thm_PositivityTheory_ThKEst_CS_dual
 -- name    : PositivityTheory.ThKEst.CS.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:54:53.979572+00:00
 -- url     : https://prove2.me/theorems/f8cc9929-ae2a-53ee-a4eb-dc34166fa6c5

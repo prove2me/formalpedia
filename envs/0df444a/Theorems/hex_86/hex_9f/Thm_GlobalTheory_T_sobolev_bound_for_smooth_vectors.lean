@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9f.Thm_GlobalTheory_T_sobolev_bound_for_smooth_vectors
 -- name    : GlobalTheory.T.sobolev_bound_for_smooth_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:49.051245+00:00
 -- url     : https://prove2.me/theorems/869f3f42-0bcc-5b2b-9408-f0a6912f1851

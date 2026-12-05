@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fe.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_rrDef_c0eab681da8c
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_rrDef_c0eab681da8c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:19:19.225809+00:00
 -- url     : https://prove2.me/theorems/05fe194b-d6e1-5a8a-a20f-6f042a0aa6f8

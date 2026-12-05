@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0f.Thm_Helfgott_prop_9_5_1_book
 -- name    : Helfgott.prop_9_5_1_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T11:03:47.7838+00:00
 -- url     : https://prove2.me/theorems/960fb684-9acb-5b1a-8fea-d5a08cff7fa9

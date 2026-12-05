@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_74.Thm_GlobalTheory_TypeStep_detD_ne
 -- name    : GlobalTheory.TypeStep.detD_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:47.126218+00:00
 -- url     : https://prove2.me/theorems/3b74ea05-d13f-54ed-8a99-e7cd3693d944

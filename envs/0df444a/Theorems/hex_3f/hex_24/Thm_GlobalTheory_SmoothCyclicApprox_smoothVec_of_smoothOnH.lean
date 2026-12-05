@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_24.Thm_GlobalTheory_SmoothCyclicApprox_smoothVec_of_smoothOnH
 -- name    : GlobalTheory.SmoothCyclicApprox.smoothVec_of_smoothOnH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:15.234431+00:00
 -- url     : https://prove2.me/theorems/3f24cdae-6057-5e83-8125-3c91bb7bd3ef

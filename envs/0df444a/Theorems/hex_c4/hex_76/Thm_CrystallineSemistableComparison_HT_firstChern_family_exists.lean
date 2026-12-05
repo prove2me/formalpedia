@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_76.Thm_CrystallineSemistableComparison_HT_firstChern_family_exists
 -- name    : CrystallineSemistableComparison.HT.firstChern_family_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:29.376972+00:00
 -- url     : https://prove2.me/theorems/c476da08-57a7-590d-8ffa-35859728edae

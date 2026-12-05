@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f9.Thm_GlobalTheory_UnramifiedClosure_isLocalization
 -- name    : GlobalTheory.UnramifiedClosure.isLocalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:44.521224+00:00
 -- url     : https://prove2.me/theorems/31f960ea-51bd-58d4-87a7-e725af48c577

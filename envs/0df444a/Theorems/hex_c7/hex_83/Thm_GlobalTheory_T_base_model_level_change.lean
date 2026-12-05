@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_83.Thm_GlobalTheory_T_base_model_level_change
 -- name    : GlobalTheory.T.base_model_level_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:23.800566+00:00
 -- url     : https://prove2.me/theorems/c783fcd7-8976-5b77-a86b-0c7b35dd6a99

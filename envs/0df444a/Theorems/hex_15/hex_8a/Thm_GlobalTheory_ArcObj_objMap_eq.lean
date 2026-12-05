@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8a.Thm_GlobalTheory_ArcObj_objMap_eq
 -- name    : GlobalTheory.ArcObj.objMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:26:30.334149+00:00
 -- url     : https://prove2.me/theorems/158aa205-2349-5734-8557-c50f7a6b9a16

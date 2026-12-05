@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ad.Thm_Formalism_MainNotions_TestSideCounting_restCloudB_of_two
 -- name    : Formalism.MainNotions.TestSideCounting.restCloudB_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:48:35.592904+00:00
 -- url     : https://prove2.me/theorems/20ad0ff2-fd03-5184-a8b8-145bfae8fdbb

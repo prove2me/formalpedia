@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0c.Thm_GlobalTheory_Mem_SRe_ConvStep_top_expand
 -- name    : GlobalTheory.Mem.SRe.ConvStep.top_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:36.50956+00:00
 -- url     : https://prove2.me/theorems/220c19fd-0e18-541c-9b94-7df6a145bb59

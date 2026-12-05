@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ae.Thm_PI_AprimeInfW_goodChartEx_of_witt
 -- name    : PI.AprimeInfW.goodChartEx_of_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:08.42554+00:00
 -- url     : https://prove2.me/theorems/c7ae97e2-0c43-504f-9ca7-3a3a96dd2df5

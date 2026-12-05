@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4b.Thm_GlobalTheory_Mem_Top_V4_Model_del_of_over
 -- name    : GlobalTheory.Mem.Top.V4.Model.del_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:10.492291+00:00
 -- url     : https://prove2.me/theorems/804b755e-7369-549c-80dc-a77dc682cbdb

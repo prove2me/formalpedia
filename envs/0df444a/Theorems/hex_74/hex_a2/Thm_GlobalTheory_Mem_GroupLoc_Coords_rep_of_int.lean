@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a2.Thm_GlobalTheory_Mem_GroupLoc_Coords_rep_of_int
 -- name    : GlobalTheory.Mem.GroupLoc.Coords.rep_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:13.449478+00:00
 -- url     : https://prove2.me/theorems/74a2f97a-8c14-5fc8-b7d2-194000cf9894

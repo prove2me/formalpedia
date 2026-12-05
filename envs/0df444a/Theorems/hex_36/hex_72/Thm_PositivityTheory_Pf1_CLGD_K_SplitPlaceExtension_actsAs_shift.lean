@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_72.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_actsAs_shift
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.actsAs_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:57.707856+00:00
 -- url     : https://prove2.me/theorems/3672991a-1ff5-5e16-adae-4e28b39cd72f

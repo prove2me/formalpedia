@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5b.Thm_GlobalTheory_T_inertiaFixedField_maximalIdeal_dvd_uniformizer
 -- name    : GlobalTheory.T.inertiaFixedField_maximalIdeal_dvd_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:48:49.123105+00:00
 -- url     : https://prove2.me/theorems/995b074e-69cf-52fe-b6ce-5f170a749593

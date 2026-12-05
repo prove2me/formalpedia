@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2e.Thm_GlobalTheory_GridChars_nonempty_chars
 -- name    : GlobalTheory.GridChars.nonempty_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:33.974856+00:00
 -- url     : https://prove2.me/theorems/db2e8bd9-c3c2-5fcd-a23e-49a888b0629a

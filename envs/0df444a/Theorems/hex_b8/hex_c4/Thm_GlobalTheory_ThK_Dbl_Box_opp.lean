@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c4.Thm_GlobalTheory_ThK_Dbl_Box_opp
 -- name    : GlobalTheory.ThK.Dbl.Box.opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:55.151716+00:00
 -- url     : https://prove2.me/theorems/b8c43843-a3a7-542f-88f7-e1dae89f1397

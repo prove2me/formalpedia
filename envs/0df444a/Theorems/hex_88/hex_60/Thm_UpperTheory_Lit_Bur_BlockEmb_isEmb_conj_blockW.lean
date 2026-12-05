@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_60.Thm_UpperTheory_Lit_Bur_BlockEmb_isEmb_conj_blockW
 -- name    : UpperTheory.Lit.Bur.BlockEmb.isEmb_conj_blockW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:31.364576+00:00
 -- url     : https://prove2.me/theorems/88604981-4ffa-5ce6-a454-83c1354f51c5

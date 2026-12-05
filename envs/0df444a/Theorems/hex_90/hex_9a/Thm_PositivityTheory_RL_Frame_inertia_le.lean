@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9a.Thm_PositivityTheory_RL_Frame_inertia_le
 -- name    : PositivityTheory.RL.Frame.inertia_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:57:36.83811+00:00
 -- url     : https://prove2.me/theorems/909a5717-b4d1-5779-95bc-9ff6e94fd30b

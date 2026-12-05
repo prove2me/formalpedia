@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_45.Thm_GlobalTheory_T_grids_at_place_longCut_normaliserPositive
 -- name    : GlobalTheory.T.grids_at_place_longCut_normaliserPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:47:48.343529+00:00
 -- url     : https://prove2.me/theorems/e0452be5-ca93-57da-ac14-e4546c6d160c

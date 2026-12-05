@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2d.Thm_GlobalTheory_T_standard_bessel_scale_bound
 -- name    : GlobalTheory.T.standard_bessel_scale_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:04.452992+00:00
 -- url     : https://prove2.me/theorems/052d2363-276a-57b0-a950-e516f353c3e7

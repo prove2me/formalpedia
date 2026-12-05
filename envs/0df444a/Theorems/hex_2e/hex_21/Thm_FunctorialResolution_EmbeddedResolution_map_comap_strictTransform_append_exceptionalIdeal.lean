@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_21.Thm_FunctorialResolution_EmbeddedResolution_map_comap_strictTransform_append_exceptionalIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.map_comap_strictTransform_append_exceptionalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:18:26.510409+00:00
 -- url     : https://prove2.me/theorems/2e21928a-49f7-544f-8284-d53578c19693

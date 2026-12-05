@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ed.Thm_GlobalTheory_VolumeIndep_volumeInvariance
 -- name    : GlobalTheory.VolumeIndep.volumeInvariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:45.737287+00:00
 -- url     : https://prove2.me/theorems/f5ed1582-dca8-52a1-8c99-d8ba32cc3313

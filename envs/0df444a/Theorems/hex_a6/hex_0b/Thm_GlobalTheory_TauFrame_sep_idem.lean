@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0b.Thm_GlobalTheory_TauFrame_sep_idem
 -- name    : GlobalTheory.TauFrame.sep_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:40.258225+00:00
 -- url     : https://prove2.me/theorems/a60b2cb4-edb8-5b0a-88d6-4c3befc02214

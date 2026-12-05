@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_12.Thm_GlobalTheory_Unfold_InnerLoc_lset_eq_of_lsub_eq
 -- name    : GlobalTheory.Unfold.InnerLoc.lset_eq_of_lsub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:07:46.417172+00:00
 -- url     : https://prove2.me/theorems/d9120936-a061-586f-9bb2-9b867056609f

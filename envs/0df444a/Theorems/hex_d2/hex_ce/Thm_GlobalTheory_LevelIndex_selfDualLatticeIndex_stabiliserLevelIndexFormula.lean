@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ce.Thm_GlobalTheory_LevelIndex_selfDualLatticeIndex_stabiliserLevelIndexFormula
 -- name    : GlobalTheory.LevelIndex.selfDualLatticeIndex_stabiliserLevelIndexFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:32.341314+00:00
 -- url     : https://prove2.me/theorems/d2ce2de3-6908-540e-a243-dee004020fd3

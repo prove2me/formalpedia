@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7a.Thm_GlobalTheory_RayNatGalois_isModulus_transport
 -- name    : GlobalTheory.RayNatGalois.isModulus_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:29.475305+00:00
 -- url     : https://prove2.me/theorems/ca7aa2ca-991b-5431-b365-453a28103aea

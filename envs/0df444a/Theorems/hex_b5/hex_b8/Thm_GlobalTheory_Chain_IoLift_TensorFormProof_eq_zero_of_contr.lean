@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b8.Thm_GlobalTheory_Chain_IoLift_TensorFormProof_eq_zero_of_contr
 -- name    : GlobalTheory.Chain.IoLift.TensorFormProof.eq_zero_of_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:37.594764+00:00
 -- url     : https://prove2.me/theorems/b5b8747a-ada5-5d09-bc0b-5401c0cf7bae

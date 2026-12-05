@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_43.Thm_GlobalTheory_TypeSumCtrl_continuous_cf
 -- name    : GlobalTheory.TypeSumCtrl.continuous_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:48.543281+00:00
 -- url     : https://prove2.me/theorems/1c437fc6-6c00-5208-a8a4-e2124f582988

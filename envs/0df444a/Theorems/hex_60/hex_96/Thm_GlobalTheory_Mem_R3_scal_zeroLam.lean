@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_96.Thm_GlobalTheory_Mem_R3_scal_zeroLam
 -- name    : GlobalTheory.Mem.R3.scal_zeroLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:56.018232+00:00
 -- url     : https://prove2.me/theorems/6096db6a-08ed-578a-88e1-a48d06f49d89

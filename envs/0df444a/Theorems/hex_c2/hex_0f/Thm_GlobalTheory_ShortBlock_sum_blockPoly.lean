@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0f.Thm_GlobalTheory_ShortBlock_sum_blockPoly
 -- name    : GlobalTheory.ShortBlock.sum_blockPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:55:50.151962+00:00
 -- url     : https://prove2.me/theorems/c20f0ae1-73ef-5792-8653-7a0088eb28ed

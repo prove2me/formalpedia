@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutBP_top_identity_of_domination_limits
 -- name    : Formalism.FourierDecayAlt.P.CutBP.top_identity_of_domination_limits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:31:24.463236+00:00
 -- url     : https://prove2.me/theorems/74e7a0cc-584a-5143-95e3-d374ffcb6b64

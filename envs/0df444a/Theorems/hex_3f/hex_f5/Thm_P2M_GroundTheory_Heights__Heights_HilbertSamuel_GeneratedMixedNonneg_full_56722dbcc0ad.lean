@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedMixedNonneg_full_56722dbcc0ad
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_GeneratedMixedNonneg_full_56722dbcc0ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:19:52.190492+00:00
 -- url     : https://prove2.me/theorems/3ff5ecb1-9ee1-5496-8a06-b9bac42e17b7

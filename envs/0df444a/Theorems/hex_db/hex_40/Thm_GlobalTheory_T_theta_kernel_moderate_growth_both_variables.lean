@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_40.Thm_GlobalTheory_T_theta_kernel_moderate_growth_both_variables
 -- name    : GlobalTheory.T.theta_kernel_moderate_growth_both_variables
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:19:21.214379+00:00
 -- url     : https://prove2.me/theorems/db409ddd-531f-58bf-be84-2ac6849088bc

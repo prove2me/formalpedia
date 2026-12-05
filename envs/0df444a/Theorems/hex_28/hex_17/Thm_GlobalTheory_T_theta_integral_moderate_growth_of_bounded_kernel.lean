@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_17.Thm_GlobalTheory_T_theta_integral_moderate_growth_of_bounded_kernel
 -- name    : GlobalTheory.T.theta_integral_moderate_growth_of_bounded_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:19:29.309721+00:00
 -- url     : https://prove2.me/theorems/2817c9ec-8687-50c7-aff7-fd2fcfcf6fc1

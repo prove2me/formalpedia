@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d0.Thm_GlobalTheory_T_convPow_ofConv_sub_constantCoeff_invariantDerivation
 -- name    : GlobalTheory.T.convPow_ofConv_sub_constantCoeff_invariantDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:33.350576+00:00
 -- url     : https://prove2.me/theorems/0ed0451f-93b6-5ee6-9bde-ec44fca26f90

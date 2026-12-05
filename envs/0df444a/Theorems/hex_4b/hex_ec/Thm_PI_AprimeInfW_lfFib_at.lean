@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ec.Thm_PI_AprimeInfW_lfFib_at
 -- name    : PI.AprimeInfW.lfFib_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:12.242484+00:00
 -- url     : https://prove2.me/theorems/4bec6dc5-0168-54e8-adb1-9650fc6b8e27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PerturbMonomial_full_24a754568e61
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_PerturbMonomial_full_24a754568e61
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:51.727488+00:00
 -- url     : https://prove2.me/theorems/6c1f070c-1a41-533e-9ca9-5741bce4fd63

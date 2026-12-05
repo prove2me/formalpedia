@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_37.Thm_Formalism_L2_FormalSeriesBounds_typical_curves_of_lie
 -- name    : Formalism.L2.FormalSeriesBounds.typical_curves_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:35:07.223357+00:00
 -- url     : https://prove2.me/theorems/9b379e74-2e9c-5c47-a13f-fa3fe95ff25f

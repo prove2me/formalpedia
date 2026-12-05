@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a5.Thm_GlobalTheory_XiIntegral_gtTanR_of_gtComb
 -- name    : GlobalTheory.XiIntegral.gtTanR_of_gtComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:06.579072+00:00
 -- url     : https://prove2.me/theorems/26a5bbaf-b09b-51fc-bf76-0e3b178def38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hfree_at_component_stalks
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hfree_at_component_stalks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:53:06.83852+00:00
 -- url     : https://prove2.me/theorems/64bd6c60-7841-5b35-a0c0-a667c1b468b1

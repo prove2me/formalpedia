@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3d.Thm_GlobalTheory_LvT_WtSign_wtSigns_iff
 -- name    : GlobalTheory.LvT.WtSign.wtSigns_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:28:42.39861+00:00
 -- url     : https://prove2.me/theorems/4b3d9f95-5026-5403-9bf1-e791fdb85a10

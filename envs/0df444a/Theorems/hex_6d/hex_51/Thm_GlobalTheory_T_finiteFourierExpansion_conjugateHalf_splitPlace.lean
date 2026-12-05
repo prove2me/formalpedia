@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_51.Thm_GlobalTheory_T_finiteFourierExpansion_conjugateHalf_splitPlace
 -- name    : GlobalTheory.T.finiteFourierExpansion_conjugateHalf_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:43.892628+00:00
 -- url     : https://prove2.me/theorems/6d51fefe-4ee2-5a7d-92dc-5d7c273e8008

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_36.Thm_P2M_PI_AprimeInfW_CVI_expR_zero__831a452e5c24
 -- name    : P2M_PI_AprimeInfW_CVI_expR_zero__831a452e5c24
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:03:11.507078+00:00
 -- url     : https://prove2.me/theorems/3a3616f8-e711-5ca3-8975-de7f9c1f9285

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5a.Thm_GlobalTheory_WeakHolFamily_norm_div_pow_le
 -- name    : GlobalTheory.WeakHolFamily.norm_div_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:53:20.953876+00:00
 -- url     : https://prove2.me/theorems/ce5af348-b334-5b0a-b868-41efd80eb65f

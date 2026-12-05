@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3f.Thm_GlobalTheory_TriMoveConst_isConst_triMove
 -- name    : GlobalTheory.TriMoveConst.isConst_triMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:30:50.92426+00:00
 -- url     : https://prove2.me/theorems/ef3f2583-4fef-5509-8fa9-6e82e536da0f

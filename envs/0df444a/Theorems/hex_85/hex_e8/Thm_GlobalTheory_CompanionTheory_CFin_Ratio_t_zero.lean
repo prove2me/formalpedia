@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e8.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_t_zero
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.t_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:23.152104+00:00
 -- url     : https://prove2.me/theorems/85e8c042-d60b-56b6-b33c-ebeb92dcd5ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_38.Thm_GlobalTheory_ThK_Dbl_Euler_cut_cut
 -- name    : GlobalTheory.ThK.Dbl.Euler.cut_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:38.709734+00:00
 -- url     : https://prove2.me/theorems/3e380dda-3799-511c-ae67-e0d720c1cdb7

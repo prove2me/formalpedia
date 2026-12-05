@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ed.Thm_GlobalTheory_T_exists_compactUnitary_fourierKernel
 -- name    : GlobalTheory.T.exists_compactUnitary_fourierKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:02:38.05702+00:00
 -- url     : https://prove2.me/theorems/4aed9a37-d261-59cc-828d-75cf3727d8a2

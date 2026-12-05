@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ea.Thm_GlobalTheory_TypeAsm_CompatPf_compatC
 -- name    : GlobalTheory.TypeAsm.CompatPf.compatC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:19.132816+00:00
 -- url     : https://prove2.me/theorems/d3ea2860-c02f-57b2-bd04-616fe0e74d02

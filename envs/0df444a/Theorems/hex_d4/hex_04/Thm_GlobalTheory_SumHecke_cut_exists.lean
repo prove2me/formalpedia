@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_04.Thm_GlobalTheory_SumHecke_cut_exists
 -- name    : GlobalTheory.SumHecke.cut_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:51.038728+00:00
 -- url     : https://prove2.me/theorems/d4049bd2-5939-5872-b8ea-7efaecc5cd9d

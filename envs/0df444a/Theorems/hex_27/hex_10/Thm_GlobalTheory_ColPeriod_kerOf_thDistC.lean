@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_10.Thm_GlobalTheory_ColPeriod_kerOf_thDistC
 -- name    : GlobalTheory.ColPeriod.kerOf_thDistC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:04:54.450546+00:00
 -- url     : https://prove2.me/theorems/27106ed1-515f-5d69-a4d2-1ab7cf00299e

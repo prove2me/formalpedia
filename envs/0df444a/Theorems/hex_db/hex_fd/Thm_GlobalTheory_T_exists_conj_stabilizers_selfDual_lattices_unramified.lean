@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fd.Thm_GlobalTheory_T_exists_conj_stabilizers_selfDual_lattices_unramified
 -- name    : GlobalTheory.T.exists_conj_stabilizers_selfDual_lattices_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:29.825169+00:00
 -- url     : https://prove2.me/theorems/dbfd394f-5054-5b7b-a6a2-8dc06d0d7198

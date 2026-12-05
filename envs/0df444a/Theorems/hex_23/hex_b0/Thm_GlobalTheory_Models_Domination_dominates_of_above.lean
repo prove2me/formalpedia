@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b0.Thm_GlobalTheory_Models_Domination_dominates_of_above
 -- name    : GlobalTheory.Models.Domination.dominates_of_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:35.704765+00:00
 -- url     : https://prove2.me/theorems/23b05099-c898-5bc4-ad6a-24274e517435

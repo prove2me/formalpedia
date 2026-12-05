@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_00.Thm_GlobalTheory_RowLevelSplit_stdFrame_splitPlace_entries_off_place
 -- name    : GlobalTheory.RowLevelSplit.stdFrame_splitPlace_entries_off_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:07.681773+00:00
 -- url     : https://prove2.me/theorems/64009d3e-3b07-5ada-af6f-bb7bf7458ce0

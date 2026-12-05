@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a4.Thm_GlobalTheory_LFCompare_scalar_eq_vacChar
 -- name    : GlobalTheory.LFCompare.scalar_eq_vacChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.161407+00:00
 -- url     : https://prove2.me/theorems/d7a4eb69-f8b3-5b2f-a7c5-61f3599a1204

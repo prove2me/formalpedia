@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_11.Thm_GlobalTheory_T_lowestKType_killed_by_negative_noncompact_roots
 -- name    : GlobalTheory.T.lowestKType_killed_by_negative_noncompact_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:58.019047+00:00
 -- url     : https://prove2.me/theorems/9211a2f2-cd48-5e9e-a4bc-d40cc6b2d40d

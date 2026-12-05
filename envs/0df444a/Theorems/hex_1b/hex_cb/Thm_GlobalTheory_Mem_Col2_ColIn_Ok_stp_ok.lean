@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cb.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_stp_ok
 -- name    : GlobalTheory.Mem.Col2.ColIn.Ok.stp_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:16.298399+00:00
 -- url     : https://prove2.me/theorems/1bcb1273-77c9-5bcc-9339-925ab5a53b3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c3.Thm_GlobalTheory_AdTh_MovedSum_one_sub_smul_mem_latO_pow
 -- name    : GlobalTheory.AdTh.MovedSum.one_sub_smul_mem_latO_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:19:11.799849+00:00
 -- url     : https://prove2.me/theorems/45c3fbe8-b3c8-5d84-952a-6a109da00142

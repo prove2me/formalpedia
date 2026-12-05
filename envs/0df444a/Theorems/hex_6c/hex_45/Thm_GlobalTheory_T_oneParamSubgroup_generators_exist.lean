@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_45.Thm_GlobalTheory_T_oneParamSubgroup_generators_exist
 -- name    : GlobalTheory.T.oneParamSubgroup_generators_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:13:29.308531+00:00
 -- url     : https://prove2.me/theorems/6c45e8bb-7317-5033-8c0d-306cb79b65f2

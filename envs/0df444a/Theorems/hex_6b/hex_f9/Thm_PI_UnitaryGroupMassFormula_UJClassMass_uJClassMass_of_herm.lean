@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f9.Thm_PI_UnitaryGroupMassFormula_UJClassMass_uJClassMass_of_herm
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.uJClassMass_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:40:59.657191+00:00
 -- url     : https://prove2.me/theorems/6bf9a59b-0806-555d-89c1-fdd2256c0ade

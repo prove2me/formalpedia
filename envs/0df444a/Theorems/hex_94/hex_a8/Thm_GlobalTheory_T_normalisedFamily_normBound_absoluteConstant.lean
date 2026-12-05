@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a8.Thm_GlobalTheory_T_normalisedFamily_normBound_absoluteConstant
 -- name    : GlobalTheory.T.normalisedFamily_normBound_absoluteConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:39:14.572098+00:00
 -- url     : https://prove2.me/theorems/94a89c80-e594-5448-bf12-a7b3d2cb357b

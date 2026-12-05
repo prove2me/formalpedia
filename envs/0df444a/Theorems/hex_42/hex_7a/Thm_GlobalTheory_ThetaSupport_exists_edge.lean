@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7a.Thm_GlobalTheory_ThetaSupport_exists_edge
 -- name    : GlobalTheory.ThetaSupport.exists_edge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:22.906549+00:00
 -- url     : https://prove2.me/theorems/427a14f2-d6e5-5efc-a0ef-d35dda859aaf

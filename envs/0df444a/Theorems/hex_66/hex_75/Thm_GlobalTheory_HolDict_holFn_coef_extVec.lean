@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_75.Thm_GlobalTheory_HolDict_holFn_coef_extVec
 -- name    : GlobalTheory.HolDict.holFn_coef_extVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:02.907035+00:00
 -- url     : https://prove2.me/theorems/66755d7c-6ff9-532b-81d0-ffff4ce4ec6f

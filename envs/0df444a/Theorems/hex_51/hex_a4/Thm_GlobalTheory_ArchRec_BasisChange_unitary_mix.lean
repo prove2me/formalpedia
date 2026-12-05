@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a4.Thm_GlobalTheory_ArchRec_BasisChange_unitary_mix
 -- name    : GlobalTheory.ArchRec.BasisChange.unitary_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:00.796869+00:00
 -- url     : https://prove2.me/theorems/51a46ebc-a06a-5bdc-9acf-79cbdc62b102

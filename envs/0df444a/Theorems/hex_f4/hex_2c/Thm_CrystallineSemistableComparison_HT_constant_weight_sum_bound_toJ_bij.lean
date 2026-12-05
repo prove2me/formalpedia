@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2c.Thm_CrystallineSemistableComparison_HT_constant_weight_sum_bound_toJ_bij
 -- name    : CrystallineSemistableComparison.HT.constant_weight_sum_bound.toJ_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:34:47.554954+00:00
 -- url     : https://prove2.me/theorems/f42c56b8-85a8-54ea-b057-9008307ffc3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_af.Thm_GlobalTheory_Models_Domination_dominates_of_map_to_base
 -- name    : GlobalTheory.Models.Domination.dominates_of_map_to_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:37.570545+00:00
 -- url     : https://prove2.me/theorems/9daf0a3d-7e9c-5377-bf96-185073cee688

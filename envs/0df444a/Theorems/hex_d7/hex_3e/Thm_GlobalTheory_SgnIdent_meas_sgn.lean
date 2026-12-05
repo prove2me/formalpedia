@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3e.Thm_GlobalTheory_SgnIdent_meas_sgn
 -- name    : GlobalTheory.SgnIdent.meas_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:09.901009+00:00
 -- url     : https://prove2.me/theorems/d73eb436-cb68-5baa-81fb-07036c012cf9

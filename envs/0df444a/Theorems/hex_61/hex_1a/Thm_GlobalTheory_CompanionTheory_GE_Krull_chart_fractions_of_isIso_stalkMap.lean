@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_1a.Thm_GlobalTheory_CompanionTheory_GE_Krull_chart_fractions_of_isIso_stalkMap
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.chart_fractions_of_isIso_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:05:55.506253+00:00
 -- url     : https://prove2.me/theorems/611a9248-8da3-5e57-be47-e471677945ea

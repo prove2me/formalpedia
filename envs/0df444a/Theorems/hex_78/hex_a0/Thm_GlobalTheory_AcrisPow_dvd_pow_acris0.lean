@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a0.Thm_GlobalTheory_AcrisPow_dvd_pow_acris0
 -- name    : GlobalTheory.AcrisPow.dvd_pow_acris0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:06:19.225597+00:00
 -- url     : https://prove2.me/theorems/78a0df2e-4b9a-5653-b7d2-506c731c4b40

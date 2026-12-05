@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_db.Thm_Formalism_L2_SG_Pf_AllRowsPCount_pCountTie_holds
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.pCountTie_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:54.966055+00:00
 -- url     : https://prove2.me/theorems/90dbebaa-157a-5af0-8040-fe1868b4cde4

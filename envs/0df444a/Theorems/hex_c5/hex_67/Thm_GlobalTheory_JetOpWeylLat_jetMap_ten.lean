@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_67.Thm_GlobalTheory_JetOpWeylLat_jetMap_ten
 -- name    : GlobalTheory.JetOpWeylLat.jetMap_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:17.845465+00:00
 -- url     : https://prove2.me/theorems/c5679e63-b28a-5237-b534-a8b34d69d529

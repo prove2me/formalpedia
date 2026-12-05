@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8a.Thm_PositivityTheory_KRealA_i_genex
 -- name    : PositivityTheory.KRealA.i_genex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:38:13.02021+00:00
 -- url     : https://prove2.me/theorems/128ac8d9-222f-54a8-9c3d-5fe0fc5e17f0

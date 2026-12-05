@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_family_of_adjoint
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_family_of_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:37:42.302779+00:00
 -- url     : https://prove2.me/theorems/c622d08a-6fd3-54dc-8b09-0d393bb8a12c

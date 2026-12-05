@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0d.Thm_GlobalTheory_UpArrowConv_conj_thetaKO_modGrowth_snd
 -- name    : GlobalTheory.UpArrowConv.conj_thetaKO_modGrowth_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:30:31.712743+00:00
 -- url     : https://prove2.me/theorems/cf0d4454-65f2-5b63-8d86-b4e23ab934ac

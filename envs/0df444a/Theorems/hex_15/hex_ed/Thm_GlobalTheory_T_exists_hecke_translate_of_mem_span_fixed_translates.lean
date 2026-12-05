@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ed.Thm_GlobalTheory_T_exists_hecke_translate_of_mem_span_fixed_translates
 -- name    : GlobalTheory.T.exists_hecke_translate_of_mem_span_fixed_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:22.011482+00:00
 -- url     : https://prove2.me/theorems/15ed7d5f-c712-53b6-8d3e-cbb742d1d16d

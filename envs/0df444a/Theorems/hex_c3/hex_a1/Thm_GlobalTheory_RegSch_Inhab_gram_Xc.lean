@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a1.Thm_GlobalTheory_RegSch_Inhab_gram_Xc
 -- name    : GlobalTheory.RegSch.Inhab.gram_Xc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:43.323353+00:00
 -- url     : https://prove2.me/theorems/c3a1cbcf-cd12-5ef1-9ab3-8ff2711aacd3

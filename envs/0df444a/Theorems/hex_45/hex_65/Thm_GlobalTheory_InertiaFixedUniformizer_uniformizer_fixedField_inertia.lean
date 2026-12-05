@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_65.Thm_GlobalTheory_InertiaFixedUniformizer_uniformizer_fixedField_inertia
 -- name    : GlobalTheory.InertiaFixedUniformizer.uniformizer_fixedField_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:48:28.806111+00:00
 -- url     : https://prove2.me/theorems/45653198-2eae-50bc-9d9d-7ec75821a87d

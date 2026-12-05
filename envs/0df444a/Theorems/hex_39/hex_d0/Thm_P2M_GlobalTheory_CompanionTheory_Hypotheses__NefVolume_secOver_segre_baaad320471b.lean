@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d0.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_secOver_segre_baaad320471b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_secOver_segre_baaad320471b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:08.017872+00:00
 -- url     : https://prove2.me/theorems/39d05a8a-78a7-5b40-ad6f-fc6ade99d864

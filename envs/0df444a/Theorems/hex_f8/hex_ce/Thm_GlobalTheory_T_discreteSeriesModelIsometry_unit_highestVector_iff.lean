@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ce.Thm_GlobalTheory_T_discreteSeriesModelIsometry_unit_highestVector_iff
 -- name    : GlobalTheory.T.discreteSeriesModelIsometry_unit_highestVector_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:16.926713+00:00
 -- url     : https://prove2.me/theorems/f8ce2d93-c518-51a8-9846-b71393a013d3

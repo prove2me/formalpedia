@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0d.Thm_GlobalTheory_T_wach_lattice_eq_filtration_sum_at_level
 -- name    : GlobalTheory.T.wach_lattice_eq_filtration_sum_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:22:58.139374+00:00
 -- url     : https://prove2.me/theorems/8f0db7c4-67b1-5c20-b397-3babf719e847

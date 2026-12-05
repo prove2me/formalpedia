@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b8.Thm_Formalism_L2_G_Model_mem_nablaLTw_letter
 -- name    : Formalism.L2.G.Model.mem_nablaLTw_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:32:48.121456+00:00
 -- url     : https://prove2.me/theorems/9fb80bcd-4aa3-44c2-831e-fa01cd6ee60d

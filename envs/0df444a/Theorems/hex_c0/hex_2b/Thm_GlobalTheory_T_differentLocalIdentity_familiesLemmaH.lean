@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2b.Thm_GlobalTheory_T_differentLocalIdentity_familiesLemmaH
 -- name    : GlobalTheory.T.differentLocalIdentity_familiesLemmaH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:15.895284+00:00
 -- url     : https://prove2.me/theorems/c02b2ece-7862-5424-8f33-9f2060d91d23

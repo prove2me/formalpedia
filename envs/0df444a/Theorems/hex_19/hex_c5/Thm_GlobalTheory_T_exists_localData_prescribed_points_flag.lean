@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c5.Thm_GlobalTheory_T_exists_localData_prescribed_points_flag
 -- name    : GlobalTheory.T.exists_localData_prescribed_points_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:33.201555+00:00
 -- url     : https://prove2.me/theorems/19c5a30e-2e7f-5baa-b1ca-d9ce5060749a

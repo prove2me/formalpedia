@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b2.Thm_GlobalTheory_MoveTyped_typed_of_isoTyp
 -- name    : GlobalTheory.MoveTyped.typed_of_isoTyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:35.041482+00:00
 -- url     : https://prove2.me/theorems/5eb290e3-c330-5876-8554-d44a63d67a68

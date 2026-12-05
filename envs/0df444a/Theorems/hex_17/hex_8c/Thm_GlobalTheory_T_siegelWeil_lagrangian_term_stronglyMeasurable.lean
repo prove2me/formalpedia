@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8c.Thm_GlobalTheory_T_siegelWeil_lagrangian_term_stronglyMeasurable
 -- name    : GlobalTheory.T.siegelWeil_lagrangian_term_stronglyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:41:06.811482+00:00
 -- url     : https://prove2.me/theorems/178cd92c-dbde-5ae3-bde8-9a86679ce16d

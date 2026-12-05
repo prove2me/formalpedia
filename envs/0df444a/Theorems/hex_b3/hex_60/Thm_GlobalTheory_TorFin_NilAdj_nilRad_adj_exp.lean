@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_60.Thm_GlobalTheory_TorFin_NilAdj_nilRad_adj_exp
 -- name    : GlobalTheory.TorFin.NilAdj.nilRad_adj_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:40.805657+00:00
 -- url     : https://prove2.me/theorems/b3600594-9d2c-5a3f-addd-3e5aa12e656e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b6.Thm_GlobalTheory_T_automorphic_cusp_forms_hermitianSpaceSignTwist
 -- name    : GlobalTheory.T.automorphic_cusp_forms_hermitianSpaceSignTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:43:57.551342+00:00
 -- url     : https://prove2.me/theorems/e0b64d09-b864-5590-a260-32767eda9d4a

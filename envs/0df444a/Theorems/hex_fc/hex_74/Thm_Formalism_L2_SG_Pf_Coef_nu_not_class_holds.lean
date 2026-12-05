@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_74.Thm_Formalism_L2_SG_Pf_Coef_nu_not_class_holds
 -- name    : Formalism.L2.SG.Pf.Coef.nu_not_class_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:00:27.847982+00:00
 -- url     : https://prove2.me/theorems/fc74a23b-aeb0-5ea4-b4f4-07ce1e90b45b

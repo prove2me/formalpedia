@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d7.Thm_GlobalTheory_TypeAct_factAct_apply
 -- name    : GlobalTheory.TypeAct.factAct_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:05.306688+00:00
 -- url     : https://prove2.me/theorems/d2d7bacc-4f97-5b9e-b5f2-db23979245ba

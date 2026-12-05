@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_05.Thm_Formalism_L2_FormalSeriesBounds_ptSelf_of_lieSelf
 -- name    : Formalism.L2.FormalSeriesBounds.ptSelf_of_lieSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:30:30.206424+00:00
 -- url     : https://prove2.me/theorems/76054124-e620-5886-899d-4d83c78db835

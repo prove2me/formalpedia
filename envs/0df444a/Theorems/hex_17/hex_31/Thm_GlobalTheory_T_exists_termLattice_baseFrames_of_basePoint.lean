@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_31.Thm_GlobalTheory_T_exists_termLattice_baseFrames_of_basePoint
 -- name    : GlobalTheory.T.exists_termLattice_baseFrames_of_basePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:05:23.474835+00:00
 -- url     : https://prove2.me/theorems/17316818-9193-5a86-89b0-a9413ce705ac

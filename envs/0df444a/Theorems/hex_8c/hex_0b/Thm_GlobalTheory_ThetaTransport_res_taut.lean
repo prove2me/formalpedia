@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0b.Thm_GlobalTheory_ThetaTransport_res_taut
 -- name    : GlobalTheory.ThetaTransport.res_taut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:53.258807+00:00
 -- url     : https://prove2.me/theorems/8c0b9f49-43ad-5501-81e0-c4c16038d351

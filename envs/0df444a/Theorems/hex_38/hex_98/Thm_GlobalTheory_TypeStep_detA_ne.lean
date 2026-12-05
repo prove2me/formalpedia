@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_98.Thm_GlobalTheory_TypeStep_detA_ne
 -- name    : GlobalTheory.TypeStep.detA_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:47.129123+00:00
 -- url     : https://prove2.me/theorems/38987a2f-ba77-5a36-9beb-0b36b48d0b39

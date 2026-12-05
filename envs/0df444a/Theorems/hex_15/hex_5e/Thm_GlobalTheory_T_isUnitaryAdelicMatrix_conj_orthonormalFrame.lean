@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5e.Thm_GlobalTheory_T_isUnitaryAdelicMatrix_conj_orthonormalFrame
 -- name    : GlobalTheory.T.isUnitaryAdelicMatrix_conj_orthonormalFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:13.933633+00:00
 -- url     : https://prove2.me/theorems/155e5fc2-37f5-5548-939a-aaa7169a2edf

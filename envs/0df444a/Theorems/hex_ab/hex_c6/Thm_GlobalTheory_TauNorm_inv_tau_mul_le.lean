@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c6.Thm_GlobalTheory_TauNorm_inv_tau_mul_le
 -- name    : GlobalTheory.TauNorm.inv_tau_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:46.728526+00:00
 -- url     : https://prove2.me/theorems/abc6c23a-a4f6-5137-82a5-3f250e4a325a

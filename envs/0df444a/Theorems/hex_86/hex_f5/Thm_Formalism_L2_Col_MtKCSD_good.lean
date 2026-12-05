@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f5.Thm_Formalism_L2_Col_MtKCSD_good
 -- name    : Formalism.L2.Col.MtKCSD_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:10:35.253939+00:00
 -- url     : https://prove2.me/theorems/86f5172a-ed26-5342-9ab8-a6ee3aab5a2b

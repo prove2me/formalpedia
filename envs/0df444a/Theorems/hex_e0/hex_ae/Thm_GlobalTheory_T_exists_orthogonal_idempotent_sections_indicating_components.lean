@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ae.Thm_GlobalTheory_T_exists_orthogonal_idempotent_sections_indicating_components
 -- name    : GlobalTheory.T.exists_orthogonal_idempotent_sections_indicating_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:48.437813+00:00
 -- url     : https://prove2.me/theorems/e0aecdee-3e28-57ac-af42-7fd75434783a

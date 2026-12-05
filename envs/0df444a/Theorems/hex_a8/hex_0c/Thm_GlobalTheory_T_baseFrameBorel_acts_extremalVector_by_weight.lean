@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0c.Thm_GlobalTheory_T_baseFrameBorel_acts_extremalVector_by_weight
 -- name    : GlobalTheory.T.baseFrameBorel_acts_extremalVector_by_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:48:30.141022+00:00
 -- url     : https://prove2.me/theorems/a80cb15c-0e4d-5c72-ba0d-00ee337a8571

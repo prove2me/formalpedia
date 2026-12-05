@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_46.Thm_GlobalTheory_T_weight_cocharacter_eq_of_good_places
 -- name    : GlobalTheory.T.weight_cocharacter_eq_of_good_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:57:21.270362+00:00
 -- url     : https://prove2.me/theorems/1146f0c1-43da-5105-9d72-343956f6174f

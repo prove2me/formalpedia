@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5d.Thm_GlobalTheory_VolAt_ClosureLat_exists_pow_smul_mem_homLat
 -- name    : GlobalTheory.VolAt.ClosureLat.exists_pow_smul_mem_homLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:40.97882+00:00
 -- url     : https://prove2.me/theorems/215da5a1-ab4a-52e9-89cd-7f0dac5cd3de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fe.Thm_GlobalTheory_T_downwardThetaLift_real_points_equivariant
 -- name    : GlobalTheory.T.downwardThetaLift_real_points_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:49.517029+00:00
 -- url     : https://prove2.me/theorems/e8fe58a6-f845-57de-8b5d-78c3e6fff309

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_65.Thm_GlobalTheory_CompanionTheory_RgEis_Cover_mem_aux
 -- name    : GlobalTheory.CompanionTheory.RgEis.Cover.mem_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:07:40.239964+00:00
 -- url     : https://prove2.me/theorems/8a65bdff-a207-5340-a454-70d80ce39383

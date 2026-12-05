@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4a.Thm_GlobalTheory_Unfold_InnerDict_graph_eq_of_iota_eq
 -- name    : GlobalTheory.Unfold.InnerDict.graph_eq_of_iota_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:38.372052+00:00
 -- url     : https://prove2.me/theorems/af4ac7b2-1ffe-5be4-a3ae-c19770413b00

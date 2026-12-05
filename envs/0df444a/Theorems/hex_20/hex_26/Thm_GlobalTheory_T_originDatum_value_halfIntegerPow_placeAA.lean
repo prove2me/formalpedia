@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_26.Thm_GlobalTheory_T_originDatum_value_halfIntegerPow_placeAA
 -- name    : GlobalTheory.T.originDatum_value_halfIntegerPow_placeAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:18:08.713685+00:00
 -- url     : https://prove2.me/theorems/2026af71-aebb-588a-8ec1-27cc3e2bf2a5

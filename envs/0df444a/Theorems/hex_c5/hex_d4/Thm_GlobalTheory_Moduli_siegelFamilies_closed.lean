@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d4.Thm_GlobalTheory_Moduli_siegelFamilies_closed
 -- name    : GlobalTheory.Moduli.siegelFamilies_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:33.530157+00:00
 -- url     : https://prove2.me/theorems/c5d456c6-16f0-5499-8360-8f3e932b114b

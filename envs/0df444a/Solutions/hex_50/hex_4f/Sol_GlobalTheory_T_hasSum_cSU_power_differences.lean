@@ -1,0 +1,26 @@
+-- Prove2me | solution 1 for GlobalTheory.T.hasSum_cSU_power_differences
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T15:18:57.128946+00:00
+-- url     : https://prove2.me/submissions/1516f96c-b979-442f-9e3c-01c195bff96b
+
+import Mathlib
+import Definitions.hex_63.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasSumSu21RankOneSeriesDifferences
+import Definitions.hex_d8.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConvUAbsU
+import Definitions.hex_c8.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemShellUIffDepth
+import Definitions.hex_1d.hex_18.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasSumSu21RankOneSeriesDifferencesStatement
+import Theorems.hex_f2.hex_38.Thm_GlobalTheory_SURankOneSeries_hasSum_series
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.SatakeBound GlobalTheory.WeylCell Formalism.UG GlobalTheory.WeylCell.WeylUnipotentShell
+set_option maxHeartbeats 1000000
+theorem solution : ∀ (q : ℕ), 2 ≤ q → ∀ z : ℂ, ‖z‖ < 1 →
+    HasSum (fun j : ℕ => (z / (q : ℂ) ^ 2) ^ j *
+      ((q : ℂ) ^ (j + 2 * (j / 2)) - (if j = 0 then 0 else (q : ℂ) ^ (j - 1 + 2 * ((j - 1) / 2))))) (cSU q z) := by
+  first | exact @GlobalTheory.SURankOneSeries.hasSum_series | exact GlobalTheory.SURankOneSeries.hasSum_series | (intros; apply GlobalTheory.SURankOneSeries.hasSum_series <;> assumption)

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c2.Thm_GlobalTheory_ExpFrame_hecke_values_map
 -- name    : GlobalTheory.ExpFrame.hecke_values_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:55.263634+00:00
 -- url     : https://prove2.me/theorems/6ec23fb9-b47b-579f-963f-0b660ba011bb

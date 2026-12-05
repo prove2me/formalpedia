@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d0.Thm_GlobalTheory_TrEll_GamAlg_trBase_smul
 -- name    : GlobalTheory.TrEll.GamAlg.trBase_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:22.98532+00:00
 -- url     : https://prove2.me/theorems/68d0c4f4-3843-5797-bb94-feee6cfac076

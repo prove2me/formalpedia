@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5e.Thm_PositivityTheory_RgHe_SM_stepM
 -- name    : PositivityTheory.RgHe.SM.stepM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:39.290632+00:00
 -- url     : https://prove2.me/theorems/345e1a8e-7c64-5aa0-bf33-523d73de47c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5a.Thm_GlobalTheory_T_pow_generator_eq_const_mul_vacuum_theta
 -- name    : GlobalTheory.T.pow_generator_eq_const_mul_vacuum_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:55:42.277039+00:00
 -- url     : https://prove2.me/theorems/a95aedf2-c09c-5626-a6f4-ba3bd9137ec9

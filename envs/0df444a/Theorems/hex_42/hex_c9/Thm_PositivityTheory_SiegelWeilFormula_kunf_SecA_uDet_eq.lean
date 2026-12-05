@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c9.Thm_PositivityTheory_SiegelWeilFormula_kunf_SecA_uDet_eq
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.SecA.uDet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:22.42824+00:00
 -- url     : https://prove2.me/theorems/42c9b497-91c7-56e1-94d8-17cac82340af

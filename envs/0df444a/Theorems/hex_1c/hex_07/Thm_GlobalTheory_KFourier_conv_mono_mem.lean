@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_07.Thm_GlobalTheory_KFourier_conv_mono_mem
 -- name    : GlobalTheory.KFourier.conv_mono_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:55:21.022911+00:00
 -- url     : https://prove2.me/theorems/1c07f130-b9da-5e88-9f61-9b366ea9a938

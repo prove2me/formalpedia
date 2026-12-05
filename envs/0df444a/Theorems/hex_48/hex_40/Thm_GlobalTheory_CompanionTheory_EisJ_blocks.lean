@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_40.Thm_GlobalTheory_CompanionTheory_EisJ_blocks
 -- name    : GlobalTheory.CompanionTheory.EisJ.blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:35.072704+00:00
 -- url     : https://prove2.me/theorems/4840cf21-34af-5392-aa6e-d3674bfba0b1

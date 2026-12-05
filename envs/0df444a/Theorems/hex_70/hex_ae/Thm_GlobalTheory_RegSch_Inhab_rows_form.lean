@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ae.Thm_GlobalTheory_RegSch_Inhab_rows_form
 -- name    : GlobalTheory.RegSch.Inhab.rows_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:18.555597+00:00
 -- url     : https://prove2.me/theorems/70aecd28-4b74-5c6b-971a-ea68bafbdefc

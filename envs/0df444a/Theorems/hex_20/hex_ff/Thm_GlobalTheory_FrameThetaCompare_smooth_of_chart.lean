@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ff.Thm_GlobalTheory_FrameThetaCompare_smooth_of_chart
 -- name    : GlobalTheory.FrameThetaCompare.smooth_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:07:13.552168+00:00
 -- url     : https://prove2.me/theorems/20fff423-53d8-50d5-bbda-cd0c6bda9044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8b.Thm_GlobalTheory_T_norm_completedHeckeL_CM_one_le_phragmenLindelof
 -- name    : GlobalTheory.T.norm_completedHeckeL_CM_one_le_phragmenLindelof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:04:01.553714+00:00
 -- url     : https://prove2.me/theorems/eb8b4b73-7fc3-5ae0-9b5e-46e687aa10d8

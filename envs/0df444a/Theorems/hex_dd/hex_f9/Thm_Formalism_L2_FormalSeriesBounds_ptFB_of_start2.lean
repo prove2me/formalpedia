@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f9.Thm_Formalism_L2_FormalSeriesBounds_ptFB_of_start2
 -- name    : Formalism.L2.FormalSeriesBounds.ptFB_of_start2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:03:52.174777+00:00
 -- url     : https://prove2.me/theorems/ddf92049-7ff2-5320-8893-51c1c20b6154

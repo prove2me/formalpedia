@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_33.Thm_GlobalTheory_T_wachN_invQPow_gamma_stable
 -- name    : GlobalTheory.T.wachN_invQPow_gamma_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:00:50.804759+00:00
 -- url     : https://prove2.me/theorems/3f330026-5e9d-503f-8900-2048cd081845

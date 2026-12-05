@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ca.Thm_GlobalTheory_Member_dictIsUnif_of_isDict
 -- name    : GlobalTheory.Member.dictIsUnif_of_isDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:46:39.235819+00:00
 -- url     : https://prove2.me/theorems/1ccaeaa2-e00f-5c6b-b956-d37469343235

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_PositivityTheory_SiegelWeilFormula_KLI_intg_mono
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.intg_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:00:11.425753+00:00
 -- url     : https://prove2.me/theorems/b01886e7-80f7-5bf5-9b8c-0c63bc2001ab

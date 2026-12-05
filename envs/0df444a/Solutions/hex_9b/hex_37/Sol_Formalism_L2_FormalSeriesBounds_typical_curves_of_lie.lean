@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Formalism.L2.FormalSeriesBounds.typical_curves_of_lie
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Louis
 -- created : 2026-12-03T18:37:32.780442+00:00
 -- url     : https://prove2.me/submissions/29bb155d-ffc3-4fbc-b930-8a6c1684b05e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_79.hex_ef.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePPTFinal
 import Definitions.hex_5b.hex_31.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePPTSelfEx

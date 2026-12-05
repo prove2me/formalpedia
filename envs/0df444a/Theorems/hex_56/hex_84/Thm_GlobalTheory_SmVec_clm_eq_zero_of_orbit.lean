@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_84.Thm_GlobalTheory_SmVec_clm_eq_zero_of_orbit
 -- name    : GlobalTheory.SmVec.clm_eq_zero_of_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:12.425678+00:00
 -- url     : https://prove2.me/theorems/5684d1bc-a0da-57b6-914e-1a6fe1816332

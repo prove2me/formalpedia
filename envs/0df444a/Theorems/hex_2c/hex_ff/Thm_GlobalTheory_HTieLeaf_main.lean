@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ff.Thm_GlobalTheory_HTieLeaf_main
 -- name    : GlobalTheory.HTieLeaf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:09:32.804216+00:00
 -- url     : https://prove2.me/theorems/2cff1229-fc49-54b5-a204-fb0b7bb68a5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_91.Thm_GlobalTheory_T_exists_bdR_element_normalized_killing_phi_kernel
 -- name    : GlobalTheory.T.exists_bdR_element_normalized_killing_phi_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:48.203549+00:00
 -- url     : https://prove2.me/theorems/2c916b86-f033-596c-8a95-713f08ab33f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8c.Thm_GlobalTheory_LowRow_exists_isLift_lowC
 -- name    : GlobalTheory.LowRow.exists_isLift_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:45.024613+00:00
 -- url     : https://prove2.me/theorems/8a8cff37-0eb0-5c13-8d00-289dc6a7d2d3

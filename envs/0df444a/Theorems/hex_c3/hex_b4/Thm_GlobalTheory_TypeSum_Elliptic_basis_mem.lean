@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b4.Thm_GlobalTheory_TypeSum_Elliptic_basis_mem
 -- name    : GlobalTheory.TypeSum.Elliptic.basis_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:32.057652+00:00
 -- url     : https://prove2.me/theorems/c3b44f01-4dea-5344-8ec3-eca483654204

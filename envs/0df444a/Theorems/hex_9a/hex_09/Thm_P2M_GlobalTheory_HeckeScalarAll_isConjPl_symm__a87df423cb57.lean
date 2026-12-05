@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_09.Thm_P2M_GlobalTheory_HeckeScalarAll_isConjPl_symm__a87df423cb57
 -- name    : P2M_GlobalTheory_HeckeScalarAll_isConjPl_symm__a87df423cb57
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:59.803398+00:00
 -- url     : https://prove2.me/theorems/9a091d9f-7a25-56b0-b79c-f951dcd1daff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c4.Thm_PI_AprimeInfW_grpStd_of_leaves
 -- name    : PI.AprimeInfW.grpStd_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:05:58.483152+00:00
 -- url     : https://prove2.me/theorems/ddc46863-a255-5130-a976-7a67583cf862

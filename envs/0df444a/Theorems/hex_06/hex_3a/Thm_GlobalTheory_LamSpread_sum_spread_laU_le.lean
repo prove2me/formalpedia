@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3a.Thm_GlobalTheory_LamSpread_sum_spread_laU_le
 -- name    : GlobalTheory.LamSpread.sum_spread_laU_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:20.961393+00:00
 -- url     : https://prove2.me/theorems/063a7a4b-f1ca-50bd-86de-6eaee06717ce

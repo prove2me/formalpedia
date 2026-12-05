@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_53.Thm_Formalism_L2_SG_Pf_AllRowsClosed_etAlg_holds
 -- name    : Formalism.L2.SG.Pf.AllRowsClosed.etAlg_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:56:15.760487+00:00
 -- url     : https://prove2.me/theorems/7d53e7b5-e82e-5378-8d13-b464731bad0a

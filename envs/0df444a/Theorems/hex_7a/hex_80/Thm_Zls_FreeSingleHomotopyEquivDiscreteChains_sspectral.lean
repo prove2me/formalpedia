@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_80.Thm_Zls_FreeSingleHomotopyEquivDiscreteChains_sspectral
 -- name    : Zls.FreeSingleHomotopyEquivDiscreteChains.sspectral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:30.320996+00:00
 -- url     : https://prove2.me/theorems/7a80a931-c067-5985-b70a-91e2bb09a0c1

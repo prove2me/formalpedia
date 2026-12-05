@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ec.Thm_GlobalTheory_TypeStep_levD_val
 -- name    : GlobalTheory.TypeStep.levD_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:31:05.584573+00:00
 -- url     : https://prove2.me/theorems/caec7acb-8927-5417-8d82-0f62affdb536

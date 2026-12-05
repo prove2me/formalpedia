@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b7.Thm_GlobalTheory_Chain_IoLift_TensorFormProof_exists_tensor
 -- name    : GlobalTheory.Chain.IoLift.TensorFormProof.exists_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:40.378824+00:00
 -- url     : https://prove2.me/theorems/67b75542-0bdf-5c47-a2d1-35836c62a978

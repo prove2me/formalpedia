@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_58.Thm_GlobalTheory_finOrd_box
 -- name    : GlobalTheory.finOrd_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:37:49.989829+00:00
 -- url     : https://prove2.me/theorems/fb58058e-1e98-5350-8bd7-20c670cd47d9

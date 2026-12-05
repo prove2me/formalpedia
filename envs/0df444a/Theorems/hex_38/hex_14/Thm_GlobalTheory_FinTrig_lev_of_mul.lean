@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_14.Thm_GlobalTheory_FinTrig_lev_of_mul
 -- name    : GlobalTheory.FinTrig.lev_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:08:03.134847+00:00
 -- url     : https://prove2.me/theorems/3814ab8f-26f0-5369-9af7-7d0aba7128b3

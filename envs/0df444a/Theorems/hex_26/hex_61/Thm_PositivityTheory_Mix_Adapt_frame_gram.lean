@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_61.Thm_PositivityTheory_Mix_Adapt_frame_gram
 -- name    : PositivityTheory.Mix.Adapt.frame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:02:07.802676+00:00
 -- url     : https://prove2.me/theorems/2661ded8-de18-5a2b-ba95-8acadfd8c2f7

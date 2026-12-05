@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d5.Thm_GlobalTheory_T_discreteSeries_KFinite_coeff_capelli_eigen_decay
 -- name    : GlobalTheory.T.discreteSeries_KFinite_coeff_capelli_eigen_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:48:59.16792+00:00
 -- url     : https://prove2.me/theorems/41d5d7e4-ce91-5de6-86de-ce66a92991bd

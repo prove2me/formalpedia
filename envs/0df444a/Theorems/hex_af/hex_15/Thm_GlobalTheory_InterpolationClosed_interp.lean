@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_15.Thm_GlobalTheory_InterpolationClosed_interp
 -- name    : GlobalTheory.InterpolationClosed.interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:54:29.557119+00:00
 -- url     : https://prove2.me/theorems/af159ec9-4986-5e80-89df-6a6a2eb3a690

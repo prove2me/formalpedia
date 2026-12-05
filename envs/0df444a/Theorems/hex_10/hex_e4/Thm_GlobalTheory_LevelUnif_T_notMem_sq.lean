@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e4.Thm_GlobalTheory_LevelUnif_T_notMem_sq
 -- name    : GlobalTheory.LevelUnif.T_notMem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:44:11.714591+00:00
 -- url     : https://prove2.me/theorems/10e43d53-9ef1-5c4d-aacd-ac0f1cad1caa

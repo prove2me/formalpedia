@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenDegTwist_full_f7352911795b
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenDegTwist_full_f7352911795b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:19.446888+00:00
 -- url     : https://prove2.me/theorems/9ecbdb26-ff7c-596a-aee9-b4e1db1009d6

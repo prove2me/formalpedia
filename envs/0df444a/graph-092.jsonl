@@ -283,7 +283,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4706", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4933", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0780", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s92", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s92", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4613", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.fibre_mem_iff", "child": "GreedyUniformity_Model", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.fibre_mem_iff", "child": "GreedyUniformity_Basic", "via": ["solution", "statement"]}
@@ -455,7 +455,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_s12", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.heavy_triangle_vertices_distinct", "child": "LeanPool_DrossFractionalTriangleDecomposition_Internal_NoHeavyTriangle", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.heavy_triangle_vertices_distinct", "child": "LeanPool_DrossFractionalTriangleDecomposition_Internal_PeelingGeometry", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s48", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s48", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.sum_Ghat", "child": "LeanPool_DrossFractionalTriangleDecomposition_Internal_DrossNetwork", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.sum_Ghat", "child": "LeanPool_MaxFlowMinCut", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.sum_Ghat", "child": "LeanPool_DrossFractionalTriangleDecomposition_Basic", "via": ["solution", "statement"]}
@@ -464,7 +464,7 @@
 {"parent": "LeanPool_DrossFractionalTriangleDecomposition_Internal_DrossNetwork", "child": "LeanPool_MaxFlowMinCut", "via": ["statement"]}
 {"parent": "LeanPool_DrossFractionalTriangleDecomposition_Internal_DrossNetwork", "child": "LeanPool_DrossFractionalTriangleDecomposition_Basic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1092", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s93", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s93", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0563", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0081", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4268", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -638,7 +638,7 @@
 {"parent": "GreedyUniformity.exists_firstOfThree_not_selecting", "child": "GreedyUniformity_MultiLeaf", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.exists_firstOfThree_not_selecting", "child": "GreedyUniformity_OrderCount", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4246", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s84", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s84", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_s07", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0317", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s06", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -694,13 +694,13 @@
 {"parent": "QFairEx.lemma_6_11", "child": "QFairEx_FairExchange", "via": ["statement"]}
 {"parent": "QFairEx.lemma_6_11", "child": "QFairEx_IdealWorld", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp12_s45", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s85", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s85", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0778", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.binomialAverageQ_mono_on_range", "child": "GreedyUniformity_MixedSpiderAsymptotic", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.binomialAverageQ_mono_on_range", "child": "GreedyUniformity_MixedSpiderMoments", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4263", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0891", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s46", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s46", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.gammaRate_window", "child": "BOLDSelect_Balance_Algorithm", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.gammaRate_window", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.gammaRate_window", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
@@ -826,7 +826,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4195", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.dross_fractional_flow_exact", "child": "LeanPool_DrossFractionalTriangleDecomposition_Main", "via": ["solution", "statement"]}
 {"parent": "LeanPool.DrossFractionalTriangleDecomposition.dross_fractional_flow_exact", "child": "LeanPool_DrossFractionalTriangleDecomposition_Internal_PeelingLift", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s68", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp13_s68", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0638", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "KKPSpectral.BN.vecMulVec_sub_single_apply", "child": "KKPSpectral_BN_Basic_Inner", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4398", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -15267,20 +15267,20 @@
 {"parent": "Formalism.L2.DIV.bc_bcV_mem", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_BaseCh", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.bc_bcV_mem", "child": "Formalism_LocalToGlobal_Columns_CoefModX", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.bc_bcV_mem", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajorantFamilyNorms", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_NormBcharMulNfacRmul", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfA", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_PhlaBlockWtCpt", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BasePsiLeviLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BorelDiagNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BasePsiLeviLowerBound", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajorantFamilyNorms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_NormBcharMulNfacRmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_PhlaBlockWtCpt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BasePsiLeviLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BorelDiagNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_BasePsiLeviLowerBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_CurvatureFamilyNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LeviFormWeightMetricOrthonormalDiagonal", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasureStatements", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_CurvatureFamilyNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LeviFormWeightMetricOrthonormalDiagonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FirstMinimumInvariantContinuousPosOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameThetaCompare.smooth_of_chart", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasureStatements", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.Bridges.tailRestrictUnivEqV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
 {"parent": "sudoku16_xor_fifteen_panel_deductions_56079_60174", "child": "sudoku16_xor_fifteen_panel_clause_satisfied", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_PluckerRel_proof_b51ab999c32c", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PPluckerRel", "via": ["solution", "statement"]}
@@ -44743,11 +44743,11 @@
 {"parent": "HKOT23Verified_HKOT23PermutationCommutant", "child": "QuantumLTF_Membership_Uncontrolled", "via": ["statement"]}
 {"parent": "HKOT23Verified_HKOT23PermutationCommutant", "child": "QuantumLTF_Membership_Supplement_padKet", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k1500", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuOfCovolume", "via": ["statement"]}
-{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalExponentialDecay", "via": ["statement"]}
-{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsFiniteMeasureCoverUnitaryLatticeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuOfCovolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalExponentialDecay", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DriftCovolume.finMu_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsFiniteMeasureCoverUnitaryLatticeStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k0471", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HKOT23Verified_HKOT23SplitProjectionErrors", "child": "QuantumLTF_Membership_gatesRev", "via": ["statement"]}
 {"parent": "HKOT23Verified_HKOT23SplitProjectionErrors", "child": "BenyOreshkov.AQEC.traceNorm_dual", "via": ["statement"]}

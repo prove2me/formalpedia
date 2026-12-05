@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_86.Thm_GlobalTheory_T_matchE_of_chainStep_matches
 -- name    : GlobalTheory.T.matchE_of_chainStep_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:50:28.24328+00:00
 -- url     : https://prove2.me/theorems/bb861420-4407-5f64-9938-4b654f591ba3

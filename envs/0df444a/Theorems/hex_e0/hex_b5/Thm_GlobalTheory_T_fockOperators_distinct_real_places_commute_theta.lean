@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b5.Thm_GlobalTheory_T_fockOperators_distinct_real_places_commute_theta
 -- name    : GlobalTheory.T.fockOperators_distinct_real_places_commute_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:13:16.285356+00:00
 -- url     : https://prove2.me/theorems/e0b5b1a4-b868-5719-9a73-3e2c4f7edf4c

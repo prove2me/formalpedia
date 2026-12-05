@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e1.Thm_GlobalTheory_RecT_good_toral_of_isSubquotient_prodIrr
 -- name    : GlobalTheory.RecT.good_toral_of_isSubquotient_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:34:49.480969+00:00
 -- url     : https://prove2.me/theorems/23e1d949-22bd-5c1f-8cc4-583760b5361a

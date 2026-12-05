@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_GlobalTheory_KapLat_neg_one_zpow_val_norm_mul
 -- name    : GlobalTheory.KapLat.neg_one_zpow_val_norm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:55.631672+00:00
 -- url     : https://prove2.me/theorems/78dc7d90-d724-5eb0-bbfe-abfd43646962

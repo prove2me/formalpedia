@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2e.Thm_GlobalTheory_T_tempered_restriction
 -- name    : GlobalTheory.T.tempered_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:23.714578+00:00
 -- url     : https://prove2.me/theorems/7c2e336a-3e13-52d0-8a8a-2fb8bcea634c

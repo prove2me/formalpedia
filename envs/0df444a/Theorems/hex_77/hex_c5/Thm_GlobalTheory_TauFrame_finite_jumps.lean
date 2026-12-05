@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c5.Thm_GlobalTheory_TauFrame_finite_jumps
 -- name    : GlobalTheory.TauFrame.finite_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:17.668188+00:00
 -- url     : https://prove2.me/theorems/77c59850-d30c-58af-80f9-175ea1cc077c

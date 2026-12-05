@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_db.Thm_GlobalTheory_FinTrig_sep_char
 -- name    : GlobalTheory.FinTrig.sep_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:35.493584+00:00
 -- url     : https://prove2.me/theorems/74db921e-5251-5b8f-a9ab-5c64341daeac

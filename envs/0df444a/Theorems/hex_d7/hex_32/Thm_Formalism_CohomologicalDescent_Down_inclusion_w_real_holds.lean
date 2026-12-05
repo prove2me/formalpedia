@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_32.Thm_Formalism_CohomologicalDescent_Down_inclusion_w_real_holds
 -- name    : Formalism.CohomologicalDescent.Down.inclusion_w_real_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:16:53.532708+00:00
 -- url     : https://prove2.me/theorems/d73217b6-3b58-5746-841d-6db7a8a51b86

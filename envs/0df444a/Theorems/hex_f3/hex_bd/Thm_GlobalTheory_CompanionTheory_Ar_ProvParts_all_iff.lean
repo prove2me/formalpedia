@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_ProvParts_all_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.ProvParts.all_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:41:37.365625+00:00
 -- url     : https://prove2.me/theorems/f3bda93a-5308-5c0d-bd58-151ad33fc427

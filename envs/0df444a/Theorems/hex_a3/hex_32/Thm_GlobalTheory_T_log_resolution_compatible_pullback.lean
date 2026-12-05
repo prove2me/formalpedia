@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_32.Thm_GlobalTheory_T_log_resolution_compatible_pullback
 -- name    : GlobalTheory.T.log_resolution_compatible_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:32:11.149314+00:00
 -- url     : https://prove2.me/theorems/a332ff30-566a-58e8-a429-596c2002f7c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ca.Thm_GlobalTheory_T_dual_pairing_chart_partial_derivative_mod_max
 -- name    : GlobalTheory.T.dual_pairing_chart_partial_derivative_mod_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:50.203558+00:00
 -- url     : https://prove2.me/theorems/ffca3569-549c-5b57-bb65-ff3694042f76

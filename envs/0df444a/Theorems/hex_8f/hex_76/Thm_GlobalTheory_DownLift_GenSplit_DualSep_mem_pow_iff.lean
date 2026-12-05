@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_76.Thm_GlobalTheory_DownLift_GenSplit_DualSep_mem_pow_iff
 -- name    : GlobalTheory.DownLift.GenSplit.DualSep.mem_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:34.661792+00:00
 -- url     : https://prove2.me/theorems/8f76ec74-940c-5a2c-9914-2a8bb98e7130

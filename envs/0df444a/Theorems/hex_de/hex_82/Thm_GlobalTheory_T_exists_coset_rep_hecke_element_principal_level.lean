@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_82.Thm_GlobalTheory_T_exists_coset_rep_hecke_element_principal_level
 -- name    : GlobalTheory.T.exists_coset_rep_hecke_element_principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:26.544993+00:00
 -- url     : https://prove2.me/theorems/de827fc6-2c60-522e-a00f-d380f743c787

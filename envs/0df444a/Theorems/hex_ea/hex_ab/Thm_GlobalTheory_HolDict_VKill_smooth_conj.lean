@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ab.Thm_GlobalTheory_HolDict_VKill_smooth_conj
 -- name    : GlobalTheory.HolDict.VKill.smooth_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:59:14.384277+00:00
 -- url     : https://prove2.me/theorems/eaab3d0e-b269-5c1f-8738-7c29ab1b4b79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_23.Thm_GlobalTheory_ThetaNeZero_discrete_of_integral
 -- name    : GlobalTheory.ThetaNeZero.discrete_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:50.076533+00:00
 -- url     : https://prove2.me/theorems/e1239167-86a5-5759-8571-3f07a61c85ac

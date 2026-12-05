@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0c.Thm_GlobalTheory_T_algebraicModularForms_heckeModules_iso_all_places
 -- name    : GlobalTheory.T.algebraicModularForms_heckeModules_iso_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:54:12.084753+00:00
 -- url     : https://prove2.me/theorems/760cd16b-1c10-5145-907f-33a14751d4df

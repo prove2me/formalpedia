@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c0.Thm_GlobalTheory_VolumeIndep_volumeIndependence
 -- name    : GlobalTheory.VolumeIndep.volumeIndependence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:46.94049+00:00
 -- url     : https://prove2.me/theorems/13c052f5-1afd-5538-a6f7-87f9c4e28072

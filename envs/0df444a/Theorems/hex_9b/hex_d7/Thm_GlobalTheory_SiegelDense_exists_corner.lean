@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d7.Thm_GlobalTheory_SiegelDense_exists_corner
 -- name    : GlobalTheory.SiegelDense.exists_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:56.665483+00:00
 -- url     : https://prove2.me/theorems/9bd7af20-4211-5bb4-91bd-34d342e5dded

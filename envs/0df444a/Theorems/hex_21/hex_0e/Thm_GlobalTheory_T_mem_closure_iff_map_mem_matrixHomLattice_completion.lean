@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0e.Thm_GlobalTheory_T_mem_closure_iff_map_mem_matrixHomLattice_completion
 -- name    : GlobalTheory.T.mem_closure_iff_map_mem_matrixHomLattice_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:35:18.58617+00:00
 -- url     : https://prove2.me/theorems/210ebfac-3e51-5f66-99bc-4bcfaea297b1

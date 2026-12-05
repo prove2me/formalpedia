@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d4.Thm_CrystallineSemistableComparison_Onto_ontoAll_of
 -- name    : CrystallineSemistableComparison.Onto.ontoAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:05.660295+00:00
 -- url     : https://prove2.me/theorems/3ed44492-cb1b-5232-9650-e39827b5a921

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_93.Thm_GlobalTheory_ThK_Dbl_Dense_eq_of_coord
 -- name    : GlobalTheory.ThK.Dbl.Dense.eq_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:20.386106+00:00
 -- url     : https://prove2.me/theorems/8393493b-7c1a-54d5-97d6-423ca64f2775

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_48.Thm_GlobalTheory_T_pair_kernel_maps_step_weight_values
 -- name    : GlobalTheory.T.pair_kernel_maps_step_weight_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:45.391278+00:00
 -- url     : https://prove2.me/theorems/314865e2-2d52-5c3b-bd79-313e46f7eeac

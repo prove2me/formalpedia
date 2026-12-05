@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_19.Thm_GlobalTheory_T_exists_frobenius_matrix_fCrystal_breuilKisin
 -- name    : GlobalTheory.T.exists_frobenius_matrix_fCrystal_breuilKisin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:34.836839+00:00
 -- url     : https://prove2.me/theorems/e419dae0-785e-52dd-a98e-96fb1554d67f

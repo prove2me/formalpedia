@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_88.Thm_GlobalTheory_IntTerm_ptMat_row_le
 -- name    : GlobalTheory.IntTerm.ptMat_row_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:40.481978+00:00
 -- url     : https://prove2.me/theorems/8b88b626-d975-54c1-befc-bf50729532f5

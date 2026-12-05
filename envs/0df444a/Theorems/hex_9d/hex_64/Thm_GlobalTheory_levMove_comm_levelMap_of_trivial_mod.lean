@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_64.Thm_GlobalTheory_levMove_comm_levelMap_of_trivial_mod
 -- name    : GlobalTheory.levMove_comm_levelMap_of_trivial_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:19:49.336009+00:00
 -- url     : https://prove2.me/theorems/9d6456f8-8dbb-57ed-9769-85c34b686b55

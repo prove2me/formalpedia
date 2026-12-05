@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_84.Thm_GlobalTheory_WeylLatDualProof_mainProof
 -- name    : GlobalTheory.WeylLatDualProof.mainProof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:55.498687+00:00
 -- url     : https://prove2.me/theorems/f3842c05-31a9-5c31-8b71-bf0683408a91

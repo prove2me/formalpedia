@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_94.Thm_GlobalTheory_RowsOrbCard_fixedFrameOfWord_X
 -- name    : GlobalTheory.RowsOrbCard.fixedFrameOfWord_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:42.580844+00:00
 -- url     : https://prove2.me/theorems/8094f573-948d-5922-b2c3-cfde13e5547e

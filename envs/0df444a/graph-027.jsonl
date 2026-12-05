@@ -58575,8 +58575,8 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.ideal_mixed_degree_s01", "child": "OAI.MaximalSeshadri.Geometry.projective_curve_cohomology_finite_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.ideal_mixed_degree_s01", "child": "Q223SES007", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.ideal_mixed_degree_s01", "child": "Q223SES009", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.invertible_ideal_s01", "child": "Q223SES004", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.IntegralCurve.pushforward_cohomology_finite", "child": "MaximalSeshadriConstants", "via": ["statement"]}
@@ -58654,16 +58654,16 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.PointBlowup.total_ideal_degree_s01", "child": "OAI.MaximalSeshadri.Geometry.curveDegree_tensor_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.PointBlowup.total_ideal_degree_s01", "child": "Q223SES001", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.PointBlowup.total_ideal_degree_s01", "child": "Q223SES007", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.LineBundle.power_section_embedding_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.finite_projection_H0_finite_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.local_powerSection_coefficient_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "child": "OAI.MaximalSeshadri.Projective.sectionIdeal_on_any_frame_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "child": "Q223SES009", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.LineBundle.power_section_embedding_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.finite_projection_H1_finite_s01", "via": ["solution"]}
@@ -58726,12 +58726,12 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.blowup_structureMap_isIso_s01", "child": "Q223SES000", "via": ["statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.blowup_structureMap_isIso_s01", "child": "Q223SES003", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.blowup_structureMap_isIso_s01", "child": "Q223SES007", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "MaximalSeshadriConstants", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "OAI.MaximalSeshadri.Geometry.Surface.H2_finite", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.Surface.H0_finite_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite_s01", "child": "OAI.MaximalSeshadri.Geometry.Surface.H1_finite_s01", "via": ["solution"]}
@@ -58825,15 +58825,15 @@
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.exists_finite_projection_s01", "child": "OAI.MaximalSeshadri.Geometry.local_powerSection_coefficient_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.exists_finite_projection_s01", "child": "OAI.MaximalSeshadri.Projective.sectionIdeal_dimension_le_one_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.exists_finite_projection_s01", "child": "Q223SES009", "via": ["solution", "statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two_s01", "child": "OAI.MaximalSeshadri.Geometry.LineBundle.power_section_embedding_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two_s01", "child": "OAI.MaximalSeshadri.Geometry.local_powerSection_coefficient_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two_s01", "child": "OAI.MaximalSeshadri.Projective.sectionIdeal_dimension_le_one_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.lineBundle_cohomology_zero_above_two_s01", "child": "Q223SES009", "via": ["solution"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists", "child": "MaximalSeshadriConstants", "via": ["statement"]}
-{"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists", "child": "SeshadriPrelim6", "via": ["statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
+{"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists", "child": "SeshadriPrelim6", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists_s01", "child": "MaximalSeshadriConstants", "via": ["solution", "statement"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists_s01", "child": "OAI.MaximalSeshadri.FinitePointBlowup.smooth_finite_point_blowup_s01", "via": ["solution"]}
 {"parent": "OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists_s01", "child": "OAI.MaximalSeshadri.Geometry.IsBlowup.ample_exceptional_twist_s01", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_45.Thm_PositivityTheory_Rg_Rsw_L_LMuId_measurable_sm
 -- name    : PositivityTheory.Rg.Rsw.L.LMuId.measurable_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:45.652623+00:00
 -- url     : https://prove2.me/theorems/a9456d70-9642-5b27-8331-e8ba402fd126

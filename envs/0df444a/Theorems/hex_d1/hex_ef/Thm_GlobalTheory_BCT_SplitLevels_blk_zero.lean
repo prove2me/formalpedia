@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ef.Thm_GlobalTheory_BCT_SplitLevels_blk_zero
 -- name    : GlobalTheory.BCT.SplitLevels.blk_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:57.538661+00:00
 -- url     : https://prove2.me/theorems/d1effb98-52ef-52f1-8ece-d55f17228c29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1f.Thm_GlobalTheory_HolDict_CoefExt_torus_ext
 -- name    : GlobalTheory.HolDict.CoefExt.torus_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:14.898144+00:00
 -- url     : https://prove2.me/theorems/1f1fcf18-279c-51ec-9fc7-605d477d06e6

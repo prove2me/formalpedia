@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f5.Thm_PositivityTheory_SiegelWeilFormula_KWhit_lin_psi_meas
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.lin_psi_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:53:42.972621+00:00
 -- url     : https://prove2.me/theorems/a9f5a2b7-94c5-52ab-bef1-e75ea3c70a70

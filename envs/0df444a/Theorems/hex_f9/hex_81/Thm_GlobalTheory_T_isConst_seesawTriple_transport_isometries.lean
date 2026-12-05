@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_81.Thm_GlobalTheory_T_isConst_seesawTriple_transport_isometries
 -- name    : GlobalTheory.T.isConst_seesawTriple_transport_isometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:33.650751+00:00
 -- url     : https://prove2.me/theorems/f981fdbe-feae-555b-80d7-f4b50cd9b20e

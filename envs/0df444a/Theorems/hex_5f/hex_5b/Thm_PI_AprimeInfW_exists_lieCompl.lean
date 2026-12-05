@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5b.Thm_PI_AprimeInfW_exists_lieCompl
 -- name    : PI.AprimeInfW.exists_lieCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:52.916414+00:00
 -- url     : https://prove2.me/theorems/5f5bb67a-d572-5010-a8b4-f70ce536bd58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_54.Thm_GlobalTheory_StdAtPrime_bnd_and_bnd_inv_of_eq_one_off_finite
 -- name    : GlobalTheory.StdAtPrime.bnd_and_bnd_inv_of_eq_one_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:24:18.146534+00:00
 -- url     : https://prove2.me/theorems/5154361f-4abb-5557-b1a9-5f966996e60d

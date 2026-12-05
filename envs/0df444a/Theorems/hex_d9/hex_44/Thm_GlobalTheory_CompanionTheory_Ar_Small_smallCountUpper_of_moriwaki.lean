@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_Small_smallCountUpper_of_moriwaki
 -- name    : GlobalTheory.CompanionTheory.Ar.Small.smallCountUpper_of_moriwaki
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:29.179951+00:00
 -- url     : https://prove2.me/theorems/d94463d6-1ae5-5ad2-b7f4-d0f2433eea1d

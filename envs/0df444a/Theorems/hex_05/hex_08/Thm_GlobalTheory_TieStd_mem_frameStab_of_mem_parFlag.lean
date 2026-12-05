@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_08.Thm_GlobalTheory_TieStd_mem_frameStab_of_mem_parFlag
 -- name    : GlobalTheory.TieStd.mem_frameStab_of_mem_parFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:56.026605+00:00
 -- url     : https://prove2.me/theorems/05085b48-fcad-5c46-b59f-a71acdb9bc1e

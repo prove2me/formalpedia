@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c6.Thm_GlobalTheory_Chain_IoLift_TensorFormProof_tensorForm
 -- name    : GlobalTheory.Chain.IoLift.TensorFormProof.tensorForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:32.020499+00:00
 -- url     : https://prove2.me/theorems/35c6bded-b1a1-59b8-aba3-acab58ddf3cf

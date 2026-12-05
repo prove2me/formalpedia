@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c6.Thm_GlobalTheory_T_inertPlace_norm_gramInverse_eq_mulMatrix
 -- name    : GlobalTheory.T.inertPlace_norm_gramInverse_eq_mulMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:26:31.723773+00:00
 -- url     : https://prove2.me/theorems/11c6a68a-2f2e-58b3-8d00-36337a04d54d

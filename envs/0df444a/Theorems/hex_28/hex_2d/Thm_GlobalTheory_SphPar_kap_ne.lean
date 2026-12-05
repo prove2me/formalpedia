@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2d.Thm_GlobalTheory_SphPar_kap_ne
 -- name    : GlobalTheory.SphPar.kap_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:36.416567+00:00
 -- url     : https://prove2.me/theorems/282dd412-58ed-51a6-98d3-51d9132c52b0

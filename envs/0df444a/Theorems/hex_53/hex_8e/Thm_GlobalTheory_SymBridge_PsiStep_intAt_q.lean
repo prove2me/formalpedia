@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8e.Thm_GlobalTheory_SymBridge_PsiStep_intAt_q
 -- name    : GlobalTheory.SymBridge.PsiStep.intAt_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:23.97486+00:00
 -- url     : https://prove2.me/theorems/538e6a63-b0f5-537d-b0c9-c0f6dbbe4c9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ce.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_locF__last_ed1031c9aad2
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_locF__last_ed1031c9aad2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:54:18.732988+00:00
 -- url     : https://prove2.me/theorems/45ce73b0-b139-5f79-a415-b99fdf937b27

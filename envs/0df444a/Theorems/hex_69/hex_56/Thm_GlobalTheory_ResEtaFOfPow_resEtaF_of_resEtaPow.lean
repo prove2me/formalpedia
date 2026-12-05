@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_56.Thm_GlobalTheory_ResEtaFOfPow_resEtaF_of_resEtaPow
 -- name    : GlobalTheory.ResEtaFOfPow.resEtaF_of_resEtaPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:48.859253+00:00
 -- url     : https://prove2.me/theorems/69562714-93dc-5f28-9d74-49ffc7099eed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0d.Thm_GlobalTheory_TypeSum_Elliptic_lap_comm_mem_filt
 -- name    : GlobalTheory.TypeSum.Elliptic.lap_comm_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:47.63492+00:00
 -- url     : https://prove2.me/theorems/8a0d0bb9-2ea3-5a96-a935-5948853d2a51

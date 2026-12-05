@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c8.Thm_GlobalTheory_TorFin_NilAdj_adj_mem
 -- name    : GlobalTheory.TorFin.NilAdj.adj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:51.587226+00:00
 -- url     : https://prove2.me/theorems/cdc83d7d-1bf1-59f0-9174-ffeb8fd10fae

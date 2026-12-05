@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f2.Thm_GlobalTheory_EisLineModel_eisensteinIsotropicLine_of_isWittFrame
 -- name    : GlobalTheory.EisLineModel.eisensteinIsotropicLine_of_isWittFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:36.043033+00:00
 -- url     : https://prove2.me/theorems/c3f2f362-1ddc-592f-8515-ac2dfad4a49a

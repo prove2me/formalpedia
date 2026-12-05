@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e3.Thm_Formalism_L2_KerInert_one_theta_orthonormal
 -- name    : Formalism.L2.KerInert.one_theta_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:23:19.505849+00:00
 -- url     : https://prove2.me/theorems/4fe30cc3-64b5-5437-8abd-5e6245e0a459

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dd.Thm_GlobalTheory_InertDifferentGen_exists_generator_different_of_isInertAt
 -- name    : GlobalTheory.InertDifferentGen.exists_generator_different_of_isInertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:10:24.959251+00:00
 -- url     : https://prove2.me/theorems/03ddf472-900c-5879-858c-ac6a935ee318

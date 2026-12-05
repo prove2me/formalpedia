@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_19.Thm_GlobalTheory_T_twoSidedHeckePartner_inertPrime
 -- name    : GlobalTheory.T.twoSidedHeckePartner_inertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:01:13.670596+00:00
 -- url     : https://prove2.me/theorems/2219f887-5ca7-5760-976a-5eaa2aece215

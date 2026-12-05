@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.part_exercise8_10_iv_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T18:46:26.904885+00:00
 -- url     : https://prove2.me/submissions/fe106e58-f878-45d3-b29c-b538507706e3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_95.hex_bf.Def_Kyprianou_Ch08_StageCFoundation_C
 import Theorems.hex_18.hex_c6.Thm_Kyprianou_Ch08_StageB_part_exercise8_10_iii_v2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2d.Thm_GlobalTheory_ThetaMove_PeriodTwist_twO_perO
 -- name    : GlobalTheory.ThetaMove.PeriodTwist.twO_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:24:15.862497+00:00
 -- url     : https://prove2.me/theorems/c52d2dc3-89e5-5eee-bc1a-6613d0f5f753

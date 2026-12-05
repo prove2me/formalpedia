@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0d.Thm_GlobalTheory_ThetaMove_CommonRef_full_of_span
 -- name    : GlobalTheory.ThetaMove.CommonRef.full_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:26.879332+00:00
 -- url     : https://prove2.me/theorems/a70d0216-82f8-5cd6-993f-1b9869560128

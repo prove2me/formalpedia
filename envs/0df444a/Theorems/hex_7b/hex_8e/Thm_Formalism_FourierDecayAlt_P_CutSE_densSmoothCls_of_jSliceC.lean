@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8e.Thm_Formalism_FourierDecayAlt_P_CutSE_densSmoothCls_of_jSliceC
 -- name    : Formalism.FourierDecayAlt.P.CutSE.densSmoothCls_of_jSliceC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:01:15.558492+00:00
 -- url     : https://prove2.me/theorems/7b8e1c91-225a-5062-977a-e4fa47a5c6d3

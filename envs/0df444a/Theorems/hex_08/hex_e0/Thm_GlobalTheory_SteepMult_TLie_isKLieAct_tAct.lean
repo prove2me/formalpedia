@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e0.Thm_GlobalTheory_SteepMult_TLie_isKLieAct_tAct
 -- name    : GlobalTheory.SteepMult.TLie.isKLieAct_tAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:58.425484+00:00
 -- url     : https://prove2.me/theorems/08e09b98-f3b5-5ec7-a299-2153537c2440

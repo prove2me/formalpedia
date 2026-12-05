@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_00.Thm_GlobalTheory_TwBridge_Lev_r1cond_iff
 -- name    : GlobalTheory.TwBridge.Lev.r1cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:57:13.099019+00:00
 -- url     : https://prove2.me/theorems/5c00a20f-c231-59c7-99a3-a9234ffdc279

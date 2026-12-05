@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_Gp91_GlobalTheory_besselIntegral_sesquilinear
 -- name    : Gp91.GlobalTheory.besselIntegral_sesquilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:24.935486+00:00
 -- url     : https://prove2.me/theorems/099f305e-d6db-5c54-81fb-e19e73fa6bce

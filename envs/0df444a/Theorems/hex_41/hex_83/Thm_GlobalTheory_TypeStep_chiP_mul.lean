@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_83.Thm_GlobalTheory_TypeStep_chiP_mul
 -- name    : GlobalTheory.TypeStep.chiP_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:35:43.142029+00:00
 -- url     : https://prove2.me/theorems/41839c7a-812f-51ba-858c-96e60b440487

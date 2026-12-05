@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a4.Thm_GlobalTheory_RowLin_rowRed_smul_add
 -- name    : GlobalTheory.RowLin.rowRed_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:42:55.818107+00:00
 -- url     : https://prove2.me/theorems/f3a428fd-c33b-574e-b76a-36ea3c7be8cc

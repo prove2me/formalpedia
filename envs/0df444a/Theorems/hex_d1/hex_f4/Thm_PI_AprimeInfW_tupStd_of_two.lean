@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f4.Thm_PI_AprimeInfW_tupStd_of_two
 -- name    : PI.AprimeInfW.tupStd_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:40:31.953613+00:00
 -- url     : https://prove2.me/theorems/d1f4f6a5-d16f-5b52-ba3a-0e30996597e9

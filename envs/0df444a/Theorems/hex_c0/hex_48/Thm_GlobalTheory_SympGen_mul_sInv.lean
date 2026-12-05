@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_48.Thm_GlobalTheory_SympGen_mul_sInv
 -- name    : GlobalTheory.SympGen.mul_sInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:51.092615+00:00
 -- url     : https://prove2.me/theorems/c048f08a-96c9-5b3b-925d-964578945517

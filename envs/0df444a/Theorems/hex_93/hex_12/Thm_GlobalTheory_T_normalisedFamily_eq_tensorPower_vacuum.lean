@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_12.Thm_GlobalTheory_T_normalisedFamily_eq_tensorPower_vacuum
 -- name    : GlobalTheory.T.normalisedFamily_eq_tensorPower_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:14:43.89506+00:00
 -- url     : https://prove2.me/theorems/9312cc98-9f1e-5f58-92b5-d5f54a4c31a0

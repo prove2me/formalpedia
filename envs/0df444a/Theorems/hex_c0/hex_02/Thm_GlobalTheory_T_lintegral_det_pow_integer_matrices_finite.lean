@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_02.Thm_GlobalTheory_T_lintegral_det_pow_integer_matrices_finite
 -- name    : GlobalTheory.T.lintegral_det_pow_integer_matrices_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:43.967301+00:00
 -- url     : https://prove2.me/theorems/c002ee03-7426-5959-89b1-62bda4a9088c

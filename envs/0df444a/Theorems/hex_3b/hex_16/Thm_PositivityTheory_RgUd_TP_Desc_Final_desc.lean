@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_16.Thm_PositivityTheory_RgUd_TP_Desc_Final_desc
 -- name    : PositivityTheory.RgUd.TP.Desc.Final.desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:10:46.769133+00:00
 -- url     : https://prove2.me/theorems/3b168951-3f0e-5466-9050-065907441245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_59.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_trace_Mt
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.trace_Mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:16.660995+00:00
 -- url     : https://prove2.me/theorems/f559bf24-1adf-5cc8-8cc4-de2480edef79

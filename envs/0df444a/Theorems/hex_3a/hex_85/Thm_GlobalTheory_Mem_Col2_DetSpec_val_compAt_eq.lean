@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_85.Thm_GlobalTheory_Mem_Col2_DetSpec_val_compAt_eq
 -- name    : GlobalTheory.Mem.Col2.DetSpec.val_compAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:43:19.929065+00:00
 -- url     : https://prove2.me/theorems/3a850a06-df15-579b-95bb-3a7fef38a0a4

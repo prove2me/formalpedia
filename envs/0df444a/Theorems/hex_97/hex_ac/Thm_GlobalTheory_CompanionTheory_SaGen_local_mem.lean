@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ac.Thm_GlobalTheory_CompanionTheory_SaGen_local_mem
 -- name    : GlobalTheory.CompanionTheory.SaGen.local_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:17:23.802572+00:00
 -- url     : https://prove2.me/theorems/97acba1c-b8b4-5e98-a3b4-afa00dfaf66f

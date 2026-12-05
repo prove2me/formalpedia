@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9d.Thm_GlobalTheory_DetProdCells_jac_prod_det_filtration
 -- name    : GlobalTheory.DetProdCells.jac_prod_det_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:44:08.862624+00:00
 -- url     : https://prove2.me/theorems/909dfdd8-f74a-59d3-bb69-a7c314713ba7

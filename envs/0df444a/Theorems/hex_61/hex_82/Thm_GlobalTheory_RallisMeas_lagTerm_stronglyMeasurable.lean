@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_82.Thm_GlobalTheory_RallisMeas_lagTerm_stronglyMeasurable
 -- name    : GlobalTheory.RallisMeas.lagTerm_stronglyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:35.200859+00:00
 -- url     : https://prove2.me/theorems/6182e3f5-4702-5373-8810-b37bd16dd6a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2e.Thm_GlobalTheory_T_X_nygaard_ext_comes_from_base_field
 -- name    : GlobalTheory.T.X_nygaard_ext_comes_from_base_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:18:39.394209+00:00
 -- url     : https://prove2.me/theorems/e22ea57d-8b9c-5cea-936f-25ea2019957c

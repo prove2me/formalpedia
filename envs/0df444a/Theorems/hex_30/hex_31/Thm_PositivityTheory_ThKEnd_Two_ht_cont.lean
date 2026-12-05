@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_31.Thm_PositivityTheory_ThKEnd_Two_ht_cont
 -- name    : PositivityTheory.ThKEnd.Two.ht_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:02.06706+00:00
 -- url     : https://prove2.me/theorems/303188f3-7a4a-507d-a4f7-e1ece5ceff6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_28.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_lamDef_c3149bcf65f9
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_lamDef_c3149bcf65f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:19.393843+00:00
 -- url     : https://prove2.me/theorems/aa28b2c4-2bf1-58d3-8e0c-5c2c8c37df46

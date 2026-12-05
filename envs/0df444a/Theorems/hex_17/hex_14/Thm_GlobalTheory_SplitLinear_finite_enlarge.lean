@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_14.Thm_GlobalTheory_SplitLinear_finite_enlarge
 -- name    : GlobalTheory.SplitLinear.finite_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:39:40.166196+00:00
 -- url     : https://prove2.me/theorems/17141754-6f12-5e9b-bc85-6cd08bc1ba4d

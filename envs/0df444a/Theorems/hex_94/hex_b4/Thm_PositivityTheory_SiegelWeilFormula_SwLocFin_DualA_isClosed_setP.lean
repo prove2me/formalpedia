@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b4.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isClosed_setP
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.isClosed_setP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:37.508674+00:00
 -- url     : https://prove2.me/theorems/94b4f63b-52d8-52ab-97e7-a93a2ade773a

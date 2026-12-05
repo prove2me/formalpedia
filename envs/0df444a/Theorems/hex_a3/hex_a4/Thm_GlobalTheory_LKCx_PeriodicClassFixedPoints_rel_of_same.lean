@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a4.Thm_GlobalTheory_LKCx_PeriodicClassFixedPoints_rel_of_same
 -- name    : GlobalTheory.LKCx.PeriodicClassFixedPoints.rel_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:26.616343+00:00
 -- url     : https://prove2.me/theorems/a3a4d1f2-dc44-561a-b9e5-da10a1d70249

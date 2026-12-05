@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c5.Thm_GlobalTheory_GenMass_GlueLoc_glue_iff_local
 -- name    : GlobalTheory.GenMass.GlueLoc.glue_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:12.024156+00:00
 -- url     : https://prove2.me/theorems/d8c5cf75-3814-5c19-87df-b5123c00d0af

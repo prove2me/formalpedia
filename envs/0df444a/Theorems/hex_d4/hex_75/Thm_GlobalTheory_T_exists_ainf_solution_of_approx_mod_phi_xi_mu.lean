@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_75.Thm_GlobalTheory_T_exists_ainf_solution_of_approx_mod_phi_xi_mu
 -- name    : GlobalTheory.T.exists_ainf_solution_of_approx_mod_phi_xi_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:50.699859+00:00
 -- url     : https://prove2.me/theorems/d4753e79-e1fb-589b-91d1-46578fc7054d

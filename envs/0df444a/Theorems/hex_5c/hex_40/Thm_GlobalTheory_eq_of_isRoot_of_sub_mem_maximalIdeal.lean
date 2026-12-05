@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_eq_of_isRoot_of_sub_mem_maximalIdeal
 -- name    : GlobalTheory.eq_of_isRoot_of_sub_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:48.671909+00:00
 -- url     : https://prove2.me/theorems/5c40c3e6-47a8-57b7-964f-f9205cae4bd3

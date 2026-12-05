@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_07.Thm_GlobalTheory_CompanionTheory_EisSec_j_sec
 -- name    : GlobalTheory.CompanionTheory.EisSec.j_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:31.853316+00:00
 -- url     : https://prove2.me/theorems/7d071f86-46dd-59e2-9b92-2bdd8c823fdd

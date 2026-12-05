@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dd.Thm_GlobalTheory_T_unitaryHostFieldArithmeticConditions
 -- name    : GlobalTheory.T.unitaryHostFieldArithmeticConditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:54:18.143642+00:00
 -- url     : https://prove2.me/theorems/a1ddf5b7-382a-55d0-aa9a-cfc820485386

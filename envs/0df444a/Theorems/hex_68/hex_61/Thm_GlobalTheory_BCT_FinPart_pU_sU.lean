@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_61.Thm_GlobalTheory_BCT_FinPart_pU_sU
 -- name    : GlobalTheory.BCT.FinPart.pU_sU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:36.564799+00:00
 -- url     : https://prove2.me/theorems/6861d5f0-74e8-5162-9a64-cbdcd65fba85

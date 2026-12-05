@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6d.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationCertificate_comap_iso_of_eq
 -- name    : FunctorialResolution.EmbeddedResolution.PrincipalizationCertificate.comap_iso_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:04:15.543721+00:00
 -- url     : https://prove2.me/theorems/086de384-cea4-5ecf-84e8-a283de373d36

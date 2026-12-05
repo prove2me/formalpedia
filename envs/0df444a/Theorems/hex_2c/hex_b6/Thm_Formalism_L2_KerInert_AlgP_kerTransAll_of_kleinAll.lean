@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b6.Thm_Formalism_L2_KerInert_AlgP_kerTransAll_of_kleinAll
 -- name    : Formalism.L2.KerInert.AlgP.kerTransAll_of_kleinAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:21:52.445512+00:00
 -- url     : https://prove2.me/theorems/2cb69d45-a7b1-5daf-b82b-940956777f16

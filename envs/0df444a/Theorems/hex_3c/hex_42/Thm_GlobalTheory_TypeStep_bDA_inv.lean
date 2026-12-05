@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_42.Thm_GlobalTheory_TypeStep_bDA_inv
 -- name    : GlobalTheory.TypeStep.bDA_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:31:05.440018+00:00
 -- url     : https://prove2.me/theorems/3c42de3b-3b28-5276-bfea-4fee23fe58b2

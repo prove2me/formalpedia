@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_94.Thm_GlobalTheory_DefiniteEnd_isAutFunSm_coefFun
 -- name    : GlobalTheory.DefiniteEnd.isAutFunSm_coefFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:11.344209+00:00
 -- url     : https://prove2.me/theorems/60947e0b-6dab-5685-8f09-4139fb54124b

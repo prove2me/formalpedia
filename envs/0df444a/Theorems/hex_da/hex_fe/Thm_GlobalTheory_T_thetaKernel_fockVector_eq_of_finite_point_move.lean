@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fe.Thm_GlobalTheory_T_thetaKernel_fockVector_eq_of_finite_point_move
 -- name    : GlobalTheory.T.thetaKernel_fockVector_eq_of_finite_point_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:56:43.397489+00:00
 -- url     : https://prove2.me/theorems/dafe05bc-6d2f-5105-b638-fc72446fecf2

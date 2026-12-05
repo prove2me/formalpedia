@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_76.Thm_CompanionTheory_NFCpt_nfTopDomAll_of_C
 -- name    : CompanionTheory.NFCpt.nfTopDomAll_of_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:53:27.511308+00:00
 -- url     : https://prove2.me/theorems/9576afc9-4938-591d-a112-1f17c88e379f

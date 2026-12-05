@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f4.Thm_Formalism_MainNotions_flipTwoThree_stmtF_of_col
 -- name    : Formalism.MainNotions.flipTwoThree.stmtF_of_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:28:03.719463+00:00
 -- url     : https://prove2.me/theorems/78f43756-e297-598c-b5c9-61bdc7817544

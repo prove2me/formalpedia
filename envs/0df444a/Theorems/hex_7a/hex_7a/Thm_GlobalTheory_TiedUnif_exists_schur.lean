@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7a.Thm_GlobalTheory_TiedUnif_exists_schur
 -- name    : GlobalTheory.TiedUnif.exists_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:53.577779+00:00
 -- url     : https://prove2.me/theorems/7a7a3cdb-353b-557a-a5c5-a2b3a1e4b50a

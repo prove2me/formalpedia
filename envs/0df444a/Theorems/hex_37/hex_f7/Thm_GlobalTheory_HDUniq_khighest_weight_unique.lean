@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f7.Thm_GlobalTheory_HDUniq_khighest_weight_unique
 -- name    : GlobalTheory.HDUniq.khighest_weight_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:21.904042+00:00
 -- url     : https://prove2.me/theorems/37f74737-5baf-501d-9a5f-00522d870556

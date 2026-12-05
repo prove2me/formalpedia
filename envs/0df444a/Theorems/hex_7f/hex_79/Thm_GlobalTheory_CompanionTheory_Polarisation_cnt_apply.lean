@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_79.Thm_GlobalTheory_CompanionTheory_Polarisation_cnt_apply
 -- name    : GlobalTheory.CompanionTheory.Polarisation.cnt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:14.958473+00:00
 -- url     : https://prove2.me/theorems/7f79497d-a252-552d-93ff-e1ee135e21d3

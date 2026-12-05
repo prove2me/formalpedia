@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2a.Thm_GlobalTheory_SumCount_infCountK
 -- name    : GlobalTheory.SumCount.infCountK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:03:51.727152+00:00
 -- url     : https://prove2.me/theorems/602a07cd-ad77-5c83-8361-4116fe6b12be

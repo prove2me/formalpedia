@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b6.Thm_GlobalTheory_Conormal_exists_isVB_conormal
 -- name    : GlobalTheory.Conormal.exists_isVB_conormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:29:38.860479+00:00
 -- url     : https://prove2.me/theorems/e9b680a1-4f4c-5be1-adc5-dd6202d9ca3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9c.Thm_GlobalTheory_SymTieExists_exists_addChar
 -- name    : GlobalTheory.SymTieExists.exists_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:02.33735+00:00
 -- url     : https://prove2.me/theorems/a19cefa4-6d8d-5e1f-957c-5e4a2f04323d

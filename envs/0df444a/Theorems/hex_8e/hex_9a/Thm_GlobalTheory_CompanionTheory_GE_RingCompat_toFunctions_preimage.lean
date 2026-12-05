@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9a.Thm_GlobalTheory_CompanionTheory_GE_RingCompat_toFunctions_preimage
 -- name    : GlobalTheory.CompanionTheory.GE.RingCompat.toFunctions_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:34.969804+00:00
 -- url     : https://prove2.me/theorems/8e9a14fc-181b-5b3b-bb1f-a3b0c9af14d6

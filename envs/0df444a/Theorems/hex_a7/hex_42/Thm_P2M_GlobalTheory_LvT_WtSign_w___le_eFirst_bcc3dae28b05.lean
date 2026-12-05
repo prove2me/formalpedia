@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_42.Thm_P2M_GlobalTheory_LvT_WtSign_w___le_eFirst_bcc3dae28b05
 -- name    : P2M_GlobalTheory_LvT_WtSign_w___le_eFirst_bcc3dae28b05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:48.228215+00:00
 -- url     : https://prove2.me/theorems/a742e6ee-b58e-55a6-b4a5-41c2a94399a7

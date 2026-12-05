@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_68.Thm_GlobalTheory_MajCols_maj_eq_of_cols
 -- name    : GlobalTheory.MajCols.maj_eq_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:58.372479+00:00
 -- url     : https://prove2.me/theorems/766802b6-58a1-5ed6-88f3-2af5defea728

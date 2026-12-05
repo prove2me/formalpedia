@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1a.Thm_P2M_Formalism_IndefR_FWT_h__of_dee6b1e16917
 -- name    : P2M_Formalism_IndefR_FWT_h__of_dee6b1e16917
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:55.165194+00:00
 -- url     : https://prove2.me/theorems/a91aac55-3cf9-5a61-bb42-93dbd9796e2b

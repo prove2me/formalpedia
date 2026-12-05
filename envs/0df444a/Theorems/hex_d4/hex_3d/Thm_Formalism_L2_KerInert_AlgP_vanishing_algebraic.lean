@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3d.Thm_Formalism_L2_KerInert_AlgP_vanishing_algebraic
 -- name    : Formalism.L2.KerInert.AlgP.vanishing_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:40:37.778023+00:00
 -- url     : https://prove2.me/theorems/d43d7bb8-9776-555a-b0f5-365911e33f38

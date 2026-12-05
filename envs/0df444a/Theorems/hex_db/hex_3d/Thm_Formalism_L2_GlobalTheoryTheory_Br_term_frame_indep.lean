@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_3d.Thm_Formalism_L2_GlobalTheoryTheory_Br_term_frame_indep
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.term_frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:55:17.626541+00:00
 -- url     : https://prove2.me/theorems/db3dde60-0008-51bc-b267-53beeeb803c6

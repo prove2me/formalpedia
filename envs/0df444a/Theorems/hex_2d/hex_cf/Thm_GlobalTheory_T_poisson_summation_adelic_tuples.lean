@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cf.Thm_GlobalTheory_T_poisson_summation_adelic_tuples
 -- name    : GlobalTheory.T.poisson_summation_adelic_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:12.935535+00:00
 -- url     : https://prove2.me/theorems/2dcfd2e4-b5bd-52bc-a3e4-5e2414d261f8

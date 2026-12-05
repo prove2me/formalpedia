@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a2.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_exists_normPres
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.exists_normPres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:29.115161+00:00
 -- url     : https://prove2.me/theorems/afa25ebd-f948-5e9d-ac0d-d99a98cf3acb

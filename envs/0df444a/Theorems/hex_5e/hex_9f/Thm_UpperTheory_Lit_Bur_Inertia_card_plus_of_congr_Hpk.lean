@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9f.Thm_UpperTheory_Lit_Bur_Inertia_card_plus_of_congr_Hpk
 -- name    : UpperTheory.Lit.Bur.Inertia.card_plus_of_congr_Hpk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:59.711737+00:00
 -- url     : https://prove2.me/theorems/5e9f8773-44d5-5c9a-841c-c04a692f1d68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_04.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_kronHolPsiStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.kronHolPsiStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:47.668938+00:00
 -- url     : https://prove2.me/theorems/66045509-7a62-5a17-acba-ac0c189be8e5

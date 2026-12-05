@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1d.Thm_P2M_GlobalTheory_LieVB_dualQuotIso_hom___424edabed16b
 -- name    : P2M_GlobalTheory_LieVB_dualQuotIso_hom___424edabed16b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:16.497482+00:00
 -- url     : https://prove2.me/theorems/d41d4484-a028-5db1-8e3e-7408207c67bd

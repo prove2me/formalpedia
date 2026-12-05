@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e4.Thm_GlobalTheory_T_squareFlip_rows_integralGL_invariant
 -- name    : GlobalTheory.T.squareFlip_rows_integralGL_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:52:25.055491+00:00
 -- url     : https://prove2.me/theorems/06e42872-2c17-5d7c-929f-731f015c70c8

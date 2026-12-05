@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_GlobalTheory_UnramifiedClosure_isPushout
 -- name    : GlobalTheory.UnramifiedClosure.isPushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:43.124893+00:00
 -- url     : https://prove2.me/theorems/a2182466-0764-5bcf-b844-d82c2fdd86ce

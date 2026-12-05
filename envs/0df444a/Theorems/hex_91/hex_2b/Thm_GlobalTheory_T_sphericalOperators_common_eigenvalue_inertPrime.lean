@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2b.Thm_GlobalTheory_T_sphericalOperators_common_eigenvalue_inertPrime
 -- name    : GlobalTheory.T.sphericalOperators_common_eigenvalue_inertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:23.315242+00:00
 -- url     : https://prove2.me/theorems/912b2cfb-d277-5692-ad09-927adec94dd0

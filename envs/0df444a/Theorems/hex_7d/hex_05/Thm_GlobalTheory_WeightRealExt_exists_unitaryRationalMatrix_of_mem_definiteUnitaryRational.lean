@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_05.Thm_GlobalTheory_WeightRealExt_exists_unitaryRationalMatrix_of_mem_definiteUnitaryRational
 -- name    : GlobalTheory.WeightRealExt.exists_unitaryRationalMatrix_of_mem_definiteUnitaryRational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:44.562547+00:00
 -- url     : https://prove2.me/theorems/7d05dc76-b0cd-5b01-b065-f94d799adf38

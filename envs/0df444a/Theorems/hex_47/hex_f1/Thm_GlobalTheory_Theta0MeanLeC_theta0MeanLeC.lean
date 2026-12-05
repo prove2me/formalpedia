@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f1.Thm_GlobalTheory_Theta0MeanLeC_theta0MeanLeC
 -- name    : GlobalTheory.Theta0MeanLeC.theta0MeanLeC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:37.127804+00:00
 -- url     : https://prove2.me/theorems/47f145a1-79d8-528a-bd36-7f4f3ea5e8b0

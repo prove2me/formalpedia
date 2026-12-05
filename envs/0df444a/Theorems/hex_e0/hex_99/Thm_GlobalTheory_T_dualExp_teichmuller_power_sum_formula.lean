@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_99.Thm_GlobalTheory_T_dualExp_teichmuller_power_sum_formula
 -- name    : GlobalTheory.T.dualExp_teichmuller_power_sum_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:19.661495+00:00
 -- url     : https://prove2.me/theorems/e0996117-24b1-5e37-988c-243541fff088

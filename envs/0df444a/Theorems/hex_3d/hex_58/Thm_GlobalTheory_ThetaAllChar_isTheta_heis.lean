@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_58.Thm_GlobalTheory_ThetaAllChar_isTheta_heis
 -- name    : GlobalTheory.ThetaAllChar.isTheta_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:02.326081+00:00
 -- url     : https://prove2.me/theorems/3d58284d-cc64-5fbd-9fd1-e8ef65d1b38e

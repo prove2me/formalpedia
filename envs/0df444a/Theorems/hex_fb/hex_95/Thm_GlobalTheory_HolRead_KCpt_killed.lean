@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_95.Thm_GlobalTheory_HolRead_KCpt_killed
 -- name    : GlobalTheory.HolRead.KCpt.killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:14:59.435409+00:00
 -- url     : https://prove2.me/theorems/fb95f184-d1b6-54af-99c2-258ec82ec449

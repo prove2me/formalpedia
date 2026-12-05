@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_14.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_omPart_of
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omPart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:03.651371+00:00
 -- url     : https://prove2.me/theorems/b7140a5e-c833-5442-8a46-4299394c9241

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_13.Thm_GlobalTheory_TateDualFil_tateDual_split
 -- name    : GlobalTheory.TateDualFil.tateDual_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:20.952699+00:00
 -- url     : https://prove2.me/theorems/6b13cf4b-4cf9-5f22-b0a4-d574275a332b

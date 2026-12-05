@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a3.Thm_GlobalTheory_T_admissible_quotientExtension_iff_admissible_ext
 -- name    : GlobalTheory.T.admissible_quotientExtension_iff_admissible_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:01.440681+00:00
 -- url     : https://prove2.me/theorems/52a3bff5-2adb-59ae-b508-840da39ab129

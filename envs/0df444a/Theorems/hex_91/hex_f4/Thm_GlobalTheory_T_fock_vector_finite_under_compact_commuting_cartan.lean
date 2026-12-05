@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f4.Thm_GlobalTheory_T_fock_vector_finite_under_compact_commuting_cartan
 -- name    : GlobalTheory.T.fock_vector_finite_under_compact_commuting_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:45.695609+00:00
 -- url     : https://prove2.me/theorems/91f4def8-2714-563c-9b62-25b9c6f7a44e

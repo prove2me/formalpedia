@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_99.Thm_GlobalTheory_T_localTermWeight_eq_character_mul_inv
 -- name    : GlobalTheory.T.localTermWeight_eq_character_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:27.485758+00:00
 -- url     : https://prove2.me/theorems/659973da-5339-58c4-a1b2-4e89af85d70c

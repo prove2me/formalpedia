@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_83.Thm_Zls_FreeSingleHomotopyEquivDiscreteChains_centredSegSqInt
 -- name    : Zls.FreeSingleHomotopyEquivDiscreteChains.centredSegSqInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:17:46.738118+00:00
 -- url     : https://prove2.me/theorems/2383626a-d306-5033-99b2-ce897dd69a57

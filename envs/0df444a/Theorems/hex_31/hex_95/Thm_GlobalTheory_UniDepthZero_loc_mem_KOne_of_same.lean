@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_95.Thm_GlobalTheory_UniDepthZero_loc_mem_KOne_of_same
 -- name    : GlobalTheory.UniDepthZero.loc_mem_KOne_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:54:40.631647+00:00
 -- url     : https://prove2.me/theorems/31953f60-0428-50a4-9e99-8bc28214d4b5

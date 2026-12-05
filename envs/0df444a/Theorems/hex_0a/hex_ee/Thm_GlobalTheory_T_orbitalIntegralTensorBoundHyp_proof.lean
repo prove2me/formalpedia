@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ee.Thm_GlobalTheory_T_orbitalIntegralTensorBoundHyp_proof
 -- name    : GlobalTheory.T.orbitalIntegralTensorBoundHyp_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:22.993867+00:00
 -- url     : https://prove2.me/theorems/0aeeac1c-fe8c-59c2-bd44-6969f8f4ab72

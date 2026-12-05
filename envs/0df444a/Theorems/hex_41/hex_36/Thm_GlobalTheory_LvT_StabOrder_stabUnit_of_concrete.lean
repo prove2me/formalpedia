@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_36.Thm_GlobalTheory_LvT_StabOrder_stabUnit_of_concrete
 -- name    : GlobalTheory.LvT.StabOrder.stabUnit_of_concrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:17:30.311313+00:00
 -- url     : https://prove2.me/theorems/4136afab-1cd9-5e5f-b632-1ef8b860a1c2

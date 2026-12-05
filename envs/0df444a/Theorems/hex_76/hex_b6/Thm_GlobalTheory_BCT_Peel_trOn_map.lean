@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b6.Thm_GlobalTheory_BCT_Peel_trOn_map
 -- name    : GlobalTheory.BCT.Peel.trOn_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:39.789622+00:00
 -- url     : https://prove2.me/theorems/76b6535d-528f-598a-a570-b75c21eaebe8

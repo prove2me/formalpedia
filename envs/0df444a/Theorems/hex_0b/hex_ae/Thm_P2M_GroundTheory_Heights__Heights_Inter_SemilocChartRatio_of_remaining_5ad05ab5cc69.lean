@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_Inter_SemilocChartRatio_of_remaining_5ad05ab5cc69
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SemilocChartRatio_of_remaining_5ad05ab5cc69
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:37:14.370223+00:00
 -- url     : https://prove2.me/theorems/0bae577a-1621-50a0-b381-8b7c407495e2

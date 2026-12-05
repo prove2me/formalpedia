@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2f.Thm_GlobalTheory_ArchRec_Lift_isInv_iff
 -- name    : GlobalTheory.ArchRec.Lift.isInv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:13.64413+00:00
 -- url     : https://prove2.me/theorems/c32f7947-f2c9-550a-8dd2-0c2c067e9281

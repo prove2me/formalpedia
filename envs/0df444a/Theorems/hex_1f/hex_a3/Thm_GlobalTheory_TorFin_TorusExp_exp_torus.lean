@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a3.Thm_GlobalTheory_TorFin_TorusExp_exp_torus
 -- name    : GlobalTheory.TorFin.TorusExp.exp_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:46.41935+00:00
 -- url     : https://prove2.me/theorems/1fa3848a-2734-575e-a33c-723e7f976ff3

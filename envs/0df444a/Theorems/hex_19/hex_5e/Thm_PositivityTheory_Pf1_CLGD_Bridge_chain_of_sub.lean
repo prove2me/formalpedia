@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5e.Thm_PositivityTheory_Pf1_CLGD_Bridge_chain_of_sub
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.chain_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:34.631921+00:00
 -- url     : https://prove2.me/theorems/195eed18-db31-5864-a367-8cb88f12bdae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b5.Thm_GlobalTheory_T_compactHighestWeight_unique_of_irreducible
 -- name    : GlobalTheory.T.compactHighestWeight_unique_of_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:15.554085+00:00
 -- url     : https://prove2.me/theorems/73b5677f-bc02-5c7a-9980-45408985b0a1

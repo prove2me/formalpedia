@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e1.Thm_PositivityTheory_ThKEnd_Cusp_kills_interior
 -- name    : PositivityTheory.ThKEnd.Cusp.kills_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:05:39.626507+00:00
 -- url     : https://prove2.me/theorems/7ae10126-abbf-596d-9fcf-193aa859bb5d

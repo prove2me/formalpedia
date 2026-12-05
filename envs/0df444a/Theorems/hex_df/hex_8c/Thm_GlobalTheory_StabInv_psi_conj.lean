@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8c.Thm_GlobalTheory_StabInv_psi_conj
 -- name    : GlobalTheory.StabInv.psi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:48.935849+00:00
 -- url     : https://prove2.me/theorems/df8cbf9d-f738-5b1c-a2b3-53bf30ab206c

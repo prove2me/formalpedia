@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_bc.Thm_GlobalTheory_T_term_moves_to_baseFrames_up_to_unitriangular
 -- name    : GlobalTheory.T.term_moves_to_baseFrames_up_to_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:09:07.348934+00:00
 -- url     : https://prove2.me/theorems/60bce350-6901-542e-bc7d-54f8a0339722

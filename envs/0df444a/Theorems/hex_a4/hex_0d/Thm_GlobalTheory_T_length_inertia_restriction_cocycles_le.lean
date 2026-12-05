@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0d.Thm_GlobalTheory_T_length_inertia_restriction_cocycles_le
 -- name    : GlobalTheory.T.length_inertia_restriction_cocycles_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:28.220709+00:00
 -- url     : https://prove2.me/theorems/a40d44fb-15d9-57b9-9198-746a5726f3ac

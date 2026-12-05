@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ee.Thm_GlobalTheory_VacConj_isVacO_conj_negSp
 -- name    : GlobalTheory.VacConj.isVacO_conj_negSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:15:20.995891+00:00
 -- url     : https://prove2.me/theorems/29ee0098-08c7-5b77-9c99-ab15fa9ed51b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ed.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_isTotallyReal_fixedField
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.isTotallyReal_fixedField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:07.203994+00:00
 -- url     : https://prove2.me/theorems/38edd0f5-9465-5e65-8ff3-0076334438ed

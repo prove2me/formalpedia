@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_76.Thm_GlobalTheory_CompanionTheory_GE_Comb_supportedIn_of_secs_eq_univ
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.supportedIn_of_secs_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:01:37.120619+00:00
 -- url     : https://prove2.me/theorems/8276933f-15e0-5d63-b1dd-f031d8eb5d1b

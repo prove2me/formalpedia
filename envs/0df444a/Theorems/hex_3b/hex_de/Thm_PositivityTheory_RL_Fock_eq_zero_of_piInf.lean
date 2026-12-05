@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_de.Thm_PositivityTheory_RL_Fock_eq_zero_of_piInf
 -- name    : PositivityTheory.RL.Fock.eq_zero_of_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:34:30.360967+00:00
 -- url     : https://prove2.me/theorems/3bde1048-94e6-5dd3-95bd-715049fe56a2

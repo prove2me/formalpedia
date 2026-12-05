@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_41.Thm_GlobalTheory_DegStepG_vandLine
 -- name    : GlobalTheory.DegStepG.vandLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:52:56.531558+00:00
 -- url     : https://prove2.me/theorems/44416267-6a32-55a5-bf94-e79bf95925d4

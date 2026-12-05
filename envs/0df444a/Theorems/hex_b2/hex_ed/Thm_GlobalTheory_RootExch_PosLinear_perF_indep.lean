@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ed.Thm_GlobalTheory_RootExch_PosLinear_perF_indep
 -- name    : GlobalTheory.RootExch.PosLinear.perF_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:20:57.459026+00:00
 -- url     : https://prove2.me/theorems/b2edc510-b767-54b7-81bc-e24b73af37a1

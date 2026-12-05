@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f9.Thm_GlobalTheory_T_section_regular_on_model_of_nu_nonneg
 -- name    : GlobalTheory.T.section_regular_on_model_of_nu_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:35.28011+00:00
 -- url     : https://prove2.me/theorems/a8f977c4-a723-574f-9f10-f653af7e646a

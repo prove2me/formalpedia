@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2a.Thm_GlobalTheory_TameFinitePart_loc_sub_one
 -- name    : GlobalTheory.TameFinitePart.loc_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:16.869002+00:00
 -- url     : https://prove2.me/theorems/d82a9787-4d7c-5a95-8309-311c8eacc432

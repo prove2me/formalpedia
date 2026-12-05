@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_GlobalTheory_CompanionTheory_GE_Globalize_exists_pow_le_killIdeal
 -- name    : GlobalTheory.CompanionTheory.GE.Globalize.exists_pow_le_killIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:08.901944+00:00
 -- url     : https://prove2.me/theorems/0fcc47b4-6fc2-5c96-9ba1-70c90a879fba

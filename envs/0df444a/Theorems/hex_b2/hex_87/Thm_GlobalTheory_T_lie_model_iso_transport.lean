@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_87.Thm_GlobalTheory_T_lie_model_iso_transport
 -- name    : GlobalTheory.T.lie_model_iso_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:17:55.85914+00:00
 -- url     : https://prove2.me/theorems/b2878e21-1a61-5ffe-83c3-ab526c45e52b

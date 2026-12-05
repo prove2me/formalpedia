@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7c.Thm_GlobalTheory_TypeSum_CasEquiv_pp_orth
 -- name    : GlobalTheory.TypeSum.CasEquiv.pp_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:43.142922+00:00
 -- url     : https://prove2.me/theorems/227c41af-53f2-5077-97dd-52eddb01f51f

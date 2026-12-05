@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_78.Thm_GlobalTheory_T_finite_K_type_decomposition
 -- name    : GlobalTheory.T.finite_K_type_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:22.979157+00:00
 -- url     : https://prove2.me/theorems/f778f422-0745-58fe-85f6-166f1d81f95c

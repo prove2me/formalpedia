@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_30.Thm_GlobalTheory_TameInertiaCyclic_exists_gen
 -- name    : GlobalTheory.TameInertiaCyclic.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:49:55.705351+00:00
 -- url     : https://prove2.me/theorems/3e3099df-ce5e-502a-a150-a5db448701f1

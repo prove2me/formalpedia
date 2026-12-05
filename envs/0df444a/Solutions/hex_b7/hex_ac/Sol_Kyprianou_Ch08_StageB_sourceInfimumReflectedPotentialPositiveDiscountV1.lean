@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.sourceInfimumReflectedPotentialPositiveDiscountV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-05T13:26:14.550105+00:00
 -- url     : https://prove2.me/submissions/66ebf879-2e2a-44e4-9a86-f3c37d850801
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_66.hex_c0.Def_Kyprianou_Ch08_StageCFoundation_D
 import Theorems.hex_6e.hex_df.Thm_Kyprianou_Ch08_StageB_part_result8_10_ii_v2

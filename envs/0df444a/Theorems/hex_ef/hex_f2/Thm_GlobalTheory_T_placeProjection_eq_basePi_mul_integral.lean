@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f2.Thm_GlobalTheory_T_placeProjection_eq_basePi_mul_integral
 -- name    : GlobalTheory.T.placeProjection_eq_basePi_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:26.161064+00:00
 -- url     : https://prove2.me/theorems/eff2c7a0-2d1b-5670-b02e-065256ec2ee7

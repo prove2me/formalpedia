@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d7.Thm_GlobalTheory_T_uniformizer_of_valuationRing_fixedField_inertia
 -- name    : GlobalTheory.T.uniformizer_of_valuationRing_fixedField_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:00:38.358049+00:00
 -- url     : https://prove2.me/theorems/84d74d94-11d7-5c9e-bbaa-093c455756b5

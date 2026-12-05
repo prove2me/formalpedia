@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5a.Thm_GlobalTheory_TypeAsm_nfExC_holds
 -- name    : GlobalTheory.TypeAsm.nfExC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:13.758228+00:00
 -- url     : https://prove2.me/theorems/045a4a4c-d03f-5687-8975-b4c91a80976d

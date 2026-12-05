@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c7.Thm_GlobalTheory_HeckeFrameShift_hm_eq_of_shift
 -- name    : GlobalTheory.HeckeFrameShift.hm_eq_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:26:44.565167+00:00
 -- url     : https://prove2.me/theorems/6cc75969-077a-5d21-a197-9014d1879688

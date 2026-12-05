@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_18.Thm_GlobalTheory_Unfold_InnerLoc_lset_eq_lsub
 -- name    : GlobalTheory.Unfold.InnerLoc.lset_eq_lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:09.505843+00:00
 -- url     : https://prove2.me/theorems/9a18742e-3e3d-5c79-8af6-281e108badb4

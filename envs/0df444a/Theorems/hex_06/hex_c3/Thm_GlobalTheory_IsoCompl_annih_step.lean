@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c3.Thm_GlobalTheory_IsoCompl_annih_step
 -- name    : GlobalTheory.IsoCompl.annih_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:15.511566+00:00
 -- url     : https://prove2.me/theorems/06c3e431-60a8-537d-b85d-68856bcb2b89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_dd.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationIsoTransport_isSmoothDivisor_comap_preimageOpensIso
 -- name    : FunctorialResolution.EmbeddedResolution.PrincipalizationIsoTransport.isSmoothDivisor_comap_preimageOpensIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:11:26.913719+00:00
 -- url     : https://prove2.me/theorems/5bdd35c2-8dd0-5124-ae94-ea5c0b63d0f6

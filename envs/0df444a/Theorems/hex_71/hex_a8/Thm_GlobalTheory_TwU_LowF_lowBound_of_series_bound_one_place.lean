@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a8.Thm_GlobalTheory_TwU_LowF_lowBound_of_series_bound_one_place
 -- name    : GlobalTheory.TwU.LowF.lowBound_of_series_bound_one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:46.492674+00:00
 -- url     : https://prove2.me/theorems/71a8f2cb-aade-5b7a-b36e-cf0f633d90b9

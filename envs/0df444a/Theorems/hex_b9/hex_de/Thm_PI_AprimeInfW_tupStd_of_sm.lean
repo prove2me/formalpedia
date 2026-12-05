@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_de.Thm_PI_AprimeInfW_tupStd_of_sm
 -- name    : PI.AprimeInfW.tupStd_of_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:52:22.013137+00:00
 -- url     : https://prove2.me/theorems/b9de2114-a04a-549c-abbc-5480f7e8e636

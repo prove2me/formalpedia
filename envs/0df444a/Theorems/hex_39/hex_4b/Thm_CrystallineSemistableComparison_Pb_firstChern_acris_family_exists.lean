@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4b.Thm_CrystallineSemistableComparison_Pb_firstChern_acris_family_exists
 -- name    : CrystallineSemistableComparison.Pb.firstChern_acris_family_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:50:03.334432+00:00
 -- url     : https://prove2.me/theorems/394bfd41-65a7-5092-a843-ef708aac65df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1d.Thm_GlobalTheory_WinLift_Top_c_cmpF
 -- name    : GlobalTheory.WinLift.Top.c_cmpF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:03.481794+00:00
 -- url     : https://prove2.me/theorems/031dbe21-feaf-5127-a4cb-9f8d1199436e

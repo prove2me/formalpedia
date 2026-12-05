@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_71.Thm_GlobalTheory_TypeSum_CasEquiv_casOp_equivariant
 -- name    : GlobalTheory.TypeSum.CasEquiv.casOp_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:53:32.133317+00:00
 -- url     : https://prove2.me/theorems/2271d950-42e5-5364-8283-a3444c94333b

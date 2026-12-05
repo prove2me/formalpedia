@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_GlobalTheory_TorFin_RightTr_exists_skew_add
 -- name    : GlobalTheory.TorFin.RightTr.exists_skew_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:56.900691+00:00
 -- url     : https://prove2.me/theorems/19cce619-7c92-5402-bfd4-bbfda41be1a6

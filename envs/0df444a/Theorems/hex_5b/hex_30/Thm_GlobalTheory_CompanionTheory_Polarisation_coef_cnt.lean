@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_30.Thm_GlobalTheory_CompanionTheory_Polarisation_coef_cnt
 -- name    : GlobalTheory.CompanionTheory.Polarisation.coef_cnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:15.595546+00:00
 -- url     : https://prove2.me/theorems/5b300bc3-8691-54eb-89bb-57fc8fe91293

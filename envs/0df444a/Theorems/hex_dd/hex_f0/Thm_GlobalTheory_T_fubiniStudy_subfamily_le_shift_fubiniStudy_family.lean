@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f0.Thm_GlobalTheory_T_fubiniStudy_subfamily_le_shift_fubiniStudy_family
 -- name    : GlobalTheory.T.fubiniStudy_subfamily_le_shift_fubiniStudy_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:42.282485+00:00
 -- url     : https://prove2.me/theorems/ddf04162-d1c4-531e-b07b-136bb5a7b4ed

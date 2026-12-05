@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_02.Thm_GlobalTheory_T_fullFlagBundleMorphism_bearsFlags_of_generic
 -- name    : GlobalTheory.T.fullFlagBundleMorphism_bearsFlags_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:40:36.617349+00:00
 -- url     : https://prove2.me/theorems/67024331-047a-5511-83da-40f2d474fc1d

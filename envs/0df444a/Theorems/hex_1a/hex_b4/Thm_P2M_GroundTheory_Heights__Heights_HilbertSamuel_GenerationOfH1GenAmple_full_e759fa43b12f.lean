@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenerationOfH1GenAmple_full_e759fa43b12f
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenerationOfH1GenAmple_full_e759fa43b12f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:26:35.284483+00:00
 -- url     : https://prove2.me/theorems/1ab4f633-c33f-5d2b-b370-b5c6c53dc72d

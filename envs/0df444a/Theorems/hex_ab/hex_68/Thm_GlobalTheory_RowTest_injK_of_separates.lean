@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_68.Thm_GlobalTheory_RowTest_injK_of_separates
 -- name    : GlobalTheory.RowTest.injK_of_separates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:39:08.803878+00:00
 -- url     : https://prove2.me/theorems/ab68f3fe-529c-58a4-bb56-99cab6662b36

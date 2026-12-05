@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b7.Thm_GlobalTheory_TiedUnif_rhoIs_of_values
 -- name    : GlobalTheory.TiedUnif.rhoIs_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:11.064946+00:00
 -- url     : https://prove2.me/theorems/65b768f8-336c-5f87-8050-a8fd689e01c3

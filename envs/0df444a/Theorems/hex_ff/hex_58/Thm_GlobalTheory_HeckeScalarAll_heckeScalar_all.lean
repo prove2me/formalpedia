@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_58.Thm_GlobalTheory_HeckeScalarAll_heckeScalar_all
 -- name    : GlobalTheory.HeckeScalarAll.heckeScalar_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:59:19.776789+00:00
 -- url     : https://prove2.me/theorems/ff58b990-e64a-54d7-898e-592735684305

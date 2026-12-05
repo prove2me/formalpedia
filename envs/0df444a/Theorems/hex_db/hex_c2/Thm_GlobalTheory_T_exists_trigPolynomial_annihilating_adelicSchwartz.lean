@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c2.Thm_GlobalTheory_T_exists_trigPolynomial_annihilating_adelicSchwartz
 -- name    : GlobalTheory.T.exists_trigPolynomial_annihilating_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:58.423014+00:00
 -- url     : https://prove2.me/theorems/dbc28d60-b712-541d-941d-16f6d1b1bea1

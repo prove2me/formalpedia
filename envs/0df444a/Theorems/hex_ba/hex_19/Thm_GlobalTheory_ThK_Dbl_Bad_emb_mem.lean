@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_19.Thm_GlobalTheory_ThK_Dbl_Bad_emb_mem
 -- name    : GlobalTheory.ThK.Dbl.Bad.emb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:01:23.184769+00:00
 -- url     : https://prove2.me/theorems/ba19d064-320e-5568-ad8e-c20a08548327

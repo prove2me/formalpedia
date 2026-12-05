@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b4.Thm_GlobalTheory_CompanionTheory_GE_Step_twist_map_comp_app
 -- name    : GlobalTheory.CompanionTheory.GE.Step.twist_map_comp_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:33.1697+00:00
 -- url     : https://prove2.me/theorems/3db43931-7b0e-54c7-8315-4a2c5711bc3c

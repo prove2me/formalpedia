@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_05.Thm_GlobalTheory_Published_nefNumerics_of_product_of_riemannRoch
 -- name    : GlobalTheory.Published.nefNumerics_of_product_of_riemannRoch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:42:37.287098+00:00
 -- url     : https://prove2.me/theorems/f705e028-f262-5bbf-b8dc-dd8f6af153ba

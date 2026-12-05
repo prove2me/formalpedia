@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_94.Thm_GlobalTheory_TrEll_HermTrace_trace_star
 -- name    : GlobalTheory.TrEll.HermTrace.trace_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:21.544623+00:00
 -- url     : https://prove2.me/theorems/3194cd80-ede1-5630-be34-706dd0124a17

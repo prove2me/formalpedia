@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_34.Thm_GlobalTheory_T_graded_noetherian
 -- name    : GlobalTheory.T.graded_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:33.745147+00:00
 -- url     : https://prove2.me/theorems/25342160-9c52-5fb0-81d3-ccef140031fe

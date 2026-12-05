@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c2.Thm_Formalism_FourierDecayAlt_P_real_inputs_closed_model_place
 -- name    : Formalism.FourierDecayAlt.P.real_inputs_closed_model_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:48:05.577132+00:00
 -- url     : https://prove2.me/theorems/88c27592-e927-5cdf-a9f2-74dd2c977dbd

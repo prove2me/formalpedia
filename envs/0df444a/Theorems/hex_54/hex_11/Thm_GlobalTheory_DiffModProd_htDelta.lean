@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_11.Thm_GlobalTheory_DiffModProd_htDelta
 -- name    : GlobalTheory.DiffModProd.htDelta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:34.276437+00:00
 -- url     : https://prove2.me/theorems/54115c36-f037-55b0-8f29-1b0252bdcdb9

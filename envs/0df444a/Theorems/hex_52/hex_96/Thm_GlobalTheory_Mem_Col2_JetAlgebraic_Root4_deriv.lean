@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_96.Thm_GlobalTheory_Mem_Col2_JetAlgebraic_Root4_deriv
 -- name    : GlobalTheory.Mem.Col2.JetAlgebraic.Root4.deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:50.607018+00:00
 -- url     : https://prove2.me/theorems/5296488e-30c6-5d3f-8ec2-32805a0ecd5b

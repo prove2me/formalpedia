@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_30.Thm_PositivityTheory_ThKF0_frOK_herm
 -- name    : PositivityTheory.ThKF0.frOK_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:13.567707+00:00
 -- url     : https://prove2.me/theorems/b630bf92-c18f-53d4-b905-45cfce488db0

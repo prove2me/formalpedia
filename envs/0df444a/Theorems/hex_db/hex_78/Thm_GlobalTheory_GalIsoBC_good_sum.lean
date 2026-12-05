@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_78.Thm_GlobalTheory_GalIsoBC_good_sum
 -- name    : GlobalTheory.GalIsoBC.good_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:50.219774+00:00
 -- url     : https://prove2.me/theorems/db78789d-9176-5697-ad6b-fa827d26d6a2

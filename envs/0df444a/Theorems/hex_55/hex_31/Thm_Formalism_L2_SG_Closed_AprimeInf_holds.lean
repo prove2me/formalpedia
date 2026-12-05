@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_31.Thm_Formalism_L2_SG_Closed_AprimeInf_holds
 -- name    : Formalism.L2.SG.Closed.AprimeInf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:24:21.805073+00:00
 -- url     : https://prove2.me/theorems/55319d15-4be4-5dd2-a272-a6107b1ac8f8

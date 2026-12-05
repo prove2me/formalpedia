@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d4.Thm_GlobalTheory_TypeAsm_CovTrans_measurable_back
 -- name    : GlobalTheory.TypeAsm.CovTrans.measurable_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:28.602825+00:00
 -- url     : https://prove2.me/theorems/24d49849-1e5c-5834-9efd-35a37203afc9

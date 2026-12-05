@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7c.Thm_GlobalTheory_SepPseudo_isIrredOn_of_equiv
 -- name    : GlobalTheory.SepPseudo.isIrredOn_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:05.666804+00:00
 -- url     : https://prove2.me/theorems/b17cf55f-2c0b-5294-96a9-b4ff24d88a85

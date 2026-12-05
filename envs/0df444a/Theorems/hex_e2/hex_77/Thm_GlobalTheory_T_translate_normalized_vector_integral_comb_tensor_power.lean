@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_77.Thm_GlobalTheory_T_translate_normalized_vector_integral_comb_tensor_power
 -- name    : GlobalTheory.T.translate_normalized_vector_integral_comb_tensor_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:04:46.401833+00:00
 -- url     : https://prove2.me/theorems/e277382c-6fa6-5ad4-9d80-d8f4c344b674

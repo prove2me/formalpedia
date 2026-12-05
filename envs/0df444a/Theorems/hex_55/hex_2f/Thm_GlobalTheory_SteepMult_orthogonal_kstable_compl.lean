@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2f.Thm_GlobalTheory_SteepMult_orthogonal_kstable_compl
 -- name    : GlobalTheory.SteepMult.orthogonal_kstable_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:27.87397+00:00
 -- url     : https://prove2.me/theorems/552f7108-2637-59ed-8c33-8e28c93f2413

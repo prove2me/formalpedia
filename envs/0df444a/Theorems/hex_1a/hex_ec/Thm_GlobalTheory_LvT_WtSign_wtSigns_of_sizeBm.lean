@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ec.Thm_GlobalTheory_LvT_WtSign_wtSigns_of_sizeBm
 -- name    : GlobalTheory.LvT.WtSign.wtSigns_of_sizeBm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:55.731892+00:00
 -- url     : https://prove2.me/theorems/1aecbb48-2738-541a-806d-2c7ac9b514f0

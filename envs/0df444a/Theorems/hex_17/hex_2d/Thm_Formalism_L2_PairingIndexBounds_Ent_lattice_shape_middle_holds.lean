@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2d.Thm_Formalism_L2_PairingIndexBounds_Ent_lattice_shape_middle_holds
 -- name    : Formalism.L2.PairingIndexBounds.Ent.lattice_shape_middle_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:32.720476+00:00
 -- url     : https://prove2.me/theorems/172d46df-f22e-5f5f-9054-92f848ef5194

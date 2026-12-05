@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_91.Thm_GlobalTheory_CompanionTheory_CuspCell_exists_equiv_of_sums
 -- name    : GlobalTheory.CompanionTheory.CuspCell.exists_equiv_of_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:03.093121+00:00
 -- url     : https://prove2.me/theorems/8291be25-e939-52aa-8b8d-5c8e7f5d2c7b

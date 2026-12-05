@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9e.Thm_GlobalTheory_SgnIdent_sgnLaw_holds
 -- name    : GlobalTheory.SgnIdent.sgnLaw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:33:27.137658+00:00
 -- url     : https://prove2.me/theorems/ce9e257b-0e82-54a1-9bfb-42b3ebc5764c

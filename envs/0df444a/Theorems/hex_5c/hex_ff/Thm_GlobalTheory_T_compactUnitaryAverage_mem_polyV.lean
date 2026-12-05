@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ff.Thm_GlobalTheory_T_compactUnitaryAverage_mem_polyV
 -- name    : GlobalTheory.T.compactUnitaryAverage_mem_polyV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:49:05.334006+00:00
 -- url     : https://prove2.me/theorems/5cff8216-de99-55e5-be89-a04724898a2a

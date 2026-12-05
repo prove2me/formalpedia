@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fb.Thm_GlobalTheory_TwU_KerMove_twO_map
 -- name    : GlobalTheory.TwU.KerMove.twO_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:24.601075+00:00
 -- url     : https://prove2.me/theorems/effbf901-040c-51af-87df-e91af5d7527b

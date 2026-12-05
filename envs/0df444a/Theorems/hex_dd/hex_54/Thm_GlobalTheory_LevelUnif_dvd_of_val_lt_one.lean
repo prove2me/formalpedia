@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_54.Thm_GlobalTheory_LevelUnif_dvd_of_val_lt_one
 -- name    : GlobalTheory.LevelUnif.dvd_of_val_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:43.146466+00:00
 -- url     : https://prove2.me/theorems/dd545c0b-99bf-5704-8535-623e99e8ec99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cc.Thm_GlobalTheory_T_standard_character_nontrivial_at_finite_place
 -- name    : GlobalTheory.T.standard_character_nontrivial_at_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:40.19052+00:00
 -- url     : https://prove2.me/theorems/b5ccb892-1213-5a19-8443-b0a259ead600

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ab.Thm_GlobalTheory_AbLaw_finSecPullId_add
 -- name    : GlobalTheory.AbLaw.finSecPullId_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:10:34.676872+00:00
 -- url     : https://prove2.me/theorems/04abf7a6-435c-54e5-8293-a38c35bb4675

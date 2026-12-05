@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_12.Thm_Formalism_L2_Fam_ThC_frame_rel
 -- name    : Formalism.L2.Fam.ThC.frame_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:13:28.131496+00:00
 -- url     : https://prove2.me/theorems/4b126942-cae5-5074-8844-d18373f34eb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_T_inertPlace_stabilizer_two_factor_decomposition
 -- name    : GlobalTheory.T.inertPlace_stabilizer_two_factor_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:54.164927+00:00
 -- url     : https://prove2.me/theorems/476e71dd-a11a-5128-bcba-24903d84b977

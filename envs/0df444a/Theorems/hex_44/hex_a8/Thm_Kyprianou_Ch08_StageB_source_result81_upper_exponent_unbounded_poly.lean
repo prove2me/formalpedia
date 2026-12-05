@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a8.Thm_Kyprianou_Ch08_StageB_source_result81_upper_exponent_unbounded_poly
 -- name    : Kyprianou.Ch08.StageB.source_result81_upper_exponent_unbounded_poly
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T19:45:34.882698+00:00
 -- url     : https://prove2.me/theorems/44a8516c-285c-4ee3-a538-2c4b5fa142ef

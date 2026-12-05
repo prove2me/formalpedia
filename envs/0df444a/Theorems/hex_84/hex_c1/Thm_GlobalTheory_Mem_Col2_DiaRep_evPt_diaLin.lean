@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c1.Thm_GlobalTheory_Mem_Col2_DiaRep_evPt_diaLin
 -- name    : GlobalTheory.Mem.Col2.DiaRep.evPt_diaLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:21.592578+00:00
 -- url     : https://prove2.me/theorems/84c1db04-1450-5aa3-867f-45526d66457c

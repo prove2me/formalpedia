@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d7.Thm_Formalism_FourierDecayAlt_P_hermitian_part_levi
 -- name    : Formalism.FourierDecayAlt.P.hermitian_part_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:25:08.360939+00:00
 -- url     : https://prove2.me/theorems/05d73a84-40a8-57a1-a4ba-244eac82aff6

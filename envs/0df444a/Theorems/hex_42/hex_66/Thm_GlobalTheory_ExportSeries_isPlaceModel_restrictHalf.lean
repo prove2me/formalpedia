@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_66.Thm_GlobalTheory_ExportSeries_isPlaceModel_restrictHalf
 -- name    : GlobalTheory.ExportSeries.isPlaceModel_restrictHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:46:14.55161+00:00
 -- url     : https://prove2.me/theorems/4266aa82-a427-5c22-b180-af02cea94e28

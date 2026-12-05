@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e7.Thm_GlobalTheory_T_exists_baseField_generator_localDifferent_inertPlace
 -- name    : GlobalTheory.T.exists_baseField_generator_localDifferent_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:05.270649+00:00
 -- url     : https://prove2.me/theorems/2fe7a39d-aeea-5db1-b6b0-96688ac85116

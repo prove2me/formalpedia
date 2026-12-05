@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_34.Thm_P2M_GlobalTheory_InertValRestr_ramificationIdx__eq_one_of_isInertAt_fadf5d97e904
 -- name    : P2M_GlobalTheory_InertValRestr_ramificationIdx__eq_one_of_isInertAt_fadf5d97e904
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:58.385108+00:00
 -- url     : https://prove2.me/theorems/2f344d1c-a151-5e6d-a2b0-28819310bcbf

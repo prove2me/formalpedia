@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6b.Thm_GlobalTheory_HeckeOffParts_hat_one_mem
 -- name    : GlobalTheory.HeckeOffParts.hat_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:30.402185+00:00
 -- url     : https://prove2.me/theorems/6d6ba6e7-af34-5607-895f-0bc89c5265d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_52.Thm_GlobalTheory_T_de_rham_weight_direct_sum
 -- name    : GlobalTheory.T.de_rham_weight_direct_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:23.001865+00:00
 -- url     : https://prove2.me/theorems/bb52882c-8e8e-5fb6-93e4-c1725b094cc0

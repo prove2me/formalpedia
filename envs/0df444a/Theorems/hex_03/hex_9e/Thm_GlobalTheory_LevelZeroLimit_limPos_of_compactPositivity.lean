@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9e.Thm_GlobalTheory_LevelZeroLimit_limPos_of_compactPositivity
 -- name    : GlobalTheory.LevelZeroLimit.limPos_of_compactPositivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:58:17.385615+00:00
 -- url     : https://prove2.me/theorems/039ef785-9e17-5423-a5ee-76bc5f30b5ba

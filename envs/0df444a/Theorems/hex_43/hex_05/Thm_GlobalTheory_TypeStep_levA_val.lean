@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_05.Thm_GlobalTheory_TypeStep_levA_val
 -- name    : GlobalTheory.TypeStep.levA_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:30:46.002699+00:00
 -- url     : https://prove2.me/theorems/430515fe-6e3c-5597-baa9-01f20a36493c

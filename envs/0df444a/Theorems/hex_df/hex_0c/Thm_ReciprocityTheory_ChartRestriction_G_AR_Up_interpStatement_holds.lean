@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0c.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_interpStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.interpStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:42:10.636701+00:00
 -- url     : https://prove2.me/theorems/df0cf0d4-9991-5dc8-97c0-f2c4cf6efa1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_02.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LocalBergmanBound_full_a7f101d03153
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_LocalBergmanBound_full_a7f101d03153
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:15:11.3759+00:00
 -- url     : https://prove2.me/theorems/2602dd59-3c06-50d1-9e36-f6f4df981cfa

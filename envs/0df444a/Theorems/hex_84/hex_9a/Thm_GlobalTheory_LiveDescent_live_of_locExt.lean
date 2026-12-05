@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9a.Thm_GlobalTheory_LiveDescent_live_of_locExt
 -- name    : GlobalTheory.LiveDescent.live_of_locExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:36.094482+00:00
 -- url     : https://prove2.me/theorems/849a2806-a59e-5bb6-a0aa-a6e1333e3d24

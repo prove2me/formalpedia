@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1e.Thm_GlobalTheory_T_zeta_integral_equivariant_nonzero
 -- name    : GlobalTheory.T.zeta_integral_equivariant_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:00.058728+00:00
 -- url     : https://prove2.me/theorems/241e4357-790e-50d8-a635-6600f0d20f32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c1.Thm_PositivityTheory_RgHe_SM_model_walk_of_inputs
 -- name    : PositivityTheory.RgHe.SM.model_walk_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:41.203654+00:00
 -- url     : https://prove2.me/theorems/d2c1d43d-6d2b-5c06-afeb-90658947883b

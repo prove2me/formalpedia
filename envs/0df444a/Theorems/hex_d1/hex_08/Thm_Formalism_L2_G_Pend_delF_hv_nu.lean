@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_08.Thm_Formalism_L2_G_Pend_delF_hv_nu
 -- name    : Formalism.L2.G.Pend.delF_hv_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:33:43.188208+00:00
 -- url     : https://prove2.me/theorems/d10818ae-9287-53d6-ada9-9e583dce4c47

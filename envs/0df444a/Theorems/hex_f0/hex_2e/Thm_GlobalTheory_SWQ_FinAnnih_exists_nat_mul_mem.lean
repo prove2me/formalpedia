@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2e.Thm_GlobalTheory_SWQ_FinAnnih_exists_nat_mul_mem
 -- name    : GlobalTheory.SWQ.FinAnnih.exists_nat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:08.922861+00:00
 -- url     : https://prove2.me/theorems/f02e5e07-f713-57af-933e-e9e5f05fe7e8

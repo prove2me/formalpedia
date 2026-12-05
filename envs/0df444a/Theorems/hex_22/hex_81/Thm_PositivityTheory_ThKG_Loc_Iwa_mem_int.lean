@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_81.Thm_PositivityTheory_ThKG_Loc_Iwa_mem_int
 -- name    : PositivityTheory.ThKG.Loc.Iwa.mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:03.059602+00:00
 -- url     : https://prove2.me/theorems/2281a04e-f6ee-50f1-9b68-d98f9e800baa

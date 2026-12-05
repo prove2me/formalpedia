@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2b.Thm_GlobalTheory_SplitKernel_descends_of_allRat
 -- name    : GlobalTheory.SplitKernel.descends_of_allRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:39.637439+00:00
 -- url     : https://prove2.me/theorems/b12ba968-3728-564c-ae4c-63565bc6520e

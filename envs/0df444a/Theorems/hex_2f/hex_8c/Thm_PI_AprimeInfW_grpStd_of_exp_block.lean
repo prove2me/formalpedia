@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8c.Thm_PI_AprimeInfW_grpStd_of_exp_block
 -- name    : PI.AprimeInfW.grpStd_of_exp_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:05:42.624385+00:00
 -- url     : https://prove2.me/theorems/2f8c6de5-9aed-58f2-ab4e-5cb23119884a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6b.Thm_GlobalTheory_KapVal_norm_pow_eq
 -- name    : GlobalTheory.KapVal.norm_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:40:39.958717+00:00
 -- url     : https://prove2.me/theorems/ca6b813b-6ca8-50db-b5c0-5bd9ba0085d8

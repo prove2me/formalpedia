@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_38.Thm_GlobalTheory_TransportUnique_bc_eq_one_iff
 -- name    : GlobalTheory.TransportUnique.bc_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:37.167424+00:00
 -- url     : https://prove2.me/theorems/d13884cb-6b53-5458-a58f-a612a9d2c39b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c1.Thm_GlobalTheory_HWL_InvCont_pinned
 -- name    : GlobalTheory.HWL.InvCont.pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:14:33.299843+00:00
 -- url     : https://prove2.me/theorems/eec1c3b3-de48-52b6-9ab2-d4505e924f39

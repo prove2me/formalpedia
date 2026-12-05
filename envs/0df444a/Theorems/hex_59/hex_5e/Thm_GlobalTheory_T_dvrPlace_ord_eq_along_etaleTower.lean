@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5e.Thm_GlobalTheory_T_dvrPlace_ord_eq_along_etaleTower
 -- name    : GlobalTheory.T.dvrPlace_ord_eq_along_etaleTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:06:27.895491+00:00
 -- url     : https://prove2.me/theorems/595efd9c-edf4-59e5-8081-ac14f1676dff

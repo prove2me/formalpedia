@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_df.Thm_GlobalTheory_CompanionTheory_Relay_tangent_power_free_conj_injective
 -- name    : GlobalTheory.CompanionTheory.Relay.tangent_power_free_conj_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:33:33.695487+00:00
 -- url     : https://prove2.me/theorems/ffdf25b6-6dbe-51de-aee6-34e9da1cf658

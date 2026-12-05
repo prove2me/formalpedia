@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_PositivityTheory_RgHe_Sl_stepL
 -- name    : PositivityTheory.RgHe.Sl.stepL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:32.694519+00:00
 -- url     : https://prove2.me/theorems/40810fea-d9d5-58a5-923a-1985113d520b

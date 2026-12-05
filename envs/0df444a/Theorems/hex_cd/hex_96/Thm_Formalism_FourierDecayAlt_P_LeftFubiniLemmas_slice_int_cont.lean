@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_96.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_slice_int_cont
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.slice_int_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:55:20.017303+00:00
 -- url     : https://prove2.me/theorems/cd9689b5-3004-5fbf-a955-7c63b7882551

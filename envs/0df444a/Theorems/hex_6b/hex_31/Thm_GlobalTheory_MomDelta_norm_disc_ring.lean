@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_31.Thm_GlobalTheory_MomDelta_norm_disc_ring
 -- name    : GlobalTheory.MomDelta.norm_disc_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:59.673768+00:00
 -- url     : https://prove2.me/theorems/6b310570-9c65-567f-998b-287f2ddf5b7e

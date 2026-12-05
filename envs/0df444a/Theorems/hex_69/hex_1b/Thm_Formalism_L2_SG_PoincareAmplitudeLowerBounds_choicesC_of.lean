@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1b.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_choicesC_of
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.choicesC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:14.776386+00:00
 -- url     : https://prove2.me/theorems/691b04ce-5e3d-556f-9405-f0b271773e79

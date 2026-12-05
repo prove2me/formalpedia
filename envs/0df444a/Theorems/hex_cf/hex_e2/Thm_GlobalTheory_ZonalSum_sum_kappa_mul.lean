@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e2.Thm_GlobalTheory_ZonalSum_sum_kappa_mul
 -- name    : GlobalTheory.ZonalSum.sum_kappa_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:58.887481+00:00
 -- url     : https://prove2.me/theorems/cfe2cf64-f0af-53ff-9004-96afc14ef377

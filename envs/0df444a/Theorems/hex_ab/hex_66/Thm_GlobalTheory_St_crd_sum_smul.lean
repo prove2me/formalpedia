@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_66.Thm_GlobalTheory_St_crd_sum_smul
 -- name    : GlobalTheory.St.crd_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:37.155617+00:00
 -- url     : https://prove2.me/theorems/ab661008-722b-5de7-a8b2-ae2ee4b48685

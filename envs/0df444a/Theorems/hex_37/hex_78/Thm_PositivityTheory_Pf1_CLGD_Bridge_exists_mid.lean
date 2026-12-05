@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_78.Thm_PositivityTheory_Pf1_CLGD_Bridge_exists_mid
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.exists_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:21.971816+00:00
 -- url     : https://prove2.me/theorems/3778b5f1-60fe-5313-8af3-3cace8b8db6d

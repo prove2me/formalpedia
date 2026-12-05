@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5b.Thm_PI_AprimeInfW_invFib_holds
 -- name    : PI.AprimeInfW.invFib_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:05:56.413479+00:00
 -- url     : https://prove2.me/theorems/1d5b0204-25e1-55f6-9a53-5636ee8d1497

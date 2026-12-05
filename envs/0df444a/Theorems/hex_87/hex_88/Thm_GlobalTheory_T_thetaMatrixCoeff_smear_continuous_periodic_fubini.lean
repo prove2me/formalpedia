@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_88.Thm_GlobalTheory_T_thetaMatrixCoeff_smear_continuous_periodic_fubini
 -- name    : GlobalTheory.T.thetaMatrixCoeff_smear_continuous_periodic_fubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:18:33.544357+00:00
 -- url     : https://prove2.me/theorems/878826c5-694f-5445-beca-6bca7bc27865

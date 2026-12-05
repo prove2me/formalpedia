@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_42.Thm_GlobalTheory_BCT_HSupp_factor_ne_zero
 -- name    : GlobalTheory.BCT.HSupp.factor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:11.006191+00:00
 -- url     : https://prove2.me/theorems/8a4286dc-0a30-5a61-a412-4a25a29624ef

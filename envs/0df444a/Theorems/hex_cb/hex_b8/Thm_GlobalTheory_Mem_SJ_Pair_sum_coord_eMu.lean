@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b8.Thm_GlobalTheory_Mem_SJ_Pair_sum_coord_eMu
 -- name    : GlobalTheory.Mem.SJ.Pair.sum_coord_eMu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:17:12.901484+00:00
 -- url     : https://prove2.me/theorems/cbb8325b-4c8a-50f0-b1c7-7041f27f8cf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b3.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RelOneStep_full_f82c14f44c98
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RelOneStep_full_f82c14f44c98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:18:55.640755+00:00
 -- url     : https://prove2.me/theorems/36b3efa0-52a4-5844-82f4-7d2ae6bae09a

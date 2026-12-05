@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e9.Thm_GlobalTheory_T_besselMap_multipleIsometry_largeGap
 -- name    : GlobalTheory.T.besselMap_multipleIsometry_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:18:33.813722+00:00
 -- url     : https://prove2.me/theorems/d8e99754-a346-5890-97ad-06d0fcdf6339

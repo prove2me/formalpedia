@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7a.Thm_GlobalTheory_T_ae_coefficients_common_zeros_simple
 -- name    : GlobalTheory.T.ae_coefficients_common_zeros_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:11.436526+00:00
 -- url     : https://prove2.me/theorems/767aa1aa-2c81-50fb-8c2f-117e4deab27a

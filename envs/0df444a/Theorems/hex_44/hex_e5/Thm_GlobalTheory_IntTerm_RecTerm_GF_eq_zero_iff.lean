@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e5.Thm_GlobalTheory_IntTerm_RecTerm_GF_eq_zero_iff
 -- name    : GlobalTheory.IntTerm.RecTerm.GF_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:48:24.08727+00:00
 -- url     : https://prove2.me/theorems/44e581ad-0788-57a1-88d5-d84af9620ce1

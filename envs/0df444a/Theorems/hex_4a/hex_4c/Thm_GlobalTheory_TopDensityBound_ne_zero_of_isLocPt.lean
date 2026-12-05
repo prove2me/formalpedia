@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4c.Thm_GlobalTheory_TopDensityBound_ne_zero_of_isLocPt
 -- name    : GlobalTheory.TopDensityBound.ne_zero_of_isLocPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:04.692286+00:00
 -- url     : https://prove2.me/theorems/4a4c79e3-8c72-546d-9ecf-60973c096ce0

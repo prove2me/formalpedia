@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9c.Thm_GlobalTheory_CutCore_exists_fin_unr
 -- name    : GlobalTheory.CutCore.exists_fin_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:24:36.337609+00:00
 -- url     : https://prove2.me/theorems/f99c002a-b595-59d5-bc84-c8f94a74d017

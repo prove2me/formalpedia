@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_58.Thm_GlobalTheory_HeckeLocMatrix_smul_mem_hat
 -- name    : GlobalTheory.HeckeLocMatrix.smul_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:54.24418+00:00
 -- url     : https://prove2.me/theorems/0f584584-0898-516b-be2d-49999cd91d5e

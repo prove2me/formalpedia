@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_76.Thm_GlobalTheory_Mem_Col2_RamQ_tupleTwist_ramified_iff_chosenPrime_or_conj_host
 -- name    : GlobalTheory.Mem.Col2.RamQ.tupleTwist_ramified_iff_chosenPrime_or_conj_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:13.84362+00:00
 -- url     : https://prove2.me/theorems/f776f7e0-5525-57f9-946e-01333740416c

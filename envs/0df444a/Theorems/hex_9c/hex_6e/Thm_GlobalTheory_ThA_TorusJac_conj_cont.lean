@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6e.Thm_GlobalTheory_ThA_TorusJac_conj_cont
 -- name    : GlobalTheory.ThA.TorusJac.conj_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:05.755649+00:00
 -- url     : https://prove2.me/theorems/9c6ea440-d50e-5368-b591-4d2786e7e234

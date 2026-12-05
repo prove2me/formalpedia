@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ab.Thm_Kyprianou_Ch08_StageB_p2m810_sup_nonzero_transform
 -- name    : Kyprianou.Ch08.StageB.p2m810_sup_nonzero_transform
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T00:12:38.821809+00:00
 -- url     : https://prove2.me/theorems/aaab97eb-34d6-4ee7-9e02-8cefdab5c2e1

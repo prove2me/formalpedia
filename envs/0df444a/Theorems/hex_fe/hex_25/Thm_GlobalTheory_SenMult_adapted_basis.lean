@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_25.Thm_GlobalTheory_SenMult_adapted_basis
 -- name    : GlobalTheory.SenMult.adapted_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:37.048879+00:00
 -- url     : https://prove2.me/theorems/fe255b53-20f4-54c3-bd36-50ee921dbd03

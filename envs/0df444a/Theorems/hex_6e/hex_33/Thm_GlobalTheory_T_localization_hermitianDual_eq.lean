@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_33.Thm_GlobalTheory_T_localization_hermitianDual_eq
 -- name    : GlobalTheory.T.localization_hermitianDual_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:44.897472+00:00
 -- url     : https://prove2.me/theorems/6e33594c-7493-5f2c-8976-3ecfd94511d1

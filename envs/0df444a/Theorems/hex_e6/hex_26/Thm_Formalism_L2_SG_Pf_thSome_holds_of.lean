@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_26.Thm_Formalism_L2_SG_Pf_thSome_holds_of
 -- name    : Formalism.L2.SG.Pf.thSome_holds_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:56:14.442599+00:00
 -- url     : https://prove2.me/theorems/e6262111-c11e-5352-bab0-27c9b3620aac

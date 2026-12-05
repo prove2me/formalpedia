@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_44.Thm_GlobalTheory_T_localBasisRepLattice_integralCoords_spec
 -- name    : GlobalTheory.T.localBasisRepLattice_integralCoords_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:46.272934+00:00
 -- url     : https://prove2.me/theorems/ad44496d-6a4d-541a-82c6-eaae804309dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_24.Thm_PI_AprimeInfW_pushInf_of_pushLFin_of_orbUniq_of_constTest
 -- name    : PI.AprimeInfW.pushInf_of_pushLFin_of_orbUniq_of_constTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:12.17414+00:00
 -- url     : https://prove2.me/theorems/0124db66-8f98-5e30-a1da-9804af59a39d

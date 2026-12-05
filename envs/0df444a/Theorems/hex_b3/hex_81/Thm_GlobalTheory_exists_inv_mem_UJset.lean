@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_81.Thm_GlobalTheory_exists_inv_mem_UJset
 -- name    : GlobalTheory.exists_inv_mem_UJset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:21.378657+00:00
 -- url     : https://prove2.me/theorems/b381448c-7658-53d6-9114-034427beccf7

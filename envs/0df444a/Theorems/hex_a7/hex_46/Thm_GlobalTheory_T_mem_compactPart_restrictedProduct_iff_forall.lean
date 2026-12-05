@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_46.Thm_GlobalTheory_T_mem_compactPart_restrictedProduct_iff_forall
 -- name    : GlobalTheory.T.mem_compactPart_restrictedProduct_iff_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:36.340186+00:00
 -- url     : https://prove2.me/theorems/a746b680-ffc6-5978-ae9d-2e4fd435756a

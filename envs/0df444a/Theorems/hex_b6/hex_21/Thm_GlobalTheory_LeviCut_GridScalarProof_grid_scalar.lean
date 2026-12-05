@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_21.Thm_GlobalTheory_LeviCut_GridScalarProof_grid_scalar
 -- name    : GlobalTheory.LeviCut.GridScalarProof.grid_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:13.985759+00:00
 -- url     : https://prove2.me/theorems/b6219671-5742-5c67-912b-4cac23d6805a

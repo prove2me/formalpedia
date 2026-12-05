@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3d.Thm_GlobalTheory_KummerTwistLemmas_twist_places_under_split_coprime_conductor
 -- name    : GlobalTheory.KummerTwistLemmas.twist_places_under_split_coprime_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:37:15.793125+00:00
 -- url     : https://prove2.me/theorems/943d1226-a9c6-51f9-9d1c-937b9068e52c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_91.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_le_of_secs_basicOpen
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.le_of_secs_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:59.14535+00:00
 -- url     : https://prove2.me/theorems/3d9197af-5760-501c-aca2-e3280f5e755e

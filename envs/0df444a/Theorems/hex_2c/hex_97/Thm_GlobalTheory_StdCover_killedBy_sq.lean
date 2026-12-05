@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_97.Thm_GlobalTheory_StdCover_killedBy_sq
 -- name    : GlobalTheory.StdCover.killedBy_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:25.16776+00:00
 -- url     : https://prove2.me/theorems/2c979eb0-959d-5a13-8f4f-2157cc58df94

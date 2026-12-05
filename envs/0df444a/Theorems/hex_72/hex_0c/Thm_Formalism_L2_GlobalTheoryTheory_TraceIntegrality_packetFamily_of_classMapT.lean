@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0c.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_packetFamily_of_classMapT
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.packetFamily_of_classMapT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:55:43.407276+00:00
 -- url     : https://prove2.me/theorems/720cc77d-339f-5b62-8fb8-3704a4ccb792

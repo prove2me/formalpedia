@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_78.Thm_GlobalTheory_LvT_WtSign_wtSigns_of_params
 -- name    : GlobalTheory.LvT.WtSign.wtSigns_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:14:27.62771+00:00
 -- url     : https://prove2.me/theorems/2978448d-11b4-5167-ad2b-7a232e823af8

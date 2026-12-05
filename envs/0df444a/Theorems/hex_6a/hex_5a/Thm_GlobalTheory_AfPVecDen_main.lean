@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5a.Thm_GlobalTheory_AfPVecDen_main
 -- name    : GlobalTheory.AfPVecDen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:23:28.133212+00:00
 -- url     : https://prove2.me/theorems/6a5a8a68-ebd7-5c24-91aa-2b9b1cbd6110

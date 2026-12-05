@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f1.Thm_GlobalTheory_St_G_Proj_pc_f
 -- name    : GlobalTheory.St.G.Proj.pc_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:53.460477+00:00
 -- url     : https://prove2.me/theorems/3af1b90d-aca0-54ef-8ab9-316c97880488

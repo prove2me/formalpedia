@@ -88989,7 +88989,7 @@
 {"parent": "ProjReflGrad.Adaptive.lemma_2_4", "child": "ProjReflGrad_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "ProjReflGrad.Adaptive.lemma_4_1", "child": "ProjReflGrad_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "ProjReflGrad.Adaptive.lemma_4_2", "child": "ProjReflGrad_Adaptive_Setting", "via": ["solution", "statement"]}
-{"parent": "ProjReflGrad.Adaptive.lemma_4_3", "child": "ProjReflGrad_Adaptive_Setting", "via": ["statement"]}
+{"parent": "ProjReflGrad.Adaptive.lemma_4_3", "child": "ProjReflGrad_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "ProjReflGrad.Adaptive.stepCap_ge", "child": "ProjReflGrad_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "ProjReflGrad.Adaptive.theorem_4_4", "child": "ProjReflGrad_Adaptive_Setting", "via": ["statement"]}
 {"parent": "ProjReflGrad.Linear.eq_3_2", "child": "ProjReflGrad_Linear_Setting", "via": ["solution", "statement"]}

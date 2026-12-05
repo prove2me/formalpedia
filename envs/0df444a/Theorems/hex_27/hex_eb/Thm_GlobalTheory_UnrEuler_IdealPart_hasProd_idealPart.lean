@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_eb.Thm_GlobalTheory_UnrEuler_IdealPart_hasProd_idealPart
 -- name    : GlobalTheory.UnrEuler.IdealPart.hasProd_idealPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:37.485864+00:00
 -- url     : https://prove2.me/theorems/27eb9ba3-fad2-5e61-9d55-a17c8fa231c1

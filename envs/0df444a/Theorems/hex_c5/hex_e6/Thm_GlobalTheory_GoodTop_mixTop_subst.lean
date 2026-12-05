@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e6.Thm_GlobalTheory_GoodTop_mixTop_subst
 -- name    : GlobalTheory.GoodTop.mixTop_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:50:04.279414+00:00
 -- url     : https://prove2.me/theorems/c5e668ca-5611-5ace-96d8-bec029c1b3b3

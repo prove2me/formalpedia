@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_29.Thm_GlobalTheory_ExtraWeight_exists_isIso
 -- name    : GlobalTheory.ExtraWeight.exists_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:50:37.933747+00:00
 -- url     : https://prove2.me/theorems/9729c98a-f12e-524d-91cb-9a8b13b6d8ed

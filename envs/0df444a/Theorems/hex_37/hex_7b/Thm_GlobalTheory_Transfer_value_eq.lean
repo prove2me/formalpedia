@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7b.Thm_GlobalTheory_Transfer_value_eq
 -- name    : GlobalTheory.Transfer.value_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:32.776015+00:00
 -- url     : https://prove2.me/theorems/377be5df-c4f1-5286-8f9a-6dbd2fc8d229

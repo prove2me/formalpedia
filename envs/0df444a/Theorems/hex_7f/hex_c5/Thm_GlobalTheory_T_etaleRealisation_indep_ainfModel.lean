@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c5.Thm_GlobalTheory_T_etaleRealisation_indep_ainfModel
 -- name    : GlobalTheory.T.etaleRealisation_indep_ainfModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:44.052191+00:00
 -- url     : https://prove2.me/theorems/7fc5c6ba-2670-55d1-b54b-c42867e1a06a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_aa.Thm_GlobalTheory_T_orthogonal_rowParts_of_distinct_types
 -- name    : GlobalTheory.T.orthogonal_rowParts_of_distinct_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:00:38.864758+00:00
 -- url     : https://prove2.me/theorems/f7aa9f91-1849-504f-ba92-6d3377a3a360

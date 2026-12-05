@@ -1,0 +1,365 @@
+-- Prove2me | solution 1 for PinwheelDensity.ExactRange.Cover.certOK_m5D9p5_w5
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T16:37:33.13137+00:00
+-- url     : https://prove2.me/submissions/24d91620-d3a3-4fc2-97c3-fb985562bd00
+
+import Theorems.hex_e9.hex_d2.Thm_PinwheelDensity_ExactRange_Cover_certOK_m5D9p5b_w13
+import Theorems.hex_83.hex_ba.Thm_PinwheelDensity_ExactRange_Cover_certOK_m5D9p5b_w14
+import Theorems.hex_e2.hex_c7.Thm_PinwheelDensity_ExactRange_Cover_certOK_m5D9p5b_w15
+import Theorems.hex_95.hex_fe.Thm_PinwheelDensity_ExactRange_Cover_certOK_m5D9p5b_w16
+import Mathlib
+import Definitions.hex_89.hex_4a.Def_PinwheelDensity_ExactRange_Schedulable
+import Definitions.hex_a9.hex_b1.Def_PinwheelDensity_ExactRange_CoverCheck
+import Definitions.hex_87.hex_bc.Def_PinwheelDensity_ExactRange_Cert_m5D9p5_w5
+namespace PinwheelDensity.ExactRange.Cover
+
+private def selectChild (right : Bool) : BT → BT
+  | .leaf w b => .leaf w b
+  | .node l r => if right then r else l
+
+private theorem child_valid (right : Bool) {t : BT} (h : btOK t = true) :
+    btOK (selectChild right t) = true := by
+  cases t with
+  | leaf w b => exact h
+  | node l r =>
+    change (btOK l && btOK r) = true at h
+    obtain ⟨hl, hr⟩ := Bool.and_eq_true_iff.mp h
+    cases right with
+    | false => exact hl
+    | true => exact hr
+
+private abbrev CertifiedTree := {t : BT // btOK t = true}
+
+private def certificateChild (right : Bool) (tree : CertifiedTree) : CertifiedTree :=
+  ⟨selectChild right tree.1, child_valid right tree.2⟩
+
+private def certificatePair (l r : CertifiedTree) : CertifiedTree :=
+  ⟨nd l.1 r.1, Bool.and_eq_true_iff.mpr ⟨l.2, r.2⟩⟩
+
+set_option maxRecDepth 8000 in
+theorem _root_.solution :
+    btOK certM5D9p5W5 = true := by
+  let tree0 : CertifiedTree := ⟨certM5D9p5bW13, _root_.PinwheelDensity.ExactRange.Cover.certOK_m5D9p5b_w13⟩
+  let tree1 : CertifiedTree := certificateChild true tree0
+  let tree2 : CertifiedTree := certificateChild false tree1
+  let tree3 : CertifiedTree := certificateChild false tree2
+  let tree4 : CertifiedTree := certificateChild true tree3
+  let tree5 : CertifiedTree := certificateChild false tree4
+  let tree6 : CertifiedTree := certificateChild true tree4
+  let tree7 : CertifiedTree := certificateChild false tree6
+  let tree8 : CertifiedTree := certificatePair tree5 tree7
+  let tree9 : CertifiedTree := certificateChild true tree6
+  let tree10 : CertifiedTree := certificateChild true tree2
+  let tree11 : CertifiedTree := certificateChild false tree10
+  let tree12 : CertifiedTree := certificateChild false tree11
+  let tree13 : CertifiedTree := certificatePair tree9 tree12
+  let tree14 : CertifiedTree := certificatePair tree8 tree13
+  let tree15 : CertifiedTree := certificateChild true tree11
+  let tree16 : CertifiedTree := certificateChild true tree10
+  let tree17 : CertifiedTree := certificateChild false tree16
+  let tree18 : CertifiedTree := certificatePair tree15 tree17
+  let tree19 : CertifiedTree := certificateChild true tree16
+  let tree20 : CertifiedTree := certificatePair tree18 tree19
+  let tree21 : CertifiedTree := certificatePair tree14 tree20
+  let tree22 : CertifiedTree := certificateChild true tree1
+  let tree23 : CertifiedTree := certificateChild false tree22
+  let tree24 : CertifiedTree := certificateChild false tree23
+  let tree25 : CertifiedTree := certificateChild true tree23
+  let tree26 : CertifiedTree := certificateChild false tree25
+  let tree27 : CertifiedTree := certificateChild true tree25
+  let tree28 : CertifiedTree := certificateChild false tree27
+  let tree29 : CertifiedTree := certificatePair tree26 tree28
+  let tree30 : CertifiedTree := certificatePair tree24 tree29
+  let tree31 : CertifiedTree := certificateChild true tree27
+  let tree32 : CertifiedTree := certificateChild true tree22
+  let tree33 : CertifiedTree := certificateChild false tree32
+  let tree34 : CertifiedTree := certificateChild false tree33
+  let tree35 : CertifiedTree := certificatePair tree31 tree34
+  let tree36 : CertifiedTree := certificateChild true tree33
+  let tree37 : CertifiedTree := certificateChild false tree36
+  let tree38 : CertifiedTree := certificateChild true tree36
+  let tree39 : CertifiedTree := certificateChild true tree32
+  let tree40 : CertifiedTree := certificateChild false tree39
+  let tree41 : CertifiedTree := certificatePair tree38 tree40
+  let tree42 : CertifiedTree := certificatePair tree37 tree41
+  let tree43 : CertifiedTree := certificatePair tree35 tree42
+  let tree44 : CertifiedTree := certificatePair tree30 tree43
+  let tree45 : CertifiedTree := certificatePair tree21 tree44
+  let tree46 : CertifiedTree := certificateChild true tree39
+  let tree47 : CertifiedTree := ⟨certM5D9p5bW14, _root_.PinwheelDensity.ExactRange.Cover.certOK_m5D9p5b_w14⟩
+  let tree48 : CertifiedTree := certificateChild false tree47
+  let tree49 : CertifiedTree := certificateChild false tree48
+  let tree50 : CertifiedTree := certificateChild false tree49
+  let tree51 : CertifiedTree := certificateChild false tree50
+  let tree52 : CertifiedTree := certificateChild false tree51
+  let tree53 : CertifiedTree := certificateChild true tree51
+  let tree54 : CertifiedTree := certificateChild false tree53
+  let tree55 : CertifiedTree := certificatePair tree52 tree54
+  let tree56 : CertifiedTree := certificatePair tree46 tree55
+  let tree57 : CertifiedTree := certificateChild true tree53
+  let tree58 : CertifiedTree := certificateChild true tree50
+  let tree59 : CertifiedTree := certificateChild false tree58
+  let tree60 : CertifiedTree := certificatePair tree57 tree59
+  let tree61 : CertifiedTree := certificateChild true tree58
+  let tree62 : CertifiedTree := certificateChild false tree61
+  let tree63 : CertifiedTree := certificateChild true tree61
+  let tree64 : CertifiedTree := certificateChild true tree49
+  let tree65 : CertifiedTree := certificateChild false tree64
+  let tree66 : CertifiedTree := certificateChild false tree65
+  let tree67 : CertifiedTree := certificatePair tree63 tree66
+  let tree68 : CertifiedTree := certificatePair tree62 tree67
+  let tree69 : CertifiedTree := certificatePair tree60 tree68
+  let tree70 : CertifiedTree := certificatePair tree56 tree69
+  let tree71 : CertifiedTree := certificateChild true tree65
+  let tree72 : CertifiedTree := certificateChild true tree64
+  let tree73 : CertifiedTree := certificateChild false tree72
+  let tree74 : CertifiedTree := certificatePair tree71 tree73
+  let tree75 : CertifiedTree := certificateChild true tree72
+  let tree76 : CertifiedTree := certificateChild true tree48
+  let tree77 : CertifiedTree := certificateChild false tree76
+  let tree78 : CertifiedTree := certificateChild false tree77
+  let tree79 : CertifiedTree := certificatePair tree75 tree78
+  let tree80 : CertifiedTree := certificatePair tree74 tree79
+  let tree81 : CertifiedTree := certificatePair tree70 tree80
+  let tree82 : CertifiedTree := certificatePair tree45 tree81
+  let tree83 : CertifiedTree := certificateChild true tree77
+  let tree84 : CertifiedTree := certificateChild false tree83
+  let tree85 : CertifiedTree := certificateChild true tree83
+  let tree86 : CertifiedTree := certificateChild false tree85
+  let tree87 : CertifiedTree := certificatePair tree84 tree86
+  let tree88 : CertifiedTree := certificateChild true tree85
+  let tree89 : CertifiedTree := certificateChild true tree76
+  let tree90 : CertifiedTree := certificateChild false tree89
+  let tree91 : CertifiedTree := certificateChild false tree90
+  let tree92 : CertifiedTree := certificatePair tree88 tree91
+  let tree93 : CertifiedTree := certificatePair tree87 tree92
+  let tree94 : CertifiedTree := certificateChild true tree90
+  let tree95 : CertifiedTree := certificateChild true tree89
+  let tree96 : CertifiedTree := certificateChild false tree95
+  let tree97 : CertifiedTree := certificatePair tree94 tree96
+  let tree98 : CertifiedTree := certificatePair tree93 tree97
+  let tree99 : CertifiedTree := certificateChild true tree95
+  let tree100 : CertifiedTree := certificateChild true tree47
+  let tree101 : CertifiedTree := certificateChild false tree100
+  let tree102 : CertifiedTree := certificateChild false tree101
+  let tree103 : CertifiedTree := certificateChild false tree102
+  let tree104 : CertifiedTree := certificateChild false tree103
+  let tree105 : CertifiedTree := certificateChild true tree103
+  let tree106 : CertifiedTree := certificateChild false tree105
+  let tree107 : CertifiedTree := certificatePair tree104 tree106
+  let tree108 : CertifiedTree := certificatePair tree99 tree107
+  let tree109 : CertifiedTree := certificateChild true tree105
+  let tree110 : CertifiedTree := certificateChild true tree102
+  let tree111 : CertifiedTree := certificateChild false tree110
+  let tree112 : CertifiedTree := certificatePair tree109 tree111
+  let tree113 : CertifiedTree := certificateChild true tree110
+  let tree114 : CertifiedTree := certificateChild false tree113
+  let tree115 : CertifiedTree := certificateChild true tree113
+  let tree116 : CertifiedTree := certificateChild true tree101
+  let tree117 : CertifiedTree := certificateChild false tree116
+  let tree118 : CertifiedTree := certificateChild false tree117
+  let tree119 : CertifiedTree := certificatePair tree115 tree118
+  let tree120 : CertifiedTree := certificatePair tree114 tree119
+  let tree121 : CertifiedTree := certificatePair tree112 tree120
+  let tree122 : CertifiedTree := certificatePair tree108 tree121
+  let tree123 : CertifiedTree := certificatePair tree98 tree122
+  let tree124 : CertifiedTree := certificateChild true tree117
+  let tree125 : CertifiedTree := certificateChild true tree116
+  let tree126 : CertifiedTree := certificateChild false tree125
+  let tree127 : CertifiedTree := certificatePair tree124 tree126
+  let tree128 : CertifiedTree := certificateChild true tree125
+  let tree129 : CertifiedTree := certificateChild true tree100
+  let tree130 : CertifiedTree := certificateChild false tree129
+  let tree131 : CertifiedTree := certificateChild false tree130
+  let tree132 : CertifiedTree := certificatePair tree128 tree131
+  let tree133 : CertifiedTree := certificatePair tree127 tree132
+  let tree134 : CertifiedTree := certificateChild true tree130
+  let tree135 : CertifiedTree := certificateChild true tree129
+  let tree136 : CertifiedTree := certificateChild false tree135
+  let tree137 : CertifiedTree := certificateChild false tree136
+  let tree138 : CertifiedTree := certificateChild true tree136
+  let tree139 : CertifiedTree := certificateChild false tree138
+  let tree140 : CertifiedTree := certificatePair tree137 tree139
+  let tree141 : CertifiedTree := certificateChild true tree138
+  let tree142 : CertifiedTree := certificateChild true tree135
+  let tree143 : CertifiedTree := certificateChild false tree142
+  let tree144 : CertifiedTree := certificatePair tree141 tree143
+  let tree145 : CertifiedTree := certificatePair tree140 tree144
+  let tree146 : CertifiedTree := certificatePair tree134 tree145
+  let tree147 : CertifiedTree := certificatePair tree133 tree146
+  let tree148 : CertifiedTree := certificatePair tree123 tree147
+  let tree149 : CertifiedTree := certificatePair tree82 tree148
+  let tree150 : CertifiedTree := certificateChild true tree142
+  let tree151 : CertifiedTree := ⟨certM5D9p5bW15, _root_.PinwheelDensity.ExactRange.Cover.certOK_m5D9p5b_w15⟩
+  let tree152 : CertifiedTree := certificateChild false tree151
+  let tree153 : CertifiedTree := certificateChild false tree152
+  let tree154 : CertifiedTree := certificateChild false tree153
+  let tree155 : CertifiedTree := certificateChild false tree154
+  let tree156 : CertifiedTree := certificateChild false tree155
+  let tree157 : CertifiedTree := certificateChild true tree155
+  let tree158 : CertifiedTree := certificateChild false tree157
+  let tree159 : CertifiedTree := certificatePair tree156 tree158
+  let tree160 : CertifiedTree := certificatePair tree150 tree159
+  let tree161 : CertifiedTree := certificateChild true tree157
+  let tree162 : CertifiedTree := certificateChild true tree154
+  let tree163 : CertifiedTree := certificateChild false tree162
+  let tree164 : CertifiedTree := certificateChild false tree163
+  let tree165 : CertifiedTree := certificatePair tree161 tree164
+  let tree166 : CertifiedTree := certificateChild true tree163
+  let tree167 : CertifiedTree := certificateChild true tree162
+  let tree168 : CertifiedTree := certificateChild false tree167
+  let tree169 : CertifiedTree := certificatePair tree166 tree168
+  let tree170 : CertifiedTree := certificatePair tree165 tree169
+  let tree171 : CertifiedTree := certificatePair tree160 tree170
+  let tree172 : CertifiedTree := certificateChild true tree167
+  let tree173 : CertifiedTree := certificateChild true tree153
+  let tree174 : CertifiedTree := certificateChild false tree173
+  let tree175 : CertifiedTree := certificateChild false tree174
+  let tree176 : CertifiedTree := certificatePair tree172 tree175
+  let tree177 : CertifiedTree := certificateChild true tree174
+  let tree178 : CertifiedTree := certificatePair tree176 tree177
+  let tree179 : CertifiedTree := certificateChild true tree173
+  let tree180 : CertifiedTree := certificateChild false tree179
+  let tree181 : CertifiedTree := certificateChild true tree179
+  let tree182 : CertifiedTree := certificateChild false tree181
+  let tree183 : CertifiedTree := certificateChild true tree181
+  let tree184 : CertifiedTree := certificateChild true tree152
+  let tree185 : CertifiedTree := certificateChild false tree184
+  let tree186 : CertifiedTree := certificateChild false tree185
+  let tree187 : CertifiedTree := certificateChild false tree186
+  let tree188 : CertifiedTree := certificatePair tree183 tree187
+  let tree189 : CertifiedTree := certificatePair tree182 tree188
+  let tree190 : CertifiedTree := certificatePair tree180 tree189
+  let tree191 : CertifiedTree := certificatePair tree178 tree190
+  let tree192 : CertifiedTree := certificatePair tree171 tree191
+  let tree193 : CertifiedTree := certificateChild true tree186
+  let tree194 : CertifiedTree := certificateChild true tree185
+  let tree195 : CertifiedTree := certificateChild false tree194
+  let tree196 : CertifiedTree := certificatePair tree193 tree195
+  let tree197 : CertifiedTree := certificateChild true tree194
+  let tree198 : CertifiedTree := certificateChild true tree184
+  let tree199 : CertifiedTree := certificateChild false tree198
+  let tree200 : CertifiedTree := certificatePair tree197 tree199
+  let tree201 : CertifiedTree := certificatePair tree196 tree200
+  let tree202 : CertifiedTree := certificateChild true tree198
+  let tree203 : CertifiedTree := certificateChild true tree151
+  let tree204 : CertifiedTree := certificateChild false tree203
+  let tree205 : CertifiedTree := certificateChild false tree204
+  let tree206 : CertifiedTree := certificateChild false tree205
+  let tree207 : CertifiedTree := certificateChild false tree206
+  let tree208 : CertifiedTree := certificateChild true tree206
+  let tree209 : CertifiedTree := certificateChild false tree208
+  let tree210 : CertifiedTree := certificatePair tree207 tree209
+  let tree211 : CertifiedTree := certificateChild true tree208
+  let tree212 : CertifiedTree := certificateChild true tree205
+  let tree213 : CertifiedTree := certificateChild false tree212
+  let tree214 : CertifiedTree := certificatePair tree211 tree213
+  let tree215 : CertifiedTree := certificatePair tree210 tree214
+  let tree216 : CertifiedTree := certificatePair tree202 tree215
+  let tree217 : CertifiedTree := certificatePair tree201 tree216
+  let tree218 : CertifiedTree := certificatePair tree192 tree217
+  let tree219 : CertifiedTree := certificateChild true tree212
+  let tree220 : CertifiedTree := certificateChild true tree204
+  let tree221 : CertifiedTree := certificateChild false tree220
+  let tree222 : CertifiedTree := certificateChild false tree221
+  let tree223 : CertifiedTree := certificateChild true tree221
+  let tree224 : CertifiedTree := certificateChild false tree223
+  let tree225 : CertifiedTree := certificatePair tree222 tree224
+  let tree226 : CertifiedTree := certificatePair tree219 tree225
+  let tree227 : CertifiedTree := certificateChild true tree223
+  let tree228 : CertifiedTree := certificateChild true tree220
+  let tree229 : CertifiedTree := certificateChild false tree228
+  let tree230 : CertifiedTree := certificateChild false tree229
+  let tree231 : CertifiedTree := certificatePair tree227 tree230
+  let tree232 : CertifiedTree := certificateChild true tree229
+  let tree233 : CertifiedTree := certificateChild true tree228
+  let tree234 : CertifiedTree := certificatePair tree232 tree233
+  let tree235 : CertifiedTree := certificatePair tree231 tree234
+  let tree236 : CertifiedTree := certificatePair tree226 tree235
+  let tree237 : CertifiedTree := certificateChild true tree203
+  let tree238 : CertifiedTree := certificateChild false tree237
+  let tree239 : CertifiedTree := certificateChild false tree238
+  let tree240 : CertifiedTree := certificateChild false tree239
+  let tree241 : CertifiedTree := certificateChild true tree239
+  let tree242 : CertifiedTree := certificateChild false tree241
+  let tree243 : CertifiedTree := certificatePair tree240 tree242
+  let tree244 : CertifiedTree := certificateChild true tree241
+  let tree245 : CertifiedTree := certificateChild true tree238
+  let tree246 : CertifiedTree := certificateChild false tree245
+  let tree247 : CertifiedTree := certificateChild false tree246
+  let tree248 : CertifiedTree := certificatePair tree244 tree247
+  let tree249 : CertifiedTree := certificatePair tree243 tree248
+  let tree250 : CertifiedTree := certificateChild true tree246
+  let tree251 : CertifiedTree := certificateChild true tree245
+  let tree252 : CertifiedTree := certificateChild false tree251
+  let tree253 : CertifiedTree := certificatePair tree250 tree252
+  let tree254 : CertifiedTree := certificateChild true tree251
+  let tree255 : CertifiedTree := certificateChild true tree237
+  let tree256 : CertifiedTree := certificateChild false tree255
+  let tree257 : CertifiedTree := certificateChild false tree256
+  let tree258 : CertifiedTree := certificateChild true tree256
+  let tree259 : CertifiedTree := certificateChild false tree258
+  let tree260 : CertifiedTree := certificatePair tree257 tree259
+  let tree261 : CertifiedTree := certificatePair tree254 tree260
+  let tree262 : CertifiedTree := certificatePair tree253 tree261
+  let tree263 : CertifiedTree := certificatePair tree249 tree262
+  let tree264 : CertifiedTree := certificatePair tree236 tree263
+  let tree265 : CertifiedTree := certificateChild true tree258
+  let tree266 : CertifiedTree := certificateChild true tree255
+  let tree267 : CertifiedTree := certificateChild false tree266
+  let tree268 : CertifiedTree := certificateChild false tree267
+  let tree269 : CertifiedTree := certificatePair tree265 tree268
+  let tree270 : CertifiedTree := certificateChild true tree267
+  let tree271 : CertifiedTree := certificateChild true tree266
+  let tree272 : CertifiedTree := certificateChild false tree271
+  let tree273 : CertifiedTree := certificatePair tree270 tree272
+  let tree274 : CertifiedTree := certificatePair tree269 tree273
+  let tree275 : CertifiedTree := certificateChild true tree271
+  let tree276 : CertifiedTree := ⟨certM5D9p5bW16, _root_.PinwheelDensity.ExactRange.Cover.certOK_m5D9p5b_w16⟩
+  let tree277 : CertifiedTree := certificateChild false tree276
+  let tree278 : CertifiedTree := certificateChild false tree277
+  let tree279 : CertifiedTree := certificateChild false tree278
+  let tree280 : CertifiedTree := certificateChild false tree279
+  let tree281 : CertifiedTree := certificateChild false tree280
+  let tree282 : CertifiedTree := certificatePair tree275 tree281
+  let tree283 : CertifiedTree := certificateChild true tree280
+  let tree284 : CertifiedTree := certificateChild false tree283
+  let tree285 : CertifiedTree := certificateChild true tree283
+  let tree286 : CertifiedTree := certificateChild true tree279
+  let tree287 : CertifiedTree := certificateChild false tree286
+  let tree288 : CertifiedTree := certificatePair tree285 tree287
+  let tree289 : CertifiedTree := certificatePair tree284 tree288
+  let tree290 : CertifiedTree := certificatePair tree282 tree289
+  let tree291 : CertifiedTree := certificatePair tree274 tree290
+  let tree292 : CertifiedTree := certificateChild true tree286
+  let tree293 : CertifiedTree := certificateChild true tree278
+  let tree294 : CertifiedTree := certificateChild false tree293
+  let tree295 : CertifiedTree := certificateChild false tree294
+  let tree296 : CertifiedTree := certificateChild true tree294
+  let tree297 : CertifiedTree := certificateChild false tree296
+  let tree298 : CertifiedTree := certificatePair tree295 tree297
+  let tree299 : CertifiedTree := certificatePair tree292 tree298
+  let tree300 : CertifiedTree := certificateChild true tree296
+  let tree301 : CertifiedTree := certificateChild true tree293
+  let tree302 : CertifiedTree := certificateChild false tree301
+  let tree303 : CertifiedTree := certificatePair tree300 tree302
+  let tree304 : CertifiedTree := certificateChild true tree301
+  let tree305 : CertifiedTree := certificateChild false tree304
+  let tree306 : CertifiedTree := certificateChild true tree304
+  let tree307 : CertifiedTree := certificateChild true tree277
+  let tree308 : CertifiedTree := certificateChild false tree307
+  let tree309 : CertifiedTree := certificateChild false tree308
+  let tree310 : CertifiedTree := certificateChild false tree309
+  let tree311 : CertifiedTree := certificatePair tree306 tree310
+  let tree312 : CertifiedTree := certificatePair tree305 tree311
+  let tree313 : CertifiedTree := certificatePair tree303 tree312
+  let tree314 : CertifiedTree := certificatePair tree299 tree313
+  let tree315 : CertifiedTree := certificatePair tree291 tree314
+  let tree316 : CertifiedTree := certificatePair tree264 tree315
+  let tree317 : CertifiedTree := certificatePair tree218 tree316
+  let tree318 : CertifiedTree := certificatePair tree149 tree317
+  have htree : certM5D9p5W5 = tree318.1 := by rfl
+  exact Eq.mpr (congrArg (fun t : BT => btOK t = true) htree) tree318.2
+
+end PinwheelDensity.ExactRange.Cover

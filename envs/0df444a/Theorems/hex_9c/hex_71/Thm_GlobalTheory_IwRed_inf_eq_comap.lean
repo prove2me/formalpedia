@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_71.Thm_GlobalTheory_IwRed_inf_eq_comap
 -- name    : GlobalTheory.IwRed.inf_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:10.058515+00:00
 -- url     : https://prove2.me/theorems/9c717505-5772-5698-a5ff-26ecdbc05088

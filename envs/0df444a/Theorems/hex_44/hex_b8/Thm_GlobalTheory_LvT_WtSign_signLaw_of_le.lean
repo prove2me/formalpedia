@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b8.Thm_GlobalTheory_LvT_WtSign_signLaw_of_le
 -- name    : GlobalTheory.LvT.WtSign.signLaw_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:51.370581+00:00
 -- url     : https://prove2.me/theorems/44b83a83-d9d5-5463-ac39-fd869116df12

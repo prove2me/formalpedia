@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_df.Thm_GlobalTheory_T_haar_volume_ratio_compact_eq_relIndex_ratio
 -- name    : GlobalTheory.T.haar_volume_ratio_compact_eq_relIndex_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:42.783313+00:00
 -- url     : https://prove2.me/theorems/f6df1773-b0a2-5dff-b159-2619acb070cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e5.Thm_Formalism_L2_FormalSeriesBounds_ptAvgSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.ptAvgSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:33:41.166934+00:00
 -- url     : https://prove2.me/theorems/fee5c2b3-0e68-4f9c-8cf6-8eae21cfbb42

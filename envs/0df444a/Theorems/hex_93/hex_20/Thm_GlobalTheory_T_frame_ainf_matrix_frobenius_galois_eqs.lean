@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_20.Thm_GlobalTheory_T_frame_ainf_matrix_frobenius_galois_eqs
 -- name    : GlobalTheory.T.frame_ainf_matrix_frobenius_galois_eqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:09.988771+00:00
 -- url     : https://prove2.me/theorems/9320d9be-bdb1-5bde-9895-23537e749ba7

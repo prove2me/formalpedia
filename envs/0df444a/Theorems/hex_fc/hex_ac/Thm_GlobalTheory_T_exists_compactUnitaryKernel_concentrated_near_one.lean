@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ac.Thm_GlobalTheory_T_exists_compactUnitaryKernel_concentrated_near_one
 -- name    : GlobalTheory.T.exists_compactUnitaryKernel_concentrated_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:59:27.858494+00:00
 -- url     : https://prove2.me/theorems/fcac052c-2efc-52f8-abdd-aedcbe2d67bb

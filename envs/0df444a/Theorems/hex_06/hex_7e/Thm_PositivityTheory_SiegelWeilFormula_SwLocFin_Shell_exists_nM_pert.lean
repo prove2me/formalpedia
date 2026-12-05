@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7e.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_exists_nM_pert
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.exists_nM_pert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:06.008305+00:00
 -- url     : https://prove2.me/theorems/067ea7e7-3788-5d3e-9c28-c411c8edb759

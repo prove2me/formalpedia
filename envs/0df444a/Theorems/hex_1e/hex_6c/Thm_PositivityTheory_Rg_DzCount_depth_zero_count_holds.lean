@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6c.Thm_PositivityTheory_Rg_DzCount_depth_zero_count_holds
 -- name    : PositivityTheory.Rg.DzCount.depth_zero_count_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:54.66376+00:00
 -- url     : https://prove2.me/theorems/1e6c686f-7c1b-5a88-b278-11da9cd87d36

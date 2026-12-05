@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c3.Thm_GlobalTheory_CompanionTheory_FlatThick_flat_of_surjective_ker
 -- name    : GlobalTheory.CompanionTheory.FlatThick.flat_of_surjective_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:16.186365+00:00
 -- url     : https://prove2.me/theorems/e0c3e9f6-1bb6-5c24-ae7d-37f4df2fce9a

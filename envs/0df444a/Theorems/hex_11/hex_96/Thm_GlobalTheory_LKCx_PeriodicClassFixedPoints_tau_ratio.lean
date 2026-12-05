@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_96.Thm_GlobalTheory_LKCx_PeriodicClassFixedPoints_tau_ratio
 -- name    : GlobalTheory.LKCx.PeriodicClassFixedPoints.tau_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:35:48.946731+00:00
 -- url     : https://prove2.me/theorems/11962a0c-a90a-5ba3-8cd5-ae5cdf8c2784

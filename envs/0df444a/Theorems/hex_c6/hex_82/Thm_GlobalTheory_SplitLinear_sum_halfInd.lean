@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_82.Thm_GlobalTheory_SplitLinear_sum_halfInd
 -- name    : GlobalTheory.SplitLinear.sum_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:51.603955+00:00
 -- url     : https://prove2.me/theorems/c682d48e-fe31-5926-bc99-989cb73a27fa

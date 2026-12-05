@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fb.Thm_GlobalTheory_ThetaFamily_span_eq_spanIn
 -- name    : GlobalTheory.ThetaFamily.span_eq_spanIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:04.100175+00:00
 -- url     : https://prove2.me/theorems/89fb328b-435b-5d38-a3be-c2d5939e996f

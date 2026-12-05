@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6b.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_exists_open_fix
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.exists_open_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:18.951967+00:00
 -- url     : https://prove2.me/theorems/a36b6d6b-1644-50f5-adbc-9afbc04e1ef8

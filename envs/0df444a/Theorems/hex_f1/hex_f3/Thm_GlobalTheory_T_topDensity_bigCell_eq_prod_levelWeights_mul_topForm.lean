@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f3.Thm_GlobalTheory_T_topDensity_bigCell_eq_prod_levelWeights_mul_topForm
 -- name    : GlobalTheory.T.topDensity_bigCell_eq_prod_levelWeights_mul_topForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:32.843151+00:00
 -- url     : https://prove2.me/theorems/f1f3599d-5182-510e-92e9-0146a32f4f35

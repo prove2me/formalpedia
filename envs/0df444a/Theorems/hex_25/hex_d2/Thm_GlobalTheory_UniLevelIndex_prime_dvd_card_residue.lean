@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d2.Thm_GlobalTheory_UniLevelIndex_prime_dvd_card_residue
 -- name    : GlobalTheory.UniLevelIndex.prime_dvd_card_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:54:17.503923+00:00
 -- url     : https://prove2.me/theorems/25d2bbdc-e089-5103-bb41-a906e9a78d6e

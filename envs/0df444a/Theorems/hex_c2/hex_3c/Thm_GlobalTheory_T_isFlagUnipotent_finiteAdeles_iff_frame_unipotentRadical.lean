@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3c.Thm_GlobalTheory_T_isFlagUnipotent_finiteAdeles_iff_frame_unipotentRadical
 -- name    : GlobalTheory.T.isFlagUnipotent_finiteAdeles_iff_frame_unipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:57.424842+00:00
 -- url     : https://prove2.me/theorems/c23cefbb-e3c1-5d34-8f34-b10e6c94d335

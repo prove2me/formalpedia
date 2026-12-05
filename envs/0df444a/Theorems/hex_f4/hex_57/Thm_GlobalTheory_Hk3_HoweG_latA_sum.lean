@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_57.Thm_GlobalTheory_Hk3_HoweG_latA_sum
 -- name    : GlobalTheory.Hk3.HoweG.latA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:15.714621+00:00
 -- url     : https://prove2.me/theorems/f4575a0e-34c3-59d1-aa37-7eee7223bae7

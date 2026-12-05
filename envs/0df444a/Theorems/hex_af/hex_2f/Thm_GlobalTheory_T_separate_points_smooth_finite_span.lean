@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2f.Thm_GlobalTheory_T_separate_points_smooth_finite_span
 -- name    : GlobalTheory.T.separate_points_smooth_finite_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:45.487279+00:00
 -- url     : https://prove2.me/theorems/af2f6d72-743a-55e2-ba28-de884b360ac3

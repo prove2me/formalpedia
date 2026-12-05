@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_48.Thm_Formalism_CohomologicalDescent_LR_real_of_pieri
 -- name    : Formalism.CohomologicalDescent.LR.real_of_pieri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:57.540423+00:00
 -- url     : https://prove2.me/theorems/ba488b57-499a-5f5a-84d6-063ba08a5658

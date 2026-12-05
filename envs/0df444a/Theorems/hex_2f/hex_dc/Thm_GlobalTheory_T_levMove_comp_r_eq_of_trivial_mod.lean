@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dc.Thm_GlobalTheory_T_levMove_comp_r_eq_of_trivial_mod
 -- name    : GlobalTheory.T.levMove_comp_r_eq_of_trivial_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:55.485058+00:00
 -- url     : https://prove2.me/theorems/2fdcef55-3516-57a0-a029-27d007edeb79

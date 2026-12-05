@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d6.Thm_GlobalTheory_T_goodTypes_exclude_levelCharacter
 -- name    : GlobalTheory.T.goodTypes_exclude_levelCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:36.602269+00:00
 -- url     : https://prove2.me/theorems/25d696c5-1c8f-54f8-ac75-638a80d0a2e2

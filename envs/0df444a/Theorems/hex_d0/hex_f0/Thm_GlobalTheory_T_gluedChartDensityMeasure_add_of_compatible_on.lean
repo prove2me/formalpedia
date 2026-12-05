@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f0.Thm_GlobalTheory_T_gluedChartDensityMeasure_add_of_compatible_on
 -- name    : GlobalTheory.T.gluedChartDensityMeasure_add_of_compatible_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:41.548105+00:00
 -- url     : https://prove2.me/theorems/d0f01d00-7bdb-51df-ac47-2b657a1beffb

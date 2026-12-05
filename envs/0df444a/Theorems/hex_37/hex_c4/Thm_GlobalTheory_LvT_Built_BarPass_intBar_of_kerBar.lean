@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c4.Thm_GlobalTheory_LvT_Built_BarPass_intBar_of_kerBar
 -- name    : GlobalTheory.LvT.Built.BarPass.intBar_of_kerBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:22.380818+00:00
 -- url     : https://prove2.me/theorems/37c43cdd-3d4f-5ffa-b9d0-b663080b89ef

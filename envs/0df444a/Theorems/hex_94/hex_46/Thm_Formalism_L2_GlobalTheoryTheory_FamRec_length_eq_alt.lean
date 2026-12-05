@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_46.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_length_eq_alt
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.length_eq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:39.275132+00:00
 -- url     : https://prove2.me/theorems/944664af-4661-5254-be73-8e47239a6b30

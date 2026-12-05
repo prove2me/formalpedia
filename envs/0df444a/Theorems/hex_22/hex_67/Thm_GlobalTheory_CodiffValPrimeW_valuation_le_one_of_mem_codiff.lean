@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_67.Thm_GlobalTheory_CodiffValPrimeW_valuation_le_one_of_mem_codiff
 -- name    : GlobalTheory.CodiffValPrimeW.valuation_le_one_of_mem_codiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:22.315142+00:00
 -- url     : https://prove2.me/theorems/22672197-6ebf-59d8-af63-9ea4dba9367d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_73.Thm_GlobalTheory_T_integrable_zeta_integral_matrix_schwartz
 -- name    : GlobalTheory.T.integrable_zeta_integral_matrix_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:04:38.05218+00:00
 -- url     : https://prove2.me/theorems/777315a1-3d1f-5236-8571-2f8c3d59af63

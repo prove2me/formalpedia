@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5d.Thm_GlobalTheory_T_exists_traceForm_of_unitaryGenerator_invariant_form
 -- name    : GlobalTheory.T.exists_traceForm_of_unitaryGenerator_invariant_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:02.433686+00:00
 -- url     : https://prove2.me/theorems/525db6a9-8bc5-51d4-96fc-07b5f64855ae

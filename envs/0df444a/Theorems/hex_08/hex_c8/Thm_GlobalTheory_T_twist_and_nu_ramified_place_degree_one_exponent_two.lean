@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c8.Thm_GlobalTheory_T_twist_and_nu_ramified_place_degree_one_exponent_two
 -- name    : GlobalTheory.T.twist_and_nu_ramified_place_degree_one_exponent_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:07.042565+00:00
 -- url     : https://prove2.me/theorems/08c88400-8a6f-52d4-8397-f0926a23d685

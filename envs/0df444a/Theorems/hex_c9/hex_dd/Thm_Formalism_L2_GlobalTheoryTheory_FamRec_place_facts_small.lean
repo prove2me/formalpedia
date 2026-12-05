@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dd.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_place_facts_small
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.place_facts_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:34:26.562123+00:00
 -- url     : https://prove2.me/theorems/c9dd2f04-94dc-50e5-871b-e4bb68bfe55f

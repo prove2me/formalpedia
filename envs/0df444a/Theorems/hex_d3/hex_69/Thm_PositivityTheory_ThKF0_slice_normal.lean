@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_69.Thm_PositivityTheory_ThKF0_slice_normal
 -- name    : PositivityTheory.ThKF0.slice_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:18.092507+00:00
 -- url     : https://prove2.me/theorems/d3695969-798d-5704-b2ca-7739d8d7e43c

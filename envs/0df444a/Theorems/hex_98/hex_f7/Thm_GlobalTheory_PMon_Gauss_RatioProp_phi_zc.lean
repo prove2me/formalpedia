@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_PMon_Gauss_RatioProp_phi_zc
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.phi_zc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:05:09.467784+00:00
 -- url     : https://prove2.me/theorems/98f7cea3-d566-5144-a211-a8ae654a3e17

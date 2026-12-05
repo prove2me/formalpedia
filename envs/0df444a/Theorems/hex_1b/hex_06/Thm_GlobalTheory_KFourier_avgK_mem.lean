@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_06.Thm_GlobalTheory_KFourier_avgK_mem
 -- name    : GlobalTheory.KFourier.avgK_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:55:17.088478+00:00
 -- url     : https://prove2.me/theorems/1b06a123-1bab-52fe-a347-e3351a19c170

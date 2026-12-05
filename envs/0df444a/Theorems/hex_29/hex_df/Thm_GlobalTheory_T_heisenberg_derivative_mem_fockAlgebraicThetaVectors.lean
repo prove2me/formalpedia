@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_df.Thm_GlobalTheory_T_heisenberg_derivative_mem_fockAlgebraicThetaVectors
 -- name    : GlobalTheory.T.heisenberg_derivative_mem_fockAlgebraicThetaVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:40:01.467612+00:00
 -- url     : https://prove2.me/theorems/29df4581-960e-5c0c-9640-f73400bc0f33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_35.Thm_GlobalTheory_KerWt_tied_on_models
 -- name    : GlobalTheory.KerWt.tied_on_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:22.531862+00:00
 -- url     : https://prove2.me/theorems/a1358696-544f-5f48-9deb-7edbb4691bc3

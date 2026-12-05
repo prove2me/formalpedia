@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1f.Thm_GlobalTheory_KFixIrr_lowOne_minors_ne_bot
 -- name    : GlobalTheory.KFixIrr.lowOne_minors_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:11:36.846169+00:00
 -- url     : https://prove2.me/theorems/c31f7252-9a78-5001-99e7-229c95acd05a

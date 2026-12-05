@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a9.Thm_Formalism_L2_KerInert_MMOnb_orth_bq
 -- name    : Formalism.L2.KerInert.MMOnb.orth_bq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:42.333572+00:00
 -- url     : https://prove2.me/theorems/9ba91dd3-45b9-5a85-98ab-471b746f49de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d9.Thm_GlobalTheory_T_twisted_centralizer_block_le_parabolic
 -- name    : GlobalTheory.T.twisted_centralizer_block_le_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:59.359554+00:00
 -- url     : https://prove2.me/theorems/22d995f6-95ff-5118-99c6-26c01463c1c5

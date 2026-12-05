@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2f.Thm_GlobalTheory_ThK_Dbl_Euler_int_mul_ne
 -- name    : GlobalTheory.ThK.Dbl.Euler.int_mul_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:02.841697+00:00
 -- url     : https://prove2.me/theorems/8c2f032d-a46e-5e22-91bb-a30e27d21775

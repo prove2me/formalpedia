@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d1.Thm_GlobalTheory_NegModel_ofSgn_oneP
 -- name    : GlobalTheory.NegModel.ofSgn_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:19:28.290995+00:00
 -- url     : https://prove2.me/theorems/ccd116a7-659e-575a-88c6-2ec7d1ddd3cb

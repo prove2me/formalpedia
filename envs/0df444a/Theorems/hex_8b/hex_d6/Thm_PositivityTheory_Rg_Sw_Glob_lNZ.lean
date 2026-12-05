@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d6.Thm_PositivityTheory_Rg_Sw_Glob_lNZ
 -- name    : PositivityTheory.Rg.Sw.Glob.lNZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:47.359732+00:00
 -- url     : https://prove2.me/theorems/8bd6785a-96c2-52d0-9311-8a08a6ef171a

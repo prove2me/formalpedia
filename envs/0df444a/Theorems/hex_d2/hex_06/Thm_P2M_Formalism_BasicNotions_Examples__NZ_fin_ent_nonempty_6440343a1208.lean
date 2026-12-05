@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_06.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_ent_nonempty_6440343a1208
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_ent_nonempty_6440343a1208
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:20:48.163009+00:00
 -- url     : https://prove2.me/theorems/d206a6f5-8690-5ab5-bdd4-732b86e7c02b

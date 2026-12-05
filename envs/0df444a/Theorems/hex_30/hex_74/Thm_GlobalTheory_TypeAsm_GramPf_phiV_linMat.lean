@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_74.Thm_GlobalTheory_TypeAsm_GramPf_phiV_linMat
 -- name    : GlobalTheory.TypeAsm.GramPf.phiV_linMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:02.787571+00:00
 -- url     : https://prove2.me/theorems/3074de1d-4e11-5d22-962e-8cdf18370e7f

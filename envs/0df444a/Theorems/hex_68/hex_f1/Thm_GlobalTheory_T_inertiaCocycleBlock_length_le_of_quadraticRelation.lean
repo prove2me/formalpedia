@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f1.Thm_GlobalTheory_T_inertiaCocycleBlock_length_le_of_quadraticRelation
 -- name    : GlobalTheory.T.inertiaCocycleBlock_length_le_of_quadraticRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:36.916208+00:00
 -- url     : https://prove2.me/theorems/68f12b13-0a1f-5cb9-8a41-0f4bbd358a69

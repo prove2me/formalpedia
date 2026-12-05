@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bc.Thm_GlobalTheory_UpTie_indicator_mem_SS_and_domSpan
 -- name    : GlobalTheory.UpTie.indicator_mem_SS_and_domSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:16.477381+00:00
 -- url     : https://prove2.me/theorems/edbc636a-4af3-50cb-a143-e61a32a74d7d

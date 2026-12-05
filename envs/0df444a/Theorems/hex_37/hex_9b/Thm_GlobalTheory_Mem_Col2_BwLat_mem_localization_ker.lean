@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9b.Thm_GlobalTheory_Mem_Col2_BwLat_mem_localization_ker
 -- name    : GlobalTheory.Mem.Col2.BwLat.mem_localization_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:18:51.478418+00:00
 -- url     : https://prove2.me/theorems/379b7939-80ed-5d3e-8dbd-3961a0757b39

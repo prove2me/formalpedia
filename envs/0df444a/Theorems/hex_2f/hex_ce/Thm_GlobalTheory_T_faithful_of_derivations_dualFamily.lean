@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ce.Thm_GlobalTheory_T_faithful_of_derivations_dualFamily
 -- name    : GlobalTheory.T.faithful_of_derivations_dualFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:58.864146+00:00
 -- url     : https://prove2.me/theorems/2fce1fc9-e287-5e93-8b33-a3b732a14b72

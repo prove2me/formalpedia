@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f8.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SpanStepLocal_full_e2d4728cff4a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SpanStepLocal_full_e2d4728cff4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:38.163616+00:00
 -- url     : https://prove2.me/theorems/fff8ddb8-fdf2-54df-963e-4271bcff2a84

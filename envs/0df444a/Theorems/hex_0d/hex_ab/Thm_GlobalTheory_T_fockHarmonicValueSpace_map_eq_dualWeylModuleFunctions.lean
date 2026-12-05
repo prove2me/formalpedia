@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ab.Thm_GlobalTheory_T_fockHarmonicValueSpace_map_eq_dualWeylModuleFunctions
 -- name    : GlobalTheory.T.fockHarmonicValueSpace_map_eq_dualWeylModuleFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:33:07.183856+00:00
 -- url     : https://prove2.me/theorems/0dab3dc5-04e8-5f02-b6d8-d6adb9d232bb

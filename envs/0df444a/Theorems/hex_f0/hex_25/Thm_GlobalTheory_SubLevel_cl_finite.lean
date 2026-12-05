@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_25.Thm_GlobalTheory_SubLevel_cl_finite
 -- name    : GlobalTheory.SubLevel.cl_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:47.979419+00:00
 -- url     : https://prove2.me/theorems/f025c765-cb18-543a-aa15-0355016a7705

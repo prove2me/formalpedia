@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_13.Thm_GlobalTheory_Mem_LatGood_gram_posDef
 -- name    : GlobalTheory.Mem.LatGood.gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:49.209743+00:00
 -- url     : https://prove2.me/theorems/5e13d1a0-f8de-573e-adc0-da8913ae2e99

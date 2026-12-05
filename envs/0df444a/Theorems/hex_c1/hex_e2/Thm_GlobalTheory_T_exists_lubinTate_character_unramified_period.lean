@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e2.Thm_GlobalTheory_T_exists_lubinTate_character_unramified_period
 -- name    : GlobalTheory.T.exists_lubinTate_character_unramified_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:34.663376+00:00
 -- url     : https://prove2.me/theorems/c1e2dffa-3d7d-5a26-a3f8-6268913ed8e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_51.Thm_GlobalTheory_FlagAnti_eq_zero_of_anti
 -- name    : GlobalTheory.FlagAnti.eq_zero_of_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:17.652221+00:00
 -- url     : https://prove2.me/theorems/f3515854-d9cb-5396-b744-926f1d6eab66

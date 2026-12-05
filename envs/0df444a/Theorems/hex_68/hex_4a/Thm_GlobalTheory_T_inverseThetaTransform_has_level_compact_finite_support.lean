@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4a.Thm_GlobalTheory_T_inverseThetaTransform_has_level_compact_finite_support
 -- name    : GlobalTheory.T.inverseThetaTransform_has_level_compact_finite_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:52.958824+00:00
 -- url     : https://prove2.me/theorems/684aafea-a06f-5413-83dc-193814dade2a

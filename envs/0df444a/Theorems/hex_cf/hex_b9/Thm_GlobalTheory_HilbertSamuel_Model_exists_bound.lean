@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b9.Thm_GlobalTheory_HilbertSamuel_Model_exists_bound
 -- name    : GlobalTheory.HilbertSamuel.Model.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:39.31915+00:00
 -- url     : https://prove2.me/theorems/cfb91e96-1498-5948-b837-ecf8a21b183f

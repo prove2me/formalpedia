@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e8.Thm_GlobalTheory_ProductJets_algLe_coord
 -- name    : GlobalTheory.ProductJets.algLe_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:26:06.846619+00:00
 -- url     : https://prove2.me/theorems/50e8aa59-4b43-5361-97a7-c2efb6f68432

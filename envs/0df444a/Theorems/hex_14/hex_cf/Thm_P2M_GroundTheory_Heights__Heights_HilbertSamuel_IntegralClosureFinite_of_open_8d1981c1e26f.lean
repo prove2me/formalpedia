@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cf.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IntegralClosureFinite_of_open_8d1981c1e26f
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_IntegralClosureFinite_of_open_8d1981c1e26f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:02.925913+00:00
 -- url     : https://prove2.me/theorems/14cf100b-571d-52e3-8058-99ac474b9aa9

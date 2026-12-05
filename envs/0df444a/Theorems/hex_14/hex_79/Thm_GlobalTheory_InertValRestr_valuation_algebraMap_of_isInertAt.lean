@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_79.Thm_GlobalTheory_InertValRestr_valuation_algebraMap_of_isInertAt
 -- name    : GlobalTheory.InertValRestr.valuation_algebraMap_of_isInertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:16:52.955571+00:00
 -- url     : https://prove2.me/theorems/14794d5b-dcb8-5932-9459-43d8a9e00afc

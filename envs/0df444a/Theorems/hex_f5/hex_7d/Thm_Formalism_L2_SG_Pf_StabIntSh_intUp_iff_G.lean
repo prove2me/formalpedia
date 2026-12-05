@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7d.Thm_Formalism_L2_SG_Pf_StabIntSh_intUp_iff_G
 -- name    : Formalism.L2.SG.Pf.StabIntSh.intUp_iff_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:19.882983+00:00
 -- url     : https://prove2.me/theorems/f57d69dd-6c64-521d-91d8-eeae59e0546d

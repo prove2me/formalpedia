@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b4.Thm_GlobalTheory_T_cmThetaPoints_integral_norm_conjugate_laws
 -- name    : GlobalTheory.T.cmThetaPoints_integral_norm_conjugate_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:24:34.64316+00:00
 -- url     : https://prove2.me/theorems/d0b48dbb-25fa-56a6-90bd-7647587d4118

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_13.Thm_GlobalTheory_WildCycGen_pow_ex
 -- name    : GlobalTheory.WildCycGen.pow_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:16.695758+00:00
 -- url     : https://prove2.me/theorems/ed13b6a6-5d84-5f30-8d5c-844388b3701b

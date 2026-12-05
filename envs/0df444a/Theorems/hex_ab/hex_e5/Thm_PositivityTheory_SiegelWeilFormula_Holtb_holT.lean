@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e5.Thm_PositivityTheory_SiegelWeilFormula_Holtb_holT
 -- name    : PositivityTheory.SiegelWeilFormula.Holtb.holT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:37:52.188848+00:00
 -- url     : https://prove2.me/theorems/abe513a2-84e6-598b-9ee8-70ecd3b59b76

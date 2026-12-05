@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a7.Thm_GlobalTheory_StabCnt_adapt_orth
 -- name    : GlobalTheory.StabCnt.adapt_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T18:23:12.744313+00:00
 -- url     : https://prove2.me/theorems/c4a7ee85-d1dc-5e7e-9481-2e5f659163eb

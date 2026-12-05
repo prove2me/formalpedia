@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_43.Thm_GlobalTheory_WildAdditive_exists_pow_nsmul_eq_zero
 -- name    : GlobalTheory.WildAdditive.exists_pow_nsmul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:52.482211+00:00
 -- url     : https://prove2.me/theorems/88434649-0370-5cb1-bde6-6d6763aac295

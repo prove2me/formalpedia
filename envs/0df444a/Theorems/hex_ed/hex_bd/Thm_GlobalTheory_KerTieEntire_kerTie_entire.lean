@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bd.Thm_GlobalTheory_KerTieEntire_kerTie_entire
 -- name    : GlobalTheory.KerTieEntire.kerTie_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:34:10.801478+00:00
 -- url     : https://prove2.me/theorems/edbdc14d-a775-5f4e-9acb-065de527d3fe

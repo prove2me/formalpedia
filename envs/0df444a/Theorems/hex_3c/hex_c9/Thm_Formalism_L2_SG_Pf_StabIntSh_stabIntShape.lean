@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c9.Thm_Formalism_L2_SG_Pf_StabIntSh_stabIntShape
 -- name    : Formalism.L2.SG.Pf.StabIntSh.stabIntShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:27:24.042035+00:00
 -- url     : https://prove2.me/theorems/3cc97d7d-f7ee-5af8-934e-8891ce8bccd9

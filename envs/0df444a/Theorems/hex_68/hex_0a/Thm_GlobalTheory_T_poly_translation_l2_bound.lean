@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0a.Thm_GlobalTheory_T_poly_translation_l2_bound
 -- name    : GlobalTheory.T.poly_translation_l2_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:23:38.384669+00:00
 -- url     : https://prove2.me/theorems/680a5632-5cef-509c-b78d-de5fed7475b3

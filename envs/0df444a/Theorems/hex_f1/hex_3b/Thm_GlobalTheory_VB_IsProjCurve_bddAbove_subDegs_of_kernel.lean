@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3b.Thm_GlobalTheory_VB_IsProjCurve_bddAbove_subDegs_of_kernel
 -- name    : GlobalTheory.VB.IsProjCurve.bddAbove_subDegs_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:45.64333+00:00
 -- url     : https://prove2.me/theorems/f13b33dd-20e7-5451-a736-d513cb2fd1ee

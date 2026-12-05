@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4f.Thm_UpperTheory_Lit_Bur_irreducible_unitary_rep_iso_harishChandraType
 -- name    : UpperTheory.Lit.Bur.irreducible_unitary_rep_iso_harishChandraType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:55.70178+00:00
 -- url     : https://prove2.me/theorems/084f2be4-65b8-5cf0-b879-1e7f698eae84

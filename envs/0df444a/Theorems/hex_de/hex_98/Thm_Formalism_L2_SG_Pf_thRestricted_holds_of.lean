@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_98.Thm_Formalism_L2_SG_Pf_thRestricted_holds_of
 -- name    : Formalism.L2.SG.Pf.thRestricted_holds_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:50:10.826482+00:00
 -- url     : https://prove2.me/theorems/de98aa16-9272-5461-9acc-fadd88543d4b

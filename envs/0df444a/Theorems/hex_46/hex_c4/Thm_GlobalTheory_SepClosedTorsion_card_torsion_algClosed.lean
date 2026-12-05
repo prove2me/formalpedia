@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c4.Thm_GlobalTheory_SepClosedTorsion_card_torsion_algClosed
 -- name    : GlobalTheory.SepClosedTorsion.card_torsion_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:28.368934+00:00
 -- url     : https://prove2.me/theorems/46c4a2e4-051c-5153-9c49-b377161793be

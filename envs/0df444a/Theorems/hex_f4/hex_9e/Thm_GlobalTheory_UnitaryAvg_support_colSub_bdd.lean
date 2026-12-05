@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9e.Thm_GlobalTheory_UnitaryAvg_support_colSub_bdd
 -- name    : GlobalTheory.UnitaryAvg.support_colSub_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:10.527028+00:00
 -- url     : https://prove2.me/theorems/f49e2373-9596-5242-af6d-1b16ef5c79a8

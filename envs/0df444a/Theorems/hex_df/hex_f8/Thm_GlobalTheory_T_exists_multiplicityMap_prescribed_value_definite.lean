@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f8.Thm_GlobalTheory_T_exists_multiplicityMap_prescribed_value_definite
 -- name    : GlobalTheory.T.exists_multiplicityMap_prescribed_value_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:36:13.228253+00:00
 -- url     : https://prove2.me/theorems/dff86695-d00f-52a4-9c8a-e61e6b95904d

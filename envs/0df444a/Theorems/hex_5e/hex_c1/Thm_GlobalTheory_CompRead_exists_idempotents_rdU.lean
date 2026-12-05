@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c1.Thm_GlobalTheory_CompRead_exists_idempotents_rdU
 -- name    : GlobalTheory.CompRead.exists_idempotents_rdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:11:24.26141+00:00
 -- url     : https://prove2.me/theorems/5ec13ced-72d0-50d2-80be-0ef131cc5f48

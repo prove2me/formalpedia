@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5c.Thm_GlobalTheory_CompanionTheory_LocalParam_deg_of_mem_commutator
 -- name    : GlobalTheory.CompanionTheory.LocalParam.deg_of_mem_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:24.689608+00:00
 -- url     : https://prove2.me/theorems/dd5c3b4c-5f91-5616-888c-5065b0c86173

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ad.Thm_GlobalTheory_T_divided_power_log_multiplicative
 -- name    : GlobalTheory.T.divided_power_log_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:17:41.519508+00:00
 -- url     : https://prove2.me/theorems/d4ad6b7e-0a67-5398-b661-bf5e5e41a7b1

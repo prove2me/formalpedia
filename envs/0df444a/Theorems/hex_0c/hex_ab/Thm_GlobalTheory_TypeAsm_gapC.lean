@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ab.Thm_GlobalTheory_TypeAsm_gapC
 -- name    : GlobalTheory.TypeAsm.gapC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:16.115776+00:00
 -- url     : https://prove2.me/theorems/0cab8f21-67d9-5128-b7b4-f7f8a96da9d9

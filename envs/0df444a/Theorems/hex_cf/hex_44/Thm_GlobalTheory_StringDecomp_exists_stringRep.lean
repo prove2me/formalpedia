@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_44.Thm_GlobalTheory_StringDecomp_exists_stringRep
 -- name    : GlobalTheory.StringDecomp.exists_stringRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:53.372075+00:00
 -- url     : https://prove2.me/theorems/cf44de40-6a31-541f-ac79-2417d47dde7c

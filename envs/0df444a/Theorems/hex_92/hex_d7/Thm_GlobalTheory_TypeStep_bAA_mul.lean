@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d7.Thm_GlobalTheory_TypeStep_bAA_mul
 -- name    : GlobalTheory.TypeStep.bAA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:35:37.147027+00:00
 -- url     : https://prove2.me/theorems/92d7d263-ad52-589c-a225-8f8b41ad4fa7

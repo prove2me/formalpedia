@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_Formalism_L2_G_Model_mem_tens_nabla
 -- name    : Formalism.L2.G.Model.mem_tens_nabla
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:00:51.800817+00:00
 -- url     : https://prove2.me/theorems/a58e6ed2-80c3-5db0-b881-5e225b8d3f62

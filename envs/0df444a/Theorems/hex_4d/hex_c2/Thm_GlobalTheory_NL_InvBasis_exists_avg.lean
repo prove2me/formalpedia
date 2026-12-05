@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c2.Thm_GlobalTheory_NL_InvBasis_exists_avg
 -- name    : GlobalTheory.NL.InvBasis.exists_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:47.050038+00:00
 -- url     : https://prove2.me/theorems/4dc23502-50cd-583f-ab85-a1abaa5cf2c5

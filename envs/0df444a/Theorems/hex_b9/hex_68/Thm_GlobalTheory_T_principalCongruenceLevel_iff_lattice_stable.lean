@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_68.Thm_GlobalTheory_T_principalCongruenceLevel_iff_lattice_stable
 -- name    : GlobalTheory.T.principalCongruenceLevel_iff_lattice_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:45:14.080413+00:00
 -- url     : https://prove2.me/theorems/b9685912-7cac-52d9-8fd2-d9b7fabeb0a5

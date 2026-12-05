@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_06.Thm_GlobalTheory_T_thetaChain_heckeParameters_linearIndependent
 -- name    : GlobalTheory.T.thetaChain_heckeParameters_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:17:36.780029+00:00
 -- url     : https://prove2.me/theorems/560675f6-4cf9-5b2b-b228-60512d8a5ff2

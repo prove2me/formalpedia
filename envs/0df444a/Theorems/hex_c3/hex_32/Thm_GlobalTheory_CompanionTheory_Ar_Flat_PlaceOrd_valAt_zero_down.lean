@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_32.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_valAt_zero_down
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.valAt_zero_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:40.774019+00:00
 -- url     : https://prove2.me/theorems/c332ced3-a4ee-5747-ae25-ad3a1958bbf6

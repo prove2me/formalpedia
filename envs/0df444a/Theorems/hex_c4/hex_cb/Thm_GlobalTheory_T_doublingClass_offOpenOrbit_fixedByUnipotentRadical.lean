@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cb.Thm_GlobalTheory_T_doublingClass_offOpenOrbit_fixedByUnipotentRadical
 -- name    : GlobalTheory.T.doublingClass_offOpenOrbit_fixedByUnipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:46.772725+00:00
 -- url     : https://prove2.me/theorems/c4cbc555-9e02-542f-a927-4c94ce6566b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_36.Thm_Kyprianou_Ch03_prod_threshold_outer_sectionV1
 -- name    : Kyprianou.Ch03.prod_threshold_outer_sectionV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T11:03:45.673836+00:00
 -- url     : https://prove2.me/theorems/a036dd95-b0fe-4391-b23d-6894b346aa7d

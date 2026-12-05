@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_25.Thm_GlobalTheory_Mem_RowSides_goodForm_range
 -- name    : GlobalTheory.Mem.RowSides.goodForm_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:18:11.366557+00:00
 -- url     : https://prove2.me/theorems/3f251036-b9d3-5dcf-b08f-7b460516975d

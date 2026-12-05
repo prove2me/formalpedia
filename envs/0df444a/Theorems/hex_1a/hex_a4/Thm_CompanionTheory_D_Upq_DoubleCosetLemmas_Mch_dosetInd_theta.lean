@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a4.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_dosetInd_theta
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.dosetInd_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:02.176739+00:00
 -- url     : https://prove2.me/theorems/1aa45b8c-6ba0-5f42-8fa3-87974202c390

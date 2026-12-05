@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c3.Thm_GlobalTheory_St_G_FrameClose_typeVec_close
 -- name    : GlobalTheory.St.G.FrameClose.typeVec_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:13.42118+00:00
 -- url     : https://prove2.me/theorems/ccc34f2e-7e2a-5d11-b674-91982f0c7cb9

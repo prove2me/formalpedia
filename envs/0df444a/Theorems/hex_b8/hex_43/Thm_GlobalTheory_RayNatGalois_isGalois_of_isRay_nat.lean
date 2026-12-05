@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_43.Thm_GlobalTheory_RayNatGalois_isGalois_of_isRay_nat
 -- name    : GlobalTheory.RayNatGalois.isGalois_of_isRay_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:51:25.454583+00:00
 -- url     : https://prove2.me/theorems/b8432b56-1d3b-5923-9232-eab771ea8d72

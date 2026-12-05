@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_73.Thm_GlobalTheory_HilbertSamuel_Model_exists_regen
 -- name    : GlobalTheory.HilbertSamuel.Model.exists_regen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:31.330123+00:00
 -- url     : https://prove2.me/theorems/d473f8dd-ce19-5ccf-a792-be4b2c64b7d7

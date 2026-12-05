@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_18.Thm_GlobalTheory_TopExt_exists_pt
 -- name    : GlobalTheory.TopExt.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:23.705669+00:00
 -- url     : https://prove2.me/theorems/3c18d208-f9e9-59aa-8133-56ad3c289f6e

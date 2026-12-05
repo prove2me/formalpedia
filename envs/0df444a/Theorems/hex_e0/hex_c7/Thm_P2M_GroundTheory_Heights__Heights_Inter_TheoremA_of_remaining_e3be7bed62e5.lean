@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_Inter_TheoremA_of_remaining_e3be7bed62e5
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_TheoremA_of_remaining_e3be7bed62e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T16:36:48.941392+00:00
 -- url     : https://prove2.me/theorems/e0c7e204-cdcf-5011-8a2a-d2ee6465c8dc

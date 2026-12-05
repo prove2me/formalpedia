@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_66.Thm_Formalism_L2_SG_NGCut_StabilizerCovolume_covolOne3C_holds
 -- name    : Formalism.L2.SG.NGCut.StabilizerCovolume.covolOne3C_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:07:08.821628+00:00
 -- url     : https://prove2.me/theorems/0066cd4f-d85b-5774-8c7c-5268eafe9e6a

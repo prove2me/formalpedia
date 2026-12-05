@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_47.Thm_GlobalTheory_UnitaryBorel_borel_eq_diag_mul_unip_sameDiag
 -- name    : GlobalTheory.UnitaryBorel.borel_eq_diag_mul_unip_sameDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:23.849076+00:00
 -- url     : https://prove2.me/theorems/8947a886-c5a5-5d15-bcda-af3a6eda9290

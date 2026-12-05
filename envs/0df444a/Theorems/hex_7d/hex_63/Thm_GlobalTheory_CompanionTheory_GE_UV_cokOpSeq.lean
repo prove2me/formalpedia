@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_63.Thm_GlobalTheory_CompanionTheory_GE_UV_cokOpSeq
 -- name    : GlobalTheory.CompanionTheory.GE.UV.cokOpSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:07.881122+00:00
 -- url     : https://prove2.me/theorems/7d6388ad-488e-5d0f-add9-c2badba078ab

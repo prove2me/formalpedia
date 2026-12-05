@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d8.Thm_GlobalTheory_SerreSections_exists_ringHom_of_denominator
 -- name    : GlobalTheory.SerreSections.exists_ringHom_of_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:39.727039+00:00
 -- url     : https://prove2.me/theorems/cbd83b42-4545-5d2e-a08a-d41aa76cd987

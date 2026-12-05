@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_73.Thm_Formalism_L2_FormalSeriesBounds_ptFB_of_proj
 -- name    : Formalism.L2.FormalSeriesBounds.ptFB_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:09:26.085367+00:00
 -- url     : https://prove2.me/theorems/ea738b0f-cc8a-552b-a08e-35fb53c9864a

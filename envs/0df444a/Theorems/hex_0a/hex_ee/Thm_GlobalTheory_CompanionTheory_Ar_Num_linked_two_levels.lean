@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Num_linked_two_levels
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.linked_two_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:31:34.326358+00:00
 -- url     : https://prove2.me/theorems/0aeee359-0725-5e98-85f6-4afd57742367

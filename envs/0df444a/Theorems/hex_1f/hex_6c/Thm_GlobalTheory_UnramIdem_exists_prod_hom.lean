@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6c.Thm_GlobalTheory_UnramIdem_exists_prod_hom
 -- name    : GlobalTheory.UnramIdem.exists_prod_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:24:30.133836+00:00
 -- url     : https://prove2.me/theorems/1f6c1f8b-7cd9-5bd3-8798-58ffb29836ac

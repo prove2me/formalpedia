@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_00.Thm_P2M_GlobalTheory_SenMult_EkN__eq_9f91d1bb5984
 -- name    : P2M_GlobalTheory_SenMult_EkN__eq_9f91d1bb5984
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:27.201314+00:00
 -- url     : https://prove2.me/theorems/060081f3-6578-56b5-9f56-f8f5ab0643e8

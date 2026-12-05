@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_69.Thm_GlobalTheory_NormUnitInert_Arith_fractionalIdealUnitAtPrime_of_conj_inverse
 -- name    : GlobalTheory.NormUnitInert.Arith.fractionalIdealUnitAtPrime_of_conj_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:47.665569+00:00
 -- url     : https://prove2.me/theorems/b969fee9-c68a-5e6f-ab26-96c4a2640b96

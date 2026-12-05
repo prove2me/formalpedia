@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b1.Thm_GlobalTheory_TypeStep_bDA_mul
 -- name    : GlobalTheory.TypeStep.bDA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:30:48.977097+00:00
 -- url     : https://prove2.me/theorems/afb183f4-dcdb-5787-b0c1-c344ea8ca40b

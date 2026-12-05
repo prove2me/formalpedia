@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_55.Thm_GlobalTheory_T_diamondElement_integral_support_lastRow
 -- name    : GlobalTheory.T.diamondElement_integral_support_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:21:55.905485+00:00
 -- url     : https://prove2.me/theorems/f55531cb-9466-5dd6-9a9f-590bdc68b5d5

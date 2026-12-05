@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d5.Thm_GlobalTheory_LowIrr_degree_of_mem
 -- name    : GlobalTheory.LowIrr.degree_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:21.284039+00:00
 -- url     : https://prove2.me/theorems/92d50bb4-e439-5f80-a214-3958172ad3c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_63.Thm_GlobalTheory_T_level_joint_reduction
 -- name    : GlobalTheory.T.level_joint_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:49:17.143226+00:00
 -- url     : https://prove2.me/theorems/8163333b-7f51-5f3c-aab0-c711bbf77446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_50.Thm_Formalism_L2_FormalSeriesBounds_rank_maximal_self_of_eigen
 -- name    : Formalism.L2.FormalSeriesBounds.rank_maximal_self_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:38:42.900866+00:00
 -- url     : https://prove2.me/theorems/785036e9-40c1-55ea-8da6-343b84bfb264

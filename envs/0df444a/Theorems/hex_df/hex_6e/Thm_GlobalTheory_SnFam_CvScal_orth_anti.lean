@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6e.Thm_GlobalTheory_SnFam_CvScal_orth_anti
 -- name    : GlobalTheory.SnFam.CvScal.orth_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:30.488691+00:00
 -- url     : https://prove2.me/theorems/df6e4792-5449-5243-ba0a-8d04cb87adb4

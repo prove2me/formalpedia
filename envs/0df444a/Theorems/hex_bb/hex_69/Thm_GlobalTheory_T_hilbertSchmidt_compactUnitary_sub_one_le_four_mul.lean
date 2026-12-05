@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_69.Thm_GlobalTheory_T_hilbertSchmidt_compactUnitary_sub_one_le_four_mul
 -- name    : GlobalTheory.T.hilbertSchmidt_compactUnitary_sub_one_le_four_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:27:32.929572+00:00
 -- url     : https://prove2.me/theorems/bb698654-d14d-534d-8a93-f602727bbe02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d7.Thm_GlobalTheory_MultIso_mult_eq_of_iso
 -- name    : GlobalTheory.MultIso.mult_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:35:07.345923+00:00
 -- url     : https://prove2.me/theorems/13d74ac9-177d-57c3-b0c9-2d5fdf49869c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0e.Thm_CrystallineSemistableComparison_Onto_r1
 -- name    : CrystallineSemistableComparison.Onto.r1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:46.164392+00:00
 -- url     : https://prove2.me/theorems/e30ee9d4-8560-5218-b372-0607374cd9e0

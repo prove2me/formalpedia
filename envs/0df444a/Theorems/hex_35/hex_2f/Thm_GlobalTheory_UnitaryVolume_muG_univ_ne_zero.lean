@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2f.Thm_GlobalTheory_UnitaryVolume_muG_univ_ne_zero
 -- name    : GlobalTheory.UnitaryVolume.muG_univ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:52.822883+00:00
 -- url     : https://prove2.me/theorems/352f6143-73d1-525c-a1d0-e63b48ccf934

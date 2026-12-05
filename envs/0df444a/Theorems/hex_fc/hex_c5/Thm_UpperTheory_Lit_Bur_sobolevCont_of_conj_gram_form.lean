@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c5.Thm_UpperTheory_Lit_Bur_sobolevCont_of_conj_gram_form
 -- name    : UpperTheory.Lit.Bur.sobolevCont_of_conj_gram_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:22.355974+00:00
 -- url     : https://prove2.me/theorems/fcc5308f-683b-5f72-aef1-599811d7dd72

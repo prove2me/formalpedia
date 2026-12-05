@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f9.Thm_GlobalTheory_SepClosedTorsion_card_torsion_sepClosed
 -- name    : GlobalTheory.SepClosedTorsion.card_torsion_sepClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:22.694483+00:00
 -- url     : https://prove2.me/theorems/e0f9d550-7078-52ad-a9fd-7b827c90693f

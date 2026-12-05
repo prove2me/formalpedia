@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_86.Thm_GlobalTheory_CongOpenSmall_isOpen_cong
 -- name    : GlobalTheory.CongOpenSmall.isOpen_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:14.765882+00:00
 -- url     : https://prove2.me/theorems/5f86fab8-2d8d-5b8b-840a-35d90657647c

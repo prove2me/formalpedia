@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b5.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_trace_sigR
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.trace_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:42.723698+00:00
 -- url     : https://prove2.me/theorems/84b5cafa-2236-5100-a83f-8fd0cae800bb

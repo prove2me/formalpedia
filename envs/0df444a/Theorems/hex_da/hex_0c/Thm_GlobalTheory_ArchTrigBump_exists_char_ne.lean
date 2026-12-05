@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0c.Thm_GlobalTheory_ArchTrigBump_exists_char_ne
 -- name    : GlobalTheory.ArchTrigBump.exists_char_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:19.696571+00:00
 -- url     : https://prove2.me/theorems/da0ce466-b624-541f-a4c2-072597ca58f1

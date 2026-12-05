@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6f.Thm_Formalism_L2_Col_brp_lidx_delK
 -- name    : Formalism.L2.Col.brp_lidx_delK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:51:18.824042+00:00
 -- url     : https://prove2.me/theorems/116f7430-d6c3-571b-bf95-9b0776ba4be1

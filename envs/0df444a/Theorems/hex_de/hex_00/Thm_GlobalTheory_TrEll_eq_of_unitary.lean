@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_00.Thm_GlobalTheory_TrEll_eq_of_unitary
 -- name    : GlobalTheory.TrEll.eq_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:18.940925+00:00
 -- url     : https://prove2.me/theorems/de00876c-5508-5d0e-b44c-fbb0412565e6

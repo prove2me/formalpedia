@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_19.Thm_GlobalTheory_T_exists_compact_set_twisted_centralizer_elliptic
 -- name    : GlobalTheory.T.exists_compact_set_twisted_centralizer_elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:45:01.219202+00:00
 -- url     : https://prove2.me/theorems/4c190c30-4f36-5543-b707-1259e012d14f

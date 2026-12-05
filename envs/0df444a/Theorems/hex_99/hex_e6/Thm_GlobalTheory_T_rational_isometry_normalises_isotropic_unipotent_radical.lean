@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e6.Thm_GlobalTheory_T_rational_isometry_normalises_isotropic_unipotent_radical
 -- name    : GlobalTheory.T.rational_isometry_normalises_isotropic_unipotent_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:03.366274+00:00
 -- url     : https://prove2.me/theorems/99e640cc-9a0a-544c-8682-0be59094a886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_51.Thm_GlobalTheory_T_weyl_lattice_duality
 -- name    : GlobalTheory.T.weyl_lattice_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:50.181739+00:00
 -- url     : https://prove2.me/theorems/e1511fad-ad99-5d9c-8ec7-3fa40aed1863

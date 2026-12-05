@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ff.Thm_GlobalTheory_TypeSum_CasEquiv_expand
 -- name    : GlobalTheory.TypeSum.CasEquiv.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:56:59.099064+00:00
 -- url     : https://prove2.me/theorems/adfff37c-5cbb-56a7-81fa-97fa776a4d06

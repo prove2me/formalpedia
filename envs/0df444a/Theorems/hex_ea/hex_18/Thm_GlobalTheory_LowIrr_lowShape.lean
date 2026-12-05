@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_18.Thm_GlobalTheory_LowIrr_lowShape
 -- name    : GlobalTheory.LowIrr.lowShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:25:02.301982+00:00
 -- url     : https://prove2.me/theorems/ea181d7b-9a73-5980-b1b1-d206a75ea9f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_95.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_homDecomp_exists_15f4a9058557
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_homDecomp_exists_15f4a9058557
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:37:06.080697+00:00
 -- url     : https://prove2.me/theorems/9795cee2-e0f0-5b55-a9b8-d341e606cb26

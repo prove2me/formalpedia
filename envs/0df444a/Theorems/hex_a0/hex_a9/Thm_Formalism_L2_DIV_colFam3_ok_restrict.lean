@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a9.Thm_Formalism_L2_DIV_colFam3_ok_restrict
 -- name    : Formalism.L2.DIV.colFam3_ok_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:18:51.718269+00:00
 -- url     : https://prove2.me/theorems/a0a9d0cc-4593-5c16-a1ee-42893be06970

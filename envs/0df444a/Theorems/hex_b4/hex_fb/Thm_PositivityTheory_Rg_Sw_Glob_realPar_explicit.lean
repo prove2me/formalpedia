@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_PositivityTheory_Rg_Sw_Glob_realPar_explicit
 -- name    : PositivityTheory.Rg.Sw.Glob.realPar_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:41:36.830754+00:00
 -- url     : https://prove2.me/theorems/b4fbde74-063a-590e-b536-bed755ae5f29

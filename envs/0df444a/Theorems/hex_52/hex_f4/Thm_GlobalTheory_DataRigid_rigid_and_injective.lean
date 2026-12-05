@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f4.Thm_GlobalTheory_DataRigid_rigid_and_injective
 -- name    : GlobalTheory.DataRigid.rigid_and_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:47.440483+00:00
 -- url     : https://prove2.me/theorems/52f40bb9-38a4-5ea0-95e6-f21deda8356e

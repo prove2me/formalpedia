@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a5.Thm_PositivityTheory_RgBcC_cxData_model
 -- name    : PositivityTheory.RgBcC.cxData_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:20:26.135414+00:00
 -- url     : https://prove2.me/theorems/33a5e6a5-f01d-58f4-9e2c-ea56e69f8f45

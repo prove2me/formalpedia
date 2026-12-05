@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_46.Thm_GlobalTheory_T_standardMeasure_unitaryPQ_eq_volume_smul_compactDual
 -- name    : GlobalTheory.T.standardMeasure_unitaryPQ_eq_volume_smul_compactDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:18.726264+00:00
 -- url     : https://prove2.me/theorems/d946d89c-3302-5b2d-98c7-97009e053d48

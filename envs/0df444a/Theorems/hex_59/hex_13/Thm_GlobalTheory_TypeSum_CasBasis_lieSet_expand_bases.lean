@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_13.Thm_GlobalTheory_TypeSum_CasBasis_lieSet_expand_bases
 -- name    : GlobalTheory.TypeSum.CasBasis.lieSet_expand_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:52.372507+00:00
 -- url     : https://prove2.me/theorems/59133cc3-09ba-579d-90d3-ccc5960e339c

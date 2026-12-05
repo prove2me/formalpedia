@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_75.Thm_P2M_GlobalTheory_TwOrbLat_isCompact_closure_zpowers_mulGL_iff__4f80d76f9181
 -- name    : P2M_GlobalTheory_TwOrbLat_isCompact_closure_zpowers_mulGL_iff__4f80d76f9181
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:19.606432+00:00
 -- url     : https://prove2.me/theorems/2c7596a5-b41a-5026-8741-4183ae85ff87

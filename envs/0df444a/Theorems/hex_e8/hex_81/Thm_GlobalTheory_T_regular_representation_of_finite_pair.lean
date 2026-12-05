@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_81.Thm_GlobalTheory_T_regular_representation_of_finite_pair
 -- name    : GlobalTheory.T.regular_representation_of_finite_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:25.912637+00:00
 -- url     : https://prove2.me/theorems/e8815912-725e-5387-b970-947ee6423df4

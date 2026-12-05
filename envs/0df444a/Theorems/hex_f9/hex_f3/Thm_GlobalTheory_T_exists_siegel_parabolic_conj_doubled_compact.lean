@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f3.Thm_GlobalTheory_T_exists_siegel_parabolic_conj_doubled_compact
 -- name    : GlobalTheory.T.exists_siegel_parabolic_conj_doubled_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:33:28.236139+00:00
 -- url     : https://prove2.me/theorems/f9f35b36-9b5f-5205-8a4e-3a802e573312

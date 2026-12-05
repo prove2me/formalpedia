@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_21.Thm_GlobalTheory_T_isCommFormalGroupLaw_map_natMultiple
 -- name    : GlobalTheory.T.isCommFormalGroupLaw_map_natMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:25:27.813478+00:00
 -- url     : https://prove2.me/theorems/8621bc0e-9e0c-5230-812a-4df9f8b0a82f

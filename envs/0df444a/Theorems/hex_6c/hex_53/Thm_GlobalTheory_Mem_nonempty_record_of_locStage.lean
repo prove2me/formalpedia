@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_53.Thm_GlobalTheory_Mem_nonempty_record_of_locStage
 -- name    : GlobalTheory.Mem.nonempty_record_of_locStage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:15:46.156079+00:00
 -- url     : https://prove2.me/theorems/6c532676-0b6f-5ef1-b8c1-04fd02964a8d

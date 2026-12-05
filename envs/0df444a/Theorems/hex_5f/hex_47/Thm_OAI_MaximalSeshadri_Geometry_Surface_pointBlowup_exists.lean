@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_47.Thm_OAI_MaximalSeshadri_Geometry_Surface_pointBlowup_exists
 -- name    : OAI.MaximalSeshadri.Geometry.Surface.pointBlowup_exists
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:17:36.538766+00:00
 -- url     : https://prove2.me/theorems/5f475e9b-db76-4d09-9112-eec625adeb95

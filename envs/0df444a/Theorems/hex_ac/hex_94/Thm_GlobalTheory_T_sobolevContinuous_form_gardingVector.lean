@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_94.Thm_GlobalTheory_T_sobolevContinuous_form_gardingVector
 -- name    : GlobalTheory.T.sobolevContinuous_form_gardingVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:48:38.221668+00:00
 -- url     : https://prove2.me/theorems/ac94e1ad-afab-57af-a4bb-8dd7f0bb1201

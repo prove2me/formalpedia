@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3f.Thm_GlobalTheory_T_twisted_sections_cauchy_limit
 -- name    : GlobalTheory.T.twisted_sections_cauchy_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:37.807551+00:00
 -- url     : https://prove2.me/theorems/4a3fe69b-5ad8-54b1-90b3-701b71821c87

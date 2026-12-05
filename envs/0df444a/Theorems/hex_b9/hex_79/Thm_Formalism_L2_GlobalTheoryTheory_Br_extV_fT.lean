@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_79.Thm_Formalism_L2_GlobalTheoryTheory_Br_extV_fT
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extV_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:18:41.255695+00:00
 -- url     : https://prove2.me/theorems/b9791b74-fe81-5d20-a2d0-bfb161cc3a33

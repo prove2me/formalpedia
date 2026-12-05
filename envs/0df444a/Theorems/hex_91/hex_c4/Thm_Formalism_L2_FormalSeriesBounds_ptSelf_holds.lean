@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c4.Thm_Formalism_L2_FormalSeriesBounds_ptSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.ptSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:56:13.903153+00:00
 -- url     : https://prove2.me/theorems/91c42516-6f35-521a-a82c-7c328367cf07

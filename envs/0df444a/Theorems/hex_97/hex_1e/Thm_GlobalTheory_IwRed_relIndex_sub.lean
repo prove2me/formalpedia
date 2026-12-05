@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1e.Thm_GlobalTheory_IwRed_relIndex_sub
 -- name    : GlobalTheory.IwRed.relIndex_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:09.080374+00:00
 -- url     : https://prove2.me/theorems/971edf6a-3cbe-5e85-b2bf-dbbbfb0a6208

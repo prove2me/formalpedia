@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c0.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_linAct_S
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.linAct_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:16.181207+00:00
 -- url     : https://prove2.me/theorems/b8c05d39-d9cc-5528-9c32-965501b84c47

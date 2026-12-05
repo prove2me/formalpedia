@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_25.Thm_GlobalTheory_GenMass_Fibre_isLat
 -- name    : GlobalTheory.GenMass.Fibre.isLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:07:06.115187+00:00
 -- url     : https://prove2.me/theorems/14258f98-3bc5-5d4b-a784-aed6dee132bf

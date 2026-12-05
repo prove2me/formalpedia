@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_91.Thm_GlobalTheory_T_absIrrChar_comp_mem_complexIrrCharSet
 -- name    : GlobalTheory.T.absIrrChar_comp_mem_complexIrrCharSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:05.14867+00:00
 -- url     : https://prove2.me/theorems/0f917450-97d5-5f49-b95f-7e7b14a2d334

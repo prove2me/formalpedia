@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b3.Thm_PositivityTheory_RgHe_SM_keyId
 -- name    : PositivityTheory.RgHe.SM.keyId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:30.53595+00:00
 -- url     : https://prove2.me/theorems/e9b37ec7-577f-50b9-9fc9-c70ef9d966ac

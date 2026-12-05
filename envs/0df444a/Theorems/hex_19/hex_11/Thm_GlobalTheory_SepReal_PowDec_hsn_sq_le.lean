@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_11.Thm_GlobalTheory_SepReal_PowDec_hsn_sq_le
 -- name    : GlobalTheory.SepReal.PowDec.hsn_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:37.667689+00:00
 -- url     : https://prove2.me/theorems/1911d485-4c66-58ee-9a50-79a44bd50944

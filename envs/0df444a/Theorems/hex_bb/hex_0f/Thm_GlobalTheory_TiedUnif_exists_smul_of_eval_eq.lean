@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0f.Thm_GlobalTheory_TiedUnif_exists_smul_of_eval_eq
 -- name    : GlobalTheory.TiedUnif.exists_smul_of_eval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:52.822088+00:00
 -- url     : https://prove2.me/theorems/bb0fd173-4a00-585c-b0d8-10bb42fc03f9

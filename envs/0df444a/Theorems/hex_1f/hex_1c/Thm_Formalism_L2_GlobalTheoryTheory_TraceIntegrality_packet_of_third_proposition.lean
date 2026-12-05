@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1c.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_packet_of_third_proposition
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.packet_of_third_proposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:43:30.650776+00:00
 -- url     : https://prove2.me/theorems/1f1c9cf3-88a1-5c8d-a678-108d36c40ef3

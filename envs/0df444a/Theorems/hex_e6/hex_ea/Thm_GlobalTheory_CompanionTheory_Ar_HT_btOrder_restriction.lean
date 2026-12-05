@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_HT_btOrder_restriction
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.btOrder_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:18:59.819788+00:00
 -- url     : https://prove2.me/theorems/e6ea2a0d-00ba-51d0-88d7-66c260670d1f

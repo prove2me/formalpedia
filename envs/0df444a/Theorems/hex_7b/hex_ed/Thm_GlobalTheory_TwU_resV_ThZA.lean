@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ed.Thm_GlobalTheory_TwU_resV_ThZA
 -- name    : GlobalTheory.TwU.resV_ThZA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:58.064479+00:00
 -- url     : https://prove2.me/theorems/7bedb315-b023-53b2-91a0-c1ea1ffbe0cc

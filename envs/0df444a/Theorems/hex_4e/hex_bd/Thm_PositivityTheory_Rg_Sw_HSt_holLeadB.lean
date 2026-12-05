@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bd.Thm_PositivityTheory_Rg_Sw_HSt_holLeadB
 -- name    : PositivityTheory.Rg.Sw.HSt.holLeadB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:53:56.280096+00:00
 -- url     : https://prove2.me/theorems/4ebdf935-8c4e-5638-b382-ba0944de52df

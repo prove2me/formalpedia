@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0e.Thm_GlobalTheory_T_projectorGridScalar_of_projectorScalar
 -- name    : GlobalTheory.T.projectorGridScalar_of_projectorScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:27.077067+00:00
 -- url     : https://prove2.me/theorems/670e056f-9ca7-5174-9dcb-752e48fccf39

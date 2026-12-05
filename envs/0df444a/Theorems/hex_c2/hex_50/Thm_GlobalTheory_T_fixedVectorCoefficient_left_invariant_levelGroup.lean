@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_50.Thm_GlobalTheory_T_fixedVectorCoefficient_left_invariant_levelGroup
 -- name    : GlobalTheory.T.fixedVectorCoefficient_left_invariant_levelGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:13.202499+00:00
 -- url     : https://prove2.me/theorems/c2507a35-afb6-5cfc-aaf7-d5a8a819e717

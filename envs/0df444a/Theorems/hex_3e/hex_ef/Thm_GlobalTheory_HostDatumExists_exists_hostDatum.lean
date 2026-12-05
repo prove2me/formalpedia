@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ef.Thm_GlobalTheory_HostDatumExists_exists_hostDatum
 -- name    : GlobalTheory.HostDatumExists.exists_hostDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:52:42.128559+00:00
 -- url     : https://prove2.me/theorems/3eefd3ae-b8ae-538f-8313-94c598fa28d0

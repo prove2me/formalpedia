@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_48.Thm_GlobalTheory_T_cell_functor_transposed_two_block
 -- name    : GlobalTheory.T.cell_functor_transposed_two_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:28.306521+00:00
 -- url     : https://prove2.me/theorems/8f489251-e7e2-5d9f-9c15-2993cb3cf19e

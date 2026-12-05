@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5b.Thm_GlobalTheory_TypeStep_lev_mul
 -- name    : GlobalTheory.TypeStep.lev_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:38:13.316758+00:00
 -- url     : https://prove2.me/theorems/b45b7fc7-ca56-5aeb-81c5-30f905599cf7

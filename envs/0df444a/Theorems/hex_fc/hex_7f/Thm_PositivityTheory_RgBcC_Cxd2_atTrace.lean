@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7f.Thm_PositivityTheory_RgBcC_Cxd2_atTrace
 -- name    : PositivityTheory.RgBcC.Cxd2.atTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:53:58.088573+00:00
 -- url     : https://prove2.me/theorems/fc7f4dd8-7dd0-565e-baae-20b7387930fa

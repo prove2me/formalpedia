@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d3.Thm_GlobalTheory_TwLat_mem_intUnits_of_isCompact_closure_zpowers
 -- name    : GlobalTheory.TwLat.mem_intUnits_of_isCompact_closure_zpowers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:42:46.986809+00:00
 -- url     : https://prove2.me/theorems/9cd35f45-eaff-5f87-9de7-da4bfde9c741

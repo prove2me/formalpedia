@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_38.Thm_PositivityTheory_Rg_BcB_CV_pf_LocTor
 -- name    : PositivityTheory.Rg.BcB.CV.pf_LocTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:33:45.005776+00:00
 -- url     : https://prove2.me/theorems/3238a830-e253-58db-b6a2-b2c3b8d3284d

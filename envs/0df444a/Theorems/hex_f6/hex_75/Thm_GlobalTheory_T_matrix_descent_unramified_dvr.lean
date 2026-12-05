@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_75.Thm_GlobalTheory_T_matrix_descent_unramified_dvr
 -- name    : GlobalTheory.T.matrix_descent_unramified_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:34.943101+00:00
 -- url     : https://prove2.me/theorems/f6759d27-6f56-5ec1-8fee-3e20055c1b68

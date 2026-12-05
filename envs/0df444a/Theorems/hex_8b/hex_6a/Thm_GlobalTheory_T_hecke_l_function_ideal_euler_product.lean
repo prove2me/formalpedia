@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6a.Thm_GlobalTheory_T_hecke_l_function_ideal_euler_product
 -- name    : GlobalTheory.T.hecke_l_function_ideal_euler_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:28.456278+00:00
 -- url     : https://prove2.me/theorems/8b6a7713-2bbc-545f-ace1-4cabc5858e86

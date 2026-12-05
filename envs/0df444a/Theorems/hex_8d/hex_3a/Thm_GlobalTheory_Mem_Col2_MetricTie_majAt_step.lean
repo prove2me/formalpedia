@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3a.Thm_GlobalTheory_Mem_Col2_MetricTie_majAt_step
 -- name    : GlobalTheory.Mem.Col2.MetricTie.majAt_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:39.203745+00:00
 -- url     : https://prove2.me/theorems/8d3a9ac9-4b84-54d0-a8e7-744e93b9c8a5

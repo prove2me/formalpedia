@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0d.Thm_GlobalTheory_T_base_lattice_construction_holds
 -- name    : GlobalTheory.T.base_lattice_construction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:46:34.814264+00:00
 -- url     : https://prove2.me/theorems/210d065b-3018-58a1-9498-0a1a5b116b98

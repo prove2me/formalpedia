@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d2.Thm_GlobalTheory_objMap_unique_of_field
 -- name    : GlobalTheory.objMap_unique_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T08:23:09.232643+00:00
 -- url     : https://prove2.me/theorems/4cd2764b-5913-5e1d-b191-354df735f525

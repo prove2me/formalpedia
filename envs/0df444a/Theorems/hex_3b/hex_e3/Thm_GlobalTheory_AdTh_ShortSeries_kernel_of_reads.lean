@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e3.Thm_GlobalTheory_AdTh_ShortSeries_kernel_of_reads
 -- name    : GlobalTheory.AdTh.ShortSeries.kernel_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:38:51.786478+00:00
 -- url     : https://prove2.me/theorems/3be3fad8-b3e6-598f-9504-00c1d130a6d4

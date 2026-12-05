@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5d.Thm_GlobalTheory_CosToCoset_one_sub_idem_mem
 -- name    : GlobalTheory.CosToCoset.one_sub_idem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:08.903108+00:00
 -- url     : https://prove2.me/theorems/b85d974a-0b5c-5044-80c1-950631593bcc

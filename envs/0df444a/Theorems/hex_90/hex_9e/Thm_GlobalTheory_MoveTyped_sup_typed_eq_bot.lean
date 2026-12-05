@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9e.Thm_GlobalTheory_MoveTyped_sup_typed_eq_bot
 -- name    : GlobalTheory.MoveTyped.sup_typed_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:12.49021+00:00
 -- url     : https://prove2.me/theorems/909e52f5-5a2d-5028-a80e-d3465794bb0d

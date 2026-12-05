@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_92.Thm_GlobalTheory_KMapHol_rder_eq
 -- name    : GlobalTheory.KMapHol.rder_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:34.119183+00:00
 -- url     : https://prove2.me/theorems/a792262a-f806-5f59-a970-b4f387d44097

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f8.Thm_Formalism_L2_FormalSeriesBounds_cartFB_of_start
 -- name    : Formalism.L2.FormalSeriesBounds.cartFB_of_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:13:25.745342+00:00
 -- url     : https://prove2.me/theorems/97f89279-4160-54cb-8d62-9089cdf40fee

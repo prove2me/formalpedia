@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d0.Thm_GlobalTheory_CompanionTheory_NegDS_flipU_symm_cont
 -- name    : GlobalTheory.CompanionTheory.NegDS.flipU_symm_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:33.247888+00:00
 -- url     : https://prove2.me/theorems/f2d0cf55-3745-5bac-9c6a-f4b2bf61fe3a

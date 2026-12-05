@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_41.Thm_GlobalTheory_Unfold_InnerLoc_sub_sigP_mem
 -- name    : GlobalTheory.Unfold.InnerLoc.sub_sigP_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:13.762389+00:00
 -- url     : https://prove2.me/theorems/f1416c5a-0115-5545-9402-504bc392ebbe

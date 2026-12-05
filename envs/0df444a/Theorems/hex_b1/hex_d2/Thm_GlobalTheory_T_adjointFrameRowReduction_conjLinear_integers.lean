@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d2.Thm_GlobalTheory_T_adjointFrameRowReduction_conjLinear_integers
 -- name    : GlobalTheory.T.adjointFrameRowReduction_conjLinear_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:31.186742+00:00
 -- url     : https://prove2.me/theorems/b1d2c4f5-fbe2-5297-a23c-430734310255

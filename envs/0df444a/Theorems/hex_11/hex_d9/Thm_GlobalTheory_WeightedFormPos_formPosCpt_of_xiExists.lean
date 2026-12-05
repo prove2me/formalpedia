@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d9.Thm_GlobalTheory_WeightedFormPos_formPosCpt_of_xiExists
 -- name    : GlobalTheory.WeightedFormPos.formPosCpt_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:50:10.556113+00:00
 -- url     : https://prove2.me/theorems/11d973ff-d3c8-52a3-88bb-0c01c8246aff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_92.Thm_Formalism_L2_KerInert_AlgP_kernel_torsion_translates_algebraic
 -- name    : Formalism.L2.KerInert.AlgP.kernel_torsion_translates_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:41:07.16561+00:00
 -- url     : https://prove2.me/theorems/4f9251e7-f106-5bfd-b3c1-9c1a168ba22a

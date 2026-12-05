@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_GlobalTheory_T_no_thetaLift_discreteSeries_smaller_tower_member
 -- name    : GlobalTheory.T.no_thetaLift_discreteSeries_smaller_tower_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:06:38.17581+00:00
 -- url     : https://prove2.me/theorems/9cbb55af-44e8-504a-b136-daf86048063c

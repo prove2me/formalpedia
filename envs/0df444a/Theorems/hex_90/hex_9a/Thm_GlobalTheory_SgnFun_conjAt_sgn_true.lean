@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9a.Thm_GlobalTheory_SgnFun_conjAt_sgn_true
 -- name    : GlobalTheory.SgnFun.conjAt_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:30.752682+00:00
 -- url     : https://prove2.me/theorems/909a60a0-f95c-58ef-bd5d-2c61e2bf250b

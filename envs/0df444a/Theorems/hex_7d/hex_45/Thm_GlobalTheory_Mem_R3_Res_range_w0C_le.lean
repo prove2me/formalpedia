@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_45.Thm_GlobalTheory_Mem_R3_Res_range_w0C_le
 -- name    : GlobalTheory.Mem.R3.Res.range_w0C_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:24.360498+00:00
 -- url     : https://prove2.me/theorems/7d45bcf0-1a79-518c-95a8-9927a020ea16

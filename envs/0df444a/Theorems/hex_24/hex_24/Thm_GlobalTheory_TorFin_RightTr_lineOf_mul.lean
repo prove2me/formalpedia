@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_24.Thm_GlobalTheory_TorFin_RightTr_lineOf_mul
 -- name    : GlobalTheory.TorFin.RightTr.lineOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:27.429567+00:00
 -- url     : https://prove2.me/theorems/2424e170-20f1-5481-a512-8f3e60233a65

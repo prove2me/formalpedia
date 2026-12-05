@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6d.Thm_GlobalTheory_SiegUnram_prim_of_tMap
 -- name    : GlobalTheory.SiegUnram.prim_of_tMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:44.456504+00:00
 -- url     : https://prove2.me/theorems/0f6d0f80-35de-5caf-b9e5-8646fb26f70b

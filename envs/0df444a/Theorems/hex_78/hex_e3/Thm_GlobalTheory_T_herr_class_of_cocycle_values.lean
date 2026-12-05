@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e3.Thm_GlobalTheory_T_herr_class_of_cocycle_values
 -- name    : GlobalTheory.T.herr_class_of_cocycle_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:51:25.516495+00:00
 -- url     : https://prove2.me/theorems/78e3d875-9a18-55af-937d-6781f4272d36

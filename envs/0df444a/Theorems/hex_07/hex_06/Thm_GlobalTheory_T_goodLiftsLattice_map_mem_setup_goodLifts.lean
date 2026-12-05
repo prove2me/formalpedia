@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_06.Thm_GlobalTheory_T_goodLiftsLattice_map_mem_setup_goodLifts
 -- name    : GlobalTheory.T.goodLiftsLattice_map_mem_setup_goodLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:39.181169+00:00
 -- url     : https://prove2.me/theorems/07064afc-9631-57ec-b7c8-cf4021001960

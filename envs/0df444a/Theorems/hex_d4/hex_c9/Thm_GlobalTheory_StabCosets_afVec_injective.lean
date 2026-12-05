@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c9.Thm_GlobalTheory_StabCosets_afVec_injective
 -- name    : GlobalTheory.StabCosets.afVec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:10.785946+00:00
 -- url     : https://prove2.me/theorems/d4c9a898-ceb4-5bd5-8a39-c6519c0a5bfa

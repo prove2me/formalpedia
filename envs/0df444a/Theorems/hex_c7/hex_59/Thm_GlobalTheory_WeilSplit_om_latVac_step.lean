@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_59.Thm_GlobalTheory_WeilSplit_om_latVac_step
 -- name    : GlobalTheory.WeilSplit.om_latVac_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:57.604574+00:00
 -- url     : https://prove2.me/theorems/c759da23-0e10-52a7-8b04-d3c15a13f989

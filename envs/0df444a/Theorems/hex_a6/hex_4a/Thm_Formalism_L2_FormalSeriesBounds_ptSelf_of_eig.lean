@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4a.Thm_Formalism_L2_FormalSeriesBounds_ptSelf_of_eig
 -- name    : Formalism.L2.FormalSeriesBounds.ptSelf_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:38:07.563123+00:00
 -- url     : https://prove2.me/theorems/a64aaec3-1379-5998-ba99-4f1714ff31c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_55.Thm_PositivityTheory_RgUd_Exp_Asm_asmLower
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmLower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:30.134606+00:00
 -- url     : https://prove2.me/theorems/b5555380-2f4c-5a7c-bd5a-65a54878ea18

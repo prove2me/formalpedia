@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5f.Thm_GlobalTheory_T_norm_finiteThetaDatum_eq_indicator_product
 -- name    : GlobalTheory.T.norm_finiteThetaDatum_eq_indicator_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:48.358664+00:00
 -- url     : https://prove2.me/theorems/a55f4542-80ee-5bb2-9aeb-25a0cb57c24f

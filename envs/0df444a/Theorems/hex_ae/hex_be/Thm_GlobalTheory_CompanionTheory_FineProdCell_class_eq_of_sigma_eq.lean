@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_be.Thm_GlobalTheory_CompanionTheory_FineProdCell_class_eq_of_sigma_eq
 -- name    : GlobalTheory.CompanionTheory.FineProdCell.class_eq_of_sigma_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:44.162688+00:00
 -- url     : https://prove2.me/theorems/aebeab7c-70df-5f01-b86f-e02e7fa3ca3c

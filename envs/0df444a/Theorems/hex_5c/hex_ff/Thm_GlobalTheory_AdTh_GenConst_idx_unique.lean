@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ff.Thm_GlobalTheory_AdTh_GenConst_idx_unique
 -- name    : GlobalTheory.AdTh.GenConst.idx_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:45:00.08028+00:00
 -- url     : https://prove2.me/theorems/5cffc775-bbe4-5175-9ce6-614bf12a2f41

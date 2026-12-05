@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_48.Thm_PositivityTheory_ThKG_Loc_Cone_Id_cp_idem
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.cp_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:49:33.274294+00:00
 -- url     : https://prove2.me/theorems/ac48ee80-7918-550c-9325-3102ceb8b39a

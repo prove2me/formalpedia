@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_56.Thm_GlobalTheory_InertSelfDual_exists_traceFamily
 -- name    : GlobalTheory.InertSelfDual.exists_traceFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:54:01.698879+00:00
 -- url     : https://prove2.me/theorems/0e562714-3b58-5ceb-8a3e-d7b732164589

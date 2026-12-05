@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a9.Thm_FunctorialResolution_EmbeddedResolution_comap_strictTransform_of_closedImmersion_commSq
 -- name    : FunctorialResolution.EmbeddedResolution.comap_strictTransform_of_closedImmersion_commSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:18:30.116982+00:00
 -- url     : https://prove2.me/theorems/9fa96121-bb48-5f7b-a165-98080c8e9661

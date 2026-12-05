@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_83.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_HilbertModule_full_380c51b53a57
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_HilbertModule_full_380c51b53a57
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:17:24.671013+00:00
 -- url     : https://prove2.me/theorems/9a8310e6-b339-55a1-a58d-9fe9e1b1442d

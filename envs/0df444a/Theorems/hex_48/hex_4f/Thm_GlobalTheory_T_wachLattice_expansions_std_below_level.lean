@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4f.Thm_GlobalTheory_T_wachLattice_expansions_std_below_level
 -- name    : GlobalTheory.T.wachLattice_expansions_std_below_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:17:07.03273+00:00
 -- url     : https://prove2.me/theorems/484f6f06-33b3-58f7-97f8-d9a6ac4a8fad

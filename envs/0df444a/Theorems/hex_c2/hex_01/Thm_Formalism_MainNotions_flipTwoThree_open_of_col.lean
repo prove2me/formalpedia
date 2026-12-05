@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_01.Thm_Formalism_MainNotions_flipTwoThree_open_of_col
 -- name    : Formalism.MainNotions.flipTwoThree.open_of_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:28:05.057284+00:00
 -- url     : https://prove2.me/theorems/c20157b0-c257-5b3c-bd04-711c656db421

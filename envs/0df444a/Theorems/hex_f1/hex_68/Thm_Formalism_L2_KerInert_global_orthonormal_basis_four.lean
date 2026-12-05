@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_68.Thm_Formalism_L2_KerInert_global_orthonormal_basis_four
 -- name    : Formalism.L2.KerInert.global_orthonormal_basis_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:32.526756+00:00
 -- url     : https://prove2.me/theorems/f168e16d-d290-5df1-ac72-8d606def94d8

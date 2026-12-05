@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4d.Thm_GlobalTheory_TraceOnInjectiveMap_trOn_map_of_injective
 -- name    : GlobalTheory.TraceOnInjectiveMap.trOn_map_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:11.180002+00:00
 -- url     : https://prove2.me/theorems/204dc23a-a8b9-5017-a82c-85b5c23d510a

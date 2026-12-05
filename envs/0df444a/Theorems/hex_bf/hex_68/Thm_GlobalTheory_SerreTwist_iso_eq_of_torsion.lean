@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_GlobalTheory_SerreTwist_iso_eq_of_torsion
 -- name    : GlobalTheory.SerreTwist.iso_eq_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:32.104522+00:00
 -- url     : https://prove2.me/theorems/bf6808c9-0a7f-5aec-b853-3d1e832ee6fe

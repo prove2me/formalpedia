@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8d.Thm_GlobalTheory_TwistSwap_res_dag_swap
 -- name    : GlobalTheory.TwistSwap.res_dag_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:43.05313+00:00
 -- url     : https://prove2.me/theorems/958d16f2-e092-53e7-bc2c-ca5ac2095804

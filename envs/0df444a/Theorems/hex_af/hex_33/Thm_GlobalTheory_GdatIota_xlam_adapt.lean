@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_33.Thm_GlobalTheory_GdatIota_xlam_adapt
 -- name    : GlobalTheory.GdatIota.xlam_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:54:26.782021+00:00
 -- url     : https://prove2.me/theorems/af33eb9a-4b38-52ee-844a-822a5d94bc08

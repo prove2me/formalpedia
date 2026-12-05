@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_07.Thm_GlobalTheory_Unfold_InnerLoc_mem_localLattice_lrep
 -- name    : GlobalTheory.Unfold.InnerLoc.mem_localLattice_lrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:37:28.61926+00:00
 -- url     : https://prove2.me/theorems/6d072dad-5c03-55ca-bdd9-43743f32cd98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ab.Thm_GlobalTheory_T_wachFunctorRing_psiOperator_exists_of_good
 -- name    : GlobalTheory.T.wachFunctorRing_psiOperator_exists_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:42:47.274327+00:00
 -- url     : https://prove2.me/theorems/c4ab094d-3a0a-5e16-91cb-919b56b625a6

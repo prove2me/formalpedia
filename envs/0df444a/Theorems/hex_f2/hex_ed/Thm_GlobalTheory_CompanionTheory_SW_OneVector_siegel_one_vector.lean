@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ed.Thm_GlobalTheory_CompanionTheory_SW_OneVector_siegel_one_vector
 -- name    : GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T15:12:12.811092+00:00
 -- url     : https://prove2.me/theorems/f2ed6ec7-4705-5cc7-b0fb-23eb7919d179

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_00.Thm_GlobalTheory_FrameMeasureClosed_extF_holds
 -- name    : GlobalTheory.FrameMeasureClosed.extF_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:51:53.906928+00:00
 -- url     : https://prove2.me/theorems/02001ae0-aa52-5b9f-953b-fa08d9068983

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_79.Thm_GlobalTheory_T_weight_law_good_of_field_embedding
 -- name    : GlobalTheory.T.weight_law_good_of_field_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:05.433565+00:00
 -- url     : https://prove2.me/theorems/8279b18b-c332-5980-a013-46a7103c91dd

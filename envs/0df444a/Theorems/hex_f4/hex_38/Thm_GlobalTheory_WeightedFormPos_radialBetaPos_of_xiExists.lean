@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_38.Thm_GlobalTheory_WeightedFormPos_radialBetaPos_of_xiExists
 -- name    : GlobalTheory.WeightedFormPos.radialBetaPos_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:17.907358+00:00
 -- url     : https://prove2.me/theorems/f4380304-922b-5833-a9a8-4cced26bad82

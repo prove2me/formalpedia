@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c9.Thm_GlobalTheory_T_comul_chart_sub_subst_mem_p_smul
 -- name    : GlobalTheory.T.comul_chart_sub_subst_mem_p_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:27.486953+00:00
 -- url     : https://prove2.me/theorems/fcc955d2-3777-5a80-b986-0603a1a99836

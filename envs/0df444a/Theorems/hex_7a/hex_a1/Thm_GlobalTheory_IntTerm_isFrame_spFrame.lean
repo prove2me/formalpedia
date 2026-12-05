@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a1.Thm_GlobalTheory_IntTerm_isFrame_spFrame
 -- name    : GlobalTheory.IntTerm.isFrame_spFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:15.715551+00:00
 -- url     : https://prove2.me/theorems/7aa145fb-7e75-51b6-bbc2-d19e94eb564b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_20.Thm_GlobalTheory_T_levelFunctional_dilated_class
 -- name    : GlobalTheory.T.levelFunctional_dilated_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:45.351625+00:00
 -- url     : https://prove2.me/theorems/1a20ab85-683a-5b55-94b7-ac8be38af1a8

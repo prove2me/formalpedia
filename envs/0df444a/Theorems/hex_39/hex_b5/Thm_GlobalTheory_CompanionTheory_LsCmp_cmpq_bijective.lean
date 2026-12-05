@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b5.Thm_GlobalTheory_CompanionTheory_LsCmp_cmpq_bijective
 -- name    : GlobalTheory.CompanionTheory.LsCmp.cmpq_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:51.650056+00:00
 -- url     : https://prove2.me/theorems/39b588a0-4b9c-5772-9994-56500b50507e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_49.Thm_GlobalTheory_MomT_PtMoments_norm_sq_le
 -- name    : GlobalTheory.MomT.PtMoments.norm_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:01.499249+00:00
 -- url     : https://prove2.me/theorems/df49dbc8-9ce8-5553-ac86-5ccebb0564cd

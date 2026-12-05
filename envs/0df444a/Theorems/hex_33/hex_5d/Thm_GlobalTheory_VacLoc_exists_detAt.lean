@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5d.Thm_GlobalTheory_VacLoc_exists_detAt
 -- name    : GlobalTheory.VacLoc.exists_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:29.346685+00:00
 -- url     : https://prove2.me/theorems/335d216b-29bf-56b7-92e0-1de2971ff019

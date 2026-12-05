@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1f.Thm_GlobalTheory_LevelVecNorm_normFac
 -- name    : GlobalTheory.LevelVecNorm.normFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:04.563581+00:00
 -- url     : https://prove2.me/theorems/ec1f5e4f-4f67-54f8-a837-40bcc586cdab

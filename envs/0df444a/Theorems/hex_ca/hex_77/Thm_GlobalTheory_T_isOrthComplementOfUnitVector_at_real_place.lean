@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_77.Thm_GlobalTheory_T_isOrthComplementOfUnitVector_at_real_place
 -- name    : GlobalTheory.T.isOrthComplementOfUnitVector_at_real_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:33.460173+00:00
 -- url     : https://prove2.me/theorems/ca77f3bb-ad79-5f4b-a88b-5d44c132f01b

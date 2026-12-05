@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_84.Thm_PositivityTheory_RgUd_Exp_Asm_asmPair
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:47.623892+00:00
 -- url     : https://prove2.me/theorems/e88448e9-ab75-546e-988a-65a3ec96e7ce

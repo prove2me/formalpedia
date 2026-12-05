@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_03.Thm_GlobalTheory_T_padicValuation_thetaKernelJet_bound
 -- name    : GlobalTheory.T.padicValuation_thetaKernelJet_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:42.272872+00:00
 -- url     : https://prove2.me/theorems/dc03f5f5-5d02-5b57-8497-a48502898d6f

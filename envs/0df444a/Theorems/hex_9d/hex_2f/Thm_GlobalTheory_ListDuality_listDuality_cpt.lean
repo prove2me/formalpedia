@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2f.Thm_GlobalTheory_ListDuality_listDuality_cpt
 -- name    : GlobalTheory.ListDuality.listDuality_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:37:39.595942+00:00
 -- url     : https://prove2.me/theorems/9d2fe86e-f1f1-5734-90e3-1b44449305c0

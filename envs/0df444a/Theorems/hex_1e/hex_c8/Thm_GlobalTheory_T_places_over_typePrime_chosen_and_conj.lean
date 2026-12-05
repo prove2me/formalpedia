@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c8.Thm_GlobalTheory_T_places_over_typePrime_chosen_and_conj
 -- name    : GlobalTheory.T.places_over_typePrime_chosen_and_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:53:46.996485+00:00
 -- url     : https://prove2.me/theorems/1ec8d734-4eea-57b7-b5dc-107239c1e949

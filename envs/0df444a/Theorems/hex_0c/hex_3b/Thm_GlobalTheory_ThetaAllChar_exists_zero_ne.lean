@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3b.Thm_GlobalTheory_ThetaAllChar_exists_zero_ne
 -- name    : GlobalTheory.ThetaAllChar.exists_zero_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:28.953078+00:00
 -- url     : https://prove2.me/theorems/0c3b53f1-1968-5183-86ed-bc93469e9444

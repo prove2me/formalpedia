@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1a.Thm_GlobalTheory_T_inf_typeSpace_ne_bot_of_isotypicPart
 -- name    : GlobalTheory.T.inf_typeSpace_ne_bot_of_isotypicPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:39:12.863588+00:00
 -- url     : https://prove2.me/theorems/f71a89b9-4a81-5a46-9c24-1be341891700

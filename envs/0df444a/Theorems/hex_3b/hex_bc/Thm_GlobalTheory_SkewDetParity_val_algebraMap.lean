@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_bc.Thm_GlobalTheory_SkewDetParity_val_algebraMap
 -- name    : GlobalTheory.SkewDetParity.val_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:49:09.321586+00:00
 -- url     : https://prove2.me/theorems/3bbc5dea-f9f2-5cab-b0be-a60aeb44a1d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9b.Thm_GlobalTheory_LvT_Built_DilPass_dilLaw_of_kerDil
 -- name    : GlobalTheory.LvT.Built.DilPass.dilLaw_of_kerDil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:22.779784+00:00
 -- url     : https://prove2.me/theorems/119bd2c0-2810-5c57-8c07-0fa48c54dd9e

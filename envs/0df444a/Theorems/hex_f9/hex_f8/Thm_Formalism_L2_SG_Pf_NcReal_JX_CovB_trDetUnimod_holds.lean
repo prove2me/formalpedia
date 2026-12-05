@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f8.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_trDetUnimod_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.trDetUnimod_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:37.865975+00:00
 -- url     : https://prove2.me/theorems/f9f81fe4-67e4-5914-aa2b-57e413dda082

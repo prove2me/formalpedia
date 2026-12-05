@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2a.Thm_PositivityTheory_Rg_Rsw_L_idemEx
 -- name    : PositivityTheory.Rg.Rsw.L.idemEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:27:12.912598+00:00
 -- url     : https://prove2.me/theorems/6a2a1759-5f74-5c16-add5-bd05b475b720

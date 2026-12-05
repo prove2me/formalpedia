@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_93.Thm_GlobalTheory_Mem_SJ_seam_nonempty
 -- name    : GlobalTheory.Mem.SJ.seam_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:24.119157+00:00
 -- url     : https://prove2.me/theorems/9493bab2-904e-56c5-9e3e-1328cf17d1f8

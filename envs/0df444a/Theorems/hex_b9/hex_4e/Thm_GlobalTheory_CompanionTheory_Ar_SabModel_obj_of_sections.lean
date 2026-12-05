@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4e.Thm_GlobalTheory_CompanionTheory_Ar_SabModel_obj_of_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.SabModel.obj_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:15:57.060462+00:00
 -- url     : https://prove2.me/theorems/b94ed86b-9d8f-5ce1-b71e-3a4cbf3b9cc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_80.Thm_GlobalTheory_T_exists_boundedSection_of_boundedHolomorphicForm
 -- name    : GlobalTheory.T.exists_boundedSection_of_boundedHolomorphicForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:51:39.432636+00:00
 -- url     : https://prove2.me/theorems/2280f562-930b-5045-ba1f-e8bf833b3064

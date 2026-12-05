@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_97.Thm_PI_AprimeInfAsm_aprimeInf_of_hinfCompact
 -- name    : PI.AprimeInfAsm.aprimeInf_of_hinfCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:04:03.755258+00:00
 -- url     : https://prove2.me/theorems/7f97b47d-ac17-541e-a3e8-70b42aed1ba5

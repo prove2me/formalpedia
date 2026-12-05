@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_56.Thm_GlobalTheory_T_isCompact_closure_zpowers_leftMulGL_iff_integral
 -- name    : GlobalTheory.T.isCompact_closure_zpowers_leftMulGL_iff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:34.198759+00:00
 -- url     : https://prove2.me/theorems/035638bf-c8ac-5947-a717-1e91ba633efb

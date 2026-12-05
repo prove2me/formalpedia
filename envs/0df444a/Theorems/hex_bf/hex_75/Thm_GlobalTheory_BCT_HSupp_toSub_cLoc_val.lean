@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_75.Thm_GlobalTheory_BCT_HSupp_toSub_cLoc_val
 -- name    : GlobalTheory.BCT.HSupp.toSub_cLoc_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:32.622023+00:00
 -- url     : https://prove2.me/theorems/bf759b22-e95b-5d06-a686-9a8643a657e0

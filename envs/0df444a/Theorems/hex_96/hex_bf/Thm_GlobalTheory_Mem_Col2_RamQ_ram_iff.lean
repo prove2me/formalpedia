@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bf.Thm_GlobalTheory_Mem_Col2_RamQ_ram_iff
 -- name    : GlobalTheory.Mem.Col2.RamQ.ram_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:52:15.793758+00:00
 -- url     : https://prove2.me/theorems/96bfeb21-c9e7-58a5-8414-2f3165ebbbb5

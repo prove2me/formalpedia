@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fe.Thm_GlobalTheory_ThetaConst_weilIs_baseChange
 -- name    : GlobalTheory.ThetaConst.weilIs_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:49.089951+00:00
 -- url     : https://prove2.me/theorems/5bfe1b11-6483-5508-a253-d763eda66429

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0a.Thm_GlobalTheory_TypeSum_CasBasis_pB_orthonormal
 -- name    : GlobalTheory.TypeSum.CasBasis.pB_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:50.659489+00:00
 -- url     : https://prove2.me/theorems/830aad20-35c5-56c2-aca1-366a67bff5e4

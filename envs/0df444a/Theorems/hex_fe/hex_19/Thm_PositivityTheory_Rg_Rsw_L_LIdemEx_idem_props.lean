@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_19.Thm_PositivityTheory_Rg_Rsw_L_LIdemEx_idem_props
 -- name    : PositivityTheory.Rg.Rsw.L.LIdemEx.idem_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:28:18.045484+00:00
 -- url     : https://prove2.me/theorems/fe195c71-0133-5f3d-ae2a-b18fe570a041

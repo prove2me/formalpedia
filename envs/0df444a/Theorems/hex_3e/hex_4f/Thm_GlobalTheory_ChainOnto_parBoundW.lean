@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4f.Thm_GlobalTheory_ChainOnto_parBoundW
 -- name    : GlobalTheory.ChainOnto.parBoundW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:56:47.008724+00:00
 -- url     : https://prove2.me/theorems/3e4f87c8-5c8d-5032-8cb5-601ce0077495

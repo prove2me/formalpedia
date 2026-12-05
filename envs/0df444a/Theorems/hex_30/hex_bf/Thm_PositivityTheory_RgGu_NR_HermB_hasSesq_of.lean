@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bf.Thm_PositivityTheory_RgGu_NR_HermB_hasSesq_of
 -- name    : PositivityTheory.RgGu.NR.HermB.hasSesq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:34.927505+00:00
 -- url     : https://prove2.me/theorems/30bfc94a-f89f-5e71-8e1b-146aa9c2f1bb

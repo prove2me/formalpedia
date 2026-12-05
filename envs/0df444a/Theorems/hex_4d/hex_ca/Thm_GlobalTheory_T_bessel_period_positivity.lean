@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ca.Thm_GlobalTheory_T_bessel_period_positivity
 -- name    : GlobalTheory.T.bessel_period_positivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:10:07.212512+00:00
 -- url     : https://prove2.me/theorems/4dca430a-4c69-5ad5-8a59-c8f9377ca887

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d1.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_comm_Tc
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.comm_Tc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:41:12.497748+00:00
 -- url     : https://prove2.me/theorems/72d127ce-004f-5230-b743-6d87f5d44071

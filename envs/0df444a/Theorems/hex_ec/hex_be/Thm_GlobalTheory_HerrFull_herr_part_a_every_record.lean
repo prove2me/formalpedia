@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_be.Thm_GlobalTheory_HerrFull_herr_part_a_every_record
 -- name    : GlobalTheory.HerrFull.herr_part_a_every_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:14.8496+00:00
 -- url     : https://prove2.me/theorems/ecbef11e-038e-5b3a-81c9-ce9831742c11

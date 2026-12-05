@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_50.Thm_GlobalTheory_T_finite_numberField_bdd_denom_conj_norm_le_one
 -- name    : GlobalTheory.T.finite_numberField_bdd_denom_conj_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:25.295475+00:00
 -- url     : https://prove2.me/theorems/665088b5-cb9d-51d4-b4ca-4e62d0e334bd

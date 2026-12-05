@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7f.Thm_GlobalTheory_ThetaMove_mem_homAt_iff
 -- name    : GlobalTheory.ThetaMove.mem_homAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:45.566652+00:00
 -- url     : https://prove2.me/theorems/447f4943-67bb-5001-b92d-8fe47053c46f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_18.Thm_GlobalTheory_Vert_VertDiv_Extends_cls_eq_ofEff
 -- name    : GlobalTheory.Vert.VertDiv.Extends.cls_eq_ofEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:33:04.013925+00:00
 -- url     : https://prove2.me/theorems/741867ec-1d43-55c9-a549-78d49cc18d49

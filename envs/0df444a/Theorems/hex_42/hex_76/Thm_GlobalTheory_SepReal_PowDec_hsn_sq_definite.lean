@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_76.Thm_GlobalTheory_SepReal_PowDec_hsn_sq_definite
 -- name    : GlobalTheory.SepReal.PowDec.hsn_sq_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:25.237896+00:00
 -- url     : https://prove2.me/theorems/4276e6ca-e882-5710-b873-aa8c5a491770

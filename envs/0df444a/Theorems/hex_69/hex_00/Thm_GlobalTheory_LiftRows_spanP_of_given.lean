@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_00.Thm_GlobalTheory_LiftRows_spanP_of_given
 -- name    : GlobalTheory.LiftRows.spanP_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:50.91959+00:00
 -- url     : https://prove2.me/theorems/6900f476-08d8-521a-a965-6e7b10670658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_03.Thm_GlobalTheory_HWL_Coord_mem_of_norm_Lg_lt
 -- name    : GlobalTheory.HWL.Coord.mem_of_norm_Lg_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:10:34.025936+00:00
 -- url     : https://prove2.me/theorems/3e03c181-e04c-57d7-ae3c-0aec22eaef16

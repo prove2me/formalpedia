@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c6.Thm_GlobalTheory_CompanionTheory_GE_Step_Maps_factors_powSub
 -- name    : GlobalTheory.CompanionTheory.GE.Step.Maps.factors_powSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:04.536683+00:00
 -- url     : https://prove2.me/theorems/97c693a4-3f43-5d17-a4c0-89e2ac6bd9ea

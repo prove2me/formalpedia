@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a5.Thm_GlobalTheory_CouplingCosets_finite_ncard_ybSet
 -- name    : GlobalTheory.CouplingCosets.finite_ncard_ybSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:23:23.773874+00:00
 -- url     : https://prove2.me/theorems/6ba50ea0-d036-540d-be71-a964d3289f68

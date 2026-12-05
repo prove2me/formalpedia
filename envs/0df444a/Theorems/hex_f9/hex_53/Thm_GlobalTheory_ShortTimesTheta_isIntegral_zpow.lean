@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_53.Thm_GlobalTheory_ShortTimesTheta_isIntegral_zpow
 -- name    : GlobalTheory.ShortTimesTheta.isIntegral_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:54:00.895831+00:00
 -- url     : https://prove2.me/theorems/f95304b7-2c16-5f95-9a52-4416d34de948

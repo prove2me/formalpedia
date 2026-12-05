@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ae.Thm_UpperTheory_Lit_Bur_blockEmbed_conj_isUnitaryEmbedding
 -- name    : UpperTheory.Lit.Bur.blockEmbed_conj_isUnitaryEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:53.209637+00:00
 -- url     : https://prove2.me/theorems/b0ae2f43-a8c8-5064-a25e-4867b8fd2401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bb.Thm_GlobalTheory_ThmBFromScal_exists_carries
 -- name    : GlobalTheory.ThmBFromScal.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:47.118286+00:00
 -- url     : https://prove2.me/theorems/90bba585-9acd-5b68-8e17-fe6091aadf59

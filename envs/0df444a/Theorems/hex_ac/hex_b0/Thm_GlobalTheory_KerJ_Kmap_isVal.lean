@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b0.Thm_GlobalTheory_KerJ_Kmap_isVal
 -- name    : GlobalTheory.KerJ.Kmap_isVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:26:22.237733+00:00
 -- url     : https://prove2.me/theorems/acb01b8b-33e4-5c92-9ff1-aeed391931e5

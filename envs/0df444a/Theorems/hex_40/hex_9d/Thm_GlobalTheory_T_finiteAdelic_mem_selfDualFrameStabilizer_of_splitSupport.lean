@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9d.Thm_GlobalTheory_T_finiteAdelic_mem_selfDualFrameStabilizer_of_splitSupport
 -- name    : GlobalTheory.T.finiteAdelic_mem_selfDualFrameStabilizer_of_splitSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:54.119622+00:00
 -- url     : https://prove2.me/theorems/409dce63-9f65-51a9-a550-20dade9f1252

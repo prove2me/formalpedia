@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_05.Thm_GlobalTheory_SobLoc_exists_adelic_chart
 -- name    : GlobalTheory.SobLoc.exists_adelic_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:30:30.635632+00:00
 -- url     : https://prove2.me/theorems/950587f5-37d7-5b75-ad72-4d92312cb03c

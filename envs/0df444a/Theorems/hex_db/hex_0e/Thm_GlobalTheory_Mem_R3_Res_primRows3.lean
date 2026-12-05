@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0e.Thm_GlobalTheory_Mem_R3_Res_primRows3
 -- name    : GlobalTheory.Mem.R3.Res.primRows3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:12:17.753816+00:00
 -- url     : https://prove2.me/theorems/db0e354f-f366-5a50-9bd2-252345c9ccf5

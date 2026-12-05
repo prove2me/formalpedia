@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_29.Thm_GlobalTheory_KFourier_CasimirMove_integral_deriv_eq_zero
 -- name    : GlobalTheory.KFourier.CasimirMove.integral_deriv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:29.819062+00:00
 -- url     : https://prove2.me/theorems/eb29e614-eabc-5e3b-849e-35845b23929a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_59.Thm_GlobalTheory_levelZero_form_le_normC_of_eigen_sum
 -- name    : GlobalTheory.levelZero_form_le_normC_of_eigen_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:03:15.888133+00:00
 -- url     : https://prove2.me/theorems/bc594747-26cb-5d92-a31d-36fec854f9f1

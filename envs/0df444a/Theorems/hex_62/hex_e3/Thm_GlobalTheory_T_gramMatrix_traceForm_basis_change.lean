@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e3.Thm_GlobalTheory_T_gramMatrix_traceForm_basis_change
 -- name    : GlobalTheory.T.gramMatrix_traceForm_basis_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:35.401887+00:00
 -- url     : https://prove2.me/theorems/62e3e2c5-c6c3-5f23-a606-8d72d0d5addb

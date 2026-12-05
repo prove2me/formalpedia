@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cf.Thm_GlobalTheory_SymTieExists_exists_tie
 -- name    : GlobalTheory.SymTieExists.exists_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:07.38061+00:00
 -- url     : https://prove2.me/theorems/c9cf4c53-afe0-553f-a5e0-e1cd53e0ea1a

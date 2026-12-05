@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_64.Thm_GlobalTheory_RawLift_CoefLeft_coef_lev_mul
 -- name    : GlobalTheory.RawLift.CoefLeft.coef_lev_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:05:25.148872+00:00
 -- url     : https://prove2.me/theorems/956472c8-5412-5236-afb6-eda58ff67b52

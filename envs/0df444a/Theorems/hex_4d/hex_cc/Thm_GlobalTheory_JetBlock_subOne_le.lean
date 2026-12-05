@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cc.Thm_GlobalTheory_JetBlock_subOne_le
 -- name    : GlobalTheory.JetBlock.subOne_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:37.393721+00:00
 -- url     : https://prove2.me/theorems/4dccf5a6-4b80-5b53-8852-cb0ff10dc514

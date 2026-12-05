@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c5.Thm_GlobalTheory_ThetaSchurF_scalar_eq
 -- name    : GlobalTheory.ThetaSchurF.scalar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:21.038496+00:00
 -- url     : https://prove2.me/theorems/01c582ed-72b1-51cf-b968-c3485708c1e2

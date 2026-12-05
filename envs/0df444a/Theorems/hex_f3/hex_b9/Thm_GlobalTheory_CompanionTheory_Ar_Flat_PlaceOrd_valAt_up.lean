@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_valAt_up
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.valAt_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:33.149666+00:00
 -- url     : https://prove2.me/theorems/f3b99488-5855-5909-b4c9-c13f35b3a16a

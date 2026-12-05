@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_98.Thm_GlobalTheory_SphPar_frobPoly_inj
 -- name    : GlobalTheory.SphPar.frobPoly_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:59.516697+00:00
 -- url     : https://prove2.me/theorems/96989f2d-77dd-5b8f-8c51-f9d403dc172a

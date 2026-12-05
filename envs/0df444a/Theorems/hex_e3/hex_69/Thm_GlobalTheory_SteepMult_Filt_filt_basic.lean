@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_69.Thm_GlobalTheory_SteepMult_Filt_filt_basic
 -- name    : GlobalTheory.SteepMult.Filt.filt_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:11.981791+00:00
 -- url     : https://prove2.me/theorems/e369ed2c-a2df-5f69-952b-c57cc56b2430

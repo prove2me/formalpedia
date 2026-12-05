@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_65.Thm_GlobalTheory_SlopeRec_facWith_rho
 -- name    : GlobalTheory.SlopeRec.facWith_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:28.747769+00:00
 -- url     : https://prove2.me/theorems/dd658a75-3c8c-5905-ac08-a30d476049d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_9b.Thm_GlobalTheory_T_theta_lift_has_point_at_localisation_same_place
 -- name    : GlobalTheory.T.theta_lift_has_point_at_localisation_same_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:17:20.089765+00:00
 -- url     : https://prove2.me/theorems/649bf347-5a15-54db-b2ef-33f5bb335b6e

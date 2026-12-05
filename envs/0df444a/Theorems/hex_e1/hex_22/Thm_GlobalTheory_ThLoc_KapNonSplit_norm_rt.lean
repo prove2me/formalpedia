@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_22.Thm_GlobalTheory_ThLoc_KapNonSplit_norm_rt
 -- name    : GlobalTheory.ThLoc.KapNonSplit.norm_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:42.223259+00:00
 -- url     : https://prove2.me/theorems/e122215c-52a4-5368-a2bb-7e12d6aa299a

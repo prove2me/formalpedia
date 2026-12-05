@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_20.Thm_GlobalTheory_T_exists_coeff_field_curve
 -- name    : GlobalTheory.T.exists_coeff_field_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:54:48.856512+00:00
 -- url     : https://prove2.me/theorems/2320dc76-119c-5226-a0ff-4cc9b224d404

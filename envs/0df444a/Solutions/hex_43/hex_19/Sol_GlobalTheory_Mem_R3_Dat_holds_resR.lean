@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.Mem.R3.Dat.holds_resR
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T15:32:30.037388+00:00
+-- url     : https://prove2.me/submissions/956698d1-b6d3-44aa-bb91-8ed83a08c5e8
+
+import Mathlib
+import Definitions.hex_34.hex_80.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FieldValuesMemFixedField
+import Definitions.hex_22.hex_d6.Def_Formalism_LocalToGlobal_Divisibility_ColumnFamilyPlaceCharacterComap
+import Definitions.hex_28.hex_2a.Def_Formalism_LocalToGlobal_Divisibility_TiedLemmas
+import Definitions.hex_25.hex_fe.Def_Formalism_QuotientMetricDivisors_HermitianTwistDivisors_ValBasic
+import Definitions.hex_ab.hex_23.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_InGeoIff
+import Definitions.hex_ab.hex_5e.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_VolumeLeOfTrivialFirstPair
+import Definitions.hex_15.hex_a5.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_InclUInjective
+import Definitions.hex_2e.hex_10.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_DefiniteSideNonzeroIndexPlacesAnyColumnsScale
+import Theorems.hex_c2.hex_9f.Thm_GlobalTheory_Mem_R3_Res_intersectionNumber_baseChange
+import Theorems.hex_41.hex_fc.Thm_GlobalTheory_Mem_R3_columnChoiceReferenceFace_eq_bareFaceTwoLevels
+import Theorems.hex_c9.hex_c2.Thm_GlobalTheory_Mem_R3_inclU_injective
+import Theorems.hex_31.hex_70.Thm_GlobalTheory_Mem_R3_usedOf_mono
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.TH NumberField IsDedekindDomain Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.IndefR Formalism.IndefR.Links
+  Formalism.IndefR.Cx GlobalTheory.Mem.Col2
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.R3
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {X : Stages} {px : PreX X.B.toPre} {I : ColIn X.B px} {hX : X.B.fields.Ok} {T : Top.TwDat X.B}
+  {Wt Wt' : Set X.B.places.Pl} (z : Dat X I hX T Wt)
+open GlobalTheory.Mem.R3.Dat
+set_option maxHeartbeats 2000000
+theorem solution (h : Wt' ⊆ Wt) (hH : Holds z.R z.F) : Holds (z.resR h) (face0 X I hX (usedOf I T Wt') z.Xg z.tr) := by
+  have hp := z.pins.char
+  have hH' : Holds z.R (face0 X I hX (usedOf I T Wt) z.Xg z.tr) := hH
+  rw [columnChoiceReferenceFace_eq_bareFaceTwoLevels] at hp hH' ⊢
+  exact Res.intersectionNumber_baseChange (A3 := famR X I hX (usedOf I T Wt) z.Xg z.tr) (Ks := z.core.Q.c.F) (f := inclU I (usedOf_mono I T h))
+    (μ := mu0F (X := X.B.fields) (tuOf I (usedOf I T Wt'))) (R := z.R) (P0 := lev0 I) (ψ0 := chr0 I) (P1 := lev1 I) (ψ1 := chr1 I) (z.resMu h) (z.resTw Wt')
+    (inclU_injective (usedOf_mono I T h)) hp hH'

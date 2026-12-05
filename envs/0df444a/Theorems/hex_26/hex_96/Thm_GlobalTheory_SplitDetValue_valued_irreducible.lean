@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_96.Thm_GlobalTheory_SplitDetValue_valued_irreducible
 -- name    : GlobalTheory.SplitDetValue.valued_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:29:02.69665+00:00
 -- url     : https://prove2.me/theorems/2696bf89-99a0-5ec9-a99f-65c45b83db62

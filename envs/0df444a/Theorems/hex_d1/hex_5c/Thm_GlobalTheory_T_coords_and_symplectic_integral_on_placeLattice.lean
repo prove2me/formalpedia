@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5c.Thm_GlobalTheory_T_coords_and_symplectic_integral_on_placeLattice
 -- name    : GlobalTheory.T.coords_and_symplectic_integral_on_placeLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:39.321368+00:00
 -- url     : https://prove2.me/theorems/d15c7b5b-65af-5184-9877-e9b708c3327a

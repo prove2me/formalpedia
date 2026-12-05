@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_AutPart_chiMu_unr_frob
 -- name    : GlobalTheory.AutPart.chiMu_unr_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:06:08.420136+00:00
 -- url     : https://prove2.me/theorems/bd61196c-26cd-5904-a537-0cb38a96ecd6

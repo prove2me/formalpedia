@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_20.Thm_GlobalTheory_TeichGalois_lift_eq_zero_of_lift_eq_zero
 -- name    : GlobalTheory.TeichGalois.lift_eq_zero_of_lift_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:04.513325+00:00
 -- url     : https://prove2.me/theorems/e12087c0-e144-51dd-b9ed-cc9f6a0f5bf0

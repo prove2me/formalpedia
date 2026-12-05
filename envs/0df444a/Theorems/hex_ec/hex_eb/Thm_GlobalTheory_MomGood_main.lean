@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_eb.Thm_GlobalTheory_MomGood_main
 -- name    : GlobalTheory.MomGood.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:17:37.477049+00:00
 -- url     : https://prove2.me/theorems/eceb29a7-e5b1-5d8a-8da0-c7be8ca7d447

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b5.Thm_GlobalTheory_LeviFubini_levH_uN
 -- name    : GlobalTheory.LeviFubini.levH_uN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:53.827151+00:00
 -- url     : https://prove2.me/theorems/c3b5ee33-6480-51ef-9674-31a43bae21c9

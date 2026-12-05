@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5c.Thm_GlobalTheory_T_spherical_vector_fixed_local
 -- name    : GlobalTheory.T.spherical_vector_fixed_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:40.906745+00:00
 -- url     : https://prove2.me/theorems/fc5cf00e-664c-5dbe-8ac6-d301b6263836

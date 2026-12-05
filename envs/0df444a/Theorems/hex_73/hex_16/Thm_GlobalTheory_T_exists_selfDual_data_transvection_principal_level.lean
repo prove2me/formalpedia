@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_16.Thm_GlobalTheory_T_exists_selfDual_data_transvection_principal_level
 -- name    : GlobalTheory.T.exists_selfDual_data_transvection_principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:16:24.005722+00:00
 -- url     : https://prove2.me/theorems/7316e3f1-952f-51e3-ad85-e590ed607c3a

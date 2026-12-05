@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1d.Thm_GlobalTheory_T_abelian_variety_extends_unramified
 -- name    : GlobalTheory.T.abelian_variety_extends_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:21:45.138798+00:00
 -- url     : https://prove2.me/theorems/981df47a-4eda-5aa1-9745-7d7d7e1e50a4

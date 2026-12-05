@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_56.Thm_GlobalTheory_SnFam_CvScal_z_mem_orth
 -- name    : GlobalTheory.SnFam.CvScal.z_mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:17.979817+00:00
 -- url     : https://prove2.me/theorems/41561b28-cff3-57fc-b588-4f915eb1a5df

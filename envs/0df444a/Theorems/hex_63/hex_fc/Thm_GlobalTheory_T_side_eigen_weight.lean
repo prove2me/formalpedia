@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fc.Thm_GlobalTheory_T_side_eigen_weight
 -- name    : GlobalTheory.T.side_eigen_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:54.332568+00:00
 -- url     : https://prove2.me/theorems/63fcca77-ca49-56a1-8745-0bf62f4ccf7d

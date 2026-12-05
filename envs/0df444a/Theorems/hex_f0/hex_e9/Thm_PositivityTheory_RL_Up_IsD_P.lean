@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e9.Thm_PositivityTheory_RL_Up_IsD_P
 -- name    : PositivityTheory.RL.Up.IsD.P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:48:58.850816+00:00
 -- url     : https://prove2.me/theorems/f0e9149d-4933-58e0-98d4-01bea58e9fa5

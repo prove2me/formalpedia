@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d2.Thm_GlobalTheory_T_local_reciprocity_unramified_spherical
 -- name    : GlobalTheory.T.local_reciprocity_unramified_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:58.981205+00:00
 -- url     : https://prove2.me/theorems/2bd2a945-f1bc-5ab5-820b-2f7ea6f86198

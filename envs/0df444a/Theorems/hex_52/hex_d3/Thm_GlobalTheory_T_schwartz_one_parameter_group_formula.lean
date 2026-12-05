@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d3.Thm_GlobalTheory_T_schwartz_one_parameter_group_formula
 -- name    : GlobalTheory.T.schwartz_one_parameter_group_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:19:15.209127+00:00
 -- url     : https://prove2.me/theorems/52d3032e-104c-5f2f-90a2-4a7266a69129

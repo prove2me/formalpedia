@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_20.Thm_GlobalTheory_T_bcris_periodMatrix_over_acris
 -- name    : GlobalTheory.T.bcris_periodMatrix_over_acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:43.700964+00:00
 -- url     : https://prove2.me/theorems/9620288c-70e8-520d-ba3c-96a9d16d4259

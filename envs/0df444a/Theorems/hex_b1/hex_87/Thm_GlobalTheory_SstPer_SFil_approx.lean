@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_87.Thm_GlobalTheory_SstPer_SFil_approx
 -- name    : GlobalTheory.SstPer.SFil.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:38.177483+00:00
 -- url     : https://prove2.me/theorems/b187400d-e48c-5e56-ba8a-7836173499e4

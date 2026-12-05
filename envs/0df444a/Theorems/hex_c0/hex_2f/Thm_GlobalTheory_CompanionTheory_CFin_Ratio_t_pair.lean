@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2f.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_t_pair
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.t_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:06.249052+00:00
 -- url     : https://prove2.me/theorems/c02f45fc-25ca-5b84-b2d4-eceb2aaa64a9

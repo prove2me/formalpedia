@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d9.Thm_PositivityTheory_Mix_Adapt_exists_frame_inv
 -- name    : PositivityTheory.Mix.Adapt.exists_frame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:43.039241+00:00
 -- url     : https://prove2.me/theorems/fbd91879-d416-5907-af15-64175f9830cc

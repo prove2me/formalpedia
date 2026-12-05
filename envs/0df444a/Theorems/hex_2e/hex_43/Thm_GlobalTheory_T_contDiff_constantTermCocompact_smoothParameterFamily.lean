@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_43.Thm_GlobalTheory_T_contDiff_constantTermCocompact_smoothParameterFamily
 -- name    : GlobalTheory.T.contDiff_constantTermCocompact_smoothParameterFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:51:46.735205+00:00
 -- url     : https://prove2.me/theorems/2e439dc4-b1db-5113-ad8c-38731636888f

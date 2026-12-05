@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0b.Thm_GlobalTheory_Unfold_IotaLocal_iotaGraph_eq_of_gdat
 -- name    : GlobalTheory.Unfold.IotaLocal.iotaGraph_eq_of_gdat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:54:34.815417+00:00
 -- url     : https://prove2.me/theorems/730bb3f5-817a-5296-b5e5-3dad6f615735

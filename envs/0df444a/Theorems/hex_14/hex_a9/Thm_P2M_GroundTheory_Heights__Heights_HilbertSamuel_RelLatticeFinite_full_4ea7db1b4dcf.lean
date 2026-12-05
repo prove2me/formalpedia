@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RelLatticeFinite_full_4ea7db1b4dcf
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RelLatticeFinite_full_4ea7db1b4dcf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:18:59.767488+00:00
 -- url     : https://prove2.me/theorems/14a963a7-4a7d-5dfc-af5a-31f53b8d2c37

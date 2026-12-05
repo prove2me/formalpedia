@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_92.Thm_GlobalTheory_RatLocMove_rat_ext_moves
 -- name    : GlobalTheory.RatLocMove.rat_ext_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:05:03.797638+00:00
 -- url     : https://prove2.me/theorems/bd925841-5e6f-58df-be33-cf20ed938dca

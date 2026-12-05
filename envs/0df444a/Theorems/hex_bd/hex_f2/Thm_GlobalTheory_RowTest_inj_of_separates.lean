@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f2.Thm_GlobalTheory_RowTest_inj_of_separates
 -- name    : GlobalTheory.RowTest.inj_of_separates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:50:12.310161+00:00
 -- url     : https://prove2.me/theorems/bdf2b51f-23cf-5061-ac4f-7eacf897d81b

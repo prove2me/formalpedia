@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_17.Thm_PI_AprimeInfW_grpDens_of_exp
 -- name    : PI.AprimeInfW.grpDens_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:12.018766+00:00
 -- url     : https://prove2.me/theorems/be174eb8-a43f-5c9b-bae8-78f52726533e

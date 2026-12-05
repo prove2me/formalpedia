@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5d.Thm_GlobalTheory_T_lattice_volume_unramified
 -- name    : GlobalTheory.T.lattice_volume_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:25:01.793886+00:00
 -- url     : https://prove2.me/theorems/c15dfe95-e36f-5a6a-abde-5ca3acef237a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_40.Thm_GlobalTheory_T_exists_shortSeriesTwistChar_of_twistingIdeleChar
 -- name    : GlobalTheory.T.exists_shortSeriesTwistChar_of_twistingIdeleChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:47.257984+00:00
 -- url     : https://prove2.me/theorems/f140be14-44c7-5ac2-a8e2-fba4799e6ff9

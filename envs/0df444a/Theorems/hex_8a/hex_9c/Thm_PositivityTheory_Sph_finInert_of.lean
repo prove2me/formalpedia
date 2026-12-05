@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9c.Thm_PositivityTheory_Sph_finInert_of
 -- name    : PositivityTheory.Sph.finInert_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:17:24.462481+00:00
 -- url     : https://prove2.me/theorems/8a9c4949-8a0a-535c-9169-7ed3b967b77c

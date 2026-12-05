@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bd.Thm_Formalism_L2_G_Model_key_iff
 -- name    : Formalism.L2.G.Model.key_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:46:52.301212+00:00
 -- url     : https://prove2.me/theorems/95bd87b9-6fca-5885-8d41-6741458d1a3c

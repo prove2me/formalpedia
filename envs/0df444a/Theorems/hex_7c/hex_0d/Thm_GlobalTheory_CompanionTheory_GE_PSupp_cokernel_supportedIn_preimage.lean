@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0d.Thm_GlobalTheory_CompanionTheory_GE_PSupp_cokernel_supportedIn_preimage
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.cokernel_supportedIn_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:35.650365+00:00
 -- url     : https://prove2.me/theorems/7c0d5fe6-69cf-5f86-be32-2b401a00567d

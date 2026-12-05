@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_24.Thm_GlobalTheory_T_tendsto_placeComponents_finiteAdelicUnitary
 -- name    : GlobalTheory.T.tendsto_placeComponents_finiteAdelicUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:34.389278+00:00
 -- url     : https://prove2.me/theorems/b32402cf-7d31-5162-bfe2-1da5221b9c6c

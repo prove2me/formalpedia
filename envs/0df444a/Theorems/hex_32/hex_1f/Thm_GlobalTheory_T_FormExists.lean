@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_1f.Thm_GlobalTheory_T_FormExists
 -- name    : GlobalTheory.T.FormExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:16:04.159686+00:00
 -- url     : https://prove2.me/theorems/321f79c2-abf6-53b3-a2fe-046bdcb680c5

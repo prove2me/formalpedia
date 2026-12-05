@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f2.Thm_GlobalTheory_T_integralFormsHermLattice_good_and_complexBasis
 -- name    : GlobalTheory.T.integralFormsHermLattice_good_and_complexBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:51:25.676054+00:00
 -- url     : https://prove2.me/theorems/91f2872c-c29f-550e-803a-95ebdcc5cf43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_70.Thm_GlobalTheory_TopBridge_levelCharacter_withLevel_of_mem
 -- name    : GlobalTheory.TopBridge.levelCharacter_withLevel_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:00.130312+00:00
 -- url     : https://prove2.me/theorems/d070f5d9-81f5-5e4f-ab2c-1c030cbddc68

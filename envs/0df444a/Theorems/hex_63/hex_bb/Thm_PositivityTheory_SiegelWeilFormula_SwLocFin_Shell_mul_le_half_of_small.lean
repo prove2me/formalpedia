@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bb.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_mul_le_half_of_small
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.mul_le_half_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:06.654117+00:00
 -- url     : https://prove2.me/theorems/63bb2a0d-3add-5da1-852b-8044091f9e6e

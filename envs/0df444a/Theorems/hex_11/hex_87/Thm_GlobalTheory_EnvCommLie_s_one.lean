@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_87.Thm_GlobalTheory_EnvCommLie_s_one
 -- name    : GlobalTheory.EnvCommLie.s_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:41.817331+00:00
 -- url     : https://prove2.me/theorems/1187453a-3766-5c97-9d51-92a7917a54be

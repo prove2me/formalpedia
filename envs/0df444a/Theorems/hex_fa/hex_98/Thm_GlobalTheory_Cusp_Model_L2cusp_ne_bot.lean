@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_98.Thm_GlobalTheory_Cusp_Model_L2cusp_ne_bot
 -- name    : GlobalTheory.Cusp.Model.L2cusp_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:18.919504+00:00
 -- url     : https://prove2.me/theorems/fa9806cf-2761-5cf2-91da-4a2169804047

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e0.Thm_GlobalTheory_T_lubinTateTwistTotalWeightZero_proof
 -- name    : GlobalTheory.T.lubinTateTwistTotalWeightZero_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:35.160375+00:00
 -- url     : https://prove2.me/theorems/b5e0697b-2e06-5dec-b61d-eff15eeeb3fb

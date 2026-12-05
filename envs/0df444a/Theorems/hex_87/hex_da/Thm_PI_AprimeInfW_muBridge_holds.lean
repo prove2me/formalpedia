@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_da.Thm_PI_AprimeInfW_muBridge_holds
 -- name    : PI.AprimeInfW.muBridge_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:55:52.174412+00:00
 -- url     : https://prove2.me/theorems/87da3f90-67b7-5bc9-b534-ae96a896e7b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_50.Thm_GlobalTheory_T_columns_group_fixes_adelic_lattice_iff_columns_lattice
 -- name    : GlobalTheory.T.columns_group_fixes_adelic_lattice_iff_columns_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:23.602951+00:00
 -- url     : https://prove2.me/theorems/395082a9-1c60-53f4-a721-d3de0d8f688c

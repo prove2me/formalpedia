@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4b.Thm_Formalism_L2_KerInert_FrLocB_mem_one_by_one_lattice_iff
 -- name    : Formalism.L2.KerInert.FrLocB.mem_one_by_one_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:42.376257+00:00
 -- url     : https://prove2.me/theorems/bc4b6b87-1905-536c-b8ad-55e9c0752322

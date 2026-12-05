@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6d.Thm_GlobalTheory_DegOneLift_pull_pull
 -- name    : GlobalTheory.DegOneLift.pull_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:36.022487+00:00
 -- url     : https://prove2.me/theorems/996d35bd-125a-5e23-839d-ab4f146e738b

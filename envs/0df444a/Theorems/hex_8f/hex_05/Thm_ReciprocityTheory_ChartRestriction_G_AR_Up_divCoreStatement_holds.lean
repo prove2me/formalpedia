@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_05.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_divCoreStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.divCoreStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:24.435092+00:00
 -- url     : https://prove2.me/theorems/8f056c3d-8deb-58ec-a3ed-7e82ba7e049b

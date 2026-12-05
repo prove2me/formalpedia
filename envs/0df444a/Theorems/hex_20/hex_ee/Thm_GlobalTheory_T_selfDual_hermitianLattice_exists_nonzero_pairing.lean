@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ee.Thm_GlobalTheory_T_selfDual_hermitianLattice_exists_nonzero_pairing
 -- name    : GlobalTheory.T.selfDual_hermitianLattice_exists_nonzero_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:55:30.398916+00:00
 -- url     : https://prove2.me/theorems/20ee9b3d-183c-5369-9272-94d07c6528c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_44.Thm_GlobalTheory_T_normalisedDefiniteKernel_entries_isAlgebraic
 -- name    : GlobalTheory.T.normalisedDefiniteKernel_entries_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:09:21.925096+00:00
 -- url     : https://prove2.me/theorems/3844eda5-a84d-5b7b-a222-9fc3045b4fcf

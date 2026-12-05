@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b0.Thm_GlobalTheory_LevelVecNorm_NormFac_norm_omegaG_mul_omegaQ
 -- name    : GlobalTheory.LevelVecNorm.NormFac.norm_omegaG_mul_omegaQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:53.458593+00:00
 -- url     : https://prove2.me/theorems/b3b0eb5b-f00f-580d-89b6-3e102a28fbb8

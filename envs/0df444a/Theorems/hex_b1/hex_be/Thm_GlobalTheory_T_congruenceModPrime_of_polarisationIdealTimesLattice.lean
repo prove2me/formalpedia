@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_be.Thm_GlobalTheory_T_congruenceModPrime_of_polarisationIdealTimesLattice
 -- name    : GlobalTheory.T.congruenceModPrime_of_polarisationIdealTimesLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:45.104431+00:00
 -- url     : https://prove2.me/theorems/b1be092c-17dc-5978-b349-5409264a6723

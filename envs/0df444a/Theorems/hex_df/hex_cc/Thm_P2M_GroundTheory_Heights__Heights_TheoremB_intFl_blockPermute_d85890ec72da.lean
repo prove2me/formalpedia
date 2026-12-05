@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_TheoremB_intFl_blockPermute_d85890ec72da
 -- name    : P2M_GroundTheory_Heights__Heights_TheoremB_intFl_blockPermute_d85890ec72da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:42:52.081028+00:00
 -- url     : https://prove2.me/theorems/dfcc3951-f19f-55b1-a2eb-b4971b89fd54

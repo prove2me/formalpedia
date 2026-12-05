@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8b.Thm_SqrtAgreement_SRA_proposition_5_1
 -- name    : SqrtAgreement.SRA.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:43:52.349988+00:00
 -- url     : https://prove2.me/theorems/218b6588-5045-42a1-9d02-71081d1476b3

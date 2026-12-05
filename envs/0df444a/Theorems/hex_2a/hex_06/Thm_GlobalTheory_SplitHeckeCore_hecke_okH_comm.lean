@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_06.Thm_GlobalTheory_SplitHeckeCore_hecke_okH_comm
 -- name    : GlobalTheory.SplitHeckeCore.hecke_okH_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:26.672178+00:00
 -- url     : https://prove2.me/theorems/2a060bc2-421e-550b-9654-ed48deed306f

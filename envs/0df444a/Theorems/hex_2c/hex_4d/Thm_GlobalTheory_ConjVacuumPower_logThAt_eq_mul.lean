@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4d.Thm_GlobalTheory_ConjVacuumPower_logThAt_eq_mul
 -- name    : GlobalTheory.ConjVacuumPower.logThAt_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:21:46.426596+00:00
 -- url     : https://prove2.me/theorems/2c4d0df9-21b0-57f7-9f0f-3fbeb76c9e55

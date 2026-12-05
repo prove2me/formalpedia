@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_00.Thm_P2M_GroundTheory_Heights__Heights_Inter_SemilocRankFrac_of_remaining_d93c7a8b7f55
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SemilocRankFrac_of_remaining_d93c7a8b7f55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:37:13.870725+00:00
 -- url     : https://prove2.me/theorems/e800b77a-ec72-543e-aeb4-be6fe1837e75

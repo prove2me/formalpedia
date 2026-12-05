@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_db.Thm_GlobalTheory_T_finite_dim_translation_invariant
 -- name    : GlobalTheory.T.finite_dim_translation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:15.914984+00:00
 -- url     : https://prove2.me/theorems/a2dbe0ea-a047-58a8-af29-a28932ea88ed

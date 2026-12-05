@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ed.Thm_GlobalTheory_T_mem_fockSpace_of_polynomial_gaussian_slices
 -- name    : GlobalTheory.T.mem_fockSpace_of_polynomial_gaussian_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:25.778237+00:00
 -- url     : https://prove2.me/theorems/a0ed207e-c1b3-5ecb-8ec5-28dbaed303d5

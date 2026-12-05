@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_45.Thm_GlobalTheory_T_thetaChainStage_petersson_value_realLevelTranslate
 -- name    : GlobalTheory.T.thetaChainStage_petersson_value_realLevelTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:28:35.499026+00:00
 -- url     : https://prove2.me/theorems/1445576e-f8c8-516a-b6cb-4d2253def229

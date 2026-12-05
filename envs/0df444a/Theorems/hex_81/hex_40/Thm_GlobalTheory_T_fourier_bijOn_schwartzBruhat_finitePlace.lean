@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_40.Thm_GlobalTheory_T_fourier_bijOn_schwartzBruhat_finitePlace
 -- name    : GlobalTheory.T.fourier_bijOn_schwartzBruhat_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:50:51.465983+00:00
 -- url     : https://prove2.me/theorems/8140d7ea-9662-509d-aab4-9b7407ac4ad4

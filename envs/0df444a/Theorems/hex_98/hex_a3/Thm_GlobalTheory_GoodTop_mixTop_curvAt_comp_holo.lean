@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a3.Thm_GlobalTheory_GoodTop_mixTop_curvAt_comp_holo
 -- name    : GlobalTheory.GoodTop.mixTop_curvAt_comp_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:01.80815+00:00
 -- url     : https://prove2.me/theorems/98a34dec-49a7-5fc1-9231-730989ade7ab

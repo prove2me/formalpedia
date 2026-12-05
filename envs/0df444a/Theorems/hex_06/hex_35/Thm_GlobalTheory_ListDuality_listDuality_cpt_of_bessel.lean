@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_35.Thm_GlobalTheory_ListDuality_listDuality_cpt_of_bessel
 -- name    : GlobalTheory.ListDuality.listDuality_cpt_of_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:26.157972+00:00
 -- url     : https://prove2.me/theorems/0635e7d8-20c5-568f-b056-7927b63ece70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3a.Thm_GlobalTheory_T_smallRoute_combination_mul_lift_by_degree
 -- name    : GlobalTheory.T.smallRoute_combination_mul_lift_by_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:07:24.711002+00:00
 -- url     : https://prove2.me/theorems/593a076f-5b98-5425-a5d9-b7f41c16aadf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ed.Thm_GlobalTheory_T_casimirDifferenceOperator_equivariant
 -- name    : GlobalTheory.T.casimirDifferenceOperator_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:25.616366+00:00
 -- url     : https://prove2.me/theorems/5cedd157-d45e-5967-8959-846b957914ff

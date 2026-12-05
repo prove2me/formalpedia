@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_dd.Thm_UpperTheory_V_WeylC_exists_tens
 -- name    : UpperTheory.V.WeylC.exists_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:33.60365+00:00
 -- url     : https://prove2.me/theorems/d8dd31d1-0b4f-53f0-9e5c-401b4eb6b7bc

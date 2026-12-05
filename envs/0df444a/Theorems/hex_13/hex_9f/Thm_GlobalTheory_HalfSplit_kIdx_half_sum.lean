@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9f.Thm_GlobalTheory_HalfSplit_kIdx_half_sum
 -- name    : GlobalTheory.HalfSplit.kIdx_half_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:45:15.136568+00:00
 -- url     : https://prove2.me/theorems/139fd037-6998-5237-ad1c-740664149be2

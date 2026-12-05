@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_37.Thm_GlobalTheory_BCT_TraceBlocks_Decomp_secM_off
 -- name    : GlobalTheory.BCT.TraceBlocks.Decomp.secM_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:05.736309+00:00
 -- url     : https://prove2.me/theorems/c837cc11-fca7-55da-b518-e9866077bdf0

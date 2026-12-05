@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c9.Thm_GlobalTheory_SplitHecke_om_eq_self_of_lattice_stable
 -- name    : GlobalTheory.SplitHecke.om_eq_self_of_lattice_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:38.245573+00:00
 -- url     : https://prove2.me/theorems/9bc9e801-9c83-5777-b24b-76c9ac89f398

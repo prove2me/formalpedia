@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0c.Thm_GlobalTheory_ArchRec_Lift_isUAct_shift
 -- name    : GlobalTheory.ArchRec.Lift.isUAct_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:36.843051+00:00
 -- url     : https://prove2.me/theorems/020c7a92-ee33-52a2-bfbf-737973e52f7b

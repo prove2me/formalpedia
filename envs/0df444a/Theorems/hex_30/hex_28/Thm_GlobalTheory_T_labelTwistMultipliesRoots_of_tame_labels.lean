@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_28.Thm_GlobalTheory_T_labelTwistMultipliesRoots_of_tame_labels
 -- name    : GlobalTheory.T.labelTwistMultipliesRoots_of_tame_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:51.820485+00:00
 -- url     : https://prove2.me/theorems/302835ae-b8f5-51c5-855e-937ff811d9a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d2.Thm_GlobalTheory_T_heisenberg_compression_finite_place_lattice_vacua_scalar
 -- name    : GlobalTheory.T.heisenberg_compression_finite_place_lattice_vacua_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:28.236722+00:00
 -- url     : https://prove2.me/theorems/bdd23625-2844-5b82-966a-29412b6e2cde

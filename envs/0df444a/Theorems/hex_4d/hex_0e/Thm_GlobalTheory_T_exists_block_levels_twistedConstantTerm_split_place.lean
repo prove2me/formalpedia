@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0e.Thm_GlobalTheory_T_exists_block_levels_twistedConstantTerm_split_place
 -- name    : GlobalTheory.T.exists_block_levels_twistedConstantTerm_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:23.964629+00:00
 -- url     : https://prove2.me/theorems/4d0e03d8-7cb5-5590-af8c-a4ff0b8d4c27

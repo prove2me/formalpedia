@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_11.Thm_GlobalTheory_RealWeilF_MCont_continuous_mMF
 -- name    : GlobalTheory.RealWeilF.MCont.continuous_mMF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:40.453876+00:00
 -- url     : https://prove2.me/theorems/b6113e5b-a2cb-5235-b3b4-c48f9f6a79e1

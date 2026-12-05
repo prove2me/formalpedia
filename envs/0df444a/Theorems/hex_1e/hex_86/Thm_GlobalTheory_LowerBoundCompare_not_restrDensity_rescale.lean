@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_86.Thm_GlobalTheory_LowerBoundCompare_not_restrDensity_rescale
 -- name    : GlobalTheory.LowerBoundCompare.not_restrDensity_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:17.939779+00:00
 -- url     : https://prove2.me/theorems/1e869d1a-af7f-56d4-970f-a7175d8d3458

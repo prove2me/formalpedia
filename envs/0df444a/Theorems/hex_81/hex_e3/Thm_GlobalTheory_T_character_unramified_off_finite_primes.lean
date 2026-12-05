@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e3.Thm_GlobalTheory_T_character_unramified_off_finite_primes
 -- name    : GlobalTheory.T.character_unramified_off_finite_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:14.907336+00:00
 -- url     : https://prove2.me/theorems/81e34129-cc6f-5199-8499-6bfaf73fbe25

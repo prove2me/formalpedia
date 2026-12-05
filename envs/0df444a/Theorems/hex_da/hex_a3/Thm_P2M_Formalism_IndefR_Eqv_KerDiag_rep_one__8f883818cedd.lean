@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_P2M_Formalism_IndefR_Eqv_KerDiag_rep_one__8f883818cedd
 -- name    : P2M_Formalism_IndefR_Eqv_KerDiag_rep_one__8f883818cedd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:17.536281+00:00
 -- url     : https://prove2.me/theorems/daa38109-514d-57ad-a202-f2a99fa07c9e

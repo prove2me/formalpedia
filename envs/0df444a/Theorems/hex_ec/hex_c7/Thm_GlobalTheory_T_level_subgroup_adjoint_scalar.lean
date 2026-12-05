@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c7.Thm_GlobalTheory_T_level_subgroup_adjoint_scalar
 -- name    : GlobalTheory.T.level_subgroup_adjoint_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:51.883041+00:00
 -- url     : https://prove2.me/theorems/ecc73baf-6ef7-5a35-b5e2-e8eaf3a8eab6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d4.Thm_GlobalTheory_T_thetaForm_eigen_mem_single_part
 -- name    : GlobalTheory.T.thetaForm_eigen_mem_single_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:08:33.461865+00:00
 -- url     : https://prove2.me/theorems/f1d46e8e-c1f7-58df-a15b-83d26eda8c9d

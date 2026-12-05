@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9b.Thm_GlobalTheory_T_hermitian_lattice_local_unitary_twist
 -- name    : GlobalTheory.T.hermitian_lattice_local_unitary_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:52:43.414387+00:00
 -- url     : https://prove2.me/theorems/5d9be75d-4309-54ae-8ada-7918cf5968a0

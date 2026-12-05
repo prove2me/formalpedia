@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_10.Thm_GlobalTheory_T_exists_localIsometries_innerAut_adelicFrameIsometry
 -- name    : GlobalTheory.T.exists_localIsometries_innerAut_adelicFrameIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:48:01.546688+00:00
 -- url     : https://prove2.me/theorems/3a10a808-b346-5b3b-ad56-57058f92d9d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c6.Thm_WilliamsonShmoys_planar_drawing_euler_certificate_retry_917de119
 -- name    : WilliamsonShmoys.planar_drawing_euler_certificate_retry_917de119
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T00:08:41.782516+00:00
 -- url     : https://prove2.me/theorems/50c6712f-de3c-41bd-a070-9dba7c005bf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a9.Thm_GlobalTheory_T_normal_subgroup_containing_hyperspecial_eq_top_unramifiedUnitary
 -- name    : GlobalTheory.T.normal_subgroup_containing_hyperspecial_eq_top_unramifiedUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:33.731376+00:00
 -- url     : https://prove2.me/theorems/a0a967a3-e99c-53c3-b0f9-ac6dd52ac6d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_77.Thm_GlobalTheory_T_theta_chain_last_step_intertwines_matched_hecke
 -- name    : GlobalTheory.T.theta_chain_last_step_intertwines_matched_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:55:36.740103+00:00
 -- url     : https://prove2.me/theorems/ab77d64e-4d34-5cea-a83c-f7931e859ba1

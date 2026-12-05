@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9f.Thm_GlobalTheory_T_arch_unipotent_radical_mem
 -- name    : GlobalTheory.T.arch_unipotent_radical_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:09.719665+00:00
 -- url     : https://prove2.me/theorems/599fec94-0a02-5813-a143-64f16072315f

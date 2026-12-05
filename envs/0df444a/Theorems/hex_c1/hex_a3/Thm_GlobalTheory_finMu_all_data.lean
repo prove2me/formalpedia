@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a3.Thm_GlobalTheory_finMu_all_data
 -- name    : GlobalTheory.finMu_all_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T11:07:57.846219+00:00
 -- url     : https://prove2.me/theorems/c1a3488c-680d-57f0-996d-e4e3d5ca56ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a6.Thm_GlobalTheory_T_principalLevel_eigenparts_and_conjugate_characters
 -- name    : GlobalTheory.T.principalLevel_eigenparts_and_conjugate_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:12.382701+00:00
 -- url     : https://prove2.me/theorems/e9a6b16b-ba33-54e8-8ae5-1fc392f1792a

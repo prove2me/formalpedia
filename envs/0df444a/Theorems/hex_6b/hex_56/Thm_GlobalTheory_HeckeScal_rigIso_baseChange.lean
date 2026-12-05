@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_GlobalTheory_HeckeScal_rigIso_baseChange
 -- name    : GlobalTheory.HeckeScal.rigIso_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:43.219561+00:00
 -- url     : https://prove2.me/theorems/6b5692b1-6b36-568e-ba47-2dff68c17565

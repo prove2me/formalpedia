@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_85.Thm_GlobalTheory_CompanionTheory_GE_span_range_twist_eq_top
 -- name    : GlobalTheory.CompanionTheory.GE.span_range_twist_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:56:49.037624+00:00
 -- url     : https://prove2.me/theorems/0685d44c-1378-5fae-8434-b3c5d1330a63

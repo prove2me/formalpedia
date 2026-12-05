@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_42.Thm_GlobalTheory_T_integralUnits_of_isCompact_closure_zpowers_mul
 -- name    : GlobalTheory.T.integralUnits_of_isCompact_closure_zpowers_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:05:42.984481+00:00
 -- url     : https://prove2.me/theorems/a7425e33-7324-5025-a60e-d2b18fa5fb92

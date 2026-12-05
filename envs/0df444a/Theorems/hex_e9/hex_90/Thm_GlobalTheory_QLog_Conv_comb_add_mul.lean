@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_90.Thm_GlobalTheory_QLog_Conv_comb_add_mul
 -- name    : GlobalTheory.QLog.Conv.comb_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:21.622325+00:00
 -- url     : https://prove2.me/theorems/e99088df-a17c-5307-8c1e-960364e68f79

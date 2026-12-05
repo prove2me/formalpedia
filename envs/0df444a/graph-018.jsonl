@@ -77869,7 +77869,7 @@
 {"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_i_v2", "child": "Kyprianou.Ch08.StageB.p2m87ex_root_translation", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_i_v2", "child": "Kyprianou.Ch08.StageB.p2m87ex_shifted_root_domain", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_i_v2", "child": "Kyprianou_Ch08_StageCFoundation_C", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_ii_v2", "child": "Kyprianou_Ch08_StageCFoundation_C", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_ii_v2", "child": "Kyprianou_Ch08_StageCFoundation_C", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_iii_v2", "child": "Kyprianou_Ch08_StageCFoundation_C", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.part_exercise8_7_iv_v2", "child": "Kyprianou_Ch08_StageCFoundation_C", "via": ["statement"]}
 {"parent": "Kyprianou.Ch08.StageB.part_exercise8_8_i_v2", "child": "Kyprianou_Ch08_StageCFoundation_C", "via": ["solution", "statement"]}
@@ -78253,8 +78253,8 @@
 {"parent": "Kyprianou.Ch08.StageB.source_result81_upper_exit_ratio_unbounded_public", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result81_upper_exit_ratio_unbounded_public", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result81_upper_exit_ratio_unbounded_public", "child": "AvramDividend_Classical_TwoSidedExit", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.source_result81_upper_exponent_unbounded_poly", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
-{"parent": "Kyprianou.Ch08.StageB.source_result81_upper_marginals_antitone_poly", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.source_result81_upper_exponent_unbounded_poly", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch08.StageB.source_result81_upper_marginals_antitone_poly", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result81_upper_negative_start_payoff_zero_public", "child": "AvramDividend_Classical_TwoSidedExit", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result81_upper_negative_start_payoff_zero_public", "child": "Kyprianou.Ch08.StageB.source_result81_positive_open_clock_eq_all_times", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result81_upper_negative_start_payoff_zero_public", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}

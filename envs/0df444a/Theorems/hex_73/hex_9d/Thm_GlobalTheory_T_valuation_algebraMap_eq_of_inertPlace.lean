@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9d.Thm_GlobalTheory_T_valuation_algebraMap_eq_of_inertPlace
 -- name    : GlobalTheory.T.valuation_algebraMap_eq_of_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:52.801952+00:00
 -- url     : https://prove2.me/theorems/739d4031-606f-5eab-bd3a-34b13492e730

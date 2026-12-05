@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_81.Thm_GlobalTheory_T_idealVal_conj_inv
 -- name    : GlobalTheory.T.idealVal_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:21.610547+00:00
 -- url     : https://prove2.me/theorems/f281a9ec-3e3d-53fe-8523-1330bcd464e8

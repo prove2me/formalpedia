@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b7.Thm_GlobalTheory_PsCo_PcEF_maxCompactPolynomial_blockTimesConjDetPower
 -- name    : GlobalTheory.PsCo.PcEF.maxCompactPolynomial_blockTimesConjDetPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:33.89409+00:00
 -- url     : https://prove2.me/theorems/44b76870-b596-522e-8fd1-ee00ad71aca7

@@ -13985,34 +13985,34 @@
 {"parent": "VLearning_CCE_Model", "child": "VLearning_CCE_WeightedBandit", "via": ["statement"]}
 {"parent": "VMPvsNP.pa_sat_polytime", "child": "VMPvsNP_SATModel", "via": ["statement"]}
 {"parent": "VMPvsNP.pn2_sat_no_polytime_decider", "child": "VMPvsNP_SATModel", "via": ["statement"]}
-{"parent": "VRAccelCLT.eq_46", "child": "VRAccelCLT_accelBlock", "via": ["statement"]}
-{"parent": "VRAccelCLT.eq_46", "child": "VRAccelCLT_specRad", "via": ["statement"]}
-{"parent": "VRAccelCLT.hessian_spectrum", "child": "VRAccelCLT_Assumption2i", "via": ["statement"]}
-{"parent": "VRAccelCLT.hessian_spectrum", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["statement"]}
+{"parent": "VRAccelCLT.eq_46", "child": "VRAccelCLT_accelBlock", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.eq_46", "child": "VRAccelCLT_specRad", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.hessian_spectrum", "child": "VRAccelCLT_Assumption2i", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.hessian_spectrum", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["solution", "statement"]}
 {"parent": "VRAccelCLT.lemma_10", "child": "VRAccelCLT_specRad", "via": ["solution", "statement"]}
-{"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_IsVRNoise", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_6", "child": "VRAccelCLT_rowPast", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_Assumption2ii", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_IsVRNoise", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_batchSize", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_lyapSum", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_specRad", "via": ["statement"]}
-{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["statement"]}
-{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_IsVRNoise", "via": ["statement"]}
-{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["statement"]}
-{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_batchSize", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_Assumption2i", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_Assumption2ii", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_IsVRNoise", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_P2", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_Sigma2", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_batchSize", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_specRad", "via": ["statement"]}
-{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_stack", "via": ["statement"]}
+{"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_IsVRNoise", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_6", "child": "VRAccelCLT_rowPast", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_Assumption2ii", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_IsVRNoise", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_batchSize", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_lyapSum", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.lemma_7", "child": "VRAccelCLT_specRad", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_IsVRNoise", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.proposition_2", "child": "VRAccelCLT_batchSize", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_Assumption2i", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_Assumption2ii", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_IsVRNoise", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_P2", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_Sigma2", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_batchSize", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_specRad", "via": ["solution", "statement"]}
+{"parent": "VRAccelCLT.theorem_2", "child": "VRAccelCLT_stack", "via": ["solution", "statement"]}
 {"parent": "VRAccelCLT_P2", "child": "VRAccelCLT_accelBlock", "via": ["statement"]}
 {"parent": "VRAccelCLT_Sigma2", "child": "VRAccelCLT_P2", "via": ["statement"]}
 {"parent": "VRAccelCLT_Sigma2", "child": "VRAccelCLT_lyapSum", "via": ["statement"]}

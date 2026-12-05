@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_exists_avoid_one_acaa54f319e5
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_exists_avoid_one_acaa54f319e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:53.170664+00:00
 -- url     : https://prove2.me/theorems/dc7bfddf-fb50-5eb2-b298-f4f229e90875

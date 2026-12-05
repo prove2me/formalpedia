@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_66.Thm_GlobalTheory_IntTerm_Term_At_unique
 -- name    : GlobalTheory.IntTerm.Term.At.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:05.930874+00:00
 -- url     : https://prove2.me/theorems/666655c3-df69-5231-a563-b4709bd71075

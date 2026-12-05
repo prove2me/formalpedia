@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_37.Thm_GlobalTheory_StdCharEq_eq_adelicChar
 -- name    : GlobalTheory.StdCharEq.eq_adelicChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:36:10.094679+00:00
 -- url     : https://prove2.me/theorems/483798d2-25a2-51bb-a713-51442fe929e8

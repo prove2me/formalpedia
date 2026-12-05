@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_GlobalTheory_TypeAsm_phiV_linMat_all
 -- name    : GlobalTheory.TypeAsm.phiV_linMat_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:20.074174+00:00
 -- url     : https://prove2.me/theorems/9ca0d574-bf35-564c-a30b-d9964ed262a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2d.Thm_GlobalTheory_SphLoc_lt_one_mem_nhds
 -- name    : GlobalTheory.SphLoc.lt_one_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:46.504885+00:00
 -- url     : https://prove2.me/theorems/242d4eee-9f31-5ea1-bbf1-aaa41f58658b

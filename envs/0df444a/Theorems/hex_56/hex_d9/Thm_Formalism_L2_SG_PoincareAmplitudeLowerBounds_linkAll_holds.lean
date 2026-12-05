@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d9.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_linkAll_holds
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.linkAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:11:55.255743+00:00
 -- url     : https://prove2.me/theorems/56d9db23-7afc-50ab-b4e8-458831a769ec

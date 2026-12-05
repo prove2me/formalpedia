@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_20.Thm_GlobalTheory_FamilyTieProof_std
 -- name    : GlobalTheory.FamilyTieProof.std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:05:29.506079+00:00
 -- url     : https://prove2.me/theorems/2f209f22-d252-52ad-bae2-c42dab121322

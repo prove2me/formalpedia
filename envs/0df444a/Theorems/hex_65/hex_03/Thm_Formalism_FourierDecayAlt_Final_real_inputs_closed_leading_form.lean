@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_03.Thm_Formalism_FourierDecayAlt_Final_real_inputs_closed_leading_form
 -- name    : Formalism.FourierDecayAlt.Final.real_inputs_closed_leading_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:22:10.978152+00:00
 -- url     : https://prove2.me/theorems/6503b520-3706-5111-9937-211d135542ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_49.Thm_P2M_GlobalTheory_HL_CosetConst_mem_orth_iff__af71b0e448cf
 -- name    : P2M_GlobalTheory_HL_CosetConst_mem_orth_iff__af71b0e448cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:20.465629+00:00
 -- url     : https://prove2.me/theorems/5c49fa14-cb1f-56d2-aa9e-84c15e6a99b8

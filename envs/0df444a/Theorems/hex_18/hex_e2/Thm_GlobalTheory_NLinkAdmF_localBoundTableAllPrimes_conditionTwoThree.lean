@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e2.Thm_GlobalTheory_NLinkAdmF_localBoundTableAllPrimes_conditionTwoThree
 -- name    : GlobalTheory.NLinkAdmF.localBoundTableAllPrimes_conditionTwoThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:10.332789+00:00
 -- url     : https://prove2.me/theorems/18e22391-b61a-5c1d-a3f1-c6db62c09370

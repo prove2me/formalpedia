@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8e.Thm_GlobalTheory_OriginBox_abs_pathSum_le
 -- name    : GlobalTheory.OriginBox.abs_pathSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:24:27.70391+00:00
 -- url     : https://prove2.me/theorems/ba8ef75f-2af7-53b1-9e02-a3c2504b1547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ba.Thm_GlobalTheory_FundSeq_surjective_half
 -- name    : GlobalTheory.FundSeq.surjective_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:53:27.6416+00:00
 -- url     : https://prove2.me/theorems/01ba3426-0cc0-5e5f-b9dd-91f745bd6cb2

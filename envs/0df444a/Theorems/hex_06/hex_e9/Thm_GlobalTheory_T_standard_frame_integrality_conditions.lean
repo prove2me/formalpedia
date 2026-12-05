@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e9.Thm_GlobalTheory_T_standard_frame_integrality_conditions
 -- name    : GlobalTheory.T.standard_frame_integrality_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:05.385572+00:00
 -- url     : https://prove2.me/theorems/06e90159-d978-5409-a19e-b58df69821c1

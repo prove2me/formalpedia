@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_18.Thm_GlobalTheory_T_frameComponent_eq_one_off_splitPlace_of_trivOutside
 -- name    : GlobalTheory.T.frameComponent_eq_one_off_splitPlace_of_trivOutside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:09:36.122378+00:00
 -- url     : https://prove2.me/theorems/e018c176-946c-5418-9a4c-206a11912bf3

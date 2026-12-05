@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5e.Thm_GlobalTheory_HDUniq_cdom_antisymm
 -- name    : GlobalTheory.HDUniq.cdom_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:22.659419+00:00
 -- url     : https://prove2.me/theorems/495ebe1f-520d-55e6-bc93-95298a557720

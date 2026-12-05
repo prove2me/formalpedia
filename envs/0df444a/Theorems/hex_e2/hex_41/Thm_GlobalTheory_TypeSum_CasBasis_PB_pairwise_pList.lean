@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_41.Thm_GlobalTheory_TypeSum_CasBasis_PB_pairwise_pList
 -- name    : GlobalTheory.TypeSum.CasBasis.PB.pairwise_pList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:09.367699+00:00
 -- url     : https://prove2.me/theorems/e241cdce-166c-5b0e-a80e-ef95214fcf1e

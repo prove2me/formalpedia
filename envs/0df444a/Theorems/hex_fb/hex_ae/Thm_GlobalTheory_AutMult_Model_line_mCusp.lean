@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ae.Thm_GlobalTheory_AutMult_Model_line_mCusp
 -- name    : GlobalTheory.AutMult.Model.line_mCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:01:11.408317+00:00
 -- url     : https://prove2.me/theorems/fbae3524-35d5-5bc1-b389-f970a5ca26f5

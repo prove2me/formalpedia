@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_80.Thm_GlobalTheory_WeightedFormPos_form_nonneg_of_cptCoef
 -- name    : GlobalTheory.WeightedFormPos.form_nonneg_of_cptCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:50:19.935647+00:00
 -- url     : https://prove2.me/theorems/d5800581-0f35-51bd-9487-b8c740fda946

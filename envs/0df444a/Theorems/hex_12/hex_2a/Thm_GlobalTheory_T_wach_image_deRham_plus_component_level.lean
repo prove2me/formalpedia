@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2a.Thm_GlobalTheory_T_wach_image_deRham_plus_component_level
 -- name    : GlobalTheory.T.wach_image_deRham_plus_component_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:31:35.831512+00:00
 -- url     : https://prove2.me/theorems/122a3836-e877-5e4b-94cd-5d80a356d3db

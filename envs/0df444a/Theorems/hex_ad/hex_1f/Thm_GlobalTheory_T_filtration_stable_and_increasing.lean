@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1f.Thm_GlobalTheory_T_filtration_stable_and_increasing
 -- name    : GlobalTheory.T.filtration_stable_and_increasing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:39.217916+00:00
 -- url     : https://prove2.me/theorems/ad1fa630-706f-54df-9115-5d5715d44547

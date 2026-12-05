@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_88.Thm_Formalism_FourierDecayAlt_P_CutSE_FamCC_phiP_contDiffAt
 -- name    : Formalism.FourierDecayAlt.P.CutSE.FamCC.phiP_contDiffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:23.903422+00:00
 -- url     : https://prove2.me/theorems/208842f0-27f0-5bfa-9db9-7d51c5ceb8fc

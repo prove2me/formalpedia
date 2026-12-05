@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_37.Thm_Formalism_MainNotions_TestSideCounting_onePos_of_opBound
 -- name    : Formalism.MainNotions.TestSideCounting.onePos_of_opBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:50:10.953853+00:00
 -- url     : https://prove2.me/theorems/fd37af96-4359-51a8-b64b-04fa1de5f463

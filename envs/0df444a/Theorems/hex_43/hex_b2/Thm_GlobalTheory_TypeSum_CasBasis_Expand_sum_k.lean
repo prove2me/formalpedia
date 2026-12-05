@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b2.Thm_GlobalTheory_TypeSum_CasBasis_Expand_sum_k
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.sum_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:56.260524+00:00
 -- url     : https://prove2.me/theorems/43b265c2-2a06-568a-86e1-0489a163d87a

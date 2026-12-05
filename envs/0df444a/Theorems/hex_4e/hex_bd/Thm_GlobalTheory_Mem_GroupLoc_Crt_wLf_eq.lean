@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bd.Thm_GlobalTheory_Mem_GroupLoc_Crt_wLf_eq
 -- name    : GlobalTheory.Mem.GroupLoc.Crt.wLf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:50.248842+00:00
 -- url     : https://prove2.me/theorems/4ebd42a4-fc4d-5cf9-b6bb-42a227367b89

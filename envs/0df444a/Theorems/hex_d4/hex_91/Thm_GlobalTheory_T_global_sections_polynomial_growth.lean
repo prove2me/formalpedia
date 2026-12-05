@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_91.Thm_GlobalTheory_T_global_sections_polynomial_growth
 -- name    : GlobalTheory.T.global_sections_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:09.340975+00:00
 -- url     : https://prove2.me/theorems/d491cd8c-3f3f-5651-9248-f7c028c5c58c

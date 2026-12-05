@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_18.Thm_GlobalTheory_TensHS_tensC_holds
 -- name    : GlobalTheory.TensHS.tensC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:21.112464+00:00
 -- url     : https://prove2.me/theorems/0d18d7b0-4238-59ea-b11b-5de01dbe0586

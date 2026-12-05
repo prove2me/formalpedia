@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_42.Thm_GlobalTheory_ThetaRatSum_char_eq
 -- name    : GlobalTheory.ThetaRatSum.char_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:39.873324+00:00
 -- url     : https://prove2.me/theorems/1542ae89-703d-5ff7-a8f3-ca9679aad824

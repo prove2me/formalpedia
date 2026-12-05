@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_37.Thm_GlobalTheory_SiegUnram_prim_up
 -- name    : GlobalTheory.SiegUnram.prim_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:10:35.562706+00:00
 -- url     : https://prove2.me/theorems/b937a978-24b6-5276-bec4-2aaf7ab09d73

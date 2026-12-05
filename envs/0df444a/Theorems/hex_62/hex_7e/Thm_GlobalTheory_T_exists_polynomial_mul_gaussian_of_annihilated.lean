@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7e.Thm_GlobalTheory_T_exists_polynomial_mul_gaussian_of_annihilated
 -- name    : GlobalTheory.T.exists_polynomial_mul_gaussian_of_annihilated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:03:40.107288+00:00
 -- url     : https://prove2.me/theorems/627e10e2-9f9a-5d8f-a863-7709e6927659

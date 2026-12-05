@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ca.Thm_GlobalTheory_RowPar_satAtS_transfer
 -- name    : GlobalTheory.RowPar.satAtS_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:12:47.93037+00:00
 -- url     : https://prove2.me/theorems/8bca4fb2-6cf9-5b03-b306-a41788738624

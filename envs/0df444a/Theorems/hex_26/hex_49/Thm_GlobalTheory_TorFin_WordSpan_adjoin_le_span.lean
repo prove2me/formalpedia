@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_49.Thm_GlobalTheory_TorFin_WordSpan_adjoin_le_span
 -- name    : GlobalTheory.TorFin.WordSpan.adjoin_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:03.882879+00:00
 -- url     : https://prove2.me/theorems/26496bab-622b-538b-bec0-37d07def4fcd

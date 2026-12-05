@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b9.Thm_GlobalTheory_T_realIntertwinerContraction_values_kFinite
 -- name    : GlobalTheory.T.realIntertwinerContraction_values_kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:08.069213+00:00
 -- url     : https://prove2.me/theorems/ffb994d3-2ee0-5c82-a39a-b1a1263ad3f4

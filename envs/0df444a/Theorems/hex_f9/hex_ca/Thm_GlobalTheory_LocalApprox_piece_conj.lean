@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ca.Thm_GlobalTheory_LocalApprox_piece_conj
 -- name    : GlobalTheory.LocalApprox.piece_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:44.650102+00:00
 -- url     : https://prove2.me/theorems/f9cad38a-2ef4-5b0a-a003-d4b6dfdbd12f

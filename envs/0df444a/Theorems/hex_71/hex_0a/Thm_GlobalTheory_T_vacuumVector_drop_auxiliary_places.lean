@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0a.Thm_GlobalTheory_T_vacuumVector_drop_auxiliary_places
 -- name    : GlobalTheory.T.vacuumVector_drop_auxiliary_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:00:05.409076+00:00
 -- url     : https://prove2.me/theorems/710a8b48-b251-5aae-873d-9f747f3084a9

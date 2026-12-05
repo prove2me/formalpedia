@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d9.Thm_GlobalTheory_T_levelPrimeDiamond_preserves_integralForms
 -- name    : GlobalTheory.T.levelPrimeDiamond_preserves_integralForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:33.785714+00:00
 -- url     : https://prove2.me/theorems/20d99044-4359-5a37-8359-c28eaa1b2a44

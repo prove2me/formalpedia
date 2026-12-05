@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_T_exists_discreteSeriesModel_of_orthonormalBasis_cartan
 -- name    : GlobalTheory.T.exists_discreteSeriesModel_of_orthonormalBasis_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:24:48.567952+00:00
 -- url     : https://prove2.me/theorems/0608c45e-bc01-5444-89f7-4f3b8db0968d

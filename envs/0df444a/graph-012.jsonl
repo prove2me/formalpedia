@@ -26980,15 +26980,15 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_coord_iff", "child": "P2M_GroundTheory_Heights__Heights_LowerBoundFree_mConeMap_of_isMultiHomog_507fb917434b", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_coord_iff", "child": "P2M_GroundTheory_Heights__Heights_LowerBoundFree_mem_mCoordIdeal_of_aeval_eq_zero_09693c41a4b2", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_coord_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullback", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsGenericFlag", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapStalkSpecializes", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PrimeChartExistsUniquePointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RegAtIffChartLocalizationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SpecializesOfUnits", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCoordConeArithVar", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_CoordinateIdeals_MemMCoordIdealOfAevalEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FrameDefinitions_Metric", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullback", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsGenericFlag", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapStalkSpecializes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PrimeChartExistsUniquePointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RegAtIffChartLocalizationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SpecializesOfUnits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCoordConeArithVar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_CoordinateIdeals_MemMCoordIdealOfAevalEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FrameDefinitions_Metric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.regAt_iff", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsGenericFlag", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.regAt_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapStalkSpecializes", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.TiePrimes.regAt_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PrimeChartExistsUniquePointStatement", "via": ["statement"]}

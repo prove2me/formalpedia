@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0c.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3_w4
 -- name    : PinwheelDensity.ExactRange.Cover.certOK_m4F9I3_w4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T12:15:42.074008+00:00
 -- url     : https://prove2.me/theorems/890cf05a-0253-4db0-9b9f-57dd5c34d6d3

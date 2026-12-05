@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ce.Thm_GlobalTheory_T_definite_quotient_model_exists
 -- name    : GlobalTheory.T.definite_quotient_model_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:44.630594+00:00
 -- url     : https://prove2.me/theorems/9ccedd8f-4ade-54de-809d-3111c16b2505

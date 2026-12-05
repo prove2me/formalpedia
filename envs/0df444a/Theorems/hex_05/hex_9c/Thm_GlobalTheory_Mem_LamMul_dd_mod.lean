@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9c.Thm_GlobalTheory_Mem_LamMul_dd_mod
 -- name    : GlobalTheory.Mem.LamMul.dd_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:14.187783+00:00
 -- url     : https://prove2.me/theorems/059c1467-70d2-5192-b295-11d494c86c1a

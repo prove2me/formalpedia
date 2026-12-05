@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9f.Thm_GlobalTheory_Mem_R3_Res_intersectionNumber_baseChange
 -- name    : GlobalTheory.Mem.R3.Res.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:14:17.108025+00:00
 -- url     : https://prove2.me/theorems/c29f8205-4e2e-55b3-901c-3083e73ce7e7

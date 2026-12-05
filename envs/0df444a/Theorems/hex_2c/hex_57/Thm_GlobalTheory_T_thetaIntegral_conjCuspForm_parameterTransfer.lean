@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_57.Thm_GlobalTheory_T_thetaIntegral_conjCuspForm_parameterTransfer
 -- name    : GlobalTheory.T.thetaIntegral_conjCuspForm_parameterTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:45:05.216388+00:00
 -- url     : https://prove2.me/theorems/2c57094d-a87d-51d6-aad4-0f4274e91b18

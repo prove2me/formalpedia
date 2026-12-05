@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_95.Thm_UpperTheory_Lit_Bur_contIrred_compactUnitaryGroup_rep_isUnitarizable
 -- name    : UpperTheory.Lit.Bur.contIrred_compactUnitaryGroup_rep_isUnitarizable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:28.053506+00:00
 -- url     : https://prove2.me/theorems/f59546fb-b698-5425-af99-9fabf7986b01

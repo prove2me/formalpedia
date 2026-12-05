@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c8.Thm_GlobalTheory_BCSupport_good_of_good_locProd
 -- name    : GlobalTheory.BCSupport.good_of_good_locProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:05:51.231099+00:00
 -- url     : https://prove2.me/theorems/e4c872f2-bcdd-5aec-a6f3-8eb756b329b3

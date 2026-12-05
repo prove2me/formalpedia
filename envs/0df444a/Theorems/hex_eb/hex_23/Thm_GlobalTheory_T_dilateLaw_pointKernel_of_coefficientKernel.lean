@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_23.Thm_GlobalTheory_T_dilateLaw_pointKernel_of_coefficientKernel
 -- name    : GlobalTheory.T.dilateLaw_pointKernel_of_coefficientKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:08.852159+00:00
 -- url     : https://prove2.me/theorems/eb23b071-00e8-5dc8-ad57-f024993a7322

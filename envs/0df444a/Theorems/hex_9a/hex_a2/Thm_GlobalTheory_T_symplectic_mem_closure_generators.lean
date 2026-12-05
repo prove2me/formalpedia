@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a2.Thm_GlobalTheory_T_symplectic_mem_closure_generators
 -- name    : GlobalTheory.T.symplectic_mem_closure_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:18.652533+00:00
 -- url     : https://prove2.me/theorems/9aa25882-9ba8-5434-89b1-5b35c2cca19f

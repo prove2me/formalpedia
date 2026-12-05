@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e4.Thm_GlobalTheory_UnipRadNilp_nilp
 -- name    : GlobalTheory.UnipRadNilp.nilp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:38.236125+00:00
 -- url     : https://prove2.me/theorems/5ee4029a-8710-5c31-86c9-cda96824c616

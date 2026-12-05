@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_30.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_centredDiscCoverCurve_holds_0f606b05468e
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_centredDiscCoverCurve_holds_0f606b05468e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:40:16.470651+00:00
 -- url     : https://prove2.me/theorems/3c30496b-dc0a-5587-af75-91214a5f1ddd

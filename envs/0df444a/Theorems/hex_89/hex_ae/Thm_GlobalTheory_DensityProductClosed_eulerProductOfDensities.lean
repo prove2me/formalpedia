@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ae.Thm_GlobalTheory_DensityProductClosed_eulerProductOfDensities
 -- name    : GlobalTheory.DensityProductClosed.eulerProductOfDensities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:47:07.345153+00:00
 -- url     : https://prove2.me/theorems/89aec5ed-bf9e-5773-92ff-f20b6c4077bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_22.Thm_GlobalTheory_SplitFrameColumn_frame_column
 -- name    : GlobalTheory.SplitFrameColumn.frame_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:35.473338+00:00
 -- url     : https://prove2.me/theorems/a022c351-d0af-5e39-aeef-c75377dba2e8

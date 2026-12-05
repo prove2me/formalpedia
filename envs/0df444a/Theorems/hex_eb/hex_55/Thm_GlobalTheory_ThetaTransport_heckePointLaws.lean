@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_55.Thm_GlobalTheory_ThetaTransport_heckePointLaws
 -- name    : GlobalTheory.ThetaTransport.heckePointLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:44:36.907735+00:00
 -- url     : https://prove2.me/theorems/eb552aa5-17c8-5518-85aa-f34eef1ee86e

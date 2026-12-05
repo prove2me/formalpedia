@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d9.Thm_GlobalTheory_T_cokernel_sequence_operator_sequence
 -- name    : GlobalTheory.T.cokernel_sequence_operator_sequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:21:28.695112+00:00
 -- url     : https://prove2.me/theorems/fad90cba-2510-5ae0-a467-6cf04c9a48e0

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_PsCo_Pc3_uFin_of__5a3056236da8
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-05T14:51:54.99248+00:00
+-- url     : https://prove2.me/submissions/10249d4d-d681-4c46-8f9e-a3a07955e056
+
+import Mathlib
+import Definitions.hex_91.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape
+import Definitions.hex_45.hex_c2.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_KoszulLowersPower
+import Definitions.hex_4a.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAdmissibleSubTop
+import Definitions.hex_1e.hex_60.Def_CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AnalyticIntertwiners_SubquotientNontrivial
+import Definitions.hex_08.hex_99.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_MeasurePreservingMulRight
+import Definitions.hex_5f.hex_3a.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_Smooth
+import Definitions.hex_3d.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCompactTypeInCompactStableSubmodule
+import Definitions.hex_f2.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformFinitenessOfReproducingPolynomialAveragin
+import Theorems.hex_bc.hex_49.Thm_GlobalTheory_T_polyCoeff_vectors_lie_in_finiteDimensional_smooth
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory GlobalTheory.Orb GlobalTheory.OpTrace GlobalTheory.AutomorphicL2Unitary
+open Formalism.REAL (UJ KG toM toMK muK expG inG)
+open GlobalTheory.PsCo.Pc1
+open scoped InnerProductSpace
+open GlobalTheory GlobalTheory.PsCo GlobalTheory.PsCo.Pc3
+theorem _root_.solution : Repro → GlobalTheory.PsCo.PcEF.UF.PolyAvgP → UFin := by
+  first
+  | exact (fun hh1 => (fun hh2 => GlobalTheory.T.polyCoeff_vectors_lie_in_finiteDimensional_smooth))
+  | (intros; exact (fun hh1 => (fun hh2 => GlobalTheory.T.polyCoeff_vectors_lie_in_finiteDimensional_smooth)))
+  | (apply GlobalTheory.T.polyCoeff_vectors_lie_in_finiteDimensional_smooth <;> first | assumption | infer_instance)

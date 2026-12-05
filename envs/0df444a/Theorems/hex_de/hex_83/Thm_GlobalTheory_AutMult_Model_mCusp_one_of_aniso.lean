@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_83.Thm_GlobalTheory_AutMult_Model_mCusp_one_of_aniso
 -- name    : GlobalTheory.AutMult.Model.mCusp_one_of_aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:58:58.146052+00:00
 -- url     : https://prove2.me/theorems/de8322ed-9564-52d8-b8cf-e232ab6b8af2

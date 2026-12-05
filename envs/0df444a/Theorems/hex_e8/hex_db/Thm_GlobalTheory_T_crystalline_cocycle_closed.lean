@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_db.Thm_GlobalTheory_T_crystalline_cocycle_closed
 -- name    : GlobalTheory.T.crystalline_cocycle_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:44:52.693601+00:00
 -- url     : https://prove2.me/theorems/e8db27fc-ea18-5647-ac7d-62bf7debfc29

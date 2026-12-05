@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_10.Thm_GlobalTheory_ThK_Dbl_Euler_prj_mem
 -- name    : GlobalTheory.ThK.Dbl.Euler.prj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:05:01.201828+00:00
 -- url     : https://prove2.me/theorems/3410fbe3-b649-52f4-a824-9d02d0cd98a4

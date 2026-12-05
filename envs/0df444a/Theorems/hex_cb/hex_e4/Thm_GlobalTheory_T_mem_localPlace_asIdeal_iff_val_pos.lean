@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e4.Thm_GlobalTheory_T_mem_localPlace_asIdeal_iff_val_pos
 -- name    : GlobalTheory.T.mem_localPlace_asIdeal_iff_val_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:35.24748+00:00
 -- url     : https://prove2.me/theorems/cbe476a0-cf79-5b96-8a72-1390393b9a2c

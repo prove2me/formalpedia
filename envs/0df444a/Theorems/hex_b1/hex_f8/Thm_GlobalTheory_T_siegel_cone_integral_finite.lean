@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f8.Thm_GlobalTheory_T_siegel_cone_integral_finite
 -- name    : GlobalTheory.T.siegel_cone_integral_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:47.920511+00:00
 -- url     : https://prove2.me/theorems/b1f862f8-50a5-554e-a7b8-36241b3e8e51

@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for PositivityTheory.RgBcC.cxData_model
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T15:55:28.749835+00:00
+-- url     : https://prove2.me/submissions/8cbbf103-2ac4-4f55-84c6-b9290bce3a41
+
+import Definitions.hex_47.hex_84.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_CxDataOf
+import Definitions.hex_bd.hex_ae.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_Fr0Laws
+import Definitions.hex_bd.hex_d5.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_InverseLineDerivatives_RmAnti
+import Definitions.hex_c0.hex_bc.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_AdjugateDifferentiability_DifferentiableMt
+import Definitions.hex_fd.hex_3a.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_KroneckerSmoothness_SumKronLeft
+import Definitions.hex_34.hex_94.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_KroneckerSmoothness_FrameInvMulSymZero
+import Definitions.hex_41.hex_77.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_CxDataModel
+import Theorems.hex_f2.hex_93.Thm_PositivityTheory_RgBcC_avg
+import Theorems.hex_43.hex_c0.Thm_PositivityTheory_RgBcC_car
+import Theorems.hex_54.hex_ab.Thm_PositivityTheory_RgBcC_cfPair
+import Theorems.hex_3c.hex_e0.Thm_PositivityTheory_RgBcC_cxData_of
+import Theorems.hex_6d.hex_85.Thm_PositivityTheory_RgBcC_eigLocal
+import Theorems.hex_eb.hex_ed.Thm_PositivityTheory_RgBcC_eigOf
+import Theorems.hex_9b.hex_0c.Thm_PositivityTheory_RgBcC_eigProd
+import Theorems.hex_a1.hex_ac.Thm_PositivityTheory_RgBcC_fr0Der_of
+import Theorems.hex_6a.hex_f4.Thm_PositivityTheory_RgBcC_fr0Laws
+import Theorems.hex_90.hex_90.Thm_PositivityTheory_RgBcC_gamCre
+import Theorems.hex_9b.hex_b8.Thm_PositivityTheory_RgBcC_gamDer
+import Theorems.hex_40.hex_a0.Thm_PositivityTheory_RgBcC_gamMul
+import Theorems.hex_fc.hex_f4.Thm_PositivityTheory_RgBcC_gamScal
+import Theorems.hex_c2.hex_33.Thm_PositivityTheory_RgBcC_hbOrtho
+import Theorems.hex_ae.hex_c2.Thm_PositivityTheory_RgBcC_mtLaws
+import Theorems.hex_d9.hex_f3.Thm_PositivityTheory_RgBcC_number
+import Theorems.hex_cc.hex_1a.Thm_PositivityTheory_RgBcC_rmAnti
+import Theorems.hex_ba.hex_84.Thm_PositivityTheory_RgBcC_rmChar
+import Theorems.hex_26.hex_4d.Thm_PositivityTheory_RgBcC_rmHol
+import Theorems.hex_c9.hex_f0.Thm_PositivityTheory_RgBcC_rmLaws
+import Theorems.hex_8c.hex_1d.Thm_PositivityTheory_RgBcC_swapLaws_of
+import Theorems.hex_b1.hex_0b.Thm_PositivityTheory_RgBcC_tdOf
+import Theorems.hex_49.hex_42.Thm_PositivityTheory_RgBcC_wedgeDer_of
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC
+theorem solution {n : ℕ} (lam : Fin n → ℤ) (hlam : Antitone lam) :
+    CxData lam (lefE n lam) (lefFr n lam) (lefε n lam) (lefι n lam) (lefS n lam) (lefΓ n lam) (lefT n lam) := by
+  have hsw : SwapLaws := swapLaws_of rmLaws
+  have hfd : MatrixFrechetDerivativeAtZero := fr0Der_of gamDer gamMul mtLaws rmLaws
+  exact cxData_of cfPair mtLaws gamMul car gamCre gamScal number rmLaws rmChar avg fr0Laws hsw
+    (tdOf avg hbOrtho hsw hfd (wedgeDer_of gamDer))
+    (eigOf avg gamMul rmLaws rmHol rmAnti eigProd eigLocal) lam hlam

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e8.Thm_GlobalTheory_WeilSchrodingerHerm_herm_nondeg_unimod
 -- name    : GlobalTheory.WeilSchrodingerHerm.herm_nondeg_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:51:43.439195+00:00
 -- url     : https://prove2.me/theorems/b9e8f9c3-f2c6-55c9-8f76-a54271358ddf

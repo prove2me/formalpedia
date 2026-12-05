@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b2.Thm_GlobalTheory_UnitPerp_unitVectorPerp
 -- name    : GlobalTheory.UnitPerp.unitVectorPerp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:29:05.807825+00:00
 -- url     : https://prove2.me/theorems/0cb23f04-de2f-5f5b-9782-aab1803957ac

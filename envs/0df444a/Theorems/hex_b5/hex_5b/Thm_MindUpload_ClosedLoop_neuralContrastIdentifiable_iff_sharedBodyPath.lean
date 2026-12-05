@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5b.Thm_MindUpload_ClosedLoop_neuralContrastIdentifiable_iff_sharedBodyPath
 -- name    : MindUpload.ClosedLoop.neuralContrastIdentifiable_iff_sharedBodyPath
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T10:34:32.882387+00:00
 -- url     : https://prove2.me/theorems/b55bc54e-68cf-5050-8b44-070cde722157

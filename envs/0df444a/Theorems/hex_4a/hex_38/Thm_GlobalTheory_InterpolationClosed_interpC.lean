@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_38.Thm_GlobalTheory_InterpolationClosed_interpC
 -- name    : GlobalTheory.InterpolationClosed.interpC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:57:50.367962+00:00
 -- url     : https://prove2.me/theorems/4a38d9ab-76ee-562f-8858-4691370b9965

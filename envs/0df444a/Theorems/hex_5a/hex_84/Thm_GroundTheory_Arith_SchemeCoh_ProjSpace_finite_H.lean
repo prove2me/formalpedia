@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_84.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_finite_H
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:48:21.365139+00:00
 -- url     : https://prove2.me/theorems/5a840015-a956-556c-b718-005b919f8bf9

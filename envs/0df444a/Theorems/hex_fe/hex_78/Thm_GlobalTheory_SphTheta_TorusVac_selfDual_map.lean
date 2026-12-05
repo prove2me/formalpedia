@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_78.Thm_GlobalTheory_SphTheta_TorusVac_selfDual_map
 -- name    : GlobalTheory.SphTheta.TorusVac.selfDual_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:08.815958+00:00
 -- url     : https://prove2.me/theorems/fe78af2f-106e-55df-9844-e2d3df233033

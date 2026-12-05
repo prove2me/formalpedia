@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallSectionPointHeight_full_3256cbb9e015
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallSectionPointHeight_full_3256cbb9e015
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:24.261336+00:00
 -- url     : https://prove2.me/theorems/14b11b05-0ea4-5d88-8c30-bbf8c345d9a2

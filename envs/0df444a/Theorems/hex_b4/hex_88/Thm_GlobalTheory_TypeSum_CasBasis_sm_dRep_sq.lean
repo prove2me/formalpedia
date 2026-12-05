@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_88.Thm_GlobalTheory_TypeSum_CasBasis_sm_dRep_sq
 -- name    : GlobalTheory.TypeSum.CasBasis.sm_dRep_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:53:23.061571+00:00
 -- url     : https://prove2.me/theorems/b4889168-3594-5e23-9bec-a336f0700765

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8e.Thm_PositivityTheory_Pf1_CLGD_Bridge_smoothSub_of_isOpen
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.smoothSub_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:43.189666+00:00
 -- url     : https://prove2.me/theorems/e38eb319-4d30-5d35-b14e-32e5b41a7dfd

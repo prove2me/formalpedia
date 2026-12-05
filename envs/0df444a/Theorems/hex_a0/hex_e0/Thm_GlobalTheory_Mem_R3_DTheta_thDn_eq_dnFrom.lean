@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e0.Thm_GlobalTheory_Mem_R3_DTheta_thDn_eq_dnFrom
 -- name    : GlobalTheory.Mem.R3.DTheta.thDn_eq_dnFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:26.770369+00:00
 -- url     : https://prove2.me/theorems/a0e0a1da-e765-5604-b71e-73e8dad586fb

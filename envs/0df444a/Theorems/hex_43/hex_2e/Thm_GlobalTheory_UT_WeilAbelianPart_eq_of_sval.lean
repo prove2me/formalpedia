@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2e.Thm_GlobalTheory_UT_WeilAbelianPart_eq_of_sval
 -- name    : GlobalTheory.UT.WeilAbelianPart.eq_of_sval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:49.519481+00:00
 -- url     : https://prove2.me/theorems/432ef6ae-cbb0-5147-8bbb-279361328b75

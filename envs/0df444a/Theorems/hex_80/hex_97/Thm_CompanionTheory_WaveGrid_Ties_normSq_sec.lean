@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_97.Thm_CompanionTheory_WaveGrid_Ties_normSq_sec
 -- name    : CompanionTheory.WaveGrid.Ties.normSq_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:58.439709+00:00
 -- url     : https://prove2.me/theorems/8097e3e6-802a-5231-a5ed-8357e8690fde

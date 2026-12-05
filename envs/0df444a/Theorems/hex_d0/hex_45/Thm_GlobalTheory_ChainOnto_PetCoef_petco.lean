@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_45.Thm_GlobalTheory_ChainOnto_PetCoef_petco
 -- name    : GlobalTheory.ChainOnto.PetCoef.petco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:58:50.305086+00:00
 -- url     : https://prove2.me/theorems/d045b62d-2c36-513b-97ba-0db88a2f5f37

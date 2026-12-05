@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e2.Thm_GlobalTheory_CompanionTheory_FlatLevel_exists_mul_of_flat
 -- name    : GlobalTheory.CompanionTheory.FlatLevel.exists_mul_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:38.464134+00:00
 -- url     : https://prove2.me/theorems/91e29f74-974c-5634-9c4c-6c7c8763b5d1

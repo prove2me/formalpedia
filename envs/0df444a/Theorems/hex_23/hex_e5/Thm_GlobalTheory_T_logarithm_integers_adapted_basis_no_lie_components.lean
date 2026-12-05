@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e5.Thm_GlobalTheory_T_logarithm_integers_adapted_basis_no_lie_components
 -- name    : GlobalTheory.T.logarithm_integers_adapted_basis_no_lie_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:53.102179+00:00
 -- url     : https://prove2.me/theorems/23e5f818-1da9-546a-aeb0-ea2d738dc5d1

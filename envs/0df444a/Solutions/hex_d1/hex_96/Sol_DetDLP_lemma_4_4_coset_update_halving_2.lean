@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for DetDLP.lemma_4_4_coset_update_halving
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Bingsheng
 -- created : 2026-11-23T11:23:58.633966+00:00
 -- url     : https://prove2.me/submissions/8c9fd2ff-16e7-4f68-8fac-81072cf12f49
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4f.hex_12.Def_DetDLP_FilterAndCoset

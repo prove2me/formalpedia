@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c3.Thm_GlobalTheory_NatSmulMemLattice_exists_nat_smul_mem_lattice
 -- name    : GlobalTheory.NatSmulMemLattice.exists_nat_smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:27.519481+00:00
 -- url     : https://prove2.me/theorems/a1c35810-4d30-5e9d-8232-4aa3715498b7

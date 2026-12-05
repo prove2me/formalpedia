@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6c.Thm_GlobalTheory_CompanionTheory_Ar_HT_level_parametrisation
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.level_parametrisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:12:48.551075+00:00
 -- url     : https://prove2.me/theorems/476cc23d-44c8-50d6-ad44-4c59109ea09c

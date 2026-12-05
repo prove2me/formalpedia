@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6f.Thm_GlobalTheory_StabCnt_adapt_xsp
 -- name    : GlobalTheory.StabCnt.adapt_xsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:23:26.88423+00:00
 -- url     : https://prove2.me/theorems/c56fa501-f2ce-596d-9ce9-dacf8fe2e113

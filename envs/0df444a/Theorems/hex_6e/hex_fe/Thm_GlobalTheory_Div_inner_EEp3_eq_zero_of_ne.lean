@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fe.Thm_GlobalTheory_Div_inner_EEp3_eq_zero_of_ne
 -- name    : GlobalTheory.Div.inner_EEp3_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:35:41.377895+00:00
 -- url     : https://prove2.me/theorems/6efe1329-a414-5854-92a1-b441c681d5f4

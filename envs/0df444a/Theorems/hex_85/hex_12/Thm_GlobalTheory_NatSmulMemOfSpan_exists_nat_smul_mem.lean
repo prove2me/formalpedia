@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_12.Thm_GlobalTheory_NatSmulMemOfSpan_exists_nat_smul_mem
 -- name    : GlobalTheory.NatSmulMemOfSpan.exists_nat_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:18:32.508172+00:00
 -- url     : https://prove2.me/theorems/85129492-4333-54fd-bc45-395ff96ec620

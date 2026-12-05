@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cc.Thm_GlobalTheory_CompanionTheory_PairBridge_actUU
 -- name    : GlobalTheory.CompanionTheory.PairBridge.actUU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:09:18.345629+00:00
 -- url     : https://prove2.me/theorems/46cc4f6d-7601-5bf2-ae25-416bc30f37fc

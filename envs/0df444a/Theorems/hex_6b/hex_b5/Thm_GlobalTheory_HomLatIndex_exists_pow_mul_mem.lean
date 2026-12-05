@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b5.Thm_GlobalTheory_HomLatIndex_exists_pow_mul_mem
 -- name    : GlobalTheory.HomLatIndex.exists_pow_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:04:39.19236+00:00
 -- url     : https://prove2.me/theorems/6bb57540-3036-5114-bbe7-5756c42bfaea

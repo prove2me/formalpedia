@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_18.Thm_P2M_PositivityTheory_SiegelWeilFormula_Act_CL_measEx__7aa1a6b8e983
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Act_CL_measEx__7aa1a6b8e983
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:01.68927+00:00
 -- url     : https://prove2.me/theorems/3118d2fb-82a5-557b-af4d-8f7ce7a00864

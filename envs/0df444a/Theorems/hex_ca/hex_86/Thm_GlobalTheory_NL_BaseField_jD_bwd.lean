@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_86.Thm_GlobalTheory_NL_BaseField_jD_bwd
 -- name    : GlobalTheory.NL.BaseField.jD_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:02:49.197529+00:00
 -- url     : https://prove2.me/theorems/ca8689b3-bbe6-56c7-ae48-3e3322a8c910

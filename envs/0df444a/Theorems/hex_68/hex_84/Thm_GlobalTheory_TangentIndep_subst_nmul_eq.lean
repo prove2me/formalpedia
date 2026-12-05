@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_84.Thm_GlobalTheory_TangentIndep_subst_nmul_eq
 -- name    : GlobalTheory.TangentIndep.subst_nmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:12.403101+00:00
 -- url     : https://prove2.me/theorems/6884e84a-f0a8-5618-b456-88389ebddd44

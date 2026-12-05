@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_25.Thm_GlobalTheory_RealWeil_tendsto_slope_omS_schwartz
 -- name    : GlobalTheory.RealWeil.tendsto_slope_omS_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:47:39.942176+00:00
 -- url     : https://prove2.me/theorems/c325a304-c2c9-534a-a625-a227de816f64

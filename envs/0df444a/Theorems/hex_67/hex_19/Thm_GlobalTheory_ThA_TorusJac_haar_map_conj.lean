@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_19.Thm_GlobalTheory_ThA_TorusJac_haar_map_conj
 -- name    : GlobalTheory.ThA.TorusJac.haar_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:08:36.39427+00:00
 -- url     : https://prove2.me/theorems/67193df1-4cea-525a-b8c9-97a66c345dd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9f.Thm_GlobalTheory_ThetaTraceTest_fn_ext_of_surjective
 -- name    : GlobalTheory.ThetaTraceTest.fn_ext_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:50.815121+00:00
 -- url     : https://prove2.me/theorems/379f2be4-fca2-5c01-b701-238066d80e81

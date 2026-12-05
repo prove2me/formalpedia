@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ad.Thm_GlobalTheory_CompanionTheory_SaGen_exists_iso_place
 -- name    : GlobalTheory.CompanionTheory.SaGen.exists_iso_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:22:43.241007+00:00
 -- url     : https://prove2.me/theorems/5fad1de1-7308-5c76-abc3-e620e39a0548

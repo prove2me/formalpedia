@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_T_continuous_rep_of_matrixTuple_padic_basis
 -- name    : GlobalTheory.T.continuous_rep_of_matrixTuple_padic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:10.927185+00:00
 -- url     : https://prove2.me/theorems/31bfeb98-b6e1-5592-a204-51fa07e6fb8b

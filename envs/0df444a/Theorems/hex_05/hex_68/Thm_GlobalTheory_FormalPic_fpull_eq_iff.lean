@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_68.Thm_GlobalTheory_FormalPic_fpull_eq_iff
 -- name    : GlobalTheory.FormalPic.fpull_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:04:30.157485+00:00
 -- url     : https://prove2.me/theorems/05683766-2fa9-5ef1-a53d-ab22c1d6a39b

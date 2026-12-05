@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_13.Thm_GlobalTheory_Transfer_const_gauge
 -- name    : GlobalTheory.Transfer.const_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:45.789054+00:00
 -- url     : https://prove2.me/theorems/43136f6c-4e56-55e2-b695-e05f9e82c332

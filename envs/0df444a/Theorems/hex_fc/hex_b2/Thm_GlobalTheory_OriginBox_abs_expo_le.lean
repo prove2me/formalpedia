@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b2.Thm_GlobalTheory_OriginBox_abs_expo_le
 -- name    : GlobalTheory.OriginBox.abs_expo_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:25:04.32308+00:00
 -- url     : https://prove2.me/theorems/fcb21e6d-ed82-59c4-9b46-fc1845309385

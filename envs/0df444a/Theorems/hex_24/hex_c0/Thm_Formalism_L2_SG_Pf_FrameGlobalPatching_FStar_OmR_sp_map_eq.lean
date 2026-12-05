@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c0.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmR_sp_map_eq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmR.sp_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:28.049588+00:00
 -- url     : https://prove2.me/theorems/24c0655a-423f-5bae-90cb-0cb78746cf52

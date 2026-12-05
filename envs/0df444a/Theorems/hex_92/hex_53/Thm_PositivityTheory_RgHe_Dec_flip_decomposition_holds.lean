@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_53.Thm_PositivityTheory_RgHe_Dec_flip_decomposition_holds
 -- name    : PositivityTheory.RgHe.Dec.flip_decomposition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:34:39.134722+00:00
 -- url     : https://prove2.me/theorems/92539f52-9fde-5dcf-b625-d4590fe61693

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_GlobalTheory_T_mem_all_gaussianWidths_of_fourierStable_schwartz
 -- name    : GlobalTheory.T.mem_all_gaussianWidths_of_fourierStable_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:50.083549+00:00
 -- url     : https://prove2.me/theorems/0621eb5b-d425-52cc-8339-767faaf564b9

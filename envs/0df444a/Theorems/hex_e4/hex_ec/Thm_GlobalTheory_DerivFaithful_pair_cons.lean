@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ec.Thm_GlobalTheory_DerivFaithful_pair_cons
 -- name    : GlobalTheory.DerivFaithful.pair_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:02.580301+00:00
 -- url     : https://prove2.me/theorems/e4ecea9e-41dd-5ced-99b7-65dba86dd43d

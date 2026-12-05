@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_79.Thm_GlobalTheory_crysWith_conj
 -- name    : GlobalTheory.crysWith_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:58.346953+00:00
 -- url     : https://prove2.me/theorems/787991df-6df5-562b-b162-1233f42bea06

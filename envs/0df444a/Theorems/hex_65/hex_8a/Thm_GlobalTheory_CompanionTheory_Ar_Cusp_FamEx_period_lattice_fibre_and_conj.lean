@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_FamEx_period_lattice_fibre_and_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.FamEx.period_lattice_fibre_and_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:22:59.540585+00:00
 -- url     : https://prove2.me/theorems/658a3e87-5b19-5820-b041-b3c6136718e1

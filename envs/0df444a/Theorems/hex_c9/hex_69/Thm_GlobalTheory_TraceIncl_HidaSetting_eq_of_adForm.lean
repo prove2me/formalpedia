@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_69.Thm_GlobalTheory_TraceIncl_HidaSetting_eq_of_adForm
 -- name    : GlobalTheory.TraceIncl.HidaSetting.eq_of_adForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:27.028114+00:00
 -- url     : https://prove2.me/theorems/c9695093-b57b-5f8f-9fc6-f5cb9dd89902

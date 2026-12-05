@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_03.Thm_GlobalTheory_LabChar_labels_char
 -- name    : GlobalTheory.LabChar.labels_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:25:07.38515+00:00
 -- url     : https://prove2.me/theorems/f103699f-e65a-592a-b74f-373f35391ca2

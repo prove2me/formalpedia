@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f4.Thm_OAI_MaximalSeshadri_Geometry_Surface_H1_finite
 -- name    : OAI.MaximalSeshadri.Geometry.Surface.H1_finite
--- status  : Open
+-- status  : Proved
 -- author  : @nonlocally
 -- created : 2026-11-05T19:06:43.042256+00:00
 -- url     : https://prove2.me/theorems/46f45654-15fc-473a-8fcc-f7700d40d892

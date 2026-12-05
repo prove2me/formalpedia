@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_cd.Thm_GlobalTheory_T_splitPlace_column_mem_completedLattice_iff_frame_integral
 -- name    : GlobalTheory.T.splitPlace_column_mem_completedLattice_iff_frame_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:56:06.539601+00:00
 -- url     : https://prove2.me/theorems/a0cd039d-e73f-546f-baf1-e3d06bd534c5

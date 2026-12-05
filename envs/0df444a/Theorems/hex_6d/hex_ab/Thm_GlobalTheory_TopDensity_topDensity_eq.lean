@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ab.Thm_GlobalTheory_TopDensity_topDensity_eq
 -- name    : GlobalTheory.TopDensity.topDensity_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:16.427616+00:00
 -- url     : https://prove2.me/theorems/6dab976d-7a56-5f9c-864d-8ba43d025903

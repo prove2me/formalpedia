@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ff.Thm_OAI_MaximalSeshadri_Geometry_Surface_cohomology_finite
 -- name    : OAI.MaximalSeshadri.Geometry.Surface.cohomology_finite
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:06:30.86518+00:00
 -- url     : https://prove2.me/theorems/e7ff0838-4823-4d4a-9fb7-bd25125db703

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_46.Thm_Formalism_L2_FormalSeriesBounds_rank_maximal_self_unconditional
 -- name    : Formalism.L2.FormalSeriesBounds.rank_maximal_self_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:56:17.213862+00:00
 -- url     : https://prove2.me/theorems/1f46ab29-99d3-5995-a49e-31fc2bb12ef3

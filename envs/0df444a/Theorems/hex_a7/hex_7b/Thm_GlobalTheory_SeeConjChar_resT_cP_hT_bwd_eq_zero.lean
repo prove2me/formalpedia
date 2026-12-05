@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7b.Thm_GlobalTheory_SeeConjChar_resT_cP_hT_bwd_eq_zero
 -- name    : GlobalTheory.SeeConjChar.resT_cP_hT_bwd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:36:48.490887+00:00
 -- url     : https://prove2.me/theorems/a77b0a06-6cdc-5643-be10-34025a11ffb9

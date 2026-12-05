@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_73.Thm_GlobalTheory_RunJoin_generic_ne_zero_of_nonZeroComp
 -- name    : GlobalTheory.RunJoin.generic_ne_zero_of_nonZeroComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:20.091926+00:00
 -- url     : https://prove2.me/theorems/b7738901-82b4-536d-bf10-43c395eb4a65

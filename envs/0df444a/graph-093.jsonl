@@ -17856,10 +17856,10 @@
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.eM_eq", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EtaleComparisonMapOfFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.eM_eq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeomPtGeomMap", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k0747", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FinitePointsCarryLatticeVacuumToMovedVacuum", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FinitePointsCarryLatticeVacuumToMovedVacuumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FinitePointsCarryLatticeVacuumToMovedVacuum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FinitePointsCarryLatticeVacuumToMovedVacuumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePoints_carry_latticeVacuum_to_moved_vacuum", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsWeakOfDatum", "via": ["solution", "statement"]}
 {"parent": "MarshallHall.GeneralGrushko.BinaryLabelling.symmLabel_reverse", "child": "MarshallHall_GrushkoFold", "via": ["solution", "statement"]}
 {"parent": "MarshallHall.GeneralGrushko.BinaryLabelling.symmLabel_reverse", "child": "MarshallHall_GrushkoGraph", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k1229", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -48045,9 +48045,9 @@
 {"parent": "CrystallineSemistableComparison.Pb.LX.bE_mem", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_Precomp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k1669", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2423", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.finMu_all_data", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuAllData", "via": ["statement"]}
-{"parent": "GlobalTheory.finMu_all_data", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.finMu_all_data", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.finMu_all_data", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuAllData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.finMu_all_data", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.finMu_all_data", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave70_chunk683", "child": "syracuseSevenMod32New32Step18Wave70Chunk683Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave70_chunk683", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.positive_310_box_0_off10_min_middle", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s1", "via": ["solution", "statement"]}
@@ -55293,9 +55293,9 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_length_diagonal_unit_uniformiser", "child": "Formalism_GL3MeanSquares_PrimeOrderRamificationResults", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_length_diagonal_unit_uniformiser", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_WeylLengthDiagonalUnitUniformiser", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_length_diagonal_unit_uniformiser", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_DoubleCosetDecompositionAll", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureRankOne", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector", "child": "CompanionTheory_AutomorphicTheory_ThetaDilations_SwOne", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureRankOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector", "child": "CompanionTheory_AutomorphicTheory_ThetaDilations_SwOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.OneVector.siegel_one_vector", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTTie.core_le", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SectionEqZeroOfValuesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTTie.core_le", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorusPointOverFractionFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.HTTie.core_le", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SectionExtendsFromStalkPullbackStatement", "via": ["solution", "statement"]}

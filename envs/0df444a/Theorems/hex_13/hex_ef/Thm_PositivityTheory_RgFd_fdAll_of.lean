@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ef.Thm_PositivityTheory_RgFd_fdAll_of
 -- name    : PositivityTheory.RgFd.fdAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:46:54.636807+00:00
 -- url     : https://prove2.me/theorems/13efd6b9-2484-54e8-a824-ab7226599d55

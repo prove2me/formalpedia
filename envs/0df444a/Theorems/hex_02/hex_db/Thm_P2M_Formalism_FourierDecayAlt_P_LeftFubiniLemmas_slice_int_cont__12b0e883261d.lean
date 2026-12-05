@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_db.Thm_P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_slice_int_cont__12b0e883261d
 -- name    : P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_slice_int_cont__12b0e883261d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:03.731222+00:00
 -- url     : https://prove2.me/theorems/02dbff7b-8060-519e-9e96-e03479dd475c

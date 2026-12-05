@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6c.Thm_Kyprianou_Ch08_StageB_p2m810_supImpulseStoppedCycles
 -- name    : Kyprianou.Ch08.StageB.p2m810_supImpulseStoppedCycles
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T13:06:26.117724+00:00
 -- url     : https://prove2.me/theorems/ff6c1736-1610-5596-9b54-66820cac50da

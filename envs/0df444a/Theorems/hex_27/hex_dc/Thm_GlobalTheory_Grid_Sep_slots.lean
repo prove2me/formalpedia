@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_dc.Thm_GlobalTheory_Grid_Sep_slots
 -- name    : GlobalTheory.Grid.Sep.slots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:08:32.241314+00:00
 -- url     : https://prove2.me/theorems/27dc6e51-a6a5-5a74-afec-3e471741f293

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d1.Thm_GlobalTheory_T_matrixModPlace_basisChange_eq_conj
 -- name    : GlobalTheory.T.matrixModPlace_basisChange_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:05.694951+00:00
 -- url     : https://prove2.me/theorems/acd1b2ac-fba4-58f8-9ffc-efe2c8d361f7

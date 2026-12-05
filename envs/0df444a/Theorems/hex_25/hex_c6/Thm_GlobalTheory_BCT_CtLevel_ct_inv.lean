@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c6.Thm_GlobalTheory_BCT_CtLevel_ct_inv
 -- name    : GlobalTheory.BCT.CtLevel.ct_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:19.616723+00:00
 -- url     : https://prove2.me/theorems/25c66c4e-fe92-5859-bee8-7b9971a572e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f0.Thm_GlobalTheory_T_doubledFockVacuum_eq_smul_vacuum_mul_conj
 -- name    : GlobalTheory.T.doubledFockVacuum_eq_smul_vacuum_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:44:01.323651+00:00
 -- url     : https://prove2.me/theorems/d7f0afc1-2576-56c9-98c4-643931e3f534

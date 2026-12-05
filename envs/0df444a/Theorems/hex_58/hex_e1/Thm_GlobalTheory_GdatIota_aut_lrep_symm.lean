@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e1.Thm_GlobalTheory_GdatIota_aut_lrep_symm
 -- name    : GlobalTheory.GdatIota.aut_lrep_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:07:20.402983+00:00
 -- url     : https://prove2.me/theorems/58e1b279-1127-5aeb-97c9-84c1e9333853

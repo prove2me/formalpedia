@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_91.Thm_GlobalTheory_Shares_DivOne_smoothWtG_levi
 -- name    : GlobalTheory.Shares.DivOne.smoothWtG_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:40.277248+00:00
 -- url     : https://prove2.me/theorems/9f914ece-ef7e-5e87-a460-3aef6742fa0f

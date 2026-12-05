@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ae.Thm_GlobalTheory_T_continuous_archimedeanWeilOperator_line_pairW
 -- name    : GlobalTheory.T.continuous_archimedeanWeilOperator_line_pairW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:23:25.01549+00:00
 -- url     : https://prove2.me/theorems/8bae8b76-4339-57ce-b07a-c9fdf9e3b593

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_sup_joint_scale_balance
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-05T12:43:35.180934+00:00
 -- url     : https://prove2.me/submissions/2655593b-7ad2-486b-8e05-d17e8df51584
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_38.hex_9a.Def_Kyprianou_Ch08_ReflectedSupImpulse
 import Theorems.hex_3c.hex_a6.Thm_Kyprianou_Ch08_StageB_p2m810_sup_discounted_record_integral

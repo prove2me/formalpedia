@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_aa.Thm_GlobalTheory_KFourier_CasimirMove_by_parts
 -- name    : GlobalTheory.KFourier.CasimirMove.by_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:09.771815+00:00
 -- url     : https://prove2.me/theorems/07aa3cbd-eb1f-5204-b7db-636031b4bd7f

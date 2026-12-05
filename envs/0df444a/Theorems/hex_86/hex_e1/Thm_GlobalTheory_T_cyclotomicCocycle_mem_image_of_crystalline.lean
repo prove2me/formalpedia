@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e1.Thm_GlobalTheory_T_cyclotomicCocycle_mem_image_of_crystalline
 -- name    : GlobalTheory.T.cyclotomicCocycle_mem_image_of_crystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:57:02.986484+00:00
 -- url     : https://prove2.me/theorems/86e11388-4c88-55c2-b1ee-bf3b0aebc96c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6d.Thm_GlobalTheory_Mem_Fld_TorsionSize_log_rootDiscr_le
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.log_rootDiscr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:54.110796+00:00
 -- url     : https://prove2.me/theorems/bf6d43d8-0470-5a10-9968-0e144a07d245

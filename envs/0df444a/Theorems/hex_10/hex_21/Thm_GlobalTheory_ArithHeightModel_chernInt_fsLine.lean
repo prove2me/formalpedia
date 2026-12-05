@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_21.Thm_GlobalTheory_ArithHeightModel_chernInt_fsLine
 -- name    : GlobalTheory.ArithHeightModel.chernInt_fsLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:32:30.74481+00:00
 -- url     : https://prove2.me/theorems/10214a8f-5ca2-5550-b3d5-5a70bbb8dc3f

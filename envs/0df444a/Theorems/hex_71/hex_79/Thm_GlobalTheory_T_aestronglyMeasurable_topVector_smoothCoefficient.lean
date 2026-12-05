@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_79.Thm_GlobalTheory_T_aestronglyMeasurable_topVector_smoothCoefficient
 -- name    : GlobalTheory.T.aestronglyMeasurable_topVector_smoothCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:06.489251+00:00
 -- url     : https://prove2.me/theorems/7179d70b-7978-593e-8345-4c4ee43c21c3

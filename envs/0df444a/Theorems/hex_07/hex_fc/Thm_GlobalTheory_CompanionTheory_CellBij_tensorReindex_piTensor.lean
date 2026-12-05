@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fc.Thm_GlobalTheory_CompanionTheory_CellBij_tensorReindex_piTensor
 -- name    : GlobalTheory.CompanionTheory.CellBij.tensorReindex_piTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:10.818584+00:00
 -- url     : https://prove2.me/theorems/07fc180a-4fcd-56b6-a497-68fc11d28012

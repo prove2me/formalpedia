@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_70.Thm_GlobalTheory_PlaceLimit_sum_placeIdem
 -- name    : GlobalTheory.PlaceLimit.sum_placeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:39.714289+00:00
 -- url     : https://prove2.me/theorems/4d708ca7-1bff-57de-bab2-428fa58bfa2e

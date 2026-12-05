@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_aa.Thm_OAI_MaximalSeshadri_Geometry_Surface_sections_finite
 -- name    : OAI.MaximalSeshadri.Geometry.Surface.sections_finite
--- status  : Open
+-- status  : Proved
 -- author  : @wurtle
 -- created : 2026-11-04T15:17:48.084907+00:00
 -- url     : https://prove2.me/theorems/68aa0933-b002-4a05-b607-daedf3d8058f

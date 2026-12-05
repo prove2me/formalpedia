@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.NegDS.flipU_cont
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T15:25:37.126015+00:00
+-- url     : https://prove2.me/submissions/b9fec6bb-d0b3-46ba-be93-7838aba50e4c
+
+import Mathlib
+import Definitions.hex_f0.hex_15.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CartFrSgn
+import Definitions.hex_33.hex_ca.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FlipUSymmCont
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum
+open MeasureTheory Matrix GlobalTheory.Chain GlobalTheory.ChainFr GlobalTheory.Grid
+open scoped TensorProduct InnerProductSpace
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.PairLift
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.NegDS
+variable {n : ℕ} {ε ε' : Fin n → Bool}
+theorem solution (he : ∀ a, ε' a = !ε a) : Continuous (flipU he) := by
+  exact continuous_induced_rng.2 continuous_subtype_val

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a1.Thm_GlobalTheory_Proof_NarrowJetMoments_narrowB_of_momT
 -- name    : GlobalTheory.Proof.NarrowJetMoments.narrowB_of_momT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:40:07.271918+00:00
 -- url     : https://prove2.me/theorems/aea188b5-9809-51ea-a7e3-117859964cef

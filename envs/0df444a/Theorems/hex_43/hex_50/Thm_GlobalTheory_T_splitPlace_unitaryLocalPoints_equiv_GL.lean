@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_50.Thm_GlobalTheory_T_splitPlace_unitaryLocalPoints_equiv_GL
 -- name    : GlobalTheory.T.splitPlace_unitaryLocalPoints_equiv_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:59:40.267813+00:00
 -- url     : https://prove2.me/theorems/43502a40-b352-55e9-ac45-9cd64ab39168

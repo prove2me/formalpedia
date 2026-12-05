@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_57.Thm_GlobalTheory_FrameMeasureClosed_frameMeas_holds
 -- name    : GlobalTheory.FrameMeasureClosed.frameMeas_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:09:53.572669+00:00
 -- url     : https://prove2.me/theorems/e857c4e5-efb1-5645-8023-91ef6bdb260a

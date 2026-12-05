@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_30.Thm_UpperTheory_exists_algRep_qdet_eq_smul_one_of_isReg
 -- name    : UpperTheory.exists_algRep_qdet_eq_smul_one_of_isReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:28.738484+00:00
 -- url     : https://prove2.me/theorems/e2302290-135b-5ef0-bc0b-5b23f2b38d37

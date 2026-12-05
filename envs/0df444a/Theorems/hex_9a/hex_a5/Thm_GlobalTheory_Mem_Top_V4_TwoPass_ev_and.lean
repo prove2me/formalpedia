@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a5.Thm_GlobalTheory_Mem_Top_V4_TwoPass_ev_and
 -- name    : GlobalTheory.Mem.Top.V4.TwoPass.ev_and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:23.848477+00:00
 -- url     : https://prove2.me/theorems/9aa51bc1-84d4-549c-8c7c-1e185026f923

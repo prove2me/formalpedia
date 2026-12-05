@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e4.Thm_GlobalTheory_T_breuilKisin_OE_mod_prime_laurent_field
 -- name    : GlobalTheory.T.breuilKisin_OE_mod_prime_laurent_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:56:43.588714+00:00
 -- url     : https://prove2.me/theorems/88e4da8c-538c-5a07-abd0-6020959924c2

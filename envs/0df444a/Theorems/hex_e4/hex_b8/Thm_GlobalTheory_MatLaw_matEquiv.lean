@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b8.Thm_GlobalTheory_MatLaw_matEquiv
 -- name    : GlobalTheory.MatLaw.matEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:41:40.108376+00:00
 -- url     : https://prove2.me/theorems/e4b82323-097a-5fd0-a5c2-c2b1b5cc0b8b

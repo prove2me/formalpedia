@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_90.Thm_PositivityTheory_KRealA_i_polrange
 -- name    : PositivityTheory.KRealA.i_polrange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:38:41.319833+00:00
 -- url     : https://prove2.me/theorems/08900d59-c6ac-568a-b2d2-e7dc9b183999

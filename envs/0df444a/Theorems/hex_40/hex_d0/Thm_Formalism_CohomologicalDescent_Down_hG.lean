@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d0.Thm_Formalism_CohomologicalDescent_Down_hG
 -- name    : Formalism.CohomologicalDescent.Down.hG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:16:02.920578+00:00
 -- url     : https://prove2.me/theorems/40d06fa5-dcee-56e4-92a6-d50498f6dae4

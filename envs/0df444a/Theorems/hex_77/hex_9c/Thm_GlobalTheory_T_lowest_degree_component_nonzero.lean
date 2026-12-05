@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9c.Thm_GlobalTheory_T_lowest_degree_component_nonzero
 -- name    : GlobalTheory.T.lowest_degree_component_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:47:28.589373+00:00
 -- url     : https://prove2.me/theorems/779cce8b-48ef-5cf1-8068-5841af552e6a

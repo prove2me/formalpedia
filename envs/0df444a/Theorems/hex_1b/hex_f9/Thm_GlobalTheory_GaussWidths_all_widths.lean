@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f9.Thm_GlobalTheory_GaussWidths_all_widths
 -- name    : GlobalTheory.GaussWidths.all_widths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:03:55.37965+00:00
 -- url     : https://prove2.me/theorems/1bf9a8d0-17a4-520b-8f97-1fe04c48338a

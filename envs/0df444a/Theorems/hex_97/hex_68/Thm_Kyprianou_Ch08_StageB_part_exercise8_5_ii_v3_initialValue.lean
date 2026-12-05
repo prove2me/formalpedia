@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_68.Thm_Kyprianou_Ch08_StageB_part_exercise8_5_ii_v3_initialValue
 -- name    : Kyprianou.Ch08.StageB.part_exercise8_5_ii_v3_initialValue
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-03T11:23:05.527879+00:00
 -- url     : https://prove2.me/theorems/97686176-ee77-512f-87c7-f4668426cd9a

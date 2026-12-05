@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c2.Thm_GlobalTheory_TwPerSelfDual_hv_smul_emb
 -- name    : GlobalTheory.TwPerSelfDual.hv_smul_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:26.508041+00:00
 -- url     : https://prove2.me/theorems/85c2c8a3-efb3-53b1-90e2-fe17ac24613b

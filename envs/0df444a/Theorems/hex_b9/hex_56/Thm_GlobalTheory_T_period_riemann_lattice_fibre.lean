@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_56.Thm_GlobalTheory_T_period_riemann_lattice_fibre
 -- name    : GlobalTheory.T.period_riemann_lattice_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:05.439224+00:00
 -- url     : https://prove2.me/theorems/b956c96a-bdcd-5a2a-b091-9b6e9f3ad45d

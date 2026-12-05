@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5b.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_blockCovol_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.blockCovol_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:13.475106+00:00
 -- url     : https://prove2.me/theorems/ff5b95f0-fa30-58be-9ac8-49b8e2128ca7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b7.Thm_Formalism_IndefR_Fin_placeLatDual
 -- name    : Formalism.IndefR.Fin.placeLatDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:51:13.309477+00:00
 -- url     : https://prove2.me/theorems/66b79818-922b-5e60-a6a5-bf00b5aadf6b

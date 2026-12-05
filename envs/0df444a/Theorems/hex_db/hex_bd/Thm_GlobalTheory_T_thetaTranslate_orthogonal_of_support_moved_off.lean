@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bd.Thm_GlobalTheory_T_thetaTranslate_orthogonal_of_support_moved_off
 -- name    : GlobalTheory.T.thetaTranslate_orthogonal_of_support_moved_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:19:06.132674+00:00
 -- url     : https://prove2.me/theorems/dbbdd39c-8085-5ab9-b5ab-a60c659f9b3c

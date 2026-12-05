@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_80.Thm_GlobalTheory_TwistedZeta_cellFun_of_mem
 -- name    : GlobalTheory.TwistedZeta.cellFun_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:40.655484+00:00
 -- url     : https://prove2.me/theorems/c980bc33-8f8d-53e1-9c44-a391d209d282

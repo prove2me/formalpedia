@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5c.Thm_GlobalTheory_KerWt_weight_in_vv
 -- name    : GlobalTheory.KerWt.weight_in_vv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:40.331481+00:00
 -- url     : https://prove2.me/theorems/e45cda0c-065f-5eb9-9f4e-52c1978a5164

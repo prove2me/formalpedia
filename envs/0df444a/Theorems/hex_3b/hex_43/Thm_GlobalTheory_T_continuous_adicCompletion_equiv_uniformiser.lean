@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_43.Thm_GlobalTheory_T_continuous_adicCompletion_equiv_uniformiser
 -- name    : GlobalTheory.T.continuous_adicCompletion_equiv_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:07.784722+00:00
 -- url     : https://prove2.me/theorems/3b436ebc-93d8-5fbb-b0af-b18c3f653b35

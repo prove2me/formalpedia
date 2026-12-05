@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_09.Thm_GlobalTheory_arcClause_closed
 -- name    : GlobalTheory.arcClause_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:39.500585+00:00
 -- url     : https://prove2.me/theorems/14093f74-a546-5968-97a7-c6dbcaabfdc1

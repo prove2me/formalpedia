@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6a.Thm_GlobalTheory_SphTheta_TorusVac_pairing_unitary
 -- name    : GlobalTheory.SphTheta.TorusVac.pairing_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:20.936235+00:00
 -- url     : https://prove2.me/theorems/3d6afc1e-b528-59c2-8ff7-0e5ef2fd3999

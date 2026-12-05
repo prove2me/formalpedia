@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_31.Thm_GlobalTheory_MomT_PtMoments_jetC_pu
 -- name    : GlobalTheory.MomT.PtMoments.jetC_pu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:51:53.380265+00:00
 -- url     : https://prove2.me/theorems/6c3127f9-ef39-5841-b8e5-13560f303707

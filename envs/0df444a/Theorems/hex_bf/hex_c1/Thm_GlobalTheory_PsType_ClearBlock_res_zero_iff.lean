@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_GlobalTheory_PsType_ClearBlock_res_zero_iff
 -- name    : GlobalTheory.PsType.ClearBlock.res_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:25.238956+00:00
 -- url     : https://prove2.me/theorems/bfc1e989-a842-51e0-ad50-14dc46f83f1a

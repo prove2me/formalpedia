@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_96.Thm_GlobalTheory_T_exists_isotropicDualFrame_of_splitEmbedding
 -- name    : GlobalTheory.T.exists_isotropicDualFrame_of_splitEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:49:23.432241+00:00
 -- url     : https://prove2.me/theorems/84967987-e86a-5126-8ee7-b447250149aa

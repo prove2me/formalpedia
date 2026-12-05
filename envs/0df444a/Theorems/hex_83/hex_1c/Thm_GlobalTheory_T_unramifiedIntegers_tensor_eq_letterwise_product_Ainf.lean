@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1c.Thm_GlobalTheory_T_unramifiedIntegers_tensor_eq_letterwise_product_Ainf
 -- name    : GlobalTheory.T.unramifiedIntegers_tensor_eq_letterwise_product_Ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:40:59.959377+00:00
 -- url     : https://prove2.me/theorems/831c3a3f-9cbf-5919-b735-76a7b25021c0

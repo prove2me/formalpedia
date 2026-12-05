@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_94.Thm_GlobalTheory_Prism_ModelChange_toAinf_comp_ofAinf
 -- name    : GlobalTheory.Prism.ModelChange.toAinf_comp_ofAinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:36.35049+00:00
 -- url     : https://prove2.me/theorems/2b944676-9431-5b18-bfd9-3c98dd405692

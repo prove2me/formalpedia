@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_57.Thm_UpperTheory_Lit_greenbergWiles
 -- name    : UpperTheory.Lit.greenbergWiles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:27:50.398631+00:00
 -- url     : https://prove2.me/theorems/6757f2b5-d8ce-53eb-b7ac-5b40c7038d79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_21.Thm_GlobalTheory_LFun_isParamFunV_iff_of_mem_partDual
 -- name    : GlobalTheory.LFun.isParamFunV_iff_of_mem_partDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:23:05.807437+00:00
 -- url     : https://prove2.me/theorems/1721aebd-29db-516b-914b-68c58ff9054d

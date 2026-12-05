@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ed.Thm_GlobalTheory_CompanionTheory_PairMult_leviRel
 -- name    : GlobalTheory.CompanionTheory.PairMult.leviRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:05:37.662871+00:00
 -- url     : https://prove2.me/theorems/ccedfa00-8101-5b83-a251-4f38fb9bb757

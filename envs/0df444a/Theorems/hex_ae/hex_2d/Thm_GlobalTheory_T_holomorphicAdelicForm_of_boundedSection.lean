@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_2d.Thm_GlobalTheory_T_holomorphicAdelicForm_of_boundedSection
 -- name    : GlobalTheory.T.holomorphicAdelicForm_of_boundedSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:44:15.481956+00:00
 -- url     : https://prove2.me/theorems/ae2d9b76-e424-51de-81b9-df763e6c2dc5

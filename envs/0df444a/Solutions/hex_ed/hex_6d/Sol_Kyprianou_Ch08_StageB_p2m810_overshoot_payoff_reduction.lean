@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_overshoot_payoff_reduction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T19:01:39.795495+00:00
 -- url     : https://prove2.me/submissions/000fc6a1-105b-47c5-a776-d80c115c0714
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_95.hex_bf.Def_Kyprianou_Ch08_StageCFoundation_C
 import Theorems.hex_62.hex_f0.Thm_Kyprianou_Ch08_StageB_p2m89_phi_derivative_exact

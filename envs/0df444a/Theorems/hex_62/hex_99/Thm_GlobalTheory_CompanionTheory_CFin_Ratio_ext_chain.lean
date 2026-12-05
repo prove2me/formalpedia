@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_99.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_chain
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:14:49.084645+00:00
 -- url     : https://prove2.me/theorems/6299ddef-201d-5ffc-a030-28a5e45ba2ee

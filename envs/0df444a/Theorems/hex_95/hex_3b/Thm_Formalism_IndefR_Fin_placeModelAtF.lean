@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3b.Thm_Formalism_IndefR_Fin_placeModelAtF
 -- name    : Formalism.IndefR.Fin.placeModelAtF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:47:02.59375+00:00
 -- url     : https://prove2.me/theorems/953b75de-ac12-5b5b-b873-1a6a249f791b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_db.Thm_GlobalTheory_ThA_TorusJac_muN_map_conj
 -- name    : GlobalTheory.ThA.TorusJac.muN_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:04.512972+00:00
 -- url     : https://prove2.me/theorems/28db3cb2-4165-51a5-b7f3-9c1f2f97b4d7

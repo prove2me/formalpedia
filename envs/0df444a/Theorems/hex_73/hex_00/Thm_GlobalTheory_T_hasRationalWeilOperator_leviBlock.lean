@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_00.Thm_GlobalTheory_T_hasRationalWeilOperator_leviBlock
 -- name    : GlobalTheory.T.hasRationalWeilOperator_leviBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:34.166416+00:00
 -- url     : https://prove2.me/theorems/7300885b-db71-5d6a-82f7-85576da66609

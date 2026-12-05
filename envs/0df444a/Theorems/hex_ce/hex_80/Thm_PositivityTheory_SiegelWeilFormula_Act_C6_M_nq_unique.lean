@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_80.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_M_nq_unique
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.M.nq_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:49.315368+00:00
 -- url     : https://prove2.me/theorems/ce8055ab-92f8-505f-bb53-8b0fb79d7fa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_be.Thm_PositivityTheory_Rg_Rs_PLocDual_exists_surjective_rev
 -- name    : PositivityTheory.Rg.Rs.PLocDual.exists_surjective_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:19.41877+00:00
 -- url     : https://prove2.me/theorems/8cbe2aa9-4fd7-5fd4-bc9d-b294cd29b29c

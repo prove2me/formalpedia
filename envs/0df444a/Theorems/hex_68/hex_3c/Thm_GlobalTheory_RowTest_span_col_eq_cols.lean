@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3c.Thm_GlobalTheory_RowTest_span_col_eq_cols
 -- name    : GlobalTheory.RowTest.span_col_eq_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:21:11.734509+00:00
 -- url     : https://prove2.me/theorems/683c3cb1-748f-541c-b857-4c904a900e44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2f.Thm_GlobalTheory_T_exists_psi_operator_etale_phiGamma_module
 -- name    : GlobalTheory.T.exists_psi_operator_etale_phiGamma_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:03:45.380487+00:00
 -- url     : https://prove2.me/theorems/c92fc229-1a0f-5657-b2b4-80ebbfe9d648

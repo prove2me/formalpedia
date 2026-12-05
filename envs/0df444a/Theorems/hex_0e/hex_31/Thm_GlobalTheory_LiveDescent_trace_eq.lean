@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_31.Thm_GlobalTheory_LiveDescent_trace_eq
 -- name    : GlobalTheory.LiveDescent.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:36.062609+00:00
 -- url     : https://prove2.me/theorems/0e310c1a-9e02-5689-92a6-767db9a2c2ba

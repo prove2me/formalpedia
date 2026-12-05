@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_58.Thm_GlobalTheory_T_torsionTranslate_theta_jets_denominator_bound
 -- name    : GlobalTheory.T.torsionTranslate_theta_jets_denominator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:51.4485+00:00
 -- url     : https://prove2.me/theorems/675859a6-7a49-52f3-8903-b5b9c2f9f475

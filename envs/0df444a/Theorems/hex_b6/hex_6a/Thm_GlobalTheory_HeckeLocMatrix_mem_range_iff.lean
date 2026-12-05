@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_HeckeLocMatrix_mem_range_iff
 -- name    : GlobalTheory.HeckeLocMatrix.mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:07.568332+00:00
 -- url     : https://prove2.me/theorems/b66a7115-4ad4-54d8-855c-c94c6f884804

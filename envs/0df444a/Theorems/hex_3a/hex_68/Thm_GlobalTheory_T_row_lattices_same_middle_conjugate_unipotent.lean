@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_68.Thm_GlobalTheory_T_row_lattices_same_middle_conjugate_unipotent
 -- name    : GlobalTheory.T.row_lattices_same_middle_conjugate_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:14:32.365812+00:00
 -- url     : https://prove2.me/theorems/3a685592-9e18-5e24-8f00-3e0a32a7bb1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e4.Thm_GlobalTheory_InfUCompact_compactSpace_UJ
 -- name    : GlobalTheory.InfUCompact.compactSpace_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:26.208822+00:00
 -- url     : https://prove2.me/theorems/99e4f4bf-3ae6-518b-bda6-4d41ba787a38

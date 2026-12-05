@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bc.Thm_PI_AprimeInfW_expProdU_holds
 -- name    : PI.AprimeInfW.expProdU_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:21:48.49451+00:00
 -- url     : https://prove2.me/theorems/0fbcdfc9-46c6-535e-af4d-0cc54460dd8c

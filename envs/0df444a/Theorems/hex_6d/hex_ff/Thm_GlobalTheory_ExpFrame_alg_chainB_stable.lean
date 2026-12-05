@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ff.Thm_GlobalTheory_ExpFrame_alg_chainB_stable
 -- name    : GlobalTheory.ExpFrame.alg_chainB_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:18.340062+00:00
 -- url     : https://prove2.me/theorems/6dff7993-7ee7-5f22-aea0-722d5e14098e

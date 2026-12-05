@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_05.Thm_GlobalTheory_jetOp_identity_of_entire
 -- name    : GlobalTheory.jetOp_identity_of_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:22.161739+00:00
 -- url     : https://prove2.me/theorems/b9051fb0-b749-593b-9fa6-78254d597700

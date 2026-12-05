@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_17.Thm_GlobalTheory_HeckeOffParts_off_parts
 -- name    : GlobalTheory.HeckeOffParts.off_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:07:47.033661+00:00
 -- url     : https://prove2.me/theorems/7e17846a-33da-5730-a5cc-29154608d490

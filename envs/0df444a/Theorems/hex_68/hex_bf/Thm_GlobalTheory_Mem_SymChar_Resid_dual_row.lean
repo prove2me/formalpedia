@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bf.Thm_GlobalTheory_Mem_SymChar_Resid_dual_row
 -- name    : GlobalTheory.Mem.SymChar.Resid.dual_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:25:36.691983+00:00
 -- url     : https://prove2.me/theorems/68bf4a49-675f-5d71-bcf6-6c5d8e302226

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bd.Thm_GlobalTheory_T_twistedCentralizer_eq_map_normOneTorus
 -- name    : GlobalTheory.T.twistedCentralizer_eq_map_normOneTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:39.472496+00:00
 -- url     : https://prove2.me/theorems/20bd3347-f9d9-5a4c-96e4-c75a98f78cdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b3.Thm_GlobalTheory_T_continuous_adelicAction_realCoordinates
 -- name    : GlobalTheory.T.continuous_adelicAction_realCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:57.506692+00:00
 -- url     : https://prove2.me/theorems/cbb3831c-468a-535d-ae7a-c299141682f4

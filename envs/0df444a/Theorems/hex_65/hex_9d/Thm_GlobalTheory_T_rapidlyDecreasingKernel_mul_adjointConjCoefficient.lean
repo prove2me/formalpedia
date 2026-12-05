@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9d.Thm_GlobalTheory_T_rapidlyDecreasingKernel_mul_adjointConjCoefficient
 -- name    : GlobalTheory.T.rapidlyDecreasingKernel_mul_adjointConjCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:17.897512+00:00
 -- url     : https://prove2.me/theorems/659d5dc4-1b52-5d70-bc25-859af334258b

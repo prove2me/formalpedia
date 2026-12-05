@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d7.Thm_GlobalTheory_ThetaConst_IsLevOf_baseChange
 -- name    : GlobalTheory.ThetaConst.IsLevOf.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:19.112706+00:00
 -- url     : https://prove2.me/theorems/34d7b7e4-7572-55c4-8c26-3075d97c3482

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_86.Thm_GlobalTheory_GenMass_exists_place
 -- name    : GlobalTheory.GenMass.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:58.463633+00:00
 -- url     : https://prove2.me/theorems/9b865141-b2dd-5591-b598-4b8bd401ee4a

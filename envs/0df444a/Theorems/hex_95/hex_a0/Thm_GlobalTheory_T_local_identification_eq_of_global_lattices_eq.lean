@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a0.Thm_GlobalTheory_T_local_identification_eq_of_global_lattices_eq
 -- name    : GlobalTheory.T.local_identification_eq_of_global_lattices_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:33.809589+00:00
 -- url     : https://prove2.me/theorems/95a040ee-adc2-51b9-a206-74ab59442018

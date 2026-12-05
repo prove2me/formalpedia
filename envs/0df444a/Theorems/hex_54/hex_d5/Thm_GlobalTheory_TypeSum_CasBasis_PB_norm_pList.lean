@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d5.Thm_GlobalTheory_TypeSum_CasBasis_PB_norm_pList
 -- name    : GlobalTheory.TypeSum.CasBasis.PB.norm_pList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:53:54.889621+00:00
 -- url     : https://prove2.me/theorems/54d5523c-8818-580f-bbf9-069f73edafe3

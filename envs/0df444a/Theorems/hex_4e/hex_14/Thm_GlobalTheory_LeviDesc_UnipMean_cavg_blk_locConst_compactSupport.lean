@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_14.Thm_GlobalTheory_LeviDesc_UnipMean_cavg_blk_locConst_compactSupport
 -- name    : GlobalTheory.LeviDesc.UnipMean.cavg_blk_locConst_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:55.522799+00:00
 -- url     : https://prove2.me/theorems/4e14c834-d0ae-5a9a-809b-a734890b0357

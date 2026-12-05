@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a3.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SuccessiveMinimaSpan_full_80c6135295ff
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SuccessiveMinimaSpan_full_80c6135295ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:13:52.025313+00:00
 -- url     : https://prove2.me/theorems/d0a3fdba-82dc-558a-ab99-1960f4b62666

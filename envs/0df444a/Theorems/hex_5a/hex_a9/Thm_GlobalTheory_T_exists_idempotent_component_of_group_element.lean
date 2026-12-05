@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a9.Thm_GlobalTheory_T_exists_idempotent_component_of_group_element
 -- name    : GlobalTheory.T.exists_idempotent_component_of_group_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:48:04.400148+00:00
 -- url     : https://prove2.me/theorems/5aa9e9f9-e860-5312-8792-ba62298decea

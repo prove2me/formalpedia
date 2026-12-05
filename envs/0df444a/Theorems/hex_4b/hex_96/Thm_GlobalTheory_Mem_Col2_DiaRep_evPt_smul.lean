@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_96.Thm_GlobalTheory_Mem_Col2_DiaRep_evPt_smul
 -- name    : GlobalTheory.Mem.Col2.DiaRep.evPt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:29.529917+00:00
 -- url     : https://prove2.me/theorems/4b96a314-6ea4-5bd0-9c81-63ce6aad1242

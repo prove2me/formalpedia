@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fe.Thm_CompanionTheory_WaveGrid_Ties_norm_JF_eq
 -- name    : CompanionTheory.WaveGrid.Ties.norm_JF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:51.843252+00:00
 -- url     : https://prove2.me/theorems/0afea419-0ecd-55b4-98a3-e39e0b37036a

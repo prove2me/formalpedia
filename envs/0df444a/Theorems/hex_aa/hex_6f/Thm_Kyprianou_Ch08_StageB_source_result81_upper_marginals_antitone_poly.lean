@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6f.Thm_Kyprianou_Ch08_StageB_source_result81_upper_marginals_antitone_poly
 -- name    : Kyprianou.Ch08.StageB.source_result81_upper_marginals_antitone_poly
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T19:45:36.648535+00:00
 -- url     : https://prove2.me/theorems/aa6f3646-6a27-4f19-9f1c-c7bb3c5be952

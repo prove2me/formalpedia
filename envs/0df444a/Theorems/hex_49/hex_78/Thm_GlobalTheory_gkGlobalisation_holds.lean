@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_78.Thm_GlobalTheory_gkGlobalisation_holds
 -- name    : GlobalTheory.gkGlobalisation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:04:13.379651+00:00
 -- url     : https://prove2.me/theorems/4978020c-dae7-5baf-ad06-632293ef9bbd

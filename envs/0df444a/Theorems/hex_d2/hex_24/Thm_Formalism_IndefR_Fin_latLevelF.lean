@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_24.Thm_Formalism_IndefR_Fin_latLevelF
 -- name    : Formalism.IndefR.Fin.latLevelF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:44.620484+00:00
 -- url     : https://prove2.me/theorems/d224e1f7-52ef-5dd0-ab4e-cab9f9113c24

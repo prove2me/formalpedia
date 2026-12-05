@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_02.Thm_GlobalTheory_StabCosets_gaussSum_eq
 -- name    : GlobalTheory.StabCosets.gaussSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:55.30233+00:00
 -- url     : https://prove2.me/theorems/d702005c-4ae1-5509-aeeb-1222ce0e96cf

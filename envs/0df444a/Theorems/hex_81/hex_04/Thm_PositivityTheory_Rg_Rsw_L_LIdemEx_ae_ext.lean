@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_04.Thm_PositivityTheory_Rg_Rsw_L_LIdemEx_ae_ext
 -- name    : PositivityTheory.Rg.Rsw.L.LIdemEx.ae_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:28:07.141639+00:00
 -- url     : https://prove2.me/theorems/810493e5-baaa-5ef2-bd3a-0ad9dbc9febb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_66.Thm_GlobalTheory_PlaneSkewIdeal_valuation_le_one_of_trace
 -- name    : GlobalTheory.PlaneSkewIdeal.valuation_le_one_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:43.860173+00:00
 -- url     : https://prove2.me/theorems/296685cc-0143-5921-9787-098222f67399

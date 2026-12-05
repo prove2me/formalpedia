@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_44.Thm_GlobalTheory_TorsionHeight_eq_one_of_pow_eq
 -- name    : GlobalTheory.TorsionHeight.eq_one_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:58.915349+00:00
 -- url     : https://prove2.me/theorems/e244f056-7e5f-5fc3-aa7b-ea2fe9982085

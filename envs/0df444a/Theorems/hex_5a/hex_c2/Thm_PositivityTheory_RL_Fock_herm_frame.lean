@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c2.Thm_PositivityTheory_RL_Fock_herm_frame
 -- name    : PositivityTheory.RL.Fock.herm_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:39:38.309235+00:00
 -- url     : https://prove2.me/theorems/5ac29b94-c123-5278-8fcb-61baed1ab64b

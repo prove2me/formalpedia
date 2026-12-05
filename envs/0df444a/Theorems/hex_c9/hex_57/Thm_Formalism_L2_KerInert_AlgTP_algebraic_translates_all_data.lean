@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_57.Thm_Formalism_L2_KerInert_AlgTP_algebraic_translates_all_data
 -- name    : Formalism.L2.KerInert.AlgTP.algebraic_translates_all_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:56:30.607912+00:00
 -- url     : https://prove2.me/theorems/c957ba8e-a46b-5024-8b6f-cd9e4013e640

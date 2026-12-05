@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_51.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_shiftSectionBound_b0a9ac761df6
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_shiftSectionBound_b0a9ac761df6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:52:31.212315+00:00
 -- url     : https://prove2.me/theorems/bc51a950-2a02-5803-94a9-05c7e5d8093c

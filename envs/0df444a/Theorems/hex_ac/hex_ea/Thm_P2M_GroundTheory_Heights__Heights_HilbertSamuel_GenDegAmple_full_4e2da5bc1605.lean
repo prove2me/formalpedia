@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ea.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenDegAmple_full_4e2da5bc1605
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenDegAmple_full_4e2da5bc1605
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:14:29.705237+00:00
 -- url     : https://prove2.me/theorems/aceaf015-cebe-5ba5-a1ae-f640f052b7a8

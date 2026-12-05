@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9a.Thm_GlobalTheory_T_relIndex_nsmul_idempotentHalf_at_splitPlace
 -- name    : GlobalTheory.T.relIndex_nsmul_idempotentHalf_at_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:11:36.734378+00:00
 -- url     : https://prove2.me/theorems/889a89bb-0835-5e4f-b9c2-1e17b2f226a1

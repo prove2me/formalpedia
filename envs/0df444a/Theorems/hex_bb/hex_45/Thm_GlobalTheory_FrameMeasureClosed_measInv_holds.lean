@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_45.Thm_GlobalTheory_FrameMeasureClosed_measInv_holds
 -- name    : GlobalTheory.FrameMeasureClosed.measInv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:10:09.75429+00:00
 -- url     : https://prove2.me/theorems/bb45d95f-9e7f-5930-94b9-dafe39ed8dca

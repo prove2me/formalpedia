@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_95.Thm_GlobalTheory_InertGramSkew_exists_mul_mem
 -- name    : GlobalTheory.InertGramSkew.exists_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:57.18716+00:00
 -- url     : https://prove2.me/theorems/e495a993-6ac8-57d8-a599-d6300eaa17a3

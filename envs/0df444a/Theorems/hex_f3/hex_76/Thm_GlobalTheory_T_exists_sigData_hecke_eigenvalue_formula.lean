@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_76.Thm_GlobalTheory_T_exists_sigData_hecke_eigenvalue_formula
 -- name    : GlobalTheory.T.exists_sigData_hecke_eigenvalue_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:08.426002+00:00
 -- url     : https://prove2.me/theorems/f3769173-b260-5bb0-9474-6165b36eaee1

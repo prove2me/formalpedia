@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_19.Thm_GlobalTheory_DefiniteVolume_coset_of_isom
 -- name    : GlobalTheory.DefiniteVolume.coset_of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:36:12.384489+00:00
 -- url     : https://prove2.me/theorems/42199bd5-3995-5f88-ab2d-e5c299617eda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_20.Thm_PinwheelDensity_ExactRange_Cover_certOK_m5D9p5_w27
 -- name    : PinwheelDensity.ExactRange.Cover.certOK_m5D9p5_w27
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T11:02:48.429362+00:00
 -- url     : https://prove2.me/theorems/de205c74-5b8f-4619-ba16-1a382b273951

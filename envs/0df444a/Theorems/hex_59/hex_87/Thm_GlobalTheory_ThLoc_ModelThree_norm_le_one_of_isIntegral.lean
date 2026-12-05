@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_87.Thm_GlobalTheory_ThLoc_ModelThree_norm_le_one_of_isIntegral
 -- name    : GlobalTheory.ThLoc.ModelThree.norm_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:14.315956+00:00
 -- url     : https://prove2.me/theorems/59873651-4e03-59d7-8cb6-6467ed990e77

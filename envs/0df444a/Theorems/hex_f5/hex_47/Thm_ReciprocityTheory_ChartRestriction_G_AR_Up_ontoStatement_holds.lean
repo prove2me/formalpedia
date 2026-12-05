@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_47.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ontoStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.ontoStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:01:54.271459+00:00
 -- url     : https://prove2.me/theorems/f547e914-eece-5d66-bb2a-6bbf37b782c0

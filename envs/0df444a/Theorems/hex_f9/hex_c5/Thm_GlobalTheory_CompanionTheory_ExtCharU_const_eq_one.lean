@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c5.Thm_GlobalTheory_CompanionTheory_ExtCharU_const_eq_one
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.const_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:42.050815+00:00
 -- url     : https://prove2.me/theorems/f9c57ca4-e496-5ebd-9c7a-1fda105b72ad

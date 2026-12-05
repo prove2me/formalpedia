@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1c.Thm_Formalism_L2_FormalSeriesBounds_typical_averaging_of_limits
 -- name    : Formalism.L2.FormalSeriesBounds.typical_averaging_of_limits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:34:46.315744+00:00
 -- url     : https://prove2.me/theorems/dc1c2981-f141-535e-964a-8c5e40dfb3f1

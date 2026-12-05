@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_cf.Thm_GlobalTheory_T_eichlerShimura_kummer_function_uniform_exceptional_primes
 -- name    : GlobalTheory.T.eichlerShimura_kummer_function_uniform_exceptional_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:21:37.96199+00:00
 -- url     : https://prove2.me/theorems/a6cfdfd3-4363-5497-b2c0-1845998bcb30

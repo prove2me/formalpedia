@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_34.Thm_GlobalTheory_T_localFactor_mem_span_localHeisenbergTranslates
 -- name    : GlobalTheory.T.localFactor_mem_span_localHeisenbergTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:32.351227+00:00
 -- url     : https://prove2.me/theorems/6d345272-cb5f-5d79-973e-676719e2ae8d

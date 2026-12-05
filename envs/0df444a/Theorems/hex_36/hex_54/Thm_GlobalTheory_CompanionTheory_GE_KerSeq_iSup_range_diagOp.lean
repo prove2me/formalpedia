@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_54.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_iSup_range_diagOp
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.iSup_range_diagOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:13.714097+00:00
 -- url     : https://prove2.me/theorems/3654ef99-64b3-554f-b80d-57277ead0f3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1f.Thm_GlobalTheory_ShortBlock_rowShift_rename_col
 -- name    : GlobalTheory.ShortBlock.rowShift_rename_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:27.165216+00:00
 -- url     : https://prove2.me/theorems/9f1f7592-5638-5596-aba6-f18fc6b157c1

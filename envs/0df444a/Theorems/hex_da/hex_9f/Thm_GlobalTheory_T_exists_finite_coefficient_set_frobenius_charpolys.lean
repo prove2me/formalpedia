@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9f.Thm_GlobalTheory_T_exists_finite_coefficient_set_frobenius_charpolys
 -- name    : GlobalTheory.T.exists_finite_coefficient_set_frobenius_charpolys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:04.323262+00:00
 -- url     : https://prove2.me/theorems/da9fb548-3305-5fbe-b47f-be7ff6eb5c55

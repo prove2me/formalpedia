@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_18.Thm_GlobalTheory_SenMult_finrank_ker_of_diag
 -- name    : GlobalTheory.SenMult.finrank_ker_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:34.328769+00:00
 -- url     : https://prove2.me/theorems/c91848cd-f192-518f-ade9-761b0824d2ac

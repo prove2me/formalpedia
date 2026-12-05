@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dc.Thm_FiniteEnergyPlane_contDiff_of_contDiff_comp_of_injective_fderiv
 -- name    : FiniteEnergyPlane.contDiff_of_contDiff_comp_of_injective_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T11:47:18.160204+00:00
 -- url     : https://prove2.me/theorems/6ddcfd2d-bc90-5a98-99e7-b68101851c48

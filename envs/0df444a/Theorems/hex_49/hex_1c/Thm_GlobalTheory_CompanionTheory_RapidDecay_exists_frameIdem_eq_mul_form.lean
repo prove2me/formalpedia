@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1c.Thm_GlobalTheory_CompanionTheory_RapidDecay_exists_frameIdem_eq_mul_form
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.exists_frameIdem_eq_mul_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:17.437513+00:00
 -- url     : https://prove2.me/theorems/491c7e2c-82f3-5941-a9b2-49d9ef89046a

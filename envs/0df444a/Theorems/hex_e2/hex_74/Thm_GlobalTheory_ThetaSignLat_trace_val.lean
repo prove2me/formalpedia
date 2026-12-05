@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_74.Thm_GlobalTheory_ThetaSignLat_trace_val
 -- name    : GlobalTheory.ThetaSignLat.trace_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:43:52.438234+00:00
 -- url     : https://prove2.me/theorems/e2740a9d-8fad-54ae-b536-3cf859adc69b

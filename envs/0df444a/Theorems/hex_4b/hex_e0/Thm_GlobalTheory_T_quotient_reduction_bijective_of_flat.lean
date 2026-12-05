@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e0.Thm_GlobalTheory_T_quotient_reduction_bijective_of_flat
 -- name    : GlobalTheory.T.quotient_reduction_bijective_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:10.381461+00:00
 -- url     : https://prove2.me/theorems/4be0362b-5638-5e9d-b318-8c74dc4d5be1

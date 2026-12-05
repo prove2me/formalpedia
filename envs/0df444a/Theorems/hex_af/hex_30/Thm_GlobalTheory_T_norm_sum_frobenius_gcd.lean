@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_30.Thm_GlobalTheory_T_norm_sum_frobenius_gcd
 -- name    : GlobalTheory.T.norm_sum_frobenius_gcd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:19.557215+00:00
 -- url     : https://prove2.me/theorems/af30aed1-b13d-5851-9a1c-2c361dd7a7d6

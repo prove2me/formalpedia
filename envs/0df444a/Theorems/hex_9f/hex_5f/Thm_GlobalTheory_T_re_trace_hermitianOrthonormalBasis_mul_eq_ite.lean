@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5f.Thm_GlobalTheory_T_re_trace_hermitianOrthonormalBasis_mul_eq_ite
 -- name    : GlobalTheory.T.re_trace_hermitianOrthonormalBasis_mul_eq_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:26.651844+00:00
 -- url     : https://prove2.me/theorems/9f5ff9ed-c5f3-512e-907e-c25869ada414

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1a.Thm_PositivityTheory_RgBcC_rmAnti
 -- name    : PositivityTheory.RgBcC.rmAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T07:08:22.056026+00:00
 -- url     : https://prove2.me/theorems/cc1a0775-1124-524d-a41c-b0f623686eb8

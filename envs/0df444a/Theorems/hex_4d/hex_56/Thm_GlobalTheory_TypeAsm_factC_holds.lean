@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_56.Thm_GlobalTheory_TypeAsm_factC_holds
 -- name    : GlobalTheory.TypeAsm.factC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:25.267202+00:00
 -- url     : https://prove2.me/theorems/4d569095-b82c-55ee-81c7-12dd9af48791

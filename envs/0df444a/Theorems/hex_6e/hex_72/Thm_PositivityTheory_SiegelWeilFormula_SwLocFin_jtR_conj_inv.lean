@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_72.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_jtR_conj_inv
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.jtR_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:28:48.698866+00:00
 -- url     : https://prove2.me/theorems/6e722f87-101a-5483-954c-080964cfb32b

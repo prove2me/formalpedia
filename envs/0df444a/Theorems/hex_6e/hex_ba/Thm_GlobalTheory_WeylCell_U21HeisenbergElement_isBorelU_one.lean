@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ba.Thm_GlobalTheory_WeylCell_U21HeisenbergElement_isBorelU_one
 -- name    : GlobalTheory.WeylCell.U21HeisenbergElement.isBorelU_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:51.368812+00:00
 -- url     : https://prove2.me/theorems/6eba62b0-5fa2-5b91-a84c-a8bdba0a0411

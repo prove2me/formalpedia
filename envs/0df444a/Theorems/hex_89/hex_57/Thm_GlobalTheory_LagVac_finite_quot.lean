@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_57.Thm_GlobalTheory_LagVac_finite_quot
 -- name    : GlobalTheory.LagVac.finite_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:57.749325+00:00
 -- url     : https://prove2.me/theorems/8957dfe5-3c20-58ee-8e1c-8985a6c129f9

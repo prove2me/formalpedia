@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c2.Thm_PI_AprimeInfW_tupStd_of_kap
 -- name    : PI.AprimeInfW.tupStd_of_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:52:29.213053+00:00
 -- url     : https://prove2.me/theorems/00c22d3a-0e27-5513-853c-b4311838f6f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Top_RootNum_word_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.RootNum.word_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:30:05.978704+00:00
 -- url     : https://prove2.me/theorems/4efa6724-7ae2-5e10-ac15-ad5f77c613a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3a.Thm_GlobalTheory_T_sections_of_pulled_back_line_bundles_on_frames
 -- name    : GlobalTheory.T.sections_of_pulled_back_line_bundles_on_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:40.023549+00:00
 -- url     : https://prove2.me/theorems/713a497e-68e3-5067-adf8-24508a78cfa0

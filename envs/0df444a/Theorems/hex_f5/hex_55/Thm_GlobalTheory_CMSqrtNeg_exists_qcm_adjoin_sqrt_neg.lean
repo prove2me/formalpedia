@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_55.Thm_GlobalTheory_CMSqrtNeg_exists_qcm_adjoin_sqrt_neg
 -- name    : GlobalTheory.CMSqrtNeg.exists_qcm_adjoin_sqrt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:05:20.462351+00:00
 -- url     : https://prove2.me/theorems/f5555ad0-6c60-5d82-8234-c0df65085883

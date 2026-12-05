@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_97.Thm_GlobalTheory_Mem_Col2_TC_tr_eq_of_isTr
 -- name    : GlobalTheory.Mem.Col2.TC.tr_eq_of_isTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:25:26.995503+00:00
 -- url     : https://prove2.me/theorems/8e97f345-bdce-523e-9b86-2f5275f1641c

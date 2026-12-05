@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e0.Thm_GlobalTheory_T_lineBundleSections_torusTorsion_weightSpaces
 -- name    : GlobalTheory.T.lineBundleSections_torusTorsion_weightSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T09:12:30.976154+00:00
 -- url     : https://prove2.me/theorems/d1e04335-34c8-5cd9-aa23-6325caeebb0c

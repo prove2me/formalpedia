@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b5.Thm_GlobalTheory_SplitLinear_relIndex_matrix_lattice
 -- name    : GlobalTheory.SplitLinear.relIndex_matrix_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:30:29.873738+00:00
 -- url     : https://prove2.me/theorems/cdb53446-b40c-5021-a3fe-dcaaeaeac56b

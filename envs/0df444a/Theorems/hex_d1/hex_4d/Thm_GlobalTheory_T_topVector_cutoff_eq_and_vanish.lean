@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4d.Thm_GlobalTheory_T_topVector_cutoff_eq_and_vanish
 -- name    : GlobalTheory.T.topVector_cutoff_eq_and_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:07:58.203011+00:00
 -- url     : https://prove2.me/theorems/d14d9a77-a0bd-53e3-b40b-a6e3d9f5f658

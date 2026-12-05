@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_71.Thm_GlobalTheory_T_unitary_standard_at_q_from_isometry_over_field
 -- name    : GlobalTheory.T.unitary_standard_at_q_from_isometry_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:08.67036+00:00
 -- url     : https://prove2.me/theorems/6d712840-474a-58b5-a368-96083a973dbb

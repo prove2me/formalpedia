@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e2.Thm_Formalism_L2_Col_MfL_isLattice
 -- name    : Formalism.L2.Col.MfL_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T12:55:56.614317+00:00
 -- url     : https://prove2.me/theorems/24e206f3-68ae-5bdc-857e-6df9f56bd834

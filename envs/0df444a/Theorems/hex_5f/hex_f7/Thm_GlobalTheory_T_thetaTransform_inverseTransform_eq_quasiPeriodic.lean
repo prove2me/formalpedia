@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f7.Thm_GlobalTheory_T_thetaTransform_inverseTransform_eq_quasiPeriodic
 -- name    : GlobalTheory.T.thetaTransform_inverseTransform_eq_quasiPeriodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:49:35.521211+00:00
 -- url     : https://prove2.me/theorems/5ff7091d-fd83-5ac2-aea1-39fec1772b2d

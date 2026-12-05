@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5e.Thm_GlobalTheory_FullPoint_exists_tateIso_up
 -- name    : GlobalTheory.FullPoint.exists_tateIso_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:37:34.607534+00:00
 -- url     : https://prove2.me/theorems/335e3e74-47cf-5540-af68-d1fffeea0d1b

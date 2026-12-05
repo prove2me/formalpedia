@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b7.Thm_GlobalTheory_LevelCompare_coeffForm_iff_spans
 -- name    : GlobalTheory.LevelCompare.coeffForm_iff_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:32.357545+00:00
 -- url     : https://prove2.me/theorems/b4b78490-4b3b-50c5-90ba-065d8af6a3a8

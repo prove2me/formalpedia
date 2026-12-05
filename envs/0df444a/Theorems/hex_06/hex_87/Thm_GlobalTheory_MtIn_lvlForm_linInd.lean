@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_87.Thm_GlobalTheory_MtIn_lvlForm_linInd
 -- name    : GlobalTheory.MtIn.lvlForm_linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:06.623312+00:00
 -- url     : https://prove2.me/theorems/06873b44-612f-597f-904b-f52ed0fda911

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1e.Thm_GlobalTheory_StdAtPrime_bnd_of_local
 -- name    : GlobalTheory.StdAtPrime.bnd_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:05.196116+00:00
 -- url     : https://prove2.me/theorems/c31edfd2-2227-51c5-b684-4fdf911c82a7

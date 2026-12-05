@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_44.Thm_P2M_GlobalTheory_T_multOne__40fc2b44ba1d
 -- name    : P2M_GlobalTheory_T_multOne__40fc2b44ba1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:24:09.470549+00:00
 -- url     : https://prove2.me/theorems/cc4470ad-8bef-564e-8f8a-d3828a14790b

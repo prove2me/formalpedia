@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_af.Thm_GlobalTheory_ThetaLower_theta_law
 -- name    : GlobalTheory.ThetaLower.theta_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:26.504483+00:00
 -- url     : https://prove2.me/theorems/3aaf5184-05a8-5df1-9fe8-809b563c7126

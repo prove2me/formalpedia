@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f8.Thm_PI_AprimeInfW_stdConjEx_of_witt
 -- name    : PI.AprimeInfW.stdConjEx_of_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:22.792982+00:00
 -- url     : https://prove2.me/theorems/40f8ed3a-cd11-53f7-bd2c-5a8b9739c982

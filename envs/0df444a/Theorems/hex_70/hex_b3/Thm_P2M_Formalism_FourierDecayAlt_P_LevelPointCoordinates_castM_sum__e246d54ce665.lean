@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b3.Thm_P2M_Formalism_FourierDecayAlt_P_LevelPointCoordinates_castM_sum__e246d54ce665
 -- name    : P2M_Formalism_FourierDecayAlt_P_LevelPointCoordinates_castM_sum__e246d54ce665
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:51:33.520143+00:00
 -- url     : https://prove2.me/theorems/70b3b6eb-8fcc-53db-84b0-00e2aae7fb05

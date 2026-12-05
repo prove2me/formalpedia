@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_05.Thm_GlobalTheory_GfCut_exists_cut
 -- name    : GlobalTheory.GfCut.exists_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:55:07.743569+00:00
 -- url     : https://prove2.me/theorems/7b05d4cf-1e64-5ac7-804a-6864b9328fa8

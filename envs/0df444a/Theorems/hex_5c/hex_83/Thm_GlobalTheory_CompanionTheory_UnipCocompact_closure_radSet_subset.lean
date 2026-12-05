@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_83.Thm_GlobalTheory_CompanionTheory_UnipCocompact_closure_radSet_subset
 -- name    : GlobalTheory.CompanionTheory.UnipCocompact.closure_radSet_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:10.085618+00:00
 -- url     : https://prove2.me/theorems/5c833260-d06e-5ad7-af1a-60104b5dd606

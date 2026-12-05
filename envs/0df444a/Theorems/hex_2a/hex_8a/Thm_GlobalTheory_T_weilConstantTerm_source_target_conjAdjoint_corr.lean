@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8a.Thm_GlobalTheory_T_weilConstantTerm_source_target_conjAdjoint_corr
 -- name    : GlobalTheory.T.weilConstantTerm_source_target_conjAdjoint_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:47:03.066642+00:00
 -- url     : https://prove2.me/theorems/2a8ac53c-ca16-5cd2-a6c5-b6ed572c698f

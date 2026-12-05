@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e5.Thm_GlobalTheory_UnrOff_unr_off
 -- name    : GlobalTheory.UnrOff.unr_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:10.016666+00:00
 -- url     : https://prove2.me/theorems/5de56c80-55e3-54d8-8969-a3928ac357f1

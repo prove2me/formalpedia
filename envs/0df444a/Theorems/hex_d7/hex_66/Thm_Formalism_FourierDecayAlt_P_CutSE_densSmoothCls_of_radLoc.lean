@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_Formalism_FourierDecayAlt_P_CutSE_densSmoothCls_of_radLoc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.densSmoothCls_of_radLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:38.886817+00:00
 -- url     : https://prove2.me/theorems/d7666c76-4ee3-512e-a8e3-bac66f467d44

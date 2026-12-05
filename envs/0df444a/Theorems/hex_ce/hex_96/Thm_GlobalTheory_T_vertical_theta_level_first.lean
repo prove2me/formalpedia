@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_96.Thm_GlobalTheory_T_vertical_theta_level_first
 -- name    : GlobalTheory.T.vertical_theta_level_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:17.539271+00:00
 -- url     : https://prove2.me/theorems/ce9646fb-98e4-5f68-916c-ad0251260add

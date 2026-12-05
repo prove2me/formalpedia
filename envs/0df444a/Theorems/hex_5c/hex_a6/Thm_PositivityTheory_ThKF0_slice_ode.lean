@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a6.Thm_PositivityTheory_ThKF0_slice_ode
 -- name    : PositivityTheory.ThKF0.slice_ode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:37.392765+00:00
 -- url     : https://prove2.me/theorems/5ca69be2-9929-5e09-95e3-fc7f16f33f34

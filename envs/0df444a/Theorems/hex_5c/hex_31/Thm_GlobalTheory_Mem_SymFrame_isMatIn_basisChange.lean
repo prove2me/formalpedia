@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_31.Thm_GlobalTheory_Mem_SymFrame_isMatIn_basisChange
 -- name    : GlobalTheory.Mem.SymFrame.isMatIn_basisChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:48.745225+00:00
 -- url     : https://prove2.me/theorems/5c31d12e-6844-57ca-8207-0515ab776730

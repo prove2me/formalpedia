@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4b.Thm_GlobalTheory_T_exists_subgroup_symplecticAnnihilator_localField
 -- name    : GlobalTheory.T.exists_subgroup_symplecticAnnihilator_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:05.379505+00:00
 -- url     : https://prove2.me/theorems/a14b4404-5371-5b86-a95e-2ca60c9d5610

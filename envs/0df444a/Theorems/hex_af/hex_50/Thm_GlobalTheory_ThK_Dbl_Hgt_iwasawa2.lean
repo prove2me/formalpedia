@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_50.Thm_GlobalTheory_ThK_Dbl_Hgt_iwasawa2
 -- name    : GlobalTheory.ThK.Dbl.Hgt.iwasawa2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:04:29.643524+00:00
 -- url     : https://prove2.me/theorems/af50b570-f26c-5990-8fb4-919d5e0ec64e

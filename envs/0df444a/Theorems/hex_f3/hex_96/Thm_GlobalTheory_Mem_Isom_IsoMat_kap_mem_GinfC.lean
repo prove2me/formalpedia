@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_96.Thm_GlobalTheory_Mem_Isom_IsoMat_kap_mem_GinfC
 -- name    : GlobalTheory.Mem.Isom.IsoMat.kap_mem_GinfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:46.061815+00:00
 -- url     : https://prove2.me/theorems/f3964782-2098-52a1-b1f7-2b6706def988

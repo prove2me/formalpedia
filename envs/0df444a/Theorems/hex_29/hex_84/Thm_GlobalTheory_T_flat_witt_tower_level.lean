@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_84.Thm_GlobalTheory_T_flat_witt_tower_level
 -- name    : GlobalTheory.T.flat_witt_tower_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:56.633863+00:00
 -- url     : https://prove2.me/theorems/2984f962-101c-5636-a5b9-fe6515b5eb7f

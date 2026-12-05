@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_da.Thm_GlobalTheory_Mean4O_CalcModel_diag_zero
 -- name    : GlobalTheory.Mean4O.CalcModel.diag_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:40:04.62275+00:00
 -- url     : https://prove2.me/theorems/b1da59cc-806e-50a6-872c-89df98f4021d

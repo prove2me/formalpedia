@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0f.Thm_GlobalTheory_RegSch_Inhab_gram_Yc
 -- name    : GlobalTheory.RegSch.Inhab.gram_Yc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:49.651904+00:00
 -- url     : https://prove2.me/theorems/cc0fba0d-78b0-5091-8104-f32c69449c9e

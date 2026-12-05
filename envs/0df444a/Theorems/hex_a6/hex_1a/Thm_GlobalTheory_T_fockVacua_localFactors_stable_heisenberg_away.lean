@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1a.Thm_GlobalTheory_T_fockVacua_localFactors_stable_heisenberg_away
 -- name    : GlobalTheory.T.fockVacua_localFactors_stable_heisenberg_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:48:16.223232+00:00
 -- url     : https://prove2.me/theorems/a61a3607-900c-587b-920c-e3074e0cf379

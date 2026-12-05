@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_60.Thm_GlobalTheory_IdTorus_frameTorMat_unitary
 -- name    : GlobalTheory.IdTorus.frameTorMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:14.068307+00:00
 -- url     : https://prove2.me/theorems/0160a369-9df3-5a55-a27b-d58667a84394

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c0.Thm_GroundTheory_Automorphic_GJStandardL_isOpenEmbedding_val_infiniteAdelicGL
 -- name    : GroundTheory.Automorphic.GJStandardL.isOpenEmbedding_val_infiniteAdelicGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:01.474691+00:00
 -- url     : https://prove2.me/theorems/8cc02736-7bb9-5e6f-b7c3-f8b1696129dd

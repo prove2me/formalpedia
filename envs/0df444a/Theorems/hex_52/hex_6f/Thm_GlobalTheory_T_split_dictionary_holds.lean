@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6f.Thm_GlobalTheory_T_split_dictionary_holds
 -- name    : GlobalTheory.T.split_dictionary_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:10:12.630919+00:00
 -- url     : https://prove2.me/theorems/526f1e97-6661-5dc8-9eed-8899e9c4d243

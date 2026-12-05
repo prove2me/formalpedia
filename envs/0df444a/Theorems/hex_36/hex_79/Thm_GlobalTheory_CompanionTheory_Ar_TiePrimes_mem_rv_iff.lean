@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_79.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_mem_rv_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.mem_rv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:18:23.367838+00:00
 -- url     : https://prove2.me/theorems/3679bc33-eef7-406d-9263-cd47b646b400

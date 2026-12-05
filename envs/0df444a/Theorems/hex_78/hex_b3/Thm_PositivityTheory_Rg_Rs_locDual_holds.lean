@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b3.Thm_PositivityTheory_Rg_Rs_locDual_holds
 -- name    : PositivityTheory.Rg.Rs.locDual_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:44.474681+00:00
 -- url     : https://prove2.me/theorems/78b3ecf9-56c4-5fbf-90f9-b1e19afbe68c

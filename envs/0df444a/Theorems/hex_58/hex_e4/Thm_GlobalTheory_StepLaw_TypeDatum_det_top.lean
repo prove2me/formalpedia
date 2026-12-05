@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e4.Thm_GlobalTheory_StepLaw_TypeDatum_det_top
 -- name    : GlobalTheory.StepLaw.TypeDatum.det_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:28.682678+00:00
 -- url     : https://prove2.me/theorems/58e49af4-b427-5835-a9b3-95964b0323c0

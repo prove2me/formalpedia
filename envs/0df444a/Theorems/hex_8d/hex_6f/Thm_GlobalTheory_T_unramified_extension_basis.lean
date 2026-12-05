@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6f.Thm_GlobalTheory_T_unramified_extension_basis
 -- name    : GlobalTheory.T.unramified_extension_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:22.310042+00:00
 -- url     : https://prove2.me/theorems/8d6f4db9-6d83-55f4-9a47-74fc9b8c8323

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ed.Thm_GlobalTheory_T_isIntegralOffPrimes_matrixStepEntryData
 -- name    : GlobalTheory.T.isIntegralOffPrimes_matrixStepEntryData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:04:14.678644+00:00
 -- url     : https://prove2.me/theorems/3aed8a36-dd0d-5fad-939f-a38b4f37ba5d

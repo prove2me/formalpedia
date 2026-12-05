@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ee.Thm_PI_AprimeInfW_exists_lieBlock
 -- name    : PI.AprimeInfW.exists_lieBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:54.369491+00:00
 -- url     : https://prove2.me/theorems/fceed412-c0c3-5f58-8052-5979103bc359

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9e.Thm_GlobalTheory_T_cuspMultiplicity_mem_sphericalEigenPart_of_value_params
 -- name    : GlobalTheory.T.cuspMultiplicity_mem_sphericalEigenPart_of_value_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:00.629756+00:00
 -- url     : https://prove2.me/theorems/a49e8e4a-2f99-5fce-b5f3-66f01d93a285

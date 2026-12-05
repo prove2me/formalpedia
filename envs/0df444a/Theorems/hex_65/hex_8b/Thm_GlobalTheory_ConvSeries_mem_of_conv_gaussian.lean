@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8b.Thm_GlobalTheory_ConvSeries_mem_of_conv_gaussian
 -- name    : GlobalTheory.ConvSeries.mem_of_conv_gaussian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:05.812489+00:00
 -- url     : https://prove2.me/theorems/658b7050-0f54-5d4c-854d-ea5265b2767d

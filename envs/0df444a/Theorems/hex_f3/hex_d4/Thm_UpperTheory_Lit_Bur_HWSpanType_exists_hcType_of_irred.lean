@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d4.Thm_UpperTheory_Lit_Bur_HWSpanType_exists_hcType_of_irred
 -- name    : UpperTheory.Lit.Bur.HWSpanType.exists_hcType_of_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:25.179401+00:00
 -- url     : https://prove2.me/theorems/f3d43f97-15ae-52f6-a826-80f8172fae3d

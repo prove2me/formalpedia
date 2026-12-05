@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4c.Thm_GlobalTheory_T_sum_weightSpread_le_exponentNorm_add
 -- name    : GlobalTheory.T.sum_weightSpread_le_exponentNorm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:47:34.807088+00:00
 -- url     : https://prove2.me/theorems/674ce23a-c21d-5703-9a80-3b975ac3392c

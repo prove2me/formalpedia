@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_sup_nonzero_transform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T00:22:50.682282+00:00
 -- url     : https://prove2.me/submissions/59f64bf3-832c-4203-bc1a-451b2e087b9c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_60.hex_e6.Thm_Kyprianou_Ch08_StageB_p2m810_source_tilt_derivative
 import Theorems.hex_79.hex_ab.Thm_Kyprianou_Ch08_StageB_p2m810_sup_joint_scale_balance

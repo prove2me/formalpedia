@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4e.Thm_GlobalTheory_T_divisibility_typeProduct_read_levelPlaces
 -- name    : GlobalTheory.T.divisibility_typeProduct_read_levelPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:35.758349+00:00
 -- url     : https://prove2.me/theorems/0b4e7454-169a-5b8d-8b5d-486d0abb92d2

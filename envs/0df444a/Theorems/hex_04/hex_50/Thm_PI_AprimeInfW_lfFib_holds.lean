@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_50.Thm_PI_AprimeInfW_lfFib_holds
 -- name    : PI.AprimeInfW.lfFib_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:28.417059+00:00
 -- url     : https://prove2.me/theorems/04509b5c-8afa-5951-b1b2-bf8fb7826155

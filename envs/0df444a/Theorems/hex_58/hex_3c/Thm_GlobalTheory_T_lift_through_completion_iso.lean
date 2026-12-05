@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3c.Thm_GlobalTheory_T_lift_through_completion_iso
 -- name    : GlobalTheory.T.lift_through_completion_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:17:47.462616+00:00
 -- url     : https://prove2.me/theorems/583ccab0-77a1-5b95-8fd2-bf7dc62785b1

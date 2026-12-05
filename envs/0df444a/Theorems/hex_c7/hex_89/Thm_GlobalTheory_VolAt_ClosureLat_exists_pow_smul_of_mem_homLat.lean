@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_89.Thm_GlobalTheory_VolAt_ClosureLat_exists_pow_smul_of_mem_homLat
 -- name    : GlobalTheory.VolAt.ClosureLat.exists_pow_smul_of_mem_homLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:46.216838+00:00
 -- url     : https://prove2.me/theorems/c789c64e-1166-577c-9a57-6583b88dc7d7

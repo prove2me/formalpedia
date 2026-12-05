@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d2.Thm_GlobalTheory_StabCosets_exists_isImage
 -- name    : GlobalTheory.StabCosets.exists_isImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:17:56.468177+00:00
 -- url     : https://prove2.me/theorems/17d2df11-81e2-5a17-bbdf-47aad902c0aa

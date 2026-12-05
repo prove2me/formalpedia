@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b4.Thm_VRAccelCLT_hessian_spectrum
 -- name    : VRAccelCLT.hessian_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:00.98998+00:00
 -- url     : https://prove2.me/theorems/dab40dba-8070-4fe2-a8e6-cea679e40b23

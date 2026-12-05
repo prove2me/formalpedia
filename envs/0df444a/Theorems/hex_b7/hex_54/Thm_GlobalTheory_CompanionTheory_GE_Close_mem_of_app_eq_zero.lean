@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_54.Thm_GlobalTheory_CompanionTheory_GE_Close_mem_of_app_eq_zero
 -- name    : GlobalTheory.CompanionTheory.GE.Close.mem_of_app_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:56:44.454033+00:00
 -- url     : https://prove2.me/theorems/b75488b5-9601-5363-8298-7056c82f99df

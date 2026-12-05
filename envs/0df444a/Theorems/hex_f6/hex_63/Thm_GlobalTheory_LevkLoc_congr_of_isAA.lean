@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_63.Thm_GlobalTheory_LevkLoc_congr_of_isAA
 -- name    : GlobalTheory.LevkLoc.congr_of_isAA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:02.73969+00:00
 -- url     : https://prove2.me/theorems/f66380d8-61a0-579d-9eb5-3fb69e0870f7

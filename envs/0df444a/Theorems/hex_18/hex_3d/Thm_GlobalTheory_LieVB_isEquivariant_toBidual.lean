@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3d.Thm_GlobalTheory_LieVB_isEquivariant_toBidual
 -- name    : GlobalTheory.LieVB.isEquivariant_toBidual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:17.889489+00:00
 -- url     : https://prove2.me/theorems/183d2cd2-5275-50af-b703-a92cd5235816

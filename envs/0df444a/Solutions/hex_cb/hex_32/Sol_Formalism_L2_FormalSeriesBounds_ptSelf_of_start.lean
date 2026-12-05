@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Formalism.L2.FormalSeriesBounds.ptSelf_of_start
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Louis
 -- created : 2026-12-03T18:37:30.189941+00:00
 -- url     : https://prove2.me/submissions/39860c5d-df87-4b79-9ddb-acd8dff095d8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_a9.hex_6f.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePPTSelf
 import Definitions.hex_66.hex_fa.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePPTEx

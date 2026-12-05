@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3c.Thm_GlobalTheory_ThK_Dbl_St_eF_mem
 -- name    : GlobalTheory.ThK.Dbl.St.eF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:08.83047+00:00
 -- url     : https://prove2.me/theorems/f13c0ad8-b662-5f75-86f4-60accf6badb1

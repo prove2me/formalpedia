@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9f.Thm_Formalism_MainNotions_flipTwoThree_stmtF_of_abs
 -- name    : Formalism.MainNotions.flipTwoThree.stmtF_of_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T10:28:08.46314+00:00
 -- url     : https://prove2.me/theorems/839f0e7d-6841-5be1-a7f7-ad2d31708e7c

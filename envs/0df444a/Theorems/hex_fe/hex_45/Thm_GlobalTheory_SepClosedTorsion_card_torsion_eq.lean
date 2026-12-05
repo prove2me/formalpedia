@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_45.Thm_GlobalTheory_SepClosedTorsion_card_torsion_eq
 -- name    : GlobalTheory.SepClosedTorsion.card_torsion_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:57.280377+00:00
 -- url     : https://prove2.me/theorems/fe459572-5d03-5b01-b4a5-00e1e616ccbe

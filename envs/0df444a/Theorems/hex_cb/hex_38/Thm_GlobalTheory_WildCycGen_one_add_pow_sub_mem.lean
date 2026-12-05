@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_38.Thm_GlobalTheory_WildCycGen_one_add_pow_sub_mem
 -- name    : GlobalTheory.WildCycGen.one_add_pow_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:35.091864+00:00
 -- url     : https://prove2.me/theorems/cb382ab6-ee10-52db-ac0f-f1ada2b59dcc

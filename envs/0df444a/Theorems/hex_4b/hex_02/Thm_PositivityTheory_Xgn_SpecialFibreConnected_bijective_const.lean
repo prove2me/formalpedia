@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_02.Thm_PositivityTheory_Xgn_SpecialFibreConnected_bijective_const
 -- name    : PositivityTheory.Xgn.SpecialFibreConnected.bijective_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:09.617853+00:00
 -- url     : https://prove2.me/theorems/4b02d921-151a-5538-84fe-0f6470127265

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b4.Thm_P2M_GlobalTheory_MomT_ThShape_conjP_conjP__2dc8c639a563
 -- name    : P2M_GlobalTheory_MomT_ThShape_conjP_conjP__2dc8c639a563
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:56.543227+00:00
 -- url     : https://prove2.me/theorems/24b40b46-d845-5af0-9bf3-7d8cf3f2ecc2

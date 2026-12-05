@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4e.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_radial_locality
 -- name    : Formalism.FourierDecayAlt.P.CutSE.spectral_radial_locality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:21.56737+00:00
 -- url     : https://prove2.me/theorems/294ec08f-20b0-5829-aadd-e681ddeca3e7

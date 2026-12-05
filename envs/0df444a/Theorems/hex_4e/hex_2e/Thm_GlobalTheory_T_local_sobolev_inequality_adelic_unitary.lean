@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2e.Thm_GlobalTheory_T_local_sobolev_inequality_adelic_unitary
 -- name    : GlobalTheory.T.local_sobolev_inequality_adelic_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:27:35.036863+00:00
 -- url     : https://prove2.me/theorems/4e2ed126-9053-5d5e-9bb6-aac86c4b766a

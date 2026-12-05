@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_05.Thm_GlobalTheory_T_tensor_action_is_lie_action
 -- name    : GlobalTheory.T.tensor_action_is_lie_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:15.963489+00:00
 -- url     : https://prove2.me/theorems/7c05a410-e66e-594e-b1d2-0b9dd67ad40f

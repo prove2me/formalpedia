@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6f.Thm_GlobalTheory_TopSpan_mem_of_avg
 -- name    : GlobalTheory.TopSpan.mem_of_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:23.966485+00:00
 -- url     : https://prove2.me/theorems/8e6f486f-36d6-5264-9105-7747d3c103fb

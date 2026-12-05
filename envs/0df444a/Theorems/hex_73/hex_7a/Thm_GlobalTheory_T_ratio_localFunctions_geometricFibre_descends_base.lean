@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7a.Thm_GlobalTheory_T_ratio_localFunctions_geometricFibre_descends_base
 -- name    : GlobalTheory.T.ratio_localFunctions_geometricFibre_descends_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:03.667328+00:00
 -- url     : https://prove2.me/theorems/737a77eb-1663-5db3-bca5-ac88f53462ce

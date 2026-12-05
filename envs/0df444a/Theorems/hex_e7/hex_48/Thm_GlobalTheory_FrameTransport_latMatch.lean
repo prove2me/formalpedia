@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_48.Thm_GlobalTheory_FrameTransport_latMatch
 -- name    : GlobalTheory.FrameTransport.latMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:01:03.89043+00:00
 -- url     : https://prove2.me/theorems/e748a8f2-920a-5264-a150-4b76b734df26

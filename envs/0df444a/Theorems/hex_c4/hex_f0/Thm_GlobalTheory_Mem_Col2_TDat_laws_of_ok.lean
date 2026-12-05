@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f0.Thm_GlobalTheory_Mem_Col2_TDat_laws_of_ok
 -- name    : GlobalTheory.Mem.Col2.TDat.laws_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:48:33.650514+00:00
 -- url     : https://prove2.me/theorems/c4f03f8e-2b7d-5c1d-a23b-189659dc726a

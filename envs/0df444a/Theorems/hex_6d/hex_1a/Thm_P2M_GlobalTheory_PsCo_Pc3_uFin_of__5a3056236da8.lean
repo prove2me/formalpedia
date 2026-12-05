@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1a.Thm_P2M_GlobalTheory_PsCo_Pc3_uFin_of__5a3056236da8
 -- name    : P2M_GlobalTheory_PsCo_Pc3_uFin_of__5a3056236da8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:52:03.230788+00:00
 -- url     : https://prove2.me/theorems/6d1a30e4-4a20-5d43-858e-70816cc3e4c1

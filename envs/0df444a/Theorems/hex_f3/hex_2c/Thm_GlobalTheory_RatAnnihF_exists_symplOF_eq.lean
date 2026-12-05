@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2c.Thm_GlobalTheory_RatAnnihF_exists_symplOF_eq
 -- name    : GlobalTheory.RatAnnihF.exists_symplOF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:02:55.907504+00:00
 -- url     : https://prove2.me/theorems/f32ce9d5-e832-518e-becd-9633c87b85ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f3.Thm_GlobalTheory_T_exists_separating_character_conjugate_half_split
 -- name    : GlobalTheory.T.exists_separating_character_conjugate_half_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:19.032117+00:00
 -- url     : https://prove2.me/theorems/64f324ea-e56b-5a1a-a36c-86ab105d0e68

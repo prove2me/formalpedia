@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_32.Thm_Formalism_L2_FormalSeriesBounds_ptSelf_of_start
 -- name    : Formalism.L2.FormalSeriesBounds.ptSelf_of_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:13:25.65401+00:00
 -- url     : https://prove2.me/theorems/cb327eb4-0017-54e4-b442-542497a2ea11

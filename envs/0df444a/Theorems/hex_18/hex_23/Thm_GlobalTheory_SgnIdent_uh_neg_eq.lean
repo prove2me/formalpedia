@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_23.Thm_GlobalTheory_SgnIdent_uh_neg_eq
 -- name    : GlobalTheory.SgnIdent.uh_neg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:53:21.259801+00:00
 -- url     : https://prove2.me/theorems/1823e401-41f4-5ca4-8266-204967e6d8dd

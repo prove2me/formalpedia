@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2e.Thm_GlobalTheory_T_cm_normalized_theta_jets_integral
 -- name    : GlobalTheory.T.cm_normalized_theta_jets_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:33:16.271482+00:00
 -- url     : https://prove2.me/theorems/3b2e3a8a-815a-59f5-9e10-d8044ab153c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d1.Thm_GlobalTheory_WeightParamTie_weightParam_of_levelTied
 -- name    : GlobalTheory.WeightParamTie.weightParam_of_levelTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:22.849049+00:00
 -- url     : https://prove2.me/theorems/81d12959-7b8d-5041-aaf5-738a21771a63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_51.Thm_BanditCovariates_SE_maximal_azuma
 -- name    : BanditCovariates.SE.maximal_azuma
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T15:09:31.402326+00:00
 -- url     : https://prove2.me/theorems/a55124e7-ae33-4920-bf36-11fd39f8de46

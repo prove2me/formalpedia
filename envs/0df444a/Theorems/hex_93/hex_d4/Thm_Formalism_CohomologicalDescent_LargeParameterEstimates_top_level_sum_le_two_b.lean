@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d4.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_top_level_sum_le_two_b
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.top_level_sum_le_two_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:07.843578+00:00
 -- url     : https://prove2.me/theorems/93d4ccab-368d-5fb8-806f-f1a179f69ad3

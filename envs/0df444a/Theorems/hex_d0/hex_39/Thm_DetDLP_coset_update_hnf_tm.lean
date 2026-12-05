@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_39.Thm_DetDLP_coset_update_hnf_tm
 -- name    : DetDLP.coset_update_hnf_tm
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-23T11:23:30.763815+00:00
 -- url     : https://prove2.me/theorems/d039d2d7-dd69-4a4d-a3a8-519fe8c5052a

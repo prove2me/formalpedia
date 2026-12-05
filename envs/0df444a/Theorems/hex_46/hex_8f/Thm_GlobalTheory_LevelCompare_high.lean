@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8f.Thm_GlobalTheory_LevelCompare_high
 -- name    : GlobalTheory.LevelCompare.high
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:56.0012+00:00
 -- url     : https://prove2.me/theorems/468fd7be-de6e-54f2-a336-eb2ebbf17d7a

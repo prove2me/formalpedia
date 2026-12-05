@@ -73016,7 +73016,7 @@
 {"parent": "DetDLP.coset_intersection_hnf_machine", "child": "DetDLP_FilterAndCoset", "via": ["solution", "statement"]}
 {"parent": "DetDLP.coset_update_algebraic", "child": "DetDLP_FilterAndCoset", "via": ["solution", "statement"]}
 {"parent": "DetDLP.coset_update_card_and_halving", "child": "DetDLP_FilterAndCoset", "via": ["solution", "statement"]}
-{"parent": "DetDLP.coset_update_hnf_tm", "child": "DetDLP_FilterAndCoset", "via": ["statement"]}
+{"parent": "DetDLP.coset_update_hnf_tm", "child": "DetDLP_FilterAndCoset", "via": ["solution", "statement"]}
 {"parent": "DetDLP.d1_exact_radius_scan_poly", "child": "DetDLP_D1Radius", "via": ["solution", "statement"]}
 {"parent": "DetDLP.d1_exact_radius_scan_poly", "child": "DetDLP_W5_M6Sort", "via": ["solution", "statement"]}
 {"parent": "DetDLP.d1_exact_radius_scan_poly", "child": "Groundwork.PolyT.div", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2e.Thm_GlobalTheory_LowerBoundCompare_density_separated
 -- name    : GlobalTheory.LowerBoundCompare.density_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:06.161931+00:00
 -- url     : https://prove2.me/theorems/762e2234-8b72-5d06-b7d2-db2df743b922

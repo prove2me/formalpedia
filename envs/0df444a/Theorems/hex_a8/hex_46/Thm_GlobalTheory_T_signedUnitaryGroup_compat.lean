@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_46.Thm_GlobalTheory_T_signedUnitaryGroup_compat
 -- name    : GlobalTheory.T.signedUnitaryGroup_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:13.172424+00:00
 -- url     : https://prove2.me/theorems/a8468f87-fae6-5392-ae82-9a5e97396ec9

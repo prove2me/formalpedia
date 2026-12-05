@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9b.Thm_GlobalTheory_Mem_LatGood_values_isLattice
 -- name    : GlobalTheory.Mem.LatGood.values_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:51.218634+00:00
 -- url     : https://prove2.me/theorems/759bbc6e-11b8-5938-9ead-c32d60bc5361

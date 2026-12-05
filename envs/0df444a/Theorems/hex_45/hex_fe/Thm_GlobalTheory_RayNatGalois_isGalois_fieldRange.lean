@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fe.Thm_GlobalTheory_RayNatGalois_isGalois_fieldRange
 -- name    : GlobalTheory.RayNatGalois.isGalois_fieldRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:02.02102+00:00
 -- url     : https://prove2.me/theorems/45fef45d-be55-5d31-a430-dc89c4406e7e

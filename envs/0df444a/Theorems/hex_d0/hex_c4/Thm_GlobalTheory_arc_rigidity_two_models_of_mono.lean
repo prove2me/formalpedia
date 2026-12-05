@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c4.Thm_GlobalTheory_arc_rigidity_two_models_of_mono
 -- name    : GlobalTheory.arc_rigidity_two_models_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:23.906928+00:00
 -- url     : https://prove2.me/theorems/d0c46245-6241-598d-8c2d-b122b98eca84

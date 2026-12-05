@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1c.Thm_GlobalTheory_Mem_SRe_TrPt_fixRed_redK
 -- name    : GlobalTheory.Mem.SRe.TrPt.fixRed_redK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:27.157227+00:00
 -- url     : https://prove2.me/theorems/a81c7529-42ac-53a3-a23d-b8c33ff7c7f0

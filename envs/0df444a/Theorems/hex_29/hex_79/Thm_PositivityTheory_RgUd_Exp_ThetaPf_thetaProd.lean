@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_79.Thm_PositivityTheory_RgUd_Exp_ThetaPf_thetaProd
 -- name    : PositivityTheory.RgUd.Exp.ThetaPf.thetaProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:36.331831+00:00
 -- url     : https://prove2.me/theorems/297960fa-a7b3-59cc-b221-8a73e87e1a82

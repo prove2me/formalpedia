@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_bc.Thm_P2M_GlobalTheory_FitHecke_isConjPl_symm__1759e1cf9db7
 -- name    : P2M_GlobalTheory_FitHecke_isConjPl_symm__1759e1cf9db7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:06:14.454065+00:00
 -- url     : https://prove2.me/theorems/c2bc6b57-71d0-5652-88de-2ddd0a31f7a5

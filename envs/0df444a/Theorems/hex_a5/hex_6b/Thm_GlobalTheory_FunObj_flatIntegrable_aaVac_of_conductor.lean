@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6b.Thm_GlobalTheory_FunObj_flatIntegrable_aaVac_of_conductor
 -- name    : GlobalTheory.FunObj.flatIntegrable_aaVac_of_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:28.216849+00:00
 -- url     : https://prove2.me/theorems/a56b3da0-66f1-5233-8211-67baae3a9886

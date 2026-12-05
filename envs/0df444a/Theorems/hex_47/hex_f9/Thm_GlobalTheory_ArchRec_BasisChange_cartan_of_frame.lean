@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f9.Thm_GlobalTheory_ArchRec_BasisChange_cartan_of_frame
 -- name    : GlobalTheory.ArchRec.BasisChange.cartan_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:23.004381+00:00
 -- url     : https://prove2.me/theorems/47f9458c-ec55-5f6b-8d50-c3e46af71301

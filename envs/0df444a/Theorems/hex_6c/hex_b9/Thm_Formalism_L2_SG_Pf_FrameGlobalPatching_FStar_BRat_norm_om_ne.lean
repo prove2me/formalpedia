@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b9.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BRat_norm_om_ne
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BRat.norm_om_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:32:10.857929+00:00
 -- url     : https://prove2.me/theorems/6cb9382b-b96e-52bb-ab17-4d4be61a7499

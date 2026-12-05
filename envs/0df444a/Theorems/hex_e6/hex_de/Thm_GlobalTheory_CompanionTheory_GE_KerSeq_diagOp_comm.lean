@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_de.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_diagOp_comm
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.diagOp_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:13.950556+00:00
 -- url     : https://prove2.me/theorems/e6ded7be-8d23-580c-b9fc-b9ee2939436d

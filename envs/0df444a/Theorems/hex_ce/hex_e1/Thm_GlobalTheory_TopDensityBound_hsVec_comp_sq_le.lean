@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e1.Thm_GlobalTheory_TopDensityBound_hsVec_comp_sq_le
 -- name    : GlobalTheory.TopDensityBound.hsVec_comp_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:03.435697+00:00
 -- url     : https://prove2.me/theorems/cee1cc04-4fe6-5c57-9424-7b3827e6a601

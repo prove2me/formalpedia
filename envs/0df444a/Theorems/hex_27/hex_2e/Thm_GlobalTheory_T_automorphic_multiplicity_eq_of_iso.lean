@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2e.Thm_GlobalTheory_T_automorphic_multiplicity_eq_of_iso
 -- name    : GlobalTheory.T.automorphic_multiplicity_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:39.934343+00:00
 -- url     : https://prove2.me/theorems/272e8a8f-73f0-56e6-a9bd-21b1b7054c51

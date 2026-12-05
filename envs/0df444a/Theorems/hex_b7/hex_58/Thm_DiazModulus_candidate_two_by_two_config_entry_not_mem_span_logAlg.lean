@@ -13,7 +13,7 @@
 --
 --   **Novelty.** Not found in the sources read; it is short: the invertible constant matrix (`DiazModulus.circle_point_config_constant_matrix_det_ne_zero`) plus Baker.
 -- source:
---   Not found in the sources read; uses A. Baker, Linear forms in the logarithms of algebraic numbers I, Mathematika 13 (1966), 204–216. R6 of the Diaz modulus mission (the polar-degree note). Formal proof: Diaz modulus mission, 8 October 2026 (C. Perassi).
+--   Not found in the sources read; uses A. Baker, Linear forms in the logarithms of algebraic numbers I–III, Mathematika 13 (1966), 204–216; 14 (1967), 102–107 and 220–228 (part III gives the constant term). R6 of the Diaz modulus mission (the polar-degree note). Formal proof: Diaz modulus mission, 8 October 2026 (C. Perassi).
 
 import Definitions.hex_38.hex_06.Def_DiazModulus
 

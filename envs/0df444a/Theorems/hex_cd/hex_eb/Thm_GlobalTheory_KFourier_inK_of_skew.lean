@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_eb.Thm_GlobalTheory_KFourier_inK_of_skew
 -- name    : GlobalTheory.KFourier.inK_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:55.163732+00:00
 -- url     : https://prove2.me/theorems/cdeb8a66-ad30-550a-b3d6-b1ad34886f05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_41.Thm_GlobalTheory_FamilyTieProof_familyTie
 -- name    : GlobalTheory.FamilyTieProof.familyTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:05:47.830798+00:00
 -- url     : https://prove2.me/theorems/3f41d3d5-98eb-551e-9b26-778ba77df8a1

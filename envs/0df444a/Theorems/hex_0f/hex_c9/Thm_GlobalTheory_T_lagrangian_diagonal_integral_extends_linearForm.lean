@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c9.Thm_GlobalTheory_T_lagrangian_diagonal_integral_extends_linearForm
 -- name    : GlobalTheory.T.lagrangian_diagonal_integral_extends_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:59.2448+00:00
 -- url     : https://prove2.me/theorems/0fc939bd-0e9d-5c22-9b76-cdf10f00c7b0

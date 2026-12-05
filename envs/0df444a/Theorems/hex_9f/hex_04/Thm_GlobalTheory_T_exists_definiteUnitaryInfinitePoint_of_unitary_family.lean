@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_04.Thm_GlobalTheory_T_exists_definiteUnitaryInfinitePoint_of_unitary_family
 -- name    : GlobalTheory.T.exists_definiteUnitaryInfinitePoint_of_unitary_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:29.685803+00:00
 -- url     : https://prove2.me/theorems/9f040722-eb6e-5bf7-a3e0-2e04b6c60710

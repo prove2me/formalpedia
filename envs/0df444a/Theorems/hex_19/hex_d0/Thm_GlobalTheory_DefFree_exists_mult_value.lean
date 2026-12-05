@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d0.Thm_GlobalTheory_DefFree_exists_mult_value
 -- name    : GlobalTheory.DefFree.exists_mult_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:17:08.881484+00:00
 -- url     : https://prove2.me/theorems/19d0ff98-0026-5ba6-a28c-aefd7e0124b7

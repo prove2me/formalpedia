@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a3.Thm_GlobalTheory_Mem_Col2_LevRead_phi_prV_lt
 -- name    : GlobalTheory.Mem.Col2.LevRead.phi_prV_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:12:09.08183+00:00
 -- url     : https://prove2.me/theorems/6ca31fcb-127c-5793-826d-ff1c2d5ccd2a

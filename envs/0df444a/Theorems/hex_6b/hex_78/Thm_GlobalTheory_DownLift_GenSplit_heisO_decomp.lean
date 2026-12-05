@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_78.Thm_GlobalTheory_DownLift_GenSplit_heisO_decomp
 -- name    : GlobalTheory.DownLift.GenSplit.heisO_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:01.092536+00:00
 -- url     : https://prove2.me/theorems/6b781ca9-43be-55cc-a1e5-ef71318c715c

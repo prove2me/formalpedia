@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c7.Thm_UpperTheory_Lit_Bur_isometry_conj_maps_unipotentRadical
 -- name    : UpperTheory.Lit.Bur.isometry_conj_maps_unipotentRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:21.183048+00:00
 -- url     : https://prove2.me/theorems/59c7e40c-4877-55f1-bd7b-e2526ad366a5

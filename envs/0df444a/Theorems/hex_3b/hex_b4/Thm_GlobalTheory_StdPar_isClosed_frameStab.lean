@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b4.Thm_GlobalTheory_StdPar_isClosed_frameStab
 -- name    : GlobalTheory.StdPar.isClosed_frameStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:39.012012+00:00
 -- url     : https://prove2.me/theorems/3bb4aa5b-a62b-50fa-95e6-7d9074526c47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_bf.Thm_GlobalTheory_T_exists_hostDatum_of_place_data
 -- name    : GlobalTheory.T.exists_hostDatum_of_place_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:09.244585+00:00
 -- url     : https://prove2.me/theorems/13bffae2-c3d2-56d5-9e75-b7661031e0b1

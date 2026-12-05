@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a1.Thm_GlobalTheory_T_exists_totalExponent_topWeight_bound
 -- name    : GlobalTheory.T.exists_totalExponent_topWeight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:23:07.273848+00:00
 -- url     : https://prove2.me/theorems/b4a1303d-559f-528c-8bdf-da573edd9dd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b3.Thm_GlobalTheory_T_unramifiedTwist_sphericalFunction_reindex
 -- name    : GlobalTheory.T.unramifiedTwist_sphericalFunction_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:38.281097+00:00
 -- url     : https://prove2.me/theorems/f9b3498f-2562-58c9-b9f2-ae0b575ae919

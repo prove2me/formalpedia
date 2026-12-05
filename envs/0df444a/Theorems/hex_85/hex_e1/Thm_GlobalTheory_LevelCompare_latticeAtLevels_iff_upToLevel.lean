@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e1.Thm_GlobalTheory_LevelCompare_latticeAtLevels_iff_upToLevel
 -- name    : GlobalTheory.LevelCompare.latticeAtLevels_iff_upToLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:57.603484+00:00
 -- url     : https://prove2.me/theorems/85e1f9e7-a215-5141-9f9c-ef5589d403d9

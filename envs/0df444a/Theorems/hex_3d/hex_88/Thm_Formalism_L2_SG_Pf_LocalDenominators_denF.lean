@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_88.Thm_Formalism_L2_SG_Pf_LocalDenominators_denF
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.denF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:05.120296+00:00
 -- url     : https://prove2.me/theorems/3d88627d-8280-59ff-a3ae-6a93b896fab8

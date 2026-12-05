@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d8.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_omCls_of_om
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omCls_of_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:06:14.570306+00:00
 -- url     : https://prove2.me/theorems/67d86f59-b25a-528e-b0cd-71cbbc097b1a

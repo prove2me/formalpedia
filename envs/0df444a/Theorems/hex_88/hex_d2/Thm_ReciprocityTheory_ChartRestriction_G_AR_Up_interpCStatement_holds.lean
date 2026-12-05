@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d2.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_interpCStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.interpCStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:52.907568+00:00
 -- url     : https://prove2.me/theorems/88d220c9-a88e-576f-be07-c7017e013c0b

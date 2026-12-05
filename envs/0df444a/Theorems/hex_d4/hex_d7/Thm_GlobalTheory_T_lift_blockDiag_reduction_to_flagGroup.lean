@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d7.Thm_GlobalTheory_T_lift_blockDiag_reduction_to_flagGroup
 -- name    : GlobalTheory.T.lift_blockDiag_reduction_to_flagGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:34.767587+00:00
 -- url     : https://prove2.me/theorems/d4d78711-89b4-58de-894f-e56e0615fbd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_10.Thm_GlobalTheory_OrbitCoord_exists_swap
 -- name    : GlobalTheory.OrbitCoord.exists_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T02:50:54.0935+00:00
 -- url     : https://prove2.me/theorems/0e10b7ea-a2b2-49d8-8534-ed8ffeced8bd

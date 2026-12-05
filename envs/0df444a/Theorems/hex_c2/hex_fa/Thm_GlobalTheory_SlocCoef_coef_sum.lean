@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fa.Thm_GlobalTheory_SlocCoef_coef_sum
 -- name    : GlobalTheory.SlocCoef.coef_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:02.274381+00:00
 -- url     : https://prove2.me/theorems/c2fa7841-0f62-54cd-932a-81dd90d47b8f

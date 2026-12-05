@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cf.Thm_GlobalTheory_CompanionTheory_GE_Close_ideal_ker_thick
 -- name    : GlobalTheory.CompanionTheory.GE.Close.ideal_ker_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:47.206939+00:00
 -- url     : https://prove2.me/theorems/51cf90f7-f0d9-5ce8-b879-2704da574334

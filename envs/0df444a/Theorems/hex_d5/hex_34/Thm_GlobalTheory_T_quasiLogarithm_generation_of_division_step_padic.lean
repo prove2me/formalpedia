@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_34.Thm_GlobalTheory_T_quasiLogarithm_generation_of_division_step_padic
 -- name    : GlobalTheory.T.quasiLogarithm_generation_of_division_step_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:31.269265+00:00
 -- url     : https://prove2.me/theorems/d534ac40-5285-5537-a49d-5c252461db4e

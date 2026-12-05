@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ef.Thm_GlobalTheory_sabMap_eq_of_level_eq
 -- name    : GlobalTheory.sabMap_eq_of_level_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:51:36.190101+00:00
 -- url     : https://prove2.me/theorems/b4effcf5-72ff-5756-97c4-ca8030a27d4a

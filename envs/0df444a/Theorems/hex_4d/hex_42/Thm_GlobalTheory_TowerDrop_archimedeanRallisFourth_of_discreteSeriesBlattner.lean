@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_42.Thm_GlobalTheory_TowerDrop_archimedeanRallisFourth_of_discreteSeriesBlattner
 -- name    : GlobalTheory.TowerDrop.archimedeanRallisFourth_of_discreteSeriesBlattner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:47:20.306093+00:00
 -- url     : https://prove2.me/theorems/4d42eb33-cad2-5ff3-9adf-aa1da71c182b

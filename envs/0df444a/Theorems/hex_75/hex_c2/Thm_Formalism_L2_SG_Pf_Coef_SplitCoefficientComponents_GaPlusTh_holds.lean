@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c2.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_GaPlusTh_holds
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.GaPlusTh_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:54:32.888479+00:00
 -- url     : https://prove2.me/theorems/75c228a9-0d55-571c-b65a-a5c0c84d0049

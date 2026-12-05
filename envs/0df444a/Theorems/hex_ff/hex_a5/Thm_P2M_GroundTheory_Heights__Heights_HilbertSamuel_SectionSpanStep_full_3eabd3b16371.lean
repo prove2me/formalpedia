@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionSpanStep_full_3eabd3b16371
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionSpanStep_full_3eabd3b16371
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:22:49.030518+00:00
 -- url     : https://prove2.me/theorems/ffa5f8f9-d59f-5881-b7ca-e30ed02bcfc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5d.Thm_GlobalTheory_T_kernelProjection_preserves_good_forms_base_level
 -- name    : GlobalTheory.T.kernelProjection_preserves_good_forms_base_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:26.713537+00:00
 -- url     : https://prove2.me/theorems/dc5d83d1-8e2d-57c7-b905-ccc2740b8e81

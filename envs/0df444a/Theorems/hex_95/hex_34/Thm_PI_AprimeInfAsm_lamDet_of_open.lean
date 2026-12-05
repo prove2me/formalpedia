@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_34.Thm_PI_AprimeInfAsm_lamDet_of_open
 -- name    : PI.AprimeInfAsm.lamDet_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:28:35.68288+00:00
 -- url     : https://prove2.me/theorems/9534f271-b3eb-56ff-8727-5ff54f0b8a89

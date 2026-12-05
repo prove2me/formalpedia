@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0e.Thm_Formalism_L2_FormalSeriesBounds_ptSelf_of_act
 -- name    : Formalism.L2.FormalSeriesBounds.ptSelf_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:52:02.456538+00:00
 -- url     : https://prove2.me/theorems/f10ee1e2-8123-5e32-9946-b3f8e24c8bbf

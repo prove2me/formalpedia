@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a4.Thm_GlobalTheory_LeviCut_gridScalar_of_stepScalar
 -- name    : GlobalTheory.LeviCut.gridScalar_of_stepScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:36:18.666171+00:00
 -- url     : https://prove2.me/theorems/30a4ad4c-baf0-5d1c-b3b4-2957041edcf2

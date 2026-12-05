@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_59.Thm_GlobalTheory_TiedUnif_eq_of_eval_eq
 -- name    : GlobalTheory.TiedUnif.eq_of_eval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:44.565372+00:00
 -- url     : https://prove2.me/theorems/a659b7c3-9f15-529f-aa9b-663bf998beb4

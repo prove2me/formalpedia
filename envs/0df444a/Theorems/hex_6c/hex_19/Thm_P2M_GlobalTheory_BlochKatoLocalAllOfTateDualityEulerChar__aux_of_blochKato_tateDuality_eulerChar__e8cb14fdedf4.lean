@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_19.Thm_P2M_GlobalTheory_BlochKatoLocalAllOfTateDualityEulerChar__aux_of_blochKato_tateDuality_eulerChar__e8cb14fdedf4
 -- name    : P2M_GlobalTheory_BlochKatoLocalAllOfTateDualityEulerChar__aux_of_blochKato_tateDuality_eulerChar__e8cb14fdedf4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:21.96832+00:00
 -- url     : https://prove2.me/theorems/6c195c9c-a56a-52e6-9a21-c17644be2d61

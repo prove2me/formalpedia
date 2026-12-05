@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f2.Thm_GlobalTheory_GramChange_gram_basis_change
 -- name    : GlobalTheory.GramChange.gram_basis_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:47.094367+00:00
 -- url     : https://prove2.me/theorems/acf23e26-e29b-58d4-a7db-1127030d1e40

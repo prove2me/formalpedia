@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e6.Thm_GlobalTheory_FlagQuotHaar_quotInt_eq_const_mul
 -- name    : GlobalTheory.FlagQuotHaar.quotInt_eq_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:46:17.175683+00:00
 -- url     : https://prove2.me/theorems/b8e6655d-a11c-5132-860b-ca708429c747

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_03.Thm_GlobalTheory_T_schwartz_adelic_eq_span_pure
 -- name    : GlobalTheory.T.schwartz_adelic_eq_span_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:17:06.75795+00:00
 -- url     : https://prove2.me/theorems/01030498-2958-5885-99d5-71aca71b2e4c

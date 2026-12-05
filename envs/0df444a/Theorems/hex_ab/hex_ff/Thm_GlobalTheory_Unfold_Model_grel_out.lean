@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ff.Thm_GlobalTheory_Unfold_Model_grel_out
 -- name    : GlobalTheory.Unfold.Model.grel_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:14.924376+00:00
 -- url     : https://prove2.me/theorems/abffe7ba-0b92-5450-babc-5ea0bf6281dd

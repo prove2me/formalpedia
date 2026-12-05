@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6f.Thm_GlobalTheory_ChosenHalf_qpOf_half
 -- name    : GlobalTheory.ChosenHalf.qpOf_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:19:48.296168+00:00
 -- url     : https://prove2.me/theorems/356f894a-c900-51e9-9517-e598e6a60cad

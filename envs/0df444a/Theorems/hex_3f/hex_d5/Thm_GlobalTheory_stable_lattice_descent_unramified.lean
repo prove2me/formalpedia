@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d5.Thm_GlobalTheory_stable_lattice_descent_unramified
 -- name    : GlobalTheory.stable_lattice_descent_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:38.833959+00:00
 -- url     : https://prove2.me/theorems/3fd5db96-4ca3-5928-8a41-f753d37e4362

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_89.Thm_GlobalTheory_TraceIncl_HidaSetting_adForm_theta
 -- name    : GlobalTheory.TraceIncl.HidaSetting.adForm_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:32:10.207755+00:00
 -- url     : https://prove2.me/theorems/bb8992aa-d9a4-57e5-bf46-172811f09fd6

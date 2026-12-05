@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d6.Thm_GlobalTheory_T_wach_lattice_eq_std_powerSeries_at_zero
 -- name    : GlobalTheory.T.wach_lattice_eq_std_powerSeries_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:20:03.822175+00:00
 -- url     : https://prove2.me/theorems/69d61008-ffbb-5601-93f6-9e4109498446

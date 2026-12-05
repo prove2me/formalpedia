@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fc.Thm_GlobalTheory_T_traceSymplectic_add_self_expansion_half_idempotent
 -- name    : GlobalTheory.T.traceSymplectic_add_self_expansion_half_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:30:25.244817+00:00
 -- url     : https://prove2.me/theorems/2ffcb333-249c-5bcb-b850-47c47ed7d2b6

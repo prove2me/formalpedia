@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ea.Thm_GlobalTheory_VolRatio_vol_ratio
 -- name    : GlobalTheory.VolRatio.vol_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:30.152583+00:00
 -- url     : https://prove2.me/theorems/eaea36bf-2798-5dce-b5c0-3f5f20b044d2

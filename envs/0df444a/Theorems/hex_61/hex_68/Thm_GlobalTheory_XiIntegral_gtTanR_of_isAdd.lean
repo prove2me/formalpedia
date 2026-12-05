@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_68.Thm_GlobalTheory_XiIntegral_gtTanR_of_isAdd
 -- name    : GlobalTheory.XiIntegral.gtTanR_of_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:33.523666+00:00
 -- url     : https://prove2.me/theorems/6168a32c-bc3c-591e-9357-20f948257682

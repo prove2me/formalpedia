@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_59.Thm_P2M_PositivityTheory_Rg_Sw_HSt_mul_cm___b7b652b9ef38
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_mul_cm___b7b652b9ef38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:00.480513+00:00
 -- url     : https://prove2.me/theorems/07596e90-0320-5d7a-a861-5394a8db48fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b6.Thm_GlobalTheory_ThK_Dbl_exists_split
 -- name    : GlobalTheory.ThK.Dbl.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:16.404489+00:00
 -- url     : https://prove2.me/theorems/a7b699fa-8de4-5e80-8bb0-171571c69d56

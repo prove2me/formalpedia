@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_15.Thm_GlobalTheory_T_chart_base_lattice_sup_dual_selfDual
 -- name    : GlobalTheory.T.chart_base_lattice_sup_dual_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:07.100388+00:00
 -- url     : https://prove2.me/theorems/83156010-9f87-5488-8437-a41f24918cb4

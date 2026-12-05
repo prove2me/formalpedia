@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e8.Thm_GlobalTheory_T_heckeCharacter_trivialOnSubfield_of_idelicReading
 -- name    : GlobalTheory.T.heckeCharacter_trivialOnSubfield_of_idelicReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:18:38.902559+00:00
 -- url     : https://prove2.me/theorems/c0e8eb4b-2002-53af-89b2-b3bf1f7bc10d

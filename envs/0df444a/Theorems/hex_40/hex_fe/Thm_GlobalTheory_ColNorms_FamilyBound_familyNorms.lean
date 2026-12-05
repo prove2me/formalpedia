@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fe.Thm_GlobalTheory_ColNorms_FamilyBound_familyNorms
 -- name    : GlobalTheory.ColNorms.FamilyBound.familyNorms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:23:10.118008+00:00
 -- url     : https://prove2.me/theorems/40feca4b-fa23-5e75-86c6-43d5f4cf3a77

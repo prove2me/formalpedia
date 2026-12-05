@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ce.Thm_GlobalTheory_T_fontaine_fullFaithful_exact_psi
 -- name    : GlobalTheory.T.fontaine_fullFaithful_exact_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:17:46.285737+00:00
 -- url     : https://prove2.me/theorems/6bceb6c8-cc3d-5eae-af7a-79dd5102ec25

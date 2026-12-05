@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ba.Thm_GlobalTheory_TwistFibre_unitAt_square
 -- name    : GlobalTheory.TwistFibre.unitAt_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:12.97705+00:00
 -- url     : https://prove2.me/theorems/61bab9de-7e39-5cec-b6e5-a22f733f37b6

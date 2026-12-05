@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ab.Thm_GlobalTheory_SphNonSplit_not_mem_bad
 -- name    : GlobalTheory.SphNonSplit.not_mem_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:00.050005+00:00
 -- url     : https://prove2.me/theorems/64ab052e-8024-5376-ab7e-1308762f448e

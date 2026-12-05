@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1f.Thm_GlobalTheory_exists_local_basis_of_isLattice
 -- name    : GlobalTheory.exists_local_basis_of_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:24.428052+00:00
 -- url     : https://prove2.me/theorems/ed1f0e9b-e1c9-5c19-9253-4d4a877e78df

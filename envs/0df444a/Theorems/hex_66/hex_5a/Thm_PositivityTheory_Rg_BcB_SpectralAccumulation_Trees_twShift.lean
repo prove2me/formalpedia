@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_twShift
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.twShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:59:28.614029+00:00
 -- url     : https://prove2.me/theorems/665af4cd-7bdf-5851-9cdf-645bd6b12560

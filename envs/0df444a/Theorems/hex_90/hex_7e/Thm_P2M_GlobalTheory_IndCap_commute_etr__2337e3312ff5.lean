@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7e.Thm_P2M_GlobalTheory_IndCap_commute_etr__2337e3312ff5
 -- name    : P2M_GlobalTheory_IndCap_commute_etr__2337e3312ff5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:50:04.595878+00:00
 -- url     : https://prove2.me/theorems/907ed757-01ae-5df5-bbf6-bdf3c03d952f
