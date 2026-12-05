@@ -96331,13 +96331,13 @@
 {"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_lam", "via": ["solution", "statement"]}
 {"parent": "BankLiability.lambda_root", "child": "BankLiability_Params", "via": ["solution", "statement"]}
 {"parent": "BankLiability.lambda_root", "child": "BankLiability_lam", "via": ["solution", "statement"]}
-{"parent": "BankLiability.proposition_1", "child": "BankLiability_Model", "via": ["statement"]}
-{"parent": "BankLiability.proposition_1", "child": "BankLiability_Params", "via": ["statement"]}
-{"parent": "BankLiability.proposition_1", "child": "BankLiability_lam", "via": ["statement"]}
-{"parent": "BankLiability.proposition_2", "child": "BankLiability_ClosedForms", "via": ["statement"]}
-{"parent": "BankLiability.proposition_2", "child": "BankLiability_Model", "via": ["statement"]}
-{"parent": "BankLiability.proposition_2", "child": "BankLiability_Params", "via": ["statement"]}
-{"parent": "BankLiability.proposition_2", "child": "BankLiability_lam", "via": ["statement"]}
+{"parent": "BankLiability.proposition_1", "child": "BankLiability_Model", "via": ["solution", "statement"]}
+{"parent": "BankLiability.proposition_1", "child": "BankLiability_Params", "via": ["solution", "statement"]}
+{"parent": "BankLiability.proposition_1", "child": "BankLiability_lam", "via": ["solution", "statement"]}
+{"parent": "BankLiability.proposition_2", "child": "BankLiability_ClosedForms", "via": ["solution", "statement"]}
+{"parent": "BankLiability.proposition_2", "child": "BankLiability_Model", "via": ["solution", "statement"]}
+{"parent": "BankLiability.proposition_2", "child": "BankLiability_Params", "via": ["solution", "statement"]}
+{"parent": "BankLiability.proposition_2", "child": "BankLiability_lam", "via": ["solution", "statement"]}
 {"parent": "BankLiability_ClosedForms", "child": "BankLiability_Params", "via": ["statement"]}
 {"parent": "BankLiability_ClosedForms", "child": "BankLiability_lam", "via": ["statement"]}
 {"parent": "BankLiability_Model", "child": "BankLiability_Params", "via": ["statement"]}

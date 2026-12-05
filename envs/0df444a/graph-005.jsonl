@@ -31259,7 +31259,7 @@
 {"parent": "DPDeconstructed.Ssigma_monotone", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed.display_19", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed.g_greedy_exists", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
-{"parent": "DPDeconstructed.proposition_2_3", "child": "DPDeconstructed_PlanFactorization", "via": ["statement"]}
+{"parent": "DPDeconstructed.proposition_2_3", "child": "DPDeconstructed_PlanFactorization", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed.theorem_3_1", "child": "DPDeconstructed_Policy", "via": ["solution", "statement"]}
 {"parent": "DPDeconstructed.theorem_3_2", "child": "DPDeconstructed_PlanFactorization", "via": ["statement"]}
 {"parent": "DPDeconstructed.theorem_3_3_refactored_optimality", "child": "DPDeconstructed_AsympStable", "via": ["statement"]}

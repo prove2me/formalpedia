@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_inf_reset_sandwich
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T07:05:39.554805+00:00
 -- url     : https://prove2.me/submissions/40dbfc86-24c2-467e-8500-9bbc86f354d9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_65.hex_7b.Thm_Kyprianou_Ch08_StageB_p2m810_inf_first_cycle_inequalities
 import Theorems.hex_cb.hex_26.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_factor

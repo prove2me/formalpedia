@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_56.Thm_Kyprianou_Ch08_StageB_part_exercise8_11_i_v2
 -- name    : Kyprianou.Ch08.StageB.part_exercise8_11_i_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-18T11:22:48.365865+00:00
 -- url     : https://prove2.me/theorems/10560592-9b7d-4090-935d-ef07e1424534

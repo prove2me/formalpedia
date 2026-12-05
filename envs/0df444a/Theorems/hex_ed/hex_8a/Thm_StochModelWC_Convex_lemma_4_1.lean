@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8a.Thm_StochModelWC_Convex_lemma_4_1
 -- name    : StochModelWC.Convex.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T23:43:37.857927+00:00
 -- url     : https://prove2.me/theorems/ed8a5fcc-26ef-44c4-9add-1a3f7eb93fb0

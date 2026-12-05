@@ -87786,13 +87786,13 @@
 {"parent": "Formalism.L2.SG.Pf.TupGlobApprox.ent_theta", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ProdEApproxAd", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.TupGlobApprox.ent_theta", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_SignTransposeTwisted", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.TupGlobApprox.ent_theta", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_GlobMoveOf", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitsConjOfMinpolyEqOfSeparable", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugatePairRelated", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFixedUnitClassesCentralizerRegularStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteKottwitzClassesPerMinpolyAEqOne", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KottwitzPairFormRatioLocalScalarNormStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PointsNonemptyUnitaryRankOne", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SameElementSignAmbiguity", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitsConjOfMinpolyEqOfSeparable", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugatePairRelated", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteFixedUnitClassesCentralizerRegularStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteKottwitzClassesPerMinpolyAEqOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KottwitzPairFormRatioLocalScalarNormStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PointsNonemptyUnitaryRankOne", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SameElementSignAmbiguity", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.DiscZero.norm_mul_disc", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["statement"]}
 {"parent": "GlobalTheory.BSP.DiscZero.norm_mul_disc", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ClosedDiscGaugeCompletionBasicPropertiesStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.BSP.DiscZero.norm_mul_disc", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["statement"]}

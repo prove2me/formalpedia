@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_31.Thm_Kyprianou_Ch08_StageB_source_result8_2_v2_actual_rate_exp_law
 -- name    : Kyprianou.Ch08.StageB.source_result8_2_v2_actual_rate_exp_law
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T17:43:37.612959+00:00
 -- url     : https://prove2.me/theorems/c6314c52-5319-478c-9e31-3954b0144d45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_02.Thm_Helfgott_numerics_asymp_goal_book
 -- name    : Helfgott.numerics_asymp_goal_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T08:58:29.151702+00:00
 -- url     : https://prove2.me/theorems/bc02bdd1-91c1-5888-964a-990b26dd7884

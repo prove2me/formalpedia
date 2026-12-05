@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch09.stageC_result_9_10_appellEvalZeroOfPotential
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-12-05T07:07:50.410955+00:00
 -- url     : https://prove2.me/submissions/bc94ac2a-00d2-4826-84d7-9da193837042
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_b8.hex_ca.Def_Kyprianou_Ch09_SourceAppell

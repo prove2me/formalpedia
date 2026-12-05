@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c2.Thm_SingleFactorPricing_LogBound_theorem_1
 -- name    : SingleFactorPricing.LogBound.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:20:08.662016+00:00
 -- url     : https://prove2.me/theorems/5cc25d2c-5ce9-4d5e-98d6-05bd78dfc41a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_81.Thm_P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac
 -- name    : P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_sh_mul_inv__6f88799f3eac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:37:44.20853+00:00
 -- url     : https://prove2.me/theorems/2e81e4b6-88f6-5ea1-a111-b88d3f2e72c6

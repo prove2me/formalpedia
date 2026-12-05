@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8f.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_path_lower_bound
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:15:51.228043+00:00
 -- url     : https://prove2.me/theorems/1e8fb44b-8552-5335-ad68-4efa851e2a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2a.Thm_P2M_GlobalTheory_HeckeBorelChange_scal_one___d5ff4b9ee14e
 -- name    : P2M_GlobalTheory_HeckeBorelChange_scal_one___d5ff4b9ee14e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:28.965054+00:00
 -- url     : https://prove2.me/theorems/9b2adf61-981b-561e-bc09-d9bbe1419f8c

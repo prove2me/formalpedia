@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9b.Thm_Kyprianou_Ch08_StageB_p2m81_scale_family_atoms_vanish
 -- name    : Kyprianou.Ch08.StageB.p2m81_scale_family_atoms_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T00:22:19.270781+00:00
 -- url     : https://prove2.me/theorems/bc9bed39-17f3-4022-9269-fabf57720fc3

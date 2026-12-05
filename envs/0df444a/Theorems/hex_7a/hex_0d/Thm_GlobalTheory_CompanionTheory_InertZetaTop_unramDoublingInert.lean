@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0d.Thm_GlobalTheory_CompanionTheory_InertZetaTop_unramDoublingInert
 -- name    : GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:57:26.429486+00:00
 -- url     : https://prove2.me/theorems/7a0d1584-dbba-58c8-bdc2-096494fb734d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_Kyprianou_Ch08_StageB_p2m810_lower_restart_finite_truncation
 -- name    : Kyprianou.Ch08.StageB.p2m810_lower_restart_finite_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T16:20:18.53149+00:00
 -- url     : https://prove2.me/theorems/14f864bd-9e00-5360-8bb9-ce205058b08b

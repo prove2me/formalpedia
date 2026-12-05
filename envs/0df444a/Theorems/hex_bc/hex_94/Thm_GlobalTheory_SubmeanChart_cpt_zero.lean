@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_94.Thm_GlobalTheory_SubmeanChart_cpt_zero
 -- name    : GlobalTheory.SubmeanChart.cpt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:42.251174+00:00
 -- url     : https://prove2.me/theorems/bc94a270-c16a-5a94-9224-30b227e23adf

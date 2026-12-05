@@ -32234,21 +32234,21 @@
 {"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_IsNoInvestBenchmark", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_Params_Valid", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_Params_kappaHat", "via": ["solution", "statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Feasible", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_IsInvestCandidate", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_IsPolicyEq", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Params_Valid", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Params_sStar", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Params_zPrime", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_welfare", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_EI", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Feasible", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_IsInvestBenchmark", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_IsPolicyEq", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Params_Valid", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Params_kappaStar", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Params_sZero", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_welfare", "via": ["statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Feasible", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_IsInvestCandidate", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_IsPolicyEq", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Params_Valid", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Params_sStar", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Params_zPrime", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_welfare", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_EI", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Feasible", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_IsInvestBenchmark", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_IsPolicyEq", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Params_Valid", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Params_kappaStar", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_Params_sZero", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_6", "child": "ReservationPolicy_welfare", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy_Benchmark_rhoX", "child": "ReservationPolicy_Benchmark", "via": ["statement"]}
 {"parent": "ReservationPolicy_Benchmark_rhoX", "child": "ReservationPolicy_admitProb", "via": ["statement"]}
 {"parent": "ReservationPolicy_Benchmark_rhoY", "child": "ReservationPolicy_Benchmark", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_inf_first_cycle_inequalities
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T22:55:48.489433+00:00
 -- url     : https://prove2.me/submissions/621e7ae9-fb88-481c-8fe0-f402712e1097
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_58.hex_78.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_regeneration
 import Theorems.hex_89.hex_e6.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_path_comparison

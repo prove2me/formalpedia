@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9e.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_lower_restart_factor
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_cycle_lower_restart_factor
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T15:06:13.049238+00:00
 -- url     : https://prove2.me/theorems/ff9e45ce-98e3-5a9e-a605-5ec6d476c583

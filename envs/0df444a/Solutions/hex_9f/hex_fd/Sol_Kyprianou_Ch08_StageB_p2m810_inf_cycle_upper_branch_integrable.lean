@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_inf_cycle_upper_branch_integrable
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T15:41:18.90616+00:00
 -- url     : https://prove2.me/submissions/46a24e85-2a95-4095-8802-fe3c3661a73e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_66.hex_c0.Def_Kyprianou_Ch08_StageCFoundation_D
 import Theorems.hex_ff.hex_9e.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_lower_restart_factor

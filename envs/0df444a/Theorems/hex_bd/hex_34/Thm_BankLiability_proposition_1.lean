@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_34.Thm_BankLiability_proposition_1
 -- name    : BankLiability.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:50:40.142512+00:00
 -- url     : https://prove2.me/theorems/bd346baa-e347-4c75-a22b-a14dbccee215

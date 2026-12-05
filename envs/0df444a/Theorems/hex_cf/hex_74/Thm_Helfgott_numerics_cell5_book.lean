@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_74.Thm_Helfgott_numerics_cell5_book
 -- name    : Helfgott.numerics_cell5_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T08:58:37.636596+00:00
 -- url     : https://prove2.me/theorems/cf749e20-80f7-5387-82f3-0592a0b1680d

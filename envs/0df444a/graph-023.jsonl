@@ -9560,9 +9560,9 @@
 {"parent": "MarketplaceScalability.profit_jump", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.profit_jump", "child": "MarketplaceScalability_Params_piN", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.profit_jump", "child": "MarketplaceScalability_Params_qm", "via": ["solution", "statement"]}
-{"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Model", "via": ["statement"]}
-{"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Params_IN", "via": ["statement"]}
-{"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Params_IS", "via": ["statement"]}
+{"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Params_IN", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Params_IS", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.quasiconcave_pi", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.quasiconcave_pi", "child": "MarketplaceScalability_Params_pi", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.seller_service_choice", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}

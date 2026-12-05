@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6e.Thm_Helfgott_numerics_cell7_book
 -- name    : Helfgott.numerics_cell7_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T08:58:41.073333+00:00
 -- url     : https://prove2.me/theorems/8d6e6822-7be3-508e-bd99-715057bb2d53

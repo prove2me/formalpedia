@@ -17655,9 +17655,9 @@
 {"parent": "SingleFactorPricing.LogBound.pointwise_bound", "child": "SingleFactorPricing_LogBound_AssumptionA1", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.pointwise_bound", "child": "SingleFactorPricing_LogBound_IsSingleFactorOptimum", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.pointwise_bound", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["solution", "statement"]}
-{"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "KallMayerSLP_ICC_discreteLaw", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "SingleFactorPricing_LogBound_LogBoundInstance", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["statement"]}
+{"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "KallMayerSLP_ICC_discreteLaw", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "SingleFactorPricing_LogBound_LogBoundInstance", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_LogBoundInstance", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_aggregateProfit", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_factorDemand", "via": ["solution", "statement"]}
@@ -22673,9 +22673,9 @@
 {"parent": "SmallLossGraph.proof_thm_3_4_range", "child": "SmallLossGraph_Protocol", "via": ["solution", "statement"]}
 {"parent": "SmallLossGraph.proof_thm_3_4_unbiased", "child": "SmallLossGraph_Freezing", "via": ["solution", "statement"]}
 {"parent": "SmallLossGraph.proof_thm_3_4_unbiased", "child": "SmallLossGraph_Protocol", "via": ["solution", "statement"]}
-{"parent": "SmallLossGraph.proof_thm_3_6_item_1", "child": "SmallLossGraph_Freezing", "via": ["statement"]}
-{"parent": "SmallLossGraph.proof_thm_3_6_item_1", "child": "SmallLossGraph_Protocol", "via": ["statement"]}
-{"parent": "SmallLossGraph.proof_thm_3_6_item_1", "child": "SmallLossGraph_Run", "via": ["statement"]}
+{"parent": "SmallLossGraph.proof_thm_3_6_item_1", "child": "SmallLossGraph_Freezing", "via": ["solution", "statement"]}
+{"parent": "SmallLossGraph.proof_thm_3_6_item_1", "child": "SmallLossGraph_Protocol", "via": ["solution", "statement"]}
+{"parent": "SmallLossGraph.proof_thm_3_6_item_1", "child": "SmallLossGraph_Run", "via": ["solution", "statement"]}
 {"parent": "SmallLossGraph.theorem_3_6", "child": "SmallLossGraph_Freezing", "via": ["statement"]}
 {"parent": "SmallLossGraph.theorem_3_6", "child": "SmallLossGraph_Protocol", "via": ["statement"]}
 {"parent": "SmallLossGraph.theorem_3_6", "child": "SmallLossGraph_Run", "via": ["statement"]}
@@ -53639,8 +53639,8 @@
 {"parent": "StochMatchQuery_Union_NonCrucial", "child": "StochMatchQuery_Union_LocalComputation", "via": ["statement"]}
 {"parent": "StochMatchQuery_Union_Round", "child": "StochMatchQuery_Union_LocalComputation", "via": ["statement"]}
 {"parent": "StochMatchQuery_Union_Thresholds", "child": "StochMatchQuery_Union_NonCrucial", "via": ["statement"]}
-{"parent": "StochModelWC.Convex.lemma_4_1", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["statement"]}
-{"parent": "StochModelWC.Convex.lemma_4_1", "child": "StochModelWC_ModelBased_Basic", "via": ["statement"]}
+{"parent": "StochModelWC.Convex.lemma_4_1", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["solution", "statement"]}
+{"parent": "StochModelWC.Convex.lemma_4_1", "child": "StochModelWC_ModelBased_Basic", "via": ["solution", "statement"]}
 {"parent": "StochModelWC.Convex.lemma_4_2_eq_4_8", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["statement"]}
 {"parent": "StochModelWC.Convex.lemma_4_2_eq_4_8", "child": "StochModelWC_ModelBased_Basic", "via": ["statement"]}
 {"parent": "StochModelWC.Convex.theorem_4_1", "child": "StochModelWC_ModelBased_AssumptionB", "via": ["statement"]}
@@ -56189,7 +56189,7 @@
 {"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.lemma_3_2", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.theorem_2_4_1", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["solution", "statement"]}
-{"parent": "SubSuperStoch.AsyncTrack.theorem_2_4_2", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["statement"]}
+{"parent": "SubSuperStoch.AsyncTrack.theorem_2_4_2", "child": "SubSuperStoch_AsyncTrack_Matrix", "via": ["solution", "statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.theorem_3_3", "child": "SubSuperStoch_AsyncTrack_AsyncModel", "via": ["statement"]}
 {"parent": "SubSuperStoch.AsyncTrack.theorem_3_3", "child": "SubSuperStoch_AsyncTrack_SignedDigraph", "via": ["statement"]}
 {"parent": "SubSuperStoch.SubSpec.chain_rowSum_bound", "child": "SubSuperStoch_SubSpec_Setting", "via": ["solution", "statement"]}

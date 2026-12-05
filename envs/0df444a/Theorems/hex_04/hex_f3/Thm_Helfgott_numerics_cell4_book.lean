@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f3.Thm_Helfgott_numerics_cell4_book
 -- name    : Helfgott.numerics_cell4_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T08:58:39.401673+00:00
 -- url     : https://prove2.me/theorems/04f30433-a337-5d4b-981c-cc0afe4643a0

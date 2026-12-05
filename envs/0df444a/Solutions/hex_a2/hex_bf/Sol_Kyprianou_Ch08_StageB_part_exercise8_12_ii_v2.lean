@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.part_exercise8_12_ii_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T14:44:26.695834+00:00
 -- url     : https://prove2.me/submissions/620a6009-10a6-4131-90ea-82bf39d22ec0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Definitions.hex_c8.hex_47.Def_Kyprianou_Ch08_StageCFoundation_B

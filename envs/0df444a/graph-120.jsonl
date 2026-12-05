@@ -55820,31 +55820,31 @@
 {"parent": "GlobalTheory.T.exists_siegelFamily_over_numberField", "child": "Development_AbelianVarietyTheory_Definitions_KeyFormula_GeomIntSelf", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_siegelFamily_over_numberField", "child": "Development_AbelianVarietyTheory_Statements_ThetaLevelCharacters_MemThetaLevelCharDimZero", "via": ["statement"]}
 {"parent": "GlobalTheory.T.exists_siegelFamily_over_numberField", "child": "GlobalTheory.IsGradedMap.pi", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_GeneratingFunctionIdentityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_DoubleCosetSwapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_FractionExistsOfSmithStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SpanEqualityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CountOfHeisenbergIndexStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SmallCornerOfHeisenbergDualStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_AdditiveVectorExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasSumSpherical", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_RecursionIdentityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_HeisenbergMatrixFactsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SmithNormalFormExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_PointwiseOfSpanHeisenbergStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_LatticeIndexOfSmithStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SphericalTransitiveOfLeviStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_GaussianBinomialClosedForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SmallRankBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CompletionExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_LeviDecompositionExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CosetInjectiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_DualPairingExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsOpenIsCompactUnitaryIntegralPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CosetIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_UnramDoublingInert", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CosetSurjectiveOfLeviStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_TraceIndexFormulaStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_GeneratingFunctionIdentityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_DoubleCosetSwapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_FractionExistsOfSmithStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SpanEqualityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CountOfHeisenbergIndexStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SmallCornerOfHeisenbergDualStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_AdditiveVectorExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasSumSpherical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_RecursionIdentityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_HeisenbergMatrixFactsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SmithNormalFormExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_PointwiseOfSpanHeisenbergStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_LatticeIndexOfSmithStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SphericalTransitiveOfLeviStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_GaussianBinomialClosedForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_SmallRankBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CompletionExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_LeviDecompositionExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CosetInjectiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_DualPairingExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsOpenIsCompactUnitaryIntegralPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CosetIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_UnramDoublingInert", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_CosetSurjectiveOfLeviStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.InertZetaTop.unramDoublingInert", "child": "Development_AutomorphicSpectrum_Proofs_TwistedProofs_TraceIndexFormulaStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalNormFinitePlaceBound", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_HypothesesE", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalNormFinitePlaceBound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EmbBar", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalNormFinitePlaceBound", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_UnfoldC", "via": ["statement"]}

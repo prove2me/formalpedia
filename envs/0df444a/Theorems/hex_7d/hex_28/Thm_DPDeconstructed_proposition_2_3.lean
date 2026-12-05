@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_28.Thm_DPDeconstructed_proposition_2_3
 -- name    : DPDeconstructed.proposition_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:48:57.850853+00:00
 -- url     : https://prove2.me/theorems/7d2874be-af73-4dbd-838a-83f69bdc96ea

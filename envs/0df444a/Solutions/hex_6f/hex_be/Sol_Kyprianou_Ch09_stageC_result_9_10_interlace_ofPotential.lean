@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch09.stageC_result_9_10_interlace_ofPotential
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-12-05T07:08:51.132382+00:00
 -- url     : https://prove2.me/submissions/d69bc983-3c68-4084-b7fb-0f66b04bd71c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_b8.hex_ca.Def_Kyprianou_Ch09_SourceAppell

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e6.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_path_comparison
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T19:16:06.335104+00:00
 -- url     : https://prove2.me/theorems/89e6ef1b-ec79-406b-ae65-701fa182fc7b

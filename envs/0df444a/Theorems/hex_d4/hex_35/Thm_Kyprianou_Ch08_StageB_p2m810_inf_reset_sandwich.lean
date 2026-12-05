@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_35.Thm_Kyprianou_Ch08_StageB_p2m810_inf_reset_sandwich
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_reset_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T00:05:06.611248+00:00
 -- url     : https://prove2.me/theorems/d4357884-ba43-4859-9ee6-44842f39b0ad

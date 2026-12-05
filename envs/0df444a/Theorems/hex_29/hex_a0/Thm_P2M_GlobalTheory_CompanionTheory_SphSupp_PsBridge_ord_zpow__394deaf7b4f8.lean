@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_P2M_GlobalTheory_CompanionTheory_SphSupp_PsBridge_ord_zpow__394deaf7b4f8
 -- name    : P2M_GlobalTheory_CompanionTheory_SphSupp_PsBridge_ord_zpow__394deaf7b4f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:36.811113+00:00
 -- url     : https://prove2.me/theorems/29a0a213-5915-5283-a9ec-f830a4be5446

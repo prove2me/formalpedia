@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fc.Thm_GlobalTheory_St_G_FirstFactorFrame_afsplitIE_mem_OAd
 -- name    : GlobalTheory.St.G.FirstFactorFrame.afsplitIE_mem_OAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:55.573492+00:00
 -- url     : https://prove2.me/theorems/79fc4c65-ac68-5fd5-9f8e-97692417e770

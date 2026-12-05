@@ -39081,7 +39081,7 @@
 {"parent": "VertexSampleCSP_weightedFlatten", "child": "VertexSampleCSP_flatten", "via": ["statement"]}
 {"parent": "VertexSampleCSP_weightedFlatten", "child": "VertexSampleCSP_tensorEntry", "via": ["statement"]}
 {"parent": "VerticalOwnership.CheapTalk.R_properties", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
-{"parent": "VerticalOwnership.CheapTalk.cond12_always", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
+{"parent": "VerticalOwnership.CheapTalk.cond12_always", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["solution", "statement"]}
 {"parent": "VerticalOwnership.CheapTalk.eq_2", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
 {"parent": "VerticalOwnership.CheapTalk.eq_3", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}
 {"parent": "VerticalOwnership.CheapTalk.eq_E_1", "child": "VerticalOwnership_CheapTalk_Setting", "via": ["statement"]}

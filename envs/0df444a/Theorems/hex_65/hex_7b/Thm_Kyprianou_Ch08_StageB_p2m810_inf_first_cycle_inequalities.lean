@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7b.Thm_Kyprianou_Ch08_StageB_p2m810_inf_first_cycle_inequalities
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_first_cycle_inequalities
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T00:26:13.35043+00:00
 -- url     : https://prove2.me/theorems/657b5607-6a2a-4874-b7d2-1f08b9ecfa3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_42.Thm_GlobalTheory_TraceIncl_card_stab
 -- name    : GlobalTheory.TraceIncl.card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:47:25.457993+00:00
 -- url     : https://prove2.me/theorems/51427e73-87cc-586e-8aea-bc5511102811

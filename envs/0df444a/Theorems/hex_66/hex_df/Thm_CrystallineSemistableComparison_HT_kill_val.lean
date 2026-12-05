@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_df.Thm_CrystallineSemistableComparison_HT_kill_val
 -- name    : CrystallineSemistableComparison.HT.kill_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:34.932507+00:00
 -- url     : https://prove2.me/theorems/66df6dcf-d261-50f8-a534-cef74d668112

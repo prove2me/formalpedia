@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5e.Thm_Kyprianou_Ch08_StageB_p2m810_lower_restart_from_truncations
 -- name    : Kyprianou.Ch08.StageB.p2m810_lower_restart_from_truncations
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T16:20:26.550579+00:00
 -- url     : https://prove2.me/theorems/805e6647-7619-5bee-91b6-4d8f9145fc93

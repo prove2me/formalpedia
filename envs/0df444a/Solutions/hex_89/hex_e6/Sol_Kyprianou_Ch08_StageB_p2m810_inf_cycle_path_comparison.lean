@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_comparison
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T17:31:20.279654+00:00
 -- url     : https://prove2.me/submissions/e41dadea-bcc6-4fef-a161-753be90dbf25
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_66.hex_c0.Def_Kyprianou_Ch08_StageCFoundation_D
 import Theorems.hex_1e.hex_8f.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_path_lower_bound

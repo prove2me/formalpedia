@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b0.Thm_Kyprianou_Ch08_StageB_p2m810_inf_exit_ratio
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_exit_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T00:12:37.567377+00:00
 -- url     : https://prove2.me/theorems/e7b0bb9e-68f1-49c9-aed6-368def178254

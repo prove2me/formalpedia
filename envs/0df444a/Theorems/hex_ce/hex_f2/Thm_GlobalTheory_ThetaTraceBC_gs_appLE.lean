@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f2.Thm_GlobalTheory_ThetaTraceBC_gs_appLE
 -- name    : GlobalTheory.ThetaTraceBC.gs_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:13.059074+00:00
 -- url     : https://prove2.me/theorems/cef263c3-22d9-5de1-8937-1f9cf974cd6f

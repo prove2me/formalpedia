@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** The norm is `DbarRegularity.sobolevNorm k p U` (values in `ℝ≥0∞`); smoothness is `ContDiffOn ℝ k` on `U`.
 -- source:
---   Standard (Minkowski's inequality applied to each derivative order); cf. R. A. Adams, J. J. F. Fournier, Sobolev Spaces, 2nd ed., Academic Press 2003, Section 3.1
+--   R. A. Adams, J. J. F. Fournier, Sobolev Spaces, 2nd ed., Academic Press 2003, Section 3.1
 
 import Definitions.hex_7d.hex_77.Def_DbarRegularity_Setting
 import Mathlib.Analysis.Calculus.ContDiff.Basic

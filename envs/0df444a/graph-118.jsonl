@@ -26955,7 +26955,7 @@
 {"parent": "UpperTheory.Gal.LocalSmoothExtension.Tw.opBc", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_PAdicWittLattices_PullIdentityMove", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.DiaRep.tr_one_apply", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_PredMemGamRanks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.DiaRep.tr_one_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevelPrimeDiamondRepresentation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Col2.DiaRep.tr_one_apply", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Col2.DiaRep.tr_one_apply", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k4670", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_PjFrameRow", "child": "Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_PjFrameRow", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["statement"]}

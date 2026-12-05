@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e4.Thm_Kyprianou_Ch08_StageB_p2m810_last_exit_restart_kernel
 -- name    : Kyprianou.Ch08.StageB.p2m810_last_exit_restart_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T19:39:44.25826+00:00
 -- url     : https://prove2.me/theorems/71e4a94c-ea8a-4059-b58f-9241d4cb1e84

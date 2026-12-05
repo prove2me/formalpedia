@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_66.Thm_MarketplaceScalability_proposition_1
 -- name    : MarketplaceScalability.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:54:11.62588+00:00
 -- url     : https://prove2.me/theorems/5966f2bd-1ce0-460a-9bcc-3217bfeb85f8

@@ -60018,7 +60018,7 @@
 {"parent": "P2M_GroundTheory_Heights__Theta_SwmCone_conjBaseAlgEquiv_apply_b7b6fd28c1a5", "child": "GroundTheory_HeightsAndTheta_Theta_SchroedingerTranslates_WmSysEquivDet", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Theta_SwmCone_conjBaseAlgEquiv_apply_b7b6fd28c1a5", "child": "GroundTheory_HeightsAndTheta_Theta_EisensteinZeta_AdicFrames_SwmConeStatements", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k0724", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_lower_restart_finite_truncation", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_lower_restart_finite_truncation", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SplitHomeo.continuous_splitCentre", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdelicGLNormOneSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SplitHomeo.continuous_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__NotIsFinitePartOfBot_411f8648bdf7f9f3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SplitHomeo.continuous_splitCentre", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_CuspDiscreteDecompositionOfTraceClass", "via": ["solution", "statement"]}
@@ -96742,7 +96742,7 @@
 {"parent": "GlobalTheory.EtC.b5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbsolutelyIntegrallyClosedDomainTateTwistAcyclic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.b5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAlgClosedFractionRingOfMonicPolynomialsHaveRooStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.b5", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistFinitaryStatement", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_lower_restart_from_truncations", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_lower_restart_from_truncations", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifth", "via": ["statement"]}
 {"parent": "GlobalTheory.AdTh.CoverVal.cover_value_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelsAtRecordCore", "via": ["statement"]}

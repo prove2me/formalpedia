@@ -98313,11 +98313,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisCompatibilityOfJumps", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RestrictCrystallineDeRhamFiniteExt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisCompatibilityOfJumps", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDescent", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_GaloisCompatibilityOfJumps", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DeRhamWeightDirectSumStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_ArchCone", "via": ["statement"]}
-{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_IdealA", "via": ["statement"]}
-{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["statement"]}
-{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Formalism.L2.Host.unif_spec", "via": ["statement"]}
-{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_VaceigenDual", "via": ["statement"]}
+{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_ArchCone", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Development_WeilBound_ThetaLifts_LocalTheory_ConeShifts_IdealA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "GlobalTheory.PlaceModelSum.IsOrthSum.idem", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Formalism.L2.Host.unif_spec", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.ThKG.Loc.Cone.Id.ev_idem_ne", "child": "Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_VaceigenDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusCentRow.row_scalar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittFrameEigenvectorColumnForm", "via": ["statement"]}
 {"parent": "GlobalTheory.TorusCentRow.row_scalar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIdTorusEltOne", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Ldexb.dg_arch", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalUnitExistence_IncMInvmul", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c8.Thm_GlobalTheory_TorFin_RightTr_isSkew_smul
 -- name    : GlobalTheory.TorFin.RightTr.isSkew_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:57.612025+00:00
 -- url     : https://prove2.me/theorems/18c84700-9721-559c-bdad-48b342d9b049

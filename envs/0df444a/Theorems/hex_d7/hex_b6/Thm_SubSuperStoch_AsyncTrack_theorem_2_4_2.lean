@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b6.Thm_SubSuperStoch_AsyncTrack_theorem_2_4_2
 -- name    : SubSuperStoch.AsyncTrack.theorem_2_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:43:45.61788+00:00
 -- url     : https://prove2.me/theorems/d7b631c6-76d4-4e60-a39d-81711a772bbf

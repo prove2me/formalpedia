@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch09.stageC_result_9_10_appellSigns_ofPotential
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-12-05T07:06:37.206934+00:00
 -- url     : https://prove2.me/submissions/154c9098-121a-4245-b1f2-851cd62ab03d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_b8.hex_ca.Def_Kyprianou_Ch09_SourceAppell

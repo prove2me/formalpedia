@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e4.Thm_FiniteEnergyPlane_fderivWithin_ccwLoop_mem_range_fderiv
 -- name    : FiniteEnergyPlane.fderivWithin_ccwLoop_mem_range_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:37:32.044329+00:00
 -- url     : https://prove2.me/theorems/68e4fecb-099a-51c7-8232-a7e6cdc3c218

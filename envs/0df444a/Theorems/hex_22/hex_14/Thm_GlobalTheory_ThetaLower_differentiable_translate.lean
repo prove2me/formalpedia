@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_14.Thm_GlobalTheory_ThetaLower_differentiable_translate
 -- name    : GlobalTheory.ThetaLower.differentiable_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:57.951486+00:00
 -- url     : https://prove2.me/theorems/2214bdf5-e02e-5601-b165-e3ce6789d320

@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for WeilConjectures.Homological.ShiftStep.Compat.refl
+-- status  : ACCEPTED   (prove)
+-- author  : @Idealson
+-- created : 2026-12-01T22:29:57.871847+00:00
+-- url     : https://prove2.me/submissions/ebc18db8-2bcd-40ce-b006-2862bcd826d5
+
+import Mathlib
+import Definitions.hex_91.hex_33.Def_WeilConjectures_Homological_ShiftStep_ShiftStep
+
+/-
+Copyright (c) 2026 The Weil Conjectures formalization contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+
+/-!
+# Solution of `WeilConjectures.Homological.ShiftStep.Compat.refl`
+
+Self-contained proof: it imports only Mathlib, the `Definitions` files and the statements of the nodes it uses; the auxiliary lemmas are inlined.
+-/
+
+set_option autoImplicit false
+
+section
+
+set_option autoImplicit false
+
+noncomputable section
+
+open CategoryTheory
+
+namespace WeilConjectures.Homological
+
+variable {𝒞 𝒟 ℰ ℱ : Type*} [Category* 𝒞] [Category* 𝒟] [Category* ℰ] [Category* ℱ]
+  [HasShift 𝒞 ℤ] [HasShift 𝒟 ℤ] [HasShift ℰ ℤ] [HasShift ℱ ℤ]
+
+namespace ShiftStep
+
+/-- The identity transformation is compatible with a step -/
+theorem _root_.solution {Φ : 𝒞 ⥤ 𝒟} (σ : ShiftStep Φ) : Compat σ σ (𝟙 Φ) := by
+  intro K
+  simp
+
+end ShiftStep
+
+end WeilConjectures.Homological
+end
+
+end

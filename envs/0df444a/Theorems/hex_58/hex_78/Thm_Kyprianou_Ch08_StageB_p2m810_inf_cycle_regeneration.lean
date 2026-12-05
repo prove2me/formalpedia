@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_78.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_regeneration
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_cycle_regeneration
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T19:16:00.934233+00:00
 -- url     : https://prove2.me/theorems/5878ce18-3aa5-48f4-8d02-516de4ccd7fc

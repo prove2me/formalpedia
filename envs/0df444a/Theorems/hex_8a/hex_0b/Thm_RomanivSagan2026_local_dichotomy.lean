@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0b.Thm_RomanivSagan2026_local_dichotomy
 -- name    : RomanivSagan2026.local_dichotomy
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-05T01:51:48.34914+00:00
 -- url     : https://prove2.me/theorems/8a0b81b1-c66e-551a-98bc-9d0b04a2a2fb

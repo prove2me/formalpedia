@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_Kyprianou_Ch09_stageC_result_9_10_appellEvalZeroOfPotential
 -- name    : Kyprianou.Ch09.stageC_result_9_10_appellEvalZeroOfPotential
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:41.374023+00:00
 -- url     : https://prove2.me/theorems/d26ac123-8828-5023-a0fa-4d806cc7ef6c

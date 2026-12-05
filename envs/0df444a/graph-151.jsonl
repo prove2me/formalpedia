@@ -6975,7 +6975,7 @@
 {"parent": "GlobalTheory.SquareInfGap.square_infExp_gap", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareInfGap.square_infExp_gap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaGridCharactersArchExponentsGapGtRank", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k1676", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_lower_bound", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_lower_bound", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.proj_of", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.proj_of", "child": "Development_WeilBound_CoreStatements_BranchingTraces_ExistsIntertwiner", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.UnitaryDecomposition.proj_of", "child": "ReciprocityTheory.ChartRestriction.DS.Lap.TransportGeo.Lev0.conj", "via": ["solution", "statement"]}
@@ -29199,7 +29199,7 @@
 {"parent": "PositivityTheory.Rg.BcB.G8.topo_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfInputs", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.G8.topo_holds", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.G8.topo_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_TopoThetaRCont", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_upper_bound", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_upper_bound", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "period_ring_base.BaseB.th_alg", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_BaseThetaVanishing_BaseThZero", "via": ["solution", "statement"]}
 {"parent": "period_ring_base.BaseB.th_alg", "child": "Development_WeilBound_RepresentationTheoryGL_PeriodRingBases_PeriodRingUnits_DieudonneManinBasisModification", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.Dbl.Hgt.mem_latHat", "child": "Development_WeilBound_ThetaLifts_LatticeBasics_HgtFin", "via": ["solution", "statement"]}

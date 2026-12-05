@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ca.Thm_Kyprianou_Ch09_stageC_result_9_10_appellSigns_ofPotential
 -- name    : Kyprianou.Ch09.stageC_result_9_10_appellSigns_ofPotential
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:40.179258+00:00
 -- url     : https://prove2.me/theorems/41cac776-9721-5518-a925-c14188b44d65

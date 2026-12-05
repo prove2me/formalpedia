@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_24.Thm_Helfgott_numerics_cell1_book
 -- name    : Helfgott.numerics_cell1_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T08:58:28.408184+00:00
 -- url     : https://prove2.me/theorems/ec24e10a-2252-56a0-b1a7-b606079a80b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4e.Thm_GlobalTheory_TiePlace_val_pos_iff
 -- name    : GlobalTheory.TiePlace.val_pos_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:58.146016+00:00
 -- url     : https://prove2.me/theorems/994eff6f-1fab-55a7-8e62-c25a0731baa9

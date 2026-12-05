@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fd.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_upper_branch_integrable
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_cycle_upper_branch_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T15:15:16.472747+00:00
 -- url     : https://prove2.me/theorems/9ffd13c9-5910-5f35-9dbf-25d2d0671951

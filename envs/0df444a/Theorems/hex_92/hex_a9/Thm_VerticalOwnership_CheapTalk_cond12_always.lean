@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a9.Thm_VerticalOwnership_CheapTalk_cond12_always
 -- name    : VerticalOwnership.CheapTalk.cond12_always
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:40:33.27313+00:00
 -- url     : https://prove2.me/theorems/92a99445-78a7-4fe5-828f-366af5da4674

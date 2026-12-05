@@ -1,0 +1,1540 @@
+-- Prove2me | solution 1 for Helfgott.numerics_book_cell1
+-- status  : ACCEPTED   (prove)
+-- author  : @Barry_Wu
+-- created : 2026-12-05T13:21:12.743356+00:00
+-- url     : https://prove2.me/submissions/10fa7474-7257-402a-949c-e7148bbe19c1
+
+import Mathlib
+import Definitions.hex_7a.hex_59.Def_Helfgott_MinorTotalNumerics
+
+open Real Set Finset
+open scoped BigOperators
+open Helfgott
+
+namespace Helfgott
+
+def NumericsGoal (x : ℝ) : Prop :=
+  ∃ r₂ : ℕ, 150000 < r₂ ∧ (20000 * (r₂ : ℝ)) ^ 2 ≤ x / 784 ∧
+    2 * (r₂ : ℝ) ≤ (2 * √(x / 784)) ^ (0.6 : ℝ) ∧ (r₂ : ℝ) ≤ (x / 49) ^ (1 / 3 : ℝ) / 6 ∧
+    2.16e20 * r₂ ≤ 670 * (x / 49) ∧ cLbook (r₂ - 1) ≤ Dxbook x ∧ Mexprbook x r₂ ≤ 1.007
+
+end Helfgott
+
+open Real Set Finset
+open scoped BigOperators
+open Helfgott
+
+-- SecondNumerics
+
+theorem exp_six_tenths_le : rexp 0.6 ≤ 1.8223 := by
+  have h := Real.exp_bound' (x := 0.6) (by norm_num) (by norm_num) (n := 5) (by norm_num)
+  norm_num [Finset.sum_range_succ, Nat.factorial] at h
+  linarith
+
+theorem exp_fifteen_six_le : rexp 15.6 ≤ 6e6 := by
+  have h1 : rexp 15.6 = rexp 1 ^ 15 * rexp 0.6 := by
+    rw [← Real.exp_nat_mul, ← Real.exp_add]; norm_num
+  have he := Real.exp_one_lt_d9
+  have h15 : rexp 1 ^ 15 ≤ 2.7182818286 ^ 15 := pow_le_pow_left₀ (Real.exp_pos 1).le he.le 15
+  rw [h1]
+  calc rexp 1 ^ 15 * rexp 0.6 ≤ 2.7182818286 ^ 15 * 1.8223 :=
+        mul_le_mul h15 exp_six_tenths_le (Real.exp_pos _).le (by positivity)
+    _ ≤ 6e6 := by norm_num
+
+/-- `log T ≥ 15.6` for `T ≥ 6·10⁶`. -/
+theorem fifteen_six_le_log {T : ℝ} (hT : 6e6 ≤ T) : 15.6 ≤ Real.log T := by
+  rw [Real.le_log_iff_exp_le (by linarith)]; exact exp_fifteen_six_le.trans hT
+
+theorem log_fifteen_six_le : Real.log 15.6 ≤ 2.75 := by
+  rw [Real.log_le_iff_le_exp (by norm_num)]
+  have h1 : rexp 2.75 = rexp 1 ^ 2 * rexp 0.75 := by
+    rw [← Real.exp_nat_mul, ← Real.exp_add]; norm_num
+  have he := Real.exp_one_gt_d9
+  have h2 : (2.7182818283 : ℝ) ^ 2 ≤ rexp 1 ^ 2 := pow_le_pow_left₀ (by norm_num) he.le 2
+  have h3 := Real.sum_le_exp_of_nonneg (x := 0.75) (by norm_num) 6
+  norm_num [Finset.sum_range_succ, Nat.factorial] at h3
+  rw [h1]
+  nlinarith [Real.exp_pos 0.75]
+
+/-- `exp(s/2) ≥ exp(s₀/2)(1 + d/2 + d²/8)` for `d = s - s₀ ≥ 0`. -/
+theorem exp_half_ge {s s₀ : ℝ} (h : s₀ ≤ s) :
+    rexp (s₀ / 2) * (1 + (s - s₀) / 2 + (s - s₀) ^ 2 / 8) ≤ rexp (s / 2) := by
+  have h1 := Real.quadratic_le_exp_of_nonneg (x := (s - s₀) / 2) (by linarith)
+  have e : rexp (s / 2) = rexp (s₀ / 2) * rexp ((s - s₀) / 2) := by
+    rw [← Real.exp_add]; ring_nf
+  rw [e]
+  refine mul_le_mul_of_nonneg_left (le_trans (le_of_eq (by ring)) h1) (Real.exp_pos _).le
+
+/-- `√L ≥ √15.6 (1 + d/2 + d²/8)` with `d = log L - log 15.6`, for `L ≥ 15.6`. -/
+theorem sqrt_ge_of_log {L : ℝ} (hL : 15.6 ≤ L) :
+    √15.6 * (1 + (Real.log L - Real.log 15.6) / 2 + (Real.log L - Real.log 15.6) ^ 2 / 8) ≤ √L := by
+  have hL0 : 0 < L := by linarith
+  have h := exp_half_ge (Real.log_le_log (by norm_num) hL)
+  have e1 : ∀ z : ℝ, 0 < z → rexp (Real.log z / 2) = √z := fun z hz => by
+    rw [Real.sqrt_eq_rpow, Real.rpow_def_of_pos hz]; ring_nf
+  rwa [e1 _ hL0, e1 _ (by norm_num)] at h
+
+theorem sqrt_fifteen_six_ge : (3.9496 : ℝ) ≤ √15.6 := by
+  rw [Real.le_sqrt (by norm_num) (by norm_num)]; norm_num
+
+/-- `e^γ' ≤ 1.7882` for the literal `γ'` used by the book normalisation. -/
+theorem exp_gamma_le_sharp : rexp 0.5772156649015328606065120900824024 ≤ 1.7882 := by
+  have h := Real.exp_bound' (x := 0.5772156649015328606065120900824024) (by norm_num) (by norm_num) (n := 6) (by norm_num)
+  norm_num [Finset.sum_range_succ, Nat.factorial] at h
+  linarith
+
+/-- Taylor polynomial of degree 6. -/
+noncomputable def taylor6 (f : ℝ) : ℝ := 1 + f + f ^ 2 / 2 + f ^ 3 / 6 + f ^ 4 / 24 + f ^ 5 / 120 + f ^ 6 / 720
+
+/-- `exp(n + f) ≤ e₊ⁿ (T₆(f) + f⁷/4410)` for `0 ≤ f ≤ 1`. -/
+theorem exp_le_aux (n : ℕ) {f : ℝ} (h0 : 0 ≤ f) (h1 : f ≤ 1) :
+    rexp (n + f) ≤ 2.7182818286 ^ n * (taylor6 f + f ^ 7 / 4410) := by
+  have h := Real.exp_bound' h0 h1 (n := 7) (by norm_num)
+  have e : rexp (n + f) = rexp 1 ^ n * rexp f := by rw [Real.exp_add, ← Real.exp_nat_mul]; ring_nf
+  have he := Real.exp_one_lt_d9
+  have hn : rexp 1 ^ n ≤ 2.7182818286 ^ n := pow_le_pow_left₀ (Real.exp_pos 1).le he.le n
+  have hf : rexp f ≤ taylor6 f + f ^ 7 / 4410 := by
+    refine h.trans (le_of_eq ?_)
+    simp only [taylor6, Finset.sum_range_succ, Finset.sum_range_zero, Nat.factorial]
+    push_cast; ring
+  rw [e]
+  exact mul_le_mul hn hf (Real.exp_pos _).le (by positivity)
+
+/-- `e₋ⁿ T₆(f) ≤ exp(n + f)` for `0 ≤ f`. -/
+theorem exp_ge_aux (n : ℕ) {f : ℝ} (h0 : 0 ≤ f) :
+    2.7182818283 ^ n * taylor6 f ≤ rexp (n + f) := by
+  have h := Real.sum_le_exp_of_nonneg h0 7
+  have e : rexp (n + f) = rexp 1 ^ n * rexp f := by rw [Real.exp_add, ← Real.exp_nat_mul]; ring_nf
+  have he := Real.exp_one_gt_d9
+  have hn : 2.7182818283 ^ n ≤ rexp 1 ^ n := pow_le_pow_left₀ (by norm_num) he.le n
+  have hf : taylor6 f ≤ rexp f := by
+    refine le_trans (le_of_eq ?_) h
+    simp only [taylor6, Finset.sum_range_succ, Finset.sum_range_zero, Nat.factorial]
+    push_cast; ring
+  rw [e]
+  exact mul_le_mul hn hf (by unfold taylor6; positivity) (pow_nonneg (Real.exp_pos 1).le n)
+
+/-- Numerical upper bound for a logarithm: `log z ≤ n + f` if `z ≤ e₋ⁿ T₆(f)`. -/
+theorem log_le_num {z : ℝ} (n : ℕ) (f : ℝ) (hz : 0 < z) (h0 : 0 ≤ f)
+    (h : z ≤ 2.7182818283 ^ n * taylor6 f) : Real.log z ≤ n + f := by
+  rw [Real.log_le_iff_le_exp hz]; exact h.trans (exp_ge_aux n h0)
+
+/-- Numerical lower bound for a logarithm: `n + f ≤ log z` if `e₊ⁿ (T₆(f) + f⁷/4410) ≤ z`. -/
+theorem le_log_num {z : ℝ} (n : ℕ) (f : ℝ) (h0 : 0 ≤ f) (h1 : f ≤ 1)
+    (h : 2.7182818286 ^ n * (taylor6 f + f ^ 7 / 4410) ≤ z) : (n : ℝ) + f ≤ Real.log z := by
+  have hz : 0 < z := lt_of_lt_of_le (by unfold taylor6; positivity) h
+  rw [Real.le_log_iff_exp_le hz]; exact (exp_le_aux n h0 h1).trans h
+
+-- GBound: R_nonneg
+
+theorem R_nonneg {x t : ℝ} (ht1 : 1 ≤ t) (ht : t ≤ x ^ (1 / 3 : ℝ) / 3) : 0 ≤ Rbook x t := by
+  unfold Rbook
+  have h4 : 0 < Real.log (4 * t) := Real.log_pos (by linarith)
+  have hb : 1 < 9 * x ^ (1 / 3 : ℝ) / (2.004 * t) := by
+    rw [one_lt_div (by positivity)]; linarith
+  have hl : 0 < Real.log (9 * x ^ (1 / 3 : ℝ) / (2.004 * t)) := Real.log_pos hb
+  have : 0 ≤ Real.log (1 + Real.log (4 * t) / (2 * Real.log (9 * x ^ (1 / 3 : ℝ) / (2.004 * t)))) :=
+    Real.log_nonneg (by
+      have := div_pos h4 (by positivity : (0:ℝ) < 2 * Real.log (9 * x ^ (1 / 3 : ℝ) / (2.004 * t)))
+      linarith)
+  linarith
+
+-- GMono
+
+/-- If `Q' ≤ p Q` on `[s₁, s₂]`, then `s ↦ Q(s) e^{-ps}` is antitone there. -/
+theorem antitoneOn_mul_exp_neg {Q Q' : ℝ → ℝ} {s₁ s₂ p : ℝ}
+    (hd : ∀ s ∈ Icc s₁ s₂, HasDerivAt Q (Q' s) s) (hle : ∀ s ∈ Icc s₁ s₂, Q' s ≤ p * Q s) :
+    AntitoneOn (fun s => Q s * rexp (-p * s)) (Icc s₁ s₂) := by
+  have hD : ∀ s ∈ Icc s₁ s₂, HasDerivAt (fun s => Q s * rexp (-p * s))
+      (Q' s * rexp (-p * s) + Q s * (rexp (-p * s) * (-p))) s := by
+    intro s hs
+    have h1 : HasDerivAt (fun s => -p * s) (-p) s := by
+      simpa using (hasDerivAt_id s).const_mul (-p)
+    exact (hd s hs).mul h1.exp
+  refine antitoneOn_of_deriv_nonpos (convex_Icc _ _)
+    (fun s hs => (hD s hs).continuousAt.continuousWithinAt)
+    (fun s hs => (hD s (interior_subset hs)).differentiableAt.differentiableWithinAt) fun s hs => ?_
+  rw [(hD s (interior_subset hs)).deriv]
+  have := hle s (interior_subset hs)
+  have he := (Real.exp_pos (-p * s)).le
+  nlinarith [mul_nonneg (sub_nonneg.2 this) he]
+
+/-- Composition with `log`: antitone on `[s₁, s₂]` gives antitone on `[e^{s₁}, e^{s₂}]`. -/
+theorem antitoneOn_comp_log {f : ℝ → ℝ} {s₁ s₂ : ℝ} (h : AntitoneOn f (Icc s₁ s₂)) :
+    AntitoneOn (fun r => f (Real.log r)) (Icc (rexp s₁) (rexp s₂)) := by
+  intro a ha b hb hab
+  have mem : ∀ c ∈ Icc (rexp s₁) (rexp s₂), Real.log c ∈ Icc s₁ s₂ := fun c hc =>
+    ⟨by rw [← Real.log_exp s₁]; exact Real.log_le_log (exp_pos _) hc.1,
+     by rw [← Real.log_exp s₂]; exact Real.log_le_log (lt_of_lt_of_le (exp_pos _) hc.1) hc.2⟩
+  exact h (mem a ha) (mem b hb) (Real.log_le_log (lt_of_lt_of_le (exp_pos _) ha.1) hab)
+
+/-! ## `Ϝ` in the variable `s = log r` -/
+
+/-- `Ϝ(e^s) = e^γ log s + 2.50637/log s`. -/
+noncomputable def Fs (s : ℝ) : ℝ :=
+  rexp 0.5772156649015328606065120900824024 * Real.log s + 2.50637 / Real.log s
+
+theorem Fr_eq_Fs (r : ℝ) : Frbook r = Fs (Real.log r) := rfl
+
+theorem one_half_le_exp_gamma : 1.5 ≤ rexp 0.5772156649015328606065120900824024 := by
+  have h := Real.add_one_le_exp 0.5772156649015328606065120900824024
+  linarith
+
+theorem Fs_ge {s : ℝ} (hs : 1 < s) : 3.8 ≤ Fs s := by
+  unfold Fs
+  set t := Real.log s
+  have ht : 0 < t := Real.log_pos hs
+  have hc := one_half_le_exp_gamma
+  have h1 : 3.8 * t ≤ 1.5 * t ^ 2 + 2.50637 := by nlinarith [sq_nonneg (t - 1.2667)]
+  have h2 : (rexp 0.5772156649015328606065120900824024 * t + 2.50637 / t) * t =
+      rexp 0.5772156649015328606065120900824024 * t ^ 2 + 2.50637 := by field_simp
+  refine le_of_mul_le_mul_right ?_ ht
+  rw [h2]; nlinarith
+
+theorem Fs_hasDerivAt {s : ℝ} (hs : 1 < s) :
+    HasDerivAt Fs (rexp 0.5772156649015328606065120900824024 / s - 2.50637 / (s * Real.log s ^ 2)) s := by
+  have hs0 : s ≠ 0 := by linarith
+  have hl : Real.log s ≠ 0 := (Real.log_pos hs).ne'
+  have h1 := Real.hasDerivAt_log hs0
+  unfold Fs
+  refine ((h1.const_mul (rexp 0.5772156649015328606065120900824024)).add
+    ((hasDerivAt_const s (2.50637 : ℝ)).div h1 hl)).congr_deriv ?_
+  field_simp
+  ring
+
+theorem Fs_deriv_le {s : ℝ} (hs : 1 < s) :
+    rexp 0.5772156649015328606065120900824024 / s - 2.50637 / (s * Real.log s ^ 2) ≤ 1.7882 / s := by
+  have hs0 : 0 < s := by linarith
+  have : 0 ≤ 2.50637 / (s * Real.log s ^ 2) := by positivity
+  have h := exp_gamma_le_sharp
+  have : rexp 0.5772156649015328606065120900824024 / s ≤ 1.7882 / s := div_le_div_of_nonneg_right h hs0.le
+  linarith
+
+/-! ## `R_{x,2r}` in the variable `s = log r` -/
+
+/-- `R_{x,2e^s} = 0.27125 log(1 + (log 8 + s)/(2(B - s))) + 0.41415`, `B = log(9x^{1/3}/4.008)`. -/
+noncomputable def Rs (B s : ℝ) : ℝ :=
+  0.27125 * Real.log (1 + (Real.log 8 + s) / (2 * (B - s))) + 0.41415
+
+theorem R_eq_Rs {x r : ℝ} (hx : 0 < x) (hr : 0 < r) :
+    Rbook x (2 * r) = Rs (Real.log (9 * x ^ (1 / 3 : ℝ) / 4.008)) (Real.log r) := by
+  unfold Rbook Rs
+  have hT : 0 < x ^ (1 / 3 : ℝ) := by positivity
+  rw [show 4 * (2 * r) = 8 * r by ring, Real.log_mul (by norm_num) hr.ne',
+    show 9 * x ^ (1 / 3 : ℝ) / (2.004 * (2 * r)) = 9 * x ^ (1 / 3 : ℝ) / 4.008 / r by
+      field_simp; ring,
+    Real.log_div (by positivity) hr.ne']
+
+theorem Rs_ge {B s : ℝ} (hs : 0 ≤ Real.log 8 + s) (hB : s < B) : 0.41415 ≤ Rs B s := by
+  unfold Rs
+  have : 0 ≤ (Real.log 8 + s) / (2 * (B - s)) := div_nonneg hs (by linarith)
+  have := Real.log_nonneg (show (1 : ℝ) ≤ 1 + (Real.log 8 + s) / (2 * (B - s)) by linarith)
+  linarith
+
+theorem Rs_hasDerivAt {B s : ℝ} (hs : 0 ≤ Real.log 8 + s) (hB : s < B) :
+    HasDerivAt (Rs B) (0.27125 * ((B + Real.log 8) / ((B - s) * (2 * B - s + Real.log 8)))) s := by
+  have hBs : B - s ≠ 0 := by linarith
+  have hu := ((hasDerivAt_id s).const_add (Real.log 8)).div
+    (((hasDerivAt_id s).const_sub B).const_mul 2) (by simp; exact hBs)
+  have hpos : 0 < 1 + (Real.log 8 + s) / (2 * (B - s)) := by
+    have : 0 ≤ (Real.log 8 + s) / (2 * (B - s)) := div_nonneg hs (by linarith)
+    linarith
+  have h2 : 2 * B - s + Real.log 8 ≠ 0 := by linarith
+  unfold Rs
+  refine ((((hu.const_add 1).log hpos.ne').const_mul 0.27125).add_const 0.41415).congr_deriv ?_
+  simp only [id, Pi.div_apply]
+  have h2Bs : 2 * (B - s) ≠ 0 := by linarith
+  have h1u : 1 + (Real.log 8 + s) / (2 * (B - s)) =
+      (2 * B - s + Real.log 8) / (2 * (B - s)) := by
+    field_simp [h2Bs]
+    ring
+  have hnum : 1 * (2 * (B - s)) - (Real.log 8 + s) * (2 * -1) = 2 * (B + Real.log 8) := by ring
+  rw [h1u, hnum]
+  field_simp [h2Bs, hBs, h2]
+
+theorem Rs_deriv_le {B s : ℝ} (hs : 0 ≤ Real.log 8 + s) (hB : s < B) :
+    0.27125 * ((B + Real.log 8) / ((B - s) * (2 * B - s + Real.log 8))) ≤ 0.27125 / (B - s) := by
+  have hBs : 0 < B - s := by linarith
+  have h2 : 0 < 2 * B - s + Real.log 8 := by linarith
+  rw [mul_div_assoc']
+  rw [div_le_div_iff₀ (by positivity) hBs]
+  have : (B + Real.log 8) * (B - s) ≤ (B - s) * (2 * B - s + Real.log 8) := by nlinarith
+  nlinarith
+
+/-! ## Numerical facts -/
+
+theorem exp_six_le : rexp 6 ≤ 670 := by
+  have h := Real.exp_one_lt_d9
+  have e : rexp 6 = rexp 1 ^ 6 := by rw [← Real.exp_nat_mul]; norm_num
+  rw [e]
+  calc rexp 1 ^ 6 ≤ 2.7182818286 ^ 6 := by gcongr
+    _ ≤ 670 := by norm_num
+
+theorem exp_two_point_five_le : rexp 2.5 ≤ 13.4 := by
+  have h := Real.exp_one_lt_d9
+  have hh : rexp 0.5 ≤ 1.65 := by
+    have e : rexp 0.5 ^ 2 = rexp 1 := by rw [← Real.exp_nat_mul]; norm_num
+    nlinarith [Real.exp_pos 0.5]
+  have e : rexp 2.5 = rexp 1 ^ 2 * rexp 0.5 := by
+    rw [← Real.exp_nat_mul, ← Real.exp_add]; norm_num
+  rw [e]
+  calc rexp 1 ^ 2 * rexp 0.5 ≤ 2.7182818286 ^ 2 * 1.65 := by gcongr
+    _ ≤ 13.4 := by norm_num
+
+/-! ## The three pieces of `g_x(r)` -/
+
+/-- The main term `(R_{x,2r} log 2r + 0.8764) √Ϝ(r)` as a function of `s = log r`. -/
+noncomputable def QA (B s : ℝ) : ℝ := (Rs B s * (Real.log 2 + s) + 0.8764) * √(Fs s)
+
+theorem QA_antitoneOn {B : ℝ} (hB : 8.5 ≤ B) :
+    AntitoneOn (fun s => QA B s * rexp (-(1 / 2) * s)) (Icc 6 (B - 2.5)) := by
+  have hl2 : 0.69 ≤ Real.log 2 := by have := Real.log_two_gt_d9; linarith
+  have hl8 : 0 ≤ Real.log 8 := Real.log_nonneg (by norm_num)
+  refine antitoneOn_mul_exp_neg (Q' := fun s =>
+      (0.27125 * ((B + Real.log 8) / ((B - s) * (2 * B - s + Real.log 8))) * (Real.log 2 + s) +
+        Rs B s) * √(Fs s) + (Rs B s * (Real.log 2 + s) + 0.8764) *
+        ((rexp 0.5772156649015328606065120900824024 / s - 2.50637 / (s * Real.log s ^ 2)) / (2 * √(Fs s))))
+    (fun s hs => ?_) (fun s hs => ?_)
+  · obtain ⟨hs1, hs2⟩ := hs
+    have hsB : s < B := by linarith
+    have hF := Fs_ge (show (1:ℝ) < s by linarith)
+    have hRd := Rs_hasDerivAt (B := B) (s := s) (by linarith) hsB
+    have hFd := (Fs_hasDerivAt (show (1:ℝ) < s by linarith)).sqrt (by linarith)
+    have hlin : HasDerivAt (fun s => Real.log 2 + s) 1 s := (hasDerivAt_id s).const_add _
+    unfold QA
+    exact (((hRd.mul hlin).add_const 0.8764).mul hFd).congr_deriv (by simp only [Pi.mul_apply]; ring)
+  · obtain ⟨hs1, hs2⟩ := hs
+    simp only [QA]
+    have hsB : s < B := by linarith
+    have hBs : 2.5 ≤ B - s := by linarith
+    have hF := Fs_ge (show (1:ℝ) < s by linarith)
+    have ha : 0 < √(Fs s) := Real.sqrt_pos.2 (by linarith)
+    have ha2 : √(Fs s) ^ 2 = Fs s := Real.sq_sqrt (by linarith)
+    have hR := Rs_ge (B := B) (s := s) (by linarith) hsB
+    have hRd := Rs_deriv_le (B := B) (s := s) (by linarith) hsB
+    have hRd' : 0.27125 * ((B + Real.log 8) / ((B - s) * (2 * B - s + Real.log 8))) ≤ 0.1085 := by
+      refine hRd.trans ?_
+      rw [div_le_iff₀ (by linarith)]; nlinarith
+    have hFd := Fs_deriv_le (show (1:ℝ) < s by linarith)
+    set D := rexp 0.5772156649015328606065120900824024 / s - 2.50637 / (s * Real.log s ^ 2) with hD
+    have hD' : D ≤ 0.29804 := by
+      refine hFd.trans ?_; rw [div_le_iff₀ (by linarith)]; nlinarith
+    -- `D/(2√Ϝ) ≤ 0.0393 √Ϝ`
+    have hq : D / (2 * √(Fs s)) ≤ 0.0393 * √(Fs s) := by
+      rw [div_le_iff₀ (by positivity)]; nlinarith
+    set L := Real.log 2 + s
+    have hL : 6.69 ≤ L := by simp only [L]; linarith
+    set N := Rs B s * L + 0.8764
+    have hN : 0 ≤ N := by positivity
+    set a := √(Fs s)
+    have hRL : 0 ≤ 0.27125 * ((B + Real.log 8) / ((B - s) * (2 * B - s + Real.log 8))) := by
+      have : 0 < 2 * B - s + Real.log 8 := by linarith
+      positivity
+    have t1 : (0.27125 * ((B + Real.log 8) / ((B - s) * (2 * B - s + Real.log 8))) * L + Rs B s) * a
+        ≤ (0.1085 * L + Rs B s) * a := by gcongr
+    have t2 : N * (D / (2 * a)) ≤ N * (0.0393 * a) := mul_le_mul_of_nonneg_left hq hN
+    -- `0.1085 L + Rbook + 0.0393 N ≤ N/2`
+    have key : 0.1085 * L + Rs B s + 0.0393 * N ≤ 1 / 2 * N := by
+      simp only [N]; nlinarith
+    nlinarith [mul_le_mul_of_nonneg_right key ha.le]
+
+/-- The `L_{2r}` term `Ϝ(r)(13/4 log 2r + 7.82) + 13.66 log 2r + 37.55` in `s = log r`. -/
+noncomputable def QC (s : ℝ) : ℝ :=
+  Fs s * (13 / 4 * (Real.log 2 + s) + 7.82) + 13.66 * (Real.log 2 + s) + 37.55
+
+theorem QC_antitoneOn (S₂ : ℝ) : AntitoneOn (fun s => QC s * rexp (-1 * s)) (Icc 6 S₂) := by
+  have hl2 : 0.69 ≤ Real.log 2 := by have := Real.log_two_gt_d9; linarith
+  refine antitoneOn_mul_exp_neg (Q' := fun s =>
+      (rexp 0.5772156649015328606065120900824024 / s - 2.50637 / (s * Real.log s ^ 2)) *
+        (13 / 4 * (Real.log 2 + s) + 7.82) + Fs s * (13 / 4 * 1) + 13.66 * 1)
+    (fun s hs => ?_) (fun s hs => ?_)
+  · have hs1 : (1 : ℝ) < s := by linarith [hs.1]
+    have hlin : HasDerivAt (fun s => Real.log 2 + s) 1 s := (hasDerivAt_id s).const_add _
+    unfold QC
+    exact ((((Fs_hasDerivAt hs1).mul ((hlin.const_mul (13 / 4)).add_const 7.82)).add
+      (hlin.const_mul 13.66)).add_const 37.55).congr_deriv
+      (by ring)
+  · have hs1 : 6 ≤ s := hs.1
+    simp only [QC]
+    have hF := Fs_ge (show (1:ℝ) < s by linarith)
+    have hD := Fs_deriv_le (show (1:ℝ) < s by linarith)
+    set D := rexp 0.5772156649015328606065120900824024 / s - 2.50637 / (s * Real.log s ^ 2)
+    have hD' : D ≤ 0.29804 := by
+      refine hD.trans ?_; rw [div_le_iff₀ (by linarith)]; nlinarith
+    set M := 13 / 4 * (Real.log 2 + s) + 7.82
+    have hM : 29 ≤ M := by simp only [M]; linarith
+    nlinarith [mul_le_mul_of_nonneg_right hD' (by linarith : (0:ℝ) ≤ M),
+      mul_le_mul_of_nonneg_right hF (by linarith : (0:ℝ) ≤ M - 13 / 4)]
+
+theorem exp_nine_le : rexp 9 ≤ 8200 := by
+  have h := Real.exp_one_lt_d9
+  have e : rexp 9 = rexp 1 ^ 9 := by rw [← Real.exp_nat_mul]; norm_num
+  rw [e]
+  calc rexp 1 ^ 9 ≤ 2.7182818286 ^ 9 := by gcongr
+    _ ≤ 8200 := by norm_num
+
+/-- `g_x(r)` split into the three pieces, in the variable `s = log r`. -/
+theorem gx_eq {x r : ℝ} (hx : 0 < x) (hr : 0 < r) :
+    gxbook x r = QA (Real.log (9 * x ^ (1 / 3 : ℝ) / 4.008)) (Real.log r) *
+        rexp (-(1 / 2) * Real.log r) / √2 + 2.511 / √(2 * r) +
+      QC (Real.log r) * rexp (-1 * Real.log r) + 3.8 * x ^ (-1 / 6 : ℝ) := by
+  have e1 : rexp (-(1 / 2) * Real.log r) = (√r)⁻¹ := by
+    rw [Real.sqrt_eq_rpow, Real.rpow_def_of_pos hr, ← Real.exp_neg]; ring_nf
+  have e2 : rexp (-1 * Real.log r) = r⁻¹ := by
+    rw [neg_one_mul, Real.exp_neg, Real.exp_log hr]
+  unfold gxbook QA QC Lgbook
+  rw [e1, e2, R_eq_Rs hx hr, Fr_eq_Fs, show 2 * r / 2 = r by ring, Fr_eq_Fs,
+    Real.log_mul (by norm_num) hr.ne', Real.sqrt_mul (by norm_num)]
+  field_simp
+
+/-- `T = x^{1/3}`: `T³ = x`, `x^{2/3} = T²`, `x^{5/6} = T²√T`, and `T ≥ 6·10⁶` for `x ≥ 2.16·10²⁰`. -/
+theorem cube_root_facts {x : ℝ} (hx : 2.16e20 ≤ x) :
+    6e6 ≤ x ^ (1 / 3 : ℝ) ∧ (x ^ (1 / 3 : ℝ)) ^ 3 = x ∧ x ^ (2 / 3 : ℝ) = (x ^ (1 / 3 : ℝ)) ^ 2 ∧
+      x ^ (5 / 6 : ℝ) = (x ^ (1 / 3 : ℝ)) ^ 2 * √(x ^ (1 / 3 : ℝ)) := by
+  have hx0 : 0 ≤ x := by linarith
+  have h3 : (x ^ (1 / 3 : ℝ)) ^ 3 = x := by
+    rw [← Real.rpow_natCast, ← Real.rpow_mul hx0]; norm_num
+  refine ⟨?_, h3, ?_, ?_⟩
+  · have : (6e6 : ℝ) = ((6e6 : ℝ) ^ (3 : ℕ)) ^ (1 / 3 : ℝ) := by
+      rw [← Real.rpow_natCast, ← Real.rpow_mul (by norm_num)]; norm_num
+    rw [this]
+    exact Real.rpow_le_rpow (by positivity) (by norm_num; linarith) (by norm_num)
+  · rw [← Real.rpow_natCast, ← Real.rpow_mul hx0]; norm_num
+  · rw [Real.sqrt_eq_rpow, ← Real.rpow_natCast, ← Real.rpow_mul hx0, ← Real.rpow_mul hx0,
+      ← Real.rpow_add' hx0 (by norm_num)]
+    norm_num
+
+/-- **[H, Lemma 11.2.4] for a single scale** (our `g_x`): `r ↦ g_x(r)` is non-increasing on
+`[670, x^{1/3}/6]`. -/
+theorem gx_antitoneOn {x : ℝ} (hx : 2.16e20 ≤ x) : AntitoneOn (gxbook x) (Icc 670 (x ^ (1 / 3 : ℝ) / 6)) := by
+  obtain ⟨hT, -, -, -⟩ := cube_root_facts hx
+  have hx0 : 0 < x := by linarith
+  obtain ⟨T, hTdef⟩ : ∃ T, T = x ^ (1 / 3 : ℝ) := ⟨_, rfl⟩
+  rw [← hTdef] at hT ⊢
+  obtain ⟨B, hBdef⟩ : ∃ B, B = Real.log (9 * T / 4.008) := ⟨_, rfl⟩
+  have hB : 8.5 ≤ B := by
+    rw [hBdef, Real.le_log_iff_exp_le (by positivity)]
+    have : rexp 8.5 ≤ rexp 9 := Real.exp_le_exp.2 (by norm_num)
+    have h9 : (8200 : ℝ) ≤ 9 * T / 4.008 := by rw [le_div_iff₀ (by norm_num)]; nlinarith
+    linarith [exp_nine_le]
+  have hsub : Icc 670 (T / 6) ⊆ Icc (rexp 6) (rexp (B - 2.5)) := by
+    intro r hr
+    refine ⟨exp_six_le.trans hr.1, hr.2.trans ?_⟩
+    rw [Real.exp_sub, hBdef, Real.exp_log (by positivity), le_div_iff₀ (Real.exp_pos _)]
+    have h1 : T / 6 * rexp 2.5 ≤ T / 6 * 13.4 := by gcongr; exact exp_two_point_five_le
+    have h2 : T / 6 * 13.4 ≤ 9 * T / 4.008 := by
+      rw [le_div_iff₀ (by norm_num)]; nlinarith
+    linarith
+  have hA := (antitoneOn_comp_log (QA_antitoneOn hB)).mono hsub
+  have hC := (antitoneOn_comp_log (QC_antitoneOn (B - 2.5))).mono hsub
+  intro a ha b hb hab
+  have ha0 : 0 < a := by linarith [ha.1]
+  have hb0 : 0 < b := by linarith [hb.1]
+  rw [gx_eq hx0 ha0, gx_eq hx0 hb0, ← hTdef, ← hBdef]
+  have h1 := hA ha hb hab
+  have h2 := hC ha hb hab
+  simp only at h1 h2
+  have h3 : 2.511 / √(2 * b) ≤ 2.511 / √(2 * a) :=
+    div_le_div_of_nonneg_left (by norm_num) (by positivity) (Real.sqrt_le_sqrt (by linarith))
+  have h4 := div_le_div_of_nonneg_right h1 (Real.sqrt_nonneg 2)
+  linarith
+
+-- LinftyLevels part 1
+
+theorem Fs_monotoneOn : MonotoneOn Fs (Ici 6) := by
+  refine monotoneOn_of_deriv_nonneg (convex_Ici 6) ?_ ?_ ?_
+  · intro s hs
+    exact (Fs_hasDerivAt (by linarith [hs.out])).continuousAt.continuousWithinAt
+  · intro s hs
+    rw [interior_Ici] at hs
+    exact (Fs_hasDerivAt (by linarith [hs.out])).differentiableAt.differentiableWithinAt
+  · intro s hs
+    rw [interior_Ici] at hs
+    have hs6 : 6 < s := hs
+    rw [(Fs_hasDerivAt (by linarith)).deriv]
+    have hl : 1.79 ≤ Real.log s := by
+      rw [Real.le_log_iff_exp_le (by linarith)]
+      have : rexp 1.79 ≤ 6 := by
+        have h := Real.exp_bound' (x := 0.79) (by norm_num) (by norm_num) (n := 6) (by norm_num)
+        norm_num [Finset.sum_range_succ, Nat.factorial] at h
+        have e : rexp 1.79 = rexp 1 * rexp 0.79 := by rw [← Real.exp_add]; norm_num
+        rw [e]; nlinarith [Real.exp_one_lt_d9, Real.exp_pos 0.79]
+      linarith
+    have hs0 : 0 < s := by linarith
+    have hg := one_half_le_exp_gamma
+    rw [sub_nonneg, div_le_div_iff₀ (by positivity) hs0]
+    have : 2.50637 ≤ rexp 0.5772156649015328606065120900824024 * Real.log s ^ 2 := by nlinarith
+    nlinarith
+
+theorem Fr_monotoneOn : MonotoneOn Frbook (Ici 670) := by
+  intro a ha b hb hab
+  have ha0 : 0 < a := by linarith [ha.out]
+  have h6 : ∀ r ∈ Ici (670 : ℝ), (6 : ℝ) ≤ Real.log r := fun r hr => by
+    rw [Real.le_log_iff_exp_le (by linarith [hr.out])]; exact exp_six_le.trans hr
+  rw [Fr_eq_Fs, Fr_eq_Fs]
+  exact Fs_monotoneOn (h6 a ha) (h6 b hb) (Real.log_le_log ha0 hab)
+
+theorem Fr_pos {r : ℝ} (hr : 670 ≤ r) : 0 < Frbook r := by
+  have h6 : (6 : ℝ) ≤ Real.log r := by
+    rw [Real.le_log_iff_exp_le (by linarith)]; exact exp_six_le.trans hr
+  rw [Fr_eq_Fs]; linarith [Fs_ge (s := Real.log r) (by linarith)]
+
+theorem Lg_monotoneOn : MonotoneOn Lgbook (Ici 1340) := by
+  intro a ha b hb hab
+  have ha' : (670 : ℝ) ≤ a / 2 := by linarith [ha.out]
+  have hb' : (670 : ℝ) ≤ b / 2 := by linarith [hb.out]
+  have hF := Fr_monotoneOn (show a / 2 ∈ Ici (670 : ℝ) from ha')
+    (show b / 2 ∈ Ici (670 : ℝ) from hb') (by linarith)
+  have hFa := Fr_pos ha'
+  have hl := Real.log_le_log (by linarith [ha.out]) hab
+  have hla : 0 ≤ Real.log a := Real.log_nonneg (by linarith [ha.out])
+  unfold Lgbook
+  have : Frbook (a / 2) * (13 / 4 * Real.log a + 7.82) ≤ Frbook (b / 2) * (13 / 4 * Real.log b + 7.82) :=
+    mul_le_mul hF (by linarith) (by positivity) (by linarith)
+  linarith
+
+/-- `R_{z,t}` decreases in `z` and increases in `t` (in the range where both logarithms are
+positive): `Rbook z' t' ≤ Rbook z t` if `t' ≤ t` and `9z^{1/3}/(2.004 t) ≤ 9z'^{1/3}/(2.004 t')`. -/
+theorem R_le_R {z z' t t' : ℝ} (ht' : 1 ≤ 4 * t') (htt : t' ≤ t)
+    (hb : 1 < 9 * z ^ (1 / 3 : ℝ) / (2.004 * t))
+    (hbb : 9 * z ^ (1 / 3 : ℝ) / (2.004 * t) ≤ 9 * z' ^ (1 / 3 : ℝ) / (2.004 * t')) :
+    Rbook z' t' ≤ Rbook z t := by
+  unfold Rbook
+  have ht0 : 0 < t' := by linarith
+  have hu := Real.log_le_log (by linarith) (show 4 * t' ≤ 4 * t by linarith)
+  have hu0 : 0 ≤ Real.log (4 * t') := Real.log_nonneg ht'
+  have hv0 : 0 < Real.log (9 * z ^ (1 / 3 : ℝ) / (2.004 * t)) := Real.log_pos hb
+  have hv := Real.log_le_log (by linarith) hbb
+  have hq : Real.log (4 * t') / (2 * Real.log (9 * z' ^ (1 / 3 : ℝ) / (2.004 * t'))) ≤
+      Real.log (4 * t) / (2 * Real.log (9 * z ^ (1 / 3 : ℝ) / (2.004 * t))) := by
+    apply div_le_div₀ (hu0.trans hu) hu (by positivity) (by linarith)
+  have hq0 : 0 ≤ Real.log (4 * t') / (2 * Real.log (9 * z' ^ (1 / 3 : ℝ) / (2.004 * t'))) :=
+    div_nonneg hu0 (by linarith)
+  have := Real.log_le_log (by linarith) (add_le_add_right hq 1)
+  linarith
+
+/-- **Scaling of `g`**: for `w ≤ 1`, `g_{wy}(wn) ≤ g_y(n)/w`. -/
+theorem gx_scale_le_of_le_one {y n w : ℝ} (hy : 0 < y) (hw : 0 < w) (hw1 : w ≤ 1)
+    (hn : 670 ≤ w * n) (hny : n ≤ y ^ (1 / 3 : ℝ) / 6) :
+    gxbook (w * y) (w * n) ≤ gxbook y n / w := by
+  have hn0 : 0 < n := by nlinarith
+  have hn670 : 670 ≤ n := by nlinarith
+  have hw13 : w ≤ w ^ (1 / 3 : ℝ) := by
+    simpa using Real.rpow_le_rpow_of_exponent_ge hw hw1 (show (1 / 3 : ℝ) ≤ 1 by norm_num)
+  have hY : 0 < y ^ (1 / 3 : ℝ) := by positivity
+  have hwy : (w * y) ^ (1 / 3 : ℝ) = w ^ (1 / 3 : ℝ) * y ^ (1 / 3 : ℝ) :=
+    Real.mul_rpow hw.le hy.le
+  -- `Rbook`
+  have hR : Rbook (w * y) (2 * (w * n)) ≤ Rbook y (2 * n) := by
+    refine R_le_R (by nlinarith) (by nlinarith) ?_ ?_
+    · rw [one_lt_div (by positivity)]; nlinarith
+    · rw [hwy, div_le_div_iff₀ (by positivity) (by positivity)]
+      have : y ^ (1 / 3 : ℝ) * (2.004 * (2 * (w * n))) ≤
+          w ^ (1 / 3 : ℝ) * y ^ (1 / 3 : ℝ) * (2.004 * (2 * n)) := by
+        have := mul_le_mul_of_nonneg_left hw13 (by positivity : (0:ℝ) ≤ y ^ (1 / 3 : ℝ) * 4.008 * n)
+        nlinarith
+      nlinarith
+  have hR0 : 0 ≤ Rbook (w * y) (2 * (w * n)) := R_nonneg (by nlinarith) (by
+    rw [hwy]
+    have := mul_le_mul_of_nonneg_left hw13 (by positivity : (0:ℝ) ≤ y ^ (1 / 3 : ℝ))
+    nlinarith)
+  have hl : Real.log (2 * (w * n)) ≤ Real.log (2 * n) := Real.log_le_log (by nlinarith) (by nlinarith)
+  have hl0 : 0 ≤ Real.log (2 * (w * n)) := Real.log_nonneg (by nlinarith)
+  have hF : Frbook (w * n) ≤ Frbook n :=
+    Fr_monotoneOn (show w * n ∈ Ici (670 : ℝ) from hn) (show n ∈ Ici (670 : ℝ) from hn670) (by nlinarith)
+  have hF0 := Fr_pos hn
+  have hnum : (Rbook (w * y) (2 * (w * n)) * Real.log (2 * (w * n)) + 0.8764) * √(Frbook (w * n)) + 2.511 ≤
+      (Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511 := by
+    have h1 : Rbook (w * y) (2 * (w * n)) * Real.log (2 * (w * n)) ≤ Rbook y (2 * n) * Real.log (2 * n) :=
+      mul_le_mul hR hl hl0 (hR0.trans hR)
+    have h2 := Real.sqrt_le_sqrt hF
+    have := mul_le_mul (add_le_add_right h1 0.8764) h2 (Real.sqrt_nonneg _) (by
+      have := mul_nonneg (hR0.trans hR) (hl0.trans hl); linarith)
+    linarith
+  have hnum0 : 0 ≤ (Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511 := by
+    have := mul_nonneg (hR0.trans hR) (hl0.trans hl); positivity
+  have hsq : √(2 * (w * n)) = √w * √(2 * n) := by
+    rw [show 2 * (w * n) = w * (2 * n) by ring, Real.sqrt_mul hw.le]
+  have hsw : w ≤ √w := by
+    rw [Real.le_sqrt hw.le hw.le]; nlinarith
+  have hA : ((Rbook (w * y) (2 * (w * n)) * Real.log (2 * (w * n)) + 0.8764) * √(Frbook (w * n)) + 2.511) /
+      √(2 * (w * n)) ≤ ((Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511) / √(2 * n) / w := by
+    rw [div_div, hsq]
+    calc _ ≤ ((Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511) / (√w * √(2 * n)) :=
+          div_le_div_of_nonneg_right hnum (by positivity)
+      _ ≤ _ := by
+          apply div_le_div_of_nonneg_left hnum0 (by positivity)
+          rw [mul_comm]; exact mul_le_mul_of_nonneg_right hsw (Real.sqrt_nonneg _)
+  have hL : Lgbook (2 * (w * n)) / (w * n) ≤ Lgbook (2 * n) / n / w := by
+    rw [div_div, mul_comm n w]
+    exact div_le_div_of_nonneg_right (Lg_monotoneOn (show 2 * (w * n) ∈ Ici (1340 : ℝ) by
+      simp only [Set.mem_Ici]; linarith) (show 2 * n ∈ Ici (1340 : ℝ) by simp only [Set.mem_Ici]; linarith)
+      (by nlinarith)) (by positivity)
+  have hC : 3.8 * (w * y) ^ (-1 / 6 : ℝ) ≤ 3.8 * y ^ (-1 / 6 : ℝ) / w := by
+    have h1 : w ^ (-1 / 6 : ℝ) ≤ w⁻¹ := by
+      rw [← Real.rpow_neg_one]
+      exact Real.rpow_le_rpow_of_exponent_ge hw hw1 (by norm_num)
+    have := mul_le_mul_of_nonneg_left h1 (by positivity : (0:ℝ) ≤ 3.8 * y ^ (-1 / 6 : ℝ))
+    calc 3.8 * (w * y) ^ (-1 / 6 : ℝ) = 3.8 * y ^ (-1 / 6 : ℝ) * w ^ (-1 / 6 : ℝ) := by
+          rw [Real.mul_rpow hw.le hy.le]; ring
+      _ ≤ 3.8 * y ^ (-1 / 6 : ℝ) * w⁻¹ := this
+      _ = 3.8 * y ^ (-1 / 6 : ℝ) / w := by ring
+  have e : gxbook y n / w = ((Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511) / √(2 * n) / w +
+      Lgbook (2 * n) / n / w + 3.8 * y ^ (-1 / 6 : ℝ) / w := by unfold gxbook; ring
+  rw [e]
+  unfold gxbook
+  linarith
+
+/-- **Scaling of `g`**: for `w ≥ 1`, `g_{wy}(n) ≤ g_y(n)`. -/
+theorem gx_scale_le_of_one_le {y n w : ℝ} (hy : 0 < y) (hw : 1 ≤ w)
+    (hn : 670 ≤ n) (hny : n ≤ y ^ (1 / 3 : ℝ) / 6) :
+    gxbook (w * y) n ≤ gxbook y n := by
+  have hw0 : 0 < w := by linarith
+  have hY : 0 < y ^ (1 / 3 : ℝ) := by positivity
+  have hYw : y ^ (1 / 3 : ℝ) ≤ (w * y) ^ (1 / 3 : ℝ) :=
+    Real.rpow_le_rpow hy.le (by nlinarith) (by norm_num)
+  have hR : Rbook (w * y) (2 * n) ≤ Rbook y (2 * n) := by
+    refine R_le_R (by linarith) le_rfl ?_ ?_
+    · rw [one_lt_div (by positivity)]; nlinarith
+    · exact div_le_div_of_nonneg_right (by linarith) (by positivity)
+  have hR0 : 0 ≤ Rbook (w * y) (2 * n) := R_nonneg (by linarith) (by linarith)
+  have hl0 : 0 ≤ Real.log (2 * n) := Real.log_nonneg (by linarith)
+  have hF0 := Fr_pos hn
+  have hA : (Rbook (w * y) (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) ≤
+      (Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) :=
+    mul_le_mul_of_nonneg_right (by nlinarith) (Real.sqrt_nonneg _)
+  have hC : (w * y) ^ (-1 / 6 : ℝ) ≤ y ^ (-1 / 6 : ℝ) :=
+    Real.rpow_le_rpow_of_nonpos hy (by nlinarith) (by norm_num)
+  unfold gxbook
+  have := div_le_div_of_nonneg_right (show (Rbook (w * y) (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511 ≤
+    (Rbook y (2 * n) * Real.log (2 * n) + 0.8764) * √(Frbook n) + 2.511 by linarith) (Real.sqrt_nonneg (2 * n))
+  have := mul_le_mul_of_nonneg_left hC (show (0:ℝ) ≤ 3.8 by norm_num)
+  linarith
+
+/-- Both cases: `g_{wy}(min(1, w) n) ≤ g_y(n) · max(1, 1/w)`. -/
+theorem gx_scale_le {y n w : ℝ} (hy : 0 < y) (hw : 0 < w) (hn : 670 ≤ min 1 w * n)
+    (hny : n ≤ y ^ (1 / 3 : ℝ) / 6) :
+    gxbook (w * y) (min 1 w * n) ≤ gxbook y n * max 1 (1 / w) := by
+  rcases le_total w 1 with h | h
+  · rw [min_eq_right h] at hn ⊢
+    rw [max_eq_right (by rw [le_div_iff₀ hw]; linarith), ← div_eq_mul_one_div]
+    exact gx_scale_le_of_le_one hy hw h hn hny
+  · rw [min_eq_left h, one_mul] at hn ⊢
+    rw [max_eq_left (by rw [div_le_iff₀ hw]; linarith), mul_one]
+    exact gx_scale_le_of_one_le hy h hn hny
+
+-- LinftyLevels part 2
+
+theorem hfun_antitone {z₁ z₂ : ℝ} (h9 : rexp 9 ≤ z₁) (h12 : z₁ ≤ z₂) : hfunbook z₂ ≤ hfunbook z₁ := by
+  have hz₁ : 0 < z₁ := lt_of_lt_of_le (Real.exp_pos 9) h9
+  have hz₂ : 0 < z₂ := by linarith
+  have hs₁ : 9 ≤ Real.log z₁ := by rw [Real.le_log_iff_exp_le hz₁]; exact h9
+  have hs12 := Real.log_le_log hz₁ h12
+  have hrp : ∀ z : ℝ, 0 < z → ∀ p : ℝ, z ^ p = rexp (p * Real.log z) := fun z hz p => by
+    rw [Real.rpow_def_of_pos hz, mul_comm]
+  -- first term
+  have hA := antitoneOn_mul_exp_neg (Q := fun s => s ^ (3 / 2 : ℝ))
+    (Q' := fun s => 3 / 2 * s ^ (1 / 2 : ℝ)) (s₁ := 9) (s₂ := Real.log z₂) (p := 1 / 6)
+    (fun s hs => by
+      have := Real.hasDerivAt_rpow_const (x := s) (p := 3 / 2) (Or.inl (by linarith [hs.1]))
+      convert this using 2; norm_num)
+    (fun s hs => by
+      have hs0 : 0 < s := by linarith [hs.1]
+      have e : s ^ (3 / 2 : ℝ) = s * s ^ (1 / 2 : ℝ) := by
+        rw [← Real.rpow_one_add' hs0.le (by norm_num)]; norm_num
+      rw [e]
+      have : 0 ≤ s ^ (1 / 2 : ℝ) := by positivity
+      nlinarith [hs.1])
+  have hB := antitoneOn_mul_exp_neg (Q := fun s => s) (Q' := fun _ => 1) (s₁ := 9)
+    (s₂ := Real.log z₂) (p := 1 / 3) (fun s _ => hasDerivAt_id s) (fun s hs => by
+      linarith [hs.1])
+  have m1 : Real.log z₁ ∈ Icc 9 (Real.log z₂) := ⟨hs₁, hs12⟩
+  have m2 : Real.log z₂ ∈ Icc 9 (Real.log z₂) := ⟨hs₁.trans hs12, le_rfl⟩
+  have h1 := hA m1 m2 hs12
+  have h2 := hB m1 m2 hs12
+  simp only at h1 h2
+  unfold hfunbook
+  rw [hrp z₁ hz₁, hrp z₂ hz₂, hrp z₁ hz₁ (-1 / 3), hrp z₂ hz₂ (-1 / 3)]
+  have e1 : ∀ s : ℝ, rexp (-1 / 6 * s) = rexp (-(1 / 6) * s) := fun s => by ring_nf
+  have e2 : ∀ s : ℝ, rexp (-1 / 3 * s) = rexp (-(1 / 3) * s) := fun s => by ring_nf
+  rw [e1, e1, e2, e2]
+  nlinarith
+
+theorem hfun_nonneg {z : ℝ} (hz : 1 ≤ z) : 0 ≤ hfunbook z := by
+  unfold hfunbook
+  have := Real.log_nonneg hz
+  positivity
+
+/-- `h(wy) ≤ h(y) max(1, 1/w)` for `wy ≥ e⁹`, `y ≥ e⁹`. -/
+theorem hfun_scale_le {y w : ℝ} (hy : rexp 9 ≤ y) (hw : 0 < w) (hwy : rexp 9 ≤ w * y) :
+    hfunbook (w * y) ≤ hfunbook y * max 1 (1 / w) := by
+  have hy0 : 0 < y := lt_of_lt_of_le (Real.exp_pos 9) hy
+  rcases le_total 1 w with h | h
+  · rw [max_eq_left (by rw [div_le_iff₀ hw]; linarith), mul_one]
+    exact hfun_antitone hy (by nlinarith)
+  · rw [max_eq_right (by rw [le_div_iff₀ hw]; linarith)]
+    have hwy0 : 0 < w * y := by positivity
+    have hl : Real.log (w * y) ≤ Real.log y := Real.log_le_log hwy0 (by nlinarith)
+    have hl0 : 0 ≤ Real.log (w * y) := Real.log_nonneg (by
+      have := Real.add_one_le_exp 9; linarith)
+    have h6 : (w * y) ^ (-1 / 6 : ℝ) ≤ y ^ (-1 / 6 : ℝ) * (1 / w) := by
+      rw [Real.mul_rpow hw.le hy0.le, mul_comm]
+      refine mul_le_mul_of_nonneg_left ?_ (by positivity)
+      rw [one_div, ← Real.rpow_neg_one]
+      exact Real.rpow_le_rpow_of_exponent_ge hw h (by norm_num)
+    have h3 : (w * y) ^ (-1 / 3 : ℝ) ≤ y ^ (-1 / 3 : ℝ) * (1 / w) := by
+      rw [Real.mul_rpow hw.le hy0.le, mul_comm]
+      refine mul_le_mul_of_nonneg_left ?_ (by positivity)
+      rw [one_div, ← Real.rpow_neg_one]
+      exact Real.rpow_le_rpow_of_exponent_ge hw h (by norm_num)
+    have hp : Real.log (w * y) ^ (3 / 2 : ℝ) ≤ Real.log y ^ (3 / 2 : ℝ) :=
+      Real.rpow_le_rpow hl0 hl (by norm_num)
+    have hp0 : 0 ≤ Real.log (w * y) ^ (3 / 2 : ℝ) := by positivity
+    unfold hfunbook
+    have t1 : 0.276 * (w * y) ^ (-1 / 6 : ℝ) * Real.log (w * y) ^ (3 / 2 : ℝ) ≤
+        0.276 * (y ^ (-1 / 6 : ℝ) * (1 / w)) * Real.log y ^ (3 / 2 : ℝ) := by
+      gcongr
+    have t2 : 1234 * (w * y) ^ (-1 / 3 : ℝ) * Real.log (w * y) ≤
+        1234 * (y ^ (-1 / 3 : ℝ) * (1 / w)) * Real.log y := by
+      gcongr
+    nlinarith
+
+-- LinftyLevels: exp_nine_le_y
+
+theorem exp_nine_le_y {y : ℝ} (hy : 1e25 ≤ y) : rexp 9 ≤ y := exp_nine_le.trans (by linarith)
+
+-- MinorTotal: ghatYbook lemmas
+
+theorem ghatY_nonneg {y n : ℝ} (hy : 1 ≤ y) (hn : 0 < n) : 0 ≤ ghatYbook y n := by
+  unfold ghatYbook
+  have := hfun_nonneg hy
+  have : 0 ≤ max (gxbook y n) (hfunbook y) := this.trans (le_max_right _ _)
+  positivity
+
+theorem ghatY_antitone {y n m : ℝ} (hy : 2.16e20 ≤ y) (hn : 670 ≤ n) (hnm : n ≤ m)
+    (hm : m ≤ y ^ (1 / 3 : ℝ) / 6) : ghatYbook y m ≤ ghatYbook y n := by
+  unfold ghatYbook
+  have h1 := gx_antitoneOn hy ⟨hn, hnm.trans hm⟩ ⟨hn.trans hnm, hm⟩ hnm
+  have hn0 : 0 < n := by linarith
+  have h2 : 17 * (670 / m) ^ 3 / 3 ≤ 17 * (670 / n) ^ 3 / 3 := by
+    have : 670 / m ≤ 670 / n := div_le_div_of_nonneg_left (by norm_num) hn0 hnm
+    have := pow_le_pow_left₀ (div_nonneg (by norm_num) (by linarith)) this 3
+    linarith
+  have h3 : max (gxbook y m) (hfunbook y) ≤ max (gxbook y n) (hfunbook y) := max_le_max h1 le_rfl
+  linarith
+
+-- NumericsCore
+
+theorem rpow_neg_sixth_le {Y t : ℝ} (ht : 0 < t) (h : (1 / t) ^ 6 ≤ Y) :
+    Y ^ (-1 / 6 : ℝ) ≤ t := by
+  have h1 : ((1 / t) ^ 6) ^ (-1 / 6 : ℝ) = t := by
+    rw [← Real.rpow_natCast, ← Real.rpow_mul (by positivity)]; norm_num
+    rw [Real.rpow_neg_one, inv_inv]
+  calc Y ^ (-1 / 6 : ℝ) ≤ ((1 / t) ^ 6) ^ (-1 / 6 : ℝ) :=
+        Real.rpow_le_rpow_of_nonpos (by positivity) h (by norm_num)
+    _ = t := h1
+
+theorem le_rpow_third {Y u : ℝ} (hu : 0 ≤ u) (h : u ^ 3 ≤ Y) : u ≤ Y ^ (1 / 3 : ℝ) := by
+  have h1 : (u ^ 3) ^ (1 / 3 : ℝ) = u := by
+    rw [← Real.rpow_natCast, ← Real.rpow_mul hu]; norm_num
+  calc u = (u ^ 3) ^ (1 / 3 : ℝ) := h1.symm
+    _ ≤ Y ^ (1 / 3 : ℝ) := Real.rpow_le_rpow (by positivity) h (by norm_num)
+
+theorem hfun_le_num {Y ℓ sq t : ℝ} (hY : 1 ≤ Y) (hl : Real.log Y ≤ ℓ) (hsq : ℓ ≤ sq ^ 2)
+    (hsq0 : 0 ≤ sq) (ht : Y ^ (-1 / 6 : ℝ) ≤ t) :
+    hfunbook Y ≤ 0.276 * t * (ℓ * sq) + 1234 * t ^ 2 * ℓ := by
+  have hY0 : 0 < Y := by linarith
+  have hl0 : 0 ≤ Real.log Y := Real.log_nonneg hY
+  have h6 : 0 ≤ Y ^ (-1 / 6 : ℝ) := by positivity
+  have h32 : Real.log Y ^ (3 / 2 : ℝ) ≤ ℓ * sq := by
+    have e : Real.log Y ^ (3 / 2 : ℝ) = Real.log Y * √(Real.log Y) := by
+      rw [Real.sqrt_eq_rpow, ← Real.rpow_one_add' hl0 (by norm_num)]; norm_num
+    rw [e]
+    have : √(Real.log Y) ≤ sq := by
+      rw [Real.sqrt_le_left hsq0]; linarith
+    exact mul_le_mul hl this (Real.sqrt_nonneg _) (hl0.trans hl)
+  have h3 : Y ^ (-1 / 3 : ℝ) ≤ t ^ 2 := by
+    have : Y ^ (-1 / 3 : ℝ) = (Y ^ (-1 / 6 : ℝ)) ^ 2 := by
+      rw [← Real.rpow_natCast, ← Real.rpow_mul hY0.le]; norm_num
+    rw [this]; exact pow_le_pow_left₀ h6 ht 2
+  unfold hfunbook
+  have := mul_le_mul ht h32 (by positivity) (h6.trans ht)
+  have := mul_le_mul h3 hl hl0 (by positivity)
+  nlinarith
+
+/-- **Certified evaluation of `ĝ(Y, M)`.** -/
+theorem ghatY_le_num {Y M u a₁ b₁ b₂ ρ c₁ c₂ s₁ s₂ t₁ h₁ G : ℝ}
+    (hY : 1e25 ≤ Y) (hM : 670 ≤ M) (hu : 0 ≤ u) (hu3 : u ^ 3 ≤ Y) (hMu : M ≤ u / 6)
+    (h1 : Real.log (2 * M) ≤ a₁) (h2 : Real.log (8 * M) ≤ b₁)
+    (h3 : b₂ ≤ Real.log (9 * u / (4.008 * M))) (hb₂ : 0 < b₂)
+    (h4 : Real.log (1 + b₁ / (2 * b₂)) ≤ ρ) (h5 : Real.log (Real.log M) ≤ c₁)
+    (h6 : c₂ ≤ Real.log (Real.log M)) (hc₂ : 0 < c₂)
+    (h7 : 1.7882 * c₁ + 2.50637 / c₂ ≤ s₁ ^ 2) (hs₁ : 0 ≤ s₁) (h8 : s₂ ^ 2 ≤ 2 * M) (hs₂ : 0 < s₂)
+    (h9 : Y ^ (-1 / 6 : ℝ) ≤ t₁) (h10 : hfunbook Y ≤ h₁)
+    (hGa : 1.398 * ((((0.27125 * ρ + 0.41415) * a₁ + 0.8764) * s₁ + 2.511) / s₂ +
+        ((1.7882 * c₁ + 2.50637 / c₂) * (13 / 4 * a₁ + 7.82) + 13.66 * a₁ + 37.55) / M + 3.8 * t₁) +
+        17 * (670 / M) ^ 3 / 3 ≤ G)
+    (hGb : 1.398 * h₁ + 17 * (670 / M) ^ 3 / 3 ≤ G) :
+    ghatYbook Y M ≤ G := by
+  have hY0 : 0 < Y := by linarith
+  have hM0 : 0 < M := by linarith
+  have hYu : u ≤ Y ^ (1 / 3 : ℝ) := le_rpow_third hu hu3
+  -- `Rbook`
+  have hl8 : 0 ≤ Real.log (8 * M) := Real.log_nonneg (by linarith)
+  have hR : Rbook Y (2 * M) ≤ 0.27125 * ρ + 0.41415 := by
+    unfold Rbook
+    have e : 9 * Y ^ (1 / 3 : ℝ) / (2.004 * (2 * M)) = 9 * Y ^ (1 / 3 : ℝ) / (4.008 * M) := by ring
+    rw [show 4 * (2 * M) = 8 * M by ring, e]
+    have hu0 : 0 < u := by linarith
+    have hv : b₂ ≤ Real.log (9 * Y ^ (1 / 3 : ℝ) / (4.008 * M)) :=
+      h3.trans (Real.log_le_log (by positivity) (by gcongr))
+    have hq : Real.log (8 * M) / (2 * Real.log (9 * Y ^ (1 / 3 : ℝ) / (4.008 * M))) ≤ b₁ / (2 * b₂) :=
+      div_le_div₀ (hl8.trans h2) h2 (by positivity) (by linarith)
+    have hq0 : 0 ≤ Real.log (8 * M) / (2 * Real.log (9 * Y ^ (1 / 3 : ℝ) / (4.008 * M))) :=
+      div_nonneg hl8 (by linarith)
+    have := Real.log_le_log (by linarith)
+      (show 1 + Real.log (8 * M) / (2 * Real.log (9 * Y ^ (1 / 3 : ℝ) / (4.008 * M))) ≤
+        1 + b₁ / (2 * b₂) by linarith)
+    linarith
+  have hR0 : 0 ≤ Rbook Y (2 * M) := R_nonneg (by linarith) (by linarith)
+  have hl2 : 0 ≤ Real.log (2 * M) := Real.log_nonneg (by linarith)
+  have hFpos := Fr_pos hM
+  have hF : Frbook M ≤ 1.7882 * c₁ + 2.50637 / c₂ := by
+    unfold Frbook
+    have hg := exp_gamma_le_sharp
+    have hll : 0 < Real.log (Real.log M) := lt_of_lt_of_le hc₂ h6
+    have t1 : rexp 0.5772156649015328606065120900824024 * Real.log (Real.log M) ≤ 1.7882 * c₁ :=
+      mul_le_mul hg h5 hll.le (by norm_num)
+    have t2 : 2.50637 / Real.log (Real.log M) ≤ 2.50637 / c₂ :=
+      div_le_div_of_nonneg_left (by norm_num) hc₂ h6
+    linarith
+  have hsF : √(Frbook M) ≤ s₁ := by
+    rw [Real.sqrt_le_left hs₁]; linarith
+  have hs2M : s₂ ≤ √(2 * M) := Real.le_sqrt_of_sq_le h8
+  have hA : ((Rbook Y (2 * M) * Real.log (2 * M) + 0.8764) * √(Frbook M) + 2.511) / √(2 * M) ≤
+      (((0.27125 * ρ + 0.41415) * a₁ + 0.8764) * s₁ + 2.511) / s₂ := by
+    have hnum : (Rbook Y (2 * M) * Real.log (2 * M) + 0.8764) * √(Frbook M) + 2.511 ≤
+        ((0.27125 * ρ + 0.41415) * a₁ + 0.8764) * s₁ + 2.511 := by
+      have : Rbook Y (2 * M) * Real.log (2 * M) ≤ (0.27125 * ρ + 0.41415) * a₁ :=
+        mul_le_mul hR h1 hl2 (hR0.trans hR)
+      have := mul_le_mul (add_le_add_right this 0.8764) hsF (Real.sqrt_nonneg _)
+        (by have := mul_nonneg (hR0.trans hR) (hl2.trans h1); linarith)
+      linarith
+    exact div_le_div₀ (by
+      have := mul_nonneg (hR0.trans hR) (hl2.trans h1)
+      have : 0 ≤ s₁ := hs₁
+      positivity) hnum hs₂ hs2M
+  have hL : Lgbook (2 * M) / M ≤ ((1.7882 * c₁ + 2.50637 / c₂) * (13 / 4 * a₁ + 7.82) + 13.66 * a₁ + 37.55) / M := by
+    apply div_le_div_of_nonneg_right _ hM0.le
+    unfold Lgbook
+    rw [show 2 * M / 2 = M by ring]
+    have := mul_le_mul hF (show 13 / 4 * Real.log (2 * M) + 7.82 ≤ 13 / 4 * a₁ + 7.82 by linarith)
+      (by linarith) (by linarith [hFpos.le.trans hF])
+    linarith
+  have hgx : gxbook Y M ≤ (((0.27125 * ρ + 0.41415) * a₁ + 0.8764) * s₁ + 2.511) / s₂ +
+      ((1.7882 * c₁ + 2.50637 / c₂) * (13 / 4 * a₁ + 7.82) + 13.66 * a₁ + 37.55) / M + 3.8 * t₁ := by
+    unfold gxbook; linarith
+  unfold ghatYbook
+  rcases le_total (gxbook Y M) (hfunbook Y) with h | h
+  · rw [max_eq_right h]; linarith
+  · rw [max_eq_left h]; linarith
+
+theorem ghatY_mono_y {Y y M : ℝ} (hY : 1e25 ≤ Y) (hYy : Y ≤ y) (hM : 670 ≤ M)
+    (hMY : M ≤ Y ^ (1 / 3 : ℝ) / 6) : ghatYbook y M ≤ ghatYbook Y M := by
+  have hY0 : 0 < Y := by linarith
+  have hw : 1 ≤ y / Y := by rw [le_div_iff₀ hY0]; linarith
+  have h1 := gx_scale_le_of_one_le hY0 hw hM hMY
+  rw [div_mul_cancel₀ _ hY0.ne'] at h1
+  have h2 := hfun_antitone (exp_nine_le_y hY) hYy
+  unfold ghatYbook
+  have := max_le_max h1 h2
+  linarith
+
+theorem sum_Ico_log_eq {M M' : ℕ} (hM : 1 ≤ M) (hMM : M ≤ M') :
+    ∑ n ∈ Finset.Ico M M', Real.log (((n : ℝ) + 1) / n) = Real.log ((M' : ℝ) / M) := by
+  induction M', hMM using Nat.le_induction with
+  | base => simp
+  | succ k hk ih =>
+    rw [Finset.sum_Ico_succ_top hk, ih]
+    have hk1 : (1 : ℝ) ≤ k := by exact_mod_cast hM.trans hk
+    have hM1 : (1 : ℝ) ≤ M := by exact_mod_cast hM
+    rw [← Real.log_mul (by positivity) (by positivity)]
+    congr 1; push_cast; field_simp
+
+/-- Block bound: `Σ_{M ≤ n < M'} f(n) log((n+1)/n) ≤ f(M) log(M'/M)` for `f` antitone and `≥ 0`. -/
+theorem sum_Ico_log_le {f : ℕ → ℝ} {M M' : ℕ} (hM : 1 ≤ M) (hMM : M ≤ M')
+    (hf : ∀ n, M ≤ n → n < M' → f n ≤ f M) :
+    ∑ n ∈ Finset.Ico M M', f n * Real.log (((n : ℝ) + 1) / n) ≤ f M * Real.log ((M' : ℝ) / M) := by
+  have hlog : ∀ n ∈ Finset.Ico M M', 0 ≤ Real.log (((n : ℝ) + 1) / n) := fun n hn => by
+    have : (1 : ℝ) ≤ n := by exact_mod_cast hM.trans (Finset.mem_Ico.1 hn).1
+    exact Real.log_nonneg (by rw [le_div_iff₀ (by linarith)]; linarith)
+  calc ∑ n ∈ Finset.Ico M M', f n * Real.log (((n : ℝ) + 1) / n)
+      ≤ ∑ n ∈ Finset.Ico M M', f M * Real.log (((n : ℝ) + 1) / n) := by
+        refine Finset.sum_le_sum fun n hn => mul_le_mul_of_nonneg_right ?_ (hlog n hn)
+        exact hf n (Finset.mem_Ico.1 hn).1 (Finset.mem_Ico.1 hn).2
+    _ = f M * Real.log ((M' : ℝ) / M) := by rw [← Finset.mul_sum, sum_Ico_log_eq hM hMM]
+
+/-- Chains of blocks. -/
+theorem sum_Ico_chain_le {f : ℕ → ℝ} (p : ℕ → ℕ) (k : ℕ) (hp1 : 1 ≤ p 0)
+    (hpm : ∀ i < k, p i ≤ p (i + 1))
+    (hf : ∀ i < k, ∀ n, p i ≤ n → n < p (i + 1) → f n ≤ f (p i)) :
+    ∑ n ∈ Finset.Ico (p 0) (p k), f n * Real.log (((n : ℝ) + 1) / n) ≤
+      ∑ i ∈ range k, f (p i) * Real.log ((p (i + 1) : ℝ) / p i) := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    have hmono : ∀ i ≤ k, p 0 ≤ p i := by
+      intro i hi
+      induction i with
+      | zero => exact le_rfl
+      | succ j ihj => exact (ihj (by omega)).trans (hpm j (by omega))
+    rw [← Finset.sum_Ico_consecutive _ (hmono k le_rfl) (hpm k (by omega)), Finset.sum_range_succ]
+    refine add_le_add (ih (fun i hi => hpm i (by omega)) (fun i hi => hf i (by omega))) ?_
+    exact sum_Ico_log_le (hp1.trans (hmono k le_rfl)) (hpm k (by omega)) (hf k (by omega))
+
+/-! ## `σ` and `D` as functions of `L = log x` -/
+
+/-- `D(x) = L/2 - (log 14 - c_E)`. -/
+theorem Dx_eq {x : ℝ} (hx : 0 < x) : Dxbook x = Real.log x / 2 - (Real.log 14 - cEbook) := by
+  unfold Dxbook
+  have h784 : Real.log 784 = 2 * Real.log 28 := by
+    rw [show (784:ℝ) = 28 ^ 2 by norm_num, Real.log_pow]; norm_num
+  have h28 : Real.log 28 = Real.log 2 + Real.log 14 := by
+    rw [← Real.log_mul (by norm_num) (by norm_num)]; norm_num
+  rw [Real.log_mul (by norm_num) (by positivity), Real.log_sqrt (by positivity),
+    Real.log_div hx.ne' (by norm_num), h784, h28]
+  ring
+
+theorem log14_bounds : 2.6390 ≤ Real.log 14 ∧ Real.log 14 ≤ 2.6391 := by
+  constructor
+  · have := le_log_num (z := 14) 2 0.6390 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)
+    norm_num at this ⊢; linarith
+  · have := log_le_num (z := 14) 2 0.6391 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)
+    norm_num at this ⊢; linarith
+
+/-- `σ(x) ≤ a L - 0.021095` with `a = 0.640208000017`, for `x ≥ 4.9·10²⁶`. -/
+theorem sig_le_lin {x : ℝ} (hx : 4.9e26 ≤ x) :
+    sigbook x ≤ 0.640208000017 * Real.log x - 0.021095 := by
+  unfold sigbook
+  have hx0 : 0 < x := by linarith
+  have hl : 0 ≤ Real.log x := Real.log_nonneg (by linarith)
+  have hs : (2.2e13 : ℝ) ≤ √x := by rw [Real.le_sqrt (by norm_num) hx0.le]; linarith
+  have : 366.91 / √x ≤ 0.000000000017 := by
+    rw [div_le_iff₀ (by linarith)]; linarith
+  nlinarith
+
+/-- `σ/D ≤ (a L₀ - 0.021095)/(L₀/2 - d)` for `L = log x ≥ L₀ ≥ 60`. -/
+theorem sig_div_Dx_le {x L₀ : ℝ} (hx : 4.9e26 ≤ x) (hL₀ : 60 ≤ L₀) (hL : L₀ ≤ Real.log x) :
+    sigbook x / Dxbook x ≤ (0.640208000017 * L₀ - 0.021095) / (L₀ / 2 - (Real.log 14 - cEbook)) := by
+  have hx0 : 0 < x := by linarith
+  obtain ⟨h14a, h14b⟩ := log14_bounds
+  have hcE : cEbook = 1.33258 := rfl
+  set d := Real.log 14 - cEbook
+  have hd1 : 1.3064 ≤ d := by simp only [d, hcE]; linarith
+  have hd2 : d ≤ 1.3066 := by simp only [d, hcE]; linarith
+  rw [Dx_eq hx0]
+  set L := Real.log x
+  have hD : 0 < L / 2 - d := by linarith
+  have hD₀ : 0 < L₀ / 2 - d := by linarith
+  have hs := sig_le_lin hx
+  have hs0 : 0 ≤ 0.640208000017 * L - 0.021095 := by linarith
+  calc sigbook x / (L / 2 - d) ≤ (0.640208000017 * L - 0.021095) / (L / 2 - d) :=
+        div_le_div_of_nonneg_right hs hD.le
+    _ ≤ (0.640208000017 * L₀ - 0.021095) / (L₀ / 2 - d) := by
+        rw [div_le_div_iff₀ hD hD₀]
+        nlinarith
+
+/-- `σ(x)(1 - c/D(x)) ≤ (a L₁ - 0.021095)(1 - c/(L₁/2 - d))` for `log x ≤ L₁`. -/
+theorem tail_le {x L₁ c : ℝ} (hx : 4.9e26 ≤ x) (hL : Real.log x ≤ L₁) (hc0 : 0 ≤ c)
+    (hcD : c ≤ Dxbook x) :
+    sigbook x - c * sigbook x / Dxbook x ≤
+      (0.640208000017 * L₁ - 0.021095) * (1 - c / (L₁ / 2 - (Real.log 14 - cEbook))) := by
+  have hx0 : 0 < x := by linarith
+  have hl60 : 60 ≤ Real.log x := by
+    rw [Real.le_log_iff_exp_le hx0]
+    have := Real.exp_one_lt_d9
+    calc rexp 60 = rexp 1 ^ 60 := by rw [← Real.exp_nat_mul]; norm_num
+      _ ≤ 2.7182818286 ^ 60 := by gcongr
+      _ ≤ 4.9e26 := by norm_num
+      _ ≤ x := hx
+  have hDpos : 0 < Dxbook x := by
+    rw [Dx_eq hx0]; obtain ⟨h1, h2⟩ := log14_bounds; unfold cEbook; linarith
+  have hDeq := Dx_eq hx0
+  set d := Real.log 14 - cEbook
+  have hs := sig_le_lin hx
+  have hsig0 : 0 ≤ sigbook x := by
+    unfold sigbook
+    have : 0 ≤ 366.91 / √x * Real.log x := by positivity
+    nlinarith
+  have e : sigbook x - c * sigbook x / Dxbook x = sigbook x * (1 - c / Dxbook x) := by field_simp
+  rw [e]
+  have h1 : 0 ≤ 1 - c / Dxbook x := by rw [sub_nonneg, div_le_one hDpos]; exact hcD
+  have h2 : 1 - c / Dxbook x ≤ 1 - c / (L₁ / 2 - d) := by
+    have hD1 : Dxbook x ≤ L₁ / 2 - d := by rw [hDeq]; linarith
+    have := div_le_div_of_nonneg_left hc0 hDpos hD1
+    linarith
+  have h3 : sigbook x ≤ 0.640208000017 * L₁ - 0.021095 := by linarith
+  exact mul_le_mul h3 h2 h1 (by linarith)
+
+/-! ## One cell -/
+
+
+/-- **A cell of the numerics.** For `x ∈ [X, X']` (`y = x/49 ≥ Y`), with block points
+`150001 = p 0 < … < p k = r₂` and certified bounds `G i ≥ ĝ(Y, p i)`, `ℓ i ≥ log(p(i+1)/p i)`,
+`G0 ≥ ĝ(Y, 150000)`, `Gt ≥ ĝ(Y, r₂)`, the final rational inequality gives `Mexprbook x r₂ ≤ 1.007`. -/
+theorem cell_bound {x Y L₀ L₁ cl0 clt G0 Gt : ℝ} {r₂ k : ℕ} (p : ℕ → ℕ) (G ℓ : ℕ → ℝ)
+    (hx : 4.9e26 ≤ x) (hY : 1e25 ≤ Y) (hYx : Y ≤ x / 49)
+    (hL₀ : 60 ≤ L₀) (hL₀x : L₀ ≤ Real.log x) (hL₁x : Real.log x ≤ L₁)
+    (hp0 : p 0 = 150001) (hpk : p k = r₂) (hpm : ∀ i < k, p i ≤ p (i + 1))
+    (hr2Y : (r₂ : ℝ) ≤ Y ^ (1 / 3 : ℝ) / 6)
+    (hG : ∀ i < k, ghatYbook Y (p i) ≤ G i) (hℓ : ∀ i < k, Real.log ((p (i + 1) : ℝ) / p i) ≤ ℓ i)
+    (hG0 : ghatYbook Y 150000 ≤ G0) (hGt : ghatYbook Y r₂ ≤ Gt)
+    (hcl0 : cLbook 150000 ≤ cl0) (hclt : clt ≤ cLbook (r₂ - 1)) (hclt0 : 0 ≤ clt) (hcD : cLbook (r₂ - 1) ≤ Dxbook x)
+    {sD' τ' : ℝ}
+    (hsD' : (0.640208000017 * L₀ - 0.021095) / (L₀ / 2 - 1.3066) ≤ sD')
+    (hτ' : (0.640208000017 * L₁ - 0.021095) * (1 - clt / (L₁ / 2 - 1.3064)) ≤ τ')
+    (hb : 8.6294 ≤ cl0 * sD') (hτ0 : 0 ≤ τ')
+    (hfin : G0 * (cl0 * sD' - 8.6294) + sD' * ∑ i ∈ Finset.range k, G i * ℓ i + Gt * τ' ≤ 1.007) :
+    Mexprbook x r₂ ≤ 1.007 := by
+  obtain ⟨h14a, h14b⟩ := log14_bounds
+  have hcE : cEbook = 1.33258 := rfl
+  have hL1 : 60 ≤ L₁ := (hL₀.trans hL₀x).trans hL₁x
+  have hsD'' : (0.640208000017 * L₀ - 0.021095) / (L₀ / 2 - (Real.log 14 - cEbook)) ≤ sD' := by
+    refine le_trans ?_ hsD'
+    apply div_le_div_of_nonneg_left (by linarith) (by linarith) (by rw [hcE]; linarith)
+  have hτ'' : (0.640208000017 * L₁ - 0.021095) * (1 - clt / (L₁ / 2 - (Real.log 14 - cEbook))) ≤ τ' := by
+    refine le_trans ?_ hτ'
+    refine mul_le_mul_of_nonneg_left ?_ (by linarith)
+    have : clt / (L₁ / 2 - 1.3064) ≤ clt / (L₁ / 2 - (Real.log 14 - cEbook)) :=
+      div_le_div_of_nonneg_left hclt0 (by rw [hcE]; linarith) (by rw [hcE]; linarith)
+    linarith
+  have hx0 : 0 < x := by linarith
+  set y := x / 49 with hy_def
+  have hy : 1e25 ≤ y := hY.trans hYx
+  have hYr : (r₂ : ℝ) ≤ y ^ (1 / 3 : ℝ) / 6 :=
+    hr2Y.trans (by gcongr)
+  set sD := sD' with hsD_def
+  have hsD := (sig_div_Dx_le hx hL₀ hL₀x).trans hsD''
+  have hDpos : 0 < Dxbook x := by
+    rw [Dx_eq hx0]; obtain ⟨h1, h2⟩ := log14_bounds; unfold cEbook
+    have : 60 ≤ Real.log x := hL₀.trans hL₀x
+    linarith
+  have hsig0 : 0 ≤ sigbook x := by
+    unfold sigbook
+    have : 60 ≤ Real.log x := hL₀.trans hL₀x
+    have : 0 ≤ 366.91 / √x * Real.log x := by positivity
+    nlinarith
+  have hsD0 : 0 ≤ sigbook x / Dxbook x := div_nonneg hsig0 hDpos.le
+  have hpmono : ∀ i j, i ≤ j → j ≤ k → p i ≤ p j := by
+    intro i j hij hjk
+    induction j, hij using Nat.le_induction with
+    | base => exact le_rfl
+    | succ m hm ih => exact (ih (by omega)).trans (hpm m (by omega))
+  have hpk1 : ∀ i ≤ k, 150001 ≤ p i := fun i hi => hp0 ▸ hpmono 0 i (Nat.zero_le _) hi
+  have hpr : ∀ i ≤ k, p i ≤ r₂ := fun i hi => hpk ▸ hpmono i k hi le_rfl
+  have h150r : 150001 ≤ r₂ := hpk ▸ hpk1 k le_rfl
+  -- the middle sum
+  have hmid : ∑ n ∈ Finset.Ioo 150000 r₂, ghatYbook y n * (Real.log (((n : ℝ) + 1) / n) * sigbook x / Dxbook x) ≤
+      sD * ∑ i ∈ Finset.range k, G i * ℓ i := by
+    have e : ∑ n ∈ Finset.Ioo 150000 r₂, ghatYbook y n * (Real.log (((n : ℝ) + 1) / n) * sigbook x / Dxbook x) =
+        sigbook x / Dxbook x * ∑ n ∈ Finset.Ico (p 0) (p k), ghatYbook y n * Real.log (((n : ℝ) + 1) / n) := by
+      have hIoo : Finset.Ioo 150000 r₂ = Finset.Ico (p 0) (p k) := by
+        rw [hp0, hpk, ← Finset.Ico_add_one_left_eq_Ioo]; rfl
+      rw [hIoo, Finset.mul_sum]
+      refine Finset.sum_congr rfl fun n _ => by ring
+    rw [e]
+    have hch := sum_Ico_chain_le (f := fun n => ghatYbook y n) p k (by rw [hp0]; norm_num) hpm
+      (fun i hi n hn1 hn2 => by
+        have h1 : (670 : ℝ) ≤ p i := by
+          have := hpk1 i hi.le
+          have : (150001 : ℝ) ≤ p i := by exact_mod_cast this
+          linarith
+        have h2 : (p i : ℝ) ≤ n := by exact_mod_cast hn1
+        have h3 : (n : ℝ) ≤ r₂ := by
+          have := hpr (i + 1) (by omega); exact_mod_cast (le_of_lt hn2).trans this
+        exact ghatY_antitone (by linarith) h1 h2 (h3.trans hYr))
+    have hs2 : ∑ i ∈ Finset.range k, ghatYbook y (p i) * Real.log ((p (i + 1) : ℝ) / p i) ≤
+        ∑ i ∈ Finset.range k, G i * ℓ i := by
+      refine Finset.sum_le_sum fun i hi => ?_
+      have hi' := Finset.mem_range.1 hi
+      have hp670 : (670 : ℝ) ≤ p i := by
+        have := hpk1 i hi'.le
+        have : (150001 : ℝ) ≤ p i := by exact_mod_cast this
+        linarith
+      have hpY : (p i : ℝ) ≤ Y ^ (1 / 3 : ℝ) / 6 := by
+        have := hpr i hi'.le; exact (by exact_mod_cast this : (p i : ℝ) ≤ r₂).trans hr2Y
+      have hg1 := (ghatY_mono_y hY hYx hp670 hpY).trans (hG i hi')
+      have hg0 := ghatY_nonneg (y := y) (by linarith) (show (0:ℝ) < p i by linarith)
+      have hl0 : 0 ≤ Real.log ((p (i + 1) : ℝ) / p i) := Real.log_nonneg (by
+        rw [le_div_iff₀ (by linarith)]; simp only [one_mul]; exact_mod_cast hpm i hi')
+      exact mul_le_mul hg1 (hℓ i hi') hl0 (hg0.trans hg1)
+    have hS0 : 0 ≤ ∑ n ∈ Finset.Ico (p 0) (p k), ghatYbook y n * Real.log (((n : ℝ) + 1) / n) := by
+      refine Finset.sum_nonneg fun n hn => ?_
+      have hn1 : (1 : ℝ) ≤ n := by
+        have := (Finset.mem_Ico.1 hn).1; rw [hp0] at this; exact_mod_cast (by omega : 1 ≤ n)
+      exact mul_nonneg (ghatY_nonneg (by linarith) (by linarith))
+        (Real.log_nonneg (by rw [le_div_iff₀ (by linarith)]; linarith))
+    calc sigbook x / Dxbook x * ∑ n ∈ Finset.Ico (p 0) (p k), ghatYbook y n * Real.log (((n : ℝ) + 1) / n)
+        ≤ sD * ∑ n ∈ Finset.Ico (p 0) (p k), ghatYbook y n * Real.log (((n : ℝ) + 1) / n) :=
+          mul_le_mul_of_nonneg_right hsD hS0
+      _ ≤ sD * ∑ i ∈ Finset.range k, G i * ℓ i := by
+          refine mul_le_mul_of_nonneg_left (hch.trans hs2) ?_
+          exact hsD0.trans hsD
+  -- base and tail
+  have hy670 : (670 : ℝ) ≤ 150000 := by norm_num
+  have hr0Y : (150000 : ℝ) ≤ Y ^ (1 / 3 : ℝ) / 6 := by
+    have : (150000 : ℝ) ≤ r₂ := by exact_mod_cast (by omega : 150000 ≤ r₂)
+    linarith
+  have hgb := (ghatY_mono_y hY hYx hy670 hr0Y).trans hG0
+  have hgb0 := ghatY_nonneg (y := y) (n := 150000) (by linarith) (by norm_num)
+  have hbase : ghatYbook y 150000 * (cLbook 150000 * sigbook x / Dxbook x - 8.6294) ≤ G0 * (cl0 * sD - 8.6294) := by
+    have h1 : cLbook 150000 * sigbook x / Dxbook x ≤ cl0 * sD := by
+      have hc0 : 0 ≤ cLbook 150000 := by
+        unfold cLbook
+        exact add_nonneg (Real.log_nonneg (by push_cast; norm_num)) (by norm_num)
+      rw [mul_div_assoc]
+      exact mul_le_mul hcl0 hsD hsD0 (hc0.trans hcl0)
+    have h2 : 0 ≤ cl0 * sD - 8.6294 := by linarith
+    calc ghatYbook y 150000 * (cLbook 150000 * sigbook x / Dxbook x - 8.6294)
+        ≤ ghatYbook y 150000 * (cl0 * sD - 8.6294) := mul_le_mul_of_nonneg_left (by linarith) hgb0
+      _ ≤ G0 * (cl0 * sD - 8.6294) := mul_le_mul_of_nonneg_right hgb h2
+  have hr2_670 : (670 : ℝ) ≤ r₂ := by exact_mod_cast (by omega : 670 ≤ r₂)
+  have hgt := (ghatY_mono_y hY hYx hr2_670 hr2Y).trans hGt
+  have hgt0 := ghatY_nonneg (y := y) (n := r₂) (by linarith) (by linarith)
+  have htail : ghatYbook y r₂ * (sigbook x - cLbook (r₂ - 1) * sigbook x / Dxbook x) ≤ Gt * τ' := by
+    have h1 := tail_le hx hL₁x (hclt0.trans hclt) hcD
+    have h2 : (0.640208000017 * L₁ - 0.021095) * (1 - cLbook (r₂ - 1) / (L₁ / 2 - (Real.log 14 - cEbook))) ≤
+        (0.640208000017 * L₁ - 0.021095) * (1 - clt / (L₁ / 2 - (Real.log 14 - cEbook))) := by
+      have hL1 : 60 ≤ L₁ := (hL₀.trans hL₀x).trans hL₁x
+      obtain ⟨h14a, h14b⟩ := log14_bounds
+      have hden : 0 < L₁ / 2 - (Real.log 14 - cEbook) := by unfold cEbook; linarith
+      have : clt / (L₁ / 2 - (Real.log 14 - cEbook)) ≤ cLbook (r₂ - 1) / (L₁ / 2 - (Real.log 14 - cEbook)) :=
+        div_le_div_of_nonneg_right hclt hden.le
+      exact mul_le_mul_of_nonneg_left (by linarith) (by linarith)
+    have h3 : 0 ≤ sigbook x - cLbook (r₂ - 1) * sigbook x / Dxbook x := by
+      have e : sigbook x - cLbook (r₂ - 1) * sigbook x / Dxbook x = sigbook x * (1 - cLbook (r₂ - 1) / Dxbook x) := by field_simp
+      rw [e]; exact mul_nonneg hsig0 (by rw [sub_nonneg, div_le_one hDpos]; exact hcD)
+    calc ghatYbook y r₂ * (sigbook x - cLbook (r₂ - 1) * sigbook x / Dxbook x)
+        ≤ ghatYbook y r₂ * τ' := mul_le_mul_of_nonneg_left ((h1.trans h2).trans hτ'') hgt0
+      _ ≤ _ := mul_le_mul_of_nonneg_right hgt hτ0
+  unfold Mexprbook
+  rw [← hy_def]
+  linarith
+
+/-- The size conditions on `r₂` in `numerics_M`, from numerical facts at the left end `X` of a
+cell. -/
+theorem cell_conditions {x X ℓr L₀ : ℝ} {r₂ : ℕ} (hXx : X ≤ x) (hX : 0 < X) (hr : 1 ≤ r₂)
+    (c1 : (20000 * (r₂ : ℝ)) ^ 2 ≤ X / 784) (c2 : (2 * (r₂ : ℝ)) ^ 10 ≤ (4 * X / 784) ^ 3)
+    (c3 : (6 * (r₂ : ℝ)) ^ 3 ≤ X / 49) (c4 : 2.16e20 * (r₂ : ℝ) ≤ 670 * (X / 49))
+    (c5 : Real.log (2 * r₂) ≤ ℓr) (c6 : ℓr + 2 ≤ L₀ / 2 - 1.3066) (hL₀ : L₀ ≤ Real.log x) :
+    (20000 * (r₂ : ℝ)) ^ 2 ≤ x / 784 ∧ 2 * (r₂ : ℝ) ≤ (2 * √(x / 784)) ^ (0.6 : ℝ) ∧
+      (r₂ : ℝ) ≤ (x / 49) ^ (1 / 3 : ℝ) / 6 ∧ 2.16e20 * r₂ ≤ 670 * (x / 49) ∧ cLbook (r₂ - 1) ≤ Dxbook x := by
+  have hκ : (49 : ℝ) = 49 := rfl
+  have hx0 : 0 < x := by linarith
+  refine ⟨c1.trans (by gcongr), ?_, ?_, ?_, ?_⟩
+  · set a := 2 * √(x / 784)
+    have ha0 : 0 ≤ a := by positivity
+    have ha2 : a ^ 2 = 4 * x / 784 := by
+      simp only [a]; rw [mul_pow, Real.sq_sqrt (by positivity)]; ring
+    have hb : (2 * (r₂ : ℝ)) ^ 10 ≤ (a ^ 2) ^ 3 := by
+      rw [ha2]; exact c2.trans (by gcongr)
+    have e1 : ((2 * (r₂ : ℝ)) ^ 10) ^ (1 / 10 : ℝ) = 2 * r₂ := by
+      rw [← Real.rpow_natCast, ← Real.rpow_mul (by positivity)]; norm_num
+    have e2 : ((a ^ 2) ^ 3) ^ (1 / 10 : ℝ) = a ^ (0.6 : ℝ) := by
+      rw [← pow_mul, ← Real.rpow_natCast, ← Real.rpow_mul ha0]; norm_num
+    rw [← e1, ← e2]
+    exact Real.rpow_le_rpow (by positivity) hb (by norm_num)
+  · rw [hκ]
+    have := le_rpow_third (Y := x / 49) (u := 6 * r₂) (by positivity) (c3.trans (by gcongr))
+    linarith
+  · rw [hκ]; exact c4.trans (by gcongr)
+  · have hr1 : ((r₂ - 1 : ℕ) : ℝ) + 1 = r₂ := by
+      rw [Nat.cast_sub hr]; push_cast; ring
+    unfold cLbook
+    rw [hr1, Dx_eq hx0]
+    obtain ⟨h1, h2⟩ := log14_bounds
+    unfold cEbook
+    linarith
+
+theorem le_cL_pred {r : ℕ} (hr : 1 ≤ r) {c : ℝ} (h : c ≤ Real.log (2 * (r : ℝ)) + 2) :
+    c ≤ cLbook (r - 1) := by
+  unfold cLbook
+  rw [Nat.cast_sub hr]; push_cast
+  simpa using h
+
+theorem cL_le {n : ℕ} {c : ℝ} (h : Real.log (2 * ((n : ℝ) + 1)) + 2 ≤ c) : cLbook n ≤ c := h
+
+/-- The block chain, for any `y ≥ Y`. -/
+theorem chain_le {y Y : ℝ} {k : ℕ} (p : ℕ → ℕ) (G ℓ : ℕ → ℝ) (hY : 1e25 ≤ Y) (hYy : Y ≤ y)
+    (hp0 : 670 ≤ p 0) (hpm : ∀ i < k, p i ≤ p (i + 1)) (hpkY : (p k : ℝ) ≤ Y ^ (1 / 3 : ℝ) / 6)
+    (hG : ∀ i < k, ghatYbook Y (p i) ≤ G i) (hℓ : ∀ i < k, Real.log ((p (i + 1) : ℝ) / p i) ≤ ℓ i) :
+    ∑ n ∈ Finset.Ico (p 0) (p k), ghatYbook y n * Real.log (((n : ℝ) + 1) / n) ≤
+      ∑ i ∈ Finset.range k, G i * ℓ i := by
+  have hpmono : ∀ i j, i ≤ j → j ≤ k → p i ≤ p j := by
+    intro i j hij hjk
+    induction j, hij using Nat.le_induction with
+    | base => exact le_rfl
+    | succ m hm ih => exact (ih (by omega)).trans (hpm m (by omega))
+  have hYy' : Y ^ (1 / 3 : ℝ) ≤ y ^ (1 / 3 : ℝ) := Real.rpow_le_rpow (by linarith) hYy (by norm_num)
+  have hch := sum_Ico_chain_le (f := fun n => ghatYbook y n) p k (by omega) hpm
+    (fun i hi n hn1 hn2 => by
+      have h1 : (670 : ℝ) ≤ p i := by
+        have := hpmono 0 i (Nat.zero_le _) hi.le
+        exact_mod_cast hp0.trans this
+      have h2 : (p i : ℝ) ≤ n := by exact_mod_cast hn1
+      have h3 : (n : ℝ) ≤ p k := by
+        have := hpmono (i + 1) k (by omega) le_rfl; exact_mod_cast (le_of_lt hn2).trans this
+      exact ghatY_antitone (by linarith) h1 h2 (by linarith))
+  refine hch.trans (Finset.sum_le_sum fun i hi => ?_)
+  have hi' := Finset.mem_range.1 hi
+  have hp670 : (670 : ℝ) ≤ p i := by
+    have := hpmono 0 i (Nat.zero_le _) hi'.le; exact_mod_cast hp0.trans this
+  have hpY : (p i : ℝ) ≤ Y ^ (1 / 3 : ℝ) / 6 := by
+    have := hpmono i k hi'.le le_rfl
+    exact (by exact_mod_cast this : (p i : ℝ) ≤ p k).trans hpkY
+  have hg1 := (ghatY_mono_y hY hYy hp670 hpY).trans (hG i hi')
+  have hg0 := ghatY_nonneg (y := y) (by linarith) (show (0:ℝ) < p i by linarith)
+  have hl0 : 0 ≤ Real.log ((p (i + 1) : ℝ) / p i) := Real.log_nonneg (by
+    rw [le_div_iff₀ (by linarith)]; simp only [one_mul]; exact_mod_cast hpm i hi')
+  exact mul_le_mul hg1 (hℓ i hi') hl0 (hg0.trans hg1)
+
+-- cell0 certificate
+
+
+-- cell1 certificate
+
+
+theorem c1_g0 : ghatYbook (3e25 : ℝ) ((150000 : ℕ) : ℝ) ≤ 0.059759 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 12.611542) (b₁ := 13.997915) (b₂ := 8.444952)
+    (ρ := 0.60365) (c₁ := 2.478088) (c₂ := 2.478081) (s₁ := 2.332969) (s₂ := 547.722)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((150000 : ℕ) : ℝ)) 12 0.611542 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((150000 : ℕ) : ℝ)) 13 0.997915 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (8.444952 : ℝ) ≤ (8 : ℕ) + 0.444952).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((150000 : ℕ) : ℝ))) 8 0.444952 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 13.997915 / (2 * 8.444952)) 0 0.60365 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((150000 : ℕ) : ℝ)) 11 0.91844 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((11 : ℕ) : ℝ) + 0.91844 ≤ 11.91844))).trans ?_
+    exact (log_le_num (z := 11.91844) 2 0.478088 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.478081 : ℝ) ≤ (2 : ℕ) + 0.478081).trans
+      ((le_log_num (z := 11.918389) 2 0.478081 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (11.918389 : ℝ) ≤ (11 : ℕ) + 0.918389).trans (le_log_num (z := ((150000 : ℕ) : ℝ)) 11 0.918389 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p0 : ghatYbook (3e25 : ℝ) ((150001 : ℕ) : ℝ) ≤ 0.0597588 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 12.611549) (b₁ := 13.997921) (b₂ := 8.444946)
+    (ρ := 0.60365) (c₁ := 2.478089) (c₂ := 2.478082) (s₁ := 2.33297) (s₂ := 547.7238)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((150001 : ℕ) : ℝ)) 12 0.611549 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((150001 : ℕ) : ℝ)) 13 0.997921 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (8.444946 : ℝ) ≤ (8 : ℕ) + 0.444946).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((150001 : ℕ) : ℝ))) 8 0.444946 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 13.997921 / (2 * 8.444946)) 0 0.60365 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((150001 : ℕ) : ℝ)) 11 0.918447 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((11 : ℕ) : ℝ) + 0.918447 ≤ 11.918447))).trans ?_
+    exact (log_le_num (z := 11.918447) 2 0.478089 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.478082 : ℝ) ≤ (2 : ℕ) + 0.478082).trans
+      ((le_log_num (z := 11.918396) 2 0.478082 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (11.918396 : ℝ) ≤ (11 : ℕ) + 0.918396).trans (le_log_num (z := ((150001 : ℕ) : ℝ)) 11 0.918396 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p1 : ghatYbook (3e25 : ℝ) ((240002 : ℕ) : ℝ) ≤ 0.0488517 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 13.081551) (b₁ := 14.467846) (b₂ := 7.97494)
+    (ρ := 0.64558) (c₁ := 2.516763) (c₂ := 2.516759) (s₁ := 2.344432) (s₂ := 692.8225)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((240002 : ℕ) : ℝ)) 13 0.081551 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((240002 : ℕ) : ℝ)) 14 0.467846 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (7.97494 : ℝ) ≤ (7 : ℕ) + 0.97494).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((240002 : ℕ) : ℝ))) 7 0.97494 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 14.467846 / (2 * 7.97494)) 0 0.64558 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((240002 : ℕ) : ℝ)) 12 0.388404 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((12 : ℕ) : ℝ) + 0.388404 ≤ 12.388404))).trans ?_
+    exact (log_le_num (z := 12.388404) 2 0.516763 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.516759 : ℝ) ≤ (2 : ℕ) + 0.516759).trans
+      ((le_log_num (z := 12.388401) 2 0.516759 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (12.388401 : ℝ) ≤ (12 : ℕ) + 0.388401).trans (le_log_num (z := ((240002 : ℕ) : ℝ)) 12 0.388401 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p2 : ghatYbook (3e25 : ℝ) ((384004 : ℕ) : ℝ) ≤ 0.0400885 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 13.551558) (b₁ := 14.937906) (b₂ := 7.504935)
+    (ρ := 0.690756) (c₁ := 2.554003) (c₂ := 2.553996) (s₁ := 2.355511) (s₂ := 876.3597)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((384004 : ℕ) : ℝ)) 13 0.551558 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((384004 : ℕ) : ℝ)) 14 0.937906 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (7.504935 : ℝ) ≤ (7 : ℕ) + 0.504935).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((384004 : ℕ) : ℝ))) 7 0.504935 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 14.937906 / (2 * 7.504935)) 0 0.690756 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((384004 : ℕ) : ℝ)) 12 0.858441 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((12 : ℕ) : ℝ) + 0.858441 ≤ 12.858441))).trans ?_
+    exact (log_le_num (z := 12.858441) 2 0.554003 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.553996 : ℝ) ≤ (2 : ℕ) + 0.553996).trans
+      ((le_log_num (z := 12.858407) 2 0.553996 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (12.858407 : ℝ) ≤ (12 : ℕ) + 0.858407).trans (le_log_num (z := ((384004 : ℕ) : ℝ)) 12 0.858407 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p3 : ghatYbook (3e25 : ℝ) ((614407 : ℕ) : ℝ) ≤ 0.0330084 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 14.021562) (b₁ := 15.407856) (b₂ := 7.03493)
+    (ρ := 0.739613) (c₁ := 2.589902) (c₂ := 2.589896) (s₁ := 2.366226) (s₂ := 1108.517)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((614407 : ℕ) : ℝ)) 14 0.021562 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((614407 : ℕ) : ℝ)) 15 0.407856 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (7.03493 : ℝ) ≤ (7 : ℕ) + 0.03493).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((614407 : ℕ) : ℝ))) 7 0.03493 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 15.407856 / (2 * 7.03493)) 0 0.739613 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((614407 : ℕ) : ℝ)) 13 0.328414 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((13 : ℕ) : ℝ) + 0.328414 ≤ 13.328414))).trans ?_
+    exact (log_le_num (z := 13.328414) 2 0.589902 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.589896 : ℝ) ≤ (2 : ℕ) + 0.589896).trans
+      ((le_log_num (z := 13.328411) 2 0.589896 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (13.328411 : ℝ) ≤ (13 : ℕ) + 0.328411).trans (le_log_num (z := ((614407 : ℕ) : ℝ)) 13 0.328411 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p4 : ghatYbook (3e25 : ℝ) ((983052 : ℕ) : ℝ) ≤ 0.0272621 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 14.491566) (b₁ := 15.877897) (b₂ := 6.564925)
+    (ρ := 0.792695) (c₁ := 2.62456) (c₂ := 2.624552) (s₁ := 2.376599) (s₂ := 1402.176)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((983052 : ℕ) : ℝ)) 14 0.491566 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((983052 : ℕ) : ℝ)) 15 0.877897 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (6.564925 : ℝ) ≤ (6 : ℕ) + 0.564925).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((983052 : ℕ) : ℝ))) 6 0.564925 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 15.877897 / (2 * 6.564925)) 0 0.792695 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((983052 : ℕ) : ℝ)) 13 0.798438 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((13 : ℕ) : ℝ) + 0.798438 ≤ 13.798438))).trans ?_
+    exact (log_le_num (z := 13.798438) 2 0.62456 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.624552 : ℝ) ≤ (2 : ℕ) + 0.624552).trans
+      ((le_log_num (z := 13.798416) 2 0.624552 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (13.798416 : ℝ) ≤ (13 : ℕ) + 0.798416).trans (le_log_num (z := ((983052 : ℕ) : ℝ)) 13 0.798416 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p5 : ghatYbook (3e25 : ℝ) ((1572884 : ℕ) : ℝ) ≤ 0.022581 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 14.961635) (b₁ := 16.347864) (b₂ := 6.094921)
+    (ρ := 0.850654) (c₁ := 2.658055) (c₂ := 2.658047) (s₁ := 2.386647) (s₂ := 1773.629)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((1572884 : ℕ) : ℝ)) 14 0.961635 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((1572884 : ℕ) : ℝ)) 16 0.347864 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (6.094921 : ℝ) ≤ (6 : ℕ) + 0.094921).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((1572884 : ℕ) : ℝ))) 6 0.094921 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 16.347864 / (2 * 6.094921)) 0 0.850654 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((1572884 : ℕ) : ℝ)) 14 0.268423 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((14 : ℕ) : ℝ) + 0.268423 ≤ 14.268423))).trans ?_
+    exact (log_le_num (z := 14.268423) 2 0.658055 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.658047 : ℝ) ≤ (2 : ℕ) + 0.658047).trans
+      ((le_log_num (z := 14.26842) 2 0.658047 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (14.26842 : ℝ) ≤ (14 : ℕ) + 0.26842).trans (le_log_num (z := ((1572884 : ℕ) : ℝ)) 14 0.26842 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p6 : ghatYbook (3e25 : ℝ) ((2516615 : ℕ) : ℝ) ≤ 0.0187563 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 15.431574) (b₁ := 16.817891) (b₂ := 5.624917)
+    (ρ := 0.914315) (c₁ := 2.690468) (c₂ := 2.690456) (s₁ := 2.39639) (s₂ := 2243.483)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((2516615 : ℕ) : ℝ)) 15 0.431574 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((2516615 : ℕ) : ℝ)) 16 0.817891 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (5.624917 : ℝ) ≤ (5 : ℕ) + 0.624917).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((2516615 : ℕ) : ℝ))) 5 0.624917 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 16.817891 / (2 * 5.624917)) 0 0.914315 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((2516615 : ℕ) : ℝ)) 14 0.738438 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((14 : ℕ) : ℝ) + 0.738438 ≤ 14.738438))).trans ?_
+    exact (log_le_num (z := 14.738438) 2 0.690468 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.690456 : ℝ) ≤ (2 : ℕ) + 0.690456).trans
+      ((le_log_num (z := 14.738424) 2 0.690456 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (14.738424 : ℝ) ≤ (14 : ℕ) + 0.738424).trans (le_log_num (z := ((2516615 : ℕ) : ℝ)) 14 0.738424 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p7 : ghatYbook (3e25 : ℝ) ((4026585 : ℕ) : ℝ) ≤ 0.0156245 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 15.901621) (b₁ := 17.287872) (b₂ := 5.154914)
+    (ρ := 0.984711) (c₁ := 2.721861) (c₂ := 2.721848) (s₁ := 2.405843) (s₂ := 2837.807)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((4026585 : ℕ) : ℝ)) 15 0.901621 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((4026585 : ℕ) : ℝ)) 17 0.287872 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (5.154914 : ℝ) ≤ (5 : ℕ) + 0.154914).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((4026585 : ℕ) : ℝ))) 5 0.154914 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 17.287872 / (2 * 5.154914)) 0 0.984711 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((4026585 : ℕ) : ℝ)) 15 0.208431 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((15 : ℕ) : ℝ) + 0.208431 ≤ 15.208431))).trans ?_
+    exact (log_le_num (z := 15.208431) 2 0.721861 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.721848 : ℝ) ≤ (2 : ℕ) + 0.721848).trans
+      ((le_log_num (z := 15.208428) 2 0.721848 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (15.208428 : ℝ) ≤ (15 : ℕ) + 0.208428).trans (le_log_num (z := ((4026585 : ℕ) : ℝ)) 15 0.208428 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p8 : ghatYbook (3e25 : ℝ) ((6442537 : ℕ) : ℝ) ≤ 0.0130551 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 16.371582) (b₁ := 17.75789) (b₂ := 4.68491)
+    (ρ := 1.063063) (c₁ := 2.752301) (c₂ := 2.752284) (s₁ := 2.415022) (s₂ := 3589.574)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((6442537 : ℕ) : ℝ)) 16 0.371582 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((6442537 : ℕ) : ℝ)) 17 0.75789 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (4.68491 : ℝ) ≤ (4 : ℕ) + 0.68491).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((6442537 : ℕ) : ℝ))) 4 0.68491 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 17.75789 / (2 * 4.68491)) 1 0.063063 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((6442537 : ℕ) : ℝ)) 15 0.678441 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((15 : ℕ) : ℝ) + 0.678441 ≤ 15.678441))).trans ?_
+    exact (log_le_num (z := 15.678441) 2 0.752301 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.752284 : ℝ) ≤ (2 : ℕ) + 0.752284).trans
+      ((le_log_num (z := 15.678431) 2 0.752284 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (15.678431 : ℝ) ≤ (15 : ℕ) + 0.678431).trans (le_log_num (z := ((6442537 : ℕ) : ℝ)) 15 0.678431 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_p9 : ghatYbook (3e25 : ℝ) ((10308060 : ℕ) : ℝ) ≤ 0.0109456 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 16.841613) (b₁ := 18.22788) (b₂ := 4.214906)
+    (ρ := 1.151305) (c₁ := 2.781842) (c₂ := 2.781822) (s₁ := 2.42394) (s₂ := 4540.493)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((10308060 : ℕ) : ℝ)) 16 0.841613 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((10308060 : ℕ) : ℝ)) 18 0.22788 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (4.214906 : ℝ) ≤ (4 : ℕ) + 0.214906).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((10308060 : ℕ) : ℝ))) 4 0.214906 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 18.22788 / (2 * 4.214906)) 1 0.151305 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((10308060 : ℕ) : ℝ)) 16 0.148438 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((16 : ℕ) : ℝ) + 0.148438 ≤ 16.148438))).trans ?_
+    exact (log_le_num (z := 16.148438) 2 0.781842 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.781822 : ℝ) ≤ (2 : ℕ) + 0.781822).trans
+      ((le_log_num (z := 16.148435) 2 0.781822 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (16.148435 : ℝ) ≤ (16 : ℕ) + 0.148435).trans (le_log_num (z := ((10308060 : ℕ) : ℝ)) 16 0.148435 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem c1_gt : ghatYbook (3e25 : ℝ) ((14504017 : ℕ) : ℝ) ≤ 0.0101609 := by
+  refine ghatY_le_num (u := 310722900) (a₁ := 17.183085) (b₁ := 18.569381) (b₂ := 3.873407)
+    (ρ := 1.222904) (c₁ := 2.802772) (c₂ := 2.802749) (s₁ := 2.430264) (s₂ := 5385.905)
+    (t₁ := 0.00005673011) (h₁ := 0.007268108) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) ?_ ?_ ?_ (by norm_num) ?_ ?_ ?_ (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) ?_ ?_ (by norm_num) (by norm_num)
+  · exact (log_le_num (z := 2 * ((14504017 : ℕ) : ℝ)) 17 0.183085 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (log_le_num (z := 8 * ((14504017 : ℕ) : ℝ)) 18 0.569381 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · exact (by norm_num : (3.873407 : ℝ) ≤ (3 : ℕ) + 0.873407).trans
+      (le_log_num (z := 9 * 310722900 / (4.008 * ((14504017 : ℕ) : ℝ))) 3 0.873407 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact (log_le_num (z := 1 + 18.569381 / (2 * 3.873407)) 1 0.222904 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (Real.log_le_log (Real.log_pos (by norm_num))
+      ((log_le_num (z := ((14504017 : ℕ) : ℝ)) 16 0.489938 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num : ((16 : ℕ) : ℝ) + 0.489938 ≤ 16.489938))).trans ?_
+    exact (log_le_num (z := 16.489938) 2 0.802772 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+  · refine (by norm_num : (2.802749 : ℝ) ≤ (2 : ℕ) + 0.802749).trans
+      ((le_log_num (z := 16.489935) 2 0.802749 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) ?_))
+    exact (by norm_num : (16.489935 : ℝ) ≤ (16 : ℕ) + 0.489935).trans (le_log_num (z := ((14504017 : ℕ) : ℝ)) 16 0.489935 (by norm_num) (by norm_num) (by unfold taylor6; norm_num))
+  · exact rpow_neg_sixth_le (by norm_num) (by norm_num)
+  · exact (hfun_le_num (sq := 7.659202) (by norm_num) ((log_le_num (z := 3e25) 58 0.663246 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans
+      (by norm_num : ((58 : ℕ) : ℝ) + 0.663246 ≤ 58.663246)) (by norm_num) (by norm_num)
+      (rpow_neg_sixth_le (t := 0.00005673011) (by norm_num) (by norm_num))).trans (by norm_num)
+
+theorem cell1 {x : ℝ} (hx1 : (1470000000000000000000000000 : ℝ) ≤ x) (hx2 : x ≤ (4900000000000000000000000000 : ℝ)) :
+    ∃ r₂ : ℕ, 150000 < r₂ ∧ (20000 * (r₂ : ℝ)) ^ 2 ≤ x / 784 ∧
+      2 * (r₂ : ℝ) ≤ (2 * √(x / 784)) ^ (0.6 : ℝ) ∧ (r₂ : ℝ) ≤ (x / 49) ^ (1 / 3 : ℝ) / 6 ∧
+      2.16e20 * r₂ ≤ 670 * (x / 49) ∧ cLbook (r₂ - 1) ≤ Dxbook x ∧ Mexprbook x r₂ ≤ 1.007 := by
+  have hx : 4.9e26 ≤ x := le_trans (by norm_num) hx1
+  have hL₀x : (62.555058 : ℝ) ≤ Real.log x := (by norm_num : (62.555058 : ℝ) ≤ (62 : ℕ) + 0.555058).trans
+    ((le_log_num (z := 1470000000000000000000000000) 62 0.555058 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (Real.log_le_log (by norm_num) hx1))
+  have hL₁x : Real.log x ≤ (63.759048 : ℝ) := (Real.log_le_log (by linarith) hx2).trans
+    ((log_le_num (z := 4900000000000000000000000000) 63 0.759048 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num))
+  obtain ⟨c1, c2, c3, c4, c5⟩ := cell_conditions (X := 1470000000000000000000000000) (ℓr := 17.183085) (L₀ := 62.555058)
+    (r₂ := 14504017) hx1 (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    ((log_le_num (z := 2 * ((14504017 : ℕ) : ℝ)) 17 0.183085 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)) (by norm_num) hL₀x
+  refine ⟨14504017, by norm_num, c1, c2, c3, c4, c5, ?_⟩
+  refine cell_bound (Y := 3e25) (L₀ := 62.555058) (L₁ := 63.759048) (cl0 := 14.611549) (clt := 19.183082)
+    (G0 := 0.059759) (Gt := 0.0101609) (sD' := 1.335533) (τ' := 15.19932) (k := 10)
+    (fun i => [150001, 240002, 384004, 614407, 983052, 1572884, 2516615, 4026585, 6442537, 10308060, 14504017].getD i 0) (fun i => ([0.0597588, 0.0488517, 0.0400885, 0.0330084, 0.0272621, 0.022581, 0.0187563, 0.0156245, 0.0130551, 0.0109456] : List ℝ).getD i 0)
+    (fun i => ([0.470007, 0.470007, 0.470006, 0.470006, 0.470006, 0.470005, 0.470005, 0.470005, 0.470005, 0.341501] : List ℝ).getD i 0) hx (by norm_num)
+    (by rw [show (49 : ℝ) = 49 from rfl, le_div_iff₀ (by norm_num)]; linarith) (by norm_num) hL₀x hL₁x
+    rfl rfl (by intro i hi; interval_cases i <;> decide)
+    ((by norm_num : ((14504017 : ℕ) : ℝ) ≤ 310722900 / 6).trans (by
+      have := le_rpow_third (Y := (3e25 : ℝ)) (u := 310722900) (by norm_num) (by norm_num); linarith))
+    (by intro i hi; interval_cases i
+        · exact c1_p0
+        · exact c1_p1
+        · exact c1_p2
+        · exact c1_p3
+        · exact c1_p4
+        · exact c1_p5
+        · exact c1_p6
+        · exact c1_p7
+        · exact c1_p8
+        · exact c1_p9
+      )
+    (by intro i hi; interval_cases i
+        · show Real.log (((240002 : ℕ) : ℝ) / ((150001 : ℕ) : ℝ)) ≤ 0.470007
+          exact (log_le_num (z := ((240002 : ℕ) : ℝ) / ((150001 : ℕ) : ℝ)) 0 0.470007 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((384004 : ℕ) : ℝ) / ((240002 : ℕ) : ℝ)) ≤ 0.470007
+          exact (log_le_num (z := ((384004 : ℕ) : ℝ) / ((240002 : ℕ) : ℝ)) 0 0.470007 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((614407 : ℕ) : ℝ) / ((384004 : ℕ) : ℝ)) ≤ 0.470006
+          exact (log_le_num (z := ((614407 : ℕ) : ℝ) / ((384004 : ℕ) : ℝ)) 0 0.470006 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((983052 : ℕ) : ℝ) / ((614407 : ℕ) : ℝ)) ≤ 0.470006
+          exact (log_le_num (z := ((983052 : ℕ) : ℝ) / ((614407 : ℕ) : ℝ)) 0 0.470006 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((1572884 : ℕ) : ℝ) / ((983052 : ℕ) : ℝ)) ≤ 0.470006
+          exact (log_le_num (z := ((1572884 : ℕ) : ℝ) / ((983052 : ℕ) : ℝ)) 0 0.470006 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((2516615 : ℕ) : ℝ) / ((1572884 : ℕ) : ℝ)) ≤ 0.470005
+          exact (log_le_num (z := ((2516615 : ℕ) : ℝ) / ((1572884 : ℕ) : ℝ)) 0 0.470005 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((4026585 : ℕ) : ℝ) / ((2516615 : ℕ) : ℝ)) ≤ 0.470005
+          exact (log_le_num (z := ((4026585 : ℕ) : ℝ) / ((2516615 : ℕ) : ℝ)) 0 0.470005 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((6442537 : ℕ) : ℝ) / ((4026585 : ℕ) : ℝ)) ≤ 0.470005
+          exact (log_le_num (z := ((6442537 : ℕ) : ℝ) / ((4026585 : ℕ) : ℝ)) 0 0.470005 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((10308060 : ℕ) : ℝ) / ((6442537 : ℕ) : ℝ)) ≤ 0.470005
+          exact (log_le_num (z := ((10308060 : ℕ) : ℝ) / ((6442537 : ℕ) : ℝ)) 0 0.470005 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+        · show Real.log (((14504017 : ℕ) : ℝ) / ((10308060 : ℕ) : ℝ)) ≤ 0.341501
+          exact (log_le_num (z := ((14504017 : ℕ) : ℝ) / ((10308060 : ℕ) : ℝ)) 0 0.341501 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)).trans (by norm_num)
+      )
+    c1_g0 c1_gt
+    (cL_le (by have h := (log_le_num (z := 2 * (((150000 : ℕ) : ℝ) + 1)) 12 0.611549 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)); norm_num at h ⊢; linarith))
+    (le_cL_pred (by norm_num) (by have h := (le_log_num (z := 2 * ((14504017 : ℕ) : ℝ)) 17 0.183082 (by norm_num) (by norm_num) (by unfold taylor6; norm_num)); norm_num at h ⊢; linarith))
+    (by norm_num) c5 (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+    (by simp only [Finset.sum_range_succ, Finset.sum_range_zero, List.getD_cons_succ,
+      List.getD_cons_zero]; norm_num)
+
+
+theorem solution (x : ℝ) (hx1 : (1470000000000000000000000000 : ℝ) ≤ x) (hx2 : x ≤ (4900000000000000000000000000 : ℝ)) :
+    ∃ r₂ : ℕ, 150000 < r₂ ∧ (20000 * (r₂ : ℝ)) ^ 2 ≤ x / 784 ∧
+      2 * (r₂ : ℝ) ≤ (2 * √(x / 784)) ^ (0.6 : ℝ) ∧
+      (r₂ : ℝ) ≤ (x / 49) ^ (1 / 3 : ℝ) / 6 ∧
+      2.16e20 * r₂ ≤ 670 * (x / 49) ∧ cLbook (r₂ - 1) ≤ Dxbook x ∧
+      Mexprbook x r₂ ≤ 1.007 := by
+  exact cell1 hx1 hx2

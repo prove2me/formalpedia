@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_15.Thm_Kyprianou_Ch08_StageB_p2m810_inf_cycle_path_upper_bound
 -- name    : Kyprianou.Ch08.StageB.p2m810_inf_cycle_path_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:15:42.421864+00:00
 -- url     : https://prove2.me/theorems/6915c4de-f2ed-51c2-a431-d27913e4768e

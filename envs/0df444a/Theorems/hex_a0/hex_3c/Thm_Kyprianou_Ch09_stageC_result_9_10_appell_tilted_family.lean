@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3c.Thm_Kyprianou_Ch09_stageC_result_9_10_appell_tilted_family
 -- name    : Kyprianou.Ch09.stageC_result_9_10_appell_tilted_family
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:38.397153+00:00
 -- url     : https://prove2.me/theorems/a03c7e7b-8d4a-560a-93c3-211b355fd46c

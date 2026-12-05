@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_be.Thm_Kyprianou_Ch09_stageC_result_9_10_interlace_ofPotential
 -- name    : Kyprianou.Ch09.stageC_result_9_10_interlace_ofPotential
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:43.044999+00:00
 -- url     : https://prove2.me/theorems/6fbe6cd1-9e7e-5767-a63e-f07070df47b3

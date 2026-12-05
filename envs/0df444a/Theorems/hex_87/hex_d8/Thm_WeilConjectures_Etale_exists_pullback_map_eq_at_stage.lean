@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_87.hex_d8.Thm_WeilConjectures_Etale_exists_pullback_map_eq_at_stage
+-- name    : WeilConjectures.Etale.exists_pullback_map_eq_at_stage
+-- status  : Proved
+-- author  : @Idealson
+-- created : 2026-12-02T22:38:52.560957+00:00
+-- url     : https://prove2.me/theorems/87d8a920-46fc-5936-a6c8-5201a9059741
+-- title:
+--   Two maps of constructible sheaves equal on the limit are equal at a stage
+-- statement:
+--   Let $(D_i)_{i\in I}$ be a cofiltered diagram of schemes with affine transition maps and limit cone $c$ (limit $D=\lim_iD_i$), the $D_i$ quasi-compact and quasi-separated, $i\in I$, $F$, $G$ constructible torsion abelian sheaves on $D_i$, $D_i$ noetherian, and $a,b:F\to G$. If $a$ and $b$ have equal pullbacks to $D$, there is $g:j\to i$ such that their pullbacks to $D_j$ are equal.
+-- source:
+--   Stacks Project, chapter Étale Cohomology (chapter PDF compiled 2026-07-14), Lemma 73.10 (tag 09YU), p. 125. Lean formalization: this project (Lean v4.33.1, Mathlib 0df444a).
+
+import Mathlib
+import Definitions.hex_21.hex_f1.Def_FiniteFields_Etale_ConstructibleSerreComplement
+
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
+
+theorem WeilConjectures.Etale.exists_pullback_map_eq_at_stage
+    {I : Type} [Category.{0} I] [IsCofilteredOrEmpty I]
+    (D : I ⥤ Scheme.{0}) (c : Cone D) (hc : IsLimit c)
+    [∀ {i j} (h : i ⟶ j), IsAffineHom (D.map h)]
+    [∀ i, CompactSpace (D.obj i)] [∀ i, QuasiSeparatedSpace (D.obj i)]
+    (i : I) [TopologicalSpace.NoetherianSpace (D.obj i)]
+    {F G : SmallEtaleAbelianSheaf (D.obj i)} (a b : F ⟶ G)
+    (hF : IsConstructibleTorsion F) (hG : IsConstructibleTorsion G)
+    (heq : (smallEtalePullback (c.π.app i)).map a =
+      (smallEtalePullback (c.π.app i)).map b) :
+    ∃ (j : I) (g : j ⟶ i), (smallEtalePullback (D.map g)).map a =
+      (smallEtalePullback (D.map g)).map b := by sorry

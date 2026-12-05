@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.part_result8_10_ii_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-24T00:13:03.017586+00:00
 -- url     : https://prove2.me/submissions/3e248a6b-e7a4-4781-8602-76ce1c4fa70a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_76.hex_f2.Thm_Kyprianou_Ch08_StageB_source_zscale_ge_one
 import Theorems.hex_e7.hex_b0.Thm_Kyprianou_Ch08_StageB_p2m810_inf_exit_ratio
