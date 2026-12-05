@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d3.Thm_PositivityTheory_ThKEnd_Cusp_kills_of_local
 -- name    : PositivityTheory.ThKEnd.Cusp.kills_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:57.430637+00:00
 -- url     : https://prove2.me/theorems/a6d3e216-06ac-5d77-9027-7f7b654468d3

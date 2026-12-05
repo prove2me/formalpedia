@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0b.Thm_GlobalTheory_GalIsoBC_isoInf_eq
 -- name    : GlobalTheory.GalIsoBC.isoInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:38.645991+00:00
 -- url     : https://prove2.me/theorems/e40b0d63-71a4-5334-bdf7-8b8ede86c543

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_aa.Thm_GlobalTheory_T_torsion_value_line_bundle_section
 -- name    : GlobalTheory.T.torsion_value_line_bundle_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:45.057919+00:00
 -- url     : https://prove2.me/theorems/69aa6431-8a96-58c0-82e5-afcd9cfe7084

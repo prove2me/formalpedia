@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fc.Thm_GlobalTheory_TwBridge_idxIsProd_of_ok
 -- name    : GlobalTheory.TwBridge.idxIsProd_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:57.482843+00:00
 -- url     : https://prove2.me/theorems/e2fcb8e0-08f2-5ddc-881f-42e5d492277a

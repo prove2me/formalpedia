@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_67.Thm_GlobalTheory_SigmaAdd_subst_gap
 -- name    : GlobalTheory.SigmaAdd.subst_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:16:24.849651+00:00
 -- url     : https://prove2.me/theorems/5d67e1ca-72e0-569b-9a26-59d5bae8e168

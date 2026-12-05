@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_df.Thm_GlobalTheory_CompanionTheory_GE_PSupp_fromSpec_appTop_eq
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.fromSpec_appTop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:38.842987+00:00
 -- url     : https://prove2.me/theorems/22df14cc-10c9-5404-911e-49361cae49fb

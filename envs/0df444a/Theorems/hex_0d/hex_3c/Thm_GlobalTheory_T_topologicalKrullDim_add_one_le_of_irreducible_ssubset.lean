@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3c.Thm_GlobalTheory_T_topologicalKrullDim_add_one_le_of_irreducible_ssubset
 -- name    : GlobalTheory.T.topologicalKrullDim_add_one_le_of_irreducible_ssubset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:27.983277+00:00
 -- url     : https://prove2.me/theorems/0d3c8ca3-735d-5fdf-a71c-1338e8bf6646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c6.Thm_GlobalTheory_T_conjugateSpace_jointEigenspaces_pairComm_iSup
 -- name    : GlobalTheory.T.conjugateSpace_jointEigenspaces_pairComm_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:39.125953+00:00
 -- url     : https://prove2.me/theorems/0ac6ea8b-f759-512e-a107-309966690591

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_75.Thm_CompanionTheory_WaveGrid_Ties_jNorm2_eq
 -- name    : CompanionTheory.WaveGrid.Ties.jNorm2_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:34.790971+00:00
 -- url     : https://prove2.me/theorems/cc75ee39-1d02-50f5-a175-a735a767224b

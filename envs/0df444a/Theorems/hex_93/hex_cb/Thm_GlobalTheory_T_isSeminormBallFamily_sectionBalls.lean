@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cb.Thm_GlobalTheory_T_isSeminormBallFamily_sectionBalls
 -- name    : GlobalTheory.T.isSeminormBallFamily_sectionBalls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:50.603387+00:00
 -- url     : https://prove2.me/theorems/93cbf706-130b-500f-bf8f-43f212cee4cc

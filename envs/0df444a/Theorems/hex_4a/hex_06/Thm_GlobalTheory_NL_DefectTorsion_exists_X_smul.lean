@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_GlobalTheory_NL_DefectTorsion_exists_X_smul
 -- name    : GlobalTheory.NL.DefectTorsion.exists_X_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:24.685587+00:00
 -- url     : https://prove2.me/theorems/4a061896-431d-5149-b828-f0ca94da9fd1

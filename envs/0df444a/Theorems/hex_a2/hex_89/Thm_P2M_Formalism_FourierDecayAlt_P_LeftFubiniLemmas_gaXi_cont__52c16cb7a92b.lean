@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_89.Thm_P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_gaXi_cont__52c16cb7a92b
 -- name    : P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_gaXi_cont__52c16cb7a92b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:49.787242+00:00
 -- url     : https://prove2.me/theorems/a2891dd2-7a12-591d-8760-66a97e527020

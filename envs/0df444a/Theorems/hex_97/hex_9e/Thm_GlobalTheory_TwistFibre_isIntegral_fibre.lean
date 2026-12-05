@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_GlobalTheory_TwistFibre_isIntegral_fibre
 -- name    : GlobalTheory.TwistFibre.isIntegral_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:46.122481+00:00
 -- url     : https://prove2.me/theorems/979e2eef-ceee-5696-abdb-b2c19143c858

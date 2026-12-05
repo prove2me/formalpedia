@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_35.Thm_GlobalTheory_OEndDegree_pull_zpow
 -- name    : GlobalTheory.OEndDegree.pull_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:18.558485+00:00
 -- url     : https://prove2.me/theorems/29350bf7-6eff-53b8-9f58-c3ef124cc08e

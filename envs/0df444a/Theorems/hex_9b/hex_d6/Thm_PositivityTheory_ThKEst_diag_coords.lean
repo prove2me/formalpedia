@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d6.Thm_PositivityTheory_ThKEst_diag_coords
 -- name    : PositivityTheory.ThKEst.diag_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:06.269126+00:00
 -- url     : https://prove2.me/theorems/9bd62554-d59d-5c19-bb72-6fa7d1a34d01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e8.Thm_GlobalTheory_T_galois_family_determinant
 -- name    : GlobalTheory.T.galois_family_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:02.25985+00:00
 -- url     : https://prove2.me/theorems/dfe84a53-6198-5c55-bf31-b086b5e71c55

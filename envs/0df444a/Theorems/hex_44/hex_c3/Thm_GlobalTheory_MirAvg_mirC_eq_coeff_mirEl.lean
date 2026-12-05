@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c3.Thm_GlobalTheory_MirAvg_mirC_eq_coeff_mirEl
 -- name    : GlobalTheory.MirAvg.mirC_eq_coeff_mirEl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:44:40.252875+00:00
 -- url     : https://prove2.me/theorems/44c37ca5-e8ac-5192-bee8-1d12035fa9d0

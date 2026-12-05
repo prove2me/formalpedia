@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_21.Thm_GlobalTheory_Mem_AwayChar_chi_isIntegral
 -- name    : GlobalTheory.Mem.AwayChar.chi_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:51:09.043987+00:00
 -- url     : https://prove2.me/theorems/d621f88e-47bd-5bf9-b5d4-1025acea82f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9d.Thm_GlobalTheory_ThetaMove_Transport_term_add
 -- name    : GlobalTheory.ThetaMove.Transport.term_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:55.947781+00:00
 -- url     : https://prove2.me/theorems/519d7b3c-07fa-5ca9-ac06-6297f181bc16

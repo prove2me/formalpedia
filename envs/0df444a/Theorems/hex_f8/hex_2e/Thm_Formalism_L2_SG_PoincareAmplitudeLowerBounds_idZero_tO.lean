@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_idZero_tO
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.idZero_tO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:14.599848+00:00
 -- url     : https://prove2.me/theorems/f82ed7c9-05b7-5fd7-a062-76bf138df253

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0d.Thm_RootFieldNumerics_Un_periodChart
 -- name    : RootFieldNumerics.Un.periodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:17:42.953378+00:00
 -- url     : https://prove2.me/theorems/ff0d92c3-8e8d-5796-8442-706989dbf1da

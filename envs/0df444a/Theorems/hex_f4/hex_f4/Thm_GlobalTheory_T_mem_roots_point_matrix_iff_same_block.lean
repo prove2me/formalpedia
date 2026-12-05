@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f4.Thm_GlobalTheory_T_mem_roots_point_matrix_iff_same_block
 -- name    : GlobalTheory.T.mem_roots_point_matrix_iff_same_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:57.289313+00:00
 -- url     : https://prove2.me/theorems/f4f46173-eec7-51c7-8557-411c5c42fdea

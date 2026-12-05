@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_62.Thm_PositivityTheory_SiegelWeilFormula_kunf_SecA_continuous_uDet
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.SecA.continuous_uDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:26.959485+00:00
 -- url     : https://prove2.me/theorems/60629397-8e7b-5e69-8860-7131760b8ad3

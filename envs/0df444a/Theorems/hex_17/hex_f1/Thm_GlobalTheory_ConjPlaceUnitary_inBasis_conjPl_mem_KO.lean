@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f1.Thm_GlobalTheory_ConjPlaceUnitary_inBasis_conjPl_mem_KO
 -- name    : GlobalTheory.ConjPlaceUnitary.inBasis_conjPl_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:20:26.249488+00:00
 -- url     : https://prove2.me/theorems/17f1bcb9-bf9b-54b0-8e02-81c00ac8854b

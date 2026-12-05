@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c6.Thm_GlobalTheory_T_relatively_ample_twist_difference
 -- name    : GlobalTheory.T.relatively_ample_twist_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:55.777117+00:00
 -- url     : https://prove2.me/theorems/4ec66d5a-cec1-545f-83b5-6bee89bc0b0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_24.Thm_GlobalTheory_RaisedDescends_isDedFrac_of_isInc
 -- name    : GlobalTheory.RaisedDescends.isDedFrac_of_isInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:36.010593+00:00
 -- url     : https://prove2.me/theorems/77242edf-bf86-5811-83fe-27f96bc7501f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_11.Thm_GlobalTheory_LevelHecke_exists_ratSpan_fnOf_atInf
 -- name    : GlobalTheory.LevelHecke.exists_ratSpan_fnOf_atInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:17:20.129738+00:00
 -- url     : https://prove2.me/theorems/7e115de7-976c-5448-8d50-9e2535d98353

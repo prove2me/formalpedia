@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_83.Thm_GlobalTheory_StepLaw_TypeDatum_diagonalBlock_restrictTopBlock
 -- name    : GlobalTheory.StepLaw.TypeDatum.diagonalBlock_restrictTopBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:35.007106+00:00
 -- url     : https://prove2.me/theorems/6b83c74c-ba26-58e6-a547-dc6a4e3db5fa

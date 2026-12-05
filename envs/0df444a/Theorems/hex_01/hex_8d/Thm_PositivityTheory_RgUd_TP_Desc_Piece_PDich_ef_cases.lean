@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8d.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_ef_cases
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.ef_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:33:37.293483+00:00
 -- url     : https://prove2.me/theorems/018dcab4-8b16-5753-9023-858bbf401adf

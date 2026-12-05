@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_db.Thm_GlobalTheory_StdUnn_RealPar_realPar_unique
 -- name    : GlobalTheory.StdUnn.RealPar.realPar_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:28.432797+00:00
 -- url     : https://prove2.me/theorems/23db79bf-4f95-549d-ab0f-0bb5ede3f971

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_66.Thm_GlobalTheory_T_exists_rational_test_matrix_isolates_entry
 -- name    : GlobalTheory.T.exists_rational_test_matrix_isolates_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:54.914474+00:00
 -- url     : https://prove2.me/theorems/a0668179-2b18-5a20-91e0-afb6887dcc77

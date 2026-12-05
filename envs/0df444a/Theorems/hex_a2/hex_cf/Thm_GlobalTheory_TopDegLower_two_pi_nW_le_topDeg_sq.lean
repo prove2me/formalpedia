@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cf.Thm_GlobalTheory_TopDegLower_two_pi_nW_le_topDeg_sq
 -- name    : GlobalTheory.TopDegLower.two_pi_nW_le_topDeg_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:02.896562+00:00
 -- url     : https://prove2.me/theorems/a2cfcf17-0768-5d0e-baf4-cbc67f14212d

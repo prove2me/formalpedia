@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_16.Thm_GlobalTheory_LoopC_RowGlue_glue_Lsub
 -- name    : GlobalTheory.LoopC.RowGlue.glue_Lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:57.538388+00:00
 -- url     : https://prove2.me/theorems/ed1649e4-98f7-5757-91b0-669ec914d7d0

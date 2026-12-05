@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8e.Thm_GlobalTheory_TypeSum_CasBasis_frame_lapOne_sum
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_lapOne_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:56.154521+00:00
 -- url     : https://prove2.me/theorems/be8e9250-0491-57c9-810f-6e8451fb2bbe

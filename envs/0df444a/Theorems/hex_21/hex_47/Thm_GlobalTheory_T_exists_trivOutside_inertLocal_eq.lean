@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_47.Thm_GlobalTheory_T_exists_trivOutside_inertLocal_eq
 -- name    : GlobalTheory.T.exists_trivOutside_inertLocal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:34.341829+00:00
 -- url     : https://prove2.me/theorems/2147f020-d36f-53e7-9ecc-cd377a79eb17

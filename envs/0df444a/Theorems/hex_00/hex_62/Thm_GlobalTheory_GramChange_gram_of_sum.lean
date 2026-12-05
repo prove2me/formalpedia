@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_62.Thm_GlobalTheory_GramChange_gram_of_sum
 -- name    : GlobalTheory.GramChange.gram_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:51:20.258818+00:00
 -- url     : https://prove2.me/theorems/00626be2-72be-50ec-b5ea-431c048e662a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_GlobalTheory_Unfold_InnerLoc_phiG_surj
 -- name    : GlobalTheory.Unfold.InnerLoc.phiG_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:43.726949+00:00
 -- url     : https://prove2.me/theorems/789dd8b8-2717-5aa2-a00f-05e147ca02d9

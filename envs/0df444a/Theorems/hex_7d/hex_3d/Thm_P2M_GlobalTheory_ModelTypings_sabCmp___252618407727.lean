@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3d.Thm_P2M_GlobalTheory_ModelTypings_sabCmp___252618407727
 -- name    : P2M_GlobalTheory_ModelTypings_sabCmp___252618407727
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:13.890674+00:00
 -- url     : https://prove2.me/theorems/7d3d93d6-03c8-54d3-9585-0b6d4276d215

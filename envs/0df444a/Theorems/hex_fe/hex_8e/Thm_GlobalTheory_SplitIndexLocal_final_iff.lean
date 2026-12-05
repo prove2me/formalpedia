@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8e.Thm_GlobalTheory_SplitIndexLocal_final_iff
 -- name    : GlobalTheory.SplitIndexLocal.final_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:44.882068+00:00
 -- url     : https://prove2.me/theorems/fe8e07f8-1ce5-5894-8298-e77754390b4c

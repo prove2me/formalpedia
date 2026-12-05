@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c1.Thm_CrystallineSemistableComparison_Pb_SubquotientResolution_bij_of_sub
 -- name    : CrystallineSemistableComparison.Pb.SubquotientResolution.bij_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:22.72021+00:00
 -- url     : https://prove2.me/theorems/1bc1aa8b-1fb8-5b6c-a6de-6c2e6c8d46cf

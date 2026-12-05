@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e6.Thm_GlobalTheory_Mem_Col2_PtStab_val_sub_pullV_lt
 -- name    : GlobalTheory.Mem.Col2.PtStab.val_sub_pullV_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:20.979483+00:00
 -- url     : https://prove2.me/theorems/55e67d93-8bbd-5bf1-b573-70cf901c6a72

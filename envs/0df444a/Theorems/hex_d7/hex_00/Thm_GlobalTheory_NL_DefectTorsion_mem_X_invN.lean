@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_00.Thm_GlobalTheory_NL_DefectTorsion_mem_X_invN
 -- name    : GlobalTheory.NL.DefectTorsion.mem_X_invN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:05.278502+00:00
 -- url     : https://prove2.me/theorems/d700e272-141b-5675-9aa7-9db41ee17d1e

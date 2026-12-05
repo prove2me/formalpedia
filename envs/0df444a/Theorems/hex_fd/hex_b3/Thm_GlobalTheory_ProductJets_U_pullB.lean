@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b3.Thm_GlobalTheory_ProductJets_U_pullB
 -- name    : GlobalTheory.ProductJets.U_pullB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:25:46.272203+00:00
 -- url     : https://prove2.me/theorems/fdb3e682-d05c-5f38-8e43-cb0861be9a15

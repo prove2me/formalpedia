@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e3.Thm_GlobalTheory_VacConj_dRho_neg
 -- name    : GlobalTheory.VacConj.dRho_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:12.868089+00:00
 -- url     : https://prove2.me/theorems/e1e32b73-d1d1-5159-b9f2-ea59d536f7c0

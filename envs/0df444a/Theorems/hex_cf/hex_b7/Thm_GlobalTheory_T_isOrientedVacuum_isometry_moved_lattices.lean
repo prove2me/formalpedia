@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b7.Thm_GlobalTheory_T_isOrientedVacuum_isometry_moved_lattices
 -- name    : GlobalTheory.T.isOrientedVacuum_isometry_moved_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:31:34.725522+00:00
 -- url     : https://prove2.me/theorems/cfb71f09-8389-50c9-9007-983c96e734b7

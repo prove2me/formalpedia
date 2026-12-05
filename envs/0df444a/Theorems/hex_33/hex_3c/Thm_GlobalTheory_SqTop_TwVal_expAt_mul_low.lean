@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3c.Thm_GlobalTheory_SqTop_TwVal_expAt_mul_low
 -- name    : GlobalTheory.SqTop.TwVal.expAt_mul_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:03:50.612868+00:00
 -- url     : https://prove2.me/theorems/333c30de-a4ce-5342-a2bc-1b1044570cf1

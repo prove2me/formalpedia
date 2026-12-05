@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c3.Thm_GlobalTheory_ThetaLower_sum_le_finsum
 -- name    : GlobalTheory.ThetaLower.sum_le_finsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:35.484976+00:00
 -- url     : https://prove2.me/theorems/f1c32062-ab06-5f57-bee2-9f0eaaff322a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_GlobalTheory_Mem_Col2_LevRead_IsRed_congr
 -- name    : GlobalTheory.Mem.Col2.LevRead.IsRed.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:57.761485+00:00
 -- url     : https://prove2.me/theorems/67cc4583-f774-5a1c-916d-4d853df5dcd4

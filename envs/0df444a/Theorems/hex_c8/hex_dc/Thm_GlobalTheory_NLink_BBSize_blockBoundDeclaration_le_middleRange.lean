@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dc.Thm_GlobalTheory_NLink_BBSize_blockBoundDeclaration_le_middleRange
 -- name    : GlobalTheory.NLink.BBSize.blockBoundDeclaration_le_middleRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:43:22.31159+00:00
 -- url     : https://prove2.me/theorems/c8dc9608-8d51-5362-a5c9-24f54ff423b5

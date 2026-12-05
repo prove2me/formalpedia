@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c4.Thm_GlobalTheory_TraceOrth_IsHomT_pointed
 -- name    : GlobalTheory.TraceOrth.IsHomT.pointed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:55.258147+00:00
 -- url     : https://prove2.me/theorems/a0c4942d-894c-5c01-ae4b-0275d62ea644

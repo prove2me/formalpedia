@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1b.Thm_GlobalTheory_TorCompact_torUnit_injective
 -- name    : GlobalTheory.TorCompact.torUnit_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:58.092433+00:00
 -- url     : https://prove2.me/theorems/6c1bd1f8-dd1a-5fb5-8c6b-88ec81addac4

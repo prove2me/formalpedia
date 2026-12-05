@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_31.Thm_GlobalTheory_TwTrLevel_A_mem_fixed
 -- name    : GlobalTheory.TwTrLevel.A_mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:16.11001+00:00
 -- url     : https://prove2.me/theorems/2c31d431-bc6f-5190-b269-ade986f602ad

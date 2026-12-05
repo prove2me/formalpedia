@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_04.Thm_GlobalTheory_MuOffMove_term_finite
 -- name    : GlobalTheory.MuOffMove.term_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:44.198922+00:00
 -- url     : https://prove2.me/theorems/d30445b1-6388-5d2f-b6c4-d77ffdb0995d

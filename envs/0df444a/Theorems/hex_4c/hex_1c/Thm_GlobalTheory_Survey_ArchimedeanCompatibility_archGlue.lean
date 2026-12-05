@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1c.Thm_GlobalTheory_Survey_ArchimedeanCompatibility_archGlue
 -- name    : GlobalTheory.Survey.ArchimedeanCompatibility.archGlue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:41.667811+00:00
 -- url     : https://prove2.me/theorems/4c1c7229-7bda-522b-b365-1b32a1ba894b

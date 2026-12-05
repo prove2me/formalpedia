@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bf.Thm_GlobalTheory_LoopC_PairMean_term_seen
 -- name    : GlobalTheory.LoopC.PairMean.term_seen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:57.161393+00:00
 -- url     : https://prove2.me/theorems/63bf4de1-58a5-57e8-92dc-ce8c6d817de8

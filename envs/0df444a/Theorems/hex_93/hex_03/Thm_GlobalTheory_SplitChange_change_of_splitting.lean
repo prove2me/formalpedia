@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_03.Thm_GlobalTheory_SplitChange_change_of_splitting
 -- name    : GlobalTheory.SplitChange.change_of_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:28.400512+00:00
 -- url     : https://prove2.me/theorems/93033d57-61cd-53ee-a325-9b5769d8e531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_91.Thm_GlobalTheory_St_G_ColLevel_inModL_coprime
 -- name    : GlobalTheory.St.G.ColLevel.inModL_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:10.868489+00:00
 -- url     : https://prove2.me/theorems/5f913c73-8b34-5cee-baa0-6ff4d828e031

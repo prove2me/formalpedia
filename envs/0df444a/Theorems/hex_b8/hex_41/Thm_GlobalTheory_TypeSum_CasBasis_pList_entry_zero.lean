@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_41.Thm_GlobalTheory_TypeSum_CasBasis_pList_entry_zero
 -- name    : GlobalTheory.TypeSum.CasBasis.pList_entry_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:22.233072+00:00
 -- url     : https://prove2.me/theorems/b841e608-74af-58fc-9fd9-e317d2f71fb7

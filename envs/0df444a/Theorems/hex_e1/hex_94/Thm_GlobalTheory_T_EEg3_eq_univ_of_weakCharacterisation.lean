@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_94.Thm_GlobalTheory_T_EEg3_eq_univ_of_weakCharacterisation
 -- name    : GlobalTheory.T.EEg3_eq_univ_of_weakCharacterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:31.543298+00:00
 -- url     : https://prove2.me/theorems/e1944498-042a-54e9-aa26-6d22eb489c2b

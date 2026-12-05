@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e3.Thm_Formalism_IndefR_Fin_VacEx_nsmul_pairA
 -- name    : Formalism.IndefR.Fin.VacEx.nsmul_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:43:19.961343+00:00
 -- url     : https://prove2.me/theorems/e4e39d58-e418-57d5-9a7b-631ec1945353

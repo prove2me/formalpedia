@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a7.Thm_P2M_CompanionTheory_RgGu_NR_ConjDual_irrAdm__5bb113aac840
 -- name    : P2M_CompanionTheory_RgGu_NR_ConjDual_irrAdm__5bb113aac840
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:00:57.698058+00:00
 -- url     : https://prove2.me/theorems/55a7e198-2e33-5fcf-811a-2e883f7012da

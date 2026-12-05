@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a7.Thm_GlobalTheory_LevUniq_map_to_univ_unique
 -- name    : GlobalTheory.LevUniq.map_to_univ_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:41:50.604803+00:00
 -- url     : https://prove2.me/theorems/39a7b567-5223-5ac6-96f2-b4f83cfe1f6f

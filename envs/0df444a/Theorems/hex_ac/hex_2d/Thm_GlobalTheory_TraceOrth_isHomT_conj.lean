@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2d.Thm_GlobalTheory_TraceOrth_isHomT_conj
 -- name    : GlobalTheory.TraceOrth.isHomT_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:39.839073+00:00
 -- url     : https://prove2.me/theorems/ac2dc2cb-85a2-561f-8533-ee4b8ba09873

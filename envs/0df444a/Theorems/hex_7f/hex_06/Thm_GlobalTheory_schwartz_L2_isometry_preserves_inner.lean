@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_06.Thm_GlobalTheory_schwartz_L2_isometry_preserves_inner
 -- name    : GlobalTheory.schwartz_L2_isometry_preserves_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:15.384972+00:00
 -- url     : https://prove2.me/theorems/7f06b716-3bc9-53b7-bc19-f041b2be98b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bc.Thm_GlobalTheory_St_G_psiEf_transport_rat
 -- name    : GlobalTheory.St.G.psiEf_transport_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:01.115289+00:00
 -- url     : https://prove2.me/theorems/bdbce571-97f7-56de-913d-296a78f0f848

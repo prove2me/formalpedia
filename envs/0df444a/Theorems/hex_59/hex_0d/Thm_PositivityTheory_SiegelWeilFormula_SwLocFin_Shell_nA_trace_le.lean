@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0d.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_nA_trace_le
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.nA_trace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:33.332546+00:00
 -- url     : https://prove2.me/theorems/590d1846-ccd2-5c68-8489-818c600d78de

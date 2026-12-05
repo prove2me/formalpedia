@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_00.Thm_GlobalTheory_Unfold_SideEq_lsub_map
 -- name    : GlobalTheory.Unfold.SideEq.lsub_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:25.575261+00:00
 -- url     : https://prove2.me/theorems/5100eda2-bdf2-5774-bcaa-fe1d2939698c

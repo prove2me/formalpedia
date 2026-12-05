@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_45.Thm_GlobalTheory_ThetaGLRank_isSub_aug_sup
 -- name    : GlobalTheory.ThetaGLRank.isSub_aug_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:46:53.577593+00:00
 -- url     : https://prove2.me/theorems/5a459ad8-801b-5aae-946f-dc6c4b1bb082

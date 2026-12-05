@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0f.Thm_GlobalTheory_SteepMult_CasDom_adCoeff_casimir
 -- name    : GlobalTheory.SteepMult.CasDom.adCoeff_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:23:06.602227+00:00
 -- url     : https://prove2.me/theorems/450f8af8-4618-56c3-a930-75207b7ad7e1

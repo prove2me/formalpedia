@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0f.Thm_GlobalTheory_exists_isAmpleLB_tens_lbPow
 -- name    : GlobalTheory.exists_isAmpleLB_tens_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:52.345539+00:00
 -- url     : https://prove2.me/theorems/260f3955-1abd-5747-9704-76d6f3a93ce0

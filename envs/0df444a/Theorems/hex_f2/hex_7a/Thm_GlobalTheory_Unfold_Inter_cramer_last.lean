@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7a.Thm_GlobalTheory_Unfold_Inter_cramer_last
 -- name    : GlobalTheory.Unfold.Inter.cramer_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:51.50454+00:00
 -- url     : https://prove2.me/theorems/f27ad9f2-d7e0-5c0c-9fac-a85e3fc79ee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_74.Thm_GlobalTheory_LamF_form_letter_le
 -- name    : GlobalTheory.LamF.form_letter_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:29.765286+00:00
 -- url     : https://prove2.me/theorems/96749c60-865d-5ffb-825a-c42b5e259795

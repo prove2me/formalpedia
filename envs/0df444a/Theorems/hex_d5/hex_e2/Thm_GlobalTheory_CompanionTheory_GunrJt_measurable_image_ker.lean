@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e2.Thm_GlobalTheory_CompanionTheory_GunrJt_measurable_image_ker
 -- name    : GlobalTheory.CompanionTheory.GunrJt.measurable_image_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:28:10.084483+00:00
 -- url     : https://prove2.me/theorems/d5e24bc3-259b-5673-885b-40d7fa263871

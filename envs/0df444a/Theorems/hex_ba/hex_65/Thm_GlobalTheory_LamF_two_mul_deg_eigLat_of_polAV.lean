@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_65.Thm_GlobalTheory_LamF_two_mul_deg_eigLat_of_polAV
 -- name    : GlobalTheory.LamF.two_mul_deg_eigLat_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:28:43.451255+00:00
 -- url     : https://prove2.me/theorems/ba65bcfe-79aa-559e-ab94-377ab095cb9f

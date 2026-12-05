@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_95.Thm_GlobalTheory_ContraPair_Model_dualIsConjBy_line_iff
 -- name    : GlobalTheory.ContraPair.Model.dualIsConjBy_line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:44:47.127497+00:00
 -- url     : https://prove2.me/theorems/2995ab12-8a5d-589c-87fa-5f7144fd0ba0

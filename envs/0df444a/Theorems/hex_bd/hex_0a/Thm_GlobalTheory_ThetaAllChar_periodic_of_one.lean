@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0a.Thm_GlobalTheory_ThetaAllChar_periodic_of_one
 -- name    : GlobalTheory.ThetaAllChar.periodic_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:20.824463+00:00
 -- url     : https://prove2.me/theorems/bd0a9bcc-b91d-5fab-bc6d-1263891a70d0

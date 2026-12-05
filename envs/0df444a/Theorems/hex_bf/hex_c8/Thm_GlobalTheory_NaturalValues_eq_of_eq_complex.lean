@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c8.Thm_GlobalTheory_NaturalValues_eq_of_eq_complex
 -- name    : GlobalTheory.NaturalValues.eq_of_eq_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:10.225361+00:00
 -- url     : https://prove2.me/theorems/bfc8c84b-f3a1-5d41-86c5-4a4a9fd41c72

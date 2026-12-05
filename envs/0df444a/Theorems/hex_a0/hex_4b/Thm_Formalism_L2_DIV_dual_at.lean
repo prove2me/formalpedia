@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4b.Thm_Formalism_L2_DIV_dual_at
 -- name    : Formalism.L2.DIV.dual_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:29:58.700009+00:00
 -- url     : https://prove2.me/theorems/a04bd4c9-1954-5dca-ac21-9aba211cc1af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ed.Thm_GlobalTheory_TilClass_four_lt_level_prime
 -- name    : GlobalTheory.TilClass.four_lt_level_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:16.640586+00:00
 -- url     : https://prove2.me/theorems/18eddf87-d867-53f2-b954-fc14db7774a8

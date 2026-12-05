@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d4.Thm_GlobalTheory_ZPartEig_thetaLiftPoint_mem_jointEigenspace_of_part
 -- name    : GlobalTheory.ZPartEig.thetaLiftPoint_mem_jointEigenspace_of_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:35.94486+00:00
 -- url     : https://prove2.me/theorems/acd47365-430f-5465-a7a2-df79da521f5f

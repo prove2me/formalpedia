@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c9.Thm_GlobalTheory_T_adapted_plane_complement_split_basis
 -- name    : GlobalTheory.T.adapted_plane_complement_split_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:08.167496+00:00
 -- url     : https://prove2.me/theorems/fac9351a-b106-5cd5-ad24-be720967a0ed

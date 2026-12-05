@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_86.Thm_GlobalTheory_SplitUnitLiftCont_tendsto_liftU
 -- name    : GlobalTheory.SplitUnitLiftCont.tendsto_liftU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:04:06.792485+00:00
 -- url     : https://prove2.me/theorems/9a868ea1-5d15-5b69-a9a1-88b396cf0ac8

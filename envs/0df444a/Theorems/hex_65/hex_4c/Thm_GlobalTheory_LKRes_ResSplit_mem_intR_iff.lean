@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4c.Thm_GlobalTheory_LKRes_ResSplit_mem_intR_iff
 -- name    : GlobalTheory.LKRes.ResSplit.mem_intR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:12.033324+00:00
 -- url     : https://prove2.me/theorems/654c7c20-dcfc-5a12-ac3f-2dd752746685

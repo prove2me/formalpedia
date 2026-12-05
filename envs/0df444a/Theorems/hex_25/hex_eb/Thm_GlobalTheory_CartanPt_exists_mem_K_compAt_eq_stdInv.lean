@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_GlobalTheory_CartanPt_exists_mem_K_compAt_eq_stdInv
 -- name    : GlobalTheory.CartanPt.exists_mem_K_compAt_eq_stdInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:51.516325+00:00
 -- url     : https://prove2.me/theorems/25ebdde0-d60e-5b62-b4cb-a080547cf2fd

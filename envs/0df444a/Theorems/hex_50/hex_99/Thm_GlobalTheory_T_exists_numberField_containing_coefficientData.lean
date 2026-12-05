@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_99.Thm_GlobalTheory_T_exists_numberField_containing_coefficientData
 -- name    : GlobalTheory.T.exists_numberField_containing_coefficientData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:21.221229+00:00
 -- url     : https://prove2.me/theorems/50998560-f145-5d3f-8fab-f83a60427abc

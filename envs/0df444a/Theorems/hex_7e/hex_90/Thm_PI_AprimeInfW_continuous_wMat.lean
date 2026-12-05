@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_90.Thm_PI_AprimeInfW_continuous_wMat
 -- name    : PI.AprimeInfW.continuous_wMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:42.23702+00:00
 -- url     : https://prove2.me/theorems/7e90f0d1-ea6a-5ea1-8c66-fd4792fc80b7

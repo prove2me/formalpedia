@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0c.Thm_GlobalTheory_LevelCompare_crisLev_iter
 -- name    : GlobalTheory.LevelCompare.crisLev_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:54.847061+00:00
 -- url     : https://prove2.me/theorems/690c7635-daa2-56ba-8ce2-c9717f215bab

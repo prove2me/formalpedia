@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d2.Thm_GlobalTheory_T_exists_prime_saturation_generic_hyperplane_section
 -- name    : GlobalTheory.T.exists_prime_saturation_generic_hyperplane_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:39.647957+00:00
 -- url     : https://prove2.me/theorems/4ed2acd4-74a0-50b3-b454-1decb2fe74fe

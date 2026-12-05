@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d7.Thm_GlobalTheory_RegSch_GelfCyc_prod_ofFn_neg
 -- name    : GlobalTheory.RegSch.GelfCyc.prod_ofFn_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:41.83749+00:00
 -- url     : https://prove2.me/theorems/a0d7440d-d877-5b2b-803e-b7e3d8975243

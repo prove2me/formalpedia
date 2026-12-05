@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_04.Thm_GlobalTheory_BSP_SatMod_mem_range_eo
 -- name    : GlobalTheory.BSP.SatMod.mem_range_eo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:56:58.052643+00:00
 -- url     : https://prove2.me/theorems/110448d7-d0a9-5ef2-ab0c-cbb2939a1f15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_65.Thm_GlobalTheory_UAut_dop_sum_comb
 -- name    : GlobalTheory.UAut.dop_sum_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:59:43.026387+00:00
 -- url     : https://prove2.me/theorems/6165d0d2-7e38-5284-a109-1b27758638c5

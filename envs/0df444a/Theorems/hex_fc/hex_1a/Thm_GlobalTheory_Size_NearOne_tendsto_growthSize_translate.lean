@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1a.Thm_GlobalTheory_Size_NearOne_tendsto_growthSize_translate
 -- name    : GlobalTheory.Size.NearOne.tendsto_growthSize_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:00.901335+00:00
 -- url     : https://prove2.me/theorems/fc1af051-b101-52b2-80a6-428f6859601e

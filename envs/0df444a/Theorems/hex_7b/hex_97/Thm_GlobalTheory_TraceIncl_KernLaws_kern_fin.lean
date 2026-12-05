@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_97.Thm_GlobalTheory_TraceIncl_KernLaws_kern_fin
 -- name    : GlobalTheory.TraceIncl.KernLaws.kern_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:58:11.77833+00:00
 -- url     : https://prove2.me/theorems/7b977a6d-50f6-5869-a9db-4bfc1b8d356c

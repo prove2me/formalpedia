@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e3.Thm_GlobalTheory_StdCharFromIsStd_norm_psi_fin
 -- name    : GlobalTheory.StdCharFromIsStd.norm_psi_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:34.496438+00:00
 -- url     : https://prove2.me/theorems/4ee31a34-9f40-5612-a0c2-ba935f598328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a9.Thm_GlobalTheory_HolDict_Lowering_vNormSq_lt
 -- name    : GlobalTheory.HolDict.Lowering.vNormSq_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:52.755118+00:00
 -- url     : https://prove2.me/theorems/04a91b76-d021-56e0-9c75-ba7f85f677b8

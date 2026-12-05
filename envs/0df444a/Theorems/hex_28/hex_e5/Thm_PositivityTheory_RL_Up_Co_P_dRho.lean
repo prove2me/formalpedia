@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e5.Thm_PositivityTheory_RL_Up_Co_P_dRho
 -- name    : PositivityTheory.RL.Up.Co.P_dRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:27.12331+00:00
 -- url     : https://prove2.me/theorems/28e5d46e-6e7e-5163-af79-6cb98f3d2afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3b.Thm_GlobalTheory_LevelCompare_serSpan_eq_std_iff
 -- name    : GlobalTheory.LevelCompare.serSpan_eq_std_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:22.318333+00:00
 -- url     : https://prove2.me/theorems/c33b15f1-de57-51ad-9e53-485004000018

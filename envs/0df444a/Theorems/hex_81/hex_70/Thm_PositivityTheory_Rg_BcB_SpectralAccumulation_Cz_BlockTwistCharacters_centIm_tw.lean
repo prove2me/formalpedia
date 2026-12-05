@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_70.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockTwistCharacters_centIm_tw
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockTwistCharacters.centIm_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:41:38.757623+00:00
 -- url     : https://prove2.me/theorems/81708908-a2ca-54c0-8b9a-57608bd1f6bd

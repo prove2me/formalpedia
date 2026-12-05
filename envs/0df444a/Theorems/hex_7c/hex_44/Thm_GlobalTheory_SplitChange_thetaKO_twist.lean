@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_44.Thm_GlobalTheory_SplitChange_thetaKO_twist
 -- name    : GlobalTheory.SplitChange.thetaKO_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:36:16.861908+00:00
 -- url     : https://prove2.me/theorems/7c4443e5-332f-5606-bfcf-ff194e9accf8

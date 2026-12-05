@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fc.Thm_GlobalTheory_Mem_SRe_TrPt_glue_unif
 -- name    : GlobalTheory.Mem.SRe.TrPt.glue_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:52.772254+00:00
 -- url     : https://prove2.me/theorems/1efc8a24-c981-5c43-9c2b-cef05961c7c6

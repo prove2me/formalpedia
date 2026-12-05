@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_GlobalTheory_ThetaMove_BadPrimes_absNorm_eq_of_split
 -- name    : GlobalTheory.ThetaMove.BadPrimes.absNorm_eq_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:28.994198+00:00
 -- url     : https://prove2.me/theorems/f9e074e9-be24-5695-93a4-ae2c4fcde253

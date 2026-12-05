@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f9.Thm_P2M_Formalism_FourierDecayAlt_P_PBL_psd_mix__3d1c40d72877
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBL_psd_mix__3d1c40d72877
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:45.9255+00:00
 -- url     : https://prove2.me/theorems/d4f91096-da5c-5477-8b71-69e7c61c6cbb

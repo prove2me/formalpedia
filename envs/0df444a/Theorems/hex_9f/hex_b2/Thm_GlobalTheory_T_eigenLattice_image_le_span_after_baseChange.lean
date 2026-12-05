@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b2.Thm_GlobalTheory_T_eigenLattice_image_le_span_after_baseChange
 -- name    : GlobalTheory.T.eigenLattice_image_le_span_after_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:52.492183+00:00
 -- url     : https://prove2.me/theorems/9fb214ca-ad1d-5993-a9a6-9f2032d9c1c5

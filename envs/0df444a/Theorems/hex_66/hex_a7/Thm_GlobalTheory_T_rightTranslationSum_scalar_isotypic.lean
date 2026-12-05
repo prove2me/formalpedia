@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a7.Thm_GlobalTheory_T_rightTranslationSum_scalar_isotypic
 -- name    : GlobalTheory.T.rightTranslationSum_scalar_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:30.289293+00:00
 -- url     : https://prove2.me/theorems/66a796c9-24b3-5fc5-9ad2-3424fffa60f2

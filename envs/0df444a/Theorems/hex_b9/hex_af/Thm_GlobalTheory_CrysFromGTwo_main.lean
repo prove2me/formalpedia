@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_af.Thm_GlobalTheory_CrysFromGTwo_main
 -- name    : GlobalTheory.CrysFromGTwo.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:37:41.415579+00:00
 -- url     : https://prove2.me/theorems/b9af5093-e0d3-5f28-a998-7b7c4d9dbb88

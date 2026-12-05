@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bd.Thm_GlobalTheory_SplitRowLat_isInt_iff_le_one
 -- name    : GlobalTheory.SplitRowLat.isInt_iff_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:11.913285+00:00
 -- url     : https://prove2.me/theorems/a5bd11aa-9523-59ab-bd49-9237d4e36f6b

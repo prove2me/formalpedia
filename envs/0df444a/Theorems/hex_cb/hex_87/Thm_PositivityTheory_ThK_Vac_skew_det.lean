@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_87.Thm_PositivityTheory_ThK_Vac_skew_det
 -- name    : PositivityTheory.ThK.Vac.skew_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:54:52.120475+00:00
 -- url     : https://prove2.me/theorems/cb87c65b-464c-5e56-b1dd-6f770343af39

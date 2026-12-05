@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a8.Thm_GlobalTheory_T_finiteDimensional_smooth_irreducible_of_allPlus
 -- name    : GlobalTheory.T.finiteDimensional_smooth_irreducible_of_allPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:47.506569+00:00
 -- url     : https://prove2.me/theorems/23a826d4-c177-5ed6-af82-bd6de1399d17

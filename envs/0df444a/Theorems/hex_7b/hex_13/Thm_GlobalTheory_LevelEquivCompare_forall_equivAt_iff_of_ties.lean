@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_13.Thm_GlobalTheory_LevelEquivCompare_forall_equivAt_iff_of_ties
 -- name    : GlobalTheory.LevelEquivCompare.forall_equivAt_iff_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:16:38.138345+00:00
 -- url     : https://prove2.me/theorems/7b13128f-05a4-58e5-b5d1-aa173fde0e4e

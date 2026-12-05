@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_card_res
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.card_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:15.420097+00:00
 -- url     : https://prove2.me/theorems/4e7ed126-f7eb-52df-9d12-871fe49f9ef8

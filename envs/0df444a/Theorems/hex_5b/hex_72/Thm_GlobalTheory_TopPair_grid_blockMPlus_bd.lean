@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_72.Thm_GlobalTheory_TopPair_grid_blockMPlus_bd
 -- name    : GlobalTheory.TopPair.grid_blockMPlus_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:24.910545+00:00
 -- url     : https://prove2.me/theorems/5b72f41f-224e-5e46-9c11-1dcc02705d88

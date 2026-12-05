@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f0.Thm_GlobalTheory_TraceIncl_KernLaws_kernA_mul_real
 -- name    : GlobalTheory.TraceIncl.KernLaws.kernA_mul_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:47.506893+00:00
 -- url     : https://prove2.me/theorems/81f0d255-9776-56fd-9f72-4c9a07aea8b2

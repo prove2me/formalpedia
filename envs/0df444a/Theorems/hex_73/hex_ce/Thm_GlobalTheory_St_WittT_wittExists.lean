@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ce.Thm_GlobalTheory_St_WittT_wittExists
 -- name    : GlobalTheory.St.WittT.wittExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:49.337163+00:00
 -- url     : https://prove2.me/theorems/73ce4855-2524-5957-9569-2c1ac9dd80ad

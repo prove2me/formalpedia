@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_28.Thm_GlobalTheory_Mem_R3_DTheta_ioOK_of_chain
 -- name    : GlobalTheory.Mem.R3.DTheta.ioOK_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:44.496795+00:00
 -- url     : https://prove2.me/theorems/df28d474-b4ee-56e1-b30a-52bcccc3e01b

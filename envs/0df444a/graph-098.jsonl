@@ -44359,16 +44359,16 @@
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.lc", "child": "Formalism.FourierDecayAlt.P.Mx6.lc", "via": ["statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.lc", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.lc", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsGeneratorNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_SectionDivision", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaCoordinatesExistUniqueSeparatePointsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsTorsionLift", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ValuationRingHenselianAndSmoothPointsLift", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrincipalPolarisationVolumeFormSymmetricAmple", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegra", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsGeneratorNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_SectionDivision", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaCoordinatesExistUniqueSeparatePointsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsTorsionLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ValuationRingHenselianAndSmoothPointsLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrincipalPolarisationVolumeFormSymmetricAmple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.tors_of_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemIdSOfResSEqZero", "child": "Formalism_LocalToGlobal_Columns_RecLevelLoc", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemIdSOfResSEqZero", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_AfsplitB", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemIdSOfResSEqZero", "child": "Formalism_LocalToGlobal_HermitianForms_PsiZeroNontrivialCharacter", "via": ["statement"]}
@@ -54842,19 +54842,19 @@
 {"parent": "GlobalTheory.Adelic.LinSys.powVal_form", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Adelic.LinSys.powVal_form", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_EventuallyExistsResMEqSecHomSecToPow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.Tri.prod", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsGeneratorNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_SectionDivision", "via": ["statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsGeneratorNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_SectionDivision", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "GlobalTheory.QuadraticZeta.exists_basis", "via": ["statement"]}
 {"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "GlobalTheory.VVRank.exists_basis", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaCoordinatesExistUniqueSeparatePointsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsTorsionLift", "via": ["statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaCoordinatesExistUniqueSeparatePointsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsTorsionLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ValuationRingHenselianAndSmoothPointsLift", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrincipalPolarisationVolumeFormSymmetricAmple", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegra", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ValuationRingHenselianAndSmoothPointsLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrincipalPolarisationVolumeFormSymmetricAmple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ValuesTorsion.exists_basis", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IntegralExpansionUniqueOfUniformizationStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExpandsPullOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IntegralExpansionUniqueOfUniformizationStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdFam", "via": ["statement"]}
@@ -72677,17 +72677,17 @@
 {"parent": "GlobalTheory.BiextTriv.exists_normalised_gen", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiextTriv.exists_normalised_gen", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueTorusCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BiextTriv.exists_normalised_gen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGrpObjSplitExtensionOfGenerators", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFourierJacobiExpansionOverFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsIntegralThetaSectionWithExpansion", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PsiScal", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFourierJacobiExpansionOverFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsIntegralThetaSectionWithExpansion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PsiScal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaIntegral.exists_sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SumMonomialAddSingle", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsFiniteAndSurjectiveOfFormIs", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SumMonomialAddSingle", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_SectionsHaveFiniteDimension", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SumMonomialAddSingle", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsHomogeneousPolynomialVolumePullbackCombinaStatement", "via": ["statement"]}

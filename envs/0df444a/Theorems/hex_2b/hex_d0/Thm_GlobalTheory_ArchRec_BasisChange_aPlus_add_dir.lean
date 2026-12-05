@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d0.Thm_GlobalTheory_ArchRec_BasisChange_aPlus_add_dir
 -- name    : GlobalTheory.ArchRec.BasisChange.aPlus_add_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:10.905333+00:00
 -- url     : https://prove2.me/theorems/2bd07cd3-e1dd-5b9a-8eeb-5e6100d268b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_60.Thm_GlobalTheory_Mem_LiftForms_basis_of_coord
 -- name    : GlobalTheory.Mem.LiftForms.basis_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:00.492677+00:00
 -- url     : https://prove2.me/theorems/8760d02c-fa5a-5371-b89b-6115e8b0e2b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b1.Thm_P2M_GlobalTheory_LiveDescent_isLocalHom___c3c9813d4683
 -- name    : P2M_GlobalTheory_LiveDescent_isLocalHom___c3c9813d4683
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:55:23.279419+00:00
 -- url     : https://prove2.me/theorems/75b121f3-2e0b-544b-9d8e-3b512234de94

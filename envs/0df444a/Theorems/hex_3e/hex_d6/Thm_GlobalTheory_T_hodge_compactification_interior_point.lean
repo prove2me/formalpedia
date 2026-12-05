@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d6.Thm_GlobalTheory_T_hodge_compactification_interior_point
 -- name    : GlobalTheory.T.hodge_compactification_interior_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:27.23092+00:00
 -- url     : https://prove2.me/theorems/3ed657d8-17ce-5c46-931b-1cdef6c830e8

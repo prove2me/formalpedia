@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_50.Thm_GlobalTheory_T_exists_mem_Kset_acts_as_GL_mod_splitPrime
 -- name    : GlobalTheory.T.exists_mem_Kset_acts_as_GL_mod_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:30.150991+00:00
 -- url     : https://prove2.me/theorems/615002cc-07cf-5b4c-b182-b339a3228ecf

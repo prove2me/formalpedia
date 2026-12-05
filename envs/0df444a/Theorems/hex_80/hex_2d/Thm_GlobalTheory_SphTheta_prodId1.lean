@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2d.Thm_GlobalTheory_SphTheta_prodId1
 -- name    : GlobalTheory.SphTheta.prodId1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:03:04.209947+00:00
 -- url     : https://prove2.me/theorems/802d45e0-edc1-5bc2-8fa7-a11950157c89

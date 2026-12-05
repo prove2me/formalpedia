@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_77.Thm_GlobalTheory_TwoPlaceComm_annih_aPlus_ne
 -- name    : GlobalTheory.TwoPlaceComm.annih_aPlus_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:32.538645+00:00
 -- url     : https://prove2.me/theorems/ed77bdfa-d64a-5bcc-983d-584e517fec38

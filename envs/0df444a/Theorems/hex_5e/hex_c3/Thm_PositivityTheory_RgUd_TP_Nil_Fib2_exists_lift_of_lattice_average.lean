@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c3.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_exists_lift_of_lattice_average
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.exists_lift_of_lattice_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:16:18.002037+00:00
 -- url     : https://prove2.me/theorems/5ec3a7d9-e8b0-5330-b3d3-3f9bb92e10a3

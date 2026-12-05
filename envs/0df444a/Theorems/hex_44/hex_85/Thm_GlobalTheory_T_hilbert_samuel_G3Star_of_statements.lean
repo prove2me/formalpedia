@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_85.Thm_GlobalTheory_T_hilbert_samuel_G3Star_of_statements
 -- name    : GlobalTheory.T.hilbert_samuel_G3Star_of_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:19.119726+00:00
 -- url     : https://prove2.me/theorems/44850819-2f46-5528-b188-a46edfeb0a22

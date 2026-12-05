@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0d.Thm_GlobalTheory_FunObj_LevRowSucc_transfer
 -- name    : GlobalTheory.FunObj.LevRowSucc.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:31:12.641596+00:00
 -- url     : https://prove2.me/theorems/bd0db81e-13f6-405b-a6d9-4ddc09b8cafc

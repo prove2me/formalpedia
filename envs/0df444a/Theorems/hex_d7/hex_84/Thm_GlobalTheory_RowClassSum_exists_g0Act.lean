@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_84.Thm_GlobalTheory_RowClassSum_exists_g0Act
 -- name    : GlobalTheory.RowClassSum.exists_g0Act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:04.941494+00:00
 -- url     : https://prove2.me/theorems/d784b898-d941-553e-8599-d0224fd51dac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_cb.Thm_GlobalTheory_SplitInterDet_nnnorm_det_le
 -- name    : GlobalTheory.SplitInterDet.nnnorm_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:53.404305+00:00
 -- url     : https://prove2.me/theorems/45cb811e-cea1-5683-863d-24bca58e79e6

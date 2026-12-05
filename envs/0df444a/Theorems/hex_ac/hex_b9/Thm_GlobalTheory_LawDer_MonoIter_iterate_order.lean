@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b9.Thm_GlobalTheory_LawDer_MonoIter_iterate_order
 -- name    : GlobalTheory.LawDer.MonoIter.iterate_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:15.203399+00:00
 -- url     : https://prove2.me/theorems/acb9dd88-8d81-583f-ae88-55b73a60b290

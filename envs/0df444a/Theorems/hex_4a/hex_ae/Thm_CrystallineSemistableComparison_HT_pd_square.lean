@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ae.Thm_CrystallineSemistableComparison_HT_pd_square
 -- name    : CrystallineSemistableComparison.HT.pd_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:25.755604+00:00
 -- url     : https://prove2.me/theorems/4aae5fd6-c33d-5024-a34f-e1301058179e

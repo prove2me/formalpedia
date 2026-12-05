@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4c.Thm_GlobalTheory_FrechetOpenMapping_exists_inverse
 -- name    : GlobalTheory.FrechetOpenMapping.exists_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:47:23.268202+00:00
 -- url     : https://prove2.me/theorems/cf4c47d2-d6d9-55e1-8a45-7466a07f967e

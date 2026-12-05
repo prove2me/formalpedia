@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_27.Thm_GlobalTheory_Mem_Col2_DiaRep_lawDiaOne
 -- name    : GlobalTheory.Mem.Col2.DiaRep.lawDiaOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:40.964497+00:00
 -- url     : https://prove2.me/theorems/5f27081b-d068-5ba2-b331-097633bac9b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5b.Thm_GlobalTheory_St_swxs_of_siegelWeil
 -- name    : GlobalTheory.St.swxs_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:40.617533+00:00
 -- url     : https://prove2.me/theorems/fc5b10a1-82c8-51fe-826b-d8c7e4909bc8

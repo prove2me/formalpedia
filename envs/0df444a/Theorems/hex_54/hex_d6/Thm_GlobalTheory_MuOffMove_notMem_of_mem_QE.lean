@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d6.Thm_GlobalTheory_MuOffMove_notMem_of_mem_QE
 -- name    : GlobalTheory.MuOffMove.notMem_of_mem_QE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:43.465628+00:00
 -- url     : https://prove2.me/theorems/54d61e21-f67e-562c-a8b8-51c6e3936a2a

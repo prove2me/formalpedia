@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_48.Thm_GlobalTheory_TameLift_valuation_sub_lt_of_redThrough_eq
 -- name    : GlobalTheory.TameLift.valuation_sub_lt_of_redThrough_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:54.219581+00:00
 -- url     : https://prove2.me/theorems/38485ee3-81fb-561f-ab85-42d7e57299bb

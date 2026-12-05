@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7d.Thm_PositivityTheory_HtPt_Twhopf_tw_hopf
 -- name    : PositivityTheory.HtPt.Twhopf.tw_hopf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T17:43:24.363631+00:00
 -- url     : https://prove2.me/theorems/837d5d14-83a1-5655-8b2c-62119a52fe7a

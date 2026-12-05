@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b8.Thm_GlobalTheory_T_full_level_generic_cover
 -- name    : GlobalTheory.T.full_level_generic_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:04.869777+00:00
 -- url     : https://prove2.me/theorems/10b840f6-13db-572b-b791-29b0f12510eb

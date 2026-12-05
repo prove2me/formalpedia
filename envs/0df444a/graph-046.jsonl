@@ -28307,27 +28307,27 @@
 {"parent": "RegretBandits_Stochastic_model", "child": "ImprovedLinBandits_UCBDelta_armModel", "via": ["statement"]}
 {"parent": "RegretMatching.Approach.blackwell_condition_negOrthant", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.blackwell_procedure", "child": "RegretMatching_Approach_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Approach.closest_point_negOrthant", "child": "RegretMatching_Approach_Setting", "via": ["statement"]}
+{"parent": "RegretMatching.Approach.closest_point_negOrthant", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.eq_34", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.exists_invariant_vector", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.support_negOrthant", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Approach.theorem_A", "child": "RegretMatching_Approach_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Main.lemma_M4", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
-{"parent": "RegretMatching.Main.lemma_M7", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.main_theorem", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
+{"parent": "RegretMatching.Main.lemma_M7", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.main_theorem", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Main.piMat_stochastic_diag_pos", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
-{"parent": "RegretMatching.Main.proposition", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M1", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M10", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M11", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M2", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
+{"parent": "RegretMatching.Main.proposition", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M1", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M10", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M11", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M2", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching.Main.step_M3", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
-{"parent": "RegretMatching.Main.step_M4", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M5", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M6", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M7", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M8", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
-{"parent": "RegretMatching.Main.step_M9", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
+{"parent": "RegretMatching.Main.step_M4", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M5", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M6", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M7", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M8", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
+{"parent": "RegretMatching.Main.step_M9", "child": "RegretMatching_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "RegretMatching_Approach_Setting", "child": "RegretMatching_Main_Setting", "via": ["statement"]}
 {"parent": "RegretPricing.Structure.eq_14", "child": "RegretPricing_Structure_Model", "via": ["solution", "statement"]}
 {"parent": "RegretPricing.Structure.eq_15", "child": "RegretPricing_Structure_Model", "via": ["solution", "statement"]}

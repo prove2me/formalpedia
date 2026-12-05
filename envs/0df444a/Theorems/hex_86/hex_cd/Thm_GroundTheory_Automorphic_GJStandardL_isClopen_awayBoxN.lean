@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cd.Thm_GroundTheory_Automorphic_GJStandardL_isClopen_awayBoxN
 -- name    : GroundTheory.Automorphic.GJStandardL.isClopen_awayBoxN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:49.254897+00:00
 -- url     : https://prove2.me/theorems/86cd57ed-093d-5fd3-8d61-c6148af9491c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7c.Thm_GlobalTheory_HWL_Coord_Lg_mul
 -- name    : GlobalTheory.HWL.Coord.Lg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:02.591238+00:00
 -- url     : https://prove2.me/theorems/7b7cdb6d-c4f2-5171-afdd-cf4143381c7c

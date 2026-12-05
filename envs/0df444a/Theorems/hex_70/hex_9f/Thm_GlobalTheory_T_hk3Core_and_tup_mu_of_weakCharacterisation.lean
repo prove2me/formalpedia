@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9f.Thm_GlobalTheory_T_hk3Core_and_tup_mu_of_weakCharacterisation
 -- name    : GlobalTheory.T.hk3Core_and_tup_mu_of_weakCharacterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:17.790499+00:00
 -- url     : https://prove2.me/theorems/709ffd36-f101-5d9c-ae4a-dad735954521

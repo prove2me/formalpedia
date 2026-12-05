@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cb.Thm_GlobalTheory_SelfDualFrameConj_frame_conj
 -- name    : GlobalTheory.SelfDualFrameConj.frame_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:21:37.534481+00:00
 -- url     : https://prove2.me/theorems/16cb5e4b-0113-54d3-924a-af6a6c43cb07

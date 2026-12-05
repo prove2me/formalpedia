@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_85.Thm_GlobalTheory_ThK_Dbl_Dense_dop_subsingleton
 -- name    : GlobalTheory.ThK.Dbl.Dense.dop_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:50.047319+00:00
 -- url     : https://prove2.me/theorems/21854eec-8062-59fc-b388-5378714c0b1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1b.Thm_GlobalTheory_SchurPairingInvariant_ipM_actM
 -- name    : GlobalTheory.SchurPairingInvariant.ipM_actM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:49:58.638955+00:00
 -- url     : https://prove2.me/theorems/411bbc6f-928a-52d4-8e04-91196b2e130c

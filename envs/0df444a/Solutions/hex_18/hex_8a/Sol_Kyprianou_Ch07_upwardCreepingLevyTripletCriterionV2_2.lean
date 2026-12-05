@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Kyprianou.Ch07.upwardCreepingLevyTripletCriterionV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T07:32:44.69148+00:00
 -- url     : https://prove2.me/submissions/ab84cfcd-baa6-4ac5-897b-77857c16416d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set

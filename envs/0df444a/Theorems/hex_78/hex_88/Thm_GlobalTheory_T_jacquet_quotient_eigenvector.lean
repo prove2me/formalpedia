@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_T_jacquet_quotient_eigenvector
 -- name    : GlobalTheory.T.jacquet_quotient_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:04:06.81648+00:00
 -- url     : https://prove2.me/theorems/7888db03-bbac-511a-b1f7-c0c7d436b617

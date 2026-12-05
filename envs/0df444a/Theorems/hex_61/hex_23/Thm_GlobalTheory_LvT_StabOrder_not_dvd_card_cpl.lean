@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_23.Thm_GlobalTheory_LvT_StabOrder_not_dvd_card_cpl
 -- name    : GlobalTheory.LvT.StabOrder.not_dvd_card_cpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:05:58.486771+00:00
 -- url     : https://prove2.me/theorems/6123b6fe-fd7c-526d-938b-8ea27dc9b3ed

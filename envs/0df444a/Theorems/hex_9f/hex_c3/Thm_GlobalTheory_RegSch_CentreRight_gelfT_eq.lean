@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c3.Thm_GlobalTheory_RegSch_CentreRight_gelfT_eq
 -- name    : GlobalTheory.RegSch.CentreRight.gelfT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:45.668128+00:00
 -- url     : https://prove2.me/theorems/9fc37db3-bf71-5ad9-a8ab-5b6b5913eb7b

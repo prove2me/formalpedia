@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c6.Thm_GlobalTheory_TwistTypePlaces_natCast_not_mem_of_card
 -- name    : GlobalTheory.TwistTypePlaces.natCast_not_mem_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:51.722475+00:00
 -- url     : https://prove2.me/theorems/cbc692e0-3db2-5ec4-a4d1-70e741a051d2

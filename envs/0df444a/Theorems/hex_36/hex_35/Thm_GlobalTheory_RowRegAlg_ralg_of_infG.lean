@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_35.Thm_GlobalTheory_RowRegAlg_ralg_of_infG
 -- name    : GlobalTheory.RowRegAlg.ralg_of_infG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:41:32.184567+00:00
 -- url     : https://prove2.me/theorems/36357461-1d5b-5fc3-9a9c-decd951fb7b4

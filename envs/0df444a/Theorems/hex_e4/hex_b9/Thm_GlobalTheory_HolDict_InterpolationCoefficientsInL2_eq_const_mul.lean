@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b9.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_eq_const_mul
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.eq_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:27.2743+00:00
 -- url     : https://prove2.me/theorems/e4b9121b-c728-56fb-a82c-37c0d717513a

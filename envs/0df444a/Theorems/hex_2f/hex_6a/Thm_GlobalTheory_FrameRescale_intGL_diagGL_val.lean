@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6a.Thm_GlobalTheory_FrameRescale_intGL_diagGL_val
 -- name    : GlobalTheory.FrameRescale.intGL_diagGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:05:28.170616+00:00
 -- url     : https://prove2.me/theorems/2f6a4545-38a0-5eec-b272-599cacc96cd2

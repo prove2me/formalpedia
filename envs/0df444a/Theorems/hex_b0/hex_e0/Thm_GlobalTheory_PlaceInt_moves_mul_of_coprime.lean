@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e0.Thm_GlobalTheory_PlaceInt_moves_mul_of_coprime
 -- name    : GlobalTheory.PlaceInt.moves_mul_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:40.29841+00:00
 -- url     : https://prove2.me/theorems/b0e0b069-9ab1-57bf-9fd6-1dff0a275d65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4e.Thm_GlobalTheory_LocZeta_hasSum_quot_of_equiv
 -- name    : GlobalTheory.LocZeta.hasSum_quot_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:27.692962+00:00
 -- url     : https://prove2.me/theorems/984ea958-232d-5a33-bfee-05f28bf4664b

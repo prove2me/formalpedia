@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_50.Thm_GlobalTheory_FinTrig_lev_add
 -- name    : GlobalTheory.FinTrig.lev_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:29.521991+00:00
 -- url     : https://prove2.me/theorems/95508ec7-94e9-59e0-8fc8-3476c6949534

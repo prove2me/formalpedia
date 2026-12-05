@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_89.Thm_GlobalTheory_HaarSmallBall_norm_sub_lt_of_round_eq
 -- name    : GlobalTheory.HaarSmallBall.norm_sub_lt_of_round_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:56:03.325165+00:00
 -- url     : https://prove2.me/theorems/01896b2b-a53e-51d5-b4d3-337bbe04cd1a

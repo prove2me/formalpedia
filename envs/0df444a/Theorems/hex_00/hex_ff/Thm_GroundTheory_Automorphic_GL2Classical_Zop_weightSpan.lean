@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ff.Thm_GroundTheory_Automorphic_GL2Classical_Zop_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.Zop_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:15:09.923404+00:00
 -- url     : https://prove2.me/theorems/00ffdc5d-ac22-5f31-8ca4-94a55baa08ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_18.Thm_GlobalTheory_ShortPrime_isUnit_of_coprime
 -- name    : GlobalTheory.ShortPrime.isUnit_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:34.620476+00:00
 -- url     : https://prove2.me/theorems/d9189582-f180-557d-83ea-62ec18c52203

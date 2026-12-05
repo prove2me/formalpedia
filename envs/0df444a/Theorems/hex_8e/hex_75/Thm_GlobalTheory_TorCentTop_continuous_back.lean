@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_75.Thm_GlobalTheory_TorCentTop_continuous_back
 -- name    : GlobalTheory.TorCentTop.continuous_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:52.518062+00:00
 -- url     : https://prove2.me/theorems/8e75d598-61a7-551a-8e59-0168b4e89bb5

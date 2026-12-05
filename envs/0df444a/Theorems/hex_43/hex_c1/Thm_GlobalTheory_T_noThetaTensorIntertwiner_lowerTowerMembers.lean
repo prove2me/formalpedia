@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c1.Thm_GlobalTheory_T_noThetaTensorIntertwiner_lowerTowerMembers
 -- name    : GlobalTheory.T.noThetaTensorIntertwiner_lowerTowerMembers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:45:37.951941+00:00
 -- url     : https://prove2.me/theorems/43c1dd2f-0e4a-526e-bbe4-b94d2df5ddb8

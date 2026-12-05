@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_97.Thm_GlobalTheory_T_theoremB_of_localFilteredHypotheses
 -- name    : GlobalTheory.T.theoremB_of_localFilteredHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:28:30.914552+00:00
 -- url     : https://prove2.me/theorems/ca97818c-9dea-5eb6-85ad-d9213f267109

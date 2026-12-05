@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_90.Thm_Formalism_L2_SG_Pf_fibreCountingData_form_identity
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.form_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:57:43.391319+00:00
 -- url     : https://prove2.me/theorems/e7904876-b38a-525c-aa24-3f1089847e91

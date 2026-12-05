@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_92.Thm_GlobalTheory_ScalarModulus_norm_muInvDet_zero_or_one
 -- name    : GlobalTheory.ScalarModulus.norm_muInvDet_zero_or_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:08:22.600808+00:00
 -- url     : https://prove2.me/theorems/58929680-30e7-535f-b172-97c7c92c07c4

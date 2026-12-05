@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8b.Thm_GlobalTheory_SplitLinear_chart_det_inv
 -- name    : GlobalTheory.SplitLinear.chart_det_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:13.545485+00:00
 -- url     : https://prove2.me/theorems/a68b1e86-67c9-5ac6-b608-17fafb8bccb1

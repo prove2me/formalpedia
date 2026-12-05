@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_89.Thm_GlobalTheory_SplitPrimeChart_entries_of_stab
 -- name    : GlobalTheory.SplitPrimeChart.entries_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:24.088766+00:00
 -- url     : https://prove2.me/theorems/cb8944bf-18ea-5136-8945-b92c823c809b

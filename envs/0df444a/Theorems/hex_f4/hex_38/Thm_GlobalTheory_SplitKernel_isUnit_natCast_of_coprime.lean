@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_38.Thm_GlobalTheory_SplitKernel_isUnit_natCast_of_coprime
 -- name    : GlobalTheory.SplitKernel.isUnit_natCast_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:57.813276+00:00
 -- url     : https://prove2.me/theorems/f4388728-0d76-5968-8d30-00a077fd0635

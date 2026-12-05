@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_GlobalTheory_SplitBC_gtTanR_split
 -- name    : GlobalTheory.SplitBC.gtTanR_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:11.445629+00:00
 -- url     : https://prove2.me/theorems/ed69b8ea-2587-5218-8dde-f88b06f43630

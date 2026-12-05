@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5e.Thm_GlobalTheory_CompHS_WtPar_uMinus_eq
 -- name    : GlobalTheory.CompHS.WtPar.uMinus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:28.444134+00:00
 -- url     : https://prove2.me/theorems/205ed0af-c7ec-5227-bfc8-0ac7777e98fd

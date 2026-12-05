@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_23.Thm_GlobalTheory_T_isPointOf_rational_unitary_adelic_mul
 -- name    : GlobalTheory.T.isPointOf_rational_unitary_adelic_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:46:13.899285+00:00
 -- url     : https://prove2.me/theorems/d0230738-e5fa-5f21-a388-c6f7720dba33

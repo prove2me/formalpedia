@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_99.Thm_PositivityTheory_ThKG_Loc_Iwa_inD_trace
 -- name    : PositivityTheory.ThKG.Loc.Iwa.inD_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:28.075703+00:00
 -- url     : https://prove2.me/theorems/4699b1fd-7764-5b77-b347-103d4ec3bfec

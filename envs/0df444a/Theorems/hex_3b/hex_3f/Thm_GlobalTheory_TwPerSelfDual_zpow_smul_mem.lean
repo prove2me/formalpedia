@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3f.Thm_GlobalTheory_TwPerSelfDual_zpow_smul_mem
 -- name    : GlobalTheory.TwPerSelfDual.zpow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:46.207681+00:00
 -- url     : https://prove2.me/theorems/3b3feee4-a338-526d-986c-bc5d56ac4b34

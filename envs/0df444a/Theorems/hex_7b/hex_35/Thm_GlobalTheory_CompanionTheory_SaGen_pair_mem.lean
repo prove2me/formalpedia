@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_35.Thm_GlobalTheory_CompanionTheory_SaGen_pair_mem
 -- name    : GlobalTheory.CompanionTheory.SaGen.pair_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:11:58.857034+00:00
 -- url     : https://prove2.me/theorems/7b35e440-0aa0-5922-93a5-a31664f94812

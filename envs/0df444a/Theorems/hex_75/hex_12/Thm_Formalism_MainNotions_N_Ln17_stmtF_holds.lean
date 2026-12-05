@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_12.Thm_Formalism_MainNotions_N_Ln17_stmtF_holds
 -- name    : Formalism.MainNotions.N.Ln17.stmtF_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:14:30.534454+00:00
 -- url     : https://prove2.me/theorems/75126ecf-2f12-5755-84d9-05c32e9b3d00

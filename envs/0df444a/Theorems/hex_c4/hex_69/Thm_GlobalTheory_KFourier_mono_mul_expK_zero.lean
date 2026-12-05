@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_69.Thm_GlobalTheory_KFourier_mono_mul_expK_zero
 -- name    : GlobalTheory.KFourier.mono_mul_expK_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:48:07.334624+00:00
 -- url     : https://prove2.me/theorems/c46999c7-93a7-5f76-bb65-789c8025527b

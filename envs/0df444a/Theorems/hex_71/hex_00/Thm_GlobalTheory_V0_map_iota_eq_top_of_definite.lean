@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_00.Thm_GlobalTheory_V0_map_iota_eq_top_of_definite
 -- name    : GlobalTheory.V0_map_iota_eq_top_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:12.166198+00:00
 -- url     : https://prove2.me/theorems/7100cb5c-796c-5005-994f-74622b2feaa9

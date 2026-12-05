@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3e.Thm_GlobalTheory_T_exists_maximalCompactUnn_component_standardCartanInv
 -- name    : GlobalTheory.T.exists_maximalCompactUnn_component_standardCartanInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:20.189509+00:00
 -- url     : https://prove2.me/theorems/843e7329-3514-55d2-a2a2-660a5e05a8c0

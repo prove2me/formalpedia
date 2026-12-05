@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cd.Thm_GlobalTheory_UnitaryDense_clear_denom
 -- name    : GlobalTheory.UnitaryDense.clear_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:37.982484+00:00
 -- url     : https://prove2.me/theorems/d7cd6158-8fcc-5a6b-847c-b3c80c037d64

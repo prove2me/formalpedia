@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a2.Thm_GlobalTheory_CompanionTheory_UnipLevel_continuous_blk_one_val
 -- name    : GlobalTheory.CompanionTheory.UnipLevel.continuous_blk_one_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:23.308201+00:00
 -- url     : https://prove2.me/theorems/b0a2706a-4ee3-569b-b58b-ee9f2151540a

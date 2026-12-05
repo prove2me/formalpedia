@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_83.Thm_GlobalTheory_ConvSmooth_integrable_conj_mul_of_mem
 -- name    : GlobalTheory.ConvSmooth.integrable_conj_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:49.262292+00:00
 -- url     : https://prove2.me/theorems/d983dc45-0229-5789-91d4-ecd83bdf207e

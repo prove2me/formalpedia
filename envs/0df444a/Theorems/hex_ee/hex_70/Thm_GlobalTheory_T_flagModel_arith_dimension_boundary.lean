@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_70.Thm_GlobalTheory_T_flagModel_arith_dimension_boundary
 -- name    : GlobalTheory.T.flagModel_arith_dimension_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:43.305214+00:00
 -- url     : https://prove2.me/theorems/ee702b7e-8be3-546c-840c-c625577162dd

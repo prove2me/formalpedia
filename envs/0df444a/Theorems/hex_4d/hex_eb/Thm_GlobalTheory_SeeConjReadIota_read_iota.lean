@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_eb.Thm_GlobalTheory_SeeConjReadIota_read_iota
 -- name    : GlobalTheory.SeeConjReadIota.read_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:08.959496+00:00
 -- url     : https://prove2.me/theorems/4deb373f-6ba0-583d-bfe4-130f2d911e57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_eb.Thm_GlobalTheory_RatAut_exists_phi
 -- name    : GlobalTheory.RatAut.exists_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:26.165703+00:00
 -- url     : https://prove2.me/theorems/7deb420c-d4d2-5bd3-b4ed-0ee4ba8b7f13

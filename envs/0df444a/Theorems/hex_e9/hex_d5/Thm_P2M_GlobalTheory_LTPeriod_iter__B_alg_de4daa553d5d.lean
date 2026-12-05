@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d5.Thm_P2M_GlobalTheory_LTPeriod_iter__B_alg_de4daa553d5d
 -- name    : P2M_GlobalTheory_LTPeriod_iter__B_alg_de4daa553d5d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:13.403579+00:00
 -- url     : https://prove2.me/theorems/e9d5dca6-9f8e-58fa-a8e5-66d564490645

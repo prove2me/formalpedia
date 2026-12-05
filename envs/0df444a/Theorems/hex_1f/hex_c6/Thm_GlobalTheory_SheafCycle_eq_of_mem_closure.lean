@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c6.Thm_GlobalTheory_SheafCycle_eq_of_mem_closure
 -- name    : GlobalTheory.SheafCycle.eq_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:29.686676+00:00
 -- url     : https://prove2.me/theorems/1fc663ce-e51c-5432-b121-39d9bf48a216

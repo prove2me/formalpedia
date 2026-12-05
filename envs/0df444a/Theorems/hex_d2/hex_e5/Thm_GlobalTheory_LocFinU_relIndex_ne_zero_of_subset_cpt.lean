@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e5.Thm_GlobalTheory_LocFinU_relIndex_ne_zero_of_subset_cpt
 -- name    : GlobalTheory.LocFinU.relIndex_ne_zero_of_subset_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:14:14.023722+00:00
 -- url     : https://prove2.me/theorems/d2e57a66-8d3a-5308-844c-f281f527c7e3

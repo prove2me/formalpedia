@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_78.Thm_GlobalTheory_KapOrb_torusOf_spec
 -- name    : GlobalTheory.KapOrb.torusOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:00.421801+00:00
 -- url     : https://prove2.me/theorems/ff78df40-6f62-5010-97ff-8bb6a64eb378

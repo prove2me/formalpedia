@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b1.Thm_P2M_GlobalTheory_T_algWt_exists_invForm__2b9a4c6a7ef4
 -- name    : P2M_GlobalTheory_T_algWt_exists_invForm__2b9a4c6a7ef4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:04.629002+00:00
 -- url     : https://prove2.me/theorems/9db1f02a-6da2-5ffe-b4fd-acfb4bafcbd8

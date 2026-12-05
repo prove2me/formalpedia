@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fc.Thm_GlobalTheory_WeilSplit_stable_cut
 -- name    : GlobalTheory.WeilSplit.stable_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:46.66155+00:00
 -- url     : https://prove2.me/theorems/a7fcb83d-6772-5d8c-9ab8-501f017e3ba8

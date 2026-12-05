@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_78.Thm_GlobalTheory_ThK_Dbl_TC_Ker_int
 -- name    : GlobalTheory.ThK.Dbl.TC.Ker.int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:52.590426+00:00
 -- url     : https://prove2.me/theorems/5e78b773-47c3-58e3-86ba-49d74f4c5950

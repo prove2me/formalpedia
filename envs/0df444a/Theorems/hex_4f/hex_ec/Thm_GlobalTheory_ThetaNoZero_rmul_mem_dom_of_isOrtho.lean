@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ec.Thm_GlobalTheory_ThetaNoZero_rmul_mem_dom_of_isOrtho
 -- name    : GlobalTheory.ThetaNoZero.rmul_mem_dom_of_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:49.563972+00:00
 -- url     : https://prove2.me/theorems/4fec2865-f621-5892-b21c-57fbe39bad7f

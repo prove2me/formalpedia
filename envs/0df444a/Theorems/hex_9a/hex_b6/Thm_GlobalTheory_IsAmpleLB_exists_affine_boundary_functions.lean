@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b6.Thm_GlobalTheory_IsAmpleLB_exists_affine_boundary_functions
 -- name    : GlobalTheory.IsAmpleLB.exists_affine_boundary_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:25:49.701267+00:00
 -- url     : https://prove2.me/theorems/9ab6f61e-4b24-5f44-98fc-a26be74a45b3

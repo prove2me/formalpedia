@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3b.Thm_GlobalTheory_T_exists_two_primes_same_norm_of_trivial_frobenius
 -- name    : GlobalTheory.T.exists_two_primes_same_norm_of_trivial_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:06.866923+00:00
 -- url     : https://prove2.me/theorems/403bd872-492d-5b24-98e9-1590f79bab1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1f.Thm_CrystallineSemistableComparison_HT_RhoA_pow_tf
 -- name    : CrystallineSemistableComparison.HT.RhoA.pow_tf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:06.543593+00:00
 -- url     : https://prove2.me/theorems/7c1f14a4-1b08-5212-a105-160d7f7823e6

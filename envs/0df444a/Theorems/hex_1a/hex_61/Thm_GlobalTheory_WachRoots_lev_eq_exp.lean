@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_61.Thm_GlobalTheory_WachRoots_lev_eq_exp
 -- name    : GlobalTheory.WachRoots.lev_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:33.909655+00:00
 -- url     : https://prove2.me/theorems/1a616b2e-6e31-58a3-b508-246a41adaf9a

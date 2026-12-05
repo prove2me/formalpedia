@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bf.Thm_GlobalTheory_HkSupComm_hkFR_act
 -- name    : GlobalTheory.HkSupComm.hkFR_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:39.803487+00:00
 -- url     : https://prove2.me/theorems/9dbf8f16-7908-5531-acb0-ac3ca7b5aebf

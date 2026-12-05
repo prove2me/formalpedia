@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_34.Thm_GlobalTheory_NoFixOne_act_Eab
 -- name    : GlobalTheory.NoFixOne.act_Eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:28.015632+00:00
 -- url     : https://prove2.me/theorems/353481bf-edd9-5338-8c11-02fadce317f2

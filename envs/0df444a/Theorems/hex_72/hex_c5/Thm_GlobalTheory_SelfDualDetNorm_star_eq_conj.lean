@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c5.Thm_GlobalTheory_SelfDualDetNorm_star_eq_conj
 -- name    : GlobalTheory.SelfDualDetNorm.star_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:13.748571+00:00
 -- url     : https://prove2.me/theorems/72c516b5-929a-588d-a5e7-4f6cfd0fb218

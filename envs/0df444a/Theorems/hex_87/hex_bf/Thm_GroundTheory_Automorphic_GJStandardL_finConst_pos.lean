@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_bf.Thm_GroundTheory_Automorphic_GJStandardL_finConst_pos
 -- name    : GroundTheory.Automorphic.GJStandardL.finConst_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:00.336319+00:00
 -- url     : https://prove2.me/theorems/87bf819d-d8d7-5b30-bc98-079b0bfc60f2

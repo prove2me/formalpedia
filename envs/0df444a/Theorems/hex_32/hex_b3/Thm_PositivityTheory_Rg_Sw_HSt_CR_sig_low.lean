@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b3.Thm_PositivityTheory_Rg_Sw_HSt_CR_sig_low
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.sig_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:01:33.570389+00:00
 -- url     : https://prove2.me/theorems/32b33774-5f61-5723-8310-7995121ede7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_10.Thm_GlobalTheory_Twist_exists_thG_models
 -- name    : GlobalTheory.Twist.exists_thG_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:51.070245+00:00
 -- url     : https://prove2.me/theorems/d2102fa1-0a58-512c-aba0-ad76b6cf049c

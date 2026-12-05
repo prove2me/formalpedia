@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1f.Thm_GlobalTheory_HeckeParts_exists_hecke
 -- name    : GlobalTheory.HeckeParts.exists_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:34.504504+00:00
 -- url     : https://prove2.me/theorems/681fa0d0-4c15-5f23-897d-1032f4d9501b

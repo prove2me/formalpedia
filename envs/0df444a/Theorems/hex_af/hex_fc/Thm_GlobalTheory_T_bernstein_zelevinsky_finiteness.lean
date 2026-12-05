@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fc.Thm_GlobalTheory_T_bernstein_zelevinsky_finiteness
 -- name    : GlobalTheory.T.bernstein_zelevinsky_finiteness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:34:22.786357+00:00
 -- url     : https://prove2.me/theorems/affc9ee5-a6f9-588a-9477-0b028b083dba

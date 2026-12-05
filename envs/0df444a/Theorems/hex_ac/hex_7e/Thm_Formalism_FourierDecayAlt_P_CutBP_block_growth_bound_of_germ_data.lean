@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutBP_block_growth_bound_of_germ_data
 -- name    : Formalism.FourierDecayAlt.P.CutBP.block_growth_bound_of_germ_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:56:17.386478+00:00
 -- url     : https://prove2.me/theorems/ac7e65b2-ddcd-5b9f-b067-8ccc235b8177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a5.Thm_GlobalTheory_FlagAnti_weight_volExp
 -- name    : GlobalTheory.FlagAnti.weight_volExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:01.877893+00:00
 -- url     : https://prove2.me/theorems/0fa5006b-37fc-52ad-8b19-bd2f89e9306e

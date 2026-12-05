@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fd.Thm_GlobalTheory_SpecFactor_specAt_blockAct
 -- name    : GlobalTheory.SpecFactor.specAt_blockAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:06.8311+00:00
 -- url     : https://prove2.me/theorems/30fde471-0691-5324-8151-f22f188f8baf

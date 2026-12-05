@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_52.Thm_GlobalTheory_OriginBox_indicator_moveArgs_origin
 -- name    : GlobalTheory.OriginBox.indicator_moveArgs_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:04:01.506347+00:00
 -- url     : https://prove2.me/theorems/d752842f-c289-53a7-9ca6-80572fe66e85

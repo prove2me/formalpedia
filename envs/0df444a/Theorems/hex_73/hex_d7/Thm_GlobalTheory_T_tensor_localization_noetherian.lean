@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d7.Thm_GlobalTheory_T_tensor_localization_noetherian
 -- name    : GlobalTheory.T.tensor_localization_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:20.777049+00:00
 -- url     : https://prove2.me/theorems/73d7c60b-3568-57fb-bd42-07779e7aa293

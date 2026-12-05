@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a6.Thm_PositivityTheory_ThKG_Loc_Cone_Id_cp_prod
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.cp_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:50:48.01667+00:00
 -- url     : https://prove2.me/theorems/54a664c9-284e-5c2f-b79e-4982b21d4ca9

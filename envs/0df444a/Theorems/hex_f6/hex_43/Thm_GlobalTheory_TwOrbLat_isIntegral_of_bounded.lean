@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_43.Thm_GlobalTheory_TwOrbLat_isIntegral_of_bounded
 -- name    : GlobalTheory.TwOrbLat.isIntegral_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:23.653746+00:00
 -- url     : https://prove2.me/theorems/f6439e8e-571a-59a2-911d-eeded0e5f750

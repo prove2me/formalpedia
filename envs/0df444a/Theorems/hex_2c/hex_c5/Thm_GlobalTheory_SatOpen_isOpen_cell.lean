@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c5.Thm_GlobalTheory_SatOpen_isOpen_cell
 -- name    : GlobalTheory.SatOpen.isOpen_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T02:58:30.594971+00:00
 -- url     : https://prove2.me/theorems/2cc52e5b-27b6-41b1-b671-a7a515ef484c

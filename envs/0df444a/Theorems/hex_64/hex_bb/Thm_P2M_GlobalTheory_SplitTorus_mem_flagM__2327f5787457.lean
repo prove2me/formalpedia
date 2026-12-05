@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bb.Thm_P2M_GlobalTheory_SplitTorus_mem_flagM__2327f5787457
 -- name    : P2M_GlobalTheory_SplitTorus_mem_flagM__2327f5787457
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:55:29.659157+00:00
 -- url     : https://prove2.me/theorems/64bb7696-4432-55f0-8f13-99633c26be10

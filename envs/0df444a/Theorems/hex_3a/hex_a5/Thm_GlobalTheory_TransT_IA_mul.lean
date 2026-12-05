@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a5.Thm_GlobalTheory_TransT_IA_mul
 -- name    : GlobalTheory.TransT.IA_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:49.464816+00:00
 -- url     : https://prove2.me/theorems/3aa51d40-d0de-5c7e-b19f-287e4a238b1a

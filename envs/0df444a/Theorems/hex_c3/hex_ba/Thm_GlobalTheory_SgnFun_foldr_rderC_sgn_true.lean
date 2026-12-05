@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ba.Thm_GlobalTheory_SgnFun_foldr_rderC_sgn_true
 -- name    : GlobalTheory.SgnFun.foldr_rderC_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:52:25.007707+00:00
 -- url     : https://prove2.me/theorems/c3bae079-3e52-50db-bd7c-093f19a95c30

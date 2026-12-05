@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_GlobalTheory_TrEll_GamAlg_eq_zero_of_trBase
 -- name    : GlobalTheory.TrEll.GamAlg.eq_zero_of_trBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:15.557421+00:00
 -- url     : https://prove2.me/theorems/383ae8be-bc4a-5d14-a4a2-f2b5adeef30e

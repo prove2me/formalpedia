@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_77.Thm_GlobalTheory_T_exists_thetaLift_goodProjector_models
 -- name    : GlobalTheory.T.exists_thetaLift_goodProjector_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:38.69102+00:00
 -- url     : https://prove2.me/theorems/db774764-e85a-5c3e-8217-4ba8962bd198

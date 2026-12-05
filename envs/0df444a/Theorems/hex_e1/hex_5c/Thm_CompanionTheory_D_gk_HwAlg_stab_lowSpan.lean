@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5c.Thm_CompanionTheory_D_gk_HwAlg_stab_lowSpan
 -- name    : CompanionTheory.D.gk.HwAlg.stab_lowSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:18:53.1538+00:00
 -- url     : https://prove2.me/theorems/e15c5fe3-df4d-4a89-9a13-bb7e08ae28a3

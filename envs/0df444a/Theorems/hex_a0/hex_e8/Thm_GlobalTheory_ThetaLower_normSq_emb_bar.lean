@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e8.Thm_GlobalTheory_ThetaLower_normSq_emb_bar
 -- name    : GlobalTheory.ThetaLower.normSq_emb_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:53.418924+00:00
 -- url     : https://prove2.me/theorems/a0e8738e-f6f9-55bb-8ae3-bc76eef1293f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0b.Thm_GlobalTheory_FamilyTieProof_detn1
 -- name    : GlobalTheory.FamilyTieProof.detn1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:05:57.627484+00:00
 -- url     : https://prove2.me/theorems/ad0ba9b9-ebfb-5524-9f63-d1fb4515e9a5

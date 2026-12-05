@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6f.Thm_GlobalTheory_NormalHyp_antiJ_case
 -- name    : GlobalTheory.NormalHyp.antiJ_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:06.185395+00:00
 -- url     : https://prove2.me/theorems/b26f2ac8-6155-534f-97d1-e499ecd6cdac

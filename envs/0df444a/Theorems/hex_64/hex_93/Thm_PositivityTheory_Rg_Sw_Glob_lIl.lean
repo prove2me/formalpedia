@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_93.Thm_PositivityTheory_Rg_Sw_Glob_lIl
 -- name    : PositivityTheory.Rg.Sw.Glob.lIl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:46.768318+00:00
 -- url     : https://prove2.me/theorems/6493963f-a8d0-5256-ae20-37839f48b480

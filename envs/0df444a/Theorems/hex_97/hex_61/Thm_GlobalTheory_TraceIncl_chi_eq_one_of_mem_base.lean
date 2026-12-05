@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_61.Thm_GlobalTheory_TraceIncl_chi_eq_one_of_mem_base
 -- name    : GlobalTheory.TraceIncl.chi_eq_one_of_mem_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:56.319691+00:00
 -- url     : https://prove2.me/theorems/9761ba96-4cbd-54e1-b961-f2a097ecd512

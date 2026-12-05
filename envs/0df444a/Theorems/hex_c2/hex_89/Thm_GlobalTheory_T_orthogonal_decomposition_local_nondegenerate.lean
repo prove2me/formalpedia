@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_89.Thm_GlobalTheory_T_orthogonal_decomposition_local_nondegenerate
 -- name    : GlobalTheory.T.orthogonal_decomposition_local_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:47.915022+00:00
 -- url     : https://prove2.me/theorems/c2895470-cffb-544a-a84b-2ac862676c61

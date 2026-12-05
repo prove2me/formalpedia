@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9e.Thm_GlobalTheory_SemicharTrace_embT_ne_conj
 -- name    : GlobalTheory.SemicharTrace.embT_ne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:27.110508+00:00
 -- url     : https://prove2.me/theorems/289eb1be-de6c-58e2-81f7-a1e6e9b76d25

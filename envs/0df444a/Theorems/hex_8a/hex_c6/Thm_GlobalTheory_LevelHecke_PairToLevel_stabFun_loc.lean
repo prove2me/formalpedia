@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c6.Thm_GlobalTheory_LevelHecke_PairToLevel_stabFun_loc
 -- name    : GlobalTheory.LevelHecke.PairToLevel.stabFun_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:32.133701+00:00
 -- url     : https://prove2.me/theorems/8ac62fc8-b55e-5d9c-b912-8691f0bc9063

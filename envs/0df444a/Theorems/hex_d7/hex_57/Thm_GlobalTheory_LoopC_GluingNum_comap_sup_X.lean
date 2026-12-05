@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_57.Thm_GlobalTheory_LoopC_GluingNum_comap_sup_X
 -- name    : GlobalTheory.LoopC.GluingNum.comap_sup_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:54.701651+00:00
 -- url     : https://prove2.me/theorems/d757f10f-436e-5933-8096-0107678d1ecc

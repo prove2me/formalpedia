@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_25.Thm_Formalism_L2_KerInert_MMOnb_okK_of_int
 -- name    : Formalism.L2.KerInert.MMOnb.okK_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:23.245504+00:00
 -- url     : https://prove2.me/theorems/af25be60-83a9-5be7-9205-36636d5fe18c

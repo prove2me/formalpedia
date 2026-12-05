@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0b.Thm_GlobalTheory_T_exists_archimedean_exponents_adeleCharacter
 -- name    : GlobalTheory.T.exists_archimedean_exponents_adeleCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:36:50.85214+00:00
 -- url     : https://prove2.me/theorems/490bab7c-20c4-59f2-9135-253f68bb14b1

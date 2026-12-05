@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_dc.Thm_GlobalTheory_UnipFin_mulVec_dual
 -- name    : GlobalTheory.UnipFin.mulVec_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:56.256934+00:00
 -- url     : https://prove2.me/theorems/72dcb03b-3ab3-5643-aafe-88f3f6d1e3f6

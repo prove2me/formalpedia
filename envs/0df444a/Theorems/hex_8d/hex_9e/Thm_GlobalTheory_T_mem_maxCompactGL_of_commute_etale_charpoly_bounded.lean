@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_9e.Thm_GlobalTheory_T_mem_maxCompactGL_of_commute_etale_charpoly_bounded
 -- name    : GlobalTheory.T.mem_maxCompactGL_of_commute_etale_charpoly_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:36:20.818322+00:00
 -- url     : https://prove2.me/theorems/8d9e8efb-9e94-5fef-ad63-4f856e8ffe90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8e.Thm_GlobalTheory_T_irreducible_gl1_iso_det
 -- name    : GlobalTheory.T.irreducible_gl1_iso_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:37.860431+00:00
 -- url     : https://prove2.me/theorems/7a8e0338-97f9-59ba-8ebe-299cc5e7742a

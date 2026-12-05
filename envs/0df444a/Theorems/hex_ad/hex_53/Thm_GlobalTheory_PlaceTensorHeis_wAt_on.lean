@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_53.Thm_GlobalTheory_PlaceTensorHeis_wAt_on
 -- name    : GlobalTheory.PlaceTensorHeis.wAt_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:24.564495+00:00
 -- url     : https://prove2.me/theorems/ad53e8b4-1047-5184-b9c4-e8665938d1bd

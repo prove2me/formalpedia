@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7a.Thm_GlobalTheory_Mem_SingleQ_localZ_map
 -- name    : GlobalTheory.Mem.SingleQ.localZ_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:52.865154+00:00
 -- url     : https://prove2.me/theorems/257a89c3-f7df-59d9-813f-fa7f73cdbc05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ea.Thm_GlobalTheory_Mem_Col2_ClsZero_stepZero_classes_bijective_same_deco
 -- name    : GlobalTheory.Mem.Col2.ClsZero.stepZero_classes_bijective_same_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:03:23.463241+00:00
 -- url     : https://prove2.me/theorems/eceae6c1-d72d-54cd-a0df-20e7600cafa9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_24.Thm_GlobalTheory_St_G_SplitPrime_exists_two
 -- name    : GlobalTheory.St.G.SplitPrime.exists_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:51.854984+00:00
 -- url     : https://prove2.me/theorems/9f24ac37-630b-5670-bd13-5495542a35f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bd.Thm_GlobalTheory_Adopt_realThetaIntertwiner_adjoint_isRealThetaIntertwiner
 -- name    : GlobalTheory.Adopt.realThetaIntertwiner_adjoint_isRealThetaIntertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:43.455579+00:00
 -- url     : https://prove2.me/theorems/f2bdee91-b490-5946-bd37-e4e956acdc9b

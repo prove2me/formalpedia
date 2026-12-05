@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_66.Thm_GlobalTheory_SlopeRec_latCo_inf
 -- name    : GlobalTheory.SlopeRec.latCo_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:06:33.343916+00:00
 -- url     : https://prove2.me/theorems/3e662797-847c-583b-9b98-d5331d4fc83a

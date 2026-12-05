@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_00.Thm_GlobalTheory_HWL_Coord_Lg_neg
 -- name    : GlobalTheory.HWL.Coord.Lg_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:00.61496+00:00
 -- url     : https://prove2.me/theorems/c100bfcc-daab-5aac-8a39-66368db16621

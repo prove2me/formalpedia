@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f0.Thm_GlobalTheory_GaugeEx_XbetaScale_continuous_qR
 -- name    : GlobalTheory.GaugeEx.XbetaScale.continuous_qR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:40.785192+00:00
 -- url     : https://prove2.me/theorems/9df03030-b062-583d-b41d-100cef8a7307

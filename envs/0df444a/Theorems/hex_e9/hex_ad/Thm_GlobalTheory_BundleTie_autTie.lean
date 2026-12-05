@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ad.Thm_GlobalTheory_BundleTie_autTie
 -- name    : GlobalTheory.BundleTie.autTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:43:33.285058+00:00
 -- url     : https://prove2.me/theorems/e9ad3833-8508-56ff-bdfd-c9e378273bb3

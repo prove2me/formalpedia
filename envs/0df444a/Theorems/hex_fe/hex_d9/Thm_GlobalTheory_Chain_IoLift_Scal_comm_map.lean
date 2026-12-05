@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d9.Thm_GlobalTheory_Chain_IoLift_Scal_comm_map
 -- name    : GlobalTheory.Chain.IoLift.Scal.comm_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:12:55.53093+00:00
 -- url     : https://prove2.me/theorems/fed92225-77c9-59b2-9c75-0d86a150ba1b

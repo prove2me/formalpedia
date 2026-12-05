@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9a.Thm_GlobalTheory_T_average_embeddings_field_extension
 -- name    : GlobalTheory.T.average_embeddings_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:50.652024+00:00
 -- url     : https://prove2.me/theorems/d79a4160-7769-5730-b06a-b67c491d20df

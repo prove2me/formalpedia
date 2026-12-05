@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ed.Thm_GlobalTheory_QLog_defect_compat
 -- name    : GlobalTheory.QLog.defect_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:52:05.313191+00:00
 -- url     : https://prove2.me/theorems/49ed7bc3-d0ca-5b70-b734-8989ec474820

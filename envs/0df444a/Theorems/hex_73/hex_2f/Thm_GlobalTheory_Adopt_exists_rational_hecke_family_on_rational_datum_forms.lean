@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2f.Thm_GlobalTheory_Adopt_exists_rational_hecke_family_on_rational_datum_forms
 -- name    : GlobalTheory.Adopt.exists_rational_hecke_family_on_rational_datum_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:48:47.20903+00:00
 -- url     : https://prove2.me/theorems/732f7a5c-6859-5f27-9a87-ca4597250c36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f5.Thm_GlobalTheory_LocOver_MoveTerm_isFrame_img
 -- name    : GlobalTheory.LocOver.MoveTerm.isFrame_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:27.58256+00:00
 -- url     : https://prove2.me/theorems/78f518ea-9968-544f-a0fb-5fe98b1c3158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_12.Thm_GlobalTheory_CompanionTheory_QredFlat_redg_surj
 -- name    : GlobalTheory.CompanionTheory.QredFlat.redg_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:51:24.336277+00:00
 -- url     : https://prove2.me/theorems/0e12b0f1-270f-5e61-8443-b2325583e431

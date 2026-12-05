@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f5.Thm_GlobalTheory_T_denominator_bound_by_height
 -- name    : GlobalTheory.T.denominator_bound_by_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:03.262768+00:00
 -- url     : https://prove2.me/theorems/acf565e8-1fdd-5c7e-8235-51be0f225d2a

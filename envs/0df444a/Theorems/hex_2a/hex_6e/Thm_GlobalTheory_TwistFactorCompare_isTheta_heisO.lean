@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6e.Thm_GlobalTheory_TwistFactorCompare_isTheta_heisO
 -- name    : GlobalTheory.TwistFactorCompare.isTheta_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:04:43.09899+00:00
 -- url     : https://prove2.me/theorems/2a6e26b5-525f-5e43-aaca-b4a82e7ba80d

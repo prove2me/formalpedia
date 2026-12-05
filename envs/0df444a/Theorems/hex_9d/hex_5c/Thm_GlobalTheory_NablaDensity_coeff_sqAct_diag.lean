@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5c.Thm_GlobalTheory_NablaDensity_coeff_sqAct_diag
 -- name    : GlobalTheory.NablaDensity.coeff_sqAct_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:45.801806+00:00
 -- url     : https://prove2.me/theorems/9d5cfd5c-b308-546b-82b9-6ce78a34c95b

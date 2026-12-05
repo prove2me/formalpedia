@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2a.Thm_GlobalTheory_CompanionTheory_MoveCell_idem_mul
 -- name    : GlobalTheory.CompanionTheory.MoveCell.idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:00:53.668881+00:00
 -- url     : https://prove2.me/theorems/7e2a726b-7b34-532b-8948-32aa762b105a

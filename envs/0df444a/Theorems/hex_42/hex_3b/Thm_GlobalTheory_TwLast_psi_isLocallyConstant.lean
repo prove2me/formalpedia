@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3b.Thm_GlobalTheory_TwLast_psi_isLocallyConstant
 -- name    : GlobalTheory.TwLast.psi_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:44.561613+00:00
 -- url     : https://prove2.me/theorems/423b4ac3-c137-5401-8758-40d809947058

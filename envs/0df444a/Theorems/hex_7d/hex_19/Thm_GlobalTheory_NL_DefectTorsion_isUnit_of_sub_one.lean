@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_19.Thm_GlobalTheory_NL_DefectTorsion_isUnit_of_sub_one
 -- name    : GlobalTheory.NL.DefectTorsion.isUnit_of_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:37.59486+00:00
 -- url     : https://prove2.me/theorems/7d19f506-8ca9-5ee4-87a0-26fc738db108

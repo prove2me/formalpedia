@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_73.Thm_GlobalTheory_CrysCharJumps_hasJumps_inv
 -- name    : GlobalTheory.CrysCharJumps.hasJumps_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:43:11.678834+00:00
 -- url     : https://prove2.me/theorems/1373d1cd-8959-54a7-b153-c59a64dada7c

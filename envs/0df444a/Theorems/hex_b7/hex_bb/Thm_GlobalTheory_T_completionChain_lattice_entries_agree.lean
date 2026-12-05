@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bb.Thm_GlobalTheory_T_completionChain_lattice_entries_agree
 -- name    : GlobalTheory.T.completionChain_lattice_entries_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:57.293079+00:00
 -- url     : https://prove2.me/theorems/b7bb63ab-96df-5495-b64b-2b954ce12e8c

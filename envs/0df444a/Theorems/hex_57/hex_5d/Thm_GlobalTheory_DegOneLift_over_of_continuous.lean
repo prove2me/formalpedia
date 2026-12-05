@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5d.Thm_GlobalTheory_DegOneLift_over_of_continuous
 -- name    : GlobalTheory.DegOneLift.over_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:56.487472+00:00
 -- url     : https://prove2.me/theorems/575d1765-078b-5de6-ace5-46e96ca97ca2

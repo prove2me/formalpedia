@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_30.Thm_GlobalTheory_WeilSchrodingerSkew_sesq_psi
 -- name    : GlobalTheory.WeilSchrodingerSkew.sesq_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:17.597059+00:00
 -- url     : https://prove2.me/theorems/6e30481a-1a22-5684-a41f-82942feb79f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_33.Thm_GlobalTheory_AcrisFrobE_exists_div_l
 -- name    : GlobalTheory.AcrisFrobE.exists_div_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:22:18.337319+00:00
 -- url     : https://prove2.me/theorems/9233546c-ca69-5005-90c6-8704e8a14361

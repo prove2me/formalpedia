@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_92.Thm_GlobalTheory_ThK_Dbl_Box_exists_rel
 -- name    : GlobalTheory.ThK.Dbl.Box.exists_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:58.295812+00:00
 -- url     : https://prove2.me/theorems/d6927c45-46ba-5b5e-995a-b3ca67ea7f46

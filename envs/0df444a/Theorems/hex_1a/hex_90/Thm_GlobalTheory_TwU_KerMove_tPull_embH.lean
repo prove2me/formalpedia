@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_90.Thm_GlobalTheory_TwU_KerMove_tPull_embH
 -- name    : GlobalTheory.TwU.KerMove.tPull_embH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:08:16.304746+00:00
 -- url     : https://prove2.me/theorems/1a90ee00-6fe1-50e4-a0f3-998f8bd1b02a

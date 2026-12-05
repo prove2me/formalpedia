@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_31.Thm_GlobalTheory_BSP_RhoZeroNormBounds_norm_iA_ker
 -- name    : GlobalTheory.BSP.RhoZeroNormBounds.norm_iA_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:27.294627+00:00
 -- url     : https://prove2.me/theorems/fa3120b1-5945-5a3b-84c2-e8cd24b2cd8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_GlobalTheory_T_pairingLeadingMinor_eq_of_unitriangular_changes
 -- name    : GlobalTheory.T.pairingLeadingMinor_eq_of_unitriangular_changes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:14.831489+00:00
 -- url     : https://prove2.me/theorems/495a96f7-7633-5965-9f61-ee6868a5562a

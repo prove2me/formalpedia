@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_01.Thm_GlobalTheory_KFourier_rder_mem_and_hasDerivAt
 -- name    : GlobalTheory.KFourier.rder_mem_and_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:47:44.430994+00:00
 -- url     : https://prove2.me/theorems/e401945d-53e3-5b87-a3c5-75b0fc55793e

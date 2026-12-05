@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0e.Thm_GlobalTheory_T_exists_characters_boundedMinors_of_hodgeTateChartBound
 -- name    : GlobalTheory.T.exists_characters_boundedMinors_of_hodgeTateChartBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:04.893278+00:00
 -- url     : https://prove2.me/theorems/db0e7d32-7fb3-5937-827b-7058dcff66a1

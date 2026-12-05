@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_17.Thm_GlobalTheory_Unfold_GenLoc_tri_loc
 -- name    : GlobalTheory.Unfold.GenLoc.tri_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:57:09.933481+00:00
 -- url     : https://prove2.me/theorems/40175bf5-f23f-50d3-a416-b1cac8acd10a

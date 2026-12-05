@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_11.Thm_GlobalTheory_NFrameTri_lowers_of_mem_NSet
 -- name    : GlobalTheory.NFrameTri.lowers_of_mem_NSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:12.693492+00:00
 -- url     : https://prove2.me/theorems/7f118acc-f310-53b3-b37a-34c92d666d8c

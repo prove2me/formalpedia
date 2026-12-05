@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_21.Thm_UpperTheory_V_Z_Sym_Sig_dg_mem_Kc
 -- name    : UpperTheory.V.Z.Sym.Sig.dg_mem_Kc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:45.886955+00:00
 -- url     : https://prove2.me/theorems/6621be48-6de8-58b9-be59-3f710feef22d

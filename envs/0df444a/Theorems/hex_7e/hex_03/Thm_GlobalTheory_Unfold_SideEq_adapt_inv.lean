@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_03.Thm_GlobalTheory_Unfold_SideEq_adapt_inv
 -- name    : GlobalTheory.Unfold.SideEq.adapt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:56:50.299493+00:00
 -- url     : https://prove2.me/theorems/7e031d69-62aa-5885-ad78-16667eb58ca7

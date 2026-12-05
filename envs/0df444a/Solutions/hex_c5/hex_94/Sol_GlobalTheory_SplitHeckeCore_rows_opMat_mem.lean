@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.SplitHeckeCore.rows_opMat_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T10:12:04.674698+00:00
+-- url     : https://prove2.me/submissions/9392c318-3bc0-413a-a8da-38a737858ff4
+
+import Mathlib
+import Definitions.hex_c8.hex_01.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam
+import Definitions.hex_f5.hex_5e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965
+import Definitions.hex_b6.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil
+import Definitions.hex_3f.hex_f5.Def_Formalism_SatakeDualWeyl_KpqSubgroupCompact
+import Definitions.hex_2e.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ReprMemOfBasisRational
+import Definitions.hex_a3.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_DcOpCommOfCommute
+import Definitions.hex_8b.hex_95.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LiftsOpMatMem
+import Theorems.hex_dc.hex_d1.Thm_GlobalTheory_HeckeRational_rows_dcOp_mem_cmMax
+import Theorems.hex_f4.hex_44.Thm_GlobalTheory_HeckeRational_toMatrix_one_mem
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.L2.DIV Formalism.IndefR.Links NumberField
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+noncomputable section
+open GlobalTheory GlobalTheory.SplitHeckeCore
+open Formalism.DivisionValues Formalism.IndefR Formalism.L2.Theta GlobalTheory.HeckeRational GlobalTheory.SplitHeckeAdj
+variable {D : D7} {G : Type} [Group G] [Fintype G] {Pl0 T : Type} {A : FamIn D.what₂.LL G Pl0 T D.R.m} {Ks : Type} [Field Ks]
+  [NumberField Ks] [Algebra Ks D.what₂.LL]
+theorem solution (R : RealDat D A Ks) (hf : R.IsFam) (t i a b) :
+    (A.fam.R t).opMat i a b ∈ Formalism.DivisionValues.cmMax D.what₂.LL := by
+  obtain ⟨P, k⟩ := i
+  show LinearMap.toMatrix (A.MtildeCSD t).basis (A.MtildeCSD t).basis (A.heckeR t (P, k)) a b ∈ _
+  rcases Nat.eq_zero_or_pos k with rfl | hk
+  · rw [(hf.degR t P).1]
+    exact toMatrix_one_mem _ _ _ _
+  rcases le_or_gt k D.sp.X'.rank with hk' | hk'
+  · exact rows_dcOp_mem_cmMax R hf.tie t _ _ ((R.B.R t).hecke.op_eq (P, k) ⟨hk, hk'⟩) a b
+  · rw [(hf.degR t P).2 k hk', map_zero]
+    exact Subfield.zero_mem _

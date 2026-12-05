@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_68.Thm_GlobalTheory_CongOpenSmall_mem_cong_of
 -- name    : GlobalTheory.CongOpenSmall.mem_cong_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:30.984925+00:00
 -- url     : https://prove2.me/theorems/b8683282-cb52-5b4f-b763-74972d03069e

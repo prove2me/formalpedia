@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_68.Thm_GlobalTheory_T_exists_unitary_supported_at_split_place_lift
 -- name    : GlobalTheory.T.exists_unitary_supported_at_split_place_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:54.887515+00:00
 -- url     : https://prove2.me/theorems/ad6855ec-16be-5669-9b5c-af6dfb4a4ea1

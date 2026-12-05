@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c8.Thm_GlobalTheory_TrEll_Hasse_isometric_iff
 -- name    : GlobalTheory.TrEll.Hasse.isometric_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:10.262635+00:00
 -- url     : https://prove2.me/theorems/a7c8c5ba-5302-5dca-b4f6-8d39c27a5066

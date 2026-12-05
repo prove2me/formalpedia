@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2b.Thm_GlobalTheory_T_phi_invariance_unramified_place
 -- name    : GlobalTheory.T.phi_invariance_unramified_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:49.967316+00:00
 -- url     : https://prove2.me/theorems/832bb25c-69bb-5735-b584-4217b3bc67de

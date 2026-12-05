@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d2.Thm_GlobalTheory_SymBridge_PhiAgreeProof_det_zPos
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.det_zPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:10.901617+00:00
 -- url     : https://prove2.me/theorems/30d2f28e-6b6a-5387-a8f6-32090abfab14

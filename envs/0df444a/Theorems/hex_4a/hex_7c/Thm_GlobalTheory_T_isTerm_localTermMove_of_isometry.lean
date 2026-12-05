@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7c.Thm_GlobalTheory_T_isTerm_localTermMove_of_isometry
 -- name    : GlobalTheory.T.isTerm_localTermMove_of_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:04.769765+00:00
 -- url     : https://prove2.me/theorems/4a7c15d9-a550-5baa-9072-916b9342cfe9

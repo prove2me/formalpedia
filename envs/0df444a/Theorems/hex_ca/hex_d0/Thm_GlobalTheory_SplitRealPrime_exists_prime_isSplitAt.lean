@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d0.Thm_GlobalTheory_SplitRealPrime_exists_prime_isSplitAt
 -- name    : GlobalTheory.SplitRealPrime.exists_prime_isSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:07.859718+00:00
 -- url     : https://prove2.me/theorems/cad0bed9-9dea-5bbd-bf21-f380c5306caa

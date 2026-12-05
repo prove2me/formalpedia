@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a0.Thm_GlobalTheory_T_finite_part_integral_unit_of_unit_residue
 -- name    : GlobalTheory.T.finite_part_integral_unit_of_unit_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:37.565664+00:00
 -- url     : https://prove2.me/theorems/58a055c1-09a2-5527-a57d-406e36422482

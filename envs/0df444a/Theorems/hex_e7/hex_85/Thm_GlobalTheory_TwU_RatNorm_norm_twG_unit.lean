@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_85.Thm_GlobalTheory_TwU_RatNorm_norm_twG_unit
 -- name    : GlobalTheory.TwU.RatNorm.norm_twG_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:24.29778+00:00
 -- url     : https://prove2.me/theorems/e785cfaa-255a-5449-927d-68446b428f0f

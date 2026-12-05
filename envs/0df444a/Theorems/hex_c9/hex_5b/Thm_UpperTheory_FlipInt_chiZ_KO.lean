@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5b.Thm_UpperTheory_FlipInt_chiZ_KO
 -- name    : UpperTheory.FlipInt.chiZ_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:52.412644+00:00
 -- url     : https://prove2.me/theorems/c95b4e9a-5d1f-57eb-92ed-575f93ec2931

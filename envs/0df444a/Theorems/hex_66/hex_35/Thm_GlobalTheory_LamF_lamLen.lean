@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_35.Thm_GlobalTheory_LamF_lamLen
 -- name    : GlobalTheory.LamF.lamLen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:17:30.04545+00:00
 -- url     : https://prove2.me/theorems/66354c79-244c-550f-8e64-301a34f86a91

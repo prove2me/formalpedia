@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f1.Thm_GlobalTheory_curveLoc_of_countQAt
 -- name    : GlobalTheory.curveLoc_of_countQAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:28.237399+00:00
 -- url     : https://prove2.me/theorems/1ff1bc1e-16ff-5223-a087-058bf76a4a22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_72.Thm_GlobalTheory_UnitaryTrick_wedge_ne_zero
 -- name    : GlobalTheory.UnitaryTrick.wedge_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:21.79104+00:00
 -- url     : https://prove2.me/theorems/7b72c383-8753-5a88-875a-626d17fe7b8b

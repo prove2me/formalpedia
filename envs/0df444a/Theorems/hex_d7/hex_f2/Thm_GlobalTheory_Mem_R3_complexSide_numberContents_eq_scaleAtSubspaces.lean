@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f2.Thm_GlobalTheory_Mem_R3_complexSide_numberContents_eq_scaleAtSubspaces
 -- name    : GlobalTheory.Mem.R3.complexSide_numberContents_eq_scaleAtSubspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:20.01095+00:00
 -- url     : https://prove2.me/theorems/d7f2f361-fd5e-55d9-b4ba-ed3cee0fa4a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_46.Thm_GlobalTheory_TorsOverOpen_isAbelianScheme_restrict
 -- name    : GlobalTheory.TorsOverOpen.isAbelianScheme_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:50.874127+00:00
 -- url     : https://prove2.me/theorems/fa46ed28-142b-57ee-aea7-b7c0b0204dc8

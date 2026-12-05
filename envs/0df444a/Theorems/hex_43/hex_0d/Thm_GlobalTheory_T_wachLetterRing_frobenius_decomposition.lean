@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0d.Thm_GlobalTheory_T_wachLetterRing_frobenius_decomposition
 -- name    : GlobalTheory.T.wachLetterRing_frobenius_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:42.877186+00:00
 -- url     : https://prove2.me/theorems/430d5228-2d70-51a6-9e2d-f8ab0aec5b75

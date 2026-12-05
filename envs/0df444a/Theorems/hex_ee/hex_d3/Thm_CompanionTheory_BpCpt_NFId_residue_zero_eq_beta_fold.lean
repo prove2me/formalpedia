@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d3.Thm_CompanionTheory_BpCpt_NFId_residue_zero_eq_beta_fold
 -- name    : CompanionTheory.BpCpt.NFId.residue_zero_eq_beta_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:21:22.26895+00:00
 -- url     : https://prove2.me/theorems/eed3053e-6d67-5ce6-b82f-87c29c3b0534

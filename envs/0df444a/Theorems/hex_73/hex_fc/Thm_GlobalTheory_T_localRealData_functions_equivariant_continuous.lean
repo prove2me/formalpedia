@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fc.Thm_GlobalTheory_T_localRealData_functions_equivariant_continuous
 -- name    : GlobalTheory.T.localRealData_functions_equivariant_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:36.997403+00:00
 -- url     : https://prove2.me/theorems/73fcb25e-f30b-5df3-b212-7e91aeefcc81

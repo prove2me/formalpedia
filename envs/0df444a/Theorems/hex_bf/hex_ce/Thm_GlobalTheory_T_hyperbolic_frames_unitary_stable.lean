@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_GlobalTheory_T_hyperbolic_frames_unitary_stable
 -- name    : GlobalTheory.T.hyperbolic_frames_unitary_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:57:01.263704+00:00
 -- url     : https://prove2.me/theorems/bfce614f-8a61-544d-8d8e-4de392ee7834

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6f.Thm_GlobalTheory_TiedUnif_exists_ext_action
 -- name    : GlobalTheory.TiedUnif.exists_ext_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:41.384774+00:00
 -- url     : https://prove2.me/theorems/ca6f99e5-2857-56bd-b504-57380a6c9218

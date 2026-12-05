@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7a.Thm_GlobalTheory_T_list_prod_hatLetters_mem_normalFormProductSpan
 -- name    : GlobalTheory.T.list_prod_hatLetters_mem_normalFormProductSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:12.97181+00:00
 -- url     : https://prove2.me/theorems/047a7a78-b977-5398-9f56-e40c2aa7f6da

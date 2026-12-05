@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_43.Thm_GlobalTheory_TwOrbConj_summand_twist
 -- name    : GlobalTheory.TwOrbConj.summand_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:39.94332+00:00
 -- url     : https://prove2.me/theorems/bd43e772-7282-5c7f-ba5b-35205cc99d2f

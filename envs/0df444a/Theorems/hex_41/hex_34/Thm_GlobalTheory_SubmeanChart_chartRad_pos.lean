@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_34.Thm_GlobalTheory_SubmeanChart_chartRad_pos
 -- name    : GlobalTheory.SubmeanChart.chartRad_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:38.580281+00:00
 -- url     : https://prove2.me/theorems/41340e08-5295-5c6f-a2c6-697a679ea06e

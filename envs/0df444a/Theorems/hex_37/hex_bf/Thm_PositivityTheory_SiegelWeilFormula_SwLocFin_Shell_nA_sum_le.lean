@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bf.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_nA_sum_le
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.nA_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:42.911826+00:00
 -- url     : https://prove2.me/theorems/37bfc2a6-edb7-55e7-b70d-ad5fee10f575

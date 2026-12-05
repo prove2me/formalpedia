@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6e.Thm_GlobalTheory_Mem_Col2_RatMove_isPtOf_ratAd
 -- name    : GlobalTheory.Mem.Col2.RatMove.isPtOf_ratAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:25.947954+00:00
 -- url     : https://prove2.me/theorems/1e6e68cb-e531-5e7f-81d7-71074815bcf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_63.Thm_GlobalTheory_T_cocycle_class_admissible
 -- name    : GlobalTheory.T.cocycle_class_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:44.570147+00:00
 -- url     : https://prove2.me/theorems/a46344fc-0a00-58a7-b717-a8696e95a87e

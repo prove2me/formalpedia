@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e2.Thm_GlobalTheory_TypeAct_factAct_commute
 -- name    : GlobalTheory.TypeAct.factAct_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:15.708626+00:00
 -- url     : https://prove2.me/theorems/b8e2c0ca-78b6-5881-8823-3b02533a7535

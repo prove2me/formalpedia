@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f4.Thm_GlobalTheory_ArchRec_ParPair_de_pairwise
 -- name    : GlobalTheory.ArchRec.ParPair.de_pairwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:28.220739+00:00
 -- url     : https://prove2.me/theorems/35f4a35d-19c4-5ef0-9a29-b0b33d1b2683

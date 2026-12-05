@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6c.Thm_GlobalTheory_AcrisFrobE_main
 -- name    : GlobalTheory.AcrisFrobE.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:14:51.639815+00:00
 -- url     : https://prove2.me/theorems/5e6c3021-db21-5c38-ad92-e22044653f52

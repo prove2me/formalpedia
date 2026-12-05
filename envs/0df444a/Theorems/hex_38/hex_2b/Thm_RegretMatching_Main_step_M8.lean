@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2b.Thm_RegretMatching_Main_step_M8
 -- name    : RegretMatching.Main.step_M8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:06:04.442923+00:00
 -- url     : https://prove2.me/theorems/382b73e6-b144-455e-93fa-a652dea2c602

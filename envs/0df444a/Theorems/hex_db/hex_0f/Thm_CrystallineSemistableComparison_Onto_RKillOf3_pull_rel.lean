@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0f.Thm_CrystallineSemistableComparison_Onto_RKillOf3_pull_rel
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.pull_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:36.60319+00:00
 -- url     : https://prove2.me/theorems/db0fa0c1-1cf4-5c2e-8300-9006e4f29d10

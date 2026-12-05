@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9c.Thm_GlobalTheory_SigmaAdd_sigmaAdditionFormula_padicTransfer_of_algebraicTaylor
 -- name    : GlobalTheory.SigmaAdd.sigmaAdditionFormula_padicTransfer_of_algebraicTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:20.307655+00:00
 -- url     : https://prove2.me/theorems/319cf423-5823-564d-ab70-5069f6feecdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c3.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_nondeep
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_nondeep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:13:56.11948+00:00
 -- url     : https://prove2.me/theorems/d2c310fe-3f4c-5e60-9be4-d3e4b9e309be

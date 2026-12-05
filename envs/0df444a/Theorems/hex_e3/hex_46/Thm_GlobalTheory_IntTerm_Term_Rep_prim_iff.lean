@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_46.Thm_GlobalTheory_IntTerm_Term_Rep_prim_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.prim_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:20.503907+00:00
 -- url     : https://prove2.me/theorems/e3460e96-bfc2-5da7-a295-2786d6a874f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d9.Thm_PositivityTheory_ThKF0_splitR
 -- name    : PositivityTheory.ThKF0.splitR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:27.932639+00:00
 -- url     : https://prove2.me/theorems/cbd99fe9-40f2-5250-9d42-2422180670e1

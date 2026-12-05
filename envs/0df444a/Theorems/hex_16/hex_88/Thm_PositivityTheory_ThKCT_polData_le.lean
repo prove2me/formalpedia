@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_88.Thm_PositivityTheory_ThKCT_polData_le
 -- name    : PositivityTheory.ThKCT.polData_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:50:57.027417+00:00
 -- url     : https://prove2.me/theorems/1688c5bc-d1a7-5c43-9e1e-aaf5c99a58f5

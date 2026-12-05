@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0f.Thm_GlobalTheory_SobLoc_adj_mul_self
 -- name    : GlobalTheory.SobLoc.adj_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:25.888138+00:00
 -- url     : https://prove2.me/theorems/010f92a3-f7c0-5a7e-b4bb-792b4457e508

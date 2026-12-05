@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ae.Thm_GlobalTheory_SumTransIso_sumRt_iso
 -- name    : GlobalTheory.SumTransIso.sumRt_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:22:19.762688+00:00
 -- url     : https://prove2.me/theorems/06ae7ac2-441c-5fbe-a6e5-2cf12ad49213

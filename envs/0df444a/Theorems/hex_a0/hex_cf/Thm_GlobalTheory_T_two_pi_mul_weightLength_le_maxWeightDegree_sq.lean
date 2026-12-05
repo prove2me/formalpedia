@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_cf.Thm_GlobalTheory_T_two_pi_mul_weightLength_le_maxWeightDegree_sq
 -- name    : GlobalTheory.T.two_pi_mul_weightLength_le_maxWeightDegree_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:40.31856+00:00
 -- url     : https://prove2.me/theorems/a0cf8c17-0c7b-5a59-b489-9da0aea0088f

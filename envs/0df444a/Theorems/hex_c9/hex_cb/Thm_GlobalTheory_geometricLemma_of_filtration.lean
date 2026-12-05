@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_GlobalTheory_geometricLemma_of_filtration
 -- name    : GlobalTheory.geometricLemma_of_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:43.40686+00:00
 -- url     : https://prove2.me/theorems/c9cb156e-e205-5c44-9fd6-ac34886f9c7c

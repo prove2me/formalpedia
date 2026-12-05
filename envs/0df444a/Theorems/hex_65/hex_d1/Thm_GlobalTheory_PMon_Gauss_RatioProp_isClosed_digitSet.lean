@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d1.Thm_GlobalTheory_PMon_Gauss_RatioProp_isClosed_digitSet
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.isClosed_digitSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:39.440106+00:00
 -- url     : https://prove2.me/theorems/65d15241-ece1-5bba-9fbc-c84e762dfa31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_cb.Thm_PositivityTheory_ThKEst_W_pureA_spl
 -- name    : PositivityTheory.ThKEst.W.pureA_spl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:02.021242+00:00
 -- url     : https://prove2.me/theorems/03cb0d26-5d2d-5d79-81dd-c317d3b7f4f2

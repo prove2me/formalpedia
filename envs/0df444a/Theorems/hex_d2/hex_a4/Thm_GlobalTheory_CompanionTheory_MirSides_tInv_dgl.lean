@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a4.Thm_GlobalTheory_CompanionTheory_MirSides_tInv_dgl
 -- name    : GlobalTheory.CompanionTheory.MirSides.tInv_dgl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:50:44.342633+00:00
 -- url     : https://prove2.me/theorems/d2a42d91-3bca-510f-814e-01defe213171

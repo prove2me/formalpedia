@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_84.Thm_GlobalTheory_Mem_StdUnique_bot_or_top
 -- name    : GlobalTheory.Mem.StdUnique.bot_or_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:18:29.870481+00:00
 -- url     : https://prove2.me/theorems/64845bf2-0e7f-582c-b2d8-9b3ff5da166f

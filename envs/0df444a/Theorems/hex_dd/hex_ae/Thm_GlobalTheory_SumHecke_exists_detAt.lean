@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ae.Thm_GlobalTheory_SumHecke_exists_detAt
 -- name    : GlobalTheory.SumHecke.exists_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:21.223322+00:00
 -- url     : https://prove2.me/theorems/ddae1ac5-cc6e-5878-ab33-418eaf2e2360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4e.Thm_GlobalTheory_MuOffMove_level_notMem_rowSG
 -- name    : GlobalTheory.MuOffMove.level_notMem_rowSG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:42:50.019766+00:00
 -- url     : https://prove2.me/theorems/304e0b0d-975d-5ca4-9007-de8e194cae6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fe.Thm_GlobalTheory_Chain_IoLift_Scal_ctr_mapFactor
 -- name    : GlobalTheory.Chain.IoLift.Scal.ctr_mapFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:11:29.23553+00:00
 -- url     : https://prove2.me/theorems/97fe25d1-3bcb-583a-92ab-68b08a50b069

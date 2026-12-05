@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_60.Thm_PI_AprimeInfW_pushLFin_of_compact
 -- name    : PI.AprimeInfW.pushLFin_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:57:45.747681+00:00
 -- url     : https://prove2.me/theorems/1060b6d5-b795-5599-a646-56d83bac3480

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1f.Thm_GlobalTheory_BCT_KapMul_isCompact_zpowers_prod
 -- name    : GlobalTheory.BCT.KapMul.isCompact_zpowers_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:18.318924+00:00
 -- url     : https://prove2.me/theorems/131f74a9-ad64-586c-9b8a-be7b0825fd2d

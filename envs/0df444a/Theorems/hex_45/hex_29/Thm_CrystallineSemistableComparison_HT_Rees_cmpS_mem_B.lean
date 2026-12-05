@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_29.Thm_CrystallineSemistableComparison_HT_Rees_cmpS_mem_B
 -- name    : CrystallineSemistableComparison.HT.Rees.cmpS_mem_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:47:37.705974+00:00
 -- url     : https://prove2.me/theorems/4529a486-850c-5b90-8dbc-ef2df0117547

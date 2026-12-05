@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8f.Thm_GlobalTheory_T_eq_zero_of_affineHyperplane_line_sums
 -- name    : GlobalTheory.T.eq_zero_of_affineHyperplane_line_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:24.730862+00:00
 -- url     : https://prove2.me/theorems/be8f5c2f-4b20-5476-aa6c-7b540640c68b

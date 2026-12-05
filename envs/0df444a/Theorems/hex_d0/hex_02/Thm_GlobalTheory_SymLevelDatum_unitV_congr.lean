@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_SymLevelDatum_unitV_congr
 -- name    : GlobalTheory.SymLevelDatum.unitV_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:49.316684+00:00
 -- url     : https://prove2.me/theorems/d0024807-f299-5fb9-8265-06717a2f6e5f

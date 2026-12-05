@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_76.Thm_GlobalTheory_BSP_DiscZero_mem_range_of_norm_lt
 -- name    : GlobalTheory.BSP.DiscZero.mem_range_of_norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:21:11.820703+00:00
 -- url     : https://prove2.me/theorems/70766e0a-ec76-5c37-b875-5967f6691f1f

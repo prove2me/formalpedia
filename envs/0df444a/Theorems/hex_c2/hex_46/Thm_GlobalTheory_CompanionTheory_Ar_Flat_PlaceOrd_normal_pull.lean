@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_normal_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.normal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:22.637344+00:00
 -- url     : https://prove2.me/theorems/c2465946-c634-5c6b-9e67-a3ae862f2f99

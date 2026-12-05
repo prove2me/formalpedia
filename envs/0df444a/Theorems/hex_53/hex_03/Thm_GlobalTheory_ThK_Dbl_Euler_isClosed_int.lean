@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_03.Thm_GlobalTheory_ThK_Dbl_Euler_isClosed_int
 -- name    : GlobalTheory.ThK.Dbl.Euler.isClosed_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:56.229178+00:00
 -- url     : https://prove2.me/theorems/5303760d-cdd4-5178-a87e-bb00035312f5

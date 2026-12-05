@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a7.Thm_GlobalTheory_Mem_Col2_TC_FvChart_exists_reindex_hom
 -- name    : GlobalTheory.Mem.Col2.TC.FvChart.exists_reindex_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:24:38.727864+00:00
 -- url     : https://prove2.me/theorems/15a796fd-bbc0-59dd-806f-be3a68c7174b

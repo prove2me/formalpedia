@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_90.Thm_GlobalTheory_SplitMove_congAt_of_congAtA
 -- name    : GlobalTheory.SplitMove.congAt_of_congAtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:32.71305+00:00
 -- url     : https://prove2.me/theorems/809008c4-315f-51bf-91be-082442ef90f2

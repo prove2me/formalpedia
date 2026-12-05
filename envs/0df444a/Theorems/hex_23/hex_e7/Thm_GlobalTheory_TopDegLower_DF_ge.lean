@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e7.Thm_GlobalTheory_TopDegLower_DF_ge
 -- name    : GlobalTheory.TopDegLower.DF_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:31.498835+00:00
 -- url     : https://prove2.me/theorems/23e7591a-4d96-5ed2-a417-76d80432d44e

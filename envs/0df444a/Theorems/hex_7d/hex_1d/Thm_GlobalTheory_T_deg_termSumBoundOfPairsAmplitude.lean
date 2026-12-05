@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1d.Thm_GlobalTheory_T_deg_termSumBoundOfPairsAmplitude
 -- name    : GlobalTheory.T.deg_termSumBoundOfPairsAmplitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:26.769061+00:00
 -- url     : https://prove2.me/theorems/7d1d86ca-5164-53cf-bfff-c6c96c0ca132

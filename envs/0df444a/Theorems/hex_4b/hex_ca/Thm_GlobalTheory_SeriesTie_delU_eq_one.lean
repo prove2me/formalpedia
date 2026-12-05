@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ca.Thm_GlobalTheory_SeriesTie_delU_eq_one
 -- name    : GlobalTheory.SeriesTie.delU_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:03:57.200484+00:00
 -- url     : https://prove2.me/theorems/4bca2f38-8db6-5b4e-b040-0632dc4b6dfe

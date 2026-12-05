@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_40.Thm_P2M_GlobalTheory_CompanionTheory_GE_PowImage_idealPow__comp_cokernel_799600a56b54
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_PowImage_idealPow__comp_cokernel_799600a56b54
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:29.807211+00:00
 -- url     : https://prove2.me/theorems/9740c36e-fa38-55cd-a603-0f30888f3ab7

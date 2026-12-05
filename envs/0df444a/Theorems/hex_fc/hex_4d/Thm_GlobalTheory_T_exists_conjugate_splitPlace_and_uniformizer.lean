@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4d.Thm_GlobalTheory_T_exists_conjugate_splitPlace_and_uniformizer
 -- name    : GlobalTheory.T.exists_conjugate_splitPlace_and_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:05:01.422296+00:00
 -- url     : https://prove2.me/theorems/fc4dfbe2-229a-5df5-9411-13fa755e2273

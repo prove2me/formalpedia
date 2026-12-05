@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_34.Thm_GlobalTheory_Mem_Col2_LevRead_eq_red
 -- name    : GlobalTheory.Mem.Col2.LevRead.eq_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:48.177393+00:00
 -- url     : https://prove2.me/theorems/26340a4f-9778-5a4f-b71f-f0263000cd00

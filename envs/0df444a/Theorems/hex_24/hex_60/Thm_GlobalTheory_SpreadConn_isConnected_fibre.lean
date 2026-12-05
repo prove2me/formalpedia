@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_60.Thm_GlobalTheory_SpreadConn_isConnected_fibre
 -- name    : GlobalTheory.SpreadConn.isConnected_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:06.753485+00:00
 -- url     : https://prove2.me/theorems/2460143c-2fc6-54bf-89ff-eb4931c54b7c

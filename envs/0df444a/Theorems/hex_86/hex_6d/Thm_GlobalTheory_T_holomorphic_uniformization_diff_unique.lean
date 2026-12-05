@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6d.Thm_GlobalTheory_T_holomorphic_uniformization_diff_unique
 -- name    : GlobalTheory.T.holomorphic_uniformization_diff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:58.608465+00:00
 -- url     : https://prove2.me/theorems/866dfe1b-84fb-575c-bf54-b04b29c4f941

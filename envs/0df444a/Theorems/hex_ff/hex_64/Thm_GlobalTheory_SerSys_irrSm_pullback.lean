@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_64.Thm_GlobalTheory_SerSys_irrSm_pullback
 -- name    : GlobalTheory.SerSys.irrSm_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:04.51751+00:00
 -- url     : https://prove2.me/theorems/ff647ed6-4112-5bd6-a30d-2f9b35fc7a43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e5.Thm_GlobalTheory_LowerBoundCompare_wt_ext
 -- name    : GlobalTheory.LowerBoundCompare.wt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:57:31.159941+00:00
 -- url     : https://prove2.me/theorems/2be5541e-a5d9-553f-9371-f3ab6254d785

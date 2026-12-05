@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1b.Thm_GlobalTheory_T_dualWeylRestrictionLatticeTensor_of_substitutionStable
 -- name    : GlobalTheory.T.dualWeylRestrictionLatticeTensor_of_substitutionStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:47.837692+00:00
 -- url     : https://prove2.me/theorems/671b033d-89bc-5037-92ea-e2f4fe0d4d4e

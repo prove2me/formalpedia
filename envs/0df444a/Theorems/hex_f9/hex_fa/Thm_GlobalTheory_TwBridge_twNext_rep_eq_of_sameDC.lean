@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fa.Thm_GlobalTheory_TwBridge_twNext_rep_eq_of_sameDC
 -- name    : GlobalTheory.TwBridge.twNext_rep_eq_of_sameDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:15.362861+00:00
 -- url     : https://prove2.me/theorems/f9fab381-8483-58e8-a70e-f2f391e374ec

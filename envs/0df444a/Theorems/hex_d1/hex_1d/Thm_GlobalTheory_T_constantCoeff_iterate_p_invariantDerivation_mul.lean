@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1d.Thm_GlobalTheory_T_constantCoeff_iterate_p_invariantDerivation_mul
 -- name    : GlobalTheory.T.constantCoeff_iterate_p_invariantDerivation_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:33.787221+00:00
 -- url     : https://prove2.me/theorems/d11d3ad6-5a1a-5916-abb3-a0529c9f868c

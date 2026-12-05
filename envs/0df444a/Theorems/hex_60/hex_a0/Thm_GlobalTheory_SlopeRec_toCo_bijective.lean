@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a0.Thm_GlobalTheory_SlopeRec_toCo_bijective
 -- name    : GlobalTheory.SlopeRec.toCo_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:04:15.728251+00:00
 -- url     : https://prove2.me/theorems/60a01351-0242-550f-ae4e-e8e03fae1e22

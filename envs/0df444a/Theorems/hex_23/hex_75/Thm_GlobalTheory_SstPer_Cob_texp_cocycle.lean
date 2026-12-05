@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_75.Thm_GlobalTheory_SstPer_Cob_texp_cocycle
 -- name    : GlobalTheory.SstPer.Cob.texp_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:49.036902+00:00
 -- url     : https://prove2.me/theorems/2375aae0-17c6-5bd1-867d-8290ddbe0d0c

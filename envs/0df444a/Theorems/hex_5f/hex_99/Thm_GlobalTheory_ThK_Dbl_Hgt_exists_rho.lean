@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_99.Thm_GlobalTheory_ThK_Dbl_Hgt_exists_rho
 -- name    : GlobalTheory.ThK.Dbl.Hgt.exists_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:06.86962+00:00
 -- url     : https://prove2.me/theorems/5f99a42d-31b7-58b5-ad35-b154b665f7c3

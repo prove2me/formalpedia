@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_69.Thm_GlobalTheory_T_schwartzBruhat_conjHalf_locallyConstant_compactSupport
 -- name    : GlobalTheory.T.schwartzBruhat_conjHalf_locallyConstant_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:48.830912+00:00
 -- url     : https://prove2.me/theorems/c169249e-6a51-579e-8902-c4a802ad409f

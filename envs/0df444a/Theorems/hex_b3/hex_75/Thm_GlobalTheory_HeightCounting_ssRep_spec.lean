@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_75.Thm_GlobalTheory_HeightCounting_ssRep_spec
 -- name    : GlobalTheory.HeightCounting.ssRep_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:43:17.037105+00:00
 -- url     : https://prove2.me/theorems/b375d072-467c-58c6-9190-48c080c4a737

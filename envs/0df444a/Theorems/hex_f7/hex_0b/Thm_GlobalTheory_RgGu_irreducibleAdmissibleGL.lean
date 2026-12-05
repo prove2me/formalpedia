@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0b.Thm_GlobalTheory_RgGu_irreducibleAdmissibleGL
 -- name    : GlobalTheory.RgGu.irreducibleAdmissibleGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:13.66265+00:00
 -- url     : https://prove2.me/theorems/f70b1cea-1b98-53d8-b115-a3e0cec86fcf

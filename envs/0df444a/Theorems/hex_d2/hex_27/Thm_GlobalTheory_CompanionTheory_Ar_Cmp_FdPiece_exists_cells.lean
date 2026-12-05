@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_FdPiece_exists_cells
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.FdPiece.exists_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:17:44.882484+00:00
 -- url     : https://prove2.me/theorems/d227df07-6f74-54d8-8eaa-ed229d18cbad

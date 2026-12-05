@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_af.Thm_GlobalTheory_T_archimedean_frame_of_pullback
 -- name    : GlobalTheory.T.archimedean_frame_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:11.539601+00:00
 -- url     : https://prove2.me/theorems/63af7dd6-cd3a-5a05-a678-277df70753d2

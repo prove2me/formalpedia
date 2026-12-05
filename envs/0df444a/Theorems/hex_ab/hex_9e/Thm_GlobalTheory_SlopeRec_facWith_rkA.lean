@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9e.Thm_GlobalTheory_SlopeRec_facWith_rkA
 -- name    : GlobalTheory.SlopeRec.facWith_rkA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:41.936088+00:00
 -- url     : https://prove2.me/theorems/ab9ed52e-8435-5c7a-b6f0-57f3faab5e4c

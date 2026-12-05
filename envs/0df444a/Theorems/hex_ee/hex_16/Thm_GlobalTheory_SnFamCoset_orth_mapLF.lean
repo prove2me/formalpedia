@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_16.Thm_GlobalTheory_SnFamCoset_orth_mapLF
 -- name    : GlobalTheory.SnFamCoset.orth_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:59.400421+00:00
 -- url     : https://prove2.me/theorems/ee16dff8-0e74-569f-b6f6-70293e74c2c8

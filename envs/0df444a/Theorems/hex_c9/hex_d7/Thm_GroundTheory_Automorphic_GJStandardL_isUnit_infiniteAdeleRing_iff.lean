@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d7.Thm_GroundTheory_Automorphic_GJStandardL_isUnit_infiniteAdeleRing_iff
 -- name    : GroundTheory.Automorphic.GJStandardL.isUnit_infiniteAdeleRing_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:54:28.050912+00:00
 -- url     : https://prove2.me/theorems/c9d7b526-7695-5842-9853-ee163c8486c9

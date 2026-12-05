@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d2.Thm_GlobalTheory_AdSpan_BddForms_zpow_mul_rpow_sq
 -- name    : GlobalTheory.AdSpan.BddForms.zpow_mul_rpow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:07:02.889431+00:00
 -- url     : https://prove2.me/theorems/e3d2e66e-80bd-5fe4-81f1-76f0f23b7e62

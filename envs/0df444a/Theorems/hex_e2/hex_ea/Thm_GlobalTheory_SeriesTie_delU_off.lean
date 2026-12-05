@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ea.Thm_GlobalTheory_SeriesTie_delU_off
 -- name    : GlobalTheory.SeriesTie.delU_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:59.505113+00:00
 -- url     : https://prove2.me/theorems/e2ea81ce-7b98-50dd-807f-c34402c584bf

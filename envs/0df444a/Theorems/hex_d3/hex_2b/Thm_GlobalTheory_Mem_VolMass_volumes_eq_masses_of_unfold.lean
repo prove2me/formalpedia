@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2b.Thm_GlobalTheory_Mem_VolMass_volumes_eq_masses_of_unfold
 -- name    : GlobalTheory.Mem.VolMass.volumes_eq_masses_of_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:12:07.585875+00:00
 -- url     : https://prove2.me/theorems/d32beb23-f236-50cd-98df-a4ca8a20ae9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1e.Thm_PositivityTheory_RL_Up_heis_smul
 -- name    : PositivityTheory.RL.Up.heis_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:02:29.602699+00:00
 -- url     : https://prove2.me/theorems/6b1eb3f9-f233-53c4-ad29-82e38987eba6

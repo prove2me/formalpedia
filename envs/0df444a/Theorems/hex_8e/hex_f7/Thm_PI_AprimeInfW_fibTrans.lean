@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f7.Thm_PI_AprimeInfW_fibTrans
 -- name    : PI.AprimeInfW.fibTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:01:01.177514+00:00
 -- url     : https://prove2.me/theorems/8ef77cf6-cfd4-5ad8-b94b-dde0e6dc34a8

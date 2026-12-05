@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7f.Thm_GlobalTheory_StdCharFromIsStd_isStdChar_of_isStd
 -- name    : GlobalTheory.StdCharFromIsStd.isStdChar_of_isStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:16:35.433735+00:00
 -- url     : https://prove2.me/theorems/7e7f747b-70fd-55e8-830b-58c83a373789

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_90.Thm_GlobalTheory_T_eventually_hermitian_integrally_congruent_cmExt
 -- name    : GlobalTheory.T.eventually_hermitian_integrally_congruent_cmExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:29.568512+00:00
 -- url     : https://prove2.me/theorems/c990ddf1-8a66-5598-9781-2eda3552a47a

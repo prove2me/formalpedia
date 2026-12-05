@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7f.Thm_GlobalTheory_T_parahoricBiTransforming_lowerUnipotent_diag_value
 -- name    : GlobalTheory.T.parahoricBiTransforming_lowerUnipotent_diag_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:33.951117+00:00
 -- url     : https://prove2.me/theorems/007fc1a6-cc4a-53af-9bb9-ce4b90b4123c

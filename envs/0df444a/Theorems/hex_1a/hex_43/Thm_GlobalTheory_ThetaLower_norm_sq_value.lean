@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_43.Thm_GlobalTheory_ThetaLower_norm_sq_value
 -- name    : GlobalTheory.ThetaLower.norm_sq_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:31.15684+00:00
 -- url     : https://prove2.me/theorems/1a433dbb-0d35-587e-bd6f-2c1d9662dd59

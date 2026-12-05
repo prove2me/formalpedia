@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c3.Thm_GlobalTheory_ThetaLift_exists_theta_of_field
 -- name    : GlobalTheory.ThetaLift.exists_theta_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:12.602119+00:00
 -- url     : https://prove2.me/theorems/b3c37742-de0c-5146-8969-2d7a2631ff04

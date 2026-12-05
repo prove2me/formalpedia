@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b6.Thm_GlobalTheory_NoFixOne_act_Yv
 -- name    : GlobalTheory.NoFixOne.act_Yv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:31.697496+00:00
 -- url     : https://prove2.me/theorems/b0b63ab9-1f95-53ae-81e2-9b7da3e57f99

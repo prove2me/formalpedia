@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f7.Thm_GlobalTheory_SplitTorus_one_le_of_ne
 -- name    : GlobalTheory.SplitTorus.one_le_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:08.358013+00:00
 -- url     : https://prove2.me/theorems/01f75ccb-6d38-54b2-90a0-b262bd80a278

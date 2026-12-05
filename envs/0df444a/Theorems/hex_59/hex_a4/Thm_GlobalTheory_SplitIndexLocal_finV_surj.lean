@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a4.Thm_GlobalTheory_SplitIndexLocal_finV_surj
 -- name    : GlobalTheory.SplitIndexLocal.finV_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:34.840481+00:00
 -- url     : https://prove2.me/theorems/59a4964a-527b-5f64-bce4-8f46999ac1d4

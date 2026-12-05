@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8d.Thm_GlobalTheory_ThetaCosetSum_sum_xiL
 -- name    : GlobalTheory.ThetaCosetSum.sum_xiL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:14.702562+00:00
 -- url     : https://prove2.me/theorems/8a8d3c80-ee29-5a71-ae80-7a37a9492ffd

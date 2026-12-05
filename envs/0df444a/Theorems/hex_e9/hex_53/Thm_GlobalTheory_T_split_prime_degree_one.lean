@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_53.Thm_GlobalTheory_T_split_prime_degree_one
 -- name    : GlobalTheory.T.split_prime_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:34.277411+00:00
 -- url     : https://prove2.me/theorems/e95393f5-896f-56e0-a878-5c4047973309

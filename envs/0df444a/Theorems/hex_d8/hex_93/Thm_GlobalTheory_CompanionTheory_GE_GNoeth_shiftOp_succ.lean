@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_93.Thm_GlobalTheory_CompanionTheory_GE_GNoeth_shiftOp_succ
 -- name    : GlobalTheory.CompanionTheory.GE.GNoeth.shiftOp_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:01.278993+00:00
 -- url     : https://prove2.me/theorems/d8931dfd-ac86-503f-ac6a-942c240cd308

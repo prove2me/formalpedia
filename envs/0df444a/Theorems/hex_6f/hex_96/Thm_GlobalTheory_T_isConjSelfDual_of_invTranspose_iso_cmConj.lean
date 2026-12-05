@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_96.Thm_GlobalTheory_T_isConjSelfDual_of_invTranspose_iso_cmConj
 -- name    : GlobalTheory.T.isConjSelfDual_of_invTranspose_iso_cmConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:50:26.393425+00:00
 -- url     : https://prove2.me/theorems/6f96def8-2991-51fd-9d7c-048ce2eb88e7

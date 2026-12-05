@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ad.Thm_GlobalTheory_EulerAbs_twTerm_one_eq_one
 -- name    : GlobalTheory.EulerAbs.twTerm_one_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:00.975331+00:00
 -- url     : https://prove2.me/theorems/3dad8377-35c6-5b31-84b0-bee8b3b6dd61

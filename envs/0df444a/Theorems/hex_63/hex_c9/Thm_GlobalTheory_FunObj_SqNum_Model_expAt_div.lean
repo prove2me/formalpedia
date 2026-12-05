@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c9.Thm_GlobalTheory_FunObj_SqNum_Model_expAt_div
 -- name    : GlobalTheory.FunObj.SqNum.Model.expAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:14:56.10605+00:00
 -- url     : https://prove2.me/theorems/63c96c2d-3a52-5d75-b75f-67c4bc2c997a

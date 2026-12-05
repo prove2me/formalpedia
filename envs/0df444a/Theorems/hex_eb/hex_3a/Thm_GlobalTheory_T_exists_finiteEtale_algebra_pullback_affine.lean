@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3a.Thm_GlobalTheory_T_exists_finiteEtale_algebra_pullback_affine
 -- name    : GlobalTheory.T.exists_finiteEtale_algebra_pullback_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:29.461292+00:00
 -- url     : https://prove2.me/theorems/eb3a6123-4819-5c05-a4dd-53746e4df383

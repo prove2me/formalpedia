@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f8.Thm_GlobalTheory_SeeConjZMod_g_not_mem_sq
 -- name    : GlobalTheory.SeeConjZMod.g_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:25.995363+00:00
 -- url     : https://prove2.me/theorems/5cf85cf6-cbe8-514f-984b-6ec9cdbf481e

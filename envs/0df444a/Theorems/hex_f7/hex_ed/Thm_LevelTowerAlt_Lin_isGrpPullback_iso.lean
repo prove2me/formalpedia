@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ed.Thm_LevelTowerAlt_Lin_isGrpPullback_iso
 -- name    : LevelTowerAlt.Lin.isGrpPullback_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:45.619268+00:00
 -- url     : https://prove2.me/theorems/f7ed647a-2cd9-510c-8a72-68e2fb8e1baa

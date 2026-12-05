@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_26.Thm_GlobalTheory_ThK_Dbl_conjPrime_ne
 -- name    : GlobalTheory.ThK.Dbl.conjPrime_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:55.17103+00:00
 -- url     : https://prove2.me/theorems/8126fe9b-221e-5f3d-a615-76d613f69033

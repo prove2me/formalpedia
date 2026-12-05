@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bf.Thm_GlobalTheory_UnifEvery_Ind_unique
 -- name    : GlobalTheory.UnifEvery.Ind.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:09:58.173688+00:00
 -- url     : https://prove2.me/theorems/aebf9ef5-f279-4414-8573-1dc8c4501edb

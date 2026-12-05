@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_69.Thm_GlobalTheory_SameInner_split_perp
 -- name    : GlobalTheory.SameInner.split_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:24.490366+00:00
 -- url     : https://prove2.me/theorems/9569c37f-e8b7-5d09-ba8a-f0b47663049c

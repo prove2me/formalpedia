@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6d.Thm_GlobalTheory_StabCnt_adapt_mul
 -- name    : GlobalTheory.StabCnt.adapt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:24:00.495156+00:00
 -- url     : https://prove2.me/theorems/5e6d187c-451a-5c56-afae-ab0a8e1a0dfe

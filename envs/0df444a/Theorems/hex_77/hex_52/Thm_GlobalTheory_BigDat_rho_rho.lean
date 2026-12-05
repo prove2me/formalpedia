@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_52.Thm_GlobalTheory_BigDat_rho_rho
 -- name    : GlobalTheory.BigDat.rho_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:36.157463+00:00
 -- url     : https://prove2.me/theorems/7752197e-55be-5274-8291-9ac253cfb07e

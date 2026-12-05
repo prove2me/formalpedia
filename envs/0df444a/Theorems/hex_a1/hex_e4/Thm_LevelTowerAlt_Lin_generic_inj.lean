@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e4.Thm_LevelTowerAlt_Lin_generic_inj
 -- name    : LevelTowerAlt.Lin.generic_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:17.828605+00:00
 -- url     : https://prove2.me/theorems/a1e4a30b-97a2-5053-94a1-3a4dea97cc60

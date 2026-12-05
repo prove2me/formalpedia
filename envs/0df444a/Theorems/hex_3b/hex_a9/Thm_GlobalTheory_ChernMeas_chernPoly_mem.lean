@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a9.Thm_GlobalTheory_ChernMeas_chernPoly_mem
 -- name    : GlobalTheory.ChernMeas.chernPoly_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:39.705072+00:00
 -- url     : https://prove2.me/theorems/3ba9809c-3ff3-5f7a-8b4d-385f47076adb

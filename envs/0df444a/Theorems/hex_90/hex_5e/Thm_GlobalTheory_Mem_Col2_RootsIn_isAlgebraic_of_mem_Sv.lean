@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5e.Thm_GlobalTheory_Mem_Col2_RootsIn_isAlgebraic_of_mem_Sv
 -- name    : GlobalTheory.Mem.Col2.RootsIn.isAlgebraic_of_mem_Sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:51.560565+00:00
 -- url     : https://prove2.me/theorems/905e544a-437b-55c6-9f3a-e446407b1751

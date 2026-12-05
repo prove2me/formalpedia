@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a7.Thm_GlobalTheory_UnitBallBox_exists_comp_off
 -- name    : GlobalTheory.UnitBallBox.exists_comp_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:37.846676+00:00
 -- url     : https://prove2.me/theorems/26a7c3c6-eb39-5296-8405-eb36829b8d44

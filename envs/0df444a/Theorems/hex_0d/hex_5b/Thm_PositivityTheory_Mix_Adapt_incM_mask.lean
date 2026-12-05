@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5b.Thm_PositivityTheory_Mix_Adapt_incM_mask
 -- name    : PositivityTheory.Mix.Adapt.incM_mask
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:09.137468+00:00
 -- url     : https://prove2.me/theorems/0d5be3e8-6c5c-5059-8640-5e3759885512

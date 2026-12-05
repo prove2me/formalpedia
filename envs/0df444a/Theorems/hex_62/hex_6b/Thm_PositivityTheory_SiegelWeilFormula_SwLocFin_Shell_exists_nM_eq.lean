@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6b.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_exists_nM_eq
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.exists_nM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:19.879264+00:00
 -- url     : https://prove2.me/theorems/626bc25b-a16f-54e4-b698-681eb225e2f7

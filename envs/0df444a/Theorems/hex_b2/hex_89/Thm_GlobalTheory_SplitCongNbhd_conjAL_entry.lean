@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_89.Thm_GlobalTheory_SplitCongNbhd_conjAL_entry
 -- name    : GlobalTheory.SplitCongNbhd.conjAL_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:28.940586+00:00
 -- url     : https://prove2.me/theorems/b2895017-b51d-50e6-8675-7c2982e271b8

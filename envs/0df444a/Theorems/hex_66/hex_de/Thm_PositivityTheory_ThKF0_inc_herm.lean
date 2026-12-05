@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_de.Thm_PositivityTheory_ThKF0_inc_herm
 -- name    : PositivityTheory.ThKF0.inc_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:23.699996+00:00
 -- url     : https://prove2.me/theorems/66dee2f4-7220-5be8-93e7-3bc792e449c3

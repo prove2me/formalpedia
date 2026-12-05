@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f5.Thm_GlobalTheory_T_rightTranslate_compactLift_acts_by_reduction
 -- name    : GlobalTheory.T.rightTranslate_compactLift_acts_by_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:11.675678+00:00
 -- url     : https://prove2.me/theorems/9bf51c2e-404c-5e15-9a0b-31577c5450ef

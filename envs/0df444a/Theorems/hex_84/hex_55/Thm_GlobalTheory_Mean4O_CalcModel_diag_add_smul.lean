@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_55.Thm_GlobalTheory_Mean4O_CalcModel_diag_add_smul
 -- name    : GlobalTheory.Mean4O.CalcModel.diag_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:40:12.488503+00:00
 -- url     : https://prove2.me/theorems/8455256f-d9f5-5699-9cb8-e0cfd3d1af96

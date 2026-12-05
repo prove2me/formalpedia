@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2d.Thm_GlobalTheory_SplitLinear_act_mem_parts
 -- name    : GlobalTheory.SplitLinear.act_mem_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:59.554598+00:00
 -- url     : https://prove2.me/theorems/b22d786d-b6e4-5d76-ad8f-3de8f77a556b

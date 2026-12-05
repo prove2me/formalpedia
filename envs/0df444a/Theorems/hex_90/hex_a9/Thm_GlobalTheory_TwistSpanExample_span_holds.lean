@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a9.Thm_GlobalTheory_TwistSpanExample_span_holds
 -- name    : GlobalTheory.TwistSpanExample.span_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:18.028811+00:00
 -- url     : https://prove2.me/theorems/90a9009d-8f24-5d36-b093-b0982bd67f5f

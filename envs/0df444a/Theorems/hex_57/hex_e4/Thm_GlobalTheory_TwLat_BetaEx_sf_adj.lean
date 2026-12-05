@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e4.Thm_GlobalTheory_TwLat_BetaEx_sf_adj
 -- name    : GlobalTheory.TwLat.BetaEx.sf_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:41:27.648745+00:00
 -- url     : https://prove2.me/theorems/57e4c581-6969-5529-b6f9-6e3ec70d5a97

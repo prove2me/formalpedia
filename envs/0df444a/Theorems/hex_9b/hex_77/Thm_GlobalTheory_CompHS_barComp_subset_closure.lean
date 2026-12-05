@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_77.Thm_GlobalTheory_CompHS_barComp_subset_closure
 -- name    : GlobalTheory.CompHS.barComp_subset_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:30.099083+00:00
 -- url     : https://prove2.me/theorems/9b770058-74bb-5714-a749-0caef18aa4a6

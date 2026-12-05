@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_11.Thm_GlobalTheory_ShellSum_hasSum_shell
 -- name    : GlobalTheory.ShellSum.hasSum_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:11.762093+00:00
 -- url     : https://prove2.me/theorems/2211c19d-7d64-57d5-996b-15d44c187a6e

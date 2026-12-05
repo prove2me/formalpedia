@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dc.Thm_GlobalTheory_PMon_Gauss_RatioProp_pert
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.pert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:39.232709+00:00
 -- url     : https://prove2.me/theorems/4bdca1f7-8c83-51bd-aa8c-0a39df837615

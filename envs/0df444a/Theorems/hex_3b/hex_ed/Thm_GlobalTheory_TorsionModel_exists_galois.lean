@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ed.Thm_GlobalTheory_TorsionModel_exists_galois
 -- name    : GlobalTheory.TorsionModel.exists_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:25.857104+00:00
 -- url     : https://prove2.me/theorems/3bed4ec1-99d9-523a-876c-af0af69884fe

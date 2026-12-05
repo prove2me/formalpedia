@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fb.Thm_GlobalTheory_TopBridge_levChi_flagL_eq_ch
 -- name    : GlobalTheory.TopBridge.levChi_flagL_eq_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:21.7001+00:00
 -- url     : https://prove2.me/theorems/45fb64e4-0642-5f06-bc08-767b278149d3

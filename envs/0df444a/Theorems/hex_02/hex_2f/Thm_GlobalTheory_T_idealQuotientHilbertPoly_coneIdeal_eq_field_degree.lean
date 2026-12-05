@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2f.Thm_GlobalTheory_T_idealQuotientHilbertPoly_coneIdeal_eq_field_degree
 -- name    : GlobalTheory.T.idealQuotientHilbertPoly_coneIdeal_eq_field_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:40.56609+00:00
 -- url     : https://prove2.me/theorems/022fafea-0d12-5605-a47c-74d60a9075c5

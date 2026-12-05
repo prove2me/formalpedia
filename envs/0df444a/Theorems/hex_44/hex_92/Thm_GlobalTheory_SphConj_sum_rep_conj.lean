@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_92.Thm_GlobalTheory_SphConj_sum_rep_conj
 -- name    : GlobalTheory.SphConj.sum_rep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:59.890648+00:00
 -- url     : https://prove2.me/theorems/4492ee82-8743-5274-b62e-dd9227554cb7

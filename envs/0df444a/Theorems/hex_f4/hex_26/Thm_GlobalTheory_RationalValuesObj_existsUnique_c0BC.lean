@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_26.Thm_GlobalTheory_RationalValuesObj_existsUnique_c0BC
 -- name    : GlobalTheory.RationalValuesObj.existsUnique_c0BC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:09.34058+00:00
 -- url     : https://prove2.me/theorems/f42682ed-4756-5ba2-b405-d9fda9d2cf36

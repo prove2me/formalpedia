@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e3.Thm_GlobalTheory_nat_le_four_of_dvd_of_embeddings_le_four
 -- name    : GlobalTheory.nat_le_four_of_dvd_of_embeddings_le_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:22.400098+00:00
 -- url     : https://prove2.me/theorems/49e368b7-605e-5bdb-a2d6-f8e01d4cc0ed

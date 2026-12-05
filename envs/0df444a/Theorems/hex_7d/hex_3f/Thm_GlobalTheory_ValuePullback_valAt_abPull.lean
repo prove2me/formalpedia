@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3f.Thm_GlobalTheory_ValuePullback_valAt_abPull
 -- name    : GlobalTheory.ValuePullback.valAt_abPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:59.448366+00:00
 -- url     : https://prove2.me/theorems/7d3f96bd-004f-53ec-9a27-b70264458e9f

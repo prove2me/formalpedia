@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_57.Thm_Formalism_L2_KerInert_ISd_good_iota
 -- name    : Formalism.L2.KerInert.ISd.good_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:52.320762+00:00
 -- url     : https://prove2.me/theorems/1a5727b6-8345-5d24-af35-0ab3e87b2f94

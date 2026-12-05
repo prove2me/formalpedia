@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c6.Thm_GlobalTheory_CompanionTheory_GE_Comb_sys_iter
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.sys_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:01:36.546908+00:00
 -- url     : https://prove2.me/theorems/0ec69215-3ede-5d97-88e5-cadc5c248768

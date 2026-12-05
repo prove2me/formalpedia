@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f2.Thm_RegretMatching_Main_step_M4
 -- name    : RegretMatching.Main.step_M4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:35.092188+00:00
 -- url     : https://prove2.me/theorems/fdf2d81d-4d55-458c-a3df-5242c442878d

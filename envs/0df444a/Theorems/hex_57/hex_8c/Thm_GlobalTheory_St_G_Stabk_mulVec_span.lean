@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8c.Thm_GlobalTheory_St_G_Stabk_mulVec_span
 -- name    : GlobalTheory.St.G.Stabk.mulVec_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:28.022629+00:00
 -- url     : https://prove2.me/theorems/578c3575-90b0-526f-85b4-39b77edf59a9

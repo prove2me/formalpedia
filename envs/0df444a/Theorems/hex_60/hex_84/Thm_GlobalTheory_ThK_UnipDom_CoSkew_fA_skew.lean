@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_84.Thm_GlobalTheory_ThK_UnipDom_CoSkew_fA_skew
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.fA_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:24.180402+00:00
 -- url     : https://prove2.me/theorems/60847416-fb16-5c90-a72f-6ddcab63900e

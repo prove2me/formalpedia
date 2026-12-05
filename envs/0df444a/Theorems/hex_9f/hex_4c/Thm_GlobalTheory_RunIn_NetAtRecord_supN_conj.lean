@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4c.Thm_GlobalTheory_RunIn_NetAtRecord_supN_conj
 -- name    : GlobalTheory.RunIn.NetAtRecord.supN_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:47.791582+00:00
 -- url     : https://prove2.me/theorems/9f4c8892-73c3-5ebc-b060-537e76b92580

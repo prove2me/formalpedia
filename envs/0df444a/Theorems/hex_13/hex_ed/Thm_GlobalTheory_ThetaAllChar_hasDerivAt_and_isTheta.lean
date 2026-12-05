@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ed.Thm_GlobalTheory_ThetaAllChar_hasDerivAt_and_isTheta
 -- name    : GlobalTheory.ThetaAllChar.hasDerivAt_and_isTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:27.812258+00:00
 -- url     : https://prove2.me/theorems/13edf274-9b60-53f3-b446-a9e67105abaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ba.Thm_GlobalTheory_MuHPi_muH_eq_pi
 -- name    : GlobalTheory.MuHPi.muH_eq_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:52:56.55693+00:00
 -- url     : https://prove2.me/theorems/ddba78f7-d387-5b90-a7ad-4e54df8950d7

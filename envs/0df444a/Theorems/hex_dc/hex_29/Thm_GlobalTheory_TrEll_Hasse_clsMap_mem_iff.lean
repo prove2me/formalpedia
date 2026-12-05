@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_29.Thm_GlobalTheory_TrEll_Hasse_clsMap_mem_iff
 -- name    : GlobalTheory.TrEll.Hasse.clsMap_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:23.284418+00:00
 -- url     : https://prove2.me/theorems/dc29c6a3-ca80-530e-ac0b-373473b3e14f

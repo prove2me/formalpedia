@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ce.Thm_GlobalTheory_RowActLift_mem_lev_of_flag1
 -- name    : GlobalTheory.RowActLift.mem_lev_of_flag1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:58.616335+00:00
 -- url     : https://prove2.me/theorems/facecafe-e66e-5e02-a2a6-1a06dd3bb7c6

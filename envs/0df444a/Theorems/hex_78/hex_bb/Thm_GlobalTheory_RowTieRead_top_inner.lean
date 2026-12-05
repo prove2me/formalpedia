@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bb.Thm_GlobalTheory_RowTieRead_top_inner
 -- name    : GlobalTheory.RowTieRead.top_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:48.95681+00:00
 -- url     : https://prove2.me/theorems/78bb2776-c05e-54a7-bee9-94e6c201db21

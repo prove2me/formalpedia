@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b4.Thm_Formalism_FourierDecayAlt_P_CutSE_jSliceGenC_of_sob2_meas_locality
 -- name    : Formalism.FourierDecayAlt.P.CutSE.jSliceGenC_of_sob2_meas_locality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:47.606545+00:00
 -- url     : https://prove2.me/theorems/70b49ddc-24c6-5570-8384-23ba453fa06e

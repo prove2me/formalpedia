@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6f.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_dictLatF_holds
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.dictLatF_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:44.190492+00:00
 -- url     : https://prove2.me/theorems/356fb525-85bd-5c73-95f2-0a8e50a0ea79

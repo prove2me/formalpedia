@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0d.Thm_GlobalTheory_Mem_PreXModel_exists_preX_two_words
 -- name    : GlobalTheory.Mem.PreXModel.exists_preX_two_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:14:56.084363+00:00
 -- url     : https://prove2.me/theorems/5e0d6bc6-395a-538c-86b2-5e606c5f564f

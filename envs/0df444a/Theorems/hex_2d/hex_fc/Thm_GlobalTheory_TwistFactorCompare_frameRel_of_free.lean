@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fc.Thm_GlobalTheory_TwistFactorCompare_frameRel_of_free
 -- name    : GlobalTheory.TwistFactorCompare.frameRel_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:16.265949+00:00
 -- url     : https://prove2.me/theorems/2dfc84de-524b-56b4-886f-95f0a22aa336

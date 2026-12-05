@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_88.Thm_GlobalTheory_Proof_NarrowJetMoments_clause_iff
 -- name    : GlobalTheory.Proof.NarrowJetMoments.clause_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:31:48.557926+00:00
 -- url     : https://prove2.me/theorems/d3885d40-d271-5b04-9146-4682ba92bc59

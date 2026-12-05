@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b0.Thm_GlobalTheory_PartialFourierSum_arch_bound
 -- name    : GlobalTheory.PartialFourierSum.arch_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:52.98885+00:00
 -- url     : https://prove2.me/theorems/ceb0a258-85c3-59b3-b766-7ff051e8745c

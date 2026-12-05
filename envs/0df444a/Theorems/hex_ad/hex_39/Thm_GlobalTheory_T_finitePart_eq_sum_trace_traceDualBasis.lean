@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_39.Thm_GlobalTheory_T_finitePart_eq_sum_trace_traceDualBasis
 -- name    : GlobalTheory.T.finitePart_eq_sum_trace_traceDualBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:35.826628+00:00
 -- url     : https://prove2.me/theorems/ad39ca1a-b3ca-56a9-96e7-02ef5c83b8f5

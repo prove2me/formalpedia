@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1a.Thm_GlobalTheory_CompanionTheory_TowerAct_act_unique
 -- name    : GlobalTheory.CompanionTheory.TowerAct.act_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:55.127762+00:00
 -- url     : https://prove2.me/theorems/511a9e93-b694-5672-bc1d-c0b9c6faee39

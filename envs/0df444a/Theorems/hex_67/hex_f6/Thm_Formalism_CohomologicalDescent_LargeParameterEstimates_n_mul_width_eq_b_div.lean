@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f6.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_n_mul_width_eq_b_div
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.n_mul_width_eq_b_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:11.11812+00:00
 -- url     : https://prove2.me/theorems/67f6a493-9dda-5b33-a6a3-5c528ea7969e

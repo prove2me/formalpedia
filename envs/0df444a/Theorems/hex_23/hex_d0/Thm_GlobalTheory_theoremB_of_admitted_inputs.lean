@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d0.Thm_GlobalTheory_theoremB_of_admitted_inputs
 -- name    : GlobalTheory.theoremB_of_admitted_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:46:47.293554+00:00
 -- url     : https://prove2.me/theorems/23d085fc-695c-55bf-ab1c-0ada24903e9f

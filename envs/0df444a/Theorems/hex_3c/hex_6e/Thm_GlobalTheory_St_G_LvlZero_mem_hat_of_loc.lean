@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6e.Thm_GlobalTheory_St_G_LvlZero_mem_hat_of_loc
 -- name    : GlobalTheory.St.G.LvlZero.mem_hat_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:37.321979+00:00
 -- url     : https://prove2.me/theorems/3c6e4a22-b27c-574f-8473-c9637503f7e5

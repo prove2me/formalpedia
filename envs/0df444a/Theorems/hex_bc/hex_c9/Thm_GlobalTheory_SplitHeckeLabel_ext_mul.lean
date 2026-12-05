@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c9.Thm_GlobalTheory_SplitHeckeLabel_ext_mul
 -- name    : GlobalTheory.SplitHeckeLabel.ext_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:58.508061+00:00
 -- url     : https://prove2.me/theorems/bcc9ed4c-ac95-5d16-8bf9-c6a26c0ad8b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_39.Thm_GlobalTheory_SteepMult_TLie_factorOp_commutator
 -- name    : GlobalTheory.SteepMult.TLie.factorOp_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:51.507564+00:00
 -- url     : https://prove2.me/theorems/b439c464-8b8f-5cd1-a8e1-691097f5be26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d8.Thm_GlobalTheory_HeckeFrob_conjSplit_w
 -- name    : GlobalTheory.HeckeFrob.conjSplit_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:12.23617+00:00
 -- url     : https://prove2.me/theorems/c7d8dd1d-6cd9-50a5-85f8-09e90c16ab13

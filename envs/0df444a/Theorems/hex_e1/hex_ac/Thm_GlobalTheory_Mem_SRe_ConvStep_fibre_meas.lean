@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ac.Thm_GlobalTheory_Mem_SRe_ConvStep_fibre_meas
 -- name    : GlobalTheory.Mem.SRe.ConvStep.fibre_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:58.638551+00:00
 -- url     : https://prove2.me/theorems/e1ac30d0-58c2-54de-bbbc-bc68ce32b844

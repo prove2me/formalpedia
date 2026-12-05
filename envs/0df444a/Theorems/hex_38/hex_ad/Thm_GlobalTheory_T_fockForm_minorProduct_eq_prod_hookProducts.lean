@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ad.Thm_GlobalTheory_T_fockForm_minorProduct_eq_prod_hookProducts
 -- name    : GlobalTheory.T.fockForm_minorProduct_eq_prod_hookProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:56.460597+00:00
 -- url     : https://prove2.me/theorems/38adda5e-e653-5f75-9a91-3f4be346ceab

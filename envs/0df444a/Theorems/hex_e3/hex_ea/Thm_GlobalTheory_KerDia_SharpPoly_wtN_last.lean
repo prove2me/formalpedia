@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ea.Thm_GlobalTheory_KerDia_SharpPoly_wtN_last
 -- name    : GlobalTheory.KerDia.SharpPoly.wtN_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:59:09.457529+00:00
 -- url     : https://prove2.me/theorems/e3ea40fd-9c48-5a56-9430-046be77f6e65

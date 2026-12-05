@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_80.Thm_GlobalTheory_CompanionTheory_SiegelArch_arch_unitary
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.arch_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:46.924159+00:00
 -- url     : https://prove2.me/theorems/c480cbf0-d3f0-5460-9764-4356a854ff65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_da.Thm_GlobalTheory_VacSign_sgnW_two
 -- name    : GlobalTheory.VacSign.sgnW_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:38:39.214663+00:00
 -- url     : https://prove2.me/theorems/2fda3661-fe04-55ad-bc59-b7875737e5d9

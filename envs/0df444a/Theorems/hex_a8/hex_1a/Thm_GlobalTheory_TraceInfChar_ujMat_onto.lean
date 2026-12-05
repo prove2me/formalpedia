@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1a.Thm_GlobalTheory_TraceInfChar_ujMat_onto
 -- name    : GlobalTheory.TraceInfChar.ujMat_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:39.874787+00:00
 -- url     : https://prove2.me/theorems/a81a692e-ab0e-5c3c-b18a-a1d98699aed1

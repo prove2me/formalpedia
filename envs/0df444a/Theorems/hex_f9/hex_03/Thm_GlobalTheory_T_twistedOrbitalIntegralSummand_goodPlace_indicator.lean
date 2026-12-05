@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_03.Thm_GlobalTheory_T_twistedOrbitalIntegralSummand_goodPlace_indicator
 -- name    : GlobalTheory.T.twistedOrbitalIntegralSummand_goodPlace_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:22.719482+00:00
 -- url     : https://prove2.me/theorems/f9034673-a238-5a10-a57b-ecc16ae0bceb

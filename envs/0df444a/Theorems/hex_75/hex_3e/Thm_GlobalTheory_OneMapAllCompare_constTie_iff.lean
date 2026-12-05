@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3e.Thm_GlobalTheory_OneMapAllCompare_constTie_iff
 -- name    : GlobalTheory.OneMapAllCompare.constTie_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:32.592+00:00
 -- url     : https://prove2.me/theorems/753ef609-eb45-5ca9-908f-a3ac45914922

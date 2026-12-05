@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_83.Thm_GlobalTheory_Mem_Col2_DiaChart_cosetIn_rep
 -- name    : GlobalTheory.Mem.Col2.DiaChart.cosetIn_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:09.725704+00:00
 -- url     : https://prove2.me/theorems/5e83a204-28ab-5a75-9308-2a8e0ab15fa5

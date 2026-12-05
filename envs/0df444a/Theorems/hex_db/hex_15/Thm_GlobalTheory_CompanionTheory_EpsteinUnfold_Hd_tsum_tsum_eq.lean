@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_15.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_tsum_tsum_eq
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.tsum_tsum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:53:12.071247+00:00
 -- url     : https://prove2.me/theorems/db159fdc-644d-533b-9e8c-15fa09a9a1f4

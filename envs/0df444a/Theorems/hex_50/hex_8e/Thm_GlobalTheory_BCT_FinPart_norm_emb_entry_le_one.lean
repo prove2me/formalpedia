@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8e.Thm_GlobalTheory_BCT_FinPart_norm_emb_entry_le_one
 -- name    : GlobalTheory.BCT.FinPart.norm_emb_entry_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:20.145067+00:00
 -- url     : https://prove2.me/theorems/508eb7ee-610c-5523-be9c-ef096f204015

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_23.Thm_GlobalTheory_WeilSplit_stabLat_inv
 -- name    : GlobalTheory.WeilSplit.stabLat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:15.657427+00:00
 -- url     : https://prove2.me/theorems/85231da7-6b6d-5875-b803-9c2a1aaa9453

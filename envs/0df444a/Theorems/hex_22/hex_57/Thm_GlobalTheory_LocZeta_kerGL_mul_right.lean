@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_57.Thm_GlobalTheory_LocZeta_kerGL_mul_right
 -- name    : GlobalTheory.LocZeta.kerGL_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:20.769005+00:00
 -- url     : https://prove2.me/theorems/22572597-afa4-5bc1-a027-efe9408a99df

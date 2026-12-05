@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_89.Thm_GlobalTheory_TorCentTop_continuous_torUnit
 -- name    : GlobalTheory.TorCentTop.continuous_torUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:04.715791+00:00
 -- url     : https://prove2.me/theorems/87898bb2-e385-5f85-9311-d1bf443c6231

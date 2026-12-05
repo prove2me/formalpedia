@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d6.Thm_GlobalTheory_ChrEqUnique_chrEq_unique
 -- name    : GlobalTheory.ChrEqUnique.chrEq_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:29:52.079691+00:00
 -- url     : https://prove2.me/theorems/3fd6e7fa-5b99-5986-b382-8f64b74287ad

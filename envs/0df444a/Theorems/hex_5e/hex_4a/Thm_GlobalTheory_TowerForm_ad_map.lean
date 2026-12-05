@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4a.Thm_GlobalTheory_TowerForm_ad_map
 -- name    : GlobalTheory.TowerForm.ad_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:15.199119+00:00
 -- url     : https://prove2.me/theorems/5e4aea7e-fade-5c18-83ea-eef576674225

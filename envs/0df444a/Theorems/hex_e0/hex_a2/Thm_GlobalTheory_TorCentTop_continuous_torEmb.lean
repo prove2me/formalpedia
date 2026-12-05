@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a2.Thm_GlobalTheory_TorCentTop_continuous_torEmb
 -- name    : GlobalTheory.TorCentTop.continuous_torEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:00.366828+00:00
 -- url     : https://prove2.me/theorems/e0a2ff09-1097-55eb-af3e-474833f8514d

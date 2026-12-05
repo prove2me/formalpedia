@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a8.Thm_GlobalTheory_MomT_PtMoments_pairN_nat
 -- name    : GlobalTheory.MomT.PtMoments.pairN_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:06.782764+00:00
 -- url     : https://prove2.me/theorems/f4a80ad0-adf6-5a1f-96c1-b54091315513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4b.Thm_PositivityTheory_RgUd_Exp_Asm_asmCentralZero
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmCentralZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:18.901081+00:00
 -- url     : https://prove2.me/theorems/f94b39d6-425d-50ea-a8da-be1c7cc3d6a1

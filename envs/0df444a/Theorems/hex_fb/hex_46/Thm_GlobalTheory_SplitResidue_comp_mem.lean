@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_46.Thm_GlobalTheory_SplitResidue_comp_mem
 -- name    : GlobalTheory.SplitResidue.comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:59.219098+00:00
 -- url     : https://prove2.me/theorems/fb46c0fe-66f1-5077-8b41-d0ca8bf06179

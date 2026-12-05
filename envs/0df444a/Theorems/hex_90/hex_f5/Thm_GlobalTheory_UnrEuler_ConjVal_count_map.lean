@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f5.Thm_GlobalTheory_UnrEuler_ConjVal_count_map
 -- name    : GlobalTheory.UnrEuler.ConjVal.count_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:25.475032+00:00
 -- url     : https://prove2.me/theorems/90f55190-af6b-596d-8e8b-d9403efb5e77

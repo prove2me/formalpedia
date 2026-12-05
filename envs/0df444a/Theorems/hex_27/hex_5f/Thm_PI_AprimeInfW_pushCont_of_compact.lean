@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5f.Thm_PI_AprimeInfW_pushCont_of_compact
 -- name    : PI.AprimeInfW.pushCont_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:57:32.356361+00:00
 -- url     : https://prove2.me/theorems/275fe66a-9f1b-5946-a5b1-71315847e19c

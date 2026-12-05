@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bf.Thm_FunctorialResolution_EmbeddedResolution_logDerivIdealSheafIterate_biSup_le
 -- name    : FunctorialResolution.EmbeddedResolution.logDerivIdealSheafIterate_biSup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:21:59.519553+00:00
 -- url     : https://prove2.me/theorems/81bf1cc3-8734-5cf0-a090-bd172405155b

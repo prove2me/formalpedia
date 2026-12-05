@@ -40717,7 +40717,7 @@
 {"parent": "PoincareFormalization.whitehead_homology_isIso", "child": "SP4HomologyMap", "via": ["statement"]}
 {"parent": "PointRedemption.eq_2", "child": "PointRedemption_Model", "via": ["solution", "statement"]}
 {"parent": "PointRedemption.eq_22", "child": "PointRedemption_Model", "via": ["statement"]}
-{"parent": "PointRedemption.eq_7", "child": "PointRedemption_Model", "via": ["statement"]}
+{"parent": "PointRedemption.eq_7", "child": "PointRedemption_Model", "via": ["solution", "statement"]}
 {"parent": "PointRedemption.proposition_1", "child": "PointRedemption_Model", "via": ["statement"]}
 {"parent": "PointRedemption.theorem_1", "child": "PointRedemption_Model", "via": ["statement"]}
 {"parent": "PointRedemption_Model", "child": "LariviereIGFR_Char_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_20.Thm_GlobalTheory_ExpImage_IntCoc_nearZ_mul
 -- name    : GlobalTheory.ExpImage.IntCoc.nearZ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:19:12.215959+00:00
 -- url     : https://prove2.me/theorems/3820f7b1-dc01-510a-a9d6-e781c4cb5605

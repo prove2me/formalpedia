@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_21.Thm_GlobalTheory_HeckeModel_heckeLin_actL
 -- name    : GlobalTheory.HeckeModel.heckeLin_actL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:50.350338+00:00
 -- url     : https://prove2.me/theorems/9821b045-509d-529c-b6e6-f4ad7aedeade

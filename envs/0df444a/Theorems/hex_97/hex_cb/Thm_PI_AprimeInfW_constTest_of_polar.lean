@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cb.Thm_PI_AprimeInfW_constTest_of_polar
 -- name    : PI.AprimeInfW.constTest_of_polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:48:13.321254+00:00
 -- url     : https://prove2.me/theorems/97cb3623-0bad-5b41-93e8-dff41a960d75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_67.Thm_GlobalTheory_T_exists_orthogonal_idempotentSections_periodSpaces
 -- name    : GlobalTheory.T.exists_orthogonal_idempotentSections_periodSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:40.729611+00:00
 -- url     : https://prove2.me/theorems/b967eeed-855e-5d59-adce-1e70bb65b0a8

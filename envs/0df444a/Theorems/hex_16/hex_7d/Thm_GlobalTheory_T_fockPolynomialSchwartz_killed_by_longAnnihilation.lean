@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7d.Thm_GlobalTheory_T_fockPolynomialSchwartz_killed_by_longAnnihilation
 -- name    : GlobalTheory.T.fockPolynomialSchwartz_killed_by_longAnnihilation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:43.434787+00:00
 -- url     : https://prove2.me/theorems/167d3a0e-e7c9-5306-9bbb-17dbd0e1fb42

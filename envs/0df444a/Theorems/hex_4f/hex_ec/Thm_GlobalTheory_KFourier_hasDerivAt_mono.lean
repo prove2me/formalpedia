@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ec.Thm_GlobalTheory_KFourier_hasDerivAt_mono
 -- name    : GlobalTheory.KFourier.hasDerivAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:49:29.15879+00:00
 -- url     : https://prove2.me/theorems/4fecb1b6-9c86-52e5-8beb-7c81d72d734a

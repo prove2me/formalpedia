@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7b.Thm_GlobalTheory_T_integral_holomorphicTypeFamily_holomorphicType
 -- name    : GlobalTheory.T.integral_holomorphicTypeFamily_holomorphicType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:09.704597+00:00
 -- url     : https://prove2.me/theorems/547b15a8-74cf-52f0-a96a-40353e3fdae4

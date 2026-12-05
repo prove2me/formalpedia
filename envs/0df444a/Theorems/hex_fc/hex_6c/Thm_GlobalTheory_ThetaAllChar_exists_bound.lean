@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6c.Thm_GlobalTheory_ThetaAllChar_exists_bound
 -- name    : GlobalTheory.ThetaAllChar.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:44.836791+00:00
 -- url     : https://prove2.me/theorems/fc6c7e1c-db98-5613-964c-abf7c599dffb

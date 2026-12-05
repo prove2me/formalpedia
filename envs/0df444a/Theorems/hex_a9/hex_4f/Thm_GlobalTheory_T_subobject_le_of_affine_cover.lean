@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4f.Thm_GlobalTheory_T_subobject_le_of_affine_cover
 -- name    : GlobalTheory.T.subobject_le_of_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:29.65099+00:00
 -- url     : https://prove2.me/theorems/a94f2610-2cc2-5e7b-9a7a-fb939813762d

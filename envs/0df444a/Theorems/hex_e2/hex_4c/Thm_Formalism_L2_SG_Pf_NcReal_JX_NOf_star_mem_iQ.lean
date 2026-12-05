@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4c.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_star_mem_iQ
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.star_mem_iQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:25.738758+00:00
 -- url     : https://prove2.me/theorems/e24c94b6-270c-5e2a-b8dc-1ea7b828d832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_08.Thm_Formalism_L2_KerInert_MMOnb_hYY_bq
 -- name    : Formalism.L2.KerInert.MMOnb.hYY_bq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:31.234262+00:00
 -- url     : https://prove2.me/theorems/5208ad18-0316-5b31-8ea7-f5acd5068e1f

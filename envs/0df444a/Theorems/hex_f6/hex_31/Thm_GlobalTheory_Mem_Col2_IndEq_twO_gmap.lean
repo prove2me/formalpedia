@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_31.Thm_GlobalTheory_Mem_Col2_IndEq_twO_gmap
 -- name    : GlobalTheory.Mem.Col2.IndEq.twO_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:56.103323+00:00
 -- url     : https://prove2.me/theorems/f631b598-57c9-5ff9-90fc-459c53fc546c

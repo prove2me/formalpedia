@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_75.Thm_PI_AprimeInfW_constTest_of_polar_prop
 -- name    : PI.AprimeInfW.constTest_of_polar_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:37.965414+00:00
 -- url     : https://prove2.me/theorems/14751424-9827-5e47-bef1-9716c53be3d3

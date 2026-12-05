@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_34.Thm_GlobalTheory_ConjCoh_isCochain_tr
 -- name    : GlobalTheory.ConjCoh.isCochain_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:14.028718+00:00
 -- url     : https://prove2.me/theorems/5f34eb7f-796a-5fab-ad55-3ed76944de80

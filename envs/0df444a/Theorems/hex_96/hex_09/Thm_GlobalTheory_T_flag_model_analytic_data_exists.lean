@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_09.Thm_GlobalTheory_T_flag_model_analytic_data_exists
 -- name    : GlobalTheory.T.flag_model_analytic_data_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:31.487678+00:00
 -- url     : https://prove2.me/theorems/96099382-8045-5d3c-a547-db65b12fc9ba

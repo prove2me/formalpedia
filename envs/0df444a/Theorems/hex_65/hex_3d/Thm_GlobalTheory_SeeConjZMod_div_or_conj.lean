@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3d.Thm_GlobalTheory_SeeConjZMod_div_or_conj
 -- name    : GlobalTheory.SeeConjZMod.div_or_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:15.552234+00:00
 -- url     : https://prove2.me/theorems/653de052-2de3-54d9-819f-e8c9c5fd5ff8

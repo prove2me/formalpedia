@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1f.Thm_GlobalTheory_LiftScalarTest_of_scalC
 -- name    : GlobalTheory.LiftScalarTest.of_scalC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:04.255193+00:00
 -- url     : https://prove2.me/theorems/331fd3e9-f57f-5e16-977d-da65e287258e

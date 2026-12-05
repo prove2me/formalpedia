@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_db.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_NMoveP_gram_flag
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.NMoveP.gram_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:15:14.204578+00:00
 -- url     : https://prove2.me/theorems/d9db2730-858e-5d93-8e89-b6ca61df2916

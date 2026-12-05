@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8b.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BwdBetaS_indep2
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BwdBetaS.indep2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:18:17.551896+00:00
 -- url     : https://prove2.me/theorems/c68b6d10-7994-55ba-886d-ff052e841bca

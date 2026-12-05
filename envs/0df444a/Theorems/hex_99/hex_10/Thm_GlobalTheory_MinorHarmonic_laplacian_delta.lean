@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_10.Thm_GlobalTheory_MinorHarmonic_laplacian_delta
 -- name    : GlobalTheory.MinorHarmonic.laplacian_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:24:15.876448+00:00
 -- url     : https://prove2.me/theorems/9910874a-6080-53f1-bdb2-6581107f9b84

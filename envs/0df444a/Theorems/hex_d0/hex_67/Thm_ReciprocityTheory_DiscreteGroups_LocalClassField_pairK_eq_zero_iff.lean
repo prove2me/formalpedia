@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_67.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_eq_zero_iff
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:40:03.417078+00:00
 -- url     : https://prove2.me/theorems/d0671799-127e-54ef-806e-53df67877561

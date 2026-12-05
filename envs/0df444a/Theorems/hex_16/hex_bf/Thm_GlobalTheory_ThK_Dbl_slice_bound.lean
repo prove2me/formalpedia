@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bf.Thm_GlobalTheory_ThK_Dbl_slice_bound
 -- name    : GlobalTheory.ThK.Dbl.slice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:51.970158+00:00
 -- url     : https://prove2.me/theorems/16bf5531-ec67-5323-b03c-95e07dfb15b1

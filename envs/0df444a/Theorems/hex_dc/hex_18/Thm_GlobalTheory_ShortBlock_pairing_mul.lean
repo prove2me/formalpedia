@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_18.Thm_GlobalTheory_ShortBlock_pairing_mul
 -- name    : GlobalTheory.ShortBlock.pairing_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:54:07.607081+00:00
 -- url     : https://prove2.me/theorems/dc183f9c-40e5-502f-932e-267670f331a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_df.Thm_GlobalTheory_TraceIncl_KernLaws_kern_rat
 -- name    : GlobalTheory.TraceIncl.KernLaws.kern_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:47.089581+00:00
 -- url     : https://prove2.me/theorems/51df005f-ce46-554f-9814-efc5f0becf9c

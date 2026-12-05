@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8c.Thm_GlobalTheory_classPres_dcOp_rat
 -- name    : GlobalTheory.classPres_dcOp_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:33.168342+00:00
 -- url     : https://prove2.me/theorems/458cc810-ef4a-5953-813a-ddc6d42b85e8

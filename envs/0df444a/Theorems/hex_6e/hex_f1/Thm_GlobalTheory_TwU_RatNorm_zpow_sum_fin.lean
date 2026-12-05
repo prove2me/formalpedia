@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f1.Thm_GlobalTheory_TwU_RatNorm_zpow_sum_fin
 -- name    : GlobalTheory.TwU.RatNorm.zpow_sum_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:48.889029+00:00
 -- url     : https://prove2.me/theorems/6ef1a550-513e-5097-97b7-3df98cc4258e

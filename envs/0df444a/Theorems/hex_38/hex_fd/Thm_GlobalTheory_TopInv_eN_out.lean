@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fd.Thm_GlobalTheory_TopInv_eN_out
 -- name    : GlobalTheory.TopInv.eN_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:49.067495+00:00
 -- url     : https://prove2.me/theorems/38fda191-4b79-5732-bf55-da2cdb07fdf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ad.Thm_Formalism_L2_Col_MtildeKCSD_good
 -- name    : Formalism.L2.Col.MtildeKCSD_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:10:58.2184+00:00
 -- url     : https://prove2.me/theorems/82ad1842-a331-59de-8c21-26673a800f8c

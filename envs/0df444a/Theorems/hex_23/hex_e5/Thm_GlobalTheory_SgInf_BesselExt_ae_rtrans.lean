@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e5.Thm_GlobalTheory_SgInf_BesselExt_ae_rtrans
 -- name    : GlobalTheory.SgInf.BesselExt.ae_rtrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:55:04.762852+00:00
 -- url     : https://prove2.me/theorems/23e512ce-c276-5b7b-a732-78dd6a2df98d

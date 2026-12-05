@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_51.Thm_GlobalTheory_T_compact_adelic_integral_denominator
 -- name    : GlobalTheory.T.compact_adelic_integral_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:24.841576+00:00
 -- url     : https://prove2.me/theorems/29512713-a0b9-5bb9-8fc6-c3ab4a20739c

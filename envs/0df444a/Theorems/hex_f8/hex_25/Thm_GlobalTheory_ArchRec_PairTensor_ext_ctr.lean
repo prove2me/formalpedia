@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_25.Thm_GlobalTheory_ArchRec_PairTensor_ext_ctr
 -- name    : GlobalTheory.ArchRec.PairTensor.ext_ctr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:07.892901+00:00
 -- url     : https://prove2.me/theorems/f8250fcc-4044-50bd-af2a-363b2f7c0aa0

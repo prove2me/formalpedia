@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c6.Thm_GlobalTheory_T_exists_ramification_overPlace_of_cdvrReadingInCp
 -- name    : GlobalTheory.T.exists_ramification_overPlace_of_cdvrReadingInCp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:03.082338+00:00
 -- url     : https://prove2.me/theorems/48c6053b-b617-5bda-8fb6-228bd40c0d0d

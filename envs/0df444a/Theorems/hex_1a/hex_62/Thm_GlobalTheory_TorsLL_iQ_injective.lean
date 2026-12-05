@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_62.Thm_GlobalTheory_TorsLL_iQ_injective
 -- name    : GlobalTheory.TorsLL.iQ_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:25.85048+00:00
 -- url     : https://prove2.me/theorems/1a628719-5e24-58f1-a58c-3618a1dc40e0

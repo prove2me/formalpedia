@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_26.Thm_GlobalTheory_T_schwartz_bijection_right_inverse
 -- name    : GlobalTheory.T.schwartz_bijection_right_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:01:01.00648+00:00
 -- url     : https://prove2.me/theorems/5926ba77-8770-5911-9022-c8327b761e3e

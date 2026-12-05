@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_85.Thm_GlobalTheory_ThetaMove_qIntAll_of_latAll
 -- name    : GlobalTheory.ThetaMove.qIntAll_of_latAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:41:46.748156+00:00
 -- url     : https://prove2.me/theorems/7485a406-2ea5-5d3f-96f9-65e41b191580

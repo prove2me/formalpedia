@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b9.Thm_GlobalTheory_SpecialisationPts_specializes_iff_ev
 -- name    : GlobalTheory.SpecialisationPts.specializes_iff_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:05.706317+00:00
 -- url     : https://prove2.me/theorems/1fb90f85-89ae-5cc9-a1d8-825282b709de

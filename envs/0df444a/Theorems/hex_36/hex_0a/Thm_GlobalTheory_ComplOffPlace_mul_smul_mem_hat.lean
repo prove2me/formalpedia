@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0a.Thm_GlobalTheory_ComplOffPlace_mul_smul_mem_hat
 -- name    : GlobalTheory.ComplOffPlace.mul_smul_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:06:20.643652+00:00
 -- url     : https://prove2.me/theorems/360acab0-448a-5c29-b669-8e4f46e8938e

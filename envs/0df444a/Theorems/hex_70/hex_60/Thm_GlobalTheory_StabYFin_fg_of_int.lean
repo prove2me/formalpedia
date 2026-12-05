@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_60.Thm_GlobalTheory_StabYFin_fg_of_int
 -- name    : GlobalTheory.StabYFin.fg_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:36.758853+00:00
 -- url     : https://prove2.me/theorems/7060a694-40d1-56db-b7f4-dc5f09ec4afc

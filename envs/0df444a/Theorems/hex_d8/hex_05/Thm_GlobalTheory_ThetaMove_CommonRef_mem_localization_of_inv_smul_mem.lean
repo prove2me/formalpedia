@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_05.Thm_GlobalTheory_ThetaMove_CommonRef_mem_localization_of_inv_smul_mem
 -- name    : GlobalTheory.ThetaMove.CommonRef.mem_localization_of_inv_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:47.44266+00:00
 -- url     : https://prove2.me/theorems/d805b340-0839-5563-9c31-9693f4f6e92a

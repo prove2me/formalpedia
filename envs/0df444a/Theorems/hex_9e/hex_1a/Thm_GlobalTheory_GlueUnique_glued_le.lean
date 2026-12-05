@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1a.Thm_GlobalTheory_GlueUnique_glued_le
 -- name    : GlobalTheory.GlueUnique.glued_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:28:13.376112+00:00
 -- url     : https://prove2.me/theorems/9e1a99d1-0540-5635-887c-b91b36df33ec

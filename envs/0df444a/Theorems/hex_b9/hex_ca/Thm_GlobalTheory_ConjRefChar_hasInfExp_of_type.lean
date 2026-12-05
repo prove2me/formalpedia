@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ca.Thm_GlobalTheory_ConjRefChar_hasInfExp_of_type
 -- name    : GlobalTheory.ConjRefChar.hasInfExp_of_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:59:30.034302+00:00
 -- url     : https://prove2.me/theorems/b9ca385f-e8af-5dfd-8ed5-c8651f8e40ae

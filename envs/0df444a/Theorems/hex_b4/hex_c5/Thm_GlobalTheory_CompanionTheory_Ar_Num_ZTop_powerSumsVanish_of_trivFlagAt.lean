@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c5.Thm_GlobalTheory_CompanionTheory_Ar_Num_ZTop_powerSumsVanish_of_trivFlagAt
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.ZTop.powerSumsVanish_of_trivFlagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:09:00.524069+00:00
 -- url     : https://prove2.me/theorems/b4c5e811-a472-5cfb-b426-c8b26eddb7b8

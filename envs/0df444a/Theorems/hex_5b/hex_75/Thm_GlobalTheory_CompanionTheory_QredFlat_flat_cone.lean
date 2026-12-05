@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_75.Thm_GlobalTheory_CompanionTheory_QredFlat_flat_cone
 -- name    : GlobalTheory.CompanionTheory.QredFlat.flat_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:01:39.169273+00:00
 -- url     : https://prove2.me/theorems/5b75ace0-49a8-57a8-9f4f-46b255f17ed3

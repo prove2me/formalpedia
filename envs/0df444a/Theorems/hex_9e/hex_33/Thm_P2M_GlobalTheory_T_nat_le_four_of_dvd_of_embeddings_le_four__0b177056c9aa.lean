@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_33.Thm_P2M_GlobalTheory_T_nat_le_four_of_dvd_of_embeddings_le_four__0b177056c9aa
 -- name    : P2M_GlobalTheory_T_nat_le_four_of_dvd_of_embeddings_le_four__0b177056c9aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:17.250892+00:00
 -- url     : https://prove2.me/theorems/9e33d76c-5dd3-58e9-bda5-54c5e0d3aa38

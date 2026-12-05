@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_af.Thm_GlobalTheory_ThetaAtReframe_heisO_reFi
 -- name    : GlobalTheory.ThetaAtReframe.heisO_reFi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:49.284753+00:00
 -- url     : https://prove2.me/theorems/8cafc5a0-bb32-5c8c-9c88-8965fe99256c

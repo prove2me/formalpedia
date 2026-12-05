@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_89.Thm_GlobalTheory_St_G_FunFix_stab_dual
 -- name    : GlobalTheory.St.G.FunFix.stab_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:18.444821+00:00
 -- url     : https://prove2.me/theorems/c8893158-c9f8-51ba-b861-9a1dec3d3a54

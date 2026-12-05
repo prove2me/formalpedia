@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f1.Thm_GlobalTheory_St_G_MidLat_prj_spanE
 -- name    : GlobalTheory.St.G.MidLat.prj_spanE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:13.340564+00:00
 -- url     : https://prove2.me/theorems/ecf1aa7d-5f84-528f-a9cb-cdfcd1f10b2e

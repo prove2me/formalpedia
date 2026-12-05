@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6d.Thm_GlobalTheory_T_cyclotomicCharacter_eq_cmMultiplier_norm
 -- name    : GlobalTheory.T.cyclotomicCharacter_eq_cmMultiplier_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:43:48.525308+00:00
 -- url     : https://prove2.me/theorems/f96d45e1-7221-5b1b-93a8-6e1d8260582d

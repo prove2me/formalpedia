@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f2.Thm_GlobalTheory_UT_map_qkMul
 -- name    : GlobalTheory.UT.map_qkMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:37.054262+00:00
 -- url     : https://prove2.me/theorems/15f24dbe-e557-576c-909a-2753f8160212

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_63.Thm_GlobalTheory_T_coset_representatives_of_support
 -- name    : GlobalTheory.T.coset_representatives_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:16.691883+00:00
 -- url     : https://prove2.me/theorems/ad639b91-fc8f-5018-9c25-aadaa23f8b17

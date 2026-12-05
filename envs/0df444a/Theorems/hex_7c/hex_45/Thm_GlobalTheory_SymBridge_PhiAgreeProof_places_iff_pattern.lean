@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_45.Thm_GlobalTheory_SymBridge_PhiAgreeProof_places_iff_pattern
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.places_iff_pattern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:09.784989+00:00
 -- url     : https://prove2.me/theorems/7c454d28-aea8-5f2d-bad9-516fc34e6358

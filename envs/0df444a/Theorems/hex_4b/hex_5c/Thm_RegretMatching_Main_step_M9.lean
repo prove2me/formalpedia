@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5c.Thm_RegretMatching_Main_step_M9
 -- name    : RegretMatching.Main.step_M9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:06:00.066024+00:00
 -- url     : https://prove2.me/theorems/4b5ca7bd-f90e-458d-a257-43c619d18a32

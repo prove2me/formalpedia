@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0f.Thm_PositivityTheory_Rg_Sw_HSt_CR_raise_blocks
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.raise_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:18:34.908686+00:00
 -- url     : https://prove2.me/theorems/7a0f1d83-d1be-5543-bb41-918c5f3ff369

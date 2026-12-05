@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d3.Thm_GlobalTheory_T_admissiblePeriodZero_of_classPeriodDecomposition_all
 -- name    : GlobalTheory.T.admissiblePeriodZero_of_classPeriodDecomposition_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:28:11.756582+00:00
 -- url     : https://prove2.me/theorems/77d3837e-f5db-5df7-8d98-3dd34dbe134c

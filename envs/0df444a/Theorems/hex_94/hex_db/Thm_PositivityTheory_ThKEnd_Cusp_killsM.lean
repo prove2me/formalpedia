@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_db.Thm_PositivityTheory_ThKEnd_Cusp_killsM
 -- name    : PositivityTheory.ThKEnd.Cusp.killsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:14.643582+00:00
 -- url     : https://prove2.me/theorems/94dbecc3-9136-5a59-8428-fa6bdd4d84a4

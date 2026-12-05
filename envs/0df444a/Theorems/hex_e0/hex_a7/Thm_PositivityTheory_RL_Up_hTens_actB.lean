@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a7.Thm_PositivityTheory_RL_Up_hTens_actB
 -- name    : PositivityTheory.RL.Up.hTens_actB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:06.859672+00:00
 -- url     : https://prove2.me/theorems/e0a71f68-bb82-5069-ad8a-4d21b49676a2

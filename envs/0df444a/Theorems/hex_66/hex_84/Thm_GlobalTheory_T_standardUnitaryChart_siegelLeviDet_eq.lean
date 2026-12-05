@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_84.Thm_GlobalTheory_T_standardUnitaryChart_siegelLeviDet_eq
 -- name    : GlobalTheory.T.standardUnitaryChart_siegelLeviDet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:16:15.231638+00:00
 -- url     : https://prove2.me/theorems/6684c671-a0c6-5c4f-8855-a267301721fe

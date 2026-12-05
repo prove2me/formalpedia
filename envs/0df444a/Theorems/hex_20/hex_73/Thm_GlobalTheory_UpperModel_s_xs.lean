@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_73.Thm_GlobalTheory_UpperModel_s_xs
 -- name    : GlobalTheory.UpperModel.s_xs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:54.423462+00:00
 -- url     : https://prove2.me/theorems/20735981-53b1-57ac-b189-aeb931af790f

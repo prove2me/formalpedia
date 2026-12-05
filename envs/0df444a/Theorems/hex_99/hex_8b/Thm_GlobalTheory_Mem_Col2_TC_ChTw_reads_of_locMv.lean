@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8b.Thm_GlobalTheory_Mem_Col2_TC_ChTw_reads_of_locMv
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.reads_of_locMv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:09:28.36072+00:00
 -- url     : https://prove2.me/theorems/998b007d-c347-5fd0-84da-9356a439e417

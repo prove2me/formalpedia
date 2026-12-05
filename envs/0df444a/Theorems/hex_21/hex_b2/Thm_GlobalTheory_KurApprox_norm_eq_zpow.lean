@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b2.Thm_GlobalTheory_KurApprox_norm_eq_zpow
 -- name    : GlobalTheory.KurApprox.norm_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:18.300886+00:00
 -- url     : https://prove2.me/theorems/21b29f52-6cd3-5c12-a445-c07987e42f89

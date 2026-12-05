@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_36.Thm_GlobalTheory_ThetaExtend_twistPull_smul
 -- name    : GlobalTheory.ThetaExtend.twistPull_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:11.752036+00:00
 -- url     : https://prove2.me/theorems/333654da-9007-5f2f-bcbc-9f7c8c3a6eaa

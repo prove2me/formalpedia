@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c7.Thm_GlobalTheory_TwistPlacesObj_isForm_tw
 -- name    : GlobalTheory.TwistPlacesObj.isForm_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:27.491209+00:00
 -- url     : https://prove2.me/theorems/a9c72004-f36d-5bb9-b222-e120e6b21ec6

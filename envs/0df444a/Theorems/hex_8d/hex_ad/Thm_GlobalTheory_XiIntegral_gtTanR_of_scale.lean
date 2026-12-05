@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ad.Thm_GlobalTheory_XiIntegral_gtTanR_of_scale
 -- name    : GlobalTheory.XiIntegral.gtTanR_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:09.537331+00:00
 -- url     : https://prove2.me/theorems/8dadcdeb-bf41-515e-88aa-34dfca625496

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b2.Thm_GlobalTheory_T_double_annihilator_eq_self
 -- name    : GlobalTheory.T.double_annihilator_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:38.217418+00:00
 -- url     : https://prove2.me/theorems/deb24088-1c81-5300-83f9-cc61a55f9e1d

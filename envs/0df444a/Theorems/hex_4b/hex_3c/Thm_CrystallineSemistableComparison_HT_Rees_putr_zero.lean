@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3c.Thm_CrystallineSemistableComparison_HT_Rees_putr_zero
 -- name    : CrystallineSemistableComparison.HT.Rees.putr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:38.731488+00:00
 -- url     : https://prove2.me/theorems/4b3c218c-3cc5-5075-aeb4-1f320705a2b2

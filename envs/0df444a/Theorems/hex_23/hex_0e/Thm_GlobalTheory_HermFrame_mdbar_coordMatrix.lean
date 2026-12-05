@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0e.Thm_GlobalTheory_HermFrame_mdbar_coordMatrix
 -- name    : GlobalTheory.HermFrame.mdbar_coordMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:52.061065+00:00
 -- url     : https://prove2.me/theorems/230e6345-adc9-5876-b719-6897d058f6e3

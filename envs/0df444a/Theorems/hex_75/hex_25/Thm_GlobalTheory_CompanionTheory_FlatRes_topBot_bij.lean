@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_25.Thm_GlobalTheory_CompanionTheory_FlatRes_topBot_bij
 -- name    : GlobalTheory.CompanionTheory.FlatRes.topBot_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:01.766488+00:00
 -- url     : https://prove2.me/theorems/75253066-2c25-53f6-b28d-6d0a62782415

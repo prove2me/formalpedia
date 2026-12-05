@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_41.Thm_Formalism_MainNotions_N_Ln17_frobenius_statement_of_inputs
 -- name    : Formalism.MainNotions.N.Ln17.frobenius_statement_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:37:02.949926+00:00
 -- url     : https://prove2.me/theorems/c541a59f-917a-5c07-af4e-e48898e4efde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7c.Thm_PI_AprimeInfW_pushSupp_of
 -- name    : PI.AprimeInfW.pushSupp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:05:18.07299+00:00
 -- url     : https://prove2.me/theorems/337c0a1b-9f70-5dda-a437-a1c60a6cc85f

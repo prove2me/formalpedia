@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6d.Thm_CompanionTheory_Exh_fl_pr
 -- name    : CompanionTheory.Exh.fl_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:50:14.255405+00:00
 -- url     : https://prove2.me/theorems/c86d255f-1587-5508-9231-fb34daafef20

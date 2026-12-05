@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_09.Thm_GlobalTheory_AdSpan_ConjHol_gram_conj_emb
 -- name    : GlobalTheory.AdSpan.ConjHol.gram_conj_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:10.796421+00:00
 -- url     : https://prove2.me/theorems/b90988d0-19ad-5cc4-b9c4-7fedb3c373d2

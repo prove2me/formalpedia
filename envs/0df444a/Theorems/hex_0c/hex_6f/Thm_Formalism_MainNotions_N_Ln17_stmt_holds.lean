@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6f.Thm_Formalism_MainNotions_N_Ln17_stmt_holds
 -- name    : Formalism.MainNotions.N.Ln17.stmt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:36:09.48162+00:00
 -- url     : https://prove2.me/theorems/0c6f2d5f-cb53-5173-b9ca-5835f6401977

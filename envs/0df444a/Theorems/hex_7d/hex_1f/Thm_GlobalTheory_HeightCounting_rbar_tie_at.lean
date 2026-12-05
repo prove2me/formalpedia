@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1f.Thm_GlobalTheory_HeightCounting_rbar_tie_at
 -- name    : GlobalTheory.HeightCounting.rbar_tie_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:43.176555+00:00
 -- url     : https://prove2.me/theorems/7d1f0982-af12-529b-8c44-64e57d1536c4

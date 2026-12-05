@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a2.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_dvd_sub_of_pow_eq
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.dvd_sub_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:34.12702+00:00
 -- url     : https://prove2.me/theorems/fea24e98-4e0b-532e-af8a-82629a759794

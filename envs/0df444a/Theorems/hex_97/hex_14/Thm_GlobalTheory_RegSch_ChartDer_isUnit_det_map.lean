@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_14.Thm_GlobalTheory_RegSch_ChartDer_isUnit_det_map
 -- name    : GlobalTheory.RegSch.ChartDer.isUnit_det_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:39.286533+00:00
 -- url     : https://prove2.me/theorems/97147a9c-a395-57f0-9bc1-f282cb67ee7d

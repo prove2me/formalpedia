@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_58.Thm_GlobalTheory_FinTrig_dot_eq_vecFin
 -- name    : GlobalTheory.FinTrig.dot_eq_vecFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:51:34.070127+00:00
 -- url     : https://prove2.me/theorems/66587f76-5b51-5169-aba7-7f0793d24bef

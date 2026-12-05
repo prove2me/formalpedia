@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_04.Thm_GlobalTheory_SURankOneSeries_hasSum_weighted
 -- name    : GlobalTheory.SURankOneSeries.hasSum_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:41.331539+00:00
 -- url     : https://prove2.me/theorems/cc041528-6050-5bd6-847e-5f9659a97982

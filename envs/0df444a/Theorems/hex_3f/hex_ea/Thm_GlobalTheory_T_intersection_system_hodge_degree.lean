@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ea.Thm_GlobalTheory_T_intersection_system_hodge_degree
 -- name    : GlobalTheory.T.intersection_system_hodge_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:06.516543+00:00
 -- url     : https://prove2.me/theorems/3feae0c5-ca4c-5506-879b-9e78d11b249b

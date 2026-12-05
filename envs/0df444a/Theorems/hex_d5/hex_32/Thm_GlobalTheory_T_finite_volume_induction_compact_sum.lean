@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_32.Thm_GlobalTheory_T_finite_volume_induction_compact_sum
 -- name    : GlobalTheory.T.finite_volume_induction_compact_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:31:54.022533+00:00
 -- url     : https://prove2.me/theorems/d532efe2-8e05-58fe-98e0-df29b2aa5757

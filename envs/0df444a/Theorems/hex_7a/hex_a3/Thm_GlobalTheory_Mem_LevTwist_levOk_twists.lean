@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a3.Thm_GlobalTheory_Mem_LevTwist_levOk_twists
 -- name    : GlobalTheory.Mem.LevTwist.levOk_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:32:00.614473+00:00
 -- url     : https://prove2.me/theorems/7aa3f3ef-3c16-53ae-8c7b-ec53ebd1da28

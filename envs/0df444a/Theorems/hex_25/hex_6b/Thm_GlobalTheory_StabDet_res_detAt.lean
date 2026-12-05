@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6b.Thm_GlobalTheory_StabDet_res_detAt
 -- name    : GlobalTheory.StabDet.res_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:39:13.63832+00:00
 -- url     : https://prove2.me/theorems/256b85ba-5f60-574d-a827-d0163ea02cc4

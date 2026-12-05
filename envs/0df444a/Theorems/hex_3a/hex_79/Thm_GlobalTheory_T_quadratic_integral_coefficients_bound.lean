@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_79.Thm_GlobalTheory_T_quadratic_integral_coefficients_bound
 -- name    : GlobalTheory.T.quadratic_integral_coefficients_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:18.404938+00:00
 -- url     : https://prove2.me/theorems/3a7974ff-7f41-539f-904d-82f4c8202160

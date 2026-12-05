@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3c.Thm_GlobalTheory_CompanionTheory_ZariskiStratumQuotient_top_res
 -- name    : GlobalTheory.CompanionTheory.ZariskiStratumQuotient.top_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:52.986653+00:00
 -- url     : https://prove2.me/theorems/c13cd601-34bf-59e9-80bf-dff386d2ea42

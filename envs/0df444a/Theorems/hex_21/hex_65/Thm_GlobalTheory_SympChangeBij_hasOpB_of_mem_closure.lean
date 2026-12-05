@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_65.Thm_GlobalTheory_SympChangeBij_hasOpB_of_mem_closure
 -- name    : GlobalTheory.SympChangeBij.hasOpB_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:44:02.003672+00:00
 -- url     : https://prove2.me/theorems/21659332-699b-5420-bac1-b20874d5fa99

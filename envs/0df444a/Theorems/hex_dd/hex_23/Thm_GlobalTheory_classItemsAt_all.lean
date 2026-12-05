@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_23.Thm_GlobalTheory_classItemsAt_all
 -- name    : GlobalTheory.classItemsAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:24.200384+00:00
 -- url     : https://prove2.me/theorems/dd233dda-38fa-5b44-b931-9db616e14d69

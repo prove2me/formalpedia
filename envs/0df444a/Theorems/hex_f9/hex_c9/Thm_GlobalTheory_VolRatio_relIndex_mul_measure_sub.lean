@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c9.Thm_GlobalTheory_VolRatio_relIndex_mul_measure_sub
 -- name    : GlobalTheory.VolRatio.relIndex_mul_measure_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:41.806647+00:00
 -- url     : https://prove2.me/theorems/f9c9a08c-8641-5102-8681-babbb2088c3f

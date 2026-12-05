@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_59.Thm_GlobalTheory_TorsionHeight_dbl_complex
 -- name    : GlobalTheory.TorsionHeight.dbl_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:49.290487+00:00
 -- url     : https://prove2.me/theorems/19594812-42aa-585c-a214-ddb040e93147

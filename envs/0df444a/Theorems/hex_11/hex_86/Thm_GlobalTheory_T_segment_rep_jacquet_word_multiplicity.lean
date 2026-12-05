@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_86.Thm_GlobalTheory_T_segment_rep_jacquet_word_multiplicity
 -- name    : GlobalTheory.T.segment_rep_jacquet_word_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:15:17.826867+00:00
 -- url     : https://prove2.me/theorems/1186b1d9-fb3c-52bb-82e7-14265f0e08c6

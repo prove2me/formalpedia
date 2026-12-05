@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b8.Thm_GlobalTheory_CrisSec_smul_canc
 -- name    : GlobalTheory.CrisSec.smul_canc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:26.369617+00:00
 -- url     : https://prove2.me/theorems/9fb89d85-6b77-581a-83da-5fc7cc081a01

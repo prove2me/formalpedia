@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_77.Thm_GlobalTheory_ChernMeas_measurable_chernTop
 -- name    : GlobalTheory.ChernMeas.measurable_chernTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:02.758105+00:00
 -- url     : https://prove2.me/theorems/0f77e692-f4a7-5a87-a138-fd4bf935f8e6

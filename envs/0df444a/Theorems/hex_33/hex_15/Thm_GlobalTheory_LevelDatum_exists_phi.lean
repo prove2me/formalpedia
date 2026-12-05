@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_15.Thm_GlobalTheory_LevelDatum_exists_phi
 -- name    : GlobalTheory.LevelDatum.exists_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:17:16.922043+00:00
 -- url     : https://prove2.me/theorems/3315b04c-607c-503b-b026-7e774de94906

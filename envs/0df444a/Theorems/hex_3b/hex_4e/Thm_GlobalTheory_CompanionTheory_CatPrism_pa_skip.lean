@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_4e.Thm_GlobalTheory_CompanionTheory_CatPrism_pa_skip
 -- name    : GlobalTheory.CompanionTheory.CatPrism.pa_skip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:45.437046+00:00
 -- url     : https://prove2.me/theorems/3b4e81eb-1edc-5529-abae-60d40bee04e8

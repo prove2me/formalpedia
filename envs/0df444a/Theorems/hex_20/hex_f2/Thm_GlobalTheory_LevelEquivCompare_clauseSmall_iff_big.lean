@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f2.Thm_GlobalTheory_LevelEquivCompare_clauseSmall_iff_big
 -- name    : GlobalTheory.LevelEquivCompare.clauseSmall_iff_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:18.47958+00:00
 -- url     : https://prove2.me/theorems/20f255e5-284d-5529-8b10-43f5cd1c5566

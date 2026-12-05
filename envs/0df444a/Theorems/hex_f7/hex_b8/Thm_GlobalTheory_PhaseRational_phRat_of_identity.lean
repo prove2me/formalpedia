@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b8.Thm_GlobalTheory_PhaseRational_phRat_of_identity
 -- name    : GlobalTheory.PhaseRational.phRat_of_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:33:41.542779+00:00
 -- url     : https://prove2.me/theorems/f7b8c192-6458-5a20-97ea-45b3c2f21c18

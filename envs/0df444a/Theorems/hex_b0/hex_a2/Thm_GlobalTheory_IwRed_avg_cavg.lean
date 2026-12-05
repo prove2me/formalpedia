@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a2.Thm_GlobalTheory_IwRed_avg_cavg
 -- name    : GlobalTheory.IwRed.avg_cavg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:07.691076+00:00
 -- url     : https://prove2.me/theorems/b0a2d134-7054-5099-8c74-f5767ae6ee57

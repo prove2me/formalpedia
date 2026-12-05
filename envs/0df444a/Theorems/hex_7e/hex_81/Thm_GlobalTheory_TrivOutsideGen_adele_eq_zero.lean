@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_81.Thm_GlobalTheory_TrivOutsideGen_adele_eq_zero
 -- name    : GlobalTheory.TrivOutsideGen.adele_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:36.366484+00:00
 -- url     : https://prove2.me/theorems/7e81ed9f-849b-5dfa-9bff-50a41189bbfa

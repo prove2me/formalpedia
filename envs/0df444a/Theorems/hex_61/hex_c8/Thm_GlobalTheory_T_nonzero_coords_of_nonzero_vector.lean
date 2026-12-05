@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c8.Thm_GlobalTheory_T_nonzero_coords_of_nonzero_vector
 -- name    : GlobalTheory.T.nonzero_coords_of_nonzero_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:38.271796+00:00
 -- url     : https://prove2.me/theorems/61c89ac8-a89b-565e-9531-29c4198c2241

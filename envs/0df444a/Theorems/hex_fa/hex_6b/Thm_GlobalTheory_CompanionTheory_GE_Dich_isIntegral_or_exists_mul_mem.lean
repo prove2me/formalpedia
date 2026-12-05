@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6b.Thm_GlobalTheory_CompanionTheory_GE_Dich_isIntegral_or_exists_mul_mem
 -- name    : GlobalTheory.CompanionTheory.GE.Dich.isIntegral_or_exists_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:51.839651+00:00
 -- url     : https://prove2.me/theorems/fa6b0ddb-26ba-5854-b344-4c9a35184ad4

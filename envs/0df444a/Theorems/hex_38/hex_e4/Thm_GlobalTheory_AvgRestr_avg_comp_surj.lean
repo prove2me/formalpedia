@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_AvgRestr_avg_comp_surj
 -- name    : GlobalTheory.AvgRestr.avg_comp_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:16.00593+00:00
 -- url     : https://prove2.me/theorems/38e4a293-582f-57a5-8358-73bd6590bfdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8b.Thm_GlobalTheory_StabInt_mem_KGL_of_commute
 -- name    : GlobalTheory.StabInt.mem_KGL_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:05.848729+00:00
 -- url     : https://prove2.me/theorems/018b5073-6af4-5e0b-8acb-f6be6c213869

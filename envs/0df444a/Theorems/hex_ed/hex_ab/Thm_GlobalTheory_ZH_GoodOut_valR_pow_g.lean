@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ab.Thm_GlobalTheory_ZH_GoodOut_valR_pow_g
 -- name    : GlobalTheory.ZH.GoodOut.valR_pow_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:07.37282+00:00
 -- url     : https://prove2.me/theorems/edab80a3-5765-541f-b9a8-2a5190c17270

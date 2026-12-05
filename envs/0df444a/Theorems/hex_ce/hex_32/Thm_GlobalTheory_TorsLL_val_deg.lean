@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_32.Thm_GlobalTheory_TorsLL_val_deg
 -- name    : GlobalTheory.TorsLL.val_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:36.318155+00:00
 -- url     : https://prove2.me/theorems/ce327e2d-0ea2-5020-a617-f098146b7198

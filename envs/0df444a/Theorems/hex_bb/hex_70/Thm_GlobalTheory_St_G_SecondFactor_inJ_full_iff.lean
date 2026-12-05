@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_70.Thm_GlobalTheory_St_G_SecondFactor_inJ_full_iff
 -- name    : GlobalTheory.St.G.SecondFactor.inJ_full_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:48.748961+00:00
 -- url     : https://prove2.me/theorems/bb702c9d-86c4-5279-bf0d-67f16c632985

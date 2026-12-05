@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d7.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_hecke_eq_sum
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.hecke_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:33.407077+00:00
 -- url     : https://prove2.me/theorems/c1d74494-22d2-5651-81fd-08bc9fff0070

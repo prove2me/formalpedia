@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_25.Thm_Kyprianou_Ch07_actualUnkilledBoundedDualLadderRenewalPackageV1
 -- name    : Kyprianou.Ch07.actualUnkilledBoundedDualLadderRenewalPackageV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:43:02.457387+00:00
 -- url     : https://prove2.me/theorems/e5254dbc-5c1e-5639-948a-1f485afa6354

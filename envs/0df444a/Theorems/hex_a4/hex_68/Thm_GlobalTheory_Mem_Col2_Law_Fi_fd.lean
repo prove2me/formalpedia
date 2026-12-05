@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_68.Thm_GlobalTheory_Mem_Col2_Law_Fi_fd
 -- name    : GlobalTheory.Mem.Col2.Law.Fi_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:34.690919+00:00
 -- url     : https://prove2.me/theorems/a468c1a1-5eff-5970-899d-c97051cd5b66

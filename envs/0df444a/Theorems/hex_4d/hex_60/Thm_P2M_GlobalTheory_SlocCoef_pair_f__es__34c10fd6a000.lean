@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_60.Thm_P2M_GlobalTheory_SlocCoef_pair_f__es__34c10fd6a000
 -- name    : P2M_GlobalTheory_SlocCoef_pair_f__es__34c10fd6a000
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.69633+00:00
 -- url     : https://prove2.me/theorems/4d6010db-7faf-5c36-b3f7-ad01607a5a1d

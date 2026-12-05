@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_79.Thm_GlobalTheory_T_exists_pow_smul_eq_zero_of_finite_of_not_isUnit
 -- name    : GlobalTheory.T.exists_pow_smul_eq_zero_of_finite_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:33:26.605303+00:00
 -- url     : https://prove2.me/theorems/9579b8a4-915c-59a0-88b5-7b16f17cff54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_dd.Thm_PI_AprimeInfW_continuous_orbM
 -- name    : PI.AprimeInfW.continuous_orbM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:03.288492+00:00
 -- url     : https://prove2.me/theorems/e4dd7809-febc-5113-a85e-ff9fe93a4594

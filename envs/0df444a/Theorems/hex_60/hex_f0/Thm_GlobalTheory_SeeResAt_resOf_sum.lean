@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f0.Thm_GlobalTheory_SeeResAt_resOf_sum
 -- name    : GlobalTheory.SeeResAt.resOf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:34:46.283687+00:00
 -- url     : https://prove2.me/theorems/60f00022-c120-54e4-b758-e204aa2e779c

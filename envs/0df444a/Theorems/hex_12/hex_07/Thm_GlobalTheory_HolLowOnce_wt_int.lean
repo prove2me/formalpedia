@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_07.Thm_GlobalTheory_HolLowOnce_wt_int
 -- name    : GlobalTheory.HolLowOnce.wt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:30.793898+00:00
 -- url     : https://prove2.me/theorems/12073167-13cb-5bde-9ba3-6ae92508aa4a

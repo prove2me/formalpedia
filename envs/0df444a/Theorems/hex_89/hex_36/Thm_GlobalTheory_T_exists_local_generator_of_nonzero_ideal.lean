@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_36.Thm_GlobalTheory_T_exists_local_generator_of_nonzero_ideal
 -- name    : GlobalTheory.T.exists_local_generator_of_nonzero_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:41.692494+00:00
 -- url     : https://prove2.me/theorems/89363812-a452-5a1f-a56d-cf93a708e3fc

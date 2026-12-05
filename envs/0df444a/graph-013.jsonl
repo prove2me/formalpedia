@@ -77017,14 +77017,14 @@
 {"parent": "GlobalTheory.KronAssembly.sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronAssembly.sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronAssembly.sec_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ContinuousOnOfCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf", "via": ["statement"]}
-{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ContinuousOnOfCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KronMetric.continuousOn_of_charts", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronMetric.exp_neg_add", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ContinuousOnOfCharts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KronMetric.exp_neg_add", "child": "GlobalTheory.KronMetric.exp_neg_phla", "via": ["solution"]}
 {"parent": "GlobalTheory.KronMetric.exp_neg_add", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}

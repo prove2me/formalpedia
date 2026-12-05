@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3e.Thm_GlobalTheory_SiegelPtAt_levels_pull
 -- name    : GlobalTheory.SiegelPtAt.levels_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:25.712237+00:00
 -- url     : https://prove2.me/theorems/2b3e4e98-3190-5891-98f6-734c56972308

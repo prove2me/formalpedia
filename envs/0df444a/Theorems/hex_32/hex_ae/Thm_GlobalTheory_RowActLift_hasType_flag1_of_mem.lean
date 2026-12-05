@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ae.Thm_GlobalTheory_RowActLift_hasType_flag1_of_mem
 -- name    : GlobalTheory.RowActLift.hasType_flag1_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:42.037435+00:00
 -- url     : https://prove2.me/theorems/32aec637-31e7-5e23-979c-1cfbf51ce5f7

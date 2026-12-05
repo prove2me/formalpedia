@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_77.Thm_GlobalTheory_MinorWeight_Filt_prod
 -- name    : GlobalTheory.MinorWeight.Filt.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:37:23.385455+00:00
 -- url     : https://prove2.me/theorems/be773acd-b748-56d0-94f4-1c38da6e3a9f

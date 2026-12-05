@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4d.Thm_GlobalTheory_VolInvariant_rank_eq
 -- name    : GlobalTheory.VolInvariant.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:58.549685+00:00
 -- url     : https://prove2.me/theorems/d14d4e24-ac8e-52da-a0b6-3f5e91c8673c

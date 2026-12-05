@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f3.Thm_GlobalTheory_SplitDetCharF_cutDet_real
 -- name    : GlobalTheory.SplitDetCharF.cutDet_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:07.086854+00:00
 -- url     : https://prove2.me/theorems/70f391a9-89a4-5768-88e2-3164227a2588

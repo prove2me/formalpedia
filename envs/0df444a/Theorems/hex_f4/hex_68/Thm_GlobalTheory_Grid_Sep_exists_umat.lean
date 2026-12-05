@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_68.Thm_GlobalTheory_Grid_Sep_exists_umat
 -- name    : GlobalTheory.Grid.Sep.exists_umat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:18.571238+00:00
 -- url     : https://prove2.me/theorems/f4688b3b-3a25-56c0-bc27-16e87f585914

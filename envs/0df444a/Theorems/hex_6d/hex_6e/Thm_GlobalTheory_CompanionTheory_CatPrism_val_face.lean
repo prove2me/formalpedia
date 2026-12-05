@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6e.Thm_GlobalTheory_CompanionTheory_CatPrism_val_face
 -- name    : GlobalTheory.CompanionTheory.CatPrism.val_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:12.153144+00:00
 -- url     : https://prove2.me/theorems/6d6e0099-e6e1-5eab-97a5-705d757edaa2

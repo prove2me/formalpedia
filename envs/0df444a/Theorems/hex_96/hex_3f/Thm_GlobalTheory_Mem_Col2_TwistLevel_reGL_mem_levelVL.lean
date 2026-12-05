@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3f.Thm_GlobalTheory_Mem_Col2_TwistLevel_reGL_mem_levelVL
 -- name    : GlobalTheory.Mem.Col2.TwistLevel.reGL_mem_levelVL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:50.348569+00:00
 -- url     : https://prove2.me/theorems/963f33b5-4f31-5b5f-8fa2-e5f3ccd59b6a

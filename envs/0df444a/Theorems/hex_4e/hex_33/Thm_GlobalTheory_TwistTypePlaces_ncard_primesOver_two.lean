@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_33.Thm_GlobalTheory_TwistTypePlaces_ncard_primesOver_two
 -- name    : GlobalTheory.TwistTypePlaces.ncard_primesOver_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:04.500852+00:00
 -- url     : https://prove2.me/theorems/4e33ac03-6206-56a6-8c7a-84956ba2b1b2

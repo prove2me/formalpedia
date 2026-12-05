@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_45.Thm_GlobalTheory_T_exists_sqrt_neg_disc_point
 -- name    : GlobalTheory.T.exists_sqrt_neg_disc_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:17.116329+00:00
 -- url     : https://prove2.me/theorems/874528e1-acc8-50f5-972a-bb9b496f1902

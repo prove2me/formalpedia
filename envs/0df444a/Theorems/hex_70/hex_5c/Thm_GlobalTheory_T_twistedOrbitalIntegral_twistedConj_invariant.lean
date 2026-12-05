@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5c.Thm_GlobalTheory_T_twistedOrbitalIntegral_twistedConj_invariant
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_twistedConj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:54.783318+00:00
 -- url     : https://prove2.me/theorems/705c85dc-95c7-58c7-9ec7-a14d6e3f875d

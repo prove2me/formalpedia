@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1c.Thm_GlobalTheory_LocEltLocal_main
 -- name    : GlobalTheory.LocEltLocal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:27.214348+00:00
 -- url     : https://prove2.me/theorems/fb1c63a0-7c97-5e50-a768-5eded4bd43d5

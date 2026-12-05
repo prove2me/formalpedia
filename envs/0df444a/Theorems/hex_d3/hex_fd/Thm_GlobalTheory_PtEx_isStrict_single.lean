@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fd.Thm_GlobalTheory_PtEx_isStrict_single
 -- name    : GlobalTheory.PtEx.isStrict_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:34.864555+00:00
 -- url     : https://prove2.me/theorems/d3fde456-e058-524e-828a-98c54eeeca28

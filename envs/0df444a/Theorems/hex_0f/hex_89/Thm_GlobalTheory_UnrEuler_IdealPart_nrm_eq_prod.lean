@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_89.Thm_GlobalTheory_UnrEuler_IdealPart_nrm_eq_prod
 -- name    : GlobalTheory.UnrEuler.IdealPart.nrm_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:39.059364+00:00
 -- url     : https://prove2.me/theorems/0f89a444-66ea-50e0-8fd5-e5df7b8e7d85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_06.Thm_GlobalTheory_ZDecompAt_zDecomp_of_cheb
 -- name    : GlobalTheory.ZDecompAt.zDecomp_of_cheb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:08.317786+00:00
 -- url     : https://prove2.me/theorems/6606f361-e41f-597a-a6cd-1ad8203b9281

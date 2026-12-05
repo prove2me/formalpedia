@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_92.Thm_GlobalTheory_BCT_FinPart_mem_ratFinU
 -- name    : GlobalTheory.BCT.FinPart.mem_ratFinU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:14.823457+00:00
 -- url     : https://prove2.me/theorems/4d92b01c-2ea0-5114-9a40-9e70b2e47eb4

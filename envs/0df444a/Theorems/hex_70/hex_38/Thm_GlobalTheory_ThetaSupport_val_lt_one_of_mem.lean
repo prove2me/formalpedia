@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_38.Thm_GlobalTheory_ThetaSupport_val_lt_one_of_mem
 -- name    : GlobalTheory.ThetaSupport.val_lt_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:32.646462+00:00
 -- url     : https://prove2.me/theorems/70383356-216e-5bb1-b653-7a8515abbdb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a5.Thm_GlobalTheory_T_exists_algebraicNumbers_extension_conj_vacuum_normSq
 -- name    : GlobalTheory.T.exists_algebraicNumbers_extension_conj_vacuum_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:57.086822+00:00
 -- url     : https://prove2.me/theorems/c6a54580-9eff-513a-94f8-5462ced795eb

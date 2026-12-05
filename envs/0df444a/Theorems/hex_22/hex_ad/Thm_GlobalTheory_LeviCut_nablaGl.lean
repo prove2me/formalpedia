@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ad.Thm_GlobalTheory_LeviCut_nablaGl
 -- name    : GlobalTheory.LeviCut.nablaGl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:52.078287+00:00
 -- url     : https://prove2.me/theorems/22ad0021-2919-5550-9230-851ecd0c3bb6

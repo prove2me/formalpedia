@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5c.Thm_PositivityTheory_ThK_PT_isEv_of
 -- name    : PositivityTheory.ThK.PT.isEv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:48.15728+00:00
 -- url     : https://prove2.me/theorems/495cf076-8e93-5a9d-a84e-98a59c4ce963

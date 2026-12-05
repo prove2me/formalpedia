@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_71.Thm_GlobalTheory_T_card_residueField_of_ringEquiv_adicCompletion
 -- name    : GlobalTheory.T.card_residueField_of_ringEquiv_adicCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:27:01.008775+00:00
 -- url     : https://prove2.me/theorems/8a717fcd-9618-5dc4-842d-54cbce985f1d

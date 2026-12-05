@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_13.Thm_GlobalTheory_WeylFour_IndOSelf_indO_self_fourier
 -- name    : GlobalTheory.WeylFour.IndOSelf.indO_self_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:56.795174+00:00
 -- url     : https://prove2.me/theorems/11136257-a9c8-5d27-bf8f-e024783cc2d4

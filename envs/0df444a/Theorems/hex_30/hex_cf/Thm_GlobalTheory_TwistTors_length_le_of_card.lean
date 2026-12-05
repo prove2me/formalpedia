@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cf.Thm_GlobalTheory_TwistTors_length_le_of_card
 -- name    : GlobalTheory.TwistTors.length_le_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:22.888588+00:00
 -- url     : https://prove2.me/theorems/30cf6ef4-2150-5f9e-a447-bdff281e9584

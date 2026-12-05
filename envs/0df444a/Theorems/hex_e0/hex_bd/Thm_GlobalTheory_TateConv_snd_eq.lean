@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bd.Thm_GlobalTheory_TateConv_snd_eq
 -- name    : GlobalTheory.TateConv.snd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:49.185553+00:00
 -- url     : https://prove2.me/theorems/e0bd16ee-adb6-59c8-9d77-2e11ec6ef40b

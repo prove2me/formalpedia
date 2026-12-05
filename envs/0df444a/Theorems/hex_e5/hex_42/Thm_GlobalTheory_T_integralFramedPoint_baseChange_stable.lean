@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_42.Thm_GlobalTheory_T_integralFramedPoint_baseChange_stable
 -- name    : GlobalTheory.T.integralFramedPoint_baseChange_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:34.608961+00:00
 -- url     : https://prove2.me/theorems/e542e4f5-f056-55e6-b45e-9fc4435dd8b3

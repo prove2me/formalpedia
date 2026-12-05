@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_35.Thm_GlobalTheory_ThetaExtend_exists_unit_root
 -- name    : GlobalTheory.ThetaExtend.exists_unit_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:05.750878+00:00
 -- url     : https://prove2.me/theorems/8635f352-7175-5e2e-9e56-a0729c56b82e

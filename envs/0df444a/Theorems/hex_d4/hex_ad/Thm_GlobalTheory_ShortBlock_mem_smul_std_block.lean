@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ad.Thm_GlobalTheory_ShortBlock_mem_smul_std_block
 -- name    : GlobalTheory.ShortBlock.mem_smul_std_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:01.946318+00:00
 -- url     : https://prove2.me/theorems/d4ad604a-8fbe-573e-a008-1a740f0dba4d

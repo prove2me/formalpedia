@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ac.Thm_GlobalTheory_ConjCrys_isCrysAt_conj
 -- name    : GlobalTheory.ConjCrys.isCrysAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:58.977116+00:00
 -- url     : https://prove2.me/theorems/6cac0b3c-c5df-5aa6-841b-5860cdedc70a

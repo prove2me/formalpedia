@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9b.Thm_GlobalTheory_ThK_Dbl_Dense_hl_line_deriv
 -- name    : GlobalTheory.ThK.Dbl.Dense.hl_line_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:32:26.610848+00:00
 -- url     : https://prove2.me/theorems/ad9ba639-25e1-5ad0-bc58-4c9c5ef1011e

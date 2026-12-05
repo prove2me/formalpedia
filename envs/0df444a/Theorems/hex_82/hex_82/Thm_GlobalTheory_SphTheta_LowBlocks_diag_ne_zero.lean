@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_82.Thm_GlobalTheory_SphTheta_LowBlocks_diag_ne_zero
 -- name    : GlobalTheory.SphTheta.LowBlocks.diag_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:59.770562+00:00
 -- url     : https://prove2.me/theorems/8282ab55-7fc4-53cd-b863-739c23d71b70

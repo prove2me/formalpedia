@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9a.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_wOver_wZ
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.wOver_wZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:08:48.421492+00:00
 -- url     : https://prove2.me/theorems/9a9a1bbe-5583-560c-ac1f-cb074579b591

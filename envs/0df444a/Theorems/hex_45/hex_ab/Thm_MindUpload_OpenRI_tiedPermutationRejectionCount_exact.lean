@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ab.Thm_MindUpload_OpenRI_tiedPermutationRejectionCount_exact
 -- name    : MindUpload.OpenRI.tiedPermutationRejectionCount_exact
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T06:31:55.950669+00:00
 -- url     : https://prove2.me/theorems/45ab353b-3f1b-5a6e-98b6-1add4ecf8ac5

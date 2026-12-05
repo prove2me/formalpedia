@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cb.Thm_GlobalTheory_ThetaRep_eq_one_of_weilIs
 -- name    : GlobalTheory.ThetaRep.eq_one_of_weilIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:12:02.27016+00:00
 -- url     : https://prove2.me/theorems/cdcbfc5e-b49b-5e7d-98cb-aec6f18aca65

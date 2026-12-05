@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c1.Thm_GlobalTheory_TwistedZeta_det_torusElt
 -- name    : GlobalTheory.TwistedZeta.det_torusElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:47:34.877941+00:00
 -- url     : https://prove2.me/theorems/cbc1b140-a553-56ec-ab40-039f463957e9

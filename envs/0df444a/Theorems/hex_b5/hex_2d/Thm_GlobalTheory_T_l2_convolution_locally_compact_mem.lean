@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2d.Thm_GlobalTheory_T_l2_convolution_locally_compact_mem
 -- name    : GlobalTheory.T.l2_convolution_locally_compact_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:46.589496+00:00
 -- url     : https://prove2.me/theorems/b52d59ea-f401-5228-99e5-8cf4ce389ef2

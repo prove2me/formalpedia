@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f2.Thm_GlobalTheory_ChainStab_proj_stab
 -- name    : GlobalTheory.ChainStab.proj_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:19:45.824791+00:00
 -- url     : https://prove2.me/theorems/50f2d9d6-5e2a-5f70-b14a-7104937bb007

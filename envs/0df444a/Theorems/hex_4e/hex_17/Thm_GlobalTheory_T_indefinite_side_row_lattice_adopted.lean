@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_17.Thm_GlobalTheory_T_indefinite_side_row_lattice_adopted
 -- name    : GlobalTheory.T.indefinite_side_row_lattice_adopted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:35.054295+00:00
 -- url     : https://prove2.me/theorems/4e17c7e7-45f6-52c8-b4c0-36a0f748cee1

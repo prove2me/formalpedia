@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f2.Thm_GlobalTheory_DualSwap_theta_trF
 -- name    : GlobalTheory.DualSwap.theta_trF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:10.517235+00:00
 -- url     : https://prove2.me/theorems/52f2eeeb-e65a-5666-a4ed-8b8a72eb20e2

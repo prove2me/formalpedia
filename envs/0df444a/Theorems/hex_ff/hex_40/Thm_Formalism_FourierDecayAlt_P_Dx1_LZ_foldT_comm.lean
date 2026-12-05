@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_40.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_foldT_comm
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.foldT_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:41:17.514754+00:00
 -- url     : https://prove2.me/theorems/ff40fee6-f400-5b35-b4e0-9dd8b6bab4a5

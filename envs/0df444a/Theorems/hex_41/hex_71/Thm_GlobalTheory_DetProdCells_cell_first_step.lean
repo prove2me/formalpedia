@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_71.Thm_GlobalTheory_DetProdCells_cell_first_step
 -- name    : GlobalTheory.DetProdCells.cell_first_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:44:04.106499+00:00
 -- url     : https://prove2.me/theorems/41719a87-5539-5f8b-998e-02ca990645c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_de.Thm_GlobalTheory_SplitTorus_conjT_eq
 -- name    : GlobalTheory.SplitTorus.conjT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:07.627689+00:00
 -- url     : https://prove2.me/theorems/61de1517-5ac0-5e6a-b79a-e318ac739efc

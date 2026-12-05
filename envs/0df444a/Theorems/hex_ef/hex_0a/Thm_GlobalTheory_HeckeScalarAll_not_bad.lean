@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0a.Thm_GlobalTheory_HeckeScalarAll_not_bad
 -- name    : GlobalTheory.HeckeScalarAll.not_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:17:44.236997+00:00
 -- url     : https://prove2.me/theorems/ef0a07a9-5234-591b-9808-9316b0145802

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d1.Thm_GlobalTheory_UniDepthZero_loc_conj_apply
 -- name    : GlobalTheory.UniDepthZero.loc_conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:40.291767+00:00
 -- url     : https://prove2.me/theorems/59d19571-8af6-505c-a599-b69518771f42

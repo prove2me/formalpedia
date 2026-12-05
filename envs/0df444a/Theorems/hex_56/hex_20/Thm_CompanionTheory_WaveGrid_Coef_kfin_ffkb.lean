@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_CompanionTheory_WaveGrid_Coef_kfin_ffkb
 -- name    : CompanionTheory.WaveGrid.Coef.kfin_ffkb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:02:23.138637+00:00
 -- url     : https://prove2.me/theorems/5620a744-b57b-5803-99f5-7f9980b7fff3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_97.Thm_BsdTrackCGU31DivisibilityBoundThm
 -- name    : BsdTrackCGU31DivisibilityBoundThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:31:05.910044+00:00
 -- url     : https://prove2.me/theorems/fd97e54a-a828-516b-9b40-a7b63cacda6c

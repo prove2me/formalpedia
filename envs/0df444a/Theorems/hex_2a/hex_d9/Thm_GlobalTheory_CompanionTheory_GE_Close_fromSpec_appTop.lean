@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d9.Thm_GlobalTheory_CompanionTheory_GE_Close_fromSpec_appTop
 -- name    : GlobalTheory.CompanionTheory.GE.Close.fromSpec_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:34.975371+00:00
 -- url     : https://prove2.me/theorems/2ad99073-cd62-52c2-9f52-394dba4d6f43

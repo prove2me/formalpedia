@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8a.Thm_GlobalTheory_ThK_Dbl_polSch
 -- name    : GlobalTheory.ThK.Dbl.polSch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:46:19.723278+00:00
 -- url     : https://prove2.me/theorems/7b8ab678-ada5-5e0c-8afd-a0e2d03ddfd7

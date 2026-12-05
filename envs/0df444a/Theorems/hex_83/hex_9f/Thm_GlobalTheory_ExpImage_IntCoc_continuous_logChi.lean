@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9f.Thm_GlobalTheory_ExpImage_IntCoc_continuous_logChi
 -- name    : GlobalTheory.ExpImage.IntCoc.continuous_logChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:18:57.487302+00:00
 -- url     : https://prove2.me/theorems/839f87fe-081a-5b52-ae20-24888f7fc282

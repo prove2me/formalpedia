@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d8.Thm_GlobalTheory_CompanionTheory_GE_Comb_map_pow_le
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.map_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:25.171312+00:00
 -- url     : https://prove2.me/theorems/8fd85b87-0c7f-5db6-b07f-691731d96037

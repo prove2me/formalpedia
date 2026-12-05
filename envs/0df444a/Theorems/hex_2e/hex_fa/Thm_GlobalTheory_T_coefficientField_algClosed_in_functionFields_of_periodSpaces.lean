@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fa.Thm_GlobalTheory_T_coefficientField_algClosed_in_functionFields_of_periodSpaces
 -- name    : GlobalTheory.T.coefficientField_algClosed_in_functionFields_of_periodSpaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:26.799488+00:00
 -- url     : https://prove2.me/theorems/2efa6796-fed7-5f27-99e7-e292bf8c5f6d

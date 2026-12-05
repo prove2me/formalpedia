@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9f.Thm_GlobalTheory_T_cuspidal_jacquet_subquotient_at_most_one_nonempty_block
 -- name    : GlobalTheory.T.cuspidal_jacquet_subquotient_at_most_one_nonempty_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:40.908482+00:00
 -- url     : https://prove2.me/theorems/439fa953-cf84-5736-85ae-713550253199

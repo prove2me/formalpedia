@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_82.Thm_GlobalTheory_StringDecomp_spehLoc_eq
 -- name    : GlobalTheory.StringDecomp.spehLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:24:19.305842+00:00
 -- url     : https://prove2.me/theorems/f5829e46-4961-57dd-9d56-c6fb632acc83

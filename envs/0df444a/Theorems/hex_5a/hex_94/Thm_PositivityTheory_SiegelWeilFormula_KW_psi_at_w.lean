@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_94.Thm_PositivityTheory_SiegelWeilFormula_KW_psi_at_w
 -- name    : PositivityTheory.SiegelWeilFormula.KW.psi_at_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:55:39.661378+00:00
 -- url     : https://prove2.me/theorems/5a948f01-5d14-5e7d-9450-d7b5ef505f0a

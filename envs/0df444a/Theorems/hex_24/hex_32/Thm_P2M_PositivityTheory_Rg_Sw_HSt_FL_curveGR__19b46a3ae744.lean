@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_32.Thm_P2M_PositivityTheory_Rg_Sw_HSt_FL_curveGR__19b46a3ae744
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_FL_curveGR__19b46a3ae744
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:50.471918+00:00
 -- url     : https://prove2.me/theorems/2432e842-1bb9-5651-b30e-a65ca848ff9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_49.Thm_GlobalTheory_NormSum_Term_minorZ_homogeneous
 -- name    : GlobalTheory.NormSum.Term.minorZ_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:54.058869+00:00
 -- url     : https://prove2.me/theorems/8e493b18-3fc9-5318-b0c5-7f5cb3b19605

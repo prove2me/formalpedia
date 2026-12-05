@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0b.Thm_PositivityTheory_Rg_BcB_G8_adelEqOf_holds
 -- name    : PositivityTheory.Rg.BcB.G8.adelEqOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:37:15.542484+00:00
 -- url     : https://prove2.me/theorems/7b0bc909-1340-5f9b-8c66-08c3a4d4029d

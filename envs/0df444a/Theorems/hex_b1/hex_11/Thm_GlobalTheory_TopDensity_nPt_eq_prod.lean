@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_11.Thm_GlobalTheory_TopDensity_nPt_eq_prod
 -- name    : GlobalTheory.TopDensity.nPt_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:21.145296+00:00
 -- url     : https://prove2.me/theorems/b1117287-6973-5954-96d5-1f101ab70d7f

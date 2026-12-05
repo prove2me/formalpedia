@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6f.Thm_GlobalTheory_SplitIndexSum_gInt_of_movLat_eq
 -- name    : GlobalTheory.SplitIndexSum.gInt_of_movLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:16.336959+00:00
 -- url     : https://prove2.me/theorems/746f653f-8274-56be-aa35-c6af23543bcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f7.Thm_GlobalTheory_ThetaLawOF_omO_frame
 -- name    : GlobalTheory.ThetaLawOF.omO_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:31:49.582135+00:00
 -- url     : https://prove2.me/theorems/eff7fb33-2951-5eaf-98bb-9184549c6623

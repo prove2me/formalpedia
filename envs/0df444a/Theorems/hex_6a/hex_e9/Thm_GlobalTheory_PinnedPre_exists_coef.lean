@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e9.Thm_GlobalTheory_PinnedPre_exists_coef
 -- name    : GlobalTheory.PinnedPre.exists_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:49:37.849495+00:00
 -- url     : https://prove2.me/theorems/6ae9af35-b6f6-5692-ab54-fd1b96550cfd

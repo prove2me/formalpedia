@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_dd.Thm_GlobalTheory_PairScheme_pairRep_exists
 -- name    : GlobalTheory.PairScheme.pairRep_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:42:59.65379+00:00
 -- url     : https://prove2.me/theorems/9bdd0b06-35af-51a4-b856-859fcb671932

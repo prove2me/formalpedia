@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bc.Thm_GlobalTheory_satur_of_gram_det_unit
 -- name    : GlobalTheory.satur_of_gram_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:00.217906+00:00
 -- url     : https://prove2.me/theorems/aabc8889-2527-5a3c-adf5-62ba93cffe15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_04.Thm_Kyprianou_Ch07_unitBandFullyCompensatedModelWithMeanV1
 -- name    : Kyprianou.Ch07.unitBandFullyCompensatedModelWithMeanV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T18:09:41.795808+00:00
 -- url     : https://prove2.me/theorems/1e049742-b6ad-5d51-b897-4c06113fbb75

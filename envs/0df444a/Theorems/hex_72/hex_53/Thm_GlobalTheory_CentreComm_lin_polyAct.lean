@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_GlobalTheory_CentreComm_lin_polyAct
 -- name    : GlobalTheory.CentreComm.lin_polyAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:57.948958+00:00
 -- url     : https://prove2.me/theorems/7253684a-a976-5247-bb78-44cdef43e0fb

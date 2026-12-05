@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ae.Thm_GlobalTheory_T_adjoint_block_orthogonality
 -- name    : GlobalTheory.T.adjoint_block_orthogonality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:07.475808+00:00
 -- url     : https://prove2.me/theorems/b6aef514-654d-5e64-ac5a-4242f2a8ba4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e2.Thm_GlobalTheory_LevelRigid_pairing_weilTheta
 -- name    : GlobalTheory.LevelRigid.pairing_weilTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:55.152577+00:00
 -- url     : https://prove2.me/theorems/46e2ea5f-4d4d-54bb-a14b-51d8571b1da7

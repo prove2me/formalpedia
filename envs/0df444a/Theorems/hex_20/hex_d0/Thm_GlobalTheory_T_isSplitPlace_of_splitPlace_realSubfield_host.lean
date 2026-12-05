@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d0.Thm_GlobalTheory_T_isSplitPlace_of_splitPlace_realSubfield_host
 -- name    : GlobalTheory.T.isSplitPlace_of_splitPlace_realSubfield_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:23.600643+00:00
 -- url     : https://prove2.me/theorems/20d0a274-5918-5efc-ac8a-a3e58187d84d

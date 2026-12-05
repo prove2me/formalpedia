@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ff.Thm_GlobalTheory_T_abelian_quotient_bilinear
 -- name    : GlobalTheory.T.abelian_quotient_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:01.324492+00:00
 -- url     : https://prove2.me/theorems/58ff9eeb-f0a6-568d-bb89-2ec42a41e99f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0b.Thm_GlobalTheory_SchANonzero_indicator_intPts_mem_SB
 -- name    : GlobalTheory.SchANonzero.indicator_intPts_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:13:00.076372+00:00
 -- url     : https://prove2.me/theorems/7f0bcd9e-9c5f-5740-a7c5-aacec803b7f9

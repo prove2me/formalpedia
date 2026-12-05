@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_de.Thm_P2M_GlobalTheory_TermCoset_bvec_supSub__05f8a24383b1
 -- name    : P2M_GlobalTheory_TermCoset_bvec_supSub__05f8a24383b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:00.733983+00:00
 -- url     : https://prove2.me/theorems/41de4002-026b-54af-b6ee-0254c53d1f47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_10.Thm_GlobalTheory_T_centralizer_compact_reduction
 -- name    : GlobalTheory.T.centralizer_compact_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:58.264562+00:00
 -- url     : https://prove2.me/theorems/781049f7-454c-5229-9c93-db1ee233fc61

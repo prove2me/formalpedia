@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_02.Thm_UpperTheory_FlipInt_Lo_prod
 -- name    : UpperTheory.FlipInt.Lo_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:15.068911+00:00
 -- url     : https://prove2.me/theorems/3d020e7d-1b0f-5cc1-b439-6e90a09366df

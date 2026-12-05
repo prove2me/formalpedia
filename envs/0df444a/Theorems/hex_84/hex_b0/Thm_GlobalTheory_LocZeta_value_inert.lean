@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_GlobalTheory_LocZeta_value_inert
 -- name    : GlobalTheory.LocZeta.value_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:21.770022+00:00
 -- url     : https://prove2.me/theorems/84b03833-15af-5a24-80d9-789866fab2d0

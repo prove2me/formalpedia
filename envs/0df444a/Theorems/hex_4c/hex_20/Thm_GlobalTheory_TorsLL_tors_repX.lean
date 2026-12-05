@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_20.Thm_GlobalTheory_TorsLL_tors_repX
 -- name    : GlobalTheory.TorsLL.tors_repX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:20.069026+00:00
 -- url     : https://prove2.me/theorems/4c205e01-044d-5ae5-a2cb-1648b0463bf8

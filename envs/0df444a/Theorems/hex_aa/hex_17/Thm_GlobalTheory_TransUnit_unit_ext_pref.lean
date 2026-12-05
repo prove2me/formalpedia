@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_17.Thm_GlobalTheory_TransUnit_unit_ext_pref
 -- name    : GlobalTheory.TransUnit.unit_ext_pref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:40.281879+00:00
 -- url     : https://prove2.me/theorems/aa1780f8-c692-5a51-a11d-73a462c29086

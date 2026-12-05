@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ed.Thm_GlobalTheory_TraceOrth_pt_nat
 -- name    : GlobalTheory.TraceOrth.pt_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:38:07.68988+00:00
 -- url     : https://prove2.me/theorems/8fed09f3-0ae9-543e-9d1f-52f0910e7664

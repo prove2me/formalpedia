@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_27.Thm_Formalism_L2_GlobalTheoryTheory_Br_unitary_of_two_on
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.unitary_of_two_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:54:25.824891+00:00
 -- url     : https://prove2.me/theorems/2627b4ab-bfe0-5259-9329-32aebbf3b6ea

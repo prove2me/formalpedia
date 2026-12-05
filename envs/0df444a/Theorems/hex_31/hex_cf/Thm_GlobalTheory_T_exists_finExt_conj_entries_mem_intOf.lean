@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_cf.Thm_GlobalTheory_T_exists_finExt_conj_entries_mem_intOf
 -- name    : GlobalTheory.T.exists_finExt_conj_entries_mem_intOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:57.701426+00:00
 -- url     : https://prove2.me/theorems/31cfad5d-4869-52a0-a400-7e9cbd7a0fe9

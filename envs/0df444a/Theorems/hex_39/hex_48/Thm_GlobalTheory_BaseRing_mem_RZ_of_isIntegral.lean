@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_48.Thm_GlobalTheory_BaseRing_mem_RZ_of_isIntegral
 -- name    : GlobalTheory.BaseRing.mem_RZ_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T12:17:41.934046+00:00
 -- url     : https://prove2.me/theorems/3948c05b-8f47-4993-a86c-af1ce0038973

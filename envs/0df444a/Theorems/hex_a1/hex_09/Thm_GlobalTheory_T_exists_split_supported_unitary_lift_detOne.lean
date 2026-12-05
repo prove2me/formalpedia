@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_09.Thm_GlobalTheory_T_exists_split_supported_unitary_lift_detOne
 -- name    : GlobalTheory.T.exists_split_supported_unitary_lift_detOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:28.185186+00:00
 -- url     : https://prove2.me/theorems/a109b7cd-544f-5b4e-8912-1df8d7236b8d

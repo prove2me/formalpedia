@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6c.Thm_GlobalTheory_CompanionTheory_HCRep_ConvLap_isSmoothFun_convDeriv
 -- name    : GlobalTheory.CompanionTheory.HCRep.ConvLap.isSmoothFun_convDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:51.100667+00:00
 -- url     : https://prove2.me/theorems/776c3c32-0d41-5f4d-9ff9-2bc00607d72b

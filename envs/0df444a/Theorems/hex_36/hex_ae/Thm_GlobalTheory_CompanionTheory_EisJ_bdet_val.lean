@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ae.Thm_GlobalTheory_CompanionTheory_EisJ_bdet_val
 -- name    : GlobalTheory.CompanionTheory.EisJ.bdet_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:26.960291+00:00
 -- url     : https://prove2.me/theorems/36ae7dcc-23b4-5786-b3f2-146b6e6b352f

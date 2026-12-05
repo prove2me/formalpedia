@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_36.Thm_GlobalTheory_ThK_UnipDom_Inverse_coA_coC_inv
 -- name    : GlobalTheory.ThK.UnipDom.Inverse.coA_coC_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:58.385772+00:00
 -- url     : https://prove2.me/theorems/d536d395-257e-5da5-8b3d-150e1b1140c1

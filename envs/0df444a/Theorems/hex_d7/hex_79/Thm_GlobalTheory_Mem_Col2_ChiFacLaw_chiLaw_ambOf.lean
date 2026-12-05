@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_79.Thm_GlobalTheory_Mem_Col2_ChiFacLaw_chiLaw_ambOf
 -- name    : GlobalTheory.Mem.Col2.ChiFacLaw.chiLaw_ambOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:59.973457+00:00
 -- url     : https://prove2.me/theorems/d7796e18-f7f2-51f7-8d3a-f33a8307149b

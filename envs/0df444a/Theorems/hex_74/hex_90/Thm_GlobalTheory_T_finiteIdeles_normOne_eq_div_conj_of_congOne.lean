@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_90.Thm_GlobalTheory_T_finiteIdeles_normOne_eq_div_conj_of_congOne
 -- name    : GlobalTheory.T.finiteIdeles_normOne_eq_div_conj_of_congOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:47.063176+00:00
 -- url     : https://prove2.me/theorems/74909e5c-6e89-56c5-a9aa-f5c03bd6ae19

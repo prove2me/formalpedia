@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4e.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_star_mem_iP
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.star_mem_iP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:23.040978+00:00
 -- url     : https://prove2.me/theorems/804e2547-2403-5d14-88d3-a9a17be84e8a

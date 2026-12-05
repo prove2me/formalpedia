@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ea.Thm_GlobalTheory_VacMove_isVacO_move
 -- name    : GlobalTheory.VacMove.isVacO_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:54:09.849239+00:00
 -- url     : https://prove2.me/theorems/b5ea930d-cf74-5b81-b06e-88aea1ec2019

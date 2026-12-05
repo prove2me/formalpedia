@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_84.Thm_GlobalTheory_T_exists_local_domain_valuation_dominated
 -- name    : GlobalTheory.T.exists_local_domain_valuation_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:20.685472+00:00
 -- url     : https://prove2.me/theorems/898467a1-70be-5b21-9479-2012111cf236

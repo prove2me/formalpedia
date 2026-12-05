@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fa.Thm_GlobalTheory_RegSch_exists_good_frameLat
 -- name    : GlobalTheory.RegSch.exists_good_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:43.863545+00:00
 -- url     : https://prove2.me/theorems/9afad79f-8411-5f81-ad17-4fd76c634ee4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c8.Thm_PI_AprimeInfW_invNbhd_holds
 -- name    : PI.AprimeInfW.invNbhd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:37.605656+00:00
 -- url     : https://prove2.me/theorems/47c80c35-f5aa-5646-a43c-6b892907bf04

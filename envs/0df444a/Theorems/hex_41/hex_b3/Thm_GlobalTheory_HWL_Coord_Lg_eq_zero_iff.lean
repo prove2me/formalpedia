@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b3.Thm_GlobalTheory_HWL_Coord_Lg_eq_zero_iff
 -- name    : GlobalTheory.HWL.Coord.Lg_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:55:11.275612+00:00
 -- url     : https://prove2.me/theorems/41b3f417-ede8-5f19-8d1c-3b61275d0d4e

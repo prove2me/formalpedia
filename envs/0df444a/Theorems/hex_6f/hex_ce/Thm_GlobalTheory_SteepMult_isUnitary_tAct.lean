@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ce.Thm_GlobalTheory_SteepMult_isUnitary_tAct
 -- name    : GlobalTheory.SteepMult.isUnitary_tAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:06.989639+00:00
 -- url     : https://prove2.me/theorems/6fcefe2d-7220-52c3-b2ad-2415def8d861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2a.Thm_GlobalTheory_Mem_Col2_LevRead_hasRes_pullV
 -- name    : GlobalTheory.Mem.Col2.LevRead.hasRes_pullV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:46.990569+00:00
 -- url     : https://prove2.me/theorems/672a1c53-da69-5a1f-a36d-6a0bfeebed55

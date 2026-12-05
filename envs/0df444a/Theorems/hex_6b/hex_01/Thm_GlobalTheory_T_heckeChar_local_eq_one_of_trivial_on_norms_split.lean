@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_01.Thm_GlobalTheory_T_heckeChar_local_eq_one_of_trivial_on_norms_split
 -- name    : GlobalTheory.T.heckeChar_local_eq_one_of_trivial_on_norms_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:50:34.387069+00:00
 -- url     : https://prove2.me/theorems/6b01b334-54b4-5445-9af0-887c2c125e14

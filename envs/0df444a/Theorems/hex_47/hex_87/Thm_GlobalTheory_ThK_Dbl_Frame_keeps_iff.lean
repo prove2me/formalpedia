@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_87.Thm_GlobalTheory_ThK_Dbl_Frame_keeps_iff
 -- name    : GlobalTheory.ThK.Dbl.Frame.keeps_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:03:28.753059+00:00
 -- url     : https://prove2.me/theorems/4787210f-a659-521d-919f-3d6c569a8bc7

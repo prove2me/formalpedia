@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a8.Thm_GlobalTheory_BSP_PairW_padicInt_ringHom_eq
 -- name    : GlobalTheory.BSP.PairW.padicInt_ringHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:01.393325+00:00
 -- url     : https://prove2.me/theorems/c4a80faf-d5df-5e25-a638-157c5676ab1e

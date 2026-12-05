@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_62.Thm_Formalism_FourierDecayAlt_P_CutBP_residual_pairing_congr_on_group
 -- name    : Formalism.FourierDecayAlt.P.CutBP.residual_pairing_congr_on_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:01:16.799865+00:00
 -- url     : https://prove2.me/theorems/1962d0a8-b712-5563-8284-f145fdf68319

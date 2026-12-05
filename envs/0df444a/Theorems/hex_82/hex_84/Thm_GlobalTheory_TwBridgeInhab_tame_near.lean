@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_84.Thm_GlobalTheory_TwBridgeInhab_tame_near
 -- name    : GlobalTheory.TwBridgeInhab.tame_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:09.010461+00:00
 -- url     : https://prove2.me/theorems/82847a4b-bef0-5f65-862d-15e8abee5c12

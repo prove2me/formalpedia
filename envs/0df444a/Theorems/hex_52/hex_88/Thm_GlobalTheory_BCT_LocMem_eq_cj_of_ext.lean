@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_88.Thm_GlobalTheory_BCT_LocMem_eq_cj_of_ext
 -- name    : GlobalTheory.BCT.LocMem.eq_cj_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:28.246556+00:00
 -- url     : https://prove2.me/theorems/5288fa16-1cf8-5d19-885b-953fe8a90002

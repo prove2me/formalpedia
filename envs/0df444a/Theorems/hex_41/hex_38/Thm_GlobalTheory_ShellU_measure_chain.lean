@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_38.Thm_GlobalTheory_ShellU_measure_chain
 -- name    : GlobalTheory.ShellU.measure_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:16.074591+00:00
 -- url     : https://prove2.me/theorems/4138d0e0-89eb-5d4c-8679-769bed062e3c

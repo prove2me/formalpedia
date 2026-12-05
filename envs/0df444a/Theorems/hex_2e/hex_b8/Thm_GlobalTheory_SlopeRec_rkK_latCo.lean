@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b8.Thm_GlobalTheory_SlopeRec_rkK_latCo
 -- name    : GlobalTheory.SlopeRec.rkK_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:08:46.30593+00:00
 -- url     : https://prove2.me/theorems/2eb8df25-8617-535e-b429-35fbbe80223b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_97.Thm_GlobalTheory_exists_multilinearMap_of_isotypic_commuting
 -- name    : GlobalTheory.exists_multilinearMap_of_isotypic_commuting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:50.130046+00:00
 -- url     : https://prove2.me/theorems/0897e06c-1f30-58ba-9365-f3a8ef798e45

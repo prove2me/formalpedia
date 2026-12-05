@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_41.Thm_Formalism_L2_SG_Pf_GeneratorChange_zhat_comb
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.zhat_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:23.348887+00:00
 -- url     : https://prove2.me/theorems/2741dee9-6b4a-582d-a150-50d3bb2e4d32

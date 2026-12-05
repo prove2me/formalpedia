@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_02.Thm_Formalism_L2_SG_Pf_Coef_sUp_sgT
 -- name    : Formalism.L2.SG.Pf.Coef.sUp_sgT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:16:42.756918+00:00
 -- url     : https://prove2.me/theorems/a7026b7f-87b1-5029-a9fb-793a8c165fa2

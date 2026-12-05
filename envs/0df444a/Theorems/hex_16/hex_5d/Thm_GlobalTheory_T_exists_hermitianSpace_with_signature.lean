@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5d.Thm_GlobalTheory_T_exists_hermitianSpace_with_signature
 -- name    : GlobalTheory.T.exists_hermitianSpace_with_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:35.266736+00:00
 -- url     : https://prove2.me/theorems/165dce41-a4e3-5314-a760-d180b11bc87d

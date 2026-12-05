@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_21.Thm_Formalism_L2_Col_squarePk_dualP
 -- name    : Formalism.L2.Col.squarePk_dualP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:26:32.051274+00:00
 -- url     : https://prove2.me/theorems/a5213ba8-b87e-5d25-a71c-5e7ba9dd4e0f

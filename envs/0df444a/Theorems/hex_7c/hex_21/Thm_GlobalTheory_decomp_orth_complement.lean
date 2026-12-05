@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_21.Thm_GlobalTheory_decomp_orth_complement
 -- name    : GlobalTheory.decomp_orth_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:21.413483+00:00
 -- url     : https://prove2.me/theorems/7c217395-8890-5fb3-8f71-689c0e45b993

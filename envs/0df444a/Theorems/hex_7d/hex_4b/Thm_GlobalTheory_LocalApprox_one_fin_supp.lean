@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4b.Thm_GlobalTheory_LocalApprox_one_fin_supp
 -- name    : GlobalTheory.LocalApprox.one_fin_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:18.800024+00:00
 -- url     : https://prove2.me/theorems/7d4b0e34-0c8b-5146-b3b9-cee0361302f9

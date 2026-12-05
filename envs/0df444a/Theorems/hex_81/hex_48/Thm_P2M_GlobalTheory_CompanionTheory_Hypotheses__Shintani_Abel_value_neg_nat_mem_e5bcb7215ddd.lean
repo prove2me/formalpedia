@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_48.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_value_neg_nat_mem_e5bcb7215ddd
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_value_neg_nat_mem_e5bcb7215ddd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:33.114005+00:00
 -- url     : https://prove2.me/theorems/81480813-b6c2-521a-b3f6-1623cdfa87a0

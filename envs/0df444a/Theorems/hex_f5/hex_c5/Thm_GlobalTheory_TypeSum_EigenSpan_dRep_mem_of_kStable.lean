@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c5.Thm_GlobalTheory_TypeSum_EigenSpan_dRep_mem_of_kStable
 -- name    : GlobalTheory.TypeSum.EigenSpan.dRep_mem_of_kStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:28.324053+00:00
 -- url     : https://prove2.me/theorems/f5c5453c-da5a-589a-9628-8fbc5aad9c54

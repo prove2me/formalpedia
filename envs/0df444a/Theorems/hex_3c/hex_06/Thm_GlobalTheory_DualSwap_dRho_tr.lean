@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_06.Thm_GlobalTheory_DualSwap_dRho_tr
 -- name    : GlobalTheory.DualSwap.dRho_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:35:39.486342+00:00
 -- url     : https://prove2.me/theorems/3c06de0d-a77d-5d15-a2ce-c4df86cd9dd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0b.Thm_GlobalTheory_BCT_TraceBlocks_Decomp_card_eq
 -- name    : GlobalTheory.BCT.TraceBlocks.Decomp.card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:47.464478+00:00
 -- url     : https://prove2.me/theorems/120bcbd7-10a6-5425-9ef4-ed03a1f37187

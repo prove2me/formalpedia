@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_66.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_tef_le
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.tef_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:42:15.391495+00:00
 -- url     : https://prove2.me/theorems/3d6619a3-bf72-50b0-ad4a-ea86ecd9a44e

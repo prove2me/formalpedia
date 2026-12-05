@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c5.Thm_GlobalTheory_LiftDatComb_isUnit_mk_liftI
 -- name    : GlobalTheory.LiftDatComb.isUnit_mk_liftI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:31.129488+00:00
 -- url     : https://prove2.me/theorems/17c587ee-bb22-52ff-a9bf-165fc03eb979

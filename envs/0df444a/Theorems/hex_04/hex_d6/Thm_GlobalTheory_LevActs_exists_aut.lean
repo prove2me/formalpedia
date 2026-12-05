@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d6.Thm_GlobalTheory_LevActs_exists_aut
 -- name    : GlobalTheory.LevActs.exists_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:28:58.521686+00:00
 -- url     : https://prove2.me/theorems/04d61402-b8e0-5535-8294-6f58edbfbe82

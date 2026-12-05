@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_98.Thm_GlobalTheory_PMon_Gauss_RatioProp_gC_zero
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.gC_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:07.844046+00:00
 -- url     : https://prove2.me/theorems/96983d54-6160-57a1-9976-abf4c651f24c

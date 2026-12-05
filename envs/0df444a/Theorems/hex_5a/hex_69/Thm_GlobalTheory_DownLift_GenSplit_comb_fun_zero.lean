@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_69.Thm_GlobalTheory_DownLift_GenSplit_comb_fun_zero
 -- name    : GlobalTheory.DownLift.GenSplit.comb_fun_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:47.514965+00:00
 -- url     : https://prove2.me/theorems/5a698189-c247-5b7b-9b2b-d2d484a88c0c

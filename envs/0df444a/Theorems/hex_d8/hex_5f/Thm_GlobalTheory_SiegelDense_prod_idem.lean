@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5f.Thm_GlobalTheory_SiegelDense_prod_idem
 -- name    : GlobalTheory.SiegelDense.prod_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:57:07.012877+00:00
 -- url     : https://prove2.me/theorems/d85f660e-da13-5944-b4bd-e948d42caf4c

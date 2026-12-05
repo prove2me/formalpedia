@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_21.Thm_PositivityTheory_RL_Up_Co_schr_P
 -- name    : PositivityTheory.RL.Up.Co.schr_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:16.488237+00:00
 -- url     : https://prove2.me/theorems/6e21132a-8720-5bfa-bc03-16c0ae365be4

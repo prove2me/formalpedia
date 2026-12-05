@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d6.Thm_GlobalTheory_ShortPrime_un_of_vV
 -- name    : GlobalTheory.ShortPrime.un_of_vV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:03:34.813883+00:00
 -- url     : https://prove2.me/theorems/ded63f72-46cb-5791-a0d8-e97215162d29

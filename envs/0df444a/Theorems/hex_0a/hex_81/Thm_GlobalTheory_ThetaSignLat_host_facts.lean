@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_81.Thm_GlobalTheory_ThetaSignLat_host_facts
 -- name    : GlobalTheory.ThetaSignLat.host_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:13.980814+00:00
 -- url     : https://prove2.me/theorems/0a814261-2c97-5741-9f1b-dd1ef0bb3127

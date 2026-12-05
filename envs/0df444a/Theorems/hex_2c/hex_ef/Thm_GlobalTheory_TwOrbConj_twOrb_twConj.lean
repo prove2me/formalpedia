@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ef.Thm_GlobalTheory_TwOrbConj_twOrb_twConj
 -- name    : GlobalTheory.TwOrbConj.twOrb_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:02.487437+00:00
 -- url     : https://prove2.me/theorems/2cefe5fa-a253-58e6-b6ef-16632f1a805b

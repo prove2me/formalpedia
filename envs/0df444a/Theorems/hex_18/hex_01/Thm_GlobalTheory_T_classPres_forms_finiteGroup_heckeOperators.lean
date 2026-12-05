@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_01.Thm_GlobalTheory_T_classPres_forms_finiteGroup_heckeOperators
 -- name    : GlobalTheory.T.classPres_forms_finiteGroup_heckeOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:23.198136+00:00
 -- url     : https://prove2.me/theorems/18017bfc-6a09-5844-bb6a-c4e4b7750a21

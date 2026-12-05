@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0f.Thm_Kyprianou_Ch07_centeredUnitBoundedNoCreepFriendlyIdentitiesV1
 -- name    : Kyprianou.Ch07.centeredUnitBoundedNoCreepFriendlyIdentitiesV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T12:19:30.867968+00:00
 -- url     : https://prove2.me/theorems/700fd1ca-856e-521d-8877-918d8e09775b

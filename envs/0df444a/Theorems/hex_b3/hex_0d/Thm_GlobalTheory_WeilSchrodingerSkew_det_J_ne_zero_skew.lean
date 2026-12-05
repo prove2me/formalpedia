@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0d.Thm_GlobalTheory_WeilSchrodingerSkew_det_J_ne_zero_skew
 -- name    : GlobalTheory.WeilSchrodingerSkew.det_J_ne_zero_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:58.868337+00:00
 -- url     : https://prove2.me/theorems/b30dfaad-ad4b-595e-bd33-01694880f356

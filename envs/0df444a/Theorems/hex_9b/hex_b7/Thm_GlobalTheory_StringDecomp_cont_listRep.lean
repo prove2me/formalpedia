@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b7.Thm_GlobalTheory_StringDecomp_cont_listRep
 -- name    : GlobalTheory.StringDecomp.cont_listRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:44.424562+00:00
 -- url     : https://prove2.me/theorems/9bb7559d-afb4-5a90-91fd-9f117abadb43

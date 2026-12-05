@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f3.Thm_GlobalTheory_Reidx_renumber
 -- name    : GlobalTheory.Reidx.renumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:51:59.802886+00:00
 -- url     : https://prove2.me/theorems/0df3998c-0f6e-5e7c-8a06-f126b3438e79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5c.Thm_GlobalTheory_ThK_UnipDom_CoSkew_spans
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:48.278529+00:00
 -- url     : https://prove2.me/theorems/3d5c5550-fdfd-5d88-a98b-e0fe007dc4d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bb.Thm_GlobalTheory_T_transportedFiniteCharacter_inverse_exp_trace
 -- name    : GlobalTheory.T.transportedFiniteCharacter_inverse_exp_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:35.517334+00:00
 -- url     : https://prove2.me/theorems/4dbb6732-daa0-439d-b040-3a35765652c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_12.Thm_GlobalTheory_NormSum_Term_Bd_intCast
 -- name    : GlobalTheory.NormSum.Term.Bd.intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:04.573629+00:00
 -- url     : https://prove2.me/theorems/5212f38a-26b0-5ce1-9d8d-9dd708179a3b

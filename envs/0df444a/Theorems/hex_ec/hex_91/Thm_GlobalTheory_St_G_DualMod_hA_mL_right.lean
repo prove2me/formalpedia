@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_91.Thm_GlobalTheory_St_G_DualMod_hA_mL_right
 -- name    : GlobalTheory.St.G.DualMod.hA_mL_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:17:07.710602+00:00
 -- url     : https://prove2.me/theorems/ec911298-2ba6-5af4-b2aa-a2661e425801

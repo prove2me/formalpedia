@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_78.Thm_GlobalTheory_ExportSeries_HarmInj_compare
 -- name    : GlobalTheory.ExportSeries.HarmInj.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:57:42.813811+00:00
 -- url     : https://prove2.me/theorems/4078e673-835b-5492-bee9-73155ea193b9

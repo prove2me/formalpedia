@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0a.Thm_GlobalTheory_HeckeScal_appLE_ne_zero_of_sv
 -- name    : GlobalTheory.HeckeScal.appLE_ne_zero_of_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:46:03.38448+00:00
 -- url     : https://prove2.me/theorems/f30a380b-0ab2-5f28-af5f-d4c9c2120752

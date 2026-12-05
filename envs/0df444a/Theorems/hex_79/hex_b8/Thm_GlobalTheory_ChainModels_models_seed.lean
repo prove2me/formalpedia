@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b8.Thm_GlobalTheory_ChainModels_models_seed
 -- name    : GlobalTheory.ChainModels.models_seed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:15:44.248504+00:00
 -- url     : https://prove2.me/theorems/79b81754-5d2c-5ecc-bae8-db07f96c79b4

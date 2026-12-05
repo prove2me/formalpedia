@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5f.Thm_PositivityTheory_RL_Fock_cis_temperate
 -- name    : PositivityTheory.RL.Fock.cis_temperate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:21.424233+00:00
 -- url     : https://prove2.me/theorems/9d5f5629-74f4-5bce-b33e-e72d3075a1df

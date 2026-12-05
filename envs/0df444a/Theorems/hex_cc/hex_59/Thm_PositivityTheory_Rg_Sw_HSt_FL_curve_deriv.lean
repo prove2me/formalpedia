@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_59.Thm_PositivityTheory_Rg_Sw_HSt_FL_curve_deriv
 -- name    : PositivityTheory.Rg.Sw.HSt.FL.curve_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:08.675569+00:00
 -- url     : https://prove2.me/theorems/cc59fd5a-fc9c-5088-b44e-e4267cb4dc25

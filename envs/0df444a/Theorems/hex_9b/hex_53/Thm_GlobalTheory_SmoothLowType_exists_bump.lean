@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_53.Thm_GlobalTheory_SmoothLowType_exists_bump
 -- name    : GlobalTheory.SmoothLowType.exists_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:15.77963+00:00
 -- url     : https://prove2.me/theorems/9b536e02-f22b-555d-aa73-a4e293fa0a10

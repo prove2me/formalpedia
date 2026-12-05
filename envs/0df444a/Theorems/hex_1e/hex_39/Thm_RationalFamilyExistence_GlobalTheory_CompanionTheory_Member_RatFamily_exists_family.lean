@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_39.Thm_RationalFamilyExistence_GlobalTheory_CompanionTheory_Member_RatFamily_exists_family
 -- name    : RationalFamilyExistence.GlobalTheory.CompanionTheory.Member.RatFamily.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:54.592258+00:00
 -- url     : https://prove2.me/theorems/1e398dbc-5d28-5632-a92a-d2b05bd0088f

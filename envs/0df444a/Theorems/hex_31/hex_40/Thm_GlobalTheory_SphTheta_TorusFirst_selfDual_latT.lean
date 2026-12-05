@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_40.Thm_GlobalTheory_SphTheta_TorusFirst_selfDual_latT
 -- name    : GlobalTheory.SphTheta.TorusFirst.selfDual_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:34.763727+00:00
 -- url     : https://prove2.me/theorems/3140dc63-7c97-5c0c-ae67-1c9c66021c9b

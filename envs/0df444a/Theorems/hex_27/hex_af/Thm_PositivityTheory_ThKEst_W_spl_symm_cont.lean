@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_af.Thm_PositivityTheory_ThKEst_W_spl_symm_cont
 -- name    : PositivityTheory.ThKEst.W.spl_symm_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:20:56.60034+00:00
 -- url     : https://prove2.me/theorems/27af0981-6782-57b1-b97a-c97481fa4e38

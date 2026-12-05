@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9f.Thm_FunctorialResolution_EmbeddedResolution_hasStrictNormalCrossingsWith_ker_cons_of_comap
 -- name    : FunctorialResolution.EmbeddedResolution.hasStrictNormalCrossingsWith_ker_cons_of_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:48.376589+00:00
 -- url     : https://prove2.me/theorems/4c9f2ea2-6d32-5991-8f8e-3352381200f0

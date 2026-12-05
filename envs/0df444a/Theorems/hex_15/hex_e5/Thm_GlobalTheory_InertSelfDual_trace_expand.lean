@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e5.Thm_GlobalTheory_InertSelfDual_trace_expand
 -- name    : GlobalTheory.InertSelfDual.trace_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:53:47.380077+00:00
 -- url     : https://prove2.me/theorems/15e52f03-4a1b-568f-98c2-60689fda245d

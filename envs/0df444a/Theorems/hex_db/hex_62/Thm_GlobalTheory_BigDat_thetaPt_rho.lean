@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_62.Thm_GlobalTheory_BigDat_thetaPt_rho
 -- name    : GlobalTheory.BigDat.thetaPt_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:05.685486+00:00
 -- url     : https://prove2.me/theorems/db62123c-fdef-538d-8f1a-799a7325cf67

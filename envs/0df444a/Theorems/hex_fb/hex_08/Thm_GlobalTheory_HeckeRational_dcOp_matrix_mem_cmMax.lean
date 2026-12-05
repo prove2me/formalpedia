@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_08.Thm_GlobalTheory_HeckeRational_dcOp_matrix_mem_cmMax
 -- name    : GlobalTheory.HeckeRational.dcOp_matrix_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:41:10.064225+00:00
 -- url     : https://prove2.me/theorems/fb088cbe-292a-598e-9d66-2b298f40cae1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a3.Thm_GlobalTheory_SenMult_aeval_eq_zero_of_diag
 -- name    : GlobalTheory.SenMult.aeval_eq_zero_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:54.050738+00:00
 -- url     : https://prove2.me/theorems/9ba35df1-dfe1-5208-a2ad-c75ebc155fd9

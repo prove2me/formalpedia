@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_56.Thm_GlobalTheory_T_exists_elementaryDivisors_integral_preimage_lattice
 -- name    : GlobalTheory.T.exists_elementaryDivisors_integral_preimage_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:29.200037+00:00
 -- url     : https://prove2.me/theorems/c85696b2-951f-55bc-b9f0-2b52feb14ef1

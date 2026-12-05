@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_70.Thm_UpperTheory_Gal_KunnethLefschetz_etFin_of
 -- name    : UpperTheory.Gal.KunnethLefschetz.etFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:53:04.646464+00:00
 -- url     : https://prove2.me/theorems/ef704f4a-bb67-5c77-93c6-54112d0a3a5d

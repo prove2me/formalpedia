@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1e.Thm_GlobalTheory_T_unipotent_conj_levi_eq_blockUpperTwistedSylvester
 -- name    : GlobalTheory.T.unipotent_conj_levi_eq_blockUpperTwistedSylvester
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:06.610253+00:00
 -- url     : https://prove2.me/theorems/af1e55c7-f4cf-5b88-bdba-e12258457855

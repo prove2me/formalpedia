@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4e.Thm_GlobalTheory_Mem_LastGrp_stab_D
 -- name    : GlobalTheory.Mem.LastGrp.stab_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:41:49.206492+00:00
 -- url     : https://prove2.me/theorems/774e6ece-bf56-5d23-bb00-e91bfc2a917c

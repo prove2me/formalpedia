@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6e.Thm_GlobalTheory_CompanionTheory_SphSupp_PsBridge_deltaHalf_eq
 -- name    : GlobalTheory.CompanionTheory.SphSupp.PsBridge.deltaHalf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:17.173468+00:00
 -- url     : https://prove2.me/theorems/cf6e85e7-113d-5fb2-9378-4e84b0cf5280

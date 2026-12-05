@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2c.Thm_GlobalTheory_SWQ_ctx_exists
 -- name    : GlobalTheory.SWQ.ctx_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:02:20.426919+00:00
 -- url     : https://prove2.me/theorems/8d2c67e5-c37d-57c9-9e5a-0fcb8cb60886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_13.Thm_GlobalTheory_T_exists_adelicSchwartz_ne_zero_at_origin
 -- name    : GlobalTheory.T.exists_adelicSchwartz_ne_zero_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:02:45.734475+00:00
 -- url     : https://prove2.me/theorems/bb13250d-adbf-5e50-954b-2de4321f7e15

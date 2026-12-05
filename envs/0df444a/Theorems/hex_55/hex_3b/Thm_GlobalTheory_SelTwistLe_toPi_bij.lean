@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3b.Thm_GlobalTheory_SelTwistLe_toPi_bij
 -- name    : GlobalTheory.SelTwistLe.toPi_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:43.755743+00:00
 -- url     : https://prove2.me/theorems/553ba2ef-a877-508b-9429-2ad82f687198

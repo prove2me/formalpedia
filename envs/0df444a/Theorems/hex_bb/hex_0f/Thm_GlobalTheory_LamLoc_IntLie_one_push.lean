@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0f.Thm_GlobalTheory_LamLoc_IntLie_one_push
 -- name    : GlobalTheory.LamLoc.IntLie.one_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:20:57.812898+00:00
 -- url     : https://prove2.me/theorems/bb0f6809-e674-595f-9402-0eecb136b09a

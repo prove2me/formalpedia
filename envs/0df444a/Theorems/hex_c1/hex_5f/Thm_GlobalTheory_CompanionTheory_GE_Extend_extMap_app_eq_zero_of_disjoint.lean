@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_GlobalTheory_CompanionTheory_GE_Extend_extMap_app_eq_zero_of_disjoint
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.extMap_app_eq_zero_of_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:19.096978+00:00
 -- url     : https://prove2.me/theorems/c15fa094-ce59-5357-b4ef-9797419a5fc2

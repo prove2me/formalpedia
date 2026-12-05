@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_66.Thm_GlobalTheory_HeckeFrob_cls_heq
 -- name    : GlobalTheory.HeckeFrob.cls_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:09:01.901693+00:00
 -- url     : https://prove2.me/theorems/d966a7e0-73d4-5b99-8dab-1ee778f8ca0e

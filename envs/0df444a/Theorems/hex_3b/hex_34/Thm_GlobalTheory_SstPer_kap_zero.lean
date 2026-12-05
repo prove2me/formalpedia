@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_34.Thm_GlobalTheory_SstPer_kap_zero
 -- name    : GlobalTheory.SstPer.kap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:49.190226+00:00
 -- url     : https://prove2.me/theorems/3b34e1ac-9c63-5577-bd8e-06d2c5ede9a7

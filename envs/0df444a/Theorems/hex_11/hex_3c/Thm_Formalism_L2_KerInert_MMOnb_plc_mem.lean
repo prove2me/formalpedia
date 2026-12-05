@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3c.Thm_Formalism_L2_KerInert_MMOnb_plc_mem
 -- name    : Formalism.L2.KerInert.MMOnb.plc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:50.257676+00:00
 -- url     : https://prove2.me/theorems/113c9ec8-1a5d-5b33-8987-67e475b73189

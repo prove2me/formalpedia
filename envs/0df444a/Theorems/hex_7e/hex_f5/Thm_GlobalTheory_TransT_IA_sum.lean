@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f5.Thm_GlobalTheory_TransT_IA_sum
 -- name    : GlobalTheory.TransT.IA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:44.016528+00:00
 -- url     : https://prove2.me/theorems/7ef5d854-fbef-5e40-824b-79bf24747067

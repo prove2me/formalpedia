@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ba.Thm_GlobalTheory_SelfDualDetNorm_detId_normOne
 -- name    : GlobalTheory.SelfDualDetNorm.detId_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:21.794188+00:00
 -- url     : https://prove2.me/theorems/7abaad28-cdb9-52e5-a8c5-d84bd0fb7085

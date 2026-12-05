@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4c.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_Qf_rowV
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.Qf_rowV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:10.445437+00:00
 -- url     : https://prove2.me/theorems/1f4c759b-d12b-4fd4-aa44-fb840417bd1a

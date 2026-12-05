@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_17.Thm_GlobalTheory_T_symmetricTranslates_multiplication_pullback_description
 -- name    : GlobalTheory.T.symmetricTranslates_multiplication_pullback_description
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:00.413614+00:00
 -- url     : https://prove2.me/theorems/131715dd-cd54-5e64-9646-326838522607

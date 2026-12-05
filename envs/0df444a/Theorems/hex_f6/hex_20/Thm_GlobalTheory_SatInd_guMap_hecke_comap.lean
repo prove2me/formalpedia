@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_20.Thm_GlobalTheory_SatInd_guMap_hecke_comap
 -- name    : GlobalTheory.SatInd.guMap_hecke_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:49:31.77257+00:00
 -- url     : https://prove2.me/theorems/f620de75-f157-5ef5-833c-c026277196e2

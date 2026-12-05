@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_26.Thm_GlobalTheory_TransportUnique_unitary_iff
 -- name    : GlobalTheory.TransportUnique.unitary_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:59.911069+00:00
 -- url     : https://prove2.me/theorems/c9267c03-ea33-5a66-82e1-b16018fb615f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1a.Thm_GlobalTheory_LowRow_model_overK
 -- name    : GlobalTheory.LowRow.model_overK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:35.796293+00:00
 -- url     : https://prove2.me/theorems/af1a7533-43ab-5c80-92c9-6256cce1e1eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f1.Thm_GlobalTheory_T_cmCurveTorsion_definedOver_of_weberValues
 -- name    : GlobalTheory.T.cmCurveTorsion_definedOver_of_weberValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:27:32.176558+00:00
 -- url     : https://prove2.me/theorems/f9f1b0c1-7460-5f2e-8711-2d50cff9099a

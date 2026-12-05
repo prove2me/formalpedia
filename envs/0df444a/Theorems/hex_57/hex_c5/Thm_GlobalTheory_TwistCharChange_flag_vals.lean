@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c5.Thm_GlobalTheory_TwistCharChange_flag_vals
 -- name    : GlobalTheory.TwistCharChange.flag_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:00.416615+00:00
 -- url     : https://prove2.me/theorems/57c5ce1c-5903-5dfb-8642-f3a0fb472b1f

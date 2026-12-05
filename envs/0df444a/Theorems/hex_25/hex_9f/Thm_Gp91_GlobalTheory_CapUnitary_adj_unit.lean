@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9f.Thm_Gp91_GlobalTheory_CapUnitary_adj_unit
 -- name    : Gp91.GlobalTheory.CapUnitary.adj_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:32.893588+00:00
 -- url     : https://prove2.me/theorems/259fc85d-2a7a-55cd-859e-40f421de35f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_59.Thm_GlobalTheory_ConjAtPlace_cj_of_not
 -- name    : GlobalTheory.ConjAtPlace.cj_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:39.500395+00:00
 -- url     : https://prove2.me/theorems/605933fd-5a72-50e1-9688-fc021ca58303

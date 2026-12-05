@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_25.Thm_GlobalTheory_StabUnfold_lintegral_pi_prod_mul
 -- name    : GlobalTheory.StabUnfold.lintegral_pi_prod_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:47.232668+00:00
 -- url     : https://prove2.me/theorems/4c2525ee-c50c-5089-acd8-ad6d73eddb5a

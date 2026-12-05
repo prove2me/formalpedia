@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_19.Thm_GlobalTheory_ArchRec_SignedRename_coeff_ren
 -- name    : GlobalTheory.ArchRec.SignedRename.coeff_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:26.386674+00:00
 -- url     : https://prove2.me/theorems/fe198fa1-d93e-513c-96c8-76663ee99eae

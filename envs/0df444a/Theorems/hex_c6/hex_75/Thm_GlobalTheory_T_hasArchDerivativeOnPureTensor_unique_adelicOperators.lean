@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_75.Thm_GlobalTheory_T_hasArchDerivativeOnPureTensor_unique_adelicOperators
 -- name    : GlobalTheory.T.hasArchDerivativeOnPureTensor_unique_adelicOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:42:19.04249+00:00
 -- url     : https://prove2.me/theorems/c675e5cd-c5de-587c-84ba-6137e39d41f2

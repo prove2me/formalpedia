@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_52.Thm_PositivityTheory_ThK_Vac_symp_vecMulVec
 -- name    : PositivityTheory.ThK.Vac.symp_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:53:59.761076+00:00
 -- url     : https://prove2.me/theorems/545285c3-3d90-5075-8473-6a8cf56856cf

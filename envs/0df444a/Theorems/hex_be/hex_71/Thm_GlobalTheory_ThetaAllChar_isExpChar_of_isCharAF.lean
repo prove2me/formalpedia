@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_71.Thm_GlobalTheory_ThetaAllChar_isExpChar_of_isCharAF
 -- name    : GlobalTheory.ThetaAllChar.isExpChar_of_isCharAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:59.51149+00:00
 -- url     : https://prove2.me/theorems/be717858-13fb-5853-b5c1-418c84df6eba

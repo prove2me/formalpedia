@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_69.Thm_GlobalTheory_SemilinTransport_onFactor_rep
 -- name    : GlobalTheory.SemilinTransport.onFactor_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:38:18.360429+00:00
 -- url     : https://prove2.me/theorems/016977af-bd47-5805-899a-ac3c3c83c11c

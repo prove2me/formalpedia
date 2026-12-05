@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_70.Thm_GlobalTheory_HTBasis_htc_basis
 -- name    : GlobalTheory.HTBasis.htc_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:08:45.115726+00:00
 -- url     : https://prove2.me/theorems/fc700dc0-f0a9-5636-9822-c284edbf1b2a

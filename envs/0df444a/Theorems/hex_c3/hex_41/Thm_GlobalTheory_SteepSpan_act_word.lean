@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_41.Thm_GlobalTheory_SteepSpan_act_word
 -- name    : GlobalTheory.SteepSpan.act_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:51.717429+00:00
 -- url     : https://prove2.me/theorems/c3411fbb-635c-5b3c-a630-d1a480a0734f

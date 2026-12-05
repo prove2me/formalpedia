@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_de.Thm_GlobalTheory_SenMult_aeval_comm
 -- name    : GlobalTheory.SenMult.aeval_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:07.735985+00:00
 -- url     : https://prove2.me/theorems/5cde8d9c-0ad2-5ce6-a425-2f0d6aa8c369

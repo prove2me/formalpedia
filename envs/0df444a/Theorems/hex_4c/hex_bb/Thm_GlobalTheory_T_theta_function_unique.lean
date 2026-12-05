@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bb.Thm_GlobalTheory_T_theta_function_unique
 -- name    : GlobalTheory.T.theta_function_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:39.68965+00:00
 -- url     : https://prove2.me/theorems/4cbb7ccc-3ac1-581d-98a9-460c7cf4c61e

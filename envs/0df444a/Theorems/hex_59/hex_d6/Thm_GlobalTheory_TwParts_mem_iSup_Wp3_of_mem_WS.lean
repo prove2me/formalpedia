@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d6.Thm_GlobalTheory_TwParts_mem_iSup_Wp3_of_mem_WS
 -- name    : GlobalTheory.TwParts.mem_iSup_Wp3_of_mem_WS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:01.269514+00:00
 -- url     : https://prove2.me/theorems/59d6bf2b-b889-53cf-be71-dfa2f3e37751

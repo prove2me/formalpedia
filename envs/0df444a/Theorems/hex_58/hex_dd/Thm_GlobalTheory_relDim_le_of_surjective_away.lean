@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dd.Thm_GlobalTheory_relDim_le_of_surjective_away
 -- name    : GlobalTheory.relDim_le_of_surjective_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:17.257726+00:00
 -- url     : https://prove2.me/theorems/58ddd993-f234-5ef9-aebb-a5bea2618d2e

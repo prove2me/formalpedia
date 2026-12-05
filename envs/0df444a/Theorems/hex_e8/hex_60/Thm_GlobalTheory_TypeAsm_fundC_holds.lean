@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_60.Thm_GlobalTheory_TypeAsm_fundC_holds
 -- name    : GlobalTheory.TypeAsm.fundC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:10.59172+00:00
 -- url     : https://prove2.me/theorems/e8601585-89f4-5c9e-a0c1-b88b177fb0d9

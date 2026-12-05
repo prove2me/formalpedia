@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9b.Thm_GlobalTheory_SphTheta_TorusVac_mem_of_mixLat
 -- name    : GlobalTheory.SphTheta.TorusVac.mem_of_mixLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:01.639938+00:00
 -- url     : https://prove2.me/theorems/519b3670-f016-5920-9f59-2e044420e05f

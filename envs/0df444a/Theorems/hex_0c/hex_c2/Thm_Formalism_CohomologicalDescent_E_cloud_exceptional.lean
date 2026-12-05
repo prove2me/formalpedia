@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c2.Thm_Formalism_CohomologicalDescent_E_cloud_exceptional
 -- name    : Formalism.CohomologicalDescent.E.cloud_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:53:50.563712+00:00
 -- url     : https://prove2.me/theorems/0cc27b12-54a1-56a5-aacd-08b85aacd96e

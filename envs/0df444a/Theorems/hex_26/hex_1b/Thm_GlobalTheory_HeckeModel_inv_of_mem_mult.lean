@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1b.Thm_GlobalTheory_HeckeModel_inv_of_mem_mult
 -- name    : GlobalTheory.HeckeModel.inv_of_mem_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:58.292559+00:00
 -- url     : https://prove2.me/theorems/261b2acf-4b7b-5535-b2a7-4d4214dd4ed3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2f.Thm_GlobalTheory_Unfold_GluedCong_lat_eq
 -- name    : GlobalTheory.Unfold.GluedCong.lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:18.524239+00:00
 -- url     : https://prove2.me/theorems/202fb4c6-0c4c-5ef2-bc70-4f160debf56a

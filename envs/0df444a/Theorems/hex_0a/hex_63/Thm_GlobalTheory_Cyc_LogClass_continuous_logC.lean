@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_63.Thm_GlobalTheory_Cyc_LogClass_continuous_logC
 -- name    : GlobalTheory.Cyc.LogClass.continuous_logC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T20:07:31.473319+00:00
 -- url     : https://prove2.me/theorems/0a63597c-e3b1-4ef2-9bdb-e1b79ca17739

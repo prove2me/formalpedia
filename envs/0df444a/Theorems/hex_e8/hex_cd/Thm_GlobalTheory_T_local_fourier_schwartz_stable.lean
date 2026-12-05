@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cd.Thm_GlobalTheory_T_local_fourier_schwartz_stable
 -- name    : GlobalTheory.T.local_fourier_schwartz_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:18:57.227427+00:00
 -- url     : https://prove2.me/theorems/e8cdecd3-8c7a-52d5-bd97-43248bb6fa12

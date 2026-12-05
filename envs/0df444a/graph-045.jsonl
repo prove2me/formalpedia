@@ -8464,7 +8464,7 @@
 {"parent": "RSCapacity.Supplement.theorem_6_5", "child": "RSCapacity_Supplement_Defs", "via": ["statement"]}
 {"parent": "RSCapacity.corollary_7_1", "child": "RSCapacity_AffineGeometry", "via": ["statement"]}
 {"parent": "RSCapacity.corollary_7_1", "child": "RSCapacity_DiffSubst", "via": ["statement"]}
-{"parent": "RSCapacity.equation_34", "child": "RSCapacity_LocalConstraints", "via": ["statement"]}
+{"parent": "RSCapacity.equation_34", "child": "RSCapacity_LocalConstraints", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_DiffSubst", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_InterpSpace", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_4_2", "child": "RSCapacity_LocalConstraints", "via": ["solution", "statement"]}

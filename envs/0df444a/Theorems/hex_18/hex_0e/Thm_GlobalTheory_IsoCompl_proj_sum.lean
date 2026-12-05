@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0e.Thm_GlobalTheory_IsoCompl_proj_sum
 -- name    : GlobalTheory.IsoCompl.proj_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:26.038458+00:00
 -- url     : https://prove2.me/theorems/180e82f6-c43a-54ab-a89e-7ef23b047658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_93.Thm_GlobalTheory_T_lowest_weight_vector_transfer
 -- name    : GlobalTheory.T.lowest_weight_vector_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:06.232228+00:00
 -- url     : https://prove2.me/theorems/7793be33-41b6-50ba-b5e3-f317dbedfe48

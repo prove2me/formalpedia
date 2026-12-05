@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_10.Thm_GlobalTheory_T_galois_family_conductor_bound
 -- name    : GlobalTheory.T.galois_family_conductor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:45.374482+00:00
 -- url     : https://prove2.me/theorems/3a10b25b-a835-595d-bee6-849d11d447a4

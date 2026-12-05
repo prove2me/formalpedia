@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b8.Thm_GlobalTheory_SplitDict_col_mem
 -- name    : GlobalTheory.SplitDict.col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:55.200316+00:00
 -- url     : https://prove2.me/theorems/fcb80dae-544b-5ee1-a512-e9f8df9f5835

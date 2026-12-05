@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_43.Thm_GlobalTheory_TopInv_psi_shift
 -- name    : GlobalTheory.TopInv.psi_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:37.372167+00:00
 -- url     : https://prove2.me/theorems/0f430316-7a25-5ae1-9281-95bd3f0c14df

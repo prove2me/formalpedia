@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ae.Thm_GlobalTheory_IdTorus_infEmb_archUnit
 -- name    : GlobalTheory.IdTorus.infEmb_archUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:38.311924+00:00
 -- url     : https://prove2.me/theorems/baae14b9-092b-5852-a43b-34c6ab352ac9

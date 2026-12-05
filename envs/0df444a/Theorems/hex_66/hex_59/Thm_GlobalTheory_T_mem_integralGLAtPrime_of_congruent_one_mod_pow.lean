@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_59.Thm_GlobalTheory_T_mem_integralGLAtPrime_of_congruent_one_mod_pow
 -- name    : GlobalTheory.T.mem_integralGLAtPrime_of_congruent_one_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:30.299868+00:00
 -- url     : https://prove2.me/theorems/665925de-3156-56b8-a11a-3a7151e7a963

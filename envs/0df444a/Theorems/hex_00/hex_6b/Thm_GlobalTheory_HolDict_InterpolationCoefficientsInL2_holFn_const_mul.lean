@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_holFn_const_mul
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.holFn_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:42.063289+00:00
 -- url     : https://prove2.me/theorems/006bb0be-67cb-535b-9ff6-764f29b68e01

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2c.Thm_GlobalTheory_EulerAbs_twCent_inf_map_conj
 -- name    : GlobalTheory.EulerAbs.twCent_inf_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:58.442647+00:00
 -- url     : https://prove2.me/theorems/a72c5eb4-9c18-5d80-a821-7045e27e449f

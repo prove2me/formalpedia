@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1b.Thm_GlobalTheory_TwU_KerMove_homO_RR
 -- name    : GlobalTheory.TwU.KerMove.homO_RR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:39.404054+00:00
 -- url     : https://prove2.me/theorems/f71b480e-6062-5423-acd8-7da4d64c7c19

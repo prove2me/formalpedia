@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_65.Thm_GlobalTheory_T_archimedean_binary_gram_integral
 -- name    : GlobalTheory.T.archimedean_binary_gram_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:33.827059+00:00
 -- url     : https://prove2.me/theorems/f165add6-ba7c-5d14-a50c-115225de004c

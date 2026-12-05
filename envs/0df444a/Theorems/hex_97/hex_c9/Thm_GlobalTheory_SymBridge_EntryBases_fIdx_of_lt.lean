@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c9.Thm_GlobalTheory_SymBridge_EntryBases_fIdx_of_lt
 -- name    : GlobalTheory.SymBridge.EntryBases.fIdx_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:11.459818+00:00
 -- url     : https://prove2.me/theorems/97c91369-2405-533a-9028-e40b7108d9dc

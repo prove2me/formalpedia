@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b4.Thm_GlobalTheory_TwistVal_val_le_two
 -- name    : GlobalTheory.TwistVal.val_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:58.042438+00:00
 -- url     : https://prove2.me/theorems/1bb4ccbc-3c51-5c00-b95c-2d5a411a07f8

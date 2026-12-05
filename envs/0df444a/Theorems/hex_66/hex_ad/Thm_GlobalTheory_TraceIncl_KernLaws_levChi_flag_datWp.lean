@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ad.Thm_GlobalTheory_TraceIncl_KernLaws_levChi_flag_datWp
 -- name    : GlobalTheory.TraceIncl.KernLaws.levChi_flag_datWp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:57.321157+00:00
 -- url     : https://prove2.me/theorems/66add9eb-0fe1-5386-b711-4e71b2a7a222

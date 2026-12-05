@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a0.Thm_GlobalTheory_Cyc_LogClass_logC_mul
 -- name    : GlobalTheory.Cyc.LogClass.logC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:03:03.347746+00:00
 -- url     : https://prove2.me/theorems/30a0c6e4-2a1b-4615-ab3d-ea19e752a604

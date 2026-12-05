@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_07.Thm_GlobalTheory_CompanionTheory_RapidDecay_cone_pow_le
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.cone_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:27.185571+00:00
 -- url     : https://prove2.me/theorems/3d077d14-527e-593d-8afb-4dffbe05fd6d

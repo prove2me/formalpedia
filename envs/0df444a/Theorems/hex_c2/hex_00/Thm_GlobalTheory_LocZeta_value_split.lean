@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_00.Thm_GlobalTheory_LocZeta_value_split
 -- name    : GlobalTheory.LocZeta.value_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:35.34077+00:00
 -- url     : https://prove2.me/theorems/c2009ee6-5522-5e5f-a112-b32ffb6dd695

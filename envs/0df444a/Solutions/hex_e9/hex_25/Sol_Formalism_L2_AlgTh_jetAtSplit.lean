@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.L2.AlgTh.jetAtSplit
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T08:16:34.688005+00:00
+-- url     : https://prove2.me/submissions/fb71cf7e-c791-4b40-bef8-9c12b76c184b
+
+import Definitions.hex_7d.hex_80.Def_Formalism_LocalToGlobal_AlgebraicTheory_SplitPlaceScaledBound
+import Definitions.hex_02.hex_da.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_LinearSubstitutionDiagonal
+import Definitions.hex_9e.hex_a5.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_KernelIndexForm
+import Definitions.hex_c1.hex_17.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_CardTwoSidedQuotient
+import Definitions.hex_4a.hex_56.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_KerHalf
+import Definitions.hex_c7.hex_63.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_KerJet
+import Definitions.hex_f7.hex_38.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_NormInter
+import Definitions.hex_a6.hex_7b.Def_Formalism_LocalToGlobal_AlgebraicTheory_AlgebraicTheoryProofs_NormPow
+import Definitions.hex_58.hex_41.Def_Formalism_LocalToGlobal_AlgebraicTheory_LocNormScale
+import Theorems.hex_dc.hex_b8.Thm_Formalism_L2_AlgTh_card_two_sided_quotient
+import Theorems.hex_e2.hex_f8.Thm_Formalism_L2_AlgTh_chosen_lift_killed_level
+import Theorems.hex_c9.hex_2a.Thm_Formalism_L2_AlgTh_index_product_formula
+import Theorems.hex_c1.hex_e0.Thm_Formalism_L2_AlgTh_jetAtSplit_of
+import Theorems.hex_5f.hex_52.Thm_Formalism_L2_AlgTh_kernel_index_form
+import Theorems.hex_67.hex_18.Thm_Formalism_L2_AlgTh_level_kills_half_lattice
+import Theorems.hex_71.hex_ef.Thm_Formalism_L2_AlgTh_linear_substitution_diagonal
+import Theorems.hex_b0.hex_a1.Thm_Formalism_L2_AlgTh_p_torsion_represents_quotient
+import Theorems.hex_bf.hex_29.Thm_Formalism_L2_AlgTh_representatives_split
+import Theorems.hex_56.hex_90.Thm_Formalism_L2_AlgTh_split_place_scaled_bound
+import Theorems.hex_76.hex_b7.Thm_Formalism_L2_AlgTh_taylor_jet_expansion
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.AlgTh
+theorem solution : JetAtSplit := by
+  exact jetAtSplit_of split_place_scaled_bound kernel_index_form representatives_split level_kills_half_lattice chosen_lift_killed_level p_torsion_represents_quotient card_two_sided_quotient index_product_formula
+    taylor_jet_expansion linear_substitution_diagonal

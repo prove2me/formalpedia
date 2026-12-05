@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c2.Thm_GlobalTheory_T_isHeckeOpFull_iff_independent_of_blockLevel
 -- name    : GlobalTheory.T.isHeckeOpFull_iff_independent_of_blockLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:38.431136+00:00
 -- url     : https://prove2.me/theorems/63c28803-8e66-527a-a9b7-c64ae4bd8693

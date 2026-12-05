@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ec.Thm_GlobalTheory_SplitLinear_absFin_of_mul_conj
 -- name    : GlobalTheory.SplitLinear.absFin_of_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:24.320143+00:00
 -- url     : https://prove2.me/theorems/98ec27ee-b9c1-56e0-89cd-b5a0ff9fcf30

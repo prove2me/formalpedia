@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_97.Thm_GlobalTheory_TrUnitLat_isIsom_coordEquiv
 -- name    : GlobalTheory.TrUnitLat.isIsom_coordEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:29.732259+00:00
 -- url     : https://prove2.me/theorems/7e975924-be09-58a1-a875-486f833b2d9c

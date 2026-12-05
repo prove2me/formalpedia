@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c4.Thm_GlobalTheory_SteepMult_tAct_mem_iSup_wtSub
 -- name    : GlobalTheory.SteepMult.tAct_mem_iSup_wtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:00.56093+00:00
 -- url     : https://prove2.me/theorems/74c42fd5-b302-5b7c-ab5d-c38dd011f12b

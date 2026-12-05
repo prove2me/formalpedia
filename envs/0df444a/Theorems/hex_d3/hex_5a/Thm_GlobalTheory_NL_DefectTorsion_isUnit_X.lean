@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5a.Thm_GlobalTheory_NL_DefectTorsion_isUnit_X
 -- name    : GlobalTheory.NL.DefectTorsion.isUnit_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:43.560432+00:00
 -- url     : https://prove2.me/theorems/d35a2d10-0c4d-5a22-bc78-d2b107473982

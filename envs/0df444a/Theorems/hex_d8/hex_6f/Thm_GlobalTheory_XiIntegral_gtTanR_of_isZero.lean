@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6f.Thm_GlobalTheory_XiIntegral_gtTanR_of_isZero
 -- name    : GlobalTheory.XiIntegral.gtTanR_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:24.72148+00:00
 -- url     : https://prove2.me/theorems/d86f3011-8ac0-5f82-88a1-8baed7a3e342

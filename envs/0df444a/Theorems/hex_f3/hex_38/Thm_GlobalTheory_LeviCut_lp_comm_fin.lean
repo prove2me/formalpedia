@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_38.Thm_GlobalTheory_LeviCut_lp_comm_fin
 -- name    : GlobalTheory.LeviCut.lp_comm_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:52.256558+00:00
 -- url     : https://prove2.me/theorems/f338b358-2457-54d3-91d0-cdaa352e5d85

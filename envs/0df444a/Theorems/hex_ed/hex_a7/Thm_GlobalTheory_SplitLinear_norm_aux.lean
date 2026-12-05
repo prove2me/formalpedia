@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a7.Thm_GlobalTheory_SplitLinear_norm_aux
 -- name    : GlobalTheory.SplitLinear.norm_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:17.104138+00:00
 -- url     : https://prove2.me/theorems/eda7dd11-c79c-598a-b705-b5a031e1a1f2

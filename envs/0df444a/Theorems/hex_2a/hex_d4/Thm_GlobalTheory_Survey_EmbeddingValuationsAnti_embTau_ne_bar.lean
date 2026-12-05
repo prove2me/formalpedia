@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d4.Thm_GlobalTheory_Survey_EmbeddingValuationsAnti_embTau_ne_bar
 -- name    : GlobalTheory.Survey.EmbeddingValuationsAnti.embTau_ne_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:26.596156+00:00
 -- url     : https://prove2.me/theorems/2ad48594-91bb-52b8-b126-454d47259492

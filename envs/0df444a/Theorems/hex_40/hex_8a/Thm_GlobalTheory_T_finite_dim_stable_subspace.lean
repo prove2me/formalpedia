@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8a.Thm_GlobalTheory_T_finite_dim_stable_subspace
 -- name    : GlobalTheory.T.finite_dim_stable_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:03:54.88299+00:00
 -- url     : https://prove2.me/theorems/408a8bcc-d2de-58bd-a7c9-e4a849807ad7

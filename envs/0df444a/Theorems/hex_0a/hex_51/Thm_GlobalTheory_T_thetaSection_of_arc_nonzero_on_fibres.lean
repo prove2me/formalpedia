@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_51.Thm_GlobalTheory_T_thetaSection_of_arc_nonzero_on_fibres
 -- name    : GlobalTheory.T.thetaSection_of_arc_nonzero_on_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:26.09239+00:00
 -- url     : https://prove2.me/theorems/0a513b03-99b5-58f7-a854-0962b6f5c4d0

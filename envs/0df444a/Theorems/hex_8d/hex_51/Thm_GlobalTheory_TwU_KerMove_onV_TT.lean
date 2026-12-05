@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_51.Thm_GlobalTheory_TwU_KerMove_onV_TT
 -- name    : GlobalTheory.TwU.KerMove.onV_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:16.659997+00:00
 -- url     : https://prove2.me/theorems/8d51b11c-cf14-5ad2-858f-4a1fbfd19818

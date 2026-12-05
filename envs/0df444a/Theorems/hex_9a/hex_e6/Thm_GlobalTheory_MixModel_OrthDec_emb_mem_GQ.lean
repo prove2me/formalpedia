@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e6.Thm_GlobalTheory_MixModel_OrthDec_emb_mem_GQ
 -- name    : GlobalTheory.MixModel.OrthDec.emb_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:02:30.644145+00:00
 -- url     : https://prove2.me/theorems/9ae676a8-37bd-5eb3-aad2-7d3add4ee1ef

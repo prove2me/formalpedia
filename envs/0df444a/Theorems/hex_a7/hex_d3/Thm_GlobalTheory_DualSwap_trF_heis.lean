@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d3.Thm_GlobalTheory_DualSwap_trF_heis
 -- name    : GlobalTheory.DualSwap.trF_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:04.475616+00:00
 -- url     : https://prove2.me/theorems/a7d3b425-d7b5-5bf0-be5c-a07cdc31a7a6

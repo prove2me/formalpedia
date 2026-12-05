@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7f.Thm_GlobalTheory_SplitInvFormF_hOF_half
 -- name    : GlobalTheory.SplitInvFormF.hOF_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:48.234123+00:00
 -- url     : https://prove2.me/theorems/057f90b9-fb1a-5292-9401-0ce429c6c53e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1e.Thm_GlobalTheory_T_standard_frame_conjugate_close
 -- name    : GlobalTheory.T.standard_frame_conjugate_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:51:35.706359+00:00
 -- url     : https://prove2.me/theorems/421e5d98-47ab-56ff-9d86-2b821c2a7451

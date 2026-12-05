@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_05.Thm_GlobalTheory_CompanionTheory_CuspBridge_isCuspidal_of_isCuspForm
 -- name    : GlobalTheory.CompanionTheory.CuspBridge.isCuspidal_of_isCuspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:21.231462+00:00
 -- url     : https://prove2.me/theorems/ca05d3fa-7675-5b11-b43f-820a41663434

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f1.Thm_GlobalTheory_ThetaSchurBdd_trig_approx
 -- name    : GlobalTheory.ThetaSchurBdd.trig_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:33.523478+00:00
 -- url     : https://prove2.me/theorems/50f1f964-ef8c-59c5-b880-de5de3c3c1b5

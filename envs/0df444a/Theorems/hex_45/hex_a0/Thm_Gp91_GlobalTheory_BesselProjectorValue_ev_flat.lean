@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a0.Thm_Gp91_GlobalTheory_BesselProjectorValue_ev_flat
 -- name    : Gp91.GlobalTheory.BesselProjectorValue.ev_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:21.731663+00:00
 -- url     : https://prove2.me/theorems/45a0ffbf-3e0c-5600-9b7d-d921a5b462ce

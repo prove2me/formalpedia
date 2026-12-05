@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_GlobalTheory_TorsLL_deg_Ks
 -- name    : GlobalTheory.TorsLL.deg_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:36:55.254814+00:00
 -- url     : https://prove2.me/theorems/f9e08730-0450-5e8d-933b-240b0689d00c

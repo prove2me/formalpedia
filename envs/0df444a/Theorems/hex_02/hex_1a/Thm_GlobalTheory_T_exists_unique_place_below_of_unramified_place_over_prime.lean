@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1a.Thm_GlobalTheory_T_exists_unique_place_below_of_unramified_place_over_prime
 -- name    : GlobalTheory.T.exists_unique_place_below_of_unramified_place_over_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:53.233388+00:00
 -- url     : https://prove2.me/theorems/021a3279-2a0a-57fa-8dab-654f109bc6e5

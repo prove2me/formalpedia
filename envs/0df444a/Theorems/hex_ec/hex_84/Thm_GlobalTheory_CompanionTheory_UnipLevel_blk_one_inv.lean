@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_84.Thm_GlobalTheory_CompanionTheory_UnipLevel_blk_one_inv
 -- name    : GlobalTheory.CompanionTheory.UnipLevel.blk_one_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:30.094401+00:00
 -- url     : https://prove2.me/theorems/ec848e1c-aa93-5dd0-bdad-3e35415879cc

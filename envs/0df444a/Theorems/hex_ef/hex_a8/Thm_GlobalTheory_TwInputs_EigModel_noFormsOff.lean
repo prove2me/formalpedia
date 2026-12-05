@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a8.Thm_GlobalTheory_TwInputs_EigModel_noFormsOff
 -- name    : GlobalTheory.TwInputs.EigModel.noFormsOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:09.259985+00:00
 -- url     : https://prove2.me/theorems/efa8155e-6ed3-5eb7-a944-365cf4abc173

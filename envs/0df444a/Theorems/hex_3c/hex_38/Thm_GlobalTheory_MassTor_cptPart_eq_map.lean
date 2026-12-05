@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_38.Thm_GlobalTheory_MassTor_cptPart_eq_map
 -- name    : GlobalTheory.MassTor.cptPart_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:51.790647+00:00
 -- url     : https://prove2.me/theorems/3c3860ad-25ed-58a3-8622-5f0338d05598

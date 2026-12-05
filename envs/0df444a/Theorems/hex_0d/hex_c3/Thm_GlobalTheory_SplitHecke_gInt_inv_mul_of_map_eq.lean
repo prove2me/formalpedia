@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c3.Thm_GlobalTheory_SplitHecke_gInt_inv_mul_of_map_eq
 -- name    : GlobalTheory.SplitHecke.gInt_inv_mul_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:33.866113+00:00
 -- url     : https://prove2.me/theorems/0dc3844e-cb03-5362-81e7-96f27ec615bc

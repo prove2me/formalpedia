@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_cf.Thm_GlobalTheory_EisCont_Smooth_contDiff_exp_entry
 -- name    : GlobalTheory.EisCont.Smooth.contDiff_exp_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:03.934547+00:00
 -- url     : https://prove2.me/theorems/dfcf90f6-9e75-5b47-94e8-a8a7976f5f76

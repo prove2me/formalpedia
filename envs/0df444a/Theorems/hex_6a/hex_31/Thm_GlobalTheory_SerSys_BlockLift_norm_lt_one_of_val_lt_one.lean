@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_31.Thm_GlobalTheory_SerSys_BlockLift_norm_lt_one_of_val_lt_one
 -- name    : GlobalTheory.SerSys.BlockLift.norm_lt_one_of_val_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:50.909956+00:00
 -- url     : https://prove2.me/theorems/6a31e488-4bbb-5e7e-b3ae-1b5cc83093b9

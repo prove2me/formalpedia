@@ -96323,12 +96323,12 @@
 {"parent": "BankIntegration.Reversal.proposition_2", "child": "BankIntegration.Reversal.lemma_2", "via": ["solution"]}
 {"parent": "BankIntegration.Reversal.proposition_2", "child": "BankIntegration_Reversal_Model", "via": ["solution", "statement"]}
 {"parent": "BankIntegration_Reversal_Model", "child": "CarbonDoubleCount_Planner_PureGame", "via": ["statement"]}
-{"parent": "BankLiability.default_boundary_eq_3", "child": "BankLiability_Model", "via": ["statement"]}
-{"parent": "BankLiability.default_boundary_eq_3", "child": "BankLiability_Params", "via": ["statement"]}
-{"parent": "BankLiability.default_boundary_eq_3", "child": "BankLiability_lam", "via": ["statement"]}
-{"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_Model", "via": ["statement"]}
-{"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_Params", "via": ["statement"]}
-{"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_lam", "via": ["statement"]}
+{"parent": "BankLiability.default_boundary_eq_3", "child": "BankLiability_Model", "via": ["solution", "statement"]}
+{"parent": "BankLiability.default_boundary_eq_3", "child": "BankLiability_Params", "via": ["solution", "statement"]}
+{"parent": "BankLiability.default_boundary_eq_3", "child": "BankLiability_lam", "via": ["solution", "statement"]}
+{"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_Model", "via": ["solution", "statement"]}
+{"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_Params", "via": ["solution", "statement"]}
+{"parent": "BankLiability.fair_rate_eq_2", "child": "BankLiability_lam", "via": ["solution", "statement"]}
 {"parent": "BankLiability.lambda_root", "child": "BankLiability_Params", "via": ["solution", "statement"]}
 {"parent": "BankLiability.lambda_root", "child": "BankLiability_lam", "via": ["solution", "statement"]}
 {"parent": "BankLiability.proposition_1", "child": "BankLiability_Model", "via": ["statement"]}

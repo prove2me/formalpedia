@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f0.Thm_GlobalTheory_TypeAsm_RatIsomReal_realPts_eq_image
 -- name    : GlobalTheory.TypeAsm.RatIsomReal.realPts_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:42.226355+00:00
 -- url     : https://prove2.me/theorems/98f0d134-6d2b-5517-97d8-a9dce1d5dc56

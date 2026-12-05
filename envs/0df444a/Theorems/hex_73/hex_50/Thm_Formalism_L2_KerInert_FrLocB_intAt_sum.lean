@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_50.Thm_Formalism_L2_KerInert_FrLocB_intAt_sum
 -- name    : Formalism.L2.KerInert.FrLocB.intAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:47.859819+00:00
 -- url     : https://prove2.me/theorems/73500fad-447e-5c77-aafd-c0b425165f87

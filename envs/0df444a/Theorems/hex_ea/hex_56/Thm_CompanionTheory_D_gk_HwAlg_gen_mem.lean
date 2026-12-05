@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_56.Thm_CompanionTheory_D_gk_HwAlg_gen_mem
 -- name    : CompanionTheory.D.gk.HwAlg.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T16:49:49.310809+00:00
 -- url     : https://prove2.me/theorems/ea56057c-f1e4-45aa-828b-cf173e002f16

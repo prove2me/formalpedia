@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_31.Thm_GlobalTheory_GlobalModel_base_ring
 -- name    : GlobalTheory.GlobalModel.base_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:35.447427+00:00
 -- url     : https://prove2.me/theorems/7f31b1ee-790e-5bab-a79b-8630c0da9134

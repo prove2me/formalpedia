@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_PositivityTheory_jumpWindows_MirrorMap_mirS_mul
 -- name    : PositivityTheory.jumpWindows.MirrorMap.mirS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:21:52.675784+00:00
 -- url     : https://prove2.me/theorems/94fdfed1-6578-5ec0-9a28-b1bc5edd3d4e

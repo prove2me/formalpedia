@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_16.Thm_GlobalTheory_CompanionTheory_RapidDecay_weights_across_levels
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.weights_across_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:50.06009+00:00
 -- url     : https://prove2.me/theorems/cf163b6b-186e-5584-b0d2-a3dd7d97169a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_25.Thm_Formalism_L2_AlgTh_jetAtSplit
 -- name    : Formalism.L2.AlgTh.jetAtSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:59:00.773845+00:00
 -- url     : https://prove2.me/theorems/e9256924-c1bb-5432-8df6-f1206b59ab2f

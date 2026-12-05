@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_79.Thm_GlobalTheory_ThetaMove_LiftTranslate_signed_eq
 -- name    : GlobalTheory.ThetaMove.LiftTranslate.signed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:22.566505+00:00
 -- url     : https://prove2.me/theorems/ae796686-25e5-56bf-b8c0-8138f0e10e83

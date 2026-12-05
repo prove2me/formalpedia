@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_43.Thm_GlobalTheory_Mem_CosetFin_exists_reps_loc
 -- name    : GlobalTheory.Mem.CosetFin.exists_reps_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:26.500301+00:00
 -- url     : https://prove2.me/theorems/b643d23b-7b3f-54c6-b2e5-9271f8636f41

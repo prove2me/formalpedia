@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_85.Thm_GlobalTheory_TorsRepMap_isImage_mul
 -- name    : GlobalTheory.TorsRepMap.isImage_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:32.375888+00:00
 -- url     : https://prove2.me/theorems/6f85e5a4-ee1c-5559-80b4-58e9263ef768

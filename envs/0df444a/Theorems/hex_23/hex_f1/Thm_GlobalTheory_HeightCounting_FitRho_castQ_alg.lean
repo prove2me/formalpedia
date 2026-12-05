@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f1.Thm_GlobalTheory_HeightCounting_FitRho_castQ_alg
 -- name    : GlobalTheory.HeightCounting.FitRho.castQ_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:17.040545+00:00
 -- url     : https://prove2.me/theorems/23f1a509-aade-554d-ad29-12bb09da71a7

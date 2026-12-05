@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_db.Thm_GlobalTheory_InertGram_tJ_spec
 -- name    : GlobalTheory.InertGram.tJ_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:49:32.643874+00:00
 -- url     : https://prove2.me/theorems/90db8508-523f-5a88-b684-7dc8e5ddde01

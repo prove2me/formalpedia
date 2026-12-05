@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_17.Thm_GlobalTheory_ThK_Dbl_nonempty_emb_of_splitsFully
 -- name    : GlobalTheory.ThK.Dbl.nonempty_emb_of_splitsFully
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:29.688966+00:00
 -- url     : https://prove2.me/theorems/85176a7d-00da-5fe4-8174-9a7ceba81ee3

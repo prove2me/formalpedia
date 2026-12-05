@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bf.Thm_GlobalTheory_Mem_Top_V4_TwoPass_untw_set
 -- name    : GlobalTheory.Mem.Top.V4.TwoPass.untw_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:38.099888+00:00
 -- url     : https://prove2.me/theorems/67bfa606-48a2-5b77-ad9b-cdf2c29af9e8

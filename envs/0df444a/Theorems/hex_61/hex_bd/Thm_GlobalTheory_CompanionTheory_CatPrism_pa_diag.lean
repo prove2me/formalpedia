@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bd.Thm_GlobalTheory_CompanionTheory_CatPrism_pa_diag
 -- name    : GlobalTheory.CompanionTheory.CatPrism.pa_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:03.477537+00:00
 -- url     : https://prove2.me/theorems/61bd58d1-435f-5e9d-bedf-67654dfc9b87

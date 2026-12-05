@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b7.Thm_GlobalTheory_WeylFour_IndOSelf_isUnitVol_measV
 -- name    : GlobalTheory.WeylFour.IndOSelf.isUnitVol_measV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:20.689706+00:00
 -- url     : https://prove2.me/theorems/ccb7321c-6dc8-5942-b9b3-33bc66db068f

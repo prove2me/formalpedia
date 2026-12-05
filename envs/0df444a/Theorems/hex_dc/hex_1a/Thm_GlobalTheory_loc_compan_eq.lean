@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1a.Thm_GlobalTheory_loc_compan_eq
 -- name    : GlobalTheory.loc_compan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:24.02466+00:00
 -- url     : https://prove2.me/theorems/dc1a09b2-28d1-5d36-ac69-5a8f70cff979

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_99.Thm_GlobalTheory_CentreComm_comm_foldr
 -- name    : GlobalTheory.CentreComm.comm_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:24.108744+00:00
 -- url     : https://prove2.me/theorems/789944de-2c83-5bb8-b827-742b2a713843

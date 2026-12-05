@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_db.Thm_GlobalTheory_InertIwasawaGen_ioH_mem_siegel_mul_KFin
 -- name    : GlobalTheory.InertIwasawaGen.ioH_mem_siegel_mul_KFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:02:32.516324+00:00
 -- url     : https://prove2.me/theorems/0fdbf822-06a9-5979-95e0-b3805bd5d676

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8b.Thm_GlobalTheory_SymBridge_EntryBases_stdOrd_place
 -- name    : GlobalTheory.SymBridge.EntryBases.stdOrd_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:55:14.559289+00:00
 -- url     : https://prove2.me/theorems/328b9d22-1d99-518f-8c6f-81ea46c151b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8e.Thm_GlobalTheory_T_torusLattice_standard_points_scaled_embedding
 -- name    : GlobalTheory.T.torusLattice_standard_points_scaled_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:53.10038+00:00
 -- url     : https://prove2.me/theorems/d28e4e16-3aaf-5df5-ac62-a2966edf91dc

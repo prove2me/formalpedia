@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fa.Thm_GlobalTheory_PMon_Gauss_RatioProp_gC_lpow
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.gC_lpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:44.897755+00:00
 -- url     : https://prove2.me/theorems/4afa229f-034c-568f-8753-d4b62fea5d97

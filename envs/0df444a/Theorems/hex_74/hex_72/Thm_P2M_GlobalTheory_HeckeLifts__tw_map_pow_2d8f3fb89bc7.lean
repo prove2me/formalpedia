@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_72.Thm_P2M_GlobalTheory_HeckeLifts__tw_map_pow_2d8f3fb89bc7
 -- name    : P2M_GlobalTheory_HeckeLifts__tw_map_pow_2d8f3fb89bc7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:02.862254+00:00
 -- url     : https://prove2.me/theorems/7472f2d6-e774-5dc1-9fda-75f50f9f494a

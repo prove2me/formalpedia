@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_52.Thm_GlobalTheory_ShellVan_shell_eq_zero_of_support
 -- name    : GlobalTheory.ShellVan.shell_eq_zero_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:59.172577+00:00
 -- url     : https://prove2.me/theorems/e2523ebf-a1a4-58a1-a69d-74af12a6b3a2

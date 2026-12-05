@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_2a.Thm_GlobalTheory_MinorTri_Dl_eq_of_tri
 -- name    : GlobalTheory.MinorTri.Dl_eq_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:51.136499+00:00
 -- url     : https://prove2.me/theorems/312aa04d-fcb3-5247-9111-da6a811f2b88

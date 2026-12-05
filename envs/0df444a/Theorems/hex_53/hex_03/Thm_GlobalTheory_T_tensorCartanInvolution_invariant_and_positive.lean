@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_03.Thm_GlobalTheory_T_tensorCartanInvolution_invariant_and_positive
 -- name    : GlobalTheory.T.tensorCartanInvolution_invariant_and_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:32.210375+00:00
 -- url     : https://prove2.me/theorems/530389e3-ff4b-5716-b62f-f643f0e5d720

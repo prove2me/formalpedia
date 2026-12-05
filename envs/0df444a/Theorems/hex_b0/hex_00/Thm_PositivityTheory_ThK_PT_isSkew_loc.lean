@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_00.Thm_PositivityTheory_ThK_PT_isSkew_loc
 -- name    : PositivityTheory.ThK.PT.isSkew_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:49:25.647433+00:00
 -- url     : https://prove2.me/theorems/b0004e5f-74c1-5944-bd8a-ec626e2f2846

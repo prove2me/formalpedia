@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9a.Thm_GlobalTheory_MomT_ThShape_Wx_mul
 -- name    : GlobalTheory.MomT.ThShape.Wx_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:32.710928+00:00
 -- url     : https://prove2.me/theorems/789a3821-8047-538e-a736-baf24707fe33

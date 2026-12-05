@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c5.Thm_GlobalTheory_ArchRec_ParPair_al_far
 -- name    : GlobalTheory.ArchRec.ParPair.al_far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:14:25.555602+00:00
 -- url     : https://prove2.me/theorems/87c58e42-41da-56af-ad2c-5366f90bcf4d

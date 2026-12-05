@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_00.Thm_GlobalTheory_WachPlace_glue_orbits
 -- name    : GlobalTheory.WachPlace.glue_orbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:38.62562+00:00
 -- url     : https://prove2.me/theorems/c000d8a3-2e07-5b39-92c6-f407d00d4e7f

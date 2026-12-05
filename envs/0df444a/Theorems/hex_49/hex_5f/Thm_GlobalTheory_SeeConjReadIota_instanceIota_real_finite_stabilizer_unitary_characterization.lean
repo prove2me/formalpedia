@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5f.Thm_GlobalTheory_SeeConjReadIota_instanceIota_real_finite_stabilizer_unitary_characterization
 -- name    : GlobalTheory.SeeConjReadIota.instanceIota_real_finite_stabilizer_unitary_characterization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:59.60767+00:00
 -- url     : https://prove2.me/theorems/495f9a1b-bbff-5762-999f-4c7cd55f6a2f

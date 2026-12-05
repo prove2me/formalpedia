@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2c.Thm_GlobalTheory_Unfold_FixFin_mem_Aut
 -- name    : GlobalTheory.Unfold.FixFin.mem_Aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:03.015069+00:00
 -- url     : https://prove2.me/theorems/8e2ceb2e-dc51-57b7-882d-fef1206480d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0a.Thm_Formalism_L2_DIV_pairBDualK_of
 -- name    : Formalism.L2.DIV.pairBDualK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T12:05:02.859176+00:00
 -- url     : https://prove2.me/theorems/8a0a5024-5fcc-41de-8ac0-4c53931d731a

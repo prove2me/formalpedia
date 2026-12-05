@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5d.Thm_GlobalTheory_CentreComm_comm_polyAct
 -- name    : GlobalTheory.CentreComm.comm_polyAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:55.91543+00:00
 -- url     : https://prove2.me/theorems/df5d9388-7cca-59ed-a103-8875f2ca9ed2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e0.Thm_GlobalTheory_TraceOrth_IsHomT_transl
 -- name    : GlobalTheory.TraceOrth.IsHomT.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:19:32.756406+00:00
 -- url     : https://prove2.me/theorems/b5e09a8a-0252-5c4c-a968-708f3d0cd6f9

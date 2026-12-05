@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_50.Thm_GlobalTheory_T_sum_hecke_indicator_integral_eq_primitive
 -- name    : GlobalTheory.T.sum_hecke_indicator_integral_eq_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:21.890702+00:00
 -- url     : https://prove2.me/theorems/d050f94d-a7f2-5634-9295-81579e6dabb5

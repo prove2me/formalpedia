@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e9.Thm_GlobalTheory_Mem_Col2_TC_GLev0_valued_conj_le
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.valued_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:17:14.789485+00:00
 -- url     : https://prove2.me/theorems/cce93b8d-1eb7-551e-8959-bc1f59c84b3c

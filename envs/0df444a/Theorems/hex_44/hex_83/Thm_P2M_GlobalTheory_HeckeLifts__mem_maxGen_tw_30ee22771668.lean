@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_83.Thm_P2M_GlobalTheory_HeckeLifts__mem_maxGen_tw_30ee22771668
 -- name    : P2M_GlobalTheory_HeckeLifts__mem_maxGen_tw_30ee22771668
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:25.818092+00:00
 -- url     : https://prove2.me/theorems/448355b6-eb10-5123-9d70-e474ca23e2ee

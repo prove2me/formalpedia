@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9c.Thm_GlobalTheory_TwistRenumber_isRepsK_image
 -- name    : GlobalTheory.TwistRenumber.isRepsK_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:05.061125+00:00
 -- url     : https://prove2.me/theorems/379c21e6-46de-56dc-871a-33a64b9d0335

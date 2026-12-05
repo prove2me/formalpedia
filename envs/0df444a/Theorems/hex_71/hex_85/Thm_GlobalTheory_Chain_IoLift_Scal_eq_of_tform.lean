@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_85.Thm_GlobalTheory_Chain_IoLift_Scal_eq_of_tform
 -- name    : GlobalTheory.Chain.IoLift.Scal.eq_of_tform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:38.482477+00:00
 -- url     : https://prove2.me/theorems/718529e3-7217-551d-b859-3cf992081b6b

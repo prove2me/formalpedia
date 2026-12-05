@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6b.Thm_GlobalTheory_TensHS_hsNormSq_of_tens
 -- name    : GlobalTheory.TensHS.hsNormSq_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:51.512483+00:00
 -- url     : https://prove2.me/theorems/d56b3c32-b532-5c7e-a816-9b1ab0adfe8f

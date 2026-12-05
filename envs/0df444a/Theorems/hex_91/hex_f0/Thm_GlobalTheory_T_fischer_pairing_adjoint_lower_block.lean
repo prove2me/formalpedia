@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f0.Thm_GlobalTheory_T_fischer_pairing_adjoint_lower_block
 -- name    : GlobalTheory.T.fischer_pairing_adjoint_lower_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:47.988272+00:00
 -- url     : https://prove2.me/theorems/91f0d134-63ab-503e-8af7-b85cb968acb9

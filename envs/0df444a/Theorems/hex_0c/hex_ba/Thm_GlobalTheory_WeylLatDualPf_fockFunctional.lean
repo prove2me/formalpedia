@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ba.Thm_GlobalTheory_WeylLatDualPf_fockFunctional
 -- name    : GlobalTheory.WeylLatDualPf.fockFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:57:07.015491+00:00
 -- url     : https://prove2.me/theorems/0cba1d82-3a8d-5b58-a630-f415b4f0e3b2

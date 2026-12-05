@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c9.Thm_PositivityTheory_SiegelWeilFormula_Place_psi_trace_at
 -- name    : PositivityTheory.SiegelWeilFormula.Place.psi_trace_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:09:58.379053+00:00
 -- url     : https://prove2.me/theorems/afc9a3ea-1b6b-5bec-8e21-9f259b523d5e

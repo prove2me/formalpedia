@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2d.Thm_GlobalTheory_TrEll_torEmb_conj
 -- name    : GlobalTheory.TrEll.torEmb_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:03.999978+00:00
 -- url     : https://prove2.me/theorems/6c2d2446-c385-5e8b-91fb-ab9650f500f9

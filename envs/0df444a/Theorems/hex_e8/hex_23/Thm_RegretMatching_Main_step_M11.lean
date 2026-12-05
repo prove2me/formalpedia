@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_23.Thm_RegretMatching_Main_step_M11
 -- name    : RegretMatching.Main.step_M11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:06:07.408603+00:00
 -- url     : https://prove2.me/theorems/e8237cee-ec2f-46be-ad36-7a2aec83b669

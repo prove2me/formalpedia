@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4d.Thm_GlobalTheory_GalNarrowT_everywhereGood_rank_one
 -- name    : GlobalTheory.GalNarrowT.everywhereGood_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:23.607667+00:00
 -- url     : https://prove2.me/theorems/264d411b-034d-5234-bf2a-6fa0ba90a50c

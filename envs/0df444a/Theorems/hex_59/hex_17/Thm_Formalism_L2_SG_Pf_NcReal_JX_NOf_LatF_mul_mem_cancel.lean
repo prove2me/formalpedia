@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_17.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_mul_mem_cancel
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.mul_mem_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:02.031999+00:00
 -- url     : https://prove2.me/theorems/591732f3-aad0-5791-bc7c-7c397b2c5060

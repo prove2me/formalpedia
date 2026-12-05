@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_af.Thm_GlobalTheory_MultiplierNorm_map_zeta_eq_zpow_norm
 -- name    : GlobalTheory.MultiplierNorm.map_zeta_eq_zpow_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:41:36.251805+00:00
 -- url     : https://prove2.me/theorems/e6af33c4-01e9-5039-94d5-5b19f1f4edaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_23.Thm_GlobalTheory_LvT_Built_ValLat_isBasisAt_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.isBasisAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:17:34.945818+00:00
 -- url     : https://prove2.me/theorems/ea23104e-41bd-5d61-b63d-74f7e0034101

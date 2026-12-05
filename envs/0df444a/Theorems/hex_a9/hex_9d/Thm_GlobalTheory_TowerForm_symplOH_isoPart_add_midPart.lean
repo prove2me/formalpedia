@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9d.Thm_GlobalTheory_TowerForm_symplOH_isoPart_add_midPart
 -- name    : GlobalTheory.TowerForm.symplOH_isoPart_add_midPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:36.373478+00:00
 -- url     : https://prove2.me/theorems/a99dbe28-cbf7-5939-b3ea-aa64a9524b5b

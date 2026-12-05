@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_42.Thm_GlobalTheory_SameInner_expand
 -- name    : GlobalTheory.SameInner.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:06.589088+00:00
 -- url     : https://prove2.me/theorems/5c425162-afc3-5427-b3e0-7b6fbf3f3011

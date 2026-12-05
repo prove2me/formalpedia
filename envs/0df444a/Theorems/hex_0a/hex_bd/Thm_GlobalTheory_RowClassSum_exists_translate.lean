@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bd.Thm_GlobalTheory_RowClassSum_exists_translate
 -- name    : GlobalTheory.RowClassSum.exists_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:10.729321+00:00
 -- url     : https://prove2.me/theorems/0abddfd3-ed61-5368-b563-9d5f466aa6f3

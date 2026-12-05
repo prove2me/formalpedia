@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_97.Thm_GlobalTheory_SphTheta_MixStab_mul_embLow_mul_apply
 -- name    : GlobalTheory.SphTheta.MixStab.mul_embLow_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:08.567132+00:00
 -- url     : https://prove2.me/theorems/32970bbf-cd8b-5f57-bdcb-c8cafa18b26a

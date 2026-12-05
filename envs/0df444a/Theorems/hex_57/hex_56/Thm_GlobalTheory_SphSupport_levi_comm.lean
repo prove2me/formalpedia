@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_56.Thm_GlobalTheory_SphSupport_levi_comm
 -- name    : GlobalTheory.SphSupport.levi_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:55.125949+00:00
 -- url     : https://prove2.me/theorems/57567b2b-bf4d-5e01-8cf5-bb1a9f96e788

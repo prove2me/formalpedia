@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_GlobalTheory_CompanionTheory_BetaRed_square_pull
 -- name    : GlobalTheory.CompanionTheory.BetaRed.square_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:33:43.463592+00:00
 -- url     : https://prove2.me/theorems/657af56e-e6ae-53c8-a518-12df23a9a671

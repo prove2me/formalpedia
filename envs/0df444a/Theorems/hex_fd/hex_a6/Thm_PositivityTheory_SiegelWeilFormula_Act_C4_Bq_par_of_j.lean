@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a6.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_Bq_par_of_j
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.Bq.par_of_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:55:26.626786+00:00
 -- url     : https://prove2.me/theorems/fda6f7e2-f892-514f-8ae7-c3741182d957

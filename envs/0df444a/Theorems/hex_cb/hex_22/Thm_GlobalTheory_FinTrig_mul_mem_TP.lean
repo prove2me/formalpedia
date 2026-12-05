@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_22.Thm_GlobalTheory_FinTrig_mul_mem_TP
 -- name    : GlobalTheory.FinTrig.mul_mem_TP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:37.696867+00:00
 -- url     : https://prove2.me/theorems/cb227c65-7833-5402-9797-42bca9529e12

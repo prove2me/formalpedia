@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7f.Thm_GlobalTheory_BaseRing_isDedekindDomain_RZ
 -- name    : GlobalTheory.BaseRing.isDedekindDomain_RZ
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T08:43:06.310632+00:00
 -- url     : https://prove2.me/theorems/e17fb14f-2974-454b-9276-236ba2b60c4d

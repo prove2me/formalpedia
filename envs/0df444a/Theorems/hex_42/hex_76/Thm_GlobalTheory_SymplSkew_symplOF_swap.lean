@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_76.Thm_GlobalTheory_SymplSkew_symplOF_swap
 -- name    : GlobalTheory.SymplSkew.symplOF_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:25.623369+00:00
 -- url     : https://prove2.me/theorems/4276c79f-caf8-5fac-a23a-8b57cf9a44e8

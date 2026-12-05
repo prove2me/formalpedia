@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_53.Thm_GlobalTheory_T_one_sub_idempotent_smul_mem_lattice
 -- name    : GlobalTheory.T.one_sub_idempotent_smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:48.688771+00:00
 -- url     : https://prove2.me/theorems/be53b3cf-7a71-5100-be1e-b8069f57ac6f

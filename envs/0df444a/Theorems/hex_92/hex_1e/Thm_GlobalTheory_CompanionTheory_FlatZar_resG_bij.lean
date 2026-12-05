@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1e.Thm_GlobalTheory_CompanionTheory_FlatZar_resG_bij
 -- name    : GlobalTheory.CompanionTheory.FlatZar.resG_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:25:50.891617+00:00
 -- url     : https://prove2.me/theorems/921e0ea5-4c7b-54ef-a1fe-17fe76edd0d8

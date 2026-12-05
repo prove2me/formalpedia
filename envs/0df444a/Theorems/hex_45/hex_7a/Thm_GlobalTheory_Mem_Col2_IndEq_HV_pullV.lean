@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7a.Thm_GlobalTheory_Mem_Col2_IndEq_HV_pullV
 -- name    : GlobalTheory.Mem.Col2.IndEq.HV_pullV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:55.557725+00:00
 -- url     : https://prove2.me/theorems/457a8d39-fb90-5c35-a248-934841ef3662

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_10.Thm_GlobalTheory_T_compact_torus_group_measure_decomposition
 -- name    : GlobalTheory.T.compact_torus_group_measure_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:39.892527+00:00
 -- url     : https://prove2.me/theorems/6a109cf2-038d-542f-a7c4-cf9fd58f2a6f

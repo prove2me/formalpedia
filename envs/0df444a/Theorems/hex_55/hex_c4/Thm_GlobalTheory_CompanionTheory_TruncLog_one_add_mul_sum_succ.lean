@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c4.Thm_GlobalTheory_CompanionTheory_TruncLog_one_add_mul_sum_succ
 -- name    : GlobalTheory.CompanionTheory.TruncLog.one_add_mul_sum_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:10:59.593523+00:00
 -- url     : https://prove2.me/theorems/55c4c182-5bca-5460-bb65-c6355977eebb

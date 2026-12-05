@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_59.Thm_GlobalTheory_CompanionTheory_CatPrism_prism_cancel
 -- name    : GlobalTheory.CompanionTheory.CatPrism.prism_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:44.559669+00:00
 -- url     : https://prove2.me/theorems/e759927f-d508-5c4e-a8ca-49ff18bc943e

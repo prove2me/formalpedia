@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_65.Thm_Formalism_L2_Ker_latSum_mul_left
 -- name    : Formalism.L2.Ker.latSum_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:58.824115+00:00
 -- url     : https://prove2.me/theorems/8f6566ef-e646-5018-bb7d-f1a2cd4fc761

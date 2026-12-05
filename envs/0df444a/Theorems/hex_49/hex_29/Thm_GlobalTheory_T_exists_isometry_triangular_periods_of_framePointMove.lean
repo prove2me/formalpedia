@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_29.Thm_GlobalTheory_T_exists_isometry_triangular_periods_of_framePointMove
 -- name    : GlobalTheory.T.exists_isometry_triangular_periods_of_framePointMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:33:09.664494+00:00
 -- url     : https://prove2.me/theorems/492971b5-0321-5fda-9429-bb187f6241e3

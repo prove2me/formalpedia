@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8d.Thm_GlobalTheory_jumps_exact_adm
 -- name    : GlobalTheory.jumps_exact_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:33:27.720521+00:00
 -- url     : https://prove2.me/theorems/f78d83f4-56cf-5681-8afe-0fba027101f3

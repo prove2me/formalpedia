@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_21.Thm_GlobalTheory_ThetaExtend_generic_spMap
 -- name    : GlobalTheory.ThetaExtend.generic_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:52.792345+00:00
 -- url     : https://prove2.me/theorems/e721bc99-9846-50cd-abc4-28e7b423e56a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ed.Thm_GlobalTheory_BCT_FinPart_finPt_props
 -- name    : GlobalTheory.BCT.FinPart.finPt_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:48:08.262244+00:00
 -- url     : https://prove2.me/theorems/b2ed2365-cfec-5a99-a46e-d23079cccb0a

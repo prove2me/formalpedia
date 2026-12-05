@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e9.Thm_GlobalTheory_TrEll_ha_conj_of_intertwine
 -- name    : GlobalTheory.TrEll.ha_conj_of_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:56.323156+00:00
 -- url     : https://prove2.me/theorems/62e97c7b-f62c-5a7f-aebc-7f57051223cb

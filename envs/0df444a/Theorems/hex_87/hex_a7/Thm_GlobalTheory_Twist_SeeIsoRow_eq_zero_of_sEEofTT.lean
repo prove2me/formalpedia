@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a7.Thm_GlobalTheory_Twist_SeeIsoRow_eq_zero_of_sEEofTT
 -- name    : GlobalTheory.Twist.SeeIsoRow.eq_zero_of_sEEofTT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:41.654038+00:00
 -- url     : https://prove2.me/theorems/87a7b612-cf0e-5539-adf6-4861df2f8a7a

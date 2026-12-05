@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_89.Thm_GlobalTheory_ThetaMove_kerOf_eq
 -- name    : GlobalTheory.ThetaMove.kerOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:01.170177+00:00
 -- url     : https://prove2.me/theorems/e08928cf-0702-567a-bc4e-81382fdfb406

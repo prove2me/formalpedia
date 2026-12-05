@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_90.Thm_GlobalTheory_T_exists_basicOpen_smoothOfRelativeDimension_of_generic
 -- name    : GlobalTheory.T.exists_basicOpen_smoothOfRelativeDimension_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:29.495647+00:00
 -- url     : https://prove2.me/theorems/0090b1a8-a964-523f-aa31-5d904abab5be

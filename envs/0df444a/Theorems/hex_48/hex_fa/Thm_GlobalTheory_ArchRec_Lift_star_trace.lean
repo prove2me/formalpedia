@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_fa.Thm_GlobalTheory_ArchRec_Lift_star_trace
 -- name    : GlobalTheory.ArchRec.Lift.star_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:50.692494+00:00
 -- url     : https://prove2.me/theorems/48fa2238-e329-54a1-b2f6-23ff70889e64

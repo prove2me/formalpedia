@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_48.Thm_GlobalTheory_LocEltLocal_locAt_of_isLocElt
 -- name    : GlobalTheory.LocEltLocal.locAt_of_isLocElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:25.816151+00:00
 -- url     : https://prove2.me/theorems/4248388d-78ba-5d04-aeed-a45f499acf2a

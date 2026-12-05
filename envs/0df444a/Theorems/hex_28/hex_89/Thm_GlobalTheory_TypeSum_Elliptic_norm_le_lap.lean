@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_89.Thm_GlobalTheory_TypeSum_Elliptic_norm_le_lap
 -- name    : GlobalTheory.TypeSum.Elliptic.norm_le_lap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:48.8509+00:00
 -- url     : https://prove2.me/theorems/2889dc5a-a6f6-5609-a91b-2d0e9f77a49d

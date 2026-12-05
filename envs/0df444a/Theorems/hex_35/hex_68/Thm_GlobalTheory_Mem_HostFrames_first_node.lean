@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_68.Thm_GlobalTheory_Mem_HostFrames_first_node
 -- name    : GlobalTheory.Mem.HostFrames.first_node
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:57.493282+00:00
 -- url     : https://prove2.me/theorems/35686677-33a1-57f6-b65d-b4212af410a6

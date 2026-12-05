@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_55.Thm_GlobalTheory_XiIndZero_card_reps
 -- name    : GlobalTheory.XiIndZero.card_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:34.843221+00:00
 -- url     : https://prove2.me/theorems/ab551f38-6b31-5ca9-ad46-9bb1175c8939

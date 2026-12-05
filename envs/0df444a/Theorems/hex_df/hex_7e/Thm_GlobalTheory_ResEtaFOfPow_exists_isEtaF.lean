@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7e.Thm_GlobalTheory_ResEtaFOfPow_exists_isEtaF
 -- name    : GlobalTheory.ResEtaFOfPow.exists_isEtaF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:43.127205+00:00
 -- url     : https://prove2.me/theorems/df7e5cfb-32cb-552c-b30e-2ba4eac539f8

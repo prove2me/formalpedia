@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_57.Thm_GlobalTheory_LowIrr_fockAct2_posOnly
 -- name    : GlobalTheory.LowIrr.fockAct2_posOnly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:49.487157+00:00
 -- url     : https://prove2.me/theorems/51578ab3-e78d-575f-a2b2-de18ada3d773

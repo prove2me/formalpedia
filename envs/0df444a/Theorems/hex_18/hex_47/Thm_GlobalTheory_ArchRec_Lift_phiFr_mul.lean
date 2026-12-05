@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_47.Thm_GlobalTheory_ArchRec_Lift_phiFr_mul
 -- name    : GlobalTheory.ArchRec.Lift.phiFr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:55.696684+00:00
 -- url     : https://prove2.me/theorems/184729c9-7237-5459-9057-68fd07aeea7a

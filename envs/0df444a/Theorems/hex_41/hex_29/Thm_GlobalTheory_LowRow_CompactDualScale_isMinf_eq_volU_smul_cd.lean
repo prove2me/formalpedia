@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_29.Thm_GlobalTheory_LowRow_CompactDualScale_isMinf_eq_volU_smul_cd
 -- name    : GlobalTheory.LowRow.CompactDualScale.isMinf_eq_volU_smul_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:55.680799+00:00
 -- url     : https://prove2.me/theorems/41298296-7fb0-55c8-8359-e4bf67aa0d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6e.Thm_P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isOpen_unitHerm__402b3c82eb13
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isOpen_unitHerm__402b3c82eb13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:38.216901+00:00
 -- url     : https://prove2.me/theorems/a06e7c46-c510-54b7-85dd-94852176f3ec

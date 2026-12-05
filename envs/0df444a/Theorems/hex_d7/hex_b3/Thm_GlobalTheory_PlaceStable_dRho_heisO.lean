@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b3.Thm_GlobalTheory_PlaceStable_dRho_heisO
 -- name    : GlobalTheory.PlaceStable.dRho_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:03:16.125877+00:00
 -- url     : https://prove2.me/theorems/d7b3ef42-a170-5a3e-81e9-21ae43fc0338

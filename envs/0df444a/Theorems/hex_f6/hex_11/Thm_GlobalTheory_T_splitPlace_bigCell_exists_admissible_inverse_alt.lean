@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_T_splitPlace_bigCell_exists_admissible_inverse_alt
 -- name    : GlobalTheory.T.splitPlace_bigCell_exists_admissible_inverse_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:17:04.273056+00:00
 -- url     : https://prove2.me/theorems/f61141eb-e7b3-5ae8-804d-7ed049c7c599

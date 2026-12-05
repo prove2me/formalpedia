@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a7.Thm_GlobalTheory_ContraPair_Model_dualIsConj_abs_iff
 -- name    : GlobalTheory.ContraPair.Model.dualIsConj_abs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:43:56.912438+00:00
 -- url     : https://prove2.me/theorems/e3a77e86-44f7-5fb3-b247-d405b1c51e76

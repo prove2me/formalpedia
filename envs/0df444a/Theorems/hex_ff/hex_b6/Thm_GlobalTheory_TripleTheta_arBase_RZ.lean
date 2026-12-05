@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b6.Thm_GlobalTheory_TripleTheta_arBase_RZ
 -- name    : GlobalTheory.TripleTheta.arBase_RZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:04:36.690551+00:00
 -- url     : https://prove2.me/theorems/ffb69e0d-7be0-579c-8d7f-023fa38ef9ab

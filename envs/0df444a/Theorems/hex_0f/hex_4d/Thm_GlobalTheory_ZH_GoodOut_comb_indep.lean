@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_4d.Thm_GlobalTheory_ZH_GoodOut_comb_indep
 -- name    : GlobalTheory.ZH.GoodOut.comb_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:46.086815+00:00
 -- url     : https://prove2.me/theorems/0f4dde32-6488-5cb6-ba42-454b7b7dc344

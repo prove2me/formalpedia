@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_50.Thm_GlobalTheory_InertGram_tJ_one
 -- name    : GlobalTheory.InertGram.tJ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:20.47458+00:00
 -- url     : https://prove2.me/theorems/8350f4e9-02c8-5f06-ade0-5668cb243a73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2c.Thm_GlobalTheory_TwU_KerMove_isReps_image
 -- name    : GlobalTheory.TwU.KerMove.isReps_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:23.477815+00:00
 -- url     : https://prove2.me/theorems/602c4f28-80db-54f8-8639-64e1efcdb98e

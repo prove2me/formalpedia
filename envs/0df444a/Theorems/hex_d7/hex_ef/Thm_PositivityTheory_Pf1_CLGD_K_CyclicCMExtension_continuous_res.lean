@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ef.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_continuous_res
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.continuous_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:30.457397+00:00
 -- url     : https://prove2.me/theorems/d7ef781f-cdcf-54ec-a86e-54dd640869f8

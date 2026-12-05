@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d6.Thm_GlobalTheory_T_coefficient_extension_decomposition
 -- name    : GlobalTheory.T.coefficient_extension_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:53:10.570577+00:00
 -- url     : https://prove2.me/theorems/95d6b50d-c26c-59fa-b7aa-05e092b0dd4d

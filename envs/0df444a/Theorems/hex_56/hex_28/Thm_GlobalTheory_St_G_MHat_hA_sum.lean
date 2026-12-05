@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_28.Thm_GlobalTheory_St_G_MHat_hA_sum
 -- name    : GlobalTheory.St.G.MHat.hA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:50:57.746083+00:00
 -- url     : https://prove2.me/theorems/5628dc2f-1081-51d6-bb85-921830c1494a

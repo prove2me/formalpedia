@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_65.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_word_normal_form
 -- name    : Formalism.FourierDecayAlt.P.CutSE.spectral_word_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:50.855335+00:00
 -- url     : https://prove2.me/theorems/6e65d506-eb6d-5e72-8947-7b470de0bf99

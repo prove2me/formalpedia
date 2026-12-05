@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3f.Thm_GlobalTheory_T_value_pulledBackSection_eq_image_fieldExtension
 -- name    : GlobalTheory.T.value_pulledBackSection_eq_image_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:28.872793+00:00
 -- url     : https://prove2.me/theorems/7e3f675f-2dcf-50bb-b858-a4f50734d453

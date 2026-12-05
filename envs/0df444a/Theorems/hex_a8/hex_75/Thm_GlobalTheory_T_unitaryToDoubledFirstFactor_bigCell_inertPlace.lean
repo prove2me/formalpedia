@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_75.Thm_GlobalTheory_T_unitaryToDoubledFirstFactor_bigCell_inertPlace
 -- name    : GlobalTheory.T.unitaryToDoubledFirstFactor_bigCell_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:29:44.58214+00:00
 -- url     : https://prove2.me/theorems/a8756a18-419e-5855-a7ea-ba8f3eff8a84

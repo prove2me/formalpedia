@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d2.Thm_GlobalTheory_ShortPrime_un_nrm
 -- name    : GlobalTheory.ShortPrime.un_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:37.505514+00:00
 -- url     : https://prove2.me/theorems/dfd2011d-b9ed-55a8-a11f-0da1ce23a1f0

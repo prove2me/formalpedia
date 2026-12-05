@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e8.Thm_PositivityTheory_Pf1_SegRepC_Perm_exists_perm_of_isSubquotient_jac
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.exists_perm_of_isSubquotient_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:37.145623+00:00
 -- url     : https://prove2.me/theorems/a8e8249d-36c0-5e2b-add3-74eab95ad48f

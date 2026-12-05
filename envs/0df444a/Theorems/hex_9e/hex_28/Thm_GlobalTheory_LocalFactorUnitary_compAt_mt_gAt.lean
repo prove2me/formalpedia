@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_28.Thm_GlobalTheory_LocalFactorUnitary_compAt_mt_gAt
 -- name    : GlobalTheory.LocalFactorUnitary.compAt_mt_gAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:20.594586+00:00
 -- url     : https://prove2.me/theorems/9e2873aa-dacd-582b-8287-4a32d7145ee1

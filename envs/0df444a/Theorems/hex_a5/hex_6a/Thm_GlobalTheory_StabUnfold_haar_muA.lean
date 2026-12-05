@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6a.Thm_GlobalTheory_StabUnfold_haar_muA
 -- name    : GlobalTheory.StabUnfold.haar_muA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:35.145353+00:00
 -- url     : https://prove2.me/theorems/a56a0b7d-0dbc-5c98-bfe2-4ce8bc393889

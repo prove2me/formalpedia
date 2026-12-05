@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_49.Thm_GlobalTheory_TrEll_RealTorus_exists_conjInv_root
 -- name    : GlobalTheory.TrEll.RealTorus.exists_conjInv_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:41.935411+00:00
 -- url     : https://prove2.me/theorems/e84983d8-a748-50a7-8942-a4c48ea3532e

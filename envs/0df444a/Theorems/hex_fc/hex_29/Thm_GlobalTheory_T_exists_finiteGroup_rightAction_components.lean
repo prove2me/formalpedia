@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_29.Thm_GlobalTheory_T_exists_finiteGroup_rightAction_components
 -- name    : GlobalTheory.T.exists_finiteGroup_rightAction_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:34.336803+00:00
 -- url     : https://prove2.me/theorems/fc295ab2-d8be-56bb-9d96-eac6a74544a0

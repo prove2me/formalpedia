@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c2.Thm_GlobalTheory_FrameCompact_continuous_comps
 -- name    : GlobalTheory.FrameCompact.continuous_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:59.148209+00:00
 -- url     : https://prove2.me/theorems/b0c25fde-aaa6-5018-be9d-f050c1a62d96

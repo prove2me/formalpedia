@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_27.Thm_GlobalTheory_T_datumJets_typePrimeBadPrimesLevelsHypotheses
 -- name    : GlobalTheory.T.datumJets_typePrimeBadPrimesLevelsHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:13.017628+00:00
 -- url     : https://prove2.me/theorems/9e27c1e8-b846-5ac0-b21d-8023d44fef9a

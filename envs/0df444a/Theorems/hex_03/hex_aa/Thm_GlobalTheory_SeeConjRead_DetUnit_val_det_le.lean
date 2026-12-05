@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_aa.Thm_GlobalTheory_SeeConjRead_DetUnit_val_det_le
 -- name    : GlobalTheory.SeeConjRead.DetUnit.val_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:01.661486+00:00
 -- url     : https://prove2.me/theorems/03aa7f14-25a8-5cfd-9111-f61336988229

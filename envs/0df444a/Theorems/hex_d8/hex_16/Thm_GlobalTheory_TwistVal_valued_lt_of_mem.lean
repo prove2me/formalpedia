@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_16.Thm_GlobalTheory_TwistVal_valued_lt_of_mem
 -- name    : GlobalTheory.TwistVal.valued_lt_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:26.514012+00:00
 -- url     : https://prove2.me/theorems/d8169d8d-c987-5f90-b7dc-631c1a578084

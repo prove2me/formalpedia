@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f6.Thm_GlobalTheory_RowIndex_hI_neg
 -- name    : GlobalTheory.RowIndex.hI_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:10.121401+00:00
 -- url     : https://prove2.me/theorems/fff66913-bd40-5028-bb09-1eb92fe2963b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f8.Thm_GlobalTheory_obj_rigid_of_pol
 -- name    : GlobalTheory.obj_rigid_of_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T08:35:02.145065+00:00
 -- url     : https://prove2.me/theorems/71f8b18c-b803-44b2-adae-f3431391fe9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fb.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_le_map_of_qb_le
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.le_map_of_qb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:14.155671+00:00
 -- url     : https://prove2.me/theorems/42fbc96e-49b6-5363-9044-ae40ec3ef4ea

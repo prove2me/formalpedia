@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7a.Thm_GlobalTheory_T_levS_iff_and_levChi_eq_of_redFn_eq
 -- name    : GlobalTheory.T.levS_iff_and_levChi_eq_of_redFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:04.112667+00:00
 -- url     : https://prove2.me/theorems/007a069f-9d7d-57de-b8fa-12c0399899f9

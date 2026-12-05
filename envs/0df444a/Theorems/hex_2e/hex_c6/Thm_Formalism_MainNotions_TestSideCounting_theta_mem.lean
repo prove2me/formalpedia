@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c6.Thm_Formalism_MainNotions_TestSideCounting_theta_mem
 -- name    : Formalism.MainNotions.TestSideCounting.theta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:27:44.20705+00:00
 -- url     : https://prove2.me/theorems/2ec6b5de-2b92-5ae9-9806-ae7a553cf807

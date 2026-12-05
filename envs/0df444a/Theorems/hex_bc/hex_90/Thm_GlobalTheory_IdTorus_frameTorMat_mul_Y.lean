@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_90.Thm_GlobalTheory_IdTorus_frameTorMat_mul_Y
 -- name    : GlobalTheory.IdTorus.frameTorMat_mul_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:31.433683+00:00
 -- url     : https://prove2.me/theorems/bc901f2f-cbf7-5a88-86db-e550e7a77c45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_28.Thm_GlobalTheory_SatBcInj_sum_symJ
 -- name    : GlobalTheory.SatBcInj.sum_symJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:49:45.902608+00:00
 -- url     : https://prove2.me/theorems/5428b51d-13cc-5c84-a6a1-7ce34cb3dae1

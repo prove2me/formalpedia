@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d6.Thm_GlobalTheory_QuotRegular_continuous_reg
 -- name    : GlobalTheory.QuotRegular.continuous_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:08.045723+00:00
 -- url     : https://prove2.me/theorems/66d6d3be-a9a4-5e61-950b-93bed69d1f59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_56.Thm_GlobalTheory_PairInfTypes_infTypesAt
 -- name    : GlobalTheory.PairInfTypes.infTypesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:27.743195+00:00
 -- url     : https://prove2.me/theorems/0156d787-b643-5ae5-aee1-ac761511a5e4

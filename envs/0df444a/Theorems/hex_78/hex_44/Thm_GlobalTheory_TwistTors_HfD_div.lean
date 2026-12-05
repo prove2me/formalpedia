@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_44.Thm_GlobalTheory_TwistTors_HfD_div
 -- name    : GlobalTheory.TwistTors.HfD_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:41.064022+00:00
 -- url     : https://prove2.me/theorems/78443299-7e63-58d5-9857-caddb836ce4b

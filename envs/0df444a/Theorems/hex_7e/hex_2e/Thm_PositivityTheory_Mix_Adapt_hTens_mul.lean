@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2e.Thm_PositivityTheory_Mix_Adapt_hTens_mul
 -- name    : PositivityTheory.Mix.Adapt.hTens_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:58.584843+00:00
 -- url     : https://prove2.me/theorems/7e2ea28e-82dd-57fc-bb22-2d2ac0762650

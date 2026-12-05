@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d0.Thm_GlobalTheory_SignInnerAdjoint_main
 -- name    : GlobalTheory.SignInnerAdjoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:15.465517+00:00
 -- url     : https://prove2.me/theorems/20d09a55-0b39-557c-9e27-910e174d7ded

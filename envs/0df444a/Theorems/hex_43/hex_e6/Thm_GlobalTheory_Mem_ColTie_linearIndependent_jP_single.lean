@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e6.Thm_GlobalTheory_Mem_ColTie_linearIndependent_jP_single
 -- name    : GlobalTheory.Mem.ColTie.linearIndependent_jP_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:27:35.711242+00:00
 -- url     : https://prove2.me/theorems/43e6ccfd-6b65-5eff-b723-6d91136e43a0

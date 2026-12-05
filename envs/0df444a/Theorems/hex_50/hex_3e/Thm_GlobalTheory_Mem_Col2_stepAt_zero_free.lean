@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3e.Thm_GlobalTheory_Mem_Col2_stepAt_zero_free
 -- name    : GlobalTheory.Mem.Col2.stepAt_zero_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:06:47.612849+00:00
 -- url     : https://prove2.me/theorems/503e7e65-df72-5443-ba90-75e5bd3a25d5

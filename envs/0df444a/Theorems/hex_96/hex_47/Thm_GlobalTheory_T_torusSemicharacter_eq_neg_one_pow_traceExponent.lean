@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_47.Thm_GlobalTheory_T_torusSemicharacter_eq_neg_one_pow_traceExponent
 -- name    : GlobalTheory.T.torusSemicharacter_eq_neg_one_pow_traceExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:44.120971+00:00
 -- url     : https://prove2.me/theorems/9647f85e-36b6-5141-a57f-f118cf9ffb60

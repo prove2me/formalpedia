@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_42.Thm_GlobalTheory_T_weighted_sum_decomposition_denominators
 -- name    : GlobalTheory.T.weighted_sum_decomposition_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:40.35649+00:00
 -- url     : https://prove2.me/theorems/c3429551-08ed-55e8-b3dc-de45e43b9074

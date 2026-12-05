@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0e.Thm_GlobalTheory_SkewDetParity_dual_bound
 -- name    : GlobalTheory.SkewDetParity.dual_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:47:41.933479+00:00
 -- url     : https://prove2.me/theorems/a00e0c16-2867-5450-a12c-bc00adf9da75

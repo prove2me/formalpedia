@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e9.Thm_GlobalTheory_NLink_RowCDSize_ratIn_le
 -- name    : GlobalTheory.NLink.RowCDSize.ratIn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:14.992483+00:00
 -- url     : https://prove2.me/theorems/26e9a646-6208-5d26-83dd-37442f89db4b

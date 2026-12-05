@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9d.Thm_GlobalTheory_StabLatInv_isFrame_mul_of_mem_St
 -- name    : GlobalTheory.StabLatInv.isFrame_mul_of_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:09:27.126252+00:00
 -- url     : https://prove2.me/theorems/1a9ddae7-3752-54c3-b129-f5c43dc7ecb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_23.Thm_PositivityTheory_ThKEst_Sq_sqInt_of
 -- name    : PositivityTheory.ThKEst.Sq.sqInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:50:33.856973+00:00
 -- url     : https://prove2.me/theorems/9523c7d7-5b4c-595b-8111-842916841acd

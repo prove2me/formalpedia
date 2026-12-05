@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_06.Thm_GlobalTheory_SumRepAdd_wd_sum_away
 -- name    : GlobalTheory.SumRepAdd.wd_sum_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:43:08.039121+00:00
 -- url     : https://prove2.me/theorems/410627bb-c171-58cd-8023-2521f449c351

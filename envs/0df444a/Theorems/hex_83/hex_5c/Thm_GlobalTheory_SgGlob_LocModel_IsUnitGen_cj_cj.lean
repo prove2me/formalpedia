@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5c.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_cj_cj
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.cj_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:25:29.341394+00:00
 -- url     : https://prove2.me/theorems/835cf122-f2c8-5cb6-b263-f85d52f6df95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0e.Thm_GlobalTheory_JoinRing_join_rings
 -- name    : GlobalTheory.JoinRing.join_rings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:13:04.570067+00:00
 -- url     : https://prove2.me/theorems/ae0e479d-ce17-5748-8907-e146b39b85e7

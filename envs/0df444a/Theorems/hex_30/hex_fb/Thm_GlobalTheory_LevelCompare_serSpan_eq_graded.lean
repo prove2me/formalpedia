@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fb.Thm_GlobalTheory_LevelCompare_serSpan_eq_graded
 -- name    : GlobalTheory.LevelCompare.serSpan_eq_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:00:48.797151+00:00
 -- url     : https://prove2.me/theorems/30fb89a1-8662-589c-8dce-c42cb8fc7e74

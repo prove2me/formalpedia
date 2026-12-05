@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fa.Thm_GlobalTheory_Mem_R3_xi_pickIxTw
 -- name    : GlobalTheory.Mem.R3.xi_pickIxTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:34.759302+00:00
 -- url     : https://prove2.me/theorems/bafa9c7f-f97b-5eee-b0eb-75f281796427

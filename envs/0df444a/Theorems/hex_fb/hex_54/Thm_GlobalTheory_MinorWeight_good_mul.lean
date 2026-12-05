@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_54.Thm_GlobalTheory_MinorWeight_good_mul
 -- name    : GlobalTheory.MinorWeight.good_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:42:29.115862+00:00
 -- url     : https://prove2.me/theorems/fb543ef3-a997-5cee-816a-63978988d142

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3e.Thm_GlobalTheory_StringDecomp_cont_epsQU
 -- name    : GlobalTheory.StringDecomp.cont_epsQU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:21.71778+00:00
 -- url     : https://prove2.me/theorems/0a3eb0d9-25ac-5c6e-919c-97ccf5216350

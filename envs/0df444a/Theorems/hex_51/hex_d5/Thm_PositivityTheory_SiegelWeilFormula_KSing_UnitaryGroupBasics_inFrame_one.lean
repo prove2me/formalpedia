@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_KSing_UnitaryGroupBasics_inFrame_one
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.UnitaryGroupBasics.inFrame_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:36.264613+00:00
 -- url     : https://prove2.me/theorems/51d59e17-1a34-5fd8-be4d-37f3ce202254

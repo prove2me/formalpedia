@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_62.Thm_GlobalTheory_HeckeAbsArch_continuous_archUnit
 -- name    : GlobalTheory.HeckeAbsArch.continuous_archUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:09.315146+00:00
 -- url     : https://prove2.me/theorems/9462fb31-c030-5e61-ac83-677334637c8f

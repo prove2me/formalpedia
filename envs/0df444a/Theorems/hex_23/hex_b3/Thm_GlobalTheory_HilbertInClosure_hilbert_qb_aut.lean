@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b3.Thm_GlobalTheory_HilbertInClosure_hilbert_qb_aut
 -- name    : GlobalTheory.HilbertInClosure.hilbert_qb_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:37:06.145864+00:00
 -- url     : https://prove2.me/theorems/23b37e3b-2860-512a-825d-f920785f9b1d

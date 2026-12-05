@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_59.Thm_GlobalTheory_SplitHomBound_mul_mem_latHat
 -- name    : GlobalTheory.SplitHomBound.mul_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:15.164963+00:00
 -- url     : https://prove2.me/theorems/74591dd9-1864-5d31-bcc9-cecdc5311f48

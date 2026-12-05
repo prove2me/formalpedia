@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_6f.Thm_GlobalTheory_ArchRec_BasisChange_aPlus_sum_dir
 -- name    : GlobalTheory.ArchRec.BasisChange.aPlus_sum_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:38.220408+00:00
 -- url     : https://prove2.me/theorems/e96fc575-857a-5dfa-8944-1f75ca979131

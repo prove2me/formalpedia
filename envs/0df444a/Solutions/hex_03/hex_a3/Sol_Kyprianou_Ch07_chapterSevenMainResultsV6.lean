@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.chapterSevenMainResultsV6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T05:53:30.262482+00:00
 -- url     : https://prove2.me/submissions/efeab9de-3687-41cd-b783-c6bf92c638f1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_b1.hex_9f.Thm_Kyprianou_Ch07_driftingOscillatingIntegralTrichotomy
 import Theorems.hex_8e.hex_7c.Thm_Kyprianou_Ch07_driftingOscillatingLevyMeasureCriterionV2

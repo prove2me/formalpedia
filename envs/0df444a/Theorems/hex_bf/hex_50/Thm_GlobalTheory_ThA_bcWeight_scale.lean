@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_50.Thm_GlobalTheory_ThA_bcWeight_scale
 -- name    : GlobalTheory.ThA.bcWeight_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:08.807339+00:00
 -- url     : https://prove2.me/theorems/bf50a028-d51b-524e-8dd1-c4c010eae082

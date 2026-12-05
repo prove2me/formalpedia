@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c5.Thm_GlobalTheory_WeakHolFamily_bdd_of_pair
 -- name    : GlobalTheory.WeakHolFamily.bdd_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:13.298016+00:00
 -- url     : https://prove2.me/theorems/68c5d0e4-42b7-5f0f-ac2b-a9641470ab83

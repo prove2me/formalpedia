@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6b.Thm_GlobalTheory_IntTerm_Term_existsUnique_isId
 -- name    : GlobalTheory.IntTerm.Term.existsUnique_isId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:35.282462+00:00
 -- url     : https://prove2.me/theorems/c36b5381-d1f2-5ea3-866a-0bce8c4c749e

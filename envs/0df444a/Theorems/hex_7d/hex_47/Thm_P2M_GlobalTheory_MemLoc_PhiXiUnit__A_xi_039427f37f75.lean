@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_47.Thm_P2M_GlobalTheory_MemLoc_PhiXiUnit__A_xi_039427f37f75
 -- name    : P2M_GlobalTheory_MemLoc_PhiXiUnit__A_xi_039427f37f75
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:50.090293+00:00
 -- url     : https://prove2.me/theorems/7d47ea97-8c86-5bc9-96d3-fe34826d2acb

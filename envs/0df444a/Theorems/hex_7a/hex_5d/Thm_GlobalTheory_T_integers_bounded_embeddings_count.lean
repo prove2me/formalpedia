@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5d.Thm_GlobalTheory_T_integers_bounded_embeddings_count
 -- name    : GlobalTheory.T.integers_bounded_embeddings_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:13.955943+00:00
 -- url     : https://prove2.me/theorems/7a5dcee7-27b5-5a0c-bd0f-cdb5eae67831

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_80.Thm_GlobalTheory_ExpDef_logChi_eq
 -- name    : GlobalTheory.ExpDef.logChi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:01.399081+00:00
 -- url     : https://prove2.me/theorems/8a80c870-b208-5026-ba97-b0b9ec1aca8c

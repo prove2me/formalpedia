@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cc.Thm_GlobalTheory_T_levi_irreducible_tensor_decomposition
 -- name    : GlobalTheory.T.levi_irreducible_tensor_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:55:37.276423+00:00
 -- url     : https://prove2.me/theorems/fccc20ac-e717-5dbf-9e23-5d753afd97f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e1.Thm_GlobalTheory_TwBridge_existsUnique_isGL
 -- name    : GlobalTheory.TwBridge.existsUnique_isGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:33.597661+00:00
 -- url     : https://prove2.me/theorems/7de19d9b-894b-5564-9a3e-2512bbd1fc0b

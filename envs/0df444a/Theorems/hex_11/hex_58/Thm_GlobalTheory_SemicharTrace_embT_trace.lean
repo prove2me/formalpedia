@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_58.Thm_GlobalTheory_SemicharTrace_embT_trace
 -- name    : GlobalTheory.SemicharTrace.embT_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:28.987853+00:00
 -- url     : https://prove2.me/theorems/1158be70-9384-567f-91a5-199e2e0f8372

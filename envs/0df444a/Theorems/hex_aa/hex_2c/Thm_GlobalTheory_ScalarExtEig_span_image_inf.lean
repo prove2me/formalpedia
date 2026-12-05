@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2c.Thm_GlobalTheory_ScalarExtEig_span_image_inf
 -- name    : GlobalTheory.ScalarExtEig.span_image_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:43.682742+00:00
 -- url     : https://prove2.me/theorems/aa2c4a9a-452c-5800-b1af-070a18eb8ddb

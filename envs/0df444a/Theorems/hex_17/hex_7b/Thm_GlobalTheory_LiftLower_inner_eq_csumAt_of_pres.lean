@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7b.Thm_GlobalTheory_LiftLower_inner_eq_csumAt_of_pres
 -- name    : GlobalTheory.LiftLower.inner_eq_csumAt_of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:58.16348+00:00
 -- url     : https://prove2.me/theorems/177bd0ee-3e53-5135-933f-db36d210c479

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_64.Thm_GlobalTheory_T_log_liftEigenvalue_lowerBound_otherPlaces
 -- name    : GlobalTheory.T.log_liftEigenvalue_lowerBound_otherPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:03.232086+00:00
 -- url     : https://prove2.me/theorems/6964ccee-3647-5997-83b7-3826690dd02a

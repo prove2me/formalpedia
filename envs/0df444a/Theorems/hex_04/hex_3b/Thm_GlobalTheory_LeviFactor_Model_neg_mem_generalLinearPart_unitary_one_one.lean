@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3b.Thm_GlobalTheory_LeviFactor_Model_neg_mem_generalLinearPart_unitary_one_one
 -- name    : GlobalTheory.LeviFactor.Model.neg_mem_generalLinearPart_unitary_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:41:19.792209+00:00
 -- url     : https://prove2.me/theorems/043bff07-98ab-53c4-8dd0-37a1a0dce2ad

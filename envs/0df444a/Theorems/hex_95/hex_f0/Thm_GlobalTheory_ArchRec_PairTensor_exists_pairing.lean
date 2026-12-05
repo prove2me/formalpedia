@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f0.Thm_GlobalTheory_ArchRec_PairTensor_exists_pairing
 -- name    : GlobalTheory.ArchRec.PairTensor.exists_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:26.157829+00:00
 -- url     : https://prove2.me/theorems/95f0a89f-0e8d-5598-8ce4-350c10ce8cd2

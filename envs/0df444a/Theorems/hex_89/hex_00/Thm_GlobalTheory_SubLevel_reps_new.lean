@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_00.Thm_GlobalTheory_SubLevel_reps_new
 -- name    : GlobalTheory.SubLevel.reps_new
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:42.951554+00:00
 -- url     : https://prove2.me/theorems/8900cc77-0ce6-5d25-af1d-40bf21bdfd95

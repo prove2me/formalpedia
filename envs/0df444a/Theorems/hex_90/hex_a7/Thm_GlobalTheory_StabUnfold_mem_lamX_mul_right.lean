@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a7.Thm_GlobalTheory_StabUnfold_mem_lamX_mul_right
 -- name    : GlobalTheory.StabUnfold.mem_lamX_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:07.782614+00:00
 -- url     : https://prove2.me/theorems/90a7777d-8ce6-5e00-be5f-ef38236b466b

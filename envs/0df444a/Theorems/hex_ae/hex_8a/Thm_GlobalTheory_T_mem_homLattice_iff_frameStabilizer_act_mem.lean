@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8a.Thm_GlobalTheory_T_mem_homLattice_iff_frameStabilizer_act_mem
 -- name    : GlobalTheory.T.mem_homLattice_iff_frameStabilizer_act_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:20:59.079637+00:00
 -- url     : https://prove2.me/theorems/ae8ab32b-6393-55ea-89fa-a880f1e134b1

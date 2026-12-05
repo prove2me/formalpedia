@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e9.Thm_GlobalTheory_T_gluedHermitianLattice_unique
 -- name    : GlobalTheory.T.gluedHermitianLattice_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:41.507506+00:00
 -- url     : https://prove2.me/theorems/3ee9ab04-5d6c-5a31-a9f4-5f25b079f133

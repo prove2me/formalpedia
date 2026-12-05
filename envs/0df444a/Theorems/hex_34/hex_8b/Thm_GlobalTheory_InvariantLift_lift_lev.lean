@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8b.Thm_GlobalTheory_InvariantLift_lift_lev
 -- name    : GlobalTheory.InvariantLift.lift_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:26.847822+00:00
 -- url     : https://prove2.me/theorems/348b390a-0962-56c3-8beb-344c17efadb9

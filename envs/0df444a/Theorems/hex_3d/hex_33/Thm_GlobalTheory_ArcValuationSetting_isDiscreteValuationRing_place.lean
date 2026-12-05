@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_GlobalTheory_ArcValuationSetting_isDiscreteValuationRing_place
 -- name    : GlobalTheory.ArcValuationSetting.isDiscreteValuationRing_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:25.554585+00:00
 -- url     : https://prove2.me/theorems/3d3308a7-041b-5322-b950-f77233be04d6

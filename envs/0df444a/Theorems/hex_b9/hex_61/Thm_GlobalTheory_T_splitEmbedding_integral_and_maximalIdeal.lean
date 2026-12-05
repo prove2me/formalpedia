@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_61.Thm_GlobalTheory_T_splitEmbedding_integral_and_maximalIdeal
 -- name    : GlobalTheory.T.splitEmbedding_integral_and_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:23.362813+00:00
 -- url     : https://prove2.me/theorems/b961bf96-e10e-56fc-833c-d5445a6bed71

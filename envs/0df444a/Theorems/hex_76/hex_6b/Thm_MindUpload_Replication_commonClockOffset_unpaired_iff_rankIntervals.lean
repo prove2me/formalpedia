@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6b.Thm_MindUpload_Replication_commonClockOffset_unpaired_iff_rankIntervals
 -- name    : MindUpload.Replication.commonClockOffset_unpaired_iff_rankIntervals
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T04:38:39.048654+00:00
 -- url     : https://prove2.me/theorems/766b8cba-378c-5ad8-a077-696586ad0c64

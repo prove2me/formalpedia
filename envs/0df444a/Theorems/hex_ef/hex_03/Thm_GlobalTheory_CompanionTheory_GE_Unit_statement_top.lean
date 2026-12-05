@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_03.Thm_GlobalTheory_CompanionTheory_GE_Unit_statement_top
 -- name    : GlobalTheory.CompanionTheory.GE.Unit.statement_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:57.479763+00:00
 -- url     : https://prove2.me/theorems/ef03d8e4-6c09-5c0d-b608-d4534dc46d33

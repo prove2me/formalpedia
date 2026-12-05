@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_db.Thm_GlobalTheory_GKLie_actU_eq
 -- name    : GlobalTheory.GKLie.actU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:05:47.151825+00:00
 -- url     : https://prove2.me/theorems/06dbb648-29b3-533d-a4d8-7595a862b117

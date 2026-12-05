@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d9.Thm_GlobalTheory_T_induced_cell_semisimplification
 -- name    : GlobalTheory.T.induced_cell_semisimplification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:16:59.441585+00:00
 -- url     : https://prove2.me/theorems/58d94308-b0ca-57e7-96db-63fa5bb66dd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9b.Thm_GlobalTheory_BrUnique_unitaryEquiv_eq_smul
 -- name    : GlobalTheory.BrUnique.unitaryEquiv_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:24:01.809979+00:00
 -- url     : https://prove2.me/theorems/659b112f-a2c9-5238-8db7-51cd097d1d8f

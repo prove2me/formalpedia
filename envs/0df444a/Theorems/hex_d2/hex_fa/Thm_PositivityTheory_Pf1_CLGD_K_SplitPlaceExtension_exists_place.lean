@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fa.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_exists_place
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:29.615886+00:00
 -- url     : https://prove2.me/theorems/d2fa2537-0884-5754-af98-90af90ce88c6

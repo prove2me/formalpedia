@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_16.Thm_GlobalTheory_SiegelPtAt_sqrt_at_point
 -- name    : GlobalTheory.SiegelPtAt.sqrt_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:06.770609+00:00
 -- url     : https://prove2.me/theorems/b0169097-1a8a-5503-a146-ed411c8f2f08

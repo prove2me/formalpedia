@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fb.Thm_GlobalTheory_LevExt_mulVec_sub_mem_hatV
 -- name    : GlobalTheory.LevExt.mulVec_sub_mem_hatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:56.252482+00:00
 -- url     : https://prove2.me/theorems/67fb9081-4d30-5c5b-9f77-34559a3ac817

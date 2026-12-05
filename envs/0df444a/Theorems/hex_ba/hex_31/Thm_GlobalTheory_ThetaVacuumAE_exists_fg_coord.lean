@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_31.Thm_GlobalTheory_ThetaVacuumAE_exists_fg_coord
 -- name    : GlobalTheory.ThetaVacuumAE.exists_fg_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:43.052256+00:00
 -- url     : https://prove2.me/theorems/ba317674-e08c-5a13-a2b5-80ea11fe0cbe

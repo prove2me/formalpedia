@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_52.Thm_GlobalTheory_VolumeIndep_latticeIndependence
 -- name    : GlobalTheory.VolumeIndep.latticeIndependence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:46.34048+00:00
 -- url     : https://prove2.me/theorems/f35287e4-da11-557d-b2ee-030eaef7342d

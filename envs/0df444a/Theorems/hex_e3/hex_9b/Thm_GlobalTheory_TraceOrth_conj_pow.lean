@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9b.Thm_GlobalTheory_TraceOrth_conj_pow
 -- name    : GlobalTheory.TraceOrth.conj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:07.400023+00:00
 -- url     : https://prove2.me/theorems/e39b47ff-d10d-5906-bc23-09eb5e83bc0e

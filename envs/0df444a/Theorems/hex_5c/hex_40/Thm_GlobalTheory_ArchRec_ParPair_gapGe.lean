@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_ArchRec_ParPair_gapGe
 -- name    : GlobalTheory.ArchRec.ParPair.gapGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:32.778808+00:00
 -- url     : https://prove2.me/theorems/5c40c8ab-6eed-5e7c-982c-2be2ba8efbed

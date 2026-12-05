@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b1.Thm_GlobalTheory_T_rowTest_complexSide_of_hilbert_models
 -- name    : GlobalTheory.T.rowTest_complexSide_of_hilbert_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:27.751064+00:00
 -- url     : https://prove2.me/theorems/c8b11882-9b41-5219-9c81-103bb66d821e

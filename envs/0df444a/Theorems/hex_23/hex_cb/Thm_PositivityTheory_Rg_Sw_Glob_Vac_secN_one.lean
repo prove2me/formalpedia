@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cb.Thm_PositivityTheory_Rg_Sw_Glob_Vac_secN_one
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.secN_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:24:55.814079+00:00
 -- url     : https://prove2.me/theorems/23cbdf07-9d05-5485-9422-36f5f58d6cc8

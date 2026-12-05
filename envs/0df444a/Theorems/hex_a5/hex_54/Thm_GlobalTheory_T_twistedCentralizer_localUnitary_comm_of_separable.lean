@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_54.Thm_GlobalTheory_T_twistedCentralizer_localUnitary_comm_of_separable
 -- name    : GlobalTheory.T.twistedCentralizer_localUnitary_comm_of_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:21.37229+00:00
 -- url     : https://prove2.me/theorems/a5545ccd-704c-5da2-b3dc-b9bc4ac58e72

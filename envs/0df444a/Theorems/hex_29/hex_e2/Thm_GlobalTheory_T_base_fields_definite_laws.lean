@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e2.Thm_GlobalTheory_T_base_fields_definite_laws
 -- name    : GlobalTheory.T.base_fields_definite_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:58.24753+00:00
 -- url     : https://prove2.me/theorems/29e27810-7dc8-5ca9-8ca6-5cb5bbf12221

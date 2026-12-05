@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_76.Thm_Formalism_L2_KerInert_MMOnb_prj_mem
 -- name    : Formalism.L2.KerInert.MMOnb.prj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:11.635774+00:00
 -- url     : https://prove2.me/theorems/af766ae1-dafa-58d3-9210-15c0db5e7395

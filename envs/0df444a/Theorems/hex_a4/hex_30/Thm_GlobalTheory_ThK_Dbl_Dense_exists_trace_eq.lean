@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_30.Thm_GlobalTheory_ThK_Dbl_Dense_exists_trace_eq
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:47.916923+00:00
 -- url     : https://prove2.me/theorems/a430ec61-8891-57a0-9bb3-7188324bb1ee

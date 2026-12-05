@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a8.Thm_GlobalTheory_EnvCommLie_jointSm_der
 -- name    : GlobalTheory.EnvCommLie.jointSm_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:10.774474+00:00
 -- url     : https://prove2.me/theorems/c0a866c8-d26b-55e9-9fa7-667255b20f38

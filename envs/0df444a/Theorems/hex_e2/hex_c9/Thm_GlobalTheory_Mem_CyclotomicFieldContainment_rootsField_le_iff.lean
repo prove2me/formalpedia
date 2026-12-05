@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c9.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_rootsField_le_iff
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.rootsField_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:25.779614+00:00
 -- url     : https://prove2.me/theorems/e2c9acb0-d311-5fa0-8d3b-9319e0f26ce7

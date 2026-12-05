@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cc.Thm_GlobalTheory_StringDecomp_cont_epsQU_inv
 -- name    : GlobalTheory.StringDecomp.cont_epsQU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:28.670884+00:00
 -- url     : https://prove2.me/theorems/b7cc612a-a9b0-57d1-b001-e17e95eef18a

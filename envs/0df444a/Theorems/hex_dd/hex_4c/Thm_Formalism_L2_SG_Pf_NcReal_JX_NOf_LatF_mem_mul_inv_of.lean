@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4c.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_mem_mul_inv_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.mem_mul_inv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:19.009943+00:00
 -- url     : https://prove2.me/theorems/dd4c612b-100c-5bac-8521-ed81edbf1295

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d9.Thm_GlobalTheory_wachShift_mem_of_N1used
 -- name    : GlobalTheory.wachShift_mem_of_N1used
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:52.46803+00:00
 -- url     : https://prove2.me/theorems/4bd9b340-6df7-5249-8976-2726fc7b71e9

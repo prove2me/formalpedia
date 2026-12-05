@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_dd.Thm_GlobalTheory_VacResNonvan_symp_vecMulVec_self_eq_zero
 -- name    : GlobalTheory.VacResNonvan.symp_vecMulVec_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:55.356718+00:00
 -- url     : https://prove2.me/theorems/fbdd61e7-aee5-5c22-87b3-f55735d6b7ae

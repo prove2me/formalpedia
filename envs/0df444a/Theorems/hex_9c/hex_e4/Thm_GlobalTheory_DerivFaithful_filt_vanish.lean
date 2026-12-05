@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e4.Thm_GlobalTheory_DerivFaithful_filt_vanish
 -- name    : GlobalTheory.DerivFaithful.filt_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:52.280142+00:00
 -- url     : https://prove2.me/theorems/9ce4dda3-78bc-5650-b462-bb2a2d5e3c10

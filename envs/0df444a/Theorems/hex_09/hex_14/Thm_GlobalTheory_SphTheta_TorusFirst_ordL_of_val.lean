@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_14.Thm_GlobalTheory_SphTheta_TorusFirst_ordL_of_val
 -- name    : GlobalTheory.SphTheta.TorusFirst.ordL_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:40.15593+00:00
 -- url     : https://prove2.me/theorems/0914253e-f15e-5974-9e9a-d4d8599bdd5f

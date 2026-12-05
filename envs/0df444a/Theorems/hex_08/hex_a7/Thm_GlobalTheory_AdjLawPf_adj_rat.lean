@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a7.Thm_GlobalTheory_AdjLawPf_adj_rat
 -- name    : GlobalTheory.AdjLawPf.adj_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:03:45.438986+00:00
 -- url     : https://prove2.me/theorems/08a7ac95-6814-5a53-ad13-bcde63822db9

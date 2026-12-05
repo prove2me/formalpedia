@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ce.Thm_GlobalTheory_ExpImage_IntCoc_logZl_one
 -- name    : GlobalTheory.ExpImage.IntCoc.logZl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:19:33.074466+00:00
 -- url     : https://prove2.me/theorems/4cce4b75-bb58-534d-a0f4-7e62cba25d51

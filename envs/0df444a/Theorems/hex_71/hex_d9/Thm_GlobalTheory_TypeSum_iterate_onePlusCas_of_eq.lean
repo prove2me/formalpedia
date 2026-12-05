@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d9.Thm_GlobalTheory_TypeSum_iterate_onePlusCas_of_eq
 -- name    : GlobalTheory.TypeSum.iterate_onePlusCas_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:27.054659+00:00
 -- url     : https://prove2.me/theorems/71d9b02f-0e98-522b-a621-483e069fea3b

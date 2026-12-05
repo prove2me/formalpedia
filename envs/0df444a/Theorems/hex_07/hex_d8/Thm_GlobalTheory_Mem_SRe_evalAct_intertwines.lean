@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d8.Thm_GlobalTheory_Mem_SRe_evalAct_intertwines
 -- name    : GlobalTheory.Mem.SRe.evalAct_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:24:26.161952+00:00
 -- url     : https://prove2.me/theorems/07d8379e-1ec2-5ce2-8dba-657385fa9d77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d6.Thm_GlobalTheory_ThetaGLSub_SumProper_mk_om
 -- name    : GlobalTheory.ThetaGLSub.SumProper.mk_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:49:58.094153+00:00
 -- url     : https://prove2.me/theorems/ecd65c85-49c0-58ce-b727-0ad4b93f745d

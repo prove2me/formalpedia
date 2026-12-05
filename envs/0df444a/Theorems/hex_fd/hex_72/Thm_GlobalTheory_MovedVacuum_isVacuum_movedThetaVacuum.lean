@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_72.Thm_GlobalTheory_MovedVacuum_isVacuum_movedThetaVacuum
 -- name    : GlobalTheory.MovedVacuum.isVacuum_movedThetaVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:19.550385+00:00
 -- url     : https://prove2.me/theorems/fd720487-fa0b-5645-8439-a64ae6e80ecc

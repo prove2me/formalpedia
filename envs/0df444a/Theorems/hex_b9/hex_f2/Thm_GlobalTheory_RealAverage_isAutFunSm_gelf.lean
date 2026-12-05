@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f2.Thm_GlobalTheory_RealAverage_isAutFunSm_gelf
 -- name    : GlobalTheory.RealAverage.isAutFunSm_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:41.950931+00:00
 -- url     : https://prove2.me/theorems/b9f23ed9-f257-5d20-8c76-aa1a47f9c409

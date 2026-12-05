@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dc.Thm_GlobalTheory_ScalarExtEig_span_image_maxGenEigenspace
 -- name    : GlobalTheory.ScalarExtEig.span_image_maxGenEigenspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:46.672632+00:00
 -- url     : https://prove2.me/theorems/dedcd00e-3631-5b81-aca9-080c226b0f37

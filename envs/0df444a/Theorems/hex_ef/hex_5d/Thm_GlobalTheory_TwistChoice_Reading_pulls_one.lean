@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5d.Thm_GlobalTheory_TwistChoice_Reading_pulls_one
 -- name    : GlobalTheory.TwistChoice.Reading.pulls_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:44.651887+00:00
 -- url     : https://prove2.me/theorems/ef5de3d9-a20b-5a20-9275-a67b2e7ae26c

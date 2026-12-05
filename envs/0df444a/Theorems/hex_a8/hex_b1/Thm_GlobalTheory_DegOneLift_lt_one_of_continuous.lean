@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b1.Thm_GlobalTheory_DegOneLift_lt_one_of_continuous
 -- name    : GlobalTheory.DegOneLift.lt_one_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:34.31259+00:00
 -- url     : https://prove2.me/theorems/a8b102cb-0ac7-5f83-8fbf-de2ce77efdfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_82.Thm_GlobalTheory_T_exists_chowForm_generic_hyperplane_section
 -- name    : GlobalTheory.T.exists_chowForm_generic_hyperplane_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:50.971957+00:00
 -- url     : https://prove2.me/theorems/058212f7-26a5-579a-b9a2-501a2c6bbc10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_GlobalTheory_TypeStep_norm_unitCharExtendedByZero_eq_one
 -- name    : GlobalTheory.TypeStep.norm_unitCharExtendedByZero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:54.253953+00:00
 -- url     : https://prove2.me/theorems/d13a7b7c-bbdd-592d-b185-a32cd8f62290

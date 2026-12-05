@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d2.Thm_GlobalTheory_StabDet_toEAf_detAt
 -- name    : GlobalTheory.StabDet.toEAf_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:40.074409+00:00
 -- url     : https://prove2.me/theorems/95d238c8-69a5-5dd3-a723-f45d5285b7a2

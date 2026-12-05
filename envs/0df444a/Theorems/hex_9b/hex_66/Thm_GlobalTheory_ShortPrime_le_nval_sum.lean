@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_66.Thm_GlobalTheory_ShortPrime_le_nval_sum
 -- name    : GlobalTheory.ShortPrime.le_nval_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:02.248721+00:00
 -- url     : https://prove2.me/theorems/9b660664-6417-529e-b6f0-b7b92c835e84

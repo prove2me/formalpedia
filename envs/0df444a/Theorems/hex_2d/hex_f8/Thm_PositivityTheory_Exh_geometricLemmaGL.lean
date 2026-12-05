@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f8.Thm_PositivityTheory_Exh_geometricLemmaGL
 -- name    : PositivityTheory.Exh.geometricLemmaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:35:03.270578+00:00
 -- url     : https://prove2.me/theorems/2df87f6c-cf65-54f6-80fb-0317060749c4

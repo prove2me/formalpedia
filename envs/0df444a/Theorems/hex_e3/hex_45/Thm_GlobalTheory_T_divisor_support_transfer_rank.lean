@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_GlobalTheory_T_divisor_support_transfer_rank
 -- name    : GlobalTheory.T.divisor_support_transfer_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:32.098719+00:00
 -- url     : https://prove2.me/theorems/e345ad71-9c8d-5041-aeaa-09ac0a4b401e

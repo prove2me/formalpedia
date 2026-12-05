@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3d.Thm_GlobalTheory_Published_ChernDegreeComplexModel_mass_fs_nonneg
 -- name    : GlobalTheory.Published.ChernDegreeComplexModel.mass_fs_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:44:53.632133+00:00
 -- url     : https://prove2.me/theorems/b53de552-a248-5566-a4c7-560c19bef331

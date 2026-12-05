@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ff.Thm_GlobalTheory_SplitLinear_idempotent_mul_add_one_sub_inverse
 -- name    : GlobalTheory.SplitLinear.idempotent_mul_add_one_sub_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:22.480671+00:00
 -- url     : https://prove2.me/theorems/b7ff6139-d6be-5f03-bcf4-22baa0665bf6

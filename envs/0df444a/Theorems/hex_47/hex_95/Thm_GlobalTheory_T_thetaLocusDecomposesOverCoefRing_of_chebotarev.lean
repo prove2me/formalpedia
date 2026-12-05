@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_95.Thm_GlobalTheory_T_thetaLocusDecomposesOverCoefRing_of_chebotarev
 -- name    : GlobalTheory.T.thetaLocusDecomposesOverCoefRing_of_chebotarev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:57.475643+00:00
 -- url     : https://prove2.me/theorems/4795ca31-66fb-58cd-9856-23380b6ae869

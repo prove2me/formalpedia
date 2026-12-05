@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_96.Thm_GlobalTheory_UnitaryTrick_position_wedge
 -- name    : GlobalTheory.UnitaryTrick.position_wedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:55.73638+00:00
 -- url     : https://prove2.me/theorems/3f9645bb-a189-5386-a415-56b2b6a6d10e

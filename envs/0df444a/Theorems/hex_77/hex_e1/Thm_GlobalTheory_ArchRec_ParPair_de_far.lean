@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e1.Thm_GlobalTheory_ArchRec_ParPair_de_far
 -- name    : GlobalTheory.ArchRec.ParPair.de_far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:14:41.432848+00:00
 -- url     : https://prove2.me/theorems/77e115e2-593f-52b7-91ef-44027220005b

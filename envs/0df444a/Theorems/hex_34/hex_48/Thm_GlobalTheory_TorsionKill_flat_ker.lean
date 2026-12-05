@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_48.Thm_GlobalTheory_TorsionKill_flat_ker
 -- name    : GlobalTheory.TorsionKill.flat_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:07.596649+00:00
 -- url     : https://prove2.me/theorems/344821e3-2806-5f7c-89f0-31ea1459fc52

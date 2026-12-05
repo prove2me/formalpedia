@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e8.Thm_GlobalTheory_T_latticeTransport_congruence_of_frameVectors
 -- name    : GlobalTheory.T.latticeTransport_congruence_of_frameVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:37.145307+00:00
 -- url     : https://prove2.me/theorems/5ce89662-6ccd-5007-a461-1805e2df54a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ea.Thm_GlobalTheory_T_symmetricTranslate_mul_of_coprime_orders
 -- name    : GlobalTheory.T.symmetricTranslate_mul_of_coprime_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:14:16.412474+00:00
 -- url     : https://prove2.me/theorems/5aea366c-8019-55ae-8706-b05c10914022

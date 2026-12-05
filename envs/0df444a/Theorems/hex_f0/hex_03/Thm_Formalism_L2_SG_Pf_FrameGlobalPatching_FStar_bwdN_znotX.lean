@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_03.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdN_znotX
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.bwdN_znotX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:55:42.376507+00:00
 -- url     : https://prove2.me/theorems/f003c6b0-3ef1-59cd-ab60-d8e0bbe8b8b0

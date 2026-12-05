@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bc.Thm_GlobalTheory_T_genLin_tamagawa_volume
 -- name    : GlobalTheory.T.genLin_tamagawa_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:58.179163+00:00
 -- url     : https://prove2.me/theorems/27bc4040-fa94-5548-80ae-09d2c8e767a9

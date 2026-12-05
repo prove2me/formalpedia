@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_95.Thm_GlobalTheory_SemicharTrace_al_mul_neg_one_pow
 -- name    : GlobalTheory.SemicharTrace.al_mul_neg_one_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:58.122749+00:00
 -- url     : https://prove2.me/theorems/4f95fa91-64ca-5603-a38e-ba7a374ed579

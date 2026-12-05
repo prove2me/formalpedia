@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4e.Thm_Formalism_FourierDecayAlt_P_CutBP_truncated_limit_evaluation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.truncated_limit_evaluation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:01:07.804137+00:00
 -- url     : https://prove2.me/theorems/b14ef468-b87c-5163-b2a2-1b2e0d5f7b36

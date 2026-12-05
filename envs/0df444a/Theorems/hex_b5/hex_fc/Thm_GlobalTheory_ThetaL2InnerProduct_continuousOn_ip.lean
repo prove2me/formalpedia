@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fc.Thm_GlobalTheory_ThetaL2InnerProduct_continuousOn_ip
 -- name    : GlobalTheory.ThetaL2InnerProduct.continuousOn_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:01.800349+00:00
 -- url     : https://prove2.me/theorems/b5fc365f-16c9-5e68-af46-824d18518948

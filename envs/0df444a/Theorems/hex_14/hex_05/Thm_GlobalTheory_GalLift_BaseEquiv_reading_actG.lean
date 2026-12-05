@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_05.Thm_GlobalTheory_GalLift_BaseEquiv_reading_actG
 -- name    : GlobalTheory.GalLift.BaseEquiv.reading_actG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:57:21.076844+00:00
 -- url     : https://prove2.me/theorems/140506e3-bc77-5576-9f4b-afc8a402e2d2

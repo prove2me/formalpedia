@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9b.Thm_GlobalTheory_Models_RankZeroFamily_famCore
 -- name    : GlobalTheory.Models.RankZeroFamily.famCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:52:00.245592+00:00
 -- url     : https://prove2.me/theorems/eb9b80f9-afa1-5ad6-a581-5c968bc5b7b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c1.Thm_GlobalTheory_StabUnfold_real_quot
 -- name    : GlobalTheory.StabUnfold.real_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:19.748628+00:00
 -- url     : https://prove2.me/theorems/12c16ce1-9a13-51fc-b03d-65528db94403

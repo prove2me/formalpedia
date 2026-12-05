@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_34.Thm_GlobalTheory_SstPer_SFil_texp_zero
 -- name    : GlobalTheory.SstPer.SFil.texp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:52.529725+00:00
 -- url     : https://prove2.me/theorems/5e34bb84-bfac-5ee9-91e7-359f0fb307bd

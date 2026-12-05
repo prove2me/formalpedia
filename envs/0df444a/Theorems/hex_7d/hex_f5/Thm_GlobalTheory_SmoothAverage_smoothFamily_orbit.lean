@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f5.Thm_GlobalTheory_SmoothAverage_smoothFamily_orbit
 -- name    : GlobalTheory.SmoothAverage.smoothFamily_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:28.876398+00:00
 -- url     : https://prove2.me/theorems/7df588b5-965f-5c10-9b98-e9f7ab9fe567

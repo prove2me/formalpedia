@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_99.Thm_GlobalTheory_TorFin_RightTr_isUni_exp
 -- name    : GlobalTheory.TorFin.RightTr.isUni_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:36.303195+00:00
 -- url     : https://prove2.me/theorems/bf998d0a-3111-5a6e-b7d2-220a9d19e35a

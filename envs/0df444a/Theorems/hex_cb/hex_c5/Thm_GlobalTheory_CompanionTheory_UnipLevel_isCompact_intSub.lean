@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c5.Thm_GlobalTheory_CompanionTheory_UnipLevel_isCompact_intSub
 -- name    : GlobalTheory.CompanionTheory.UnipLevel.isCompact_intSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:35.198119+00:00
 -- url     : https://prove2.me/theorems/cbc54e39-d615-53fd-9b21-eeb9f6ee3bba

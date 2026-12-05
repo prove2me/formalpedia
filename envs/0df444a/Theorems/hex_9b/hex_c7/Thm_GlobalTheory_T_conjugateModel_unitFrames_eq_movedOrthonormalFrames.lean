@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c7.Thm_GlobalTheory_T_conjugateModel_unitFrames_eq_movedOrthonormalFrames
 -- name    : GlobalTheory.T.conjugateModel_unitFrames_eq_movedOrthonormalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:27.408207+00:00
 -- url     : https://prove2.me/theorems/9bc716ea-9757-57a7-a082-aa778420b600

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_69.Thm_GlobalTheory_T_fockSourceGlAction_eq_quadratic_add_nonRaising
 -- name    : GlobalTheory.T.fockSourceGlAction_eq_quadratic_add_nonRaising
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:41.749784+00:00
 -- url     : https://prove2.me/theorems/da699f0c-387e-5a3f-94b3-f7de0faff07c

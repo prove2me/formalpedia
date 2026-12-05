@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_87.Thm_GlobalTheory_KFourier_continuous_integral_paramK
 -- name    : GlobalTheory.KFourier.continuous_integral_paramK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:52:33.316892+00:00
 -- url     : https://prove2.me/theorems/7c875a1d-d7ac-5895-8999-e1d266d23f3c

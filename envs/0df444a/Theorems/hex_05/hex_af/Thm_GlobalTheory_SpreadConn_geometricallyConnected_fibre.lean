@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_af.Thm_GlobalTheory_SpreadConn_geometricallyConnected_fibre
 -- name    : GlobalTheory.SpreadConn.geometricallyConnected_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:22.526798+00:00
 -- url     : https://prove2.me/theorems/05af6142-2709-565e-afbb-67ebd42a2493

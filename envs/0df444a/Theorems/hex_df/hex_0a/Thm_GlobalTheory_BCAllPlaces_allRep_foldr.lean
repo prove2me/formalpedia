@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0a.Thm_GlobalTheory_BCAllPlaces_allRep_foldr
 -- name    : GlobalTheory.BCAllPlaces.allRep_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:01.961622+00:00
 -- url     : https://prove2.me/theorems/df0a308f-3194-5c3f-9dfa-1be04cb2b807

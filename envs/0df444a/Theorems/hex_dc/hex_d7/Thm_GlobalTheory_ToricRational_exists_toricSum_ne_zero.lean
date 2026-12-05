@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d7.Thm_GlobalTheory_ToricRational_exists_toricSum_ne_zero
 -- name    : GlobalTheory.ToricRational.exists_toricSum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:28.58349+00:00
 -- url     : https://prove2.me/theorems/dcd7b41c-3ab8-5f64-8aaf-03d3d31471c2

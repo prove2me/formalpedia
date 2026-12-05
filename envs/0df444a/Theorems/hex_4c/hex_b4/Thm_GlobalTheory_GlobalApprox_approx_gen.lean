@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b4.Thm_GlobalTheory_GlobalApprox_approx_gen
 -- name    : GlobalTheory.GlobalApprox.approx_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:51:07.440489+00:00
 -- url     : https://prove2.me/theorems/4cb496f1-f1da-503b-8cfa-e401ee444192

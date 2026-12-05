@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_59.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_mMap_injective
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.mMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:23.888422+00:00
 -- url     : https://prove2.me/theorems/9459704a-fcd2-51e0-a475-fb4843d54a1c

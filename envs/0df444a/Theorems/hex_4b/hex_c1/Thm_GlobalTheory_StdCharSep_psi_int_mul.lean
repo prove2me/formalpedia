@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c1.Thm_GlobalTheory_StdCharSep_psi_int_mul
 -- name    : GlobalTheory.StdCharSep.psi_int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:35:43.83018+00:00
 -- url     : https://prove2.me/theorems/4bc15a5c-e9b9-5550-8ef8-b2b9e3da587c

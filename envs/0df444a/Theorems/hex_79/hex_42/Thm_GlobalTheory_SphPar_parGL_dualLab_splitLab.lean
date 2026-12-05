@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_42.Thm_GlobalTheory_SphPar_parGL_dualLab_splitLab
 -- name    : GlobalTheory.SphPar.parGL_dualLab_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:40.289144+00:00
 -- url     : https://prove2.me/theorems/7942cb2b-d17b-57da-810f-ddbc8d9cd3a7

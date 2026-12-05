@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_10.Thm_GlobalTheory_ThLoc_LocStd_selfDual_fourfold_curveIdeal_lattice
 -- name    : GlobalTheory.ThLoc.LocStd.selfDual_fourfold_curveIdeal_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:11.066732+00:00
 -- url     : https://prove2.me/theorems/ea1093db-1a6f-5212-8598-9b569c1c0dd8

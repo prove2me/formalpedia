@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_17.Thm_GlobalTheory_T_twistDatumValue_eq_prod_localResidueValues
 -- name    : GlobalTheory.T.twistDatumValue_eq_prod_localResidueValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:44.310602+00:00
 -- url     : https://prove2.me/theorems/72178bf8-d70b-5dd0-a4cd-45c263c30b74

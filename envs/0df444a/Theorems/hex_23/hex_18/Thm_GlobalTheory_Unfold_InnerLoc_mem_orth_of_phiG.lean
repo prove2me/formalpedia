@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_18.Thm_GlobalTheory_Unfold_InnerLoc_mem_orth_of_phiG
 -- name    : GlobalTheory.Unfold.InnerLoc.mem_orth_of_phiG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:20.768737+00:00
 -- url     : https://prove2.me/theorems/23188d50-010e-56b9-8f09-f1233660b0c2

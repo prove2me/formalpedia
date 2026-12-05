@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_53.Thm_GlobalTheory_RowTieRead_L0
 -- name    : GlobalTheory.RowTieRead.L0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:06.940602+00:00
 -- url     : https://prove2.me/theorems/f353c5f0-5ee9-5a77-aea4-6be30870adee

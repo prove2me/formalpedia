@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6d.Thm_GlobalTheory_TypeSum_CasEquiv_kk_orth
 -- name    : GlobalTheory.TypeSum.CasEquiv.kk_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:44.369486+00:00
 -- url     : https://prove2.me/theorems/676d63af-c79a-5086-8b33-a706a21902cf

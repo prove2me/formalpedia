@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_df.Thm_GlobalTheory_LevActs_comp_eq_id
 -- name    : GlobalTheory.LevActs.comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:28:21.713387+00:00
 -- url     : https://prove2.me/theorems/c3dfffa6-b786-519a-9e10-9f623825e7b7

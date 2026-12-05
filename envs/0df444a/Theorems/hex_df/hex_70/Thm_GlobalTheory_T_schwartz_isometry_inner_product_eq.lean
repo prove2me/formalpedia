@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_70.Thm_GlobalTheory_T_schwartz_isometry_inner_product_eq
 -- name    : GlobalTheory.T.schwartz_isometry_inner_product_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:31.202469+00:00
 -- url     : https://prove2.me/theorems/df706fad-463b-5866-aa29-40a73123720e

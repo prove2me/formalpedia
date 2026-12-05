@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_73.Thm_GlobalTheory_ThK_Dbl_Dense_trace_symp
 -- name    : GlobalTheory.ThK.Dbl.Dense.trace_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:54:11.076057+00:00
 -- url     : https://prove2.me/theorems/c473a26f-4c30-5e8f-bff3-9a616da5b16a

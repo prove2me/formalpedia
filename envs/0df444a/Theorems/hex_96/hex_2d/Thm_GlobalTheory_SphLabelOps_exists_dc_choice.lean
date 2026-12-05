@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2d.Thm_GlobalTheory_SphLabelOps_exists_dc_choice
 -- name    : GlobalTheory.SphLabelOps.exists_dc_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:16.655342+00:00
 -- url     : https://prove2.me/theorems/962da868-19f2-54d1-a6c3-ab6660ba5f96

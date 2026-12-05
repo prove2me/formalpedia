@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_96.Thm_GlobalTheory_LowerHeckeSupp_biType_lowU_emb
 -- name    : GlobalTheory.LowerHeckeSupp.biType_lowU_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:31.387351+00:00
 -- url     : https://prove2.me/theorems/0796d49d-e17b-50eb-b997-6ab081f11167

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0b.Thm_GlobalTheory_TwU_KerMove_onV_embH
 -- name    : GlobalTheory.TwU.KerMove.onV_embH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:21.77778+00:00
 -- url     : https://prove2.me/theorems/5f0bc5c5-cbbb-5e6c-906a-0abe2c622c6b

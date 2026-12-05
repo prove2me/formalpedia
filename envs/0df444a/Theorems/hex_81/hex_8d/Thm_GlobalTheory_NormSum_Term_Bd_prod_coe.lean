@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8d.Thm_GlobalTheory_NormSum_Term_Bd_prod_coe
 -- name    : GlobalTheory.NormSum.Term.Bd.prod_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:54:23.528478+00:00
 -- url     : https://prove2.me/theorems/818d4cef-bb37-5821-b289-270171a0bf92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fc.Thm_GlobalTheory_LvT_StabOrder_finite_and_prime_le_frm
 -- name    : GlobalTheory.LvT.StabOrder.finite_and_prime_le_frm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:09.877999+00:00
 -- url     : https://prove2.me/theorems/affc34c2-bd5b-56fc-9fdd-89633d99b948

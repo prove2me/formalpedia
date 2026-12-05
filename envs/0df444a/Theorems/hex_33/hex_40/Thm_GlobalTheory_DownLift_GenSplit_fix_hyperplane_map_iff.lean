@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_40.Thm_GlobalTheory_DownLift_GenSplit_fix_hyperplane_map_iff
 -- name    : GlobalTheory.DownLift.GenSplit.fix_hyperplane_map_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:12.648662+00:00
 -- url     : https://prove2.me/theorems/3340580c-536e-500c-974e-3b8d7f59cbff

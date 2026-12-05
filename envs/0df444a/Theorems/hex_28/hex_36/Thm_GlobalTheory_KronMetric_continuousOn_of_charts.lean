@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_36.Thm_GlobalTheory_KronMetric_continuousOn_of_charts
 -- name    : GlobalTheory.KronMetric.continuousOn_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T03:09:27.296544+00:00
 -- url     : https://prove2.me/theorems/28360bd0-0eb5-5560-a450-70385589dba5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_58.Thm_GlobalTheory_HilbertInClosure_rayField_top_maximal_unramified
 -- name    : GlobalTheory.HilbertInClosure.rayField_top_maximal_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:02:43.777484+00:00
 -- url     : https://prove2.me/theorems/ff587687-5fbf-5655-b38c-2e12db25ab77

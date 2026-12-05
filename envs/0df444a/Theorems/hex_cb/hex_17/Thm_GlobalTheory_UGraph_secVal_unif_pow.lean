@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_17.Thm_GlobalTheory_UGraph_secVal_unif_pow
 -- name    : GlobalTheory.UGraph.secVal_unif_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:01.292462+00:00
 -- url     : https://prove2.me/theorems/cb176cb3-a3d8-59da-9be0-ae42a2b243de

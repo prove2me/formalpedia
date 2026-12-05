@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e5.Thm_GlobalTheory_Mem_ValFin_mem_of_orderDvd
 -- name    : GlobalTheory.Mem.ValFin.mem_of_orderDvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:16:18.05504+00:00
 -- url     : https://prove2.me/theorems/2ae52cc0-d74a-5201-b6ca-e5c78c316cfb

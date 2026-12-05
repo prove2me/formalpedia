@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_51.Thm_GlobalTheory_ThetaAllChar_dHeis_smul
 -- name    : GlobalTheory.ThetaAllChar.dHeis_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:30.973621+00:00
 -- url     : https://prove2.me/theorems/3e51cb03-cf06-5226-9a04-9b6898bb9f01

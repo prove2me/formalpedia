@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_28.Thm_GlobalTheory_KerT_RatLaw_xi_unr
 -- name    : GlobalTheory.KerT.RatLaw.xi_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:07.233928+00:00
 -- url     : https://prove2.me/theorems/49289c1a-70a7-5ffa-8527-38df029c4f79

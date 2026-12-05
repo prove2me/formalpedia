@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_90.Thm_GlobalTheory_SstPer_SFil_texp_map
 -- name    : GlobalTheory.SstPer.SFil.texp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:38.900811+00:00
 -- url     : https://prove2.me/theorems/b1905695-4218-50f2-b1fc-174b3c84d528

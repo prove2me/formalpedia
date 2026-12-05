@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_51.Thm_GlobalTheory_RegSch_CentreRight_rTr_mem_fin
 -- name    : GlobalTheory.RegSch.CentreRight.rTr_mem_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:05.984543+00:00
 -- url     : https://prove2.me/theorems/35514cd1-0bac-5df5-8b44-8906f39488a3

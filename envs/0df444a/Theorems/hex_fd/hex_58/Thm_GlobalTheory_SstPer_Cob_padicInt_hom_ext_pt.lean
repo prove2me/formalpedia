@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_58.Thm_GlobalTheory_SstPer_Cob_padicInt_hom_ext_pt
 -- name    : GlobalTheory.SstPer.Cob.padicInt_hom_ext_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:52.31949+00:00
 -- url     : https://prove2.me/theorems/fd581684-f4a3-5fb0-90e1-a7809127aeb6

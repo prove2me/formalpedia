@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_df.Thm_UpperTheory_admissible_of_newform_attached
 -- name    : UpperTheory.admissible_of_newform_attached
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:22.124549+00:00
 -- url     : https://prove2.me/theorems/e8dfa4e4-5434-529d-a21f-a9bc9c1b542b

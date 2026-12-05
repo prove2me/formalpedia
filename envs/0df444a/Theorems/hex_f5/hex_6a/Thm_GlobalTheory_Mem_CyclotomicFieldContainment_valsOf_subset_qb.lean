@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6a.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_valsOf_subset_qb
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.valsOf_subset_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:33.09588+00:00
 -- url     : https://prove2.me/theorems/f56a9f57-b465-5f83-a980-984a9537da1c

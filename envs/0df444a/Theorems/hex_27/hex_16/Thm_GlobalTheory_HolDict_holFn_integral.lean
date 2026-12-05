@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_16.Thm_GlobalTheory_HolDict_holFn_integral
 -- name    : GlobalTheory.HolDict.holFn_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:05:04.034432+00:00
 -- url     : https://prove2.me/theorems/27161e49-88e9-51ef-b244-57f50ef6a625

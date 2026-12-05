@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6a.Thm_GlobalTheory_TrEll_hform_mulVec_of_unitary
 -- name    : GlobalTheory.TrEll.hform_mulVec_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:19:53.467506+00:00
 -- url     : https://prove2.me/theorems/076a2e99-e360-52ec-858f-ad30c79a1a7c

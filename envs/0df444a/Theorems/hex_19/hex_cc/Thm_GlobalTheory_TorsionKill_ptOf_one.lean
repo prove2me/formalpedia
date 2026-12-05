@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_GlobalTheory_TorsionKill_ptOf_one
 -- name    : GlobalTheory.TorsionKill.ptOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:37.883579+00:00
 -- url     : https://prove2.me/theorems/19cc48ca-c219-520e-85b0-7874756811ec

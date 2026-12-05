@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6c.Thm_GlobalTheory_TameFinitePart_loc_mul_inv
 -- name    : GlobalTheory.TameFinitePart.loc_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:21.379303+00:00
 -- url     : https://prove2.me/theorems/826c70ff-3250-5840-af22-9bcfccc5e6fd

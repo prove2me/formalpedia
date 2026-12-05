@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d1.Thm_GlobalTheory_HeckeRational_rows_dcOp_mem_cmMax
 -- name    : GlobalTheory.HeckeRational.rows_dcOp_mem_cmMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:40:54.524952+00:00
 -- url     : https://prove2.me/theorems/dcd15a64-e79b-55f5-ba15-527503185a8c

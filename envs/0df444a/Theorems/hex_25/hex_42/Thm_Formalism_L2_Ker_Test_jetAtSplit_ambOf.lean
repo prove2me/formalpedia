@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_42.Thm_Formalism_L2_Ker_Test_jetAtSplit_ambOf
 -- name    : Formalism.L2.Ker.Test.jetAtSplit_ambOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:17:21.871988+00:00
 -- url     : https://prove2.me/theorems/2542a382-947e-5c79-b4f9-ba9c66896b69

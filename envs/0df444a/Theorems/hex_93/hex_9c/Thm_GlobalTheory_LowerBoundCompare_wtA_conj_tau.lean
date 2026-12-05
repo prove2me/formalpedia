@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9c.Thm_GlobalTheory_LowerBoundCompare_wtA_conj_tau
 -- name    : GlobalTheory.LowerBoundCompare.wtA_conj_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:07.676483+00:00
 -- url     : https://prove2.me/theorems/939c411f-bbde-5413-8cf4-6173b421aa6c

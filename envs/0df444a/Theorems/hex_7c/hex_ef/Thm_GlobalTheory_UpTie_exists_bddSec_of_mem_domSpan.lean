@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ef.Thm_GlobalTheory_UpTie_exists_bddSec_of_mem_domSpan
 -- name    : GlobalTheory.UpTie.exists_bddSec_of_mem_domSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:23.461483+00:00
 -- url     : https://prove2.me/theorems/7cef592a-b670-52e8-b6da-d4e85e7b09ac

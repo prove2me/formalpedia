@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ae.Thm_GlobalTheory_TypeSum_CasBasis_Expand_entry_opp
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.entry_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:21.256648+00:00
 -- url     : https://prove2.me/theorems/29ae4bd6-d171-55d0-9a86-eeeb1a85e624

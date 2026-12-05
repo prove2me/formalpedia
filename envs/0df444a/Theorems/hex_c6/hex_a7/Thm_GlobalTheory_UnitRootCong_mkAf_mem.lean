@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a7.Thm_GlobalTheory_UnitRootCong_mkAf_mem
 -- name    : GlobalTheory.UnitRootCong.mkAf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:26.218806+00:00
 -- url     : https://prove2.me/theorems/c6a7f55c-36ad-593c-8928-e71985ae2027

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_40.Thm_GlobalTheory_SplitKernel_sub_mem_of_toJet_eq
 -- name    : GlobalTheory.SplitKernel.sub_mem_of_toJet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:54.838175+00:00
 -- url     : https://prove2.me/theorems/f3401e94-0f1a-5c74-81ab-00bfe771580d

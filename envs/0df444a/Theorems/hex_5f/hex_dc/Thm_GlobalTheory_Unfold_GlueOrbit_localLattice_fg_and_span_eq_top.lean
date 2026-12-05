@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_dc.Thm_GlobalTheory_Unfold_GlueOrbit_localLattice_fg_and_span_eq_top
 -- name    : GlobalTheory.Unfold.GlueOrbit.localLattice_fg_and_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:26.146107+00:00
 -- url     : https://prove2.me/theorems/5fdc632f-fa10-5c79-bc0e-2a5db7e6226d

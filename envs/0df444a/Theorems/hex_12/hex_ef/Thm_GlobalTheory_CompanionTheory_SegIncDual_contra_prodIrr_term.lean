@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ef.Thm_GlobalTheory_CompanionTheory_SegIncDual_contra_prodIrr_term
 -- name    : GlobalTheory.CompanionTheory.SegIncDual.contra_prodIrr_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:07:51.611647+00:00
 -- url     : https://prove2.me/theorems/12ef1b71-34ab-5e1d-92f5-a6a89a9a3cea

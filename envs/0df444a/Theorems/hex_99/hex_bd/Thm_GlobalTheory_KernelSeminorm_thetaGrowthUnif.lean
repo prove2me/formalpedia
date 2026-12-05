@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bd.Thm_GlobalTheory_KernelSeminorm_thetaGrowthUnif
 -- name    : GlobalTheory.KernelSeminorm.thetaGrowthUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:33:35.852275+00:00
 -- url     : https://prove2.me/theorems/99bd1fba-5d74-57d9-93e1-b15beb9c3dc8

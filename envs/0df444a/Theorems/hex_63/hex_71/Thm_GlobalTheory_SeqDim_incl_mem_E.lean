@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_71.Thm_GlobalTheory_SeqDim_incl_mem_E
 -- name    : GlobalTheory.SeqDim.incl_mem_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:44.324966+00:00
 -- url     : https://prove2.me/theorems/6371f36d-160d-5a79-b6ed-6b6734fff435

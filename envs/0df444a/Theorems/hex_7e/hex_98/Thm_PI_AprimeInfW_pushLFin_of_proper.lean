@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_98.Thm_PI_AprimeInfW_pushLFin_of_proper
 -- name    : PI.AprimeInfW.pushLFin_of_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:05:50.362925+00:00
 -- url     : https://prove2.me/theorems/7e98fbe9-9f92-5b39-8a9b-5082f50f25a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_92.Thm_GlobalTheory_Mem_SJ_thetaMap_referenceTuple_goodPart_onto_rows
 -- name    : GlobalTheory.Mem.SJ.thetaMap_referenceTuple_goodPart_onto_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:06:52.215392+00:00
 -- url     : https://prove2.me/theorems/6a92c410-6705-576e-9bb1-8e8c6275d76c

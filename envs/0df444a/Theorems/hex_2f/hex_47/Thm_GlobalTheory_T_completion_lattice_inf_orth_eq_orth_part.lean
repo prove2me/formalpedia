@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_47.Thm_GlobalTheory_T_completion_lattice_inf_orth_eq_orth_part
 -- name    : GlobalTheory.T.completion_lattice_inf_orth_eq_orth_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:23.654354+00:00
 -- url     : https://prove2.me/theorems/2f476489-6d06-5af5-be9f-8e4b47657d19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_Mem_Col2_DetProj_valued_compAt_conjP
 -- name    : GlobalTheory.Mem.Col2.DetProj.valued_compAt_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:11.489651+00:00
 -- url     : https://prove2.me/theorems/5c406ebf-967f-58ee-b4ab-9b6c53be2ae4

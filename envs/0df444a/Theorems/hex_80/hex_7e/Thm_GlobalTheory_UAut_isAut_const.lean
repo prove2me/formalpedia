@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7e.Thm_GlobalTheory_UAut_isAut_const
 -- name    : GlobalTheory.UAut.isAut_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:33:02.55538+00:00
 -- url     : https://prove2.me/theorems/807e8bdd-f98f-5f53-92e6-dddefe0d96e0

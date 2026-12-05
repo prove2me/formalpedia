@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_35.Thm_GlobalTheory_Hk3_ChainE_compositeLift_relation_passes_to_rows
 -- name    : GlobalTheory.Hk3.ChainE.compositeLift_relation_passes_to_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:20:57.758569+00:00
 -- url     : https://prove2.me/theorems/31359652-4566-5018-8a59-534626fcdd8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ce.Thm_GlobalTheory_CompanionTheory_CMMirror_tInv_mem_stab
 -- name    : GlobalTheory.CompanionTheory.CMMirror.tInv_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:05.504482+00:00
 -- url     : https://prove2.me/theorems/33cef2b2-2cd9-583d-924b-59d04f04dc53

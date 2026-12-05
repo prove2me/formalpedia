@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_90.Thm_GlobalTheory_ThetaGLSub_SumProper_isSmooth_rhoQ
 -- name    : GlobalTheory.ThetaGLSub.SumProper.isSmooth_rhoQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:50:16.729235+00:00
 -- url     : https://prove2.me/theorems/00904c5d-03b2-5f9b-8b32-2a0c51201db7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e8.Thm_PositivityTheory_SiegelWeilFormula_GReal_gram_mem
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.gram_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:08:05.421831+00:00
 -- url     : https://prove2.me/theorems/c8e84c16-2a08-53f2-9e8a-b1f46ae6e377

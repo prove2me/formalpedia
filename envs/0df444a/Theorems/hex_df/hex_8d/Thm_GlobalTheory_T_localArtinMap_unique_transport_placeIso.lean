@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8d.Thm_GlobalTheory_T_localArtinMap_unique_transport_placeIso
 -- name    : GlobalTheory.T.localArtinMap_unique_transport_placeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:42:21.814775+00:00
 -- url     : https://prove2.me/theorems/df8d6a9c-8b0d-56bf-b420-7bdbe49a8614

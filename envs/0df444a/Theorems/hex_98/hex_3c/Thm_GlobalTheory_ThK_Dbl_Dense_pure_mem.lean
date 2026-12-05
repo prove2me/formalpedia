@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3c.Thm_GlobalTheory_ThK_Dbl_Dense_pure_mem
 -- name    : GlobalTheory.ThK.Dbl.Dense.pure_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:34:41.614223+00:00
 -- url     : https://prove2.me/theorems/983c6ef2-93c9-5e0e-86c0-8ae271641f33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fa.Thm_GlobalTheory_ArchRec_PairTensor_eq_zero_of_ctr
 -- name    : GlobalTheory.ArchRec.PairTensor.eq_zero_of_ctr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:12.363429+00:00
 -- url     : https://prove2.me/theorems/94fae4c9-429e-57f2-ba8d-76d6680de673

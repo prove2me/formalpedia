@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7d.Thm_GlobalTheory_RegSch_Inhab_exists_scalars
 -- name    : GlobalTheory.RegSch.Inhab.exists_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:30.247223+00:00
 -- url     : https://prove2.me/theorems/c07d2717-4202-5f41-874a-f4e5740db789

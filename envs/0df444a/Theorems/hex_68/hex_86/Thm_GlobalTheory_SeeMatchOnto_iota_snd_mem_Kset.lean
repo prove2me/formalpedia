@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_86.Thm_GlobalTheory_SeeMatchOnto_iota_snd_mem_Kset
 -- name    : GlobalTheory.SeeMatchOnto.iota_snd_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:15.816822+00:00
 -- url     : https://prove2.me/theorems/68868761-374d-502d-b794-5dbf83b7fc0c

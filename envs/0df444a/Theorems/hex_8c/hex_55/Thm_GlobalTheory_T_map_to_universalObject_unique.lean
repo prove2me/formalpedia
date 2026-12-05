@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_55.Thm_GlobalTheory_T_map_to_universalObject_unique
 -- name    : GlobalTheory.T.map_to_universalObject_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:42:59.611509+00:00
 -- url     : https://prove2.me/theorems/8c5589e2-6ddd-5999-b6d8-f4191f6ad984

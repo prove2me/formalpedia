@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_51.Thm_GlobalTheory_EisLineModel_isModerateForm_add
 -- name    : GlobalTheory.EisLineModel.isModerateForm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:04.673319+00:00
 -- url     : https://prove2.me/theorems/c4517a6e-cc12-513b-812f-8abfcae8229d

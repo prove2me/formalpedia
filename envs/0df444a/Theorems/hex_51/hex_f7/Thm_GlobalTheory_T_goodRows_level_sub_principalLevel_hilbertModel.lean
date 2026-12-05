@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f7.Thm_GlobalTheory_T_goodRows_level_sub_principalLevel_hilbertModel
 -- name    : GlobalTheory.T.goodRows_level_sub_principalLevel_hilbertModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:14:08.756982+00:00
 -- url     : https://prove2.me/theorems/51f74cd6-f7fa-5291-9598-f1b30dedbf6c

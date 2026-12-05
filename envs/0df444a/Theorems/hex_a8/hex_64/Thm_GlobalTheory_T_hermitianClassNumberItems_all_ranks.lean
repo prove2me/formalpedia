@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_64.Thm_GlobalTheory_T_hermitianClassNumberItems_all_ranks
 -- name    : GlobalTheory.T.hermitianClassNumberItems_all_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:07.615672+00:00
 -- url     : https://prove2.me/theorems/a8640015-b0a4-50e4-a993-fb59352d8672

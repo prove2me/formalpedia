@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_76.Thm_GlobalTheory_T_liftModel_holomorphic_overReflexField
 -- name    : GlobalTheory.T.liftModel_holomorphic_overReflexField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:05.422121+00:00
 -- url     : https://prove2.me/theorems/c3769aed-fc31-5e98-980c-674df08c3b9e

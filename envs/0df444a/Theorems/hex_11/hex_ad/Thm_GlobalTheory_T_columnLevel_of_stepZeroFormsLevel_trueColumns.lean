@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ad.Thm_GlobalTheory_T_columnLevel_of_stepZeroFormsLevel_trueColumns
 -- name    : GlobalTheory.T.columnLevel_of_stepZeroFormsLevel_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:53:38.053719+00:00
 -- url     : https://prove2.me/theorems/11ad8c2b-b867-569f-bece-731a82b9615f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_53.Thm_GlobalTheory_TotRam_dvd_coeff_all
 -- name    : GlobalTheory.TotRam.dvd_coeff_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:57:50.649485+00:00
 -- url     : https://prove2.me/theorems/36535bd2-f8dd-5943-be9d-e6ddcb3e2bbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_03.Thm_GlobalTheory_TrEll_GamAlg_torUnit_injective
 -- name    : GlobalTheory.TrEll.GamAlg.torUnit_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:58.15381+00:00
 -- url     : https://prove2.me/theorems/4f03383a-8da4-5ab8-8717-d783f7a14a34

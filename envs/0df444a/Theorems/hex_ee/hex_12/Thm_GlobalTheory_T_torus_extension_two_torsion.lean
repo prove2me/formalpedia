@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_12.Thm_GlobalTheory_T_torus_extension_two_torsion
 -- name    : GlobalTheory.T.torus_extension_two_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:09.351876+00:00
 -- url     : https://prove2.me/theorems/ee128889-1e1d-55cf-b395-9b6c3457c30a

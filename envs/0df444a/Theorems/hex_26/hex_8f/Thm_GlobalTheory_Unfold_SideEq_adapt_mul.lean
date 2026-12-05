@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8f.Thm_GlobalTheory_Unfold_SideEq_adapt_mul
 -- name    : GlobalTheory.Unfold.SideEq.adapt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:07:29.365052+00:00
 -- url     : https://prove2.me/theorems/268f66d4-c73f-574d-a45a-8d7d70e15c0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_76.Thm_GlobalTheory_Mem_ReadEx_map_idF
 -- name    : GlobalTheory.Mem.ReadEx.map_idF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:16.157175+00:00
 -- url     : https://prove2.me/theorems/ea76ef79-b5a5-50d6-ab0e-4bb062e4f9f0

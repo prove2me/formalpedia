@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_26.Thm_GlobalTheory_LiftTypePrime_Jets_intAt_mul
 -- name    : GlobalTheory.LiftTypePrime.Jets.intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:55.483006+00:00
 -- url     : https://prove2.me/theorems/b126f7df-f522-5a8f-baeb-690e78065317

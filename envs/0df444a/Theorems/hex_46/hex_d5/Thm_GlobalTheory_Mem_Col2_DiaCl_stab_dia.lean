@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d5.Thm_GlobalTheory_Mem_Col2_DiaCl_stab_dia
 -- name    : GlobalTheory.Mem.Col2.DiaCl.stab_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:52.748593+00:00
 -- url     : https://prove2.me/theorems/46d578d3-1418-584c-901e-6f678f47b7f3

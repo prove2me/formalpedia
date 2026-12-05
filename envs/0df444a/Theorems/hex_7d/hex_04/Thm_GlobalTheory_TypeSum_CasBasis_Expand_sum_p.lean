@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_04.Thm_GlobalTheory_TypeSum_CasBasis_Expand_sum_p
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.sum_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:22.644385+00:00
 -- url     : https://prove2.me/theorems/7d04220e-4394-5fb3-9139-d39cd10f6f82

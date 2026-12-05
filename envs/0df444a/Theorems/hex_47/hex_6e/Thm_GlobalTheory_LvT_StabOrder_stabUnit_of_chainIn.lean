@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_LvT_StabOrder_stabUnit_of_chainIn
 -- name    : GlobalTheory.LvT.StabOrder.stabUnit_of_chainIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:17.246491+00:00
 -- url     : https://prove2.me/theorems/476e8c57-8014-5f40-9c80-00cb9416d3f4

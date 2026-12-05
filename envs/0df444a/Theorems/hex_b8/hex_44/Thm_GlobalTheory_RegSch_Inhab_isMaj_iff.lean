@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_44.Thm_GlobalTheory_RegSch_Inhab_isMaj_iff
 -- name    : GlobalTheory.RegSch.Inhab.isMaj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:18.624113+00:00
 -- url     : https://prove2.me/theorems/b8445c5f-887a-5276-add6-d265e7d196eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ab.Thm_GlobalTheory_T_exists_finite_kernel_nonzero
 -- name    : GlobalTheory.T.exists_finite_kernel_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:13.447863+00:00
 -- url     : https://prove2.me/theorems/bfab0cb5-8a26-5f64-bdb9-6cfc571b1121

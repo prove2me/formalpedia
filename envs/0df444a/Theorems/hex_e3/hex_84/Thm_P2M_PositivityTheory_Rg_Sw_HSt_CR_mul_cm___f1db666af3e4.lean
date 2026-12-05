@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_84.Thm_P2M_PositivityTheory_Rg_Sw_HSt_CR_mul_cm___f1db666af3e4
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_CR_mul_cm___f1db666af3e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:16.812782+00:00
 -- url     : https://prove2.me/theorems/e384808c-7672-5435-ade6-74089e94ce3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f3.Thm_GlobalTheory_CompanionTheory_CFin_BdU_bd_unitary
 -- name    : GlobalTheory.CompanionTheory.CFin.BdU.bd_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:12.289076+00:00
 -- url     : https://prove2.me/theorems/fef3a026-41fa-51d0-a2ee-969047eef04c

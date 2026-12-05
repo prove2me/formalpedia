@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b3.Thm_GlobalTheory_TypeAsm_CovTrans_measurable_trI
 -- name    : GlobalTheory.TypeAsm.CovTrans.measurable_trI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:47.348606+00:00
 -- url     : https://prove2.me/theorems/dfb3ee06-fb4d-50bc-985d-860e66541cea

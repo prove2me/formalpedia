@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5f.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isCompact_perpH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.isCompact_perpH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:31.299771+00:00
 -- url     : https://prove2.me/theorems/5d5f754c-d368-5595-b095-dce18de4a4cb

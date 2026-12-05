@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0b.Thm_GlobalTheory_TopStep_Model_not_intAt_inv_q
 -- name    : GlobalTheory.TopStep.Model.not_intAt_inv_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:14.95746+00:00
 -- url     : https://prove2.me/theorems/f10b98b4-0d95-5df9-8a41-78d35bdf17c2

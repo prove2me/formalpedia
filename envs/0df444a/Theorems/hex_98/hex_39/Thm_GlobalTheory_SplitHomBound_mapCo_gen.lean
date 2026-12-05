@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_39.Thm_GlobalTheory_SplitHomBound_mapCo_gen
 -- name    : GlobalTheory.SplitHomBound.mapCo_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:57.523672+00:00
 -- url     : https://prove2.me/theorems/9839f116-4729-5b46-9910-d53c300e414a

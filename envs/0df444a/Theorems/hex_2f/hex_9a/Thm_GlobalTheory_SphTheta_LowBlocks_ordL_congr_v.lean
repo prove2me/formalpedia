@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9a.Thm_GlobalTheory_SphTheta_LowBlocks_ordL_congr_v
 -- name    : GlobalTheory.SphTheta.LowBlocks.ordL_congr_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:32.492639+00:00
 -- url     : https://prove2.me/theorems/2f9a03ed-289e-5bcb-978c-eef4cc87fa64

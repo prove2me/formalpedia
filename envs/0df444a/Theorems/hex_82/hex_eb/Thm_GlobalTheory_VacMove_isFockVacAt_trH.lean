@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_eb.Thm_GlobalTheory_VacMove_isFockVacAt_trH
 -- name    : GlobalTheory.VacMove.isFockVacAt_trH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:56:52.064794+00:00
 -- url     : https://prove2.me/theorems/82eb4380-6128-5fe3-ab8b-a2c6b80fa947

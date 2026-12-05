@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1b.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_NMoveP_hT_f_X
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.NMoveP.hT_f_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:20.429608+00:00
 -- url     : https://prove2.me/theorems/541b5b74-4cbc-598a-99c4-092149a5461b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f4.Thm_GlobalTheory_SysFin_eigSet_restrict
 -- name    : GlobalTheory.SysFin.eigSet_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:17:33.25986+00:00
 -- url     : https://prove2.me/theorems/9ff4d19b-82f2-566c-997c-352f8d79e0b6

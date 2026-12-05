@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b7.Thm_GlobalTheory_SteepMult_Filt_bracket_eNC
 -- name    : GlobalTheory.SteepMult.Filt.bracket_eNC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:10.331495+00:00
 -- url     : https://prove2.me/theorems/69b73d2e-21fc-5782-9887-8f039b718a44

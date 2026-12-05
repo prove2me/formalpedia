@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_58.Thm_GlobalTheory_CompanionTheory_GE_isCoherent_biproduct
 -- name    : GlobalTheory.CompanionTheory.GE.isCoherent_biproduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:18.022977+00:00
 -- url     : https://prove2.me/theorems/96582aaa-0ff3-5989-a992-dff5fd74b64f

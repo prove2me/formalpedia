@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a2.Thm_GlobalTheory_SeriesTie_CellTie_injective_rdK
 -- name    : GlobalTheory.SeriesTie.CellTie.injective_rdK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:08.44712+00:00
 -- url     : https://prove2.me/theorems/62a2d9a8-7a42-5612-8a47-fd87bfd95467

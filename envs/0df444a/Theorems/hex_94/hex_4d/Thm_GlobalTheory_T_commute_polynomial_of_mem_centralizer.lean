@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_GlobalTheory_T_commute_polynomial_of_mem_centralizer
 -- name    : GlobalTheory.T.commute_polynomial_of_mem_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:31.081319+00:00
 -- url     : https://prove2.me/theorems/944d7e04-9b4e-5f34-95e0-af33f05db5ee

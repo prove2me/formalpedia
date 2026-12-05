@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_28.Thm_GlobalTheory_LinUnit_ip_om_one
 -- name    : GlobalTheory.LinUnit.ip_om_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:56.945481+00:00
 -- url     : https://prove2.me/theorems/0828cab2-f2f1-5664-b29c-c10acb81ba91

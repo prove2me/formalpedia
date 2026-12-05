@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_83.Thm_GlobalTheory_T_canonical_shuffle_count_product
 -- name    : GlobalTheory.T.canonical_shuffle_count_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:13.431497+00:00
 -- url     : https://prove2.me/theorems/e5836c4e-8d3d-50cd-a2e6-0105a2fd64b3

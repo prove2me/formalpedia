@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e4.Thm_GlobalTheory_CompanionTheory_RgEis_Cover_jMap_val
 -- name    : GlobalTheory.CompanionTheory.RgEis.Cover.jMap_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:07:10.489972+00:00
 -- url     : https://prove2.me/theorems/47e4cb36-fb6f-5d95-840d-9f2e7372ac21

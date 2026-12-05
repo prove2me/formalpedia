@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d7.Thm_GlobalTheory_Mem_Col2_PerConj_period_eq
 -- name    : GlobalTheory.Mem.Col2.PerConj.period_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:24:12.622616+00:00
 -- url     : https://prove2.me/theorems/8cd7e510-dddd-5fb1-9d6f-ffa76106386d

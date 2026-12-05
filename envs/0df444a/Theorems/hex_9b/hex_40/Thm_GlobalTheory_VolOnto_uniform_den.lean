@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_40.Thm_GlobalTheory_VolOnto_uniform_den
 -- name    : GlobalTheory.VolOnto.uniform_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:05.730955+00:00
 -- url     : https://prove2.me/theorems/9b4007bd-cf04-5f66-88f6-4d656b48e867

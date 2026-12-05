@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d9.Thm_GlobalTheory_BSP_AinfDiv_dvd_of_dvd_X_mul
 -- name    : GlobalTheory.BSP.AinfDiv.dvd_of_dvd_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:35.504504+00:00
 -- url     : https://prove2.me/theorems/7ed93fd3-a5f5-5c1c-9e22-06062a56cab8

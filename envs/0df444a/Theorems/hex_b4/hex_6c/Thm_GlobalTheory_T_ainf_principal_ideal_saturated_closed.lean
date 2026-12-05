@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6c.Thm_GlobalTheory_T_ainf_principal_ideal_saturated_closed
 -- name    : GlobalTheory.T.ainf_principal_ideal_saturated_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:18.27771+00:00
 -- url     : https://prove2.me/theorems/b46cf750-6a62-51e9-b02c-4be1966a3429

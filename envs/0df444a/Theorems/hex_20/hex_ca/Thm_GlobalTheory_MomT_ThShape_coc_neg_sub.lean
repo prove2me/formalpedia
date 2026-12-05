@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ca.Thm_GlobalTheory_MomT_ThShape_coc_neg_sub
 -- name    : GlobalTheory.MomT.ThShape.coc_neg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:40.451479+00:00
 -- url     : https://prove2.me/theorems/20ca4088-0ee1-5a9a-8eae-07019ca4d29d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_80.Thm_GlobalTheory_TrEll_RealClasses_exists_reps
 -- name    : GlobalTheory.TrEll.RealClasses.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:15.314866+00:00
 -- url     : https://prove2.me/theorems/8c80134a-1ee1-5e56-865c-ac01d67c7bf0

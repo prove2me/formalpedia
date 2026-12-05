@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b9.Thm_CrystallineSemistableComparison_Onto_RKillOf3_pullC_cupC
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.pullC_cupC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:20.633925+00:00
 -- url     : https://prove2.me/theorems/bfb9fd6b-824f-5481-ab5e-bae0379f24f2

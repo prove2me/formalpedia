@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e6.Thm_GlobalTheory_SumRepAdd_dR_sum
 -- name    : GlobalTheory.SumRepAdd.dR_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:50:37.559477+00:00
 -- url     : https://prove2.me/theorems/bee6b5bd-a05d-5296-a2f9-8bcee865de98

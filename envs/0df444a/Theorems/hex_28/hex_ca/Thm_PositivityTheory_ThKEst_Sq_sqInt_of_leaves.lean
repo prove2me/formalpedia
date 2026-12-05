@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ca.Thm_PositivityTheory_ThKEst_Sq_sqInt_of_leaves
 -- name    : PositivityTheory.ThKEst.Sq.sqInt_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:00:24.326487+00:00
 -- url     : https://prove2.me/theorems/28ca2669-6bff-56db-8275-7ca2959362ee

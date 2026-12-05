@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a0.Thm_GlobalTheory_UnitConjFrame_gram_of_isUnA
 -- name    : GlobalTheory.UnitConjFrame.gram_of_isUnA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:27.572345+00:00
 -- url     : https://prove2.me/theorems/e3a0fed7-1acd-58a9-b24d-37aaa623a83b

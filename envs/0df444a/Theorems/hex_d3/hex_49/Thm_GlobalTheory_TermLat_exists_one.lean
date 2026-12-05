@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_49.Thm_GlobalTheory_TermLat_exists_one
 -- name    : GlobalTheory.TermLat.exists_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:04.783962+00:00
 -- url     : https://prove2.me/theorems/d34996f5-1e81-57b5-ac28-4aeee827976b

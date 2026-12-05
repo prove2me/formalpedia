@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_14.Thm_GlobalTheory_SemicharTrace_cT_eq
 -- name    : GlobalTheory.SemicharTrace.cT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:50.830607+00:00
 -- url     : https://prove2.me/theorems/9514cfc3-708a-5c44-813a-b03d9da80f99

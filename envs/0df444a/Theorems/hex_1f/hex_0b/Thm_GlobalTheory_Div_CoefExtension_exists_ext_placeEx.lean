@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0b.Thm_GlobalTheory_Div_CoefExtension_exists_ext_placeEx
 -- name    : GlobalTheory.Div.CoefExtension.exists_ext_placeEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:04.630634+00:00
 -- url     : https://prove2.me/theorems/1f0bed2f-45e9-5c94-b9a2-764950e04375

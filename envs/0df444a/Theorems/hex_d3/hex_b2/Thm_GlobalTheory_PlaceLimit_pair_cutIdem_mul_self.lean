@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b2.Thm_GlobalTheory_PlaceLimit_pair_cutIdem_mul_self
 -- name    : GlobalTheory.PlaceLimit.pair_cutIdem_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:07.446604+00:00
 -- url     : https://prove2.me/theorems/d3b25f96-64b5-56d5-801a-162be16770f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d2.Thm_GlobalTheory_ThBe0_exists_gal_pow
 -- name    : GlobalTheory.ThBe0.exists_gal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:14.105066+00:00
 -- url     : https://prove2.me/theorems/26d2b006-fe4f-57a5-99fe-1b188c981b71

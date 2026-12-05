@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8c.Thm_MindUpload_Unsolved_additionalReciprocalPairs_possible_iff
 -- name    : MindUpload.Unsolved.additionalReciprocalPairs_possible_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T02:34:31.980825+00:00
 -- url     : https://prove2.me/theorems/848c74b0-4a27-558f-bb07-98d9be7c4f99

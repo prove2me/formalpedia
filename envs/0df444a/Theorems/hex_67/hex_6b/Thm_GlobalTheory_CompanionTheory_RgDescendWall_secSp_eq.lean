@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6b.Thm_GlobalTheory_CompanionTheory_RgDescendWall_secSp_eq
 -- name    : GlobalTheory.CompanionTheory.RgDescendWall.secSp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:08.990475+00:00
 -- url     : https://prove2.me/theorems/676ba536-09f5-575b-8fe2-295faa033d7c

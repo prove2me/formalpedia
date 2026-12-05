@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9a.Thm_GlobalTheory_St_G_LinkCheck_embA_mem
 -- name    : GlobalTheory.St.G.LinkCheck.embA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:31.879357+00:00
 -- url     : https://prove2.me/theorems/f19a223e-5803-5e33-8edd-a15abbe2fbdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_da.Thm_GlobalTheory_TrEll_Hasse_clsMap_surjective
 -- name    : GlobalTheory.TrEll.Hasse.clsMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:13.13766+00:00
 -- url     : https://prove2.me/theorems/65da6e08-8cd4-5586-be3d-52564d8410d3

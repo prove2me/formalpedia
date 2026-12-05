@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_06.Thm_GlobalTheory_Mem_BesselCoeffIndep_coeff_indep_and_equivariant
 -- name    : GlobalTheory.Mem.BesselCoeffIndep.coeff_indep_and_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T08:32:21.220219+00:00
 -- url     : https://prove2.me/theorems/340601b2-9e56-58a5-a528-7e24966b56d0

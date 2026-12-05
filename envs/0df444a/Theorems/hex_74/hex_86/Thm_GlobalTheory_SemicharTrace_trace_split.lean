@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_86.Thm_GlobalTheory_SemicharTrace_trace_split
 -- name    : GlobalTheory.SemicharTrace.trace_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:28.0226+00:00
 -- url     : https://prove2.me/theorems/7486d146-f4f4-584e-a1af-f04331a833b5

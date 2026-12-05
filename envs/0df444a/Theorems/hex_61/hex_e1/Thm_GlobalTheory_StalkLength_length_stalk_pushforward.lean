@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e1.Thm_GlobalTheory_StalkLength_length_stalk_pushforward
 -- name    : GlobalTheory.StalkLength.length_stalk_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:17.597688+00:00
 -- url     : https://prove2.me/theorems/61e15866-5151-59b4-9568-474c178a588c

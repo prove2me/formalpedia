@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ff.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_nM_single_le
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.nM_single_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:30.855828+00:00
 -- url     : https://prove2.me/theorems/f8ffb8fa-9bcd-59ea-b0fc-a17de5e9cc9f

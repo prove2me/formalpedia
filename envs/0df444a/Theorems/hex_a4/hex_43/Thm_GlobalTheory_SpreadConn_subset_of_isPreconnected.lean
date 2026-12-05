@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_43.Thm_GlobalTheory_SpreadConn_subset_of_isPreconnected
 -- name    : GlobalTheory.SpreadConn.subset_of_isPreconnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:24.815826+00:00
 -- url     : https://prove2.me/theorems/a44320b6-045b-5f52-9ab7-73d62e30959a

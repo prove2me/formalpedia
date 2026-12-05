@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_77.Thm_GlobalTheory_LvT_StabOrder_not_dvd_card_chF
 -- name    : GlobalTheory.LvT.StabOrder.not_dvd_card_chF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:03.120468+00:00
 -- url     : https://prove2.me/theorems/dc776f30-0076-51aa-b017-64a706464259

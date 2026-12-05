@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f1.Thm_GlobalTheory_LevelEquivCompare_rowFirstFrame_of_equivRow
 -- name    : GlobalTheory.LevelEquivCompare.rowFirstFrame_of_equivRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:20:53.537161+00:00
 -- url     : https://prove2.me/theorems/54f1487d-7fe3-509a-b361-7ce050d68a22

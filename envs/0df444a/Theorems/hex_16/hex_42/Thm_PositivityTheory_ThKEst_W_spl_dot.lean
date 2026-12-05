@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_42.Thm_PositivityTheory_ThKEst_W_spl_dot
 -- name    : PositivityTheory.ThKEst.W.spl_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:21.187796+00:00
 -- url     : https://prove2.me/theorems/16428c43-c5be-54c9-ab23-7652db225642

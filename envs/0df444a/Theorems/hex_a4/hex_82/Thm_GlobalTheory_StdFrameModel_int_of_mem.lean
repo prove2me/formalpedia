@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_GlobalTheory_StdFrameModel_int_of_mem
 -- name    : GlobalTheory.StdFrameModel.int_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:29.806902+00:00
 -- url     : https://prove2.me/theorems/a482b26d-6cb5-5d5d-b7b5-b34baf3b6b8c

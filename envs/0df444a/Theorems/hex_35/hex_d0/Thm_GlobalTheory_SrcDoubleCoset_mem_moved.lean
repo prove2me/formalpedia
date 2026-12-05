@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d0.Thm_GlobalTheory_SrcDoubleCoset_mem_moved
 -- name    : GlobalTheory.SrcDoubleCoset.mem_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:22.56621+00:00
 -- url     : https://prove2.me/theorems/35d0072d-8c84-527b-b50d-bcbdffe66d97

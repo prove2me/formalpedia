@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6d.Thm_GlobalTheory_StepLaw_collect_factors
 -- name    : GlobalTheory.StepLaw.collect_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:59.931326+00:00
 -- url     : https://prove2.me/theorems/496d7cb6-4063-529a-b88e-37817e780b24

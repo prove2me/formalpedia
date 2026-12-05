@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d8.Thm_GlobalTheory_ThK_Dbl_small_of
 -- name    : GlobalTheory.ThK.Dbl.small_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:27.892784+00:00
 -- url     : https://prove2.me/theorems/4ad853de-989f-5fa0-aaf0-e4635d79eabc

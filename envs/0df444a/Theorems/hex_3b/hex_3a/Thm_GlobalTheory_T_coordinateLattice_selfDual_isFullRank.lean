@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3a.Thm_GlobalTheory_T_coordinateLattice_selfDual_isFullRank
 -- name    : GlobalTheory.T.coordinateLattice_selfDual_isFullRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:42.781048+00:00
 -- url     : https://prove2.me/theorems/3b3a8606-9152-5b09-85b4-15d1963d2a89

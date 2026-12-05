@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_17.Thm_GlobalTheory_ThK_Dbl_slice_seminorm
 -- name    : GlobalTheory.ThK.Dbl.slice_seminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:45.316269+00:00
 -- url     : https://prove2.me/theorems/8b17a0e7-1d61-5291-878b-501ee8446206

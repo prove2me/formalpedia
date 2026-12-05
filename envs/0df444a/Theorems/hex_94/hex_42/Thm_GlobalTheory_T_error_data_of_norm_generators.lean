@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_42.Thm_GlobalTheory_T_error_data_of_norm_generators
 -- name    : GlobalTheory.T.error_data_of_norm_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:21.016471+00:00
 -- url     : https://prove2.me/theorems/9442f092-f231-52f0-ab3a-ac8f273be8af

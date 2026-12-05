@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e9.Thm_GlobalTheory_ThK_Dbl_Euler_int_prj
 -- name    : GlobalTheory.ThK.Dbl.Euler.int_prj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:47.450896+00:00
 -- url     : https://prove2.me/theorems/06e9096b-a7a0-53f2-9c76-d7d0e29732c2

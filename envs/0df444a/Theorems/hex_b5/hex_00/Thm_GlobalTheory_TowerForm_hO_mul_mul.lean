@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_00.Thm_GlobalTheory_TowerForm_hO_mul_mul
 -- name    : GlobalTheory.TowerForm.hO_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:42.795099+00:00
 -- url     : https://prove2.me/theorems/b5002637-851f-515e-a756-f8c8ab9f486a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d1.Thm_GlobalTheory_T_exists_cmCurve_homFamily_to_fibre_at_period
 -- name    : GlobalTheory.T.exists_cmCurve_homFamily_to_fibre_at_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:23:18.783164+00:00
 -- url     : https://prove2.me/theorems/bad1dd70-d532-56ac-933f-8414d86310b4

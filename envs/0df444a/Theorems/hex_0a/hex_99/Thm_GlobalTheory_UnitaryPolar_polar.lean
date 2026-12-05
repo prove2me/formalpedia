@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_99.Thm_GlobalTheory_UnitaryPolar_polar
 -- name    : GlobalTheory.UnitaryPolar.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:50:44.033141+00:00
 -- url     : https://prove2.me/theorems/0a99f426-54b1-5c95-908a-2043f00c1d6c

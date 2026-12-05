@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_31.Thm_GlobalTheory_ConjComb_conj_pres
 -- name    : GlobalTheory.ConjComb.conj_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:18:55.694777+00:00
 -- url     : https://prove2.me/theorems/90310c28-1f40-5842-a163-7eecfa016dca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b4.Thm_PI_AprimeInfW_MuB_matI_eq
 -- name    : PI.AprimeInfW.MuB.matI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:57:07.978391+00:00
 -- url     : https://prove2.me/theorems/71b4053d-cf84-5b67-a685-fe3db6d6f8ab

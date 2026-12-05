@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_19.Thm_GlobalTheory_T_flag_adjacent_rows_resolution
 -- name    : GlobalTheory.T.flag_adjacent_rows_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:17.018307+00:00
 -- url     : https://prove2.me/theorems/78194469-0b2b-54d5-a450-c32289e122c1

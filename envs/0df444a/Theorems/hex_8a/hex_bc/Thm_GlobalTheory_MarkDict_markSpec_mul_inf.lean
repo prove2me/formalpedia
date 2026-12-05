@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bc.Thm_GlobalTheory_MarkDict_markSpec_mul_inf
 -- name    : GlobalTheory.MarkDict.markSpec_mul_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:07:30.146811+00:00
 -- url     : https://prove2.me/theorems/8abcc0f8-5f82-516b-9408-30f7091eb94f

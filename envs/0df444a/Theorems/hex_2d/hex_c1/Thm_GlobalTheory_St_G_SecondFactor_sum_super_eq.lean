@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c1.Thm_GlobalTheory_St_G_SecondFactor_sum_super_eq
 -- name    : GlobalTheory.St.G.SecondFactor.sum_super_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:54.643025+00:00
 -- url     : https://prove2.me/theorems/2dc1ee5e-4b0f-541e-b567-7e1e449438a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_24.Thm_Formalism_L2_Col_MtildeCSD_good
 -- name    : Formalism.L2.Col.MtildeCSD_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:25:52.309228+00:00
 -- url     : https://prove2.me/theorems/3b24aa44-e7fa-5f25-8a0a-0122fd3ce731

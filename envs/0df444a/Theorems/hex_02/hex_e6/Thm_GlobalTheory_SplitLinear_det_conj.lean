@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e6.Thm_GlobalTheory_SplitLinear_det_conj
 -- name    : GlobalTheory.SplitLinear.det_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:34:12.015039+00:00
 -- url     : https://prove2.me/theorems/02e60f18-eca5-5852-8b21-06292e79e831

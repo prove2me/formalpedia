@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_05.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_exists_s_ne
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.exists_s_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:52:06.081199+00:00
 -- url     : https://prove2.me/theorems/b2053e3a-8584-5567-8faf-83f16d9257ec

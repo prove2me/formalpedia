@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_86.Thm_RegretMatching_Main_proposition
 -- name    : RegretMatching.Main.proposition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:06:00.255412+00:00
 -- url     : https://prove2.me/theorems/f0863777-f4e1-4a06-8aac-f9c5edde12ca

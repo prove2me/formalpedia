@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_19.Thm_GlobalTheory_Unfold_IotaGlob_of_mem_iota2
 -- name    : GlobalTheory.Unfold.IotaGlob.of_mem_iota2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:55:23.528562+00:00
 -- url     : https://prove2.me/theorems/5919a28d-c3bd-50aa-935e-603428f8dde4

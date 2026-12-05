@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_89.Thm_GlobalTheory_TorsionKill_eq_of_pullback_eq
 -- name    : GlobalTheory.TorsionKill.eq_of_pullback_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:31.091011+00:00
 -- url     : https://prove2.me/theorems/8d89882c-81b1-5770-ae75-157190a3867a

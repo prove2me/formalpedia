@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_78.Thm_GlobalTheory_T_hodge_generated_sum_specialization_frame
 -- name    : GlobalTheory.T.hodge_generated_sum_specialization_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:09.733639+00:00
 -- url     : https://prove2.me/theorems/6578c8f8-9231-50ec-bdb7-3108ef6b5506

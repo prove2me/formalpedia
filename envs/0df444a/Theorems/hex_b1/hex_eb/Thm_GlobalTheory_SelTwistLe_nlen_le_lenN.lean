@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_eb.Thm_GlobalTheory_SelTwistLe_nlen_le_lenN
 -- name    : GlobalTheory.SelTwistLe.nlen_le_lenN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:05.848175+00:00
 -- url     : https://prove2.me/theorems/b1ebf4ee-1e52-5f11-84ad-2913ffde3b69

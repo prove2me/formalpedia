@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d5.Thm_GlobalTheory_ExportSeries_DeltaExtremal_det_inv_rev
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.det_inv_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:16.065464+00:00
 -- url     : https://prove2.me/theorems/69d56674-cb33-51db-bb31-7fb859ea8ce9

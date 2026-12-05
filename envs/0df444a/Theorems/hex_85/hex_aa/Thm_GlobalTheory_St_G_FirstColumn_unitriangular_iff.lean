@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_aa.Thm_GlobalTheory_St_G_FirstColumn_unitriangular_iff
 -- name    : GlobalTheory.St.G.FirstColumn.unitriangular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:44.856042+00:00
 -- url     : https://prove2.me/theorems/85aa0a2a-3086-5d93-bb05-fc3232353142

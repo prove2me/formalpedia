@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9a.Thm_GlobalTheory_LevelEquivCompare_equivAt_iff_small
 -- name    : GlobalTheory.LevelEquivCompare.equivAt_iff_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:07.39475+00:00
 -- url     : https://prove2.me/theorems/299acce8-2254-5681-8960-b739dc392e5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2b.Thm_GlobalTheory_TermLat_e_mem
 -- name    : GlobalTheory.TermLat.e_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:15:19.911481+00:00
 -- url     : https://prove2.me/theorems/de2b27dd-c07f-5b95-9898-9d07c65d30ca

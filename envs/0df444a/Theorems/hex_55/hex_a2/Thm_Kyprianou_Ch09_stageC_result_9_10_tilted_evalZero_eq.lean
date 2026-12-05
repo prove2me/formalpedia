@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a2.Thm_Kyprianou_Ch09_stageC_result_9_10_tilted_evalZero_eq
 -- name    : Kyprianou.Ch09.stageC_result_9_10_tilted_evalZero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:40.081152+00:00
 -- url     : https://prove2.me/theorems/55a2dff2-c56f-525d-9b97-6115647f30a6

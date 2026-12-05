@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ae.Thm_GlobalTheory_TowU_LeviModel_dblAct_levi
 -- name    : GlobalTheory.TowU.LeviModel.dblAct_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:44.040748+00:00
 -- url     : https://prove2.me/theorems/24aefff0-3030-5242-bc7a-ce87d5cf32ca

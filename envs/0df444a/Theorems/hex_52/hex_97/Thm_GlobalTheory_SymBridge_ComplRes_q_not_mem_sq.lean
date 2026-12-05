@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_97.Thm_GlobalTheory_SymBridge_ComplRes_q_not_mem_sq
 -- name    : GlobalTheory.SymBridge.ComplRes.q_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:13.499833+00:00
 -- url     : https://prove2.me/theorems/52973778-9753-56c8-9365-37ed928b186d

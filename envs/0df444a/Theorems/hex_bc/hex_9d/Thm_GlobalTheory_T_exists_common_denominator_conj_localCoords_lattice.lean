@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9d.Thm_GlobalTheory_T_exists_common_denominator_conj_localCoords_lattice
 -- name    : GlobalTheory.T.exists_common_denominator_conj_localCoords_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:58.944065+00:00
 -- url     : https://prove2.me/theorems/bc9d70b3-6854-5261-9009-3219be78387e

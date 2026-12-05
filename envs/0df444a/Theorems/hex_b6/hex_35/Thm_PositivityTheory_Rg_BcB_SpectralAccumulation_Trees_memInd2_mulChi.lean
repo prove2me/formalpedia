@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_35.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_memInd2_mulChi
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.memInd2_mulChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:05.216653+00:00
 -- url     : https://prove2.me/theorems/b6351668-f65b-55d9-9dc1-f87cf7a32364

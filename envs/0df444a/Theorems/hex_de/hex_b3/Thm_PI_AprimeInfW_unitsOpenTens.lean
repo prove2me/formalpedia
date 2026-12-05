@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b3.Thm_PI_AprimeInfW_unitsOpenTens
 -- name    : PI.AprimeInfW.unitsOpenTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:58:34.763344+00:00
 -- url     : https://prove2.me/theorems/deb3abe2-5fc0-52d9-bdd8-513dd95d9fec

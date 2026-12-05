@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_92.Thm_GlobalTheory_TwistRepCrys_multV_of_equiv
 -- name    : GlobalTheory.TwistRepCrys.multV_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:57.275644+00:00
 -- url     : https://prove2.me/theorems/db92b8a5-3e2e-5b24-9cee-ba15f572a923

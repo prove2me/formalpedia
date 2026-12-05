@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_88.Thm_GlobalTheory_PMon_Gauss_RatioProp_lpow_ne_zero
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.lpow_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:20.434752+00:00
 -- url     : https://prove2.me/theorems/88888550-486e-575f-ae91-952b09c4c507

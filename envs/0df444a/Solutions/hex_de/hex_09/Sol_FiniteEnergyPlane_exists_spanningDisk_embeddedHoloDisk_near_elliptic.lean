@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_spanningDisk_embeddedHoloDisk_near_elliptic
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T20:57:55.610534+00:00
 -- url     : https://prove2.me/submissions/b9482271-4001-4bed-987a-4411f4fa105c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_57.hex_8b.Thm_FiniteEnergyPlane_exists_spanningDisk_charField_eq_smul_near_elliptic

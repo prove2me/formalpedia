@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bd.Thm_GlobalTheory_SiegelSet_Model_exists_cuspidal_ne_zero
 -- name    : GlobalTheory.SiegelSet.Model.exists_cuspidal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:21:06.960803+00:00
 -- url     : https://prove2.me/theorems/b9bd3e77-e409-536d-ae6f-dce2ff4a8726

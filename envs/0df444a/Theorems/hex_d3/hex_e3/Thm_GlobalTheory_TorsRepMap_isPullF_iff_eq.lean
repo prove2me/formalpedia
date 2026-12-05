@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e3.Thm_GlobalTheory_TorsRepMap_isPullF_iff_eq
 -- name    : GlobalTheory.TorsRepMap.isPullF_iff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:16.119143+00:00
 -- url     : https://prove2.me/theorems/d3e3433b-5d1e-515d-8367-ace4edbfa904

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_51.Thm_GlobalTheory_ConjExpand_read_of_isBC
 -- name    : GlobalTheory.ConjExpand.read_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:06:13.611817+00:00
 -- url     : https://prove2.me/theorems/3151feec-2a42-5747-aef6-803eba936d0c

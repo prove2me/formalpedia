@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f2.Thm_GlobalTheory_FlagZ_isImmersion_of_X_mem_range
 -- name    : GlobalTheory.FlagZ.isImmersion_of_X_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:16.550427+00:00
 -- url     : https://prove2.me/theorems/c4f246e6-93b3-5e3f-8a08-987475022bd9

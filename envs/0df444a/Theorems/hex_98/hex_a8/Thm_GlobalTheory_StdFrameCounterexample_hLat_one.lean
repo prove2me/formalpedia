@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a8.Thm_GlobalTheory_StdFrameCounterexample_hLat_one
 -- name    : GlobalTheory.StdFrameCounterexample.hLat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:08.027808+00:00
 -- url     : https://prove2.me/theorems/98a8c689-7b9c-5c6d-8ff0-16ad36362404

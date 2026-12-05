@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_90.Thm_CrystallineSemistableComparison_Onto_proper_genMap
 -- name    : CrystallineSemistableComparison.Onto.proper_genMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:10.778941+00:00
 -- url     : https://prove2.me/theorems/ba909cd5-bd35-5c1a-bae9-16c4d25ae034

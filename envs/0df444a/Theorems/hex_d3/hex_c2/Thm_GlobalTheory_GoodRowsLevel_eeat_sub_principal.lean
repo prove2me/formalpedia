@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c2.Thm_GlobalTheory_GoodRowsLevel_eeat_sub_principal
 -- name    : GlobalTheory.GoodRowsLevel.eeat_sub_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:01:27.425125+00:00
 -- url     : https://prove2.me/theorems/d3c2af84-07b2-53f7-a9b6-91a953adbc70

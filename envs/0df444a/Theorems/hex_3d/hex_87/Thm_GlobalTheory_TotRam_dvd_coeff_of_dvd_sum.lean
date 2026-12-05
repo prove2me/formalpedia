@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_87.Thm_GlobalTheory_TotRam_dvd_coeff_of_dvd_sum
 -- name    : GlobalTheory.TotRam.dvd_coeff_of_dvd_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:18.566869+00:00
 -- url     : https://prove2.me/theorems/3d877ac8-d5da-5581-9195-73b15f6e0351

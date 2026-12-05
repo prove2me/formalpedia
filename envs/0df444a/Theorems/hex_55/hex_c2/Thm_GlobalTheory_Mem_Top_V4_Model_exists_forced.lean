@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c2.Thm_GlobalTheory_Mem_Top_V4_Model_exists_forced
 -- name    : GlobalTheory.Mem.Top.V4.Model.exists_forced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:16.381007+00:00
 -- url     : https://prove2.me/theorems/55c25d0a-7445-57a2-806c-498c8d7c20ca

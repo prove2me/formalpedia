@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cf.Thm_P2M_CrystallineSemistableComparison_Onto_RKillOf3_pullC_cupC__6e48a5fedc49
 -- name    : P2M_CrystallineSemistableComparison_Onto_RKillOf3_pullC_cupC__6e48a5fedc49
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:02.30633+00:00
 -- url     : https://prove2.me/theorems/0dcfdf24-b4be-5480-807f-dc8d160ec219

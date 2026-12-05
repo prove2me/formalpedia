@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_35.Thm_GlobalTheory_ScalarExtEig_span_image_iInf
 -- name    : GlobalTheory.ScalarExtEig.span_image_iInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:37.059471+00:00
 -- url     : https://prove2.me/theorems/16352cbb-70a4-54ed-abfc-667a91b14bc9

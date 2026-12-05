@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_27.Thm_PositivityTheory_ThKEst_Sieg_continuous_rId
 -- name    : PositivityTheory.ThKEst.Sieg.continuous_rId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:12:42.909878+00:00
 -- url     : https://prove2.me/theorems/ab27d092-ab50-56db-b4ec-e4913ebf716b

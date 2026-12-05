@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b5.Thm_CrystallineSemistableComparison_HT_tMor_cup
 -- name    : CrystallineSemistableComparison.HT.tMor_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:14.353384+00:00
 -- url     : https://prove2.me/theorems/5eb5e01d-f7c2-54cc-acf8-315fc67f037f

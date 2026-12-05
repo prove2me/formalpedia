@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b8.Thm_PositivityTheory_ThKEnd_Cusp_sb_sq
 -- name    : PositivityTheory.ThKEnd.Cusp.sb_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:12:05.157789+00:00
 -- url     : https://prove2.me/theorems/56b8feea-1884-57c9-89bb-39f8402cbf88

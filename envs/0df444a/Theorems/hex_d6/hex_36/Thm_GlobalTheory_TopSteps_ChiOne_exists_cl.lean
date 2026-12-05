@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_36.Thm_GlobalTheory_TopSteps_ChiOne_exists_cl
 -- name    : GlobalTheory.TopSteps.ChiOne.exists_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:14.974192+00:00
 -- url     : https://prove2.me/theorems/d6369981-7f81-56d0-8c9c-8e508de77b08

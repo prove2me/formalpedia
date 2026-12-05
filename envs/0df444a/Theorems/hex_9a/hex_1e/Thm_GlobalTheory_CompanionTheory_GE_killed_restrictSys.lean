@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1e.Thm_GlobalTheory_CompanionTheory_GE_killed_restrictSys
 -- name    : GlobalTheory.CompanionTheory.GE.killed_restrictSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:33.711411+00:00
 -- url     : https://prove2.me/theorems/9a1ecb41-684a-58e2-bf2a-5ee35db7613e

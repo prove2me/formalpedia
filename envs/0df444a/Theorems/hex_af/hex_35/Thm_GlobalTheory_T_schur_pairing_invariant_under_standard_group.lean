@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_35.Thm_GlobalTheory_T_schur_pairing_invariant_under_standard_group
 -- name    : GlobalTheory.T.schur_pairing_invariant_under_standard_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:03:07.012676+00:00
 -- url     : https://prove2.me/theorems/af35107f-be11-529a-98f7-245311e51e53

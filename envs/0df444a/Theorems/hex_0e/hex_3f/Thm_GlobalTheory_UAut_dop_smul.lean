@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3f.Thm_GlobalTheory_UAut_dop_smul
 -- name    : GlobalTheory.UAut.dop_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:57:54.050646+00:00
 -- url     : https://prove2.me/theorems/0e3fd5fa-e80c-5724-a14f-d06c39192eb7

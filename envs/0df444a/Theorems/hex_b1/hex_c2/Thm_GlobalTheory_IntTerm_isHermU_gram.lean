@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c2.Thm_GlobalTheory_IntTerm_isHermU_gram
 -- name    : GlobalTheory.IntTerm.isHermU_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:49:45.944693+00:00
 -- url     : https://prove2.me/theorems/b1c2f599-c117-5028-828c-2f3996db4a05

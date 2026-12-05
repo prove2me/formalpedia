@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_27.Thm_GlobalTheory_ScalChoice_exists_thetaLift_adjoint_scalar_on_part
 -- name    : GlobalTheory.ScalChoice.exists_thetaLift_adjoint_scalar_on_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:25.439743+00:00
 -- url     : https://prove2.me/theorems/302715b9-af55-5619-9c4d-9535359ae6ac

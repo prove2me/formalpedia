@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_37.Thm_GlobalTheory_TwU_KerMove_matH_RR
 -- name    : GlobalTheory.TwU.KerMove.matH_RR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:56.793865+00:00
 -- url     : https://prove2.me/theorems/8d37e2ba-a1ac-5599-8d60-a9a3e9ae04fd

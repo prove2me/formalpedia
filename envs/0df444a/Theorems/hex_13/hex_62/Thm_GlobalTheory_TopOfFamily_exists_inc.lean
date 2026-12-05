@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_62.Thm_GlobalTheory_TopOfFamily_exists_inc
 -- name    : GlobalTheory.TopOfFamily.exists_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:41:57.145487+00:00
 -- url     : https://prove2.me/theorems/1362f686-bc74-5907-9284-602c707c85a7

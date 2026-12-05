@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_23.Thm_GlobalTheory_RegSch_Inhab_maj_eq
 -- name    : GlobalTheory.RegSch.Inhab.maj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:44.219787+00:00
 -- url     : https://prove2.me/theorems/2e230330-9b33-5936-9237-bc5c32a921d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_67.Thm_GlobalTheory_LevelEquivCompare_forall_equivAt_iff
 -- name    : GlobalTheory.LevelEquivCompare.forall_equivAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:43.517502+00:00
 -- url     : https://prove2.me/theorems/2f678911-3c98-5dad-99cc-c738966f53df

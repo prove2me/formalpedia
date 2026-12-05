@@ -54310,7 +54310,7 @@
 {"parent": "ChengCapClustering_Soft_Machine", "child": "SmaleNinth_RealRAM", "via": ["statement"]}
 {"parent": "ChengCapClustering_Soft_Network", "child": "ChengCapClustering_Soft_Clustering", "via": ["statement"]}
 {"parent": "CheungIBOL.General.claim_1", "child": "CheungIBOL_General_Benchmark", "via": ["statement"]}
-{"parent": "CheungIBOL.General.lemma_4", "child": "CheungIBOL_General_Potential", "via": ["statement"]}
+{"parent": "CheungIBOL.General.lemma_4", "child": "CheungIBOL_General_Potential", "via": ["solution", "statement"]}
 {"parent": "CheungIBOL.General.theorem_1", "child": "CheungIBOL_General_Benchmark", "via": ["statement"]}
 {"parent": "CheungIBOL_General_Auxiliary", "child": "CheungIBOL_General_Run", "via": ["statement"]}
 {"parent": "CheungIBOL_General_Benchmark", "child": "CheungIBOL_General_Auxiliary", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_71.Thm_GlobalTheory_TopDensity_V_bigPt_zero
 -- name    : GlobalTheory.TopDensity.V_bigPt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:11.078836+00:00
 -- url     : https://prove2.me/theorems/8a71d0b3-d323-5672-be28-9bf58be298c2

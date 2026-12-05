@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d2.Thm_GlobalTheory_UpKeep3_adjoint_mem_of_row
 -- name    : GlobalTheory.UpKeep3.adjoint_mem_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:48:08.187951+00:00
 -- url     : https://prove2.me/theorems/7ad25314-c542-5ad1-9361-f5289185d1fc

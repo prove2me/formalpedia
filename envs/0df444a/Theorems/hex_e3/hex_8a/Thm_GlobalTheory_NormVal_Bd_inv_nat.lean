@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8a.Thm_GlobalTheory_NormVal_Bd_inv_nat
 -- name    : GlobalTheory.NormVal.Bd.inv_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:04.987582+00:00
 -- url     : https://prove2.me/theorems/e38a7b9c-610c-50fc-b422-7b3cde79a1bd

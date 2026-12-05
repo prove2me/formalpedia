@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f5.Thm_GlobalTheory_TypeAsm_CovTrans_trI_inj
 -- name    : GlobalTheory.TypeAsm.CovTrans.trI_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:15.417486+00:00
 -- url     : https://prove2.me/theorems/27f5a73b-ea78-53d7-8d77-214ce5d3074d

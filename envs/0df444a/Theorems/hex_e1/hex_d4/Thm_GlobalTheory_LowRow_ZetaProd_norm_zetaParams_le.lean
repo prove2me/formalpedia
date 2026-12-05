@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d4.Thm_GlobalTheory_LowRow_ZetaProd_norm_zetaParams_le
 -- name    : GlobalTheory.LowRow.ZetaProd.norm_zetaParams_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:44.479783+00:00
 -- url     : https://prove2.me/theorems/e1d4c771-f77e-5a28-beda-5c47df4878e3

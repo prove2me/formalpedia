@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2d.Thm_GlobalTheory_ThmBFromScal_act_on_part
 -- name    : GlobalTheory.ThmBFromScal.act_on_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:40.96281+00:00
 -- url     : https://prove2.me/theorems/432d04f4-8ce8-5b18-822a-f803c80b8ec6

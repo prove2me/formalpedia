@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_68.Thm_GlobalTheory_T_exists_transposeGram_coordinate_homeomorph_symplectic
 -- name    : GlobalTheory.T.exists_transposeGram_coordinate_homeomorph_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:45:03.513521+00:00
 -- url     : https://prove2.me/theorems/9368bd17-3f6e-5b17-b5a2-a5bfd18866b6

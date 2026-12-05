@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_07.Thm_GlobalTheory_GoodTop_hasInt_congr_on
 -- name    : GlobalTheory.GoodTop.hasInt_congr_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:24:22.276168+00:00
 -- url     : https://prove2.me/theorems/ac07f642-d052-5507-a601-932d58e8dc2b

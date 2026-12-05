@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_85.Thm_GlobalTheory_LocalReps_exists_isCosetRep
 -- name    : GlobalTheory.LocalReps.exists_isCosetRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:13.541481+00:00
 -- url     : https://prove2.me/theorems/9c8583f6-f444-5808-b3f2-e58bb35ce168

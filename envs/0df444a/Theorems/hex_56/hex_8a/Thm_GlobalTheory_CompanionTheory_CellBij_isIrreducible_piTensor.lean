@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8a.Thm_GlobalTheory_CompanionTheory_CellBij_isIrreducible_piTensor
 -- name    : GlobalTheory.CompanionTheory.CellBij.isIrreducible_piTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:48:53.889251+00:00
 -- url     : https://prove2.me/theorems/568a9dff-cb30-59aa-8fbc-8954de1cd40d

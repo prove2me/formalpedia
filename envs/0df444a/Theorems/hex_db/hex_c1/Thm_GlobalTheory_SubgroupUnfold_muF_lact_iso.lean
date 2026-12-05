@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c1.Thm_GlobalTheory_SubgroupUnfold_muF_lact_iso
 -- name    : GlobalTheory.SubgroupUnfold.muF_lact_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:29.495501+00:00
 -- url     : https://prove2.me/theorems/dbc18d8c-840d-5d70-99fd-23d4c358fb1c

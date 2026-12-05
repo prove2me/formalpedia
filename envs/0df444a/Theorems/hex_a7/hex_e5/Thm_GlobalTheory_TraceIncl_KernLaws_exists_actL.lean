@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e5.Thm_GlobalTheory_TraceIncl_KernLaws_exists_actL
 -- name    : GlobalTheory.TraceIncl.KernLaws.exists_actL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:17.184353+00:00
 -- url     : https://prove2.me/theorems/a7e5d795-35b2-5605-a021-9e7de33a187d

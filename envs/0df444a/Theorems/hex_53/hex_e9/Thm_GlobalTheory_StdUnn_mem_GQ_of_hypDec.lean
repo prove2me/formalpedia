@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e9.Thm_GlobalTheory_StdUnn_mem_GQ_of_hypDec
 -- name    : GlobalTheory.StdUnn.mem_GQ_of_hypDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:05:25.0782+00:00
 -- url     : https://prove2.me/theorems/53e97ea4-ab5d-5d83-9e4a-60856560d29b

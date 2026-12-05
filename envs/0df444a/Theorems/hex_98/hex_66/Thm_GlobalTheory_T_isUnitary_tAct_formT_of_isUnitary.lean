@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_66.Thm_GlobalTheory_T_isUnitary_tAct_formT_of_isUnitary
 -- name    : GlobalTheory.T.isUnitary_tAct_formT_of_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:28.562116+00:00
 -- url     : https://prove2.me/theorems/98666ebd-513e-5891-a938-233df59031ec

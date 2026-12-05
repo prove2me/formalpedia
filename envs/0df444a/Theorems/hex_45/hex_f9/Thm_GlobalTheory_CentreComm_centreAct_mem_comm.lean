@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f9.Thm_GlobalTheory_CentreComm_centreAct_mem_comm
 -- name    : GlobalTheory.CentreComm.centreAct_mem_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:33.057418+00:00
 -- url     : https://prove2.me/theorems/45f9e91b-3c1c-51a4-a043-9cd61245fc67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d8.Thm_GlobalTheory_ShortBasisAt_rootDiscriminantDegreeRatio_eq
 -- name    : GlobalTheory.ShortBasisAt.rootDiscriminantDegreeRatio_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:27.822723+00:00
 -- url     : https://prove2.me/theorems/84d8a0b8-e41b-5053-bff7-a70599982d69

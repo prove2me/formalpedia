@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_49.Thm_GlobalTheory_RowLev_plFrame_nonempty
 -- name    : GlobalTheory.RowLev.plFrame_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:28:11.69211+00:00
 -- url     : https://prove2.me/theorems/404935f1-1086-53f2-9c07-832e7a742362

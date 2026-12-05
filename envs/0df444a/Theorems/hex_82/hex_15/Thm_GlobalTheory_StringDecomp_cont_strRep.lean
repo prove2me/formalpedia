@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_15.Thm_GlobalTheory_StringDecomp_cont_strRep
 -- name    : GlobalTheory.StringDecomp.cont_strRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:42.500697+00:00
 -- url     : https://prove2.me/theorems/82159302-2d73-5196-9dcf-3b7cc04eaf48

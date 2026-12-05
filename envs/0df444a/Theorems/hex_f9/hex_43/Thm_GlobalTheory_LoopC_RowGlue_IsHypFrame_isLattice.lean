@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_43.Thm_GlobalTheory_LoopC_RowGlue_IsHypFrame_isLattice
 -- name    : GlobalTheory.LoopC.RowGlue.IsHypFrame.isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:56:46.8002+00:00
 -- url     : https://prove2.me/theorems/f943feae-c599-55d8-8f06-a60ca1b3b26d

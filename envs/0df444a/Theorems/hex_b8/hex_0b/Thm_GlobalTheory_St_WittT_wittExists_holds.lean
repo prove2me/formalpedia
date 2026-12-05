@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0b.Thm_GlobalTheory_St_WittT_wittExists_holds
 -- name    : GlobalTheory.St.WittT.wittExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:07.917987+00:00
 -- url     : https://prove2.me/theorems/b80bc510-9412-51ba-95f1-2c698681b878

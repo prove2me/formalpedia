@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_45.Thm_GlobalTheory_UnfoldSum_coords_apply
 -- name    : GlobalTheory.UnfoldSum.coords_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:49:00.095643+00:00
 -- url     : https://prove2.me/theorems/ae45ee8b-b7bc-577b-b5b4-174b02131ae0

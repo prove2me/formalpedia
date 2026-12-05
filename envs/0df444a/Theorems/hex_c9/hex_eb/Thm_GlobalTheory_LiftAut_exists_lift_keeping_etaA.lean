@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_eb.Thm_GlobalTheory_LiftAut_exists_lift_keeping_etaA
 -- name    : GlobalTheory.LiftAut.exists_lift_keeping_etaA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:32:05.260719+00:00
 -- url     : https://prove2.me/theorems/c9ebfa5f-9261-50fe-9441-88192ec57bc4

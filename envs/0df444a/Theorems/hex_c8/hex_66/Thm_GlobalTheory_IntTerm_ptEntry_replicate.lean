@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_66.Thm_GlobalTheory_IntTerm_ptEntry_replicate
 -- name    : GlobalTheory.IntTerm.ptEntry_replicate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:51.46213+00:00
 -- url     : https://prove2.me/theorems/c8660d06-1855-5c80-8e71-499faf741b1c

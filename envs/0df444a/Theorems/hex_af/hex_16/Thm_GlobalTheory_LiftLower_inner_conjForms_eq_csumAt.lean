@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_16.Thm_GlobalTheory_LiftLower_inner_conjForms_eq_csumAt
 -- name    : GlobalTheory.LiftLower.inner_conjForms_eq_csumAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:16:08.448145+00:00
 -- url     : https://prove2.me/theorems/af1645e0-bff2-56fd-8e9b-a1cf7deb2762

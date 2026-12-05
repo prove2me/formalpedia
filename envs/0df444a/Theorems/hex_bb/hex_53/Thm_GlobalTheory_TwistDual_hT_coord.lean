@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_53.Thm_GlobalTheory_TwistDual_hT_coord
 -- name    : GlobalTheory.TwistDual.hT_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:21.215882+00:00
 -- url     : https://prove2.me/theorems/bb53d856-ae89-5c43-8492-609094a7d1fb

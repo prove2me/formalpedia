@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_17.Thm_GlobalTheory_VolMaxK_continuous_emb
 -- name    : GlobalTheory.VolMaxK.continuous_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:33.226202+00:00
 -- url     : https://prove2.me/theorems/ed17d694-7514-5485-97e4-426abf8a5a96

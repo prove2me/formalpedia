@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_09.Thm_GlobalTheory_St_G_CyclicQuot_match_of_coprime
 -- name    : GlobalTheory.St.G.CyclicQuot.match_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:50.947215+00:00
 -- url     : https://prove2.me/theorems/1209f1db-55fa-50b5-bd1c-868b5fd194f4

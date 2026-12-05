@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_71.Thm_GlobalTheory_ArchRec_SideAt_phi_mem
 -- name    : GlobalTheory.ArchRec.SideAt.phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:25.922564+00:00
 -- url     : https://prove2.me/theorems/ed712a90-9781-58d0-b7ca-5bcec01466bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_22.Thm_GroundTheory_Automorphic_GJStandardL_continuous_archDetPow
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_archDetPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:53:38.038298+00:00
 -- url     : https://prove2.me/theorems/4c224200-231c-5928-b88c-95235b40bd49

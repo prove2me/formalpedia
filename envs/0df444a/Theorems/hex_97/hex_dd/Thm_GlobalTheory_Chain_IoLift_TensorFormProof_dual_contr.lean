@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_dd.Thm_GlobalTheory_Chain_IoLift_TensorFormProof_dual_contr
 -- name    : GlobalTheory.Chain.IoLift.TensorFormProof.dual_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:38.90097+00:00
 -- url     : https://prove2.me/theorems/97dd8e9a-5afd-53c5-9677-95e2e3ced498

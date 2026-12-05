@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a5.Thm_GlobalTheory_UnitaryContainsType_exists_smallRep_intertwining
 -- name    : GlobalTheory.UnitaryContainsType.exists_smallRep_intertwining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:48.003351+00:00
 -- url     : https://prove2.me/theorems/46a55db7-aee1-5737-820e-22f350f6d5bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_77.Thm_GlobalTheory_MomT_CosetBar_brkE_add_right
 -- name    : GlobalTheory.MomT.CosetBar.brkE_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:51.051052+00:00
 -- url     : https://prove2.me/theorems/5277191d-a28d-5433-8036-a2ee3ae9d7bf

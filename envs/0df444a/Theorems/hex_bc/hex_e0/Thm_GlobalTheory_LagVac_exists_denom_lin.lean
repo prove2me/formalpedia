@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e0.Thm_GlobalTheory_LagVac_exists_denom_lin
 -- name    : GlobalTheory.LagVac.exists_denom_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:01.410202+00:00
 -- url     : https://prove2.me/theorems/bce01e77-504d-5177-8843-8d6f7ee1d3e9

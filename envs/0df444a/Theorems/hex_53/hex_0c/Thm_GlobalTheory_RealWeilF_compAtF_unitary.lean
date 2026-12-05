@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_RealWeilF_compAtF_unitary
 -- name    : GlobalTheory.RealWeilF.compAtF_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:24:21.448823+00:00
 -- url     : https://prove2.me/theorems/530cfffe-2d71-52b1-b47f-94676dd95b7e

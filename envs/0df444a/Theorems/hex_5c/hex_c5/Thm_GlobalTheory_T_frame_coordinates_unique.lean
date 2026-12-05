@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c5.Thm_GlobalTheory_T_frame_coordinates_unique
 -- name    : GlobalTheory.T.frame_coordinates_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:33:57.269799+00:00
 -- url     : https://prove2.me/theorems/5cc545e1-31ef-5e3f-8a56-6784b4b6ae29

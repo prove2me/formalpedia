@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7b.Thm_GlobalTheory_FrechetOpenMapping_schwartz_exists_inverse
 -- name    : GlobalTheory.FrechetOpenMapping.schwartz_exists_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:48:05.008372+00:00
 -- url     : https://prove2.me/theorems/517b35c4-0fd0-5772-9e86-ce0b62903362

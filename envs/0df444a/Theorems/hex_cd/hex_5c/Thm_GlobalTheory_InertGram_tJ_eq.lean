@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5c.Thm_GlobalTheory_InertGram_tJ_eq
 -- name    : GlobalTheory.InertGram.tJ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:50:49.384887+00:00
 -- url     : https://prove2.me/theorems/cd5c622f-aa91-5b5f-ae7e-706a7b6a3e3e

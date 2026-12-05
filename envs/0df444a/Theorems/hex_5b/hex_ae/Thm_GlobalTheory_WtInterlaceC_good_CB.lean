@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ae.Thm_GlobalTheory_WtInterlaceC_good_CB
 -- name    : GlobalTheory.WtInterlaceC.good_CB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:08.452663+00:00
 -- url     : https://prove2.me/theorems/5bae12ee-5d94-5b5b-b2a0-f1ae25687a16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_15.Thm_GlobalTheory_T_exists_bruhatFunction_localBesselIntegral_eq_L2Mass
 -- name    : GlobalTheory.T.exists_bruhatFunction_localBesselIntegral_eq_L2Mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:08.75393+00:00
 -- url     : https://prove2.me/theorems/8715c6ea-dc0b-57e1-a850-62f780ae3be6

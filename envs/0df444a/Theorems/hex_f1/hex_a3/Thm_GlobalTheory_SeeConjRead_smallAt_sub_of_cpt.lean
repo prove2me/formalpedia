@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a3.Thm_GlobalTheory_SeeConjRead_smallAt_sub_of_cpt
 -- name    : GlobalTheory.SeeConjRead.smallAt_sub_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:55.129149+00:00
 -- url     : https://prove2.me/theorems/f1a35989-c086-52cc-afef-ed7bc006cdcc

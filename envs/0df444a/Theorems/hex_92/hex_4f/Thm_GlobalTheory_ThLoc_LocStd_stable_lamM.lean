@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4f.Thm_GlobalTheory_ThLoc_LocStd_stable_lamM
 -- name    : GlobalTheory.ThLoc.LocStd.stable_lamM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:11.631229+00:00
 -- url     : https://prove2.me/theorems/924f6098-826d-56a4-9d3f-dd6d88b10cbb

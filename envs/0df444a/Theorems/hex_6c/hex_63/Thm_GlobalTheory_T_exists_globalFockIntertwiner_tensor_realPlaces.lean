@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_63.Thm_GlobalTheory_T_exists_globalFockIntertwiner_tensor_realPlaces
 -- name    : GlobalTheory.T.exists_globalFockIntertwiner_tensor_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:45:35.017362+00:00
 -- url     : https://prove2.me/theorems/6c630f8b-b03f-5494-9147-38d6811f0f9d

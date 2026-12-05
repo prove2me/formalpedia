@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b9.Thm_GlobalTheory_CompanionTheory_UnipCocompact_unipMin_eq_radSet
 -- name    : GlobalTheory.CompanionTheory.UnipCocompact.unipMin_eq_radSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:51.339119+00:00
 -- url     : https://prove2.me/theorems/7cb991e6-8ef2-50dc-b7b8-ee09f343a7db

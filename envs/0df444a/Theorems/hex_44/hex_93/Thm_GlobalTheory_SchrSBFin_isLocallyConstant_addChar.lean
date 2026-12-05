@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_93.Thm_GlobalTheory_SchrSBFin_isLocallyConstant_addChar
 -- name    : GlobalTheory.SchrSBFin.isLocallyConstant_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:31:07.368395+00:00
 -- url     : https://prove2.me/theorems/4493b0a0-fc0f-5d6f-bb4e-94d91c79ee82

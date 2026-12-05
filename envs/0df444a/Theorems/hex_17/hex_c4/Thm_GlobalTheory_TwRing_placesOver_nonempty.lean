@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c4.Thm_GlobalTheory_TwRing_placesOver_nonempty
 -- name    : GlobalTheory.TwRing.placesOver_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:46.900525+00:00
 -- url     : https://prove2.me/theorems/17c45c06-cde5-58ad-91a6-34ab06149cbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_78.Thm_PositivityTheory_ThKF0_gram_herm
 -- name    : PositivityTheory.ThKF0.gram_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:53.825664+00:00
 -- url     : https://prove2.me/theorems/b77885af-6afe-5d71-8d17-6553c56059ee

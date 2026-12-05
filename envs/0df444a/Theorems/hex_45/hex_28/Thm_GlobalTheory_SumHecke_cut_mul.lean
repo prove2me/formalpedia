@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_28.Thm_GlobalTheory_SumHecke_cut_mul
 -- name    : GlobalTheory.SumHecke.cut_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:07.374103+00:00
 -- url     : https://prove2.me/theorems/4528eb0f-0f0c-5f07-bc72-186ef7ada020

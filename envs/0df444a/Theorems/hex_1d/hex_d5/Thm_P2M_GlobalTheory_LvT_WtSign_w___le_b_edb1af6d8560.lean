@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d5.Thm_P2M_GlobalTheory_LvT_WtSign_w___le_b_edb1af6d8560
 -- name    : P2M_GlobalTheory_LvT_WtSign_w___le_b_edb1af6d8560
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.387485+00:00
 -- url     : https://prove2.me/theorems/1dd52e23-b23d-559a-b8e5-719b293c893c

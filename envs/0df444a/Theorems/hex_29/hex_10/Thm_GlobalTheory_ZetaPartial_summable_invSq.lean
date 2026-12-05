@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_10.Thm_GlobalTheory_ZetaPartial_summable_invSq
 -- name    : GlobalTheory.ZetaPartial.summable_invSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:10.450873+00:00
 -- url     : https://prove2.me/theorems/2910f894-0d38-50e4-bb22-0592dfc97f63

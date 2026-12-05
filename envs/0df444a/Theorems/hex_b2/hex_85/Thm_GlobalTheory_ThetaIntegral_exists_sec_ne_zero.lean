@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_85.Thm_GlobalTheory_ThetaIntegral_exists_sec_ne_zero
 -- name    : GlobalTheory.ThetaIntegral.exists_sec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:11:42.086254+00:00
 -- url     : https://prove2.me/theorems/b28562cc-37da-5a08-b3f8-5dbae9a1e7c8

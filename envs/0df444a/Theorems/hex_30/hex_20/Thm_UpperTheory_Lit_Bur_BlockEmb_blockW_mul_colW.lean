@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_20.Thm_UpperTheory_Lit_Bur_BlockEmb_blockW_mul_colW
 -- name    : UpperTheory.Lit.Bur.BlockEmb.blockW_mul_colW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:59.922115+00:00
 -- url     : https://prove2.me/theorems/3020762a-f733-5a43-840c-3f6f5835637b

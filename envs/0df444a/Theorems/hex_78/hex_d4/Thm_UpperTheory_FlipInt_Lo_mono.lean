@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d4.Thm_UpperTheory_FlipInt_Lo_mono
 -- name    : UpperTheory.FlipInt.Lo_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:49:44.817525+00:00
 -- url     : https://prove2.me/theorems/78d43928-71ae-5bf3-ac95-07fe97c7890b

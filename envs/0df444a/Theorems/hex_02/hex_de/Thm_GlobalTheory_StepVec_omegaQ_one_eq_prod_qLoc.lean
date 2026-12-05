@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_de.Thm_GlobalTheory_StepVec_omegaQ_one_eq_prod_qLoc
 -- name    : GlobalTheory.StepVec.omegaQ_one_eq_prod_qLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:51.363682+00:00
 -- url     : https://prove2.me/theorems/02dec719-e499-5080-84b0-940bddb19377

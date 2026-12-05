@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d7.Thm_GroundTheory_Automorphic_GJStandardL_integral_eq_mul
 -- name    : GroundTheory.Automorphic.GJStandardL.integral_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:16.669322+00:00
 -- url     : https://prove2.me/theorems/efd7409b-59bf-5dcd-a207-f486d9f415fd

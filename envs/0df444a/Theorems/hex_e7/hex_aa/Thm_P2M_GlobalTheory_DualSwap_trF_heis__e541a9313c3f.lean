@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_aa.Thm_P2M_GlobalTheory_DualSwap_trF_heis__e541a9313c3f
 -- name    : P2M_GlobalTheory_DualSwap_trF_heis__e541a9313c3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:34:23.242413+00:00
 -- url     : https://prove2.me/theorems/e7aac8e8-03ce-5f91-a0e4-c97c7c480659

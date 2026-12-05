@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_23.Thm_GlobalTheory_ThLoc_KapNonSplit_norm_unit
 -- name    : GlobalTheory.ThLoc.KapNonSplit.norm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:26.262482+00:00
 -- url     : https://prove2.me/theorems/d72328c6-d1b1-5514-ab5a-30c5ef2e884a

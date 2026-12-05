@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a0.Thm_GlobalTheory_Mem_Top_V4_Model_retwist_and
 -- name    : GlobalTheory.Mem.Top.V4.Model.retwist_and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:44.291484+00:00
 -- url     : https://prove2.me/theorems/20a0b001-e3c5-5c03-b95b-2345b056b86e

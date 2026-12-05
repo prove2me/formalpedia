@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cc.Thm_GlobalTheory_T_finite_plancherel_schrodinger_intertwiner_alt
 -- name    : GlobalTheory.T.finite_plancherel_schrodinger_intertwiner_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:56.371382+00:00
 -- url     : https://prove2.me/theorems/24cc557e-956d-5f8f-a58d-950c367b2c32

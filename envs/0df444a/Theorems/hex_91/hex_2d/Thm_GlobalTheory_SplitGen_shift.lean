@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2d.Thm_GlobalTheory_SplitGen_shift
 -- name    : GlobalTheory.SplitGen.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:53.189501+00:00
 -- url     : https://prove2.me/theorems/912d8803-2a66-547c-9e05-b574251740df

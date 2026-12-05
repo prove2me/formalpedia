@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f7.Thm_GlobalTheory_Mem_Top_V4_Model_mem_iff
 -- name    : GlobalTheory.Mem.Top.V4.Model.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:31.263464+00:00
 -- url     : https://prove2.me/theorems/eff74930-f68c-5695-847b-5e67ba904e5e

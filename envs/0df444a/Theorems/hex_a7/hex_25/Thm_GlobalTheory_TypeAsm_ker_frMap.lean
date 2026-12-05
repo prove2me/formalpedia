@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_25.Thm_GlobalTheory_TypeAsm_ker_frMap
 -- name    : GlobalTheory.TypeAsm.ker_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:07.545845+00:00
 -- url     : https://prove2.me/theorems/a7255b64-897c-5c98-8e2a-a3e6a4ffa88a

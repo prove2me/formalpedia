@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6d.Thm_GlobalTheory_BSP_RhoZeroNormBounds_seed_norms
 -- name    : GlobalTheory.BSP.RhoZeroNormBounds.seed_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:35.29217+00:00
 -- url     : https://prove2.me/theorems/bb6d64fc-cbb6-5774-b966-34755a39d139

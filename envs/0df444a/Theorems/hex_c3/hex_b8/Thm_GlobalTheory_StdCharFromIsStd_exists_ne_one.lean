@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b8.Thm_GlobalTheory_StdCharFromIsStd_exists_ne_one
 -- name    : GlobalTheory.StdCharFromIsStd.exists_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:17:44.588747+00:00
 -- url     : https://prove2.me/theorems/c3b8198b-6860-5541-8647-fb9e2dea8ce0

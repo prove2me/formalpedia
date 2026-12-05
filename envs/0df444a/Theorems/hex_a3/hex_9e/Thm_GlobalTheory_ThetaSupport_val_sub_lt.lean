@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9e.Thm_GlobalTheory_ThetaSupport_val_sub_lt
 -- name    : GlobalTheory.ThetaSupport.val_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:43.520073+00:00
 -- url     : https://prove2.me/theorems/a39efa91-7498-5b34-ae0b-de424704ef14

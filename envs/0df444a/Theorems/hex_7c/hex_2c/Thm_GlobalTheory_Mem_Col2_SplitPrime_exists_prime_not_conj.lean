@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2c.Thm_GlobalTheory_Mem_Col2_SplitPrime_exists_prime_not_conj
 -- name    : GlobalTheory.Mem.Col2.SplitPrime.exists_prime_not_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:20:23.959644+00:00
 -- url     : https://prove2.me/theorems/7c2c82df-453f-5962-8d3a-472b1ee77320

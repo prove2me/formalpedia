@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1a.Thm_GlobalTheory_SstPer_Cob_texp_mul
 -- name    : GlobalTheory.SstPer.Cob.texp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:49.048841+00:00
 -- url     : https://prove2.me/theorems/461aa054-32cb-50c1-bc42-6701dbeaca2a

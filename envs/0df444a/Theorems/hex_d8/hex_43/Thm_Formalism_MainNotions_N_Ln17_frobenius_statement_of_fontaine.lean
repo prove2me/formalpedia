@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_43.Thm_Formalism_MainNotions_N_Ln17_frobenius_statement_of_fontaine
 -- name    : Formalism.MainNotions.N.Ln17.frobenius_statement_of_fontaine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:36:25.37035+00:00
 -- url     : https://prove2.me/theorems/d843bf51-f968-56ba-9cd5-8cd2d89768a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9d.Thm_GlobalTheory_Shares_spanMem_ssgt_zero
 -- name    : GlobalTheory.Shares.spanMem_ssgt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:53:57.6717+00:00
 -- url     : https://prove2.me/theorems/b09d7d01-f4dc-52ce-bac7-a8207851b0e9

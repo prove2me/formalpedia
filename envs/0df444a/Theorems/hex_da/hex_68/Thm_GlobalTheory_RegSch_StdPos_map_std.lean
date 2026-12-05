@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_68.Thm_GlobalTheory_RegSch_StdPos_map_std
 -- name    : GlobalTheory.RegSch.StdPos.map_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:04.021035+00:00
 -- url     : https://prove2.me/theorems/da68bbb0-514c-54d1-b6e6-e81afea8fddc

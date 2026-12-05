@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_70.Thm_GlobalTheory_BCAllPlaces_lpTw_foldr
 -- name    : GlobalTheory.BCAllPlaces.lpTw_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:56:56.166336+00:00
 -- url     : https://prove2.me/theorems/e0704bd3-6e0b-56a7-90f3-b8ebd220b3e5

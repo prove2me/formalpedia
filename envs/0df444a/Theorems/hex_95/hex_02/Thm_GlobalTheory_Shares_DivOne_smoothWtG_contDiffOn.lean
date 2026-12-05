@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_02.Thm_GlobalTheory_Shares_DivOne_smoothWtG_contDiffOn
 -- name    : GlobalTheory.Shares.DivOne.smoothWtG_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:13.34663+00:00
 -- url     : https://prove2.me/theorems/950245c5-e073-5066-ab2f-cbb1fdd41c6c

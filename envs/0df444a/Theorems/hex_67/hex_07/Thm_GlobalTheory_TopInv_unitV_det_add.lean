@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_07.Thm_GlobalTheory_TopInv_unitV_det_add
 -- name    : GlobalTheory.TopInv.unitV_det_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:27:17.633593+00:00
 -- url     : https://prove2.me/theorems/670770fe-4ef9-5dbe-a4d4-678feacc5056

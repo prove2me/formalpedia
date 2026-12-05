@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_71.Thm_GlobalTheory_ShellSum_iUnion_shell
 -- name    : GlobalTheory.ShellSum.iUnion_shell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:48.550083+00:00
 -- url     : https://prove2.me/theorems/09711dd4-2c13-5ce9-a21c-9326bf120a38

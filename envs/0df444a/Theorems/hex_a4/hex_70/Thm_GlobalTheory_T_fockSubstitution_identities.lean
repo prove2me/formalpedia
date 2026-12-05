@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_70.Thm_GlobalTheory_T_fockSubstitution_identities
 -- name    : GlobalTheory.T.fockSubstitution_identities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:55:39.00102+00:00
 -- url     : https://prove2.me/theorems/a470e4b2-881b-5390-9ee7-f7fe58da5fb1

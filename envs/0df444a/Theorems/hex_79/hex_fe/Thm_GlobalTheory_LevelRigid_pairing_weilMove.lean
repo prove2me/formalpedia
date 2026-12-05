@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fe.Thm_GlobalTheory_LevelRigid_pairing_weilMove
 -- name    : GlobalTheory.LevelRigid.pairing_weilMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:15:30.534225+00:00
 -- url     : https://prove2.me/theorems/79fe0c10-02c4-5159-a566-8504c7379893

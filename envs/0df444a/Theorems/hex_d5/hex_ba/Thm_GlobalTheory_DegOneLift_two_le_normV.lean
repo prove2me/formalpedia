@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ba.Thm_GlobalTheory_DegOneLift_two_le_normV
 -- name    : GlobalTheory.DegOneLift.two_le_normV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:49.169669+00:00
 -- url     : https://prove2.me/theorems/d5ba80d1-84e7-50f5-8f4a-7c9738f89593

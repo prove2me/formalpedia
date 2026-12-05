@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_37.Thm_GlobalTheory_TowerForm_adj_gram
 -- name    : GlobalTheory.TowerForm.adj_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:07.68332+00:00
 -- url     : https://prove2.me/theorems/c1373e1b-6b7d-545a-92cf-ff70067edb09

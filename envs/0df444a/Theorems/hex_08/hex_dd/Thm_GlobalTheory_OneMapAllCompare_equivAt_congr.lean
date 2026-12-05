@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_dd.Thm_GlobalTheory_OneMapAllCompare_equivAt_congr
 -- name    : GlobalTheory.OneMapAllCompare.equivAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:46:13.055229+00:00
 -- url     : https://prove2.me/theorems/08dd41ee-e182-5ad4-bf4d-0101355a14df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6c.Thm_GlobalTheory_ThetaMove_Step_IsTransv_finite
 -- name    : GlobalTheory.ThetaMove.Step.IsTransv.finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:45.853881+00:00
 -- url     : https://prove2.me/theorems/276ceba3-97de-5ee0-a878-5ccf60766af5

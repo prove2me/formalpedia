@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_82.Thm_GlobalTheory_ScalarExtEig_span_image_finset_inf
 -- name    : GlobalTheory.ScalarExtEig.span_image_finset_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:44.973112+00:00
 -- url     : https://prove2.me/theorems/9d824fbc-32a5-54bb-be9e-176064828837

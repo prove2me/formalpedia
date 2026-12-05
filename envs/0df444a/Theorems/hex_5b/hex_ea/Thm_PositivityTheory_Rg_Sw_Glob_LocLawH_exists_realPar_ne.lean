@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ea.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_exists_realPar_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.exists_realPar_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:59.924027+00:00
 -- url     : https://prove2.me/theorems/5bea9c3f-2df5-5759-9729-a0c27581940c

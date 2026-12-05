@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c9.Thm_UpperTheory_V_Z_Sym_Sig_Lev_J_le_KO
 -- name    : UpperTheory.V.Z.Sym.Sig.Lev.J_le_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:59:46.772327+00:00
 -- url     : https://prove2.me/theorems/24c9710d-6102-5e3e-b7a1-a24c3a1e7f80

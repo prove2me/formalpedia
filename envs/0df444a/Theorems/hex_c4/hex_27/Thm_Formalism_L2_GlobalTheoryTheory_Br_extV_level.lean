@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_27.Thm_Formalism_L2_GlobalTheoryTheory_Br_extV_level
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extV_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:16:55.916049+00:00
 -- url     : https://prove2.me/theorems/c427f11f-2b1b-5930-8694-a4897d3a2bf2

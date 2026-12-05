@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_P2M_GlobalTheory_Shares_Low_eval__expand__1bfc61ec9e8e
 -- name    : P2M_GlobalTheory_Shares_Low_eval__expand__1bfc61ec9e8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.235216+00:00
 -- url     : https://prove2.me/theorems/77f52aaf-0ae4-55cb-be13-3bec6fb2ac95

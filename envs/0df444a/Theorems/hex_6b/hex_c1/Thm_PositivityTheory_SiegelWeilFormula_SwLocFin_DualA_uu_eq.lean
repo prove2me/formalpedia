@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c1.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_uu_eq
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.uu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:32.206095+00:00
 -- url     : https://prove2.me/theorems/6bc185e6-36d3-5f74-bfc1-97917ca41124

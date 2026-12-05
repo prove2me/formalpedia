@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_69.Thm_GlobalTheory_MixModel_HypDec_integrandT_periodic
 -- name    : GlobalTheory.MixModel.HypDec.integrandT_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T20:25:11.823186+00:00
 -- url     : https://prove2.me/theorems/b9694ea7-03ac-56f3-998a-3be3e6d75475

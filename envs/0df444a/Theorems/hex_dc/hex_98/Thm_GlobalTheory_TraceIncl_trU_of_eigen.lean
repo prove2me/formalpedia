@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_98.Thm_GlobalTheory_TraceIncl_trU_of_eigen
 -- name    : GlobalTheory.TraceIncl.trU_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:31.70394+00:00
 -- url     : https://prove2.me/theorems/dc98fc2a-49e7-5144-bfcd-be425879c8d3

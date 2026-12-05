@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ce.Thm_GlobalTheory_CompanionTheory_CellTop_unit_AE
 -- name    : GlobalTheory.CompanionTheory.CellTop.unit_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:00:34.777739+00:00
 -- url     : https://prove2.me/theorems/1cce1454-b543-59fa-996c-5e03fcb0125f

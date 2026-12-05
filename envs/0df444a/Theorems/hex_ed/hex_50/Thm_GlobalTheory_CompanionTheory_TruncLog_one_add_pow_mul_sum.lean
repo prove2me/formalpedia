@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_50.Thm_GlobalTheory_CompanionTheory_TruncLog_one_add_pow_mul_sum
 -- name    : GlobalTheory.CompanionTheory.TruncLog.one_add_pow_mul_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:12:12.571602+00:00
 -- url     : https://prove2.me/theorems/ed50b0e2-fa8c-5c9d-b2f2-a668af4d108f

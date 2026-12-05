@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7c.Thm_GlobalTheory_T_hermitian_integral_vectors_pairing
 -- name    : GlobalTheory.T.hermitian_integral_vectors_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:30.192225+00:00
 -- url     : https://prove2.me/theorems/f27c6ac9-872b-5b51-a3b8-bc32385a62ab

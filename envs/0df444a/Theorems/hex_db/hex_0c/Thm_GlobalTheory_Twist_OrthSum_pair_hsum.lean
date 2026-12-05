@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0c.Thm_GlobalTheory_Twist_OrthSum_pair_hsum
 -- name    : GlobalTheory.Twist.OrthSum.pair_hsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:59.555555+00:00
 -- url     : https://prove2.me/theorems/db0cee73-961e-5312-9096-3919614bd93e

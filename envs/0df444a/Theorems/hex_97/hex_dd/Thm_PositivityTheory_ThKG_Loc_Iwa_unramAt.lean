@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_dd.Thm_PositivityTheory_ThKG_Loc_Iwa_unramAt
 -- name    : PositivityTheory.ThKG.Loc.Iwa.unramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:43.371797+00:00
 -- url     : https://prove2.me/theorems/97dd6f5e-4c1c-5388-a195-f975fe18abe4

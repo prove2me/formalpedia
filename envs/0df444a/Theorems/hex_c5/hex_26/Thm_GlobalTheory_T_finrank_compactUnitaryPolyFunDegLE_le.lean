@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_26.Thm_GlobalTheory_T_finrank_compactUnitaryPolyFunDegLE_le
 -- name    : GlobalTheory.T.finrank_compactUnitaryPolyFunDegLE_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:24.967555+00:00
 -- url     : https://prove2.me/theorems/c5264678-2d23-5352-8f71-d7d715de9b8b

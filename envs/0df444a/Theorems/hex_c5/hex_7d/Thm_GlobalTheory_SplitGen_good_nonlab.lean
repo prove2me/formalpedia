@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7d.Thm_GlobalTheory_SplitGen_good_nonlab
 -- name    : GlobalTheory.SplitGen.good_nonlab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:27.763299+00:00
 -- url     : https://prove2.me/theorems/c57d9fe3-12ba-5b88-952a-1d151384c15a

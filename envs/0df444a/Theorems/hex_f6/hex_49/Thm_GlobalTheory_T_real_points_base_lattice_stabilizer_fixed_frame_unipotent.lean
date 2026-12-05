@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_49.Thm_GlobalTheory_T_real_points_base_lattice_stabilizer_fixed_frame_unipotent
 -- name    : GlobalTheory.T.real_points_base_lattice_stabilizer_fixed_frame_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:45.567925+00:00
 -- url     : https://prove2.me/theorems/f6493ab7-ab52-5c2c-9837-2ae361e6f308

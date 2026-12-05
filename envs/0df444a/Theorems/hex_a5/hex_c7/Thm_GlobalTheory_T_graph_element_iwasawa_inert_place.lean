@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c7.Thm_GlobalTheory_T_graph_element_iwasawa_inert_place
 -- name    : GlobalTheory.T.graph_element_iwasawa_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:38:57.162148+00:00
 -- url     : https://prove2.me/theorems/a5c76d51-9bb8-53c5-959b-84d7f159b05c

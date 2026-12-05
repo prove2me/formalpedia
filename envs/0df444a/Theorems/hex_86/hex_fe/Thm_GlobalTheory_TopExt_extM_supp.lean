@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fe.Thm_GlobalTheory_TopExt_extM_supp
 -- name    : GlobalTheory.TopExt.extM_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:58.707591+00:00
 -- url     : https://prove2.me/theorems/86fe927c-d0ea-5f1f-8cc8-11fa597c76d9

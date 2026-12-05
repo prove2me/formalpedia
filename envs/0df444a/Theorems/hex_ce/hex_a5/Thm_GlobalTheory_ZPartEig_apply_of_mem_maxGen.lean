@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a5.Thm_GlobalTheory_ZPartEig_apply_of_mem_maxGen
 -- name    : GlobalTheory.ZPartEig.apply_of_mem_maxGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:04:06.218659+00:00
 -- url     : https://prove2.me/theorems/cea57b69-2855-5ae1-bc6f-d2c787c0a843

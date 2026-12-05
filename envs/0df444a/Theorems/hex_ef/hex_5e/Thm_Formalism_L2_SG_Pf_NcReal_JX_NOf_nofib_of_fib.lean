@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5e.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_nofib_of_fib
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.nofib_of_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:06:04.663297+00:00
 -- url     : https://prove2.me/theorems/ef5e7d88-e339-50f5-b22a-0648430098a5

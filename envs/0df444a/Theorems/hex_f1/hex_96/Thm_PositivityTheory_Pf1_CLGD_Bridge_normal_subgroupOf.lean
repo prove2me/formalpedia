@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_96.Thm_PositivityTheory_Pf1_CLGD_Bridge_normal_subgroupOf
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.normal_subgroupOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:54:08.919582+00:00
 -- url     : https://prove2.me/theorems/f1967fb9-c878-51f5-bfc5-9179e6447b44

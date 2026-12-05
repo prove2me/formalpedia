@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_52.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_onto_of_poin_extF
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.onto_of_poin_extF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:02:04.243813+00:00
 -- url     : https://prove2.me/theorems/e152ed17-d749-5922-a1c1-e5cb1e82b3a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_19.Thm_CrystallineSemistableComparison_Onto_RKillOf3_null_succ
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.null_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:14.950499+00:00
 -- url     : https://prove2.me/theorems/19199600-d04b-57c5-a3a3-a71dd4e0a36d

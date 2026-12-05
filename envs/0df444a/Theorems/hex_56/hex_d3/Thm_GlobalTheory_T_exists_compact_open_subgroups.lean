@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d3.Thm_GlobalTheory_T_exists_compact_open_subgroups
 -- name    : GlobalTheory.T.exists_compact_open_subgroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:36.632995+00:00
 -- url     : https://prove2.me/theorems/56d3a58b-f74e-5887-9e6b-28d78ba95302

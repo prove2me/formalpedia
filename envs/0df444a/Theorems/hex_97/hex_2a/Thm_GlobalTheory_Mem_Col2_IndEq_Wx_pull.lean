@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2a.Thm_GlobalTheory_Mem_Col2_IndEq_Wx_pull
 -- name    : GlobalTheory.Mem.Col2.IndEq.Wx_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:57.501592+00:00
 -- url     : https://prove2.me/theorems/972a0eb1-71e8-5208-9e56-eea597278320

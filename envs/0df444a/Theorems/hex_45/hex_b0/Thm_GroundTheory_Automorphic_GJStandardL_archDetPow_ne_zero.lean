@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b0.Thm_GroundTheory_Automorphic_GJStandardL_archDetPow_ne_zero
 -- name    : GroundTheory.Automorphic.GJStandardL.archDetPow_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:18.667095+00:00
 -- url     : https://prove2.me/theorems/45b02d65-a22a-5c23-bd9c-ff52b60d3906

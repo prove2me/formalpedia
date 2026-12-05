@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ee.Thm_GlobalTheory_SnFamCoset_conj_mem_NRat
 -- name    : GlobalTheory.SnFamCoset.conj_mem_NRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:57.427966+00:00
 -- url     : https://prove2.me/theorems/b9ee5014-8a14-544d-ad39-30c5d75dfe02

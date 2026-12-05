@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_51.Thm_GlobalTheory_T_exists_level_place_datum_over_number_field
 -- name    : GlobalTheory.T.exists_level_place_datum_over_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:38.822745+00:00
 -- url     : https://prove2.me/theorems/44516cba-cd97-5472-b8b9-c6a396ddc481

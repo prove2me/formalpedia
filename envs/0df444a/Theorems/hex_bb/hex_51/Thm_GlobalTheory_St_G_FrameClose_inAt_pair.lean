@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_51.Thm_GlobalTheory_St_G_FrameClose_inAt_pair
 -- name    : GlobalTheory.St.G.FrameClose.inAt_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:23.868045+00:00
 -- url     : https://prove2.me/theorems/bb514861-0217-5093-bbff-2c7a03c684bf

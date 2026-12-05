@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_80.Thm_GlobalTheory_Mem_Col2_LRank_finrank_red
 -- name    : GlobalTheory.Mem.Col2.LRank.finrank_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:49:24.286118+00:00
 -- url     : https://prove2.me/theorems/6280834f-f911-5d82-972e-158d45605e6d

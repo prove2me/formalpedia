@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b2.Thm_GlobalTheory_T_isIrreducibleSmooth_pullback_padic_ringIso
 -- name    : GlobalTheory.T.isIrreducibleSmooth_pullback_padic_ringIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:41.539572+00:00
 -- url     : https://prove2.me/theorems/1db2ea49-eb29-54be-8fff-ff921ea34d5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_af.Thm_GlobalTheory_T_cone_series_special_value_rational
 -- name    : GlobalTheory.T.cone_series_special_value_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:50.06139+00:00
 -- url     : https://prove2.me/theorems/e8af1b6f-3192-5fb8-8ac5-afb425228972

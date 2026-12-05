@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_76.Thm_GlobalTheory_SphTheta_LowBlocks_ordL_of_mul_eq_one
 -- name    : GlobalTheory.SphTheta.LowBlocks.ordL_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:08:08.229506+00:00
 -- url     : https://prove2.me/theorems/2876e260-7d96-5c1e-937a-77f29451d33e

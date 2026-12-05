@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_Formalism_L2_Col_localization_delK_eq_map
 -- name    : Formalism.L2.Col.localization_delK_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:01:09.855315+00:00
 -- url     : https://prove2.me/theorems/408128c1-8a4b-5d57-8834-eae9a4a33596

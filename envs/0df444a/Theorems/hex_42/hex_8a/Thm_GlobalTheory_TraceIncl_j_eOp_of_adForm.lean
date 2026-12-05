@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8a.Thm_GlobalTheory_TraceIncl_j_eOp_of_adForm
 -- name    : GlobalTheory.TraceIncl.j_eOp_of_adForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:08.407202+00:00
 -- url     : https://prove2.me/theorems/428a9f86-cf0f-5d1b-993a-d37c6ea0b5c1

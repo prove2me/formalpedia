@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_48.Thm_GlobalTheory_T_cubical_triple_trivial
 -- name    : GlobalTheory.T.cubical_triple_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:32.240561+00:00
 -- url     : https://prove2.me/theorems/de48c653-e7cd-5074-a056-baecb9113705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4e.Thm_GlobalTheory_IntTerm_Term_At_Gq_eq
 -- name    : GlobalTheory.IntTerm.Term.At.Gq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:14.962376+00:00
 -- url     : https://prove2.me/theorems/2d4eca87-b7e6-5022-a4c2-c9e706841ece

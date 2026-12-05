@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_41.Thm_GlobalTheory_EisCont_Shift_holValueAt_of_continuousAt
 -- name    : GlobalTheory.EisCont.Shift.holValueAt_of_continuousAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:15.402978+00:00
 -- url     : https://prove2.me/theorems/0d418984-ed4d-5edf-b100-5f22c1338b20

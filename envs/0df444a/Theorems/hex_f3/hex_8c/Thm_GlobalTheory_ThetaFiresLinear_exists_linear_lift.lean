@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8c.Thm_GlobalTheory_ThetaFiresLinear_exists_linear_lift
 -- name    : GlobalTheory.ThetaFiresLinear.exists_linear_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:15.819567+00:00
 -- url     : https://prove2.me/theorems/f38cee36-a253-51b6-ad0c-0fe0177c0b84

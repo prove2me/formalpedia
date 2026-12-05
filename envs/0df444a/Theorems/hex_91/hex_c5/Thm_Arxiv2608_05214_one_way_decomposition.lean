@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c5.Thm_Arxiv2608_05214_one_way_decomposition
 -- name    : Arxiv2608_05214.one_way_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:18:39.088162+00:00
 -- url     : https://prove2.me/theorems/91c5ccaf-156a-4128-8ca7-bf3afc35e74f

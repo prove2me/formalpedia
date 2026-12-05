@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_27.Thm_PositivityTheory_RgHe_SM_zero_proof
 -- name    : PositivityTheory.RgHe.SM.zero_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:05:15.972521+00:00
 -- url     : https://prove2.me/theorems/662764d8-2bfe-5fde-9880-de286629af12

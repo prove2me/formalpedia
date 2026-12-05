@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_21.Thm_GlobalTheory_OneFormTest_principal_of_rowTest_of_scalar
 -- name    : GlobalTheory.OneFormTest.principal_of_rowTest_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:40.408936+00:00
 -- url     : https://prove2.me/theorems/71213cce-6a79-5d9d-9ec9-f4b9b008ab8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1c.Thm_GlobalTheory_SeeConjRead_sg_hY
 -- name    : GlobalTheory.SeeConjRead.sg_hY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:46.896759+00:00
 -- url     : https://prove2.me/theorems/9c1c8c2b-3369-5cd3-9e54-499a5589d090

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8a.Thm_GlobalTheory_CompanionTheory_BetaRed_beta_red
 -- name    : GlobalTheory.CompanionTheory.BetaRed.beta_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:01.538075+00:00
 -- url     : https://prove2.me/theorems/5f8acbc5-9a7b-544f-b689-84001e6115c0

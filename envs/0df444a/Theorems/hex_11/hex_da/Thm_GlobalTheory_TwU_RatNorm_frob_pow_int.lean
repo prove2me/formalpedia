@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_da.Thm_GlobalTheory_TwU_RatNorm_frob_pow_int
 -- name    : GlobalTheory.TwU.RatNorm.frob_pow_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:25.160782+00:00
 -- url     : https://prove2.me/theorems/11daa4a1-8a80-5d7b-9553-b2d3ce351023

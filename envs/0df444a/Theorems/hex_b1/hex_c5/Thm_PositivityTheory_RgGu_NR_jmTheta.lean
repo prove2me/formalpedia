@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c5.Thm_PositivityTheory_RgGu_NR_jmTheta
 -- name    : PositivityTheory.RgGu.NR.jmTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:07:27.541861+00:00
 -- url     : https://prove2.me/theorems/b1c5bdf2-0887-5b98-a94a-39d043757ce5

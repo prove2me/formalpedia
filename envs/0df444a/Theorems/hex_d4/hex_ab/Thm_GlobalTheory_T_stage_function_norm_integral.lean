@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ab.Thm_GlobalTheory_T_stage_function_norm_integral
 -- name    : GlobalTheory.T.stage_function_norm_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:47.016593+00:00
 -- url     : https://prove2.me/theorems/d4abafd5-cb9c-55da-b6b1-3cbc2b585dbe

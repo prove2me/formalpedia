@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c3.Thm_GlobalTheory_SymLevelDatum_unitV_det_congr
 -- name    : GlobalTheory.SymLevelDatum.unitV_det_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:41.36115+00:00
 -- url     : https://prove2.me/theorems/fbc34560-6edf-53d7-8022-29dd11b7ae7b

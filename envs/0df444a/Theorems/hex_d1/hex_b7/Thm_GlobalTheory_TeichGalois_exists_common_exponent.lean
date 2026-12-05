@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b7.Thm_GlobalTheory_TeichGalois_exists_common_exponent
 -- name    : GlobalTheory.TeichGalois.exists_common_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:21.731748+00:00
 -- url     : https://prove2.me/theorems/d1b792bf-bb99-5ccc-b827-4533476c4c7a

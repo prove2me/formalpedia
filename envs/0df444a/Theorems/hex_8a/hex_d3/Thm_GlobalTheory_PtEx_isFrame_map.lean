@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d3.Thm_GlobalTheory_PtEx_isFrame_map
 -- name    : GlobalTheory.PtEx.isFrame_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:53.475974+00:00
 -- url     : https://prove2.me/theorems/8ad3eb2b-4e9a-5e88-bc3f-1f5f8abf63f2

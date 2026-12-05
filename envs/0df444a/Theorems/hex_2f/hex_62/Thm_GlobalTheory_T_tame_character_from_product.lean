@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_62.Thm_GlobalTheory_T_tame_character_from_product
 -- name    : GlobalTheory.T.tame_character_from_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:41.565722+00:00
 -- url     : https://prove2.me/theorems/2f62edba-eabb-5e2e-9064-4f2ba2ad408f

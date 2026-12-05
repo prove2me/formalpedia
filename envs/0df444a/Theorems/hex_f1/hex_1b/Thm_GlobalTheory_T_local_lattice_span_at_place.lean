@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1b.Thm_GlobalTheory_T_local_lattice_span_at_place
 -- name    : GlobalTheory.T.local_lattice_span_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:02.842021+00:00
 -- url     : https://prove2.me/theorems/f11bce59-7e53-58d9-899c-8ba8af0b39e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1a.Thm_GlobalTheory_T_exists_val_at_vert_factor_eq_norm_mul_prod
 -- name    : GlobalTheory.T.exists_val_at_vert_factor_eq_norm_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:57.705027+00:00
 -- url     : https://prove2.me/theorems/751a957d-4213-5343-a1ce-f188482e9d2c

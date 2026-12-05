@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c2.Thm_GlobalTheory_BSP_DiscZero_norm_mul_pre
 -- name    : GlobalTheory.BSP.DiscZero.norm_mul_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:21:34.603194+00:00
 -- url     : https://prove2.me/theorems/8cc2f8ae-b94e-52f8-857a-342c7eb60977

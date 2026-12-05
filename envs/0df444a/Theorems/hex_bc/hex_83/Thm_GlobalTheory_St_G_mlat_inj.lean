@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_83.Thm_GlobalTheory_St_G_mlat_inj
 -- name    : GlobalTheory.St.G.mlat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:51.495469+00:00
 -- url     : https://prove2.me/theorems/bc83acd2-c2bb-5e2b-b98d-2fe120b65f0a

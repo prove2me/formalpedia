@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1e.Thm_GlobalTheory_SeamTransport_transport
 -- name    : GlobalTheory.SeamTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:41.637686+00:00
 -- url     : https://prove2.me/theorems/9a1e35f5-3afc-5c4f-9671-899960800740

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_25.Thm_GlobalTheory_RowsSign_rowAct_smul_of_weight
 -- name    : GlobalTheory.RowsSign.rowAct_smul_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:46:32.119435+00:00
 -- url     : https://prove2.me/theorems/4c25cd23-0ac1-5d86-9e08-cb262aec68d0

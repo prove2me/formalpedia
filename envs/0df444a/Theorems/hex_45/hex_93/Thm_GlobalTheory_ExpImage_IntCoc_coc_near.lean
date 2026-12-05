@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_ExpImage_IntCoc_coc_near
 -- name    : GlobalTheory.ExpImage.IntCoc.coc_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:50:53.109529+00:00
 -- url     : https://prove2.me/theorems/45933d7e-04bb-55a0-9046-adb8260057d0

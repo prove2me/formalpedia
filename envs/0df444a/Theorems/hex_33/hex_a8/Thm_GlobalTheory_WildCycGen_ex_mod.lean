@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a8.Thm_GlobalTheory_WildCycGen_ex_mod
 -- name    : GlobalTheory.WildCycGen.ex_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:03.951744+00:00
 -- url     : https://prove2.me/theorems/33a8336f-ca51-5775-8f29-9d18ce77c3c5

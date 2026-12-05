@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_71.Thm_GlobalTheory_T_residue_field_over_place_alg_closure
 -- name    : GlobalTheory.T.residue_field_over_place_alg_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:21.694864+00:00
 -- url     : https://prove2.me/theorems/d2718f22-d25f-5aca-a16b-9a5f351270a8

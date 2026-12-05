@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3b.Thm_GlobalTheory_VacConj_lineAt_neg
 -- name    : GlobalTheory.VacConj.lineAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:14.304078+00:00
 -- url     : https://prove2.me/theorems/9a3bafb9-c4af-5a22-89b1-122b7c876311

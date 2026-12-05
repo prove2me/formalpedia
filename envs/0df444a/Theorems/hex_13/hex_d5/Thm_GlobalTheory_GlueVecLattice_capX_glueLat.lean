@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d5.Thm_GlobalTheory_GlueVecLattice_capX_glueLat
 -- name    : GlobalTheory.GlueVecLattice.capX_glueLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:54:40.619232+00:00
 -- url     : https://prove2.me/theorems/13d5b117-d562-52ee-bb57-05afac1137d9

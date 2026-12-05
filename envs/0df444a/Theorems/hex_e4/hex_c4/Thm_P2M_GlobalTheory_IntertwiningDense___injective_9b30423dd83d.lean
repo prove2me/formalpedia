@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c4.Thm_P2M_GlobalTheory_IntertwiningDense___injective_9b30423dd83d
 -- name    : P2M_GlobalTheory_IntertwiningDense___injective_9b30423dd83d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:14.887063+00:00
 -- url     : https://prove2.me/theorems/e4c40dbe-28b6-59e5-a784-d5a5d900fbd3

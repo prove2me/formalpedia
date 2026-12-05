@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_46.Thm_GlobalTheory_LevActs_map_unique
 -- name    : GlobalTheory.LevActs.map_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:50:48.300043+00:00
 -- url     : https://prove2.me/theorems/b3462b4e-b99f-5850-a7b3-6773707521c1

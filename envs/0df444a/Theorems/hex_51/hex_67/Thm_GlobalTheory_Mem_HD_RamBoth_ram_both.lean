@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_GlobalTheory_Mem_HD_RamBoth_ram_both
 -- name    : GlobalTheory.Mem.HD.RamBoth.ram_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:14.988591+00:00
 -- url     : https://prove2.me/theorems/51677c3d-734f-5b21-814a-9d01761f851a

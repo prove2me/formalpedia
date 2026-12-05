@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_47.Thm_GlobalTheory_GdatIota_aut_conj
 -- name    : GlobalTheory.GdatIota.aut_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:06:46.359474+00:00
 -- url     : https://prove2.me/theorems/44470851-1023-5cbb-8b2b-1ce4c13eef70

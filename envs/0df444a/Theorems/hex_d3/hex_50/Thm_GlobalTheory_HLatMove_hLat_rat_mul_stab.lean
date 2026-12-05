@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_50.Thm_GlobalTheory_HLatMove_hLat_rat_mul_stab
 -- name    : GlobalTheory.HLatMove.hLat_rat_mul_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:22:30.322694+00:00
 -- url     : https://prove2.me/theorems/d35028eb-97af-560b-abf1-d1c1d3f9d210

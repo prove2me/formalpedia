@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_68.Thm_GlobalTheory_CompanionTheory_MirSides_toIdele_inv
 -- name    : GlobalTheory.CompanionTheory.MirSides.toIdele_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:16.688136+00:00
 -- url     : https://prove2.me/theorems/7068ebcd-b296-5f0a-9ff5-05ad3e9287f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2d.Thm_GlobalTheory_CompanionTheory_Polarisation_lin_pow
 -- name    : GlobalTheory.CompanionTheory.Polarisation.lin_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:28.71448+00:00
 -- url     : https://prove2.me/theorems/0b2d07bd-7342-565d-b11d-5e1c904732b3

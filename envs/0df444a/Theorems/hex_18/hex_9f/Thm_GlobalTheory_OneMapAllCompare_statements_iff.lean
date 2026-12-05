@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_9f.Thm_GlobalTheory_OneMapAllCompare_statements_iff
 -- name    : GlobalTheory.OneMapAllCompare.statements_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:45:18.251156+00:00
 -- url     : https://prove2.me/theorems/189f321a-8058-5361-899f-7d7356138f34

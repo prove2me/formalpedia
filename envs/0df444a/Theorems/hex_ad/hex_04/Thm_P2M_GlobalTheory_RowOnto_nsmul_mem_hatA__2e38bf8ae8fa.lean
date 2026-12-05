@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_04.Thm_P2M_GlobalTheory_RowOnto_nsmul_mem_hatA__2e38bf8ae8fa
 -- name    : P2M_GlobalTheory_RowOnto_nsmul_mem_hatA__2e38bf8ae8fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:50.734255+00:00
 -- url     : https://prove2.me/theorems/ad04ac60-67eb-5f18-9260-e67bd0b82e4c

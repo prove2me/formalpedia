@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_01.Thm_Formalism_L2_Col_thl_colDel_isLattice
 -- name    : Formalism.L2.Col.thl_colDel_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:50:12.734256+00:00
 -- url     : https://prove2.me/theorems/c201cffe-485a-5f0c-82cd-f443dfdd63b7

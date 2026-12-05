@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_30.Thm_GlobalTheory_SymBridge_LastStepProof_hat_coset_of_not
 -- name    : GlobalTheory.SymBridge.LastStepProof.hat_coset_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:55.269381+00:00
 -- url     : https://prove2.me/theorems/3e308790-dbc2-5dc3-aa3a-f8f6ecd80b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_40.Thm_GlobalTheory_TrEll_RealTorus_psiL_star
 -- name    : GlobalTheory.TrEll.RealTorus.psiL_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:36.8534+00:00
 -- url     : https://prove2.me/theorems/024006f7-b03a-5c5c-8242-29a37d846e7b

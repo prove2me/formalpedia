@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_41.Thm_GlobalTheory_T_equivariantHom_multiplicityFree_irreducible
 -- name    : GlobalTheory.T.equivariantHom_multiplicityFree_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:42.708409+00:00
 -- url     : https://prove2.me/theorems/a3412429-3bc4-531b-a47b-5456feef05da

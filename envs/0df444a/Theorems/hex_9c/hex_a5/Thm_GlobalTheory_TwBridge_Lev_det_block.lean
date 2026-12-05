@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a5.Thm_GlobalTheory_TwBridge_Lev_det_block
 -- name    : GlobalTheory.TwBridge.Lev.det_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:59.777737+00:00
 -- url     : https://prove2.me/theorems/9ca59891-9536-56d4-9269-7bc010dd3e48

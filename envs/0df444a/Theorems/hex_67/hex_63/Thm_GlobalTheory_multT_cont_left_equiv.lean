@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_63.Thm_GlobalTheory_multT_cont_left_equiv
 -- name    : GlobalTheory.multT_cont_left_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:32.976001+00:00
 -- url     : https://prove2.me/theorems/6763004f-73ff-5c9f-ab41-f080ec3840dd

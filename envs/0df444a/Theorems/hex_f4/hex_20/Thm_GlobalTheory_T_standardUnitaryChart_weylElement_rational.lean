@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_20.Thm_GlobalTheory_T_standardUnitaryChart_weylElement_rational
 -- name    : GlobalTheory.T.standardUnitaryChart_weylElement_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:03:53.029608+00:00
 -- url     : https://prove2.me/theorems/f4207a92-1772-5ee7-949f-91625581a33b

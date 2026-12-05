@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f7.Thm_GlobalTheory_RealScalar_realAd_smul_map
 -- name    : GlobalTheory.RealScalar.realAd_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:44:11.85034+00:00
 -- url     : https://prove2.me/theorems/bbf74178-256f-5116-8151-c24d6f464d9a

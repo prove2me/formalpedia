@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b6.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_gR_ne
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.gR_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:54.816133+00:00
 -- url     : https://prove2.me/theorems/59b610bf-6da8-595d-9f56-ba98e16700e5

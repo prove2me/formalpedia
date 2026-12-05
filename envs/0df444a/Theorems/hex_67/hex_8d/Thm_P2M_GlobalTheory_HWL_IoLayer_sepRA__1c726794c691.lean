@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8d.Thm_P2M_GlobalTheory_HWL_IoLayer_sepRA__1c726794c691
 -- name    : P2M_GlobalTheory_HWL_IoLayer_sepRA__1c726794c691
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:23.740189+00:00
 -- url     : https://prove2.me/theorems/678d904a-7837-54ba-bcc7-a8f530469730

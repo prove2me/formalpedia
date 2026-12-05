@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9d.Thm_GlobalTheory_SplitMove_trivAt_conj
 -- name    : GlobalTheory.SplitMove.trivAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:40.593846+00:00
 -- url     : https://prove2.me/theorems/bb9d13ed-8499-534f-85e6-1f9ceed4c406

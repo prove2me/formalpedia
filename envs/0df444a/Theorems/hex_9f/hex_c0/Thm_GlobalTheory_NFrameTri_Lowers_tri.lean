@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c0.Thm_GlobalTheory_NFrameTri_Lowers_tri
 -- name    : GlobalTheory.NFrameTri.Lowers.tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:27.011778+00:00
 -- url     : https://prove2.me/theorems/9fc0891f-041d-557b-b672-e528f080ff23

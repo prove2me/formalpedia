@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0e.Thm_GlobalTheory_TowerResNonzero_isoPart_mem_iff
 -- name    : GlobalTheory.TowerResNonzero.isoPart_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:47.150881+00:00
 -- url     : https://prove2.me/theorems/f40ed191-ef9b-5aba-a093-9085d819a4de

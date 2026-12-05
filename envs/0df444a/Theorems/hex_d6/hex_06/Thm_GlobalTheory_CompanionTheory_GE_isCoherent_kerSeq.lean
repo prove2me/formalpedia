@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_06.Thm_GlobalTheory_CompanionTheory_GE_isCoherent_kerSeq
 -- name    : GlobalTheory.CompanionTheory.GE.isCoherent_kerSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:54.61753+00:00
 -- url     : https://prove2.me/theorems/d606ebe9-deca-5416-b108-dcd417c262ed

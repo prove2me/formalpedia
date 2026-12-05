@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_77.Thm_GlobalTheory_MomT_CosetSum_coc_nsmul
 -- name    : GlobalTheory.MomT.CosetSum.coc_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:18.585454+00:00
 -- url     : https://prove2.me/theorems/2f771668-5907-54b3-8f0d-92e24678a57f

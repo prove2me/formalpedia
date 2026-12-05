@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5f.Thm_GroundTheory_Automorphic_GL2Classical_cuspOp_weightSpan
 -- name    : GroundTheory.Automorphic.GL2Classical.cuspOp_weightSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:15:15.603668+00:00
 -- url     : https://prove2.me/theorems/9b5f59e1-bf74-556a-a71c-6d42be940ac4

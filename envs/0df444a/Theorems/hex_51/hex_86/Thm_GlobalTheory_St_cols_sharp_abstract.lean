@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_86.Thm_GlobalTheory_St_cols_sharp_abstract
 -- name    : GlobalTheory.St.cols_sharp_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:06.250909+00:00
 -- url     : https://prove2.me/theorems/51861a4c-7ffc-5d57-9021-73d102d0b6bf

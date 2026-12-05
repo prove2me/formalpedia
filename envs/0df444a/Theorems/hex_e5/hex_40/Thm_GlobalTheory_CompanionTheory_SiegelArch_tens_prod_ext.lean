@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_40.Thm_GlobalTheory_CompanionTheory_SiegelArch_tens_prod_ext
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.tens_prod_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:58.165711+00:00
 -- url     : https://prove2.me/theorems/e5407634-fd6a-522d-b762-516c4f729c89

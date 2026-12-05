@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_82.Thm_GlobalTheory_RationalValuesObj_placeEx_on_objects
 -- name    : GlobalTheory.RationalValuesObj.placeEx_on_objects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:16:03.71543+00:00
 -- url     : https://prove2.me/theorems/79829b3a-b6f0-5b3a-92db-fd76dddf44a8

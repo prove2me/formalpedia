@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4f.Thm_GlobalTheory_ShortTimesTheta_finite_conjQ
 -- name    : GlobalTheory.ShortTimesTheta.finite_conjQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:50.421033+00:00
 -- url     : https://prove2.me/theorems/904fb660-1c42-58c6-ba3d-7845de49d457

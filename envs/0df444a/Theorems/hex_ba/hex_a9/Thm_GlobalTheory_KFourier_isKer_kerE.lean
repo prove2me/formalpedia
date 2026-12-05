@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a9.Thm_GlobalTheory_KFourier_isKer_kerE
 -- name    : GlobalTheory.KFourier.isKer_kerE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:58.438948+00:00
 -- url     : https://prove2.me/theorems/baa97473-3f4b-5aaf-b0c1-22bbdd6b78f7

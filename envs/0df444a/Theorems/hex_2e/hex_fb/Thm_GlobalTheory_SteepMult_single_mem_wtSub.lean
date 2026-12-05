@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fb.Thm_GlobalTheory_SteepMult_single_mem_wtSub
 -- name    : GlobalTheory.SteepMult.single_mem_wtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:36.79288+00:00
 -- url     : https://prove2.me/theorems/2efb230d-54ac-5490-9422-2169b413cf29

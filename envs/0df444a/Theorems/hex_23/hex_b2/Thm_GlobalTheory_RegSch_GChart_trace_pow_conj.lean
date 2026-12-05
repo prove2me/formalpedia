@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b2.Thm_GlobalTheory_RegSch_GChart_trace_pow_conj
 -- name    : GlobalTheory.RegSch.GChart.trace_pow_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:33.401455+00:00
 -- url     : https://prove2.me/theorems/23b2a3b4-14d4-5f5d-8060-41edd23377fc

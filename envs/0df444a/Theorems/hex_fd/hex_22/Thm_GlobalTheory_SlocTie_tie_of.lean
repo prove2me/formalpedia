@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_22.Thm_GlobalTheory_SlocTie_tie_of
 -- name    : GlobalTheory.SlocTie.tie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:59:57.790991+00:00
 -- url     : https://prove2.me/theorems/fd2205e8-a3eb-54c6-83b8-648233d9fa17

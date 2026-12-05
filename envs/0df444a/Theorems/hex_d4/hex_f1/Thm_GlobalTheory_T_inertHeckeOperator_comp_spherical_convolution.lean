@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f1.Thm_GlobalTheory_T_inertHeckeOperator_comp_spherical_convolution
 -- name    : GlobalTheory.T.inertHeckeOperator_comp_spherical_convolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:49.342272+00:00
 -- url     : https://prove2.me/theorems/d4f12aa8-1869-58eb-ab09-20b4bc4ea341

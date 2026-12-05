@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_28.Thm_GlobalTheory_EisCont_Smooth_IsBump_supp_local
 -- name    : GlobalTheory.EisCont.Smooth.IsBump.supp_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:48:31.924312+00:00
 -- url     : https://prove2.me/theorems/a1288191-5dae-5357-9032-d05bf24bb492

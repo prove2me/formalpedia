@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fe.Thm_ErlangA_Staffing_riordan_identity
 -- name    : ErlangA.Staffing.riordan_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:00.776177+00:00
 -- url     : https://prove2.me/theorems/33fec4b4-30ae-46e1-a67f-283b2b35690a

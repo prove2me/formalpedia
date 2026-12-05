@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_GlobalTheory_JointHarm_OrbitMap_exists_orbit_map
 -- name    : GlobalTheory.JointHarm.OrbitMap.exists_orbit_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:32.982062+00:00
 -- url     : https://prove2.me/theorems/1fca9e58-fd7a-52af-afdf-f22ad5c5281a

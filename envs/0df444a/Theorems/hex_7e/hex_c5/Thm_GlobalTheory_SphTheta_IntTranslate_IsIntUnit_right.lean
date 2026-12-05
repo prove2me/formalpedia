@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c5.Thm_GlobalTheory_SphTheta_IntTranslate_IsIntUnit_right
 -- name    : GlobalTheory.SphTheta.IntTranslate.IsIntUnit.right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:24.133813+00:00
 -- url     : https://prove2.me/theorems/7ec5a4b7-73ba-5a39-b8ab-a33b5c9d307e

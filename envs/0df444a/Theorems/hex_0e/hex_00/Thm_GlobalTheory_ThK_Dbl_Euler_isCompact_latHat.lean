@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_00.Thm_GlobalTheory_ThK_Dbl_Euler_isCompact_latHat
 -- name    : GlobalTheory.ThK.Dbl.Euler.isCompact_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:28:41.280265+00:00
 -- url     : https://prove2.me/theorems/0e0085f5-10a6-5187-add0-fb82f303ae40

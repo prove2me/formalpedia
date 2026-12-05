@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_33.Thm_CompanionTheory_RgGu_NR_jmTheta
 -- name    : CompanionTheory.RgGu.NR.jmTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:51:59.367829+00:00
 -- url     : https://prove2.me/theorems/db336704-11fc-5fb2-b775-61d3c4857e0b

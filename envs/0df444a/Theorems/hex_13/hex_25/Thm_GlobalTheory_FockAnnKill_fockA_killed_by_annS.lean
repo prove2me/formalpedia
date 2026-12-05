@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_25.Thm_GlobalTheory_FockAnnKill_fockA_killed_by_annS
 -- name    : GlobalTheory.FockAnnKill.fockA_killed_by_annS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:11:03.295816+00:00
 -- url     : https://prove2.me/theorems/1325f930-da3c-5a25-b792-f03b34c0f490

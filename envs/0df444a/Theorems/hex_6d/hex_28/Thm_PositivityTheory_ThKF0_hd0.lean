@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_28.Thm_PositivityTheory_ThKF0_hd0
 -- name    : PositivityTheory.ThKF0.hd0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:49:44.392523+00:00
 -- url     : https://prove2.me/theorems/6d28b69e-df25-53b7-9003-d411d83d6ea0

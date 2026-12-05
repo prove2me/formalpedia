@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5f.Thm_GlobalTheory_DefLift_colLie_eq_sum_colSub
 -- name    : GlobalTheory.DefLift.colLie_eq_sum_colSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:38:02.845474+00:00
 -- url     : https://prove2.me/theorems/585f5efc-e0ac-5459-a396-0c4d8ab28445

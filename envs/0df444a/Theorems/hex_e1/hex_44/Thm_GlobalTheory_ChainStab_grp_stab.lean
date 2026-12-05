@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_44.Thm_GlobalTheory_ChainStab_grp_stab
 -- name    : GlobalTheory.ChainStab.grp_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:30:01.271156+00:00
 -- url     : https://prove2.me/theorems/e1449ad1-6173-5ad5-8d45-d8bf2f2d0384

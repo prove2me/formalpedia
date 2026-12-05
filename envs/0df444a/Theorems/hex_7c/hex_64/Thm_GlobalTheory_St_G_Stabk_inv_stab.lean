@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_64.Thm_GlobalTheory_St_G_Stabk_inv_stab
 -- name    : GlobalTheory.St.G.Stabk.inv_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:02.17132+00:00
 -- url     : https://prove2.me/theorems/7c64689e-4c87-54c9-b230-41c207b28d36

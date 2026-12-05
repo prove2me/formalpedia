@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cb.Thm_GlobalTheory_BCT_LocAE_eventually_mem_KL
 -- name    : GlobalTheory.BCT.LocAE.eventually_mem_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:00.518485+00:00
 -- url     : https://prove2.me/theorems/1ccb902f-d421-5340-900d-33c72e659e8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a3.Thm_GlobalTheory_ExpImage_PosWeight_norm_frK_pow
 -- name    : GlobalTheory.ExpImage.PosWeight.norm_frK_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:45:59.444591+00:00
 -- url     : https://prove2.me/theorems/dba390f7-f019-5f3a-a979-77c0f1ea7594

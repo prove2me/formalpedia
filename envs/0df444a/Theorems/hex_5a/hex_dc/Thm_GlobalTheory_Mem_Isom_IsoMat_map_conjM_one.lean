@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_dc.Thm_GlobalTheory_Mem_Isom_IsoMat_map_conjM_one
 -- name    : GlobalTheory.Mem.Isom.IsoMat.map_conjM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:24.912845+00:00
 -- url     : https://prove2.me/theorems/5adc7634-3d89-5c4e-b034-5c827419635a

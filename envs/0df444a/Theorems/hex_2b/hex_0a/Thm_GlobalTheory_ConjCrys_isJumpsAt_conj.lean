@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0a.Thm_GlobalTheory_ConjCrys_isJumpsAt_conj
 -- name    : GlobalTheory.ConjCrys.isJumpsAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:51.789+00:00
 -- url     : https://prove2.me/theorems/2b0abf5f-512e-50ad-ac4c-38080a4e90d9

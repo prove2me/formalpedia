@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bf.Thm_GlobalTheory_EisCont_Smooth_isCompact_preimage
 -- name    : GlobalTheory.EisCont.Smooth.isCompact_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:44.834391+00:00
 -- url     : https://prove2.me/theorems/c1bf5b06-448e-5c8d-a276-a956e4aac8ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f3.Thm_PositivityTheory_ThKEnd_Two_sl_facts
 -- name    : PositivityTheory.ThKEnd.Two.sl_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:25.483175+00:00
 -- url     : https://prove2.me/theorems/8df313c4-308a-5465-90b6-5c93a0822398

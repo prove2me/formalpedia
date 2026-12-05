@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2e.Thm_GlobalTheory_RegSch_CentreRight_decomp
 -- name    : GlobalTheory.RegSch.CentreRight.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:45.596681+00:00
 -- url     : https://prove2.me/theorems/5f2eb1b3-23a4-59c5-9140-fbf1d00e8b36

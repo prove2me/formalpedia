@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f4.Thm_GlobalTheory_LoopC_PairMean_Xi_mono
 -- name    : GlobalTheory.LoopC.PairMean.Xi_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:32.042663+00:00
 -- url     : https://prove2.me/theorems/b1f461d8-821b-5891-b7b4-a662261dc353

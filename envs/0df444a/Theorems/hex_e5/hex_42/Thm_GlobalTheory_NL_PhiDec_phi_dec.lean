@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_42.Thm_GlobalTheory_NL_PhiDec_phi_dec
 -- name    : GlobalTheory.NL.PhiDec.phi_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:33:58.123562+00:00
 -- url     : https://prove2.me/theorems/e5429169-85fb-597a-b7af-c7ceb8710197

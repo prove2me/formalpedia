@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4b.Thm_GlobalTheory_Mem_Col2_DiaRep_evPt_rep
 -- name    : GlobalTheory.Mem.Col2.DiaRep.evPt_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:50.474911+00:00
 -- url     : https://prove2.me/theorems/ff4bc90d-5ac0-5163-bab0-e0c503a3054f

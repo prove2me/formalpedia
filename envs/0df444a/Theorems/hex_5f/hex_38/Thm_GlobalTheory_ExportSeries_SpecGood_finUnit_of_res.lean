@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_38.Thm_GlobalTheory_ExportSeries_SpecGood_finUnit_of_res
 -- name    : GlobalTheory.ExportSeries.SpecGood.finUnit_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:13:53.813947+00:00
 -- url     : https://prove2.me/theorems/5f381a85-6ac7-5acf-8dca-dc68866957cd

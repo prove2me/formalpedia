@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_01.Thm_GlobalTheory_TowerCT_rankFac
 -- name    : GlobalTheory.TowerCT.rankFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:24.796471+00:00
 -- url     : https://prove2.me/theorems/49019923-88fc-5b3d-a34a-e6b79104e065

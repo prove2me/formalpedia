@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4e.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdN_zorth
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.bwdN_zorth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:55:51.723628+00:00
 -- url     : https://prove2.me/theorems/234e1993-6f74-5905-b157-2ba916d13c14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b1.Thm_GlobalTheory_TypeStep_isCompact_GLint
 -- name    : GlobalTheory.TypeStep.isCompact_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:20.353584+00:00
 -- url     : https://prove2.me/theorems/c0b1010f-7275-5c7c-9c3d-1f35a720d1a3

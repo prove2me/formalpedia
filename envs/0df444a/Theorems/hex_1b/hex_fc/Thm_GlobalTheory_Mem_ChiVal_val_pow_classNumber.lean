@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fc.Thm_GlobalTheory_Mem_ChiVal_val_pow_classNumber
 -- name    : GlobalTheory.Mem.ChiVal.val_pow_classNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:45:43.033366+00:00
 -- url     : https://prove2.me/theorems/1bfc78f3-d46a-53c8-87a2-06bd1a4dd5dc

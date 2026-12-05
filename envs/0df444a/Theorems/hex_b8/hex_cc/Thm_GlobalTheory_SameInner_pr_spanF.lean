@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cc.Thm_GlobalTheory_SameInner_pr_spanF
 -- name    : GlobalTheory.SameInner.pr_spanF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:09.312484+00:00
 -- url     : https://prove2.me/theorems/b8ccc004-2a61-5236-a8e1-3bc73a5787f2

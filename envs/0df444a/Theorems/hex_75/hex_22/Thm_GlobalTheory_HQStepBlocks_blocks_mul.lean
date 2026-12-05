@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_GlobalTheory_HQStepBlocks_blocks_mul
 -- name    : GlobalTheory.HQStepBlocks.blocks_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:23.013637+00:00
 -- url     : https://prove2.me/theorems/7522e9d4-a953-57d0-8013-9c4cbadd654c

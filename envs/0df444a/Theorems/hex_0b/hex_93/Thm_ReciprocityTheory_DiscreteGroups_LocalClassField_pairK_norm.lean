@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_93.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_norm
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:32:27.085995+00:00
 -- url     : https://prove2.me/theorems/0b932eca-126d-5a75-982b-fac78141ba41

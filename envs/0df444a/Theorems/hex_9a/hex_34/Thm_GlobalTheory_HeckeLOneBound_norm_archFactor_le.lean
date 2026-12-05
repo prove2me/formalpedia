@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_34.Thm_GlobalTheory_HeckeLOneBound_norm_archFactor_le
 -- name    : GlobalTheory.HeckeLOneBound.norm_archFactor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:37:43.00075+00:00
 -- url     : https://prove2.me/theorems/9a344ff0-ce06-5877-b30a-58e340cc21bc

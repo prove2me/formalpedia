@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bc.Thm_GlobalTheory_Mem_Col2_TC_GLev0_loc_comm
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.loc_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:17.057201+00:00
 -- url     : https://prove2.me/theorems/95bc817e-f93a-562f-80c1-5dc3a8fb7739

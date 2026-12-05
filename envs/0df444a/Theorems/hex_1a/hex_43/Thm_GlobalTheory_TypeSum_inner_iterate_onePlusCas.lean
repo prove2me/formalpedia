@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_43.Thm_GlobalTheory_TypeSum_inner_iterate_onePlusCas
 -- name    : GlobalTheory.TypeSum.inner_iterate_onePlusCas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:33.538542+00:00
 -- url     : https://prove2.me/theorems/1a435567-5007-5a76-879c-a6a76cc47a7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_15.Thm_GlobalTheory_KFourier_finrank_polyV_le
 -- name    : GlobalTheory.KFourier.finrank_polyV_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:21.246906+00:00
 -- url     : https://prove2.me/theorems/57152c5b-c12e-5773-9ef3-16a7cc828764

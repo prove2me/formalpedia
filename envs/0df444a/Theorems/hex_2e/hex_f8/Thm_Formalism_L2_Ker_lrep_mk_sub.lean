@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_Formalism_L2_Ker_lrep_mk_sub
 -- name    : Formalism.L2.Ker.lrep_mk_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:07.664751+00:00
 -- url     : https://prove2.me/theorems/2ef83cd5-6b80-57a7-a993-a2f816c8a15b

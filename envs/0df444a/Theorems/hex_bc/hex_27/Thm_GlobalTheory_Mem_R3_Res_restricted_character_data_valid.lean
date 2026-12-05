@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_27.Thm_GlobalTheory_Mem_R3_Res_restricted_character_data_valid
 -- name    : GlobalTheory.Mem.R3.Res.restricted_character_data_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:30.423338+00:00
 -- url     : https://prove2.me/theorems/bc27c598-146e-5f10-8717-2d3b9d3249c0

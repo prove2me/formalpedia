@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ff.Thm_GlobalTheory_StdInfChar_isGKSub_ker_range
 -- name    : GlobalTheory.StdInfChar.isGKSub_ker_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:42.342249+00:00
 -- url     : https://prove2.me/theorems/0cff9601-50b2-5a30-bb17-a9f646c2d4a2

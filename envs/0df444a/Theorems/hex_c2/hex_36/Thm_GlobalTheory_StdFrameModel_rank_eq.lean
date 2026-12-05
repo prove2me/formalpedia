@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_36.Thm_GlobalTheory_StdFrameModel_rank_eq
 -- name    : GlobalTheory.StdFrameModel.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:20:12.186376+00:00
 -- url     : https://prove2.me/theorems/c236481f-1bd4-5fa7-aa6f-5e8a723bbcd8

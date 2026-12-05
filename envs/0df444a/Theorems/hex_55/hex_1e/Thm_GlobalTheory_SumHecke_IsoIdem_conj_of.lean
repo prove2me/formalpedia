@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1e.Thm_GlobalTheory_SumHecke_IsoIdem_conj_of
 -- name    : GlobalTheory.SumHecke.IsoIdem.conj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:25.965236+00:00
 -- url     : https://prove2.me/theorems/551e55b5-ab6d-584b-834d-b530721c4dc8

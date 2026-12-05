@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fe.Thm_GlobalTheory_T_ideal_map_smul_isLattice_of_ne_bot
 -- name    : GlobalTheory.T.ideal_map_smul_isLattice_of_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:59.31987+00:00
 -- url     : https://prove2.me/theorems/fafe0402-b1cb-521e-8762-ba756897e31a

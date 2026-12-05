@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_77.Thm_GlobalTheory_MkFlag_mkflag
 -- name    : GlobalTheory.MkFlag.mkflag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:37.605864+00:00
 -- url     : https://prove2.me/theorems/c3773806-ff25-5829-8a5b-a2be6e8e7a6a

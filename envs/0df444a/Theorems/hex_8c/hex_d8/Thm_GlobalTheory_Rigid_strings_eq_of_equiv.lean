@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d8.Thm_GlobalTheory_Rigid_strings_eq_of_equiv
 -- name    : GlobalTheory.Rigid.strings_eq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:56.481836+00:00
 -- url     : https://prove2.me/theorems/8cd840bb-4142-5842-a8a1-fe8298952e13

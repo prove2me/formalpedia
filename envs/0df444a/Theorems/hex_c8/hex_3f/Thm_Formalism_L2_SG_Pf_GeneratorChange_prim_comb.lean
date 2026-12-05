@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3f.Thm_Formalism_L2_SG_Pf_GeneratorChange_prim_comb
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.prim_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:13.33928+00:00
 -- url     : https://prove2.me/theorems/c83fc1b9-82cb-50a4-830e-6f19b7133f83

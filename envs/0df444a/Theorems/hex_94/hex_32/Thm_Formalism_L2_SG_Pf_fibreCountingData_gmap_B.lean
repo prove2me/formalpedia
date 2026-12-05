@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_32.Thm_Formalism_L2_SG_Pf_fibreCountingData_gmap_B
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.gmap_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:40:30.028607+00:00
 -- url     : https://prove2.me/theorems/943287b2-19d7-5e5e-a57b-796e004c7a9f

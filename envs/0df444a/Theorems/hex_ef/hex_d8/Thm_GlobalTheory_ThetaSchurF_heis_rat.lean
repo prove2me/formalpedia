@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d8.Thm_GlobalTheory_ThetaSchurF_heis_rat
 -- name    : GlobalTheory.ThetaSchurF.heis_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:10:11.306497+00:00
 -- url     : https://prove2.me/theorems/efd8c7de-f5f7-5e80-a7f9-3575877925b9

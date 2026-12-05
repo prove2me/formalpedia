@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_GlobalTheory_ThLoc_LocPull_fourCopiesHermitianForm_eq_sum_blocks
 -- name    : GlobalTheory.ThLoc.LocPull.fourCopiesHermitianForm_eq_sum_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:25.860467+00:00
 -- url     : https://prove2.me/theorems/2c56c9a5-50e9-5071-97c8-68c6965583c3

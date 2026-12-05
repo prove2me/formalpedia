@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d3.Thm_GlobalTheory_SumRepAdd_exists_model
 -- name    : GlobalTheory.SumRepAdd.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:47:42.786438+00:00
 -- url     : https://prove2.me/theorems/65d3495c-d96d-58e5-b353-1497849b84d3

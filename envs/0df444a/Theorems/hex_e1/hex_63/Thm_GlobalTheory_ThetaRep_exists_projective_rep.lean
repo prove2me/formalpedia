@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_63.Thm_GlobalTheory_ThetaRep_exists_projective_rep
 -- name    : GlobalTheory.ThetaRep.exists_projective_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T08:12:09.963156+00:00
 -- url     : https://prove2.me/theorems/e16376c4-94c0-573c-a974-d98625e13a84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6d.Thm_GlobalTheory_CompanionTheory_RgDescendWall_conv_desc
 -- name    : GlobalTheory.CompanionTheory.RgDescendWall.conv_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:39.131836+00:00
 -- url     : https://prove2.me/theorems/9b6d6768-7809-5bca-b3ef-f15de0bf0b4d

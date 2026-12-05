@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e1.Thm_P2M_GlobalTheory_SlocTie_phi__eq_e3340df4cb12
 -- name    : P2M_GlobalTheory_SlocTie_phi__eq_e3340df4cb12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:28.609418+00:00
 -- url     : https://prove2.me/theorems/88e118fd-7a50-5539-b76b-3b4d29e14258

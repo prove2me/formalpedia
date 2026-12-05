@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ad.Thm_GlobalTheory_IntTerm_lo_inv
 -- name    : GlobalTheory.IntTerm.lo_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:11:57.950781+00:00
 -- url     : https://prove2.me/theorems/2ead3131-63a6-5055-942a-6f6a0d6222c8

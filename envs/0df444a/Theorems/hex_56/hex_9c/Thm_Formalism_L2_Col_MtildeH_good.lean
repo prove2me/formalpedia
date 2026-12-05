@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9c.Thm_Formalism_L2_Col_MtildeH_good
 -- name    : Formalism.L2.Col.MtildeH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:48:33.056522+00:00
 -- url     : https://prove2.me/theorems/569cb7ec-2ca2-5d7b-b3d2-5b1f7614d47d

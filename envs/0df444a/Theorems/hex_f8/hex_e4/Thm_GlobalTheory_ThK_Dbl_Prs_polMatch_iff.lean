@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e4.Thm_GlobalTheory_ThK_Dbl_Prs_polMatch_iff
 -- name    : GlobalTheory.ThK.Dbl.Prs.polMatch_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:30:51.692461+00:00
 -- url     : https://prove2.me/theorems/f8e4ba78-86ea-5fbe-84ac-8a8019ddf3f7

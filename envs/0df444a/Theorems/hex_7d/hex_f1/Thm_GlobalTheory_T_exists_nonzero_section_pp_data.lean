@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f1.Thm_GlobalTheory_T_exists_nonzero_section_pp_data
 -- name    : GlobalTheory.T.exists_nonzero_section_pp_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:20.17251+00:00
 -- url     : https://prove2.me/theorems/7df18524-8ce2-594b-a21a-6d1e14c766b7

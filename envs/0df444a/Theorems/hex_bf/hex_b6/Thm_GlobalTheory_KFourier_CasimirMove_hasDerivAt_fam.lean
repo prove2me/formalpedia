@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b6.Thm_GlobalTheory_KFourier_CasimirMove_hasDerivAt_fam
 -- name    : GlobalTheory.KFourier.CasimirMove.hasDerivAt_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:02:07.661672+00:00
 -- url     : https://prove2.me/theorems/bfb623aa-20c5-52da-9c96-b97a72418412

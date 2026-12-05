@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_28.Thm_GlobalTheory_Unfold_CntC_frame_mapLF
 -- name    : GlobalTheory.Unfold.CntC.frame_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:28.651477+00:00
 -- url     : https://prove2.me/theorems/2328fcb5-73eb-5f08-8c5d-4b4b63150c45

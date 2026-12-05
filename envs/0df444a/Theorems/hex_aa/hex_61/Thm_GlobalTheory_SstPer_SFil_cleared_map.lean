@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_61.Thm_GlobalTheory_SstPer_SFil_cleared_map
 -- name    : GlobalTheory.SstPer.SFil.cleared_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:02.398092+00:00
 -- url     : https://prove2.me/theorems/aa61aec9-f492-519d-a9d3-1f731281e9af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d3.Thm_GlobalTheory_T_exists_orthonormalLattice_of_unimodular_landherr
 -- name    : GlobalTheory.T.exists_orthonormalLattice_of_unimodular_landherr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:04.794121+00:00
 -- url     : https://prove2.me/theorems/92d3a7d8-e2a8-5cdc-853f-8dcaa4abb166

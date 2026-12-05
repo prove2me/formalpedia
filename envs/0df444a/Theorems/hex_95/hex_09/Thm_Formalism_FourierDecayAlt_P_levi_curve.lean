@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_09.Thm_Formalism_FourierDecayAlt_P_levi_curve
 -- name    : Formalism.FourierDecayAlt.P.levi_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:23:37.238643+00:00
 -- url     : https://prove2.me/theorems/95091c8f-1f19-5f14-a091-0d218fae7f9f

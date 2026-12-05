@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_aa.Thm_Formalism_L2_SG_Pf_LocalDenominators_loc_eq_of_locF_eq
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.loc_eq_of_locF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:28.904233+00:00
 -- url     : https://prove2.me/theorems/26aa09d5-12b4-5617-98ec-5ea307e4849c

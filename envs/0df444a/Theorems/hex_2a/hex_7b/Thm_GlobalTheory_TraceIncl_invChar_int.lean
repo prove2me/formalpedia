@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7b.Thm_GlobalTheory_TraceIncl_invChar_int
 -- name    : GlobalTheory.TraceIncl.invChar_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:56.595758+00:00
 -- url     : https://prove2.me/theorems/2a7bf7f1-7804-5b1e-a98a-7d46211b9109

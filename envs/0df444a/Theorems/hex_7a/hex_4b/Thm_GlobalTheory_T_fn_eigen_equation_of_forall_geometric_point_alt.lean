@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4b.Thm_GlobalTheory_T_fn_eigen_equation_of_forall_geometric_point_alt
 -- name    : GlobalTheory.T.fn_eigen_equation_of_forall_geometric_point_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:48.201924+00:00
 -- url     : https://prove2.me/theorems/7a4b3157-30c7-558c-b6de-8fa209310729

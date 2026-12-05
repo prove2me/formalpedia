@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f2.Thm_GlobalTheory_OneMapRefCompare_phRat_of_rationalLaw
 -- name    : GlobalTheory.OneMapRefCompare.phRat_of_rationalLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:07:39.224879+00:00
 -- url     : https://prove2.me/theorems/5bf20d69-7f1d-5819-b1b2-a4d3f4f50343

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5f.Thm_GlobalTheory_SenMult_count_pairs
 -- name    : GlobalTheory.SenMult.count_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:02.418417+00:00
 -- url     : https://prove2.me/theorems/045fce6d-b643-56fa-a417-32e4c58864a9

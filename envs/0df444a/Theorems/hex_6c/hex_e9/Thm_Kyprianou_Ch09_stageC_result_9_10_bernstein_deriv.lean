@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e9.Thm_Kyprianou_Ch09_stageC_result_9_10_bernstein_deriv
 -- name    : Kyprianou.Ch09.stageC_result_9_10_bernstein_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:57:25.986746+00:00
 -- url     : https://prove2.me/theorems/6ce99f00-0ee9-5a26-a0fd-086feb70d018

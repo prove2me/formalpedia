@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_13.Thm_GlobalTheory_FullMove_exists_tateIso_move
 -- name    : GlobalTheory.FullMove.exists_tateIso_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:37:37.422882+00:00
 -- url     : https://prove2.me/theorems/8513f661-ca0f-5d12-8efa-df8a024706ef

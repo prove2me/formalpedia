@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_31.Thm_GlobalTheory_SphCyclic_nrm_eq
 -- name    : GlobalTheory.SphCyclic.nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:05:15.326214+00:00
 -- url     : https://prove2.me/theorems/313193fc-a78b-5379-acb9-5cbc1dd1d305

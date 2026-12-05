@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_46.Thm_GlobalTheory_HeisDense_span_translates_dense
 -- name    : GlobalTheory.HeisDense.span_translates_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:49.529951+00:00
 -- url     : https://prove2.me/theorems/fb462a37-2e37-55fc-b6c4-ed1366a3c001

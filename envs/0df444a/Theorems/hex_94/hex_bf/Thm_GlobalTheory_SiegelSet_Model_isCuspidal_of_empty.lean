@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bf.Thm_GlobalTheory_SiegelSet_Model_isCuspidal_of_empty
 -- name    : GlobalTheory.SiegelSet.Model.isCuspidal_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:53.191661+00:00
 -- url     : https://prove2.me/theorems/94bff0ad-e022-5171-aa9b-cdc0ee4800e7

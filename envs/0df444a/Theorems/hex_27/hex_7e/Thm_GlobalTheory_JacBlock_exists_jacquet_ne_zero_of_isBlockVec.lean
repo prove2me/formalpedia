@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7e.Thm_GlobalTheory_JacBlock_exists_jacquet_ne_zero_of_isBlockVec
 -- name    : GlobalTheory.JacBlock.exists_jacquet_ne_zero_of_isBlockVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:01.461488+00:00
 -- url     : https://prove2.me/theorems/277e1771-7060-54a6-8182-08f9525fde79

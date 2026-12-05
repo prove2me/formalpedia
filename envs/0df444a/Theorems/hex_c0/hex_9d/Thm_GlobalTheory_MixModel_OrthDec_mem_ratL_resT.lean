@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9d.Thm_GlobalTheory_MixModel_OrthDec_mem_ratL_resT
 -- name    : GlobalTheory.MixModel.OrthDec.mem_ratL_resT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:02:59.217785+00:00
 -- url     : https://prove2.me/theorems/c09d283e-799f-57ca-814a-30339b0a79fa

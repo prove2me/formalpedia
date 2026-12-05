@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_58.Thm_GlobalTheory_CompanionTheory_DiagProperProof_col_bound
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.col_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:35.885389+00:00
 -- url     : https://prove2.me/theorems/b7585f06-f257-562f-9fae-c7f5f469bc6f

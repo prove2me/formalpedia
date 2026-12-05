@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_01.Thm_GlobalTheory_WeylFour_isSelfDualFor_measV
 -- name    : GlobalTheory.WeylFour.isSelfDualFor_measV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:01.369642+00:00
 -- url     : https://prove2.me/theorems/330114e1-c383-5526-b897-a75eafb783b1

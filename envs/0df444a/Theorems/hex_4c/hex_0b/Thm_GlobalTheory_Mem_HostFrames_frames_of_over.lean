@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0b.Thm_GlobalTheory_Mem_HostFrames_frames_of_over
 -- name    : GlobalTheory.Mem.HostFrames.frames_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:46:49.145296+00:00
 -- url     : https://prove2.me/theorems/4c0b6beb-76df-531f-92d4-209dce028425

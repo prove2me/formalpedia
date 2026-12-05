@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c0.Thm_GlobalTheory_MassTor_mem_cptPart_iff
 -- name    : GlobalTheory.MassTor.mem_cptPart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:42:04.52501+00:00
 -- url     : https://prove2.me/theorems/96c0971c-23d5-576d-b700-0a5383395bb3

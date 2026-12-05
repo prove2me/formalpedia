@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_18.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_cj_fix
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.cj_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:00.435826+00:00
 -- url     : https://prove2.me/theorems/3e180d5c-1786-5561-9a6e-4fff8975a07c

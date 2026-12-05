@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d8.Thm_GlobalTheory_T_ainf_divisibility_breuilKisin_facts
 -- name    : GlobalTheory.T.ainf_divisibility_breuilKisin_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:08:38.265503+00:00
 -- url     : https://prove2.me/theorems/9dd817e9-7b69-5780-b413-2f6982566a76

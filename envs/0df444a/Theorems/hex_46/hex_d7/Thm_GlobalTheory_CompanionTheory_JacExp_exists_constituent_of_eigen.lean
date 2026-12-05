@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d7.Thm_GlobalTheory_CompanionTheory_JacExp_exists_constituent_of_eigen
 -- name    : GlobalTheory.CompanionTheory.JacExp.exists_constituent_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:31:31.602032+00:00
 -- url     : https://prove2.me/theorems/46d7972a-26e7-5ed6-8284-cda20c45c7f7

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.pureJumpNoCreepIntegratedFriendlyBoundsV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T12:47:32.469563+00:00
 -- url     : https://prove2.me/submissions/9685338a-d164-4644-b7eb-26f0b8f2db4f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_c2.hex_b5.Thm_Kyprianou_Ch07_pureJumpCenteredUnitBoundedLawWithMarginalControlV1
 import Theorems.hex_9c.hex_aa.Thm_Kyprianou_Ch07_pureJumpUBVCreepingInvariantOfMarginalControlV1

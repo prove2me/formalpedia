@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6b.Thm_GlobalTheory_TypeSum_CasBasis_PB_norm_one
 -- name    : GlobalTheory.TypeSum.CasBasis.PB.norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:53:50.144327+00:00
 -- url     : https://prove2.me/theorems/186ba680-a044-5773-829f-7cafe110a416

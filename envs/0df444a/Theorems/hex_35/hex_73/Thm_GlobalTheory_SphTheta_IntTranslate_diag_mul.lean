@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_73.Thm_GlobalTheory_SphTheta_IntTranslate_diag_mul
 -- name    : GlobalTheory.SphTheta.IntTranslate.diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:23.987814+00:00
 -- url     : https://prove2.me/theorems/3573e459-3042-55b8-8955-13cafc9d1c05

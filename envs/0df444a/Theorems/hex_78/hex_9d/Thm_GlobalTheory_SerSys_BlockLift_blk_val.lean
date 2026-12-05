@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_GlobalTheory_SerSys_BlockLift_blk_val
 -- name    : GlobalTheory.SerSys.BlockLift.blk_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:41.979967+00:00
 -- url     : https://prove2.me/theorems/789d4acc-77ee-5911-8235-5a80ea4675e3

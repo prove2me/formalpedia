@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b2.Thm_GlobalTheory_TraceIncl_e_j_eOp
 -- name    : GlobalTheory.TraceIncl.e_j_eOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:09.847215+00:00
 -- url     : https://prove2.me/theorems/a5b2da6e-5916-58f9-a1f2-a564030c9398

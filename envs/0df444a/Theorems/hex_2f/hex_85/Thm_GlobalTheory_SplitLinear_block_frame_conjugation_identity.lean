@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_85.Thm_GlobalTheory_SplitLinear_block_frame_conjugation_identity
 -- name    : GlobalTheory.SplitLinear.block_frame_conjugation_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:08.186003+00:00
 -- url     : https://prove2.me/theorems/2f85aafd-e1e4-5e92-b795-7ef0b93fc75d

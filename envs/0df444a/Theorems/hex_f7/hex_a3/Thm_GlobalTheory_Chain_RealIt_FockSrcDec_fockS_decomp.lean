@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a3.Thm_GlobalTheory_Chain_RealIt_FockSrcDec_fockS_decomp
 -- name    : GlobalTheory.Chain.RealIt.FockSrcDec.fockS_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:32.935916+00:00
 -- url     : https://prove2.me/theorems/f7a3952c-813a-5fae-945e-01d17ed9a19f

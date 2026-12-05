@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ff.Thm_GlobalTheory_ChainModels_exists_models
 -- name    : GlobalTheory.ChainModels.exists_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:08:11.814149+00:00
 -- url     : https://prove2.me/theorems/6fffad84-9f56-52e8-8bb4-4dba51b32c0e

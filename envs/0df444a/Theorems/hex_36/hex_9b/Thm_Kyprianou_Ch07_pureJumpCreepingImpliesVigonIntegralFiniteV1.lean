@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9b.Thm_Kyprianou_Ch07_pureJumpCreepingImpliesVigonIntegralFiniteV1
 -- name    : Kyprianou.Ch07.pureJumpCreepingImpliesVigonIntegralFiniteV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:44:31.118915+00:00
 -- url     : https://prove2.me/theorems/369b8a4d-841b-504a-8498-85706332bf7b

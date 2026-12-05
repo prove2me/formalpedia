@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f9.Thm_GlobalTheory_ConjRefChar_reference_lift_character_exponent_neg_base
 -- name    : GlobalTheory.ConjRefChar.reference_lift_character_exponent_neg_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:34.714358+00:00
 -- url     : https://prove2.me/theorems/d2f96aa1-cc79-54d1-9fc8-887541d38765

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5e.Thm_GlobalTheory_T_halvedSymplecticForm_finite_real_orthogonal
 -- name    : GlobalTheory.T.halvedSymplecticForm_finite_real_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:27:05.783268+00:00
 -- url     : https://prove2.me/theorems/f75e9ff2-7b65-5404-a691-e139f2c55f45

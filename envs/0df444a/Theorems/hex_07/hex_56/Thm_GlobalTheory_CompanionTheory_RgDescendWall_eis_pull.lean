@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_56.Thm_GlobalTheory_CompanionTheory_RgDescendWall_eis_pull
 -- name    : GlobalTheory.CompanionTheory.RgDescendWall.eis_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:04:56.9984+00:00
 -- url     : https://prove2.me/theorems/075673f4-794f-591e-9a4a-c42c691df141

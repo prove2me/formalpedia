@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e1.Thm_GlobalTheory_T_definiteUnitaryFinitePart_mul_injective_range
 -- name    : GlobalTheory.T.definiteUnitaryFinitePart_mul_injective_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:12.735287+00:00
 -- url     : https://prove2.me/theorems/52e12b0b-159e-5afd-915e-700791c02d00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f8.Thm_GlobalTheory_ReadingOver_overLa_placeAt_of_isReading
 -- name    : GlobalTheory.ReadingOver.overLa_placeAt_of_isReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:56:49.133083+00:00
 -- url     : https://prove2.me/theorems/eef8b9c2-78a9-5c1a-8621-f0899d9ba2dd

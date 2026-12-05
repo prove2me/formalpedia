@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_92.Thm_PositivityTheory_RL_Up_at_symm
 -- name    : PositivityTheory.RL.Up.at_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:42.855503+00:00
 -- url     : https://prove2.me/theorems/14926833-4784-50c2-8c45-19d0ebcdfbf6

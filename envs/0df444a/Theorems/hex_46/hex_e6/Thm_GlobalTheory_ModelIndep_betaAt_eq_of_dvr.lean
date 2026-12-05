@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e6.Thm_GlobalTheory_ModelIndep_betaAt_eq_of_dvr
 -- name    : GlobalTheory.ModelIndep.betaAt_eq_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:46:53.733868+00:00
 -- url     : https://prove2.me/theorems/46e673cd-22b9-5bd6-a014-77d99d1791a5

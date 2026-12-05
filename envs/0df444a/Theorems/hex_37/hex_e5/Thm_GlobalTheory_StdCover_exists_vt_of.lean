@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e5.Thm_GlobalTheory_StdCover_exists_vt_of
 -- name    : GlobalTheory.StdCover.exists_vt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:08.895585+00:00
 -- url     : https://prove2.me/theorems/37e554fc-a5b9-51d0-abdf-bcbbd8dfcc07

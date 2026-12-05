@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_dd.Thm_GlobalTheory_T_cm_pack_eigen_period
 -- name    : GlobalTheory.T.cm_pack_eigen_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:16.684257+00:00
 -- url     : https://prove2.me/theorems/6eddf494-0c34-5b3b-8383-00ff64d79e94

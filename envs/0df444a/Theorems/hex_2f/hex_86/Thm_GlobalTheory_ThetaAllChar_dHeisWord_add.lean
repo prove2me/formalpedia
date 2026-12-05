@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_86.Thm_GlobalTheory_ThetaAllChar_dHeisWord_add
 -- name    : GlobalTheory.ThetaAllChar.dHeisWord_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:32.483496+00:00
 -- url     : https://prove2.me/theorems/2f8653af-591b-536c-82de-17d21fe4c9a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_47.Thm_GlobalTheory_TypeSum_CasBasisFacts_same_sign_casimir_i_sym_sum_mem_indefinite_lie
 -- name    : GlobalTheory.TypeSum.CasBasisFacts.same_sign_casimir_i_sym_sum_mem_indefinite_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:14.345791+00:00
 -- url     : https://prove2.me/theorems/5f47ad52-6559-53f3-80f3-cbe94ec38f84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_12.Thm_GlobalTheory_LevelUnram_unram
 -- name    : GlobalTheory.LevelUnram.unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:17:12.779191+00:00
 -- url     : https://prove2.me/theorems/8612adec-79f5-5202-b4d2-8c9566c6cca1

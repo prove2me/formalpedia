@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_63.Thm_GlobalTheory_ThK_Dbl_Euler_isClosed_latHat
 -- name    : GlobalTheory.ThK.Dbl.Euler.isClosed_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:06.616353+00:00
 -- url     : https://prove2.me/theorems/586394d4-1791-5211-b6a7-cf7fc7a5dc57

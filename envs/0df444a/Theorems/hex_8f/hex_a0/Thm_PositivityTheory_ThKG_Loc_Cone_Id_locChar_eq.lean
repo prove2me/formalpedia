@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a0.Thm_PositivityTheory_ThKG_Loc_Cone_Id_locChar_eq
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.locChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:38.201545+00:00
 -- url     : https://prove2.me/theorems/8fa08e4d-7902-57ea-bec3-93e6651a751b

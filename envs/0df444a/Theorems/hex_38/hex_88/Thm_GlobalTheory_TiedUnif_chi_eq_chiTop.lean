@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_88.Thm_GlobalTheory_TiedUnif_chi_eq_chiTop
 -- name    : GlobalTheory.TiedUnif.chi_eq_chiTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:27.955787+00:00
 -- url     : https://prove2.me/theorems/38886889-b453-5e5e-96f0-2e2e9037b2f0

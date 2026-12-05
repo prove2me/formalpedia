@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7e.Thm_GlobalTheory_St_G_FrameFull_emb_mem
 -- name    : GlobalTheory.St.G.FrameFull.emb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:15.929841+00:00
 -- url     : https://prove2.me/theorems/967e6c7f-ffff-5302-b88c-4bf5fd5c47ba

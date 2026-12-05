@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6c.Thm_GlobalTheory_ClsValTest_zCard_ne_zero
 -- name    : GlobalTheory.ClsValTest.zCard_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:02:43.608383+00:00
 -- url     : https://prove2.me/theorems/ee6cb16b-f88d-547a-9d31-bb089d651931

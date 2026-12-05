@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8b.Thm_Formalism_L2_SG_Pf_TupGlobApprox_int_of_close
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.int_of_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:16.634068+00:00
 -- url     : https://prove2.me/theorems/208b1bbf-ec0c-5fc0-98a0-8d035997e3c9

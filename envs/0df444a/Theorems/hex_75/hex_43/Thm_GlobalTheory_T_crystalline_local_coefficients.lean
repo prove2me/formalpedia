@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_43.Thm_GlobalTheory_T_crystalline_local_coefficients
 -- name    : GlobalTheory.T.crystalline_local_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:18.002177+00:00
 -- url     : https://prove2.me/theorems/7543d819-8f94-5bb4-83ab-b6f4363e75c6

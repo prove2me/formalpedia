@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1b.Thm_GlobalTheory_ArchRec_PairTensor_ctr_add
 -- name    : GlobalTheory.ArchRec.PairTensor.ctr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:02.723267+00:00
 -- url     : https://prove2.me/theorems/5c1b165e-0c58-5109-8238-bf4db60362a7

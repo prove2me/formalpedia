@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bc.Thm_GlobalTheory_T_character_quotient_values_in_embedding_field
 -- name    : GlobalTheory.T.character_quotient_values_in_embedding_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:58.401777+00:00
 -- url     : https://prove2.me/theorems/9abcbdf5-105b-5074-adc9-4d7ffd24be1c

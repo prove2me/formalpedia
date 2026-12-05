@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f0.Thm_GlobalTheory_TypeStep_piP_mem
 -- name    : GlobalTheory.TypeStep.piP_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:20.578698+00:00
 -- url     : https://prove2.me/theorems/a7f050b3-7c12-5276-af76-1940154623dc

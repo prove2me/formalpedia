@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_14.Thm_GlobalTheory_T_k_fixed_degree_filtration_step_up
 -- name    : GlobalTheory.T.k_fixed_degree_filtration_step_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:07.65634+00:00
 -- url     : https://prove2.me/theorems/c214a6df-df48-50f4-8e49-6a2c1716a375

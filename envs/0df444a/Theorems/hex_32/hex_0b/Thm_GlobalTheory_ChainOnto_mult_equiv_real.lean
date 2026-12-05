@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0b.Thm_GlobalTheory_ChainOnto_mult_equiv_real
 -- name    : GlobalTheory.ChainOnto.mult_equiv_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:35:34.991055+00:00
 -- url     : https://prove2.me/theorems/320b1a73-0683-5912-b58d-d78b27091e41

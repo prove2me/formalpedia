@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_cb.Thm_GlobalTheory_T_dDeRham_eq_dCris_of_unramified
 -- name    : GlobalTheory.T.dDeRham_eq_dCris_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:41.892599+00:00
 -- url     : https://prove2.me/theorems/9dcb9b91-9868-5c69-9c43-0e6cec18b5ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fc.Thm_GlobalTheory_ThK_Dbl_coset_split
 -- name    : GlobalTheory.ThK.Dbl.coset_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:43.164713+00:00
 -- url     : https://prove2.me/theorems/b6fcd3e8-7383-50ce-970e-59b938f84822

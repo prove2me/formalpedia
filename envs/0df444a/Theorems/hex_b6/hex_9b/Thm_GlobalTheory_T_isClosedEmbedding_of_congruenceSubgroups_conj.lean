@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9b.Thm_GlobalTheory_T_isClosedEmbedding_of_congruenceSubgroups_conj
 -- name    : GlobalTheory.T.isClosedEmbedding_of_congruenceSubgroups_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:05.565163+00:00
 -- url     : https://prove2.me/theorems/b69b7ee6-69ce-5ad3-994c-dfb7f5bb08f0

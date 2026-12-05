@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3e.Thm_GlobalTheory_KerWt_jetInVV_of_wtInVV
 -- name    : GlobalTheory.KerWt.jetInVV_of_wtInVV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:19:50.553967+00:00
 -- url     : https://prove2.me/theorems/6a3e8a79-f0de-5a59-9757-8405f7c69c24

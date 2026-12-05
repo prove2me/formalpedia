@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1e.Thm_GlobalTheory_ThK_Dbl_Dense_trace_cm
 -- name    : GlobalTheory.ThK.Dbl.Dense.trace_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:04.991325+00:00
 -- url     : https://prove2.me/theorems/d11e60ad-17ed-5267-a4b3-1f5c08348e84

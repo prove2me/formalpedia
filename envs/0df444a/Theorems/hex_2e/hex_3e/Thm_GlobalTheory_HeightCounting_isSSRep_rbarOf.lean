@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3e.Thm_GlobalTheory_HeightCounting_isSSRep_rbarOf
 -- name    : GlobalTheory.HeightCounting.isSSRep_rbarOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:50.302702+00:00
 -- url     : https://prove2.me/theorems/2e3eff17-4217-5d91-918f-77db4bc09f6e

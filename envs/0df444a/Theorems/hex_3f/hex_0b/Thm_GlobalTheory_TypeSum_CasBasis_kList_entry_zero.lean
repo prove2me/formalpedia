@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0b.Thm_GlobalTheory_TypeSum_CasBasis_kList_entry_zero
 -- name    : GlobalTheory.TypeSum.CasBasis.kList_entry_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:19.429429+00:00
 -- url     : https://prove2.me/theorems/3f0b7263-9c7b-50ee-a89c-67df183ce224

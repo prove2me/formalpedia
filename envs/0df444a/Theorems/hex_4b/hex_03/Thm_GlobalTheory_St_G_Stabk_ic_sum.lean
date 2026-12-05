@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_03.Thm_GlobalTheory_St_G_Stabk_ic_sum
 -- name    : GlobalTheory.St.G.Stabk.ic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:13.860916+00:00
 -- url     : https://prove2.me/theorems/4b036c4f-9693-5c2d-9dc9-5bc06a754f0a

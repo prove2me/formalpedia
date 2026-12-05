@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_84.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BwdBetaS_fvec_mem_Xplus
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BwdBetaS.fvec_mem_Xplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:18:50.387988+00:00
 -- url     : https://prove2.me/theorems/c884898e-ecf3-5873-93aa-7bfffedddc58

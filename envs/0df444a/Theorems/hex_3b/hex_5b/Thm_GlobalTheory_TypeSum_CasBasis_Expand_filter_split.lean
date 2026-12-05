@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5b.Thm_GlobalTheory_TypeSum_CasBasis_Expand_filter_split
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.filter_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:04.71836+00:00
 -- url     : https://prove2.me/theorems/3b5b1038-55b9-53aa-9f9c-1885c62d84a9

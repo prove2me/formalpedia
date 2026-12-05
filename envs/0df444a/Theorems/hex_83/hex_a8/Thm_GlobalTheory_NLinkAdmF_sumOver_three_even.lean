@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a8.Thm_GlobalTheory_NLinkAdmF_sumOver_three_even
 -- name    : GlobalTheory.NLinkAdmF.sumOver_three_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:18.311954+00:00
 -- url     : https://prove2.me/theorems/83a8cd04-ad68-566b-abbf-14f8ff3c7ae3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0a.Thm_GlobalTheory_SplitHecke_intM_inv_mul_of_map_le
 -- name    : GlobalTheory.SplitHecke.intM_inv_mul_of_map_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:02.541162+00:00
 -- url     : https://prove2.me/theorems/740a8e19-d7df-55af-b589-7e27b806b258

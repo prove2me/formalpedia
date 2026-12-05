@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_25.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_continuous_sigR
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.continuous_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:08.248486+00:00
 -- url     : https://prove2.me/theorems/6225cde5-a935-57e6-a1d8-206add5a71b6

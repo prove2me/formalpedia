@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_79.Thm_GlobalTheory_ScalarExtEig_finrank_span_image
 -- name    : GlobalTheory.ScalarExtEig.finrank_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:21.56791+00:00
 -- url     : https://prove2.me/theorems/7f79ae56-07a6-5393-9e32-ca5b99293ba9

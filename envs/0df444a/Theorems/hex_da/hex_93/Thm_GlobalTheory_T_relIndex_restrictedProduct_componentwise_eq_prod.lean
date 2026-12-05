@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_93.Thm_GlobalTheory_T_relIndex_restrictedProduct_componentwise_eq_prod
 -- name    : GlobalTheory.T.relIndex_restrictedProduct_componentwise_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:38.297268+00:00
 -- url     : https://prove2.me/theorems/da932452-ca9f-57e4-8510-10b62e9eea40

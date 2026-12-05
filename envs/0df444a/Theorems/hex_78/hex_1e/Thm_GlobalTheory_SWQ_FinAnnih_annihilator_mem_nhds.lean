@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1e.Thm_GlobalTheory_SWQ_FinAnnih_annihilator_mem_nhds
 -- name    : GlobalTheory.SWQ.FinAnnih.annihilator_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:26.835101+00:00
 -- url     : https://prove2.me/theorems/781e19f6-3433-54ca-a0bb-1efa7287cff7

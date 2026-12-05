@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_segDeg
 -- name    : GlobalTheory.CompanionTheory.Ar.segDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:14.28748+00:00
 -- url     : https://prove2.me/theorems/71f39c24-9bc3-5b75-959d-a061d49def54

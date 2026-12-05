@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_57.Thm_GlobalTheory_DivMove_exists_divAt_of_rank_eq
 -- name    : GlobalTheory.DivMove.exists_divAt_of_rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:45:14.171566+00:00
 -- url     : https://prove2.me/theorems/8d577072-54d7-5b89-8ed3-31acdc3c70f5

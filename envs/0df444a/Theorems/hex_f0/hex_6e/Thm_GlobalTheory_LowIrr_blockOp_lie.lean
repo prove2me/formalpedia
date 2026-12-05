@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6e.Thm_GlobalTheory_LowIrr_blockOp_lie
 -- name    : GlobalTheory.LowIrr.blockOp_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:01.733222+00:00
 -- url     : https://prove2.me/theorems/f06eed9c-0dc3-5c81-85aa-c6e4c3da60ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_64.Thm_GlobalTheory_SBSpan_locInd_mem_SB
 -- name    : GlobalTheory.SBSpan.locInd_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:06.772319+00:00
 -- url     : https://prove2.me/theorems/2e64276f-d329-591e-b00c-b0c07aab9bd6

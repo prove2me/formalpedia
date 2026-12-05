@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2b.Thm_GlobalTheory_QuotientMax_sat_open
 -- name    : GlobalTheory.QuotientMax.sat_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:22:56.093663+00:00
 -- url     : https://prove2.me/theorems/8e2b041d-0d7a-5b5d-84d9-93fce06404c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b4.Thm_GlobalTheory_RealFormSpan_inG_re
 -- name    : GlobalTheory.RealFormSpan.inG_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:57.614489+00:00
 -- url     : https://prove2.me/theorems/deb4351e-b83f-5bc1-ac1f-359329470833

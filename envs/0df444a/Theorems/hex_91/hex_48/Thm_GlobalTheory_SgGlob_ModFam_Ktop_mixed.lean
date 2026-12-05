@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_48.Thm_GlobalTheory_SgGlob_ModFam_Ktop_mixed
 -- name    : GlobalTheory.SgGlob.ModFam.Ktop_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:20:02.29026+00:00
 -- url     : https://prove2.me/theorems/91488274-1752-585f-9175-ca1b8276c23e

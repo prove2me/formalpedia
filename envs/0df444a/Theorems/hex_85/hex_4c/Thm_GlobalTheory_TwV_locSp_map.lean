@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4c.Thm_GlobalTheory_TwV_locSp_map
 -- name    : GlobalTheory.TwV.locSp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:29.206883+00:00
 -- url     : https://prove2.me/theorems/854c8543-7376-52f6-b721-563046bf5cd1

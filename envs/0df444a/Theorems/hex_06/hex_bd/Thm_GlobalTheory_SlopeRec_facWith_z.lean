@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bd.Thm_GlobalTheory_SlopeRec_facWith_z
 -- name    : GlobalTheory.SlopeRec.facWith_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:06:55.435045+00:00
 -- url     : https://prove2.me/theorems/06bd32bb-4305-5280-80ce-e4a6a1d73341

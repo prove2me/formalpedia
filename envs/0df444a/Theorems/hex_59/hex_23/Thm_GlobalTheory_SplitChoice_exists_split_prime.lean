@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_23.Thm_GlobalTheory_SplitChoice_exists_split_prime
 -- name    : GlobalTheory.SplitChoice.exists_split_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:34.716607+00:00
 -- url     : https://prove2.me/theorems/59231635-854d-5cbf-8895-8c0e5e95800a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_66.Thm_GlobalTheory_KFourier_phipow_mem
 -- name    : GlobalTheory.KFourier.phipow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:46:59.566692+00:00
 -- url     : https://prove2.me/theorems/f766ee6c-c3ca-5f5b-b5a6-db3799b9f079

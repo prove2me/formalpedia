@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_00.Thm_GlobalTheory_SplitLinear_wave_act
 -- name    : GlobalTheory.SplitLinear.wave_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:20.163527+00:00
 -- url     : https://prove2.me/theorems/a600547f-0d93-57b2-af79-5a21833cb2a9

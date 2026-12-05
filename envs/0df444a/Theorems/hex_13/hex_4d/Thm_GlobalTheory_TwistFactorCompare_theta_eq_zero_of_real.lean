@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4d.Thm_GlobalTheory_TwistFactorCompare_theta_eq_zero_of_real
 -- name    : GlobalTheory.TwistFactorCompare.theta_eq_zero_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:04:48.127272+00:00
 -- url     : https://prove2.me/theorems/134d5f3f-3dc3-50c5-96a0-3abadc627d3e

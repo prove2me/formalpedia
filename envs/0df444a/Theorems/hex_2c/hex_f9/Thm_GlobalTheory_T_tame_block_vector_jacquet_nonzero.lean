@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f9.Thm_GlobalTheory_T_tame_block_vector_jacquet_nonzero
 -- name    : GlobalTheory.T.tame_block_vector_jacquet_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:07.793047+00:00
 -- url     : https://prove2.me/theorems/2cf97e71-99ff-5464-9bfd-64176a273cac

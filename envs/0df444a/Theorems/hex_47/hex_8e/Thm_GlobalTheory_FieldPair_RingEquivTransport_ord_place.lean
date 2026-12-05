@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8e.Thm_GlobalTheory_FieldPair_RingEquivTransport_ord_place
 -- name    : GlobalTheory.FieldPair.RingEquivTransport.ord_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:53:11.794613+00:00
 -- url     : https://prove2.me/theorems/478e5d1a-8bc0-5a85-943c-5687fb466325

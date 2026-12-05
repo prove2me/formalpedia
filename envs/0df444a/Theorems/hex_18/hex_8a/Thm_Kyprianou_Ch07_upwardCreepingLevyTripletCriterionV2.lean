@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8a.Thm_Kyprianou_Ch07_upwardCreepingLevyTripletCriterionV2
 -- name    : Kyprianou.Ch07.upwardCreepingLevyTripletCriterionV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T05:36:53.234488+00:00
 -- url     : https://prove2.me/theorems/188a7934-5e6a-586e-ad81-6e9792c7d0f1

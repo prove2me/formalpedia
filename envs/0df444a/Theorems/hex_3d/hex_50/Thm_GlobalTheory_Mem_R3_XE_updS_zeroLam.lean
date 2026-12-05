@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_50.Thm_GlobalTheory_Mem_R3_XE_updS_zeroLam
 -- name    : GlobalTheory.Mem.R3.XE_updS_zeroLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:58.094073+00:00
 -- url     : https://prove2.me/theorems/3d50ae7f-653e-5967-838a-3946a4b8a3ca

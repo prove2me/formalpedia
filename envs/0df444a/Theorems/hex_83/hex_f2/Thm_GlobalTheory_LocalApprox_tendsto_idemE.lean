@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f2.Thm_GlobalTheory_LocalApprox_tendsto_idemE
 -- name    : GlobalTheory.LocalApprox.tendsto_idemE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:43.40395+00:00
 -- url     : https://prove2.me/theorems/83f26ce7-e42e-5d60-b2ff-ed863ec69272

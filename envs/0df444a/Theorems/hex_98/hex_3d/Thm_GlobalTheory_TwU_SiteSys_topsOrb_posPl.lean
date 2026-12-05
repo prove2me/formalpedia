@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3d.Thm_GlobalTheory_TwU_SiteSys_topsOrb_posPl
 -- name    : GlobalTheory.TwU.SiteSys.topsOrb_posPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:02.31529+00:00
 -- url     : https://prove2.me/theorems/983d5318-3116-5eca-bb6a-029a016b812f

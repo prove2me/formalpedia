@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_23.Thm_GlobalTheory_SlocCoef_pair_f_es
 -- name    : GlobalTheory.SlocCoef.pair_f_es
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:57:17.762229+00:00
 -- url     : https://prove2.me/theorems/ef23575e-a8a2-53c1-b9f5-9c15f70eed94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7e.Thm_GlobalTheory_SepReal_LieWords_stepConst_le
 -- name    : GlobalTheory.SepReal.LieWords.stepConst_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:25.418295+00:00
 -- url     : https://prove2.me/theorems/387e236c-3875-58e2-a46b-fcd52b9d50f5

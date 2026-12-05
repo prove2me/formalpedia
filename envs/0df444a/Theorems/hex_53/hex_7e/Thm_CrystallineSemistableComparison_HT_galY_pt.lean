@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7e.Thm_CrystallineSemistableComparison_HT_galY_pt
 -- name    : CrystallineSemistableComparison.HT.galY_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:30.047186+00:00
 -- url     : https://prove2.me/theorems/537e61d2-7f70-5b9e-a239-3d981a33f8ce

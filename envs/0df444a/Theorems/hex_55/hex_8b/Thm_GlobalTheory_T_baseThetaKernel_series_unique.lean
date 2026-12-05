@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8b.Thm_GlobalTheory_T_baseThetaKernel_series_unique
 -- name    : GlobalTheory.T.baseThetaKernel_series_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:11:29.975885+00:00
 -- url     : https://prove2.me/theorems/558b7141-d6b2-58c8-8b08-5db52d5f1751

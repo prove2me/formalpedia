@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2e.Thm_PI_AprimeInfW_orbMeas_holds
 -- name    : PI.AprimeInfW.orbMeas_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:34.308401+00:00
 -- url     : https://prove2.me/theorems/902e1581-6df0-5c21-9c58-955c833b7ca7

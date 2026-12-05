@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ae.Thm_Kyprianou_Ch09_stageC_result_9_10_expMaximum_nonneg_ae
 -- name    : Kyprianou.Ch09.stageC_result_9_10_expMaximum_nonneg_ae
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:42.384683+00:00
 -- url     : https://prove2.me/theorems/bfae1464-d66c-552f-a728-abcca5b35b07

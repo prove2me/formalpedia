@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ed.Thm_GlobalTheory_SchrSBFin_schr_mem_SB
 -- name    : GlobalTheory.SchrSBFin.schr_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:29:52.496483+00:00
 -- url     : https://prove2.me/theorems/4aed5998-a66b-5d4a-bf34-73abe5c979d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_14.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_Scale_isOpen_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.Scale.isOpen_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:53:38.536086+00:00
 -- url     : https://prove2.me/theorems/ec148674-d1f1-52a1-9dca-cdb5c13dd357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_56.Thm_GlobalTheory_T_thetaTrilinearForm_localGroup_invariant
 -- name    : GlobalTheory.T.thetaTrilinearForm_localGroup_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:07:45.849923+00:00
 -- url     : https://prove2.me/theorems/015618fa-f74e-55a4-9b26-15912541cc8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fd.Thm_GlobalTheory_T_exists_rowIsometry_conjugatedGoodRows_finrank
 -- name    : GlobalTheory.T.exists_rowIsometry_conjugatedGoodRows_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:32.398077+00:00
 -- url     : https://prove2.me/theorems/19fdef5b-4969-5e8d-b89f-210352326377

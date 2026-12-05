@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_75.Thm_GlobalTheory_HWL_Coord_Lg_one
 -- name    : GlobalTheory.HWL.Coord.Lg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:10:46.470643+00:00
 -- url     : https://prove2.me/theorems/d175742b-34a6-5664-994d-849a7ec3a3d6

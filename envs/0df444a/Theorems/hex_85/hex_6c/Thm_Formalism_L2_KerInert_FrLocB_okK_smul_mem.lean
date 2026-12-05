@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6c.Thm_Formalism_L2_KerInert_FrLocB_okK_smul_mem
 -- name    : Formalism.L2.KerInert.FrLocB.okK_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:15:42.35609+00:00
 -- url     : https://prove2.me/theorems/856cec49-1a0d-5012-b898-06316721ee28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e7.Thm_GlobalTheory_T_lastStep_data_integralAwayFrom_levels
 -- name    : GlobalTheory.T.lastStep_data_integralAwayFrom_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:23.015631+00:00
 -- url     : https://prove2.me/theorems/4ee7fde4-9cf6-5265-b505-04a0d414be35

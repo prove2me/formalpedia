@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a6.Thm_GlobalTheory_LiftLevel_InfMem_main
 -- name    : GlobalTheory.LiftLevel.InfMem.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:04.029155+00:00
 -- url     : https://prove2.me/theorems/0ca61d46-0ed0-5020-95ad-d0fc20520641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_48.Thm_GlobalTheory_WtInterlace_block_succ_bot
 -- name    : GlobalTheory.WtInterlace.block_succ_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:06.292116+00:00
 -- url     : https://prove2.me/theorems/6c48151a-132a-5364-8928-3536982db591

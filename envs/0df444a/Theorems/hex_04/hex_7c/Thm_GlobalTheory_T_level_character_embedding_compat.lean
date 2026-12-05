@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7c.Thm_GlobalTheory_T_level_character_embedding_compat
 -- name    : GlobalTheory.T.level_character_embedding_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:02:14.994912+00:00
 -- url     : https://prove2.me/theorems/047c0f9a-a5bb-5781-9665-3a56fad64c3a

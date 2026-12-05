@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f2.Thm_GlobalTheory_T_splitPlaceProjection_eq_zero_of_placeComponent_eq_zero
 -- name    : GlobalTheory.T.splitPlaceProjection_eq_zero_of_placeComponent_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:22.790704+00:00
 -- url     : https://prove2.me/theorems/40f2b647-08af-52ff-a40c-2f78e144180a

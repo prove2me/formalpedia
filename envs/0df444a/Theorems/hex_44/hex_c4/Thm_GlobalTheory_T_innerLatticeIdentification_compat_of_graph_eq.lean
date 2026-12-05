@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c4.Thm_GlobalTheory_T_innerLatticeIdentification_compat_of_graph_eq
 -- name    : GlobalTheory.T.innerLatticeIdentification_compat_of_graph_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:37.603993+00:00
 -- url     : https://prove2.me/theorems/44c40558-36d1-51b2-a2c5-f9e82477af08

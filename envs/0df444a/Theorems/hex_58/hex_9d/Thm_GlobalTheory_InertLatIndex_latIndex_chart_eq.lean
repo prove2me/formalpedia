@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9d.Thm_GlobalTheory_InertLatIndex_latIndex_chart_eq
 -- name    : GlobalTheory.InertLatIndex.latIndex_chart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:55:10.469564+00:00
 -- url     : https://prove2.me/theorems/589d48a4-85db-55ca-88c2-aed567548290

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b3.Thm_GlobalTheory_Vert_VertDiv_IsSum_cls_eq
 -- name    : GlobalTheory.Vert.VertDiv.IsSum.cls_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:10.118908+00:00
 -- url     : https://prove2.me/theorems/ebb3d2bd-45e9-5d4a-b786-f3446545e415

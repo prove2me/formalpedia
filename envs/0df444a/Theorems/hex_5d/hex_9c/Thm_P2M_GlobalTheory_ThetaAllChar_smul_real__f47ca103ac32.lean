@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9c.Thm_P2M_GlobalTheory_ThetaAllChar_smul_real__f47ca103ac32
 -- name    : P2M_GlobalTheory_ThetaAllChar_smul_real__f47ca103ac32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:06.906689+00:00
 -- url     : https://prove2.me/theorems/5d9c427f-246e-5701-97b8-3c5d4161b4a9

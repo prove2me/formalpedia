@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4b.Thm_GlobalTheory_T_orthonormalBases_mem_unitaryLieAlgebra
 -- name    : GlobalTheory.T.orthonormalBases_mem_unitaryLieAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:22:03.195594+00:00
 -- url     : https://prove2.me/theorems/364b5ad4-b6b6-55fb-a172-12c1265f6231

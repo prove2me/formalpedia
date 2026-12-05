@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bf.Thm_GlobalTheory_KFourier_coord_mul_eq_sum
 -- name    : GlobalTheory.KFourier.coord_mul_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:55:22.020293+00:00
 -- url     : https://prove2.me/theorems/80bf46f4-d7de-5b4f-b452-a4ff3eefc23f

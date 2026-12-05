@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a1.Thm_GlobalTheory_LvT_StabOrder_not_dvd_card_stabilizer_over
 -- name    : GlobalTheory.LvT.StabOrder.not_dvd_card_stabilizer_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:18:26.451149+00:00
 -- url     : https://prove2.me/theorems/43a1b8e3-0a52-5f82-b01e-ce9f845a7afc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_76.Thm_GlobalTheory_LiftTypePrime_Jets_intAt_of_isIntegral
 -- name    : GlobalTheory.LiftTypePrime.Jets.intAt_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:51:08.651486+00:00
 -- url     : https://prove2.me/theorems/4c76da3d-8d7f-5da8-80b5-a35ed8ec1430

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_37.Thm_GlobalTheory_CompanionTheory_HCRep_smL_liB
 -- name    : GlobalTheory.CompanionTheory.HCRep.smL_liB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:51.139532+00:00
 -- url     : https://prove2.me/theorems/ee374788-242a-530c-8659-5fc0333f66e1

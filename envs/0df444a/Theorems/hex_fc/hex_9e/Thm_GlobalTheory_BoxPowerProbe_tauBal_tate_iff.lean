@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9e.Thm_GlobalTheory_BoxPowerProbe_tauBal_tate_iff
 -- name    : GlobalTheory.BoxPowerProbe.tauBal_tate_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:03.578279+00:00
 -- url     : https://prove2.me/theorems/fc9edc41-b778-52ea-bcec-c2a81ffd8446

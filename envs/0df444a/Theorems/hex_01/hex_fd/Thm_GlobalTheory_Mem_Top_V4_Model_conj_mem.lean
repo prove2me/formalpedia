@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fd.Thm_GlobalTheory_Mem_Top_V4_Model_conj_mem
 -- name    : GlobalTheory.Mem.Top.V4.Model.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:15:36.580632+00:00
 -- url     : https://prove2.me/theorems/01fd1823-7424-52bf-a516-f1dd3d778226

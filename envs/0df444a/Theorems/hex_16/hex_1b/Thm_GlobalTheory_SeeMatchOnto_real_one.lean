@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1b.Thm_GlobalTheory_SeeMatchOnto_real_one
 -- name    : GlobalTheory.SeeMatchOnto.real_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:16:17.112269+00:00
 -- url     : https://prove2.me/theorems/161b8224-f7da-535c-afe8-c23b69b14129

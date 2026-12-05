@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_93.Thm_PositivityTheory_SiegelWeilFormula_KWhit_vac_gen_sub
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.vac_gen_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:33:15.235641+00:00
 -- url     : https://prove2.me/theorems/af930ab3-348d-5e9f-8619-1472b90c6970

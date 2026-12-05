@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_76.Thm_GlobalTheory_PlaneSkewScale_exists_rescale_primAt
 -- name    : GlobalTheory.PlaneSkewScale.exists_rescale_primAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:12:50.111158+00:00
 -- url     : https://prove2.me/theorems/84765f04-71e5-5ee4-b9ea-211be8c43de8

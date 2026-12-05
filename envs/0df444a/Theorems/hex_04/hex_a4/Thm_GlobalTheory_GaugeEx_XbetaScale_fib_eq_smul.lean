@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_GlobalTheory_GaugeEx_XbetaScale_fib_eq_smul
 -- name    : GlobalTheory.GaugeEx.XbetaScale.fib_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:26.538626+00:00
 -- url     : https://prove2.me/theorems/04a442a7-3d1b-58b6-b9f7-432c3188a964

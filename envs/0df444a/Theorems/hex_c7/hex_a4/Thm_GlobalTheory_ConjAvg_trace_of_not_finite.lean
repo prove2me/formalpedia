@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a4.Thm_GlobalTheory_ConjAvg_trace_of_not_finite
 -- name    : GlobalTheory.ConjAvg.trace_of_not_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:12:12.444431+00:00
 -- url     : https://prove2.me/theorems/c7a4ad38-a9d0-509e-9bf7-8d1ddc96b8cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f3.Thm_RegretMatching_Main_step_M6
 -- name    : RegretMatching.Main.step_M6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:34.792002+00:00
 -- url     : https://prove2.me/theorems/f4f31d1c-d98c-480e-b26c-78470a47e5d1

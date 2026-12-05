@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1c.Thm_GlobalTheory_T_heckeAlgebra_comp_unitaryGroupAntidiagTransport_mem
 -- name    : GlobalTheory.T.heckeAlgebra_comp_unitaryGroupAntidiagTransport_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:02:04.064828+00:00
 -- url     : https://prove2.me/theorems/cf1c195d-905a-5a09-85c4-d2e5a91985f1

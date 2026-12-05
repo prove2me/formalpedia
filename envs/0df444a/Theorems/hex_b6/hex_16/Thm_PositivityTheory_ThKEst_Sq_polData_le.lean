@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_PositivityTheory_ThKEst_Sq_polData_le
 -- name    : PositivityTheory.ThKEst.Sq.polData_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:50:45.457843+00:00
 -- url     : https://prove2.me/theorems/b616443a-1891-51d2-b20d-b10330c615b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_50.Thm_GlobalTheory_WeberFixed_zeta_fixed
 -- name    : GlobalTheory.WeberFixed.zeta_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:22:20.123497+00:00
 -- url     : https://prove2.me/theorems/575058d8-d6b6-5ec5-897d-77fcad81ec59

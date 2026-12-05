@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_73.Thm_GlobalTheory_Mem_BSpan_span_locW_BLat
 -- name    : GlobalTheory.Mem.BSpan.span_locW_BLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:09:40.723182+00:00
 -- url     : https://prove2.me/theorems/ec73c9ca-d134-5e15-97cd-d005526f9864

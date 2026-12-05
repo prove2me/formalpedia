@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b7.Thm_GroundTheory_PAdicHodge_SenTateChar_map_mem_charTower
 -- name    : GroundTheory.PAdicHodge.SenTateChar.map_mem_charTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:20:44.24522+00:00
 -- url     : https://prove2.me/theorems/9eb775d5-6a98-5f92-8377-0a5a8e283472

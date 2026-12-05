@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_10.Thm_GlobalTheory_ThetaMean_Model_zero_vec
 -- name    : GlobalTheory.ThetaMean.Model.zero_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:55.079267+00:00
 -- url     : https://prove2.me/theorems/2d10e136-f541-5b26-870e-b3f65facc0ed

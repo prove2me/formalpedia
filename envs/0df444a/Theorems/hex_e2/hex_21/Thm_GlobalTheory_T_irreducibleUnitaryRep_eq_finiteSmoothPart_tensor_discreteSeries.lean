@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_21.Thm_GlobalTheory_T_irreducibleUnitaryRep_eq_finiteSmoothPart_tensor_discreteSeries
 -- name    : GlobalTheory.T.irreducibleUnitaryRep_eq_finiteSmoothPart_tensor_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:10:02.701172+00:00
 -- url     : https://prove2.me/theorems/e2216c1d-a4cd-5c37-a659-f211705c64fb

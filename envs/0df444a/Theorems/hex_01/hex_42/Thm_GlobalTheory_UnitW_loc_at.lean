@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_42.Thm_GlobalTheory_UnitW_loc_at
 -- name    : GlobalTheory.UnitW.loc_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:16.295415+00:00
 -- url     : https://prove2.me/theorems/0142ca71-cc0b-53d7-85f3-bb4a353288b3

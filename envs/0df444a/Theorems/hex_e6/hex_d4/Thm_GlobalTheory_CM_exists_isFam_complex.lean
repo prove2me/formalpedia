@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d4.Thm_GlobalTheory_CM_exists_isFam_complex
 -- name    : GlobalTheory.CM.exists_isFam_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:37:41.464042+00:00
 -- url     : https://prove2.me/theorems/e6d47c86-84ad-5c9e-814b-8831802413db

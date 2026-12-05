@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_74.Thm_GlobalTheory_T_bounded_automorphic_has_representative
 -- name    : GlobalTheory.T.bounded_automorphic_has_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:12.104264+00:00
 -- url     : https://prove2.me/theorems/877432a7-4dfb-5adc-bb12-9b2e1d8e8f92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_17.Thm_GlobalTheory_LeviFubini_uN_injective
 -- name    : GlobalTheory.LeviFubini.uN_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:08.968984+00:00
 -- url     : https://prove2.me/theorems/db172edb-700f-557e-87c2-dcc7ceb92dcf

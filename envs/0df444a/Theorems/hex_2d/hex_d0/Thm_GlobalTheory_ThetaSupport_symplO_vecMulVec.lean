@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d0.Thm_GlobalTheory_ThetaSupport_symplO_vecMulVec
 -- name    : GlobalTheory.ThetaSupport.symplO_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:44.275293+00:00
 -- url     : https://prove2.me/theorems/2dd07bda-bb17-5f0b-8391-275c02b0a9d3

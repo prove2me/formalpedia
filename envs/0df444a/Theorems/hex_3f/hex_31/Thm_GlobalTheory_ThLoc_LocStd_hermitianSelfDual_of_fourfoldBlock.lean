@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_31.Thm_GlobalTheory_ThLoc_LocStd_hermitianSelfDual_of_fourfoldBlock
 -- name    : GlobalTheory.ThLoc.LocStd.hermitianSelfDual_of_fourfoldBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:54.59216+00:00
 -- url     : https://prove2.me/theorems/3f31e014-4f38-506d-b80c-a30a2c3a2506

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_GlobalTheory_T_localization_unimodularCompanion_eq
 -- name    : GlobalTheory.T.localization_unimodularCompanion_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:06.444512+00:00
 -- url     : https://prove2.me/theorems/f7812493-d77f-50cb-acb7-c0fe05186294

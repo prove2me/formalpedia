@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_af.Thm_GlobalTheory_DatumJets_Transl_applyAt0_monomial
 -- name    : GlobalTheory.DatumJets.Transl.applyAt0_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:08.122305+00:00
 -- url     : https://prove2.me/theorems/93aff4ae-ddde-559e-b79f-46d4410004ff

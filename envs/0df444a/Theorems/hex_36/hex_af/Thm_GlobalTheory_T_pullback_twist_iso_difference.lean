@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_af.Thm_GlobalTheory_T_pullback_twist_iso_difference
 -- name    : GlobalTheory.T.pullback_twist_iso_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:34.337964+00:00
 -- url     : https://prove2.me/theorems/36af181d-a140-5cc5-a04f-034e989e2451

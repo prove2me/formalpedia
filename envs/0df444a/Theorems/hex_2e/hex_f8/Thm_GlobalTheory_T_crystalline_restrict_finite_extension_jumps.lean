@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_GlobalTheory_T_crystalline_restrict_finite_extension_jumps
 -- name    : GlobalTheory.T.crystalline_restrict_finite_extension_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:15:49.016141+00:00
 -- url     : https://prove2.me/theorems/2ef83411-2754-5427-b39c-aa210c782d50

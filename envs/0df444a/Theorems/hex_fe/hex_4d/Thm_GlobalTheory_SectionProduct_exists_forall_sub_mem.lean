@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_4d.Thm_GlobalTheory_SectionProduct_exists_forall_sub_mem
 -- name    : GlobalTheory.SectionProduct.exists_forall_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:26.4464+00:00
 -- url     : https://prove2.me/theorems/fe4d2430-eb4e-584d-aa01-a317799fb4c6

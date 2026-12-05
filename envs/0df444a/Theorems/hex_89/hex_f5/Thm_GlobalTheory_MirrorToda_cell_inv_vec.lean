@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f5.Thm_GlobalTheory_MirrorToda_cell_inv_vec
 -- name    : GlobalTheory.MirrorToda.cell_inv_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:30.934054+00:00
 -- url     : https://prove2.me/theorems/89f5af39-a55e-5fe3-bba5-0d8c982b18ae

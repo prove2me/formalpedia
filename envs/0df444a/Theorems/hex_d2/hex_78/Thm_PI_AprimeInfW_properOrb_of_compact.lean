@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_PI_AprimeInfW_properOrb_of_compact
 -- name    : PI.AprimeInfW.properOrb_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:57:46.241938+00:00
 -- url     : https://prove2.me/theorems/d278383f-c11d-5f98-b916-0edcbb69372f

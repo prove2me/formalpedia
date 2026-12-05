@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c9.Thm_GlobalTheory_T_levelAndTwistPlaces_split_distinct
 -- name    : GlobalTheory.T.levelAndTwistPlaces_split_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:11.74083+00:00
 -- url     : https://prove2.me/theorems/2fc92d47-07a4-5b17-8331-4b85bb69505f

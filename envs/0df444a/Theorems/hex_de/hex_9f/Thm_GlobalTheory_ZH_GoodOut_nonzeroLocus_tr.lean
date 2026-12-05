@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9f.Thm_GlobalTheory_ZH_GoodOut_nonzeroLocus_tr
 -- name    : GlobalTheory.ZH.GoodOut.nonzeroLocus_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:59.366718+00:00
 -- url     : https://prove2.me/theorems/de9ff10b-8d87-5dd8-9b3c-9d7fed83503e

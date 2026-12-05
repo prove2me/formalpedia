@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2a.Thm_P2M_GlobalTheory_ThetaAllChar_norm_periodic__663210bc16d5
 -- name    : P2M_GlobalTheory_ThetaAllChar_norm_periodic__663210bc16d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:07:04.591896+00:00
 -- url     : https://prove2.me/theorems/552a8bc9-4a4e-56f9-bfdb-f23b6d878ba5

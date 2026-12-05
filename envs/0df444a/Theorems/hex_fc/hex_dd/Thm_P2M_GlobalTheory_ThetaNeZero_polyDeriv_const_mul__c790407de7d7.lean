@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_dd.Thm_P2M_GlobalTheory_ThetaNeZero_polyDeriv_const_mul__c790407de7d7
 -- name    : P2M_GlobalTheory_ThetaNeZero_polyDeriv_const_mul__c790407de7d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:20.701959+00:00
 -- url     : https://prove2.me/theorems/fcdd9dc4-3c36-5f18-8caf-d5a71e7d16c8

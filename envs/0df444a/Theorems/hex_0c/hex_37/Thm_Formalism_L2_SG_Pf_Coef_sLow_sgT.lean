@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_37.Thm_Formalism_L2_SG_Pf_Coef_sLow_sgT
 -- name    : Formalism.L2.SG.Pf.Coef.sLow_sgT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:18:24.443541+00:00
 -- url     : https://prove2.me/theorems/0c37cf3f-1da4-5928-97b7-b6bf237577b4

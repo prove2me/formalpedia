@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0f.Thm_GlobalTheory_NormSum_Term_Bd_zero
 -- name    : GlobalTheory.NormSum.Term.Bd.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:02.091525+00:00
 -- url     : https://prove2.me/theorems/c20f247f-db91-5a4b-ad2c-ae7b6162a991

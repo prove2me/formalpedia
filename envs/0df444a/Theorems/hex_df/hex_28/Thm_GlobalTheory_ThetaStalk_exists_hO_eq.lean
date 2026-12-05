@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_28.Thm_GlobalTheory_ThetaStalk_exists_hO_eq
 -- name    : GlobalTheory.ThetaStalk.exists_hO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:08.440315+00:00
 -- url     : https://prove2.me/theorems/df28d371-9735-57a9-a2fc-f1afe29fc7e0

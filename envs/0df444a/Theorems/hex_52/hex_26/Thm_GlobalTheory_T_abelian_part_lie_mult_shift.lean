@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_26.Thm_GlobalTheory_T_abelian_part_lie_mult_shift
 -- name    : GlobalTheory.T.abelian_part_lie_mult_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:23:42.953496+00:00
 -- url     : https://prove2.me/theorems/5226428e-bbb7-54d5-93f3-0ce6d3c43b1d

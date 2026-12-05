@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7c.Thm_GlobalTheory_Mem_ValPow_ordF_eq_count
 -- name    : GlobalTheory.Mem.ValPow.ordF_eq_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:42:44.737002+00:00
 -- url     : https://prove2.me/theorems/da7cbf52-94a8-5572-8a90-6b6a6197d748

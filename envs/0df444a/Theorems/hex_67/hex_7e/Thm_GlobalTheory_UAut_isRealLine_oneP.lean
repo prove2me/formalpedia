@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7e.Thm_GlobalTheory_UAut_isRealLine_oneP
 -- name    : GlobalTheory.UAut.isRealLine_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:47.849746+00:00
 -- url     : https://prove2.me/theorems/677ebba1-27d5-5e79-ae73-796a567bee35

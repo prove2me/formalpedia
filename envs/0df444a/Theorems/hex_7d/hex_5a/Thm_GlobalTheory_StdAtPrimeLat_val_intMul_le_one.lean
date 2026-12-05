@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5a.Thm_GlobalTheory_StdAtPrimeLat_val_intMul_le_one
 -- name    : GlobalTheory.StdAtPrimeLat.val_intMul_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:09.902303+00:00
 -- url     : https://prove2.me/theorems/7d5a2ea5-e868-517f-96cf-3c498f4ca72d

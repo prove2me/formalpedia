@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9e.Thm_GlobalTheory_SphConj_isLab_conj
 -- name    : GlobalTheory.SphConj.isLab_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:13.587639+00:00
 -- url     : https://prove2.me/theorems/d69e7401-c658-58cc-a5fa-3f10bdc426b6

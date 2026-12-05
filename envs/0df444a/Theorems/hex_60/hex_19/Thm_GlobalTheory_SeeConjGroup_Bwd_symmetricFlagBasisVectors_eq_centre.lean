@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_SeeConjGroup_Bwd_symmetricFlagBasisVectors_eq_centre
 -- name    : GlobalTheory.SeeConjGroup.Bwd.symmetricFlagBasisVectors_eq_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:52.792082+00:00
 -- url     : https://prove2.me/theorems/60198eca-8f37-59a0-a2fd-00493c14f138

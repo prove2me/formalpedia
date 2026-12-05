@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_db.Thm_GlobalTheory_TypeSum_CasBasis_kB_trace_orthonormal
 -- name    : GlobalTheory.TypeSum.CasBasis.kB_trace_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:35.85665+00:00
 -- url     : https://prove2.me/theorems/18db890a-8af2-55c7-a052-4b3913870c1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9d.Thm_GlobalTheory_SchANonzero_exists_mem_schA_ne_zero
 -- name    : GlobalTheory.SchANonzero.exists_mem_schA_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:12:55.231652+00:00
 -- url     : https://prove2.me/theorems/f39d40c1-0922-52f0-9359-a0dbc87fc7fe

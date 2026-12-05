@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9b.Thm_GlobalTheory_CompanionTheory_HCRep_smL_lapOp
 -- name    : GlobalTheory.CompanionTheory.HCRep.smL_lapOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:57.895571+00:00
 -- url     : https://prove2.me/theorems/d59b0d93-4243-5dc5-a262-1fb31b634ff8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_JoinRing_isDedekindDomain_RZ_of_dvd
 -- name    : GlobalTheory.JoinRing.isDedekindDomain_RZ_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:13:04.565643+00:00
 -- url     : https://prove2.me/theorems/348f126d-2907-5ff4-9963-aedff84f9286

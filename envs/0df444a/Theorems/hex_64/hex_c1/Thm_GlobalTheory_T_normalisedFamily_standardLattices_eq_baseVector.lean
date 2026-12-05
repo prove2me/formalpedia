@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c1.Thm_GlobalTheory_T_normalisedFamily_standardLattices_eq_baseVector
 -- name    : GlobalTheory.T.normalisedFamily_standardLattices_eq_baseVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:12:46.775719+00:00
 -- url     : https://prove2.me/theorems/64c191c0-e1cf-540b-9570-9e8ca9a79f7e

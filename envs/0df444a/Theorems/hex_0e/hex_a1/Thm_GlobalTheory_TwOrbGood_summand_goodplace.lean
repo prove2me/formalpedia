@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a1.Thm_GlobalTheory_TwOrbGood_summand_goodplace
 -- name    : GlobalTheory.TwOrbGood.summand_goodplace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:34.284715+00:00
 -- url     : https://prove2.me/theorems/0ea13c6d-4624-599b-af26-5c376637ca3f

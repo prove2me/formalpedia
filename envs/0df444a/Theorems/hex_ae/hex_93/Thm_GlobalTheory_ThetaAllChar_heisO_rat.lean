@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_93.Thm_GlobalTheory_ThetaAllChar_heisO_rat
 -- name    : GlobalTheory.ThetaAllChar.heisO_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:13.618731+00:00
 -- url     : https://prove2.me/theorems/ae93572e-4694-5381-87f0-d51c0439e6d4

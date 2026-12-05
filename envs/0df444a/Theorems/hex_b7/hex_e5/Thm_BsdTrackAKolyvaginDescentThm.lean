@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e5.Thm_BsdTrackAKolyvaginDescentThm
 -- name    : BsdTrackAKolyvaginDescentThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:53.253487+00:00
 -- url     : https://prove2.me/theorems/b7e5125d-3e98-5f53-aa1d-42f3529f0a25

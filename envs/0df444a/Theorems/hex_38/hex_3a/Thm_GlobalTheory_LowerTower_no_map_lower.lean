@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_GlobalTheory_LowerTower_no_map_lower
 -- name    : GlobalTheory.LowerTower.no_map_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:44.841985+00:00
 -- url     : https://prove2.me/theorems/383abdd4-953d-5d58-8bbe-c65bcdf9c062

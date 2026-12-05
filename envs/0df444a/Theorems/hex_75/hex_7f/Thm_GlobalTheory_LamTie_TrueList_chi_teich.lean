@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7f.Thm_GlobalTheory_LamTie_TrueList_chi_teich
 -- name    : GlobalTheory.LamTie.TrueList.chi_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:58.428387+00:00
 -- url     : https://prove2.me/theorems/757ffe92-2188-5e54-a946-50be10e78769

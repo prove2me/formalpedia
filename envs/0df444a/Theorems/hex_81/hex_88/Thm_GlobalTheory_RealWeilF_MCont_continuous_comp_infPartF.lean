@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_88.Thm_GlobalTheory_RealWeilF_MCont_continuous_comp_infPartF
 -- name    : GlobalTheory.RealWeilF.MCont.continuous_comp_infPartF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:12:37.385596+00:00
 -- url     : https://prove2.me/theorems/818874f7-db8e-5f34-92b8-3ebeeae4767d

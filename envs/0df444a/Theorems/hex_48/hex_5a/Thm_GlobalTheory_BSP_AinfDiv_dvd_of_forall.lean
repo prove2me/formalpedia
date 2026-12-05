@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5a.Thm_GlobalTheory_BSP_AinfDiv_dvd_of_forall
 -- name    : GlobalTheory.BSP.AinfDiv.dvd_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:53.274935+00:00
 -- url     : https://prove2.me/theorems/485a78d0-2f58-5724-96a6-5c509f014260

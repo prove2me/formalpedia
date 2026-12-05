@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2b.Thm_GlobalTheory_T_crystalline_twist_crystallineCharacter_jumps_shift
 -- name    : GlobalTheory.T.crystalline_twist_crystallineCharacter_jumps_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:08.816461+00:00
 -- url     : https://prove2.me/theorems/cd2bb1aa-e9b3-548e-a1d8-3571684d6432

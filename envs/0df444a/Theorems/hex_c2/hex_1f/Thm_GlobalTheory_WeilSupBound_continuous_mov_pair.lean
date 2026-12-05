@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1f.Thm_GlobalTheory_WeilSupBound_continuous_mov_pair
 -- name    : GlobalTheory.WeilSupBound.continuous_mov_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:50:49.778283+00:00
 -- url     : https://prove2.me/theorems/c21fe57d-22c9-53b6-b5f2-170486c7292f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_26.Thm_GlobalTheory_UT_allU_balanced
 -- name    : GlobalTheory.UT.allU_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:44.580175+00:00
 -- url     : https://prove2.me/theorems/54269ca7-803b-57d8-95f7-c4602a8484f1

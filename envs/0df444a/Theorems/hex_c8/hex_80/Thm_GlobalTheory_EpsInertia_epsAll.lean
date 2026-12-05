@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_80.Thm_GlobalTheory_EpsInertia_epsAll
 -- name    : GlobalTheory.EpsInertia.epsAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:06:04.154885+00:00
 -- url     : https://prove2.me/theorems/c8809a51-05da-5bc3-a7e8-561bef61a824

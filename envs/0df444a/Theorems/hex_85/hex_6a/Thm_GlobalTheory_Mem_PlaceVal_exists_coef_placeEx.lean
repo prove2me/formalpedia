@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6a.Thm_GlobalTheory_Mem_PlaceVal_exists_coef_placeEx
 -- name    : GlobalTheory.Mem.PlaceVal.exists_coef_placeEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:55.051824+00:00
 -- url     : https://prove2.me/theorems/856a7303-fab0-50e4-b20d-4d41015ee485

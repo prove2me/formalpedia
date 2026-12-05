@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1f.Thm_GlobalTheory_Mem_TypePrimes_primes_over_places
 -- name    : GlobalTheory.Mem.TypePrimes.primes_over_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:01.990953+00:00
 -- url     : https://prove2.me/theorems/3b1f5bce-01d8-5bf8-a5e4-9780b965d6df

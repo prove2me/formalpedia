@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d0.Thm_GlobalTheory_ThetaMove_Step_alpha_neg
 -- name    : GlobalTheory.ThetaMove.Step.alpha_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:55.744712+00:00
 -- url     : https://prove2.me/theorems/2fd05083-d92e-57cb-8a6a-55e3dd04368b

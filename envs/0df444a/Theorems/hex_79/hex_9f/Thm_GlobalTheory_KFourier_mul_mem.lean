@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9f.Thm_GlobalTheory_KFourier_mul_mem
 -- name    : GlobalTheory.KFourier.mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:31.945039+00:00
 -- url     : https://prove2.me/theorems/799f8d91-333b-5064-bcb1-7e331b370af4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d7.Thm_GlobalTheory_T_fixed_space_le_sup_eigenspaces
 -- name    : GlobalTheory.T.fixed_space_le_sup_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:57.637349+00:00
 -- url     : https://prove2.me/theorems/d0d7cd92-b488-57cb-9317-6a22f799c6a2

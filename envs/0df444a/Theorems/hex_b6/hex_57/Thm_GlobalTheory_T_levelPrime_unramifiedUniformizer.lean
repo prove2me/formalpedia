@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_57.Thm_GlobalTheory_T_levelPrime_unramifiedUniformizer
 -- name    : GlobalTheory.T.levelPrime_unramifiedUniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:29:34.827187+00:00
 -- url     : https://prove2.me/theorems/b657a644-2331-5db3-b77d-7161c25bfe54

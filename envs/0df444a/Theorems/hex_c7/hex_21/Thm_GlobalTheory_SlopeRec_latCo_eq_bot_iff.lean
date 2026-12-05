@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_21.Thm_GlobalTheory_SlopeRec_latCo_eq_bot_iff
 -- name    : GlobalTheory.SlopeRec.latCo_eq_bot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:25.020369+00:00
 -- url     : https://prove2.me/theorems/c7219b4c-2c6e-5204-a526-251a7d6b77b3

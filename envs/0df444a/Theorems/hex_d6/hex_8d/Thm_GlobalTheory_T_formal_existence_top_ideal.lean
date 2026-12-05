@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_GlobalTheory_T_formal_existence_top_ideal
 -- name    : GlobalTheory.T.formal_existence_top_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:03.451975+00:00
 -- url     : https://prove2.me/theorems/d68d8fc9-1d16-5790-bf1e-ef5b2cb99cee

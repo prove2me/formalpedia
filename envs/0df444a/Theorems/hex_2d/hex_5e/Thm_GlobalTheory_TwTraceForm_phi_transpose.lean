@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5e.Thm_GlobalTheory_TwTraceForm_phi_transpose
 -- name    : GlobalTheory.TwTraceForm.phi_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:56.736973+00:00
 -- url     : https://prove2.me/theorems/2d5ecdd0-3b7a-502c-a00f-860d7a1999a0

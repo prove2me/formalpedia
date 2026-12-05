@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4f.Thm_SingleFactorPricing_LogBound_tight_instance
 -- name    : SingleFactorPricing.LogBound.tight_instance
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:20:14.171859+00:00
 -- url     : https://prove2.me/theorems/6f4f28a6-d082-41b8-b078-47c8ee37d158

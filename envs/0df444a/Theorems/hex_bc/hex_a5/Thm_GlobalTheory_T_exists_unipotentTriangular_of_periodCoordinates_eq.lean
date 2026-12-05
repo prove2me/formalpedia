@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a5.Thm_GlobalTheory_T_exists_unipotentTriangular_of_periodCoordinates_eq
 -- name    : GlobalTheory.T.exists_unipotentTriangular_of_periodCoordinates_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:31.32998+00:00
 -- url     : https://prove2.me/theorems/bca5e46c-0d0e-5d0d-b28b-b1b641ef6b29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_00.Thm_GlobalTheory_TraceIncl_lvlNab_isLattice
 -- name    : GlobalTheory.TraceIncl.lvlNab_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:57.860681+00:00
 -- url     : https://prove2.me/theorems/6a009f44-9100-57fd-9a1e-7e0c18a1c8f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f5.Thm_PI_AprimeInfW_continuous_kap0_of_lieCompl
 -- name    : PI.AprimeInfW.continuous_kap0_of_lieCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:43.495991+00:00
 -- url     : https://prove2.me/theorems/fff5c5c4-912c-5a4b-98b2-ceb545329059

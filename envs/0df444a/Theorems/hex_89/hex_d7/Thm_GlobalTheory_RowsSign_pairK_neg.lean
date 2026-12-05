@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d7.Thm_GlobalTheory_RowsSign_pairK_neg
 -- name    : GlobalTheory.RowsSign.pairK_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:33.555826+00:00
 -- url     : https://prove2.me/theorems/89d7cb5c-90f2-5a10-8008-a55c441e3c97

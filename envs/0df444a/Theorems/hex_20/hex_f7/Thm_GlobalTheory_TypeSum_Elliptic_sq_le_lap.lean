@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f7.Thm_GlobalTheory_TypeSum_Elliptic_sq_le_lap
 -- name    : GlobalTheory.TypeSum.Elliptic.sq_le_lap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:02.59738+00:00
 -- url     : https://prove2.me/theorems/20f7db63-12ee-564e-b036-5b867f7afd0e

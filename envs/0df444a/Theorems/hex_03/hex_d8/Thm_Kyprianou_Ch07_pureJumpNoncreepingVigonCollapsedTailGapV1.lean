@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d8.Thm_Kyprianou_Ch07_pureJumpNoncreepingVigonCollapsedTailGapV1
 -- name    : Kyprianou.Ch07.pureJumpNoncreepingVigonCollapsedTailGapV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:44:31.484641+00:00
 -- url     : https://prove2.me/theorems/03d82d0e-e83b-52d1-a25b-514b63a28390

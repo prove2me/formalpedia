@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_27.Thm_GlobalTheory_VMetric_isIsometry_iff
 -- name    : GlobalTheory.VMetric.isIsometry_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:56:04.838484+00:00
 -- url     : https://prove2.me/theorems/5c274b67-fa64-54ef-bfeb-86cc640d7624

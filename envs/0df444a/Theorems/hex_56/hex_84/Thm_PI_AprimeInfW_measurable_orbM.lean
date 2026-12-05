@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_84.Thm_PI_AprimeInfW_measurable_orbM
 -- name    : PI.AprimeInfW.measurable_orbM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:04:21.723816+00:00
 -- url     : https://prove2.me/theorems/56842e8a-d6b3-5e0d-ae81-9b5c354ab624

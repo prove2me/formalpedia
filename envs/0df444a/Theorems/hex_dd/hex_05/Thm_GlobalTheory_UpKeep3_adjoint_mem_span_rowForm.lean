@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_05.Thm_GlobalTheory_UpKeep3_adjoint_mem_span_rowForm
 -- name    : GlobalTheory.UpKeep3.adjoint_mem_span_rowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:46:46.075038+00:00
 -- url     : https://prove2.me/theorems/dd05bd38-5d89-572b-a59f-7fa910dc2b2c

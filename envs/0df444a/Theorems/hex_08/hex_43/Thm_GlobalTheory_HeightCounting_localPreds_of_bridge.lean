@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_43.Thm_GlobalTheory_HeightCounting_localPreds_of_bridge
 -- name    : GlobalTheory.HeightCounting.localPreds_of_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:50.459677+00:00
 -- url     : https://prove2.me/theorems/0843034c-0c7e-5e24-9c24-3976550e8118

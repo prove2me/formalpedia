@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_56.Thm_GlobalTheory_T_powerBasisCoords_isTorusHermitianIsometry
 -- name    : GlobalTheory.T.powerBasisCoords_isTorusHermitianIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:50.906043+00:00
 -- url     : https://prove2.me/theorems/cd5654c4-eaf3-5a34-a5e6-78efdc92e065

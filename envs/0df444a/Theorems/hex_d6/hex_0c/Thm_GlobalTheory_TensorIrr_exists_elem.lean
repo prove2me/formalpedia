@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0c.Thm_GlobalTheory_TensorIrr_exists_elem
 -- name    : GlobalTheory.TensorIrr.exists_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:37.293181+00:00
 -- url     : https://prove2.me/theorems/d60c0405-21c0-5ff9-b555-267b30236e48

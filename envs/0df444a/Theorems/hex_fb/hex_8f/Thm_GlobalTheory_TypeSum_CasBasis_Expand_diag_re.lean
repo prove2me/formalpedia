@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8f.Thm_GlobalTheory_TypeSum_CasBasis_Expand_diag_re
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.diag_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:16.152613+00:00
 -- url     : https://prove2.me/theorems/fb8fcb41-cad7-5eaf-bc38-58d6dd3db1e8

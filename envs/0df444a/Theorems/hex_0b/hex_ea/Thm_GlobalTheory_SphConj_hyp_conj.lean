@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ea.Thm_GlobalTheory_SphConj_hyp_conj
 -- name    : GlobalTheory.SphConj.hyp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:42:22.480955+00:00
 -- url     : https://prove2.me/theorems/0beaa135-2673-5544-a17a-4d9c9fca3e1c

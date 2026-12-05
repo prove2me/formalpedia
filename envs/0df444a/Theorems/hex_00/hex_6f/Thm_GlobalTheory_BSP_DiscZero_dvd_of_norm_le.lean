@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6f.Thm_GlobalTheory_BSP_DiscZero_dvd_of_norm_le
 -- name    : GlobalTheory.BSP.DiscZero.dvd_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:20:56.801495+00:00
 -- url     : https://prove2.me/theorems/006f2eba-ba50-55be-9819-6677bce0c965

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8a.Thm_GlobalTheory_MatLaw_xiEntry_law
 -- name    : GlobalTheory.MatLaw.xiEntry_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:41:45.435783+00:00
 -- url     : https://prove2.me/theorems/c78ab5bf-1f40-53ea-9d7b-9009114fd21a

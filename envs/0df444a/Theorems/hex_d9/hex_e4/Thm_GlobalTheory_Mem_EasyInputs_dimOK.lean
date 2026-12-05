@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_GlobalTheory_Mem_EasyInputs_dimOK
 -- name    : GlobalTheory.Mem.EasyInputs.dimOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:57:35.113058+00:00
 -- url     : https://prove2.me/theorems/d9e40edb-356d-5e75-a644-74e52a6ddfb7

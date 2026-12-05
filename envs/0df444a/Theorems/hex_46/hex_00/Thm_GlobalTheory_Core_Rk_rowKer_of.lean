@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_00.Thm_GlobalTheory_Core_Rk_rowKer_of
 -- name    : GlobalTheory.Core.Rk.rowKer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:11.227142+00:00
 -- url     : https://prove2.me/theorems/46003121-7f65-5156-b508-bf212d988a5d

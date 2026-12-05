@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_74.Thm_GlobalTheory_TowerForm_coef_mid_mid
 -- name    : GlobalTheory.TowerForm.coef_mid_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:30.053628+00:00
 -- url     : https://prove2.me/theorems/f274bcf0-7ee6-5b67-93d0-071c6c705ac8

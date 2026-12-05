@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_da.Thm_GlobalTheory_T_exists_continuous_ladicGalRep_model_finite_ext_host
 -- name    : GlobalTheory.T.exists_continuous_ladicGalRep_model_finite_ext_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:33:27.530988+00:00
 -- url     : https://prove2.me/theorems/aada393a-d1e5-59cc-9944-bef3c1ca24ff

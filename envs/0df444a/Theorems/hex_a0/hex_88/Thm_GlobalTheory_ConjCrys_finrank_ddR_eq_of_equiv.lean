@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_88.Thm_GlobalTheory_ConjCrys_finrank_ddR_eq_of_equiv
 -- name    : GlobalTheory.ConjCrys.finrank_ddR_eq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:23:31.861774+00:00
 -- url     : https://prove2.me/theorems/a088d7be-4cc8-5c03-a0e8-6ca8ce156729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_df.Thm_GlobalTheory_IntTerm_Term_inS_iff_FeqF
 -- name    : GlobalTheory.IntTerm.Term.inS_iff_FeqF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:53.044481+00:00
 -- url     : https://prove2.me/theorems/ccdfe0d4-47c3-514a-8bd3-805c03c938c5

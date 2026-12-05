@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6a.Thm_GlobalTheory_TorFin_NilAdj_exists_smul_of_ker
 -- name    : GlobalTheory.TorFin.NilAdj.exists_smul_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:19.895353+00:00
 -- url     : https://prove2.me/theorems/396ae681-0afa-55cc-a4b2-56526e2fbd4b

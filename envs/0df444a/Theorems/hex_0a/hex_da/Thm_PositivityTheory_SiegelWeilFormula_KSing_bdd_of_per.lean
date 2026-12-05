@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_da.Thm_PositivityTheory_SiegelWeilFormula_KSing_bdd_of_per
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.bdd_of_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:38.293468+00:00
 -- url     : https://prove2.me/theorems/0ada0188-1336-50c7-87ec-0ce4c4d57b5a

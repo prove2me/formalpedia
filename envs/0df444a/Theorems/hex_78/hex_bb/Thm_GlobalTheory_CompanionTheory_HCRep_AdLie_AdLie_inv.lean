@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bb.Thm_GlobalTheory_CompanionTheory_HCRep_AdLie_AdLie_inv
 -- name    : GlobalTheory.CompanionTheory.HCRep.AdLie_AdLie_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:50.503564+00:00
 -- url     : https://prove2.me/theorems/78bb440e-c9c5-5f09-ac6b-0eae297bf49c

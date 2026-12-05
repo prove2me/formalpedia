@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_61.Thm_GlobalTheory_CompanionTheory_RayFacts_absNorm_modEq_of_rayRel_powMod
 -- name    : GlobalTheory.CompanionTheory.RayFacts.absNorm_modEq_of_rayRel_powMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:31.651524+00:00
 -- url     : https://prove2.me/theorems/8f61e711-9f3b-54c2-a275-c21b03ffbd2f

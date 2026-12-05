@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b5.Thm_GlobalTheory_TwU_KerMove_TT_mem_iff
 -- name    : GlobalTheory.TwU.KerMove.TT_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:38.107202+00:00
 -- url     : https://prove2.me/theorems/fbb54b3c-5090-528c-b90a-1d7c835a66b0

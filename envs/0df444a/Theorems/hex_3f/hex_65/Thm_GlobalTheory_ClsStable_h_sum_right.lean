@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_65.Thm_GlobalTheory_ClsStable_h_sum_right
 -- name    : GlobalTheory.ClsStable.h_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:42.778789+00:00
 -- url     : https://prove2.me/theorems/3f65c338-0172-54a7-84df-2aa626cda586

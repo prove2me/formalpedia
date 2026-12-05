@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_08.Thm_GlobalTheory_TwU_sigRes_pow
 -- name    : GlobalTheory.TwU.sigRes_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:09.549323+00:00
 -- url     : https://prove2.me/theorems/d20870e3-71a9-5fe2-8d46-ac92c0ad82cc

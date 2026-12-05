@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f4.Thm_GlobalTheory_CompanionTheory_CellTop_idem_eq
 -- name    : GlobalTheory.CompanionTheory.CellTop.idem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:00:16.09312+00:00
 -- url     : https://prove2.me/theorems/a5f47c7f-8c17-5450-9acb-5493d3fcef7c

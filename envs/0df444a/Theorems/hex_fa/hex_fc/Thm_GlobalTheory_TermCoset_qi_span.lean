@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fc.Thm_GlobalTheory_TermCoset_qi_span
 -- name    : GlobalTheory.TermCoset.qi_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:17.481607+00:00
 -- url     : https://prove2.me/theorems/fafc925e-9e48-59f2-bb09-f1e012fc67d2

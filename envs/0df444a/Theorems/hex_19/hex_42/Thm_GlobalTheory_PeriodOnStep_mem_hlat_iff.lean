@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_42.Thm_GlobalTheory_PeriodOnStep_mem_hlat_iff
 -- name    : GlobalTheory.PeriodOnStep.mem_hlat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:44.350519+00:00
 -- url     : https://prove2.me/theorems/1942a929-6060-5226-8b30-f5ff7a710cdc

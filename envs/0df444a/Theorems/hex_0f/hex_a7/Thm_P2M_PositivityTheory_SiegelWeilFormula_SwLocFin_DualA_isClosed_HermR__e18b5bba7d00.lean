@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a7.Thm_P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isClosed_HermR__e18b5bba7d00
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isClosed_HermR__e18b5bba7d00
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:33.590228+00:00
 -- url     : https://prove2.me/theorems/0fa7d166-830d-580f-b693-ea66d39a47ff

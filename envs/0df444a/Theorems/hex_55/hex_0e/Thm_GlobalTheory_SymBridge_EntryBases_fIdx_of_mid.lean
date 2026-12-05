@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0e.Thm_GlobalTheory_SymBridge_EntryBases_fIdx_of_mid
 -- name    : GlobalTheory.SymBridge.EntryBases.fIdx_of_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:29.539257+00:00
 -- url     : https://prove2.me/theorems/550ed1a3-83b5-5909-a268-187a7eca91d5

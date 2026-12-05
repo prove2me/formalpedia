@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ae.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_exists_baseChange_flagVector_eq_smul
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.exists_baseChange_flagVector_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:40.505321+00:00
 -- url     : https://prove2.me/theorems/b6ae536b-bb2c-5aa4-8946-a87e748a1e26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b6.Thm_GlobalTheory_PeriodOnStep_period_embF
 -- name    : GlobalTheory.PeriodOnStep.period_embF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:51.054418+00:00
 -- url     : https://prove2.me/theorems/c6b68108-901a-5aad-bb39-968287c7e1e4

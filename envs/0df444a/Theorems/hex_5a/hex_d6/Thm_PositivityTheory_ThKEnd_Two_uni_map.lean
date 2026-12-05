@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d6.Thm_PositivityTheory_ThKEnd_Two_uni_map
 -- name    : PositivityTheory.ThKEnd.Two.uni_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:02.482499+00:00
 -- url     : https://prove2.me/theorems/5ad6a9e3-e029-54b0-aa0d-49349a98e05a

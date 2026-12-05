@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_99.Thm_GlobalTheory_T_exists_unit_addChar_eq_mulShift_of_isField
 -- name    : GlobalTheory.T.exists_unit_addChar_eq_mulShift_of_isField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:41.388917+00:00
 -- url     : https://prove2.me/theorems/8f99c109-4a0a-507c-9d8f-af7958fb2138

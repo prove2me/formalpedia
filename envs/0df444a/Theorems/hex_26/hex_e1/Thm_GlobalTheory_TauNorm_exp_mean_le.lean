@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_TauNorm_exp_mean_le
 -- name    : GlobalTheory.TauNorm.exp_mean_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:01.239108+00:00
 -- url     : https://prove2.me/theorems/26e1ae35-0fb4-5698-8e3a-ed3790098c80

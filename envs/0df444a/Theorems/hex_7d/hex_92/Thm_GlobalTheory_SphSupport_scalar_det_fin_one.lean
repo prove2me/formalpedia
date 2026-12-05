@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_92.Thm_GlobalTheory_SphSupport_scalar_det_fin_one
 -- name    : GlobalTheory.SphSupport.scalar_det_fin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:38.133114+00:00
 -- url     : https://prove2.me/theorems/7d920741-65c8-5e8c-b99d-e2156c03d0a1

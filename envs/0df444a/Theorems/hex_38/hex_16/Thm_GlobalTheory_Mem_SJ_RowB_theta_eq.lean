@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_GlobalTheory_Mem_SJ_RowB_theta_eq
 -- name    : GlobalTheory.Mem.SJ.RowB.theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:35:29.38562+00:00
 -- url     : https://prove2.me/theorems/38165d3b-cd10-58ff-a817-87cd10e6c0d7

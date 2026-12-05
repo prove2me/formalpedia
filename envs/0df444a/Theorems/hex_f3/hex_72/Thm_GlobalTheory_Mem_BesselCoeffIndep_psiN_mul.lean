@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_72.Thm_GlobalTheory_Mem_BesselCoeffIndep_psiN_mul
 -- name    : GlobalTheory.Mem.BesselCoeffIndep.psiN_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:32:21.665601+00:00
 -- url     : https://prove2.me/theorems/f37241b2-c8e3-5a27-a6e6-0cb27928606d

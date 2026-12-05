@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7f.Thm_P2M_GlobalTheory_HL_TermOrbit_conj_mem_N__bfc02541c150
 -- name    : P2M_GlobalTheory_HL_TermOrbit_conj_mem_N__bfc02541c150
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:35.174173+00:00
 -- url     : https://prove2.me/theorems/c97f06de-1fbd-5598-9082-4d02a5e00a6a

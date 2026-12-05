@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e0.Thm_GlobalTheory_T_not_sq_dvd_of_rationalPrimeSplitsCompletely
 -- name    : GlobalTheory.T.not_sq_dvd_of_rationalPrimeSplitsCompletely
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:34.213906+00:00
 -- url     : https://prove2.me/theorems/51e0730c-3a4f-5685-8b78-5d2286b7b891

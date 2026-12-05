@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2c.Thm_GlobalTheory_PureFactor_exists_rest_factor
 -- name    : GlobalTheory.PureFactor.exists_rest_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:27.185008+00:00
 -- url     : https://prove2.me/theorems/f72c3b2d-80c3-5653-9e1f-2f49f75b2e49

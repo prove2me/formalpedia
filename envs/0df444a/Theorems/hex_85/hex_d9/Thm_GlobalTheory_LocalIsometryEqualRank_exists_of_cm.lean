@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d9.Thm_GlobalTheory_LocalIsometryEqualRank_exists_of_cm
 -- name    : GlobalTheory.LocalIsometryEqualRank.exists_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:47:02.251479+00:00
 -- url     : https://prove2.me/theorems/85d917a7-be08-57d9-8ebc-986cd9232580

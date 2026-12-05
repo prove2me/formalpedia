@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a4.Thm_PositivityTheory_KCo_pure_mem_schA
 -- name    : PositivityTheory.KCo.pure_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:47:51.664167+00:00
 -- url     : https://prove2.me/theorems/a9a45fa9-1590-515e-b75b-0a2732a29d0e

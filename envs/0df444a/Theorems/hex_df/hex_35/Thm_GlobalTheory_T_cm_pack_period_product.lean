@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_35.Thm_GlobalTheory_T_cm_pack_period_product
 -- name    : GlobalTheory.T.cm_pack_period_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:30.336756+00:00
 -- url     : https://prove2.me/theorems/df358e4d-8d6d-594a-a5d8-e883ffde499f

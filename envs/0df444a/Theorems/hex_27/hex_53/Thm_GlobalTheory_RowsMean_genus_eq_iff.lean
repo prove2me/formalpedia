@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_53.Thm_GlobalTheory_RowsMean_genus_eq_iff
 -- name    : GlobalTheory.RowsMean.genus_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:46:42.938488+00:00
 -- url     : https://prove2.me/theorems/27539fd1-69d6-5b0f-a683-dce7b1d8bcd7

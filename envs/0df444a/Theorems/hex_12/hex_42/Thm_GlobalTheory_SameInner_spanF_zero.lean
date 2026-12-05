@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_42.Thm_GlobalTheory_SameInner_spanF_zero
 -- name    : GlobalTheory.SameInner.spanF_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:04.92199+00:00
 -- url     : https://prove2.me/theorems/1242201e-9743-540d-b311-04141a1d9a8a

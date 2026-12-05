@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ae.Thm_P2M_GlobalTheory_TransUnit_range_mem__62e81730721b
 -- name    : P2M_GlobalTheory_TransUnit_range_mem__62e81730721b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:04.606746+00:00
 -- url     : https://prove2.me/theorems/8eaee85a-4660-5e68-a741-998928a1b5b5

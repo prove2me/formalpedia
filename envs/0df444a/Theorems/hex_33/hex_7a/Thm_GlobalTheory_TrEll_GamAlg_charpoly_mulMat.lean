@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7a.Thm_GlobalTheory_TrEll_GamAlg_charpoly_mulMat
 -- name    : GlobalTheory.TrEll.GamAlg.charpoly_mulMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:44.591397+00:00
 -- url     : https://prove2.me/theorems/337a1ae4-0cb1-56a1-a2c4-c407684f5a24

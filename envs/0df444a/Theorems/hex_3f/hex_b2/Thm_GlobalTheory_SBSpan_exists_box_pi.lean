@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b2.Thm_GlobalTheory_SBSpan_exists_box_pi
 -- name    : GlobalTheory.SBSpan.exists_box_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:52.522176+00:00
 -- url     : https://prove2.me/theorems/3fb28aba-92fa-5738-a67a-d32523c9661f

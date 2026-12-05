@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c1.Thm_GlobalTheory_T_constantCoeff_iterate_invariantDerivation_mem
 -- name    : GlobalTheory.T.constantCoeff_iterate_invariantDerivation_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:26.639593+00:00
 -- url     : https://prove2.me/theorems/acc110d2-d554-5253-9537-ea5b886dfef9

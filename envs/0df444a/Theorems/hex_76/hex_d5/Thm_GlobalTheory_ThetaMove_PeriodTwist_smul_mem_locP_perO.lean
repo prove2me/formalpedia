@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d5.Thm_GlobalTheory_ThetaMove_PeriodTwist_smul_mem_locP_perO
 -- name    : GlobalTheory.ThetaMove.PeriodTwist.smul_mem_locP_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:35.877665+00:00
 -- url     : https://prove2.me/theorems/76d5dc47-d448-5495-a3d2-aa8c15def202

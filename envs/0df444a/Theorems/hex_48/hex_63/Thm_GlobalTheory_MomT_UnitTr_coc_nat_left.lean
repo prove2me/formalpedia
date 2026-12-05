@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_63.Thm_GlobalTheory_MomT_UnitTr_coc_nat_left
 -- name    : GlobalTheory.MomT.UnitTr.coc_nat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:31.486494+00:00
 -- url     : https://prove2.me/theorems/48631f6e-c423-522e-9400-ee83126a770c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_52.Thm_GlobalTheory_HeckeAbsArch_continuous_toIdeleE_symm
 -- name    : GlobalTheory.HeckeAbsArch.continuous_toIdeleE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:15.999594+00:00
 -- url     : https://prove2.me/theorems/6a522c3f-c354-5b76-9ee0-1f6bfd54a53e

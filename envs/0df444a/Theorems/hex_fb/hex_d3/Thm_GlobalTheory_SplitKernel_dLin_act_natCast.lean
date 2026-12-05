@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d3.Thm_GlobalTheory_SplitKernel_dLin_act_natCast
 -- name    : GlobalTheory.SplitKernel.dLin_act_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:24.264499+00:00
 -- url     : https://prove2.me/theorems/fbd33dfe-33ed-57f2-8395-a7fc196a242a

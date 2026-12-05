@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ab.Thm_GlobalTheory_SphTheta_MixStab_row_mul_eq
 -- name    : GlobalTheory.SphTheta.MixStab.row_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:22.507336+00:00
 -- url     : https://prove2.me/theorems/faabb267-dea8-5cb1-8d41-1e76a65860fb

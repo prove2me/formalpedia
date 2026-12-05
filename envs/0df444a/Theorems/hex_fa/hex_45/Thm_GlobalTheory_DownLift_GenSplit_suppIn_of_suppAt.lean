@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_45.Thm_GlobalTheory_DownLift_GenSplit_suppIn_of_suppAt
 -- name    : GlobalTheory.DownLift.GenSplit.suppIn_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:21.053479+00:00
 -- url     : https://prove2.me/theorems/fa4528aa-d0b0-5d78-b87c-1d5477015e5d

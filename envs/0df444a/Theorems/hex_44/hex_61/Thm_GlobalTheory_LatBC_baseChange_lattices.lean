@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_61.Thm_GlobalTheory_LatBC_baseChange_lattices
 -- name    : GlobalTheory.LatBC.baseChange_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:23.94086+00:00
 -- url     : https://prove2.me/theorems/4461ec54-c1d6-5f80-b9e8-609886091ec7

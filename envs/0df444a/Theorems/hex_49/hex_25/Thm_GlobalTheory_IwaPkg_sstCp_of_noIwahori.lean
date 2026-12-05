@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_25.Thm_GlobalTheory_IwaPkg_sstCp_of_noIwahori
 -- name    : GlobalTheory.IwaPkg.sstCp_of_noIwahori
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:26.556299+00:00
 -- url     : https://prove2.me/theorems/49259699-63a6-54fe-a64b-7fbb0719b8ba

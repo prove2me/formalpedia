@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4c.Thm_GlobalTheory_LiftLevel_isLift_one_iff_mem_level
 -- name    : GlobalTheory.LiftLevel.isLift_one_iff_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:22:07.109644+00:00
 -- url     : https://prove2.me/theorems/764c0e3c-316d-570a-b292-a574e9e36114

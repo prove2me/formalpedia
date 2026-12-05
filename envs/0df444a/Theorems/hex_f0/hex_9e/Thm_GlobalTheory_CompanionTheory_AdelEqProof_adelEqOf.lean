@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9e.Thm_GlobalTheory_CompanionTheory_AdelEqProof_adelEqOf
 -- name    : GlobalTheory.CompanionTheory.AdelEqProof.adelEqOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:25:43.688886+00:00
 -- url     : https://prove2.me/theorems/f09ea3e3-d0b6-5300-84e2-fa46f0c5b522

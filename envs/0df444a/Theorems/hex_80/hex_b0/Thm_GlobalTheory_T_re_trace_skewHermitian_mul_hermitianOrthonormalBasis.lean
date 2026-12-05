@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b0.Thm_GlobalTheory_T_re_trace_skewHermitian_mul_hermitianOrthonormalBasis
 -- name    : GlobalTheory.T.re_trace_skewHermitian_mul_hermitianOrthonormalBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:34.384776+00:00
 -- url     : https://prove2.me/theorems/80b0743f-49bd-50a4-b03f-9d9cd0e69986

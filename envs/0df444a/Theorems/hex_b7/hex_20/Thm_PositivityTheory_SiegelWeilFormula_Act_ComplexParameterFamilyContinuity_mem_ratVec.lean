@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_20.Thm_PositivityTheory_SiegelWeilFormula_Act_ComplexParameterFamilyContinuity_mem_ratVec
 -- name    : PositivityTheory.SiegelWeilFormula.Act.ComplexParameterFamilyContinuity.mem_ratVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:17:16.75479+00:00
 -- url     : https://prove2.me/theorems/b720ccef-f663-5cc5-8a9f-650ca44165d2

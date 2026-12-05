@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5c.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_exists_conj
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:24.498635+00:00
 -- url     : https://prove2.me/theorems/7e5cb614-d400-53a6-9e81-18a873ef4ac2

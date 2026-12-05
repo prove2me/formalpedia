@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f7.Thm_GlobalTheory_UnitaryDense_cayMat_map
 -- name    : GlobalTheory.UnitaryDense.cayMat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:04:48.81198+00:00
 -- url     : https://prove2.me/theorems/33f79adc-48fa-58f5-b66b-42a5937d9c5c

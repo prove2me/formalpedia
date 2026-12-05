@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c9.Thm_GlobalTheory_FlagAnti_formDeg_eq_zero
 -- name    : GlobalTheory.FlagAnti.formDeg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:27.026561+00:00
 -- url     : https://prove2.me/theorems/04c93c09-8558-58f0-9c9c-d8c177275668

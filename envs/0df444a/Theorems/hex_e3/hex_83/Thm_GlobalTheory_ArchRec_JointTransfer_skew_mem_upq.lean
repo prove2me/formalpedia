@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_83.Thm_GlobalTheory_ArchRec_JointTransfer_skew_mem_upq
 -- name    : GlobalTheory.ArchRec.JointTransfer.skew_mem_upq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:51.863463+00:00
 -- url     : https://prove2.me/theorems/e383d2ac-4ad1-5952-b2df-dddf64d1f435

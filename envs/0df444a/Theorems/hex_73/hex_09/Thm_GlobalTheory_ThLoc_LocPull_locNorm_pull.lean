@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_09.Thm_GlobalTheory_ThLoc_LocPull_locNorm_pull
 -- name    : GlobalTheory.ThLoc.LocPull.locNorm_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:14.001485+00:00
 -- url     : https://prove2.me/theorems/73098a2e-a31c-5d70-998b-6abe26029577

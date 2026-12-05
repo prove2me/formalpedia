@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_40.Thm_GlobalTheory_T_levelFunctional_chart_lastStep_classes
 -- name    : GlobalTheory.T.levelFunctional_chart_lastStep_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:45:21.089983+00:00
 -- url     : https://prove2.me/theorems/854095a1-b034-5bf7-9775-97ec6549fcbb

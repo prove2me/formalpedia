@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5e.Thm_GlobalTheory_ThetaIrred_main
 -- name    : GlobalTheory.ThetaIrred.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T07:50:39.564118+00:00
 -- url     : https://prove2.me/theorems/aa5e0d3f-26b3-50d8-bcbb-a274baf17346

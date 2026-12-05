@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_PullbackComparison_inv_muL
 -- name    : GlobalTheory.PullbackComparison.inv_muL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:57:03.397485+00:00
 -- url     : https://prove2.me/theorems/bbe2db7a-8fb8-567a-a155-11d549a0fe4a

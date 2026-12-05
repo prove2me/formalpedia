@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_7c.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_Form_continuous_yv_pair
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.Form.continuous_yv_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:08.977711+00:00
 -- url     : https://prove2.me/theorems/247cfe32-e455-5c0d-9bc5-a9a3890a46b5

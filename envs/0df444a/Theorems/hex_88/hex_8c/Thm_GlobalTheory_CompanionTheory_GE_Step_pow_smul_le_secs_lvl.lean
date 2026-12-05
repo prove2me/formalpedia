@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8c.Thm_GlobalTheory_CompanionTheory_GE_Step_pow_smul_le_secs_lvl
 -- name    : GlobalTheory.CompanionTheory.GE.Step.pow_smul_le_secs_lvl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:29.983414+00:00
 -- url     : https://prove2.me/theorems/888c56f1-e0ea-55c8-a1a6-d78782dc6f1f

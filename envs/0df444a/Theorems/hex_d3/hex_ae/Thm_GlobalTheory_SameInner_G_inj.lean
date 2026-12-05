@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ae.Thm_GlobalTheory_SameInner_G_inj
 -- name    : GlobalTheory.SameInner.G_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:46:22.136031+00:00
 -- url     : https://prove2.me/theorems/d3aecce2-f304-5c42-b025-cacab9be82a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_68.Thm_PositivityTheory_ThKG_Loc_Cone_Id_lat_cj
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.lat_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:13.675369+00:00
 -- url     : https://prove2.me/theorems/b668a1cb-497f-5fa1-8bbd-0558b4d550b5

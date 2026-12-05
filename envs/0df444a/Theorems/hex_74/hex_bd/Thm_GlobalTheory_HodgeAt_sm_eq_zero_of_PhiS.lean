@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_bd.Thm_GlobalTheory_HodgeAt_sm_eq_zero_of_PhiS
 -- name    : GlobalTheory.HodgeAt.sm_eq_zero_of_PhiS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:07.985528+00:00
 -- url     : https://prove2.me/theorems/74bde688-17e0-5ef8-8d97-32cda459d1c6

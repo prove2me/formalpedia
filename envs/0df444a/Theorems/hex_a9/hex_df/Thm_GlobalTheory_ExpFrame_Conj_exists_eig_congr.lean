@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_df.Thm_GlobalTheory_ExpFrame_Conj_exists_eig_congr
 -- name    : GlobalTheory.ExpFrame.Conj.exists_eig_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:56:25.870386+00:00
 -- url     : https://prove2.me/theorems/a9dfd900-86e5-5f18-9ded-d3975c1433c4

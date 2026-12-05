@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0b.Thm_GlobalTheory_StepGlobalPf_unrOut
 -- name    : GlobalTheory.StepGlobalPf.unrOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:59:37.108985+00:00
 -- url     : https://prove2.me/theorems/3d0b216a-20f4-565d-ba38-e334aa40e0bc

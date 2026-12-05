@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9d.Thm_GlobalTheory_StringDecomp_charpoly_listRep
 -- name    : GlobalTheory.StringDecomp.charpoly_listRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:20:41.203629+00:00
 -- url     : https://prove2.me/theorems/e69da4ba-4d9d-563f-9bcd-bd22a83d782e

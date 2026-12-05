@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_70.Thm_GlobalTheory_ShortPrime_un_ordProj
 -- name    : GlobalTheory.ShortPrime.un_ordProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:01.752185+00:00
 -- url     : https://prove2.me/theorems/7d70bb60-89a6-58e5-8c31-25597b95bc0c

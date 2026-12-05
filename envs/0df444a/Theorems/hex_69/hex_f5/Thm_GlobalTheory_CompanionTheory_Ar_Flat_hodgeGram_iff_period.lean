@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hodgeGram_iff_period
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hodgeGram_iff_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:11:33.092628+00:00
 -- url     : https://prove2.me/theorems/69f5d5fe-cf72-5bca-ae4f-940a98fac08e

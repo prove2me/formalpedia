@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_39.Thm_GlobalTheory_ChrEqUnique_isUnitary_of_chrEq
 -- name    : GlobalTheory.ChrEqUnique.isUnitary_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:30:19.265618+00:00
 -- url     : https://prove2.me/theorems/c6394ccb-cd16-55ba-8d56-7676f5021a90

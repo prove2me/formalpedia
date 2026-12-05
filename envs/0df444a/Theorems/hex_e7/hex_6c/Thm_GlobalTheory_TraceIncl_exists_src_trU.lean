@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6c.Thm_GlobalTheory_TraceIncl_exists_src_trU
 -- name    : GlobalTheory.TraceIncl.exists_src_trU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:32:34.186881+00:00
 -- url     : https://prove2.me/theorems/e76cf3fa-36d6-5e99-b48e-6bb811d6482b

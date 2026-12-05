@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_14.Thm_GlobalTheory_StepLaw_TypeDatum_topL_apply
 -- name    : GlobalTheory.StepLaw.TypeDatum.topL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:40.517485+00:00
 -- url     : https://prove2.me/theorems/2b147df2-de17-500b-a888-7a4809fcbc22

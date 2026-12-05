@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_79.Thm_GlobalTheory_StabUnfold_isClosedEmbedding_of_conj_Kg
 -- name    : GlobalTheory.StabUnfold.isClosedEmbedding_of_conj_Kg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:32.530807+00:00
 -- url     : https://prove2.me/theorems/83791cbd-ddff-5d8a-aca7-6f0e49468fb6

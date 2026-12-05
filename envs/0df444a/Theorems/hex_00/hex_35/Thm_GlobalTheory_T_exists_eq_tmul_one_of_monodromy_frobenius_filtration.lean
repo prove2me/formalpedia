@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_35.Thm_GlobalTheory_T_exists_eq_tmul_one_of_monodromy_frobenius_filtration
 -- name    : GlobalTheory.T.exists_eq_tmul_one_of_monodromy_frobenius_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:35.054163+00:00
 -- url     : https://prove2.me/theorems/00350843-718d-59fc-b81e-33a5dc04d2a5

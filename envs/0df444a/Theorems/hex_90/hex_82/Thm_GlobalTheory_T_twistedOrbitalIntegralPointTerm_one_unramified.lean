@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_82.Thm_GlobalTheory_T_twistedOrbitalIntegralPointTerm_one_unramified
 -- name    : GlobalTheory.T.twistedOrbitalIntegralPointTerm_one_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:12.338153+00:00
 -- url     : https://prove2.me/theorems/9082636f-5873-58a3-a538-e5011035d256

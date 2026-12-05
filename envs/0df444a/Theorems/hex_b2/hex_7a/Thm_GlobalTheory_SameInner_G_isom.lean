@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7a.Thm_GlobalTheory_SameInner_G_isom
 -- name    : GlobalTheory.SameInner.G_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:18:54.792315+00:00
 -- url     : https://prove2.me/theorems/b27aab9d-67de-5b76-80ce-5de35ba9694a

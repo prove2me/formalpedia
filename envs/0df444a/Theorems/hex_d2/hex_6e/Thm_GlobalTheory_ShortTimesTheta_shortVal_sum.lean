@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6e.Thm_GlobalTheory_ShortTimesTheta_shortVal_sum
 -- name    : GlobalTheory.ShortTimesTheta.shortVal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:57.208507+00:00
 -- url     : https://prove2.me/theorems/d26eb219-402b-5608-9268-4afaed7ae5b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_GlobalTheory_TermRow_fl_mapLF
 -- name    : GlobalTheory.TermRow.fl_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:14.615474+00:00
 -- url     : https://prove2.me/theorems/67cccf04-a493-58a7-a61b-7f130aebe345

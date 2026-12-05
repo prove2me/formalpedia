@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0e.Thm_GlobalTheory_BCT_TraceBlocks_Decomp_finsum_apply_eq
 -- name    : GlobalTheory.BCT.TraceBlocks.Decomp.finsum_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:50.518183+00:00
 -- url     : https://prove2.me/theorems/bc0e7f10-d1c1-5192-9d74-8fcb58005110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2b.Thm_GlobalTheory_ThetaSchurF_prod_periodic
 -- name    : GlobalTheory.ThetaSchurF.prod_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:10:01.59003+00:00
 -- url     : https://prove2.me/theorems/fa2b9fac-6f67-5482-9b46-45b92a95804f

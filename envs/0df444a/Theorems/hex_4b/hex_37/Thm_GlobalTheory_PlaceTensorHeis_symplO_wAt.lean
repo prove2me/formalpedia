@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_37.Thm_GlobalTheory_PlaceTensorHeis_symplO_wAt
 -- name    : GlobalTheory.PlaceTensorHeis.symplO_wAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:36.306511+00:00
 -- url     : https://prove2.me/theorems/4b37d8a0-d967-5fd6-ad5a-d48bad244bbe

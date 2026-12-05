@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c7.Thm_GlobalTheory_HeckeLOneBound_archFactor_three_halves_le
 -- name    : GlobalTheory.HeckeLOneBound.archFactor_three_halves_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:37:58.996063+00:00
 -- url     : https://prove2.me/theorems/14c75b3e-50b5-56a4-91f3-d3af054ce5a2

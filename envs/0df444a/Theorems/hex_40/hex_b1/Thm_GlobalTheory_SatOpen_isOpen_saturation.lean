@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b1.Thm_GlobalTheory_SatOpen_isOpen_saturation
 -- name    : GlobalTheory.SatOpen.isOpen_saturation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:02:22.533107+00:00
 -- url     : https://prove2.me/theorems/40b1e496-9c3c-4de9-8a81-308fa5afb0fe

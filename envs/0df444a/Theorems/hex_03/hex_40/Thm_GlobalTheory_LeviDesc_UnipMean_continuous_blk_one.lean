@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_40.Thm_GlobalTheory_LeviDesc_UnipMean_continuous_blk_one
 -- name    : GlobalTheory.LeviDesc.UnipMean.continuous_blk_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:56.152483+00:00
 -- url     : https://prove2.me/theorems/0340f692-af75-5521-a9a8-6e0dfda9e5fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5c.Thm_GlobalTheory_OrthogonalProjectionPoly_exists_proj_polyV
 -- name    : GlobalTheory.OrthogonalProjectionPoly.exists_proj_polyV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:59.899479+00:00
 -- url     : https://prove2.me/theorems/1c5c3632-6f79-51b5-9b98-502e182f286c

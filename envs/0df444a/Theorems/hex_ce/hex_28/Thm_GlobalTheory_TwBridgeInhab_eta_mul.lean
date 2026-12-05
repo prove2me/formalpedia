@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_28.Thm_GlobalTheory_TwBridgeInhab_eta_mul
 -- name    : GlobalTheory.TwBridgeInhab.eta_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:59.724254+00:00
 -- url     : https://prove2.me/theorems/ce28d67f-3487-5139-881e-3c3292360e61

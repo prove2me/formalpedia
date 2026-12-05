@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_53.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_setP_eq
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.setP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:38.20454+00:00
 -- url     : https://prove2.me/theorems/9153f558-1974-54af-a524-61764ea4f3ac

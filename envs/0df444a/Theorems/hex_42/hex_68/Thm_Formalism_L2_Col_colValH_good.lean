@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_68.Thm_Formalism_L2_Col_colValH_good
 -- name    : Formalism.L2.Col.colValH_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:14:46.107323+00:00
 -- url     : https://prove2.me/theorems/4268e654-52c0-5dbe-bbd8-1daaa1e52ea2

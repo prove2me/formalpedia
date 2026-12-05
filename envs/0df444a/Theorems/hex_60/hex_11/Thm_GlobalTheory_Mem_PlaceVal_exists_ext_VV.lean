@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_11.Thm_GlobalTheory_Mem_PlaceVal_exists_ext_VV
 -- name    : GlobalTheory.Mem.PlaceVal.exists_ext_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:57:04.330378+00:00
 -- url     : https://prove2.me/theorems/60110aec-0fb1-5442-b718-0bd264e4c983

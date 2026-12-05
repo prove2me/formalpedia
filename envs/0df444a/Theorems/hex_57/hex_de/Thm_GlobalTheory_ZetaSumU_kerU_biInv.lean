@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_de.Thm_GlobalTheory_ZetaSumU_kerU_biInv
 -- name    : GlobalTheory.ZetaSumU.kerU_biInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:46.883173+00:00
 -- url     : https://prove2.me/theorems/57de91e6-b904-52fe-87bf-9de276362d1f

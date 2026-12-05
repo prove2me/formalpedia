@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3d.Thm_GlobalTheory_T_haarIntegralNormalized_integralMatrices_twoSidedMul
 -- name    : GlobalTheory.T.haarIntegralNormalized_integralMatrices_twoSidedMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:33:32.09028+00:00
 -- url     : https://prove2.me/theorems/fa3da6bf-87a1-56cd-af9b-0199380c1405

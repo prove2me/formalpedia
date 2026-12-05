@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_77.Thm_GlobalTheory_TraceIncl_coef_rat
 -- name    : GlobalTheory.TraceIncl.coef_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:47.345542+00:00
 -- url     : https://prove2.me/theorems/32773041-5ffa-5b85-bc90-d4edf5319b78

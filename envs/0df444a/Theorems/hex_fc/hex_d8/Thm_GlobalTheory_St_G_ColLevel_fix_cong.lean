@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d8.Thm_GlobalTheory_St_G_ColLevel_fix_cong
 -- name    : GlobalTheory.St.G.ColLevel.fix_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:09.230772+00:00
 -- url     : https://prove2.me/theorems/fcd801b0-9777-5daa-aa3b-5f6dd72f769c

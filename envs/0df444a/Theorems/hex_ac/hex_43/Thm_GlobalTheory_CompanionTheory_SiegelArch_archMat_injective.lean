@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_43.Thm_GlobalTheory_CompanionTheory_SiegelArch_archMat_injective
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.archMat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:13:39.123999+00:00
 -- url     : https://prove2.me/theorems/ac4373e1-18da-5e9a-82bf-2dcb2fa1defa

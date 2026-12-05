@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_59.Thm_GlobalTheory_Cyc_LogClass_logC_ne_zero
 -- name    : GlobalTheory.Cyc.LogClass.logC_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T18:54:24.173534+00:00
 -- url     : https://prove2.me/theorems/a459d784-d356-4890-9cfe-87f230b5a55c

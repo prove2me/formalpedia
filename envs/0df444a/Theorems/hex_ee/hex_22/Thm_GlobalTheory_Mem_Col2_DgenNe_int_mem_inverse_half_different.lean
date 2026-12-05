@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_22.Thm_GlobalTheory_Mem_Col2_DgenNe_int_mem_inverse_half_different
 -- name    : GlobalTheory.Mem.Col2.DgenNe.int_mem_inverse_half_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:09.381929+00:00
 -- url     : https://prove2.me/theorems/ee2237f6-1bed-585f-8868-eb8de6b03a71

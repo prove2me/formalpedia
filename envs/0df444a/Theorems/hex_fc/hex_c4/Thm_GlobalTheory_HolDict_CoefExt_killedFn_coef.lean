@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c4.Thm_GlobalTheory_HolDict_CoefExt_killedFn_coef
 -- name    : GlobalTheory.HolDict.CoefExt.killedFn_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:41.476114+00:00
 -- url     : https://prove2.me/theorems/fcc422b9-c70d-5789-904b-37ef07cda9d1

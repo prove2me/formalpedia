@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ae.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_continuous_res
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.continuous_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:54:51.946991+00:00
 -- url     : https://prove2.me/theorems/3aae1a00-1485-5c14-96c0-041da4f7d2ad

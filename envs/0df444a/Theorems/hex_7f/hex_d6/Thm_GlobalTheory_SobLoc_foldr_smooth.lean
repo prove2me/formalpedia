@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_GlobalTheory_SobLoc_foldr_smooth
 -- name    : GlobalTheory.SobLoc.foldr_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:37.096707+00:00
 -- url     : https://prove2.me/theorems/7fd68077-0d4f-55f8-9030-14f1f249c4a6

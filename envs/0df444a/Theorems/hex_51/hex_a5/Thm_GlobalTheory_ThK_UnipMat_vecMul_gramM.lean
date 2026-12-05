@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a5.Thm_GlobalTheory_ThK_UnipMat_vecMul_gramM
 -- name    : GlobalTheory.ThK.UnipMat.vecMul_gramM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:55.740739+00:00
 -- url     : https://prove2.me/theorems/51a58b5d-c138-59c4-a548-7e5fe7adf36b

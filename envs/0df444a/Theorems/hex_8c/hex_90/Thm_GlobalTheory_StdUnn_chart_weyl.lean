@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_90.Thm_GlobalTheory_StdUnn_chart_weyl
 -- name    : GlobalTheory.StdUnn.chart_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:06:35.016003+00:00
 -- url     : https://prove2.me/theorems/8c9098f5-252a-5b73-9234-3e4b9bf6d909

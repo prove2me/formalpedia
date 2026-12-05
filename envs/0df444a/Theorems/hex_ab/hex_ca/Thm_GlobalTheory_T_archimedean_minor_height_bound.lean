@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ca.Thm_GlobalTheory_T_archimedean_minor_height_bound
 -- name    : GlobalTheory.T.archimedean_minor_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:39.594749+00:00
 -- url     : https://prove2.me/theorems/abcafbdf-5085-5105-a5ba-72fef9d6e763

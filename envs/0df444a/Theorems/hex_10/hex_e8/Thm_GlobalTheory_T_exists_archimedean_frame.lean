@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e8.Thm_GlobalTheory_T_exists_archimedean_frame
 -- name    : GlobalTheory.T.exists_archimedean_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:32.096478+00:00
 -- url     : https://prove2.me/theorems/10e8bed4-21a8-5b45-aa68-11babc13d725

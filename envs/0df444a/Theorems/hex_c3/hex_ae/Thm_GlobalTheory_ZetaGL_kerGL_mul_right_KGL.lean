@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ae.Thm_GlobalTheory_ZetaGL_kerGL_mul_right_KGL
 -- name    : GlobalTheory.ZetaGL.kerGL_mul_right_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:18.268617+00:00
 -- url     : https://prove2.me/theorems/c3ae09e7-2059-5217-b8c9-eafe3b94afe0

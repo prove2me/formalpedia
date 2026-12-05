@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3b.Thm_GlobalTheory_SecRelation_multiset_prod_mem_sec
 -- name    : GlobalTheory.SecRelation.multiset_prod_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:54.139121+00:00
 -- url     : https://prove2.me/theorems/6e3b9ac3-4d77-57f9-93da-f35a06953e7c

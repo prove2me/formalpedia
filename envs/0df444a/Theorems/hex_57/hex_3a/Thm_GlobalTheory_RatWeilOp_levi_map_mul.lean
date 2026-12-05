@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3a.Thm_GlobalTheory_RatWeilOp_levi_map_mul
 -- name    : GlobalTheory.RatWeilOp.levi_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:54:54.02264+00:00
 -- url     : https://prove2.me/theorems/573a13d3-537a-5fd7-84d4-607e285075c4

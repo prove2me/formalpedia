@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_02.Thm_GlobalTheory_WeilSplit_idem_laws
 -- name    : GlobalTheory.WeilSplit.idem_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:40.803048+00:00
 -- url     : https://prove2.me/theorems/2902a473-bd8e-52ba-8a49-2f43b656a953

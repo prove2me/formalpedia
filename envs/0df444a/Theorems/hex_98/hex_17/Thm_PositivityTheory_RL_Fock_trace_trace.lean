@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_17.Thm_PositivityTheory_RL_Fock_trace_trace
 -- name    : PositivityTheory.RL.Fock.trace_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:39:40.905212+00:00
 -- url     : https://prove2.me/theorems/98174a74-3879-5cc3-b799-199474c310da

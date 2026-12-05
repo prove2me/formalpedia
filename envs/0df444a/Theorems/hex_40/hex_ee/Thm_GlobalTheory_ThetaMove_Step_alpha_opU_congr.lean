@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ee.Thm_GlobalTheory_ThetaMove_Step_alpha_opU_congr
 -- name    : GlobalTheory.ThetaMove.Step.alpha_opU_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:38.681695+00:00
 -- url     : https://prove2.me/theorems/40ee01da-a222-5c97-8f7c-c207ed065f37

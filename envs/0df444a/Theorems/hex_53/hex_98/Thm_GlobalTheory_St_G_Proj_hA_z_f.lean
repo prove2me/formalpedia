@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_98.Thm_GlobalTheory_St_G_Proj_hA_z_f
 -- name    : GlobalTheory.St.G.Proj.hA_z_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:58.940429+00:00
 -- url     : https://prove2.me/theorems/53987d3b-98a3-5b0a-920f-a3cca4ec459d

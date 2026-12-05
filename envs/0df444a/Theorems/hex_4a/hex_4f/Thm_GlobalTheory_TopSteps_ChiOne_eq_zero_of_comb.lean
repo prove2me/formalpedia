@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4f.Thm_GlobalTheory_TopSteps_ChiOne_eq_zero_of_comb
 -- name    : GlobalTheory.TopSteps.ChiOne.eq_zero_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:13.557413+00:00
 -- url     : https://prove2.me/theorems/4a4f9d07-9cf7-5ff1-b7ab-2128f3f637d5

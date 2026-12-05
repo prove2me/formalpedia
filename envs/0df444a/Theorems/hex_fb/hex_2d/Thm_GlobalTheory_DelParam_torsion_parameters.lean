@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2d.Thm_GlobalTheory_DelParam_torsion_parameters
 -- name    : GlobalTheory.DelParam.torsion_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:34:36.432715+00:00
 -- url     : https://prove2.me/theorems/fb2d0b41-af82-5158-86b3-1f832cc1397c

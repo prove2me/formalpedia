@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5c.Thm_GlobalTheory_ThK_Dbl_Prs_rank_SB_le
 -- name    : GlobalTheory.ThK.Dbl.Prs.rank_SB_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:08.554981+00:00
 -- url     : https://prove2.me/theorems/2f5cd878-ecc9-5a48-87a4-d3414a101142

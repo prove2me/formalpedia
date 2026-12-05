@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e6.Thm_GlobalTheory_ModGrowth_ht_kapX_le
 -- name    : GlobalTheory.ModGrowth.ht_kapX_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:59:07.598514+00:00
 -- url     : https://prove2.me/theorems/f1e67293-bf2e-5e72-9664-98906838be16

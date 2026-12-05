@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_59.Thm_GlobalTheory_T_phi_invariance_ramified_place_sharp
 -- name    : GlobalTheory.T.phi_invariance_ramified_place_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:58.346261+00:00
 -- url     : https://prove2.me/theorems/5759b613-d2d6-5782-9186-f3e1dc75d5af

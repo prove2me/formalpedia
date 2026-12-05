@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3e.Thm_GlobalTheory_InertGram_tJ_map
 -- name    : GlobalTheory.InertGram.tJ_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:51.703303+00:00
 -- url     : https://prove2.me/theorems/d83e8674-8af9-5848-92dc-41d01ac834b7

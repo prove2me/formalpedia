@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_34.Thm_GlobalTheory_Chain_RealLineKFin_kset_star
 -- name    : GlobalTheory.Chain.RealLineKFin.kset_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:41.05203+00:00
 -- url     : https://prove2.me/theorems/29340aba-a13a-5e04-b79c-e116c852af8d

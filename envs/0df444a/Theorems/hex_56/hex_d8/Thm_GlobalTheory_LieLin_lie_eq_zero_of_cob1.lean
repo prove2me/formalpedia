@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d8.Thm_GlobalTheory_LieLin_lie_eq_zero_of_cob1
 -- name    : GlobalTheory.LieLin.lie_eq_zero_of_cob1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:30:14.667618+00:00
 -- url     : https://prove2.me/theorems/56d82861-faf5-5fd3-a224-b872ed8580dd

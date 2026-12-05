@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_11.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_heckeVec_sum_left
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.heckeVec_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:48.972371+00:00
 -- url     : https://prove2.me/theorems/49119fb5-2bd4-5a34-9902-008a516c90a6

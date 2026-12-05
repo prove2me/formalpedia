@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cf.Thm_GlobalTheory_CompanionTheory_LeviInt_blk_entries_int
 -- name    : GlobalTheory.CompanionTheory.LeviInt.blk_entries_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:32.014701+00:00
 -- url     : https://prove2.me/theorems/c5cf8562-1d5a-5e81-93c2-206b84efad59

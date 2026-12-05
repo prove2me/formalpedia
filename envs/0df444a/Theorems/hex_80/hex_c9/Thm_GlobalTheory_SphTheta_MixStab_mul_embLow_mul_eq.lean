@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c9.Thm_GlobalTheory_SphTheta_MixStab_mul_embLow_mul_eq
 -- name    : GlobalTheory.SphTheta.MixStab.mul_embLow_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:23.285391+00:00
 -- url     : https://prove2.me/theorems/80c9a894-f6e4-55d9-8228-cdeace9f4392

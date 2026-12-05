@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9c.Thm_GlobalTheory_T_levelCharacterSpace_coords_iff_level_acts_by_char
 -- name    : GlobalTheory.T.levelCharacterSpace_coords_iff_level_acts_by_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:50:13.679701+00:00
 -- url     : https://prove2.me/theorems/379c8421-47ee-5378-a64d-d4aae3bace07

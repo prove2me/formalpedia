@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_18.Thm_GlobalTheory_T_exists_symplectic_hom_of_unitary_transpose_action
 -- name    : GlobalTheory.T.exists_symplectic_hom_of_unitary_transpose_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:00.610808+00:00
 -- url     : https://prove2.me/theorems/e518d366-7a95-5f46-bd34-b5744b77cb1f

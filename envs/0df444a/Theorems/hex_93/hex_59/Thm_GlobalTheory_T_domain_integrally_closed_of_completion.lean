@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_59.Thm_GlobalTheory_T_domain_integrally_closed_of_completion
 -- name    : GlobalTheory.T.domain_integrally_closed_of_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:19.149473+00:00
 -- url     : https://prove2.me/theorems/9359e92d-d75d-51f1-834a-3ec9cba477da

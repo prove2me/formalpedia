@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8c.Thm_GlobalTheory_WeightParamTie_infOf_neg_rev
 -- name    : GlobalTheory.WeightParamTie.infOf_neg_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:36.010413+00:00
 -- url     : https://prove2.me/theorems/348c489d-db8d-5d7b-8db7-e509023b0e6b

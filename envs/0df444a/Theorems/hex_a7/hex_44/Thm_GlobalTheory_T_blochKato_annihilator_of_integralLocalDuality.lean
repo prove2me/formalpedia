@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_44.Thm_GlobalTheory_T_blochKato_annihilator_of_integralLocalDuality
 -- name    : GlobalTheory.T.blochKato_annihilator_of_integralLocalDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:38.719811+00:00
 -- url     : https://prove2.me/theorems/a7444ef7-8bd7-5c40-9d40-b4d29b9acbc9

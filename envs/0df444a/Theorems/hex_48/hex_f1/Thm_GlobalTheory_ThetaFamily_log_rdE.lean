@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f1.Thm_GlobalTheory_ThetaFamily_log_rdE
 -- name    : GlobalTheory.ThetaFamily.log_rdE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:50.591223+00:00
 -- url     : https://prove2.me/theorems/48f1eb1e-4c30-56d0-8b0c-fa94c5ead4b0

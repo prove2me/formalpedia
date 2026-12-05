@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5b.Thm_GlobalTheory_CompHS_dimFlag_eq
 -- name    : GlobalTheory.CompHS.dimFlag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:15.05252+00:00
 -- url     : https://prove2.me/theorems/f45b42a3-c813-59fa-bc2f-24fab8c863ff

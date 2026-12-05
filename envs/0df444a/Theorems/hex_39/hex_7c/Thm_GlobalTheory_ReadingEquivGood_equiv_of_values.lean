@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7c.Thm_GlobalTheory_ReadingEquivGood_equiv_of_values
 -- name    : GlobalTheory.ReadingEquivGood.equiv_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:46:23.610023+00:00
 -- url     : https://prove2.me/theorems/397c6018-385b-5a1d-8bfc-774b20b248e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_4b.Thm_GlobalTheory_TopExt_hat_transport
 -- name    : GlobalTheory.TopExt.hat_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:10.009834+00:00
 -- url     : https://prove2.me/theorems/2b4bd8e7-2cc1-5fa9-9b7b-0325c754966f

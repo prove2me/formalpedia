@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c3.Thm_GlobalTheory_T_card_le_wild_jumpSum_totallyRamified
 -- name    : GlobalTheory.T.card_le_wild_jumpSum_totallyRamified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:12.299663+00:00
 -- url     : https://prove2.me/theorems/c3c36565-1c38-5a53-9745-0aad516d19e9

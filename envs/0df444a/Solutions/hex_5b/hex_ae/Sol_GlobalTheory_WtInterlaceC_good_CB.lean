@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.WtInterlaceC.good_CB
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T09:54:26.530777+00:00
+-- url     : https://prove2.me/submissions/8a19874c-cca8-459e-8153-2bf6b15e7e4b
+
+import Mathlib
+import Definitions.hex_0f.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocCO
+import Definitions.hex_82.hex_57.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BplusOfEquivariant
+import Definitions.hex_1c.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HighestWeightBelow
+import Definitions.hex_2e.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OnePowNotMemHeightOneAsIdeal
+import Theorems.hex_24.hex_51.Thm_GlobalTheory_WtInterlaceC_Good_union
+import Theorems.hex_48.hex_f0.Thm_GlobalTheory_WtInterlaceC_block_ge
+import Theorems.hex_6c.hex_f7.Thm_GlobalTheory_WtInterlaceC_block_succ_bot
+import Theorems.hex_af.hex_16.Thm_GlobalTheory_WtInterlaceC_good_blocks
+import Theorems.hex_21.hex_1f.Thm_GlobalTheory_WtInterlaceC_good_pair
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links
+open IsDedekindDomain NumberField Matrix MeasureTheory
+open scoped TensorProduct nonZeroDivisors ComplexOrder
+open GlobalTheory.FunObj GlobalTheory.ChiGrid GlobalTheory.SplitFlip GlobalTheory.SplitWeil GlobalTheory.StepData GlobalTheory.StdFrames Formalism.L2.Host Formalism.L2.DIV ValuativeRel
+attribute [local instance] Formalism.BasicNotions.Host.cmStar GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField GlobalTheory.FunObj.borelKw GlobalTheory.FunObj.borelSpaceKw
+open GlobalTheory GlobalTheory.WtInterlaceC
+open Finset GlobalTheory.SignedHC
+theorem solution (c a : ℚ) (n : ℕ) (ha : a < c - (n : ℚ) / 2) :
+    Good (-1) 0 0 (TPar.block c n ∪ {a}) (TPar.block c (n + 1)) := by
+  rw [block_succ_bot]
+  have h := (good_blocks n c).union (good_pair ha) ?_ (le_refl _) (le_refl _) (by norm_num) (by norm_num)
+  · rwa [add_zero] at h
+  · intro x hx y hy
+    simp only [mem_union, mem_singleton] at hy
+    have : c - (n : ℚ) / 2 < x := by
+      rcases mem_union.1 hx with hx | hx
+      · have := block_ge hx; linarith
+      · have := block_ge hx; linarith
+    rcases hy with rfl | rfl <;> linarith

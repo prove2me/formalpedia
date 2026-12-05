@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bc.Thm_GlobalTheory_SeeConjGroup_Bwd_flag_b
 -- name    : GlobalTheory.SeeConjGroup.Bwd.flag_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:28.819511+00:00
 -- url     : https://prove2.me/theorems/1abcf50c-f06c-56f3-9945-288afac93855

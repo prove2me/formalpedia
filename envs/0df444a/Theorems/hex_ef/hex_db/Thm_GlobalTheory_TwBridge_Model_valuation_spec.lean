@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_db.Thm_GlobalTheory_TwBridge_Model_valuation_spec
 -- name    : GlobalTheory.TwBridge.Model.valuation_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:41:43.492651+00:00
 -- url     : https://prove2.me/theorems/efdb9c56-164b-56b5-91da-4a4ccd27e3ca

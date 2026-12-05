@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c9.Thm_GlobalTheory_T_exists_ringEquiv_algClosed_over_numberField_comp_eq
 -- name    : GlobalTheory.T.exists_ringEquiv_algClosed_over_numberField_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:58.504139+00:00
 -- url     : https://prove2.me/theorems/80c964f0-30e4-58a9-acc2-39a3e9dbbfd9

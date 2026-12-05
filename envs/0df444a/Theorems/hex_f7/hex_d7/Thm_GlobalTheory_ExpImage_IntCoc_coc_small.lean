@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d7.Thm_GlobalTheory_ExpImage_IntCoc_coc_small
 -- name    : GlobalTheory.ExpImage.IntCoc.coc_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:50:18.963696+00:00
 -- url     : https://prove2.me/theorems/f7d7f8d2-a8c6-5490-95bc-cc464e8353cc

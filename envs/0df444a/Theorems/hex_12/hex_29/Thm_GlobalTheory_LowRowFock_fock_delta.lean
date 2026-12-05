@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_29.Thm_GlobalTheory_LowRowFock_fock_delta
 -- name    : GlobalTheory.LowRowFock.fock_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:44.104491+00:00
 -- url     : https://prove2.me/theorems/1229700d-4e05-5e48-8b2d-b2901c8b2c10

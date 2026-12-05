@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_69.Thm_GlobalTheory_T_relDim_le_of_smooth_of_isClosedImmersion
 -- name    : GlobalTheory.T.relDim_le_of_smooth_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:34.550422+00:00
 -- url     : https://prove2.me/theorems/a86914d9-41ec-5894-aea5-a478f67f7d03

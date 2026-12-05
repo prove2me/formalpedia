@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_21.Thm_GlobalTheory_HolRead_ExtKill_smoothVec_conj
 -- name    : GlobalTheory.HolRead.ExtKill.smoothVec_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:22.17633+00:00
 -- url     : https://prove2.me/theorems/2021c5ee-effb-5781-a214-d7958bcbb956

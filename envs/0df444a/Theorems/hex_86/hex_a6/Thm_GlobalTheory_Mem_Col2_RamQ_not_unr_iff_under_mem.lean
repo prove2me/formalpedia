@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a6.Thm_GlobalTheory_Mem_Col2_RamQ_not_unr_iff_under_mem
 -- name    : GlobalTheory.Mem.Col2.RamQ.not_unr_iff_under_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:01.644763+00:00
 -- url     : https://prove2.me/theorems/86a6f79a-a241-5591-91c0-56442f41907d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_15.Thm_GlobalTheory_SeriesTie_HeckeTie_heckeRead
 -- name    : GlobalTheory.SeriesTie.HeckeTie.heckeRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:29.850407+00:00
 -- url     : https://prove2.me/theorems/c3155d00-a681-51f3-adc2-32c04f7908a8

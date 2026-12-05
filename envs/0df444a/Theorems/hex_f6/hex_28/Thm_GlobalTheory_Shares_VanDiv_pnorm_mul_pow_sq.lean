@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_28.Thm_GlobalTheory_Shares_VanDiv_pnorm_mul_pow_sq
 -- name    : GlobalTheory.Shares.VanDiv.pnorm_mul_pow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:57.325495+00:00
 -- url     : https://prove2.me/theorems/f6286c31-dae5-539b-ab84-4e619372dc5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e4.Thm_GlobalTheory_LowerBoundCompare_lamInputs_iff
 -- name    : GlobalTheory.LowerBoundCompare.lamInputs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:41.566948+00:00
 -- url     : https://prove2.me/theorems/11e41e53-bbfe-5cbc-80f0-f143dff2b75c

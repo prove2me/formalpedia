@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3f.Thm_GlobalTheory_SphPar_Lab_dual
 -- name    : GlobalTheory.SphPar.Lab.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:49.719661+00:00
 -- url     : https://prove2.me/theorems/233f1db9-121b-5df9-a024-d025b16995d1

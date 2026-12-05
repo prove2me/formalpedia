@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c6.Thm_GlobalTheory_TypeSum_CasBasis_Expand_pairs_split
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.pairs_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:31.592455+00:00
 -- url     : https://prove2.me/theorems/c4c61bc5-9d33-5d06-85e8-4a507d83b7d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3a.Thm_GlobalTheory_T_schwartz_fourier_secondVariable_rapid_decay
 -- name    : GlobalTheory.T.schwartz_fourier_secondVariable_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:34.391789+00:00
 -- url     : https://prove2.me/theorems/4f3a9982-cc0a-5419-a728-63e7ef33fd15

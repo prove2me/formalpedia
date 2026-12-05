@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_58.Thm_GlobalTheory_Mem_SJ_CxFacts_ofPrimitive
 -- name    : GlobalTheory.Mem.SJ.CxFacts.ofPrimitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:14:57.559759+00:00
 -- url     : https://prove2.me/theorems/d4580a15-6caa-5e3b-b8da-9259ad1e3c58

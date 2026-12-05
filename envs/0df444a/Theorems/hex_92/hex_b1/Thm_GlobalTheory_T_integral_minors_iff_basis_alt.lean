@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b1.Thm_GlobalTheory_T_integral_minors_iff_basis_alt
 -- name    : GlobalTheory.T.integral_minors_iff_basis_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:29.906477+00:00
 -- url     : https://prove2.me/theorems/92b19b24-3fe6-5843-8078-d20a099a4f95

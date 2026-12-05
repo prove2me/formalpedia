@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_GlobalTheory_BigOn_Inhab_isDelta_orderDvd
 -- name    : GlobalTheory.BigOn.Inhab.isDelta_orderDvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:54:16.118141+00:00
 -- url     : https://prove2.me/theorems/4760b6f7-fd39-5b28-bbd2-612c5dd592e5

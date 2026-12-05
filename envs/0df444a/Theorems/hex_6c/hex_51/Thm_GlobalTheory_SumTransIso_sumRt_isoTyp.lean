@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_51.Thm_GlobalTheory_SumTransIso_sumRt_isoTyp
 -- name    : GlobalTheory.SumTransIso.sumRt_isoTyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:22:05.04434+00:00
 -- url     : https://prove2.me/theorems/6c51ec60-e98b-51ea-8600-8ed209a73481

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b0.Thm_GlobalTheory_GeoTie_ReadExt_absOfVal_of_ne
 -- name    : GlobalTheory.GeoTie.ReadExt.absOfVal_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:10.450045+00:00
 -- url     : https://prove2.me/theorems/d6b096fd-382b-5e5e-9644-8361d9fa8474

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_97.Thm_GlobalTheory_Mem_Col2_ValTie_exists_embF_iff
 -- name    : GlobalTheory.Mem.Col2.ValTie.exists_embF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:45:46.056053+00:00
 -- url     : https://prove2.me/theorems/4597920b-46b3-5230-b7c3-3160712a2c6d

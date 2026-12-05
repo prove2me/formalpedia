@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9c.Thm_ErlangA_Staffing_final_identity
 -- name    : ErlangA.Staffing.final_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:08:49.002183+00:00
 -- url     : https://prove2.me/theorems/4b9c9814-07dd-45a3-b73e-af4ee989306b

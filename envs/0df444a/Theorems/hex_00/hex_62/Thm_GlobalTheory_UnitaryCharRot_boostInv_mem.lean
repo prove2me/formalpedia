@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_62.Thm_GlobalTheory_UnitaryCharRot_boostInv_mem
 -- name    : GlobalTheory.UnitaryCharRot.boostInv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:49.125788+00:00
 -- url     : https://prove2.me/theorems/00629077-9014-5c55-8518-e9ca04df02eb

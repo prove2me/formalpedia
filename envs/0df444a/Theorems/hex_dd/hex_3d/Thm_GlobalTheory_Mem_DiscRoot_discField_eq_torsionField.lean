@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3d.Thm_GlobalTheory_Mem_DiscRoot_discField_eq_torsionField
 -- name    : GlobalTheory.Mem.DiscRoot.discField_eq_torsionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:43.641914+00:00
 -- url     : https://prove2.me/theorems/dd3d2be5-4874-599e-9ecf-543e333f3946

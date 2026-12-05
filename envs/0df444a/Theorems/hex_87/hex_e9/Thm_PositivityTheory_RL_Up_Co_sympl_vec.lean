@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e9.Thm_PositivityTheory_RL_Up_Co_sympl_vec
 -- name    : PositivityTheory.RL.Up.Co.sympl_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:45.787278+00:00
 -- url     : https://prove2.me/theorems/87e98f26-5bba-595f-b2e4-73334c45206d

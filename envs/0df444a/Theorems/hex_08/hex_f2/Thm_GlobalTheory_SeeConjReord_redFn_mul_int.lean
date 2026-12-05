@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f2.Thm_GlobalTheory_SeeConjReord_redFn_mul_int
 -- name    : GlobalTheory.SeeConjReord.redFn_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:53:29.91398+00:00
 -- url     : https://prove2.me/theorems/08f2c00a-50b8-59a7-b340-c3f005d306f0

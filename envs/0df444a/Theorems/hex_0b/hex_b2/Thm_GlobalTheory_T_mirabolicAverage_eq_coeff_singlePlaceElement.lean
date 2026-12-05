@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b2.Thm_GlobalTheory_T_mirabolicAverage_eq_coeff_singlePlaceElement
 -- name    : GlobalTheory.T.mirabolicAverage_eq_coeff_singlePlaceElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:29.053217+00:00
 -- url     : https://prove2.me/theorems/0bb2674e-b2b6-54b2-a3af-2c417fc6c11f

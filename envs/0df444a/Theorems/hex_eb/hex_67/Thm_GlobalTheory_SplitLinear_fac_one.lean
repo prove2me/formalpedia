@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_67.Thm_GlobalTheory_SplitLinear_fac_one
 -- name    : GlobalTheory.SplitLinear.fac_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:13.747885+00:00
 -- url     : https://prove2.me/theorems/eb670a21-5fca-5ae3-b5cd-3452f157d42d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1c.Thm_GlobalTheory_SpanPlaces_mem_levG
 -- name    : GlobalTheory.SpanPlaces.mem_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:10.437236+00:00
 -- url     : https://prove2.me/theorems/b41c415a-d25e-57d4-b836-66fbf8388957

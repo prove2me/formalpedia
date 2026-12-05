@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_aa.Thm_GlobalTheory_StabUnfold_isClosed_range_of_isCompact_preimage
 -- name    : GlobalTheory.StabUnfold.isClosed_range_of_isCompact_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:45.402051+00:00
 -- url     : https://prove2.me/theorems/82aa6873-8f2b-5649-b337-1b7a41b14524

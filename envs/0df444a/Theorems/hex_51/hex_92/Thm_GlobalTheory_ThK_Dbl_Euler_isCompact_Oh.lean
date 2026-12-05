@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_92.Thm_GlobalTheory_ThK_Dbl_Euler_isCompact_Oh
 -- name    : GlobalTheory.ThK.Dbl.Euler.isCompact_Oh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:24.976387+00:00
 -- url     : https://prove2.me/theorems/519227d9-3094-529c-903e-e30a8629586c

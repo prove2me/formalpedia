@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_75.Thm_GlobalTheory_StdCharSep_trace_int_of_psi
 -- name    : GlobalTheory.StdCharSep.trace_int_of_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:35:58.222995+00:00
 -- url     : https://prove2.me/theorems/627555d4-02eb-5de9-a006-7571485bf925

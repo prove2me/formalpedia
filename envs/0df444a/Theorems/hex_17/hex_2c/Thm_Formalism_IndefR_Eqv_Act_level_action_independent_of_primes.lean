@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2c.Thm_Formalism_IndefR_Eqv_Act_level_action_independent_of_primes
 -- name    : Formalism.IndefR.Eqv.Act.level_action_independent_of_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:57:02.138999+00:00
 -- url     : https://prove2.me/theorems/172c97fd-36ed-5168-85db-169d8cda27a8

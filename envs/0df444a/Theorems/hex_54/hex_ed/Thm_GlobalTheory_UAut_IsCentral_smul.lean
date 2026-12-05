@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ed.Thm_GlobalTheory_UAut_IsCentral_smul
 -- name    : GlobalTheory.UAut.IsCentral.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:36.412313+00:00
 -- url     : https://prove2.me/theorems/54edf492-f0b5-5494-94b4-66e8a3853787

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a4.Thm_GlobalTheory_JetBlock_subOne_mem
 -- name    : GlobalTheory.JetBlock.subOne_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:20.013576+00:00
 -- url     : https://prove2.me/theorems/22a459e5-db6c-5011-ac82-97b53be355ba

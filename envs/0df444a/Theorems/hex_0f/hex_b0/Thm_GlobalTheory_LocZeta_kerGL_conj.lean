@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b0.Thm_GlobalTheory_LocZeta_kerGL_conj
 -- name    : GlobalTheory.LocZeta.kerGL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:52.974296+00:00
 -- url     : https://prove2.me/theorems/0fb0a998-3f3d-5b95-9129-8563c4cceee4

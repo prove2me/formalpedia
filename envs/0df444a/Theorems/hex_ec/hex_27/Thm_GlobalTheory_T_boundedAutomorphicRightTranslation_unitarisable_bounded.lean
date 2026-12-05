@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_27.Thm_GlobalTheory_T_boundedAutomorphicRightTranslation_unitarisable_bounded
 -- name    : GlobalTheory.T.boundedAutomorphicRightTranslation_unitarisable_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:09.487939+00:00
 -- url     : https://prove2.me/theorems/ec275020-b115-5a68-85ff-813dd03247dc

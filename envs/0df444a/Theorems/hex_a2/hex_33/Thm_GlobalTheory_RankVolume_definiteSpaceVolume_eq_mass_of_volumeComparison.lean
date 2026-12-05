@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_33.Thm_GlobalTheory_RankVolume_definiteSpaceVolume_eq_mass_of_volumeComparison
 -- name    : GlobalTheory.RankVolume.definiteSpaceVolume_eq_mass_of_volumeComparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:32:39.270808+00:00
 -- url     : https://prove2.me/theorems/a233c570-ebd1-5902-a419-6b73d09b01c9

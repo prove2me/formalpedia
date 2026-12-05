@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0c.Thm_GlobalTheory_ThetaDecay_psi_symplOH_lineAt
 -- name    : GlobalTheory.ThetaDecay.psi_symplOH_lineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:34:34.149493+00:00
 -- url     : https://prove2.me/theorems/670c9ee2-7242-55ce-a76a-f02613810656

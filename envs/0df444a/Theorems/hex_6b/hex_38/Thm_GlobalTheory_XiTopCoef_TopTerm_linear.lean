@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_38.Thm_GlobalTheory_XiTopCoef_TopTerm_linear
 -- name    : GlobalTheory.XiTopCoef.TopTerm.linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:45:53.998975+00:00
 -- url     : https://prove2.me/theorems/6b38e938-e6cc-5852-a98e-25a6eea66edc

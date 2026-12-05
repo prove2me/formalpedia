@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8e.Thm_GlobalTheory_Cyc_LogClass_logC_hinf
 -- name    : GlobalTheory.Cyc.LogClass.logC_hinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:14:28.916709+00:00
 -- url     : https://prove2.me/theorems/818e09d4-90ca-49da-ae30-7269cf9ccea5

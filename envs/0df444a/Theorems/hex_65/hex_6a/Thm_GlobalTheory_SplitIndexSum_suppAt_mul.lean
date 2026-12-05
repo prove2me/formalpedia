@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6a.Thm_GlobalTheory_SplitIndexSum_suppAt_mul
 -- name    : GlobalTheory.SplitIndexSum.suppAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:07.282778+00:00
 -- url     : https://prove2.me/theorems/656ae422-f11e-5c18-a533-1d1909d3b09b

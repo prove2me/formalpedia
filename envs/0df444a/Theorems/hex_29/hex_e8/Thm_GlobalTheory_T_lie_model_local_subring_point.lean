@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e8.Thm_GlobalTheory_T_lie_model_local_subring_point
 -- name    : GlobalTheory.T.lie_model_local_subring_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:39.355943+00:00
 -- url     : https://prove2.me/theorems/29e80f30-eb3d-545f-bfb1-462cd33b26a1

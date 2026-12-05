@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_91.Thm_GlobalTheory_SubLevel_mk_yN
 -- name    : GlobalTheory.SubLevel.mk_yN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:50.411684+00:00
 -- url     : https://prove2.me/theorems/0091f0b0-a73f-57f4-87bc-443d3aa0f2ea

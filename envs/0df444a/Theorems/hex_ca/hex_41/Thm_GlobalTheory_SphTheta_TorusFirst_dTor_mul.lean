@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_41.Thm_GlobalTheory_SphTheta_TorusFirst_dTor_mul
 -- name    : GlobalTheory.SphTheta.TorusFirst.dTor_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:17.597668+00:00
 -- url     : https://prove2.me/theorems/ca41b42c-20c8-5165-a39d-ac64aec1b2a2

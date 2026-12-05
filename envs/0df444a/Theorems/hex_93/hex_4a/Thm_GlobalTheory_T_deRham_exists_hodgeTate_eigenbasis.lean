@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4a.Thm_GlobalTheory_T_deRham_exists_hodgeTate_eigenbasis
 -- name    : GlobalTheory.T.deRham_exists_hodgeTate_eigenbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:04:59.943382+00:00
 -- url     : https://prove2.me/theorems/934a1ff9-d389-539c-b224-0be63aefe647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_68.Thm_GlobalTheory_UnitaryAvg_measurable_cc
 -- name    : GlobalTheory.UnitaryAvg.measurable_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:32:51.400855+00:00
 -- url     : https://prove2.me/theorems/06684305-5eea-5e9b-b5f3-badab417ed4b

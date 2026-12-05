@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f1.Thm_GlobalTheory_EntryTest_entry
 -- name    : GlobalTheory.EntryTest.entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:33.647611+00:00
 -- url     : https://prove2.me/theorems/1df105bf-0aef-5cbb-a0ff-582b9b91620e

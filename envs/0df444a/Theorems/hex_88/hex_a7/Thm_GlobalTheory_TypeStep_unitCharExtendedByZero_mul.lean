@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a7.Thm_GlobalTheory_TypeStep_unitCharExtendedByZero_mul
 -- name    : GlobalTheory.TypeStep.unitCharExtendedByZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:50.864483+00:00
 -- url     : https://prove2.me/theorems/88a7e820-cc82-5fe1-9d10-cf123f2622a1

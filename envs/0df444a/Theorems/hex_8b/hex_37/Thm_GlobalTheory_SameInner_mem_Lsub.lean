@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_37.Thm_GlobalTheory_SameInner_mem_Lsub
 -- name    : GlobalTheory.SameInner.mem_Lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:31.785738+00:00
 -- url     : https://prove2.me/theorems/8b37828d-7b76-580e-b604-d2ed4934f30d

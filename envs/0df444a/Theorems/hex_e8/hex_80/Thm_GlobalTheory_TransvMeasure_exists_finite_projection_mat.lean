@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_80.Thm_GlobalTheory_TransvMeasure_exists_finite_projection_mat
 -- name    : GlobalTheory.TransvMeasure.exists_finite_projection_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:37.880998+00:00
 -- url     : https://prove2.me/theorems/e8808870-9971-532d-9475-04f974262963

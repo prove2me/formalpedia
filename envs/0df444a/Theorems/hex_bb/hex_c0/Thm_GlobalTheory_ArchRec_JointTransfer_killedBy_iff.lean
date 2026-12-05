@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_GlobalTheory_ArchRec_JointTransfer_killedBy_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.killedBy_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:24.778056+00:00
 -- url     : https://prove2.me/theorems/bbc0af7b-0f54-52f8-bebd-32c379e74670

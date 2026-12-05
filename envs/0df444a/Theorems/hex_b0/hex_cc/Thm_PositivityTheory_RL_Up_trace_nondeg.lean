@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cc.Thm_PositivityTheory_RL_Up_trace_nondeg
 -- name    : PositivityTheory.RL.Up.trace_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:59:31.310037+00:00
 -- url     : https://prove2.me/theorems/b0ccd855-0b23-5a1e-85fa-912c97412485

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_83.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isCompact_ballH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.isCompact_ballH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:48:59.021158+00:00
 -- url     : https://prove2.me/theorems/2f836770-27ea-5e42-a9ae-c017b0271839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9c.Thm_GlobalTheory_Mem_R3_cx_Iw_scal
 -- name    : GlobalTheory.Mem.R3.cx_Iw_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:27:17.026971+00:00
 -- url     : https://prove2.me/theorems/2f9cdc0f-910b-5820-a444-b7909cc05ae2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2a.Thm_GlobalTheory_T_admA_admB_inert_band_tab
 -- name    : GlobalTheory.T.admA_admB_inert_band_tab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:18.456819+00:00
 -- url     : https://prove2.me/theorems/0f2a8ec1-31df-5716-9a86-7dcb6c8c5c22

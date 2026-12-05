@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_80.Thm_GlobalTheory_Mem_Col2_LevRead_IsRed_mul
 -- name    : GlobalTheory.Mem.Col2.LevRead.IsRed.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:08:08.11876+00:00
 -- url     : https://prove2.me/theorems/c08044e3-8cbe-51fe-8697-d04e7a6e8439

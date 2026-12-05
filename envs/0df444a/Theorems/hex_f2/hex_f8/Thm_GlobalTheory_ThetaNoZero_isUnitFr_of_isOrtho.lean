@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f8.Thm_GlobalTheory_ThetaNoZero_isUnitFr_of_isOrtho
 -- name    : GlobalTheory.ThetaNoZero.isUnitFr_of_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:50:49.963504+00:00
 -- url     : https://prove2.me/theorems/f2f841f4-d29e-5208-9c22-c94ad6ce1bf6

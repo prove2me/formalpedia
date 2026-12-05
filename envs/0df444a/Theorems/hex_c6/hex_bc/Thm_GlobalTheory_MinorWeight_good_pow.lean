@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bc.Thm_GlobalTheory_MinorWeight_good_pow
 -- name    : GlobalTheory.MinorWeight.good_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:19:25.591237+00:00
 -- url     : https://prove2.me/theorems/c6bc9ae8-1f1f-54d1-b00e-b9ea8ab728fb

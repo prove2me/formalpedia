@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_46.Thm_GlobalTheory_SymBridge_TopAgree_stdOrd_top
 -- name    : GlobalTheory.SymBridge.TopAgree.stdOrd_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:17.998053+00:00
 -- url     : https://prove2.me/theorems/df4672fd-9217-5079-91af-dc49f678b926

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_39.Thm_GlobalTheory_BaseRing_isDedFrac_RZ
 -- name    : GlobalTheory.BaseRing.isDedFrac_RZ
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T08:52:42.465385+00:00
 -- url     : https://prove2.me/theorems/7439399a-8796-4068-b06f-6f2c52519cef

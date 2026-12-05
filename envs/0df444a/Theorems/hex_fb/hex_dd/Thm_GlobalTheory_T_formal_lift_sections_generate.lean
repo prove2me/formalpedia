@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_dd.Thm_GlobalTheory_T_formal_lift_sections_generate
 -- name    : GlobalTheory.T.formal_lift_sections_generate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:13.562364+00:00
 -- url     : https://prove2.me/theorems/fbdd6a75-1a31-5337-bee6-ba429a0027c2

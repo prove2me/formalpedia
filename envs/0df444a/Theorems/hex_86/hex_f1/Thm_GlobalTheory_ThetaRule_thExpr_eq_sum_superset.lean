@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f1.Thm_GlobalTheory_ThetaRule_thExpr_eq_sum_superset
 -- name    : GlobalTheory.ThetaRule.thExpr_eq_sum_superset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:23.186485+00:00
 -- url     : https://prove2.me/theorems/86f163bc-862c-54c0-a627-260d180b924f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_15.Thm_GlobalTheory_T_exists_normal_finite_type_over
 -- name    : GlobalTheory.T.exists_normal_finite_type_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:51.156478+00:00
 -- url     : https://prove2.me/theorems/1c151a1d-5ef4-503f-89c5-891ed0fd8e7a

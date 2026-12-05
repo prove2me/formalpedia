@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_28.Thm_GlobalTheory_BSP_BK_exists_Ep_eq_X_pow_add
 -- name    : GlobalTheory.BSP.BK.exists_Ep_eq_X_pow_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:33.204479+00:00
 -- url     : https://prove2.me/theorems/5e28484e-7e3b-584c-a853-42511def1f1c

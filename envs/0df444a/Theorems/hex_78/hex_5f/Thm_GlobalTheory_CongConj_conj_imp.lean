@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5f.Thm_GlobalTheory_CongConj_conj_imp
 -- name    : GlobalTheory.CongConj.conj_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:54.379422+00:00
 -- url     : https://prove2.me/theorems/785f9e9b-99f1-5144-aa4e-f668a8958b46

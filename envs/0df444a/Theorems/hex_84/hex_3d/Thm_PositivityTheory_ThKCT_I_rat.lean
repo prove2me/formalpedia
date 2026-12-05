@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3d.Thm_PositivityTheory_ThKCT_I_rat
 -- name    : PositivityTheory.ThKCT.I_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:50:07.465747+00:00
 -- url     : https://prove2.me/theorems/843deb18-43d9-585c-bc6e-5a55b318652c

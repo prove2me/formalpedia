@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_44.Thm_GlobalTheory_ExportSeries_DeltaExtremal_aeval_minorMinus
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.aeval_minorMinus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:40.486853+00:00
 -- url     : https://prove2.me/theorems/89446530-2d3a-59e3-b3c3-6a107e4d728e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e0.Thm_GlobalTheory_SlopeRec_toCo_ofCo
 -- name    : GlobalTheory.SlopeRec.toCo_ofCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:16.196003+00:00
 -- url     : https://prove2.me/theorems/a5e0d55a-b3a8-5d13-8f4c-f82614b725ea

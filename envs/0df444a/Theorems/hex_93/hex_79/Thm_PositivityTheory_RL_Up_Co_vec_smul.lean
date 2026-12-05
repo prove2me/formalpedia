@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_79.Thm_PositivityTheory_RL_Up_Co_vec_smul
 -- name    : PositivityTheory.RL.Up.Co.vec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:51.784531+00:00
 -- url     : https://prove2.me/theorems/93790bed-aeaf-565f-bd58-29c6c5333ed4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d7.Thm_GlobalTheory_EPartChart_int_smul_mem_hat
 -- name    : GlobalTheory.EPartChart.int_smul_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:06.718051+00:00
 -- url     : https://prove2.me/theorems/f3d783e5-919e-5ec1-bbf3-55f5a9475d82

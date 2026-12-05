@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_bc.Thm_GlobalTheory_Mem_Col2_CurveLat_not_mem_lamOf
 -- name    : GlobalTheory.Mem.Col2.CurveLat.not_mem_lamOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:17:10.759499+00:00
 -- url     : https://prove2.me/theorems/08bcc096-3460-5396-bde2-b2673e4d6028

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5e.Thm_GlobalTheory_KFourier_star_mem
 -- name    : GlobalTheory.KFourier.star_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:02.246478+00:00
 -- url     : https://prove2.me/theorems/9f5e68ad-d8e3-5cb2-ac9c-eadf3528571f

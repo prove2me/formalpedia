@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3c.Thm_GlobalTheory_SplitIdx_LocIndex_card_quot_pow
 -- name    : GlobalTheory.SplitIdx.LocIndex.card_quot_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:27.633781+00:00
 -- url     : https://prove2.me/theorems/b63cbaa6-5933-5d4b-be11-ff7eac819be1

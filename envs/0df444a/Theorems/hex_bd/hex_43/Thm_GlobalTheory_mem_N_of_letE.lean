@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_43.Thm_GlobalTheory_mem_N_of_letE
 -- name    : GlobalTheory.mem_N_of_letE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:05.33223+00:00
 -- url     : https://prove2.me/theorems/bd430b32-a9fe-5d36-b4ad-e81921c2c20a

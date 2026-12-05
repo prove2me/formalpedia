@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0d.Thm_GlobalTheory_SplitHeckeLabel_hkF_single
 -- name    : GlobalTheory.SplitHeckeLabel.hkF_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:51.840027+00:00
 -- url     : https://prove2.me/theorems/d70d4936-3856-5af3-980b-0ecef45ae6a6

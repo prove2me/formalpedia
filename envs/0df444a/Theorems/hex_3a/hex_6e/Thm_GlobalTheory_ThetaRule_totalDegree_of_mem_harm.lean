@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6e.Thm_GlobalTheory_ThetaRule_totalDegree_of_mem_harm
 -- name    : GlobalTheory.ThetaRule.totalDegree_of_mem_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:09.0614+00:00
 -- url     : https://prove2.me/theorems/3a6eb11d-1d04-56d6-942f-8bfbe5c4bae9

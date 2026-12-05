@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_83.Thm_GlobalTheory_SlopeRec_latCo_le_iff
 -- name    : GlobalTheory.SlopeRec.latCo_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:06.900346+00:00
 -- url     : https://prove2.me/theorems/8a83c361-19cd-5f13-8f42-f98b5da1fca4

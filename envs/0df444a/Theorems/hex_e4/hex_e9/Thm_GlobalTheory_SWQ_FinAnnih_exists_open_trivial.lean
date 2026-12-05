@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e9.Thm_GlobalTheory_SWQ_FinAnnih_exists_open_trivial
 -- name    : GlobalTheory.SWQ.FinAnnih.exists_open_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:16.89055+00:00
 -- url     : https://prove2.me/theorems/e4e95f4d-ec29-5cd5-87c6-c37bb3fbbead

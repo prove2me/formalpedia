@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4e.Thm_GlobalTheory_TypeStep_isOpen_GLint
 -- name    : GlobalTheory.TypeStep.isOpen_GLint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:06.174938+00:00
 -- url     : https://prove2.me/theorems/3e4e3a6e-a67f-5c35-9be0-bd36871b589f

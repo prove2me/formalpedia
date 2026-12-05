@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_eb.Thm_GlobalTheory_IntTerm_Term_Rep_ptOf_eq
 -- name    : GlobalTheory.IntTerm.Term.Rep.ptOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:22.059948+00:00
 -- url     : https://prove2.me/theorems/6beb42fd-bf93-5127-b3ef-fe4197593e24

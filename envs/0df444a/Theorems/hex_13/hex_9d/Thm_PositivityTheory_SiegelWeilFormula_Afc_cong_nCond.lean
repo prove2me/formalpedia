@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9d.Thm_PositivityTheory_SiegelWeilFormula_Afc_cong_nCond
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.cong_nCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:06:40.01381+00:00
 -- url     : https://prove2.me/theorems/139d3d07-5674-5fee-92be-ba6209816e3e

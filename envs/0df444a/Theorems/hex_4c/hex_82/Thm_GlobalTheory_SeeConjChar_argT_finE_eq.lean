@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_82.Thm_GlobalTheory_SeeConjChar_argT_finE_eq
 -- name    : GlobalTheory.SeeConjChar.argT_finE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:21.253485+00:00
 -- url     : https://prove2.me/theorems/4c825a57-9cb0-5518-b4bf-9641079b9f32

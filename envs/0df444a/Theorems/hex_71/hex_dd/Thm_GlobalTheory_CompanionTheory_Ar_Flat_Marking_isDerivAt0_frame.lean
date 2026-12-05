@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_dd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Marking_isDerivAt0_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Marking.isDerivAt0_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:39:34.570766+00:00
 -- url     : https://prove2.me/theorems/71dd5be3-0651-5420-9a99-69b38aca1bb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_eb.Thm_GlobalTheory_T_adjoint_compositeLift_row_mem_span_goodRationalForms
 -- name    : GlobalTheory.T.adjoint_compositeLift_row_mem_span_goodRationalForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:07:28.738918+00:00
 -- url     : https://prove2.me/theorems/4eebb9d1-d0b5-5ad0-b65a-428530a8cec7

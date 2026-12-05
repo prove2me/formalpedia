@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a6.Thm_GlobalTheory_Cyc_ExpBound_logChi_coe
 -- name    : GlobalTheory.Cyc.ExpBound.logChi_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:30:30.691896+00:00
 -- url     : https://prove2.me/theorems/17a64792-c5a1-5006-9350-ea38100628af

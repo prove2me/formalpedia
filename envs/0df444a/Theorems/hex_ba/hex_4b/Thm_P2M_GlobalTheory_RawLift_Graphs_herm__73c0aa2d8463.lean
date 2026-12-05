@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4b.Thm_P2M_GlobalTheory_RawLift_Graphs_herm__73c0aa2d8463
 -- name    : P2M_GlobalTheory_RawLift_Graphs_herm__73c0aa2d8463
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:40.043741+00:00
 -- url     : https://prove2.me/theorems/ba4be992-d22b-54bd-ba85-f325df5366f6

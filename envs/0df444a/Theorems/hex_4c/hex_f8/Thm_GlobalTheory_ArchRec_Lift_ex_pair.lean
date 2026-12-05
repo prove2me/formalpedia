@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f8.Thm_GlobalTheory_ArchRec_Lift_ex_pair
 -- name    : GlobalTheory.ArchRec.Lift.ex_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:08.795173+00:00
 -- url     : https://prove2.me/theorems/4cf85e86-9dd8-5b05-9162-9f85bafc0930

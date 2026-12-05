@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_57.Thm_GlobalTheory_ChainOnto_ThetaFirstVar_thetaKO_modGrowth_fst
 -- name    : GlobalTheory.ChainOnto.ThetaFirstVar.thetaKO_modGrowth_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:11:56.09556+00:00
 -- url     : https://prove2.me/theorems/8757aab4-f1a9-555a-89d8-12b7301fa0e0

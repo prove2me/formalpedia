@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_72.Thm_GlobalTheory_CompanionTheory_RgEisJRat_sub_rat
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.sub_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:50.049666+00:00
 -- url     : https://prove2.me/theorems/bf72fa19-63aa-566a-a6a0-07f15f21dcb2

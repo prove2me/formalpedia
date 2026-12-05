@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_88.Thm_GlobalTheory_T_fock_action_row_capelli_formula
 -- name    : GlobalTheory.T.fock_action_row_capelli_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:17.547761+00:00
 -- url     : https://prove2.me/theorems/8e8897f1-701c-5df6-8981-4b97e1bbc96e

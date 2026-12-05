@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_40.Thm_GlobalTheory_St_G_ColChar_chi_link
 -- name    : GlobalTheory.St.G.ColChar.chi_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:36.570533+00:00
 -- url     : https://prove2.me/theorems/5440160e-ca19-5311-8a94-de1b11d9317f

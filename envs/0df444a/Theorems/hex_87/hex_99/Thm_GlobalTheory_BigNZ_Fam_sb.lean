@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_99.Thm_GlobalTheory_BigNZ_Fam_sb
 -- name    : GlobalTheory.BigNZ.Fam.sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:05:21.380175+00:00
 -- url     : https://prove2.me/theorems/87992124-87cb-5f5a-bd61-7f58ceb0f1fb

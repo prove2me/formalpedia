@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c4.Thm_GlobalTheory_TwoFacCore_sa_gen
 -- name    : GlobalTheory.TwoFacCore.sa_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:18:01.838617+00:00
 -- url     : https://prove2.me/theorems/3cc41e7f-bb46-5759-9702-91bce2b12666

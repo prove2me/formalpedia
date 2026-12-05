@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_29.Thm_GlobalTheory_IntTerm_Term_Rep_BBne_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.BBne_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:24.513424+00:00
 -- url     : https://prove2.me/theorems/c6298d78-2e6b-561a-868f-fc51af136ea3

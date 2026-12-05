@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_55.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_krullDimSucc_hypersurfaceScheme_lt
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.krullDimSucc_hypersurfaceScheme_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:39.576231+00:00
 -- url     : https://prove2.me/theorems/d755d47b-2891-5c4c-bb5c-ef505d066a23

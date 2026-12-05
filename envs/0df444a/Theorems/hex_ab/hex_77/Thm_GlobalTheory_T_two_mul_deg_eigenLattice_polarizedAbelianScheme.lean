@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_77.Thm_GlobalTheory_T_two_mul_deg_eigenLattice_polarizedAbelianScheme
 -- name    : GlobalTheory.T.two_mul_deg_eigenLattice_polarizedAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:53.224693+00:00
 -- url     : https://prove2.me/theorems/ab773eb2-8a6e-57a4-be67-83cdc944c72c

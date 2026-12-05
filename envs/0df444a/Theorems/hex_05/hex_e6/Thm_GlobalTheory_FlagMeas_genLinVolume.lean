@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e6.Thm_GlobalTheory_FlagMeas_genLinVolume
 -- name    : GlobalTheory.FlagMeas.genLinVolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:57:58.2541+00:00
 -- url     : https://prove2.me/theorems/05e64df2-e0e4-5d7e-9c8f-671c811a629c

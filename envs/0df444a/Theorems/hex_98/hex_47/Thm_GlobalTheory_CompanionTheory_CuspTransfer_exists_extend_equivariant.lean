@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_47.Thm_GlobalTheory_CompanionTheory_CuspTransfer_exists_extend_equivariant
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.exists_extend_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:49.539164+00:00
 -- url     : https://prove2.me/theorems/9847ce36-9c1a-52f2-bd35-5547fd707cb0

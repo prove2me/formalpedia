@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3e.Thm_GlobalTheory_SeeConjChar_argT_mem_intAf_and_chi2_eq_chiS_of_mem_Kset
 -- name    : GlobalTheory.SeeConjChar.argT_mem_intAf_and_chi2_eq_chiS_of_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:22.034022+00:00
 -- url     : https://prove2.me/theorems/bf3eec1e-66d1-5143-99f7-59c95efbf8fe

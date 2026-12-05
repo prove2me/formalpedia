@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f4.Thm_GlobalTheory_SphSupport_toral_of_isSpherical
 -- name    : GlobalTheory.SphSupport.toral_of_isSpherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:17.745043+00:00
 -- url     : https://prove2.me/theorems/94f41bb6-c8de-5692-b8cf-600653d23c4f

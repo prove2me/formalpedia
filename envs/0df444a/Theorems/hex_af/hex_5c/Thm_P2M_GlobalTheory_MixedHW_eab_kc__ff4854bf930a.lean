@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5c.Thm_P2M_GlobalTheory_MixedHW_eab_kc__ff4854bf930a
 -- name    : P2M_GlobalTheory_MixedHW_eab_kc__ff4854bf930a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:04.827817+00:00
 -- url     : https://prove2.me/theorems/af5cf329-e2c6-513c-b71e-a53b5a13b0f5

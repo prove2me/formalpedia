@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_03.Thm_GlobalTheory_TorFin_WordSpan_prod_apply
 -- name    : GlobalTheory.TorFin.WordSpan.prod_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:11.545865+00:00
 -- url     : https://prove2.me/theorems/8003db27-538e-5e44-85cc-1577730dbde5

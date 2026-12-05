@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e0.Thm_GlobalTheory_ThK_Dbl_modu_eq
 -- name    : GlobalTheory.ThK.Dbl.modu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:25.866211+00:00
 -- url     : https://prove2.me/theorems/bbe09728-ce06-5009-bcf2-92efa770c4d1

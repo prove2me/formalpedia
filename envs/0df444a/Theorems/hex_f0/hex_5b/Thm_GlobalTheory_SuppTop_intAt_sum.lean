@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5b.Thm_GlobalTheory_SuppTop_intAt_sum
 -- name    : GlobalTheory.SuppTop.intAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:29.630103+00:00
 -- url     : https://prove2.me/theorems/f05b8c12-a4e1-5b9d-807f-fa6c8d0d2812

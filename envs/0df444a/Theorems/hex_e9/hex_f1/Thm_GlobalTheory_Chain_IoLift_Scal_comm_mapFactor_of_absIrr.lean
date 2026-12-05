@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f1.Thm_GlobalTheory_Chain_IoLift_Scal_comm_mapFactor_of_absIrr
 -- name    : GlobalTheory.Chain.IoLift.Scal.comm_mapFactor_of_absIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:11:46.609707+00:00
 -- url     : https://prove2.me/theorems/e9f1d77b-6559-548b-9319-9c44c018b857

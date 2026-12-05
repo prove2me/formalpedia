@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ab.Thm_GlobalTheory_T_relIndex_twoBlockParahoric_conj_torusDiagElement
 -- name    : GlobalTheory.T.relIndex_twoBlockParahoric_conj_torusDiagElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:48:42.653376+00:00
 -- url     : https://prove2.me/theorems/aeab6f34-e6c9-5d7b-91f5-8a02f5856032

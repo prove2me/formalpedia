@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_96.Thm_GlobalTheory_SlopeRec_ker_mapCo
 -- name    : GlobalTheory.SlopeRec.ker_mapCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:24.994848+00:00
 -- url     : https://prove2.me/theorems/6296caaa-16be-5c23-8cc2-e09c78eb3df7

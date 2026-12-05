@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_da.Thm_GlobalTheory_T_fontaineWeilDeligneSpace_restriction_equiv
 -- name    : GlobalTheory.T.fontaineWeilDeligneSpace_restriction_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:50.556481+00:00
 -- url     : https://prove2.me/theorems/9bda43fa-ae62-5796-ba59-538feda8e4d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_37.Thm_GlobalTheory_SphTrans_cosetRep_transfer
 -- name    : GlobalTheory.SphTrans.cosetRep_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:05:08.845208+00:00
 -- url     : https://prove2.me/theorems/5d377074-98da-5177-8ae0-4b3b098516cd

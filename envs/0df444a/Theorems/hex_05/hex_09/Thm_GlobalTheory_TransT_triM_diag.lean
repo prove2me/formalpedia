@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_09.Thm_GlobalTheory_TransT_triM_diag
 -- name    : GlobalTheory.TransT.triM_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:20.883647+00:00
 -- url     : https://prove2.me/theorems/05095461-579e-5d40-8b6d-e45081224872

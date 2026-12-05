@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bb.Thm_GlobalTheory_SplitLinear_exists_mul_map
 -- name    : GlobalTheory.SplitLinear.exists_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:39:42.462781+00:00
 -- url     : https://prove2.me/theorems/dbbba6e8-ec62-55ba-ae0a-a710d5a65c98

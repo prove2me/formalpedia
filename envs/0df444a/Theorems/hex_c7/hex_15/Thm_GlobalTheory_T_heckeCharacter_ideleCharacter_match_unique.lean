@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_15.Thm_GlobalTheory_T_heckeCharacter_ideleCharacter_match_unique
 -- name    : GlobalTheory.T.heckeCharacter_ideleCharacter_match_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:58:51.429591+00:00
 -- url     : https://prove2.me/theorems/c71566b2-3c02-5e1f-90c7-438b110c6de1

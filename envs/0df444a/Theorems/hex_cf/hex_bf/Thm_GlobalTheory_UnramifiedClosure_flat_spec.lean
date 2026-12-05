@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bf.Thm_GlobalTheory_UnramifiedClosure_flat_spec
 -- name    : GlobalTheory.UnramifiedClosure.flat_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:11.60117+00:00
 -- url     : https://prove2.me/theorems/cfbf2820-6f1d-5904-80f9-6ffa32801b55

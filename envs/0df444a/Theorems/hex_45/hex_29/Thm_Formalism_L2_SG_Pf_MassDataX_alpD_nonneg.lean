@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_29.Thm_Formalism_L2_SG_Pf_MassDataX_alpD_nonneg
 -- name    : Formalism.L2.SG.Pf.MassDataX.alpD_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:16:14.106664+00:00
 -- url     : https://prove2.me/theorems/4529ed47-4589-5e94-ac14-47780a245ce3

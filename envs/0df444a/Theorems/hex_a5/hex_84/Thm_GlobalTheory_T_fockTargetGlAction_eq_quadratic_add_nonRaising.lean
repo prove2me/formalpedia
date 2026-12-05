@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_84.Thm_GlobalTheory_T_fockTargetGlAction_eq_quadratic_add_nonRaising
 -- name    : GlobalTheory.T.fockTargetGlAction_eq_quadratic_add_nonRaising
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:15.963383+00:00
 -- url     : https://prove2.me/theorems/a584010a-cd78-56ab-9bf0-d8e1aa1d163d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_62.Thm_P2M_GlobalTheory_CompanionTheory_EpsteinMain_Hd_continuous_pairAt_g__96af27136220
 -- name    : P2M_GlobalTheory_CompanionTheory_EpsteinMain_Hd_continuous_pairAt_g__96af27136220
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:14:15.19724+00:00
 -- url     : https://prove2.me/theorems/d86211b1-c126-51e1-bb8a-5fba3c57c20a

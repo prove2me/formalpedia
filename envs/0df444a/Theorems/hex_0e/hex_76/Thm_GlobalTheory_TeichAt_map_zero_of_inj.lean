@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_76.Thm_GlobalTheory_TeichAt_map_zero_of_inj
 -- name    : GlobalTheory.TeichAt.map_zero_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:14.326207+00:00
 -- url     : https://prove2.me/theorems/0e765c16-13c2-57e0-a8af-8edd5830e554

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f2.Thm_GlobalTheory_CompanionTheory_LocalParam_charpoly_eq_of_trace_pow
 -- name    : GlobalTheory.CompanionTheory.LocalParam.charpoly_eq_of_trace_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:30.82848+00:00
 -- url     : https://prove2.me/theorems/89f2f4f8-8969-55f3-894c-e396758ee348

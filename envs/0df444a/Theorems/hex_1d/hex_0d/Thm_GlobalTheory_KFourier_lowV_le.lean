@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0d.Thm_GlobalTheory_KFourier_lowV_le
 -- name    : GlobalTheory.KFourier.lowV_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:01:20.677943+00:00
 -- url     : https://prove2.me/theorems/1d0d37b2-1371-528d-834b-11216910106f

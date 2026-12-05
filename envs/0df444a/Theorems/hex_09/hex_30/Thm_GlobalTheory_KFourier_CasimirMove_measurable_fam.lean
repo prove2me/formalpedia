@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_30.Thm_GlobalTheory_KFourier_CasimirMove_measurable_fam
 -- name    : GlobalTheory.KFourier.CasimirMove.measurable_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:02:19.740049+00:00
 -- url     : https://prove2.me/theorems/09309224-cb1c-5408-abf2-6d44679cf1ab

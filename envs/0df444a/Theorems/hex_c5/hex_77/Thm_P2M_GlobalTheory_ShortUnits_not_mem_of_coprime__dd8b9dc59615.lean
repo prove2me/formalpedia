@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_77.Thm_P2M_GlobalTheory_ShortUnits_not_mem_of_coprime__dd8b9dc59615
 -- name    : P2M_GlobalTheory_ShortUnits_not_mem_of_coprime__dd8b9dc59615
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:00.543869+00:00
 -- url     : https://prove2.me/theorems/c5771f91-42e0-5c22-9014-706aa0b3ea69

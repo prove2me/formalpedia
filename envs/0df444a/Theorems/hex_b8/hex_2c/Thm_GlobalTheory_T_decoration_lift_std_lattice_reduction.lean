@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2c.Thm_GlobalTheory_T_decoration_lift_std_lattice_reduction
 -- name    : GlobalTheory.T.decoration_lift_std_lattice_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:37.877593+00:00
 -- url     : https://prove2.me/theorems/b82cc44a-d655-5ba6-a40c-a2c02d450ee1

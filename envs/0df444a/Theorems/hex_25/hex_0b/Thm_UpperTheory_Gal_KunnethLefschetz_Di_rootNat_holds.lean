@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_0b.Thm_UpperTheory_Gal_KunnethLefschetz_Di_rootNat_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.rootNat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:14.009753+00:00
 -- url     : https://prove2.me/theorems/250b8bf1-ba02-5212-a52c-b87e5f642070

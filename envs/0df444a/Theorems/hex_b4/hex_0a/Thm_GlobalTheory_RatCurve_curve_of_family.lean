@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0a.Thm_GlobalTheory_RatCurve_curve_of_family
 -- name    : GlobalTheory.RatCurve.curve_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:25:12.755685+00:00
 -- url     : https://prove2.me/theorems/b40a2dd5-32d9-53b0-b0c2-ba637f96855b

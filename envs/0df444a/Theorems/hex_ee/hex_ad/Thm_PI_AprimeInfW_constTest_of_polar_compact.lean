@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ad.Thm_PI_AprimeInfW_constTest_of_polar_compact
 -- name    : PI.AprimeInfW.constTest_of_polar_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:00:52.863032+00:00
 -- url     : https://prove2.me/theorems/eead2e18-41b4-5145-a8c7-7551ab524d65

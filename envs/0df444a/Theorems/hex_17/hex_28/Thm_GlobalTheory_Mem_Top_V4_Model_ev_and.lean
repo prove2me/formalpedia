@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_28.Thm_GlobalTheory_Mem_Top_V4_Model_ev_and
 -- name    : GlobalTheory.Mem.Top.V4.Model.ev_and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:42.668221+00:00
 -- url     : https://prove2.me/theorems/1728141a-eecf-53a0-be3e-f319234230c7

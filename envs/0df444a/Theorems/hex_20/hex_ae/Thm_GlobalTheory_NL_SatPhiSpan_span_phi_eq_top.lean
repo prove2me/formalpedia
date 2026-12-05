@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ae.Thm_GlobalTheory_NL_SatPhiSpan_span_phi_eq_top
 -- name    : GlobalTheory.NL.SatPhiSpan.span_phi_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:13.950045+00:00
 -- url     : https://prove2.me/theorems/20ae88f7-0d1e-56b1-bc09-30764215d2bc

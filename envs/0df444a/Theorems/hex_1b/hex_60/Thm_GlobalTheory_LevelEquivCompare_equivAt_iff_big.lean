@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_60.Thm_GlobalTheory_LevelEquivCompare_equivAt_iff_big
 -- name    : GlobalTheory.LevelEquivCompare.equivAt_iff_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:04.717589+00:00
 -- url     : https://prove2.me/theorems/1b6020f9-77f7-50d1-8ae3-f4551f1b6308

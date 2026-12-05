@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_06.Thm_GlobalTheory_T_selfDualLocalSubgroup_firstProj_eq_annihilator
 -- name    : GlobalTheory.T.selfDualLocalSubgroup_firstProj_eq_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:16.285398+00:00
 -- url     : https://prove2.me/theorems/28060190-74bf-5e0f-92d6-b420810f87e6

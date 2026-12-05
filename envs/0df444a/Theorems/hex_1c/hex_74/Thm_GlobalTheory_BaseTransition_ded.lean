@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_74.Thm_GlobalTheory_BaseTransition_ded
 -- name    : GlobalTheory.BaseTransition.ded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:03:33.631154+00:00
 -- url     : https://prove2.me/theorems/1c7408b4-3a40-5ac8-a6fb-38eeb6cf2066

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f1.Thm_GlobalTheory_TieStd_mul_submatrix_castLE
 -- name    : GlobalTheory.TieStd.mul_submatrix_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:21.437017+00:00
 -- url     : https://prove2.me/theorems/def1aead-efd4-5537-bab5-923692a4b474

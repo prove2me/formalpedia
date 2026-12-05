@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_07.Thm_GlobalTheory_StdIsom_exists_isom
 -- name    : GlobalTheory.StdIsom.exists_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:10.658086+00:00
 -- url     : https://prove2.me/theorems/2e0751b8-da94-5e22-b446-58fe0972dc2a

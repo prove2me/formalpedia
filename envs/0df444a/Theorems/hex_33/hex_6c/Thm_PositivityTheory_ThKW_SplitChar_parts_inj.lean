@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6c.Thm_PositivityTheory_ThKW_SplitChar_parts_inj
 -- name    : PositivityTheory.ThKW.SplitChar.parts_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:45:04.068912+00:00
 -- url     : https://prove2.me/theorems/336cc593-727a-50ae-9c2e-9f75de301a1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0e.Thm_GlobalTheory_TwistRepCrys_finrank_fildR_of_equiv
 -- name    : GlobalTheory.TwistRepCrys.finrank_fildR_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:35.603729+00:00
 -- url     : https://prove2.me/theorems/5a0e097f-3edd-5f7a-8bc1-e6120fd197f7

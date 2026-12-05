@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c2.Thm_GlobalTheory_Mem_R3_cx_Iw_face
 -- name    : GlobalTheory.Mem.R3.cx_Iw_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:39.838614+00:00
 -- url     : https://prove2.me/theorems/99c2e7e3-c0e6-56a3-a431-bcc63a79ed8b

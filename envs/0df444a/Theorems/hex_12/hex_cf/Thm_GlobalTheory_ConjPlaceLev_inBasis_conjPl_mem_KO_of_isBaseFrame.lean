@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cf.Thm_GlobalTheory_ConjPlaceLev_inBasis_conjPl_mem_KO_of_isBaseFrame
 -- name    : GlobalTheory.ConjPlaceLev.inBasis_conjPl_mem_KO_of_isBaseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:50:58.611423+00:00
 -- url     : https://prove2.me/theorems/12cfdc33-e5c4-5502-b97f-cda49af3bdf0

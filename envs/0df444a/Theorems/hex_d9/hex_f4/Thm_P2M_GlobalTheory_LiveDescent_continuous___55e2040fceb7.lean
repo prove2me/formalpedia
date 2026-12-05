@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f4.Thm_P2M_GlobalTheory_LiveDescent_continuous___55e2040fceb7
 -- name    : P2M_GlobalTheory_LiveDescent_continuous___55e2040fceb7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:57.934805+00:00
 -- url     : https://prove2.me/theorems/d9f4f16a-3a13-51c7-94b6-f4914aeaeb1c

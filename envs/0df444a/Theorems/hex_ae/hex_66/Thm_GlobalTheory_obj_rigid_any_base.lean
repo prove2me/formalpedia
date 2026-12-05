@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_66.Thm_GlobalTheory_obj_rigid_any_base
 -- name    : GlobalTheory.obj_rigid_any_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:50:10.825271+00:00
 -- url     : https://prove2.me/theorems/ae66a28e-6af5-42a9-a081-5bb6a4d9c5bd

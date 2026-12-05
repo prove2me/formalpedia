@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5d.Thm_GlobalTheory_Unfold_SideEq_map_xsp
 -- name    : GlobalTheory.Unfold.SideEq.map_xsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:00:56.166751+00:00
 -- url     : https://prove2.me/theorems/5a5d9854-471e-59ab-8ed8-7971d81ee2c5

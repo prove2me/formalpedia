@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8a.Thm_GlobalTheory_SphTheta_TorusFirst_val_one_add_dInv
 -- name    : GlobalTheory.SphTheta.TorusFirst.val_one_add_dInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:15.332035+00:00
 -- url     : https://prove2.me/theorems/e38ac81d-7e80-58e5-8594-664e522c5f2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d3.Thm_GlobalTheory_Twist_SeeIsoRow_norm_sq_sEEofTT
 -- name    : GlobalTheory.Twist.SeeIsoRow.norm_sq_sEEofTT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:33.774541+00:00
 -- url     : https://prove2.me/theorems/22d39dc5-f821-564d-9724-7c1a108923a5

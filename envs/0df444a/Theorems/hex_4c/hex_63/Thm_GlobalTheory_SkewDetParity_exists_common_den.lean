@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_63.Thm_GlobalTheory_SkewDetParity_exists_common_den
 -- name    : GlobalTheory.SkewDetParity.exists_common_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:46:36.313393+00:00
 -- url     : https://prove2.me/theorems/4c63713e-b8e3-5396-9b06-7b028d45a5fb

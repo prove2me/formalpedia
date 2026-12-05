@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_00.Thm_GlobalTheory_HeckeRowsCompare_suppF_iff
 -- name    : GlobalTheory.HeckeRowsCompare.suppF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T14:21:57.064169+00:00
 -- url     : https://prove2.me/theorems/ac00f509-7592-57ce-9847-1f047b262174

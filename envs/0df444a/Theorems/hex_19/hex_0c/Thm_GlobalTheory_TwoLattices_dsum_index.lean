@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0c.Thm_GlobalTheory_TwoLattices_dsum_index
 -- name    : GlobalTheory.TwoLattices.dsum_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:48.668011+00:00
 -- url     : https://prove2.me/theorems/190c4544-1306-5db7-a344-4399e6632049

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_66.Thm_GlobalTheory_CompanionTheory_SmallIntegral_eq_zero_of_isIntegral_mul_of_small
 -- name    : GlobalTheory.CompanionTheory.SmallIntegral.eq_zero_of_isIntegral_mul_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:51.57714+00:00
 -- url     : https://prove2.me/theorems/a466412a-887a-5559-9b14-9f7d3655dc12

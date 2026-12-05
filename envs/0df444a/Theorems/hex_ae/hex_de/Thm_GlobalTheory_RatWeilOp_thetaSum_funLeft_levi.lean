@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_de.Thm_GlobalTheory_RatWeilOp_thetaSum_funLeft_levi
 -- name    : GlobalTheory.RatWeilOp.thetaSum_funLeft_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:15.331035+00:00
 -- url     : https://prove2.me/theorems/aedef428-496f-599d-8ff9-c2adb8431dc3

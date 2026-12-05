@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_24.Thm_GlobalTheory_TauFrame_conj_mem_subC
 -- name    : GlobalTheory.TauFrame.conj_mem_subC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:11.017009+00:00
 -- url     : https://prove2.me/theorems/dd247ab2-369a-57db-a401-c7cb688e26fc

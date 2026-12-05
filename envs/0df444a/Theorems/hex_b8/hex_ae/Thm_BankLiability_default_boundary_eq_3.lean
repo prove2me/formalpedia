@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ae.Thm_BankLiability_default_boundary_eq_3
 -- name    : BankLiability.default_boundary_eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:50:12.494731+00:00
 -- url     : https://prove2.me/theorems/b8aedac5-a81d-4253-a0ad-7eb8b2d91bd6

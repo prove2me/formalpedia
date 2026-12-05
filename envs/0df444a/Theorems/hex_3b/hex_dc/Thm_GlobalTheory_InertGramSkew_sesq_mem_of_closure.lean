@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dc.Thm_GlobalTheory_InertGramSkew_sesq_mem_of_closure
 -- name    : GlobalTheory.InertGramSkew.sesq_mem_of_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:57.908483+00:00
 -- url     : https://prove2.me/theorems/3bdc3059-0446-5626-b49f-efc6782be0d2

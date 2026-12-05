@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b4.Thm_GlobalTheory_TwistRenumber_reGL_mem_KO_iff
 -- name    : GlobalTheory.TwistRenumber.reGL_mem_KO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:39.895769+00:00
 -- url     : https://prove2.me/theorems/65b4d730-922d-515c-a7cb-587060c89236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f5.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_heckeVec_central
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.heckeVec_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:03.979961+00:00
 -- url     : https://prove2.me/theorems/dcf57f78-60f5-5d9a-a20d-cba10f815745

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c7.Thm_GlobalTheory_HolFrameLift_differentiableOn_mix
 -- name    : GlobalTheory.HolFrameLift.differentiableOn_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:41.864243+00:00
 -- url     : https://prove2.me/theorems/b1c7faab-b02a-517e-b78c-5d49afcb4a19

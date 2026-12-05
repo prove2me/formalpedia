@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_8e.Thm_GlobalTheory_DefU_InfDecomp_list_prod_map_mulSingle
 -- name    : GlobalTheory.DefU.InfDecomp.list_prod_map_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:17.970053+00:00
 -- url     : https://prove2.me/theorems/148e0de2-a753-51fa-adc4-1877a1c7152e

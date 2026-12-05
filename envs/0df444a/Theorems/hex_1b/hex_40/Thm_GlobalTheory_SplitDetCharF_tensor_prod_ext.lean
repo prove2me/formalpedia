@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_40.Thm_GlobalTheory_SplitDetCharF_tensor_prod_ext
 -- name    : GlobalTheory.SplitDetCharF.tensor_prod_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:33.830331+00:00
 -- url     : https://prove2.me/theorems/1b4057b3-377d-51c6-8a59-961f940def39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_GlobalTheory_Survey_ClusteredLetterwiseBoxes_frozenB_of
 -- name    : GlobalTheory.Survey.ClusteredLetterwiseBoxes.frozenB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:26.699342+00:00
 -- url     : https://prove2.me/theorems/37f0d279-5ef2-55df-b068-f298974954f2

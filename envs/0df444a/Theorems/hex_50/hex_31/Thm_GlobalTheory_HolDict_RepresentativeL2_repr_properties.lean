@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_31.Thm_GlobalTheory_HolDict_RepresentativeL2_repr_properties
 -- name    : GlobalTheory.HolDict.RepresentativeL2.repr_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:44.946482+00:00
 -- url     : https://prove2.me/theorems/5031aa2a-ff13-59b5-8921-63bdf2fd2942

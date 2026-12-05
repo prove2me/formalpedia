@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a3.Thm_GlobalTheory_contDiff_toCLM_of_continuous_oneParameter
 -- name    : GlobalTheory.contDiff_toCLM_of_continuous_oneParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:19.771437+00:00
 -- url     : https://prove2.me/theorems/a8a3c747-08a1-5e0f-9bf5-428ef8a08875

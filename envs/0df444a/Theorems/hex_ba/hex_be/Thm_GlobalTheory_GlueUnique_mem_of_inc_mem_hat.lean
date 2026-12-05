@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_be.Thm_GlobalTheory_GlueUnique_mem_of_inc_mem_hat
 -- name    : GlobalTheory.GlueUnique.mem_of_inc_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:26:01.950396+00:00
 -- url     : https://prove2.me/theorems/babe0b63-f226-5e01-bf7e-edee9dc114ef

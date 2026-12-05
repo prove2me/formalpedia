@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d2.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_dim_le
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:49:31.550688+00:00
 -- url     : https://prove2.me/theorems/e5d230c7-ed70-51d7-8f11-ed8bf8259617

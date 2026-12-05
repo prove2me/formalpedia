@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ea.Thm_GlobalTheory_T_mem_R1_iff_local_hom
 -- name    : GlobalTheory.T.mem_R1_iff_local_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:57.348424+00:00
 -- url     : https://prove2.me/theorems/51ea2e61-4673-57d1-95cc-14cda7505784

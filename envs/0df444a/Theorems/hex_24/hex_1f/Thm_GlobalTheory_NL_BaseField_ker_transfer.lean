@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1f.Thm_GlobalTheory_NL_BaseField_ker_transfer
 -- name    : GlobalTheory.NL.BaseField.ker_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:02:19.259553+00:00
 -- url     : https://prove2.me/theorems/241f5ea5-7b9c-5aae-9363-a2c41635d488

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f9.Thm_GlobalTheory_IntTerm_Term_Gq_ptOf_of_not_at
 -- name    : GlobalTheory.IntTerm.Term.Gq_ptOf_of_not_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:04.390871+00:00
 -- url     : https://prove2.me/theorems/54f9bc77-58f1-5c0f-a634-6de19504d48b

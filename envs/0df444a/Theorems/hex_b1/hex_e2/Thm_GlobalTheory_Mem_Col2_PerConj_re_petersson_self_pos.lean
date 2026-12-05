@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e2.Thm_GlobalTheory_Mem_Col2_PerConj_re_petersson_self_pos
 -- name    : GlobalTheory.Mem.Col2.PerConj.re_petersson_self_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:59:04.612992+00:00
 -- url     : https://prove2.me/theorems/b1e20186-ccc4-55d2-84b7-ee82d46f3491

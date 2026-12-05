@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e7.Thm_GlobalTheory_SphericalComm_exists_unif_of_not_dvd
 -- name    : GlobalTheory.SphericalComm.exists_unif_of_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:38.83599+00:00
 -- url     : https://prove2.me/theorems/16e75a68-b112-5f68-9959-e23cf40a4b89

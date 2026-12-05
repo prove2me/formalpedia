@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0e.Thm_GlobalTheory_rowForms_translate_unitary
 -- name    : GlobalTheory.rowForms_translate_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:19:12.47283+00:00
 -- url     : https://prove2.me/theorems/a00e05a7-9176-545a-868b-b4609167f6df

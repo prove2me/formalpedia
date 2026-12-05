@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4c.Thm_GlobalTheory_SgInf_list_sq_le
 -- name    : GlobalTheory.SgInf.list_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:59.427874+00:00
 -- url     : https://prove2.me/theorems/304cc7d1-9d51-5f89-a954-a0097791e343

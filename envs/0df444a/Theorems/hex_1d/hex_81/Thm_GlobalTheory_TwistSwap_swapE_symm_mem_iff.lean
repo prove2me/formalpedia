@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_81.Thm_GlobalTheory_TwistSwap_swapE_symm_mem_iff
 -- name    : GlobalTheory.TwistSwap.swapE_symm_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:22.330894+00:00
 -- url     : https://prove2.me/theorems/1d819528-786b-529e-9dde-4067d011a7d8

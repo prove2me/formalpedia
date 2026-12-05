@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d7.Thm_GlobalTheory_ThLoc_KapNonSplit_stable_latA
 -- name    : GlobalTheory.ThLoc.KapNonSplit.stable_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:27.412084+00:00
 -- url     : https://prove2.me/theorems/5ad7c6b8-ce57-56a2-afbf-94d4c15429bc

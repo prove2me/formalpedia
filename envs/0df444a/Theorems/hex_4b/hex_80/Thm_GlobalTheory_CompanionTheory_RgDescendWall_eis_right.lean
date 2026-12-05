@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_80.Thm_GlobalTheory_CompanionTheory_RgDescendWall_eis_right
 -- name    : GlobalTheory.CompanionTheory.RgDescendWall.eis_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:36.308017+00:00
 -- url     : https://prove2.me/theorems/4b80bc87-b234-5434-a7b5-0e799e1ed71c

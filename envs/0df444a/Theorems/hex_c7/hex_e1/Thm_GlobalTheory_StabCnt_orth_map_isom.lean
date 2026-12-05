@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e1.Thm_GlobalTheory_StabCnt_orth_map_isom
 -- name    : GlobalTheory.StabCnt.orth_map_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:53.440264+00:00
 -- url     : https://prove2.me/theorems/c7e1f9ff-9157-5b40-8643-1b856f45cfc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_75.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_inter_span_eq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.inter_span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:24.057671+00:00
 -- url     : https://prove2.me/theorems/4c752034-1a1f-5b15-a7d4-4bcacaa78937

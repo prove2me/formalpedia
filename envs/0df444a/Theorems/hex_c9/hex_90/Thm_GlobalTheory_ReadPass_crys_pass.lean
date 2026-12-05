@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_90.Thm_GlobalTheory_ReadPass_crys_pass
 -- name    : GlobalTheory.ReadPass.crys_pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:29.32496+00:00
 -- url     : https://prove2.me/theorems/c99091d3-429c-57e2-9c76-d4eebaa29930

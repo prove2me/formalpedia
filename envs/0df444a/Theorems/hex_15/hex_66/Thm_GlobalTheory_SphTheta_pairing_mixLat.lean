@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_66.Thm_GlobalTheory_SphTheta_pairing_mixLat
 -- name    : GlobalTheory.SphTheta.pairing_mixLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:24.210174+00:00
 -- url     : https://prove2.me/theorems/156640ff-d23b-52f8-bd60-e839c9f355be

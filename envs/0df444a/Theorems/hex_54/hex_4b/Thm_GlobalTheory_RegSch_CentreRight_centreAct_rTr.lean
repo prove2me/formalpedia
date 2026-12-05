@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4b.Thm_GlobalTheory_RegSch_CentreRight_centreAct_rTr
 -- name    : GlobalTheory.RegSch.CentreRight.centreAct_rTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:57.187984+00:00
 -- url     : https://prove2.me/theorems/544beda6-eb79-59a1-9aaf-d20c39892672

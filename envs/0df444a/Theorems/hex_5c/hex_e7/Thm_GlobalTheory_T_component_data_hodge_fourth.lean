@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e7.Thm_GlobalTheory_T_component_data_hodge_fourth
 -- name    : GlobalTheory.T.component_data_hodge_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:47.846056+00:00
 -- url     : https://prove2.me/theorems/5ce7eb5c-a9af-57a0-a01b-953a65ae354a

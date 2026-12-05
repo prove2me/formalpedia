@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_19.Thm_Formalism_IndefR_Eqv_KerDiag_ksub_closure_top
 -- name    : Formalism.IndefR.Eqv.KerDiag.ksub_closure_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:57.567594+00:00
 -- url     : https://prove2.me/theorems/0819345d-789b-5693-9ec7-4e1d493fdcad

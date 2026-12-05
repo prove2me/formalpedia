@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_26.Thm_GlobalTheory_EisCont_Smooth_MatSmooth_der
 -- name    : GlobalTheory.EisCont.Smooth.MatSmooth.der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:39.530661+00:00
 -- url     : https://prove2.me/theorems/6526a719-1625-5aed-b821-87b6f0a2dabe

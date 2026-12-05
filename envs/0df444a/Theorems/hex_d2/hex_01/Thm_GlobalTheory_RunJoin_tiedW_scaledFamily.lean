@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_01.Thm_GlobalTheory_RunJoin_tiedW_scaledFamily
 -- name    : GlobalTheory.RunJoin.tiedW_scaledFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:42.061807+00:00
 -- url     : https://prove2.me/theorems/d2011d4a-f6ca-51e3-8515-480e88dd3256

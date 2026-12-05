@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7c.Thm_GlobalTheory_ToricRational_finPart_of_isUnitOver
 -- name    : GlobalTheory.ToricRational.finPart_of_isUnitOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:46.199179+00:00
 -- url     : https://prove2.me/theorems/fc7c41d4-fad6-5c36-bec5-bc9c263c5c1e

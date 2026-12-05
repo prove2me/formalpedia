@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1f.Thm_GlobalTheory_T_integralFiniteAdeleIso_commutes_with_conjugation
 -- name    : GlobalTheory.T.integralFiniteAdeleIso_commutes_with_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:05.587489+00:00
 -- url     : https://prove2.me/theorems/fd1fee9c-a482-5d69-934f-72100fb28e66

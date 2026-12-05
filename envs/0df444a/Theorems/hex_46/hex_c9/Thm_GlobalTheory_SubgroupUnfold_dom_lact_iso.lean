@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c9.Thm_GlobalTheory_SubgroupUnfold_dom_lact_iso
 -- name    : GlobalTheory.SubgroupUnfold.dom_lact_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:43.450885+00:00
 -- url     : https://prove2.me/theorems/46c95c5d-4b9a-5236-b1cc-afa311740437

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ff.Thm_GlobalTheory_CompanionTheory_RgEisJRat_fix_aux
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.fix_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:59.723166+00:00
 -- url     : https://prove2.me/theorems/53ff4d00-0bb9-5f2f-94b8-0ffcefa3cb63

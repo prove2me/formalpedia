@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ec.Thm_GlobalTheory_SphAvg_exists_lift
 -- name    : GlobalTheory.SphAvg.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:37.991433+00:00
 -- url     : https://prove2.me/theorems/85ec88ee-ce0d-50bf-993b-0ecca77d1140

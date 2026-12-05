@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_1c.Thm_Formalism_FourierDecayAlt_P_CutHB_uwG_zero_of_G
 -- name    : Formalism.FourierDecayAlt.P.CutHB.uwG_zero_of_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:54:24.405083+00:00
 -- url     : https://prove2.me/theorems/d71c7928-7ade-5281-a62a-9a9e16696aac

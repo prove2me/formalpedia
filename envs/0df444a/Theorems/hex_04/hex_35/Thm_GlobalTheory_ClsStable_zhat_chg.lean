@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_35.Thm_GlobalTheory_ClsStable_zhat_chg
 -- name    : GlobalTheory.ClsStable.zhat_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:05.276439+00:00
 -- url     : https://prove2.me/theorems/04355eaa-21cc-5f61-89fc-a4b04edb9d44

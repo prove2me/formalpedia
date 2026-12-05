@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c1.Thm_GlobalTheory_T_restricted_system_killed_by_ideal
 -- name    : GlobalTheory.T.restricted_system_killed_by_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:46.956521+00:00
 -- url     : https://prove2.me/theorems/34c1ce17-429c-507b-a2ca-dd9c45ca7d61

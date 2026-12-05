@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1c.Thm_GlobalTheory_TwU_resV_phAt
 -- name    : GlobalTheory.TwU.resV_phAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:07.527677+00:00
 -- url     : https://prove2.me/theorems/a51c7bc5-292a-56ab-86a4-9c395f7d47d0

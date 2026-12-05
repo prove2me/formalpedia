@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b7.Thm_GlobalTheory_T_exists_biorthogonal_frame_of_saturated_flag
 -- name    : GlobalTheory.T.exists_biorthogonal_frame_of_saturated_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:05.818585+00:00
 -- url     : https://prove2.me/theorems/bfb7be04-df14-5a5c-9eeb-dc9d97e78f75

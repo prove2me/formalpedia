@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8b.Thm_GlobalTheory_SpecFactor_specAt_mem
 -- name    : GlobalTheory.SpecFactor.specAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:59:16.641549+00:00
 -- url     : https://prove2.me/theorems/2f8b65c5-af78-588b-9b16-12e642425a9f

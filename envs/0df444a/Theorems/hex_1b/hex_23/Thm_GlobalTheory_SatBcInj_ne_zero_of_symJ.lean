@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_23.Thm_GlobalTheory_SatBcInj_ne_zero_of_symJ
 -- name    : GlobalTheory.SatBcInj.ne_zero_of_symJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:46.100997+00:00
 -- url     : https://prove2.me/theorems/1b23ec0e-c60a-58ae-bc0d-edce00efb6af

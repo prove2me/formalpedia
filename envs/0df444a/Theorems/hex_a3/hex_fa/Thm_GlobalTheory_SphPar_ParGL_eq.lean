@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fa.Thm_GlobalTheory_SphPar_ParGL_eq
 -- name    : GlobalTheory.SphPar.ParGL.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:32:55.241094+00:00
 -- url     : https://prove2.me/theorems/a3fae3a7-d886-5b15-9642-5b0296ba7f0d

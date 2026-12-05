@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c6.Thm_GlobalTheory_T_fischer_pairing_adjoint_mixed_lower
 -- name    : GlobalTheory.T.fischer_pairing_adjoint_mixed_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:48.116289+00:00
 -- url     : https://prove2.me/theorems/75c6e364-14b5-5a3c-9fa6-8f0b51b31b8a

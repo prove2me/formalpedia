@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1f.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_entireForm_fe
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.entireForm_fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:23:16.446151+00:00
 -- url     : https://prove2.me/theorems/281f2a54-88bb-59b3-9046-3b8bb2eadb3f

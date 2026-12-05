@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e5.Thm_GlobalTheory_ArchRec_PairTensor_ctr_smul
 -- name    : GlobalTheory.ArchRec.PairTensor.ctr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:14.939554+00:00
 -- url     : https://prove2.me/theorems/cce5b7fa-1448-5c68-8a8a-7b02a2dca2eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_15.Thm_GlobalTheory_SeeConjRead_unipSym_conj_iff
 -- name    : GlobalTheory.SeeConjRead.unipSym_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:18:52.349632+00:00
 -- url     : https://prove2.me/theorems/18155045-bd28-5e34-8340-314725bdfed9

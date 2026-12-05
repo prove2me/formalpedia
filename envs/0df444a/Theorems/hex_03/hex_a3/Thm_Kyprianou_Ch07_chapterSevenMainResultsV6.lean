@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a3.Thm_Kyprianou_Ch07_chapterSevenMainResultsV6
 -- name    : Kyprianou.Ch07.chapterSevenMainResultsV6
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T05:50:59.804645+00:00
 -- url     : https://prove2.me/theorems/03a3f0e1-2f59-50d2-9a82-d54e08f7febd

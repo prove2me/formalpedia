@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_39.Thm_GlobalTheory_Survey_EmbeddingValuationsAnti_neg_b_lt_v
 -- name    : GlobalTheory.Survey.EmbeddingValuationsAnti.neg_b_lt_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:30.734556+00:00
 -- url     : https://prove2.me/theorems/51392eab-187e-5f24-958d-fbde364af00b

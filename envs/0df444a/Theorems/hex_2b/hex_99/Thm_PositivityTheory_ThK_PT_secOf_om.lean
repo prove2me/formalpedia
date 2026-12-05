@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_99.Thm_PositivityTheory_ThK_PT_secOf_om
 -- name    : PositivityTheory.ThK.PT.secOf_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:44.744021+00:00
 -- url     : https://prove2.me/theorems/2b99199b-062c-57cb-a62f-abeb02fb3374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9a.Thm_GlobalTheory_TwistChoice_goodData_of_tied
 -- name    : GlobalTheory.TwistChoice.goodData_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:19:40.221717+00:00
 -- url     : https://prove2.me/theorems/4a9a3b09-ec61-52d1-b896-f9d587ce4a01

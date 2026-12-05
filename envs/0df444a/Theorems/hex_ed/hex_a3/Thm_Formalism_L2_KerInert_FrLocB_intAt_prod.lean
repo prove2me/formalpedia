@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a3.Thm_Formalism_L2_KerInert_FrLocB_intAt_prod
 -- name    : Formalism.L2.KerInert.FrLocB.intAt_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:21:31.281356+00:00
 -- url     : https://prove2.me/theorems/eda339cb-fee8-5902-a311-610972744997

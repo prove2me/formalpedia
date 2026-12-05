@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ab.Thm_GlobalTheory_StabYFin_pos_compl
 -- name    : GlobalTheory.StabYFin.pos_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:25.386612+00:00
 -- url     : https://prove2.me/theorems/c6ab5489-bcd8-50dc-9063-e4a27649b52a

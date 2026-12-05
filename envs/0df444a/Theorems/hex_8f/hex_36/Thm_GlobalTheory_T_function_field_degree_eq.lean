@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_36.Thm_GlobalTheory_T_function_field_degree_eq
 -- name    : GlobalTheory.T.function_field_degree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:29.970394+00:00
 -- url     : https://prove2.me/theorems/8f366b1d-8a99-5704-8c19-e67a988e0383

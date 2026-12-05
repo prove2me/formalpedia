@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4f.Thm_PositivityTheory_ThKEst_CS_dot_single
 -- name    : PositivityTheory.ThKEst.CS.dot_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:52:57.536489+00:00
 -- url     : https://prove2.me/theorems/354f8dde-c7d0-5a03-800e-81da967c573f

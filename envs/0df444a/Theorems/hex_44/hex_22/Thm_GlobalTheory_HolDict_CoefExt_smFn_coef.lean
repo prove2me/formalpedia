@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_22.Thm_GlobalTheory_HolDict_CoefExt_smFn_coef
 -- name    : GlobalTheory.HolDict.CoefExt.smFn_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:02.711804+00:00
 -- url     : https://prove2.me/theorems/44224f46-d9bb-592e-9b60-05f2e7ac1622

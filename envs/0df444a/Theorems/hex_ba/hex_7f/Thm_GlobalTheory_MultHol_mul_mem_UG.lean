@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7f.Thm_GlobalTheory_MultHol_mul_mem_UG
 -- name    : GlobalTheory.MultHol.mul_mem_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:21:50.58854+00:00
 -- url     : https://prove2.me/theorems/ba7ff3f3-756e-5a70-88e0-dfe35d12e5be

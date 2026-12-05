@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_41.Thm_GlobalTheory_TeichGalois_map_zero_eq_zero
 -- name    : GlobalTheory.TeichGalois.map_zero_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:17.733822+00:00
 -- url     : https://prove2.me/theorems/f24127eb-f5b6-5083-bf27-86b13a373a46

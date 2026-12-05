@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e8.Thm_UpperTheory_FlipInt_invFourierSum_inv_mem
 -- name    : UpperTheory.FlipInt.invFourierSum_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:11.922265+00:00
 -- url     : https://prove2.me/theorems/eee8ea02-d3ff-510c-996f-f6f244a68f5f

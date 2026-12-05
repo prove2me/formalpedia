@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f3.Thm_GlobalTheory_KerWt_VV_le_WtPol
 -- name    : GlobalTheory.KerWt.VV_le_WtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:21:41.780386+00:00
 -- url     : https://prove2.me/theorems/b2f35b2c-7246-532c-a163-9e1951ea56cf

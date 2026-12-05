@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bc.Thm_GlobalTheory_Mem_Col2_DiaLat_exists_pull
 -- name    : GlobalTheory.Mem.Col2.DiaLat.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:09.694549+00:00
 -- url     : https://prove2.me/theorems/25bcbb9a-3360-5aed-bcc0-15b63647dbf0

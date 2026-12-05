@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_86.Thm_GlobalTheory_ThetaSchurBdd_trig_mul_eq
 -- name    : GlobalTheory.ThetaSchurBdd.trig_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:25.894029+00:00
 -- url     : https://prove2.me/theorems/0d864753-8294-54af-8bf4-de6850d5b95c

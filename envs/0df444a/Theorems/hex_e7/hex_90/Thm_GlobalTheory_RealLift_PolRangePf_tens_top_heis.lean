@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_90.Thm_GlobalTheory_RealLift_PolRangePf_tens_top_heis
 -- name    : GlobalTheory.RealLift.PolRangePf.tens_top_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:50:00.84849+00:00
 -- url     : https://prove2.me/theorems/e7906c5a-64cf-54aa-ad43-a5f486a837b8

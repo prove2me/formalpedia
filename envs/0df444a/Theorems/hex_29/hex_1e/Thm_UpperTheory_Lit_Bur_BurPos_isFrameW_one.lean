@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1e.Thm_UpperTheory_Lit_Bur_BurPos_isFrameW_one
 -- name    : UpperTheory.Lit.Bur.BurPos.isFrameW_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:16.164231+00:00
 -- url     : https://prove2.me/theorems/291e551e-d86f-54f0-a0bc-83a470f51daa

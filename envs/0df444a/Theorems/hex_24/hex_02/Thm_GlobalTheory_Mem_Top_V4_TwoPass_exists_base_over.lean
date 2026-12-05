@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_02.Thm_GlobalTheory_Mem_Top_V4_TwoPass_exists_base_over
 -- name    : GlobalTheory.Mem.Top.V4.TwoPass.exists_base_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:08:22.919055+00:00
 -- url     : https://prove2.me/theorems/24022d7c-620b-5321-8bf6-d4b76a935e91

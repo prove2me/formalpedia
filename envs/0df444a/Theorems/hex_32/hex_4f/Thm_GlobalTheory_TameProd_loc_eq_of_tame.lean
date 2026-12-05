@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4f.Thm_GlobalTheory_TameProd_loc_eq_of_tame
 -- name    : GlobalTheory.TameProd.loc_eq_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:27.328062+00:00
 -- url     : https://prove2.me/theorems/324f931f-e871-5c21-9830-5df5cd958115

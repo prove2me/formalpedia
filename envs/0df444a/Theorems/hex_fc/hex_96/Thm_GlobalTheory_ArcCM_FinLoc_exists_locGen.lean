@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_96.Thm_GlobalTheory_ArcCM_FinLoc_exists_locGen
 -- name    : GlobalTheory.ArcCM.FinLoc.exists_locGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:57.126924+00:00
 -- url     : https://prove2.me/theorems/fc96c1b5-b152-51cb-93aa-1f8dcf457c04

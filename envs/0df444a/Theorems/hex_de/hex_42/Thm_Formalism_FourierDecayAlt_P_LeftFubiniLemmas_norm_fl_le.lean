@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_42.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_norm_fl_le
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.norm_fl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:18.184032+00:00
 -- url     : https://prove2.me/theorems/de423318-999a-51a5-a680-acd17dc101c0

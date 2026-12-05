@@ -65918,7 +65918,7 @@
 {"parent": "FiniteEnergyPlane.exists_reebTube_coords_of_drift", "child": "FiniteEnergyPlane_Asymptotics", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_reebTube_coords_of_drift", "child": "FiniteEnergyPlane_Setting", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_rescaled_limit_of_tendsto_trivialCylinder", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_seq_disk_tendsto_trivialCylinder", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_seq_disk_tendsto_trivialCylinder", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_shiftA_comp_affine_of_range_eq", "child": "FiniteEnergyPlane.eq_of_aCoord_eq_of_proj_eq", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_shiftA_comp_affine_of_range_eq", "child": "FiniteEnergyPlane.exists_abs_aCoord_sub_log_le_of_isNondegenerateEnd", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_shiftA_comp_affine_of_range_eq", "child": "FiniteEnergyPlane.exists_eq_mul_add_of_norm_le_mul_add", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8f.Thm_GlobalTheory_ShortTimesTheta_weighted_sum
 -- name    : GlobalTheory.ShortTimesTheta.weighted_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:05.452221+00:00
 -- url     : https://prove2.me/theorems/2f8fedd3-c6c5-5992-8070-096e83404d87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1a.Thm_P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_mat_gen__c6752d9dbdc4
 -- name    : P2M_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_mat_gen__c6752d9dbdc4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:02:57.05048+00:00
 -- url     : https://prove2.me/theorems/851a8543-535a-5528-9714-9afc5de9b864

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3b.Thm_GlobalTheory_TwU_DatLoc_add_halfBO
 -- name    : GlobalTheory.TwU.DatLoc.add_halfBO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:40.179277+00:00
 -- url     : https://prove2.me/theorems/7d3b8c7b-7016-53c9-acb7-2d3b26e77b99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_98.Thm_GlobalTheory_StringDecomp_flatMap_single
 -- name    : GlobalTheory.StringDecomp.flatMap_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:54.599528+00:00
 -- url     : https://prove2.me/theorems/b4981597-b9ee-58ec-8748-daf2af269d02

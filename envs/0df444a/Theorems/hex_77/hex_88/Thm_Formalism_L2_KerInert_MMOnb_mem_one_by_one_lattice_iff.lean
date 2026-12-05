@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_88.Thm_Formalism_L2_KerInert_MMOnb_mem_one_by_one_lattice_iff
 -- name    : Formalism.L2.KerInert.MMOnb.mem_one_by_one_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:05.369681+00:00
 -- url     : https://prove2.me/theorems/7788c581-8dba-5438-98fd-6dc17b992573

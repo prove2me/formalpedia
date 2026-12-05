@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5d.Thm_GlobalTheory_TorFin_RightTr_isSkew_conj
 -- name    : GlobalTheory.TorFin.RightTr.isSkew_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:17.752657+00:00
 -- url     : https://prove2.me/theorems/ea5d8c52-d2d0-5e3c-a516-d923054339f2

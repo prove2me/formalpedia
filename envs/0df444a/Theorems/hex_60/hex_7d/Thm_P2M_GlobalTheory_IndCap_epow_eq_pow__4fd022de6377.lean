@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_7d.Thm_P2M_GlobalTheory_IndCap_epow_eq_pow__4fd022de6377
 -- name    : P2M_GlobalTheory_IndCap_epow_eq_pow__4fd022de6377
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:35.461363+00:00
 -- url     : https://prove2.me/theorems/607d92c5-17e1-5ce2-8a73-7227750ae4ee

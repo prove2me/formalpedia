@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_35.Thm_GlobalTheory_TraceOrth_conj_comp
 -- name    : GlobalTheory.TraceOrth.conj_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:59.856709+00:00
 -- url     : https://prove2.me/theorems/7b35a4c3-3c20-5df8-97b9-f510f04ff91d

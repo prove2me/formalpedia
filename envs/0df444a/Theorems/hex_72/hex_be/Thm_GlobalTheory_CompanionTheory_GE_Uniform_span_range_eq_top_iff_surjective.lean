@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_be.Thm_GlobalTheory_CompanionTheory_GE_Uniform_span_range_eq_top_iff_surjective
 -- name    : GlobalTheory.CompanionTheory.GE.Uniform.span_range_eq_top_iff_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:41.406453+00:00
 -- url     : https://prove2.me/theorems/72be3142-b1cd-5c06-96d7-25df9ba8d6b5

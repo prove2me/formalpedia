@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4e.Thm_GlobalTheory_T_gaussianTerm_measurable_and_stabilizer_invariant
 -- name    : GlobalTheory.T.gaussianTerm_measurable_and_stabilizer_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:25.503187+00:00
 -- url     : https://prove2.me/theorems/e34ece40-03c9-51dc-b23b-846be72f8f1c

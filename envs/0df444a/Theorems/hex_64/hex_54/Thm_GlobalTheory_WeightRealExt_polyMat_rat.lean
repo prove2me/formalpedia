@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_54.Thm_GlobalTheory_WeightRealExt_polyMat_rat
 -- name    : GlobalTheory.WeightRealExt.polyMat_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:46.808014+00:00
 -- url     : https://prove2.me/theorems/645437c7-78a8-55c1-a9bb-a3c3b481a13b

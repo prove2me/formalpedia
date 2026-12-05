@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1a.Thm_GlobalTheory_BCT_CentComm_commute_of_commute_separable
 -- name    : GlobalTheory.BCT.CentComm.commute_of_commute_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:21.500508+00:00
 -- url     : https://prove2.me/theorems/9d1a50b3-19f8-5fa6-b169-ffcd9c273793

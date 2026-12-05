@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_54.Thm_Formalism_FourierDecayAlt_P_CutBP_residual_pairing_eq_self_pairing
 -- name    : Formalism.FourierDecayAlt.P.CutBP.residual_pairing_eq_self_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:21:15.888412+00:00
 -- url     : https://prove2.me/theorems/3954c53c-1969-53cc-973a-922a5bcb06f7

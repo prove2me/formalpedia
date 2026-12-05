@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_00.Thm_Formalism_L2_Ker_latSum_congr
 -- name    : Formalism.L2.Ker.latSum_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:44.197956+00:00
 -- url     : https://prove2.me/theorems/ec00f291-f448-59aa-a995-1d7998df0284

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a5.Thm_PositivityTheory_Rg_Sw_HSt_CRSec_fM_line
 -- name    : PositivityTheory.Rg.Sw.HSt.CRSec.fM_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:52.876364+00:00
 -- url     : https://prove2.me/theorems/b7a57fb8-133a-594b-a5c1-73af7fdd8b62

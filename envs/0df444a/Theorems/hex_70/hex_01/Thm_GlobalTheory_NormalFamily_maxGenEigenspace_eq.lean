@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_01.Thm_GlobalTheory_NormalFamily_maxGenEigenspace_eq
 -- name    : GlobalTheory.NormalFamily.maxGenEigenspace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:23:31.133516+00:00
 -- url     : https://prove2.me/theorems/70013d18-d07e-553e-bdcd-e9e45787a431

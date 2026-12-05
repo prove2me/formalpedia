@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d6.Thm_GlobalTheory_CompanionTheory_GE_Comb_secs_inf
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.secs_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:04:08.353008+00:00
 -- url     : https://prove2.me/theorems/29d66388-c2c8-5d9a-9ed4-0b7b2017c250

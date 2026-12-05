@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_96.Thm_GlobalTheory_SmoothMultilinear_rep_mul
 -- name    : GlobalTheory.SmoothMultilinear.rep_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T14:59:16.074467+00:00
 -- url     : https://prove2.me/theorems/6696dc44-1bcb-5a03-b5d2-37a2a6f6bcf2

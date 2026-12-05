@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0f.Thm_GlobalTheory_T_irreducibleSubquotient_parabolicProductTwo_finiteLength
 -- name    : GlobalTheory.T.irreducibleSubquotient_parabolicProductTwo_finiteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:11.769152+00:00
 -- url     : https://prove2.me/theorems/330f5539-f56c-5cb4-821b-88f187c979b1

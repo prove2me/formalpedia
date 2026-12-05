@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f0.Thm_GlobalTheory_UnfoldSum_typeFrame_bas_inv
 -- name    : GlobalTheory.UnfoldSum.typeFrame_bas_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:41.799657+00:00
 -- url     : https://prove2.me/theorems/54f07852-1266-5c58-8f08-27342f385561

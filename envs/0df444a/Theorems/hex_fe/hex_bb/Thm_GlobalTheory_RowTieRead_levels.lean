@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_bb.Thm_GlobalTheory_RowTieRead_levels
 -- name    : GlobalTheory.RowTieRead.levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:28.405114+00:00
 -- url     : https://prove2.me/theorems/febb006c-1f60-50b7-aceb-2a2d4940d6cf

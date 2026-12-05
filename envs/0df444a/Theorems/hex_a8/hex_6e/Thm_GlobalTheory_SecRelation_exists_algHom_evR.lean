@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6e.Thm_GlobalTheory_SecRelation_exists_algHom_evR
 -- name    : GlobalTheory.SecRelation.exists_algHom_evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:50.778574+00:00
 -- url     : https://prove2.me/theorems/a86e4470-f5c4-5fd4-ac5a-a3fcc950f40a

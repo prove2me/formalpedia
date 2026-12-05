@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.pureJumpCreepingImpliesVigonIntegralFiniteV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T08:38:42.943805+00:00
 -- url     : https://prove2.me/submissions/e422a2ca-2f57-48f6-ae27-8c572b4bc82d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set

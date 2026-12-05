@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e9.Thm_PositivityTheory_RL_Fock_Heis_ccr
 -- name    : PositivityTheory.RL.Fock.Heis.ccr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:39:42.827243+00:00
 -- url     : https://prove2.me/theorems/13e9b745-35aa-5658-8b90-1911d362de1f

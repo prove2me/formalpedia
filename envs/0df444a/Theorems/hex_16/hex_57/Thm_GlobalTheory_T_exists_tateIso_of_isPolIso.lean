@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_57.Thm_GlobalTheory_T_exists_tateIso_of_isPolIso
 -- name    : GlobalTheory.T.exists_tateIso_of_isPolIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:32:56.290581+00:00
 -- url     : https://prove2.me/theorems/16572222-5d03-5cbd-9c14-5c1664bb99df

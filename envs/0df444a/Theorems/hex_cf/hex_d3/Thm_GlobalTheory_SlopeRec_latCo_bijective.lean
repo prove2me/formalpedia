@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d3.Thm_GlobalTheory_SlopeRec_latCo_bijective
 -- name    : GlobalTheory.SlopeRec.latCo_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:06:23.437504+00:00
 -- url     : https://prove2.me/theorems/cfd3a2fa-27d4-5608-a598-79182f7c268c

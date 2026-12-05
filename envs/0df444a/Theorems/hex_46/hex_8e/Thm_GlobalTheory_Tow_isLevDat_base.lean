@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8e.Thm_GlobalTheory_Tow_isLevDat_base
 -- name    : GlobalTheory.Tow.isLevDat_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:19:06.904427+00:00
 -- url     : https://prove2.me/theorems/468e541b-2992-53e9-9cb9-dcea5e40a5d9

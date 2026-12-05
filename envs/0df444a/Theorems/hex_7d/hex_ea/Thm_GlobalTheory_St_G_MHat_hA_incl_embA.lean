@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ea.Thm_GlobalTheory_St_G_MHat_hA_incl_embA
 -- name    : GlobalTheory.St.G.MHat.hA_incl_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:17.40752+00:00
 -- url     : https://prove2.me/theorems/7dea51d8-3d65-5bec-8e8b-1084a9960010

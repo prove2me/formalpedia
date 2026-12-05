@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e2.Thm_GlobalTheory_NatAtStd_eNat_std
 -- name    : GlobalTheory.NatAtStd.eNat_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:42.196889+00:00
 -- url     : https://prove2.me/theorems/63e252fc-5818-5e0e-90d0-0f85cbfcd761

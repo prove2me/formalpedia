@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_06.Thm_GlobalTheory_LevelIndexCompare_indexAtLevel_iff_outerClauses_and
 -- name    : GlobalTheory.LevelIndexCompare.indexAtLevel_iff_outerClauses_and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:44:04.023834+00:00
 -- url     : https://prove2.me/theorems/94066cf6-1d98-5186-acd7-a55ddcb6e880

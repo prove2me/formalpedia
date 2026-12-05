@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_43.Thm_GlobalTheory_WeylFour_IndOSelf_fourV_indO
 -- name    : GlobalTheory.WeylFour.IndOSelf.fourV_indO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:11.939699+00:00
 -- url     : https://prove2.me/theorems/75430f6a-edf3-5c2a-907c-fa3f6a1b8cc9

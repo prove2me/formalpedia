@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_74.Thm_GlobalTheory_Survey_ClusteredLetterwiseBoxes_base_of
 -- name    : GlobalTheory.Survey.ClusteredLetterwiseBoxes.base_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:48:06.686025+00:00
 -- url     : https://prove2.me/theorems/8e746379-286a-5ca1-8479-a9f9d24d4531

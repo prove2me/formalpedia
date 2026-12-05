@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5e.Thm_GlobalTheory_TraceIncl_mem_of_mem_span_image
 -- name    : GlobalTheory.TraceIncl.mem_of_mem_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:31.377175+00:00
 -- url     : https://prove2.me/theorems/905e69a0-1578-5235-b2f8-177f15464675

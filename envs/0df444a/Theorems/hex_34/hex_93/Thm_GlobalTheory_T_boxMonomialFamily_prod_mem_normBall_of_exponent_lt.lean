@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_93.Thm_GlobalTheory_T_boxMonomialFamily_prod_mem_normBall_of_exponent_lt
 -- name    : GlobalTheory.T.boxMonomialFamily_prod_mem_normBall_of_exponent_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:57.905468+00:00
 -- url     : https://prove2.me/theorems/34937fc7-09b7-5ba0-bdbf-121322e433f4

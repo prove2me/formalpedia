@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OW_ontoWeight_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OW.ontoWeight_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:03:12.525555+00:00
 -- url     : https://prove2.me/theorems/ed698f83-1973-55bc-8270-882eef22d9e8

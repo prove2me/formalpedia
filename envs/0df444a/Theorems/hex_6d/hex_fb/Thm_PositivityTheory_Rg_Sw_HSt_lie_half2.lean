@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fb.Thm_PositivityTheory_Rg_Sw_HSt_lie_half2
 -- name    : PositivityTheory.Rg.Sw.HSt.lie_half2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:58:52.591813+00:00
 -- url     : https://prove2.me/theorems/6dfbccc1-737e-51ec-80b7-3f66b36fc15b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_90.Thm_GlobalTheory_StdFrameModel_tmul_mem
 -- name    : GlobalTheory.StdFrameModel.tmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:23.264719+00:00
 -- url     : https://prove2.me/theorems/9c90e3fd-e167-5203-94a3-3aa2c46365cf

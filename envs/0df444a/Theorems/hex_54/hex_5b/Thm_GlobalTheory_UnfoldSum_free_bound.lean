@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5b.Thm_GlobalTheory_UnfoldSum_free_bound
 -- name    : GlobalTheory.UnfoldSum.free_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:54:52.775874+00:00
 -- url     : https://prove2.me/theorems/545bb938-ff3b-5d87-9bf7-f69e8e2e958d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_05.Thm_GlobalTheory_ExportSeries_DeltaExtremal_sum_drops
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.sum_drops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:45.51986+00:00
 -- url     : https://prove2.me/theorems/2a05a45f-6efb-5b92-89f3-467859e44389

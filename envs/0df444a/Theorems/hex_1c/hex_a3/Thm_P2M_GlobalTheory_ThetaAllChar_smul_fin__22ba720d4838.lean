@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a3.Thm_P2M_GlobalTheory_ThetaAllChar_smul_fin__22ba720d4838
 -- name    : P2M_GlobalTheory_ThetaAllChar_smul_fin__22ba720d4838
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.326816+00:00
 -- url     : https://prove2.me/theorems/1ca3adf8-84c9-5785-8c6c-55bfd7f249b3

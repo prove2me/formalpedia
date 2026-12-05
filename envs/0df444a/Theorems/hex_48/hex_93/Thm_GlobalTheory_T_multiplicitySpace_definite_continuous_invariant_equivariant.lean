@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_GlobalTheory_T_multiplicitySpace_definite_continuous_invariant_equivariant
 -- name    : GlobalTheory.T.multiplicitySpace_definite_continuous_invariant_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:42.166067+00:00
 -- url     : https://prove2.me/theorems/48938e99-2ef8-577f-8e72-4e0fb116e303

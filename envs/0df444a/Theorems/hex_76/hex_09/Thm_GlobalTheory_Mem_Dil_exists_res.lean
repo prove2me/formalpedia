@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_09.Thm_GlobalTheory_Mem_Dil_exists_res
 -- name    : GlobalTheory.Mem.Dil.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:00:14.944093+00:00
 -- url     : https://prove2.me/theorems/7609e934-1443-52d2-8245-fd323a9ac403

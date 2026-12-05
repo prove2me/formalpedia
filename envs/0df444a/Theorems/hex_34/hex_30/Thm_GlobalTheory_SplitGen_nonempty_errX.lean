@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_30.Thm_GlobalTheory_SplitGen_nonempty_errX
 -- name    : GlobalTheory.SplitGen.nonempty_errX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:26.934481+00:00
 -- url     : https://prove2.me/theorems/3430b720-e1e1-5f81-aacb-a51dfc9bc2ef

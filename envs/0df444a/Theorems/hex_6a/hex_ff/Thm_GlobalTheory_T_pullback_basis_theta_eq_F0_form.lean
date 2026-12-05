@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ff.Thm_GlobalTheory_T_pullback_basis_theta_eq_F0_form
 -- name    : GlobalTheory.T.pullback_basis_theta_eq_F0_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:06.651205+00:00
 -- url     : https://prove2.me/theorems/6aff2d55-d6c6-5d15-895e-ff739bc4ce49

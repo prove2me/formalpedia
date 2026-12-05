@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a4.Thm_GlobalTheory_T_sameAt_of_localization_eq
 -- name    : GlobalTheory.T.sameAt_of_localization_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:48.146644+00:00
 -- url     : https://prove2.me/theorems/f6a46bf7-61fa-542b-96c8-c819cc416a1a

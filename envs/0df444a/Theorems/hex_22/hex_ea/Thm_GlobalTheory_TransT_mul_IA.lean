@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ea.Thm_GlobalTheory_TransT_mul_IA
 -- name    : GlobalTheory.TransT.mul_IA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:24:33.985153+00:00
 -- url     : https://prove2.me/theorems/22ea2dc0-ebd7-48c6-ad2b-2188129b08b7

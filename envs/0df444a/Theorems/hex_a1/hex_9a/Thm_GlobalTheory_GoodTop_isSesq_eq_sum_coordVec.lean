@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9a.Thm_GlobalTheory_GoodTop_isSesq_eq_sum_coordVec
 -- name    : GlobalTheory.GoodTop.isSesq_eq_sum_coordVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:09.731556+00:00
 -- url     : https://prove2.me/theorems/a19ac98b-d10d-553b-b113-f28aae8f45f3

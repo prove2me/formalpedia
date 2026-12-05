@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a4.Thm_GlobalTheory_finite_module_killed_by_pow_of_not_isUnit
 -- name    : GlobalTheory.finite_module_killed_by_pow_of_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:00.678676+00:00
 -- url     : https://prove2.me/theorems/cba4e2a0-314a-583b-931f-9bb90a5b38e8

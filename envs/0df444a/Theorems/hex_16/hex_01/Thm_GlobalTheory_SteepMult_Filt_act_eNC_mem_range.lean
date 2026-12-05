@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_01.Thm_GlobalTheory_SteepMult_Filt_act_eNC_mem_range
 -- name    : GlobalTheory.SteepMult.Filt.act_eNC_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:06.557932+00:00
 -- url     : https://prove2.me/theorems/1601eb7d-f7fe-549e-a09b-649c1bd3099a

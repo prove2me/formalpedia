@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7a.Thm_GlobalTheory_T_cob2_cob1_eq_zero_of_isLaw
 -- name    : GlobalTheory.T.cob2_cob1_eq_zero_of_isLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:08.753501+00:00
 -- url     : https://prove2.me/theorems/9f7a5e3b-c0d3-5b53-9901-6cdb1751472b

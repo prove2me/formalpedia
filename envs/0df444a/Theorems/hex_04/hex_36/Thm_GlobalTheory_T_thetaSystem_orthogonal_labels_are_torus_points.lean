@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_36.Thm_GlobalTheory_T_thetaSystem_orthogonal_labels_are_torus_points
 -- name    : GlobalTheory.T.thetaSystem_orthogonal_labels_are_torus_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:44:07.291175+00:00
 -- url     : https://prove2.me/theorems/04366190-3428-5583-86cf-d6a3d50366e5

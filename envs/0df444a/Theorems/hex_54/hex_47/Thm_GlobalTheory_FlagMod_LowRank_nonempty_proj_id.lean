@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_47.Thm_GlobalTheory_FlagMod_LowRank_nonempty_proj_id
 -- name    : GlobalTheory.FlagMod.LowRank.nonempty_proj_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:20.755007+00:00
 -- url     : https://prove2.me/theorems/54472f4c-dd96-5e4a-9307-dd1ea573c9d4

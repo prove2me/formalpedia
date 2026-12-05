@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7e.Thm_GlobalTheory_SteepMult_TLie_sum_adP
 -- name    : GlobalTheory.SteepMult.TLie.sum_adP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:14.92265+00:00
 -- url     : https://prove2.me/theorems/807e1ba0-29a4-554f-a5b8-939dfef9b6e3

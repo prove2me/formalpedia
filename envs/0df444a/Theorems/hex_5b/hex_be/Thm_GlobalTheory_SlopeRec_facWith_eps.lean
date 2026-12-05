@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_be.Thm_GlobalTheory_SlopeRec_facWith_eps
 -- name    : GlobalTheory.SlopeRec.facWith_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:11.962532+00:00
 -- url     : https://prove2.me/theorems/5bbe1697-b2c2-5b11-b7e1-aba1bb6c8950

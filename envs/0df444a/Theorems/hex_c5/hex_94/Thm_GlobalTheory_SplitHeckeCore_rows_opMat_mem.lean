@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_94.Thm_GlobalTheory_SplitHeckeCore_rows_opMat_mem
 -- name    : GlobalTheory.SplitHeckeCore.rows_opMat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:50.664584+00:00
 -- url     : https://prove2.me/theorems/c5944313-009b-5006-a8f0-5bb64637d7a9

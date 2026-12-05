@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1c.Thm_GlobalTheory_T_isStdChar_neg_one_of_standardTraceAdelicAddChar
 -- name    : GlobalTheory.T.isStdChar_neg_one_of_standardTraceAdelicAddChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:55:23.319727+00:00
 -- url     : https://prove2.me/theorems/891c0ad7-dfb9-5411-b1fa-8b1c53a7e97c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d1.Thm_GlobalTheory_SplitLinear_off_det
 -- name    : GlobalTheory.SplitLinear.off_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:17.388499+00:00
 -- url     : https://prove2.me/theorems/10d1582a-86d3-559f-b56c-af32a85caa09

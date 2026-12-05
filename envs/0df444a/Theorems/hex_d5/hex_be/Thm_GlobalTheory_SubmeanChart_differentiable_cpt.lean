@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_be.Thm_GlobalTheory_SubmeanChart_differentiable_cpt
 -- name    : GlobalTheory.SubmeanChart.differentiable_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:42.766438+00:00
 -- url     : https://prove2.me/theorems/d5beb556-ab56-54c5-8b9c-cef916633af8

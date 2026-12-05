@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_12.Thm_GlobalTheory_T_adelicModule_norm_rationalUnit_eq_one
 -- name    : GlobalTheory.T.adelicModule_norm_rationalUnit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:18.498745+00:00
 -- url     : https://prove2.me/theorems/5c127e32-bba5-5c0c-95fe-e4c1683359b3

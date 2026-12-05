@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_24.Thm_GlobalTheory_SplitKernel_exists_jet_pt
 -- name    : GlobalTheory.SplitKernel.exists_jet_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:59.132838+00:00
 -- url     : https://prove2.me/theorems/2124366b-1405-5e85-b59e-96fac5f83e92

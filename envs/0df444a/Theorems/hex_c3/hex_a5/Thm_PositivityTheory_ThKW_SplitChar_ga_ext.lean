@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a5.Thm_PositivityTheory_ThKW_SplitChar_ga_ext
 -- name    : PositivityTheory.ThKW.SplitChar.ga_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:43:07.157614+00:00
 -- url     : https://prove2.me/theorems/c3a5ed0a-31b6-51c8-9c05-877053ad9696

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_P2M_GlobalTheory_IndCap_epow_restrict__c8075898cae4
 -- name    : P2M_GlobalTheory_IndCap_epow_restrict__c8075898cae4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:57.856406+00:00
 -- url     : https://prove2.me/theorems/4016b994-71a4-5ce6-b679-cedcf4318093

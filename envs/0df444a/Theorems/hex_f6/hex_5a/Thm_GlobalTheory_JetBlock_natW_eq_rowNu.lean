@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5a.Thm_GlobalTheory_JetBlock_natW_eq_rowNu
 -- name    : GlobalTheory.JetBlock.natW_eq_rowNu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:51:20.057867+00:00
 -- url     : https://prove2.me/theorems/f65af1cb-0f12-5feb-a32b-e9264059cf40

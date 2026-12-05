@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_67.Thm_GlobalTheory_UnfoldSum_free_small
 -- name    : GlobalTheory.UnfoldSum.free_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:16.287538+00:00
 -- url     : https://prove2.me/theorems/cb673b63-e5c4-5937-9856-0b2d35698ab8

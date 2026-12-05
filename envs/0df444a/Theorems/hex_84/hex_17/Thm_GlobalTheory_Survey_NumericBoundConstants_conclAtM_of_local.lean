@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_17.Thm_GlobalTheory_Survey_NumericBoundConstants_conclAtM_of_local
 -- name    : GlobalTheory.Survey.NumericBoundConstants.conclAtM_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:20:16.861138+00:00
 -- url     : https://prove2.me/theorems/84178a12-6eb6-5488-a59d-42c4d729eab6

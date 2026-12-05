@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_71.Thm_ErlangA_Abandonment_erlang_tendsto_of_load
 -- name    : ErlangA.Abandonment.erlang_tendsto_of_load
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:03:00.036664+00:00
 -- url     : https://prove2.me/theorems/fb7176cb-6d9a-45f6-a590-ae596d1785c7

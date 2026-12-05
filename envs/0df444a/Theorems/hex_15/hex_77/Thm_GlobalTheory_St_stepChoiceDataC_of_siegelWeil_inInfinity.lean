@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_77.Thm_GlobalTheory_St_stepChoiceDataC_of_siegelWeil_inInfinity
 -- name    : GlobalTheory.St.stepChoiceDataC_of_siegelWeil_inInfinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:56:01.850487+00:00
 -- url     : https://prove2.me/theorems/157758da-f4f8-514a-9e81-80afb7d4903a

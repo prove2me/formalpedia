@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5b.Thm_GlobalTheory_Chain_RealIt_TensorGlob_exists_globIt
 -- name    : GlobalTheory.Chain.RealIt.TensorGlob.exists_globIt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:30:41.588585+00:00
 -- url     : https://prove2.me/theorems/355b7fbd-f62e-563a-9361-eaee6e9c9a2a

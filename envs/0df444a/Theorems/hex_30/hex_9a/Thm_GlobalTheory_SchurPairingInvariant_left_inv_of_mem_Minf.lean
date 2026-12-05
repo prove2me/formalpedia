@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9a.Thm_GlobalTheory_SchurPairingInvariant_left_inv_of_mem_Minf
 -- name    : GlobalTheory.SchurPairingInvariant.left_inv_of_mem_Minf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:49:50.432559+00:00
 -- url     : https://prove2.me/theorems/309a676e-4be9-54fc-875d-7b35a950d92c

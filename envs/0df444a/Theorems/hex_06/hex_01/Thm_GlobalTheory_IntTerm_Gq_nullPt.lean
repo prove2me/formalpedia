@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_01.Thm_GlobalTheory_IntTerm_Gq_nullPt
 -- name    : GlobalTheory.IntTerm.Gq_nullPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:34.633639+00:00
 -- url     : https://prove2.me/theorems/06014168-a20a-5508-ab04-15df842beae7

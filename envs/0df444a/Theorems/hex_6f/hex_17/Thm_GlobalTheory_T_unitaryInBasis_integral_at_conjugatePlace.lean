@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_17.Thm_GlobalTheory_T_unitaryInBasis_integral_at_conjugatePlace
 -- name    : GlobalTheory.T.unitaryInBasis_integral_at_conjugatePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:54:10.817504+00:00
 -- url     : https://prove2.me/theorems/6f17a92a-3e3c-5ad2-a648-adc47fad70ea

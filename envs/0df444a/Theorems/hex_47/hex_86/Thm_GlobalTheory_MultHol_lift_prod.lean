@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_86.Thm_GlobalTheory_MultHol_lift_prod
 -- name    : GlobalTheory.MultHol.lift_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:19.857006+00:00
 -- url     : https://prove2.me/theorems/4786a60c-4dd6-523e-ab6f-10099ce9fc01

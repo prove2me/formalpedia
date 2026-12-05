@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cd.Thm_GlobalTheory_T_cmModelCoefficientSubring_dedekind_compatible_embedding
 -- name    : GlobalTheory.T.cmModelCoefficientSubring_dedekind_compatible_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:27:44.82089+00:00
 -- url     : https://prove2.me/theorems/12cd0bcb-51e6-5ab8-b68a-ea31600bcf4e

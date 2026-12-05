@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_27.Thm_GlobalTheory_StabCnt_adapt_inv
 -- name    : GlobalTheory.StabCnt.adapt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:22:48.079478+00:00
 -- url     : https://prove2.me/theorems/5827be1c-808c-5668-83d7-85bd0d6df83b

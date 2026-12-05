@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fa.Thm_GlobalTheory_CompanionTheory_CatPrism_pt_first
 -- name    : GlobalTheory.CompanionTheory.CatPrism.pt_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:10.818664+00:00
 -- url     : https://prove2.me/theorems/e3fa2c03-4ee8-5128-a5ea-68a848b0134a

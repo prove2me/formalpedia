@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0c.Thm_GlobalTheory_PlaceStable_wAt_wAt
 -- name    : GlobalTheory.PlaceStable.wAt_wAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:01.755562+00:00
 -- url     : https://prove2.me/theorems/350ce62d-bd0f-544c-91ad-34d884d14bed

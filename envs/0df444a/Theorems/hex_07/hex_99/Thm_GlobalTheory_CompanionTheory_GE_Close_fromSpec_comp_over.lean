@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_99.Thm_GlobalTheory_CompanionTheory_GE_Close_fromSpec_comp_over
 -- name    : GlobalTheory.CompanionTheory.GE.Close.fromSpec_comp_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:51.475235+00:00
 -- url     : https://prove2.me/theorems/07992efc-e8ed-596a-b0fe-844e6001e12b

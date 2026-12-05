@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d4.Thm_GlobalTheory_T_primeLevelStructureData_ranks_mod_prime
 -- name    : GlobalTheory.T.primeLevelStructureData_ranks_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:03.741075+00:00
 -- url     : https://prove2.me/theorems/45d471cd-deac-5fc4-a72f-6ec357ceda5b

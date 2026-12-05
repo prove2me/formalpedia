@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1d.Thm_GlobalTheory_T_inverse_selfDual_frame_standard_space_integral
 -- name    : GlobalTheory.T.inverse_selfDual_frame_standard_space_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:16:33.42562+00:00
 -- url     : https://prove2.me/theorems/a41d3a74-eb00-5929-ab7d-c5cc7d23f9cc

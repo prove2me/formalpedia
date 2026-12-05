@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9d.Thm_FiniteEnergyPlane_exists_reebFlow
 -- name    : FiniteEnergyPlane.exists_reebFlow
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T23:25:22.299868+00:00
 -- url     : https://prove2.me/theorems/b39d4aae-7e0b-5ff5-90ab-71eaf40795ba

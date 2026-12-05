@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_88.Thm_GlobalTheory_AdIsom_SelfDualGlue_coords_of_mem
 -- name    : GlobalTheory.AdIsom.SelfDualGlue.coords_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:29.054685+00:00
 -- url     : https://prove2.me/theorems/d088b81a-bbb1-524a-af37-af4da10366d1

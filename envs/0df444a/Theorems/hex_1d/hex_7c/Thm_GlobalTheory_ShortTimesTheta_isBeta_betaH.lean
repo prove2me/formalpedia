@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7c.Thm_GlobalTheory_ShortTimesTheta_isBeta_betaH
 -- name    : GlobalTheory.ShortTimesTheta.isBeta_betaH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:54:30.171846+00:00
 -- url     : https://prove2.me/theorems/1d7c8b33-bbc4-5a19-b2e4-9e7f92d16697

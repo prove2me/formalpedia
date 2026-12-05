@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_01.Thm_GlobalTheory_T_integralGL_conjPlace_of_selfDual_baseFrame
 -- name    : GlobalTheory.T.integralGL_conjPlace_of_selfDual_baseFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:29:00.760204+00:00
 -- url     : https://prove2.me/theorems/e801890d-1b89-59b9-9f85-3a46339e0cff

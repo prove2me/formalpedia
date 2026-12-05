@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a6.Thm_GlobalTheory_T_geometricLemma_of_bzFiniteness_of_filtration
 -- name    : GlobalTheory.T.geometricLemma_of_bzFiniteness_of_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:43.767329+00:00
 -- url     : https://prove2.me/theorems/e8a619da-1faf-5b8c-a031-a25db3443372

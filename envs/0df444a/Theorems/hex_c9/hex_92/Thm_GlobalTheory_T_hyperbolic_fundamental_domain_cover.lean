@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_GlobalTheory_T_hyperbolic_fundamental_domain_cover
 -- name    : GlobalTheory.T.hyperbolic_fundamental_domain_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:23:11.713794+00:00
 -- url     : https://prove2.me/theorems/c99257eb-95de-565b-8221-ea68f28eec8a

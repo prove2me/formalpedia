@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_GlobalTheory_localMass_le_genericMass_nine
 -- name    : GlobalTheory.localMass_le_genericMass_nine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:13:59.657033+00:00
 -- url     : https://prove2.me/theorems/7b85f5c9-3711-5893-a270-83051d7e6717

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9e.Thm_GlobalTheory_LeviDesc_LeviBlockConjugation_conj_blk
 -- name    : GlobalTheory.LeviDesc.LeviBlockConjugation.conj_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:12:40.441878+00:00
 -- url     : https://prove2.me/theorems/789e64ad-4fc9-5584-9b3e-eddb9579254e

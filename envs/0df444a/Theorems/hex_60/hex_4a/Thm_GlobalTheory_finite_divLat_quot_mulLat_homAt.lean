@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4a.Thm_GlobalTheory_finite_divLat_quot_mulLat_homAt
 -- name    : GlobalTheory.finite_divLat_quot_mulLat_homAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:20:38.65805+00:00
 -- url     : https://prove2.me/theorems/604a6b3f-4ab6-5546-ba15-51075e558442

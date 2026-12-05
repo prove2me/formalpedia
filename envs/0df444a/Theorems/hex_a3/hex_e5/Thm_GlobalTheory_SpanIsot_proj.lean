@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e5.Thm_GlobalTheory_SpanIsot_proj
 -- name    : GlobalTheory.SpanIsot.proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:24:25.833886+00:00
 -- url     : https://prove2.me/theorems/a3e56976-86cc-58cc-a8e6-d18c5d64590a

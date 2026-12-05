@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_47.Thm_GlobalTheory_LaStdEntries_La_std_rep
 -- name    : GlobalTheory.LaStdEntries.La_std_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:03.019115+00:00
 -- url     : https://prove2.me/theorems/03473943-1cb6-52e9-acaa-244cc401010d

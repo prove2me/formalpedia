@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a0.Thm_Formalism_FourierDecayAlt_P_CutBP_limEvT_of_dom
 -- name    : Formalism.FourierDecayAlt.P.CutBP.limEvT_of_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:07:24.018261+00:00
 -- url     : https://prove2.me/theorems/eea06f1a-d222-5e8b-beb0-c3387a385f1d

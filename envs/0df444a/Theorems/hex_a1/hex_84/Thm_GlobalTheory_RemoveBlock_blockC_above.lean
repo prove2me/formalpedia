@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_RemoveBlock_blockC_above
 -- name    : GlobalTheory.RemoveBlock.blockC_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:25:02.484754+00:00
 -- url     : https://prove2.me/theorems/a184cc59-8c03-5f3b-94e1-869d15419e78

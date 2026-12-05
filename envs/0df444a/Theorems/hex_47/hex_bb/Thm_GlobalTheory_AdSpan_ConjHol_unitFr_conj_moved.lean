@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bb.Thm_GlobalTheory_AdSpan_ConjHol_unitFr_conj_moved
 -- name    : GlobalTheory.AdSpan.ConjHol.unitFr_conj_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:04.51161+00:00
 -- url     : https://prove2.me/theorems/47bb78ba-cbe6-5627-b6f5-8f284235a4c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_20.Thm_GlobalTheory_SplitLinear_off_half
 -- name    : GlobalTheory.SplitLinear.off_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:00.734717+00:00
 -- url     : https://prove2.me/theorems/a5208f6a-df48-5068-91bc-e337d9ad24d3

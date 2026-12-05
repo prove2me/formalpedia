@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c6.Thm_GlobalTheory_T_exists_selfDual_frame_of_standard_selfDual_lattice
 -- name    : GlobalTheory.T.exists_selfDual_frame_of_standard_selfDual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:27.572671+00:00
 -- url     : https://prove2.me/theorems/84c60671-b6e5-5b2e-848c-5878f80315c4

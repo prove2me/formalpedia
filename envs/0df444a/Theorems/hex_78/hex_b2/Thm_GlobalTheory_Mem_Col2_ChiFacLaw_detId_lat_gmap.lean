@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b2.Thm_GlobalTheory_Mem_Col2_ChiFacLaw_detId_lat_gmap
 -- name    : GlobalTheory.Mem.Col2.ChiFacLaw.detId_lat_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:48:51.981481+00:00
 -- url     : https://prove2.me/theorems/78b27f63-db06-5a6a-aecd-e9f2a42fea58

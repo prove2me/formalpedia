@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1a.Thm_GlobalTheory_SplitIdem_singleAt_int
 -- name    : GlobalTheory.SplitIdem.singleAt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:48.932223+00:00
 -- url     : https://prove2.me/theorems/ab1ac3f7-93e2-5e79-aa79-e1361342660f

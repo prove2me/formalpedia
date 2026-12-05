@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ee.Thm_GlobalTheory_ArcCM_FinLoc_bound_of_mul_mem
 -- name    : GlobalTheory.ArcCM.FinLoc.bound_of_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:05:12.792939+00:00
 -- url     : https://prove2.me/theorems/51ee1bf8-8b9b-5a54-99f1-a94d4a10f580

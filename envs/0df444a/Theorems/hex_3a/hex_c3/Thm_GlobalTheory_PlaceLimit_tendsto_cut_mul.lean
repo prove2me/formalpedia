@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c3.Thm_GlobalTheory_PlaceLimit_tendsto_cut_mul
 -- name    : GlobalTheory.PlaceLimit.tendsto_cut_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:34.219336+00:00
 -- url     : https://prove2.me/theorems/3ac390a8-0846-596d-b2b4-049d8f40f532

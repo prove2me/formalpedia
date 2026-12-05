@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_GlobalTheory_TorFin_TorusExp_exp_smul_idem
 -- name    : GlobalTheory.TorFin.TorusExp.exp_smul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:33.318942+00:00
 -- url     : https://prove2.me/theorems/4e3c7c6a-70de-5e96-bb91-280c67eb95de

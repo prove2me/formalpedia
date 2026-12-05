@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2b.Thm_ErlangA_Abandonment_jagerman_expansion
 -- name    : ErlangA.Abandonment.jagerman_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:01:58.385552+00:00
 -- url     : https://prove2.me/theorems/de2b0016-61a9-47ab-98cb-08cfd3f616bf

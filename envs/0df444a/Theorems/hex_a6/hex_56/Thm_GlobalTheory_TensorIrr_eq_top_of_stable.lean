@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_56.Thm_GlobalTheory_TensorIrr_eq_top_of_stable
 -- name    : GlobalTheory.TensorIrr.eq_top_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:54:37.185599+00:00
 -- url     : https://prove2.me/theorems/a656062c-406c-5945-b960-79719449b9ee

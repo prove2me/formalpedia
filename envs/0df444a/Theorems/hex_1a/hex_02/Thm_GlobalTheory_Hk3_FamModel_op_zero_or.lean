@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_02.Thm_GlobalTheory_Hk3_FamModel_op_zero_or
 -- name    : GlobalTheory.Hk3.FamModel.op_zero_or
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:19.891485+00:00
 -- url     : https://prove2.me/theorems/1a0203a0-7d1c-54df-a062-6b0b77038d71

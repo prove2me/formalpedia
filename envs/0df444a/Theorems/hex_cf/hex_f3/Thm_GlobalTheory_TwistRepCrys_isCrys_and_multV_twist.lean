@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f3.Thm_GlobalTheory_TwistRepCrys_isCrys_and_multV_twist
 -- name    : GlobalTheory.TwistRepCrys.isCrys_and_multV_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:17:47.066007+00:00
 -- url     : https://prove2.me/theorems/cff31596-c39c-5650-9b6d-22ae3b378225

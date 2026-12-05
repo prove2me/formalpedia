@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5a.Thm_GlobalTheory_adicEmbedding_integral_place
 -- name    : GlobalTheory.adicEmbedding_integral_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:38.192542+00:00
 -- url     : https://prove2.me/theorems/5e5a25c6-44fd-577e-9196-032d8ffc393e

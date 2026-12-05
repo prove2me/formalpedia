@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_39.Thm_GlobalTheory_ExportPin_Model_reads_unique
 -- name    : GlobalTheory.ExportPin.Model.reads_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:51:21.966109+00:00
 -- url     : https://prove2.me/theorems/81390dd5-c666-5d75-b02d-99d4d6c40262

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_60.Thm_GlobalTheory_ArchGramFibre_exists_real_coords
 -- name    : GlobalTheory.ArchGramFibre.exists_real_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:45.700465+00:00
 -- url     : https://prove2.me/theorems/876085db-9779-5fcd-8fba-a21826fc0ec0

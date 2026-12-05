@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7f.Thm_GlobalTheory_PlaceTensorHeis_wAt_off
 -- name    : GlobalTheory.PlaceTensorHeis.wAt_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:24.736789+00:00
 -- url     : https://prove2.me/theorems/087f2aa7-542d-5ef7-ae6a-0a53447f375c

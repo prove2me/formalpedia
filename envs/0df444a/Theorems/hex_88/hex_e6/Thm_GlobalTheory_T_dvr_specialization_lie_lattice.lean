@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e6.Thm_GlobalTheory_T_dvr_specialization_lie_lattice
 -- name    : GlobalTheory.T.dvr_specialization_lie_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:32.933811+00:00
 -- url     : https://prove2.me/theorems/88e66f4d-8ecb-541f-b08c-8f0281be79d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_21.Thm_PI_AprimeInfW_fibEqI
 -- name    : PI.AprimeInfW.fibEqI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:17.812714+00:00
 -- url     : https://prove2.me/theorems/2021c18b-4ec4-5eae-8a4d-bb65e5301db3

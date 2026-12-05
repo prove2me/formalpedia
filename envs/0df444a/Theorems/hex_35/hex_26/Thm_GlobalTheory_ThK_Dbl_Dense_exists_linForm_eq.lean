@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_26.Thm_GlobalTheory_ThK_Dbl_Dense_exists_linForm_eq
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_linForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:43.332949+00:00
 -- url     : https://prove2.me/theorems/3526daf0-026c-58c7-b8d2-793b0bc8d3cf

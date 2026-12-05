@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b2.Thm_GlobalTheory_SeeConjGroup_Bwd_entry_zero
 -- name    : GlobalTheory.SeeConjGroup.Bwd.entry_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:23.556727+00:00
 -- url     : https://prove2.me/theorems/24b2045e-99d5-5623-9aaf-314d93d0f970

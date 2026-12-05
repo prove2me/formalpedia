@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c0.Thm_GlobalTheory_CompanionTheory_JacquetLeft_bernsteinZelevinsky
 -- name    : GlobalTheory.CompanionTheory.JacquetLeft.bernsteinZelevinsky
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:07:43.903582+00:00
 -- url     : https://prove2.me/theorems/a0c096e2-68b7-573b-b59b-3b8c807e69fa

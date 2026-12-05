@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_05.Thm_GlobalTheory_T_cusp_rep_unitary_twist_exists
 -- name    : GlobalTheory.T.cusp_rep_unitary_twist_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:16.623002+00:00
 -- url     : https://prove2.me/theorems/5a05da19-77ff-5046-b44d-c52e5d3e7b7f

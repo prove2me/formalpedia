@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e8.Thm_BankLiability_fair_rate_eq_2
 -- name    : BankLiability.fair_rate_eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:50:18.004038+00:00
 -- url     : https://prove2.me/theorems/69e88000-f0e8-490a-b474-6e53add1fe21

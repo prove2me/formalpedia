@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_27.Thm_PI_AprimeInfW_MuB_det_matI
 -- name    : PI.AprimeInfW.MuB.det_matI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:55:43.516651+00:00
 -- url     : https://prove2.me/theorems/162777d2-8dc9-5556-84d3-e1c2daaddcd1

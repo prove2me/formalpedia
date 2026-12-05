@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_69.Thm_GlobalTheory_TowerForm_coef_iso_iso
 -- name    : GlobalTheory.TowerForm.coef_iso_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:01.193904+00:00
 -- url     : https://prove2.me/theorems/14692918-19ad-5432-994a-69f102711345

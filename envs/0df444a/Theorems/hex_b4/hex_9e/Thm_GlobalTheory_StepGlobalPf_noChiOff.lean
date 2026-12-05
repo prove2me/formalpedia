@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9e.Thm_GlobalTheory_StepGlobalPf_noChiOff
 -- name    : GlobalTheory.StepGlobalPf.noChiOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:59:51.541301+00:00
 -- url     : https://prove2.me/theorems/b49e2a37-6fd0-58fa-923e-d9d66e4b93ad

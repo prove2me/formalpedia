@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ac.Thm_GlobalTheory_St_G_Stabk_fix_comb
 -- name    : GlobalTheory.St.G.Stabk.fix_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:48.341017+00:00
 -- url     : https://prove2.me/theorems/49acfa75-472f-5008-9e1a-db456e430aaf

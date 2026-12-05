@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5e.Thm_GlobalTheory_SemicharTrace_qH_eq
 -- name    : GlobalTheory.SemicharTrace.qH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:26.269101+00:00
 -- url     : https://prove2.me/theorems/195e77dc-8e4c-5459-9888-c2b39658b0bd

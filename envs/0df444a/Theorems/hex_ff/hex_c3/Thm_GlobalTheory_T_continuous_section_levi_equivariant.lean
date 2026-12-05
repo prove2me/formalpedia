@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c3.Thm_GlobalTheory_T_continuous_section_levi_equivariant
 -- name    : GlobalTheory.T.continuous_section_levi_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:46.860471+00:00
 -- url     : https://prove2.me/theorems/ffc38f65-1e40-59f7-aa67-e4be25880586

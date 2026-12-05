@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0c.Thm_GlobalTheory_LvT_WtSign_baseSigns_of_inAt
 -- name    : GlobalTheory.LvT.WtSign.baseSigns_of_inAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:17:53.283463+00:00
 -- url     : https://prove2.me/theorems/cb0cc958-4f00-50e5-8919-19348e7e795a

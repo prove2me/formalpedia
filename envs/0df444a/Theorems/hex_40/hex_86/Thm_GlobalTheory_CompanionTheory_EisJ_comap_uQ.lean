@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_86.Thm_GlobalTheory_CompanionTheory_EisJ_comap_uQ
 -- name    : GlobalTheory.CompanionTheory.EisJ.comap_uQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:12.953797+00:00
 -- url     : https://prove2.me/theorems/40869e14-f0bd-5eee-bf1c-6871d4539f3e

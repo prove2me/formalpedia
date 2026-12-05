@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_73.Thm_CrystallineSemistableComparison_HT_pd_id
 -- name    : CrystallineSemistableComparison.HT.pd_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:43.451285+00:00
 -- url     : https://prove2.me/theorems/c573338a-aaf4-525c-abca-e4934d98009a

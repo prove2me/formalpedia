@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_66.Thm_GlobalTheory_LevCong_cong_of_frame
 -- name    : GlobalTheory.LevCong.cong_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:35.065293+00:00
 -- url     : https://prove2.me/theorems/46666857-9230-505a-a886-502ce7ff3c1e

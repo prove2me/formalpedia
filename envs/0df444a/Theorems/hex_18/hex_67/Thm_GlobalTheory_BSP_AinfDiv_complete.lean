@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_67.Thm_GlobalTheory_BSP_AinfDiv_complete
 -- name    : GlobalTheory.BSP.AinfDiv.complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:09:07.504589+00:00
 -- url     : https://prove2.me/theorems/1867fd24-2b29-5057-9e7b-6184ab6ea61c

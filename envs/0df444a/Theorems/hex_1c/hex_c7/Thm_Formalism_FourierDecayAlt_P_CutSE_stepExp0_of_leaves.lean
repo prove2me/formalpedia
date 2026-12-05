@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c7.Thm_Formalism_FourierDecayAlt_P_CutSE_stepExp0_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutSE.stepExp0_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:35:12.066413+00:00
 -- url     : https://prove2.me/theorems/1cc70f37-a0fb-5f12-8d44-4e31878edd43

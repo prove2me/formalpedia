@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f7.Thm_GlobalTheory_ThetaSchurF_continuous_symplOF_left
 -- name    : GlobalTheory.ThetaSchurF.continuous_symplOF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:02.656679+00:00
 -- url     : https://prove2.me/theorems/0af76df4-01cb-5a7c-a32b-62a0ddd43592

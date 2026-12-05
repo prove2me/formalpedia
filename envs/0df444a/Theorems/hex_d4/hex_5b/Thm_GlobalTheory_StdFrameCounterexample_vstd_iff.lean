@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5b.Thm_GlobalTheory_StdFrameCounterexample_vstd_iff
 -- name    : GlobalTheory.StdFrameCounterexample.vstd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:44:11.065856+00:00
 -- url     : https://prove2.me/theorems/d45b13c4-6ba8-5b20-812d-2102c81fce8a

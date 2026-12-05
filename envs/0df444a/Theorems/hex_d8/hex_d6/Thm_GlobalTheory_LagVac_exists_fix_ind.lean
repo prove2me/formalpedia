@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d6.Thm_GlobalTheory_LagVac_exists_fix_ind
 -- name    : GlobalTheory.LagVac.exists_fix_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:12.326805+00:00
 -- url     : https://prove2.me/theorems/d8d695c7-f613-53a7-ae90-fa277a5941fd

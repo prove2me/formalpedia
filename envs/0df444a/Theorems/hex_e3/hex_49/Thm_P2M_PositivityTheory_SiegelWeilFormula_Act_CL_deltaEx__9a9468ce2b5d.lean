@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_49.Thm_P2M_PositivityTheory_SiegelWeilFormula_Act_CL_deltaEx__9a9468ce2b5d
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Act_CL_deltaEx__9a9468ce2b5d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:33:36.558682+00:00
 -- url     : https://prove2.me/theorems/e3496c35-f4a7-5616-b5cd-9d8369c63ba8

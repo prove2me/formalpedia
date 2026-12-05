@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d2.Thm_GlobalTheory_T_square_pull_bijective_of_acyclic
 -- name    : GlobalTheory.T.square_pull_bijective_of_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:19.704674+00:00
 -- url     : https://prove2.me/theorems/fdd24867-823d-5118-90a8-0d376c51322e

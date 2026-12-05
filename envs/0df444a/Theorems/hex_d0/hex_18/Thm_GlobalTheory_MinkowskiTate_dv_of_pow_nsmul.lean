@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_18.Thm_GlobalTheory_MinkowskiTate_dv_of_pow_nsmul
 -- name    : GlobalTheory.MinkowskiTate.dv_of_pow_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:05.022076+00:00
 -- url     : https://prove2.me/theorems/d018e2f4-b653-557e-bf2b-d241d09ceeb0

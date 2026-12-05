@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8b.Thm_GlobalTheory_CompanionTheory_GeoLink_geometricLemma
 -- name    : GlobalTheory.CompanionTheory.GeoLink.geometricLemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:54:48.936819+00:00
 -- url     : https://prove2.me/theorems/498b1ed2-ad32-5f6d-85eb-a99c7665ff73

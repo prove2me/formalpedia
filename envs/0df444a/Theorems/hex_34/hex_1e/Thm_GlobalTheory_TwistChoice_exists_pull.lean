@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1e.Thm_GlobalTheory_TwistChoice_exists_pull
 -- name    : GlobalTheory.TwistChoice.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:55.520973+00:00
 -- url     : https://prove2.me/theorems/341ebbe0-8ebe-54f3-8a0b-a25691ba0991

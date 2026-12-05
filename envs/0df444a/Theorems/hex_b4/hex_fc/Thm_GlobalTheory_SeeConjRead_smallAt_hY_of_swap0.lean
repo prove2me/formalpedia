@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fc.Thm_GlobalTheory_SeeConjRead_smallAt_hY_of_swap0
 -- name    : GlobalTheory.SeeConjRead.smallAt_hY_of_swap0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:33.738821+00:00
 -- url     : https://prove2.me/theorems/b4fc0552-b6f8-519d-8842-05663b9e5e3c

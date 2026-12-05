@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_17.Thm_Formalism_L2_KerInert_AlgP_prodFn_analytic
 -- name    : Formalism.L2.KerInert.AlgP.prodFn_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:47:52.476762+00:00
 -- url     : https://prove2.me/theorems/8717032d-e6c0-429d-9588-510528a15d00

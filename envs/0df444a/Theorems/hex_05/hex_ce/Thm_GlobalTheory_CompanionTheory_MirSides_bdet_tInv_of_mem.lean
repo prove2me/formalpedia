@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ce.Thm_GlobalTheory_CompanionTheory_MirSides_bdet_tInv_of_mem
 -- name    : GlobalTheory.CompanionTheory.MirSides.bdet_tInv_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:42.688857+00:00
 -- url     : https://prove2.me/theorems/05ce0b51-31e0-571f-aaa1-3563207c1485

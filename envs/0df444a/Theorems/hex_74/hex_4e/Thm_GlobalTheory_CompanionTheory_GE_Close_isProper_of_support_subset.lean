@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4e.Thm_GlobalTheory_CompanionTheory_GE_Close_isProper_of_support_subset
 -- name    : GlobalTheory.CompanionTheory.GE.Close.isProper_of_support_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:56:38.33911+00:00
 -- url     : https://prove2.me/theorems/744e5c18-7d50-5df7-87d5-f5ea306496e5

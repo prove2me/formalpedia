@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_20.Thm_PI_AprimeInfW_continuous_embHom
 -- name    : PI.AprimeInfW.continuous_embHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:50.228358+00:00
 -- url     : https://prove2.me/theorems/1e202a80-b532-5e72-bd40-db8dd7c00724

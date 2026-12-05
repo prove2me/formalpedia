@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0c.Thm_GlobalTheory_SphPar_Lab_move
 -- name    : GlobalTheory.SphPar.Lab.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:31:47.959904+00:00
 -- url     : https://prove2.me/theorems/5f0c1cae-28c9-5a8b-9e77-be682d72adcb

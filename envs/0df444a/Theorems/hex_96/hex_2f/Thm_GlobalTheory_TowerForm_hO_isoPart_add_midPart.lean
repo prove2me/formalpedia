@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2f.Thm_GlobalTheory_TowerForm_hO_isoPart_add_midPart
 -- name    : GlobalTheory.TowerForm.hO_isoPart_add_midPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:52.51529+00:00
 -- url     : https://prove2.me/theorems/962f0be4-7a70-5687-905a-2e317ed38da6

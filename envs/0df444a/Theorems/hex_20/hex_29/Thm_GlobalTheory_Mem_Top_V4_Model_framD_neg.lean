@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_29.Thm_GlobalTheory_Mem_Top_V4_Model_framD_neg
 -- name    : GlobalTheory.Mem.Top.V4.Model.framD_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:55.351413+00:00
 -- url     : https://prove2.me/theorems/2029bce6-fd66-544a-b55a-9b3078961f4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2b.Thm_GlobalTheory_exists_mem_one_sub_loc_dvd
 -- name    : GlobalTheory.exists_mem_one_sub_loc_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:29.847207+00:00
 -- url     : https://prove2.me/theorems/b82befd0-0178-55c5-bb77-7efa888d8000

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ad.Thm_GlobalTheory_SiegelSet_ConeConv_mem_cone_one
 -- name    : GlobalTheory.SiegelSet.ConeConv.mem_cone_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:44.907484+00:00
 -- url     : https://prove2.me/theorems/efadaaa5-0ef3-5274-973c-97d236d2450a

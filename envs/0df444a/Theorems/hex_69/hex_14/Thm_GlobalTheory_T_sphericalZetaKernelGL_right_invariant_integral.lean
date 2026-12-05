@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_14.Thm_GlobalTheory_T_sphericalZetaKernelGL_right_invariant_integral
 -- name    : GlobalTheory.T.sphericalZetaKernelGL_right_invariant_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:35.124459+00:00
 -- url     : https://prove2.me/theorems/6914d431-6ed9-569e-b3fe-89d08a3a5989

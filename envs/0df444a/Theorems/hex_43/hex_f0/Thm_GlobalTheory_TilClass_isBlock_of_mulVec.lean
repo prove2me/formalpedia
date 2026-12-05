@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f0.Thm_GlobalTheory_TilClass_isBlock_of_mulVec
 -- name    : GlobalTheory.TilClass.isBlock_of_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:11.070248+00:00
 -- url     : https://prove2.me/theorems/43f07ec5-3588-58c3-ba68-98327f27c8c6

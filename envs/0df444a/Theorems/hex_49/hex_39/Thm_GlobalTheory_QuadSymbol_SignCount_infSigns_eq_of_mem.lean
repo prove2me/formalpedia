@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_39.Thm_GlobalTheory_QuadSymbol_SignCount_infSigns_eq_of_mem
 -- name    : GlobalTheory.QuadSymbol.SignCount.infSigns_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:14.962115+00:00
 -- url     : https://prove2.me/theorems/49391684-eb9d-5992-90a2-f9fdc432b915

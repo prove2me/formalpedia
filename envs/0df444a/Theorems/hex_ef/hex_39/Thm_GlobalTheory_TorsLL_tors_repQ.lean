@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_39.Thm_GlobalTheory_TorsLL_tors_repQ
 -- name    : GlobalTheory.TorsLL.tors_repQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:02.624939+00:00
 -- url     : https://prove2.me/theorems/ef39bb32-aad1-513a-a1ba-472dab81a6a2

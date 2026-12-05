@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_UpperTheory_Lit_Bur_BlockEmb_blockW_mulVec_of_vanish
 -- name    : UpperTheory.Lit.Bur.BlockEmb.blockW_mulVec_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:24.019669+00:00
 -- url     : https://prove2.me/theorems/13b35469-22d2-55f2-ad11-eebfbbbd58dc

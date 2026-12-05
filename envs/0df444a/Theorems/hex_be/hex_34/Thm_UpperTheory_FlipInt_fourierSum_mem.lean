@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_34.Thm_UpperTheory_FlipInt_fourierSum_mem
 -- name    : UpperTheory.FlipInt.fourierSum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:18.485052+00:00
 -- url     : https://prove2.me/theorems/be346495-cea6-568e-9966-dfe61b1a73cd

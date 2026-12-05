@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0f.Thm_GlobalTheory_selfDual_inv_gram_integral
 -- name    : GlobalTheory.selfDual_inv_gram_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:09.348131+00:00
 -- url     : https://prove2.me/theorems/ac0f7704-8ebd-5b69-a90f-ede0f4136863

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_73.Thm_GlobalTheory_PairingLine_skew
 -- name    : GlobalTheory.PairingLine.skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:47.482751+00:00
 -- url     : https://prove2.me/theorems/8173f6d9-3357-5951-9ece-e36e71205199

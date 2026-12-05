@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ce.Thm_GlobalTheory_HeckeFrob_galSide
 -- name    : GlobalTheory.HeckeFrob.galSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:25.103231+00:00
 -- url     : https://prove2.me/theorems/1dce86a3-bb56-593c-8710-ad0237e49fcd

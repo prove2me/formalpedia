@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cf.Thm_GlobalTheory_LawDer_MonoIter_coeff_inr_of_unit
 -- name    : GlobalTheory.LawDer.MonoIter.coeff_inr_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:23.307961+00:00
 -- url     : https://prove2.me/theorems/accf16e0-b321-5e58-af14-7a8e3cbb9518

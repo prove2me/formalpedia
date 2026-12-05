@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a7.Thm_PositivityTheory_ThK_PT_isHerm_loc
 -- name    : PositivityTheory.ThK.PT.isHerm_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:19.999386+00:00
 -- url     : https://prove2.me/theorems/cea7638e-c2bd-5860-a18d-c610250c7a68

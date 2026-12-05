@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a8.Thm_GlobalTheory_MultHol_mulSingle_mem_UG
 -- name    : GlobalTheory.MultHol.mulSingle_mem_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:25.577295+00:00
 -- url     : https://prove2.me/theorems/4aa808e7-4fac-5616-a420-bf93fd333da6

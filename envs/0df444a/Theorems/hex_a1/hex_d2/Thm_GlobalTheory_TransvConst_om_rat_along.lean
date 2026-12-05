@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d2.Thm_GlobalTheory_TransvConst_om_rat_along
 -- name    : GlobalTheory.TransvConst.om_rat_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:55:25.048893+00:00
 -- url     : https://prove2.me/theorems/a1d29d29-4e39-5904-a31b-662fff53d86b

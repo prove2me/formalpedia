@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7e.Thm_GlobalTheory_GoodTop_MixSubst_alt_sum_two
 -- name    : GlobalTheory.GoodTop.MixSubst.alt_sum_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:03.658812+00:00
 -- url     : https://prove2.me/theorems/fa7e7fff-cbe2-5a40-93ef-69c732a31c7f

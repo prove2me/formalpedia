@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8b.Thm_FiniteEnergyPlane_exists_spanningDisk_charField_eq_smul_near_elliptic
 -- name    : FiniteEnergyPlane.exists_spanningDisk_charField_eq_smul_near_elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T20:55:06.538976+00:00
 -- url     : https://prove2.me/theorems/578b616d-18f2-518a-bd13-64a09e4d2853

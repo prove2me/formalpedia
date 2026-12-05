@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9f.Thm_GlobalTheory_T_disjoint_Pg_Q_of_core
 -- name    : GlobalTheory.T.disjoint_Pg_Q_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:41.132006+00:00
 -- url     : https://prove2.me/theorems/ae9f8c98-f1e0-5e6b-98e0-254fd560f7e5

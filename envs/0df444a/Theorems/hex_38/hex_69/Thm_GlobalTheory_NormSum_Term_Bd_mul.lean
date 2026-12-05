@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_69.Thm_GlobalTheory_NormSum_Term_Bd_mul
 -- name    : GlobalTheory.NormSum.Term.Bd.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:49:11.523545+00:00
 -- url     : https://prove2.me/theorems/3869bc53-9d74-5a13-bb1c-e96750df4578

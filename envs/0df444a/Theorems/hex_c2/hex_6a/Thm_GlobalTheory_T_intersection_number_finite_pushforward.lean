@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6a.Thm_GlobalTheory_T_intersection_number_finite_pushforward
 -- name    : GlobalTheory.T.intersection_number_finite_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:23:15.85924+00:00
 -- url     : https://prove2.me/theorems/c26a1b3f-e4d4-5b9f-9bdb-9f01ccc47010

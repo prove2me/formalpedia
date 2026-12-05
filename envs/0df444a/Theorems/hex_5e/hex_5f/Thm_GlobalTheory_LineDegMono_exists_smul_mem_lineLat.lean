@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5f.Thm_GlobalTheory_LineDegMono_exists_smul_mem_lineLat
 -- name    : GlobalTheory.LineDegMono.exists_smul_mem_lineLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:35:15.503351+00:00
 -- url     : https://prove2.me/theorems/5e5fa775-34fd-5eaf-bb7f-85e1e66ed15c

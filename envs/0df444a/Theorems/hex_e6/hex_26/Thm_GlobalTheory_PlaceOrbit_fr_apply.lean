@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_26.Thm_GlobalTheory_PlaceOrbit_fr_apply
 -- name    : GlobalTheory.PlaceOrbit.fr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:14:01.683656+00:00
 -- url     : https://prove2.me/theorems/e626c7dd-a544-525b-b29d-f69aa04ff38d

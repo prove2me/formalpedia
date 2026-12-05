@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_99.Thm_GlobalTheory_T_similitude_between_nonempty_spheres
 -- name    : GlobalTheory.T.similitude_between_nonempty_spheres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:33.867307+00:00
 -- url     : https://prove2.me/theorems/f8997ad9-9a66-52ed-9e87-13d0b2897aa3

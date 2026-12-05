@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0f.Thm_GlobalTheory_HolLowOnce_exists_ext_mem
 -- name    : GlobalTheory.HolLowOnce.exists_ext_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:17.252674+00:00
 -- url     : https://prove2.me/theorems/3b0f56ad-9271-5ada-9cf7-9b497986a011

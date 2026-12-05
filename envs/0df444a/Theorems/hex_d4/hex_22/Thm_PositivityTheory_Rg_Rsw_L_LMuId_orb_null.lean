@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_22.Thm_PositivityTheory_Rg_Rsw_L_LMuId_orb_null
 -- name    : PositivityTheory.Rg.Rsw.L.LMuId.orb_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:50.253386+00:00
 -- url     : https://prove2.me/theorems/d422b5ba-30dd-5b5a-95aa-8f73417ffee9

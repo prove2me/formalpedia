@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_47.Thm_GlobalTheory_TorsLL_free_finite
 -- name    : GlobalTheory.TorsLL.free_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:50.364544+00:00
 -- url     : https://prove2.me/theorems/d347e3f6-70f5-5f55-afa1-ae55d27d8249

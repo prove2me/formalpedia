@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_61.Thm_GlobalTheory_FlagAnti_rename_swapAt_monomial
 -- name    : GlobalTheory.FlagAnti.rename_swapAt_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:56:38.071817+00:00
 -- url     : https://prove2.me/theorems/6d610eb4-77cf-5320-b995-2334693a1351

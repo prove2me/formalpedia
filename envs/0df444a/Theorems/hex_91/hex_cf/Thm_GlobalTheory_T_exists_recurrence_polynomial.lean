@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cf.Thm_GlobalTheory_T_exists_recurrence_polynomial
 -- name    : GlobalTheory.T.exists_recurrence_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:32.927085+00:00
 -- url     : https://prove2.me/theorems/91cff9d9-63ed-5d41-92a0-aafe0bc8405c

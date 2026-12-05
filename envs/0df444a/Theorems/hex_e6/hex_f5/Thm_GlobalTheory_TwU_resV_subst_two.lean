@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f5.Thm_GlobalTheory_TwU_resV_subst_two
 -- name    : GlobalTheory.TwU.resV_subst_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:48:17.282144+00:00
 -- url     : https://prove2.me/theorems/e6f5b036-964a-5053-8bdb-2ca79298a0db

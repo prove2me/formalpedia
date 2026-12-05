@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_35.Thm_GlobalTheory_NablaFin_nablaT_finite
 -- name    : GlobalTheory.NablaFin.nablaT_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:33.286486+00:00
 -- url     : https://prove2.me/theorems/57354b45-11b8-5756-a51e-390e95cf10de

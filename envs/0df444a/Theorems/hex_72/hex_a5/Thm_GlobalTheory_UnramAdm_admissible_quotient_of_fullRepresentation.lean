@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a5.Thm_GlobalTheory_UnramAdm_admissible_quotient_of_fullRepresentation
 -- name    : GlobalTheory.UnramAdm.admissible_quotient_of_fullRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:49.438896+00:00
 -- url     : https://prove2.me/theorems/72a512dc-c186-5290-9ef7-cee032682b5e

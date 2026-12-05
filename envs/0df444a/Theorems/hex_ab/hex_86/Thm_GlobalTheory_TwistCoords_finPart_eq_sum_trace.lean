@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_86.Thm_GlobalTheory_TwistCoords_finPart_eq_sum_trace
 -- name    : GlobalTheory.TwistCoords.finPart_eq_sum_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:36:10.201241+00:00
 -- url     : https://prove2.me/theorems/ab86a23c-9877-53d2-8711-18bc62102719

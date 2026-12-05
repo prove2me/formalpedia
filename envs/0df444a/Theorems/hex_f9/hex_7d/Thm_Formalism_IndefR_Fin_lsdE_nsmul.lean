@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7d.Thm_Formalism_IndefR_Fin_lsdE_nsmul
 -- name    : Formalism.IndefR.Fin.lsdE_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:52:04.605044+00:00
 -- url     : https://prove2.me/theorems/f97da2d0-5771-5a59-9b9c-d4890ba6b95c

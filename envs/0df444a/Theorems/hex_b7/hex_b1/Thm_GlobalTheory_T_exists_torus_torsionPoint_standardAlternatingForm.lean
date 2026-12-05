@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b1.Thm_GlobalTheory_T_exists_torus_torsionPoint_standardAlternatingForm
 -- name    : GlobalTheory.T.exists_torus_torsionPoint_standardAlternatingForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:31:44.678266+00:00
 -- url     : https://prove2.me/theorems/b7b11bf5-8dd8-514e-8ec0-3f2bfce25023

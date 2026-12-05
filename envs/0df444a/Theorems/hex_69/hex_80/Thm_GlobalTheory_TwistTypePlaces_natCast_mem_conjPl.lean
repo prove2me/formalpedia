@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_80.Thm_GlobalTheory_TwistTypePlaces_natCast_mem_conjPl
 -- name    : GlobalTheory.TwistTypePlaces.natCast_mem_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:41.834401+00:00
 -- url     : https://prove2.me/theorems/69808466-1d89-5bf5-aaf5-e3a14ce1b0df

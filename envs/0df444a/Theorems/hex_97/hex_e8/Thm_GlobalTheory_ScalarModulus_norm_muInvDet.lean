@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e8.Thm_GlobalTheory_ScalarModulus_norm_muInvDet
 -- name    : GlobalTheory.ScalarModulus.norm_muInvDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:59:28.649178+00:00
 -- url     : https://prove2.me/theorems/97e8ac71-431e-572e-883b-6c19ebb8708e

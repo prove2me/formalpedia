@@ -6058,8 +6058,8 @@
 {"parent": "Formalism.MainNotions.KappaEndpoints.fifth_second_iff_third", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_MassAndBranchingHypotheses", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.KappaEndpoints.fifth_second_iff_third", "child": "Formalism_FlagUnipotentLattices_IdealCountLeWAsm", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.KappaEndpoints.fifth_second_iff_third", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_Minkowski", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.theta_mem", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OnePosOf", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.TestSideCounting.theta_mem", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_ThetaInjHd", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.theta_mem", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_OnePosOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.TestSideCounting.theta_mem", "child": "Formalism_SharpRestriction_GrowthBounds_DualFockLinear_ThetaInjHd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockAlg.fin_harm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockHarmonicsGradedCompactStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockAlg.fin_harm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockHarmonicMemFiniteDimensionalCompactStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.Fake.cx_zero", "child": "GroundTheory_HeightsAndTheta_Heights_Regularisation_BoundedStatements", "via": ["solution", "statement"]}
@@ -35702,12 +35702,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalIdeleSndSelf", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsRationalUnitaryDeterminantMapRationalUnitaryTo", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalIdeleSndSelf", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalIdeleSndSelf", "child": "Formalism.L2.Host.Frame.iso_coe", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunctA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_GroupCohomology_InnerHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPair", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_NormOpen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunct", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPairDefs", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunctA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_GroupCohomology_InnerHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPair", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_NormOpen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunct", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPairDefs", "via": ["solution", "statement"]}
 {"parent": "MassDataIdxSteps.adq_z_cong", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelStructures_FrameStd", "via": ["solution", "statement"]}
 {"parent": "MassDataIdxSteps.adq_z_cong", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_AdqHRRatV", "via": ["solution", "statement"]}
 {"parent": "MassDataIdxSteps.adq_z_cong", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_ParabolicImageOfBasisAdapted", "via": ["solution", "statement"]}
@@ -50108,9 +50108,9 @@
 {"parent": "UpperTheory.V.UnitaryThreeInertia.diag_eq_of_tri", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_DiagEq", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.UnitaryThreeInertia.diag_eq_of_tri", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_FiniteResidue", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.UnitaryThreeInertia.diag_eq_of_tri", "child": "UpperTheory.V.ThmBab.a", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism_LocalToGlobal_Columns_CoefModAt", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism_LocalToGlobal_Columns_CoefModAt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.dual_at", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveMult.GenTr.map_phiSeq", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GelfandOperatorCenterExpansion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveMult.GenTr.map_phiSeq", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveSt", "via": ["solution", "statement"]}
@@ -52950,13 +52950,13 @@
 {"parent": "GlobalTheory.SUCong.goodRing_intA_of_unr", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SUCong.goodRing_intA_of_unr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalRingGoodAtUniformizer", "via": ["solution", "statement"]}
 {"parent": "CountingLLL_DetCount_CL_EnumA", "child": "CountingLLL_DetCount_CL_Core", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LenQuotSpanNeTopDvr", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LogbHBNonneg", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FrobeniusStatementOfFontaine", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_StatementFamilies_ArcLiftingSetup", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsLiftFLeSgOfThick", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_NDLocE", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_AdmBoundsBOfAdm", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LenQuotSpanNeTopDvr", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_LogbHBNonneg", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FrobeniusStatementOfFontaine", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_StatementFamilies_ArcLiftingSetup", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ExistsLiftFLeSgOfThick", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_NDLocE", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism_SharpRestriction_LevelLetterCocycles_AdmBoundsBOfAdm", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Ln17.stmt_holds", "child": "Formalism.MainNotions.N.FrobeniusPowerSeries.C0", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlueTwo", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlueTwo", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["statement"]}
@@ -71066,18 +71066,18 @@
 {"parent": "Formalism.MainNotions.G.ExtremalProjector.cA_succ", "child": "Formalism_SharpRestriction_GrowthBounds_TruncatedChains_CommPow", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafGlueTwoPfFP.pushout_finitePresentation_of_quasiSeparated", "child": "Development_EtaleCohomology_EtaleSheaves_LeafGlueTwoPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafGlueTwoPfFP.pushout_finitePresentation_of_quasiSeparated", "child": "Development_EtaleCohomology_EtaleSheaves_LeafGlueTwoPfFP", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicTateMaximalIdealKillsFirstCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCyclotomicTowerLevelGeneratorPropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsTateOperatorLevelComplementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicTowerFixedIffMemCompletedIntegersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1BallCocycleLogCyclotomic", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicCharacterPadicBasicProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TateDecompositionCompletedCyclotomicIntegersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["statement"]}
-{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousOrbitPadicComplex", "via": ["statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicTateMaximalIdealKillsFirstCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCyclotomicTowerLevelGeneratorPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsTateOperatorLevelComplementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicTowerFixedIffMemCompletedIntegersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1BallCocycleLogCyclotomic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicCharacterPadicBasicProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TateDecompositionCompletedCyclotomicIntegersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Cyc.LogClass.logC_hinf", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContinuousOrbitPadicComplex", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.BlockEmbeddingFactors.blockEmb_in", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_BlockEmbeddingFactors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.BlockEmbeddingFactors.blockEmb_in", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SplitDoublingNBlock", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NonDegSquare.kp_gp", "child": "Development_AbelianVarietyTheory_Definitions_Jets_IsSelfOf", "via": ["solution", "statement"]}

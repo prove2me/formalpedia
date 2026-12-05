@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1e.Thm_GlobalTheory_ZH_PerpCharacter_exists_torus_point_eStd
 -- name    : GlobalTheory.ZH.PerpCharacter.exists_torus_point_eStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:18:11.066067+00:00
 -- url     : https://prove2.me/theorems/fc1e6ff5-3ffc-589d-9f62-e1a64d738ee2

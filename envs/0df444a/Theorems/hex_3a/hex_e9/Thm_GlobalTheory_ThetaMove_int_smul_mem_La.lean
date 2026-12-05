@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e9.Thm_GlobalTheory_ThetaMove_int_smul_mem_La
 -- name    : GlobalTheory.ThetaMove.int_smul_mem_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:57.712939+00:00
 -- url     : https://prove2.me/theorems/3ae9ad05-e849-5e99-9761-6339dab58c90

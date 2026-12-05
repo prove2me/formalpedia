@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8a.Thm_GlobalTheory_TwU_resV_CX
 -- name    : GlobalTheory.TwU.resV_CX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:47:30.395879+00:00
 -- url     : https://prove2.me/theorems/b98a6753-9bd2-5d2c-bcbc-5876fe5f0566

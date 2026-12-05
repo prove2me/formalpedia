@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7b.Thm_GlobalTheory_GalLift_BaseEquiv_base_equiv
 -- name    : GlobalTheory.GalLift.BaseEquiv.base_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:15:35.771933+00:00
 -- url     : https://prove2.me/theorems/7d7bdd62-0e12-5efc-b85f-a63b352555a0

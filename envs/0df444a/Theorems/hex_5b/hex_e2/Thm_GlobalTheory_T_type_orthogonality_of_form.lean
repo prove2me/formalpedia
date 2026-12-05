@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e2.Thm_GlobalTheory_T_type_orthogonality_of_form
 -- name    : GlobalTheory.T.type_orthogonality_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:02:11.552865+00:00
 -- url     : https://prove2.me/theorems/5be2deb8-8be8-53dd-8d4a-a0ed4d63bc12

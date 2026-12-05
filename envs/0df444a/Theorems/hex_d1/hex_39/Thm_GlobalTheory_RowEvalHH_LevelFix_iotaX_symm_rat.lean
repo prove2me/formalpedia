@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_39.Thm_GlobalTheory_RowEvalHH_LevelFix_iotaX_symm_rat
 -- name    : GlobalTheory.RowEvalHH.LevelFix.iotaX_symm_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:22.614347+00:00
 -- url     : https://prove2.me/theorems/d1390fff-71c2-564f-8fc2-2cae9c9cdfb5

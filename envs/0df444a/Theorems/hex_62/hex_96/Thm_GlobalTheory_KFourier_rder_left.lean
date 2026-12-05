@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_96.Thm_GlobalTheory_KFourier_rder_left
 -- name    : GlobalTheory.KFourier.rder_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:13.254477+00:00
 -- url     : https://prove2.me/theorems/629665cc-8696-5a5a-9e00-82a34aa8e621

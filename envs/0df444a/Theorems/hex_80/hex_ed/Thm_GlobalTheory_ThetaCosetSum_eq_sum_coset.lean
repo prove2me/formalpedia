@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ed.Thm_GlobalTheory_ThetaCosetSum_eq_sum_coset
 -- name    : GlobalTheory.ThetaCosetSum.eq_sum_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:51.401632+00:00
 -- url     : https://prove2.me/theorems/80edec5e-03e2-5b04-8450-80457285fe24

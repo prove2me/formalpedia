@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b6.Thm_GlobalTheory_NormExpo_expo_compNorm_conjugate
 -- name    : GlobalTheory.NormExpo.expo_compNorm_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:53:32.918613+00:00
 -- url     : https://prove2.me/theorems/85b69605-7a2f-524f-9fef-6e9d7cc5a092

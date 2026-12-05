@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e9.Thm_GlobalTheory_Mem_HostFrames_stdLat_diag
 -- name    : GlobalTheory.Mem.HostFrames.stdLat_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:21.495813+00:00
 -- url     : https://prove2.me/theorems/8ee959e2-458e-5341-8f18-f39a38c2bbb5

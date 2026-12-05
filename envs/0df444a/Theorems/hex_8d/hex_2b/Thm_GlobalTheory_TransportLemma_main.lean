@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2b.Thm_GlobalTheory_TransportLemma_main
 -- name    : GlobalTheory.TransportLemma.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:55.616886+00:00
 -- url     : https://prove2.me/theorems/8d2b3632-1b60-5fd3-8630-14914f465b74

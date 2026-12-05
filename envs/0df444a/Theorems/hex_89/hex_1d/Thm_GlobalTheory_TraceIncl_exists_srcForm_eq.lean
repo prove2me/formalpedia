@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1d.Thm_GlobalTheory_TraceIncl_exists_srcForm_eq
 -- name    : GlobalTheory.TraceIncl.exists_srcForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:12.72524+00:00
 -- url     : https://prove2.me/theorems/891d9fd4-730d-5daf-8509-4afd3e43b003

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f9.Thm_GlobalTheory_LowRowFock_fock_prod_of_supported
 -- name    : GlobalTheory.LowRowFock.fock_prod_of_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:24.483567+00:00
 -- url     : https://prove2.me/theorems/93f929e8-ba76-54a3-8de4-2df3d93507d5

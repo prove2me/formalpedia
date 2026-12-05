@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ba.Thm_GlobalTheory_UAut_foldr_add
 -- name    : GlobalTheory.UAut.foldr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:58:58.511171+00:00
 -- url     : https://prove2.me/theorems/6eba9bd0-4a35-5143-a2b7-8be09da7e515

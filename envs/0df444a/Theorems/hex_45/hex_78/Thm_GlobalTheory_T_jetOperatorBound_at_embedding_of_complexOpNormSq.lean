@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_78.Thm_GlobalTheory_T_jetOperatorBound_at_embedding_of_complexOpNormSq
 -- name    : GlobalTheory.T.jetOperatorBound_at_embedding_of_complexOpNormSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:03.883842+00:00
 -- url     : https://prove2.me/theorems/4578a6c5-feb7-5d0b-a1e5-770b0a9ed3d0

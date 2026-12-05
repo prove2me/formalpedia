@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_17.Thm_GlobalTheory_T_selfDualLattice_inverseGram_localBasis_integral
 -- name    : GlobalTheory.T.selfDualLattice_inverseGram_localBasis_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:43.14564+00:00
 -- url     : https://prove2.me/theorems/9a17e6bd-d936-52c6-bad1-b1c87276cae9

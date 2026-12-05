@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_83.Thm_GlobalTheory_UnitaryTrick_position_lie
 -- name    : GlobalTheory.UnitaryTrick.position_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:07.400806+00:00
 -- url     : https://prove2.me/theorems/088336a5-52e6-514a-81fa-270379f074a4

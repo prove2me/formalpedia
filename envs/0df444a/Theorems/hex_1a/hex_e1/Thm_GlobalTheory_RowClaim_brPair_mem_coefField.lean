@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e1.Thm_GlobalTheory_RowClaim_brPair_mem_coefField
 -- name    : GlobalTheory.RowClaim.brPair_mem_coefField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:48:50.174946+00:00
 -- url     : https://prove2.me/theorems/1ae1a196-75d8-5143-a026-59ad092480d7

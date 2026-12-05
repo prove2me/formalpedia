@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d1.Thm_PositivityTheory_RgUd_Exp_centralProd2
 -- name    : PositivityTheory.RgUd.Exp.centralProd2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:15.525245+00:00
 -- url     : https://prove2.me/theorems/b9d128fa-b611-5673-a2d8-e1ede158e08e

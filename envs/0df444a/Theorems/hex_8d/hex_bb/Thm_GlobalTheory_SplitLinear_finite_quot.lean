@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bb.Thm_GlobalTheory_SplitLinear_finite_quot
 -- name    : GlobalTheory.SplitLinear.finite_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:21.745554+00:00
 -- url     : https://prove2.me/theorems/8dbb5f29-d128-51f4-971c-6238fce1f243

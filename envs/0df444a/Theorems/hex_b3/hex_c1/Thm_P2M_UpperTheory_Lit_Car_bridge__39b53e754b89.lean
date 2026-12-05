@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c1.Thm_P2M_UpperTheory_Lit_Car_bridge__39b53e754b89
 -- name    : P2M_UpperTheory_Lit_Car_bridge__39b53e754b89
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:18.184591+00:00
 -- url     : https://prove2.me/theorems/b3c1ef25-228f-55bf-af8f-6db0eb0a44c7

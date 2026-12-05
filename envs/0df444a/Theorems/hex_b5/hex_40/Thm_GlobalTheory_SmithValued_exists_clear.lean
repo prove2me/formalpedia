@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_40.Thm_GlobalTheory_SmithValued_exists_clear
 -- name    : GlobalTheory.SmithValued.exists_clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:28.523233+00:00
 -- url     : https://prove2.me/theorems/b540e2c3-8d7e-5361-95f5-d7dc91e9ae40

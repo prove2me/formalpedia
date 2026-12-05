@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_10.Thm_GlobalTheory_StabConjIndex_toGL_injective
 -- name    : GlobalTheory.StabConjIndex.toGL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:29.023489+00:00
 -- url     : https://prove2.me/theorems/d5109f0f-3312-5559-a5a1-62eb2477a484

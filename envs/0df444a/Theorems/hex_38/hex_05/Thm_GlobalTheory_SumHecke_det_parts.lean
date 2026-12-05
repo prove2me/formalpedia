@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_05.Thm_GlobalTheory_SumHecke_det_parts
 -- name    : GlobalTheory.SumHecke.det_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:48.926327+00:00
 -- url     : https://prove2.me/theorems/380526c4-0600-5ec6-9ed7-f40d10e79368

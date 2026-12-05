@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7e.Thm_GlobalTheory_LevelIndexCompare_outerClauses_of_fam
 -- name    : GlobalTheory.LevelIndexCompare.outerClauses_of_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:44:12.590837+00:00
 -- url     : https://prove2.me/theorems/e77e245c-15e7-58cf-8472-f84b6455edc8

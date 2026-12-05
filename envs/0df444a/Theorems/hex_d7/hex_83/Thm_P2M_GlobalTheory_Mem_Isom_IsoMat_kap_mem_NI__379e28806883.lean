@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_83.Thm_P2M_GlobalTheory_Mem_Isom_IsoMat_kap_mem_NI__379e28806883
 -- name    : P2M_GlobalTheory_Mem_Isom_IsoMat_kap_mem_NI__379e28806883
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:09.980804+00:00
 -- url     : https://prove2.me/theorems/d783615b-2a1f-5e75-a28e-5614a1895314

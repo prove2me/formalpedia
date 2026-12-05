@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f1.Thm_GlobalTheory_SiegelDense_mix_corner
 -- name    : GlobalTheory.SiegelDense.mix_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:57:17.086957+00:00
 -- url     : https://prove2.me/theorems/5cf1c46a-2626-5794-a3bd-8ae062f41d4b

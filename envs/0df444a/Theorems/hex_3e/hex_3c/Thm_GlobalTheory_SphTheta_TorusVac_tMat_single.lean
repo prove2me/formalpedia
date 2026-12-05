@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3c.Thm_GlobalTheory_SphTheta_TorusVac_tMat_single
 -- name    : GlobalTheory.SphTheta.TorusVac.tMat_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:02:30.044513+00:00
 -- url     : https://prove2.me/theorems/3e3cadf8-71d1-5fe8-8ae9-7917f88e33ad

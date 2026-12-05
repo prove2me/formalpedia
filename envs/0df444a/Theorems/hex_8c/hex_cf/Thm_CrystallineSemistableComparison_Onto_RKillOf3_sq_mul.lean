@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cf.Thm_CrystallineSemistableComparison_Onto_RKillOf3_sq_mul
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.sq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:03.000283+00:00
 -- url     : https://prove2.me/theorems/8ccf8ba3-b96f-58c2-8e4f-75cb904d35cf

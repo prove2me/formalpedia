@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e8.Thm_GlobalTheory_SepReal_PowDec_gap_ok
 -- name    : GlobalTheory.SepReal.PowDec.gap_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:26.018466+00:00
 -- url     : https://prove2.me/theorems/b4e802f4-131b-5107-bbe0-9d92b43fc042

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_82.Thm_GlobalTheory_Cyc_LogClass_norm_logC
 -- name    : GlobalTheory.Cyc.LogClass.norm_logC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T19:14:21.288947+00:00
 -- url     : https://prove2.me/theorems/5082fc60-27ce-40cf-a43a-e57fd9218c74

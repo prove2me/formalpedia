@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ad.Thm_GlobalTheory_TorFin_NilAdj_exp_sub_one_eq
 -- name    : GlobalTheory.TorFin.NilAdj.exp_sub_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:40.245949+00:00
 -- url     : https://prove2.me/theorems/6bad4247-ece1-5367-b64a-26a458b96ae6

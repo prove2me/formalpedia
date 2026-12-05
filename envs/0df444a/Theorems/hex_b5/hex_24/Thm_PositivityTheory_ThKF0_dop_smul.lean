@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_24.Thm_PositivityTheory_ThKF0_dop_smul
 -- name    : PositivityTheory.ThKF0.dop_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:56:49.211112+00:00
 -- url     : https://prove2.me/theorems/b524ff55-976b-5f32-add2-09bc2a364d7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_21.Thm_GlobalTheory_StdCharSep_psi_of_trace_int
 -- name    : GlobalTheory.StdCharSep.psi_of_trace_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:36:31.819374+00:00
 -- url     : https://prove2.me/theorems/7021ea43-7713-5f77-8960-a855378941ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_22.Thm_CrystallineSemistableComparison_HT_h1_lift_add
 -- name    : CrystallineSemistableComparison.HT.h1_lift_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:50.610844+00:00
 -- url     : https://prove2.me/theorems/cc22e72e-c38c-5b2d-b473-0a57b38e9020

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b0.Thm_GlobalTheory_StringDecomp_charpoly_smul
 -- name    : GlobalTheory.StringDecomp.charpoly_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:36.130486+00:00
 -- url     : https://prove2.me/theorems/abb06ba2-55db-5a5f-bbce-8e2f8c739d9b

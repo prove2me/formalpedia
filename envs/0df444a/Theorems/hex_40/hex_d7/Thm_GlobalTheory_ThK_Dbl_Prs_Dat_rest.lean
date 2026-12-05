@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d7.Thm_GlobalTheory_ThK_Dbl_Prs_Dat_rest
 -- name    : GlobalTheory.ThK.Dbl.Prs.Dat.rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:30:46.912377+00:00
 -- url     : https://prove2.me/theorems/40d7b4ed-db02-523f-b8a9-bef2bde1574d

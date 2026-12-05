@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_70.Thm_GlobalTheory_CompanionTheory_GE_Comb_powSub_anti
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.powSub_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:01:26.88115+00:00
 -- url     : https://prove2.me/theorems/00709867-2b85-57d7-a11d-7a92c3d3a568

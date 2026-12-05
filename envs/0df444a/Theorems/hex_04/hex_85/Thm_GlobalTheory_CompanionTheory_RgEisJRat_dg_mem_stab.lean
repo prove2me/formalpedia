@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_85.Thm_GlobalTheory_CompanionTheory_RgEisJRat_dg_mem_stab
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.dg_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:49.197576+00:00
 -- url     : https://prove2.me/theorems/0485654c-0705-54f5-ac84-2b4e2d249555

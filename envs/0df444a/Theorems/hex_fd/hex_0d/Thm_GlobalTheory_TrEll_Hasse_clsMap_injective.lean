@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0d.Thm_GlobalTheory_TrEll_Hasse_clsMap_injective
 -- name    : GlobalTheory.TrEll.Hasse.clsMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T16:42:41.415255+00:00
 -- url     : https://prove2.me/theorems/fd0d7933-ecbe-5d97-9060-af74d1032758

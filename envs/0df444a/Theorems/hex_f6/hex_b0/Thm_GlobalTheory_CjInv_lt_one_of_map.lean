@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b0.Thm_GlobalTheory_CjInv_lt_one_of_map
 -- name    : GlobalTheory.CjInv.lt_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:14:39.269162+00:00
 -- url     : https://prove2.me/theorems/f6b085fc-7894-5bd2-bc2a-e9be45cb731a

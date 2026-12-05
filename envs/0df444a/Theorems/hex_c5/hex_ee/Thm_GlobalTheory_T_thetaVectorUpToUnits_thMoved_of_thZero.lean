@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ee.Thm_GlobalTheory_T_thetaVectorUpToUnits_thMoved_of_thZero
 -- name    : GlobalTheory.T.thetaVectorUpToUnits_thMoved_of_thZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:15.113889+00:00
 -- url     : https://prove2.me/theorems/c5eecdfe-b32a-5607-8e15-7d2133cdf875

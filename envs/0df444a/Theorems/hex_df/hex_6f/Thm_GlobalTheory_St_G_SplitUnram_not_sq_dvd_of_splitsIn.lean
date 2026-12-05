@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6f.Thm_GlobalTheory_St_G_SplitUnram_not_sq_dvd_of_splitsIn
 -- name    : GlobalTheory.St.G.SplitUnram.not_sq_dvd_of_splitsIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:27.862894+00:00
 -- url     : https://prove2.me/theorems/df6f5a3c-5e5e-5fa5-a9ee-2b774457392c

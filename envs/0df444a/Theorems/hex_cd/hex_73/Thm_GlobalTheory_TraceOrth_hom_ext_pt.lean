@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_73.Thm_GlobalTheory_TraceOrth_hom_ext_pt
 -- name    : GlobalTheory.TraceOrth.hom_ext_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:50:27.78947+00:00
 -- url     : https://prove2.me/theorems/cd731c63-e5d7-596d-a644-dc761d7b9671

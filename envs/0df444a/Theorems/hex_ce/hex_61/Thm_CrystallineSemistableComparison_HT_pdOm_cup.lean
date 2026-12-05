@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_61.Thm_CrystallineSemistableComparison_HT_pdOm_cup
 -- name    : CrystallineSemistableComparison.HT.pdOm_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:05.990192+00:00
 -- url     : https://prove2.me/theorems/ce61fedf-67cc-5084-8d1c-47cb05780872

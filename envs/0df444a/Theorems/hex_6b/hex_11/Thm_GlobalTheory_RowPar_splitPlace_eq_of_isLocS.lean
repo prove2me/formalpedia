@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_11.Thm_GlobalTheory_RowPar_splitPlace_eq_of_isLocS
 -- name    : GlobalTheory.RowPar.splitPlace_eq_of_isLocS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:12:13.665311+00:00
 -- url     : https://prove2.me/theorems/6b1173b2-86a1-5e63-a404-680ade111866

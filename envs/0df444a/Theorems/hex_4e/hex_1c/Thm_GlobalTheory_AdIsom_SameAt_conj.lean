@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1c.Thm_GlobalTheory_AdIsom_SameAt_conj
 -- name    : GlobalTheory.AdIsom.SameAt.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:11:10.930502+00:00
 -- url     : https://prove2.me/theorems/4e1c8af6-a79c-53b9-8efb-d07b90aba01b

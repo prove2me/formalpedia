@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ec.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_local_pairing_eq_zero_of_mem_normGroup
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.local_pairing_eq_zero_of_mem_normGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:58:07.458185+00:00
 -- url     : https://prove2.me/theorems/5aec6d1b-14e6-4922-b093-5edabff1e874

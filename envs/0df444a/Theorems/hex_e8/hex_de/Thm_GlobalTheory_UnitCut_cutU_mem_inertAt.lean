@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_de.Thm_GlobalTheory_UnitCut_cutU_mem_inertAt
 -- name    : GlobalTheory.UnitCut.cutU_mem_inertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:29.89958+00:00
 -- url     : https://prove2.me/theorems/e8de5d23-e39b-5cc5-9104-88bca2a720c0

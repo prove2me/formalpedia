@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cc.Thm_GlobalTheory_exists_normal_localization_chart_centred
 -- name    : GlobalTheory.exists_normal_localization_chart_centred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:37.85596+00:00
 -- url     : https://prove2.me/theorems/f8cc8e04-ac8a-5500-8680-2ff8754ac800

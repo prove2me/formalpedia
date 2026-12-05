@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_28.Thm_GlobalTheory_Mem_WeylDimPos_dimK_kapAt_Wc_pos
 -- name    : GlobalTheory.Mem.WeylDimPos.dimK_kapAt_Wc_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:16:06.640052+00:00
 -- url     : https://prove2.me/theorems/c028a7ae-3e54-5bab-9329-62f955982d23

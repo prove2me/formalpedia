@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8c.Thm_CrystallineSemistableComparison_HT_H2_aCo
 -- name    : CrystallineSemistableComparison.HT.H2.aCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:48:32.190317+00:00
 -- url     : https://prove2.me/theorems/448c30fa-d57b-5414-b0d7-48219ffb42f5

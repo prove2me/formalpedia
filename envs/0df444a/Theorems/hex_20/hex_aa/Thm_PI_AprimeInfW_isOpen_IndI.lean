@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_aa.Thm_PI_AprimeInfW_isOpen_IndI
 -- name    : PI.AprimeInfW.isOpen_IndI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:23:44.255159+00:00
 -- url     : https://prove2.me/theorems/20aa12ae-1399-5c5c-b5b6-76f46ece8315

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4b.Thm_GlobalTheory_ThK_UnipDom_RatCentral_gam_map_mulVec
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.gam_map_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:03.428167+00:00
 -- url     : https://prove2.me/theorems/5f4b4c72-8c4a-5cd0-919f-21488daaf432

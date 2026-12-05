@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_86.Thm_GlobalTheory_RealWeilF_comp_cAF
 -- name    : GlobalTheory.RealWeilF.comp_cAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:21.644252+00:00
 -- url     : https://prove2.me/theorems/4686e76e-a044-54c0-8a30-f00e71e22447

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e4.Thm_GlobalTheory_PlaceIsometry_heisO_eigen
 -- name    : GlobalTheory.PlaceIsometry.heisO_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:51:59.980814+00:00
 -- url     : https://prove2.me/theorems/4de4f5a3-dafc-5226-aaed-2077b07d3a4d

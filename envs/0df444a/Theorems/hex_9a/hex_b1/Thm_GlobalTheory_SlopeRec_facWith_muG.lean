@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b1.Thm_GlobalTheory_SlopeRec_facWith_muG
 -- name    : GlobalTheory.SlopeRec.facWith_muG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:07:32.585868+00:00
 -- url     : https://prove2.me/theorems/9ab1a0a1-7b7c-5a45-93e9-62647db7e794

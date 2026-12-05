@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_90.Thm_GlobalTheory_MassTor_mass_eq_of_equiv
 -- name    : GlobalTheory.MassTor.mass_eq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:15:10.971108+00:00
 -- url     : https://prove2.me/theorems/3690ecf9-9a7d-5c48-92b9-ecd680078af7

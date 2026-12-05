@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.MuOffMove.level_notMem_rowSG
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T08:43:56.694159+00:00
+-- url     : https://prove2.me/submissions/1228d9c3-4551-42b9-bf61-daf2b3f3c111
+
+import Mathlib
+import Definitions.hex_e5.hex_91.Def_Formalism_LocalToGlobal_KernelLattices_ThDistC
+import Definitions.hex_07.hex_c5.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_IndexExponentDegree
+import Definitions.hex_f3.hex_09.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_EmbHInjective
+import Definitions.hex_fa.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_OrdDetConjFinite
+import Definitions.hex_28.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SplitOfConjPNe
+import Definitions.hex_f8.hex_14.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LevelNotMemRowSG
+import Theorems.hex_c8.hex_27.Thm_Formalism_L2_Col_T_notMem_vGs
+import Theorems.hex_54.hex_d6.Thm_GlobalTheory_MuOffMove_notMem_of_mem_QE
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Ker Formalism.MainNotions Formalism.L2.Th1.H GlobalTheory.ThetaMove GlobalTheory.IndefiniteRowSideFullHecke.IndexExponentDegree
+noncomputable section
+open GlobalTheory GlobalTheory.MuOffMove
+variable {X : Fields} {Pr : Primes X} {sel : HeightOneSpectrum (𝓞 X.F) → HeightOneSpectrum (𝓞 X.E)} {S : Set ℕ}
+  {mu : Tup X.F X.E X.K S}
+theorem solution (hPr : Pr.Ok) (hsel : IsSel X sel) {u : Pr.Word} (hS : Pr.T u ∈ S)
+    {P : HeightOneSpectrum (𝓞 X.E)} (hP : P ∈ rowSG Pr sel mu) : (Pr.T u : 𝓞 X.E) ∉ P.asIdeal := by
+  classical
+  rcases Finset.mem_union.1 hP with h | h
+  · exact T_notMem_vGs hPr u ⟨P, h⟩
+  · exact notMem_of_mem_QE hsel h (hPr.T_prime u) hS

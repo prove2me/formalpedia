@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d2.Thm_Formalism_L2_KerInert_MMOnb_oprj_pair
 -- name    : Formalism.L2.KerInert.MMOnb.oprj_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:42.506437+00:00
 -- url     : https://prove2.me/theorems/7ad2566d-0eb2-5feb-ad63-fe0feefb1f3e

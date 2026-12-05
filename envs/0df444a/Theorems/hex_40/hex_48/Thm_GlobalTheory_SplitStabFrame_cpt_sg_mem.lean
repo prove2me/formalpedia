@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_GlobalTheory_SplitStabFrame_cpt_sg_mem
 -- name    : GlobalTheory.SplitStabFrame.cpt_sg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:26.053723+00:00
 -- url     : https://prove2.me/theorems/404840a9-1b9c-52e5-a58c-5b90b68553d8

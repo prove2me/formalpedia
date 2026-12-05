@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ab.Thm_GlobalTheory_EulerAbs_twTerm_inv
 -- name    : GlobalTheory.EulerAbs.twTerm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:03.419138+00:00
 -- url     : https://prove2.me/theorems/e7ab2ad0-9a0e-5912-8dea-dad3389c7921

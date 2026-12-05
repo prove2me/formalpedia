@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2c.Thm_GlobalTheory_WeilCube_weilIs_pull
 -- name    : GlobalTheory.WeilCube.weilIs_pull
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T15:19:20.704826+00:00
 -- url     : https://prove2.me/theorems/b92c655f-bcd0-4ec1-8d89-ac6d596b97d6

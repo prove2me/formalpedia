@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4a.Thm_GlobalTheory_ideal_map_smul_isLattice
 -- name    : GlobalTheory.ideal_map_smul_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:44.963122+00:00
 -- url     : https://prove2.me/theorems/0a4aea2a-50b6-5ef8-8a7e-eb525ae5702a

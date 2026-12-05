@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a4.Thm_GlobalTheory_MtIn_ext_lvlForm_mem_span
 -- name    : GlobalTheory.MtIn.ext_lvlForm_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:28.483666+00:00
 -- url     : https://prove2.me/theorems/59a41d53-bc04-50a7-9efc-a3b3b2cf10e3

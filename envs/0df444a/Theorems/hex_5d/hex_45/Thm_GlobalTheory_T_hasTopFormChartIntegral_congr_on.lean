@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_45.Thm_GlobalTheory_T_hasTopFormChartIntegral_congr_on
 -- name    : GlobalTheory.T.hasTopFormChartIntegral_congr_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:57:19.200512+00:00
 -- url     : https://prove2.me/theorems/5d459135-1cb5-59cc-a2c3-5637f8007d94

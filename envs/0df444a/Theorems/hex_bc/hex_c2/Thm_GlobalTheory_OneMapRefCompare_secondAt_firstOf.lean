@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c2.Thm_GlobalTheory_OneMapRefCompare_secondAt_firstOf
 -- name    : GlobalTheory.OneMapRefCompare.secondAt_firstOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:44:41.361837+00:00
 -- url     : https://prove2.me/theorems/bcc25918-be6e-5a65-8fbd-0e1c143dd8b9

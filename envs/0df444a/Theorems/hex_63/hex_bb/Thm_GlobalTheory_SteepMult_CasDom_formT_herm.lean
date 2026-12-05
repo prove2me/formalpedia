@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bb.Thm_GlobalTheory_SteepMult_CasDom_formT_herm
 -- name    : GlobalTheory.SteepMult.CasDom.formT_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:21:02.572485+00:00
 -- url     : https://prove2.me/theorems/63bb258f-3f10-5f88-82d3-1e358e0be9e1

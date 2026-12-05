@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3e.Thm_GlobalTheory_TameRes_val_le_of_unif
 -- name    : GlobalTheory.TameRes.val_le_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:23:20.686623+00:00
 -- url     : https://prove2.me/theorems/703ecb40-5f72-580f-a9b0-21af0e6ffa24

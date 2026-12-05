@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ec.Thm_GlobalTheory_ZonalSum_diagU_mul
 -- name    : GlobalTheory.ZonalSum.diagU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:33.689262+00:00
 -- url     : https://prove2.me/theorems/90ec0a4d-6778-57c8-ad10-e27e480c9f14

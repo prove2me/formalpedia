@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_42.Thm_GlobalTheory_Mem_SymChar_ZPair_zmod_hA_z0_symVec
 -- name    : GlobalTheory.Mem.SymChar.ZPair.zmod_hA_z0_symVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:48.281749+00:00
 -- url     : https://prove2.me/theorems/fd42ea16-cc25-5a11-bcec-a82b73bc4b1b

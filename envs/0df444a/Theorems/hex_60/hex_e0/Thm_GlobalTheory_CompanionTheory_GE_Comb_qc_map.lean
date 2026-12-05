@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e0.Thm_GlobalTheory_CompanionTheory_GE_Comb_qc_map
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.qc_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:03:18.635093+00:00
 -- url     : https://prove2.me/theorems/60e02b90-d764-538d-b922-f9141a386175

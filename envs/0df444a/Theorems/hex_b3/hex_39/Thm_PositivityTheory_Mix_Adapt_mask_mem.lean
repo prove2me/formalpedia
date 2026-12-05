@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_39.Thm_PositivityTheory_Mix_Adapt_mask_mem
 -- name    : PositivityTheory.Mix.Adapt.mask_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:20.356248+00:00
 -- url     : https://prove2.me/theorems/b339ddc9-62f6-57f2-bb5c-673ed9d13278

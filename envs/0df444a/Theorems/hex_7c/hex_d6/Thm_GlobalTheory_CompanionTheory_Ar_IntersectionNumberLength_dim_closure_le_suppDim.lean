@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d6.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_dim_closure_le_suppDim
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.dim_closure_le_suppDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:50.344629+00:00
 -- url     : https://prove2.me/theorems/7cd63ca3-0416-5baf-9a44-878496769fc7

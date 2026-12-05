@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_59.Thm_GlobalTheory_ThK_Dbl_Prs_mem_span_indicator
 -- name    : GlobalTheory.ThK.Dbl.Prs.mem_span_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:20.421701+00:00
 -- url     : https://prove2.me/theorems/0a59cefc-73e7-51ad-8340-a67d264a782c

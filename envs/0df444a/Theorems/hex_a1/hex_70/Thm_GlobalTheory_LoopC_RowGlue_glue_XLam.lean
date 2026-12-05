@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_70.Thm_GlobalTheory_LoopC_RowGlue_glue_XLam
 -- name    : GlobalTheory.LoopC.RowGlue.glue_XLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:06.120883+00:00
 -- url     : https://prove2.me/theorems/a17088ae-01cd-5aa7-9397-e9bbf979550b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_4a.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_eq_of_mem_closure
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.eq_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:45:59.1522+00:00
 -- url     : https://prove2.me/theorems/454a09a5-2aa4-5851-a0db-e298964758ce

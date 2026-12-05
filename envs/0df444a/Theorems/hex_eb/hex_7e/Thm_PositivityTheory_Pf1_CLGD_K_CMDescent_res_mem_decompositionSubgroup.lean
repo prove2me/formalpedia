@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7e.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_res_mem_decompositionSubgroup
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.res_mem_decompositionSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:24.314758+00:00
 -- url     : https://prove2.me/theorems/eb7eb6fa-afb5-5e53-b45a-be29b2612ba9

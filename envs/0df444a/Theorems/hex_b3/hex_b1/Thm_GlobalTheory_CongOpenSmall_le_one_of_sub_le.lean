@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b1.Thm_GlobalTheory_CongOpenSmall_le_one_of_sub_le
 -- name    : GlobalTheory.CongOpenSmall.le_one_of_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:04.66446+00:00
 -- url     : https://prove2.me/theorems/b3b198e3-5cdf-58a5-b0ff-dec439827851

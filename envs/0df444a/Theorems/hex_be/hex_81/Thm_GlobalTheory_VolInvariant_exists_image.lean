@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_81.Thm_GlobalTheory_VolInvariant_exists_image
 -- name    : GlobalTheory.VolInvariant.exists_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:11.20348+00:00
 -- url     : https://prove2.me/theorems/be815d11-2696-4b07-8e58-894f60939f38

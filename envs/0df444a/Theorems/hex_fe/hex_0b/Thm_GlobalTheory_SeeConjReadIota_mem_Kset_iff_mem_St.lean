@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0b.Thm_GlobalTheory_SeeConjReadIota_mem_Kset_iff_mem_St
 -- name    : GlobalTheory.SeeConjReadIota.mem_Kset_iff_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:06.484791+00:00
 -- url     : https://prove2.me/theorems/fe0b0b73-c840-5ee8-8717-7f48ad19cff1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_GlobalTheory_ThK_Dbl_Ht_htOf_le
 -- name    : GlobalTheory.ThK.Dbl.Ht.htOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:58.489657+00:00
 -- url     : https://prove2.me/theorems/8f1e4e9d-9bd7-56a4-924d-bed4c24e72a9

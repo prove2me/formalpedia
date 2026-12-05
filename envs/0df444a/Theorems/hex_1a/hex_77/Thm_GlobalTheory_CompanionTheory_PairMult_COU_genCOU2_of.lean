@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_77.Thm_GlobalTheory_CompanionTheory_PairMult_COU_genCOU2_of
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.genCOU2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:07:06.402306+00:00
 -- url     : https://prove2.me/theorems/1a775f51-4870-5ff0-844c-352235ecd5e3

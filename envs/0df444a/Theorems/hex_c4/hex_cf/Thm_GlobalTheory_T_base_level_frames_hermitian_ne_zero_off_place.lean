@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cf.Thm_GlobalTheory_T_base_level_frames_hermitian_ne_zero_off_place
 -- name    : GlobalTheory.T.base_level_frames_hermitian_ne_zero_off_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:14.1753+00:00
 -- url     : https://prove2.me/theorems/c4cf5405-e389-558c-a15a-5e659174cfe8

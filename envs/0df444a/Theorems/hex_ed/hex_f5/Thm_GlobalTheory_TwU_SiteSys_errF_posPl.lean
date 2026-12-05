@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f5.Thm_GlobalTheory_TwU_SiteSys_errF_posPl
 -- name    : GlobalTheory.TwU.SiteSys.errF_posPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:42.942616+00:00
 -- url     : https://prove2.me/theorems/edf57256-3a15-5aa4-b3aa-d0285a8cf575

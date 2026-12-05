@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d3.Thm_GlobalTheory_T_frobeniusStickelberger_defect_padic_of_complex
 -- name    : GlobalTheory.T.frobeniusStickelberger_defect_padic_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:24.616486+00:00
 -- url     : https://prove2.me/theorems/35d3f599-3cbd-50b5-bbf8-f92c8dba8bd3

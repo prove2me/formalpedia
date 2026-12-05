@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1f.Thm_GlobalTheory_MomT_CosetBar_Wx_Wx_of_int
 -- name    : GlobalTheory.MomT.CosetBar.Wx_Wx_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:55:14.180074+00:00
 -- url     : https://prove2.me/theorems/501fd5b1-4473-5bd5-bc20-dd4830ea671b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b5.Thm_GlobalTheory_RealAverage_famSpan_words
 -- name    : GlobalTheory.RealAverage.famSpan_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:07.020048+00:00
 -- url     : https://prove2.me/theorems/4ab57657-a899-5115-9147-2876d26f152a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c2.Thm_GlobalTheory_SteepMult_AdPCasimir_sum_adP_mul_adP
 -- name    : GlobalTheory.SteepMult.AdPCasimir.sum_adP_mul_adP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:31.36357+00:00
 -- url     : https://prove2.me/theorems/cec24726-bbbf-5b99-95ce-1956a8e94635

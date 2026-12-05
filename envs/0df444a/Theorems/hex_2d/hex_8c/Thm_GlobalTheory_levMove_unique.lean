@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8c.Thm_GlobalTheory_levMove_unique
 -- name    : GlobalTheory.levMove_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:43:54.911179+00:00
 -- url     : https://prove2.me/theorems/2d8c65c7-b403-522c-9ffe-bcc258efb2a6

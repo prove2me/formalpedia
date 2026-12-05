@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f3.Thm_GlobalTheory_NormalFamily_eigenspace_isOrtho
 -- name    : GlobalTheory.NormalFamily.eigenspace_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:06.758097+00:00
 -- url     : https://prove2.me/theorems/fdf36558-9fed-573b-b43b-51bc332c9e7c

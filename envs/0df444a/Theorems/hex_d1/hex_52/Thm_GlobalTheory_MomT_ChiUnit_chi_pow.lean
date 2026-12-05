@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_52.Thm_GlobalTheory_MomT_ChiUnit_chi_pow
 -- name    : GlobalTheory.MomT.ChiUnit.chi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:43.168731+00:00
 -- url     : https://prove2.me/theorems/d1528519-a625-5606-b00e-fd4154bfb065

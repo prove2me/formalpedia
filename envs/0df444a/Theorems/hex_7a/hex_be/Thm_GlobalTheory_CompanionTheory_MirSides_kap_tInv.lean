@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_be.Thm_GlobalTheory_CompanionTheory_MirSides_kap_tInv
 -- name    : GlobalTheory.CompanionTheory.MirSides.kap_tInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:26.051653+00:00
 -- url     : https://prove2.me/theorems/7abed35a-e5c9-5d52-b5fd-36449046a707

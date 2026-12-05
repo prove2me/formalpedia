@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e2.Thm_GlobalTheory_T_formal_lift_projective_embedding_compatible
 -- name    : GlobalTheory.T.formal_lift_projective_embedding_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:32:36.380249+00:00
 -- url     : https://prove2.me/theorems/07e21ed8-2f72-5339-9458-d824b886c9ab

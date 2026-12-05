@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d2.Thm_GlobalTheory_Chain_IoLift_Scal_ctr_tprod
 -- name    : GlobalTheory.Chain.IoLift.Scal.ctr_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:10.265464+00:00
 -- url     : https://prove2.me/theorems/f5d28981-4459-53e3-ad02-47fc8687f681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3b.Thm_GlobalTheory_CompanionTheory_RgEisJRat_ring_id
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.ring_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:08.433226+00:00
 -- url     : https://prove2.me/theorems/173b9225-8b51-5220-b0e6-13cff44f2795

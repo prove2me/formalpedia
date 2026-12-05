@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cf.Thm_GlobalTheory_admissible_eventually_iff_mem_cls
 -- name    : GlobalTheory.admissible_eventually_iff_mem_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:37.345826+00:00
 -- url     : https://prove2.me/theorems/74cfe243-bc04-5d19-b972-6a34ee654cdc

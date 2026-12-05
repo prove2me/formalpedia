@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_66.Thm_GlobalTheory_TraceIncl_KernLaws_exists_lift_Q
 -- name    : GlobalTheory.TraceIncl.KernLaws.exists_lift_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:29.190337+00:00
 -- url     : https://prove2.me/theorems/6866c0be-4914-5920-8402-6ba178ede813

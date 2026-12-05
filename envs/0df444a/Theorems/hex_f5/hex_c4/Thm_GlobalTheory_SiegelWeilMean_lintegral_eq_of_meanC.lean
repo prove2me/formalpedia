@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c4.Thm_GlobalTheory_SiegelWeilMean_lintegral_eq_of_meanC
 -- name    : GlobalTheory.SiegelWeilMean.lintegral_eq_of_meanC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:11.885569+00:00
 -- url     : https://prove2.me/theorems/f5c42165-1f99-5428-9921-c12264805b27

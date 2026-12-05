@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_50.Thm_GlobalTheory_SpecFactor_specAt_blockEmb
 -- name    : GlobalTheory.SpecFactor.specAt_blockEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:34.045134+00:00
 -- url     : https://prove2.me/theorems/3350057f-1dc0-5429-815a-8a93e3c27756

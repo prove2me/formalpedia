@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5a.Thm_GlobalTheory_KFourier_hasDerivAt_of_mem
 -- name    : GlobalTheory.KFourier.hasDerivAt_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:47:30.641185+00:00
 -- url     : https://prove2.me/theorems/405a5e7e-4ed9-50ea-b701-31f5ccac6d4f

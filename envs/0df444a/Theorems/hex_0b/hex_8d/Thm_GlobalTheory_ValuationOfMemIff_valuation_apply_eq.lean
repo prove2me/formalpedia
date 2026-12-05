@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8d.Thm_GlobalTheory_ValuationOfMemIff_valuation_apply_eq
 -- name    : GlobalTheory.ValuationOfMemIff.valuation_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:52:34.768329+00:00
 -- url     : https://prove2.me/theorems/0b8dbefc-49a1-5117-9add-a5120aff21af

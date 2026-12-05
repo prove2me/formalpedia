@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_50.Thm_GlobalTheory_StdReps_intAt_of_abv
 -- name    : GlobalTheory.StdReps.intAt_of_abv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:22.840289+00:00
 -- url     : https://prove2.me/theorems/32505990-e239-579f-b293-63fa861d8869

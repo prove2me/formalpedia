@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b7.Thm_PositivityTheory_RgHe3_far_closed
 -- name    : PositivityTheory.RgHe3.far_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:38:53.582897+00:00
 -- url     : https://prove2.me/theorems/73b7c113-b911-517d-a860-6cb7023054e6

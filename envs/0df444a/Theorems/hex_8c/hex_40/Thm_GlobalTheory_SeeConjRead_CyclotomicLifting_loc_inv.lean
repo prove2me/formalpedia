@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_40.Thm_GlobalTheory_SeeConjRead_CyclotomicLifting_loc_inv
 -- name    : GlobalTheory.SeeConjRead.CyclotomicLifting.loc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:08.012128+00:00
 -- url     : https://prove2.me/theorems/8c405cc8-1a91-5d8f-9c73-6b740e81393c

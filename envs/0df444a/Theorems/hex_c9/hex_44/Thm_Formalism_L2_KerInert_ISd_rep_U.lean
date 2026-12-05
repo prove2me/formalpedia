@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_44.Thm_Formalism_L2_KerInert_ISd_rep_U
 -- name    : Formalism.L2.KerInert.ISd.rep_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:21:52.9177+00:00
 -- url     : https://prove2.me/theorems/c94479c0-6e1a-572b-b5a5-6be0a4e96542

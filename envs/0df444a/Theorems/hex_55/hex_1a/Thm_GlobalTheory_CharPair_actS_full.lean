@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1a.Thm_GlobalTheory_CharPair_actS_full
 -- name    : GlobalTheory.CharPair.actS_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:58.319155+00:00
 -- url     : https://prove2.me/theorems/551a7d51-e78d-516c-9273-ad28d40811fc

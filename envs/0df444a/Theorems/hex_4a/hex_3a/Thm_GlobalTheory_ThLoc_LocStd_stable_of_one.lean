@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3a.Thm_GlobalTheory_ThLoc_LocStd_stable_of_one
 -- name    : GlobalTheory.ThLoc.LocStd.stable_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:29.168717+00:00
 -- url     : https://prove2.me/theorems/4a3a3d3b-8e52-5455-bba5-276c01450d85

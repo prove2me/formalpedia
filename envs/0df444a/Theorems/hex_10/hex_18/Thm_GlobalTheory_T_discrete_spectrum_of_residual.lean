@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_18.Thm_GlobalTheory_T_discrete_spectrum_of_residual
 -- name    : GlobalTheory.T.discrete_spectrum_of_residual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:24.158462+00:00
 -- url     : https://prove2.me/theorems/10184169-3381-52b6-99f9-dab5d2577515

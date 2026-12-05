@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d5.Thm_GlobalTheory_T_defect_ev_succ_eq_mulP_add_p_pow_smul
 -- name    : GlobalTheory.T.defect_ev_succ_eq_mulP_add_p_pow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:43.673553+00:00
 -- url     : https://prove2.me/theorems/80d5fc63-5e54-5fc8-95fd-637f8bd15b8e

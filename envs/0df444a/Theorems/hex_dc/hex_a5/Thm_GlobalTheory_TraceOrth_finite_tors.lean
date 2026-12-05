@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a5.Thm_GlobalTheory_TraceOrth_finite_tors
 -- name    : GlobalTheory.TraceOrth.finite_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:47.86675+00:00
 -- url     : https://prove2.me/theorems/dca5796e-7f7a-5906-b8b3-e39cafb71dd7

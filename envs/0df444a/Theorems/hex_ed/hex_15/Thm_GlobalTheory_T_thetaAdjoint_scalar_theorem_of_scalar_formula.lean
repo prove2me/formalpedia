@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_15.Thm_GlobalTheory_T_thetaAdjoint_scalar_theorem_of_scalar_formula
 -- name    : GlobalTheory.T.thetaAdjoint_scalar_theorem_of_scalar_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:17:25.082694+00:00
 -- url     : https://prove2.me/theorems/ed15f190-8e9b-511d-a1ee-390b4cc286c3

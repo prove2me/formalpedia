@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6c.Thm_GlobalTheory_Unfold_CntC_xsp_mapLF
 -- name    : GlobalTheory.Unfold.CntC.xsp_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:35.855819+00:00
 -- url     : https://prove2.me/theorems/b46cec73-6e92-533c-9160-6134f3f2dd38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fb.Thm_GlobalTheory_Mem_R3_definiteSide_nonzeroIndexPlaces_any_columns_scale
 -- name    : GlobalTheory.Mem.R3.definiteSide_nonzeroIndexPlaces_any_columns_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:26:35.765966+00:00
 -- url     : https://prove2.me/theorems/2bfb9722-0605-5719-b092-4bf0c1344bd6

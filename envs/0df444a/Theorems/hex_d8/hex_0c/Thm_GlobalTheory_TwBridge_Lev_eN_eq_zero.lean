@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0c.Thm_GlobalTheory_TwBridge_Lev_eN_eq_zero
 -- name    : GlobalTheory.TwBridge.Lev.eN_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:10.994429+00:00
 -- url     : https://prove2.me/theorems/d80c294e-bdef-55e3-9eb7-7eb0db1faa03

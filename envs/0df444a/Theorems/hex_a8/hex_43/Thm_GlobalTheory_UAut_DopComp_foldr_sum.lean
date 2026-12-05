@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_43.Thm_GlobalTheory_UAut_DopComp_foldr_sum
 -- name    : GlobalTheory.UAut.DopComp.foldr_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:18.991162+00:00
 -- url     : https://prove2.me/theorems/a84399ec-7710-58db-a4c7-1ee7734acc2f

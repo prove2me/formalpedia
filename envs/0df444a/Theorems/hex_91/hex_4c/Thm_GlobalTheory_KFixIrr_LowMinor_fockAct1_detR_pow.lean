@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4c.Thm_GlobalTheory_KFixIrr_LowMinor_fockAct1_detR_pow
 -- name    : GlobalTheory.KFixIrr.LowMinor.fockAct1_detR_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:11:29.021754+00:00
 -- url     : https://prove2.me/theorems/914c81d6-ee4a-5527-b22b-8ae69e74ae87

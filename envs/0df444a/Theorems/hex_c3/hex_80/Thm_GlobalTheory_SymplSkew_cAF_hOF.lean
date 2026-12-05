@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_80.Thm_GlobalTheory_SymplSkew_cAF_hOF
 -- name    : GlobalTheory.SymplSkew.cAF_hOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:23:35.787199+00:00
 -- url     : https://prove2.me/theorems/c38097c7-77f0-566a-9720-d716c7e2324c

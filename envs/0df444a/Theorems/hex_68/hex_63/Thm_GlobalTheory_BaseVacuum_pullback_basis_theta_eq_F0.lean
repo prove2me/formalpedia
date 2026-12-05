@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_63.Thm_GlobalTheory_BaseVacuum_pullback_basis_theta_eq_F0
 -- name    : GlobalTheory.BaseVacuum.pullback_basis_theta_eq_F0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:43:28.079292+00:00
 -- url     : https://prove2.me/theorems/6863c633-f48d-542e-ab18-cb6b36abcee6

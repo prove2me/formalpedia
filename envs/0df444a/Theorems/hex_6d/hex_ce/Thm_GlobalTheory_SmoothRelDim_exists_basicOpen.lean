@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ce.Thm_GlobalTheory_SmoothRelDim_exists_basicOpen
 -- name    : GlobalTheory.SmoothRelDim.exists_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:46.689414+00:00
 -- url     : https://prove2.me/theorems/6dced288-8a5e-55bb-b176-f69cf8ee105e

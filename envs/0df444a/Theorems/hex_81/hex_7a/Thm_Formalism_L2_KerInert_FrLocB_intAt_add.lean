@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7a.Thm_Formalism_L2_KerInert_FrLocB_intAt_add
 -- name    : Formalism.L2.KerInert.FrLocB.intAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:21:23.516839+00:00
 -- url     : https://prove2.me/theorems/817a5dd1-2441-5282-85d0-8a49b152ae9c

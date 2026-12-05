@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f4.Thm_GlobalTheory_LiftAgrees_finCong_of_red
 -- name    : GlobalTheory.LiftAgrees.finCong_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:19.769487+00:00
 -- url     : https://prove2.me/theorems/aaf46bd1-24c9-59b9-bbbc-394b6e4c0a7b

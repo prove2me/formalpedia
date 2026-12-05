@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3e.Thm_GlobalTheory_hs_toMK_sub_one
 -- name    : GlobalTheory.hs_toMK_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:04:36.240117+00:00
 -- url     : https://prove2.me/theorems/cf3e6d57-d06f-55b9-8594-cacaae3daf11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_90.Thm_GlobalTheory_KFourier_CasimirMove_measurable_of_deriv
 -- name    : GlobalTheory.KFourier.CasimirMove.measurable_of_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:43.512783+00:00
 -- url     : https://prove2.me/theorems/3390506a-10b9-582c-bdb4-795b43cae0d6

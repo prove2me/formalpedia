@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_23.Thm_GlobalTheory_cayley_two_injective
 -- name    : GlobalTheory.cayley_two_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:12.350915+00:00
 -- url     : https://prove2.me/theorems/ac23f113-58d5-5d02-a519-310309e7c224

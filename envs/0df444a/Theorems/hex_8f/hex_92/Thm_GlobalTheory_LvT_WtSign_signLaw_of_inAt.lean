@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_92.Thm_GlobalTheory_LvT_WtSign_signLaw_of_inAt
 -- name    : GlobalTheory.LvT.WtSign.signLaw_of_inAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:52:58.449154+00:00
 -- url     : https://prove2.me/theorems/8f92cd42-9368-582a-9325-139e21703616

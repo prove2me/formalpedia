@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_61.Thm_GlobalTheory_WtInterlace_chiGrid_row_entries_lower_bound
 -- name    : GlobalTheory.WtInterlace.chiGrid_row_entries_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:35.251822+00:00
 -- url     : https://prove2.me/theorems/ff619355-b2ff-57b2-8191-86390ba95fd4

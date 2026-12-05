@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_62.Thm_GlobalTheory_SplitIdxDec_part_eq
 -- name    : GlobalTheory.SplitIdxDec.part_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:01.807572+00:00
 -- url     : https://prove2.me/theorems/cc622cf5-943a-5db9-84a4-112aad40d266

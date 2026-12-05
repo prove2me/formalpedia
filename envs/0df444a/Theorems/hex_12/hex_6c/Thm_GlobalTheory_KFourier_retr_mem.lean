@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6c.Thm_GlobalTheory_KFourier_retr_mem
 -- name    : GlobalTheory.KFourier.retr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:47:01.707372+00:00
 -- url     : https://prove2.me/theorems/126c13bb-e56a-51f3-9b31-e1388582b6fe

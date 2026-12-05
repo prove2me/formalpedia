@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a9.Thm_GlobalTheory_AdSpan_TorWt_bchar_bT
 -- name    : GlobalTheory.AdSpan.TorWt.bchar_bT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:11:32.939011+00:00
 -- url     : https://prove2.me/theorems/21a969fb-7298-55e0-9070-887b9ea394d6

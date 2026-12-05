@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_79.Thm_GlobalTheory_TopDensityBound_V_eq_zero
 -- name    : GlobalTheory.TopDensityBound.V_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:37.983948+00:00
 -- url     : https://prove2.me/theorems/7279aca8-011b-5eee-aaca-c913ee1d1a3a

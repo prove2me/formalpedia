@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_50.Thm_GlobalTheory_CrisSec_comm_of_mul
 -- name    : GlobalTheory.CrisSec.comm_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:53.63614+00:00
 -- url     : https://prove2.me/theorems/d950294c-9d5f-52ee-ae30-6ae275bc0747

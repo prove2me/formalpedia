@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_dd.Thm_GlobalTheory_T_exponent_heckeChar_compNorm_conjEmbedding
 -- name    : GlobalTheory.T.exponent_heckeChar_compNorm_conjEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:40.974801+00:00
 -- url     : https://prove2.me/theorems/90dd3f78-a58b-5241-acae-4a95e132509b

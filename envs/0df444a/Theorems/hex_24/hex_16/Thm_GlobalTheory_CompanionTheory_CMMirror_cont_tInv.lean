@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_16.Thm_GlobalTheory_CompanionTheory_CMMirror_cont_tInv
 -- name    : GlobalTheory.CompanionTheory.CMMirror.cont_tInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:24.421301+00:00
 -- url     : https://prove2.me/theorems/2416cb1d-897e-5e34-b74b-ed2156b9af4b

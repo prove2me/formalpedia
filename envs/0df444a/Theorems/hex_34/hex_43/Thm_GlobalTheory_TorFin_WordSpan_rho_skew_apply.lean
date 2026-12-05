@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_43.Thm_GlobalTheory_TorFin_WordSpan_rho_skew_apply
 -- name    : GlobalTheory.TorFin.WordSpan.rho_skew_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:35.383898+00:00
 -- url     : https://prove2.me/theorems/34436575-4dcc-58c4-9f79-6516fc9ceab6

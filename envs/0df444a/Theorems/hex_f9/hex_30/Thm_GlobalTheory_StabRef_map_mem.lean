@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_30.Thm_GlobalTheory_StabRef_map_mem
 -- name    : GlobalTheory.StabRef.map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:47.962479+00:00
 -- url     : https://prove2.me/theorems/f93058c2-1e6f-559a-ad49-6d06d5fd19a7

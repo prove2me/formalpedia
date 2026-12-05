@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a8.Thm_GlobalTheory_T_columnHighest_rowIntertwiners_proportional
 -- name    : GlobalTheory.T.columnHighest_rowIntertwiners_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:27:39.774865+00:00
 -- url     : https://prove2.me/theorems/29a8b970-6dcb-5ccc-a85a-5f1fcdc4e24f

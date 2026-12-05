@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b5.Thm_GlobalTheory_UnitConjFrame_mat_eq_of_dot
 -- name    : GlobalTheory.UnitConjFrame.mat_eq_of_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:36.350965+00:00
 -- url     : https://prove2.me/theorems/02b5d409-95a9-56ec-813e-ec0360d15cf3

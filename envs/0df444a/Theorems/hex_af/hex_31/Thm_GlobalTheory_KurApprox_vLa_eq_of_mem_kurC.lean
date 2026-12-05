@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_31.Thm_GlobalTheory_KurApprox_vLa_eq_of_mem_kurC
 -- name    : GlobalTheory.KurApprox.vLa_eq_of_mem_kurC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:44.846286+00:00
 -- url     : https://prove2.me/theorems/af3180cd-02af-5e7f-8b39-e768a724d71d

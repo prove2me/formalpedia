@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b8.Thm_GlobalTheory_TopDensity_RR_top_diag
 -- name    : GlobalTheory.TopDensity.RR_top_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:37.686872+00:00
 -- url     : https://prove2.me/theorems/2ab821b5-5b5a-5452-8fd7-a7a6ed088db8

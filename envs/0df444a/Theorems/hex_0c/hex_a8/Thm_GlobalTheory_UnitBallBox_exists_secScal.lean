@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a8.Thm_GlobalTheory_UnitBallBox_exists_secScal
 -- name    : GlobalTheory.UnitBallBox.exists_secScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:53.468346+00:00
 -- url     : https://prove2.me/theorems/0ca896b1-2ded-52ba-a60e-2107dace79b2

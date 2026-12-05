@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_63.Thm_GlobalTheory_RegSch_CentreRight_foldr_gelf_rTr
 -- name    : GlobalTheory.RegSch.CentreRight.foldr_gelf_rTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:01.137222+00:00
 -- url     : https://prove2.me/theorems/5b63787a-9ebd-5bdf-b77c-3b61bef9beea

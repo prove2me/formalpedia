@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4e.Thm_GlobalTheory_Unfold_StdDual_gen_pair
 -- name    : GlobalTheory.Unfold.StdDual.gen_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:09.420068+00:00
 -- url     : https://prove2.me/theorems/854e80e2-af19-5977-a303-6df9a4962d64

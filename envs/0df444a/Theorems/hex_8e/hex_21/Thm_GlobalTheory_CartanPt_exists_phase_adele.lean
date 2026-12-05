@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_21.Thm_GlobalTheory_CartanPt_exists_phase_adele
 -- name    : GlobalTheory.CartanPt.exists_phase_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:33.334382+00:00
 -- url     : https://prove2.me/theorems/8e217b3b-955c-520e-90b4-86907d0af13b

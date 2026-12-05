@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_GlobalTheory_NormSum_Term_Bd_add
 -- name    : GlobalTheory.NormSum.Term.Bd.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:49:10.382275+00:00
 -- url     : https://prove2.me/theorems/9cbb532f-a62f-5244-ac25-378d0d272c8e

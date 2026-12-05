@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_97.Thm_GlobalTheory_T_spherical_coefficient_elementary_symm
 -- name    : GlobalTheory.T.spherical_coefficient_elementary_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:09.783929+00:00
 -- url     : https://prove2.me/theorems/5d975aa5-6050-5471-944d-24a8540746bd

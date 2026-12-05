@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cd.Thm_GlobalTheory_BCT_FinPart_pU_finPt
 -- name    : GlobalTheory.BCT.FinPart.pU_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:48:28.784876+00:00
 -- url     : https://prove2.me/theorems/4acd4112-9d52-5ff9-a2d3-c7380f222aeb

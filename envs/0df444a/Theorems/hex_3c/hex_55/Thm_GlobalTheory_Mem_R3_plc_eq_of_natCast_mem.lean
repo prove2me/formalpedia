@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_55.Thm_GlobalTheory_Mem_R3_plc_eq_of_natCast_mem
 -- name    : GlobalTheory.Mem.R3.plc_eq_of_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:26.171543+00:00
 -- url     : https://prove2.me/theorems/3c55516e-60a8-5ac5-a85a-2b1f7756b63d

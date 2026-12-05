@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4c.Thm_GlobalTheory_LvT_StartTie_valAt_smul
 -- name    : GlobalTheory.LvT.StartTie.valAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:57:56.491754+00:00
 -- url     : https://prove2.me/theorems/d94cf7a4-abac-53d1-b0db-31b8ac3848d6

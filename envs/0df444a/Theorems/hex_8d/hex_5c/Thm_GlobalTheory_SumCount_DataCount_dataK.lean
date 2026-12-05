@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5c.Thm_GlobalTheory_SumCount_DataCount_dataK
 -- name    : GlobalTheory.SumCount.DataCount.dataK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:24:55.868566+00:00
 -- url     : https://prove2.me/theorems/8d5c4ee4-2c30-535f-bf06-9f8f3ef00241

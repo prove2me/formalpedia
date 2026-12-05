@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b7.Thm_GlobalTheory_T_value_at_unitSection_genericFibre
 -- name    : GlobalTheory.T.value_at_unitSection_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:41:12.616248+00:00
 -- url     : https://prove2.me/theorems/4eb7e2c9-0c09-516f-92cb-c7ef9c892bfe

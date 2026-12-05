@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b2.Thm_GlobalTheory_eigenCharTwist_holds
 -- name    : GlobalTheory.eigenCharTwist_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.981718+00:00
 -- url     : https://prove2.me/theorems/44b27bad-8f81-5349-ac64-a3da15ee9e39

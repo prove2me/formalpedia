@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ed.Thm_P2M_GlobalTheory_ChiStarLev_levChi_flag__29ec777bef10
 -- name    : P2M_GlobalTheory_ChiStarLev_levChi_flag__29ec777bef10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:49.568135+00:00
 -- url     : https://prove2.me/theorems/69ed4403-1a78-5c3d-9a76-2cad18ff2bfc

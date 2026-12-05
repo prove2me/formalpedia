@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_23.Thm_GlobalTheory_T_relative_norm_cm_absNorm
 -- name    : GlobalTheory.T.relative_norm_cm_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:36.212684+00:00
 -- url     : https://prove2.me/theorems/89235b9f-4a8c-5562-b238-99f7e2d00a35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e4.Thm_GlobalTheory_semilinear_transport
 -- name    : GlobalTheory.semilinear_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:05.815575+00:00
 -- url     : https://prove2.me/theorems/37e407a2-4c5e-59e2-bf5b-2edae04128a6

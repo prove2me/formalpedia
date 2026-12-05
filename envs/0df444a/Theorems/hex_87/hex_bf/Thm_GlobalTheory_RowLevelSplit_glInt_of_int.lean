@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_bf.Thm_GlobalTheory_RowLevelSplit_glInt_of_int
 -- name    : GlobalTheory.RowLevelSplit.glInt_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:17.137918+00:00
 -- url     : https://prove2.me/theorems/87bf0239-5549-5f0c-b626-fe08985ffec4

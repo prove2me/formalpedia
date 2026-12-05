@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_74.Thm_GlobalTheory_T_finite_semilocal_hom_lattice_classes_mod
 -- name    : GlobalTheory.T.finite_semilocal_hom_lattice_classes_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:46.107516+00:00
 -- url     : https://prove2.me/theorems/ab747965-a3c8-50a8-8ff7-0c2b77d2d50e

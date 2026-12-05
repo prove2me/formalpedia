@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_59.Thm_GlobalTheory_T_holomorphic_bound_of_weighted_L2
 -- name    : GlobalTheory.T.holomorphic_bound_of_weighted_L2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:14.5629+00:00
 -- url     : https://prove2.me/theorems/6d597d92-4d9f-55bc-a9aa-c7aee08458e9

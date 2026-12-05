@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_be.Thm_GlobalTheory_T_fockPolynomialAction_one_mul_adjoint
 -- name    : GlobalTheory.T.fockPolynomialAction_one_mul_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:36:34.36726+00:00
 -- url     : https://prove2.me/theorems/e2bece7f-ffa2-5784-b7a7-ef10167de5b7

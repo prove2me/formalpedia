@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2e.Thm_GlobalTheory_HeckeAbsArch_continuous_mixed_symm
 -- name    : GlobalTheory.HeckeAbsArch.continuous_mixed_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:53.474686+00:00
 -- url     : https://prove2.me/theorems/a02e6d66-5c63-5748-97c2-4e395f862c16

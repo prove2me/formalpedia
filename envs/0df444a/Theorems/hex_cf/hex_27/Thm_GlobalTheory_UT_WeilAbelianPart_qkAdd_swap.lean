@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_27.Thm_GlobalTheory_UT_WeilAbelianPart_qkAdd_swap
 -- name    : GlobalTheory.UT.WeilAbelianPart.qkAdd_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:16.202134+00:00
 -- url     : https://prove2.me/theorems/cf270f21-74d2-5578-8456-a31d61af0165

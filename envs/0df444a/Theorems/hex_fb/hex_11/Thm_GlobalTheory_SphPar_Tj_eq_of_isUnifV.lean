@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_11.Thm_GlobalTheory_SphPar_Tj_eq_of_isUnifV
 -- name    : GlobalTheory.SphPar.Tj_eq_of_isUnifV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:01:56.059561+00:00
 -- url     : https://prove2.me/theorems/fb1144ce-e172-508c-93e3-5144b345f8bc

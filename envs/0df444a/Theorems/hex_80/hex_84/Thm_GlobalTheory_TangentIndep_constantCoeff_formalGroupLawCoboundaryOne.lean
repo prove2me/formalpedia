@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_84.Thm_GlobalTheory_TangentIndep_constantCoeff_formalGroupLawCoboundaryOne
 -- name    : GlobalTheory.TangentIndep.constantCoeff_formalGroupLawCoboundaryOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:44.741671+00:00
 -- url     : https://prove2.me/theorems/80846f0e-25f8-573f-b9a7-af33f403dab6

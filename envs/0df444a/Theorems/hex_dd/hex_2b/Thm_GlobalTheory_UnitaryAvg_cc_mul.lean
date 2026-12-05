@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2b.Thm_GlobalTheory_UnitaryAvg_cc_mul
 -- name    : GlobalTheory.UnitaryAvg.cc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:05.784106+00:00
 -- url     : https://prove2.me/theorems/dd2b4767-6118-5ebe-8637-272a8b02a723

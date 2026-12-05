@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ea.Thm_GlobalTheory_T_hermitianLocalisation_adelicPointLattice_eq
 -- name    : GlobalTheory.T.hermitianLocalisation_adelicPointLattice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:03.013804+00:00
 -- url     : https://prove2.me/theorems/72eaf711-9660-5805-ad9c-e3fb2005b26f

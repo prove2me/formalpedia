@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_70.Thm_GlobalTheory_CentreComm_gelf_RderC
 -- name    : GlobalTheory.CentreComm.gelf_RderC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:42.929138+00:00
 -- url     : https://prove2.me/theorems/f9709023-dec5-5563-8e6a-1fb425396f25

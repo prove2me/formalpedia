@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b5.Thm_GlobalTheory_NL_FreeEE_inj
 -- name    : GlobalTheory.NL.FreeEE.inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:01.704487+00:00
 -- url     : https://prove2.me/theorems/dfb5ea03-43d1-51b3-b148-ab5d78d976c8

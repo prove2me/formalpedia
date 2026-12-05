@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f5.Thm_GlobalTheory_CompanionTheory_SiegelRep_rho_cont
 -- name    : GlobalTheory.CompanionTheory.SiegelRep.rho_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:28:42.456249+00:00
 -- url     : https://prove2.me/theorems/52f53587-ee9b-597d-b11e-84735b6355ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4c.Thm_GlobalTheory_StringDecomp_charpoly_strRep
 -- name    : GlobalTheory.StringDecomp.charpoly_strRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:39.625523+00:00
 -- url     : https://prove2.me/theorems/dd4c0962-a744-5382-b8ba-5d048d295365

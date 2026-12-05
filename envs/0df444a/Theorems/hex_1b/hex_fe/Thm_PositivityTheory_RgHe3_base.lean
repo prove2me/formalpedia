@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fe.Thm_PositivityTheory_RgHe3_base
 -- name    : PositivityTheory.RgHe3.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:39:59.820049+00:00
 -- url     : https://prove2.me/theorems/1bfe5a41-a3f1-5a44-a174-e3988f921a3c

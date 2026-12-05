@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_54.Thm_BsdTrackBSUCyclotomicDivThm
 -- name    : BsdTrackBSUCyclotomicDivThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:58.454432+00:00
 -- url     : https://prove2.me/theorems/6b54f8a5-0296-5c2a-93ca-715f24b1509b

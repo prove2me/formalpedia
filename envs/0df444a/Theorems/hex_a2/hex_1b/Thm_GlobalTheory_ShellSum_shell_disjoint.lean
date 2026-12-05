@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1b.Thm_GlobalTheory_ShellSum_shell_disjoint
 -- name    : GlobalTheory.ShellSum.shell_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:55:35.680101+00:00
 -- url     : https://prove2.me/theorems/a21b45e7-fb8a-57cb-a733-ba9c5d5d733a

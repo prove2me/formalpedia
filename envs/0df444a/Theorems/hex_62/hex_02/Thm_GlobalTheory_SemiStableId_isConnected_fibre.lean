@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_02.Thm_GlobalTheory_SemiStableId_isConnected_fibre
 -- name    : GlobalTheory.SemiStableId.isConnected_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:45:00.164672+00:00
 -- url     : https://prove2.me/theorems/6202455b-9deb-56f0-9fb7-ca47de44ecca

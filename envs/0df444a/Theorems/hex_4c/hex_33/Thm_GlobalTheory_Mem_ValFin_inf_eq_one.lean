@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_33.Thm_GlobalTheory_Mem_ValFin_inf_eq_one
 -- name    : GlobalTheory.Mem.ValFin.inf_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:47.327125+00:00
 -- url     : https://prove2.me/theorems/4c3343f1-97b9-5eae-ac33-50e9be81253b

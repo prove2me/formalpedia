@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d7.Thm_GlobalTheory_CompanionTheory_Ipf_Aut_Adj_isIntwF_adjoint
 -- name    : GlobalTheory.CompanionTheory.Ipf.Aut.Adj.isIntwF_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:51:15.757852+00:00
 -- url     : https://prove2.me/theorems/8bd7a386-fb76-57a5-9eac-bd9cb9d44a07

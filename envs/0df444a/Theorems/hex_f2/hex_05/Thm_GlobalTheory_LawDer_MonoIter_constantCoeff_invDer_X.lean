@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_05.Thm_GlobalTheory_LawDer_MonoIter_constantCoeff_invDer_X
 -- name    : GlobalTheory.LawDer.MonoIter.constantCoeff_invDer_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:07.920573+00:00
 -- url     : https://prove2.me/theorems/f205cf11-fbbc-54ea-988f-c3b0a55bcedb

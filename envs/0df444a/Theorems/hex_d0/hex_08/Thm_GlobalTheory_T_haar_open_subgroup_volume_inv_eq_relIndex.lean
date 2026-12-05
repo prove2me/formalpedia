@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_08.Thm_GlobalTheory_T_haar_open_subgroup_volume_inv_eq_relIndex
 -- name    : GlobalTheory.T.haar_open_subgroup_volume_inv_eq_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:34.107074+00:00
 -- url     : https://prove2.me/theorems/d0083557-397c-5ec5-b5fb-1001295ab611

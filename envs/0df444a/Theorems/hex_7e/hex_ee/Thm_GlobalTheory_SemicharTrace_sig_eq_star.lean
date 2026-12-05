@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ee.Thm_GlobalTheory_SemicharTrace_sig_eq_star
 -- name    : GlobalTheory.SemicharTrace.sig_eq_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:25.595436+00:00
 -- url     : https://prove2.me/theorems/7eee8c6a-a24e-5180-b080-c763942f24d8

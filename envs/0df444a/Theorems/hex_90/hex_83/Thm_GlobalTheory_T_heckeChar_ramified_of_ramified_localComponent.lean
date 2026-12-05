@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_83.Thm_GlobalTheory_T_heckeChar_ramified_of_ramified_localComponent
 -- name    : GlobalTheory.T.heckeChar_ramified_of_ramified_localComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:20:25.181066+00:00
 -- url     : https://prove2.me/theorems/908384c5-33d2-541e-8c24-bddb23cdf3d9

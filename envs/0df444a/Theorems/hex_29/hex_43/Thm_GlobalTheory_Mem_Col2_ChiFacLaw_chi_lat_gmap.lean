@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_43.Thm_GlobalTheory_Mem_Col2_ChiFacLaw_chi_lat_gmap
 -- name    : GlobalTheory.Mem.Col2.ChiFacLaw.chi_lat_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:06.139587+00:00
 -- url     : https://prove2.me/theorems/29431422-08ba-5053-a0ab-44f2620a7da4

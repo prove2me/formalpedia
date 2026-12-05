@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_02.Thm_GlobalTheory_ThK_Dbl_Prs_rank_pi
 -- name    : GlobalTheory.ThK.Dbl.Prs.rank_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:12.623899+00:00
 -- url     : https://prove2.me/theorems/d102590b-0739-5c2f-831a-9a4caf12a6cd

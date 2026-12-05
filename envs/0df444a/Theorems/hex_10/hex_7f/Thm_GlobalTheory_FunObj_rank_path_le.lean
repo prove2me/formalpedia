@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7f.Thm_GlobalTheory_FunObj_rank_path_le
 -- name    : GlobalTheory.FunObj.rank_path_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:27.450787+00:00
 -- url     : https://prove2.me/theorems/107f448c-6fca-59c1-8bc5-a8b1c95735b2

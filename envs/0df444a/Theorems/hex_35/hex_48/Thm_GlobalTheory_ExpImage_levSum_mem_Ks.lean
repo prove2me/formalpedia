@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_48.Thm_GlobalTheory_ExpImage_levSum_mem_Ks
 -- name    : GlobalTheory.ExpImage.levSum_mem_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:25.925735+00:00
 -- url     : https://prove2.me/theorems/3548bfe1-73e0-541c-8a7a-01a0ee89dbd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d1.Thm_GlobalTheory_UnrPer_Dv_mul_right
 -- name    : GlobalTheory.UnrPer.Dv_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:55.130845+00:00
 -- url     : https://prove2.me/theorems/5dd1f5fd-11b4-556c-9de2-0ee9c090a8e7

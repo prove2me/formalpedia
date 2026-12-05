@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_dc.Thm_GlobalTheory_T_relDetIdeal_selfDual_normOne
 -- name    : GlobalTheory.T.relDetIdeal_selfDual_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:34.161028+00:00
 -- url     : https://prove2.me/theorems/5ddcb83f-6512-52b2-83e7-9ab62f288166

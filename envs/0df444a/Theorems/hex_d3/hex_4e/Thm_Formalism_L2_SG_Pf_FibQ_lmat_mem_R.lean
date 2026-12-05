@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4e.Thm_Formalism_L2_SG_Pf_FibQ_lmat_mem_R
 -- name    : Formalism.L2.SG.Pf.FibQ.lmat_mem_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:04:40.680141+00:00
 -- url     : https://prove2.me/theorems/d34efd2e-1a3a-5c66-a1d7-87b987cb8b26

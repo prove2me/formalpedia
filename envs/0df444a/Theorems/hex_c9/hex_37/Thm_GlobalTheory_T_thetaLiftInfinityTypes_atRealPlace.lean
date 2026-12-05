@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_37.Thm_GlobalTheory_T_thetaLiftInfinityTypes_atRealPlace
 -- name    : GlobalTheory.T.thetaLiftInfinityTypes_atRealPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:48:22.161119+00:00
 -- url     : https://prove2.me/theorems/c937aa8c-3009-536e-baf4-fd711b207f02

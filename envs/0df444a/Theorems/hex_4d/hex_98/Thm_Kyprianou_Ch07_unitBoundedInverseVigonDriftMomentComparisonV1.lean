@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_98.Thm_Kyprianou_Ch07_unitBoundedInverseVigonDriftMomentComparisonV1
 -- name    : Kyprianou.Ch07.unitBoundedInverseVigonDriftMomentComparisonV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:49:15.257049+00:00
 -- url     : https://prove2.me/theorems/4d989dfc-7979-570a-a9e9-f7c67a092d73

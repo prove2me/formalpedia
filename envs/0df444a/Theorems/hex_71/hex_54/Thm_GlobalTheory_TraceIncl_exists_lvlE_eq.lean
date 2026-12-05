@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_GlobalTheory_TraceIncl_exists_lvlE_eq
 -- name    : GlobalTheory.TraceIncl.exists_lvlE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:43.907451+00:00
 -- url     : https://prove2.me/theorems/71544e07-117c-508e-9d6a-ee30715449f1

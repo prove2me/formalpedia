@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8c.Thm_GlobalTheory_EulerAbs_twTerm_mul_mul
 -- name    : GlobalTheory.EulerAbs.twTerm_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:09.858807+00:00
 -- url     : https://prove2.me/theorems/fb8c87f0-0316-57dd-b0c1-b5f59b5757b7

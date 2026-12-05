@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d6.Thm_FiniteEnergyPlane_exists_embeddedDisk_charField_add_of_reeb_notMem_range
 -- name    : FiniteEnergyPlane.exists_embeddedDisk_charField_add_of_reeb_notMem_range
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T21:31:49.223754+00:00
 -- url     : https://prove2.me/theorems/e8d6f408-a900-52da-93b2-7e12bef7c0d7

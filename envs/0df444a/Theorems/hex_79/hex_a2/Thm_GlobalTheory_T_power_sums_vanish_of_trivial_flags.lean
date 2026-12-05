@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a2.Thm_GlobalTheory_T_power_sums_vanish_of_trivial_flags
 -- name    : GlobalTheory.T.power_sums_vanish_of_trivial_flags
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:26:35.538128+00:00
 -- url     : https://prove2.me/theorems/79a2eda4-e312-4ece-b7ae-0a05ba1b9f96

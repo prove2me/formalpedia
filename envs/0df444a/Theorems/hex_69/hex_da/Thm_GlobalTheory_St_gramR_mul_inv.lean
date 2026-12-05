@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_da.Thm_GlobalTheory_St_gramR_mul_inv
 -- name    : GlobalTheory.St.gramR_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:52.230226+00:00
 -- url     : https://prove2.me/theorems/69daf65a-ba97-5e1a-aaa2-bd86b83e8531

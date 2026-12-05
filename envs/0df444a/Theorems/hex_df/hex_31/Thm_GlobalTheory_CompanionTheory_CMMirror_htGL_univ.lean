@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_31.Thm_GlobalTheory_CompanionTheory_CMMirror_htGL_univ
 -- name    : GlobalTheory.CompanionTheory.CMMirror.htGL_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:22:02.351152+00:00
 -- url     : https://prove2.me/theorems/df31321d-b9b8-5d2c-8cdd-d9d12aa73265

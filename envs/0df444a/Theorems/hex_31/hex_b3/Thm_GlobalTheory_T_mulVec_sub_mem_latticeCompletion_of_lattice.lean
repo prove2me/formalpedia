@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b3.Thm_GlobalTheory_T_mulVec_sub_mem_latticeCompletion_of_lattice
 -- name    : GlobalTheory.T.mulVec_sub_mem_latticeCompletion_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:11.981878+00:00
 -- url     : https://prove2.me/theorems/31b3d5dc-2f29-5b33-b621-0855885be177

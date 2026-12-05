@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c8.Thm_GlobalTheory_ExpFrame_Conj_isEig_map
 -- name    : GlobalTheory.ExpFrame.Conj.isEig_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:56:18.329375+00:00
 -- url     : https://prove2.me/theorems/a6c85825-1877-5490-992a-bb66375828f8

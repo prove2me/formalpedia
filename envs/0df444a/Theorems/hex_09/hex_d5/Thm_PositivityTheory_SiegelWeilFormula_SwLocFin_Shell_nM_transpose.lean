@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_nM_transpose
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.nM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:49.390669+00:00
 -- url     : https://prove2.me/theorems/09d59c47-114f-5035-9fc8-49cfac307651

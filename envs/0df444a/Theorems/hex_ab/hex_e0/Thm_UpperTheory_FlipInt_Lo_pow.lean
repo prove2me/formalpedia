@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e0.Thm_UpperTheory_FlipInt_Lo_pow
 -- name    : UpperTheory.FlipInt.Lo_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:03.014716+00:00
 -- url     : https://prove2.me/theorems/abe07ef5-b643-5df3-a7ae-a225cff8e95f

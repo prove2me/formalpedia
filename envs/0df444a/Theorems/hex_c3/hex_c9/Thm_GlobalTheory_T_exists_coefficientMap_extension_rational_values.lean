@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c9.Thm_GlobalTheory_T_exists_coefficientMap_extension_rational_values
 -- name    : GlobalTheory.T.exists_coefficientMap_extension_rational_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:58:45.853981+00:00
 -- url     : https://prove2.me/theorems/c3c9d08d-a2d7-55c6-86a6-5d2e9e20b044

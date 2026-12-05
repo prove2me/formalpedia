@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_11.Thm_GlobalTheory_ThetaTraceBC_gs_inj_of_flat
 -- name    : GlobalTheory.ThetaTraceBC.gs_inj_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:40.418489+00:00
 -- url     : https://prove2.me/theorems/8f118dd1-33c4-5a22-9fef-5707dac27ff7

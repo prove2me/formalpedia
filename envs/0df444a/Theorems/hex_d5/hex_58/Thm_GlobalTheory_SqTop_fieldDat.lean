@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_58.Thm_GlobalTheory_SqTop_fieldDat
 -- name    : GlobalTheory.SqTop.fieldDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:45.605903+00:00
 -- url     : https://prove2.me/theorems/d558fd61-7fc0-55e9-8230-476fa8528316

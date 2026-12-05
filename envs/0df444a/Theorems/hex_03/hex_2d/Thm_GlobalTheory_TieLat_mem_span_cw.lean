@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_GlobalTheory_TieLat_mem_span_cw
 -- name    : GlobalTheory.TieLat.mem_span_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:25.689427+00:00
 -- url     : https://prove2.me/theorems/032d100e-4085-5e0c-90e7-9402ff7e3893

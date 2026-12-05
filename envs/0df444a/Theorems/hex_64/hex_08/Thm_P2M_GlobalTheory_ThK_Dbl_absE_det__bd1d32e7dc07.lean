@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_08.Thm_P2M_GlobalTheory_ThK_Dbl_absE_det__bd1d32e7dc07
 -- name    : P2M_GlobalTheory_ThK_Dbl_absE_det__bd1d32e7dc07
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:10.217807+00:00
 -- url     : https://prove2.me/theorems/64085ca8-7eeb-5313-8fe1-c0b3477c4c14

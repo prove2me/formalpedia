@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bb.Thm_GlobalTheory_CompanionTheory_HCRep_smL_omegaOp
 -- name    : GlobalTheory.CompanionTheory.HCRep.smL_omegaOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:56.435355+00:00
 -- url     : https://prove2.me/theorems/22bb742b-4bb0-5ec5-9d36-b29a2b75747e

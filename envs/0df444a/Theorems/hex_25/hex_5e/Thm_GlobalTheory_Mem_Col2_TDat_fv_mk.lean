@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5e.Thm_GlobalTheory_Mem_Col2_TDat_fv_mk
 -- name    : GlobalTheory.Mem.Col2.TDat.fv_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:56:00.450146+00:00
 -- url     : https://prove2.me/theorems/255e62df-962e-5f77-b16f-680b4c3c4c92

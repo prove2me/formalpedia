@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_03.Thm_GlobalTheory_SumHecke_cut_supp
 -- name    : GlobalTheory.SumHecke.cut_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:22:49.970482+00:00
 -- url     : https://prove2.me/theorems/8f034544-5adb-5122-9cf7-c82cb12dd62f

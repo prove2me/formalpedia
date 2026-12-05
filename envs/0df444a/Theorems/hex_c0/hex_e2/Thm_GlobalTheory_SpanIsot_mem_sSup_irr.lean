@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e2.Thm_GlobalTheory_SpanIsot_mem_sSup_irr
 -- name    : GlobalTheory.SpanIsot.mem_sSup_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:20:47.338343+00:00
 -- url     : https://prove2.me/theorems/c0e24e33-7b80-5a4b-947c-ecbc4014b2a3

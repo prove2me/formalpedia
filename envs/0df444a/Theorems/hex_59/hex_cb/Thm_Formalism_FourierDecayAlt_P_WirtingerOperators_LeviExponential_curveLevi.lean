@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cb.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_LeviExponential_curveLevi
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.LeviExponential.curveLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:22:54.550737+00:00
 -- url     : https://prove2.me/theorems/59cb7a41-c039-5cba-a33c-b2666b297c35

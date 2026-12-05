@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_11.Thm_GlobalTheory_Mem_SProv_exists_split
 -- name    : GlobalTheory.Mem.SProv.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:44.259024+00:00
 -- url     : https://prove2.me/theorems/c0114209-8aaf-57cb-9c73-ecefb1e9d85d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_53.Thm_GlobalTheory_TwistFactorCompare_om_subst
 -- name    : GlobalTheory.TwistFactorCompare.om_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:53.216299+00:00
 -- url     : https://prove2.me/theorems/5353b2e9-6aeb-5273-9325-029b885bbffa

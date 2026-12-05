@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_aa.Thm_GlobalTheory_LinUnit_linOm_unitary
 -- name    : GlobalTheory.LinUnit.linOm_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:58.196479+00:00
 -- url     : https://prove2.me/theorems/77aad99b-9d41-51ec-a58b-43e1d3563738

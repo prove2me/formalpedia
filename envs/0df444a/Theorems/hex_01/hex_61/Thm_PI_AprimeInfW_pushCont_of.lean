@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_61.Thm_PI_AprimeInfW_pushCont_of
 -- name    : PI.AprimeInfW.pushCont_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:12:16.07188+00:00
 -- url     : https://prove2.me/theorems/0161639a-9f74-55d7-8bc2-6f6bc698fca9

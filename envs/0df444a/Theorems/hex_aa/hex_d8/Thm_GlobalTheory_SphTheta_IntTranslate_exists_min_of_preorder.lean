@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d8.Thm_GlobalTheory_SphTheta_IntTranslate_exists_min_of_preorder
 -- name    : GlobalTheory.SphTheta.IntTranslate.exists_min_of_preorder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:30.746924+00:00
 -- url     : https://prove2.me/theorems/aad824fa-02c2-52c3-80b2-562bf3df9d06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f5.Thm_GlobalTheory_St_G_Proj_hA_z_e
 -- name    : GlobalTheory.St.G.Proj.hA_z_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:18:00.494248+00:00
 -- url     : https://prove2.me/theorems/fdf5ac59-67af-5c27-a659-5229472274a8

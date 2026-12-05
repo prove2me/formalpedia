@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_15.Thm_GlobalTheory_NormUnitInert_Arith_goal_of_cnd
 -- name    : GlobalTheory.NormUnitInert.Arith.goal_of_cnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:49.53651+00:00
 -- url     : https://prove2.me/theorems/c015d54e-ac8e-5b94-bc17-733d80fbf25d

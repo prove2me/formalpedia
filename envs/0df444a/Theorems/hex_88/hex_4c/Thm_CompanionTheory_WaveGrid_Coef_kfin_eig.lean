@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_4c.Thm_CompanionTheory_WaveGrid_Coef_kfin_eig
 -- name    : CompanionTheory.WaveGrid.Coef.kfin_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:02:32.671039+00:00
 -- url     : https://prove2.me/theorems/884c2113-38ce-56ac-9180-0dcb48c61364

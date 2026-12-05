@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a6.Thm_GlobalTheory_SiegUnram_iso_up
 -- name    : GlobalTheory.SiegUnram.iso_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:38.992135+00:00
 -- url     : https://prove2.me/theorems/3ba6f86a-781f-5346-8d2a-61232a0536af

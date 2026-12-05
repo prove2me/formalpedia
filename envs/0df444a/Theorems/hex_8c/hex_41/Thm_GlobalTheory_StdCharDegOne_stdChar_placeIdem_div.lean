@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_41.Thm_GlobalTheory_StdCharDegOne_stdChar_placeIdem_div
 -- name    : GlobalTheory.StdCharDegOne.stdChar_placeIdem_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:44.972974+00:00
 -- url     : https://prove2.me/theorems/8c4109fc-9f7d-5b7a-bd44-1faecb0034a1

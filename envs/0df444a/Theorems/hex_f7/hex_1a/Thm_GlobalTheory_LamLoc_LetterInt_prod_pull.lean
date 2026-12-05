@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1a.Thm_GlobalTheory_LamLoc_LetterInt_prod_pull
 -- name    : GlobalTheory.LamLoc.LetterInt.prod_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:04.273487+00:00
 -- url     : https://prove2.me/theorems/f71a2a97-f27c-5524-adfa-4061221dceac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_81.Thm_GlobalTheory_Mem_GelfParts_glRel_op
 -- name    : GlobalTheory.Mem.GelfParts.glRel_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:47.760057+00:00
 -- url     : https://prove2.me/theorems/06810598-355c-5337-bd3b-81891b214642

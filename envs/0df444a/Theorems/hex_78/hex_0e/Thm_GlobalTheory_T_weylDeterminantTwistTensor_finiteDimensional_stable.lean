@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0e.Thm_GlobalTheory_T_weylDeterminantTwistTensor_finiteDimensional_stable
 -- name    : GlobalTheory.T.weylDeterminantTwistTensor_finiteDimensional_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:19:26.044384+00:00
 -- url     : https://prove2.me/theorems/780e7585-3281-542f-9e62-0440908e919e

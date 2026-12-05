@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4a.Thm_GlobalTheory_TorsLL_tors_descend
 -- name    : GlobalTheory.TorsLL.tors_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:02.273029+00:00
 -- url     : https://prove2.me/theorems/2c4a307d-8a06-528c-aed5-49ceba53ad8b

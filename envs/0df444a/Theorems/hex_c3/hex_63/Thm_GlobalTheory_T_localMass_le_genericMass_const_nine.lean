@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_63.Thm_GlobalTheory_T_localMass_le_genericMass_const_nine
 -- name    : GlobalTheory.T.localMass_le_genericMass_const_nine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:13.737139+00:00
 -- url     : https://prove2.me/theorems/c363235a-c571-58f5-b19d-a923febe9756

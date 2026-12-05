@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7d.Thm_GlobalTheory_ConjLt_frame_mat_sub_one_lt
 -- name    : GlobalTheory.ConjLt.frame_mat_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:46.451939+00:00
 -- url     : https://prove2.me/theorems/877d7e3c-7dec-5a00-996b-6543da4fadfe

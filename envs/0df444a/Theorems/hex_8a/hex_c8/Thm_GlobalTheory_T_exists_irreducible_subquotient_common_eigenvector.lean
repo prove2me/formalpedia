@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c8.Thm_GlobalTheory_T_exists_irreducible_subquotient_common_eigenvector
 -- name    : GlobalTheory.T.exists_irreducible_subquotient_common_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:34.907806+00:00
 -- url     : https://prove2.me/theorems/8ac89a9e-a482-5cfa-8464-e2b83cf78353

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6c.Thm_GlobalTheory_StabUnfold_gaussAt_meas_inv
 -- name    : GlobalTheory.StabUnfold.gaussAt_meas_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:08:02.996166+00:00
 -- url     : https://prove2.me/theorems/9a6caf54-aba0-5139-899e-a7a6c90ad655

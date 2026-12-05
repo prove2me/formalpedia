@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_be.Thm_GlobalTheory_T_exists_factor_pureTensor_component_at_place
 -- name    : GlobalTheory.T.exists_factor_pureTensor_component_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:46:17.648478+00:00
 -- url     : https://prove2.me/theorems/c5be8657-818b-5e97-850f-a306d1505555

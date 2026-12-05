@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_96.Thm_Formalism_L2_KerInert_ISd_rep_self
 -- name    : Formalism.L2.KerInert.ISd.rep_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:05.998142+00:00
 -- url     : https://prove2.me/theorems/0a96a13f-679f-5012-8e79-ea13a769dd8e

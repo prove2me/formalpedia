@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_38.Thm_GlobalTheory_Mem_Col2_Law_diaOne
 -- name    : GlobalTheory.Mem.Col2.Law.diaOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:22.510647+00:00
 -- url     : https://prove2.me/theorems/f238a1fb-8c8c-5337-8eec-19b1bed117aa

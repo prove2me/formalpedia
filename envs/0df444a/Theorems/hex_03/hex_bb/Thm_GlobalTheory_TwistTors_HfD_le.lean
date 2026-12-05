@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bb.Thm_GlobalTheory_TwistTors_HfD_le
 -- name    : GlobalTheory.TwistTors.HfD_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:41.57469+00:00
 -- url     : https://prove2.me/theorems/03bb9bb8-4341-5844-baa4-2e6934949187

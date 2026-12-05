@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_57.Thm_PositivityTheory_KRealA_i_lineex
 -- name    : PositivityTheory.KRealA.i_lineex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:38:28.564452+00:00
 -- url     : https://prove2.me/theorems/8557b466-dfa5-5097-885e-eff2ae0227a0

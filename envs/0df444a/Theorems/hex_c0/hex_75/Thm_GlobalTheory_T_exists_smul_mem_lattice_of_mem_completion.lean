@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_75.Thm_GlobalTheory_T_exists_smul_mem_lattice_of_mem_completion
 -- name    : GlobalTheory.T.exists_smul_mem_lattice_of_mem_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:36.32356+00:00
 -- url     : https://prove2.me/theorems/c075380b-e8dc-5bec-9bd7-435734a32315

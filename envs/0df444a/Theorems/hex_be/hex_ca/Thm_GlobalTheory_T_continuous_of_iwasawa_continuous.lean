@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ca.Thm_GlobalTheory_T_continuous_of_iwasawa_continuous
 -- name    : GlobalTheory.T.continuous_of_iwasawa_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:47.066879+00:00
 -- url     : https://prove2.me/theorems/beca2b70-35e5-5562-9085-996b206b6cca

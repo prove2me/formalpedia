@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_61.Thm_GlobalTheory_LocLanglands_isLocalArtin_transport
 -- name    : GlobalTheory.LocLanglands.isLocalArtin_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:28:04.716705+00:00
 -- url     : https://prove2.me/theorems/a161f96b-999c-582f-a3af-f25fd7f3a22d

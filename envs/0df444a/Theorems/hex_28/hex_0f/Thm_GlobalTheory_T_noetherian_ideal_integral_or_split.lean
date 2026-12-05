@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0f.Thm_GlobalTheory_T_noetherian_ideal_integral_or_split
 -- name    : GlobalTheory.T.noetherian_ideal_integral_or_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:16.945343+00:00
 -- url     : https://prove2.me/theorems/280f2467-7420-5f24-ab7d-597f2342db0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_98.Thm_GlobalTheory_Twist_rowTest_complexSide_of_hilbert_models_rowTest_toCx3
 -- name    : GlobalTheory.Twist.rowTest_complexSide_of_hilbert_models.rowTest_toCx3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:40.904664+00:00
 -- url     : https://prove2.me/theorems/f398ce29-6a1a-505a-b635-6771eb4c11c7

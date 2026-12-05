@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5d.Thm_GlobalTheory_FinTrig_prod_mem_TP
 -- name    : GlobalTheory.FinTrig.prod_mem_TP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:52:11.87118+00:00
 -- url     : https://prove2.me/theorems/535d8f29-c822-5b43-a5e8-fe717460f186

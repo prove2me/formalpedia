@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4e.Thm_GlobalTheory_LocOver_isTerm_unitary_move
 -- name    : GlobalTheory.LocOver.isTerm_unitary_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:27.079556+00:00
 -- url     : https://prove2.me/theorems/9b4efd4f-ae5b-5058-b9bb-add157797a44

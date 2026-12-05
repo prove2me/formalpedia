@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_04.Thm_GlobalTheory_WeilDeligne_InertiaSplit_eq_algebraMap_of_charpoly
 -- name    : GlobalTheory.WeilDeligne.InertiaSplit.eq_algebraMap_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:59.414742+00:00
 -- url     : https://prove2.me/theorems/b2046068-09b3-5b61-a7ff-1b325b1176c0

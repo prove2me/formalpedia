@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_65.Thm_GlobalTheory_TopSpan_lvlE_range_iff
 -- name    : GlobalTheory.TopSpan.lvlE_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:27.924775+00:00
 -- url     : https://prove2.me/theorems/8065ab36-13ad-5bef-b8f7-d5a89617f241

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d9.Thm_GlobalTheory_SupLoc_pnorm_piecewise_le
 -- name    : GlobalTheory.SupLoc.pnorm_piecewise_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:22:00.875536+00:00
 -- url     : https://prove2.me/theorems/ced97bc9-5049-56a3-8ca0-9b7dda115aee

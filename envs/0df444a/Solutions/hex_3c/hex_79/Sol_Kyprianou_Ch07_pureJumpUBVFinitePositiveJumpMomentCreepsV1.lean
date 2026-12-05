@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.pureJumpUBVFinitePositiveJumpMomentCreepsV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-04T08:06:24.939509+00:00
 -- url     : https://prove2.me/submissions/8fe8181f-3b16-4302-9164-bdd25ad5410a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set

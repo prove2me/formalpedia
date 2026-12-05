@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_db.Thm_GlobalTheory_ThK_UnipDom_RatPt_eichM_mulVec
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.eichM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:18:21.081703+00:00
 -- url     : https://prove2.me/theorems/2bdb69f4-f9c6-54c8-8afb-d3bea417e5aa

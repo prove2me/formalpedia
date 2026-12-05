@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8d.Thm_GlobalTheory_T_strict_fundamentalSet_integralStabilizer_exists
 -- name    : GlobalTheory.T.strict_fundamentalSet_integralStabilizer_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:19.975892+00:00
 -- url     : https://prove2.me/theorems/cf8d627f-ac30-589e-887a-a08aabf37392

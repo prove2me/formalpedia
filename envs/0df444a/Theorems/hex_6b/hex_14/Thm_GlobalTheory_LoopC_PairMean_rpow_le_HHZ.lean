@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_14.Thm_GlobalTheory_LoopC_PairMean_rpow_le_HHZ
 -- name    : GlobalTheory.LoopC.PairMean.rpow_le_HHZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:43.042887+00:00
 -- url     : https://prove2.me/theorems/6b143ccb-c30b-58d0-ac41-d96d5e12a832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_76.Thm_GlobalTheory_TrEll_intertwine_of_conj
 -- name    : GlobalTheory.TrEll.intertwine_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:16.377888+00:00
 -- url     : https://prove2.me/theorems/91762f87-4727-5e43-ab23-efc2d5f6289c

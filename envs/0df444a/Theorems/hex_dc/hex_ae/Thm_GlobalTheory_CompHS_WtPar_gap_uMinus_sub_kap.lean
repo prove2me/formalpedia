@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_GlobalTheory_CompHS_WtPar_gap_uMinus_sub_kap
 -- name    : GlobalTheory.CompHS.WtPar.gap_uMinus_sub_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:45.565846+00:00
 -- url     : https://prove2.me/theorems/dcae496a-96f3-513b-a266-76af75cea2de

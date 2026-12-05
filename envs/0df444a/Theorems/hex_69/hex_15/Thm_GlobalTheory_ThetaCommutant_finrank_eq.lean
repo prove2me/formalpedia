@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_15.Thm_GlobalTheory_ThetaCommutant_finrank_eq
 -- name    : GlobalTheory.ThetaCommutant.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:07:03.102722+00:00
 -- url     : https://prove2.me/theorems/6915d20f-d517-5af5-b0fc-ca2bf73da07b

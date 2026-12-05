@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c8.Thm_GlobalTheory_MomT_CosetBar_char_sum
 -- name    : GlobalTheory.MomT.CosetBar.char_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:52.471484+00:00
 -- url     : https://prove2.me/theorems/e2c8129a-421a-5a13-a7e4-94b701886557

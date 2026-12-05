@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4f.Thm_GlobalTheory_TateConv_fst_apply
 -- name    : GlobalTheory.TateConv.fst_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:36.031072+00:00
 -- url     : https://prove2.me/theorems/814fa77d-551f-5e25-a92b-4a89bee69eee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b2.Thm_GlobalTheory_RowPar_parOf_dim
 -- name    : GlobalTheory.RowPar.parOf_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:10.983578+00:00
 -- url     : https://prove2.me/theorems/9cb21ec6-d478-5eeb-81aa-9d02ffc01d7e

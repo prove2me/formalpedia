@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_0e.Thm_GlobalTheory_T_tensor_action_weight_decomposition
 -- name    : GlobalTheory.T.tensor_action_weight_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:45.545399+00:00
 -- url     : https://prove2.me/theorems/910ea5a9-92db-590c-b50c-9bcfbc62f4a2

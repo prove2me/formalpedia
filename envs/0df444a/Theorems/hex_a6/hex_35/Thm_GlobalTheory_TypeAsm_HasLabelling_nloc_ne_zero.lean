@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_35.Thm_GlobalTheory_TypeAsm_HasLabelling_nloc_ne_zero
 -- name    : GlobalTheory.TypeAsm.HasLabelling.nloc_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:18.77827+00:00
 -- url     : https://prove2.me/theorems/a635ee60-523e-50bd-bcff-2504f47afbef

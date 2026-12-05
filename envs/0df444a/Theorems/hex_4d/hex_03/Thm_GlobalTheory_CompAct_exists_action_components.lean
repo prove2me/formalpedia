@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_03.Thm_GlobalTheory_CompAct_exists_action_components
 -- name    : GlobalTheory.CompAct.exists_action_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:27:22.309014+00:00
 -- url     : https://prove2.me/theorems/4d0300aa-50b2-5484-a05b-ddd466afa087

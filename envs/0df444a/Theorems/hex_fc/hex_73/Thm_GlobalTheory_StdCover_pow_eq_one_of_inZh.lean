@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_73.Thm_GlobalTheory_StdCover_pow_eq_one_of_inZh
 -- name    : GlobalTheory.StdCover.pow_eq_one_of_inZh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:23.972062+00:00
 -- url     : https://prove2.me/theorems/fc73c3bb-f654-5383-8fa8-c33d7f3e8466

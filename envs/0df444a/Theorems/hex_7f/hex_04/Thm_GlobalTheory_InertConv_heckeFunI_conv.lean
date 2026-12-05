@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_04.Thm_GlobalTheory_InertConv_heckeFunI_conv
 -- name    : GlobalTheory.InertConv.heckeFunI_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:44.597549+00:00
 -- url     : https://prove2.me/theorems/7f044383-685f-503c-ba9b-34d41f7203c3

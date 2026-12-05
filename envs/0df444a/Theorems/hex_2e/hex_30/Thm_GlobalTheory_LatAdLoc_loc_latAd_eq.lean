@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_30.Thm_GlobalTheory_LatAdLoc_loc_latAd_eq
 -- name    : GlobalTheory.LatAdLoc.loc_latAd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:45:00.943477+00:00
 -- url     : https://prove2.me/theorems/2e30d6fc-e1fa-51c4-b4a3-b012d9e44f27

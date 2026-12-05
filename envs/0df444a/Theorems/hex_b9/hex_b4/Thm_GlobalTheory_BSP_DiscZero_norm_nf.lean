@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b4.Thm_GlobalTheory_BSP_DiscZero_norm_nf
 -- name    : GlobalTheory.BSP.DiscZero.norm_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:37.788668+00:00
 -- url     : https://prove2.me/theorems/b9b4bf95-002c-518c-aa27-68a5f57e5fcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_62.Thm_GlobalTheory_TopSteps_FinSummandDim_isCompl_tw
 -- name    : GlobalTheory.TopSteps.FinSummandDim.isCompl_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:13.915962+00:00
 -- url     : https://prove2.me/theorems/eb62e64e-8045-5bbe-aedb-29e7c2838bd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5f.Thm_GlobalTheory_SplitLinear_modFac_mul
 -- name    : GlobalTheory.SplitLinear.modFac_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:40.579119+00:00
 -- url     : https://prove2.me/theorems/4a5ff726-eebf-5132-9778-f0b09b7dc1e7

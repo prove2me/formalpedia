@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_79.Thm_Kyprianou_Ch07_pureJumpUBVFinitePositiveJumpMomentCreepsV1
 -- name    : Kyprianou.Ch07.pureJumpUBVFinitePositiveJumpMomentCreepsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T07:44:31.255074+00:00
 -- url     : https://prove2.me/theorems/3c79284c-68a3-58c0-9ccc-039e7b10432f

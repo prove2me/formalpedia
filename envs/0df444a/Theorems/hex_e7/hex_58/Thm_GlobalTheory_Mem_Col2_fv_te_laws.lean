@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_58.Thm_GlobalTheory_Mem_Col2_fv_te_laws
 -- name    : GlobalTheory.Mem.Col2.fv_te_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:31.669007+00:00
 -- url     : https://prove2.me/theorems/e758ab22-cb8b-5599-9098-b23483afd767

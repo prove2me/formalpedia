@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0c.Thm_GlobalTheory_T_adelicSymplecticTraceForm_alternating_swap
 -- name    : GlobalTheory.T.adelicSymplecticTraceForm_alternating_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:28:53.098861+00:00
 -- url     : https://prove2.me/theorems/c80c1254-bf87-5422-bfa6-3dc7bc0ab778

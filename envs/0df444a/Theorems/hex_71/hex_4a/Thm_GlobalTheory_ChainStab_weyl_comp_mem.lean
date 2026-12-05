@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4a.Thm_GlobalTheory_ChainStab_weyl_comp_mem
 -- name    : GlobalTheory.ChainStab.weyl_comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:06.585785+00:00
 -- url     : https://prove2.me/theorems/714ac7de-381c-5c2e-8445-dd597cb94e73

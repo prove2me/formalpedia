@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f7.Thm_GlobalTheory_TwistField_readBasis_coord
 -- name    : GlobalTheory.TwistField.readBasis_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:22.624917+00:00
 -- url     : https://prove2.me/theorems/81f743e6-bd37-5d17-8b9c-c48956b28413

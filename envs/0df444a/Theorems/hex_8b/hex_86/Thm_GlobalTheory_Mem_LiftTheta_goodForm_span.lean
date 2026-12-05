@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_86.Thm_GlobalTheory_Mem_LiftTheta_goodForm_span
 -- name    : GlobalTheory.Mem.LiftTheta.goodForm_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:21:33.550312+00:00
 -- url     : https://prove2.me/theorems/8b86a164-a0b0-5228-89e7-3e416fa866dd

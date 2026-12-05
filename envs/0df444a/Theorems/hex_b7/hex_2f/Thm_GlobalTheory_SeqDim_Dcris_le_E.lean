@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2f.Thm_GlobalTheory_SeqDim_Dcris_le_E
 -- name    : GlobalTheory.SeqDim.Dcris_le_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:56.258017+00:00
 -- url     : https://prove2.me/theorems/b72f75ea-4a7a-539a-b3fe-d9082aba8933

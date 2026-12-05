@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b0.Thm_GlobalTheory_VacuumChar_theta_heis
 -- name    : GlobalTheory.VacuumChar.theta_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:38.261191+00:00
 -- url     : https://prove2.me/theorems/b1b033d2-3a13-5510-8428-d3b5913bc222

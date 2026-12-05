@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f4.Thm_GlobalTheory_GalIsoBC_lpTw_foldr
 -- name    : GlobalTheory.GalIsoBC.lpTw_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:11.702156+00:00
 -- url     : https://prove2.me/theorems/f3f4a1f2-ae15-586d-86c9-7b5089e1df42

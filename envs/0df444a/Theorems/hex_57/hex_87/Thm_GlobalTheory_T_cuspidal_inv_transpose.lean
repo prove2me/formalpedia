@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_87.Thm_GlobalTheory_T_cuspidal_inv_transpose
 -- name    : GlobalTheory.T.cuspidal_inv_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:03.846485+00:00
 -- url     : https://prove2.me/theorems/5787674f-8de7-58ba-875a-76cf972595d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5f.Thm_GlobalTheory_RegSch_Inhab_exists_good
 -- name    : GlobalTheory.RegSch.Inhab.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:15.965+00:00
 -- url     : https://prove2.me/theorems/2a5fbbf4-df76-5253-8657-a2c7e8e3d67c

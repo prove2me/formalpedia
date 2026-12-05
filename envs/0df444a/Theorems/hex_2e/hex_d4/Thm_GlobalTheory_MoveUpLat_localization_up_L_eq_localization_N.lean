@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d4.Thm_GlobalTheory_MoveUpLat_localization_up_L_eq_localization_N
 -- name    : GlobalTheory.MoveUpLat.localization_up_L_eq_localization_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:12:49.236637+00:00
 -- url     : https://prove2.me/theorems/2ed4b561-8ee4-578a-8e28-ea9f8b264c1d

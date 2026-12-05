@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_40.Thm_GlobalTheory_SteepSpan_word_mem_filt
 -- name    : GlobalTheory.SteepSpan.word_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:07.871567+00:00
 -- url     : https://prove2.me/theorems/99408ccd-7657-585e-90d6-9e7bfe8252af

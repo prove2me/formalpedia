@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6a.Thm_GlobalTheory_StabAtPlace_mx_ext
 -- name    : GlobalTheory.StabAtPlace.mx_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:02:28.476632+00:00
 -- url     : https://prove2.me/theorems/bb6a5bb8-2f6e-5996-b829-a97b27ce5217

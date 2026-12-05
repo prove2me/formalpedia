@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_32.Thm_GlobalTheory_T_length_stalk_reducedClosed_genericPoint_eq_rank
 -- name    : GlobalTheory.T.length_stalk_reducedClosed_genericPoint_eq_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:26:04.760968+00:00
 -- url     : https://prove2.me/theorems/9c3227c3-d08d-51d2-b256-68bd715f4019

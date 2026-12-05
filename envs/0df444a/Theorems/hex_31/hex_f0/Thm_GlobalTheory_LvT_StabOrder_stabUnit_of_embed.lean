@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f0.Thm_GlobalTheory_LvT_StabOrder_stabUnit_of_embed
 -- name    : GlobalTheory.LvT.StabOrder.stabUnit_of_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:15.877482+00:00
 -- url     : https://prove2.me/theorems/31f083de-57ca-5ab3-9b8c-2ad1ead911f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7e.Thm_GlobalTheory_TwU_LowTerm_FInert_sub_EatI
 -- name    : GlobalTheory.TwU.LowTerm.FInert_sub_EatI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:38.576231+00:00
 -- url     : https://prove2.me/theorems/b47ee903-a00d-5358-bc89-572dbae6bd71

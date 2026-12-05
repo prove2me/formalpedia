@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bb.Thm_GlobalTheory_BCT_centComm
 -- name    : GlobalTheory.BCT.centComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:07:13.652743+00:00
 -- url     : https://prove2.me/theorems/7bbbb69a-4454-5f8b-b705-e9e63ba7884c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4a.Thm_GlobalTheory_CompanionTheory_CMMirror_tInv_mem_kGL
 -- name    : GlobalTheory.CompanionTheory.CMMirror.tInv_mem_kGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:21:07.006819+00:00
 -- url     : https://prove2.me/theorems/044a8cc2-7884-523f-950f-0ac11a63f004

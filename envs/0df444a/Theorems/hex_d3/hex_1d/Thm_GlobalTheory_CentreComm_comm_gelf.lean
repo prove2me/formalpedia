@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1d.Thm_GlobalTheory_CentreComm_comm_gelf
 -- name    : GlobalTheory.CentreComm.comm_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:39.092482+00:00
 -- url     : https://prove2.me/theorems/d31d10b8-5a20-53d8-b5d0-b1017ef2f210

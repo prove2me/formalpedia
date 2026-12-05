@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_50.Thm_GlobalTheory_CompHS_WtPar_kap_add
 -- name    : GlobalTheory.CompHS.WtPar.kap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:01.825743+00:00
 -- url     : https://prove2.me/theorems/095022b3-b26f-5614-beb7-df92b4451113

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7b.Thm_UpperTheory_Lit_Bur_smoothVec_conjugate_unitaryGroup_iff
 -- name    : UpperTheory.Lit.Bur.smoothVec_conjugate_unitaryGroup_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:03.31658+00:00
 -- url     : https://prove2.me/theorems/a17baf39-dde4-5ef8-9410-463e6620d17b

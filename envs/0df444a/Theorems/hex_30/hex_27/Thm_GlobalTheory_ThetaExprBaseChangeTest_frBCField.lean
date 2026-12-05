@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_27.Thm_GlobalTheory_ThetaExprBaseChangeTest_frBCField
 -- name    : GlobalTheory.ThetaExprBaseChangeTest.frBCField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:13.995472+00:00
 -- url     : https://prove2.me/theorems/30274338-b4e9-52f3-894a-908a56e86d22

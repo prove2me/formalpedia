@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_69.Thm_GlobalTheory_StdCharFromIsStd_norm_psi
 -- name    : GlobalTheory.StdCharFromIsStd.norm_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:17:02.576366+00:00
 -- url     : https://prove2.me/theorems/a7692cba-77c2-5a42-ba8a-256fde2b1f8a

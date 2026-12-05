@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f0.Thm_Kyprianou_Ch07_pureJumpCreepingNormalizedVigonBoundsV1
 -- name    : Kyprianou.Ch07.pureJumpCreepingNormalizedVigonBoundsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T08:36:52.032489+00:00
 -- url     : https://prove2.me/theorems/a3f0d742-8f80-5f09-a50e-8e09462a3a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7c.Thm_GlobalTheory_AinfSat_mem_range_of_pow_mul
 -- name    : GlobalTheory.AinfSat.mem_range_of_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:18:03.567487+00:00
 -- url     : https://prove2.me/theorems/367c19b1-b716-5c1e-82b0-f83d162f4147

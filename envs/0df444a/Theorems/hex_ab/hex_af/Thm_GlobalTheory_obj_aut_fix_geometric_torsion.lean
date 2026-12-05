@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_af.Thm_GlobalTheory_obj_aut_fix_geometric_torsion
 -- name    : GlobalTheory.obj_aut_fix_geometric_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T08:37:34.764135+00:00
 -- url     : https://prove2.me/theorems/abafcb05-fc63-4662-825f-6c5caf36bf33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_aa.Thm_GlobalTheory_SqCls_finite_cls_of_fixSub
 -- name    : GlobalTheory.SqCls.finite_cls_of_fixSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:31.496763+00:00
 -- url     : https://prove2.me/theorems/c2aa56b7-25e0-5621-8cfa-23df843c3fe9

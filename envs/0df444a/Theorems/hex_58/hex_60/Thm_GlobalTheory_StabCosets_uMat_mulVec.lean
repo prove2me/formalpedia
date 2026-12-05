@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_60.Thm_GlobalTheory_StabCosets_uMat_mulVec
 -- name    : GlobalTheory.StabCosets.uMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:02.612335+00:00
 -- url     : https://prove2.me/theorems/5860cf27-63ab-5514-b49e-debf533f02eb

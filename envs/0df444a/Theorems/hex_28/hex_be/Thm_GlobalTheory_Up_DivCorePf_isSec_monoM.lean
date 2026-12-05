@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_GlobalTheory_Up_DivCorePf_isSec_monoM
 -- name    : GlobalTheory.Up.DivCorePf.isSec_monoM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:08.59432+00:00
 -- url     : https://prove2.me/theorems/28bec7ff-78c7-55f7-915e-a5bd054a8458

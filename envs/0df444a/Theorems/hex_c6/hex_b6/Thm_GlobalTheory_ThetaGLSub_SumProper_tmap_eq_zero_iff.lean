@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b6.Thm_GlobalTheory_ThetaGLSub_SumProper_tmap_eq_zero_iff
 -- name    : GlobalTheory.ThetaGLSub.SumProper.tmap_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:50:22.17588+00:00
 -- url     : https://prove2.me/theorems/c6b6d83a-c5e6-5fe5-834f-f3e17333829f

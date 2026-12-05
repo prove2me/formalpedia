@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_88.Thm_GlobalTheory_CompanionTheory_RgEisFix_continuous_nu
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.continuous_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:18.6617+00:00
 -- url     : https://prove2.me/theorems/fe8877c3-8f71-5981-8ac3-741377094301

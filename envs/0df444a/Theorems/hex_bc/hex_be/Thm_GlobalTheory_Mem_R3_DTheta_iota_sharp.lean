@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_be.Thm_GlobalTheory_Mem_R3_DTheta_iota_sharp
 -- name    : GlobalTheory.Mem.R3.DTheta.iota_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:18:05.396259+00:00
 -- url     : https://prove2.me/theorems/bcbe61e1-c8a7-59f0-943c-c2b1ac0b9ec8

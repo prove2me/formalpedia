@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2d.Thm_GlobalTheory_PlaceStable_symplO_of_place
 -- name    : GlobalTheory.PlaceStable.symplO_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:11.539258+00:00
 -- url     : https://prove2.me/theorems/d52dc25d-9ee4-56ae-be29-31ef55ca80ff

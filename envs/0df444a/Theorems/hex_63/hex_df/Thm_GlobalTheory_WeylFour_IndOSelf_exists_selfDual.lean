@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_df.Thm_GlobalTheory_WeylFour_IndOSelf_exists_selfDual
 -- name    : GlobalTheory.WeylFour.IndOSelf.exists_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:17.487512+00:00
 -- url     : https://prove2.me/theorems/63dff0ac-b34c-5758-8c8a-885f1660ab11

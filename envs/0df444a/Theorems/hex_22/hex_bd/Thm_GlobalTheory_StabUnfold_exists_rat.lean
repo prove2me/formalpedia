@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bd.Thm_GlobalTheory_StabUnfold_exists_rat
 -- name    : GlobalTheory.StabUnfold.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:31.474855+00:00
 -- url     : https://prove2.me/theorems/22bda9de-cc3b-53a3-9d6c-f255d1d946cf

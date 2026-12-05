@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cf.Thm_GlobalTheory_T_hermitian_local_level_unitriangular_iff
 -- name    : GlobalTheory.T.hermitian_local_level_unitriangular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:47:30.880622+00:00
 -- url     : https://prove2.me/theorems/dbcfa14b-abf8-5520-ae66-d618371c3c2f

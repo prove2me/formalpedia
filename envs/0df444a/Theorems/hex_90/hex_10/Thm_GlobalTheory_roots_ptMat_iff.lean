@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_10.Thm_GlobalTheory_roots_ptMat_iff
 -- name    : GlobalTheory.roots_ptMat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:13.826707+00:00
 -- url     : https://prove2.me/theorems/90104151-2726-52a4-a7de-8add368ae47d

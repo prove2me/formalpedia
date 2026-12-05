@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8b.Thm_GlobalTheory_LeviCut_resLat_of_substMem
 -- name    : GlobalTheory.LeviCut.resLat_of_substMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:31.374308+00:00
 -- url     : https://prove2.me/theorems/778b5a58-9db1-579c-8283-59b8e426176d

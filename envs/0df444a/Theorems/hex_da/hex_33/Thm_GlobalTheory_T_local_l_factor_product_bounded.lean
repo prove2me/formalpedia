@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_33.Thm_GlobalTheory_T_local_l_factor_product_bounded
 -- name    : GlobalTheory.T.local_l_factor_product_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:32.272021+00:00
 -- url     : https://prove2.me/theorems/da331bce-0ccc-5134-b777-93fb86ce9b83

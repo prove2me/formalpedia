@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5c.Thm_GlobalTheory_LiftTypePrime_Jets_applyAt0_comb
 -- name    : GlobalTheory.LiftTypePrime.Jets.applyAt0_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:51:44.278246+00:00
 -- url     : https://prove2.me/theorems/7f5c2fa7-dc5b-5889-82c7-63c403fadc2e

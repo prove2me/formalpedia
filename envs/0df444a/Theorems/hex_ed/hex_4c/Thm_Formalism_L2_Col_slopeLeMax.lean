@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4c.Thm_Formalism_L2_Col_slopeLeMax
 -- name    : Formalism.L2.Col.slopeLeMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:14:57.133156+00:00
 -- url     : https://prove2.me/theorems/ed4c7e41-da9a-5e69-b4cd-fe018fc54363

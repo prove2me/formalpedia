@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d4.Thm_P2M_GlobalTheory_LevelActAnyField_frMove_transfer__b2183f095f0a
 -- name    : P2M_GlobalTheory_LevelActAnyField_frMove_transfer__b2183f095f0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:18.03914+00:00
 -- url     : https://prove2.me/theorems/bfd45cd2-411f-509f-bf36-94ef496ccbce

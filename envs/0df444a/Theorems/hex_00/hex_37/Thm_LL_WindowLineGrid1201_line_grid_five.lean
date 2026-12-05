@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_37.Thm_LL_WindowLineGrid1201_line_grid_five
 -- name    : LL_WindowLineGrid1201.line_grid_five
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:55:32.191277+00:00
 -- url     : https://prove2.me/theorems/003794ab-4fd5-5676-b39e-ce2e7a7400ee

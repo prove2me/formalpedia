@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_16.Thm_GlobalTheory_TwistPlaces_mem_suppAt
 -- name    : GlobalTheory.TwistPlaces.mem_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:42.014055+00:00
 -- url     : https://prove2.me/theorems/d01689ed-9f22-53e3-aa55-99a15bb82277

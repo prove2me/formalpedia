@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c0.Thm_GlobalTheory_ArchRec_ParPair_lamAt_le_of_le
 -- name    : GlobalTheory.ArchRec.ParPair.lamAt_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:45.905248+00:00
 -- url     : https://prove2.me/theorems/53c06bd8-8b76-5650-9907-c8863f3ac1a1

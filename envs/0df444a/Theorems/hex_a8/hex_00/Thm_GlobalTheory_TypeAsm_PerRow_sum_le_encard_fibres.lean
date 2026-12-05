@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_00.Thm_GlobalTheory_TypeAsm_PerRow_sum_le_encard_fibres
 -- name    : GlobalTheory.TypeAsm.PerRow.sum_le_encard_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:19.694636+00:00
 -- url     : https://prove2.me/theorems/a8001649-96b2-5bc3-b506-f159ed9de1d9

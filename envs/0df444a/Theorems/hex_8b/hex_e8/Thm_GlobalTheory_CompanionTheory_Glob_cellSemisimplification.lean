@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e8.Thm_GlobalTheory_CompanionTheory_Glob_cellSemisimplification
 -- name    : GlobalTheory.CompanionTheory.Glob.cellSemisimplification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:45.961081+00:00
 -- url     : https://prove2.me/theorems/8be8bf1b-9655-5c41-86e2-784865817ce5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_de.Thm_GlobalTheory_TypeSum_CasBasis_kList_mem_lieSet
 -- name    : GlobalTheory.TypeSum.CasBasis.kList_mem_lieSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:53:26.826481+00:00
 -- url     : https://prove2.me/theorems/fdde31d5-143a-52eb-b8c8-7d6ad263f159

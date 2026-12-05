@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_25.Thm_GlobalTheory_ConjPlaceUnitary_dual_frame
 -- name    : GlobalTheory.ConjPlaceUnitary.dual_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:24.760036+00:00
 -- url     : https://prove2.me/theorems/d625b630-1c32-5305-a7a1-1a3d608c5339

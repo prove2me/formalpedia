@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_99.Thm_GlobalTheory_T_standardTraceAdelicAddChar_finite_rational_eq_exp
 -- name    : GlobalTheory.T.standardTraceAdelicAddChar_finite_rational_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:18:11.853886+00:00
 -- url     : https://prove2.me/theorems/be99722f-2ab5-5bc0-8270-9ba02d730682

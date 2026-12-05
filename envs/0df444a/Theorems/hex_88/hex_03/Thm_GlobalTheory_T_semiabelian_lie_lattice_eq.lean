@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_03.Thm_GlobalTheory_T_semiabelian_lie_lattice_eq
 -- name    : GlobalTheory.T.semiabelian_lie_lattice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:57.711952+00:00
 -- url     : https://prove2.me/theorems/88036071-dbad-5dd3-b88f-a296b0167d87

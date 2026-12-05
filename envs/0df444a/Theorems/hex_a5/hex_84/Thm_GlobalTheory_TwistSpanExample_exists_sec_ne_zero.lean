@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_84.Thm_GlobalTheory_TwistSpanExample_exists_sec_ne_zero
 -- name    : GlobalTheory.TwistSpanExample.exists_sec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:04:16.903045+00:00
 -- url     : https://prove2.me/theorems/a584cd76-be4d-547f-8f01-237076bd863a

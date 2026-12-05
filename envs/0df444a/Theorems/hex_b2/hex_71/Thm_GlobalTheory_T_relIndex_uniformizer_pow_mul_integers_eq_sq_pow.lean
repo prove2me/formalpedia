@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_71.Thm_GlobalTheory_T_relIndex_uniformizer_pow_mul_integers_eq_sq_pow
 -- name    : GlobalTheory.T.relIndex_uniformizer_pow_mul_integers_eq_sq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:37.58931+00:00
 -- url     : https://prove2.me/theorems/b271a0e9-165f-59b0-9010-15fe9b0f4f42

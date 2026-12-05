@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3a.Thm_GlobalTheory_TwBridge_Model_exists_delta
 -- name    : GlobalTheory.TwBridge.Model.exists_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:43.36612+00:00
 -- url     : https://prove2.me/theorems/cd3a676e-c94b-5e05-b5a2-6c4990285d7e

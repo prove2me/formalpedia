@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fc.Thm_GlobalTheory_OrdDetConj_ordDet_conj_finite
 -- name    : GlobalTheory.OrdDetConj.ordDet_conj_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:31:52.880483+00:00
 -- url     : https://prove2.me/theorems/a2fc192a-797f-5d35-8741-5104ed8e5b81

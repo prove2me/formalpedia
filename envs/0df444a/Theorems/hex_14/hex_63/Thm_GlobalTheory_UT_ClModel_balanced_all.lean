@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_63.Thm_GlobalTheory_UT_ClModel_balanced_all
 -- name    : GlobalTheory.UT.ClModel.balanced_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:05.16457+00:00
 -- url     : https://prove2.me/theorems/146360a7-a60a-564d-a9e1-5d5c06b4a45f

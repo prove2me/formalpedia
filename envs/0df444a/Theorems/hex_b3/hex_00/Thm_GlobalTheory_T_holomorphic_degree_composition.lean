@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_00.Thm_GlobalTheory_T_holomorphic_degree_composition
 -- name    : GlobalTheory.T.holomorphic_degree_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:31.284092+00:00
 -- url     : https://prove2.me/theorems/b300b479-f20d-5777-8333-697c4a2893ba

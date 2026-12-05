@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_48.Thm_GlobalTheory_SemilocalClasses_finite_card_classes
 -- name    : GlobalTheory.SemilocalClasses.finite_card_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:43:04.508823+00:00
 -- url     : https://prove2.me/theorems/9a4860b9-c68c-5048-9715-81b02fd95338

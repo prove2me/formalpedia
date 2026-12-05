@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ba.Thm_GlobalTheory_SeeConjZMod_exists_eq_mul
 -- name    : GlobalTheory.SeeConjZMod.exists_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:40.14198+00:00
 -- url     : https://prove2.me/theorems/c1ba0c74-13ce-5747-aff6-ff8fa18aecc9

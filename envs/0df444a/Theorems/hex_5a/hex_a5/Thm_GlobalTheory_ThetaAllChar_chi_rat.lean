@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a5.Thm_GlobalTheory_ThetaAllChar_chi_rat
 -- name    : GlobalTheory.ThetaAllChar.chi_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:53.372534+00:00
 -- url     : https://prove2.me/theorems/5aa57635-6dcb-568e-8ecb-553a998d21fd

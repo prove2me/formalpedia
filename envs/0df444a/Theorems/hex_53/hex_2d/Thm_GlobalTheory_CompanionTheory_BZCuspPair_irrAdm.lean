@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2d.Thm_GlobalTheory_CompanionTheory_BZCuspPair_irrAdm
 -- name    : GlobalTheory.CompanionTheory.BZCuspPair.irrAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:08:10.210172+00:00
 -- url     : https://prove2.me/theorems/532dd05e-511a-589f-88b1-6bd42fdcb6ed

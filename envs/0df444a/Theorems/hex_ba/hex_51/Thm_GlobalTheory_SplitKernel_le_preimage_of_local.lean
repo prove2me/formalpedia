@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_51.Thm_GlobalTheory_SplitKernel_le_preimage_of_local
 -- name    : GlobalTheory.SplitKernel.le_preimage_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:33.290861+00:00
 -- url     : https://prove2.me/theorems/ba51206a-5f90-5ea0-9287-b38a3688dd20

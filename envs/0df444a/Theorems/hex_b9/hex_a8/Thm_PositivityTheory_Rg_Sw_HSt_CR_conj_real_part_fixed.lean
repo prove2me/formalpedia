@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a8.Thm_PositivityTheory_Rg_Sw_HSt_CR_conj_real_part_fixed
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.conj_real_part_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:22.685483+00:00
 -- url     : https://prove2.me/theorems/b9a8b738-5580-5163-8e4a-163d487398f1

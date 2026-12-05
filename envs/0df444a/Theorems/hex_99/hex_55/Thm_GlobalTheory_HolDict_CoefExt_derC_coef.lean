@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_55.Thm_GlobalTheory_HolDict_CoefExt_derC_coef
 -- name    : GlobalTheory.HolDict.CoefExt.derC_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:23.204962+00:00
 -- url     : https://prove2.me/theorems/9955f4d0-ceae-50ea-b80c-aaa2b4044aea

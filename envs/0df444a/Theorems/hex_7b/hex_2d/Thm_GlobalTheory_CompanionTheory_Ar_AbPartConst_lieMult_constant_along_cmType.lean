@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_AbPartConst_lieMult_constant_along_cmType
 -- name    : GlobalTheory.CompanionTheory.Ar.AbPartConst.lieMult_constant_along_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:52:14.449481+00:00
 -- url     : https://prove2.me/theorems/7b2df3b4-a8e0-5f2a-8347-bd8e2571089b

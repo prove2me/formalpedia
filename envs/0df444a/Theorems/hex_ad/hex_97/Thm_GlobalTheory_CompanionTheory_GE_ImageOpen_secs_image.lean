@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_97.Thm_GlobalTheory_CompanionTheory_GE_ImageOpen_secs_image
 -- name    : GlobalTheory.CompanionTheory.GE.ImageOpen.secs_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:16.977274+00:00
 -- url     : https://prove2.me/theorems/ad97052c-841b-5e09-86cc-3076d74502a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c3.Thm_GlobalTheory_SteepSpan_act_base
 -- name    : GlobalTheory.SteepSpan.act_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:59.043763+00:00
 -- url     : https://prove2.me/theorems/d5c3f8bb-442e-51a4-b74c-44b7b5e3b172

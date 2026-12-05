@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ca.Thm_GlobalTheory_TopDensityBound_wPt_bigPt
 -- name    : GlobalTheory.TopDensityBound.wPt_bigPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:14.366339+00:00
 -- url     : https://prove2.me/theorems/b5ca91f8-b082-5e71-bd30-3266bdb9a2f9

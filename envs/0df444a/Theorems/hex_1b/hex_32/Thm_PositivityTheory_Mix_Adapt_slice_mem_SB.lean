@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_32.Thm_PositivityTheory_Mix_Adapt_slice_mem_SB
 -- name    : PositivityTheory.Mix.Adapt.slice_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:17.711051+00:00
 -- url     : https://prove2.me/theorems/1b3235a4-71ae-52da-9b66-26fc1917f5fb

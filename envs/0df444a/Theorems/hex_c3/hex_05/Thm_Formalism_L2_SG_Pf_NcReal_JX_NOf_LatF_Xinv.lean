@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_05.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_Xinv
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.Xinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:11:00.245076+00:00
 -- url     : https://prove2.me/theorems/c30518ed-fbc3-5aa1-a9f4-d01c35c46742

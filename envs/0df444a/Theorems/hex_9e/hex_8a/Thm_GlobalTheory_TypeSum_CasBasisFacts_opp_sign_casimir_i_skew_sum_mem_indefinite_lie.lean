@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8a.Thm_GlobalTheory_TypeSum_CasBasisFacts_opp_sign_casimir_i_skew_sum_mem_indefinite_lie
 -- name    : GlobalTheory.TypeSum.CasBasisFacts.opp_sign_casimir_i_skew_sum_mem_indefinite_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:49.408024+00:00
 -- url     : https://prove2.me/theorems/9e8a097a-7b56-5097-b3c5-777b1cf0e9b2

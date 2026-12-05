@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a3.Thm_PositivityTheory_RgUd_Exp_Asm_asmThetaGU
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmThetaGU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:47.368092+00:00
 -- url     : https://prove2.me/theorems/78a355e4-8e13-5b30-b4fd-3f875425c02a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c0.Thm_GlobalTheory_StdPar_isClosed_trivOn
 -- name    : GlobalTheory.StdPar.isClosed_trivOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:38.830794+00:00
 -- url     : https://prove2.me/theorems/7ec0be40-d7a4-533e-a871-d21a2c762f54

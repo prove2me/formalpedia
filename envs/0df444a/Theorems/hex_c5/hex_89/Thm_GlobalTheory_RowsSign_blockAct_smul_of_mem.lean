@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_89.Thm_GlobalTheory_RowsSign_blockAct_smul_of_mem
 -- name    : GlobalTheory.RowsSign.blockAct_smul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:46:11.784641+00:00
 -- url     : https://prove2.me/theorems/c589ed10-0a82-5864-9a2f-9aa90b830d9b

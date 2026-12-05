@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_aa.Thm_GlobalTheory_SnFam_CvScal_nrat_map
 -- name    : GlobalTheory.SnFam.CvScal.nrat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:32.360493+00:00
 -- url     : https://prove2.me/theorems/84aa0f7d-b444-5a25-8641-90beb518bf92

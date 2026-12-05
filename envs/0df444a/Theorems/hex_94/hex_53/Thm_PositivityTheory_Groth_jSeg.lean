@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_53.Thm_PositivityTheory_Groth_jSeg
 -- name    : PositivityTheory.Groth.jSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:06:18.82348+00:00
 -- url     : https://prove2.me/theorems/94536674-a323-5069-a3ea-74222cfcfe7c

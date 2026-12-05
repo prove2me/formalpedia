@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_38.Thm_GlobalTheory_SlocTie_isSPsiEquiv_transl
 -- name    : GlobalTheory.SlocTie.isSPsiEquiv_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:25.269143+00:00
 -- url     : https://prove2.me/theorems/6d38bac2-d3db-5711-ba61-81843d846956

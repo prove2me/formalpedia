@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_57.Thm_GlobalTheory_EPartChart_smul_eq_inv
 -- name    : GlobalTheory.EPartChart.smul_eq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:30.632491+00:00
 -- url     : https://prove2.me/theorems/82575617-c705-587b-8059-b00f7f83b446

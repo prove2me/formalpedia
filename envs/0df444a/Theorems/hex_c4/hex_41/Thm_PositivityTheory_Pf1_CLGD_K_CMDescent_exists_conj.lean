@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_41.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_exists_conj
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:54:10.320681+00:00
 -- url     : https://prove2.me/theorems/c441e415-8603-58b8-9d61-9af571e4ea7c

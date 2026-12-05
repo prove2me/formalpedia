@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0a.Thm_GlobalTheory_Mem_Col2_Princ_cl_nonempty
 -- name    : GlobalTheory.Mem.Col2.Princ.cl_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:42:36.010869+00:00
 -- url     : https://prove2.me/theorems/160a8107-c5ff-5f4a-8748-13d73100fdee

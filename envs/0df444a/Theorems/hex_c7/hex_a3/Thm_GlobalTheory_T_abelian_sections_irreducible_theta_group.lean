@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a3.Thm_GlobalTheory_T_abelian_sections_irreducible_theta_group
 -- name    : GlobalTheory.T.abelian_sections_irreducible_theta_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:09:56.797757+00:00
 -- url     : https://prove2.me/theorems/c7a31e93-a327-53bd-861d-f8f33c923a80

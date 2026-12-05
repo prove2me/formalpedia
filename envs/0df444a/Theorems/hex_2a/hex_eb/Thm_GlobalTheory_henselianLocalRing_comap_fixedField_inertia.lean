@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_eb.Thm_GlobalTheory_henselianLocalRing_comap_fixedField_inertia
 -- name    : GlobalTheory.henselianLocalRing_comap_fixedField_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:19.22325+00:00
 -- url     : https://prove2.me/theorems/2aebedae-c1b8-584b-9a31-1147774ee313

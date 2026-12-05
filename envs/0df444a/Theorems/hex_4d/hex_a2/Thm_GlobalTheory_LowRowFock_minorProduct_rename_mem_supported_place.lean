@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a2.Thm_GlobalTheory_LowRowFock_minorProduct_rename_mem_supported_place
 -- name    : GlobalTheory.LowRowFock.minorProduct_rename_mem_supported_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:46.58548+00:00
 -- url     : https://prove2.me/theorems/4da22e32-08da-551d-90dc-d356d7f43013

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_76.Thm_GlobalTheory_ZetaPartial_prod_norm_Lv_le
 -- name    : GlobalTheory.ZetaPartial.prod_norm_Lv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:23.881112+00:00
 -- url     : https://prove2.me/theorems/bd76a26c-b042-52b2-998c-7a98fd4c47c4

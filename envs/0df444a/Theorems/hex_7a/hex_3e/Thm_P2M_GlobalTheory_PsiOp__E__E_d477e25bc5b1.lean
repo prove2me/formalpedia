@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3e.Thm_P2M_GlobalTheory_PsiOp__E__E_d477e25bc5b1
 -- name    : P2M_GlobalTheory_PsiOp__E__E_d477e25bc5b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:48.619665+00:00
 -- url     : https://prove2.me/theorems/7a3efc1a-706c-5037-97e0-16c6f38b9469

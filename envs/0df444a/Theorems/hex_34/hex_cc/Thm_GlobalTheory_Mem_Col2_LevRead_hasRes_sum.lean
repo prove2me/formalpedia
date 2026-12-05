@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cc.Thm_GlobalTheory_Mem_Col2_LevRead_hasRes_sum
 -- name    : GlobalTheory.Mem.Col2.LevRead.hasRes_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:10:03.833643+00:00
 -- url     : https://prove2.me/theorems/34cc2676-19ca-5add-b11f-061503c4d109

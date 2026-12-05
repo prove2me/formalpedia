@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e5.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_phase_cell
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_phase_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:55.25885+00:00
 -- url     : https://prove2.me/theorems/87e5412d-7101-5db2-b565-df9ea69b41c8

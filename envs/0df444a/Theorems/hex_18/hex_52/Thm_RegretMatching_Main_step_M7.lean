@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_52.Thm_RegretMatching_Main_step_M7
 -- name    : RegretMatching.Main.step_M7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:49.558815+00:00
 -- url     : https://prove2.me/theorems/18525753-1ff2-47a8-977b-e8878c1962cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4f.Thm_GlobalTheory_NormUnitInert_Arith_goal_of_top
 -- name    : GlobalTheory.NormUnitInert.Arith.goal_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:02:52.058757+00:00
 -- url     : https://prove2.me/theorems/ab4f4650-4121-5ec8-9f88-76e426e0a0d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cd.Thm_GlobalTheory_SeamTransport_sd_lat
 -- name    : GlobalTheory.SeamTransport.sd_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:10.548745+00:00
 -- url     : https://prove2.me/theorems/00cd26e3-9ab5-5613-898d-eeb30b769457

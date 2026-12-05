@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f5.Thm_GlobalTheory_ShortPrime_kills_mul
 -- name    : GlobalTheory.ShortPrime.kills_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:49.454816+00:00
 -- url     : https://prove2.me/theorems/0ef551a3-0079-5668-9bc7-6ded6673a0c8

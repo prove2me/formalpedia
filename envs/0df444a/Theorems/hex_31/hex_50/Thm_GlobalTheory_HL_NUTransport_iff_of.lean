@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_GlobalTheory_HL_NUTransport_iff_of
 -- name    : GlobalTheory.HL.NUTransport.iff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:16:56.924778+00:00
 -- url     : https://prove2.me/theorems/3150f638-c919-509b-86ab-61323d4c2cd2

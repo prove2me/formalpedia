@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6b.Thm_GlobalTheory_MinorWeight_good_prod
 -- name    : GlobalTheory.MinorWeight.good_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:36.196065+00:00
 -- url     : https://prove2.me/theorems/796b630e-ea4e-5934-95cf-6f6b90f3bf90

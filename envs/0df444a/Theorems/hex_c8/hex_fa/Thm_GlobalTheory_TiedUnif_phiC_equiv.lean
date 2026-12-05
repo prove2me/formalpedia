@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fa.Thm_GlobalTheory_TiedUnif_phiC_equiv
 -- name    : GlobalTheory.TiedUnif.phiC_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:28.835724+00:00
 -- url     : https://prove2.me/theorems/c8fa63b9-5f0c-5dc0-9601-8d7063ea3c0f

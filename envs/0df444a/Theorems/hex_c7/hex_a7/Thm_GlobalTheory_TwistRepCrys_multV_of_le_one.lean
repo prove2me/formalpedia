@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a7.Thm_GlobalTheory_TwistRepCrys_multV_of_le_one
 -- name    : GlobalTheory.TwistRepCrys.multV_of_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:39.059032+00:00
 -- url     : https://prove2.me/theorems/c7a75fb0-d1ce-5c0f-8ae4-0c8fdd6cd6fe

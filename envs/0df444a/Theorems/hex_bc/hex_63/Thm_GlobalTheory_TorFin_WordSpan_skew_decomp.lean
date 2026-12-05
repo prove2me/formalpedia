@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_63.Thm_GlobalTheory_TorFin_WordSpan_skew_decomp
 -- name    : GlobalTheory.TorFin.WordSpan.skew_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:04.253729+00:00
 -- url     : https://prove2.me/theorems/bc631844-d3ac-5c61-b373-15f33c7e7c2f

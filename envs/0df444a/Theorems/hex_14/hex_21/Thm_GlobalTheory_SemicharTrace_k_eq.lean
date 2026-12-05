@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_21.Thm_GlobalTheory_SemicharTrace_k_eq
 -- name    : GlobalTheory.SemicharTrace.k_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:52.051783+00:00
 -- url     : https://prove2.me/theorems/142139a3-f88b-596c-9b19-5059d2d8c2ba

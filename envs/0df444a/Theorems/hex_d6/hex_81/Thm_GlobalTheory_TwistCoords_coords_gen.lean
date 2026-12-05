@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_81.Thm_GlobalTheory_TwistCoords_coords_gen
 -- name    : GlobalTheory.TwistCoords.coords_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:41:05.395137+00:00
 -- url     : https://prove2.me/theorems/d6817613-dee7-508f-b0b9-75e2a2785047

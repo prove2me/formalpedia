@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5b.Thm_GlobalTheory_TwRing_placesOver_inj
 -- name    : GlobalTheory.TwRing.placesOver_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:31.923654+00:00
 -- url     : https://prove2.me/theorems/e75b42ad-edb3-5cba-a479-2e5c9d98c703

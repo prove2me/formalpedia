@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b0.Thm_GlobalTheory_T_saturated_span_of_gramDet_isUnit_integralLattice
 -- name    : GlobalTheory.T.saturated_span_of_gramDet_isUnit_integralLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:06.51513+00:00
 -- url     : https://prove2.me/theorems/8ab0b8d0-fc28-58bb-a302-8e4426811242

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4b.Thm_GlobalTheory_FunObj_ProdOpen_isOpen_comap_prodLev
 -- name    : GlobalTheory.FunObj.ProdOpen.isOpen_comap_prodLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:36:50.930942+00:00
 -- url     : https://prove2.me/theorems/744bc6d6-0428-59a4-a61c-d58b1fcc84a9

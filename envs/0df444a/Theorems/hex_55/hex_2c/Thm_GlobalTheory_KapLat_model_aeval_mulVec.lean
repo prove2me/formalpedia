@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2c.Thm_GlobalTheory_KapLat_model_aeval_mulVec
 -- name    : GlobalTheory.KapLat.model_aeval_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:05.401969+00:00
 -- url     : https://prove2.me/theorems/552cb9a7-58a2-5e0e-a7cf-fa01af0fc7cc

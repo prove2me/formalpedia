@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9f.Thm_GlobalTheory_CompRat_exists_hom_of_pureType_of_level
 -- name    : GlobalTheory.CompRat.exists_hom_of_pureType_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:10:11.999554+00:00
 -- url     : https://prove2.me/theorems/ec9f25c7-59ad-5060-bab1-03ce7a33341f

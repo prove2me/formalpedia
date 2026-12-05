@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_14.Thm_GlobalTheory_LvT_Built_Model_KerInh_ext_one
 -- name    : GlobalTheory.LvT.Built.Model.KerInh.ext_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:26.31248+00:00
 -- url     : https://prove2.me/theorems/411485d7-83ec-5498-aad5-886b8c2d9142

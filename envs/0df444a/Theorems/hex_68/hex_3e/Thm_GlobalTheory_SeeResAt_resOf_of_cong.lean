@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3e.Thm_GlobalTheory_SeeResAt_resOf_of_cong
 -- name    : GlobalTheory.SeeResAt.resOf_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:33.945571+00:00
 -- url     : https://prove2.me/theorems/683e2043-7f36-5192-8a1a-1c96b74692f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_24.Thm_GlobalTheory_KFourier_integral_sub_mulK
 -- name    : GlobalTheory.KFourier.integral_sub_mulK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:00:04.707283+00:00
 -- url     : https://prove2.me/theorems/c724729b-a8c6-5c79-9127-a07bc8e75afb

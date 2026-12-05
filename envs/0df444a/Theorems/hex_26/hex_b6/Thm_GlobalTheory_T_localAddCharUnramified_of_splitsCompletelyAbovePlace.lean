@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b6.Thm_GlobalTheory_T_localAddCharUnramified_of_splitsCompletelyAbovePlace
 -- name    : GlobalTheory.T.localAddCharUnramified_of_splitsCompletelyAbovePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:24:16.07548+00:00
 -- url     : https://prove2.me/theorems/26b6a3ab-2213-52fa-9f1d-15ec75433fd8

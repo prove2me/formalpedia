@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_34.Thm_GlobalTheory_T_completionTensorAllRootsMap_bijective_cm
 -- name    : GlobalTheory.T.completionTensorAllRootsMap_bijective_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:27:42.897049+00:00
 -- url     : https://prove2.me/theorems/af34ad60-42b4-5e1a-aecb-0aac1345837d

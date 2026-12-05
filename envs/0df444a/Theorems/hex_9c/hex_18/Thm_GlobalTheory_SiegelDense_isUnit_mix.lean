@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_18.Thm_GlobalTheory_SiegelDense_isUnit_mix
 -- name    : GlobalTheory.SiegelDense.isUnit_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:55.732844+00:00
 -- url     : https://prove2.me/theorems/9c186992-91e9-5c80-a220-6e82735377eb

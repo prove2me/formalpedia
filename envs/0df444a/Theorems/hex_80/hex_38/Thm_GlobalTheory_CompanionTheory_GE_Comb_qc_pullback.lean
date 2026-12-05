@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_38.Thm_GlobalTheory_CompanionTheory_GE_Comb_qc_pullback
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.qc_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:03:27.312483+00:00
 -- url     : https://prove2.me/theorems/8038b387-ebc5-504b-b03b-efb698c443f0

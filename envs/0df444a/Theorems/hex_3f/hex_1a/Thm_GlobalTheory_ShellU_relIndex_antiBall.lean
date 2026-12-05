@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1a.Thm_GlobalTheory_ShellU_relIndex_antiBall
 -- name    : GlobalTheory.ShellU.relIndex_antiBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:17:51.455157+00:00
 -- url     : https://prove2.me/theorems/3f1a786e-3489-5d04-a250-900907b5821b

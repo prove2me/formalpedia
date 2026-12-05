@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_70.Thm_PI_AprimeInfW_isOpen_linIndep
 -- name    : PI.AprimeInfW.isOpen_linIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:36.402328+00:00
 -- url     : https://prove2.me/theorems/5f705ae0-9a05-5c6b-8900-2842b24e4005

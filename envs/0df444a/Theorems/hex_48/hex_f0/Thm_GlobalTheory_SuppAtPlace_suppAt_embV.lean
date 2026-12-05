@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f0.Thm_GlobalTheory_SuppAtPlace_suppAt_embV
 -- name    : GlobalTheory.SuppAtPlace.suppAt_embV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:50.781005+00:00
 -- url     : https://prove2.me/theorems/48f0977d-c230-5bf6-af28-d8ff0a8522e1

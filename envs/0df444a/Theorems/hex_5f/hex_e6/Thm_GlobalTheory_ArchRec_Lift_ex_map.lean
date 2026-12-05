@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e6.Thm_GlobalTheory_ArchRec_Lift_ex_map
 -- name    : GlobalTheory.ArchRec.Lift.ex_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:31.060834+00:00
 -- url     : https://prove2.me/theorems/5fe6ca9b-88cf-5273-8ae7-caf5042c6d12

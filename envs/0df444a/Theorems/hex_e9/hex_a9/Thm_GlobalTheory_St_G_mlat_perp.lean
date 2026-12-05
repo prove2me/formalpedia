@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a9.Thm_GlobalTheory_St_G_mlat_perp
 -- name    : GlobalTheory.St.G.mlat_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:12.174976+00:00
 -- url     : https://prove2.me/theorems/e9a9c0ec-969a-5343-9b7c-57b863611592

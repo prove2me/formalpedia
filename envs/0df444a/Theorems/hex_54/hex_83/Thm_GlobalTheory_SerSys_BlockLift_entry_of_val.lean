@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_83.Thm_GlobalTheory_SerSys_BlockLift_entry_of_val
 -- name    : GlobalTheory.SerSys.BlockLift.entry_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:41.742647+00:00
 -- url     : https://prove2.me/theorems/548315e3-d0a7-5ffe-916c-d4aa19826605

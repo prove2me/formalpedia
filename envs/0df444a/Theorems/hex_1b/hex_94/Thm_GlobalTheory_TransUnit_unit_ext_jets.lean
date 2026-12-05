@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_94.Thm_GlobalTheory_TransUnit_unit_ext_jets
 -- name    : GlobalTheory.TransUnit.unit_ext_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:01.767422+00:00
 -- url     : https://prove2.me/theorems/1b94ce29-2d25-5976-9d5b-c1e0dd0a7699

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_08.Thm_GlobalTheory_TwU_KerMove_alK_TT
 -- name    : GlobalTheory.TwU.KerMove.alK_TT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:03.029023+00:00
 -- url     : https://prove2.me/theorems/d208b3c3-bce3-5a6c-aca8-d083ed7f3d3e

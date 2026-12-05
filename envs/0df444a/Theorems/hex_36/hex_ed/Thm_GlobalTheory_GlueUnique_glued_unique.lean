@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ed.Thm_GlobalTheory_GlueUnique_glued_unique
 -- name    : GlobalTheory.GlueUnique.glued_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:25:01.848304+00:00
 -- url     : https://prove2.me/theorems/36ed099c-7664-52f1-904e-aff6f871c19e

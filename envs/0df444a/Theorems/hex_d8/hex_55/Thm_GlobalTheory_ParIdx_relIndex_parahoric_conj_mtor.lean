@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_55.Thm_GlobalTheory_ParIdx_relIndex_parahoric_conj_mtor
 -- name    : GlobalTheory.ParIdx.relIndex_parahoric_conj_mtor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:14:09.888836+00:00
 -- url     : https://prove2.me/theorems/d8552b04-ebec-5439-80cc-ea3090273f35

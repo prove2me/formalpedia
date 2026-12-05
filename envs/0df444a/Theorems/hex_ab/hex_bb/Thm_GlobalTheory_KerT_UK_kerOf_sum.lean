@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bb.Thm_GlobalTheory_KerT_UK_kerOf_sum
 -- name    : GlobalTheory.KerT.UK.kerOf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:20.582632+00:00
 -- url     : https://prove2.me/theorems/abbbe8c3-aaa1-50be-9cdc-91742362cee5

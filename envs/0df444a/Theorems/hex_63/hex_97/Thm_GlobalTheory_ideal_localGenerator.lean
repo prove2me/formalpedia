@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_97.Thm_GlobalTheory_ideal_localGenerator
 -- name    : GlobalTheory.ideal_localGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:51.815636+00:00
 -- url     : https://prove2.me/theorems/63973eed-e8b2-5d7e-86bd-59b6328eef7a

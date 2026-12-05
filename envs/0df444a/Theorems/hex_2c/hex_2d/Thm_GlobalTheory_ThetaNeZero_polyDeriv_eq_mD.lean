@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_GlobalTheory_ThetaNeZero_polyDeriv_eq_mD
 -- name    : GlobalTheory.ThetaNeZero.polyDeriv_eq_mD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:04.396113+00:00
 -- url     : https://prove2.me/theorems/2c2d8aad-67c0-5181-8759-6a3cf9733573

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_91.Thm_GlobalTheory_ThetaMove_Dom_inf_le
 -- name    : GlobalTheory.ThetaMove.Dom.inf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:40.879386+00:00
 -- url     : https://prove2.me/theorems/45915cbf-7eeb-5500-9176-b9c19a77747e

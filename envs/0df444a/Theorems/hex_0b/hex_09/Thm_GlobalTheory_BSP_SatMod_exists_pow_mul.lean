@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_09.Thm_GlobalTheory_BSP_SatMod_exists_pow_mul
 -- name    : GlobalTheory.BSP.SatMod.exists_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:57:58.258408+00:00
 -- url     : https://prove2.me/theorems/0b09af22-f21b-5ff7-b4f5-015fe28832ff

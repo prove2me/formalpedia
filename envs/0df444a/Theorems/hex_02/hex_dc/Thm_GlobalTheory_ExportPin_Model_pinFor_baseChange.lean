@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_dc.Thm_GlobalTheory_ExportPin_Model_pinFor_baseChange
 -- name    : GlobalTheory.ExportPin.Model.pinFor_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:57.750956+00:00
 -- url     : https://prove2.me/theorems/02dc6683-e5b0-551b-98ad-3e2e3dc3a120

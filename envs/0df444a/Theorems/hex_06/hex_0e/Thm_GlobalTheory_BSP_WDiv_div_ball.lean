@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0e.Thm_GlobalTheory_BSP_WDiv_div_ball
 -- name    : GlobalTheory.BSP.WDiv.div_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:27.85138+00:00
 -- url     : https://prove2.me/theorems/060e6f81-2316-5cab-899a-304387982b41

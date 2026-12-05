@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8c.Thm_GlobalTheory_Mem_Col2_Law_diaMul
 -- name    : GlobalTheory.Mem.Col2.Law.diaMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:20.405486+00:00
 -- url     : https://prove2.me/theorems/da8ceca4-1487-53ab-a0c8-3045b0a61512

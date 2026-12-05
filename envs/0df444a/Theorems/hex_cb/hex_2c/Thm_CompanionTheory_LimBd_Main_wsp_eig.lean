@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2c.Thm_CompanionTheory_LimBd_Main_wsp_eig
 -- name    : CompanionTheory.LimBd.Main.wsp_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:05:38.247418+00:00
 -- url     : https://prove2.me/theorems/cb2c53da-01da-5c9c-8bea-f64d834abc79

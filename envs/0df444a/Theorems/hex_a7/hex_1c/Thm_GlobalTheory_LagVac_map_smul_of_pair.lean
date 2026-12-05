@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1c.Thm_GlobalTheory_LagVac_map_smul_of_pair
 -- name    : GlobalTheory.LagVac.map_smul_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:48:25.012308+00:00
 -- url     : https://prove2.me/theorems/a71c2712-bfbb-5aee-94d8-aca6d56a29c4

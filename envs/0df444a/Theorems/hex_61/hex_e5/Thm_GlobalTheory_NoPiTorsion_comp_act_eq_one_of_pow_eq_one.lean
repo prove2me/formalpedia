@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e5.Thm_GlobalTheory_NoPiTorsion_comp_act_eq_one_of_pow_eq_one
 -- name    : GlobalTheory.NoPiTorsion.comp_act_eq_one_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:18.093798+00:00
 -- url     : https://prove2.me/theorems/61e537c3-2c36-578c-800e-d651906980f7

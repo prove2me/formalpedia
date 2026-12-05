@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ee.Thm_GlobalTheory_RgGu_suppExists
 -- name    : GlobalTheory.RgGu.suppExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:43.48718+00:00
 -- url     : https://prove2.me/theorems/bbeecc2c-7d8e-53c9-bcde-846f7dd22e7a

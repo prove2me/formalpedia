@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5b.Thm_GlobalTheory_SteepMult_Filt_act_comm_eNC
 -- name    : GlobalTheory.SteepMult.Filt.act_comm_eNC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:56.672981+00:00
 -- url     : https://prove2.me/theorems/245bd065-d819-5949-b16b-5112a0ccbda5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_65.Thm_GlobalTheory_ThLoc_LocStd_selfDual_lamM
 -- name    : GlobalTheory.ThLoc.LocStd.selfDual_lamM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:06.155853+00:00
 -- url     : https://prove2.me/theorems/3c65b795-4406-53fd-80d2-f85a0352483c

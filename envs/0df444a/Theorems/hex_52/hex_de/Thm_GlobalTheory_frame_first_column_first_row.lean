@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_de.Thm_GlobalTheory_frame_first_column_first_row
 -- name    : GlobalTheory.frame_first_column_first_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:26.267343+00:00
 -- url     : https://prove2.me/theorems/52de52a5-6518-50c3-9611-0d1dd27e95f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_4c.Thm_GlobalTheory_TypeSum_CasBasis_casOp_add
 -- name    : GlobalTheory.TypeSum.CasBasis.casOp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:11.668721+00:00
 -- url     : https://prove2.me/theorems/2b4c1811-e868-579b-8493-03db35040a94

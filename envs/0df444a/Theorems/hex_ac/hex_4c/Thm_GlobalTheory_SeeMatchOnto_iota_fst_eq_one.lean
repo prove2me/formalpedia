@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4c.Thm_GlobalTheory_SeeMatchOnto_iota_fst_eq_one
 -- name    : GlobalTheory.SeeMatchOnto.iota_fst_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:30.95868+00:00
 -- url     : https://prove2.me/theorems/ac4c271c-3766-5ce2-addd-d40b3c2fb66b

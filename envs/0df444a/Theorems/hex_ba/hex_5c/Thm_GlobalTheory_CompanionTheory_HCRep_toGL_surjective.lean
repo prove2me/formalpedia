@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5c.Thm_GlobalTheory_CompanionTheory_HCRep_toGL_surjective
 -- name    : GlobalTheory.CompanionTheory.HCRep.toGL_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:58.714769+00:00
 -- url     : https://prove2.me/theorems/ba5c045c-9d19-53cd-a4e6-1a86c1d2ce69

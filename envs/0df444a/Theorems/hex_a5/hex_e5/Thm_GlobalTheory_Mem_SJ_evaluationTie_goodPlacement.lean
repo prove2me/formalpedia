@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e5.Thm_GlobalTheory_Mem_SJ_evaluationTie_goodPlacement
 -- name    : GlobalTheory.Mem.SJ.evaluationTie_goodPlacement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:42.497184+00:00
 -- url     : https://prove2.me/theorems/a5e519ee-1c85-564a-9618-337f942d76c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fd.Thm_GlobalTheory_T_exists_invertible_invariant_periodMatrix_bcris
 -- name    : GlobalTheory.T.exists_invertible_invariant_periodMatrix_bcris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:57.804281+00:00
 -- url     : https://prove2.me/theorems/71fda3b2-aa86-564f-8054-b6de22a62b8e

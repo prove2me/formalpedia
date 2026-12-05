@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_04.Thm_GlobalTheory_Vert_VertDiv_cls_zero
 -- name    : GlobalTheory.Vert.VertDiv.cls_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:51.357736+00:00
 -- url     : https://prove2.me/theorems/c804ec13-05ff-5b67-abd6-2521a69b7daf

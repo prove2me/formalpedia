@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e4.Thm_GlobalTheory_EPartChart_chart_coord
 -- name    : GlobalTheory.EPartChart.chart_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:35.082485+00:00
 -- url     : https://prove2.me/theorems/21e4e8f0-accc-5154-bcac-ebfc6e770510

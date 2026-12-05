@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b0.Thm_GlobalTheory_T_exists_prime_over_split_not_mem_conj
 -- name    : GlobalTheory.T.exists_prime_over_split_not_mem_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:59:40.263482+00:00
 -- url     : https://prove2.me/theorems/c4b0e039-5ffc-5097-bbf5-cc1b782165e2

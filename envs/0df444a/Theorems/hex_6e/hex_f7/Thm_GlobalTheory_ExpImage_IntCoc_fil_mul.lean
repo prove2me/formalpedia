@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f7.Thm_GlobalTheory_ExpImage_IntCoc_fil_mul
 -- name    : GlobalTheory.ExpImage.IntCoc.fil_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:19:33.05648+00:00
 -- url     : https://prove2.me/theorems/6ef73bb9-f6cb-5dbd-a702-67a46bc4af9d

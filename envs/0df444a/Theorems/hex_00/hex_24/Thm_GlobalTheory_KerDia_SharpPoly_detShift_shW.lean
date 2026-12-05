@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_24.Thm_GlobalTheory_KerDia_SharpPoly_detShift_shW
 -- name    : GlobalTheory.KerDia.SharpPoly.detShift_shW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:15.073381+00:00
 -- url     : https://prove2.me/theorems/0024fe90-018c-579e-bdba-5fed938fe796

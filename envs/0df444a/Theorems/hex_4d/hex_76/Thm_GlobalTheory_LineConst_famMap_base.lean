@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_76.Thm_GlobalTheory_LineConst_famMap_base
 -- name    : GlobalTheory.LineConst.famMap_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:27:29.397926+00:00
 -- url     : https://prove2.me/theorems/4d768132-bd38-5c19-9f9b-85d728e95ded

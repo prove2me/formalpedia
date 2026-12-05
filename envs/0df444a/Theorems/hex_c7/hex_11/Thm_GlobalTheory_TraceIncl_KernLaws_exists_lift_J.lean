@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_11.Thm_GlobalTheory_TraceIncl_KernLaws_exists_lift_J
 -- name    : GlobalTheory.TraceIncl.KernLaws.exists_lift_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:11.196939+00:00
 -- url     : https://prove2.me/theorems/c7115cc9-8bd5-5c38-8c00-bc660dce2011

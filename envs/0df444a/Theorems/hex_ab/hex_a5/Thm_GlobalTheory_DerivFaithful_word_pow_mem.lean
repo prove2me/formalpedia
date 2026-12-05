@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a5.Thm_GlobalTheory_DerivFaithful_word_pow_mem
 -- name    : GlobalTheory.DerivFaithful.word_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:50.350372+00:00
 -- url     : https://prove2.me/theorems/aba5be23-9572-5458-8415-f1dc3d012365

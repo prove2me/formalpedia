@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_87.Thm_Formalism_L2_Col_rowVal_dualP
 -- name    : Formalism.L2.Col.rowVal_dualP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:10:59.161267+00:00
 -- url     : https://prove2.me/theorems/7587a969-ffc1-53a8-bd36-5ca6d2a14aec

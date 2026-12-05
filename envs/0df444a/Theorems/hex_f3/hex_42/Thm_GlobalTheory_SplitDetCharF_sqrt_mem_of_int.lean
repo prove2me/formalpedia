@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_42.Thm_GlobalTheory_SplitDetCharF_sqrt_mem_of_int
 -- name    : GlobalTheory.SplitDetCharF.sqrt_mem_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:10.619746+00:00
 -- url     : https://prove2.me/theorems/f342eb48-c452-5242-87eb-631046ac7664

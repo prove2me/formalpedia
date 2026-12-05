@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_06.Thm_GlobalTheory_TripleTrace_continuous_twO
 -- name    : GlobalTheory.TripleTrace.continuous_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:12.196162+00:00
 -- url     : https://prove2.me/theorems/e3068c68-90e6-532c-b5c4-a2a950698c9e

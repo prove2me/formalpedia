@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_86.Thm_GlobalTheory_NFrameTri_tri_of_mem_N
 -- name    : GlobalTheory.NFrameTri.tri_of_mem_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:22.63326+00:00
 -- url     : https://prove2.me/theorems/7186bbd4-53a7-5051-8f24-7d59bbac6869

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_97.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_continuous_chi
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:32.320687+00:00
 -- url     : https://prove2.me/theorems/6697f0e1-8df1-5318-84a8-b14c6d17a3ce

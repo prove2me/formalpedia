@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_70.Thm_GlobalTheory_RawLift_Eu_bop_famProd_update
 -- name    : GlobalTheory.RawLift.Eu.bop_famProd_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:31.386622+00:00
 -- url     : https://prove2.me/theorems/23708ac5-90f0-5df8-a5ff-77048f2eee03

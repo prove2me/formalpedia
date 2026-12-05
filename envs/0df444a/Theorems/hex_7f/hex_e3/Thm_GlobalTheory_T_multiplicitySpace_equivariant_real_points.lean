@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e3.Thm_GlobalTheory_T_multiplicitySpace_equivariant_real_points
 -- name    : GlobalTheory.T.multiplicitySpace_equivariant_real_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:20:45.976835+00:00
 -- url     : https://prove2.me/theorems/7fe392ef-f7f3-5057-83be-d5b6cc6d6aee

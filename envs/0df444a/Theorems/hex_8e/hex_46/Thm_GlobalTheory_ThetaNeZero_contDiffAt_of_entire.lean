@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_46.Thm_GlobalTheory_ThetaNeZero_contDiffAt_of_entire
 -- name    : GlobalTheory.ThetaNeZero.contDiffAt_of_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:06.197641+00:00
 -- url     : https://prove2.me/theorems/8e46e8c1-2748-53d1-b150-222933cd277b

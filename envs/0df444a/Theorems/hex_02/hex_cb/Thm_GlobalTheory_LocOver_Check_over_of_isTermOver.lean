@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cb.Thm_GlobalTheory_LocOver_Check_over_of_isTermOver
 -- name    : GlobalTheory.LocOver.Check.over_of_isTermOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:11:20.263526+00:00
 -- url     : https://prove2.me/theorems/02cb9d76-ca76-5a9c-a062-12119d94b4fe

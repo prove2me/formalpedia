@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a6.Thm_GlobalTheory_Unfold_StdDual_img_lamStd_selfDual
 -- name    : GlobalTheory.Unfold.StdDual.img_lamStd_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:03.433392+00:00
 -- url     : https://prove2.me/theorems/bea618a1-a682-56d5-ad43-c0d2d0a15405

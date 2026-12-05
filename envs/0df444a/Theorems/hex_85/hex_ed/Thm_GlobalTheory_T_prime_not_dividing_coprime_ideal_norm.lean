@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ed.Thm_GlobalTheory_T_prime_not_dividing_coprime_ideal_norm
 -- name    : GlobalTheory.T.prime_not_dividing_coprime_ideal_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:53.210127+00:00
 -- url     : https://prove2.me/theorems/85ed8b7a-2526-5e6a-ae50-9c2d465d6ff5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_76.Thm_GlobalTheory_UpKeep3_exists_rowForm
 -- name    : GlobalTheory.UpKeep3.exists_rowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:27.030694+00:00
 -- url     : https://prove2.me/theorems/9776fd01-0612-5ce8-87de-db5395ec73a3

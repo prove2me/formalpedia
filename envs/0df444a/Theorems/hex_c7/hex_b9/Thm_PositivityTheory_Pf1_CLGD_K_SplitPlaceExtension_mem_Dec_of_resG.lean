@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b9.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_mem_Dec_of_resG
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.mem_Dec_of_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:08.058342+00:00
 -- url     : https://prove2.me/theorems/c7b96384-ed29-5989-b120-755b2e1e03ae

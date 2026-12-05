@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b4.Thm_GlobalTheory_T_dualWeylModuleStructureGl_proof
 -- name    : GlobalTheory.T.dualWeylModuleStructureGl_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:42.112478+00:00
 -- url     : https://prove2.me/theorems/04b4f788-98c1-52b9-9756-54a420da2a58

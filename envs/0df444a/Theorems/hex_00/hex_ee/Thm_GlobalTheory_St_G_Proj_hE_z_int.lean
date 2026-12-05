@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ee.Thm_GlobalTheory_St_G_Proj_hE_z_int
 -- name    : GlobalTheory.St.G.Proj.hE_z_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:44.136208+00:00
 -- url     : https://prove2.me/theorems/00eed507-886e-5003-a317-e219543a0ec9

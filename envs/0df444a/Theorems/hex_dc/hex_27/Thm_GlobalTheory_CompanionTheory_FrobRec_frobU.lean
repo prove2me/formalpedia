@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_27.Thm_GlobalTheory_CompanionTheory_FrobRec_frobU
 -- name    : GlobalTheory.CompanionTheory.FrobRec.frobU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:12:07.409085+00:00
 -- url     : https://prove2.me/theorems/dc27b046-ed52-56cd-9fb4-1f5c8d24abb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_57.Thm_GlobalTheory_T_exists_finitePlace_valuation_comp_ringEquiv
 -- name    : GlobalTheory.T.exists_finitePlace_valuation_comp_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:11.239351+00:00
 -- url     : https://prove2.me/theorems/02571454-6313-5e17-9811-c03e99f5c034

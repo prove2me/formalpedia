@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_44.Thm_GlobalTheory_ThK_Dbl_Off_par_iff
 -- name    : GlobalTheory.ThK.Dbl.Off.par_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:08.824319+00:00
 -- url     : https://prove2.me/theorems/2a44e120-5c11-563f-b891-ce03a2f550cd

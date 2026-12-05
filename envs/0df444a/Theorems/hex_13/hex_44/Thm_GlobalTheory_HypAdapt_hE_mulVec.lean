@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_44.Thm_GlobalTheory_HypAdapt_hE_mulVec
 -- name    : GlobalTheory.HypAdapt.hE_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:58.967752+00:00
 -- url     : https://prove2.me/theorems/1344bd85-72e6-5d08-affc-10235fab9fcb

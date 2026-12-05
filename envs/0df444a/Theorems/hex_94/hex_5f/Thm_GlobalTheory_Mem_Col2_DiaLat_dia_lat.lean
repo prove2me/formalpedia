@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5f.Thm_GlobalTheory_Mem_Col2_DiaLat_dia_lat
 -- name    : GlobalTheory.Mem.Col2.DiaLat.dia_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:35:01.148792+00:00
 -- url     : https://prove2.me/theorems/945f77a4-db23-5947-943a-05a79ad260cb

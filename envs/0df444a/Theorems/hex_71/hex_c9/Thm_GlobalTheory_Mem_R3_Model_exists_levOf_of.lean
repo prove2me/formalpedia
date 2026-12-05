@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c9.Thm_GlobalTheory_Mem_R3_Model_exists_levOf_of
 -- name    : GlobalTheory.Mem.R3.Model.exists_levOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:51.15109+00:00
 -- url     : https://prove2.me/theorems/71c973bc-dead-5876-8063-999f803f72b6

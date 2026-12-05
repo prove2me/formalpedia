@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_53.Thm_GlobalTheory_TwU_pPow_eq_prod
 -- name    : GlobalTheory.TwU.pPow_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:31.312132+00:00
 -- url     : https://prove2.me/theorems/cf531b2a-71f6-5231-a361-fca45a01f7be

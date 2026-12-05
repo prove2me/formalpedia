@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b1.Thm_P2M_PositivityTheory_Rg_Sw_HSt_CR_toBlocks___mul__2493098fd22e
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_CR_toBlocks___mul__2493098fd22e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:10.359215+00:00
 -- url     : https://prove2.me/theorems/44b14848-0556-520d-b8e3-624ba45b8e94

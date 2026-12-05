@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_25.Thm_PositivityTheory_ThKF_Unit_line_at
 -- name    : PositivityTheory.ThKF.Unit.line_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:23:16.29727+00:00
 -- url     : https://prove2.me/theorems/be25b5bc-41f6-5f3c-9d60-b19984d7fd67

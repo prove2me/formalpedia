@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e9.Thm_GlobalTheory_T_gaussianPairingIntegral_contDiff_ne_zero_diag
 -- name    : GlobalTheory.T.gaussianPairingIntegral_contDiff_ne_zero_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:11.659584+00:00
 -- url     : https://prove2.me/theorems/dae91b5c-adb0-5e39-9780-c7ec654b9d81

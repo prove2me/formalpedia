@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cf.Thm_GlobalTheory_TwU_SiteSys_notSg
 -- name    : GlobalTheory.TwU.SiteSys.notSg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:54.877983+00:00
 -- url     : https://prove2.me/theorems/02cf4367-03bd-5352-b559-d501c35b4382

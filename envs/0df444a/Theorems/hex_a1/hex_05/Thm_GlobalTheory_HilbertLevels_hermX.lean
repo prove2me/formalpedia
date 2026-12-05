@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_05.Thm_GlobalTheory_HilbertLevels_hermX
 -- name    : GlobalTheory.HilbertLevels.hermX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:30:33.958545+00:00
 -- url     : https://prove2.me/theorems/a105c9e4-9dcb-50f9-bcf7-21902d7578c0

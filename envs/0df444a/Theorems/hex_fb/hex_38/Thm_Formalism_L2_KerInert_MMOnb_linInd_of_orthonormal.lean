@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_38.Thm_Formalism_L2_KerInert_MMOnb_linInd_of_orthonormal
 -- name    : Formalism.L2.KerInert.MMOnb.linInd_of_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:51.996525+00:00
 -- url     : https://prove2.me/theorems/fb38fd2c-d8ab-5bde-bf89-acaaabb596d8

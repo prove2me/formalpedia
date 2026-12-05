@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d1.Thm_GlobalTheory_FormalPic_fpull_id_injective
 -- name    : GlobalTheory.FormalPic.fpull_id_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:04:07.403791+00:00
 -- url     : https://prove2.me/theorems/47d12b9f-8c02-5d3a-acae-174cacf378fc

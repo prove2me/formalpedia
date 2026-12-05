@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_60.Thm_GlobalTheory_T_exists_lieAlgebra_exp_eq_of_commute_cartanInvolution
 -- name    : GlobalTheory.T.exists_lieAlgebra_exp_eq_of_commute_cartanInvolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:59.061782+00:00
 -- url     : https://prove2.me/theorems/536074e8-fe78-53f6-a6d0-bed1cc64cede

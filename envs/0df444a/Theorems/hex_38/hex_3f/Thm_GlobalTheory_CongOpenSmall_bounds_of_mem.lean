@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_GlobalTheory_CongOpenSmall_bounds_of_mem
 -- name    : GlobalTheory.CongOpenSmall.bounds_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:23.071898+00:00
 -- url     : https://prove2.me/theorems/383fdf4a-1938-539f-8e96-f91a89de7445

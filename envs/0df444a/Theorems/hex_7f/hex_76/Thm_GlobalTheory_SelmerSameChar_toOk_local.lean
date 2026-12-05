@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_76.Thm_GlobalTheory_SelmerSameChar_toOk_local
 -- name    : GlobalTheory.SelmerSameChar.toOk_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:53:28.333232+00:00
 -- url     : https://prove2.me/theorems/7f7626f0-d998-5373-824e-40cc2a58db63

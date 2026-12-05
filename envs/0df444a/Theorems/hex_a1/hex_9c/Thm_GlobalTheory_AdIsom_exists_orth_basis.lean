@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9c.Thm_GlobalTheory_AdIsom_exists_orth_basis
 -- name    : GlobalTheory.AdIsom.exists_orth_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:19:26.856659+00:00
 -- url     : https://prove2.me/theorems/a19cb3d5-c315-55b6-b364-5bc84eae9f1b

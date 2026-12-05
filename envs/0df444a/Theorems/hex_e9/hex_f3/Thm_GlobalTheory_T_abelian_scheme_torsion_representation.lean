@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f3.Thm_GlobalTheory_T_abelian_scheme_torsion_representation
 -- name    : GlobalTheory.T.abelian_scheme_torsion_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:27:48.381734+00:00
 -- url     : https://prove2.me/theorems/e9f324d9-1f48-51f9-b070-346d7c290278

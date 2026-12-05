@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_GlobalTheory_Mem_Col2_TC_ChartBase_mem_of_baseL
 -- name    : GlobalTheory.Mem.Col2.TC.ChartBase.mem_of_baseL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:45.406801+00:00
 -- url     : https://prove2.me/theorems/bc301dd8-94f6-5dad-8d19-31432627768d

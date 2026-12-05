@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c6.Thm_GlobalTheory_T_classNumber_finite_and_genusMass
 -- name    : GlobalTheory.T.classNumber_finite_and_genusMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:26.600481+00:00
 -- url     : https://prove2.me/theorems/39c60ad5-3edb-535f-aa61-b4ecb72d61b3

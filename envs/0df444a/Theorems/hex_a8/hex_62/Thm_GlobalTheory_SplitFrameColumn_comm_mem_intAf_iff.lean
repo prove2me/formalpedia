@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_62.Thm_GlobalTheory_SplitFrameColumn_comm_mem_intAf_iff
 -- name    : GlobalTheory.SplitFrameColumn.comm_mem_intAf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:04.862009+00:00
 -- url     : https://prove2.me/theorems/a86208e8-2085-5738-98d1-5fe1d57d0d8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9c.Thm_GlobalTheory_Mem_BSpan_exists_smul_mem_latOf
 -- name    : GlobalTheory.Mem.BSpan.exists_smul_mem_latOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:22.676113+00:00
 -- url     : https://prove2.me/theorems/589c0a1a-2213-53fb-b9e5-94b5df0b22c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_GlobalTheory_T_formal_sections_compatible_system
 -- name    : GlobalTheory.T.formal_sections_compatible_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:58.154756+00:00
 -- url     : https://prove2.me/theorems/383a33dc-d5a1-5c5e-8c38-c9f8095a6936

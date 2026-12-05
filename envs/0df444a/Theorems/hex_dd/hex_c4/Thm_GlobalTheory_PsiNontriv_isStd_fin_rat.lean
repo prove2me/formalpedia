@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c4.Thm_GlobalTheory_PsiNontriv_isStd_fin_rat
 -- name    : GlobalTheory.PsiNontriv.isStd_fin_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:55.64077+00:00
 -- url     : https://prove2.me/theorems/ddc4e399-b7d1-518b-a0a5-92d1d5293416

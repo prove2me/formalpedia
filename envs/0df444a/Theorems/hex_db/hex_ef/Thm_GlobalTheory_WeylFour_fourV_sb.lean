@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ef.Thm_GlobalTheory_WeylFour_fourV_sb
 -- name    : GlobalTheory.WeylFour.fourV_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:01.61249+00:00
 -- url     : https://prove2.me/theorems/dbef9766-137a-52f0-9c2f-e60f03bbcda1

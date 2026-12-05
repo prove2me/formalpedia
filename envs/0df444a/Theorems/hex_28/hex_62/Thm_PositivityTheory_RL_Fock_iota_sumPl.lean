@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_62.Thm_PositivityTheory_RL_Fock_iota_sumPl
 -- name    : PositivityTheory.RL.Fock.iota_sumPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:46:55.720167+00:00
 -- url     : https://prove2.me/theorems/2862bf11-abe4-5bbd-860c-1d6472f5ec5f

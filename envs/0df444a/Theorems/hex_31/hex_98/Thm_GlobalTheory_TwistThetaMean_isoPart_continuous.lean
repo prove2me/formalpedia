@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_GlobalTheory_TwistThetaMean_isoPart_continuous
 -- name    : GlobalTheory.TwistThetaMean.isoPart_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:08.376391+00:00
 -- url     : https://prove2.me/theorems/3198c78b-f3e0-5afa-8a75-2612034df75d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f4.Thm_GlobalTheory_SDUnique_sd_unique
 -- name    : GlobalTheory.SDUnique.sd_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:07:05.108023+00:00
 -- url     : https://prove2.me/theorems/e1f4fb2c-b89d-5998-a2f9-395f2ccd404d

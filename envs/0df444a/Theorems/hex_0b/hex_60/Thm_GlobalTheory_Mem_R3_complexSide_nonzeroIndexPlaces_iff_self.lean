@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_60.Thm_GlobalTheory_Mem_R3_complexSide_nonzeroIndexPlaces_iff_self
 -- name    : GlobalTheory.Mem.R3.complexSide_nonzeroIndexPlaces_iff_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:49:49.531478+00:00
 -- url     : https://prove2.me/theorems/0b60f9a9-273f-5ef8-903b-0b4ba1602aa7

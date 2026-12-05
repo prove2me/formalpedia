@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0f.Thm_GlobalTheory_OneMapAllCompare_rowR_of_rowAll
 -- name    : GlobalTheory.OneMapAllCompare.rowR_of_rowAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:10:58.119155+00:00
 -- url     : https://prove2.me/theorems/c30f00e2-9802-5ac8-b9ad-2f5b09f21490

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_12.Thm_GlobalTheory_Per_ResFinite_adm12_elementDenominator
 -- name    : GlobalTheory.Per.ResFinite.adm12_elementDenominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:02:06.353646+00:00
 -- url     : https://prove2.me/theorems/0612760d-7640-5d6f-bc43-f3ca6c293480

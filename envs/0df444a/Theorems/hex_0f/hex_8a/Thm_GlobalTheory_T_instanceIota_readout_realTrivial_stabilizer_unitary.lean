@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8a.Thm_GlobalTheory_T_instanceIota_readout_realTrivial_stabilizer_unitary
 -- name    : GlobalTheory.T.instanceIota_readout_realTrivial_stabilizer_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:27.787493+00:00
 -- url     : https://prove2.me/theorems/0f8a8210-840c-5efe-8005-6600dee06ac4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2a.Thm_GlobalTheory_T_frame_stabilizer_flag_converse
 -- name    : GlobalTheory.T.frame_stabilizer_flag_converse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:26:52.098767+00:00
 -- url     : https://prove2.me/theorems/b82ad5c6-3bcf-5f15-8542-360cfd717b2a

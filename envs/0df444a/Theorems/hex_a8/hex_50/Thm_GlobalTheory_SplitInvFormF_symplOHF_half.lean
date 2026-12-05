@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_50.Thm_GlobalTheory_SplitInvFormF_symplOHF_half
 -- name    : GlobalTheory.SplitInvFormF.symplOHF_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:26:33.867946+00:00
 -- url     : https://prove2.me/theorems/a8508380-26d8-5ff9-bdde-5fcf36ec99d0

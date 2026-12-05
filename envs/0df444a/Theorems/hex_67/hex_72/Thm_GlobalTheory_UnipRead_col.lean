@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_72.Thm_GlobalTheory_UnipRead_col
 -- name    : GlobalTheory.UnipRead.col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:59:26.929152+00:00
 -- url     : https://prove2.me/theorems/6772ad56-e0d3-5cd8-9084-2bf807976bbc

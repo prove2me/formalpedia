@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_68.Thm_GlobalTheory_SobolevGrowth_integral_le_adelic
 -- name    : GlobalTheory.SobolevGrowth.integral_le_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:49.73867+00:00
 -- url     : https://prove2.me/theorems/cd6813c6-6169-507c-b6d6-1e5127f7c9aa

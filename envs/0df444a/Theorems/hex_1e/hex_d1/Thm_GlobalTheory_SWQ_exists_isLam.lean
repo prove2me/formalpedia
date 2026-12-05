@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d1.Thm_GlobalTheory_SWQ_exists_isLam
 -- name    : GlobalTheory.SWQ.exists_isLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:02.804433+00:00
 -- url     : https://prove2.me/theorems/1ed16129-1637-55c5-837e-ce5234b09b41

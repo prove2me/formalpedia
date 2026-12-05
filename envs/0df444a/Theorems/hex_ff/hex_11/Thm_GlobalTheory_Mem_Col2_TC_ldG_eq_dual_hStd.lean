@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_11.Thm_GlobalTheory_Mem_Col2_TC_ldG_eq_dual_hStd
 -- name    : GlobalTheory.Mem.Col2.TC.ldG_eq_dual_hStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:55:30.492575+00:00
 -- url     : https://prove2.me/theorems/ff11480b-9c29-5b04-91da-055084258bf5

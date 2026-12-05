@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_00.Thm_GlobalTheory_TypeStep_unitCharExtendedByZero_det_eq_char_det
 -- name    : GlobalTheory.TypeStep.unitCharExtendedByZero_det_eq_char_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:26.182548+00:00
 -- url     : https://prove2.me/theorems/a400f189-4f24-5b4f-a92d-8e87c21d402a

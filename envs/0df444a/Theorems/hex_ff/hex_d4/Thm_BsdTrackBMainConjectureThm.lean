@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d4.Thm_BsdTrackBMainConjectureThm
 -- name    : BsdTrackBMainConjectureThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:31:02.497882+00:00
 -- url     : https://prove2.me/theorems/ffd4f5db-6d7b-5fa2-be20-a788647642fe

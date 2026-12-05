@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0f.Thm_GlobalTheory_T_exists_specialisation_coefficientSpace_to_dualWeyl
 -- name    : GlobalTheory.T.exists_specialisation_coefficientSpace_to_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:42.717883+00:00
 -- url     : https://prove2.me/theorems/fc0fe6b4-86f8-5426-a9bb-f9b78e34aa86

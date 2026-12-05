@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6b.Thm_GlobalTheory_SelTwistLe_exists_lift
 -- name    : GlobalTheory.SelTwistLe.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:17.314626+00:00
 -- url     : https://prove2.me/theorems/fb6b2fc6-9f72-5eb3-a347-bc5e5b8ab46c

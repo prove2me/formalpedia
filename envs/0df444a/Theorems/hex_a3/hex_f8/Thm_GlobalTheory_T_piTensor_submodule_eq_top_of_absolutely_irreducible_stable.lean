@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f8.Thm_GlobalTheory_T_piTensor_submodule_eq_top_of_absolutely_irreducible_stable
 -- name    : GlobalTheory.T.piTensor_submodule_eq_top_of_absolutely_irreducible_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:20:22.640054+00:00
 -- url     : https://prove2.me/theorems/a3f850ea-c8d9-5f92-8d5f-f97b66dda763

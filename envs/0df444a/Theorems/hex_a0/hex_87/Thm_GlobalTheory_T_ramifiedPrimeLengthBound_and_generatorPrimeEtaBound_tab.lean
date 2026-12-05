@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_87.Thm_GlobalTheory_T_ramifiedPrimeLengthBound_and_generatorPrimeEtaBound_tab
 -- name    : GlobalTheory.T.ramifiedPrimeLengthBound_and_generatorPrimeEtaBound_tab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:15.588147+00:00
 -- url     : https://prove2.me/theorems/a087a220-d931-5846-b358-baac5ad087e7

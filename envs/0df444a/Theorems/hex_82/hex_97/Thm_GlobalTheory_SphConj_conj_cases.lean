@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_97.Thm_GlobalTheory_SphConj_conj_cases
 -- name    : GlobalTheory.SphConj.conj_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:10.791985+00:00
 -- url     : https://prove2.me/theorems/8297b08a-9e6f-5c7d-9adf-100758bdf3ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bf.Thm_GlobalTheory_ThetaAllChar_hasLevel_dHeis
 -- name    : GlobalTheory.ThetaAllChar.hasLevel_dHeis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:22.354181+00:00
 -- url     : https://prove2.me/theorems/71bfdf31-3578-552e-a950-eeb871860df4

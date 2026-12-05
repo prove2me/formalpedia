@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_47.Thm_P2M_GlobalTheory_HWL_InvCont_let__pow_f85fa3ccf3cc
 -- name    : P2M_GlobalTheory_HWL_InvCont_let__pow_f85fa3ccf3cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:27.957502+00:00
 -- url     : https://prove2.me/theorems/2b47a883-d293-552d-ba87-2a32bfd8da71

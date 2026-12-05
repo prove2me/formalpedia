@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f8.Thm_GlobalTheory_SgInf_list_sum_le_two
 -- name    : GlobalTheory.SgInf.list_sum_le_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:24.467532+00:00
 -- url     : https://prove2.me/theorems/b6f86cf3-22a4-5eba-971b-48b8339f253d

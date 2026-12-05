@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4b.Thm_GlobalTheory_TraceIncl_KernLaws_kernA_eigen
 -- name    : GlobalTheory.TraceIncl.KernLaws.kernA_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:26.143514+00:00
 -- url     : https://prove2.me/theorems/ca4b17f1-0b99-5e1b-a58f-669263a8d1ed

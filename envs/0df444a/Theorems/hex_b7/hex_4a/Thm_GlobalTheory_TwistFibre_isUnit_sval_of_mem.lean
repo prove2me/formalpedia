@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4a.Thm_GlobalTheory_TwistFibre_isUnit_sval_of_mem
 -- name    : GlobalTheory.TwistFibre.isUnit_sval_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:56.804372+00:00
 -- url     : https://prove2.me/theorems/b74a1665-8ac2-5cef-9cfd-14dbca00b9bf

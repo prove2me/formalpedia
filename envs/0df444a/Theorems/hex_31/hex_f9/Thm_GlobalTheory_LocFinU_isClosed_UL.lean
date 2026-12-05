@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f9.Thm_GlobalTheory_LocFinU_isClosed_UL
 -- name    : GlobalTheory.LocFinU.isClosed_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:08:59.739899+00:00
 -- url     : https://prove2.me/theorems/31f94035-322c-55b3-8a6e-3efa0a7267d7

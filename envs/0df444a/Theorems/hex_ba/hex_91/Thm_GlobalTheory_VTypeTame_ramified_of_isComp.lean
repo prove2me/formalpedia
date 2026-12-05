@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_91.Thm_GlobalTheory_VTypeTame_ramified_of_isComp
 -- name    : GlobalTheory.VTypeTame.ramified_of_isComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:20.433464+00:00
 -- url     : https://prove2.me/theorems/ba912874-9c42-5bf2-953a-872082679dc3

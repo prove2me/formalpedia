@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_79.Thm_GlobalTheory_TypeSum_CasBasis_frame_iterate
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:44.705204+00:00
 -- url     : https://prove2.me/theorems/c079d0d5-19a7-513d-a583-9f18df0919db

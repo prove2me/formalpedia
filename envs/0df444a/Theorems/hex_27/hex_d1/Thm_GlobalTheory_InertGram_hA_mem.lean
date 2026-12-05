@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d1.Thm_GlobalTheory_InertGram_hA_mem
 -- name    : GlobalTheory.InertGram.hA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:26.788042+00:00
 -- url     : https://prove2.me/theorems/27d1b678-2376-5e07-b943-669767cef975

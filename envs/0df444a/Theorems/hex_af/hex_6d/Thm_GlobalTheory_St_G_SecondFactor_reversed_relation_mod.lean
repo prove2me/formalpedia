@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6d.Thm_GlobalTheory_St_G_SecondFactor_reversed_relation_mod
 -- name    : GlobalTheory.St.G.SecondFactor.reversed_relation_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:38.673481+00:00
 -- url     : https://prove2.me/theorems/af6db696-7e68-53a3-ba10-57b880180938

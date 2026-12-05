@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_44.Thm_P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_continuous_gramR__75c0945a1f60
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_continuous_gramR__75c0945a1f60
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:21.781064+00:00
 -- url     : https://prove2.me/theorems/f244266b-10ef-54f4-8a6e-b8e1e35c1782

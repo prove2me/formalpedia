@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f2.Thm_GlobalTheory_HolDict_VKill_dRepC_conj
 -- name    : GlobalTheory.HolDict.VKill.dRepC_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:58:28.272485+00:00
 -- url     : https://prove2.me/theorems/08f253ed-bdc6-5f70-853a-ff2b725c1cc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_88.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_fa_shape
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.fa_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:11:16.968661+00:00
 -- url     : https://prove2.me/theorems/61883ccf-9d31-5c26-bed0-018146809772

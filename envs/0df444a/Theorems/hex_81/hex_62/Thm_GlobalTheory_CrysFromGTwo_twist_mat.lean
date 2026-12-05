@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_62.Thm_GlobalTheory_CrysFromGTwo_twist_mat
 -- name    : GlobalTheory.CrysFromGTwo.twist_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:24:13.000162+00:00
 -- url     : https://prove2.me/theorems/8162dbda-0e7a-56e6-b7f6-5192c30e696d

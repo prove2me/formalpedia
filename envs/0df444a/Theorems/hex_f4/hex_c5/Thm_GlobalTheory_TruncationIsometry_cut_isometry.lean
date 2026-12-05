@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c5.Thm_GlobalTheory_TruncationIsometry_cut_isometry
 -- name    : GlobalTheory.TruncationIsometry.cut_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:25.924166+00:00
 -- url     : https://prove2.me/theorems/f4c58298-0d7e-5b77-ae8f-3e245b8a92ed

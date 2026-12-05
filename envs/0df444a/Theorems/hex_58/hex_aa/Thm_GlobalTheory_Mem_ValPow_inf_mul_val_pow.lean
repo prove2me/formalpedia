@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_aa.Thm_GlobalTheory_Mem_ValPow_inf_mul_val_pow
 -- name    : GlobalTheory.Mem.ValPow.inf_mul_val_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:09:56.298099+00:00
 -- url     : https://prove2.me/theorems/58aa7db6-afe5-5d06-93a0-33e22c71657b

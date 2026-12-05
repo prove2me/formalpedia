@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_CompanionTheory_GE_PullSupp_supportedIn_cokernel_pullSys
 -- name    : GlobalTheory.CompanionTheory.GE.PullSupp.supportedIn_cokernel_pullSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:17.998498+00:00
 -- url     : https://prove2.me/theorems/06087d4c-acef-5581-8632-1bac50bd98d0

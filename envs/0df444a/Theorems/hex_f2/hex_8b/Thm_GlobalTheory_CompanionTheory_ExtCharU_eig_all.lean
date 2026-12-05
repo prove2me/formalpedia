@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8b.Thm_GlobalTheory_CompanionTheory_ExtCharU_eig_all
 -- name    : GlobalTheory.CompanionTheory.ExtCharU.eig_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:36.931847+00:00
 -- url     : https://prove2.me/theorems/f28b2b4a-2fa0-51ed-b0ae-f0003b0e7457

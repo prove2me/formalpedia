@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f2.Thm_GlobalTheory_SatBcInj_evJ_act
 -- name    : GlobalTheory.SatBcInj.evJ_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:36.971277+00:00
 -- url     : https://prove2.me/theorems/f7f2ea91-0629-52ac-8d52-49fb9df2fae3

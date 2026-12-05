@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_68.Thm_GlobalTheory_T_split_unitary_lift_tendsto_one
 -- name    : GlobalTheory.T.split_unitary_lift_tendsto_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:49:41.375486+00:00
 -- url     : https://prove2.me/theorems/9668d8d9-662c-5765-aadb-d229254f51d4

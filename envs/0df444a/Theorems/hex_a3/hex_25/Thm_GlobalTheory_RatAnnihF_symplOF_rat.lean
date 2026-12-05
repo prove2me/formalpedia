@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_25.Thm_GlobalTheory_RatAnnihF_symplOF_rat
 -- name    : GlobalTheory.RatAnnihF.symplOF_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:03:18.098345+00:00
 -- url     : https://prove2.me/theorems/a32586a4-600a-58b3-9504-265302d8be66

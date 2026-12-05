@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_67.Thm_GlobalTheory_T_thickening_vanishing_ideal_system
 -- name    : GlobalTheory.T.thickening_vanishing_ideal_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:48.23741+00:00
 -- url     : https://prove2.me/theorems/e9674a10-f1bc-5e7f-bfd0-b0c3e72f6c82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d8.Thm_GlobalTheory_iotaCompat_of_graph_eq
 -- name    : GlobalTheory.iotaCompat_of_graph_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:00.20807+00:00
 -- url     : https://prove2.me/theorems/ebd81d06-3fcc-5a1d-9434-ef7e5242bd09

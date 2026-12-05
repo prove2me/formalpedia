@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_PB_ConjOf_flagAn_exists_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.ConjOf.flagAn_exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:15:10.170827+00:00
 -- url     : https://prove2.me/theorems/97d22557-7969-50b7-9ebf-1af6d0da1527

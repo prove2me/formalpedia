@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cb.Thm_GlobalTheory_StabUnfold_RatPts_eq_map_of_resolution
 -- name    : GlobalTheory.StabUnfold.RatPts.eq_map_of_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:17.211732+00:00
 -- url     : https://prove2.me/theorems/f7cb4114-779c-517c-8a1e-b578ed95d472

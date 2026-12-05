@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ec.Thm_GlobalTheory_CentralOps_realEntries_mul_exp
 -- name    : GlobalTheory.CentralOps.realEntries_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:20.062208+00:00
 -- url     : https://prove2.me/theorems/50ecd7cb-8754-5d0c-a540-053033c7a049

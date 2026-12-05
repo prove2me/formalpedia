@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_56.Thm_GlobalTheory_NormalFamily_commute_sub_smul
 -- name    : GlobalTheory.NormalFamily.commute_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T10:23:40.079202+00:00
 -- url     : https://prove2.me/theorems/5d5698d7-cd60-51bf-9969-6aacfe71e690

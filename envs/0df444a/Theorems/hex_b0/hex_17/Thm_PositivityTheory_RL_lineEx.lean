@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_17.Thm_PositivityTheory_RL_lineEx
 -- name    : PositivityTheory.RL.lineEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:29:58.830779+00:00
 -- url     : https://prove2.me/theorems/b0176b58-26f7-5e4a-b782-eafbd3d764c3

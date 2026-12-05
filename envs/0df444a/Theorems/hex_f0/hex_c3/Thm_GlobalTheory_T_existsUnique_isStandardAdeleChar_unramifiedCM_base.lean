@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c3.Thm_GlobalTheory_T_existsUnique_isStandardAdeleChar_unramifiedCM_base
 -- name    : GlobalTheory.T.existsUnique_isStandardAdeleChar_unramifiedCM_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:25.652472+00:00
 -- url     : https://prove2.me/theorems/f0c3e556-64a5-5c41-9a94-af9e45d87313

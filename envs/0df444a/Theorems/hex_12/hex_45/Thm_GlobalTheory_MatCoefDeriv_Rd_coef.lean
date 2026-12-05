@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_45.Thm_GlobalTheory_MatCoefDeriv_Rd_coef
 -- name    : GlobalTheory.MatCoefDeriv.Rd_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:51.75455+00:00
 -- url     : https://prove2.me/theorems/124583a5-cb3a-55ed-8a56-3a6b4f73f420

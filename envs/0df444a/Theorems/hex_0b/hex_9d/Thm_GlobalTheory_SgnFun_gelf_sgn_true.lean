@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9d.Thm_GlobalTheory_SgnFun_gelf_sgn_true
 -- name    : GlobalTheory.SgnFun.gelf_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:50.643135+00:00
 -- url     : https://prove2.me/theorems/0b9d1c83-14ad-500f-b3eb-ac1b5b471bbf

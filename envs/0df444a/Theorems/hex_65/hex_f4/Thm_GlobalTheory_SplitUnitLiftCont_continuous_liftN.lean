@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f4.Thm_GlobalTheory_SplitUnitLiftCont_continuous_liftN
 -- name    : GlobalTheory.SplitUnitLiftCont.continuous_liftN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:03:17.998198+00:00
 -- url     : https://prove2.me/theorems/65f4b683-e269-5126-8d16-cc9dfd72ab81

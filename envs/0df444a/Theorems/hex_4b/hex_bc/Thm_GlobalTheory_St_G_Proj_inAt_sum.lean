@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bc.Thm_GlobalTheory_St_G_Proj_inAt_sum
 -- name    : GlobalTheory.St.G.Proj.inAt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:44.685476+00:00
 -- url     : https://prove2.me/theorems/4bbce564-8926-5827-8abe-5e7618cfd695

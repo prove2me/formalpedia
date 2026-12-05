@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_GlobalTheory_TorFin_compInf_extZeroArch_self
 -- name    : GlobalTheory.TorFin.compInf_extZeroArch_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:55:19.109027+00:00
 -- url     : https://prove2.me/theorems/3d33d05d-2ff0-5e8f-8c96-f0897eea9cdd

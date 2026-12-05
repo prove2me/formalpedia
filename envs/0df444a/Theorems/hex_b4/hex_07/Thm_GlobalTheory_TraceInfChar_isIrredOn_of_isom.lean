@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_07.Thm_GlobalTheory_TraceInfChar_isIrredOn_of_isom
 -- name    : GlobalTheory.TraceInfChar.isIrredOn_of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:20.131914+00:00
 -- url     : https://prove2.me/theorems/b40706a0-e6fb-538e-be87-3f0dc7d40fc2

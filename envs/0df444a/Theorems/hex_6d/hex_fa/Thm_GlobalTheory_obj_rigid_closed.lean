@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fa.Thm_GlobalTheory_obj_rigid_closed
 -- name    : GlobalTheory.obj_rigid_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T09:07:09.491915+00:00
 -- url     : https://prove2.me/theorems/6dfa0cd2-0b81-452e-97fb-4ce132e55978

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7a.Thm_GlobalTheory_InertGram_at_mul
 -- name    : GlobalTheory.InertGram.at_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:45.940991+00:00
 -- url     : https://prove2.me/theorems/0e7ac832-a6ca-5548-a9db-e06d4a1aeae7

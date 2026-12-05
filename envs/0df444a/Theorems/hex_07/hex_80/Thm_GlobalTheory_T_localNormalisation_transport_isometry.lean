@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_80.Thm_GlobalTheory_T_localNormalisation_transport_isometry
 -- name    : GlobalTheory.T.localNormalisation_transport_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:59.870478+00:00
 -- url     : https://prove2.me/theorems/07809369-c87e-5ef8-a5a0-20d3aa734c83

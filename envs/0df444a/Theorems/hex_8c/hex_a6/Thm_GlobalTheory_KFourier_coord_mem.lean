@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a6.Thm_GlobalTheory_KFourier_coord_mem
 -- name    : GlobalTheory.KFourier.coord_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:58.190597+00:00
 -- url     : https://prove2.me/theorems/8ca61b8d-de99-52a3-a4e1-dcdd46680040

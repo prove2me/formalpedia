@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_85.Thm_GlobalTheory_CompanionTheory_GE_le_of_secs_subset_cover
 -- name    : GlobalTheory.CompanionTheory.GE.le_of_secs_subset_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:15.011904+00:00
 -- url     : https://prove2.me/theorems/5085aaca-245a-53de-b120-dd2b1bbaf28b

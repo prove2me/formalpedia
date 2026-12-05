@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5d.Thm_GlobalTheory_T_bounded_of_smooth_cuspidal_uniform_moderate
 -- name    : GlobalTheory.T.bounded_of_smooth_cuspidal_uniform_moderate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:11.568429+00:00
 -- url     : https://prove2.me/theorems/c85df9ae-cc74-5abc-bc61-288a7a037212

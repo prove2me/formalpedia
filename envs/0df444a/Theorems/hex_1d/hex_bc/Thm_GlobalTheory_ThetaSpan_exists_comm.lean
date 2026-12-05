@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bc.Thm_GlobalTheory_ThetaSpan_exists_comm
 -- name    : GlobalTheory.ThetaSpan.exists_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:57:18.309201+00:00
 -- url     : https://prove2.me/theorems/1dbcccbd-b1b4-5166-b421-32382e8cb21c

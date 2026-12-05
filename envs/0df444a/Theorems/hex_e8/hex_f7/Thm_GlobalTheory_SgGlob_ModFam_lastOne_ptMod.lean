@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_GlobalTheory_SgGlob_ModFam_lastOne_ptMod
 -- name    : GlobalTheory.SgGlob.ModFam.lastOne_ptMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:21.644838+00:00
 -- url     : https://prove2.me/theorems/e8f7f7e2-567c-5634-9ead-74556fc1d586

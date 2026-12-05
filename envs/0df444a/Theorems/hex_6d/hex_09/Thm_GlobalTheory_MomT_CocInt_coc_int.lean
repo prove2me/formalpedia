@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_09.Thm_GlobalTheory_MomT_CocInt_coc_int
 -- name    : GlobalTheory.MomT.CocInt.coc_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:27:36.617163+00:00
 -- url     : https://prove2.me/theorems/6d094af1-ba31-51a9-9c50-07ac5a50cc36

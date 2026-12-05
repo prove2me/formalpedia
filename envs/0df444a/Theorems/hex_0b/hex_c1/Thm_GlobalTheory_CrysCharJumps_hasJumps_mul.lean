@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c1.Thm_GlobalTheory_CrysCharJumps_hasJumps_mul
 -- name    : GlobalTheory.CrysCharJumps.hasJumps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:02:51.512716+00:00
 -- url     : https://prove2.me/theorems/0bc16ec8-ce54-59fe-b963-16ce86c98f01

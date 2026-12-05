@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_21.Thm_GlobalTheory_StdInfChar_isGKHom_pow
 -- name    : GlobalTheory.StdInfChar.isGKHom_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:06.663903+00:00
 -- url     : https://prove2.me/theorems/c8216499-6470-59ed-899c-87e26d685eb7

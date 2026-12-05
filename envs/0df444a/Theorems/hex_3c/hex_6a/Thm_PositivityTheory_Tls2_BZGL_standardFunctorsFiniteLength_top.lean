@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6a.Thm_PositivityTheory_Tls2_BZGL_standardFunctorsFiniteLength_top
 -- name    : PositivityTheory.Tls2.BZGL.standardFunctorsFiniteLength_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:44:42.618819+00:00
 -- url     : https://prove2.me/theorems/3c6acfcf-e0de-5294-91ea-1be620253eff

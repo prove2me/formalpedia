@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fd.Thm_GlobalTheory_TransUnit_lim_mem
 -- name    : GlobalTheory.TransUnit.lim_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:24.04622+00:00
 -- url     : https://prove2.me/theorems/2cfde857-57cc-531f-93b9-6f93e3324ffe

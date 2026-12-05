@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_11.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmP_comb_eq
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmP.comb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:21.631324+00:00
 -- url     : https://prove2.me/theorems/e011b3eb-7376-5a7e-a02a-9be0708a3d8e

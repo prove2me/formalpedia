@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7d.Thm_GlobalTheory_SlopeRec_facWith_T
 -- name    : GlobalTheory.SlopeRec.facWith_T
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:05:49.288487+00:00
 -- url     : https://prove2.me/theorems/507da577-68b1-54dd-b0d9-885b55ee3d96

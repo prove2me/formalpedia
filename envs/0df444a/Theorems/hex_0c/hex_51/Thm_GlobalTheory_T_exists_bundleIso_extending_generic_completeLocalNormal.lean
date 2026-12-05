@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_51.Thm_GlobalTheory_T_exists_bundleIso_extending_generic_completeLocalNormal
 -- name    : GlobalTheory.T.exists_bundleIso_extending_generic_completeLocalNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:37.230024+00:00
 -- url     : https://prove2.me/theorems/0c51ba25-d0d1-5aca-82ad-22735454520e

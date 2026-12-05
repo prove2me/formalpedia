@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5f.Thm_GlobalTheory_HeckeRowsCompare_idem_mul_eq
 -- name    : GlobalTheory.HeckeRowsCompare.idem_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:23:54.085651+00:00
 -- url     : https://prove2.me/theorems/1d5fa8be-006e-5b01-83e1-a73510944a8b

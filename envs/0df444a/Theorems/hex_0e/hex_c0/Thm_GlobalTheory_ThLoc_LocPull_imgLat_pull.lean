@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c0.Thm_GlobalTheory_ThLoc_LocPull_imgLat_pull
 -- name    : GlobalTheory.ThLoc.LocPull.imgLat_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:35.376795+00:00
 -- url     : https://prove2.me/theorems/0ec034b0-9dee-56ea-bd0d-c9a5cb82294a

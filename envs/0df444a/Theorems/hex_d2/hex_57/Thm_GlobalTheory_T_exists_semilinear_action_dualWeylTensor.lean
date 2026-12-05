@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_57.Thm_GlobalTheory_T_exists_semilinear_action_dualWeylTensor
 -- name    : GlobalTheory.T.exists_semilinear_action_dualWeylTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:20.118437+00:00
 -- url     : https://prove2.me/theorems/d257f594-2139-54fb-b6d1-55905a2c62ed

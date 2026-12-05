@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_62.Thm_GlobalTheory_StabUnfold_RatPts_exists_isImage
 -- name    : GlobalTheory.StabUnfold.RatPts.exists_isImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:07.581498+00:00
 -- url     : https://prove2.me/theorems/4162df7e-3a37-506a-ad81-98df40eafbd5

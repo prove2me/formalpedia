@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e7.Thm_GlobalTheory_TypeAsm_FibCard_ind_exists
 -- name    : GlobalTheory.TypeAsm.FibCard.ind_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:43.231779+00:00
 -- url     : https://prove2.me/theorems/2ae70be6-5f5b-5bb8-b607-287b4108b591

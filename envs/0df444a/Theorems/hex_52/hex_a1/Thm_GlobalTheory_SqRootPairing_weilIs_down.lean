@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a1.Thm_GlobalTheory_SqRootPairing_weilIs_down
 -- name    : GlobalTheory.SqRootPairing.weilIs_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:49.095959+00:00
 -- url     : https://prove2.me/theorems/52a156af-7333-5bdb-a350-e19bd6474eac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_73.Thm_GlobalTheory_SiegelSet_Model_isWittFrame_one
 -- name    : GlobalTheory.SiegelSet.Model.isWittFrame_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:53.404528+00:00
 -- url     : https://prove2.me/theorems/8f731e8c-c661-54f5-ad52-3ab1cb3e04b7

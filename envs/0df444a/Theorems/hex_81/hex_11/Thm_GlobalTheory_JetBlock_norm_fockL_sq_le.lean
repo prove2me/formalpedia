@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_11.Thm_GlobalTheory_JetBlock_norm_fockL_sq_le
 -- name    : GlobalTheory.JetBlock.norm_fockL_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:14.12479+00:00
 -- url     : https://prove2.me/theorems/811178ac-e6e8-50ce-8c88-ecc2baa060a4

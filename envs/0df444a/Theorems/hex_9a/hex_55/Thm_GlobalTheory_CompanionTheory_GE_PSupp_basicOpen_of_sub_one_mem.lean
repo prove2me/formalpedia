@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_55.Thm_GlobalTheory_CompanionTheory_GE_PSupp_basicOpen_of_sub_one_mem
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.basicOpen_of_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:23.202339+00:00
 -- url     : https://prove2.me/theorems/9a55b579-66f7-50b6-b043-271befb81b02

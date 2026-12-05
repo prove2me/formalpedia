@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b0.Thm_GlobalTheory_T_abelian_part_lie_signature
 -- name    : GlobalTheory.T.abelian_part_lie_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:16:49.836489+00:00
 -- url     : https://prove2.me/theorems/72b0b57a-cb89-505f-b9d4-34880d7fb876

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e0.Thm_GlobalTheory_CompanionTheory_CuspTransfer_comp_repOp_eq
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.comp_repOp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:54.759271+00:00
 -- url     : https://prove2.me/theorems/38e034ff-27d6-54a2-936f-7f853a8f3d6a

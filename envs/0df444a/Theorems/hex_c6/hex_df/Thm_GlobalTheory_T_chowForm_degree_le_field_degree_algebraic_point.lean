@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_df.Thm_GlobalTheory_T_chowForm_degree_le_field_degree_algebraic_point
 -- name    : GlobalTheory.T.chowForm_degree_le_field_degree_algebraic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:12.61262+00:00
 -- url     : https://prove2.me/theorems/c6dfd593-32ed-518a-83a2-bbb18280ea12

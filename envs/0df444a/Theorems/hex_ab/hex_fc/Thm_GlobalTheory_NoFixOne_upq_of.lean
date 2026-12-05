@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fc.Thm_GlobalTheory_NoFixOne_upq_of
 -- name    : GlobalTheory.NoFixOne.upq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:19.185494+00:00
 -- url     : https://prove2.me/theorems/abfcd598-7421-5fed-8d1b-ee6af2999e18

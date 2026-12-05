@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0e.Thm_Kyprianou_Ch07_pureJumpNoCreepIntegratedFriendlyBoundsV1
 -- name    : Kyprianou.Ch07.pureJumpNoCreepIntegratedFriendlyBoundsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T08:04:23.504993+00:00
 -- url     : https://prove2.me/theorems/3b0eded5-6f19-520e-8f2e-77a5297ac504

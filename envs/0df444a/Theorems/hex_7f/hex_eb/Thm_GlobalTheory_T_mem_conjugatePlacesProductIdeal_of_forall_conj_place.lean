@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_eb.Thm_GlobalTheory_T_mem_conjugatePlacesProductIdeal_of_forall_conj_place
 -- name    : GlobalTheory.T.mem_conjugatePlacesProductIdeal_of_forall_conj_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:30.960834+00:00
 -- url     : https://prove2.me/theorems/7febeb40-af3d-51e7-b488-8f8bf4b070a9

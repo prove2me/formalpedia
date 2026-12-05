@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f3.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_iQ_eq
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.iQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:23.62647+00:00
 -- url     : https://prove2.me/theorems/44f39a7a-86f6-5c60-beaf-627f3eec8b38

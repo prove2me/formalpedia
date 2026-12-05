@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a1.Thm_Formalism_L2_KerInert_FrLocB_hK_of_mem
 -- name    : Formalism.L2.KerInert.FrLocB.hK_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:48.290141+00:00
 -- url     : https://prove2.me/theorems/1da1f4f0-8bb9-52e0-9503-164128dfee25

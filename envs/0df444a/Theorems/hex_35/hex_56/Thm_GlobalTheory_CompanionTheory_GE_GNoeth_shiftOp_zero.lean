@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_56.Thm_GlobalTheory_CompanionTheory_GE_GNoeth_shiftOp_zero
 -- name    : GlobalTheory.CompanionTheory.GE.GNoeth.shiftOp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:00.835372+00:00
 -- url     : https://prove2.me/theorems/3556e45b-d4af-5c27-85e1-4c6eb1b936c9

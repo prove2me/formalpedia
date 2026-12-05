@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ce.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_finite_realEmbeddings_336877fe6d5b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_finite_realEmbeddings_336877fe6d5b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:44.863473+00:00
 -- url     : https://prove2.me/theorems/fece9e09-67d1-503e-83f7-5d2ac8cfe3da

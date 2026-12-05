@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_99.Thm_GlobalTheory_TameInertiaCyclic_exists_pow_norm
 -- name    : GlobalTheory.TameInertiaCyclic.exists_pow_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:34.330625+00:00
 -- url     : https://prove2.me/theorems/c499eabd-2f85-54f8-890d-1e0baa0530b7

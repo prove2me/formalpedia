@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9c.Thm_GlobalTheory_TestFibre_perp_torus_point
 -- name    : GlobalTheory.TestFibre.perp_torus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:05.425943+00:00
 -- url     : https://prove2.me/theorems/bb9cbbba-e1cd-554a-81cf-c02e2b19b8d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9a.Thm_GlobalTheory_TriangularFrames_IsTriangular_spn_le
 -- name    : GlobalTheory.TriangularFrames.IsTriangular.spn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:19.26401+00:00
 -- url     : https://prove2.me/theorems/689a13e8-845d-5cdd-ae67-9670fc3ae3a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_25.Thm_GlobalTheory_TwistThetaMean_midPart_continuous
 -- name    : GlobalTheory.TwistThetaMean.midPart_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:29.650482+00:00
 -- url     : https://prove2.me/theorems/a525cc74-86f9-54ee-8448-f1c17bedbfc0

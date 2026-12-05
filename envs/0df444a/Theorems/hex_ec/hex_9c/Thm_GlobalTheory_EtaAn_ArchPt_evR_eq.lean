@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9c.Thm_GlobalTheory_EtaAn_ArchPt_evR_eq
 -- name    : GlobalTheory.EtaAn.ArchPt.evR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:44:19.214718+00:00
 -- url     : https://prove2.me/theorems/ec9c6ba0-5d67-5649-a828-3d73f4a9c34b

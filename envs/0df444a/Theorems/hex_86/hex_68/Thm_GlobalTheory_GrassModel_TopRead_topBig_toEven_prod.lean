@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_68.Thm_GlobalTheory_GrassModel_TopRead_topBig_toEven_prod
 -- name    : GlobalTheory.GrassModel.TopRead.topBig_toEven_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:15.818691+00:00
 -- url     : https://prove2.me/theorems/86683a3c-f531-5ead-816c-5a4bf7aa5495

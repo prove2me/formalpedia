@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_da.Thm_GlobalTheory_AdTh_theta_eq_of_real
 -- name    : GlobalTheory.AdTh.theta_eq_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:47:43.234081+00:00
 -- url     : https://prove2.me/theorems/4fdad21e-1408-5eb0-a2e1-ca16b7d939c4

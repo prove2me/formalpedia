@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_43.Thm_Formalism_L2_SG_Pf_TupGlobApprox_off_free
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.off_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:53.774077+00:00
 -- url     : https://prove2.me/theorems/09435891-cbb8-5be4-ab62-2c328179cfcc

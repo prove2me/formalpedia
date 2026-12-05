@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cf.Thm_GlobalTheory_SteepMult_TLie_adCoeff_commutator
 -- name    : GlobalTheory.SteepMult.TLie.adCoeff_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:39.938749+00:00
 -- url     : https://prove2.me/theorems/35cf71c9-2efe-5793-94ad-708be776452b

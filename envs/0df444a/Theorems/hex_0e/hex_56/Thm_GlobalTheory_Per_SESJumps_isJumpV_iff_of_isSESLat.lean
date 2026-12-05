@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_56.Thm_GlobalTheory_Per_SESJumps_isJumpV_iff_of_isSESLat
 -- name    : GlobalTheory.Per.SESJumps.isJumpV_iff_of_isSESLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:29.988229+00:00
 -- url     : https://prove2.me/theorems/0e56a063-048a-5ab1-b312-e8bd17bb8b9b

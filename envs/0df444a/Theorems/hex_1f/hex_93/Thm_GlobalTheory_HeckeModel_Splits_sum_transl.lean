@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_93.Thm_GlobalTheory_HeckeModel_Splits_sum_transl
 -- name    : GlobalTheory.HeckeModel.Splits.sum_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:10.593903+00:00
 -- url     : https://prove2.me/theorems/1f9379f9-3d0e-57b7-bc8a-0bc708af4309

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_39.Thm_GlobalTheory_T_witt_level_one_vanish_above_dim
 -- name    : GlobalTheory.T.witt_level_one_vanish_above_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:54.553006+00:00
 -- url     : https://prove2.me/theorems/14397183-d271-5765-a455-88d28c204db7

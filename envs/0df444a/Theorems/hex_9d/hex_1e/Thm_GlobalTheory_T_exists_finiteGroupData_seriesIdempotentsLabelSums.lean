@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1e.Thm_GlobalTheory_T_exists_finiteGroupData_seriesIdempotentsLabelSums
 -- name    : GlobalTheory.T.exists_finiteGroupData_seriesIdempotentsLabelSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:05.649603+00:00
 -- url     : https://prove2.me/theorems/9d1e7d78-9174-57e4-9fb8-7a7aeb8f17aa

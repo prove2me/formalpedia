@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_09.Thm_GlobalTheory_T_exists_level_change_lift_keeping_etaA
 -- name    : GlobalTheory.T.exists_level_change_lift_keeping_etaA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:30:18.909277+00:00
 -- url     : https://prove2.me/theorems/4b09b613-cab0-5226-ac44-ac19b22e0a0d

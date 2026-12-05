@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_34.Thm_GlobalTheory_TrEll_Hasse_exists_incl_eq_add
 -- name    : GlobalTheory.TrEll.Hasse.exists_incl_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:44.581067+00:00
 -- url     : https://prove2.me/theorems/5b349c7a-37c2-5fc9-8105-8a64d9a01625

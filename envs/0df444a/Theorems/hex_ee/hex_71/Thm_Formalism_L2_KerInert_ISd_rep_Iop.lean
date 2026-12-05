@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_71.Thm_Formalism_L2_KerInert_ISd_rep_Iop
 -- name    : Formalism.L2.KerInert.ISd.rep_Iop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:29.401598+00:00
 -- url     : https://prove2.me/theorems/ee71260d-1731-523f-88d4-38174d1cbc40

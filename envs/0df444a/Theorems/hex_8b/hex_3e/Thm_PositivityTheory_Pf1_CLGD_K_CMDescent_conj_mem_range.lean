@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3e.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_conj_mem_range
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.conj_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:06.13364+00:00
 -- url     : https://prove2.me/theorems/8b3ef84b-9eff-5442-ac0d-a247fed63b21

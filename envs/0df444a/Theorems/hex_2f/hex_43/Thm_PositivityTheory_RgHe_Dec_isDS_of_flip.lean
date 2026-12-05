@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_43.Thm_PositivityTheory_RgHe_Dec_isDS_of_flip
 -- name    : PositivityTheory.RgHe.Dec.isDS_of_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:32:47.158584+00:00
 -- url     : https://prove2.me/theorems/2f43d53d-1f2d-5982-8cfb-c732483ec0b3

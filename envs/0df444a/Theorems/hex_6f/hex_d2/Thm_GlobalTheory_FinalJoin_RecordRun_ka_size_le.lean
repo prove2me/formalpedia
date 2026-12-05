@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d2.Thm_GlobalTheory_FinalJoin_RecordRun_ka_size_le
 -- name    : GlobalTheory.FinalJoin.RecordRun.ka_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:59.918893+00:00
 -- url     : https://prove2.me/theorems/6fd29a92-feef-544d-a8a5-d3dc83c20b0c

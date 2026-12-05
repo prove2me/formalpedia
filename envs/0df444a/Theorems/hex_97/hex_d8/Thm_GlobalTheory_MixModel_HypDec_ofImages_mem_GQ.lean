@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d8.Thm_GlobalTheory_MixModel_HypDec_ofImages_mem_GQ
 -- name    : GlobalTheory.MixModel.HypDec.ofImages_mem_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T20:06:03.721506+00:00
 -- url     : https://prove2.me/theorems/97d8cbe6-022c-538a-8145-ee1ad881a95b

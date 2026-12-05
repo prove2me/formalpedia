@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_72.Thm_GlobalTheory_TopExt_mem_hat_sum
 -- name    : GlobalTheory.TopExt.mem_hat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:30.033392+00:00
 -- url     : https://prove2.me/theorems/627288c9-fb6c-5ae7-a987-f47f6f13e7c7

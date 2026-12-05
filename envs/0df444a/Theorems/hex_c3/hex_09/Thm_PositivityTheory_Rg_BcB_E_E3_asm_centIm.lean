@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_09.Thm_PositivityTheory_Rg_BcB_E_E3_asm_centIm
 -- name    : PositivityTheory.Rg.BcB.E.E3.asm.centIm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:00:34.597537+00:00
 -- url     : https://prove2.me/theorems/c309ab90-1870-58da-b79a-ef06ef95885f

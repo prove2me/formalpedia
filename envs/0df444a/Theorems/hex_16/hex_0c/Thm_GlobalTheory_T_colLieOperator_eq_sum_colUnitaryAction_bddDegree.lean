@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0c.Thm_GlobalTheory_T_colLieOperator_eq_sum_colUnitaryAction_bddDegree
 -- name    : GlobalTheory.T.colLieOperator_eq_sum_colUnitaryAction_bddDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:43.947047+00:00
 -- url     : https://prove2.me/theorems/160cfaac-ed57-5518-8b11-2aa46c4c9458

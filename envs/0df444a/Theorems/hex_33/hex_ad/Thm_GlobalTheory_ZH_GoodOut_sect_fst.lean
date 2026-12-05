@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_GlobalTheory_ZH_GoodOut_sect_fst
 -- name    : GlobalTheory.ZH.GoodOut.sect_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:17.011741+00:00
 -- url     : https://prove2.me/theorems/33ad5250-0bf4-5743-b1ec-2c5863139b7a

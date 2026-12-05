@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0b.Thm_GlobalTheory_MomT_CocInt_mem_per_iff
 -- name    : GlobalTheory.MomT.CocInt.mem_per_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:58:23.186575+00:00
 -- url     : https://prove2.me/theorems/020ba5f4-5835-5a6d-bbd5-f4523053db15

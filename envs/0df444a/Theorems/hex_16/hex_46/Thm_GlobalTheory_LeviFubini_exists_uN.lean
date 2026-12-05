@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_46.Thm_GlobalTheory_LeviFubini_exists_uN
 -- name    : GlobalTheory.LeviFubini.exists_uN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:00:50.9242+00:00
 -- url     : https://prove2.me/theorems/1646d427-71a2-532c-8986-d0f5a28785f6

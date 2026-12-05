@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1a.Thm_GlobalTheory_SplitPlaceConj_isSplitPl_w
 -- name    : GlobalTheory.SplitPlaceConj.isSplitPl_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:18.985594+00:00
 -- url     : https://prove2.me/theorems/511a08bc-8420-5f13-b8a6-d42e6a043f5a

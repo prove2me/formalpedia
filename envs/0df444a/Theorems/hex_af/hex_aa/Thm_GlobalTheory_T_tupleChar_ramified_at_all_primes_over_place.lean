@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_aa.Thm_GlobalTheory_T_tupleChar_ramified_at_all_primes_over_place
 -- name    : GlobalTheory.T.tupleChar_ramified_at_all_primes_over_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:20.978287+00:00
 -- url     : https://prove2.me/theorems/afaaf459-d2ce-50d3-b180-f26191a99fc3

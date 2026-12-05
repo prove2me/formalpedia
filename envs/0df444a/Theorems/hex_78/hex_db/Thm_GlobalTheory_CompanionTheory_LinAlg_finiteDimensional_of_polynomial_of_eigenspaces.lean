@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_db.Thm_GlobalTheory_CompanionTheory_LinAlg_finiteDimensional_of_polynomial_of_eigenspaces
 -- name    : GlobalTheory.CompanionTheory.LinAlg.finiteDimensional_of_polynomial_of_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:25.522243+00:00
 -- url     : https://prove2.me/theorems/78db23c5-3a83-5858-bbf2-b4b4b2142425

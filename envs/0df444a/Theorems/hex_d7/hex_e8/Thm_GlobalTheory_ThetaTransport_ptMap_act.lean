@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e8.Thm_GlobalTheory_ThetaTransport_ptMap_act
 -- name    : GlobalTheory.ThetaTransport.ptMap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:17.572676+00:00
 -- url     : https://prove2.me/theorems/d7e8c42c-853d-55a6-a129-e34ac71c7c56

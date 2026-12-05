@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_da.Thm_P2M_GlobalTheory_SeqDim___surjective_a2169a76f643
 -- name    : P2M_GlobalTheory_SeqDim___surjective_a2169a76f643
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:04.939239+00:00
 -- url     : https://prove2.me/theorems/3eda3480-1637-520f-b993-82408c058bf1

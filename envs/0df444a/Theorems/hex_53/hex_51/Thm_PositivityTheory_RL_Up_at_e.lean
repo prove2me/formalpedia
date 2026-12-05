@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_51.Thm_PositivityTheory_RL_Up_at_e
 -- name    : PositivityTheory.RL.Up.at_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:55:00.747135+00:00
 -- url     : https://prove2.me/theorems/535115a8-2d08-58a6-8175-a0f6696b8436

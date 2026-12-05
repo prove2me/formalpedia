@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b0.Thm_GlobalTheory_ambSpace_map_eq_sum
 -- name    : GlobalTheory.ambSpace_map_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:15.020222+00:00
 -- url     : https://prove2.me/theorems/2cb05448-9ec5-5dd9-b987-54f38af45533

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_14.Thm_GlobalTheory_T_skewHermitianOrthonormalBasis_trace_orthonormal
 -- name    : GlobalTheory.T.skewHermitianOrthonormalBasis_trace_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:56.552225+00:00
 -- url     : https://prove2.me/theorems/8a142afc-33d4-525b-ac81-4b34c1c61436

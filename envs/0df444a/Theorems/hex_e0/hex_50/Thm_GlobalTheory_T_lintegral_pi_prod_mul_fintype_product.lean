@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_50.Thm_GlobalTheory_T_lintegral_pi_prod_mul_fintype_product
 -- name    : GlobalTheory.T.lintegral_pi_prod_mul_fintype_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:07.068739+00:00
 -- url     : https://prove2.me/theorems/e05048fe-4503-5faf-9088-84ed0cd9260a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1e.Thm_GlobalTheory_KFourier_toMK_inv
 -- name    : GlobalTheory.KFourier.toMK_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:55.558993+00:00
 -- url     : https://prove2.me/theorems/361e67ee-6c11-5fea-ba26-e640a272aeb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_32.Thm_PositivityTheory_RgUd_Form_U_Lift2_form_column_invariant
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.form_column_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:22.198469+00:00
 -- url     : https://prove2.me/theorems/ee328589-558e-58ef-988f-168919033fa7

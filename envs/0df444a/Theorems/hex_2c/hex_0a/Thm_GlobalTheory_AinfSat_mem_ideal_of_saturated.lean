@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0a.Thm_GlobalTheory_AinfSat_mem_ideal_of_saturated
 -- name    : GlobalTheory.AinfSat.mem_ideal_of_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:21:46.498125+00:00
 -- url     : https://prove2.me/theorems/2c0ace69-9757-5140-9efa-74dc9043640f

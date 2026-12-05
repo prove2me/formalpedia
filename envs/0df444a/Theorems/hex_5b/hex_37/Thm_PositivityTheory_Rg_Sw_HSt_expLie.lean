@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_37.Thm_PositivityTheory_Rg_Sw_HSt_expLie
 -- name    : PositivityTheory.Rg.Sw.HSt.expLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:58:32.900615+00:00
 -- url     : https://prove2.me/theorems/5b37eb9e-d987-5337-a920-8768d9228249

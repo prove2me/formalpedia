@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4d.Thm_GlobalTheory_T_archimedean_parameters_addChar_unique
 -- name    : GlobalTheory.T.archimedean_parameters_addChar_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:38.303482+00:00
 -- url     : https://prove2.me/theorems/334d67f2-576f-5550-bd01-127f319721e4

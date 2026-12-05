@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_25.Thm_GlobalTheory_T_exists_decomposition_setting
 -- name    : GlobalTheory.T.exists_decomposition_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:37.146682+00:00
 -- url     : https://prove2.me/theorems/6a255b87-e12a-5d76-894e-cf5e6434d133

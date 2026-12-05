@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5a.Thm_GlobalTheory_LevelEquivCompare_equivAt_record_of_equivRow
 -- name    : GlobalTheory.LevelEquivCompare.equivAt_record_of_equivRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:15:42.99157+00:00
 -- url     : https://prove2.me/theorems/115a42b7-5537-5852-aafc-eb422e27f3aa

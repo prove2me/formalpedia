@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3d.Thm_GlobalTheory_ExtFock_perm_single_perm
 -- name    : GlobalTheory.ExtFock.perm_single_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:35.826577+00:00
 -- url     : https://prove2.me/theorems/193d31ce-344a-5948-af7e-b18f00b5dd32

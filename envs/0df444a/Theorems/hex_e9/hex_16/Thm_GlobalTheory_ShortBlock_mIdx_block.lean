@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_16.Thm_GlobalTheory_ShortBlock_mIdx_block
 -- name    : GlobalTheory.ShortBlock.mIdx_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:40.885757+00:00
 -- url     : https://prove2.me/theorems/e9163b2f-16c7-5fdf-af7a-ba74e70a4351

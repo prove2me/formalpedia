@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_95.Thm_GlobalTheory_PinnedData_rowP_int
 -- name    : GlobalTheory.PinnedData.rowP_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:16:06.290789+00:00
 -- url     : https://prove2.me/theorems/bf958f0c-5ebc-5cde-b2df-3ab8798ac9a5

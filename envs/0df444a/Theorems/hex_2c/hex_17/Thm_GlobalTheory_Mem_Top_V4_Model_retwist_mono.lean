@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_17.Thm_GlobalTheory_Mem_Top_V4_Model_retwist_mono
 -- name    : GlobalTheory.Mem.Top.V4.Model.retwist_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:19:11.470965+00:00
 -- url     : https://prove2.me/theorems/2c176547-8d26-5e8a-994a-def95985129c

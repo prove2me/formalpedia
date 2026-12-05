@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bb.Thm_GlobalTheory_TopSpan_jR_mem_span
 -- name    : GlobalTheory.TopSpan.jR_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:16.679831+00:00
 -- url     : https://prove2.me/theorems/adbb40ef-bd4c-5f40-977b-c0c71cfc2abd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4e.Thm_GlobalTheory_InertSelfDual_hTens_frame
 -- name    : GlobalTheory.InertSelfDual.hTens_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:54:13.868491+00:00
 -- url     : https://prove2.me/theorems/b54e0f45-c184-5bf9-be9e-9d32244720bb

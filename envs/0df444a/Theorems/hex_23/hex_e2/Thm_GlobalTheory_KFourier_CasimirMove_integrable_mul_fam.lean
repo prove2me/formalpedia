@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e2.Thm_GlobalTheory_KFourier_CasimirMove_integrable_mul_fam
 -- name    : GlobalTheory.KFourier.CasimirMove.integrable_mul_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:02:23.158059+00:00
 -- url     : https://prove2.me/theorems/23e2f5f3-699e-5e11-b6cc-7f36d81db2fb

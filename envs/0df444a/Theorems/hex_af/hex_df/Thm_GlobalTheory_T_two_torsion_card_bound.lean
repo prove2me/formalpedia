@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_df.Thm_GlobalTheory_T_two_torsion_card_bound
 -- name    : GlobalTheory.T.two_torsion_card_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:52.766933+00:00
 -- url     : https://prove2.me/theorems/afdfb950-d9d0-5ce4-8cf8-a46d7396169e

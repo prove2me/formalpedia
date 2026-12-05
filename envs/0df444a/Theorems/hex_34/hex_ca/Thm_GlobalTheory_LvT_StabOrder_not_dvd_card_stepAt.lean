@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ca.Thm_GlobalTheory_LvT_StabOrder_not_dvd_card_stepAt
 -- name    : GlobalTheory.LvT.StabOrder.not_dvd_card_stepAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:16:55.793572+00:00
 -- url     : https://prove2.me/theorems/34cacdda-c9f1-59f7-8666-0accbf09ab11

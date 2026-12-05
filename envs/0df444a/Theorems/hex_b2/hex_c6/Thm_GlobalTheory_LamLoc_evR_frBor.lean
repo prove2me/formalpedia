@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c6.Thm_GlobalTheory_LamLoc_evR_frBor
 -- name    : GlobalTheory.LamLoc.evR_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:29.788861+00:00
 -- url     : https://prove2.me/theorems/b2c64ffb-65d3-509f-8772-d8efee2f85f3

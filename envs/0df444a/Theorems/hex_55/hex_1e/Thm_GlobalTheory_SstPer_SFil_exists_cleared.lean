@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1e.Thm_GlobalTheory_SstPer_SFil_exists_cleared
 -- name    : GlobalTheory.SstPer.SFil.exists_cleared
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:51.039507+00:00
 -- url     : https://prove2.me/theorems/551e36de-4b32-5406-b293-1c929bfaf564

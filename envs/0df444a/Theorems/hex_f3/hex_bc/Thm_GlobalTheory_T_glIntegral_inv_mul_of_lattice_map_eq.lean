@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bc.Thm_GlobalTheory_T_glIntegral_inv_mul_of_lattice_map_eq
 -- name    : GlobalTheory.T.glIntegral_inv_mul_of_lattice_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:22.945634+00:00
 -- url     : https://prove2.me/theorems/f3bc2365-b8d9-5208-b3db-2a0683086602

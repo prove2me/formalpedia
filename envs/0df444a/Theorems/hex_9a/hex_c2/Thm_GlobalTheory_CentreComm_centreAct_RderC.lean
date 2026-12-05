@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c2.Thm_GlobalTheory_CentreComm_centreAct_RderC
 -- name    : GlobalTheory.CentreComm.centreAct_RderC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:56.4851+00:00
 -- url     : https://prove2.me/theorems/9ac2e9a4-73c6-586d-8bff-e19d837638cb

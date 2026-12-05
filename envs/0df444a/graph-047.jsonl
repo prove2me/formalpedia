@@ -17658,14 +17658,14 @@
 {"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "KallMayerSLP_ICC_discreteLaw", "via": ["statement"]}
 {"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "SingleFactorPricing_LogBound_LogBoundInstance", "via": ["statement"]}
 {"parent": "SingleFactorPricing.LogBound.theorem_1", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_LogBoundInstance", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_aggregateProfit", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_factorDemand", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_tailLaw", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_tightDemand", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_tightPrice", "via": ["statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_LogBoundInstance", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_aggregateProfit", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_factorDemand", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_tailLaw", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_tightDemand", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.tight_instance", "child": "SingleFactorPricing_LogBound_tightPrice", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.typeProfit_eq_integral", "child": "SingleFactorPricing_LogBound_typeFilteredDemand", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.typeProfit_eq_integral", "child": "SingleFactorPricing_LogBound_typeProfit", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing_LogBound_AssumptionA0", "child": "SingleFactorPricing_LogBound_typeProfit", "via": ["statement"]}

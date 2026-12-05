@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_22.Thm_GlobalTheory_FieldSize_SmallField_exists_weber_of_rayField
 -- name    : GlobalTheory.FieldSize.SmallField.exists_weber_of_rayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:10.799879+00:00
 -- url     : https://prove2.me/theorems/57224868-298b-5e8c-b7e7-28ee3ed2b67c

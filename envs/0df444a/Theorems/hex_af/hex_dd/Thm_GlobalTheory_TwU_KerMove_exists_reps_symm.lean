@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_dd.Thm_GlobalTheory_TwU_KerMove_exists_reps_symm
 -- name    : GlobalTheory.TwU.KerMove.exists_reps_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:35.217338+00:00
 -- url     : https://prove2.me/theorems/afdd32e5-6d37-5688-913a-f6995e78a489

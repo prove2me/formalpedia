@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_90.Thm_GlobalTheory_SplitChange_change_of_splitting_pair
 -- name    : GlobalTheory.SplitChange.change_of_splitting_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:37:34.320864+00:00
 -- url     : https://prove2.me/theorems/98903770-0dd3-5bb7-b275-bb82fc115219

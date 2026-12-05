@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d8.Thm_GlobalTheory_SteepMult_AdPCasimir_sum_point
 -- name    : GlobalTheory.SteepMult.AdPCasimir.sum_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:23.151283+00:00
 -- url     : https://prove2.me/theorems/abd8a724-3d92-5bf9-80be-2089aafa2c1d

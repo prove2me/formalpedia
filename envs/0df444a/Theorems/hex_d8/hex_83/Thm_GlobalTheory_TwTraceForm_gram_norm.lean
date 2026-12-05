@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_83.Thm_GlobalTheory_TwTraceForm_gram_norm
 -- name    : GlobalTheory.TwTraceForm.gram_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:47.314578+00:00
 -- url     : https://prove2.me/theorems/d8836d58-f79c-5533-84b5-63f5797dbfdd

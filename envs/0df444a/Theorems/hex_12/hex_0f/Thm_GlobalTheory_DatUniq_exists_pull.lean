@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0f.Thm_GlobalTheory_DatUniq_exists_pull
 -- name    : GlobalTheory.DatUniq.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:28:05.401821+00:00
 -- url     : https://prove2.me/theorems/120fc325-50ad-5c60-8f67-2ce23a5e1408

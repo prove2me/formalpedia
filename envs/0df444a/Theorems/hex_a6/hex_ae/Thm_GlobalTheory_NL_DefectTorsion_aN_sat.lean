@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ae.Thm_GlobalTheory_NL_DefectTorsion_aN_sat
 -- name    : GlobalTheory.NL.DefectTorsion.aN_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:04.489907+00:00
 -- url     : https://prove2.me/theorems/a6aeb4b4-ed34-5f56-9df8-c77ce3f51b24

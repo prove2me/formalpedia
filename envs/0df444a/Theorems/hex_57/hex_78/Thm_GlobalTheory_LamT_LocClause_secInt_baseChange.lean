@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_78.Thm_GlobalTheory_LamT_LocClause_secInt_baseChange
 -- name    : GlobalTheory.LamT.LocClause.secInt_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:17:47.709456+00:00
 -- url     : https://prove2.me/theorems/5778a3fc-5268-5866-ab1e-0b4b2b4832a2

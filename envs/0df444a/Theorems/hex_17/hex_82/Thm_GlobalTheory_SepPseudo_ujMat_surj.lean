@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_82.Thm_GlobalTheory_SepPseudo_ujMat_surj
 -- name    : GlobalTheory.SepPseudo.ujMat_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:53.248829+00:00
 -- url     : https://prove2.me/theorems/17826a81-55f7-59f4-b0bb-70158456575b

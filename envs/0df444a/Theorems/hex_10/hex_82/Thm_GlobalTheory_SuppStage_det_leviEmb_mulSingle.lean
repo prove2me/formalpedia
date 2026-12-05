@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_82.Thm_GlobalTheory_SuppStage_det_leviEmb_mulSingle
 -- name    : GlobalTheory.SuppStage.det_leviEmb_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:27.27616+00:00
 -- url     : https://prove2.me/theorems/1082cc35-d683-5066-9ac9-2eb2d02cde54

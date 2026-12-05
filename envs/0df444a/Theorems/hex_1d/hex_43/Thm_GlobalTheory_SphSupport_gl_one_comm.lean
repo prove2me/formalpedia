@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_43.Thm_GlobalTheory_SphSupport_gl_one_comm
 -- name    : GlobalTheory.SphSupport.gl_one_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:04:10.55429+00:00
 -- url     : https://prove2.me/theorems/1d43ef59-912d-56b4-88d5-92c66dc4abd0

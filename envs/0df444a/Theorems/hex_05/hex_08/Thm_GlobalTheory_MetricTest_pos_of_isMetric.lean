@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_08.Thm_GlobalTheory_MetricTest_pos_of_isMetric
 -- name    : GlobalTheory.MetricTest.pos_of_isMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:18:20.491483+00:00
 -- url     : https://prove2.me/theorems/0508ab5b-8751-5fc0-adde-c573b22f80c5

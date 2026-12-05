@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_43.Thm_GlobalTheory_AdIsom_frameSt
 -- name    : GlobalTheory.AdIsom.frameSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:14:27.16166+00:00
 -- url     : https://prove2.me/theorems/d7439755-2f7f-5030-8b2e-4c6937816756

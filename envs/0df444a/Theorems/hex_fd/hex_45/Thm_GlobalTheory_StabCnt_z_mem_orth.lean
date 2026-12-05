@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_45.Thm_GlobalTheory_StabCnt_z_mem_orth
 -- name    : GlobalTheory.StabCnt.z_mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:30.464954+00:00
 -- url     : https://prove2.me/theorems/fd45a0ce-0019-54ec-bced-197a529e15d0

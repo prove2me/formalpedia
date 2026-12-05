@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_de.Thm_GlobalTheory_GalLift_BaseDatum_mu_base
 -- name    : GlobalTheory.GalLift.BaseDatum.mu_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:19.507478+00:00
 -- url     : https://prove2.me/theorems/07de41ce-9977-509e-8a0e-1d6deb647b4e

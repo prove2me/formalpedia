@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_GlobalTheory_Mem_Top_V4_TwoPass_congr_frame
 -- name    : GlobalTheory.Mem.Top.V4.TwoPass.congr_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:06:17.431275+00:00
 -- url     : https://prove2.me/theorems/a86ff8dd-5178-5e7a-ab40-07337d2455d9

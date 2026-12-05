@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_39.Thm_GlobalTheory_T_isTerm_unitary_move_localTerm
 -- name    : GlobalTheory.T.isTerm_unitary_move_localTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:54.197012+00:00
 -- url     : https://prove2.me/theorems/35394566-8fc0-5ccb-b475-68a814d267dc

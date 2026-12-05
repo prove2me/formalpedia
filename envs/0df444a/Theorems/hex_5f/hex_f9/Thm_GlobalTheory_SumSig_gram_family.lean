@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f9.Thm_GlobalTheory_SumSig_gram_family
 -- name    : GlobalTheory.SumSig.gram_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:21:47.035919+00:00
 -- url     : https://prove2.me/theorems/5ff92170-dc03-5d83-a16e-8c0f07e8a757

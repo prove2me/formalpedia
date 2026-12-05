@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_95.Thm_GlobalTheory_CompanionTheory_SiegelArch_exists_lift
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:41.786739+00:00
 -- url     : https://prove2.me/theorems/6b956448-6601-5794-bf2e-61a5a0a2635c

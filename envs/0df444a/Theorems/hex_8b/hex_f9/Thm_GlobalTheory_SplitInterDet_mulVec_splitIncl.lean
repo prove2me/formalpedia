@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f9.Thm_GlobalTheory_SplitInterDet_mulVec_splitIncl
 -- name    : GlobalTheory.SplitInterDet.mulVec_splitIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:03.805576+00:00
 -- url     : https://prove2.me/theorems/8bf94485-c78e-5cf3-96a5-a88d3c72d6fb

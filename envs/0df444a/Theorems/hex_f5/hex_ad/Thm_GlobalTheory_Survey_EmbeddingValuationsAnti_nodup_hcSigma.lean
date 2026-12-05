@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ad.Thm_GlobalTheory_Survey_EmbeddingValuationsAnti_nodup_hcSigma
 -- name    : GlobalTheory.Survey.EmbeddingValuationsAnti.nodup_hcSigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:58.164183+00:00
 -- url     : https://prove2.me/theorems/f5ad53a1-994e-58eb-8c54-f802d9db96d8

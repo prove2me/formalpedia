@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f0.Thm_GlobalTheory_TangentIndep_nmul_const
 -- name    : GlobalTheory.TangentIndep.nmul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:15.720438+00:00
 -- url     : https://prove2.me/theorems/26f06dfd-0d9b-531d-9c79-2d439f16a4fa

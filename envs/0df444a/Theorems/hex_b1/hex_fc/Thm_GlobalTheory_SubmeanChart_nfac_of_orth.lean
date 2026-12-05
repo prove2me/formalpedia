@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_fc.Thm_GlobalTheory_SubmeanChart_nfac_of_orth
 -- name    : GlobalTheory.SubmeanChart.nfac_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:45.918604+00:00
 -- url     : https://prove2.me/theorems/b1fc9e19-976c-508a-800d-d22a7c70bf43

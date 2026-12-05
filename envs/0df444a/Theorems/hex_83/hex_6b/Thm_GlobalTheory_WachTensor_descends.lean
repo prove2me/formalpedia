@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6b.Thm_GlobalTheory_WachTensor_descends
 -- name    : GlobalTheory.WachTensor.descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:42:08.873483+00:00
 -- url     : https://prove2.me/theorems/836bded9-4206-5b03-a64f-a22930ec3556

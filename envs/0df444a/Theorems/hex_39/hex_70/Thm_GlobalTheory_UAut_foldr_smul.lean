@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_70.Thm_GlobalTheory_UAut_foldr_smul
 -- name    : GlobalTheory.UAut.foldr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:58:24.747862+00:00
 -- url     : https://prove2.me/theorems/397047e5-a747-57da-a886-ce0c4c6e2876

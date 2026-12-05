@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_29.Thm_GlobalTheory_TopExt_exists_ext
 -- name    : GlobalTheory.TopExt.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:01.935902+00:00
 -- url     : https://prove2.me/theorems/2a295a1a-6a16-57a5-bead-b371c65fd960

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_68.Thm_GlobalTheory_HoweR_diag_re_le_of_near_min
 -- name    : GlobalTheory.HoweR.diag_re_le_of_near_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:46:07.095654+00:00
 -- url     : https://prove2.me/theorems/73686c08-815b-5af7-a31e-442197f7ee59

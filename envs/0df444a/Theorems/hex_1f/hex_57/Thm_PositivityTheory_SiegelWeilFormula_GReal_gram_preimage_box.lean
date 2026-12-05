@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_57.Thm_PositivityTheory_SiegelWeilFormula_GReal_gram_preimage_box
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.gram_preimage_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:08:09.054486+00:00
 -- url     : https://prove2.me/theorems/1f572fee-d663-56c7-b8ab-7895d34a3755

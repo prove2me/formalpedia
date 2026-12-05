@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bd.Thm_GlobalTheory_HaarSmallBall_abs_sub_lt_of_cell_eq
 -- name    : GlobalTheory.HaarSmallBall.abs_sub_lt_of_cell_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:55:26.570531+00:00
 -- url     : https://prove2.me/theorems/8dbd1971-0f45-5a23-9c0a-c57dea746613

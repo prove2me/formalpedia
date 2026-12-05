@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_59.Thm_PI_AprimeInfW_MuB_sqrt_matI
 -- name    : PI.AprimeInfW.MuB.sqrt_matI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:56:49.288776+00:00
 -- url     : https://prove2.me/theorems/5e592131-8c33-5a39-b30b-8d643344fe3f

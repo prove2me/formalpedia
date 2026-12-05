@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d8.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_good_pull
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.good_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:03.285588+00:00
 -- url     : https://prove2.me/theorems/46d8a36c-32c6-5966-9b34-9dcadbe1ad38

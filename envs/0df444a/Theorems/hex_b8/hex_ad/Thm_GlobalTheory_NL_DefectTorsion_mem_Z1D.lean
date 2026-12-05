@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ad.Thm_GlobalTheory_NL_DefectTorsion_mem_Z1D
 -- name    : GlobalTheory.NL.DefectTorsion.mem_Z1D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:36.279999+00:00
 -- url     : https://prove2.me/theorems/b8ad123b-6b52-5a3a-85b4-a166dd3701cf

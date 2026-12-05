@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9b.Thm_Formalism_L2_KerInert_MMOnb_coord_of_OK
 -- name    : Formalism.L2.KerInert.MMOnb.coord_of_OK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:22:11.062161+00:00
 -- url     : https://prove2.me/theorems/3c9b3c84-ec83-585a-b2d5-9294f950b0c2

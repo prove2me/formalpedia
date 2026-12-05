@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_22.Thm_GlobalTheory_OneMapAllCompare_conclusions_iff
 -- name    : GlobalTheory.OneMapAllCompare.conclusions_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:45:59.584499+00:00
 -- url     : https://prove2.me/theorems/ec22b01d-d0d2-5f4d-aee7-48025b3c9a54

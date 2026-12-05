@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d7.Thm_GlobalTheory_IwRed_avg_const
 -- name    : GlobalTheory.IwRed.avg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:56:51.375009+00:00
 -- url     : https://prove2.me/theorems/f2d7690e-5b53-5aa8-a901-3f8084149de8

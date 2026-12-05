@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fd.Thm_GlobalTheory_MomT_UnitTr_coc_nat_right
 -- name    : GlobalTheory.MomT.UnitTr.coc_nat_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:49.790342+00:00
 -- url     : https://prove2.me/theorems/7ffd791e-5955-549a-ae5d-05bdc2be9c07

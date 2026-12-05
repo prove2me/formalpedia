@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_37.Thm_GlobalTheory_JointHarm_OrbitMap_gram_fam
 -- name    : GlobalTheory.JointHarm.OrbitMap.gram_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:19.165797+00:00
 -- url     : https://prove2.me/theorems/cc37cd83-f97d-565f-b5ca-8175099033e8

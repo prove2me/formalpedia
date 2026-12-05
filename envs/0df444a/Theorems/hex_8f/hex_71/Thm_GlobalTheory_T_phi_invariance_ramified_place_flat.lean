@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_71.Thm_GlobalTheory_T_phi_invariance_ramified_place_flat
 -- name    : GlobalTheory.T.phi_invariance_ramified_place_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:09.37979+00:00
 -- url     : https://prove2.me/theorems/8f713b65-7b15-5d1f-89ae-8f2f6700b9f8

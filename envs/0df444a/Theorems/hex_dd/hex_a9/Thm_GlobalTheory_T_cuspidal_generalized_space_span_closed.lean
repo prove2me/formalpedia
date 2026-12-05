@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a9.Thm_GlobalTheory_T_cuspidal_generalized_space_span_closed
 -- name    : GlobalTheory.T.cuspidal_generalized_space_span_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:05:01.742996+00:00
 -- url     : https://prove2.me/theorems/dda918ab-f69b-539d-9c6c-574f3b7d7b9e

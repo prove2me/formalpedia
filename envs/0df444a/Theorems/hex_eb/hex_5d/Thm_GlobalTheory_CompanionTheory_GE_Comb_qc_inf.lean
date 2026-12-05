@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5d.Thm_GlobalTheory_CompanionTheory_GE_Comb_qc_inf
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.qc_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:42.214487+00:00
 -- url     : https://prove2.me/theorems/eb5d75bb-60cd-5e75-ab28-f17e4186c58e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ee.Thm_GlobalTheory_Mem_R3_framesBase_majAt_ne_zero
 -- name    : GlobalTheory.Mem.R3.framesBase_majAt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:09:11.657901+00:00
 -- url     : https://prove2.me/theorems/1aee00bb-83a5-5f16-a279-a3807f5820af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a6.Thm_GlobalTheory_UniDepthZero_algHom_eq_or_conj
 -- name    : GlobalTheory.UniDepthZero.algHom_eq_or_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:32.871089+00:00
 -- url     : https://prove2.me/theorems/4ea6e07f-2f63-5f38-8d91-dcc019edf703

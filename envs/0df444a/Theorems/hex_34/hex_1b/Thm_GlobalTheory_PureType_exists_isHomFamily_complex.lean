@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1b.Thm_GlobalTheory_PureType_exists_isHomFamily_complex
 -- name    : GlobalTheory.PureType.exists_isHomFamily_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T09:44:52.411054+00:00
 -- url     : https://prove2.me/theorems/341bf447-22be-475f-98e1-1bbb962d4448

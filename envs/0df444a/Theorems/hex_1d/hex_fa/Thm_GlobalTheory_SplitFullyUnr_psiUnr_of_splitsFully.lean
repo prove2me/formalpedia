@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fa.Thm_GlobalTheory_SplitFullyUnr_psiUnr_of_splitsFully
 -- name    : GlobalTheory.SplitFullyUnr.psiUnr_of_splitsFully
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:08:14.841053+00:00
 -- url     : https://prove2.me/theorems/1dfac7ff-20b6-5257-9bfb-bdc7deb1f524

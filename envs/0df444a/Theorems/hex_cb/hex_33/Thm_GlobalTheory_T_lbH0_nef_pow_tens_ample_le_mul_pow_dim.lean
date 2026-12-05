@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_33.Thm_GlobalTheory_T_lbH0_nef_pow_tens_ample_le_mul_pow_dim
 -- name    : GlobalTheory.T.lbH0_nef_pow_tens_ample_le_mul_pow_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:29.951751+00:00
 -- url     : https://prove2.me/theorems/cb330ec5-1204-518f-8e8b-a84f0af483cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c8.Thm_GlobalTheory_SobLoc_foldr_inv
 -- name    : GlobalTheory.SobLoc.foldr_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:36.680267+00:00
 -- url     : https://prove2.me/theorems/6fc8d1f3-daf2-5303-b6df-4e904bf4d9dd

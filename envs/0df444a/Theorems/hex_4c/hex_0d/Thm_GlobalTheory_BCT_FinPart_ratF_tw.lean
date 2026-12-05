@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0d.Thm_GlobalTheory_BCT_FinPart_ratF_tw
 -- name    : GlobalTheory.BCT.FinPart.ratF_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:48:40.869793+00:00
 -- url     : https://prove2.me/theorems/4c0d4b29-e6d0-57e0-becd-7c5479ed115c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_GlobalTheory_T_continuous_automorphic_eq_zero_of_vanish_on_finiteAdelic
 -- name    : GlobalTheory.T.continuous_automorphic_eq_zero_of_vanish_on_finiteAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:15.36448+00:00
 -- url     : https://prove2.me/theorems/285e7277-9437-57f5-a28f-03943febabd8

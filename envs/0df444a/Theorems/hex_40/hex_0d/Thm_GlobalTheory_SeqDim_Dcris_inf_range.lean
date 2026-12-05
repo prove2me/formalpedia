@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0d.Thm_GlobalTheory_SeqDim_Dcris_inf_range
 -- name    : GlobalTheory.SeqDim.Dcris_inf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:47.498656+00:00
 -- url     : https://prove2.me/theorems/400d3133-b7f9-5c0a-8b89-96bf057ae60d

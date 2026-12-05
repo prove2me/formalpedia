@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_58.Thm_UpperTheory_V_WeylC_exists_irr
 -- name    : UpperTheory.V.WeylC.exists_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:45.727547+00:00
 -- url     : https://prove2.me/theorems/a558ef61-a026-5524-b4d8-b149ef11e5af

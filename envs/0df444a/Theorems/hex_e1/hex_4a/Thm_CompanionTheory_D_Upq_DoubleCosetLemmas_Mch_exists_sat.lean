@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4a.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_exists_sat
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.exists_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:15.602248+00:00
 -- url     : https://prove2.me/theorems/e14a299d-92a8-507a-8be8-8418609a5b42

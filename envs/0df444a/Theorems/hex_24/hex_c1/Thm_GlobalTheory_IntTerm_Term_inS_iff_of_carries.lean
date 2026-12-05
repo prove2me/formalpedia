@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c1.Thm_GlobalTheory_IntTerm_Term_inS_iff_of_carries
 -- name    : GlobalTheory.IntTerm.Term.inS_iff_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:37.1496+00:00
 -- url     : https://prove2.me/theorems/24c11e51-39c7-562a-ae60-b20eb7235be2

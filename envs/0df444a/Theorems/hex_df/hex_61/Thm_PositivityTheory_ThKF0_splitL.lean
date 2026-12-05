@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_61.Thm_PositivityTheory_ThKF0_splitL
 -- name    : PositivityTheory.ThKF0.splitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:14.63989+00:00
 -- url     : https://prove2.me/theorems/df61f3ab-8bb4-59c0-b08f-eac0a062e544

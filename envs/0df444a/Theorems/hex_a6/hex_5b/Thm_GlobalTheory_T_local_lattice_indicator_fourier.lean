@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5b.Thm_GlobalTheory_T_local_lattice_indicator_fourier
 -- name    : GlobalTheory.T.local_lattice_indicator_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:29:05.766791+00:00
 -- url     : https://prove2.me/theorems/a65bab40-bbd6-5c5d-8aa6-626f69db610f

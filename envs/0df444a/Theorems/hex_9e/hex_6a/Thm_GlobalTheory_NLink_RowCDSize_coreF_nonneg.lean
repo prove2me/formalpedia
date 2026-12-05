@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6a.Thm_GlobalTheory_NLink_RowCDSize_coreF_nonneg
 -- name    : GlobalTheory.NLink.RowCDSize.coreF_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:08.7628+00:00
 -- url     : https://prove2.me/theorems/9e6abcd9-be6f-5c8b-bafc-2e099e525b26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_11.Thm_GlobalTheory_CompanionTheory_CatPrism_predAbove_last_comp_succAbove_id
 -- name    : GlobalTheory.CompanionTheory.CatPrism.predAbove_last_comp_succAbove_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:44.646164+00:00
 -- url     : https://prove2.me/theorems/ff11546f-3dff-5e16-afaf-ba697fccc275

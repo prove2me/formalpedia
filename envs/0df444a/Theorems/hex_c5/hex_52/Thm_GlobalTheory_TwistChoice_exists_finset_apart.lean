@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_52.Thm_GlobalTheory_TwistChoice_exists_finset_apart
 -- name    : GlobalTheory.TwistChoice.exists_finset_apart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:17.329071+00:00
 -- url     : https://prove2.me/theorems/c5521e58-ab02-5579-b755-eb42e6b34ecb

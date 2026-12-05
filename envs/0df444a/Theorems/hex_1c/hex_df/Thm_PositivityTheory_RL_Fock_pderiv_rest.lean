@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_df.Thm_PositivityTheory_RL_Fock_pderiv_rest
 -- name    : PositivityTheory.RL.Fock.pderiv_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:59:44.54961+00:00
 -- url     : https://prove2.me/theorems/1cdf1aa1-8fc5-57bd-8cc0-a7b1087839b7

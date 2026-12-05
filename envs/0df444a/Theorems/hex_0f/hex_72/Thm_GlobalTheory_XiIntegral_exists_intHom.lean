@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_72.Thm_GlobalTheory_XiIntegral_exists_intHom
 -- name    : GlobalTheory.XiIntegral.exists_intHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:28.234783+00:00
 -- url     : https://prove2.me/theorems/0f729ea4-57de-58d0-bccb-96e642957f58

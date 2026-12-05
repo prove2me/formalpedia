@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_09.Thm_FiniteEnergyPlane_exists_spanningDisk_embeddedHoloDisk_near_elliptic
 -- name    : FiniteEnergyPlane.exists_spanningDisk_embeddedHoloDisk_near_elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T19:47:47.628098+00:00
 -- url     : https://prove2.me/theorems/de0912a3-6b65-5578-bb02-0b6c192ee855

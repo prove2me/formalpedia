@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ca.Thm_GlobalTheory_SplitExist_dv_of_conj
 -- name    : GlobalTheory.SplitExist.dv_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:24.666486+00:00
 -- url     : https://prove2.me/theorems/44ca67c3-7cf3-5c1b-8d50-180ddac8016c

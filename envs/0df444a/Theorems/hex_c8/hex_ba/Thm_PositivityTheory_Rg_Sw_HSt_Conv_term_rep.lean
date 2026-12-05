@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ba.Thm_PositivityTheory_Rg_Sw_HSt_Conv_term_rep
 -- name    : PositivityTheory.Rg.Sw.HSt.Conv.term_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:04.8001+00:00
 -- url     : https://prove2.me/theorems/c8babe5e-93e2-546e-9e71-775cb16aa4ff

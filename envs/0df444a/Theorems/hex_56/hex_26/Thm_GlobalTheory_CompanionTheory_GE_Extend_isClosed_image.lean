@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_26.Thm_GlobalTheory_CompanionTheory_GE_Extend_isClosed_image
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.isClosed_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:27.539696+00:00
 -- url     : https://prove2.me/theorems/5626eeff-6570-55b8-8248-39eb0b32f497

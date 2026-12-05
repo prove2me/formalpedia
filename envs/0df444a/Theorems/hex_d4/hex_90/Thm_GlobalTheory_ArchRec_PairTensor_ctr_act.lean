@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_90.Thm_GlobalTheory_ArchRec_PairTensor_ctr_act
 -- name    : GlobalTheory.ArchRec.PairTensor.ctr_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:50.968995+00:00
 -- url     : https://prove2.me/theorems/d4904d68-0578-5247-b3f7-01daf0cd4ce3

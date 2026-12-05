@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e5.Thm_IxMeans_MeansTie2_leafMeans_of_tied
 -- name    : IxMeans.MeansTie2.leafMeans_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:19:14.360617+00:00
 -- url     : https://prove2.me/theorems/51e52c18-4308-5625-8a38-7efe16fa7cca

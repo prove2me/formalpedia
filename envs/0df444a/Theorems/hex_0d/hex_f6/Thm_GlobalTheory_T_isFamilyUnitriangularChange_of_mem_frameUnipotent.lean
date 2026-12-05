@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_GlobalTheory_T_isFamilyUnitriangularChange_of_mem_frameUnipotent
 -- name    : GlobalTheory.T.isFamilyUnitriangularChange_of_mem_frameUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:34.415994+00:00
 -- url     : https://prove2.me/theorems/0df66dfe-3226-5881-904a-6d5ee6a8f594

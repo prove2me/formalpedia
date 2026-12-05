@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_56.Thm_GlobalTheory_TrivOutsideGen_eq_one_of_trivOutside_empty
 -- name    : GlobalTheory.TrivOutsideGen.eq_one_of_trivOutside_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:10.089022+00:00
 -- url     : https://prove2.me/theorems/cd56cabf-0219-5e02-a49a-dd480fa9e68c

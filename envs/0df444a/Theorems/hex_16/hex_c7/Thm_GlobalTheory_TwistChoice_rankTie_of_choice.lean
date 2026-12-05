@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c7.Thm_GlobalTheory_TwistChoice_rankTie_of_choice
 -- name    : GlobalTheory.TwistChoice.rankTie_of_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:29.836987+00:00
 -- url     : https://prove2.me/theorems/16c7debe-3e48-58eb-8fee-b9b6c713436b

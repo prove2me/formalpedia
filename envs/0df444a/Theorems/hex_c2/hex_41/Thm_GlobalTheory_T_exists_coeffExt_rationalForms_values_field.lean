@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_41.Thm_GlobalTheory_T_exists_coeffExt_rationalForms_values_field
 -- name    : GlobalTheory.T.exists_coeffExt_rationalForms_values_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:20:58.984689+00:00
 -- url     : https://prove2.me/theorems/c241cae1-2de5-50fc-bd9f-473777f6e145

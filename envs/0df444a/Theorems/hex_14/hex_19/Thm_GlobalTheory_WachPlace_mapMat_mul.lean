@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_19.Thm_GlobalTheory_WachPlace_mapMat_mul
 -- name    : GlobalTheory.WachPlace.mapMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:10.512668+00:00
 -- url     : https://prove2.me/theorems/14195bba-9ef1-5577-895e-e7cb6454ff21

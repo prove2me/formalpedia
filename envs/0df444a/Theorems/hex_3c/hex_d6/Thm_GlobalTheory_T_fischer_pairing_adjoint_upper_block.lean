@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d6.Thm_GlobalTheory_T_fischer_pairing_adjoint_upper_block
 -- name    : GlobalTheory.T.fischer_pairing_adjoint_upper_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:17.102057+00:00
 -- url     : https://prove2.me/theorems/3cd676df-e937-5334-b7ec-fa4f277539f0

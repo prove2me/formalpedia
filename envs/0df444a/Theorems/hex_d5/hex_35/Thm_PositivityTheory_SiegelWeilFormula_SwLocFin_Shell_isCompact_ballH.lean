@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_35.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_isCompact_ballH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.isCompact_ballH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:18:13.465038+00:00
 -- url     : https://prove2.me/theorems/d5358f87-4778-51d9-8147-6f1e080040d2

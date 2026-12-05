@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_10.Thm_GlobalTheory_T_linear_ode_value_determined_by_shifts
 -- name    : GlobalTheory.T.linear_ode_value_determined_by_shifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:50.905134+00:00
 -- url     : https://prove2.me/theorems/b810aa26-f189-5aed-a3da-ff1d593c4295

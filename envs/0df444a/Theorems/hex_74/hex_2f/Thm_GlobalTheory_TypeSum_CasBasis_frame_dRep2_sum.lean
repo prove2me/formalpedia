@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2f.Thm_GlobalTheory_TypeSum_CasBasis_frame_dRep2_sum
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_dRep2_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:56.00615+00:00
 -- url     : https://prove2.me/theorems/742feb48-5d04-5f2e-beb8-fd2492f8792c

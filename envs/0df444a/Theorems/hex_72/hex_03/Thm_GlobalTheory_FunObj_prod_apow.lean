@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_03.Thm_GlobalTheory_FunObj_prod_apow
 -- name    : GlobalTheory.FunObj.prod_apow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:26.800079+00:00
 -- url     : https://prove2.me/theorems/7203db06-e34b-5ef9-90ec-48c7e414bd91

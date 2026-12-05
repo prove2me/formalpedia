@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3b.Thm_BsdTrackBGU22EisensteinThm
 -- name    : BsdTrackBGU22EisensteinThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:59.33881+00:00
 -- url     : https://prove2.me/theorems/da3b86ef-3c7b-5ad7-9ed6-66d69765ee2e

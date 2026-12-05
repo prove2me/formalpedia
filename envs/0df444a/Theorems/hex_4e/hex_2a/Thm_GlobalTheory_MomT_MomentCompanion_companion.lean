@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2a.Thm_GlobalTheory_MomT_MomentCompanion_companion
 -- name    : GlobalTheory.MomT.MomentCompanion.companion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:05:46.89076+00:00
 -- url     : https://prove2.me/theorems/4e2ad206-321b-5494-b8f9-feb8d6c363d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_75.Thm_GlobalTheory_ThK_Dbl_Dense_isCompact_box
 -- name    : GlobalTheory.ThK.Dbl.Dense.isCompact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:29.267618+00:00
 -- url     : https://prove2.me/theorems/0275f5c1-2802-59e9-905d-b9ddb917756a

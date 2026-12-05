@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9e.Thm_GlobalTheory_TrEll_RealTorus_PsiAll_bijective
 -- name    : GlobalTheory.TrEll.RealTorus.PsiAll_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:08.201737+00:00
 -- url     : https://prove2.me/theorems/c09e7974-65d3-5d89-a01a-1d8ea690692a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_67.Thm_GlobalTheory_TensorIrr_ten_update_ssB
 -- name    : GlobalTheory.TensorIrr.ten_update_ssB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:24.314995+00:00
 -- url     : https://prove2.me/theorems/fa672213-5bdf-5ed0-9cf8-f1202b5c192c

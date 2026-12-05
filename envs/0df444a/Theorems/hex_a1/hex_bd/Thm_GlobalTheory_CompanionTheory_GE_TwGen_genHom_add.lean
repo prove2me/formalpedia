@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bd.Thm_GlobalTheory_CompanionTheory_GE_TwGen_genHom_add
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.genHom_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:51.217337+00:00
 -- url     : https://prove2.me/theorems/a1bdb6db-4d1f-501a-8fa1-131032402a33

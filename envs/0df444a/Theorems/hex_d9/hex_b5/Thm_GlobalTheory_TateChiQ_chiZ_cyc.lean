@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b5.Thm_GlobalTheory_TateChiQ_chiZ_cyc
 -- name    : GlobalTheory.TateChiQ.chiZ_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:27.365937+00:00
 -- url     : https://prove2.me/theorems/d9b5de8e-b9ce-541a-aff3-d8e1d1b3192c

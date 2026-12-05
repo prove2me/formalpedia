@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a8.Thm_GlobalTheory_InertConjVal_val_conj
 -- name    : GlobalTheory.InertConjVal.val_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:09:55.404168+00:00
 -- url     : https://prove2.me/theorems/0ea8bb86-1cae-51c1-9963-1ca4536dc195

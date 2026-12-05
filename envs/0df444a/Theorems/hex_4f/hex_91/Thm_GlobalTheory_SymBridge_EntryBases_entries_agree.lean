@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_91.Thm_GlobalTheory_SymBridge_EntryBases_entries_agree
 -- name    : GlobalTheory.SymBridge.EntryBases.entries_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:58.158251+00:00
 -- url     : https://prove2.me/theorems/4f91e439-eb58-5df9-b0e1-fee0516b5fb5

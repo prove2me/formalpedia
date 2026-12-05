@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7f.Thm_CompanionTheory_RgGu_SRC_SrPerm_equiv_parInd_jac
 -- name    : CompanionTheory.RgGu.SRC.SrPerm.equiv_parInd_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:59:28.570183+00:00
 -- url     : https://prove2.me/theorems/927fcf44-0abb-5fef-89cf-d8e971b8bdf7

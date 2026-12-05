@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_15.Thm_GlobalTheory_ThK_Dbl_Prs_rank_SB_Fv
 -- name    : GlobalTheory.ThK.Dbl.Prs.rank_SB_Fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:38.194711+00:00
 -- url     : https://prove2.me/theorems/9815fc6d-29af-581b-8215-ea8ed9ac7352

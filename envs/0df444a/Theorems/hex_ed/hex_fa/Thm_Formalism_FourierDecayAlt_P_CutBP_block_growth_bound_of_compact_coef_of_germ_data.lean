@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fa.Thm_Formalism_FourierDecayAlt_P_CutBP_block_growth_bound_of_compact_coef_of_germ_data
 -- name    : Formalism.FourierDecayAlt.P.CutBP.block_growth_bound_of_compact_coef_of_germ_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:51:12.638792+00:00
 -- url     : https://prove2.me/theorems/edfae531-9dd7-598d-942c-8a593a73f849

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c1.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_star_mem_zpow
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.star_mem_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:10.61558+00:00
 -- url     : https://prove2.me/theorems/37c1b43a-ff00-5cbc-8071-5c228652472f

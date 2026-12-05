@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5f.Thm_GlobalTheory_TransUnit_range_mem
 -- name    : GlobalTheory.TransUnit.range_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:14:09.339637+00:00
 -- url     : https://prove2.me/theorems/ee5fb1f5-14e7-5dac-a140-0d2d2a297c99

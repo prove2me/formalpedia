@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d6.Thm_GlobalTheory_TilClass_two_pow_lt
 -- name    : GlobalTheory.TilClass.two_pow_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:44.55896+00:00
 -- url     : https://prove2.me/theorems/b7d6bbee-e727-5b79-b541-1cba5c0a349b

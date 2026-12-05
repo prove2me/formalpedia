@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f1.Thm_GlobalTheory_T_acris_torsionFree_complete_frobenius_properties
 -- name    : GlobalTheory.T.acris_torsionFree_complete_frobenius_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:29:16.433914+00:00
 -- url     : https://prove2.me/theorems/81f176e3-e552-51d2-ac14-0c1f942bf16a

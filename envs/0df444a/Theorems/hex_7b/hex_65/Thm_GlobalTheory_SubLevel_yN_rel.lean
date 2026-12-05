@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_65.Thm_GlobalTheory_SubLevel_yN_rel
 -- name    : GlobalTheory.SubLevel.yN_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:00.002835+00:00
 -- url     : https://prove2.me/theorems/7b65f5e8-09a2-5f6e-a0ff-44e3ad078922

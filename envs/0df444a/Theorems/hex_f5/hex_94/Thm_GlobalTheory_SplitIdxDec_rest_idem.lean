@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_94.Thm_GlobalTheory_SplitIdxDec_rest_idem
 -- name    : GlobalTheory.SplitIdxDec.rest_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:11.049088+00:00
 -- url     : https://prove2.me/theorems/f5949cf1-ecbc-5a5f-a506-89eda2cd2663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e8.Thm_GlobalTheory_MinorTri_det_block_mul_uni
 -- name    : GlobalTheory.MinorTri.det_block_mul_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:16:05.53781+00:00
 -- url     : https://prove2.me/theorems/3ce80277-b5d0-5f39-8c4f-b7b41f0e89bd

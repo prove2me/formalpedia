@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_92.Thm_GlobalTheory_T_rightTranslateOperator_familyProd_update
 -- name    : GlobalTheory.T.rightTranslateOperator_familyProd_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:56.241306+00:00
 -- url     : https://prove2.me/theorems/0892827e-e2ad-50be-9991-6e2e52a675f1

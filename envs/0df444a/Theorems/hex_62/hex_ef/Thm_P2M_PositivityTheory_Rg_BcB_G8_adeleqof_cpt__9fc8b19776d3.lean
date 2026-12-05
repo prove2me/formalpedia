@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ef.Thm_P2M_PositivityTheory_Rg_BcB_G8_adeleqof_cpt__9fc8b19776d3
 -- name    : P2M_PositivityTheory_Rg_BcB_G8_adeleqof_cpt__9fc8b19776d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:24.910857+00:00
 -- url     : https://prove2.me/theorems/62efbb89-1889-5916-ab08-ec92cf9e8e01

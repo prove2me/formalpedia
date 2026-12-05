@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_23.Thm_GlobalTheory_FrameEquiv_GenMove_eFrame_move
 -- name    : GlobalTheory.FrameEquiv.GenMove.eFrame_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:54:43.398617+00:00
 -- url     : https://prove2.me/theorems/8d23279a-0ca7-517a-b458-b92be8f473ce

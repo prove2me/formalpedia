@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b1.Thm_Formalism_L2_SG_Pf_PCount_bdM_mul
 -- name    : Formalism.L2.SG.Pf.PCount.bdM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:05.739958+00:00
 -- url     : https://prove2.me/theorems/33b197b0-b838-5bf8-a904-1d437e006894

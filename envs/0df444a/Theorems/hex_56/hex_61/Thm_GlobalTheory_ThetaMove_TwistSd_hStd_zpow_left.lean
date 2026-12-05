@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_61.Thm_GlobalTheory_ThetaMove_TwistSd_hStd_zpow_left
 -- name    : GlobalTheory.ThetaMove.TwistSd.hStd_zpow_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:22.07661+00:00
 -- url     : https://prove2.me/theorems/5661454e-86dd-5a94-9ca8-ce45e645bac2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_18.Thm_GlobalTheory_mul_eq_unit_mul_of_triple_product_one
 -- name    : GlobalTheory.mul_eq_unit_mul_of_triple_product_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:22.470038+00:00
 -- url     : https://prove2.me/theorems/1718abd6-8ee7-59ae-ac50-6807ebd1aadb

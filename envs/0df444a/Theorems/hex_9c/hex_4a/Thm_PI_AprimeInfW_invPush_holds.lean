@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4a.Thm_PI_AprimeInfW_invPush_holds
 -- name    : PI.AprimeInfW.invPush_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:02:25.10829+00:00
 -- url     : https://prove2.me/theorems/9c4aa3f3-516b-545a-a3a7-7b82efdad568

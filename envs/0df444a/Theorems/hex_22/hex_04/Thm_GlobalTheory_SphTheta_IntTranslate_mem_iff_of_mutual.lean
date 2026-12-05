@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_04.Thm_GlobalTheory_SphTheta_IntTranslate_mem_iff_of_mutual
 -- name    : GlobalTheory.SphTheta.IntTranslate.mem_iff_of_mutual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:28.455251+00:00
 -- url     : https://prove2.me/theorems/2204a793-559b-5b81-a323-5eace2a0c380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fc.Thm_GlobalTheory_SlocTie_continuousOn_transl
 -- name    : GlobalTheory.SlocTie.continuousOn_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:09.739014+00:00
 -- url     : https://prove2.me/theorems/a5fcb48f-5074-58c8-99c8-516802d47ac7

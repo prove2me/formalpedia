@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_77.Thm_GlobalTheory_AdjLawPf_symplOH_adj
 -- name    : GlobalTheory.AdjLawPf.symplOH_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:47.649003+00:00
 -- url     : https://prove2.me/theorems/b277be0a-0326-5b5e-b90a-f4c7223d2ec8

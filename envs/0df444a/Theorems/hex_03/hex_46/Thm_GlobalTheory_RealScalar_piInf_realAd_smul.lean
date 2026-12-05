@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_46.Thm_GlobalTheory_RealScalar_piInf_realAd_smul
 -- name    : GlobalTheory.RealScalar.piInf_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:41:50.333793+00:00
 -- url     : https://prove2.me/theorems/0346ac42-3e4f-5429-9942-cbf1ea2394a4

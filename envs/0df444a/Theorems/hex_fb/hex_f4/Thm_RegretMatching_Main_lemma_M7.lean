@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f4.Thm_RegretMatching_Main_lemma_M7
 -- name    : RegretMatching.Main.lemma_M7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:33.332285+00:00
 -- url     : https://prove2.me/theorems/fbf4c0a7-fefb-4c25-a7e9-65863a0e7895

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5b.Thm_GlobalTheory_ThetaMove_CommonRef_exists_nat_mul_integral
 -- name    : GlobalTheory.ThetaMove.CommonRef.exists_nat_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:02.980383+00:00
 -- url     : https://prove2.me/theorems/fb5b520a-9cc6-520f-92a6-1b214d69b267

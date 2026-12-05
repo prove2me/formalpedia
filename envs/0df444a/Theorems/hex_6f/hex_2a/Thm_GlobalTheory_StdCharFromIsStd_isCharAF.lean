@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2a.Thm_GlobalTheory_StdCharFromIsStd_isCharAF
 -- name    : GlobalTheory.StdCharFromIsStd.isCharAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:17:17.606255+00:00
 -- url     : https://prove2.me/theorems/6f2a0c43-d17d-5efa-89d9-c6e4f29a0b0c

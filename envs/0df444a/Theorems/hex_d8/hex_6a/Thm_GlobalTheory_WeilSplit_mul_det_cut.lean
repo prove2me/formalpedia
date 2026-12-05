@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6a.Thm_GlobalTheory_WeilSplit_mul_det_cut
 -- name    : GlobalTheory.WeilSplit.mul_det_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:45.669643+00:00
 -- url     : https://prove2.me/theorems/d86ae100-c13e-5df3-b553-f277bd87ee4c

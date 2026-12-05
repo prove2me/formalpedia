@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a6.Thm_GlobalTheory_T_finite_length_witt_cohomology
 -- name    : GlobalTheory.T.finite_length_witt_cohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:32.602478+00:00
 -- url     : https://prove2.me/theorems/1aa6be7a-78a6-55c9-9b32-484a205c734b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f7.Thm_GlobalTheory_TransportUnique_idem_smul_eq_of_fix
 -- name    : GlobalTheory.TransportUnique.idem_smul_eq_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:26.756586+00:00
 -- url     : https://prove2.me/theorems/b9f7b31d-cc2e-5d7b-a740-f780027d1d5d

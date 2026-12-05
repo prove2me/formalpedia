@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_75.Thm_GlobalTheory_T_contDiff_continuous_oneParameter_finiteDimensional_linear
 -- name    : GlobalTheory.T.contDiff_continuous_oneParameter_finiteDimensional_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:54.825926+00:00
 -- url     : https://prove2.me/theorems/267570e3-f304-5e73-b22d-550f06a215e2

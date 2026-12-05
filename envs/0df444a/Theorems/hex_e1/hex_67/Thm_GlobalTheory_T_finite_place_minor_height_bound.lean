@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_67.Thm_GlobalTheory_T_finite_place_minor_height_bound
 -- name    : GlobalTheory.T.finite_place_minor_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:56.508257+00:00
 -- url     : https://prove2.me/theorems/e1672e96-f2fa-5519-9c98-e7885d4efcbe

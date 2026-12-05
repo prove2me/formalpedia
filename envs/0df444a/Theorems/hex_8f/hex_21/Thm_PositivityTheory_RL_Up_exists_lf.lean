@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_21.Thm_PositivityTheory_RL_Up_exists_lf
 -- name    : PositivityTheory.RL.Up.exists_lf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:00.706912+00:00
 -- url     : https://prove2.me/theorems/8f2139b7-5de0-5198-bd8f-e6ab8455063e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_bf.Thm_GlobalTheory_T_coboundary_subst_eq_pullback_of_is_hom
 -- name    : GlobalTheory.T.coboundary_subst_eq_pullback_of_is_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:21.641529+00:00
 -- url     : https://prove2.me/theorems/09bf5c70-080a-52b8-b83a-8f9f00406bfc

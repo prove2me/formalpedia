@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5c.Thm_GlobalTheory_TorsionHeight_mu_pos
 -- name    : GlobalTheory.TorsionHeight.mu_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:54.923382+00:00
 -- url     : https://prove2.me/theorems/345cd381-88da-5ea2-b52b-b2ddc7824fbc

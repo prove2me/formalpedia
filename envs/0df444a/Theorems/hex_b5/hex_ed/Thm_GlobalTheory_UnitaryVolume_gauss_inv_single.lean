@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ed.Thm_GlobalTheory_UnitaryVolume_gauss_inv_single
 -- name    : GlobalTheory.UnitaryVolume.gauss_inv_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:55.626616+00:00
 -- url     : https://prove2.me/theorems/b5ed4ecd-59e0-5898-9f5c-d075ad23662b

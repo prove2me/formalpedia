@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_92.Thm_GlobalTheory_NL_LevInj_lift_smul
 -- name    : GlobalTheory.NL.LevInj.lift_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:05:53.808222+00:00
 -- url     : https://prove2.me/theorems/f7921a74-dffa-5b77-9335-d4cf30d8a0f8

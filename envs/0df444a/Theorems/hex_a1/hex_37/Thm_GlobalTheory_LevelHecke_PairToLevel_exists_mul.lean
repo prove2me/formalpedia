@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_37.Thm_GlobalTheory_LevelHecke_PairToLevel_exists_mul
 -- name    : GlobalTheory.LevelHecke.PairToLevel.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:29.068116+00:00
 -- url     : https://prove2.me/theorems/a137b7a1-0fad-54ee-b389-356676803f75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_91.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_support_idealOnHypersurface_subset_support_ker
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.support_idealOnHypersurface_subset_support_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:21:59.196911+00:00
 -- url     : https://prove2.me/theorems/d7917a99-c2a3-5b0c-8cae-6e3345073afc

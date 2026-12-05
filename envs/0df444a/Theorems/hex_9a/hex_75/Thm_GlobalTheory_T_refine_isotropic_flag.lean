@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_75.Thm_GlobalTheory_T_refine_isotropic_flag
 -- name    : GlobalTheory.T.refine_isotropic_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:22.740826+00:00
 -- url     : https://prove2.me/theorems/9a753ba0-69d4-52f5-9668-479d03de3254

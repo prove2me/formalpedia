@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_56.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_isOpen_ballH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.isOpen_ballH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:47.446775+00:00
 -- url     : https://prove2.me/theorems/7c5615b7-3195-563c-a088-d79728366b09

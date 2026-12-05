@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d2.Thm_GlobalTheory_SplitDetCharF_adele_tensor_ext
 -- name    : GlobalTheory.SplitDetCharF.adele_tensor_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:59:35.266296+00:00
 -- url     : https://prove2.me/theorems/31d2e75c-1539-5622-baa9-1cabfb8452a4

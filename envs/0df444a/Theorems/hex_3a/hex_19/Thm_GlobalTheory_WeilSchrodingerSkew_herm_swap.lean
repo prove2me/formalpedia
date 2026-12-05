@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_19.Thm_GlobalTheory_WeilSchrodingerSkew_herm_swap
 -- name    : GlobalTheory.WeilSchrodingerSkew.herm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:54.15536+00:00
 -- url     : https://prove2.me/theorems/3a19e0b8-f090-59dc-8185-9ba175c720ce

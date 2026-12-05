@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0f.Thm_GlobalTheory_TrEll_BaseChg_map_hform
 -- name    : GlobalTheory.TrEll.BaseChg.map_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:20.459598+00:00
 -- url     : https://prove2.me/theorems/ed0f2036-67f2-5570-b5de-71782967bb28

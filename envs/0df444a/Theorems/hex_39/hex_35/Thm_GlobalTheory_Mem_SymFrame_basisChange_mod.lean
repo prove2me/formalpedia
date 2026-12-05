@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_35.Thm_GlobalTheory_Mem_SymFrame_basisChange_mod
 -- name    : GlobalTheory.Mem.SymFrame.basisChange_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:50:30.124914+00:00
 -- url     : https://prove2.me/theorems/39355e13-aa53-55a8-99c5-fe98478738ed

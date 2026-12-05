@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b5.Thm_CompanionTheory_WaveGrid_Ties_pairMeas_smul
 -- name    : CompanionTheory.WaveGrid.Ties.pairMeas_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:50.353569+00:00
 -- url     : https://prove2.me/theorems/feb50dc8-69f5-5994-b62d-e5c0f1b06f24

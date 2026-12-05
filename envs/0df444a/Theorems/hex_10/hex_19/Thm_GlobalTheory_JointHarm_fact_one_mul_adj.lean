@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_19.Thm_GlobalTheory_JointHarm_fact_one_mul_adj
 -- name    : GlobalTheory.JointHarm.fact_one_mul_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:46:35.765236+00:00
 -- url     : https://prove2.me/theorems/1019d22c-0bda-530c-9b85-149fc569a396

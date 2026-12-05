@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_58.Thm_GlobalTheory_LowOff_l6m_le_log_lam3_other_places
 -- name    : GlobalTheory.LowOff.l6m_le_log_lam3_other_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:49:36.989004+00:00
 -- url     : https://prove2.me/theorems/88586730-0ca1-5844-83fe-42e05669830d

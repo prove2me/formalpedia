@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8a.Thm_GlobalTheory_SiegelMapProper_isQProjOver_of_isPullback
 -- name    : GlobalTheory.SiegelMapProper.isQProjOver_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:56.999307+00:00
 -- url     : https://prove2.me/theorems/bd8a31a7-50b3-5949-8d4b-16f0086f98d5

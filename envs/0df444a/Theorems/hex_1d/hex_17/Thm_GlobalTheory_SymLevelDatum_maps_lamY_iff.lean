@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_17.Thm_GlobalTheory_SymLevelDatum_maps_lamY_iff
 -- name    : GlobalTheory.SymLevelDatum.maps_lamY_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:51.774239+00:00
 -- url     : https://prove2.me/theorems/1d17905d-16ec-5289-bcef-6c665fb8b283

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f6.Thm_GlobalTheory_TermLat_es_mem
 -- name    : GlobalTheory.TermLat.es_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:15:26.35756+00:00
 -- url     : https://prove2.me/theorems/68f63eea-8e82-5ab9-92ca-048ce4a35e28

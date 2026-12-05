@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_aa.Thm_GlobalTheory_T_exists_orthogonal_projection_polynomial_compact_unitary
 -- name    : GlobalTheory.T.exists_orthogonal_projection_polynomial_compact_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:30:25.092911+00:00
 -- url     : https://prove2.me/theorems/1caa7abf-ef59-5252-83f5-3e76720c8a04

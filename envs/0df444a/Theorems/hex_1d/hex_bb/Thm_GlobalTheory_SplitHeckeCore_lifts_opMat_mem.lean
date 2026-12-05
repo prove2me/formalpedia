@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_bb.Thm_GlobalTheory_SplitHeckeCore_lifts_opMat_mem
 -- name    : GlobalTheory.SplitHeckeCore.lifts_opMat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:16.599138+00:00
 -- url     : https://prove2.me/theorems/1dbb35c2-f70c-587a-adc1-343691a5546a

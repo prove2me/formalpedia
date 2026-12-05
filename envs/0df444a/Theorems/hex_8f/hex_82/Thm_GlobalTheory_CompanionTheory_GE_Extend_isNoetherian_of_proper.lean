@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_82.Thm_GlobalTheory_CompanionTheory_GE_Extend_isNoetherian_of_proper
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.isNoetherian_of_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:10.505021+00:00
 -- url     : https://prove2.me/theorems/8f820110-30bd-5119-bcf7-85cbb8cb9812

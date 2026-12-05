@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6e.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_seg_prod
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.seg_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:25.943603+00:00
 -- url     : https://prove2.me/theorems/8a6eae61-71f0-5fce-be04-70094ddbeaa5

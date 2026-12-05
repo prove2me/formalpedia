@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_44.Thm_GlobalTheory_ObjRigid_weil_eq_of_iso
 -- name    : GlobalTheory.ObjRigid.weil_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T08:17:04.281625+00:00
 -- url     : https://prove2.me/theorems/ae446cfe-71dd-4fee-9ce9-51d6b734126b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_34.Thm_GlobalTheory_TwistFactorCompare_parts_eInf_smul
 -- name    : GlobalTheory.TwistFactorCompare.parts_eInf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:28.763988+00:00
 -- url     : https://prove2.me/theorems/f8345496-6f65-5bbb-9e86-4e3a3aec1503

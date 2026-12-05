@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_GlobalTheory_CompanionTheory_QredFlat_redg_B
 -- name    : GlobalTheory.CompanionTheory.QredFlat.redg_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:02:16.114528+00:00
 -- url     : https://prove2.me/theorems/58a11226-87fb-5613-b20f-83533229912a

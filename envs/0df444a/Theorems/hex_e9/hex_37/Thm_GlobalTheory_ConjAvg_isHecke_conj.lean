@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_37.Thm_GlobalTheory_ConjAvg_isHecke_conj
 -- name    : GlobalTheory.ConjAvg.isHecke_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:29.356823+00:00
 -- url     : https://prove2.me/theorems/e9371101-a59c-549a-aaa2-c8d9f102260e

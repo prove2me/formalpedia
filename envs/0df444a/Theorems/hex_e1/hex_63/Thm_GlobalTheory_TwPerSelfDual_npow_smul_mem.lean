@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_63.Thm_GlobalTheory_TwPerSelfDual_npow_smul_mem
 -- name    : GlobalTheory.TwPerSelfDual.npow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:19.023366+00:00
 -- url     : https://prove2.me/theorems/e163bb51-b5a9-512a-bde8-2dbeba7e19f7

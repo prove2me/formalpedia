@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_94.Thm_GlobalTheory_Chain_RealLineKFin_dense_sm
 -- name    : GlobalTheory.Chain.RealLineKFin.dense_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:15.555055+00:00
 -- url     : https://prove2.me/theorems/c9949307-a52f-539c-b6b5-f8d79d824757

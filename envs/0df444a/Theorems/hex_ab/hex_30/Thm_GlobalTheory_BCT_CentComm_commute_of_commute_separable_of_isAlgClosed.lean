@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_30.Thm_GlobalTheory_BCT_CentComm_commute_of_commute_separable_of_isAlgClosed
 -- name    : GlobalTheory.BCT.CentComm.commute_of_commute_separable_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:07:40.538202+00:00
 -- url     : https://prove2.me/theorems/ab30b96a-c9c2-5062-ab8e-93d64a338cbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_71.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Basic_hypOne_basic
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Basic.hypOne_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:34:05.270306+00:00
 -- url     : https://prove2.me/theorems/aa71fcc0-0564-4671-b60e-d7fb687ba123

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a4.Thm_GlobalTheory_SplitDetCharF_det_mul_conj
 -- name    : GlobalTheory.SplitDetCharF.det_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:21.433653+00:00
 -- url     : https://prove2.me/theorems/33a41b6a-fd35-57b6-89fc-14ec8bfc62d4

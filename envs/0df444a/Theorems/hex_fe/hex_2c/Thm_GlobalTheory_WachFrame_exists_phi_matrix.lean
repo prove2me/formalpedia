@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2c.Thm_GlobalTheory_WachFrame_exists_phi_matrix
 -- name    : GlobalTheory.WachFrame.exists_phi_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:22.144364+00:00
 -- url     : https://prove2.me/theorems/fe2cdcf6-a68d-548d-b522-1224c70ba936

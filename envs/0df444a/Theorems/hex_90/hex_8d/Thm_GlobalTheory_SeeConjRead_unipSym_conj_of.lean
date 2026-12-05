@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8d.Thm_GlobalTheory_SeeConjRead_unipSym_conj_of
 -- name    : GlobalTheory.SeeConjRead.unipSym_conj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:55.193255+00:00
 -- url     : https://prove2.me/theorems/908d4f20-609d-512b-8d76-1ac12de0f6b2

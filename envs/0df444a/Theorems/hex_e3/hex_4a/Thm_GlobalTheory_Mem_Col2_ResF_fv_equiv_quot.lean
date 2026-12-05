@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4a.Thm_GlobalTheory_Mem_Col2_ResF_fv_equiv_quot
 -- name    : GlobalTheory.Mem.Col2.ResF.fv_equiv_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:29.263304+00:00
 -- url     : https://prove2.me/theorems/e34ad9ce-505d-5b10-ae3a-dc94933dfa91

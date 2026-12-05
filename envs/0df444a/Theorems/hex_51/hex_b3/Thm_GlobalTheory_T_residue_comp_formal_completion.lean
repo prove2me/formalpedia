@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b3.Thm_GlobalTheory_T_residue_comp_formal_completion
 -- name    : GlobalTheory.T.residue_comp_formal_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:42.585547+00:00
 -- url     : https://prove2.me/theorems/51b318c1-a143-5d50-b48e-c78900b76607

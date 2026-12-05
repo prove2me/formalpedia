@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_61.Thm_GlobalTheory_T_complex_section_finite_combination
 -- name    : GlobalTheory.T.complex_section_finite_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:38.181473+00:00
 -- url     : https://prove2.me/theorems/6f61cec8-6dfc-58d8-ab29-2bd90a3d9b39

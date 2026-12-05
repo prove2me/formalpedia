@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_73.Thm_GlobalTheory_mean_embeddings_comp_restrict
 -- name    : GlobalTheory.mean_embeddings_comp_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:10.90748+00:00
 -- url     : https://prove2.me/theorems/bc735b5c-e6dc-5914-bde8-c0d24fb58ee8

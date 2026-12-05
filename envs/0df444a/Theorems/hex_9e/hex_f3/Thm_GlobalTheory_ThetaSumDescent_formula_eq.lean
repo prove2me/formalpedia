@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f3.Thm_GlobalTheory_ThetaSumDescent_formula_eq
 -- name    : GlobalTheory.ThetaSumDescent.formula_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:09.612497+00:00
 -- url     : https://prove2.me/theorems/9ef30ac5-2ce9-5e7b-abfc-5d81353d9a68

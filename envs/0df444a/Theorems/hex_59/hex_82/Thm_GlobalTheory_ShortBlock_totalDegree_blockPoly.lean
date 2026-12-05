@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_82.Thm_GlobalTheory_ShortBlock_totalDegree_blockPoly
 -- name    : GlobalTheory.ShortBlock.totalDegree_blockPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:44.126082+00:00
 -- url     : https://prove2.me/theorems/5982f576-af40-5d17-9b6d-4eb800f04dc0

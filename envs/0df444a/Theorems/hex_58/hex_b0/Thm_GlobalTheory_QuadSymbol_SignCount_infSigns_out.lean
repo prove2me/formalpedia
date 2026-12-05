@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b0.Thm_GlobalTheory_QuadSymbol_SignCount_infSigns_out
 -- name    : GlobalTheory.QuadSymbol.SignCount.infSigns_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:13:43.132004+00:00
 -- url     : https://prove2.me/theorems/58b07def-91a3-552a-8fc9-c141a2abfc4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bd.Thm_GlobalTheory_NormUnitInert_Arith_descent
 -- name    : GlobalTheory.NormUnitInert.Arith.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:25:00.186642+00:00
 -- url     : https://prove2.me/theorems/27bdcf1d-5fdb-5055-9195-3a14ea893f80

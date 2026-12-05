@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_aa.Thm_GlobalTheory_GLp_inc_map_sub_one_valued_lt_one
 -- name    : GlobalTheory.GLp.inc_map_sub_one_valued_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:42.943734+00:00
 -- url     : https://prove2.me/theorems/7eaa0359-7184-5b8f-b23b-e36741bc3ac1

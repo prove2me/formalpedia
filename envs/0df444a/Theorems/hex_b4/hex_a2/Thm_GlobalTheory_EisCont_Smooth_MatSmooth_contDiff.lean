@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a2.Thm_GlobalTheory_EisCont_Smooth_MatSmooth_contDiff
 -- name    : GlobalTheory.EisCont.Smooth.MatSmooth.contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:02.086906+00:00
 -- url     : https://prove2.me/theorems/b4a2d5ed-28a4-5642-a5b5-8f0bc58dd689

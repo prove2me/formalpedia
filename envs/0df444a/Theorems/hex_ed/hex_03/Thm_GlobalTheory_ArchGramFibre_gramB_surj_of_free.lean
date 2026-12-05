@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_03.Thm_GlobalTheory_ArchGramFibre_gramB_surj_of_free
 -- name    : GlobalTheory.ArchGramFibre.gramB_surj_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:24.05577+00:00
 -- url     : https://prove2.me/theorems/ed034536-4ba5-5155-8555-40600b403a13

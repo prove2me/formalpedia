@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e9.Thm_GlobalTheory_VolMaxK_continuous_hs
 -- name    : GlobalTheory.VolMaxK.continuous_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:59.893158+00:00
 -- url     : https://prove2.me/theorems/28e9c00d-df18-5817-bb37-5772c3805197

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_eb.Thm_GlobalTheory_ClsValTest_clsSum_std
 -- name    : GlobalTheory.ClsValTest.clsSum_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:47.246487+00:00
 -- url     : https://prove2.me/theorems/e5eb54de-1977-5a29-a02f-ded5d39e8dc2

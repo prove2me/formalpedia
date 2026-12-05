@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bc.Thm_BsdTrackARankOneAssemblyThm
 -- name    : BsdTrackARankOneAssemblyThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:56.45322+00:00
 -- url     : https://prove2.me/theorems/1fbcc4af-5042-58b9-982a-a85e17e10b1a

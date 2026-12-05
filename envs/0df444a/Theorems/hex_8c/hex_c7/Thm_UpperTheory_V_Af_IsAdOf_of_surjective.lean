@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c7.Thm_UpperTheory_V_Af_IsAdOf_of_surjective
 -- name    : UpperTheory.V.Af.IsAdOf.of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:28.293737+00:00
 -- url     : https://prove2.me/theorems/8cc7982b-7478-50af-a58d-4d41bace1c48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_16.Thm_P2M_GlobalTheory_GraphTr_framesX__5d412b668dfd
 -- name    : P2M_GlobalTheory_GraphTr_framesX__5d412b668dfd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:22.104241+00:00
 -- url     : https://prove2.me/theorems/db16ac27-681c-5138-b2b8-ae2c56bd0809

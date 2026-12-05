@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_57.Thm_GlobalTheory_T_schroedinger_mem_schwartzBruhat_finitePlace
 -- name    : GlobalTheory.T.schroedinger_mem_schwartzBruhat_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:41.575192+00:00
 -- url     : https://prove2.me/theorems/cd57084e-897d-50c7-819a-ca65cf85a95c

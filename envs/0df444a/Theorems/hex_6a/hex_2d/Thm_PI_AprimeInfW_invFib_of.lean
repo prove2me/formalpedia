@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2d.Thm_PI_AprimeInfW_invFib_of
 -- name    : PI.AprimeInfW.invFib_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:02:27.449327+00:00
 -- url     : https://prove2.me/theorems/6a2dbc9b-e054-55b4-a142-668bd68b61b7

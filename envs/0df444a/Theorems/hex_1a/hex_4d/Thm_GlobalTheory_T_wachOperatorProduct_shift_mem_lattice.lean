@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4d.Thm_GlobalTheory_T_wachOperatorProduct_shift_mem_lattice
 -- name    : GlobalTheory.T.wachOperatorProduct_shift_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:16:48.816397+00:00
 -- url     : https://prove2.me/theorems/1a4dad6f-a0c1-5070-9fd3-4c0a3b2ce459

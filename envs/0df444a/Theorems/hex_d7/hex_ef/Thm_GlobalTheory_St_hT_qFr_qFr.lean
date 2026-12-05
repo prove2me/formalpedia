@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ef.Thm_GlobalTheory_St_hT_qFr_qFr
 -- name    : GlobalTheory.St.hT_qFr_qFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:02.098292+00:00
 -- url     : https://prove2.me/theorems/d7ef7192-1098-5605-bf85-3c3656e217bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_62.Thm_GlobalTheory_TransT_modG_smul
 -- name    : GlobalTheory.TransT.modG_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:23.710988+00:00
 -- url     : https://prove2.me/theorems/ae62cb92-5fbf-55bc-a55e-897b3b253011

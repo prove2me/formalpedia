@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b4.Thm_GlobalTheory_TorFin_compInf_extZeroArch_ne
 -- name    : GlobalTheory.TorFin.compInf_extZeroArch_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:56:08.204359+00:00
 -- url     : https://prove2.me/theorems/8bb45801-d415-50aa-a59f-3c9b5c3b85b4

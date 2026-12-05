@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d8.Thm_GlobalTheory_SupFull_isBddSec_smul
 -- name    : GlobalTheory.SupFull.isBddSec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:22:13.841194+00:00
 -- url     : https://prove2.me/theorems/56d84cc4-8f21-59a6-a18a-bd03536aa7a7

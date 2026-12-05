@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c6.Thm_GlobalTheory_InertGram_hA_gen
 -- name    : GlobalTheory.InertGram.hA_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:57.33273+00:00
 -- url     : https://prove2.me/theorems/9fc640ef-b29e-5b7c-b83b-b45c9b347af7

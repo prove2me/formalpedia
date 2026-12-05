@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2d.Thm_GlobalTheory_ZonalBound_numer_ne_zero
 -- name    : GlobalTheory.ZonalBound.numer_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:18.953782+00:00
 -- url     : https://prove2.me/theorems/562d0881-704e-55a6-8cd9-5ac8808c150e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7f.Thm_GlobalTheory_T_exists_splitPlace_eq_fixedTypePrimePlace
 -- name    : GlobalTheory.T.exists_splitPlace_eq_fixedTypePrimePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:04.852058+00:00
 -- url     : https://prove2.me/theorems/f27f021f-215e-5529-97a4-7c98c27a10dc

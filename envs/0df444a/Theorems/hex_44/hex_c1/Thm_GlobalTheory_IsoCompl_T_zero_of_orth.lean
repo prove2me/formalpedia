@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c1.Thm_GlobalTheory_IsoCompl_T_zero_of_orth
 -- name    : GlobalTheory.IsoCompl.T_zero_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:54.59871+00:00
 -- url     : https://prove2.me/theorems/44c18aa9-66fa-51cd-9f2b-25abc019e8c7

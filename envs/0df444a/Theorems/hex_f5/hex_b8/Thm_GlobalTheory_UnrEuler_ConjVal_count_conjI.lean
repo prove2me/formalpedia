@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b8.Thm_GlobalTheory_UnrEuler_ConjVal_count_conjI
 -- name    : GlobalTheory.UnrEuler.ConjVal.count_conjI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:52.140368+00:00
 -- url     : https://prove2.me/theorems/f5b8140b-324a-5409-b1b5-dc02a6cbea9c

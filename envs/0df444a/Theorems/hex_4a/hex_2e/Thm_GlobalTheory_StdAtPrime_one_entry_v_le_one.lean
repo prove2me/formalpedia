@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2e.Thm_GlobalTheory_StdAtPrime_one_entry_v_le_one
 -- name    : GlobalTheory.StdAtPrime.one_entry_v_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:24:19.665675+00:00
 -- url     : https://prove2.me/theorems/4a2e493f-c2e1-56fa-a448-3011bcc56fe9

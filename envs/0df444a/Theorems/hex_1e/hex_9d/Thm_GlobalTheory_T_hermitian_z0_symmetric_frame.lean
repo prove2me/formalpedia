@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9d.Thm_GlobalTheory_T_hermitian_z0_symmetric_frame
 -- name    : GlobalTheory.T.hermitian_z0_symmetric_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:43.780788+00:00
 -- url     : https://prove2.me/theorems/1e9db03f-97af-5731-861c-b4239c134ed7

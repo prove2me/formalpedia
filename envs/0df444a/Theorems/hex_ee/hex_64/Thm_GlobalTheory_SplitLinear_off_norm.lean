@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_64.Thm_GlobalTheory_SplitLinear_off_norm
 -- name    : GlobalTheory.SplitLinear.off_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:57.429881+00:00
 -- url     : https://prove2.me/theorems/ee6421bc-501b-5a4d-9134-43ea70b30974

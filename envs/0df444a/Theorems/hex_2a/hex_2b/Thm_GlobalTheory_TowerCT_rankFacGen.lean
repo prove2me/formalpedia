@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2b.Thm_GlobalTheory_TowerCT_rankFacGen
 -- name    : GlobalTheory.TowerCT.rankFacGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:49.390488+00:00
 -- url     : https://prove2.me/theorems/2a2b5a41-c7dc-5768-ac5a-b6a3196c2571

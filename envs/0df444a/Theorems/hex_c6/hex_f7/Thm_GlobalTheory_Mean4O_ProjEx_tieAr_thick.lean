@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f7.Thm_GlobalTheory_Mean4O_ProjEx_tieAr_thick
 -- name    : GlobalTheory.Mean4O.ProjEx.tieAr_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:56:23.638914+00:00
 -- url     : https://prove2.me/theorems/c6f7ab07-4074-5b96-97d1-f2fb8d377468

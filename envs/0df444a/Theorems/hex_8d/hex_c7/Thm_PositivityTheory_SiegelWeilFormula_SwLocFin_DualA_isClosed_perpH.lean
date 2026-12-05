@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c7.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isClosed_perpH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.isClosed_perpH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:28.448507+00:00
 -- url     : https://prove2.me/theorems/8dc7d1b7-a7d1-5f43-afb1-5b98526104e6

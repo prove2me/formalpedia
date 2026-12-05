@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_56.Thm_GlobalTheory_Mem_R3_complexSide_nonzeroIndexPlaces_iff
 -- name    : GlobalTheory.Mem.R3.complexSide_nonzeroIndexPlaces_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:26:37.604362+00:00
 -- url     : https://prove2.me/theorems/a056dd1f-02a1-5c8f-9bdc-4ad2e3815bec

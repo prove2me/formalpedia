@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_75.Thm_GlobalTheory_HWL_Coord_Lg_pow
 -- name    : GlobalTheory.HWL.Coord.Lg_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:51:51.373253+00:00
 -- url     : https://prove2.me/theorems/bc75948d-ce3d-580f-916d-124fdaeef219

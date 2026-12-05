@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_38.Thm_GlobalTheory_LowerHeckeEig_genVal_shift
 -- name    : GlobalTheory.LowerHeckeEig.genVal_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:29.631428+00:00
 -- url     : https://prove2.me/theorems/4a385d22-2f6e-5b99-ae47-55087cf66d56

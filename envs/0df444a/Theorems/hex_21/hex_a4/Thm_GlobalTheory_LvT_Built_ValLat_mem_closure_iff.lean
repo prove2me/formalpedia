@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a4.Thm_GlobalTheory_LvT_Built_ValLat_mem_closure_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.mem_closure_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:45:21.59392+00:00
 -- url     : https://prove2.me/theorems/21a4d1a0-7575-524e-92c4-29eca06c32fc

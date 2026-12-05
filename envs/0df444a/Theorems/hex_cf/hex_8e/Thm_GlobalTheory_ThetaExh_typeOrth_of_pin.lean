@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8e.Thm_GlobalTheory_ThetaExh_typeOrth_of_pin
 -- name    : GlobalTheory.ThetaExh.typeOrth_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:40.46364+00:00
 -- url     : https://prove2.me/theorems/cf8e8bb7-e3ad-5c43-ac36-4fc5bb98a46d

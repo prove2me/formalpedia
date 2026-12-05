@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f1.Thm_GlobalTheory_SeamTransport_matE_mem_homL
 -- name    : GlobalTheory.SeamTransport.matE_mem_homL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:53.896792+00:00
 -- url     : https://prove2.me/theorems/35f10a2a-6441-5e36-ae6a-7d5de5c012ad

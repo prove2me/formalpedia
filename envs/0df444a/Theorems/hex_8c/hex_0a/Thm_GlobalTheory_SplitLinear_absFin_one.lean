@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0a.Thm_GlobalTheory_SplitLinear_absFin_one
 -- name    : GlobalTheory.SplitLinear.absFin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:14.310492+00:00
 -- url     : https://prove2.me/theorems/8c0a38cb-0b2c-523f-8b7f-f9077a627ce0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bc.Thm_GlobalTheory_SmGL_RowOneCell_rowJac_swap_equiv
 -- name    : GlobalTheory.SmGL.RowOneCell.rowJac_swap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:27:24.527479+00:00
 -- url     : https://prove2.me/theorems/b0bc8a2c-ef77-562c-a33e-7e5a4a3ba72d

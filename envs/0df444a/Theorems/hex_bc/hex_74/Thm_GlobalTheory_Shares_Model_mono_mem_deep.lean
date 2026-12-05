@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_74.Thm_GlobalTheory_Shares_Model_mono_mem_deep
 -- name    : GlobalTheory.Shares.Model.mono_mem_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:18.525964+00:00
 -- url     : https://prove2.me/theorems/bc744038-7040-50a2-9bde-fba3540e3387

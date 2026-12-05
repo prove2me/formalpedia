@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bd.Thm_GlobalTheory_BCT_LevOpTmul_finite_supp
 -- name    : GlobalTheory.BCT.LevOpTmul.finite_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:53.112716+00:00
 -- url     : https://prove2.me/theorems/b2bd280c-cbdd-588d-a2e4-489d570f84dd

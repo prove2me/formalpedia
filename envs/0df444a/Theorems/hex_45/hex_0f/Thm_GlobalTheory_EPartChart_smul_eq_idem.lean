@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0f.Thm_GlobalTheory_EPartChart_smul_eq_idem
 -- name    : GlobalTheory.EPartChart.smul_eq_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:07.27575+00:00
 -- url     : https://prove2.me/theorems/450f5b41-c013-5805-8e91-b154b375a156

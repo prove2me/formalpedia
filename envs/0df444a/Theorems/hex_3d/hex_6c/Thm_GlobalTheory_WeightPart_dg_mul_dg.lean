@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6c.Thm_GlobalTheory_WeightPart_dg_mul_dg
 -- name    : GlobalTheory.WeightPart.dg_mul_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:25.87383+00:00
 -- url     : https://prove2.me/theorems/3d6c3860-0e35-5fda-8953-220376529298

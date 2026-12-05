@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e3.Thm_GlobalTheory_SgnIdent_mem_GQ_sgn
 -- name    : GlobalTheory.SgnIdent.mem_GQ_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:52:12.305747+00:00
 -- url     : https://prove2.me/theorems/5ae315df-7ce0-5473-870c-0f30e14bcf15

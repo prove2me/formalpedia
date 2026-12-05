@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2f.Thm_GlobalTheory_ConjAvg_isHecke_sum
 -- name    : GlobalTheory.ConjAvg.isHecke_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:29.707594+00:00
 -- url     : https://prove2.me/theorems/bc2fad7e-1678-5c00-b024-097ccfcccb25

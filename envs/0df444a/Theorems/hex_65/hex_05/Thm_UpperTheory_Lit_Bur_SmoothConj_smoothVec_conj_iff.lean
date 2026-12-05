@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_05.Thm_UpperTheory_Lit_Bur_SmoothConj_smoothVec_conj_iff
 -- name    : UpperTheory.Lit.Bur.SmoothConj.smoothVec_conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:41:26.051691+00:00
 -- url     : https://prove2.me/theorems/65052011-897e-5382-8787-4981fdc974ec

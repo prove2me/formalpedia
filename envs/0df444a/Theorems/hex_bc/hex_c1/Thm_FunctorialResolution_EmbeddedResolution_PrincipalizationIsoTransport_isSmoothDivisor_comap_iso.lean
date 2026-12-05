@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c1.Thm_FunctorialResolution_EmbeddedResolution_PrincipalizationIsoTransport_isSmoothDivisor_comap_iso
 -- name    : FunctorialResolution.EmbeddedResolution.PrincipalizationIsoTransport.isSmoothDivisor_comap_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:11:36.747839+00:00
 -- url     : https://prove2.me/theorems/bcc102d6-7f8a-556d-b9d9-a327c4815eb8

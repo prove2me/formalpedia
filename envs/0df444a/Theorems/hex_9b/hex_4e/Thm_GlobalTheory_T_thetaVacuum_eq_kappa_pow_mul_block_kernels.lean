@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4e.Thm_GlobalTheory_T_thetaVacuum_eq_kappa_pow_mul_block_kernels
 -- name    : GlobalTheory.T.thetaVacuum_eq_kappa_pow_mul_block_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:57.685486+00:00
 -- url     : https://prove2.me/theorems/9b4e86f7-2342-5012-88a5-2e8429b2cf46

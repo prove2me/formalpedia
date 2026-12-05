@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a5.Thm_GlobalTheory_StabUnfold_isClosedEmbedding_of_preimage_Kg
 -- name    : GlobalTheory.StabUnfold.isClosedEmbedding_of_preimage_Kg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:31.445084+00:00
 -- url     : https://prove2.me/theorems/23a5b1f8-539e-5c72-b616-5f24480465d0

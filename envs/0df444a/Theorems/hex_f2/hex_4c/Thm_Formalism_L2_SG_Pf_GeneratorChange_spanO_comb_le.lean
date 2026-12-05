@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4c.Thm_Formalism_L2_SG_Pf_GeneratorChange_spanO_comb_le
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.spanO_comb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:16.21091+00:00
 -- url     : https://prove2.me/theorems/f24c1653-5747-5d36-955a-3e429c104d50

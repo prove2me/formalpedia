@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e2.Thm_GlobalTheory_UnitaryAvg_det_unitary_ne_zero
 -- name    : GlobalTheory.UnitaryAvg.det_unitary_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:21.898537+00:00
 -- url     : https://prove2.me/theorems/7fe232a2-5110-5dfe-8df0-85755a16f94d

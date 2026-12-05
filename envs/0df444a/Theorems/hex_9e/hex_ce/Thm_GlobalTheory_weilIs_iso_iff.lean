@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ce.Thm_GlobalTheory_weilIs_iso_iff
 -- name    : GlobalTheory.weilIs_iso_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T13:17:29.782798+00:00
 -- url     : https://prove2.me/theorems/9ece401a-510b-416c-b0df-7ff2ab707700

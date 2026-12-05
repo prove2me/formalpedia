@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_01.Thm_GlobalTheory_TermLat_mkW_prF
 -- name    : GlobalTheory.TermLat.mkW_prF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:04.761627+00:00
 -- url     : https://prove2.me/theorems/880155a9-5724-5e95-aa5f-33755b532bbe

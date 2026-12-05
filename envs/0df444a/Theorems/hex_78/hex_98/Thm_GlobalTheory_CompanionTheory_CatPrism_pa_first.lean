@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_98.Thm_GlobalTheory_CompanionTheory_CatPrism_pa_first
 -- name    : GlobalTheory.CompanionTheory.CatPrism.pa_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:00:14.160161+00:00
 -- url     : https://prove2.me/theorems/7898161a-daa3-5955-8339-80150a050e07

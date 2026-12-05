@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_26.Thm_GlobalTheory_WeilDatumF_symplOHF_fin_real_orth
 -- name    : GlobalTheory.WeilDatumF.symplOHF_fin_real_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:51.111499+00:00
 -- url     : https://prove2.me/theorems/442637b0-0fc4-55b0-98a5-6677b4a735df

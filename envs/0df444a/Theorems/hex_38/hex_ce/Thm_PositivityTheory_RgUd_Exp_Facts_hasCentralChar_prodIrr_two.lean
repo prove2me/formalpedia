@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_PositivityTheory_RgUd_Exp_Facts_hasCentralChar_prodIrr_two
 -- name    : PositivityTheory.RgUd.Exp.Facts.hasCentralChar_prodIrr_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:52.684578+00:00
 -- url     : https://prove2.me/theorems/38ce377a-993b-51d2-9f04-7ecc9e566a5c

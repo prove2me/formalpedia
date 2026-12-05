@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_34.Thm_BsdTrackCConverseBSDThm
 -- name    : BsdTrackCConverseBSDThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:31:10.458253+00:00
 -- url     : https://prove2.me/theorems/e834580b-5f2a-59b5-9aba-6972b8ebc656

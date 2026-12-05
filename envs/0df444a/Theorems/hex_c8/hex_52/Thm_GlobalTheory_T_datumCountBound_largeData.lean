@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_52.Thm_GlobalTheory_T_datumCountBound_largeData
 -- name    : GlobalTheory.T.datumCountBound_largeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:00:15.029515+00:00
 -- url     : https://prove2.me/theorems/c85296cf-0301-544e-93d3-51fe51046d3f

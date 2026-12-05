@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ca.Thm_GlobalTheory_T_unipotent_coordinates_inverse
 -- name    : GlobalTheory.T.unipotent_coordinates_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:22:25.992152+00:00
 -- url     : https://prove2.me/theorems/90ca4c03-d3a4-5eb8-8f4c-c4c2c59f7a4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_38.Thm_GlobalTheory_RecT_geometricLemma_holds
 -- name    : GlobalTheory.RecT.geometricLemma_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:38:05.1375+00:00
 -- url     : https://prove2.me/theorems/bb38a437-54f3-517f-98bc-499bce19b60c

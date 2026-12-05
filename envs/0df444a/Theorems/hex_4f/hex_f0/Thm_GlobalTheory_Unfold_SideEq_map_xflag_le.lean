@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f0.Thm_GlobalTheory_Unfold_SideEq_map_xflag_le
 -- name    : GlobalTheory.Unfold.SideEq.map_xflag_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:00:56.405685+00:00
 -- url     : https://prove2.me/theorems/4ff08b40-f716-5d78-a39f-cabbe82064ff

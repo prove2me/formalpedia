@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_30.Thm_GlobalTheory_exists_hSpace_sigOK_sig
 -- name    : GlobalTheory.exists_hSpace_sigOK_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:34.61415+00:00
 -- url     : https://prove2.me/theorems/7930a591-a384-5f72-879d-dd51ba0d2361

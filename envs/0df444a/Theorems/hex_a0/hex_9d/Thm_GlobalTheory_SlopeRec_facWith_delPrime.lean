@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9d.Thm_GlobalTheory_SlopeRec_facWith_delPrime
 -- name    : GlobalTheory.SlopeRec.facWith_delPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:04:56.681353+00:00
 -- url     : https://prove2.me/theorems/a09dc49b-85c8-53dd-b43f-7df3eb5fab76

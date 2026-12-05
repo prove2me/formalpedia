@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d8.Thm_GlobalTheory_T_exists_finiteUnitary_selfDualFrame_to_baseLatticeFrame
 -- name    : GlobalTheory.T.exists_finiteUnitary_selfDualFrame_to_baseLatticeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:42.303662+00:00
 -- url     : https://prove2.me/theorems/1ed89b50-e40d-5732-88bd-8131be189c14

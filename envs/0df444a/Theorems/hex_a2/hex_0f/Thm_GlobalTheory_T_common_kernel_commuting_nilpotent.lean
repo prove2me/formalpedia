@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0f.Thm_GlobalTheory_T_common_kernel_commuting_nilpotent
 -- name    : GlobalTheory.T.common_kernel_commuting_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:00.314479+00:00
 -- url     : https://prove2.me/theorems/a20f837f-5db2-5c89-baf5-defd6c25afe8

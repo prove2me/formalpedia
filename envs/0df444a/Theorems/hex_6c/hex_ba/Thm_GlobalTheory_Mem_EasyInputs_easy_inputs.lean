@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ba.Thm_GlobalTheory_Mem_EasyInputs_easy_inputs
 -- name    : GlobalTheory.Mem.EasyInputs.easy_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:58:47.508207+00:00
 -- url     : https://prove2.me/theorems/6cbac42c-a8b1-5bdc-a58b-36099af60291

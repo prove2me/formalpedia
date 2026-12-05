@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_GlobalTheory_StdDefinite_cmData_maximalRealSubfield
 -- name    : GlobalTheory.StdDefinite.cmData_maximalRealSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:11.207545+00:00
 -- url     : https://prove2.me/theorems/383fb1c7-0422-5d7d-9c76-4bef2b6b63c2

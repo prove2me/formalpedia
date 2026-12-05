@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_27.Thm_GlobalTheory_PlaceInt_ShortTriv_moves_self
 -- name    : GlobalTheory.PlaceInt.ShortTriv.moves_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:24:43.25773+00:00
 -- url     : https://prove2.me/theorems/6027b63e-c89c-5cf6-8bd2-abb2ecdfde73

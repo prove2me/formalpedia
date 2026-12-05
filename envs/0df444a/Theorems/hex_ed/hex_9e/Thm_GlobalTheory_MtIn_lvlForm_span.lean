@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9e.Thm_GlobalTheory_MtIn_lvlForm_span
 -- name    : GlobalTheory.MtIn.lvlForm_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:36.058483+00:00
 -- url     : https://prove2.me/theorems/ed9e26f1-abf2-5f46-bd7d-c8bb4de24a3c

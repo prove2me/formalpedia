@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_11.Thm_GlobalTheory_T_charpoly_coeff_congr_same_place_alt
 -- name    : GlobalTheory.T.charpoly_coeff_congr_same_place_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:52.477942+00:00
 -- url     : https://prove2.me/theorems/441105e4-b367-5d74-9337-df37fe5de580

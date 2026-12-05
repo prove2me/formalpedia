@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7a.Thm_GlobalTheory_T_tendsto_moderateGrowthSize_translate_near_one
 -- name    : GlobalTheory.T.tendsto_moderateGrowthSize_translate_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:41.784275+00:00
 -- url     : https://prove2.me/theorems/5c7aef51-c95d-5833-afdb-7262a4cc0e26

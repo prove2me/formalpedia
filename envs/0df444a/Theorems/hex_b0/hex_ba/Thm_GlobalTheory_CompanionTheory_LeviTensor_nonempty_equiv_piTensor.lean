@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ba.Thm_GlobalTheory_CompanionTheory_LeviTensor_nonempty_equiv_piTensor
 -- name    : GlobalTheory.CompanionTheory.LeviTensor.nonempty_equiv_piTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:59:49.893156+00:00
 -- url     : https://prove2.me/theorems/b0ba9e35-c174-53a0-85d6-bb2ef38f250e

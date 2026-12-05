@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2e.Thm_Formalism_FourierDecayAlt_P_CutBP_limEvT_of_cut
 -- name    : Formalism.FourierDecayAlt.P.CutBP.limEvT_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:58:34.807484+00:00
 -- url     : https://prove2.me/theorems/6c2ec8f4-2b86-5a70-8690-104c92962c62

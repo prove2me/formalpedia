@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5d.Thm_GlobalTheory_St_G_FrameFull_symm_unit
 -- name    : GlobalTheory.St.G.FrameFull.symm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:13.595183+00:00
 -- url     : https://prove2.me/theorems/505ddef0-aa6a-528c-a0ee-be494be79e2e

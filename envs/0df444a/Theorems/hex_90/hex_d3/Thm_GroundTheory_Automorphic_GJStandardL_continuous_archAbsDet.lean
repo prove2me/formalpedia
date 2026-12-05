@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d3.Thm_GroundTheory_Automorphic_GJStandardL_continuous_archAbsDet
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_archAbsDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:54:17.679129+00:00
 -- url     : https://prove2.me/theorems/90d30d94-27c4-504c-a4b8-75382973fefe

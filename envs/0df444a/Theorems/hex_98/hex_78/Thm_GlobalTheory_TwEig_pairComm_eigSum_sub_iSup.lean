@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_78.Thm_GlobalTheory_TwEig_pairComm_eigSum_sub_iSup
 -- name    : GlobalTheory.TwEig.pairComm_eigSum_sub_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:49:02.260367+00:00
 -- url     : https://prove2.me/theorems/987892e5-0fbc-56c6-b060-48a7ad0debb8

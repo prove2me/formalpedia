@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cf.Thm_GlobalTheory_T_formal_lift_very_ample_sections
 -- name    : GlobalTheory.T.formal_lift_very_ample_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:19.180496+00:00
 -- url     : https://prove2.me/theorems/14cf2c77-8cdb-50fa-843f-8a6ac484046e

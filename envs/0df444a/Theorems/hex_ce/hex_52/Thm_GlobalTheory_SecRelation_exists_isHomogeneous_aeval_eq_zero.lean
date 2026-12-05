@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_52.Thm_GlobalTheory_SecRelation_exists_isHomogeneous_aeval_eq_zero
 -- name    : GlobalTheory.SecRelation.exists_isHomogeneous_aeval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:12.51362+00:00
 -- url     : https://prove2.me/theorems/ce528f2a-7e85-50e9-8c48-f4ecd1dea20d

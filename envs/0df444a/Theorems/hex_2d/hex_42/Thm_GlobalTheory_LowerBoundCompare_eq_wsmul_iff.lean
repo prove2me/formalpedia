@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_42.Thm_GlobalTheory_LowerBoundCompare_eq_wsmul_iff
 -- name    : GlobalTheory.LowerBoundCompare.eq_wsmul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:44:45.496196+00:00
 -- url     : https://prove2.me/theorems/2d4239c6-03d3-5114-8c5d-5ed909c8584e

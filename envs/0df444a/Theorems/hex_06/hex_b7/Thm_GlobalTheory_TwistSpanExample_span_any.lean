@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b7.Thm_GlobalTheory_TwistSpanExample_span_any
 -- name    : GlobalTheory.TwistSpanExample.span_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:17.238853+00:00
 -- url     : https://prove2.me/theorems/06b7cabf-0fa3-5152-b255-deed1ea41eb6

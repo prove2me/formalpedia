@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_89.Thm_GlobalTheory_SteepMult_TLie_factorOp_comm_of_ne
 -- name    : GlobalTheory.SteepMult.TLie.factorOp_comm_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:51.301277+00:00
 -- url     : https://prove2.me/theorems/e589bdbd-8e80-5827-804e-06121b6d3647

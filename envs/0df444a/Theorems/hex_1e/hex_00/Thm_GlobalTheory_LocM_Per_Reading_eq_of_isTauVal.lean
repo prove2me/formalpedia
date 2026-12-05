@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_00.Thm_GlobalTheory_LocM_Per_Reading_eq_of_isTauVal
 -- name    : GlobalTheory.LocM.Per.Reading.eq_of_isTauVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:10:48.045389+00:00
 -- url     : https://prove2.me/theorems/1e00b095-5171-5336-a3ae-71ed536e2a34

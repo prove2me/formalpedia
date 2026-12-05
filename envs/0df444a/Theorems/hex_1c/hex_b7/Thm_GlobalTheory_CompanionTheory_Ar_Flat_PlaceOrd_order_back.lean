@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b7.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_order_back
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.order_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:31.717593+00:00
 -- url     : https://prove2.me/theorems/1cb78473-81dd-5725-9be8-0e0bc92b336f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_03.Thm_GlobalTheory_Unfold_SideEq_finrank_xflag_eq
 -- name    : GlobalTheory.Unfold.SideEq.finrank_xflag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:52:15.51782+00:00
 -- url     : https://prove2.me/theorems/100349a0-63a8-583d-bcff-bd208deae8c3

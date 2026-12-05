@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5b.Thm_PositivityTheory_ThKEst_W_lin_cont
 -- name    : PositivityTheory.ThKEst.W.lin_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:53.601519+00:00
 -- url     : https://prove2.me/theorems/2f5ba3b0-6a81-5292-91d9-7aa4eceadc2c

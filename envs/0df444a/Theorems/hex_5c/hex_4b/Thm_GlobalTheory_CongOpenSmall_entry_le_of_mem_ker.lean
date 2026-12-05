@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4b.Thm_GlobalTheory_CongOpenSmall_entry_le_of_mem_ker
 -- name    : GlobalTheory.CongOpenSmall.entry_le_of_mem_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:40.607909+00:00
 -- url     : https://prove2.me/theorems/5c4b7490-4b4b-5fe8-9544-ea1735732c99

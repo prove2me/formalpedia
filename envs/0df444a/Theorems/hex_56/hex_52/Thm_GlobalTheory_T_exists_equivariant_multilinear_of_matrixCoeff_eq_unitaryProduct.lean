@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_52.Thm_GlobalTheory_T_exists_equivariant_multilinear_of_matrixCoeff_eq_unitaryProduct
 -- name    : GlobalTheory.T.exists_equivariant_multilinear_of_matrixCoeff_eq_unitaryProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:53.778503+00:00
 -- url     : https://prove2.me/theorems/5652f2b7-7ac0-5a99-997f-fecee8a965a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_60.Thm_GlobalTheory_TrCopy_isCopyFinDS_finPartDSSm
 -- name    : GlobalTheory.TrCopy.isCopyFinDS_finPartDSSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:33:42.34355+00:00
 -- url     : https://prove2.me/theorems/96608a2f-ad0f-540c-8041-811e9e5a9a5d

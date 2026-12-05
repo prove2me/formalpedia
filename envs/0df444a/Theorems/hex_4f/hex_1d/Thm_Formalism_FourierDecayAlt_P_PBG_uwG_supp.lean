@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1d.Thm_Formalism_FourierDecayAlt_P_PBG_uwG_supp
 -- name    : Formalism.FourierDecayAlt.P.PBG.uwG_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:57:55.953973+00:00
 -- url     : https://prove2.me/theorems/4f1da665-7d94-53f1-902c-3e4099147b80

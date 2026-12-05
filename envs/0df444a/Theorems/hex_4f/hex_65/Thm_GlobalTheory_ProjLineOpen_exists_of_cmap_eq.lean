@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_65.Thm_GlobalTheory_ProjLineOpen_exists_of_cmap_eq
 -- name    : GlobalTheory.ProjLineOpen.exists_of_cmap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:09.834709+00:00
 -- url     : https://prove2.me/theorems/4f6577ff-5e7f-5173-96de-a53469624d23

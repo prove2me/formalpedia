@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8b.Thm_GlobalTheory_NablaFin_dualWeyl_finite
 -- name    : GlobalTheory.NablaFin.dualWeyl_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:27.556367+00:00
 -- url     : https://prove2.me/theorems/828b5f2c-fcec-571a-9cf1-b48dcdd05971

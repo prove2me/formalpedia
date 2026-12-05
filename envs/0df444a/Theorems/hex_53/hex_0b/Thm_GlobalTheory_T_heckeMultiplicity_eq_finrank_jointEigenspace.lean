@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0b.Thm_GlobalTheory_T_heckeMultiplicity_eq_finrank_jointEigenspace
 -- name    : GlobalTheory.T.heckeMultiplicity_eq_finrank_jointEigenspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:53.494982+00:00
 -- url     : https://prove2.me/theorems/530b1f84-3cfc-570f-a39d-e7ce39b22dc6

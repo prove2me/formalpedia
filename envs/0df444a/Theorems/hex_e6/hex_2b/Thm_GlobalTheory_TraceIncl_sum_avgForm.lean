@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2b.Thm_GlobalTheory_TraceIncl_sum_avgForm
 -- name    : GlobalTheory.TraceIncl.sum_avgForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:55.861008+00:00
 -- url     : https://prove2.me/theorems/e62b124e-07dc-5c34-b8e8-c29fa489909d

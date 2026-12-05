@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_42.Thm_GlobalTheory_KJInf_substIdentities
 -- name    : GlobalTheory.KJInf.substIdentities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:59.792173+00:00
 -- url     : https://prove2.me/theorems/ec42b8f0-a02b-5c92-93a5-47ba9ed56321

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4a.Thm_GlobalTheory_TypeSum_CasBasis_re_trace_kB_mul_pB
 -- name    : GlobalTheory.TypeSum.CasBasis.re_trace_kB_mul_pB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:52.070044+00:00
 -- url     : https://prove2.me/theorems/d14a98dd-a676-5afe-8b8c-2e4c5b5d0cb1

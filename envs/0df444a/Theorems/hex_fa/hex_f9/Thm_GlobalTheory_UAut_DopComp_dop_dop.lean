@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f9.Thm_GlobalTheory_UAut_DopComp_dop_dop
 -- name    : GlobalTheory.UAut.DopComp.dop_dop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:48:30.557568+00:00
 -- url     : https://prove2.me/theorems/faf99317-8828-5300-8bdd-9842310e97ea

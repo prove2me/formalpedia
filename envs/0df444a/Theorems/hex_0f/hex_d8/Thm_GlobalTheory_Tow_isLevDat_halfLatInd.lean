@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d8.Thm_GlobalTheory_Tow_isLevDat_halfLatInd
 -- name    : GlobalTheory.Tow.isLevDat_halfLatInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:23.287814+00:00
 -- url     : https://prove2.me/theorems/0fd819ba-6c98-5ba7-a429-fa9c53ff259d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_94.Thm_GlobalTheory_TopDegLower_lR_last_ge
 -- name    : GlobalTheory.TopDegLower.lR_last_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:59.467254+00:00
 -- url     : https://prove2.me/theorems/b394cf85-8e9b-5306-980b-b4cf150df687

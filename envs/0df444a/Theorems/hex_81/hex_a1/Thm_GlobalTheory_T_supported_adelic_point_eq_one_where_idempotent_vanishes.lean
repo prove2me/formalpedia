@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a1.Thm_GlobalTheory_T_supported_adelic_point_eq_one_where_idempotent_vanishes
 -- name    : GlobalTheory.T.supported_adelic_point_eq_one_where_idempotent_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:58.136658+00:00
 -- url     : https://prove2.me/theorems/81a149c5-c9b4-566e-a942-47c0533a3a45

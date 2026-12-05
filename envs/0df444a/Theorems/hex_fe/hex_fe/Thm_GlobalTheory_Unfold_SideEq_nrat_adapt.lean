@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_fe.Thm_GlobalTheory_Unfold_SideEq_nrat_adapt
 -- name    : GlobalTheory.Unfold.SideEq.nrat_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:08.838078+00:00
 -- url     : https://prove2.me/theorems/fefe2eb7-8d51-5cf7-b73d-5499d28c7237

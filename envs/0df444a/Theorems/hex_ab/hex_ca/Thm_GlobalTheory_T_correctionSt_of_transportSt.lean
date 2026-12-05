@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ca.Thm_GlobalTheory_T_correctionSt_of_transportSt
 -- name    : GlobalTheory.T.correctionSt_of_transportSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:53.30624+00:00
 -- url     : https://prove2.me/theorems/abca2839-5e0a-5369-a51a-d383748e805d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a2.Thm_GlobalTheory_KFixIrr_LowMinor_fockAct1_Eab_wit
 -- name    : GlobalTheory.KFixIrr.LowMinor.fockAct1_Eab_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:11:14.333074+00:00
 -- url     : https://prove2.me/theorems/45a2420e-b5ef-5a2c-85c7-4229dc8dfba8

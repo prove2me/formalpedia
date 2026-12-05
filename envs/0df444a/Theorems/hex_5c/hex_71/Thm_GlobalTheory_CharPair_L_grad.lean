@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_71.Thm_GlobalTheory_CharPair_L_grad
 -- name    : GlobalTheory.CharPair.L_grad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:27.262124+00:00
 -- url     : https://prove2.me/theorems/5c71dcd0-0a8d-5998-a4a8-971d7e4568d0

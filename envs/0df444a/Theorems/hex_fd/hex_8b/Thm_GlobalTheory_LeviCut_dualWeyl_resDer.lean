@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8b.Thm_GlobalTheory_LeviCut_dualWeyl_resDer
 -- name    : GlobalTheory.LeviCut.dualWeyl_resDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:36.088492+00:00
 -- url     : https://prove2.me/theorems/fd8b59bf-5450-54fe-8475-24feeadf6be3

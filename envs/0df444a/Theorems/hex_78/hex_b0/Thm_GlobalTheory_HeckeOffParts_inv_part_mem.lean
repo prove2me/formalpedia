@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b0.Thm_GlobalTheory_HeckeOffParts_inv_part_mem
 -- name    : GlobalTheory.HeckeOffParts.inv_part_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:07:57.571175+00:00
 -- url     : https://prove2.me/theorems/78b0f577-d0ed-5c80-a774-e8c58f0e8544

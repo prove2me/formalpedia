@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_06.Thm_GlobalTheory_T_levelFunctional_levelVector_laws
 -- name    : GlobalTheory.T.levelFunctional_levelVector_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:08.64024+00:00
 -- url     : https://prove2.me/theorems/fa06ed73-db89-55a8-a96f-b900f8664c5d

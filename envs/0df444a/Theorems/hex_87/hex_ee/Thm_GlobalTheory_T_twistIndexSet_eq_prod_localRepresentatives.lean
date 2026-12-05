@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ee.Thm_GlobalTheory_T_twistIndexSet_eq_prod_localRepresentatives
 -- name    : GlobalTheory.T.twistIndexSet_eq_prod_localRepresentatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:07:22.968982+00:00
 -- url     : https://prove2.me/theorems/87ee74d8-5ce2-513a-ab89-942bb39ce86b

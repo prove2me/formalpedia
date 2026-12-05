@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5d.Thm_GlobalTheory_IntTerm_LiesAt_Gq_eq
 -- name    : GlobalTheory.IntTerm.LiesAt.Gq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:33.69319+00:00
 -- url     : https://prove2.me/theorems/ad5dfc1b-326a-59d1-a40f-85890ebe92be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e3.Thm_GlobalTheory_ArchRec_ParPair_far
 -- name    : GlobalTheory.ArchRec.ParPair.far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:34.582281+00:00
 -- url     : https://prove2.me/theorems/e9e3d796-b772-58ba-ae8a-699f8247583d

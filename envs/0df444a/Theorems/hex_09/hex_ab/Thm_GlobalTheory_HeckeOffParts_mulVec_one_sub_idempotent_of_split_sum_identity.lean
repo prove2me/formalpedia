@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ab.Thm_GlobalTheory_HeckeOffParts_mulVec_one_sub_idempotent_of_split_sum_identity
 -- name    : GlobalTheory.HeckeOffParts.mulVec_one_sub_idempotent_of_split_sum_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:31.631349+00:00
 -- url     : https://prove2.me/theorems/09abc5f3-47b6-5120-abd4-2af5704840c8

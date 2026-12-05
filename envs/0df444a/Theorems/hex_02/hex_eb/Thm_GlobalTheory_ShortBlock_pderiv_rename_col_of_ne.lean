@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_eb.Thm_GlobalTheory_ShortBlock_pderiv_rename_col_of_ne
 -- name    : GlobalTheory.ShortBlock.pderiv_rename_col_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:54:19.849699+00:00
 -- url     : https://prove2.me/theorems/02eb8789-15e8-53a6-b054-07700b772f2f

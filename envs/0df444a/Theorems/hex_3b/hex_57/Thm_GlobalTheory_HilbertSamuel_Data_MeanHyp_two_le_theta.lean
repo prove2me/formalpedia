@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_57.Thm_GlobalTheory_HilbertSamuel_Data_MeanHyp_two_le_theta
 -- name    : GlobalTheory.HilbertSamuel.Data.MeanHyp.two_le_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:23.125955+00:00
 -- url     : https://prove2.me/theorems/3b578a4f-d2ca-5e0a-a385-84d07e6f2792

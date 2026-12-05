@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_GlobalTheory_RawLift_Graphs_bc_injective
 -- name    : GlobalTheory.RawLift.Graphs.bc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:43.496192+00:00
 -- url     : https://prove2.me/theorems/63c64a2a-8df7-52ea-9c3b-dcf34310d5d3

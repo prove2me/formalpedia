@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_57.Thm_GlobalTheory_CrysFromGTwo_crys_tw
 -- name    : GlobalTheory.CrysFromGTwo.crys_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:37:44.811316+00:00
 -- url     : https://prove2.me/theorems/44572edb-cfda-5867-b1f5-aeee61a6245c

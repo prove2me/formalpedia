@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e2.Thm_GlobalTheory_TwU_LowTerm_sum_betaI
 -- name    : GlobalTheory.TwU.LowTerm.sum_betaI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:06.21072+00:00
 -- url     : https://prove2.me/theorems/e8e26b4f-0a55-5a37-8945-dd62de8c260e

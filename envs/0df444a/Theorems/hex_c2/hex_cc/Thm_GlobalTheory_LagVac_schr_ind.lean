@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cc.Thm_GlobalTheory_LagVac_schr_ind
 -- name    : GlobalTheory.LagVac.schr_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:27.228959+00:00
 -- url     : https://prove2.me/theorems/c2cc43a8-bc52-5d68-9635-b3377d36bf9e

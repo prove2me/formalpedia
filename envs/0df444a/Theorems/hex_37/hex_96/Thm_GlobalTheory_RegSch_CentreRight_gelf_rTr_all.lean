@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_96.Thm_GlobalTheory_RegSch_CentreRight_gelf_rTr_all
 -- name    : GlobalTheory.RegSch.CentreRight.gelf_rTr_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:07.928312+00:00
 -- url     : https://prove2.me/theorems/3796c6eb-4719-5aa4-b2d3-d8ddcb56f587

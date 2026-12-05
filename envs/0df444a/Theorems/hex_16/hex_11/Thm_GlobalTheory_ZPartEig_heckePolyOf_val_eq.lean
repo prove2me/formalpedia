@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_11.Thm_GlobalTheory_ZPartEig_heckePolyOf_val_eq
 -- name    : GlobalTheory.ZPartEig.heckePolyOf_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:43.55037+00:00
 -- url     : https://prove2.me/theorems/161138e6-37f2-5c62-910a-a240a5f6d934

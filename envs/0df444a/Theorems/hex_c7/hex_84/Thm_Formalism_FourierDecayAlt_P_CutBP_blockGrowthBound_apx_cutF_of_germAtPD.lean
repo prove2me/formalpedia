@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_84.Thm_Formalism_FourierDecayAlt_P_CutBP_blockGrowthBound_apx_cutF_of_germAtPD
 -- name    : Formalism.FourierDecayAlt.P.CutBP.blockGrowthBound_apx_cutF_of_germAtPD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:00:03.22028+00:00
 -- url     : https://prove2.me/theorems/c78403cb-8fba-5723-a2a8-90d3b2e499dc

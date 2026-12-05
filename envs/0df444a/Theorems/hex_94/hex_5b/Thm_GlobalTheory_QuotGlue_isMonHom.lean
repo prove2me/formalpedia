@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5b.Thm_GlobalTheory_QuotGlue_isMonHom
 -- name    : GlobalTheory.QuotGlue.isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:06:43.086572+00:00
 -- url     : https://prove2.me/theorems/945b8eb8-ca07-523d-8a3b-5d1f63de989b

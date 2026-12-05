@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a6.Thm_GlobalTheory_RgGu_prodIrrFiniteLength
 -- name    : GlobalTheory.RgGu.prodIrrFiniteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:56.971756+00:00
 -- url     : https://prove2.me/theorems/5ba6d67d-b448-594e-981a-7c3756970723

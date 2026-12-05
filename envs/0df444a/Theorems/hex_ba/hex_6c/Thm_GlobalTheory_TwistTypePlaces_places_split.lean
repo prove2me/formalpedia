@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6c.Thm_GlobalTheory_TwistTypePlaces_places_split
 -- name    : GlobalTheory.TwistTypePlaces.places_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:40.018018+00:00
 -- url     : https://prove2.me/theorems/ba6c1909-ffc8-5081-843f-6a805887ff38

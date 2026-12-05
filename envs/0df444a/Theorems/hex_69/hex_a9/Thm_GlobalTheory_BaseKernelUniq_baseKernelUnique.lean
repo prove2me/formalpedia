@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a9.Thm_GlobalTheory_BaseKernelUniq_baseKernelUnique
 -- name    : GlobalTheory.BaseKernelUniq.baseKernelUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:38:08.010191+00:00
 -- url     : https://prove2.me/theorems/69a9fb8a-1eeb-58c6-a0c4-88ba137b79c0

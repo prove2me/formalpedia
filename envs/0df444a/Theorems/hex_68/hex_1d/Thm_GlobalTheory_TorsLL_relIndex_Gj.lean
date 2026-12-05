@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1d.Thm_GlobalTheory_TorsLL_relIndex_Gj
 -- name    : GlobalTheory.TorsLL.relIndex_Gj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:58.750328+00:00
 -- url     : https://prove2.me/theorems/681df017-ec14-54f3-8745-02db85f3da16

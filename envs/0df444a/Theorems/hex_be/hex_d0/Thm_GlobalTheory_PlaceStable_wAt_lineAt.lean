@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d0.Thm_GlobalTheory_PlaceStable_wAt_lineAt
 -- name    : GlobalTheory.PlaceStable.wAt_lineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:47.491769+00:00
 -- url     : https://prove2.me/theorems/bed0bdd6-b3fc-5144-bdc8-8c4db981b226

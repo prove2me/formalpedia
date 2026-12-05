@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a8.Thm_GlobalTheory_UnitaryCharpolyRootNorm_norm_root_charpoly
 -- name    : GlobalTheory.UnitaryCharpolyRootNorm.norm_root_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:56.915645+00:00
 -- url     : https://prove2.me/theorems/5aa8a4e7-3ab3-583b-b4b6-18847b71cd81

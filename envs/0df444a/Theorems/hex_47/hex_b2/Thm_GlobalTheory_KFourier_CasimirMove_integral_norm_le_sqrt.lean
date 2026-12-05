@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b2.Thm_GlobalTheory_KFourier_CasimirMove_integral_norm_le_sqrt
 -- name    : GlobalTheory.KFourier.CasimirMove.integral_norm_le_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:37.123767+00:00
 -- url     : https://prove2.me/theorems/47b2fd19-7080-54b6-9b90-cdaa01db7bca

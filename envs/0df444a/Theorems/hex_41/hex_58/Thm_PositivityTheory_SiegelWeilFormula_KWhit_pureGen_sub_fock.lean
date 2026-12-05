@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_58.Thm_PositivityTheory_SiegelWeilFormula_KWhit_pureGen_sub_fock
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.pureGen_sub_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:25:26.84188+00:00
 -- url     : https://prove2.me/theorems/41584ed5-b8ca-50ba-bae8-57f0922b46fb

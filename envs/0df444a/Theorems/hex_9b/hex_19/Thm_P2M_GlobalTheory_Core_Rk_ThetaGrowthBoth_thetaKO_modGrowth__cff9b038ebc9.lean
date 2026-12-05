@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_19.Thm_P2M_GlobalTheory_Core_Rk_ThetaGrowthBoth_thetaKO_modGrowth__cff9b038ebc9
 -- name    : P2M_GlobalTheory_Core_Rk_ThetaGrowthBoth_thetaKO_modGrowth__cff9b038ebc9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:42:56.874239+00:00
 -- url     : https://prove2.me/theorems/9b19d3c9-9c8b-5ae0-a223-4b331bb0a7ae

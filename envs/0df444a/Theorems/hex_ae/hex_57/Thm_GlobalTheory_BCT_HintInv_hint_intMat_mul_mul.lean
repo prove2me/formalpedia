@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_57.Thm_GlobalTheory_BCT_HintInv_hint_intMat_mul_mul
 -- name    : GlobalTheory.BCT.HintInv.hint_intMat_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:16:14.207364+00:00
 -- url     : https://prove2.me/theorems/ae57a85f-6570-5a01-9ce3-943ac59a59bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_33.Thm_GlobalTheory_T_exists_schwartzBruhat_schroedingerFixed_localField
 -- name    : GlobalTheory.T.exists_schwartzBruhat_schroedingerFixed_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:08:45.39274+00:00
 -- url     : https://prove2.me/theorems/8a33c407-234a-54fe-bf00-fd2cd604624f

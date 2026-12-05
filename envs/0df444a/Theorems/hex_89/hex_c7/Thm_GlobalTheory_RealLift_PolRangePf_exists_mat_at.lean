@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c7.Thm_GlobalTheory_RealLift_PolRangePf_exists_mat_at
 -- name    : GlobalTheory.RealLift.PolRangePf.exists_mat_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:36:09.184232+00:00
 -- url     : https://prove2.me/theorems/89c71df2-378c-5cd6-bd3d-6c6f19f61e5d

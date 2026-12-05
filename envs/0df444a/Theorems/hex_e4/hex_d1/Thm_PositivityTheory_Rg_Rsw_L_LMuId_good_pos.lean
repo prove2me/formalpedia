@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d1.Thm_PositivityTheory_Rg_Rsw_L_LMuId_good_pos
 -- name    : PositivityTheory.Rg.Rsw.L.LMuId.good_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:34.653477+00:00
 -- url     : https://prove2.me/theorems/e4d1871a-99e6-55c7-8f87-68aa05a2db89

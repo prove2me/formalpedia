@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e4.Thm_GlobalTheory_SuppTop_intAt_of_phiTop
 -- name    : GlobalTheory.SuppTop.intAt_of_phiTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:43.665145+00:00
 -- url     : https://prove2.me/theorems/3be4b3ce-42c4-5f39-851f-a7570dc64dea

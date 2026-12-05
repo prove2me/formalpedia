@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_db.Thm_GlobalTheory_MtIn_ext_lvlForm_single
 -- name    : GlobalTheory.MtIn.ext_lvlForm_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:03.064559+00:00
 -- url     : https://prove2.me/theorems/b5db36a8-8c77-56cc-a53b-9c6d905f09b8

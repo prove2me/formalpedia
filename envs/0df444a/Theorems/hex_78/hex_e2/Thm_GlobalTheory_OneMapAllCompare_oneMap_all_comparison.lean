@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e2.Thm_GlobalTheory_OneMapAllCompare_oneMap_all_comparison
 -- name    : GlobalTheory.OneMapAllCompare.oneMap_all_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:42.328381+00:00
 -- url     : https://prove2.me/theorems/78e2f59a-b577-537d-945b-74c8077c2767

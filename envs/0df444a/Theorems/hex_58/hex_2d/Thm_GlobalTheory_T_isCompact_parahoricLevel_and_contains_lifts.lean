@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2d.Thm_GlobalTheory_T_isCompact_parahoricLevel_and_contains_lifts
 -- name    : GlobalTheory.T.isCompact_parahoricLevel_and_contains_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:20.797036+00:00
 -- url     : https://prove2.me/theorems/582d38b6-0e43-5459-b0e1-190b7c82f2d0

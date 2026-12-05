@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cf.Thm_GlobalTheory_CompanionTheory_FineL_jmL_cusp_word
 -- name    : GlobalTheory.CompanionTheory.FineL.jmL_cusp_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:40:42.14396+00:00
 -- url     : https://prove2.me/theorems/c1cf281c-80d9-50b8-a691-4827dd8a1df3

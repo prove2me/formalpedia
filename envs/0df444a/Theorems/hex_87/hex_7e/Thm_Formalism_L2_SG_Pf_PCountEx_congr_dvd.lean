@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7e.Thm_Formalism_L2_SG_Pf_PCountEx_congr_dvd
 -- name    : Formalism.L2.SG.Pf.PCountEx.congr_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:54.629401+00:00
 -- url     : https://prove2.me/theorems/877e7dd7-c69f-5db4-8abd-8a7b863e130d

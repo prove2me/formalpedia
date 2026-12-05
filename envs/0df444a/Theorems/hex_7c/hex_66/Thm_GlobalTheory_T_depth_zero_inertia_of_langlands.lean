@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_66.Thm_GlobalTheory_T_depth_zero_inertia_of_langlands
 -- name    : GlobalTheory.T.depth_zero_inertia_of_langlands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:46.791573+00:00
 -- url     : https://prove2.me/theorems/7c665abf-cff2-5492-9f2f-6f202e48bce4

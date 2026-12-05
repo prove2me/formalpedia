@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_44.Thm_GlobalTheory_SignatureAddition_coords_gram
 -- name    : GlobalTheory.SignatureAddition.coords_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:35.671079+00:00
 -- url     : https://prove2.me/theorems/fe441d36-e033-513b-93f7-5832ac3e7fca

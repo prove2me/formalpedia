@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_64.Thm_GlobalTheory_BigOn_Inhab_isDelta_mem
 -- name    : GlobalTheory.BigOn.Inhab.isDelta_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:57:06.07927+00:00
 -- url     : https://prove2.me/theorems/8e64677a-6ac8-59bb-8fc9-2f54e848f24f

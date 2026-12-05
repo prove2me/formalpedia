@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch09.stageC_result_9_10_tilted_evalZero_eq
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-12-05T07:09:53.856912+00:00
 -- url     : https://prove2.me/submissions/90040e8b-ab6b-4a95-ba10-fff79efd42e7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_b8.hex_ca.Def_Kyprianou_Ch09_SourceAppell

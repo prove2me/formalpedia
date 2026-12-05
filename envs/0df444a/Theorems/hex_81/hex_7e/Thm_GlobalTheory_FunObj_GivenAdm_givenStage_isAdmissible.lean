@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7e.Thm_GlobalTheory_FunObj_GivenAdm_givenStage_isAdmissible
 -- name    : GlobalTheory.FunObj.GivenAdm.givenStage_isAdmissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:14:44.68072+00:00
 -- url     : https://prove2.me/theorems/817e43c3-7257-5ef0-990b-07632a0190d0

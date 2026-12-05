@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b7.Thm_GlobalTheory_T_subgroupHaar_eq_const_smul_pi_localMeasures
 -- name    : GlobalTheory.T.subgroupHaar_eq_const_smul_pi_localMeasures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:14.910313+00:00
 -- url     : https://prove2.me/theorems/59b7a5a0-eb63-53ad-a760-6f0ef57b7eeb

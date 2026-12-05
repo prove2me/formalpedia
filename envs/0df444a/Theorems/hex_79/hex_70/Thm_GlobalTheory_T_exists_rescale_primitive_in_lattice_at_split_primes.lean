@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_70.Thm_GlobalTheory_T_exists_rescale_primitive_in_lattice_at_split_primes
 -- name    : GlobalTheory.T.exists_rescale_primitive_in_lattice_at_split_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:43:27.534183+00:00
 -- url     : https://prove2.me/theorems/79705972-0cbe-5405-9e6c-561295abdc24

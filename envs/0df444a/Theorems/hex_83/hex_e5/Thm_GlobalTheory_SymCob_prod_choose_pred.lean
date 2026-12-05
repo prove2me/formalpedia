@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e5.Thm_GlobalTheory_SymCob_prod_choose_pred
 -- name    : GlobalTheory.SymCob.prod_choose_pred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:47.129079+00:00
 -- url     : https://prove2.me/theorems/83e5cc09-c026-51fb-91fa-ee1303fa2dbe

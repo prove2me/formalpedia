@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4e.Thm_GlobalTheory_TwRing_exists_ringEquiv_over
 -- name    : GlobalTheory.TwRing.exists_ringEquiv_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:47.625471+00:00
 -- url     : https://prove2.me/theorems/9f4ee0a6-c022-5112-ba95-1509a30c2911

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_60.Thm_GlobalTheory_LocOver_Check_over_move_iff
 -- name    : GlobalTheory.LocOver.Check.over_move_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:05:04.56618+00:00
 -- url     : https://prove2.me/theorems/3960b32a-34d2-560f-8978-11abf4b08a82

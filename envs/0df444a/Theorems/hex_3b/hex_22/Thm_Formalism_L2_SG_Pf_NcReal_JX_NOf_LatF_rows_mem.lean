@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_22.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_rows_mem
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.rows_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:14.520084+00:00
 -- url     : https://prove2.me/theorems/3b2239e4-b686-5025-8825-a49ef1aae5aa

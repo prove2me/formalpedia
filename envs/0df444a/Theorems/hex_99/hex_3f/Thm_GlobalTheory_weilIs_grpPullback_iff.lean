@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3f.Thm_GlobalTheory_weilIs_grpPullback_iff
 -- name    : GlobalTheory.weilIs_grpPullback_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T10:44:18.409422+00:00
 -- url     : https://prove2.me/theorems/993ffb20-db32-4d76-95c0-4c2eb3071b80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_38.Thm_GlobalTheory_HWL_Coord_Lg_inv
 -- name    : GlobalTheory.HWL.Coord.Lg_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:54:53.535722+00:00
 -- url     : https://prove2.me/theorems/f03895c4-d096-59ef-874f-31867e37b205

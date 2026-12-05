@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8a.Thm_GlobalTheory_NL_HerrClassUniq_val_eq_of_Zf
 -- name    : GlobalTheory.NL.HerrClassUniq.val_eq_of_Zf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:37:19.802634+00:00
 -- url     : https://prove2.me/theorems/408a2646-bc5b-5375-9f61-1a8f9af9585c

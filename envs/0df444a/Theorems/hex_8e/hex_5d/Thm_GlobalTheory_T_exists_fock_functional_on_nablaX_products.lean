@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5d.Thm_GlobalTheory_T_exists_fock_functional_on_nablaX_products
 -- name    : GlobalTheory.T.exists_fock_functional_on_nablaX_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:25.258974+00:00
 -- url     : https://prove2.me/theorems/8e5d39c5-7f0d-5875-8337-36890cce7aa5

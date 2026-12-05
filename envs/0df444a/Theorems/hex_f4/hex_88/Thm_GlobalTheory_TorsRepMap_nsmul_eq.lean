@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_88.Thm_GlobalTheory_TorsRepMap_nsmul_eq
 -- name    : GlobalTheory.TorsRepMap.nsmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:47.948909+00:00
 -- url     : https://prove2.me/theorems/f4886471-8330-5308-b66c-81b6939d1ebf

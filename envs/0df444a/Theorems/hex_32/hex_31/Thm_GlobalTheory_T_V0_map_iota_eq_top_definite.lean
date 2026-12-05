@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_31.Thm_GlobalTheory_T_V0_map_iota_eq_top_definite
 -- name    : GlobalTheory.T.V0_map_iota_eq_top_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:05.274463+00:00
 -- url     : https://prove2.me/theorems/3231cc51-2cb6-590e-b544-f2e45d64495e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a7.Thm_GlobalTheory_RallisIP_Model_value_smul
 -- name    : GlobalTheory.RallisIP.Model.value_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:54.705079+00:00
 -- url     : https://prove2.me/theorems/8ea70a71-b7ee-5094-a236-373ab2f22155

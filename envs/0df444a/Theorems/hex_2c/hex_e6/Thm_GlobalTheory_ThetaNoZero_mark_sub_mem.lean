@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e6.Thm_GlobalTheory_ThetaNoZero_mark_sub_mem
 -- name    : GlobalTheory.ThetaNoZero.mark_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:47.282138+00:00
 -- url     : https://prove2.me/theorems/2ce65b11-5f07-5513-8715-ca4f38460183

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_af.Thm_GlobalTheory_PlaceInt_uu_through_moves
 -- name    : GlobalTheory.PlaceInt.uu_through_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:34:42.181812+00:00
 -- url     : https://prove2.me/theorems/2daf487b-d3f8-5dd3-a9ab-97ea2ec78694

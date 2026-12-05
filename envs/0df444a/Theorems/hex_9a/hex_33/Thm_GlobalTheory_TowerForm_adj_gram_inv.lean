@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_33.Thm_GlobalTheory_TowerForm_adj_gram_inv
 -- name    : GlobalTheory.TowerForm.adj_gram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:11:12.143338+00:00
 -- url     : https://prove2.me/theorems/9a332daa-555a-5034-8abe-94a039f2d5d1

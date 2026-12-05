@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9c.Thm_GlobalTheory_HatNF_word_mul_mem_nfSpan
 -- name    : GlobalTheory.HatNF.word_mul_mem_nfSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:51:09.766617+00:00
 -- url     : https://prove2.me/theorems/fc9c0bbd-1751-5b36-a7ec-d2ad3c0c3d8f

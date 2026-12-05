@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2b.Thm_GlobalTheory_SuppOneIdentity_finPt_entry_eq_one_of_idem_zero
 -- name    : GlobalTheory.SuppOneIdentity.finPt_entry_eq_one_of_idem_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:22:20.086576+00:00
 -- url     : https://prove2.me/theorems/8e2b0103-f232-5d21-9402-20380317b7a0

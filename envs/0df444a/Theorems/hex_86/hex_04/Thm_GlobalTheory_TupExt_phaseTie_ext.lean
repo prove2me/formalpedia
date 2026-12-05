@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_04.Thm_GlobalTheory_TupExt_phaseTie_ext
 -- name    : GlobalTheory.TupExt.phaseTie_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:57.286592+00:00
 -- url     : https://prove2.me/theorems/86044449-b188-57cc-8af0-d71eeefcfc9c

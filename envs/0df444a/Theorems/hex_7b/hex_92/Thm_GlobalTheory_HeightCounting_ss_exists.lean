@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_92.Thm_GlobalTheory_HeightCounting_ss_exists
 -- name    : GlobalTheory.HeightCounting.ss_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:28:34.950373+00:00
 -- url     : https://prove2.me/theorems/7b922165-056b-5d85-a705-09002ead1f3f

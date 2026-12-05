@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d4.Thm_CompanionTheory_Exh_geometricLemmaGL
 -- name    : CompanionTheory.Exh.geometricLemmaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:34:33.095174+00:00
 -- url     : https://prove2.me/theorems/b0d47d6c-e629-5c91-88aa-5b354a4d55d8

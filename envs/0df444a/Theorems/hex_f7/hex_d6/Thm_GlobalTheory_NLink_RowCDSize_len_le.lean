@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d6.Thm_GlobalTheory_NLink_RowCDSize_len_le
 -- name    : GlobalTheory.NLink.RowCDSize.len_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:22.826319+00:00
 -- url     : https://prove2.me/theorems/f7d6e1d6-c198-5c47-9c37-464cbb60cb2d

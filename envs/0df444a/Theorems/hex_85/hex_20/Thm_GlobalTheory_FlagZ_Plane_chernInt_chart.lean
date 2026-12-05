@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_20.Thm_GlobalTheory_FlagZ_Plane_chernInt_chart
 -- name    : GlobalTheory.FlagZ.Plane.chernInt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:07.536847+00:00
 -- url     : https://prove2.me/theorems/85200dcd-8c13-57bf-ac4b-ad105b1efd08

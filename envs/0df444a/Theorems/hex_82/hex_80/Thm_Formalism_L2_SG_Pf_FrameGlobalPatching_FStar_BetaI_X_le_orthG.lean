@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_80.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_BetaI_X_le_orthG
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.BetaI.X_le_orthG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:06:36.255628+00:00
 -- url     : https://prove2.me/theorems/8280f12e-4d00-52fe-a9ce-f192767b58d8

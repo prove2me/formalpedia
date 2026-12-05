@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a7.Thm_GlobalTheory_MirAvg_mirSet_iff_bc
 -- name    : GlobalTheory.MirAvg.mirSet_iff_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:12.252927+00:00
 -- url     : https://prove2.me/theorems/96a7ad7b-539d-501e-8732-0b6a397d7365

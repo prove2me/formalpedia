@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_62.Thm_GlobalTheory_Transfer_exists_inv_pow
 -- name    : GlobalTheory.Transfer.exists_inv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:41.356419+00:00
 -- url     : https://prove2.me/theorems/7062a3a4-9c96-5db9-8c37-6a8eab49d001

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_12.Thm_GlobalTheory_KMapHol_exp_mem_kset
 -- name    : GlobalTheory.KMapHol.exp_mem_kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:11.194296+00:00
 -- url     : https://prove2.me/theorems/1612796a-a9a7-5356-a044-d35512c08b80

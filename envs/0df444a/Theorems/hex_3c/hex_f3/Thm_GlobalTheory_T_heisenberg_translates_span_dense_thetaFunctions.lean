@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f3.Thm_GlobalTheory_T_heisenberg_translates_span_dense_thetaFunctions
 -- name    : GlobalTheory.T.heisenberg_translates_span_dense_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:27:04.181477+00:00
 -- url     : https://prove2.me/theorems/3cf320c0-fdda-5cc0-9175-100b27986d99

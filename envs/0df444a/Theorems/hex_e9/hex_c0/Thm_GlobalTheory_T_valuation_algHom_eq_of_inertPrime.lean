@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c0.Thm_GlobalTheory_T_valuation_algHom_eq_of_inertPrime
 -- name    : GlobalTheory.T.valuation_algHom_eq_of_inertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:30.707301+00:00
 -- url     : https://prove2.me/theorems/e9c0eb77-b994-5d1f-b02d-eae9e3804bdf

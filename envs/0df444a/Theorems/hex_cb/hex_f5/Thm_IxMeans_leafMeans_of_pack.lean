@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f5.Thm_IxMeans_leafMeans_of_pack
 -- name    : IxMeans.leafMeans_of_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:42.654981+00:00
 -- url     : https://prove2.me/theorems/cbf557d0-56b6-5887-bbe8-0f7e291f5213

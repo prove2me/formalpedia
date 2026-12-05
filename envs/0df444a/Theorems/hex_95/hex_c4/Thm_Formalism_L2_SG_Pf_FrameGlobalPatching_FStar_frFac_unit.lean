@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c4.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_frFac_unit
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.frFac_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:38.027595+00:00
 -- url     : https://prove2.me/theorems/95c4b792-371a-5210-81c7-1274cab909d9

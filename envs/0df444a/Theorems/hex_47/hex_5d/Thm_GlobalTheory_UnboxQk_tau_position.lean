@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5d.Thm_GlobalTheory_UnboxQk_tau_position
 -- name    : GlobalTheory.UnboxQk.tau_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:46.489716+00:00
 -- url     : https://prove2.me/theorems/475d794f-e654-5377-8285-927a039a4954

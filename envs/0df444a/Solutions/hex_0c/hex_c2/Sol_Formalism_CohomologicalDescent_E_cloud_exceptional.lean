@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for Formalism.CohomologicalDescent.E.cloud_exceptional
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T10:24:01.109891+00:00
+-- url     : https://prove2.me/submissions/32fcde34-51d2-4d6c-bc77-494bf43501b0
+
+import Definitions.hex_77.hex_87.Def_Formalism_PieriBlockIdeals_StatementE
+import Definitions.hex_42.hex_86.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_WeightBounds
+import Definitions.hex_0f.hex_ad.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_LargeParameterEstimates
+import Definitions.hex_11.hex_cf.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_CorollaryOfParamsSevenLinkageAlt
+import Definitions.hex_1d.hex_01.Def_Formalism_QuotientMetricDivisors_HermitianTwistDivisors_AuxStatement14
+import Definitions.hex_4e.hex_83.Def_Formalism_MirabolicMackeyTheory_MirabolicMackeyProofs_RamBasic
+import Definitions.hex_ca.hex_06.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_ProdInitialMinorsMemDetSpan
+import Definitions.hex_14.hex_1b.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_RecursionInclusionExceptional
+import Theorems.hex_84.hex_ec.Thm_Formalism_CohomologicalDescent_ShortWeightBounds_kc_le_rank
+import Theorems.hex_13.hex_2e.Thm_Formalism_CohomologicalDescent_ShortWeightBounds_restriction_lambda_antitone_kc
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open TensorProduct MvPolynomial
+open Module NumberField IsDedekindDomain
+open scoped Matrix ComplexOrder
+open Formalism Formalism.CohomologicalDescent Formalism.CohomologicalDescent.E
+open Formalism.UG Formalism.RankGapBounds.FormsTensorLocalization Formalism.GradedWeylDivisibility Formalism.CohomologicalDescent.LD Formalism.CohomologicalDescent.UnitNormBounds Formalism.CohomologicalDescent.DepthNonnegative Formalism.CohomologicalDescent.LogSmallConstantBounds Formalism.CohomologicalDescent.ShortWeightBounds
+theorem solution : CloudAE := by
+  intro hI _ P hH hL ι W hW J τ hτ l hl hlt
+  have hkN := kc_le_rank hW τ
+  have h := hI (kc P) (W.lam τ) (restriction_lambda_antitone_kc hW τ) l hl
+    (W.xm τ - ((P.Nr : ℤ) - (kc P : ℤ))) (W.xp τ - W.xm τ).toNat (fun a ha => by
+      have h1 := hW.cloud τ a ha
+      have h2 := (hW.window τ).2.1
+      unfold Wts.U UN at h1
+      unfold UN
+      omega)
+  apply h.2
+  have hw := hW.window τ
+  have h3 : (((W.xp τ - W.xm τ).toNat : ℕ) : ℝ) = (W.xp τ : ℝ) - (W.xm τ : ℝ) := by
+    have : (((W.xp τ - W.xm τ).toNat : ℕ) : ℤ) = W.xp τ - W.xm τ :=
+      Int.toNat_of_nonneg (sub_nonneg.mpr hw.2.1)
+    exact_mod_cast this
+  have h4 : (((W.xp τ - W.xm τ).toNat : ℕ) : ℝ) < (l : ℝ) := by
+    rw [h3]
+    have : (0 : ℝ) ≤ (P.k : ℝ) := Nat.cast_nonneg _
+    linarith [hw.1, hw.2.2]
+  exact_mod_cast h4

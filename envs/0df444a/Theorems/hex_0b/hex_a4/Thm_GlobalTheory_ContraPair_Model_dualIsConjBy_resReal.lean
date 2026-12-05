@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a4.Thm_GlobalTheory_ContraPair_Model_dualIsConjBy_resReal
 -- name    : GlobalTheory.ContraPair.Model.dualIsConjBy_resReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:41:44.686905+00:00
 -- url     : https://prove2.me/theorems/0ba4e3ec-4453-5d79-9213-ffb85bbc8602

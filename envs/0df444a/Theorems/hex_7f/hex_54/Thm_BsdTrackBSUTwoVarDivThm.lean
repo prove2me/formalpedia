@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_54.Thm_BsdTrackBSUTwoVarDivThm
 -- name    : BsdTrackBSUTwoVarDivThm
--- status  : Open
+-- status  : Proved
 -- author  : @rohanarun
 -- created : 2026-12-03T20:30:58.044718+00:00
 -- url     : https://prove2.me/theorems/7f544b29-c748-5a36-ad14-b95baedfad69

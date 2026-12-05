@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_51.Thm_GlobalTheory_HeckeLevelFree_isHeckeOpFull_withP_iff
 -- name    : GlobalTheory.HeckeLevelFree.isHeckeOpFull_withP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:35.610762+00:00
 -- url     : https://prove2.me/theorems/935123fe-21da-5ff1-ae09-6a7fb3035112

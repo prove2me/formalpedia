@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_66.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_mem_of_baseChange_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.mem_of_baseChange_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:22.006517+00:00
 -- url     : https://prove2.me/theorems/03664296-49a5-5c6b-aa7a-b9dca7db74df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_31.Thm_GlobalTheory_TypeAsm_CovTrans_range_trI
 -- name    : GlobalTheory.TypeAsm.CovTrans.range_trI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:41.159913+00:00
 -- url     : https://prove2.me/theorems/17316ccc-dbb9-5185-a0e6-16ca847fc2ca

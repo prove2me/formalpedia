@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ac.Thm_GlobalTheory_NormExpo_ideleNorm_infId_star
 -- name    : GlobalTheory.NormExpo.ideleNorm_infId_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:53:45.509632+00:00
 -- url     : https://prove2.me/theorems/c4acf75c-e301-54b4-a06b-ba256f8bbe82

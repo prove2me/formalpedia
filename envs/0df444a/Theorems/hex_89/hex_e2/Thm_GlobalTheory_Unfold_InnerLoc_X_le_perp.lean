@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e2.Thm_GlobalTheory_Unfold_InnerLoc_X_le_perp
 -- name    : GlobalTheory.Unfold.InnerLoc.X_le_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:28.26342+00:00
 -- url     : https://prove2.me/theorems/89e2d953-4c44-5205-9b17-3befc83a9086

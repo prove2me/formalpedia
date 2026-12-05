@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1a.Thm_GlobalTheory_SphTrans_stab_iff_conj
 -- name    : GlobalTheory.SphTrans.stab_iff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:27.003289+00:00
 -- url     : https://prove2.me/theorems/2e1ad1ff-eb65-5c9c-8435-12f5d586c54e

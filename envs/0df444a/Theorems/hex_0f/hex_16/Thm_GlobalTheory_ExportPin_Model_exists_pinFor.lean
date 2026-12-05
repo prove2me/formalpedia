@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_16.Thm_GlobalTheory_ExportPin_Model_exists_pinFor
 -- name    : GlobalTheory.ExportPin.Model.exists_pinFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:49.359035+00:00
 -- url     : https://prove2.me/theorems/0f1697e7-d8d0-591a-805b-28c28cd20a86

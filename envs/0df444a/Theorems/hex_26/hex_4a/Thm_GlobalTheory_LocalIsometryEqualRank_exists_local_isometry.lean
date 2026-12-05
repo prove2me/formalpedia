@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4a.Thm_GlobalTheory_LocalIsometryEqualRank_exists_local_isometry
 -- name    : GlobalTheory.LocalIsometryEqualRank.exists_local_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:53.715682+00:00
 -- url     : https://prove2.me/theorems/264a9699-8877-5c4a-9f4a-394972614559

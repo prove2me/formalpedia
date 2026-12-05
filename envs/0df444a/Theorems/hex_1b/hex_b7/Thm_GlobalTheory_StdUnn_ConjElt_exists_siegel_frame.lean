@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b7.Thm_GlobalTheory_StdUnn_ConjElt_exists_siegel_frame
 -- name    : GlobalTheory.StdUnn.ConjElt.exists_siegel_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:26:39.964389+00:00
 -- url     : https://prove2.me/theorems/1bb7526c-6f68-5ad3-b555-174b1bf5a042

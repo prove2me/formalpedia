@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ea.Thm_GlobalTheory_Transfer_dLin_id
 -- name    : GlobalTheory.Transfer.dLin_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:53.069128+00:00
 -- url     : https://prove2.me/theorems/05eaa1fd-03ea-54f3-9d27-415f33f568a7

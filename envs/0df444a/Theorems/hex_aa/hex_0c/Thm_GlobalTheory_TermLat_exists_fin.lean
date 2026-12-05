@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0c.Thm_GlobalTheory_TermLat_exists_fin
 -- name    : GlobalTheory.TermLat.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:31.934346+00:00
 -- url     : https://prove2.me/theorems/aa0ce72e-c4e2-52b3-879d-661daee10b32

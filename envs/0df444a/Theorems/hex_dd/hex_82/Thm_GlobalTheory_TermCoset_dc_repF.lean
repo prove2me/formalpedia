@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_82.Thm_GlobalTheory_TermCoset_dc_repF
 -- name    : GlobalTheory.TermCoset.dc_repF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:28.238319+00:00
 -- url     : https://prove2.me/theorems/dd823d3f-a31a-555e-8b02-2b9b65455c7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_54.Thm_GlobalTheory_TopDensityBound_RR_cons
 -- name    : GlobalTheory.TopDensityBound.RR_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:37.531076+00:00
 -- url     : https://prove2.me/theorems/dc5430a9-c254-5221-82e7-351096707bd7

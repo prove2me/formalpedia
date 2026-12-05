@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2f.Thm_GlobalTheory_T_contDiff_matrixRightInvariantDerivative
 -- name    : GlobalTheory.T.contDiff_matrixRightInvariantDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:50:29.015463+00:00
 -- url     : https://prove2.me/theorems/482fa3dc-d783-5bf8-9072-0915bbce568c

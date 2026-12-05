@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a5.Thm_GlobalTheory_NLink_RowCDSize_flat_nonneg
 -- name    : GlobalTheory.NLink.RowCDSize.flat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:34:25.812486+00:00
 -- url     : https://prove2.me/theorems/c0a51816-1f90-5985-8ae9-e6d21ddeb66d

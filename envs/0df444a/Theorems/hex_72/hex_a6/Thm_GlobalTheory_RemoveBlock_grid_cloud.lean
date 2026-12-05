@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a6.Thm_GlobalTheory_RemoveBlock_grid_cloud
 -- name    : GlobalTheory.RemoveBlock.grid_cloud
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:23:22.208891+00:00
 -- url     : https://prove2.me/theorems/72a68d6c-0272-53a5-a89a-1b56c9adec83

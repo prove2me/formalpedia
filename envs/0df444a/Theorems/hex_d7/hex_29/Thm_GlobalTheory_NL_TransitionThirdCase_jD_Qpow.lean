@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_29.Thm_GlobalTheory_NL_TransitionThirdCase_jD_Qpow
 -- name    : GlobalTheory.NL.TransitionThirdCase.jD_Qpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:11:02.286485+00:00
 -- url     : https://prove2.me/theorems/d729b283-1c27-51ed-9fd5-ebdf2d00186a

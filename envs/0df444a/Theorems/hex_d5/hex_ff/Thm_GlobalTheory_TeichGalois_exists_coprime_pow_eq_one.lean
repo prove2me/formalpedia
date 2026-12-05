@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ff.Thm_GlobalTheory_TeichGalois_exists_coprime_pow_eq_one
 -- name    : GlobalTheory.TeichGalois.exists_coprime_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:49.875515+00:00
 -- url     : https://prove2.me/theorems/d5ff14ec-904c-5273-a8d7-869f869b2e74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_32.Thm_GlobalTheory_T_exists_finite_local_double_coset_representatives
 -- name    : GlobalTheory.T.exists_finite_local_double_coset_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:59.065828+00:00
 -- url     : https://prove2.me/theorems/6c32c609-182c-5fcc-b593-5f54c9493864

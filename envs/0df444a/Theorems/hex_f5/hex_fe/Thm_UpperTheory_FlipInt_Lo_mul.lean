@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fe.Thm_UpperTheory_FlipInt_Lo_mul
 -- name    : UpperTheory.FlipInt.Lo_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:49:56.090297+00:00
 -- url     : https://prove2.me/theorems/f5fe5bcd-e743-5f84-853d-8286ee28ede1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cd.Thm_GlobalTheory_ThetaRatSum_schA_le
 -- name    : GlobalTheory.ThetaRatSum.schA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:18.23767+00:00
 -- url     : https://prove2.me/theorems/e2cd7329-c177-53fc-a4f4-50e2f319c3d2

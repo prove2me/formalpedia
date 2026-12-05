@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_67.Thm_Kyprianou_Ch07_firstMomentPreservingPositiveTailCollapseMeasureV1
 -- name    : Kyprianou.Ch07.firstMomentPreservingPositiveTailCollapseMeasureV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T18:08:07.484486+00:00
 -- url     : https://prove2.me/theorems/a1678d41-66d0-5328-ae3e-a810abb72f84

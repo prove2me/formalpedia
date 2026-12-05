@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_dd.Thm_GlobalTheory_T_exists_open_subgroup_heckeChar_eq_one
 -- name    : GlobalTheory.T.exists_open_subgroup_heckeChar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:56.254527+00:00
 -- url     : https://prove2.me/theorems/f0dd529b-7296-5df4-995d-10f21d016a6e

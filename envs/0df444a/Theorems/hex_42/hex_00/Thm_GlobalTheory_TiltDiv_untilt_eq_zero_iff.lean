@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_00.Thm_GlobalTheory_TiltDiv_untilt_eq_zero_iff
 -- name    : GlobalTheory.TiltDiv.untilt_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:31.160513+00:00
 -- url     : https://prove2.me/theorems/4200f57b-84bd-5e5c-885a-3958656ff956

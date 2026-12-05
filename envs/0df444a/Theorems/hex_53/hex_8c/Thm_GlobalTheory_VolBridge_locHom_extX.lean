@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8c.Thm_GlobalTheory_VolBridge_locHom_extX
 -- name    : GlobalTheory.VolBridge.locHom_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:58.87512+00:00
 -- url     : https://prove2.me/theorems/538c48c5-62b8-5209-9731-f5c29de42b00

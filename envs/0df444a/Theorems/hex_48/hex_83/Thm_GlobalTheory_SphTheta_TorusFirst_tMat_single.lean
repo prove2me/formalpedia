@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_83.Thm_GlobalTheory_SphTheta_TorusFirst_tMat_single
 -- name    : GlobalTheory.SphTheta.TorusFirst.tMat_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:52.809127+00:00
 -- url     : https://prove2.me/theorems/4883ae5a-a9ed-51e6-9316-3b21d1c2df34

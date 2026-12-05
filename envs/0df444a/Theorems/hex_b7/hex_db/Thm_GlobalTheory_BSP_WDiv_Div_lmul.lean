@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_db.Thm_GlobalTheory_BSP_WDiv_Div_lmul
 -- name    : GlobalTheory.BSP.WDiv.Div.lmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:03.655607+00:00
 -- url     : https://prove2.me/theorems/b7dbe152-e024-57f1-936e-5955896566cc

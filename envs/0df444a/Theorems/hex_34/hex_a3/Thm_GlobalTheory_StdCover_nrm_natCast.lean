@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a3.Thm_GlobalTheory_StdCover_nrm_natCast
 -- name    : GlobalTheory.StdCover.nrm_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:28.027944+00:00
 -- url     : https://prove2.me/theorems/34a37dad-6a31-590b-8d5c-d1e4ec548161

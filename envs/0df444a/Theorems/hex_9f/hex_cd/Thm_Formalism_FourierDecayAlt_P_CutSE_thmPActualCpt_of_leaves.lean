@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_cd.Thm_Formalism_FourierDecayAlt_P_CutSE_thmPActualCpt_of_leaves
 -- name    : Formalism.FourierDecayAlt.P.CutSE.thmPActualCpt_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:34:43.119542+00:00
 -- url     : https://prove2.me/theorems/9fcd76d1-40cf-52cc-a46a-b9c248c0c125

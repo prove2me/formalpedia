@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_26.Thm_GlobalTheory_ScalarExtEig_span_image_ker
 -- name    : GlobalTheory.ScalarExtEig.span_image_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:49.572021+00:00
 -- url     : https://prove2.me/theorems/af2673be-484d-5fb6-ba45-06cf8d8ff2f3

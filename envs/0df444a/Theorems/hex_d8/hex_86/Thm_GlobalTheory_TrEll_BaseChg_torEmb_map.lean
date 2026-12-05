@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_86.Thm_GlobalTheory_TrEll_BaseChg_torEmb_map
 -- name    : GlobalTheory.TrEll.BaseChg.torEmb_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:56.622171+00:00
 -- url     : https://prove2.me/theorems/d886f9b3-29d7-5b03-b0db-7d13114487e4

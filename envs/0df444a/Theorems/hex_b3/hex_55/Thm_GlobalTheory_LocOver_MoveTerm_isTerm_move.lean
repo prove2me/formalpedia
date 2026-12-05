@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_55.Thm_GlobalTheory_LocOver_MoveTerm_isTerm_move
 -- name    : GlobalTheory.LocOver.MoveTerm.isTerm_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:12:26.860535+00:00
 -- url     : https://prove2.me/theorems/b3554185-0909-5836-81ab-d840cbbaff1e

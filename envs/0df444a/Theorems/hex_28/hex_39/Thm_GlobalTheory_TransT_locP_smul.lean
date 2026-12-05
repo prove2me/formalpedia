@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_39.Thm_GlobalTheory_TransT_locP_smul
 -- name    : GlobalTheory.TransT.locP_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:44.836168+00:00
 -- url     : https://prove2.me/theorems/283906ba-4531-539c-ac5e-14c68046c4b5

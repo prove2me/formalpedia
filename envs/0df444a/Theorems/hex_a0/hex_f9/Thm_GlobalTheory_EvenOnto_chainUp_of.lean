@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f9.Thm_GlobalTheory_EvenOnto_chainUp_of
 -- name    : GlobalTheory.EvenOnto.chainUp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:03.31252+00:00
 -- url     : https://prove2.me/theorems/a0f92175-d996-5278-9ff8-70e0807904e0

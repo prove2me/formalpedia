@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f3.Thm_GlobalTheory_StdFrameInv_isIntM_inv
 -- name    : GlobalTheory.StdFrameInv.isIntM_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:15:50.451073+00:00
 -- url     : https://prove2.me/theorems/f3f30a37-e3b6-524f-8587-1ac0a6a9df3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_96.Thm_GlobalTheory_SplitUnitLiftCont_continuous_liftMat
 -- name    : GlobalTheory.SplitUnitLiftCont.continuous_liftMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:56.390476+00:00
 -- url     : https://prove2.me/theorems/b696ab3d-6443-5aa2-956e-e8122b763817

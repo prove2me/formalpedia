@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ba.Thm_GlobalTheory_T_levelMove_moduli_unique_universalTriple
 -- name    : GlobalTheory.T.levelMove_moduli_unique_universalTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T17:44:03.481338+00:00
 -- url     : https://prove2.me/theorems/b1bac8ed-d053-5d59-99fb-ab8cbd8d9c80

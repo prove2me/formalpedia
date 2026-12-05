@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ca.Thm_GlobalTheory_UnitaryChar_ext_real
 -- name    : GlobalTheory.UnitaryChar.ext_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:09.533912+00:00
 -- url     : https://prove2.me/theorems/67ca0225-9c94-5c47-b269-dfcc7e2b5551

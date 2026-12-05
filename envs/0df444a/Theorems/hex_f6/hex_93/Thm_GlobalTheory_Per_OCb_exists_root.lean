@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_93.Thm_GlobalTheory_Per_OCb_exists_root
 -- name    : GlobalTheory.Per.OCb_exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:24.999005+00:00
 -- url     : https://prove2.me/theorems/f6931d43-8b21-5a71-89dd-e23700dc6c9d

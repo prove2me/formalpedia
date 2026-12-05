@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_38.Thm_GlobalTheory_T_isometry_matches_parahoric_levels
 -- name    : GlobalTheory.T.isometry_matches_parahoric_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:32:20.610956+00:00
 -- url     : https://prove2.me/theorems/5d38816e-eeb5-530c-9ca2-dc03f4681319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e4.Thm_GlobalTheory_CharPair_L_actR
 -- name    : GlobalTheory.CharPair.L_actR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:36:30.007153+00:00
 -- url     : https://prove2.me/theorems/4fe46b28-9df3-50a6-968d-72ecb91e67a4

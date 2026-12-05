@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_04.Thm_GlobalTheory_HolDict_Lowering_dominant_of_isKTypeOf
 -- name    : GlobalTheory.HolDict.Lowering.dominant_of_isKTypeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:50.376667+00:00
 -- url     : https://prove2.me/theorems/14049f06-b98d-5edb-8726-9a09be5f1736

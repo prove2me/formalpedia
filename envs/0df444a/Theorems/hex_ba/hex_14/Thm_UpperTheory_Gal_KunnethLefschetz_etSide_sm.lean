@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_14.Thm_UpperTheory_Gal_KunnethLefschetz_etSide_sm
 -- name    : UpperTheory.Gal.KunnethLefschetz.etSide_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:52:17.286106+00:00
 -- url     : https://prove2.me/theorems/ba14ab99-5747-5032-875b-ae2c3c8cacbe

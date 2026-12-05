@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dc.Thm_GlobalTheory_SphPar_exists_prime_notMem
 -- name    : GlobalTheory.SphPar.exists_prime_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:49.664777+00:00
 -- url     : https://prove2.me/theorems/8fdc41cf-a46f-5a59-9f20-4947812188bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ac.Thm_GlobalTheory_TrOffShift_shift_mult
 -- name    : GlobalTheory.TrOffShift.shift_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:11.003333+00:00
 -- url     : https://prove2.me/theorems/3bac9ca5-fb7f-5eea-b51f-2c1720870d70

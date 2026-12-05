@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0d.Thm_GlobalTheory_TrEllMeas_diagH_surjective
 -- name    : GlobalTheory.TrEllMeas.diagH_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:52.616652+00:00
 -- url     : https://prove2.me/theorems/cd0d4381-d95b-576d-b0b9-548ead46a003

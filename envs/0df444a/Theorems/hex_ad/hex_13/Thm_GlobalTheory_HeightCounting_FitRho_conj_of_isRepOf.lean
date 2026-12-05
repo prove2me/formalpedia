@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_13.Thm_GlobalTheory_HeightCounting_FitRho_conj_of_isRepOf
 -- name    : GlobalTheory.HeightCounting.FitRho.conj_of_isRepOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:25.63074+00:00
 -- url     : https://prove2.me/theorems/ad134860-b989-5b07-a807-d584f9807a7b

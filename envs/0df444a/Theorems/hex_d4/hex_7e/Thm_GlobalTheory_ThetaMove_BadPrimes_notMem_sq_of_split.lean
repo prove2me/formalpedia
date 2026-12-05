@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7e.Thm_GlobalTheory_ThetaMove_BadPrimes_notMem_sq_of_split
 -- name    : GlobalTheory.ThetaMove.BadPrimes.notMem_sq_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:32.674992+00:00
 -- url     : https://prove2.me/theorems/d47e6ee2-eb0a-53e3-b72c-2e4198346cf8

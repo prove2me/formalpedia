@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_32.Thm_PositivityTheory_ThKF0_trace_int
 -- name    : PositivityTheory.ThKF0.trace_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:49:24.396388+00:00
 -- url     : https://prove2.me/theorems/8d3240ce-04c3-513e-ad52-77c1362791bd

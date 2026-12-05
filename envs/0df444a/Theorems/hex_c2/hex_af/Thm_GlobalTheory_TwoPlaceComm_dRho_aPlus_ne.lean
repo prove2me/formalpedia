@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_af.Thm_GlobalTheory_TwoPlaceComm_dRho_aPlus_ne
 -- name    : GlobalTheory.TwoPlaceComm.dRho_aPlus_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:36:15.735162+00:00
 -- url     : https://prove2.me/theorems/c2afebd9-2c6a-53ff-bb4b-195dba3d5323

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7f.Thm_GlobalTheory_SphPar_lab_of_div
 -- name    : GlobalTheory.SphPar.lab_of_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:31:56.036055+00:00
 -- url     : https://prove2.me/theorems/6e7f605f-6141-503b-9d5e-d8454b798094

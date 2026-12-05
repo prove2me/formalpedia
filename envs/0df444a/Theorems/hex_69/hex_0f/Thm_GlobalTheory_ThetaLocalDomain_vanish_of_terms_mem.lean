@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0f.Thm_GlobalTheory_ThetaLocalDomain_vanish_of_terms_mem
 -- name    : GlobalTheory.ThetaLocalDomain.vanish_of_terms_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:06.478008+00:00
 -- url     : https://prove2.me/theorems/690fb888-6f8d-5f7b-b67d-0f0fd73fe392

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e9.Thm_GlobalTheory_SphTheta_isBorelU_inv_mixeq
 -- name    : GlobalTheory.SphTheta.isBorelU_inv_mixeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:34.08471+00:00
 -- url     : https://prove2.me/theorems/8ce962d4-57aa-5495-ae9b-9fb39ac63832

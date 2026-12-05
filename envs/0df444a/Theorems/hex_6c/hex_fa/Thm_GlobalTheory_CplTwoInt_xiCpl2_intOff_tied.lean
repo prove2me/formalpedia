@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fa.Thm_GlobalTheory_CplTwoInt_xiCpl2_intOff_tied
 -- name    : GlobalTheory.CplTwoInt.xiCpl2_intOff_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:24:59.750372+00:00
 -- url     : https://prove2.me/theorems/6cfab9f6-266d-5f3e-8f14-6e41a4e0c126

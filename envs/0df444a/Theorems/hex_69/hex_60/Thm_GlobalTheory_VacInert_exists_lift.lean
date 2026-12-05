@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_60.Thm_GlobalTheory_VacInert_exists_lift
 -- name    : GlobalTheory.VacInert.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:39.651564+00:00
 -- url     : https://prove2.me/theorems/6960a21b-b97d-5e79-bca7-2ef0ab90b816

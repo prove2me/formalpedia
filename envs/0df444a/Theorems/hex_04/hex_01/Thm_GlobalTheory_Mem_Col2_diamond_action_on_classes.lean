@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_01.Thm_GlobalTheory_Mem_Col2_diamond_action_on_classes
 -- name    : GlobalTheory.Mem.Col2.diamond_action_on_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:48:57.759483+00:00
 -- url     : https://prove2.me/theorems/0401393d-e760-5783-a2c5-5ac7beaec790

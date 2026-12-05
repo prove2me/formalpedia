@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b8.Thm_GlobalTheory_Mem_SJ_Read_ofTie_dcPt_iff
 -- name    : GlobalTheory.Mem.SJ.Read.ofTie_dcPt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:15:41.383764+00:00
 -- url     : https://prove2.me/theorems/b0b8c699-0620-5215-9dc4-e90c826fc8ba

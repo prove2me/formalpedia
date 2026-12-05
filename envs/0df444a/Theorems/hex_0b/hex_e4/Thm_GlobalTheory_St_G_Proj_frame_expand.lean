@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e4.Thm_GlobalTheory_St_G_Proj_frame_expand
 -- name    : GlobalTheory.St.G.Proj.frame_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:39.689559+00:00
 -- url     : https://prove2.me/theorems/0be4637d-f2cf-5b59-bd8a-c3197248c199

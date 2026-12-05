@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e1.Thm_GlobalTheory_RatCurve_exists_rational_curve
 -- name    : GlobalTheory.RatCurve.exists_rational_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:22.862739+00:00
 -- url     : https://prove2.me/theorems/bae12a19-0279-5e2e-b088-d7f6b81ff9d2

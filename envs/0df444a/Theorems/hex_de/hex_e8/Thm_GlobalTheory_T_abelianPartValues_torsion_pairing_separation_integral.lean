@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e8.Thm_GlobalTheory_T_abelianPartValues_torsion_pairing_separation_integral
 -- name    : GlobalTheory.T.abelianPartValues_torsion_pairing_separation_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T08:28:11.448257+00:00
 -- url     : https://prove2.me/theorems/dee89c9a-a09f-5217-a288-54fb404d82c8

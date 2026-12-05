@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d2.Thm_GlobalTheory_St_G_LvlZero_prVec_sub_one_mulVec
 -- name    : GlobalTheory.St.G.LvlZero.prVec_sub_one_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:06.751593+00:00
 -- url     : https://prove2.me/theorems/94d26557-9646-59bd-b426-0841e1223f04

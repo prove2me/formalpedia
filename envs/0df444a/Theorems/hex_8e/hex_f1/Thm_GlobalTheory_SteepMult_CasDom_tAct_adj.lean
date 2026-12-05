@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f1.Thm_GlobalTheory_SteepMult_CasDom_tAct_adj
 -- name    : GlobalTheory.SteepMult.CasDom.tAct_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:14.640375+00:00
 -- url     : https://prove2.me/theorems/8ef137cc-8a0d-5f4c-88b4-fde731b78eab

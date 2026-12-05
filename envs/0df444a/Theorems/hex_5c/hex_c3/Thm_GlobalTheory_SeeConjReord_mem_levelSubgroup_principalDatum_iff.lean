@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c3.Thm_GlobalTheory_SeeConjReord_mem_levelSubgroup_principalDatum_iff
 -- name    : GlobalTheory.SeeConjReord.mem_levelSubgroup_principalDatum_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:55:49.87635+00:00
 -- url     : https://prove2.me/theorems/5cc31669-d089-540c-aa7e-9c42715b374f

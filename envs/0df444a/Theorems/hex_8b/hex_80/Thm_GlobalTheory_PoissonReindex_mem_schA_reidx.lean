@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_80.Thm_GlobalTheory_PoissonReindex_mem_schA_reidx
 -- name    : GlobalTheory.PoissonReindex.mem_schA_reidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:35.838026+00:00
 -- url     : https://prove2.me/theorems/8b802822-99b3-5740-a13e-1d74c3468470

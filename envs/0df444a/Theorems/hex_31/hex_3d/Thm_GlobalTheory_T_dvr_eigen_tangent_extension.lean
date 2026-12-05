@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3d.Thm_GlobalTheory_T_dvr_eigen_tangent_extension
 -- name    : GlobalTheory.T.dvr_eigen_tangent_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:27.684775+00:00
 -- url     : https://prove2.me/theorems/313d7e4d-6e31-5190-a51f-cc513b9bc8f9

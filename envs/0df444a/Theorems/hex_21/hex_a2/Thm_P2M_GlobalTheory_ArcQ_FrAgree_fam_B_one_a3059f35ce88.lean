@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a2.Thm_P2M_GlobalTheory_ArcQ_FrAgree_fam_B_one_a3059f35ce88
 -- name    : P2M_GlobalTheory_ArcQ_FrAgree_fam_B_one_a3059f35ce88
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:27.12075+00:00
 -- url     : https://prove2.me/theorems/21a21e94-2dd2-58bb-9244-e8fff168cb6b

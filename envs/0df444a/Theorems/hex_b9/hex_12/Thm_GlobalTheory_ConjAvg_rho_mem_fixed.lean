@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_ConjAvg_rho_mem_fixed
 -- name    : GlobalTheory.ConjAvg.rho_mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:12:49.272318+00:00
 -- url     : https://prove2.me/theorems/b9120c1a-c3e2-56e0-8ff2-42871b6fcd04

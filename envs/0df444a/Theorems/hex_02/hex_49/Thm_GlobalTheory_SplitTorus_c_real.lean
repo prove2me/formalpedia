@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_49.Thm_GlobalTheory_SplitTorus_c_real
 -- name    : GlobalTheory.SplitTorus.c_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:50.237546+00:00
 -- url     : https://prove2.me/theorems/0249a2d0-2f28-5dc6-990e-f34bcf7aab35

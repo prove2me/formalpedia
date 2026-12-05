@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4d.Thm_GlobalTheory_SeeConjReord_blockTri_all
 -- name    : GlobalTheory.SeeConjReord.blockTri_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:03.604044+00:00
 -- url     : https://prove2.me/theorems/554dbbae-27a6-5c17-933c-2f8a7af50585

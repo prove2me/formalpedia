@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_11.Thm_GlobalTheory_HatNF_hats_prod_mem_nfSpan
 -- name    : GlobalTheory.HatNF.hats_prod_mem_nfSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:16:42.309877+00:00
 -- url     : https://prove2.me/theorems/061121df-88ad-512f-9fc3-4be977556005

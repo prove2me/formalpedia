@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_05.Thm_GlobalTheory_IntTerm_exists_norm_eq
 -- name    : GlobalTheory.IntTerm.exists_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:31.894816+00:00
 -- url     : https://prove2.me/theorems/3d059e9c-9cca-5866-8830-57b8c7bcc7e8

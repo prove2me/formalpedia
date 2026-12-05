@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_74.Thm_PI_AprimeInfW_isOpen_units_tens
 -- name    : PI.AprimeInfW.isOpen_units_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:34.083517+00:00
 -- url     : https://prove2.me/theorems/5374cb79-ab08-50da-9460-7f74ec04526e

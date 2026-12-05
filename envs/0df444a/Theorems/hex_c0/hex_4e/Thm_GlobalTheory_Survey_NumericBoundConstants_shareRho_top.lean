@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4e.Thm_GlobalTheory_Survey_NumericBoundConstants_shareRho_top
 -- name    : GlobalTheory.Survey.NumericBoundConstants.shareRho_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:08.432795+00:00
 -- url     : https://prove2.me/theorems/c04e4376-c8cc-57b5-b166-1e75cd26fe01

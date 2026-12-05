@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_35.Thm_GlobalTheory_LKRes_ResSplit_comp_inclK
 -- name    : GlobalTheory.LKRes.ResSplit.comp_inclK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:15:51.901526+00:00
 -- url     : https://prove2.me/theorems/5235bd99-7dad-50d3-9379-75b39dfe6a10

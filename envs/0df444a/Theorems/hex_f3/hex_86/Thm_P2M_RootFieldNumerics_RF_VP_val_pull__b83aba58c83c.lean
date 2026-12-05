@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_86.Thm_P2M_RootFieldNumerics_RF_VP_val_pull__b83aba58c83c
 -- name    : P2M_RootFieldNumerics_RF_VP_val_pull__b83aba58c83c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:01:56.118156+00:00
 -- url     : https://prove2.me/theorems/f38615b2-497e-5e32-abbb-6fcede0977ea

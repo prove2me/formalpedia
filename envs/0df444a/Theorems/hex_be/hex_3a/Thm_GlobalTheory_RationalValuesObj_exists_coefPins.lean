@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3a.Thm_GlobalTheory_RationalValuesObj_exists_coefPins
 -- name    : GlobalTheory.RationalValuesObj.exists_coefPins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:10.846482+00:00
 -- url     : https://prove2.me/theorems/be3a2fdc-6127-544c-be1f-a2749ebb5d94

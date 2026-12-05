@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_48.Thm_GlobalTheory_SerreSections_exists_sum_norm_le
 -- name    : GlobalTheory.SerreSections.exists_sum_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:11:51.24996+00:00
 -- url     : https://prove2.me/theorems/a9482213-9cc0-5f2b-a07e-1652b493c844

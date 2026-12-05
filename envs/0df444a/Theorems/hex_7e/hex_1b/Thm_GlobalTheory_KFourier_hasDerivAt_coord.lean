@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1b.Thm_GlobalTheory_KFourier_hasDerivAt_coord
 -- name    : GlobalTheory.KFourier.hasDerivAt_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:53:07.643931+00:00
 -- url     : https://prove2.me/theorems/7e1b4028-2aab-5443-982c-6e31942f93e3

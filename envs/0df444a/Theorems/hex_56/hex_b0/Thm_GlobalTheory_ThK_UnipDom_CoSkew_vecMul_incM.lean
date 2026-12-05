@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b0.Thm_GlobalTheory_ThK_UnipDom_CoSkew_vecMul_incM
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.vecMul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:16.820117+00:00
 -- url     : https://prove2.me/theorems/56b00a51-bd95-571c-b92d-917ac0708301

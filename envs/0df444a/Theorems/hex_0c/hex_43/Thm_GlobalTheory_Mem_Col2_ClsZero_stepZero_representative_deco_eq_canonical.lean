@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_43.Thm_GlobalTheory_Mem_Col2_ClsZero_stepZero_representative_deco_eq_canonical
 -- name    : GlobalTheory.Mem.Col2.ClsZero.stepZero_representative_deco_eq_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:17:04.524721+00:00
 -- url     : https://prove2.me/theorems/0c436e6e-7187-5ee1-8c45-f2eee935345a

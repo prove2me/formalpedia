@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_91.Thm_GlobalTheory_CapFrame_frame_glRel
 -- name    : GlobalTheory.CapFrame.frame_glRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:21.835154+00:00
 -- url     : https://prove2.me/theorems/6d91e1d9-69eb-5969-83b2-3a0a1d7d3cd7

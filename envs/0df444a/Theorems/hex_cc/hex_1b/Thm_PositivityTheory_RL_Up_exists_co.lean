@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1b.Thm_PositivityTheory_RL_Up_exists_co
 -- name    : PositivityTheory.RL.Up.exists_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:02:09.763118+00:00
 -- url     : https://prove2.me/theorems/cc1b6036-0ad4-57bf-b35f-bd955b4b9822

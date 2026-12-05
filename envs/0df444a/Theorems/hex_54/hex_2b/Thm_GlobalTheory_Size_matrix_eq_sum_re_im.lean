@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2b.Thm_GlobalTheory_Size_matrix_eq_sum_re_im
 -- name    : GlobalTheory.Size.matrix_eq_sum_re_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:08.845552+00:00
 -- url     : https://prove2.me/theorems/542bf191-a5a0-5fb6-bc69-4290f5ea5c43

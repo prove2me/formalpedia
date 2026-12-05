@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_46.Thm_GlobalTheory_RowPar_splitEmb_eq
 -- name    : GlobalTheory.RowPar.splitEmb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:48.082185+00:00
 -- url     : https://prove2.me/theorems/9e4633e0-4f8f-5830-9694-28505e530d4a

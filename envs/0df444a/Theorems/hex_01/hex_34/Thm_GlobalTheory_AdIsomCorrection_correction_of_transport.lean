@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_34.Thm_GlobalTheory_AdIsomCorrection_correction_of_transport
 -- name    : GlobalTheory.AdIsomCorrection.correction_of_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:43:17.446597+00:00
 -- url     : https://prove2.me/theorems/013487f1-97f5-543b-b599-70bf21c79850

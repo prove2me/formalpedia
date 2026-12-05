@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_57.Thm_GlobalTheory_MultAction_act_mem
 -- name    : GlobalTheory.MultAction.act_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:52.319742+00:00
 -- url     : https://prove2.me/theorems/d457ce89-9d66-5c78-bbba-bcfe492ba99d

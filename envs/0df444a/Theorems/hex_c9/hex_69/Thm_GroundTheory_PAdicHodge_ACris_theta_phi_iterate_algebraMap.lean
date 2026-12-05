@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_69.Thm_GroundTheory_PAdicHodge_ACris_theta_phi_iterate_algebraMap
 -- name    : GroundTheory.PAdicHodge.ACris.theta_phi_iterate_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:26:54.937106+00:00
 -- url     : https://prove2.me/theorems/c96907c0-8b5a-523a-a4ed-90be2635e689

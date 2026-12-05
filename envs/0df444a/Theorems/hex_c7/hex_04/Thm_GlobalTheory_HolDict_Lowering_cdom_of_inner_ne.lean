@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_04.Thm_GlobalTheory_HolDict_Lowering_cdom_of_inner_ne
 -- name    : GlobalTheory.HolDict.Lowering.cdom_of_inner_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:38.552225+00:00
 -- url     : https://prove2.me/theorems/c704a9bc-ef2c-5119-b9b7-7230cc830cec

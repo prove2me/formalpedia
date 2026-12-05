@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9c.Thm_GlobalTheory_Mem_R3_reFace_pins
 -- name    : GlobalTheory.Mem.R3.reFace_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:19:52.450755+00:00
 -- url     : https://prove2.me/theorems/979c1454-fc5e-5023-99a6-f12e5f6e7527

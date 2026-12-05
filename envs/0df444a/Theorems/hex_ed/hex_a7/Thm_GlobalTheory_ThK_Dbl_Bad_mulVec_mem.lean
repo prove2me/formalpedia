@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a7.Thm_GlobalTheory_ThK_Dbl_Bad_mulVec_mem
 -- name    : GlobalTheory.ThK.Dbl.Bad.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:01:20.914479+00:00
 -- url     : https://prove2.me/theorems/eda7b1b7-7af2-5369-9253-c7d071463864

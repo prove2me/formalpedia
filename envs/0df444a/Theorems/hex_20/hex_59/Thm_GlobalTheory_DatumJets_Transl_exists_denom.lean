@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_59.Thm_GlobalTheory_DatumJets_Transl_exists_denom
 -- name    : GlobalTheory.DatumJets.Transl.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:07:20.648486+00:00
 -- url     : https://prove2.me/theorems/205938c8-47b2-5f3f-a6e7-066c8e7eb447

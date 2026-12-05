@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_21.Thm_GlobalTheory_SheafCycle_dim_closure_le_suppDim
 -- name    : GlobalTheory.SheafCycle.dim_closure_le_suppDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:46:08.593555+00:00
 -- url     : https://prove2.me/theorems/38212087-184c-5ecd-8ef5-cc34458ce93f

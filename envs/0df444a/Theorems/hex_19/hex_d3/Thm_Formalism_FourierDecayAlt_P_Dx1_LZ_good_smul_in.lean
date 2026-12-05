@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d3.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_good_smul_in
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.good_smul_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:41:08.769165+00:00
 -- url     : https://prove2.me/theorems/19d35113-0da3-58c7-a1df-d9a61f1a772c

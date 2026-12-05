@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a6.Thm_GlobalTheory_Unfold_StdDual_es_mem
 -- name    : GlobalTheory.Unfold.StdDual.es_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:15.616591+00:00
 -- url     : https://prove2.me/theorems/dea6a431-f464-5c54-b57d-91f8d42d94bf

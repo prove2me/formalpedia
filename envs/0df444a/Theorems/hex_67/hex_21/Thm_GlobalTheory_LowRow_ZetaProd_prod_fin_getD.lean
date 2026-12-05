@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_21.Thm_GlobalTheory_LowRow_ZetaProd_prod_fin_getD
 -- name    : GlobalTheory.LowRow.ZetaProd.prod_fin_getD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:13.139489+00:00
 -- url     : https://prove2.me/theorems/67213804-0b0b-5227-a142-06b563c66140

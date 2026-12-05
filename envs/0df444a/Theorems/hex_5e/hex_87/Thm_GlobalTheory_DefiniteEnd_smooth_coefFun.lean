@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_87.Thm_GlobalTheory_DefiniteEnd_smooth_coefFun
 -- name    : GlobalTheory.DefiniteEnd.smooth_coefFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:29:40.17089+00:00
 -- url     : https://prove2.me/theorems/5e874faa-a7de-50de-aa7e-fd9065bb0ede

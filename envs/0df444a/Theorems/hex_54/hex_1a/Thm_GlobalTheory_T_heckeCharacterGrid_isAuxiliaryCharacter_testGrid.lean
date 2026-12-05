@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1a.Thm_GlobalTheory_T_heckeCharacterGrid_isAuxiliaryCharacter_testGrid
 -- name    : GlobalTheory.T.heckeCharacterGrid_isAuxiliaryCharacter_testGrid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:05.836438+00:00
 -- url     : https://prove2.me/theorems/541a4102-ee6b-5609-a2b9-940038850cfe

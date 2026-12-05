@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b0.Thm_GlobalTheory_IdTorus_frameTorMat_mul_inv
 -- name    : GlobalTheory.IdTorus.frameTorMat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:47.807754+00:00
 -- url     : https://prove2.me/theorems/60b0b421-a97d-52ba-bc66-fe4a41760e5f

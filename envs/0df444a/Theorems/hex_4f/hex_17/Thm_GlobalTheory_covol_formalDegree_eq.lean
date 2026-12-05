@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_17.Thm_GlobalTheory_covol_formalDegree_eq
 -- name    : GlobalTheory.covol_formalDegree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:54.518761+00:00
 -- url     : https://prove2.me/theorems/4f17fff4-6211-5872-a712-4be0b94047d9

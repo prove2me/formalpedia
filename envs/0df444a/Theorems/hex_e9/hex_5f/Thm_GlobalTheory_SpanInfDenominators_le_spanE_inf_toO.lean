@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5f.Thm_GlobalTheory_SpanInfDenominators_le_spanE_inf_toO
 -- name    : GlobalTheory.SpanInfDenominators.le_spanE_inf_toO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:45.785231+00:00
 -- url     : https://prove2.me/theorems/e95f14f3-eef0-5612-99d5-0e31d586b3b1

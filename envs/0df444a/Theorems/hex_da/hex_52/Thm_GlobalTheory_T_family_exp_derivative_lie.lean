@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_52.Thm_GlobalTheory_T_family_exp_derivative_lie
 -- name    : GlobalTheory.T.family_exp_derivative_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:56.170607+00:00
 -- url     : https://prove2.me/theorems/da5249f5-fa14-593f-ab6f-c05dda3dcf13

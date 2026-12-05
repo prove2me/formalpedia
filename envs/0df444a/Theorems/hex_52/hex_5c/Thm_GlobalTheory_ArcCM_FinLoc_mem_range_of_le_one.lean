@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5c.Thm_GlobalTheory_ArcCM_FinLoc_mem_range_of_le_one
 -- name    : GlobalTheory.ArcCM.FinLoc.mem_range_of_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:51.438122+00:00
 -- url     : https://prove2.me/theorems/525cec01-3db1-53a8-ab3a-f9bf0dc56148

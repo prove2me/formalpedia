@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_de.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_prod_gR
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.prod_gR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:04:58.251496+00:00
 -- url     : https://prove2.me/theorems/91de7aba-3d5f-5bbd-a536-9bc82c062216

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_01.Thm_P2M_PositivityTheory_Rg_Sw_HSt_CR_toBlocks___mul__89683e68d649
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_CR_toBlocks___mul__89683e68d649
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:12.548765+00:00
 -- url     : https://prove2.me/theorems/2e01ef5c-3fcb-5dc3-be05-adbf47cfec90

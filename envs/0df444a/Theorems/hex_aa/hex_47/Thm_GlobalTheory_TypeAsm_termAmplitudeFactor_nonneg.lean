@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_47.Thm_GlobalTheory_TypeAsm_termAmplitudeFactor_nonneg
 -- name    : GlobalTheory.TypeAsm.termAmplitudeFactor_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:07.74449+00:00
 -- url     : https://prove2.me/theorems/aa4767bb-c2fd-519e-826f-cbb27178bdb5

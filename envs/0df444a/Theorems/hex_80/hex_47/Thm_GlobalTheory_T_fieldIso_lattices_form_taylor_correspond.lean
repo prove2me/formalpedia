@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_47.Thm_GlobalTheory_T_fieldIso_lattices_form_taylor_correspond
 -- name    : GlobalTheory.T.fieldIso_lattices_form_taylor_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:34.318149+00:00
 -- url     : https://prove2.me/theorems/8047b7de-6972-57fb-8cbd-6a42d4716747

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8c.Thm_GlobalTheory_T_geometricallyConnected_descends_to_finitelyGenerated
 -- name    : GlobalTheory.T.geometricallyConnected_descends_to_finitelyGenerated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:50:32.114602+00:00
 -- url     : https://prove2.me/theorems/808c954e-0159-5245-bde0-201344201e47

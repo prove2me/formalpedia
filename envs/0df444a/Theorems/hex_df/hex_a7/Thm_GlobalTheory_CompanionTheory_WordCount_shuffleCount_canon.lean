@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a7.Thm_GlobalTheory_CompanionTheory_WordCount_shuffleCount_canon
 -- name    : GlobalTheory.CompanionTheory.WordCount.shuffleCount_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:59.605629+00:00
 -- url     : https://prove2.me/theorems/dfa7785f-8b33-58ef-89d8-dfc81f2b2717

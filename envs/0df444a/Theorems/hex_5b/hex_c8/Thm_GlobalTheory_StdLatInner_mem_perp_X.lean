@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c8.Thm_GlobalTheory_StdLatInner_mem_perp_X
 -- name    : GlobalTheory.StdLatInner.mem_perp_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:57.407253+00:00
 -- url     : https://prove2.me/theorems/5bc8e03e-3723-563b-953f-cc1b6c1b3bcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_72.Thm_PositivityTheory_ThKG_Loc_Iwa_selfDual_of
 -- name    : PositivityTheory.ThKG.Loc.Iwa.selfDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:50:47.070694+00:00
 -- url     : https://prove2.me/theorems/fc7247a1-db54-56f5-9804-50fa1fa0c033

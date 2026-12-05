@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_62.Thm_GlobalTheory_ArInt_nefFib_of_primeField
 -- name    : GlobalTheory.ArInt.nefFib_of_primeField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:08:50.6144+00:00
 -- url     : https://prove2.me/theorems/2762ad63-7f0a-58f4-83ac-9e075a4366b1

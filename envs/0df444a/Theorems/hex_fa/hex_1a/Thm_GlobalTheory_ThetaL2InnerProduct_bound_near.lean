@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1a.Thm_GlobalTheory_ThetaL2InnerProduct_bound_near
 -- name    : GlobalTheory.ThetaL2InnerProduct.bound_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:37.277127+00:00
 -- url     : https://prove2.me/theorems/fa1a964a-cea5-59f8-920f-55a798dde773

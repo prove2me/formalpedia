@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_de.Thm_GlobalTheory_SecRelation_aeval_mem_sec
 -- name    : GlobalTheory.SecRelation.aeval_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:43.307558+00:00
 -- url     : https://prove2.me/theorems/73decca8-1201-540a-912c-aa5ee8451585

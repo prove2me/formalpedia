@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2d.Thm_GlobalTheory_T_fully_split_primes_density_one
 -- name    : GlobalTheory.T.fully_split_primes_density_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:15.737653+00:00
 -- url     : https://prove2.me/theorems/e42d03c3-afd8-555f-8420-bed7b0dace63

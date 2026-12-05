@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4d.Thm_GlobalTheory_CompanionTheory_CatPrism_prism_last_comp_succAbove_zero
 -- name    : GlobalTheory.CompanionTheory.CatPrism.prism_last_comp_succAbove_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:47.618305+00:00
 -- url     : https://prove2.me/theorems/d24d62b4-161a-5608-94b1-fdc00cba437e

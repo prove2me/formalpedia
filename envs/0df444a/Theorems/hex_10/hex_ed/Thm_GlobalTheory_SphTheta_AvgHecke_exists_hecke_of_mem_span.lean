@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ed.Thm_GlobalTheory_SphTheta_AvgHecke_exists_hecke_of_mem_span
 -- name    : GlobalTheory.SphTheta.AvgHecke.exists_hecke_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:27.19207+00:00
 -- url     : https://prove2.me/theorems/10ed6c9d-c771-5150-9d1b-72b5905aaee3

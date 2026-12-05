@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f3.Thm_Formalism_L2_KerInert_MMOnb_PZ_sub
 -- name    : Formalism.L2.KerInert.MMOnb.PZ_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:27.885854+00:00
 -- url     : https://prove2.me/theorems/43f3ee8b-c67c-5190-bc72-300a30aeb238

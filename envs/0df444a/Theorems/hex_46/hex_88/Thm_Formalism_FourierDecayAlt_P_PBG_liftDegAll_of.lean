@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_88.Thm_Formalism_FourierDecayAlt_P_PBG_liftDegAll_of
 -- name    : Formalism.FourierDecayAlt.P.PBG.liftDegAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:11:48.516635+00:00
 -- url     : https://prove2.me/theorems/468834ea-c73c-51f2-8711-395c59126eca

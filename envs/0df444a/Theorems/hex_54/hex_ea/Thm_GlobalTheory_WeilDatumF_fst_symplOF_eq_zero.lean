@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ea.Thm_GlobalTheory_WeilDatumF_fst_symplOF_eq_zero
 -- name    : GlobalTheory.WeilDatumF.fst_symplOF_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:47.45442+00:00
 -- url     : https://prove2.me/theorems/54ea5f12-ff40-5b20-a9c1-9cc477e50e9f

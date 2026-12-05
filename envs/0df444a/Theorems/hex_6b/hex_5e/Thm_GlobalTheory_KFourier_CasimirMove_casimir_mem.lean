@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_GlobalTheory_KFourier_CasimirMove_casimir_mem
 -- name    : GlobalTheory.KFourier.CasimirMove.casimir_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:38.290415+00:00
 -- url     : https://prove2.me/theorems/6b5e9637-5c70-585c-9243-ce0b2aea4d58

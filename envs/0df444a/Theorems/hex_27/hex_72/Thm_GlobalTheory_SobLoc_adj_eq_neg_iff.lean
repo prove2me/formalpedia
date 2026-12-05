@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_72.Thm_GlobalTheory_SobLoc_adj_eq_neg_iff
 -- name    : GlobalTheory.SobLoc.adj_eq_neg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:14.628795+00:00
 -- url     : https://prove2.me/theorems/27724b2a-b724-5ec2-83b2-0aec431ab4c5

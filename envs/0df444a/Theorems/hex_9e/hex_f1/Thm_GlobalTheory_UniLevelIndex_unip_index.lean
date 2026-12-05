@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f1.Thm_GlobalTheory_UniLevelIndex_unip_index
 -- name    : GlobalTheory.UniLevelIndex.unip_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:25.064712+00:00
 -- url     : https://prove2.me/theorems/9ef110c4-3198-50db-83b5-4ea654bf8a0c

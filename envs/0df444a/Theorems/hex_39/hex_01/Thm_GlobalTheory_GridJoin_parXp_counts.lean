@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_01.Thm_GlobalTheory_GridJoin_parXp_counts
 -- name    : GlobalTheory.GridJoin.parXp_counts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:48.573943+00:00
 -- url     : https://prove2.me/theorems/3901e904-6492-5841-9280-32090ef88063

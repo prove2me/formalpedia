@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_16.Thm_GlobalTheory_TopInv_prod_det_add
 -- name    : GlobalTheory.TopInv.prod_det_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:24.393396+00:00
 -- url     : https://prove2.me/theorems/9116bbc9-79a1-5e56-89e0-37998107b897

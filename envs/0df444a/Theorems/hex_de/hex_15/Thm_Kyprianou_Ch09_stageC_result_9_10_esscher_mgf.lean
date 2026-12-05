@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_15.Thm_Kyprianou_Ch09_stageC_result_9_10_esscher_mgf
 -- name    : Kyprianou.Ch09.stageC_result_9_10_esscher_mgf
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:34.742947+00:00
 -- url     : https://prove2.me/theorems/de15d46d-fe58-505d-8af4-53d7c7df225a

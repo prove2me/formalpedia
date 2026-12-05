@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9c.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullback_totalSpaceMap
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isPullback_totalSpaceMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:52:50.784039+00:00
 -- url     : https://prove2.me/theorems/c19c5d58-815e-5bc7-8a06-7714667f36c0

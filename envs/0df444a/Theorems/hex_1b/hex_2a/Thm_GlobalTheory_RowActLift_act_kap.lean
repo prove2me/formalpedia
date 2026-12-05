@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2a.Thm_GlobalTheory_RowActLift_act_kap
 -- name    : GlobalTheory.RowActLift.act_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:18.926033+00:00
 -- url     : https://prove2.me/theorems/1b2a3f54-0946-533a-b288-5e56f6d56951

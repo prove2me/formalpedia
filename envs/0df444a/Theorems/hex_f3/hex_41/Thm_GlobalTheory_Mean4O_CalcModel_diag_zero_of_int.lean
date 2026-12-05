@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_GlobalTheory_Mean4O_CalcModel_diag_zero_of_int
 -- name    : GlobalTheory.Mean4O.CalcModel.diag_zero_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:39.378563+00:00
 -- url     : https://prove2.me/theorems/f3415214-d61f-586c-ba47-cfecb8315571

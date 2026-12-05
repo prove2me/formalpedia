@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_70.Thm_Formalism_L2_Col_colVal_isLattice
 -- name    : Formalism.L2.Col.colVal_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T12:50:24.825249+00:00
 -- url     : https://prove2.me/theorems/077018eb-ccb1-511b-92d8-a93eee5439d6

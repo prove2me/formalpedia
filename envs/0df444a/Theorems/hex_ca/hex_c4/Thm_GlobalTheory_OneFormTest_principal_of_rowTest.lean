@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c4.Thm_GlobalTheory_OneFormTest_principal_of_rowTest
 -- name    : GlobalTheory.OneFormTest.principal_of_rowTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:48.401478+00:00
 -- url     : https://prove2.me/theorems/cac46d70-706c-5b31-951f-43e75472a17a

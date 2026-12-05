@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_42.Thm_PositivityTheory_SiegelWeilFormula_Avac_row_zero
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.row_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:17:23.866431+00:00
 -- url     : https://prove2.me/theorems/a242e30f-c9e0-59d1-81bb-7e90471a97d8

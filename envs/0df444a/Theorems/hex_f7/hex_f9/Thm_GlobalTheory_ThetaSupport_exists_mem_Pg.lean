@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f9.Thm_GlobalTheory_ThetaSupport_exists_mem_Pg
 -- name    : GlobalTheory.ThetaSupport.exists_mem_Pg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:11.341969+00:00
 -- url     : https://prove2.me/theorems/f7f9b37f-d7f1-52e5-ae9a-e7379b330bf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_60.Thm_GlobalTheory_SelfDualFinite_BR_symm
 -- name    : GlobalTheory.SelfDualFinite.BR_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:50:54.031144+00:00
 -- url     : https://prove2.me/theorems/2260672f-8011-566f-9e87-56ffeeb09783

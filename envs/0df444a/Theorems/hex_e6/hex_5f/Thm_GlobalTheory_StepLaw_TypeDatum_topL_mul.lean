@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5f.Thm_GlobalTheory_StepLaw_TypeDatum_topL_mul
 -- name    : GlobalTheory.StepLaw.TypeDatum.topL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:57:49.652149+00:00
 -- url     : https://prove2.me/theorems/e65f8e9c-8b23-5baf-9581-def96dede2c1

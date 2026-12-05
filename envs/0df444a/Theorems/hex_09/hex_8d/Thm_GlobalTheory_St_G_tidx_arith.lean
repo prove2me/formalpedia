@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8d.Thm_GlobalTheory_St_G_tidx_arith
 -- name    : GlobalTheory.St.G.tidx_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:18:58.459223+00:00
 -- url     : https://prove2.me/theorems/098dbca5-d517-5028-8b27-464ca89ca4f7

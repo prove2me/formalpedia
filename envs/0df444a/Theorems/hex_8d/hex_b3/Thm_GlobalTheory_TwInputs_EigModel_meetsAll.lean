@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b3.Thm_GlobalTheory_TwInputs_EigModel_meetsAll
 -- name    : GlobalTheory.TwInputs.EigModel.meetsAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:15.314679+00:00
 -- url     : https://prove2.me/theorems/8db3b262-cc78-55bf-8bff-305d23aac035

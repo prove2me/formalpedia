@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_75.Thm_GlobalTheory_Unfold_CntC_adapt_mapLF
 -- name    : GlobalTheory.Unfold.CntC.adapt_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:42.891969+00:00
 -- url     : https://prove2.me/theorems/8a753d1e-9675-51f1-9341-a314ddf25ef1

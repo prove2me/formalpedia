@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5d.Thm_GlobalTheory_T_unitary_lie_one_parameter_isRealOneParamSubgroupAdelic
 -- name    : GlobalTheory.T.unitary_lie_one_parameter_isRealOneParamSubgroupAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:08.413697+00:00
 -- url     : https://prove2.me/theorems/c65d892b-a72e-5c4f-932c-92bd86ba1140

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e7.Thm_GroundTheory_Global_IdeleClassLimit_isMulCommutative_galFixed
 -- name    : GroundTheory.Global.IdeleClassLimit.isMulCommutative_galFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:35.294479+00:00
 -- url     : https://prove2.me/theorems/e1e7ffa5-ba3e-5bfa-b97d-fdd7cb0f5579

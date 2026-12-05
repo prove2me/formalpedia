@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9c.Thm_GlobalTheory_UnitaryPerturbation_one_add_smul_mem_unitary
 -- name    : GlobalTheory.UnitaryPerturbation.one_add_smul_mem_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:00.204938+00:00
 -- url     : https://prove2.me/theorems/d79ce0c0-cb8e-527b-9e23-71e894beeaeb

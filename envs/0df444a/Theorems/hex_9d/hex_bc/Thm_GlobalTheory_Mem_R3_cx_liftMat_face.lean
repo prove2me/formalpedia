@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bc.Thm_GlobalTheory_Mem_R3_cx_liftMat_face
 -- name    : GlobalTheory.Mem.R3.cx_liftMat_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:13.342483+00:00
 -- url     : https://prove2.me/theorems/9dbcfea4-15cc-501c-af26-b3d09c73a8f7

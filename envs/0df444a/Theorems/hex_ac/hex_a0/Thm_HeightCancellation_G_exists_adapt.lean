@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a0.Thm_HeightCancellation_G_exists_adapt
 -- name    : HeightCancellation.G.exists_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:38.93964+00:00
 -- url     : https://prove2.me/theorems/aca06e2c-70e5-550d-8708-a665e6d298b7

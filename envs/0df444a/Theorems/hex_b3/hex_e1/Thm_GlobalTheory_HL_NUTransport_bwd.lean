@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e1.Thm_GlobalTheory_HL_NUTransport_bwd
 -- name    : GlobalTheory.HL.NUTransport.bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:14:27.252689+00:00
 -- url     : https://prove2.me/theorems/b3e1c8cc-435d-53b9-87b3-84b35ca3654c

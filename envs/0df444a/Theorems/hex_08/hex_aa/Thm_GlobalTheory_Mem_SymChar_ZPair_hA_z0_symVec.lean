@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_GlobalTheory_Mem_SymChar_ZPair_hA_z0_symVec
 -- name    : GlobalTheory.Mem.SymChar.ZPair.hA_z0_symVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:03:22.036335+00:00
 -- url     : https://prove2.me/theorems/08aae557-a78f-5f82-ae4e-b66850b28574

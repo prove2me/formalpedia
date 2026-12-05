@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_53.Thm_GlobalTheory_DefU_admitted_C_right
 -- name    : GlobalTheory.DefU.admitted.C_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:20.999817+00:00
 -- url     : https://prove2.me/theorems/19533bbd-5dcb-585f-bee8-2c222700ab2a

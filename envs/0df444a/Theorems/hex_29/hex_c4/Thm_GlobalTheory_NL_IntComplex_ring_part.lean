@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c4.Thm_GlobalTheory_NL_IntComplex_ring_part
 -- name    : GlobalTheory.NL.IntComplex.ring_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:23:25.139744+00:00
 -- url     : https://prove2.me/theorems/29c45194-af30-5ed8-a25c-fd0ea86ff307

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c3.Thm_GlobalTheory_GenMass_isUnit_ringInverse_of_ne
 -- name    : GlobalTheory.GenMass.isUnit_ringInverse_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:00.02623+00:00
 -- url     : https://prove2.me/theorems/acc38841-241a-5905-a3e1-3f09f4fc62a8

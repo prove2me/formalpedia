@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_85.Thm_PositivityTheory_RgHe_Dec_flip_discrete_series_holds
 -- name    : PositivityTheory.RgHe.Dec.flip_discrete_series_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:02:08.207088+00:00
 -- url     : https://prove2.me/theorems/08854a22-6300-4721-8d26-6edd4ff2b566

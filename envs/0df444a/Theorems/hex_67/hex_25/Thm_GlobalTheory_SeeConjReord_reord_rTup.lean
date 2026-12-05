@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_25.Thm_GlobalTheory_SeeConjReord_reord_rTup
 -- name    : GlobalTheory.SeeConjReord.reord_rTup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:51:25.912476+00:00
 -- url     : https://prove2.me/theorems/67256708-8f3f-519e-b6b5-5b574b12a88b

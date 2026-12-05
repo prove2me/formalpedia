@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bb.Thm_GlobalTheory_VacMoveLow_om_keep_vac
 -- name    : GlobalTheory.VacMoveLow.om_keep_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:22:19.543237+00:00
 -- url     : https://prove2.me/theorems/02bb97b9-32f5-5748-bbde-0eb02788ea4f

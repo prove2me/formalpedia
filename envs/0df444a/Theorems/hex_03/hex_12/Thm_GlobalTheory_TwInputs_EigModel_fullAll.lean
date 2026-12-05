@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_12.Thm_GlobalTheory_TwInputs_EigModel_fullAll
 -- name    : GlobalTheory.TwInputs.EigModel.fullAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:15.01431+00:00
 -- url     : https://prove2.me/theorems/0312ae08-1c9a-5c88-95fe-7a84d77d61c8

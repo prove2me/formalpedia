@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_24.Thm_GlobalTheory_SignInnerAdjoint_word_adj
 -- name    : GlobalTheory.SignInnerAdjoint.word_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:37.335172+00:00
 -- url     : https://prove2.me/theorems/c624c26f-6cd0-5413-8ecf-beb1bed46195

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9a.Thm_GlobalTheory_LzExist_exists_lz_serEq
 -- name    : GlobalTheory.LzExist.exists_lz_serEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:50:03.890601+00:00
 -- url     : https://prove2.me/theorems/349a485a-d9ff-561c-816a-93e3ea77cb17

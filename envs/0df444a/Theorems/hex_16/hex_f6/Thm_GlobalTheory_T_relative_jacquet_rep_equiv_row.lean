@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f6.Thm_GlobalTheory_T_relative_jacquet_rep_equiv_row
 -- name    : GlobalTheory.T.relative_jacquet_rep_equiv_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:37:11.503655+00:00
 -- url     : https://prove2.me/theorems/16f69008-1c8b-5e4a-bf8b-7a408e44b5d9

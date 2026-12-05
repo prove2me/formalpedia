@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_78.Thm_GlobalTheory_TopSpan_exists_rowForm
 -- name    : GlobalTheory.TopSpan.exists_rowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:05.403946+00:00
 -- url     : https://prove2.me/theorems/1d78b21a-0053-5579-aa3a-729a1076d47c

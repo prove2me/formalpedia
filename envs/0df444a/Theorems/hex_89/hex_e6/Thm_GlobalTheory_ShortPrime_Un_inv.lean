@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e6.Thm_GlobalTheory_ShortPrime_Un_inv
 -- name    : GlobalTheory.ShortPrime.Un.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:06.617733+00:00
 -- url     : https://prove2.me/theorems/89e674ba-a712-5dbd-a2e3-6ecc50f1b5c1

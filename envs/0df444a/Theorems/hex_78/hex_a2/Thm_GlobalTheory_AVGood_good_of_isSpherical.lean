@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a2.Thm_GlobalTheory_AVGood_good_of_isSpherical
 -- name    : GlobalTheory.AVGood.good_of_isSpherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:46:55.783922+00:00
 -- url     : https://prove2.me/theorems/78a238a5-d1f0-5603-bf15-9d7e09d09e58

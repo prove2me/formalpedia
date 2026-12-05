@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_64.Thm_GlobalTheory_TrEll_GamAlg_commute_mulMat
 -- name    : GlobalTheory.TrEll.GamAlg.commute_mulMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:32.04031+00:00
 -- url     : https://prove2.me/theorems/f16435f0-efbb-528d-a9b2-f3a8967cd16f

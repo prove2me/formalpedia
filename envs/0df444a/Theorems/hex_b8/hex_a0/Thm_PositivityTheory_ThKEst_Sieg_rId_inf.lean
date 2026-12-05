@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a0.Thm_PositivityTheory_ThKEst_Sieg_rId_inf
 -- name    : PositivityTheory.ThKEst.Sieg.rId_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:36.918952+00:00
 -- url     : https://prove2.me/theorems/b8a02f23-5b97-5189-810d-71cd27a9f417

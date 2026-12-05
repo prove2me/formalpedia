@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9c.Thm_GlobalTheory_AdIsom_SelfDualGlue_mem_glueLat_iff
 -- name    : GlobalTheory.AdIsom.SelfDualGlue.mem_glueLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:00:13.096454+00:00
 -- url     : https://prove2.me/theorems/319c064b-616d-5079-82e3-12c7288f0d5d

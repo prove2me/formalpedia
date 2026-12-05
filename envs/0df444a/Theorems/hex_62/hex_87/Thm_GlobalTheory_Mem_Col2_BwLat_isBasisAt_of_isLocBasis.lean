@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_87.Thm_GlobalTheory_Mem_Col2_BwLat_isBasisAt_of_isLocBasis
 -- name    : GlobalTheory.Mem.Col2.BwLat.isBasisAt_of_isLocBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:18:57.917755+00:00
 -- url     : https://prove2.me/theorems/6287efb9-d4b4-5c76-97cd-8579d32226ab

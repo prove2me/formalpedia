@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bc.Thm_PositivityTheory_ThKG_Loc_Cone_Id_cj_inv
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.cj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:07.104411+00:00
 -- url     : https://prove2.me/theorems/94bc3607-ef14-524b-bed1-189e6c66fbfc

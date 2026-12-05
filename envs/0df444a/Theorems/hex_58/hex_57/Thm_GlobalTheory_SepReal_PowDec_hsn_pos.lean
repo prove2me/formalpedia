@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_57.Thm_GlobalTheory_SepReal_PowDec_hsn_pos
 -- name    : GlobalTheory.SepReal.PowDec.hsn_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:01.646654+00:00
 -- url     : https://prove2.me/theorems/585738f0-b544-5e05-9fad-acc5e5116985

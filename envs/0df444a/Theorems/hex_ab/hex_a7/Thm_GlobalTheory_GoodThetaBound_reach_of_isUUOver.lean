@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a7.Thm_GlobalTheory_GoodThetaBound_reach_of_isUUOver
 -- name    : GlobalTheory.GoodThetaBound.reach_of_isUUOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:37:14.306386+00:00
 -- url     : https://prove2.me/theorems/aba7b255-ff0d-5e76-ba52-0d9f3f9c44bc

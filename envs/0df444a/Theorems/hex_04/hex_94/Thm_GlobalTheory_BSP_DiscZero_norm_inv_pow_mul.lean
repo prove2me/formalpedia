@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_94.Thm_GlobalTheory_BSP_DiscZero_norm_inv_pow_mul
 -- name    : GlobalTheory.BSP.DiscZero.norm_inv_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:21:23.063939+00:00
 -- url     : https://prove2.me/theorems/049443c4-44f9-561d-8cb8-75732d997ac0

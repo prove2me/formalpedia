@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f3.Thm_GlobalTheory_HodgeAt_mul_eq_mul_phiS
 -- name    : GlobalTheory.HodgeAt.mul_eq_mul_phiS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:03.850833+00:00
 -- url     : https://prove2.me/theorems/d1f3d91b-b317-50be-8554-fe691c6cfab6

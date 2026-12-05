@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3c.Thm_GlobalTheory_T_smoothing_affine_family_eq_integral_kernel
 -- name    : GlobalTheory.T.smoothing_affine_family_eq_integral_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:17.685482+00:00
 -- url     : https://prove2.me/theorems/b63c4358-038c-5f07-8172-d687dffeded0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9c.Thm_GlobalTheory_ValuesTorsion_exists_basis
 -- name    : GlobalTheory.ValuesTorsion.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T08:10:06.160428+00:00
 -- url     : https://prove2.me/theorems/3e9c8b0a-d751-5ccd-9988-6d7f362a44e3

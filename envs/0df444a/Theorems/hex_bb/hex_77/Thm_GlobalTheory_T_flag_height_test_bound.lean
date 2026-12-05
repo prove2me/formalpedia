@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_77.Thm_GlobalTheory_T_flag_height_test_bound
 -- name    : GlobalTheory.T.flag_height_test_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:36.669314+00:00
 -- url     : https://prove2.me/theorems/bb77e232-2038-5947-8d06-11bfe1df60a5

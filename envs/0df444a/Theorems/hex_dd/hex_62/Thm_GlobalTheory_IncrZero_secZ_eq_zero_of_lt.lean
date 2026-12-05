@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_62.Thm_GlobalTheory_IncrZero_secZ_eq_zero_of_lt
 -- name    : GlobalTheory.IncrZero.secZ_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:34:06.444594+00:00
 -- url     : https://prove2.me/theorems/dd62933a-fb24-583a-aa87-4f83e9fd4d0f

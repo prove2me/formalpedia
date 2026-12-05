@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2e.Thm_GlobalTheory_UT_WeilAbelianPart_exists_theta
 -- name    : GlobalTheory.UT.WeilAbelianPart.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:07.803802+00:00
 -- url     : https://prove2.me/theorems/ce2e6f38-9020-59f8-b2cb-7b94f231a99c

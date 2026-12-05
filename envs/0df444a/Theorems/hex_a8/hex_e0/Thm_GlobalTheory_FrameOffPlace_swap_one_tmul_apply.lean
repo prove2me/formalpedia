@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e0.Thm_GlobalTheory_FrameOffPlace_swap_one_tmul_apply
 -- name    : GlobalTheory.FrameOffPlace.swap_one_tmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:55.96194+00:00
 -- url     : https://prove2.me/theorems/a8e08cf6-26d4-5538-b62b-15eb36028dba

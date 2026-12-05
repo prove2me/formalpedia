@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_39.Thm_GlobalTheory_Mem_Col2_IndEq_perO_gmap
 -- name    : GlobalTheory.Mem.Col2.IndEq.perO_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:48:46.461476+00:00
 -- url     : https://prove2.me/theorems/3e3931dd-98e7-52d6-936a-e7ef1902f92b

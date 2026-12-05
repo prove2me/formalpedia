@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ec.Thm_CrystallineSemistableComparison_HT_sub_square
 -- name    : CrystallineSemistableComparison.HT.sub_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:02.81822+00:00
 -- url     : https://prove2.me/theorems/80ecfcff-e9d1-5da7-804a-2bd0adbf7f1a

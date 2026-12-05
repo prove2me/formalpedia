@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_81.Thm_GlobalTheory_St_G_Stabk_key1
 -- name    : GlobalTheory.St.G.Stabk.key1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:22:06.12971+00:00
 -- url     : https://prove2.me/theorems/228167d7-14f5-5e5c-863d-05ea49dd24d6

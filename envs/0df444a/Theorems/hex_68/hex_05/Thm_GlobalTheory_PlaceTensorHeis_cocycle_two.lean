@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_05.Thm_GlobalTheory_PlaceTensorHeis_cocycle_two
 -- name    : GlobalTheory.PlaceTensorHeis.cocycle_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:24.043722+00:00
 -- url     : https://prove2.me/theorems/680526c1-d02c-5844-aada-05326d93f47c

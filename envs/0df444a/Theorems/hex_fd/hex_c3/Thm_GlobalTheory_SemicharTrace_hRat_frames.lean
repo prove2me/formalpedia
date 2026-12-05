@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c3.Thm_GlobalTheory_SemicharTrace_hRat_frames
 -- name    : GlobalTheory.SemicharTrace.hRat_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:08:14.723233+00:00
 -- url     : https://prove2.me/theorems/fdc3a631-53b4-515b-ba54-ef92b9414ae7

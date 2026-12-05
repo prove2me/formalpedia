@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bf.Thm_GlobalTheory_TrFinite_finite_ratEmb_mem
 -- name    : GlobalTheory.TrFinite.finite_ratEmb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:56.843632+00:00
 -- url     : https://prove2.me/theorems/4bbf883f-ee66-5475-a2c8-b8e73f229f96

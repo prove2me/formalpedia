@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ed.Thm_GlobalTheory_CompanionTheory_CFin_Tri_witt_blockTriangular
 -- name    : GlobalTheory.CompanionTheory.CFin.Tri.witt_blockTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:20:17.289963+00:00
 -- url     : https://prove2.me/theorems/02ed87a0-4834-53fb-bf4b-ee1ddcaa8d7c

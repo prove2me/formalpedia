@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0f.Thm_GlobalTheory_WtInterlaceC_descEnum_last
 -- name    : GlobalTheory.WtInterlaceC.descEnum_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:40.733661+00:00
 -- url     : https://prove2.me/theorems/6f0f73aa-e181-5bd5-98c3-f442e20097c2

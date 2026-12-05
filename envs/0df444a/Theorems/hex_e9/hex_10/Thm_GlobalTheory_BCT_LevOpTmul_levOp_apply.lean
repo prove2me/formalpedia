@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_10.Thm_GlobalTheory_BCT_LevOpTmul_levOp_apply
 -- name    : GlobalTheory.BCT.LevOpTmul.levOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:09.794488+00:00
 -- url     : https://prove2.me/theorems/e9104202-4f2e-5bc2-80c3-e76df5c775d6

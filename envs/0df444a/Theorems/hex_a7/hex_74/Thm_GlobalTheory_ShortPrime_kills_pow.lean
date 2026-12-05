@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_74.Thm_GlobalTheory_ShortPrime_kills_pow
 -- name    : GlobalTheory.ShortPrime.kills_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:03:28.170461+00:00
 -- url     : https://prove2.me/theorems/a774afa2-b86c-5c16-be3d-654af2df6870

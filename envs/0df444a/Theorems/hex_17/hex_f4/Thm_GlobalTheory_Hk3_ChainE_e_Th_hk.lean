@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f4.Thm_GlobalTheory_Hk3_ChainE_e_Th_hk
 -- name    : GlobalTheory.Hk3.ChainE.e_Th_hk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:19:37.386593+00:00
 -- url     : https://prove2.me/theorems/17f45ef1-121f-50d3-baf4-81adf685bdc3

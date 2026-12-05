@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_21.Thm_GlobalTheory_SplitLinear_add_mem_parts
 -- name    : GlobalTheory.SplitLinear.add_mem_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:36.543197+00:00
 -- url     : https://prove2.me/theorems/ef211bfd-9a94-5215-9447-f6c05fdc581f

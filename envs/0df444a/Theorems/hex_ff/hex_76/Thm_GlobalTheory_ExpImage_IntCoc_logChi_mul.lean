@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_76.Thm_GlobalTheory_ExpImage_IntCoc_logChi_mul
 -- name    : GlobalTheory.ExpImage.IntCoc.logChi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:19:07.314941+00:00
 -- url     : https://prove2.me/theorems/ff76b6bf-9bc7-51de-a717-e10024b7618b

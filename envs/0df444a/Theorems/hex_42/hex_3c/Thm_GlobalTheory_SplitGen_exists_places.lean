@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3c.Thm_GlobalTheory_SplitGen_exists_places
 -- name    : GlobalTheory.SplitGen.exists_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:03.140473+00:00
 -- url     : https://prove2.me/theorems/423c273e-654f-5d03-9ce6-9a6a8843929f

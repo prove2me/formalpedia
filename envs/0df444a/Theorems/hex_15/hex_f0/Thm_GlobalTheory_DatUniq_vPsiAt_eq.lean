@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f0.Thm_GlobalTheory_DatUniq_vPsiAt_eq
 -- name    : GlobalTheory.DatUniq.vPsiAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:28:23.593593+00:00
 -- url     : https://prove2.me/theorems/15f05836-65b7-55de-89fd-452e401d67d3

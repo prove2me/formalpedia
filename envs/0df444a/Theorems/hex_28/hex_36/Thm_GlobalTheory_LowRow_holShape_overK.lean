@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_36.Thm_GlobalTheory_LowRow_holShape_overK
 -- name    : GlobalTheory.LowRow.holShape_overK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:51.92188+00:00
 -- url     : https://prove2.me/theorems/283697d6-78ce-5ac3-9a87-acabf79cfd72

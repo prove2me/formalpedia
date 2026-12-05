@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8b.Thm_GlobalTheory_T_flag_analytic_data_fubini_study
 -- name    : GlobalTheory.T.flag_analytic_data_fubini_study
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:28.824222+00:00
 -- url     : https://prove2.me/theorems/198b68e6-a079-5e5b-916d-1575423068eb

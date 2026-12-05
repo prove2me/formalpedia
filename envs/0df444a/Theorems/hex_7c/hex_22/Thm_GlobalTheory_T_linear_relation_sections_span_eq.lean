@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_22.Thm_GlobalTheory_T_linear_relation_sections_span_eq
 -- name    : GlobalTheory.T.linear_relation_sections_span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:53.71117+00:00
 -- url     : https://prove2.me/theorems/7c22ecea-be6f-53c1-a47f-c22e4ff3ff23

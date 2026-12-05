@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5a.Thm_GlobalTheory_T_frame_stabilizer_flag_criterion
 -- name    : GlobalTheory.T.frame_stabilizer_flag_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:16:05.528506+00:00
 -- url     : https://prove2.me/theorems/d05aa889-1e1d-5369-a122-32919c5666dd

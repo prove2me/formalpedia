@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_07.Thm_GlobalTheory_ArchRec_JointTransfer_symm_mem_upq
 -- name    : GlobalTheory.ArchRec.JointTransfer.symm_mem_upq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:38.780066+00:00
 -- url     : https://prove2.me/theorems/360770fa-0a26-5e8c-bf3f-3221f1b54e25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_83.Thm_GlobalTheory_StalkLength_length_stalk_pushforward_genericPoint
 -- name    : GlobalTheory.StalkLength.length_stalk_pushforward_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:09:01.548918+00:00
 -- url     : https://prove2.me/theorems/738360dd-09ed-5eb5-8e52-3af98d153cc2

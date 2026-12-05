@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_de.Thm_Gp91_GlobalTheory_BesselOrth_norm_integral_inner_le
 -- name    : Gp91.GlobalTheory.BesselOrth.norm_integral_inner_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:16.45887+00:00
 -- url     : https://prove2.me/theorems/2cde9a6e-6a9c-55fa-9982-291195d41241

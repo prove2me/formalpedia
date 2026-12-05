@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8a.Thm_GlobalTheory_T_exists_integral_model_rep_coeffRing
 -- name    : GlobalTheory.T.exists_integral_model_rep_coeffRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:05.446253+00:00
 -- url     : https://prove2.me/theorems/9e8a21c1-8e83-5ff6-9623-c023c1c11e89

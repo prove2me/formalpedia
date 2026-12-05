@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_08.Thm_GlobalTheory_TwTrLin_A_fixed
 -- name    : GlobalTheory.TwTrLin.A_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:55.849244+00:00
 -- url     : https://prove2.me/theorems/5008a39e-7738-5fdb-9b38-f0cd2a7d69c2

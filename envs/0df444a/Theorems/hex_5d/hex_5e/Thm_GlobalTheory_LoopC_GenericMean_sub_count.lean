@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5e.Thm_GlobalTheory_LoopC_GenericMean_sub_count
 -- name    : GlobalTheory.LoopC.GenericMean.sub_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:01:16.7632+00:00
 -- url     : https://prove2.me/theorems/5d5eae26-a228-537a-82e5-4b7a60a18d5c

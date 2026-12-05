@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_53.Thm_GlobalTheory_St_G_ColChar_iota_symm_inv_g
 -- name    : GlobalTheory.St.G.ColChar.iota_symm_inv_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:34.355356+00:00
 -- url     : https://prove2.me/theorems/a3534231-d677-5d26-9b2a-9b60c1f2a1b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cb.Thm_GlobalTheory_T_holomorphic_isBigO_of_half_power_bound
 -- name    : GlobalTheory.T.holomorphic_isBigO_of_half_power_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:17.809094+00:00
 -- url     : https://prove2.me/theorems/21cbd6e8-ca5d-5214-a738-806b8f64b1b4

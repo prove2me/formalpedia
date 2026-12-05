@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5a.Thm_GlobalTheory_Mem_ChiDet_tildeD_eq_chiId
 -- name    : GlobalTheory.Mem.ChiDet.tildeD_eq_chiId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:42:50.584155+00:00
 -- url     : https://prove2.me/theorems/475a0042-9280-51ed-9f5a-039b3092e5a6

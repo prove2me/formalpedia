@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b0.Thm_GlobalTheory_CompanionTheory_QSplitPf_qSplitOf
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.qSplitOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:38:44.899224+00:00
 -- url     : https://prove2.me/theorems/39b0b6df-b3fd-51d4-846c-f08cbf19e98b

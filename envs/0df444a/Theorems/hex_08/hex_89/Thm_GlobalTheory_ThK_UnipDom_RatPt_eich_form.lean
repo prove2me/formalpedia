@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_89.Thm_GlobalTheory_ThK_UnipDom_RatPt_eich_form
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.eich_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:18:07.420788+00:00
 -- url     : https://prove2.me/theorems/088918da-d484-58c5-8486-c813b4d1a4be

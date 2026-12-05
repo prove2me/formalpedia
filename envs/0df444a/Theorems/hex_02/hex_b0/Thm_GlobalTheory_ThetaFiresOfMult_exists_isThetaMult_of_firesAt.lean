@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b0.Thm_GlobalTheory_ThetaFiresOfMult_exists_isThetaMult_of_firesAt
 -- name    : GlobalTheory.ThetaFiresOfMult.exists_isThetaMult_of_firesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:51.560691+00:00
 -- url     : https://prove2.me/theorems/02b0ffbe-688d-5e6c-ab13-5627b11e1db1

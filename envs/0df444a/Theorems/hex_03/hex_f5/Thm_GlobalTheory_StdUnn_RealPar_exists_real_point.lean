@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f5.Thm_GlobalTheory_StdUnn_RealPar_exists_real_point
 -- name    : GlobalTheory.StdUnn.RealPar.exists_real_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:36.525721+00:00
 -- url     : https://prove2.me/theorems/03f503ee-5285-54ca-bdd6-b03c7ac3fe57

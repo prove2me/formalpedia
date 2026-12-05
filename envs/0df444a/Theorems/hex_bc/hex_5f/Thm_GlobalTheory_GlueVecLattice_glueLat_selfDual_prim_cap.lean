@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5f.Thm_GlobalTheory_GlueVecLattice_glueLat_selfDual_prim_cap
 -- name    : GlobalTheory.GlueVecLattice.glueLat_selfDual_prim_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:54:12.853745+00:00
 -- url     : https://prove2.me/theorems/bc5fec53-39e9-59e8-aca5-e52629adce5c

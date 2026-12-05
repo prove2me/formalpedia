@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f6.Thm_GlobalTheory_ShortTimesTheta_card_cover
 -- name    : GlobalTheory.ShortTimesTheta.card_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:54.010483+00:00
 -- url     : https://prove2.me/theorems/3ff686f7-7a37-513d-b6e0-1eb6a18334f1

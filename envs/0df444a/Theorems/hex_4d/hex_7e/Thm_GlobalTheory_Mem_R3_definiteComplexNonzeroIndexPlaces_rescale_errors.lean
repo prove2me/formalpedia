@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7e.Thm_GlobalTheory_Mem_R3_definiteComplexNonzeroIndexPlaces_rescale_errors
 -- name    : GlobalTheory.Mem.R3.definiteComplexNonzeroIndexPlaces_rescale_errors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:12:23.353161+00:00
 -- url     : https://prove2.me/theorems/4d7e4895-803c-5851-8cef-bff03ca126f9

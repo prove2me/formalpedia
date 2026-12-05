@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a3.Thm_GlobalTheory_CombAtGood_pure_mem_schA
 -- name    : GlobalTheory.CombAtGood.pure_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:55:25.390498+00:00
 -- url     : https://prove2.me/theorems/62a3ad3e-cd27-5785-b94c-953532889bb6

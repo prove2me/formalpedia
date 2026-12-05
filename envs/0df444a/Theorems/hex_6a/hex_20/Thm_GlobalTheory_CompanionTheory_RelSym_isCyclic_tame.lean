@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_20.Thm_GlobalTheory_CompanionTheory_RelSym_isCyclic_tame
 -- name    : GlobalTheory.CompanionTheory.RelSym.isCyclic_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:35.188127+00:00
 -- url     : https://prove2.me/theorems/6a20233d-d062-5dff-9092-1653bd1b4660

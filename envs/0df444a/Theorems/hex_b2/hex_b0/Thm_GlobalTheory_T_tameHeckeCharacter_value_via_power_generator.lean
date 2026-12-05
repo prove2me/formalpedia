@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b0.Thm_GlobalTheory_T_tameHeckeCharacter_value_via_power_generator
 -- name    : GlobalTheory.T.tameHeckeCharacter_value_via_power_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:02.794942+00:00
 -- url     : https://prove2.me/theorems/b2b0123e-9ad9-51a6-8d30-36dda488117d

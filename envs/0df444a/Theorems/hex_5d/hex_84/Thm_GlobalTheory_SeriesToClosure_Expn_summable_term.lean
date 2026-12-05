@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_84.Thm_GlobalTheory_SeriesToClosure_Expn_summable_term
 -- name    : GlobalTheory.SeriesToClosure.Expn.summable_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:59.676848+00:00
 -- url     : https://prove2.me/theorems/5d848f05-765c-547e-b1b1-8d2a3bf80dbc

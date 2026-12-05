@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f6.Thm_GlobalTheory_HWL_Coord_continuous_Lg
 -- name    : GlobalTheory.HWL.Coord.continuous_Lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:10:01.085472+00:00
 -- url     : https://prove2.me/theorems/82f63397-722a-5998-98a6-e422786f096f

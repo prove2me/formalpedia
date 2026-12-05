@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4f.Thm_GlobalTheory_HolFrameLift_differentiableOn_inv
 -- name    : GlobalTheory.HolFrameLift.differentiableOn_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:38:43.438946+00:00
 -- url     : https://prove2.me/theorems/614f3d6f-5e53-5caa-b777-2001a541a436

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_98.Thm_GlobalTheory_SplitGen_good_of_support
 -- name    : GlobalTheory.SplitGen.good_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:50.373343+00:00
 -- url     : https://prove2.me/theorems/219822f5-a796-5fca-af6e-9b4d5e9279e0

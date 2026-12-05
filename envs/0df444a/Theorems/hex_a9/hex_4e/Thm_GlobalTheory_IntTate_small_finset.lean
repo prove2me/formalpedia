@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4e.Thm_GlobalTheory_IntTate_small_finset
 -- name    : GlobalTheory.IntTate.small_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:38:01.772168+00:00
 -- url     : https://prove2.me/theorems/a94e6019-a279-54a6-8763-88253b3fb83e

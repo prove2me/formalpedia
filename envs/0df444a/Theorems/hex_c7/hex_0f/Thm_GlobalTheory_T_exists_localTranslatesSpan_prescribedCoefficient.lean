@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0f.Thm_GlobalTheory_T_exists_localTranslatesSpan_prescribedCoefficient
 -- name    : GlobalTheory.T.exists_localTranslatesSpan_prescribedCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:27.150522+00:00
 -- url     : https://prove2.me/theorems/c70f6043-a795-5243-a59c-6605b5c05c1e

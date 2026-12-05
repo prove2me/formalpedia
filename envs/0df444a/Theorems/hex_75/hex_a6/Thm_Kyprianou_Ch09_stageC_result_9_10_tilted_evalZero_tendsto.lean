@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a6.Thm_Kyprianou_Ch09_stageC_result_9_10_tilted_evalZero_tendsto
 -- name    : Kyprianou.Ch09.stageC_result_9_10_tilted_evalZero_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:39.755742+00:00
 -- url     : https://prove2.me/theorems/75a610e2-838f-5961-b82f-2fa488f6ae8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_15.Thm_GlobalTheory_SymBridge_EntryBases_scE_of_lt
 -- name    : GlobalTheory.SymBridge.EntryBases.scE_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:16.981484+00:00
 -- url     : https://prove2.me/theorems/df15c510-ba49-5a8c-901c-2cc60043ba4a

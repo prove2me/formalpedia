@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_PositivityTheory_SiegelWeilFormula_KWhit_lin_thetaSum_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.lin_thetaSum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:51:47.573734+00:00
 -- url     : https://prove2.me/theorems/7fd64381-b453-5f02-8e52-f758f72cbc4a

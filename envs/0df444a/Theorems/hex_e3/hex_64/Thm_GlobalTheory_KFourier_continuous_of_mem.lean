@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_64.Thm_GlobalTheory_KFourier_continuous_of_mem
 -- name    : GlobalTheory.KFourier.continuous_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:52.26421+00:00
 -- url     : https://prove2.me/theorems/e364585d-e184-5c17-8f4e-ed08ca988af4

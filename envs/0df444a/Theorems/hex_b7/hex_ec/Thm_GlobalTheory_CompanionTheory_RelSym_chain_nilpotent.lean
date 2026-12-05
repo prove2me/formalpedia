@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ec.Thm_GlobalTheory_CompanionTheory_RelSym_chain_nilpotent
 -- name    : GlobalTheory.CompanionTheory.RelSym.chain_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:41.653919+00:00
 -- url     : https://prove2.me/theorems/b7ec6d4b-f7aa-5d75-8116-52dedc6fcd8a

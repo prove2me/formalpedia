@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_21.Thm_GlobalTheory_RegSch_Inhab_cols_mul_rows
 -- name    : GlobalTheory.RegSch.Inhab.cols_mul_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:57.61923+00:00
 -- url     : https://prove2.me/theorems/be21ccf6-f238-5604-a76c-e04052c2ce67

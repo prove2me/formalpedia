@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7e.Thm_GlobalTheory_ConjAvg_isHecke_smul
 -- name    : GlobalTheory.ConjAvg.isHecke_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:07.64538+00:00
 -- url     : https://prove2.me/theorems/1e7e8ae1-2d45-5a81-9309-582b6f7e2061

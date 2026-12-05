@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e7.Thm_GlobalTheory_Mem_Col2_PerConj_jM_mem
 -- name    : GlobalTheory.Mem.Col2.PerConj.jM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:35.517419+00:00
 -- url     : https://prove2.me/theorems/48e71e90-319b-537e-985f-31f1ae51d1a3

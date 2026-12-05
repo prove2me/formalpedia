@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_65.Thm_GlobalTheory_CompanionTheory_RelSym_comm_sup
 -- name    : GlobalTheory.CompanionTheory.RelSym.comm_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:04:05.873302+00:00
 -- url     : https://prove2.me/theorems/6c65d550-d773-528e-b18b-d9e87188e541

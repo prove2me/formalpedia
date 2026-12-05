@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fb.Thm_GlobalTheory_MatrixDescent_mem_span_iff_vecMul
 -- name    : GlobalTheory.MatrixDescent.mem_span_iff_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:47.383703+00:00
 -- url     : https://prove2.me/theorems/a2fbcc08-5bfb-55cb-a807-7ac47509e4f3

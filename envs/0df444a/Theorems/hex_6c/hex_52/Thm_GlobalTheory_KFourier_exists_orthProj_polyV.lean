@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_52.Thm_GlobalTheory_KFourier_exists_orthProj_polyV
 -- name    : GlobalTheory.KFourier.exists_orthProj_polyV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:08:01.273011+00:00
 -- url     : https://prove2.me/theorems/6c52a707-1705-5106-88cc-beaefbdf2bb4

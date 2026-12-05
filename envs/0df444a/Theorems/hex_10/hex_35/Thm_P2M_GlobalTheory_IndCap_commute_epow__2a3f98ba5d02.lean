@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_35.Thm_P2M_GlobalTheory_IndCap_commute_epow__2a3f98ba5d02
 -- name    : P2M_GlobalTheory_IndCap_commute_epow__2a3f98ba5d02
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:50:04.072266+00:00
 -- url     : https://prove2.me/theorems/10357fdc-5aa4-57bf-ba9b-db4bfa3908e7

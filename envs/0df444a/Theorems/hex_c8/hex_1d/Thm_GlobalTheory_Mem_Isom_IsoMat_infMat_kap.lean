@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1d.Thm_GlobalTheory_Mem_Isom_IsoMat_infMat_kap
 -- name    : GlobalTheory.Mem.Isom.IsoMat.infMat_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:56.172052+00:00
 -- url     : https://prove2.me/theorems/c81d3559-4594-5f7d-a13f-9e5fc9056960

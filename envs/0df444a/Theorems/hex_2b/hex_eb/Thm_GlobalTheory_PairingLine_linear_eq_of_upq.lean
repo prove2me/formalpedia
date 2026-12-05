@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_eb.Thm_GlobalTheory_PairingLine_linear_eq_of_upq
 -- name    : GlobalTheory.PairingLine.linear_eq_of_upq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:20.243185+00:00
 -- url     : https://prove2.me/theorems/2beb66e4-16dc-5e39-8193-d937b837cd87

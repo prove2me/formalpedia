@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_42.Thm_GlobalTheory_PureMatch_Transport_phiA_trM
 -- name    : GlobalTheory.PureMatch.Transport.phiA_trM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:02:39.673902+00:00
 -- url     : https://prove2.me/theorems/6c42ee3b-c272-539a-ae07-dd0a73055ead

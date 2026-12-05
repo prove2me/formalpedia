@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f0.Thm_GlobalTheory_ThK_Dbl_Dense_pf_mem
 -- name    : GlobalTheory.ThK.Dbl.Dense.pf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:47:53.996338+00:00
 -- url     : https://prove2.me/theorems/baf08b36-bb97-58a0-8bd5-b5d2c367fad7

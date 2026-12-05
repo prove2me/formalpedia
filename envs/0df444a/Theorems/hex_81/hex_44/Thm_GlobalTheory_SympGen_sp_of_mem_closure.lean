@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_44.Thm_GlobalTheory_SympGen_sp_of_mem_closure
 -- name    : GlobalTheory.SympGen.sp_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:56.538422+00:00
 -- url     : https://prove2.me/theorems/81448cc1-2bdc-53e7-be1f-2096a982d465

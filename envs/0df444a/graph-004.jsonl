@@ -22883,8 +22883,8 @@
 {"parent": "CompanionTheory.D.gk.HwAlg.eq_smul_of_weight", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.eq_smul_of_weight", "child": "Formalism.FourierDecayAlt.P.Qx2.PolyFam.at", "via": ["solution"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.eq_smul_of_weight", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.D.gk.HwAlg.gen_mem", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.HwAlg.gen_mem", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["statement"]}
+{"parent": "CompanionTheory.D.gk.HwAlg.gen_mem", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.HwAlg.gen_mem", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.hOp_of_diag", "child": "CompanionTheory.D.gk.HwAlg.word_cons", "via": ["solution"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.hOp_of_diag", "child": "CompanionTheory.D.gk.HwAlg.word_nil", "via": ["solution"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.hOp_of_diag", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["solution", "statement"]}
@@ -22910,8 +22910,8 @@
 {"parent": "CompanionTheory.D.gk.HwAlg.self_mem", "child": "CompanionTheory.D.gk.HwAlg.word_nil", "via": ["solution"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.self_mem", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.self_mem", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.D.gk.HwAlg.stab_lowSpan", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.HwAlg.stab_lowSpan", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["statement"]}
+{"parent": "CompanionTheory.D.gk.HwAlg.stab_lowSpan", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.HwAlg.stab_lowSpan", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.word_cons", "child": "CompanionTheory.D.gk.HwAlg.word_nil", "via": ["solution"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.word_cons", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_EqSmulOfWeight", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.D.gk.HwAlg.word_cons", "child": "Formalism_HermitianCurvature_CapelliDeterminantAndBranching", "via": ["solution", "statement"]}

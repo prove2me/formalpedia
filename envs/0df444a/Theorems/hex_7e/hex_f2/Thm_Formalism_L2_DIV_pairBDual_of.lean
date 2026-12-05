@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f2.Thm_Formalism_L2_DIV_pairBDual_of
 -- name    : Formalism.L2.DIV.pairBDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:26:26.840472+00:00
 -- url     : https://prove2.me/theorems/7ef2d4e6-ff22-50f1-a7cf-b7c95c65da90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a2.Thm_GlobalTheory_Mem_Col2_ClsZero_stepZero_corresponding_representatives_same_deco
 -- name    : GlobalTheory.Mem.Col2.ClsZero.stepZero_corresponding_representatives_same_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:23.435893+00:00
 -- url     : https://prove2.me/theorems/95a2b9e1-4141-5e85-b9d3-ef089fac5402

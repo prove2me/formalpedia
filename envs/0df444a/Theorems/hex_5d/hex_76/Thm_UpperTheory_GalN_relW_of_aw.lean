@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_76.Thm_UpperTheory_GalN_relW_of_aw
 -- name    : UpperTheory.GalN.relW_of_aw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:24.193298+00:00
 -- url     : https://prove2.me/theorems/5d767cc6-e910-58a6-8884-91ce8d761efa

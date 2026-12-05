@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_90.Thm_GlobalTheory_BCT_KapMul_isClosedEmbedding_blkGL
 -- name    : GlobalTheory.BCT.KapMul.isClosedEmbedding_blkGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:19:12.59733+00:00
 -- url     : https://prove2.me/theorems/c0902ad1-6e29-5bf8-a281-f0cf4d783895

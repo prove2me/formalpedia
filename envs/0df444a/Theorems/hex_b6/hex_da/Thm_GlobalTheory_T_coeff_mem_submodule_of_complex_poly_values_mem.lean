@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_da.Thm_GlobalTheory_T_coeff_mem_submodule_of_complex_poly_values_mem
 -- name    : GlobalTheory.T.coeff_mem_submodule_of_complex_poly_values_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:29.57996+00:00
 -- url     : https://prove2.me/theorems/b6da9982-dc14-5581-9730-b287264b2849

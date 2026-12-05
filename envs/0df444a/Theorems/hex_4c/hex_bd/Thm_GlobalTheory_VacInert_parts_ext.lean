@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bd.Thm_GlobalTheory_VacInert_parts_ext
 -- name    : GlobalTheory.VacInert.parts_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:54.960305+00:00
 -- url     : https://prove2.me/theorems/4cbdfe1f-b33a-518d-8829-a131fad8602a

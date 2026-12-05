@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8b.Thm_GlobalTheory_TransT_triM_lower
 -- name    : GlobalTheory.TransT.triM_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:37.439951+00:00
 -- url     : https://prove2.me/theorems/888b1753-c6bd-5d0b-9d6b-d8e8210d0254

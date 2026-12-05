@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_90.Thm_PI_AprimeInfW_measurableSet_FbI
 -- name    : PI.AprimeInfW.measurableSet_FbI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:11:54.377549+00:00
 -- url     : https://prove2.me/theorems/b0902b4b-161d-5eb5-9480-18a889b50008

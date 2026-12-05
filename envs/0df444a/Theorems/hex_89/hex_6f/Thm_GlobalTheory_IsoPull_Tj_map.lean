@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6f.Thm_GlobalTheory_IsoPull_Tj_map
 -- name    : GlobalTheory.IsoPull.Tj_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:11:31.659213+00:00
 -- url     : https://prove2.me/theorems/896f5c9c-643d-5f05-9351-dde19177f612

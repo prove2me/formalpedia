@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6f.Thm_CompanionTheory_Groth_JClsPf_jm_ne_top
 -- name    : CompanionTheory.Groth.JClsPf.jm_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:03:58.894114+00:00
 -- url     : https://prove2.me/theorems/ac6fdb4a-ccb9-5152-bbc4-aee615e8c58e

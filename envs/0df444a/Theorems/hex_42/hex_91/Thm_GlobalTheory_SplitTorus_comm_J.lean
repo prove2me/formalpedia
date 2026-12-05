@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_91.Thm_GlobalTheory_SplitTorus_comm_J
 -- name    : GlobalTheory.SplitTorus.comm_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:11.288163+00:00
 -- url     : https://prove2.me/theorems/42914e4d-cc6e-51e1-bb67-815ed1b36baa

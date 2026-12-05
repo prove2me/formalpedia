@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_88.Thm_GlobalTheory_AcrisDisc_UnitBall_norm_le_of_mem
 -- name    : GlobalTheory.AcrisDisc.UnitBall.norm_le_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:45:54.328484+00:00
 -- url     : https://prove2.me/theorems/8e88be7e-89ab-5875-a9f1-acdf8f8e026f

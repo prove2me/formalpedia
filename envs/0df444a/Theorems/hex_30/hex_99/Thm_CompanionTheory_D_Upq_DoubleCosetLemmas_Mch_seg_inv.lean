@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_99.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_seg_inv
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.seg_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:07.02074+00:00
 -- url     : https://prove2.me/theorems/30992672-4209-5e02-8f7d-2d7264302ff3

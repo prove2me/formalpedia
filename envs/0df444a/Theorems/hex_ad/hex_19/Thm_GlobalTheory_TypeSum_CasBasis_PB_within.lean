@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_19.Thm_GlobalTheory_TypeSum_CasBasis_PB_within
 -- name    : GlobalTheory.TypeSum.CasBasis.PB.within
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:21.416019+00:00
 -- url     : https://prove2.me/theorems/ad19adc8-e0ea-5760-831e-a815036cfa59

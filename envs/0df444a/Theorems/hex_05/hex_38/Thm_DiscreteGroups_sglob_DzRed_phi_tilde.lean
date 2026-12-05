@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_38.Thm_DiscreteGroups_sglob_DzRed_phi_tilde
 -- name    : DiscreteGroups.sglob.DzRed.phi_tilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:05.319887+00:00
 -- url     : https://prove2.me/theorems/0538ade5-111b-5a0c-bf8d-f62b1c6cab02

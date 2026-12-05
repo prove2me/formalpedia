@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e3.Thm_GlobalTheory_HRatFrame_hRat_frame
 -- name    : GlobalTheory.HRatFrame.hRat_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:16:51.521592+00:00
 -- url     : https://prove2.me/theorems/dde38a0a-b64e-5bef-9b2a-f5fa1e89b604

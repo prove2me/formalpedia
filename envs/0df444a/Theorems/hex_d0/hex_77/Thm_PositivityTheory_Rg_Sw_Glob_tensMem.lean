@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_77.Thm_PositivityTheory_Rg_Sw_Glob_tensMem
 -- name    : PositivityTheory.Rg.Sw.Glob.tensMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:44:28.594719+00:00
 -- url     : https://prove2.me/theorems/d077cda5-7f44-5f50-8fe7-2afa33297f41

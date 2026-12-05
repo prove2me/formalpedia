@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_54.Thm_GlobalTheory_T_theorem_of_cube_section_value
 -- name    : GlobalTheory.T.theorem_of_cube_section_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:17.322718+00:00
 -- url     : https://prove2.me/theorems/3d5465a7-8fb9-5694-a5ec-113ea4aab429

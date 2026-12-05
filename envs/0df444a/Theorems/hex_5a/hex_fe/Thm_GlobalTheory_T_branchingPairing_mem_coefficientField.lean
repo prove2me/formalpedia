@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fe.Thm_GlobalTheory_T_branchingPairing_mem_coefficientField
 -- name    : GlobalTheory.T.branchingPairing_mem_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:17:10.427987+00:00
 -- url     : https://prove2.me/theorems/5afe60a6-9d28-5528-96df-3a3b90ee64fd

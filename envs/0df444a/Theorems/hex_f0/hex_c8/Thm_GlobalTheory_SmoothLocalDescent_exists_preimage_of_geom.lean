@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c8.Thm_GlobalTheory_SmoothLocalDescent_exists_preimage_of_geom
 -- name    : GlobalTheory.SmoothLocalDescent.exists_preimage_of_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:59:00.488027+00:00
 -- url     : https://prove2.me/theorems/f0c86ac3-4eaa-5a6a-a59d-3b1d624b2cb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_93.Thm_GlobalTheory_LocM_Per_beta_coord
 -- name    : GlobalTheory.LocM.Per.beta_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:10:50.960548+00:00
 -- url     : https://prove2.me/theorems/12935bb8-1622-5c87-94ac-271209bac807

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_83.Thm_GlobalTheory_relDim_le_of_isClosedImmersion
 -- name    : GlobalTheory.relDim_le_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:54:58.063901+00:00
 -- url     : https://prove2.me/theorems/a583bdf1-83c1-57be-ac9a-11f2b7c60314

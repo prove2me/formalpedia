@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1f.Thm_GlobalTheory_T_existsUnique_completionMatrix_of_rationalTwistAut
 -- name    : GlobalTheory.T.existsUnique_completionMatrix_of_rationalTwistAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:48:41.091684+00:00
 -- url     : https://prove2.me/theorems/b61fb686-4e56-5355-b4e3-2a756f87135a

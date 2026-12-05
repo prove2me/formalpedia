@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_85.Thm_GlobalTheory_Size_NearOne_growthSize_sub_le
 -- name    : GlobalTheory.Size.NearOne.growthSize_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:35.302152+00:00
 -- url     : https://prove2.me/theorems/0085bc99-f325-50b6-874c-c27c30494ed9

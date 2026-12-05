@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_78.Thm_GlobalTheory_LFun_isEigenSys_of_heckeLin
 -- name    : GlobalTheory.LFun.isEigenSys_of_heckeLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T15:22:01.272922+00:00
 -- url     : https://prove2.me/theorems/b878e114-a67f-59e9-ad01-1e4624d38d29

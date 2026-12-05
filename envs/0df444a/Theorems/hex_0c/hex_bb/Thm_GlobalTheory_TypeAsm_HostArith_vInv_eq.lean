@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bb.Thm_GlobalTheory_TypeAsm_HostArith_vInv_eq
 -- name    : GlobalTheory.TypeAsm.HostArith.vInv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:47.478482+00:00
 -- url     : https://prove2.me/theorems/0cbb4b9c-617f-50ea-8458-b6e531c57320

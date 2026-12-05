@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_86.Thm_GlobalTheory_SectionProduct_ratio_eq
 -- name    : GlobalTheory.SectionProduct.ratio_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:30.059295+00:00
 -- url     : https://prove2.me/theorems/a486c3f7-7ed4-5216-932f-bf4498b7e80b

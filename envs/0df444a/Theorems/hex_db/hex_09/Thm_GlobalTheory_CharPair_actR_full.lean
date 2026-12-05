@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_09.Thm_GlobalTheory_CharPair_actR_full
 -- name    : GlobalTheory.CharPair.actR_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:20.54917+00:00
 -- url     : https://prove2.me/theorems/db095b1a-d34a-5d96-b80b-c0e860962622

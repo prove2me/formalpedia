@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a9.Thm_GlobalTheory_ProjFin_interNumOn_eq_residueDegree_mul
 -- name    : GlobalTheory.ProjFin.interNumOn_eq_residueDegree_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:05.238879+00:00
 -- url     : https://prove2.me/theorems/d3a9db33-e5dc-5ce2-87fe-cfb0ad031a88

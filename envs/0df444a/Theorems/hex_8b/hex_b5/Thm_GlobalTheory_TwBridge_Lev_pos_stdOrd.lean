@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b5.Thm_GlobalTheory_TwBridge_Lev_pos_stdOrd
 -- name    : GlobalTheory.TwBridge.Lev.pos_stdOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:04.303573+00:00
 -- url     : https://prove2.me/theorems/8bb51ad8-16c8-53b7-9db3-7a74f04a7593

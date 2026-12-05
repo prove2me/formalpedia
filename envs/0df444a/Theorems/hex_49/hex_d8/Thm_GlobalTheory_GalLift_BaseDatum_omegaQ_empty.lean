@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d8.Thm_GlobalTheory_GalLift_BaseDatum_omegaQ_empty
 -- name    : GlobalTheory.GalLift.BaseDatum.omegaQ_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:35.57815+00:00
 -- url     : https://prove2.me/theorems/49d8c39c-878f-5acf-b1fe-2561909403ab

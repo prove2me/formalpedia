@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cd.Thm_GlobalTheory_ThetaDecay_norm_coef_bdd
 -- name    : GlobalTheory.ThetaDecay.norm_coef_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:41:38.200878+00:00
 -- url     : https://prove2.me/theorems/09cdbfa0-927a-5ff5-90b3-d8ceb1d878eb

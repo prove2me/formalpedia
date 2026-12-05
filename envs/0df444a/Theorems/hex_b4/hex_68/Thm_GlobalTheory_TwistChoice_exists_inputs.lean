@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_68.Thm_GlobalTheory_TwistChoice_exists_inputs
 -- name    : GlobalTheory.TwistChoice.exists_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:15.199177+00:00
 -- url     : https://prove2.me/theorems/b46807da-e5df-5ea6-840b-de251f3b303f

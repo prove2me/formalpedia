@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_GlobalTheory_SchrodTheta_HasTheta_sum
 -- name    : GlobalTheory.SchrodTheta.HasTheta.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:33:37.766036+00:00
 -- url     : https://prove2.me/theorems/eb3b951e-080c-57e3-93a6-cd153477b665

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_36.Thm_GlobalTheory_DatumJets_Transl_stdAt_of_stdOver
 -- name    : GlobalTheory.DatumJets.Transl.stdAt_of_stdOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:07:40.924836+00:00
 -- url     : https://prove2.me/theorems/d4363d80-49ab-5ee7-9569-2ba89a50006b

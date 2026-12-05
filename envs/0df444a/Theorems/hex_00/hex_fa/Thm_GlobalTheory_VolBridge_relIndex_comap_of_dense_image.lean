@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fa.Thm_GlobalTheory_VolBridge_relIndex_comap_of_dense_image
 -- name    : GlobalTheory.VolBridge.relIndex_comap_of_dense_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:55.625079+00:00
 -- url     : https://prove2.me/theorems/00fa777e-04b5-55d1-a735-c01fc1d4c460

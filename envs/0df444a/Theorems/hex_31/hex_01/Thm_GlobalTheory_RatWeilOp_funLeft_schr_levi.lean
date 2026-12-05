@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_01.Thm_GlobalTheory_RatWeilOp_funLeft_schr_levi
 -- name    : GlobalTheory.RatWeilOp.funLeft_schr_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:22.734217+00:00
 -- url     : https://prove2.me/theorems/31016840-099a-5ce7-ac9b-54bccaba5085

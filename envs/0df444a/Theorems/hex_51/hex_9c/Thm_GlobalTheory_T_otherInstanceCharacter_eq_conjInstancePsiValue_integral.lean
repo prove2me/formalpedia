@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9c.Thm_GlobalTheory_T_otherInstanceCharacter_eq_conjInstancePsiValue_integral
 -- name    : GlobalTheory.T.otherInstanceCharacter_eq_conjInstancePsiValue_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:25.784088+00:00
 -- url     : https://prove2.me/theorems/519c24d8-bcb3-55b5-b861-cd8d242a4bde

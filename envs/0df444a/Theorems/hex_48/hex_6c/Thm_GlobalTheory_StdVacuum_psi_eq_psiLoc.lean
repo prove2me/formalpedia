@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6c.Thm_GlobalTheory_StdVacuum_psi_eq_psiLoc
 -- name    : GlobalTheory.StdVacuum.psi_eq_psiLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:24.93555+00:00
 -- url     : https://prove2.me/theorems/486c4486-00df-57cf-985b-4977b09322f9

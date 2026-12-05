@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d9.Thm_GlobalTheory_TwU_KerMove_admissible_pair_twist
 -- name    : GlobalTheory.TwU.KerMove.admissible_pair_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:31.394703+00:00
 -- url     : https://prove2.me/theorems/47d90c5d-b7d8-5bab-82bb-211c041efb2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8b.Thm_GlobalTheory_Mem_ColTie_li_zOf
 -- name    : GlobalTheory.Mem.ColTie.li_zOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:27:59.8298+00:00
 -- url     : https://prove2.me/theorems/cc8b5a99-52f8-5def-9698-a1e566299993

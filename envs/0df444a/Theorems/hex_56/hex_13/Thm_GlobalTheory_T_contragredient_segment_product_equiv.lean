@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_13.Thm_GlobalTheory_T_contragredient_segment_product_equiv
 -- name    : GlobalTheory.T.contragredient_segment_product_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:46:24.150212+00:00
 -- url     : https://prove2.me/theorems/561336e6-147d-51a4-bcee-5f2d4542ce44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_12.Thm_GlobalTheory_ShortPrime_card_kills
 -- name    : GlobalTheory.ShortPrime.card_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:29.331486+00:00
 -- url     : https://prove2.me/theorems/a812ca79-fc3a-5023-8475-04294ca797eb

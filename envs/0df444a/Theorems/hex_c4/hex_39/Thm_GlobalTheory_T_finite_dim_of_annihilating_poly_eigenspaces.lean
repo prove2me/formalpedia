@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_GlobalTheory_T_finite_dim_of_annihilating_poly_eigenspaces
 -- name    : GlobalTheory.T.finite_dim_of_annihilating_poly_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:25.511898+00:00
 -- url     : https://prove2.me/theorems/c439be80-6f18-5d00-8ada-308597d95bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c8.Thm_GlobalTheory_T_realScalarArchimedeanAdele_smul_matrix_realPlace
 -- name    : GlobalTheory.T.realScalarArchimedeanAdele_smul_matrix_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:21:36.29353+00:00
 -- url     : https://prove2.me/theorems/60c8618b-1a77-5f1b-9851-10cc54e3c47d

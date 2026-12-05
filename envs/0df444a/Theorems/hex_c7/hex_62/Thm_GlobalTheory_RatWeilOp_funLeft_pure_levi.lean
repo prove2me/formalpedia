@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_62.Thm_GlobalTheory_RatWeilOp_funLeft_pure_levi
 -- name    : GlobalTheory.RatWeilOp.funLeft_pure_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:54:11.699812+00:00
 -- url     : https://prove2.me/theorems/c7623408-b800-552e-b565-94781bb2161a

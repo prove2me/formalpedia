@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f9.Thm_GlobalTheory_GlueMove_glueSet_move
 -- name    : GlobalTheory.GlueMove.glueSet_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:35:47.592428+00:00
 -- url     : https://prove2.me/theorems/5df9ca94-a36e-50b9-8ed9-871e6efb5a6f

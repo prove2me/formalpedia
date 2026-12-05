@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_57.Thm_GlobalTheory_NormModule_modu_norm_rat
 -- name    : GlobalTheory.NormModule.modu_norm_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:20:39.703779+00:00
 -- url     : https://prove2.me/theorems/e857696f-2ccb-5309-bca9-d40ab170a6d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0c.Thm_GlobalTheory_Mem_RayDiscr_natAbs_discr_dvd
 -- name    : GlobalTheory.Mem.RayDiscr.natAbs_discr_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:57.029644+00:00
 -- url     : https://prove2.me/theorems/e10c7f58-dbe6-5037-b585-61176a8dc8be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_90.Thm_Formalism_FourierDecayAlt_P_PBG_degLift_of_parts
 -- name    : Formalism.FourierDecayAlt.P.PBG.degLift_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:11:13.241936+00:00
 -- url     : https://prove2.me/theorems/1f90eba5-6773-563e-b1ad-ee92fcd860fe

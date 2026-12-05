@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5a.Thm_GlobalTheory_ThetaAllChar_exists_std
 -- name    : GlobalTheory.ThetaAllChar.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:36.759514+00:00
 -- url     : https://prove2.me/theorems/bb5a5876-5389-5bfc-9a1b-5dc9fc8efeec

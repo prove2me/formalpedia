@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_23.Thm_GlobalTheory_SkewDetParity_val_sigma
 -- name    : GlobalTheory.SkewDetParity.val_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:34:16.582795+00:00
 -- url     : https://prove2.me/theorems/6523db82-5ca2-5185-8c55-897d67f2571a

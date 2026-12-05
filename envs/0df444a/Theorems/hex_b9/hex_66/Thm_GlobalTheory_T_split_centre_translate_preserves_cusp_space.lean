@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_66.Thm_GlobalTheory_T_split_centre_translate_preserves_cusp_space
 -- name    : GlobalTheory.T.split_centre_translate_preserves_cusp_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:35.419555+00:00
 -- url     : https://prove2.me/theorems/b966b2fa-d73f-57c7-8f7c-e8f0427435a7

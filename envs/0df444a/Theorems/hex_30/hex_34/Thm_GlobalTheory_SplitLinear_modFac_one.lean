@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_34.Thm_GlobalTheory_SplitLinear_modFac_one
 -- name    : GlobalTheory.SplitLinear.modFac_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:30.461218+00:00
 -- url     : https://prove2.me/theorems/30343e6b-43f5-52a8-b6c9-a3ad949583b7

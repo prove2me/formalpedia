@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_67.Thm_GlobalTheory_TraceIncl_inj_and_rat_of_li
 -- name    : GlobalTheory.TraceIncl.inj_and_rat_of_li
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:45.722531+00:00
 -- url     : https://prove2.me/theorems/1b67bfd9-aae5-5df0-8fde-18fc52bcc1db

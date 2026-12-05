@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_40.Thm_GlobalTheory_Mem_SJ_CxFacts_ofLinks
 -- name    : GlobalTheory.Mem.SJ.CxFacts.ofLinks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:14:40.358906+00:00
 -- url     : https://prove2.me/theorems/af40fe87-e748-5a8c-bf54-6ada1e73b93d

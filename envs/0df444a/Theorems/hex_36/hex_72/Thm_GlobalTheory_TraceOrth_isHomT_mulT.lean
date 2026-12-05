@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_72.Thm_GlobalTheory_TraceOrth_isHomT_mulT
 -- name    : GlobalTheory.TraceOrth.isHomT_mulT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:02.056407+00:00
 -- url     : https://prove2.me/theorems/36722316-31bb-5c1b-bd98-3fd893206417

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_GlobalTheory_T_exists_polar_decomposition_indefiniteUnitary
 -- name    : GlobalTheory.T.exists_polar_decomposition_indefiniteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:46.022518+00:00
 -- url     : https://prove2.me/theorems/30447206-bd93-5976-bb11-89ac0fde498f

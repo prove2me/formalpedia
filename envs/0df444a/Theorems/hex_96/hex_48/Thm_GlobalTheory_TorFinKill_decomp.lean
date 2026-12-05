@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_48.Thm_GlobalTheory_TorFinKill_decomp
 -- name    : GlobalTheory.TorFinKill.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:08.187836+00:00
 -- url     : https://prove2.me/theorems/9648e6f9-13c6-5e8e-ae15-36e62b0eb3e1

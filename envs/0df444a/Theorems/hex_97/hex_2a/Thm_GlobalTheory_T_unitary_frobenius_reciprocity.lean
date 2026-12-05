@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2a.Thm_GlobalTheory_T_unitary_frobenius_reciprocity
 -- name    : GlobalTheory.T.unitary_frobenius_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:50.059944+00:00
 -- url     : https://prove2.me/theorems/972a0bed-188f-56ed-a813-c9dd0c652d7b

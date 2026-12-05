@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e0.Thm_GlobalTheory_HomLatIndex_exists_pow_smul_integral
 -- name    : GlobalTheory.HomLatIndex.exists_pow_smul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:04:26.642603+00:00
 -- url     : https://prove2.me/theorems/5fe0f4b2-0480-5b5f-abe6-d7dfdd1fda70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bc.Thm_GlobalTheory_TypeSum_FrameChange_smooth_map
 -- name    : GlobalTheory.TypeSum.FrameChange.smooth_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:23:25.39181+00:00
 -- url     : https://prove2.me/theorems/ddbc5f91-6039-5925-a383-916c1b0f6595

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_aa.Thm_GlobalTheory_TypeStep_exists_haar_parJ
 -- name    : GlobalTheory.TypeStep.exists_haar_parJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:48.895484+00:00
 -- url     : https://prove2.me/theorems/74aa7170-ee13-5f2c-bba6-7d3f8d1a3add

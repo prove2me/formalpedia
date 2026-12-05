@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_49.Thm_Formalism_IndefR_Eqv_Act_level_action_congr
 -- name    : Formalism.IndefR.Eqv.Act.level_action_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:56:34.541671+00:00
 -- url     : https://prove2.me/theorems/db49fff0-4e5b-5694-a9e9-4078345501fa

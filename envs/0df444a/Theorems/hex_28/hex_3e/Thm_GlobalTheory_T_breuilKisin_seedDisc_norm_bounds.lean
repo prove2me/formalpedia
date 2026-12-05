@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3e.Thm_GlobalTheory_T_breuilKisin_seedDisc_norm_bounds
 -- name    : GlobalTheory.T.breuilKisin_seedDisc_norm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:19:01.050487+00:00
 -- url     : https://prove2.me/theorems/283ee675-433f-531b-bb44-0b8242b166cf

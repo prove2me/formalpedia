@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_45.Thm_GlobalTheory_CompanionTheory_GE_Extend_qc_extSub
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.qc_extSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:01.947041+00:00
 -- url     : https://prove2.me/theorems/bd4586ab-c673-5ce7-a87b-f84f5522765b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e1.Thm_CrystallineSemistableComparison_Onto_gen_pb
 -- name    : CrystallineSemistableComparison.Onto.gen_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:56.266247+00:00
 -- url     : https://prove2.me/theorems/62e1b8d4-bc50-5b85-b527-b39b2a6000c8

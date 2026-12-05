@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d2.Thm_UpperTheory_map_trace_eq_sum_roots_of_charpoly_map
 -- name    : UpperTheory.map_trace_eq_sum_roots_of_charpoly_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:48.1642+00:00
 -- url     : https://prove2.me/theorems/8ed2fefc-09e5-5cf4-b7a6-638ff5fb0d54

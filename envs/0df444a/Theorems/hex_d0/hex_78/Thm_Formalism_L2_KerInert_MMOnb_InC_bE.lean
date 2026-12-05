@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_78.Thm_Formalism_L2_KerInert_MMOnb_InC_bE
 -- name    : Formalism.L2.KerInert.MMOnb.InC_bE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:17.514619+00:00
 -- url     : https://prove2.me/theorems/d078f256-deca-5a91-8cb1-8521485f3833

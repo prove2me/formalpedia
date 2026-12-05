@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_52.Thm_GlobalTheory_SplitBC_val_univ_one
 -- name    : GlobalTheory.SplitBC.val_univ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:32.430967+00:00
 -- url     : https://prove2.me/theorems/0b5254c1-7151-5cd8-9423-4fc5a7bed481

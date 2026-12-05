@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ef.Thm_GlobalTheory_InertBigCell_inlD_bigCell
 -- name    : GlobalTheory.InertBigCell.inlD_bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:48:21.889899+00:00
 -- url     : https://prove2.me/theorems/4aefea0f-1bdd-57f2-82bd-d10224e14cac

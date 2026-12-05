@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_09.Thm_GroundTheory_Global_IdeleClassLimit_le_fixedSubfield_sup_maxCyclotomic
 -- name    : GroundTheory.Global.IdeleClassLimit.le_fixedSubfield_sup_maxCyclotomic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:49:50.289629+00:00
 -- url     : https://prove2.me/theorems/fa09bbc0-20d9-5d74-9c8e-6d4ef67f59ac

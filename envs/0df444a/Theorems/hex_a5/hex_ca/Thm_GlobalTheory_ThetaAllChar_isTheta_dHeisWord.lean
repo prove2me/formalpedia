@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ca.Thm_GlobalTheory_ThetaAllChar_isTheta_dHeisWord
 -- name    : GlobalTheory.ThetaAllChar.isTheta_dHeisWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:05:06.802068+00:00
 -- url     : https://prove2.me/theorems/a5ca0b51-3d47-5d67-b59e-4c430cd04e3a

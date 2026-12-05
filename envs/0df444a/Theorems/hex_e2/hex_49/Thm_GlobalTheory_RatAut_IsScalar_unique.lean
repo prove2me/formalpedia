@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_49.Thm_GlobalTheory_RatAut_IsScalar_unique
 -- name    : GlobalTheory.RatAut.IsScalar.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:21:11.973291+00:00
 -- url     : https://prove2.me/theorems/e2491652-d429-571f-83d9-9de54dbf28ef

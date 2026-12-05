@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1a.Thm_GlobalTheory_StdPar_isExponent_one
 -- name    : GlobalTheory.StdPar.isExponent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:47.007665+00:00
 -- url     : https://prove2.me/theorems/3e1a4074-f53a-593f-b0c5-02f4fba96ac8

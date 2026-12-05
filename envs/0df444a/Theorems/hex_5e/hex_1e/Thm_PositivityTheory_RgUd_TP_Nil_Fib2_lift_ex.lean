@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1e.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_lift_ex
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.lift_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:15:47.098133+00:00
 -- url     : https://prove2.me/theorems/5e1eed3b-17ab-5422-abaa-33a5bbbee928

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_be.Thm_GlobalTheory_specialise_factor
 -- name    : GlobalTheory.specialise_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:31.696027+00:00
 -- url     : https://prove2.me/theorems/3ebe696e-1021-590b-acd5-92d9311e2d7c

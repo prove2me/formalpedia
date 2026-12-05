@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fc.Thm_Kyprianou_Ch07_upwardCreepingTripletPureJumpUBVCriterionV2
 -- name    : Kyprianou.Ch07.upwardCreepingTripletPureJumpUBVCriterionV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T05:45:37.500485+00:00
 -- url     : https://prove2.me/theorems/77fccd88-3c17-5283-af23-d61b10695f5b

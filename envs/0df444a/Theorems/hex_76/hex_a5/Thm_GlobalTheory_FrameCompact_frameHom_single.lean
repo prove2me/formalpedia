@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a5.Thm_GlobalTheory_FrameCompact_frameHom_single
 -- name    : GlobalTheory.FrameCompact.frameHom_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:58.036344+00:00
 -- url     : https://prove2.me/theorems/76a51036-4aa7-5dc3-abaa-804dc327725e

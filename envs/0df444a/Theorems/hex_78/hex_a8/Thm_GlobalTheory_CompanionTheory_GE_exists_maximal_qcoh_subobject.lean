@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a8.Thm_GlobalTheory_CompanionTheory_GE_exists_maximal_qcoh_subobject
 -- name    : GlobalTheory.CompanionTheory.GE.exists_maximal_qcoh_subobject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:58.239586+00:00
 -- url     : https://prove2.me/theorems/78a8ed2d-aa8a-55c2-97c6-d45e1dcbea46

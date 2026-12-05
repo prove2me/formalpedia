@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bf.Thm_GlobalTheory_ReadingOver_vV_zpow
 -- name    : GlobalTheory.ReadingOver.vV_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:59:35.74109+00:00
 -- url     : https://prove2.me/theorems/ddbf35e6-cf0d-5ee6-a508-d23274846c33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_79.Thm_GlobalTheory_PlaneSkewIdeal_exists_den
 -- name    : GlobalTheory.PlaneSkewIdeal.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:26:03.659552+00:00
 -- url     : https://prove2.me/theorems/3f79423a-2eff-53a5-8c34-99a732c25593

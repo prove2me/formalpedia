@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_57.Thm_GlobalTheory_QLog_Conv_IntD_sub
 -- name    : GlobalTheory.QLog.Conv.IntD.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:45.156696+00:00
 -- url     : https://prove2.me/theorems/7157e271-ea59-50d2-9d43-b217b34d8989

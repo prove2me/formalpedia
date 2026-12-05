@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_14.Thm_GlobalTheory_Published_NefRiemannRoch_nefBigIff
 -- name    : GlobalTheory.Published.NefRiemannRoch.nefBigIff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:24:36.167423+00:00
 -- url     : https://prove2.me/theorems/fd14a00c-2551-58fa-b636-d01217e77326

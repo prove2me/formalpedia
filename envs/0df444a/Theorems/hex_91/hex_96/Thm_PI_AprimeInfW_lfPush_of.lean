@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_96.Thm_PI_AprimeInfW_lfPush_of
 -- name    : PI.AprimeInfW.lfPush_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:29.629357+00:00
 -- url     : https://prove2.me/theorems/91967128-501b-5824-856a-e50eeb90f573

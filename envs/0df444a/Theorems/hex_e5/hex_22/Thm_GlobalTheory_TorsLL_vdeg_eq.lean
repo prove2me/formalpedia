@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_22.Thm_GlobalTheory_TorsLL_vdeg_eq
 -- name    : GlobalTheory.TorsLL.vdeg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:34.751394+00:00
 -- url     : https://prove2.me/theorems/e5222451-e48d-5e26-9f55-eb2c01e73c8d

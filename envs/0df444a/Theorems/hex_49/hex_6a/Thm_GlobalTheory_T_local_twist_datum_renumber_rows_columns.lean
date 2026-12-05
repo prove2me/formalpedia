@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6a.Thm_GlobalTheory_T_local_twist_datum_renumber_rows_columns
 -- name    : GlobalTheory.T.local_twist_datum_renumber_rows_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:28:34.062122+00:00
 -- url     : https://prove2.me/theorems/496aead3-6657-561e-8c6e-0e8ca75255ae

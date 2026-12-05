@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_75.Thm_GlobalTheory_SemicharTrace_hRat_eq
 -- name    : GlobalTheory.SemicharTrace.hRat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:53:06.964289+00:00
 -- url     : https://prove2.me/theorems/e4753f15-7473-5dfb-bf0f-ed015b17df3b

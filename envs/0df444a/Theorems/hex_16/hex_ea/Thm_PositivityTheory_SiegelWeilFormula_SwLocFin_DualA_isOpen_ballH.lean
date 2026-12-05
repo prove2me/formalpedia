@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ea.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isOpen_ballH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.isOpen_ballH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:40.192045+00:00
 -- url     : https://prove2.me/theorems/16eaa2bf-a167-5b8b-99a0-06e9dbb6f1ec

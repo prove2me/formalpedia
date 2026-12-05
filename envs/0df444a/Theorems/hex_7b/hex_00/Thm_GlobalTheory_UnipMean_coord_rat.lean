@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_00.Thm_GlobalTheory_UnipMean_coord_rat
 -- name    : GlobalTheory.UnipMean.coord_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:22.559353+00:00
 -- url     : https://prove2.me/theorems/7b0007c7-36e8-5f9c-816c-752896d8a533

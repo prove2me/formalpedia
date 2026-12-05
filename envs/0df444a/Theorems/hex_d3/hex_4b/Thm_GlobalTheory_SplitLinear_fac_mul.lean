@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4b.Thm_GlobalTheory_SplitLinear_fac_mul
 -- name    : GlobalTheory.SplitLinear.fac_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:39:50.529243+00:00
 -- url     : https://prove2.me/theorems/d34b8f56-4771-5cfa-8e53-6c9cc6cb56ae

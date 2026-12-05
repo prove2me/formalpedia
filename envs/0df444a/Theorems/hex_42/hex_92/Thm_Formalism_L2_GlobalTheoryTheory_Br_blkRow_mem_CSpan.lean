@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_92.Thm_Formalism_L2_GlobalTheoryTheory_Br_blkRow_mem_CSpan
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blkRow_mem_CSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:58.45196+00:00
 -- url     : https://prove2.me/theorems/4292ba76-7fdd-5760-9f09-40b7b9898fd1

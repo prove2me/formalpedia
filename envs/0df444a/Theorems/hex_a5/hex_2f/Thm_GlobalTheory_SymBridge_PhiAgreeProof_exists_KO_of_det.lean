@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2f.Thm_GlobalTheory_SymBridge_PhiAgreeProof_exists_KO_of_det
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.exists_KO_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:54.092693+00:00
 -- url     : https://prove2.me/theorems/a52f1b08-442b-5df7-a492-0f16c8510019

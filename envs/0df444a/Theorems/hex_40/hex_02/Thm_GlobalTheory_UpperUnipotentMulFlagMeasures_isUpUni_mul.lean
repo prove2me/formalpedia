@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_02.Thm_GlobalTheory_UpperUnipotentMulFlagMeasures_isUpUni_mul
 -- name    : GlobalTheory.UpperUnipotentMulFlagMeasures.isUpUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:51.222048+00:00
 -- url     : https://prove2.me/theorems/4002b7b8-6836-5e74-b33b-694499fb2c2f

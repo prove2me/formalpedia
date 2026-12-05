@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_GlobalTheory_coefOpLe_jetOp_of_opNormSqLe
 -- name    : GlobalTheory.coefOpLe_jetOp_of_opNormSqLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:58:26.828894+00:00
 -- url     : https://prove2.me/theorems/07ea3bff-06f2-5829-be59-eee3132926e7

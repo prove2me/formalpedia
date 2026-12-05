@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_79.Thm_GlobalTheory_T_standard_compact_entries_integral
 -- name    : GlobalTheory.T.standard_compact_entries_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:14.76532+00:00
 -- url     : https://prove2.me/theorems/237958c4-d5c6-5527-a648-2e998d3458f5

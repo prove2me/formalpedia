@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_38.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_okp_zp
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.okp_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:25:04.448482+00:00
 -- url     : https://prove2.me/theorems/a03843df-4302-562b-95ef-33b5a4ce12a3

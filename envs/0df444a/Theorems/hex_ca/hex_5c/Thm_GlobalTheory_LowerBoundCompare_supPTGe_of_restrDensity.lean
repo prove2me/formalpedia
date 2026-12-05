@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5c.Thm_GlobalTheory_LowerBoundCompare_supPTGe_of_restrDensity
 -- name    : GlobalTheory.LowerBoundCompare.supPTGe_of_restrDensity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:48:17.435748+00:00
 -- url     : https://prove2.me/theorems/ca5cccda-3265-5a97-a660-f75f331ad728

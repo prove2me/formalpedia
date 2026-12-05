@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2e.Thm_GlobalTheory_TorsLL_tors_of_subgroup
 -- name    : GlobalTheory.TorsLL.tors_of_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:48.343883+00:00
 -- url     : https://prove2.me/theorems/512eaf95-93af-5e48-b736-8a943fd2c747

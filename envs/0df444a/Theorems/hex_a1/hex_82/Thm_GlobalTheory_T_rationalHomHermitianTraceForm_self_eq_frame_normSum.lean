@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_82.Thm_GlobalTheory_T_rationalHomHermitianTraceForm_self_eq_frame_normSum
 -- name    : GlobalTheory.T.rationalHomHermitianTraceForm_self_eq_frame_normSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:13.7963+00:00
 -- url     : https://prove2.me/theorems/a182d9b1-4038-5f27-9da1-efe7e6310638

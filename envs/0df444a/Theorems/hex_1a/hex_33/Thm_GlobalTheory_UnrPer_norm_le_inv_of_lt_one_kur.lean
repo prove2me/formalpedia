@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_33.Thm_GlobalTheory_UnrPer_norm_le_inv_of_lt_one_kur
 -- name    : GlobalTheory.UnrPer.norm_le_inv_of_lt_one_kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:03.450025+00:00
 -- url     : https://prove2.me/theorems/1a3397fe-750e-5281-8e86-64838c11f325

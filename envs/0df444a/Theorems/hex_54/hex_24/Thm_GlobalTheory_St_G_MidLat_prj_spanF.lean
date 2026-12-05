@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_24.Thm_GlobalTheory_St_G_MidLat_prj_spanF
 -- name    : GlobalTheory.St.G.MidLat.prj_spanF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:12.493244+00:00
 -- url     : https://prove2.me/theorems/54248d6c-6df2-585e-a8a0-919e773d8cea

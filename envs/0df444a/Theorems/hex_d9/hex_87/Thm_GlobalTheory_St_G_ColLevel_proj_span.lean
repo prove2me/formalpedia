@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_87.Thm_GlobalTheory_St_G_ColLevel_proj_span
 -- name    : GlobalTheory.St.G.ColLevel.proj_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:34.598675+00:00
 -- url     : https://prove2.me/theorems/d9874146-fc7e-55c4-9982-df361c579c04

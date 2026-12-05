@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a4.Thm_GlobalTheory_ThK_Dbl_TC_boxL_ker
 -- name    : GlobalTheory.ThK.Dbl.TC.boxL_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:40.598478+00:00
 -- url     : https://prove2.me/theorems/c4a4a8a3-7d40-5d7e-9fe8-5de7d23f4e7e

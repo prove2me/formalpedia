@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d2.Thm_GlobalTheory_absIrrChar_comp_mem_gxIrrSet
 -- name    : GlobalTheory.absIrrChar_comp_mem_gxIrrSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:51.83872+00:00
 -- url     : https://prove2.me/theorems/53d279fc-ec22-55cc-b65f-750a682da94e

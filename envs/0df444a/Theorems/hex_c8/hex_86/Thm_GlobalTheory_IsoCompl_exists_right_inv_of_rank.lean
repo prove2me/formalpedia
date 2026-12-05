@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_86.Thm_GlobalTheory_IsoCompl_exists_right_inv_of_rank
 -- name    : GlobalTheory.IsoCompl.exists_right_inv_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:23.072048+00:00
 -- url     : https://prove2.me/theorems/c886e28d-bac3-5e45-800f-cbf2c4e4f7c4

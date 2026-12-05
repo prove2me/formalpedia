@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_78.Thm_GlobalTheory_T_exists_integral_change_baseFrame_orthonormal
 -- name    : GlobalTheory.T.exists_integral_change_baseFrame_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:24.519338+00:00
 -- url     : https://prove2.me/theorems/e07861c9-9c42-5a7c-8ff3-5be6b7337196

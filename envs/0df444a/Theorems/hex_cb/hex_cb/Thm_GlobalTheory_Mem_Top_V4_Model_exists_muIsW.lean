@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cb.Thm_GlobalTheory_Mem_Top_V4_Model_exists_muIsW
 -- name    : GlobalTheory.Mem.Top.V4.Model.exists_muIsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:41.707697+00:00
 -- url     : https://prove2.me/theorems/cbcb0c72-682c-57ba-8620-dc31d503f141

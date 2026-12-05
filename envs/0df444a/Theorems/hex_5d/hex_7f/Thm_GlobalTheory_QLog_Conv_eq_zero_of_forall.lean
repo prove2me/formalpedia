@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7f.Thm_GlobalTheory_QLog_Conv_eq_zero_of_forall
 -- name    : GlobalTheory.QLog.Conv.eq_zero_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:48.326635+00:00
 -- url     : https://prove2.me/theorems/5d7f904f-3239-574d-ad1b-4b59678631e9

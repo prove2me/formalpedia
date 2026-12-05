@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d1.Thm_GlobalTheory_UpKeep3_adjoint_mem_tw
 -- name    : GlobalTheory.UpKeep3.adjoint_mem_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:24.430988+00:00
 -- url     : https://prove2.me/theorems/fbd15eff-689f-5b94-a1a8-a8f28edda9c8

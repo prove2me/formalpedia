@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3e.Thm_GlobalTheory_Mem_Col2_GStep_tauLat_smul
 -- name    : GlobalTheory.Mem.Col2.GStep.tauLat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:50:02.309489+00:00
 -- url     : https://prove2.me/theorems/013e8f21-17bb-598e-a7fc-2d64976cd1e7

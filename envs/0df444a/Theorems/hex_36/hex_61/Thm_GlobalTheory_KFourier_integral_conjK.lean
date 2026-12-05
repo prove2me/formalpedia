@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_61.Thm_GlobalTheory_KFourier_integral_conjK
 -- name    : GlobalTheory.KFourier.integral_conjK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:59:58.4912+00:00
 -- url     : https://prove2.me/theorems/36613ee7-94a1-5683-897d-6407276432a5

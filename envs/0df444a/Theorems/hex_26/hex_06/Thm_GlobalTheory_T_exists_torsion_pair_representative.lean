@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_06.Thm_GlobalTheory_T_exists_torsion_pair_representative
 -- name    : GlobalTheory.T.exists_torsion_pair_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:32:30.179217+00:00
 -- url     : https://prove2.me/theorems/26066cc5-b0c9-508a-852b-3f41b377bdd7

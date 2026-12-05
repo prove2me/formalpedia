@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_GlobalTheory_XiIndZero_isReps_repsOf
 -- name    : GlobalTheory.XiIndZero.isReps_repsOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:41.941757+00:00
 -- url     : https://prove2.me/theorems/8e095561-5cd8-58b3-ba4b-b255440658de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f5.Thm_GlobalTheory_GKPort_Closure_isGKSub_kFinVec
 -- name    : GlobalTheory.GKPort.Closure.isGKSub_kFinVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:47.433319+00:00
 -- url     : https://prove2.me/theorems/c5f50a46-5960-57ce-a81b-209dec5eb512

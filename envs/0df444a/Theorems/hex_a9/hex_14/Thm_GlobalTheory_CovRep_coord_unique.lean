@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_GlobalTheory_CovRep_coord_unique
 -- name    : GlobalTheory.CovRep.coord_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:47:58.299388+00:00
 -- url     : https://prove2.me/theorems/a9147543-3a4c-573c-8558-75657ba3020a

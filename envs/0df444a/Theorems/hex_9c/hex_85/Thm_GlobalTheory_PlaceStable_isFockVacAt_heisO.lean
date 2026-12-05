@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_85.Thm_GlobalTheory_PlaceStable_isFockVacAt_heisO
 -- name    : GlobalTheory.PlaceStable.isFockVacAt_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:00.009485+00:00
 -- url     : https://prove2.me/theorems/9c85d426-0a42-5314-8322-49fc2f5d1bc0

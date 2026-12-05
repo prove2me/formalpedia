@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f2.Thm_GlobalTheory_LawTrace_mem_lawForms_tr
 -- name    : GlobalTheory.LawTrace.mem_lawForms_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:22.708241+00:00
 -- url     : https://prove2.me/theorems/8af2d737-9c98-5811-8cef-0add7d66efd4

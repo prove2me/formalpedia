@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4b.Thm_GlobalTheory_Mem_Top_V4_Model_export_anti
 -- name    : GlobalTheory.Mem.Top.V4.Model.export_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:17:53.364122+00:00
 -- url     : https://prove2.me/theorems/4e4b5dc2-23ec-5575-9faf-eb5527aca5d3

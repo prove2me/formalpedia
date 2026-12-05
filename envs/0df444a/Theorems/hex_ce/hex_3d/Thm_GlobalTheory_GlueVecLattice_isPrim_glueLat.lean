@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3d.Thm_GlobalTheory_GlueVecLattice_isPrim_glueLat
 -- name    : GlobalTheory.GlueVecLattice.isPrim_glueLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:47.244884+00:00
 -- url     : https://prove2.me/theorems/ce3d61c2-1528-5d74-921e-9d5e6ce03049

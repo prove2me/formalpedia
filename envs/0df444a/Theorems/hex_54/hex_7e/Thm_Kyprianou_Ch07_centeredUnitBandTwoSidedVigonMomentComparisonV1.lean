@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7e.Thm_Kyprianou_Ch07_centeredUnitBandTwoSidedVigonMomentComparisonV1
 -- name    : Kyprianou.Ch07.centeredUnitBandTwoSidedVigonMomentComparisonV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:52:31.203934+00:00
 -- url     : https://prove2.me/theorems/547e47b2-7d23-5c98-8d96-5104c21a5b0c

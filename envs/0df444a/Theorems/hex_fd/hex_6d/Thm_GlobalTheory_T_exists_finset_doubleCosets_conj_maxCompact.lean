@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6d.Thm_GlobalTheory_T_exists_finset_doubleCosets_conj_maxCompact
 -- name    : GlobalTheory.T.exists_finset_doubleCosets_conj_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:04.404391+00:00
 -- url     : https://prove2.me/theorems/fd6dc612-fb80-522b-9908-2a68d3a411b3

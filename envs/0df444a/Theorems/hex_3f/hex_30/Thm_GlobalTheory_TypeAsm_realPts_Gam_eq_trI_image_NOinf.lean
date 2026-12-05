@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_30.Thm_GlobalTheory_TypeAsm_realPts_Gam_eq_trI_image_NOinf
 -- name    : GlobalTheory.TypeAsm.realPts_Gam_eq_trI_image_NOinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:47.323479+00:00
 -- url     : https://prove2.me/theorems/3f301fb9-a6a5-580e-a205-7e9ab31ba593

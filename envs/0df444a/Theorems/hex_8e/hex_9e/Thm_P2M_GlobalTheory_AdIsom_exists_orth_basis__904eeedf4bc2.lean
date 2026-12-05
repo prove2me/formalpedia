@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9e.Thm_P2M_GlobalTheory_AdIsom_exists_orth_basis__904eeedf4bc2
 -- name    : P2M_GlobalTheory_AdIsom_exists_orth_basis__904eeedf4bc2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:57:40.309737+00:00
 -- url     : https://prove2.me/theorems/8e9e8446-1a14-5d08-bb91-913e660b1932

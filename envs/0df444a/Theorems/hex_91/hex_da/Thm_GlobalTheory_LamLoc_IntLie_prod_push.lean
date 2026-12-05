@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_da.Thm_GlobalTheory_LamLoc_IntLie_prod_push
 -- name    : GlobalTheory.LamLoc.IntLie.prod_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:02.233296+00:00
 -- url     : https://prove2.me/theorems/91da6791-b341-5a22-90e2-7d8ac7051c68

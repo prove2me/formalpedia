@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d3.Thm_GlobalTheory_SgGlob_KtopLoc_last_one
 -- name    : GlobalTheory.SgGlob.KtopLoc_last_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:31.812306+00:00
 -- url     : https://prove2.me/theorems/fed33867-f75e-5a48-aca0-7140034a753c

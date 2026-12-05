@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8e.Thm_ErlangA_Abandonment_probAbandon_tendsto_erlang
 -- name    : ErlangA.Abandonment.probAbandon_tendsto_erlang
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:48.744634+00:00
 -- url     : https://prove2.me/theorems/698ec5bc-591c-42b9-b3fb-3adb9cfa042b

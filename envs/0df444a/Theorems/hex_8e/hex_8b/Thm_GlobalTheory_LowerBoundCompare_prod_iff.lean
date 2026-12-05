@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8b.Thm_GlobalTheory_LowerBoundCompare_prod_iff
 -- name    : GlobalTheory.LowerBoundCompare.prod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:14:51.899437+00:00
 -- url     : https://prove2.me/theorems/8e8b8633-8c71-543c-9153-f3a56fb1f382

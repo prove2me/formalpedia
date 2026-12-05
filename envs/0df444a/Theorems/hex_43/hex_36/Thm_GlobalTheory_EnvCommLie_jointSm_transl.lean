@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_36.Thm_GlobalTheory_EnvCommLie_jointSm_transl
 -- name    : GlobalTheory.EnvCommLie.jointSm_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:21.68023+00:00
 -- url     : https://prove2.me/theorems/4336499a-4b6e-5b34-8b39-cf54daa943a8

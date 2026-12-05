@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_91.Thm_GlobalTheory_StdFinRat_std_fin_rat
 -- name    : GlobalTheory.StdFinRat.std_fin_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:35.999936+00:00
 -- url     : https://prove2.me/theorems/f991b87f-317e-52f3-8881-b95cfd7cf52b

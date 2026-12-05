@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b5.Thm_UpperTheory_Lit_Bur_SmoothConj_smoothVec_conj_of_subset
 -- name    : UpperTheory.Lit.Bur.SmoothConj.smoothVec_conj_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:41:43.868539+00:00
 -- url     : https://prove2.me/theorems/87b5102f-44fc-53e1-a5bc-cfb9ee29d8fe

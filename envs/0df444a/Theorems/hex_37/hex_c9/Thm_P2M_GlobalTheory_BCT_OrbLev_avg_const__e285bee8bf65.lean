@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c9.Thm_P2M_GlobalTheory_BCT_OrbLev_avg_const__e285bee8bf65
 -- name    : P2M_GlobalTheory_BCT_OrbLev_avg_const__e285bee8bf65
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:32.884667+00:00
 -- url     : https://prove2.me/theorems/37c93fa3-3b1e-5bb4-adb1-897fb3339703

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_HT_tw_hopf_main
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.tw_hopf_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:17:30.869728+00:00
 -- url     : https://prove2.me/theorems/33fc429f-9a59-5717-a9f5-1670ec9d136a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b1.Thm_GlobalTheory_T_group_scheme_integral_noetherian
 -- name    : GlobalTheory.T.group_scheme_integral_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:53.938294+00:00
 -- url     : https://prove2.me/theorems/5bb1e105-87a1-5ab4-b8be-5e6da1be2657

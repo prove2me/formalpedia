@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c1.Thm_GlobalTheory_GlueMove_glueSet_back
 -- name    : GlobalTheory.GlueMove.glueSet_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:51.953464+00:00
 -- url     : https://prove2.me/theorems/70c1a3e2-abb6-5e36-8c8e-05fa648e993b

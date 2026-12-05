@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d4.Thm_GlobalTheory_Mem_SJ_csum_toF_placeGood
 -- name    : GlobalTheory.Mem.SJ.csum_toF_placeGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:34:16.028663+00:00
 -- url     : https://prove2.me/theorems/e5d4fbdd-d02f-5b82-b784-18f1c878b7ee

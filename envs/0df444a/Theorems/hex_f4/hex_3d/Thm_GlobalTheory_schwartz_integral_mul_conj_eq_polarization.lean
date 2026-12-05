@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3d.Thm_GlobalTheory_schwartz_integral_mul_conj_eq_polarization
 -- name    : GlobalTheory.schwartz_integral_mul_conj_eq_polarization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:30.907227+00:00
 -- url     : https://prove2.me/theorems/f43d557c-3396-5917-b0d6-7f891e6d505e

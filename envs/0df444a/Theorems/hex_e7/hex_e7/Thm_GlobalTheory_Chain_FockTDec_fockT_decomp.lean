@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e7.Thm_GlobalTheory_Chain_FockTDec_fockT_decomp
 -- name    : GlobalTheory.Chain.FockTDec.fockT_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:19:39.302164+00:00
 -- url     : https://prove2.me/theorems/e7e7456f-a200-58db-b3fe-44d31198c1ae

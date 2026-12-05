@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_17.Thm_GlobalTheory_MomT_FromComb_exists_eq_pow_mul
 -- name    : GlobalTheory.MomT.FromComb.exists_eq_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:09:12.315151+00:00
 -- url     : https://prove2.me/theorems/1c17c71e-899a-5eb9-b730-208c7019b676

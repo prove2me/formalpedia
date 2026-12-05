@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c0.Thm_GlobalTheory_T_exists_finset_representatives_mul_inv_integral
 -- name    : GlobalTheory.T.exists_finset_representatives_mul_inv_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:12.123204+00:00
 -- url     : https://prove2.me/theorems/f0c04c5d-41d5-5fea-9973-14a31600b531

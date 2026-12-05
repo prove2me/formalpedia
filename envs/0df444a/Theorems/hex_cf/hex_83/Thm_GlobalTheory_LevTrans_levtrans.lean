@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_83.Thm_GlobalTheory_LevTrans_levtrans
 -- name    : GlobalTheory.LevTrans.levtrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:05:13.052383+00:00
 -- url     : https://prove2.me/theorems/cf83aacf-0b9e-5e7b-8fec-4eb648521979

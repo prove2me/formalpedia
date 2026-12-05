@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f9.Thm_GlobalTheory_RawLift_Eu_famProd_update_of_ne
 -- name    : GlobalTheory.RawLift.Eu.famProd_update_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:12:46.202647+00:00
 -- url     : https://prove2.me/theorems/39f912f5-2d4c-58c0-b873-bf22c5020267

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7d.Thm_GlobalTheory_CentreComm_lin_centreAct
 -- name    : GlobalTheory.CentreComm.lin_centreAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:25.142613+00:00
 -- url     : https://prove2.me/theorems/bb7d65a8-d191-5231-98a0-364a6bde9f1d

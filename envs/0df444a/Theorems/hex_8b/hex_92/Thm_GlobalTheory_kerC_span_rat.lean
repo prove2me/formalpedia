@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_92.Thm_GlobalTheory_kerC_span_rat
 -- name    : GlobalTheory.kerC_span_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:39.19391+00:00
 -- url     : https://prove2.me/theorems/8b922b58-3ada-5a6f-8e05-043307812cf7

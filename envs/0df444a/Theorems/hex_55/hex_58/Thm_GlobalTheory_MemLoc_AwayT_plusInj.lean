@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_58.Thm_GlobalTheory_MemLoc_AwayT_plusInj
 -- name    : GlobalTheory.MemLoc.AwayT.plusInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:57:39.040757+00:00
 -- url     : https://prove2.me/theorems/5558ab44-9ae2-5614-96b1-629494f885d4

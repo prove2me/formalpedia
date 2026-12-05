@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_aa.Thm_GlobalTheory_CompRat_exists_hom_of_pureType
 -- name    : GlobalTheory.CompRat.exists_hom_of_pureType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:53:12.992013+00:00
 -- url     : https://prove2.me/theorems/96aa8298-5339-5e05-a6fc-413dc6e2e09f

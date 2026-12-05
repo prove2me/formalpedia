@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_59.Thm_GlobalTheory_BCT_TraceBlocks_levOp_rightReg_mem_eqvM
 -- name    : GlobalTheory.BCT.TraceBlocks.levOp_rightReg_mem_eqvM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:58.423512+00:00
 -- url     : https://prove2.me/theorems/7259eaaa-3229-53d8-a60a-ae7242430b72

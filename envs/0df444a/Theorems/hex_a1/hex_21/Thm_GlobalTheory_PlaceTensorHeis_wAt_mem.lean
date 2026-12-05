@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_GlobalTheory_PlaceTensorHeis_wAt_mem
 -- name    : GlobalTheory.PlaceTensorHeis.wAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:32.110481+00:00
 -- url     : https://prove2.me/theorems/a1214c7e-5a45-572f-8458-e5f7bab0d85d

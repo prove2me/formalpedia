@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f3.Thm_GlobalTheory_CompanionTheory_CuspBridge_isAddHaarMeasure_unipMeasure
 -- name    : GlobalTheory.CompanionTheory.CuspBridge.isAddHaarMeasure_unipMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:48.078061+00:00
 -- url     : https://prove2.me/theorems/58f3ed88-8bb6-5b21-938a-27341291c967

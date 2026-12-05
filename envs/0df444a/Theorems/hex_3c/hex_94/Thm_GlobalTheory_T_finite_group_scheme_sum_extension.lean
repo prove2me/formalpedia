@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_94.Thm_GlobalTheory_T_finite_group_scheme_sum_extension
 -- name    : GlobalTheory.T.finite_group_scheme_sum_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:32.604544+00:00
 -- url     : https://prove2.me/theorems/3c949070-2798-5b19-81c2-8041f6d33607

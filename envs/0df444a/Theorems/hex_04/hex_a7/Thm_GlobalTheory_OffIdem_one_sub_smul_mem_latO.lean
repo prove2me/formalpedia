@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a7.Thm_GlobalTheory_OffIdem_one_sub_smul_mem_latO
 -- name    : GlobalTheory.OffIdem.one_sub_smul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:21.707462+00:00
 -- url     : https://prove2.me/theorems/04a7eee6-490b-52ca-a97b-8ab8d9a0c4a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_69.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_acts_neg
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.acts_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:06.262295+00:00
 -- url     : https://prove2.me/theorems/de694904-2c88-5f8b-ad39-df39886b5e03

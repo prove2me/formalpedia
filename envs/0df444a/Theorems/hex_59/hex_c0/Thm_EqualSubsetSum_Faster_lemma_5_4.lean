@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c0.Thm_EqualSubsetSum_Faster_lemma_5_4
 -- name    : EqualSubsetSum.Faster.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:23:43.91323+00:00
 -- url     : https://prove2.me/theorems/59c056cc-da2a-4509-97c6-9fce73e9b179

@@ -89764,8 +89764,8 @@
 {"parent": "Formalism.MainNotions.Inhab.FC.Large.mono", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.Joints.laurent_order_nonneg_pow", "child": "Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.Joints.laurent_order_nonneg_pow", "child": "Formalism_SharpRestriction_GrowthBounds_Lemma5aAt", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.G.Model.mem_tens_dw", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["statement"]}
-{"parent": "Formalism.L2.G.Model.mem_tens_dw", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["statement"]}
+{"parent": "Formalism.L2.G.Model.mem_tens_dw", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.G.Model.mem_tens_dw", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.interval_eq", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_BoxOfFibres", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.interval_eq", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_BlockBoundUniformiser", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SignedHC.GridData.interlaced_pi_zero_and_D0", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ProjExists", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4f.Thm_GlobalTheory_LvT_Built_ValLat_mov_eq
 -- name    : GlobalTheory.LvT.Built.ValLat.mov_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:08:37.953301+00:00
 -- url     : https://prove2.me/theorems/174fa893-20ea-5878-9410-c60eaddfbd53

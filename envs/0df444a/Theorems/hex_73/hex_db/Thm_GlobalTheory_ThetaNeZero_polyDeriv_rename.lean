@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_db.Thm_GlobalTheory_ThetaNeZero_polyDeriv_rename
 -- name    : GlobalTheory.ThetaNeZero.polyDeriv_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:36.384594+00:00
 -- url     : https://prove2.me/theorems/73db2e60-b288-5c31-a4ca-46025a6ff9be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_07.Thm_GlobalTheory_Mem_R3_Res_pins
 -- name    : GlobalTheory.Mem.R3.Res.pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:43:26.173345+00:00
 -- url     : https://prove2.me/theorems/8b07c20b-e2ee-518a-95ce-200b552c865b

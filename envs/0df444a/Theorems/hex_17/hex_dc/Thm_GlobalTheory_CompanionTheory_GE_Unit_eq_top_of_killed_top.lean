@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dc.Thm_GlobalTheory_CompanionTheory_GE_Unit_eq_top_of_killed_top
 -- name    : GlobalTheory.CompanionTheory.GE.Unit.eq_top_of_killed_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:38.859091+00:00
 -- url     : https://prove2.me/theorems/17dc6edb-97d4-5646-bf82-a43cbc06ed69

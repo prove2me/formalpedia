@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_73.Thm_GlobalTheory_WeakHolFamily_pairCLM_single
 -- name    : GlobalTheory.WeakHolFamily.pairCLM_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:54.044126+00:00
 -- url     : https://prove2.me/theorems/cb73ae93-da03-507d-a995-78f86aee8cd0

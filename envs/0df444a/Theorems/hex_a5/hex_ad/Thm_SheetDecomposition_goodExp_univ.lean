@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ad.Thm_SheetDecomposition_goodExp_univ
 -- name    : SheetDecomposition.goodExp_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:16:53.628318+00:00
 -- url     : https://prove2.me/theorems/a5adddd1-2bfe-5c8a-9285-10d6ab3819f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_64.Thm_GlobalTheory_T_coeff_cob1_homog_lift_binomial
 -- name    : GlobalTheory.T.coeff_cob1_homog_lift_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:25.697281+00:00
 -- url     : https://prove2.me/theorems/1364ac4b-c472-5803-bbb3-85d069f84dd2

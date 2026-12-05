@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_79.Thm_GlobalTheory_ThK_Dbl_slice_decay
 -- name    : GlobalTheory.ThK.Dbl.slice_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:42:09.647947+00:00
 -- url     : https://prove2.me/theorems/7f793647-2592-5b59-b194-404d9f151d53

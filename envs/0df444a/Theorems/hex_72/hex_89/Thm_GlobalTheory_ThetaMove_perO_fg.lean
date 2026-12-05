@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_89.Thm_GlobalTheory_ThetaMove_perO_fg
 -- name    : GlobalTheory.ThetaMove.perO_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:17.851584+00:00
 -- url     : https://prove2.me/theorems/72890d5c-a025-5ffa-9d28-146f8faafe59

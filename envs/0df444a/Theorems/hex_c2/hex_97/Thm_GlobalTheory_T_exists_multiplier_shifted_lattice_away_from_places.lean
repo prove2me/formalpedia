@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_97.Thm_GlobalTheory_T_exists_multiplier_shifted_lattice_away_from_places
 -- name    : GlobalTheory.T.exists_multiplier_shifted_lattice_away_from_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:06.51262+00:00
 -- url     : https://prove2.me/theorems/c297c311-2cf5-5957-946b-4f744146ec0b

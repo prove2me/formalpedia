@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c7.Thm_GlobalTheory_T_sphericalHecke_conjPlace_eq_dualLabel
 -- name    : GlobalTheory.T.sphericalHecke_conjPlace_eq_dualLabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:19.683391+00:00
 -- url     : https://prove2.me/theorems/a3c70e80-d054-525f-9967-b44cfc610340

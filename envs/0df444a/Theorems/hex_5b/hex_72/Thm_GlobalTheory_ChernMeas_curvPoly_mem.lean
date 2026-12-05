@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_72.Thm_GlobalTheory_ChernMeas_curvPoly_mem
 -- name    : GlobalTheory.ChernMeas.curvPoly_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:41.748457+00:00
 -- url     : https://prove2.me/theorems/5b724502-6450-5b89-9d33-f8c6f6ae016a

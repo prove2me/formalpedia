@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3c.Thm_GlobalTheory_TwV_Xc_len_smul_tup
 -- name    : GlobalTheory.TwV.Xc.len_smul_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:22.610245+00:00
 -- url     : https://prove2.me/theorems/873c854e-1860-5cb2-82b7-4fbc8a8dbc22

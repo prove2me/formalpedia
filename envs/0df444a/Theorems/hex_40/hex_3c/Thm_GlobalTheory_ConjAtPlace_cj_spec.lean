@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3c.Thm_GlobalTheory_ConjAtPlace_cj_spec
 -- name    : GlobalTheory.ConjAtPlace.cj_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:36.870557+00:00
 -- url     : https://prove2.me/theorems/403c6601-435b-53af-a192-c63139814430

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2d.Thm_GlobalTheory_CompanionTheory_GoodHerm_volume_integral_hermitian_one
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.volume_integral_hermitian_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:09:05.910636+00:00
 -- url     : https://prove2.me/theorems/1a2df664-22db-5b0e-aa48-bb0c5adc9a4d

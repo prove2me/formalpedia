@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_84.Thm_GlobalTheory_CompanionTheory_HCRep_omegaOp_comm_liB
 -- name    : GlobalTheory.CompanionTheory.HCRep.omegaOp_comm_liB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:20.872464+00:00
 -- url     : https://prove2.me/theorems/398471b5-2f25-562f-bf70-8bae09a5438d

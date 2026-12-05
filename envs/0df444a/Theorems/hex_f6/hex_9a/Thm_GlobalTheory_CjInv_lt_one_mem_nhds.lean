@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9a.Thm_GlobalTheory_CjInv_lt_one_mem_nhds
 -- name    : GlobalTheory.CjInv.lt_one_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:14:32.632204+00:00
 -- url     : https://prove2.me/theorems/f69addeb-4e54-5b90-86ea-248b19053bb3

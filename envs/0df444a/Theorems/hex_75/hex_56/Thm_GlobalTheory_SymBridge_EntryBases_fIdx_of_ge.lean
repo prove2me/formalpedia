@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_56.Thm_GlobalTheory_SymBridge_EntryBases_fIdx_of_ge
 -- name    : GlobalTheory.SymBridge.EntryBases.fIdx_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:00.057469+00:00
 -- url     : https://prove2.me/theorems/7556d339-25fe-5a63-9501-c455b52cb56e

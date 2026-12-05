@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9a.Thm_GlobalTheory_StabLatInv_mem_latO_iff_actO_mem
 -- name    : GlobalTheory.StabLatInv.mem_latO_iff_actO_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:46:17.77877+00:00
 -- url     : https://prove2.me/theorems/779a10e8-055f-5c65-bbd6-d7f8a8801642

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_4e.Thm_GlobalTheory_Mem_nonempty_locStage
 -- name    : GlobalTheory.Mem.nonempty_locStage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:04:16.060644+00:00
 -- url     : https://prove2.me/theorems/e84e95b2-15cd-5b41-9492-be6977c5c189

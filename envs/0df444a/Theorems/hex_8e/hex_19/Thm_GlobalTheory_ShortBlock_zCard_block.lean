@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_GlobalTheory_ShortBlock_zCard_block
 -- name    : GlobalTheory.ShortBlock.zCard_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:08.22668+00:00
 -- url     : https://prove2.me/theorems/8e19c47e-fe7b-5d49-88a9-e3577e8cdccf

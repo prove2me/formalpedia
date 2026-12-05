@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_TrEll_HermTrace_hform_unitary
 -- name    : GlobalTheory.TrEll.HermTrace.hform_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:00.58264+00:00
 -- url     : https://prove2.me/theorems/b66a0a1a-1174-5a76-9249-9fcacade8da4

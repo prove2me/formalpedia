@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e3.Thm_GlobalTheory_Core_Diag_epsNG_le_gamL
 -- name    : GlobalTheory.Core.Diag.epsNG_le_gamL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:06:29.621269+00:00
 -- url     : https://prove2.me/theorems/9ae36eb9-5005-5ef4-8a24-7a9d9b2e12da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_dc.Thm_GlobalTheory_TypeSum_CasEquiv_kp_orth
 -- name    : GlobalTheory.TypeSum.CasEquiv.kp_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:41.291121+00:00
 -- url     : https://prove2.me/theorems/06dc175b-db42-5fbb-94fd-a943027b63d7

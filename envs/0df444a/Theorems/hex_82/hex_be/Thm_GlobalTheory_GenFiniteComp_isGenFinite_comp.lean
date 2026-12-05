@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_be.Thm_GlobalTheory_GenFiniteComp_isGenFinite_comp
 -- name    : GlobalTheory.GenFiniteComp.isGenFinite_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:13:35.355795+00:00
 -- url     : https://prove2.me/theorems/82bef77f-54d5-5103-91f8-49b2219fd315

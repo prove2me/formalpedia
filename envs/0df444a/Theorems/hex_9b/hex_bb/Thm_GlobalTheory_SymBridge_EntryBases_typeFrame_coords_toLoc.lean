@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bb.Thm_GlobalTheory_SymBridge_EntryBases_typeFrame_coords_toLoc
 -- name    : GlobalTheory.SymBridge.EntryBases.typeFrame_coords_toLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:42.576494+00:00
 -- url     : https://prove2.me/theorems/9bbb9b1f-059d-5eeb-9e64-4211b6c1ccfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e6.Thm_GlobalTheory_MomT_ThShape_loc_index_ne_zero
 -- name    : GlobalTheory.MomT.ThShape.loc_index_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:40.153336+00:00
 -- url     : https://prove2.me/theorems/20e60cd5-783c-52c9-932b-b9307729656c

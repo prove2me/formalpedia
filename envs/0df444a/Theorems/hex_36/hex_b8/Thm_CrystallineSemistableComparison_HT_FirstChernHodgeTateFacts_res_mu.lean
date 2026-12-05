@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b8.Thm_CrystallineSemistableComparison_HT_FirstChernHodgeTateFacts_res_mu
 -- name    : CrystallineSemistableComparison.HT.FirstChernHodgeTateFacts.res_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:57:52.560754+00:00
 -- url     : https://prove2.me/theorems/36b8c97b-6d9b-5f09-90f9-678368c6543c

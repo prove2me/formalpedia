@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6f.Thm_GlobalTheory_Mem_Df_mtHL_good
 -- name    : GlobalTheory.Mem.Df.mtHL_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:39.871522+00:00
 -- url     : https://prove2.me/theorems/536f4872-e7e0-5af5-a26e-6818d6f72468

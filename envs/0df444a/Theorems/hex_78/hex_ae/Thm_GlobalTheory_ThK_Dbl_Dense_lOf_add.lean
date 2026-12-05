@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ae.Thm_GlobalTheory_ThK_Dbl_Dense_lOf_add
 -- name    : GlobalTheory.ThK.Dbl.Dense.lOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:08.822757+00:00
 -- url     : https://prove2.me/theorems/78aef13d-7951-5d77-871b-a6e3ba170263

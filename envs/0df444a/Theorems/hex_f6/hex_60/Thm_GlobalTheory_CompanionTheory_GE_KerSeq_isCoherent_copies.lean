@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_60.Thm_GlobalTheory_CompanionTheory_GE_KerSeq_isCoherent_copies
 -- name    : GlobalTheory.CompanionTheory.GE.KerSeq.isCoherent_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:01.478844+00:00
 -- url     : https://prove2.me/theorems/f66039d9-6ea1-524e-93a3-9201a4127da3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_33.Thm_PositivityTheory_ThKEnd_Cusp_small
 -- name    : PositivityTheory.ThKEnd.Cusp.small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:45:43.564715+00:00
 -- url     : https://prove2.me/theorems/ff33e03d-51d3-5ab5-8343-f9f311ad34a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f7.Thm_GlobalTheory_Mem_R3_Res_baseW
 -- name    : GlobalTheory.Mem.R3.Res.baseW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:26:57.942906+00:00
 -- url     : https://prove2.me/theorems/99f7b426-c543-5b00-a0dd-11ee4ac3e0cb

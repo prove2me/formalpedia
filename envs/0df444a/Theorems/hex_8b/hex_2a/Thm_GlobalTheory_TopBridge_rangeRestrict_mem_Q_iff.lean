@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2a.Thm_GlobalTheory_TopBridge_rangeRestrict_mem_Q_iff
 -- name    : GlobalTheory.TopBridge.rangeRestrict_mem_Q_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:26.809866+00:00
 -- url     : https://prove2.me/theorems/8b2ae89b-172c-5c45-907b-e7e8b9f77d40

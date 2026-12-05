@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5d.Thm_GlobalTheory_CompanionTheory_EpsteinUnfold_Hd_tsum_finset_le
 -- name    : GlobalTheory.CompanionTheory.EpsteinUnfold.Hd.tsum_finset_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:53:14.750838+00:00
 -- url     : https://prove2.me/theorems/745d3a07-1f1b-5a50-8130-38ca3c707081

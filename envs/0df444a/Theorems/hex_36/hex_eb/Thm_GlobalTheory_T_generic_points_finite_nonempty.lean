@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_eb.Thm_GlobalTheory_T_generic_points_finite_nonempty
 -- name    : GlobalTheory.T.generic_points_finite_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:13.757695+00:00
 -- url     : https://prove2.me/theorems/36eb961e-b48a-5664-b1f0-8b474334ac1e

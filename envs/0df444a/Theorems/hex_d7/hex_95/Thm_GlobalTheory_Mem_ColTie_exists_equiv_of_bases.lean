@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_95.Thm_GlobalTheory_Mem_ColTie_exists_equiv_of_bases
 -- name    : GlobalTheory.Mem.ColTie.exists_equiv_of_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:27:51.751227+00:00
 -- url     : https://prove2.me/theorems/d7957ffd-9f8c-51e4-89d8-853496b73832

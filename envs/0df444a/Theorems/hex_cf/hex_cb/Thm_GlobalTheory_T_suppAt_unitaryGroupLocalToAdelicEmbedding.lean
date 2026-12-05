@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cb.Thm_GlobalTheory_T_suppAt_unitaryGroupLocalToAdelicEmbedding
 -- name    : GlobalTheory.T.suppAt_unitaryGroupLocalToAdelicEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:56.898506+00:00
 -- url     : https://prove2.me/theorems/cfcbf65c-2309-5ee6-9039-b6ed9550654a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2d.Thm_GlobalTheory_CompHS_LatFrame_mem_span_iff
 -- name    : GlobalTheory.CompHS.LatFrame.mem_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:48:15.051072+00:00
 -- url     : https://prove2.me/theorems/732d5d16-ce07-510b-84a5-a860849bea28

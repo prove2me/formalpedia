@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3e.Thm_GlobalTheory_T_integral_hermitian_volume_one
 -- name    : GlobalTheory.T.integral_hermitian_volume_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:20.839528+00:00
 -- url     : https://prove2.me/theorems/1b3ec711-6d1e-5eaa-af26-574636b0b1a3

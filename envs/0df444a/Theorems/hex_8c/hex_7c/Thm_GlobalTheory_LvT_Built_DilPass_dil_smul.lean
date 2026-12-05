@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7c.Thm_GlobalTheory_LvT_Built_DilPass_dil_smul
 -- name    : GlobalTheory.LvT.Built.DilPass.dil_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:51:22.897165+00:00
 -- url     : https://prove2.me/theorems/8c7c4809-6886-5a8d-bcb9-99bf2a2376cb

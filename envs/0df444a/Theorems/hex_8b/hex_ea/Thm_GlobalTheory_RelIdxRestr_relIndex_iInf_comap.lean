@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ea.Thm_GlobalTheory_RelIdxRestr_relIndex_iInf_comap
 -- name    : GlobalTheory.RelIdxRestr.relIndex_iInf_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:29.365501+00:00
 -- url     : https://prove2.me/theorems/8bea40f0-0832-5209-b365-d3646b6107be

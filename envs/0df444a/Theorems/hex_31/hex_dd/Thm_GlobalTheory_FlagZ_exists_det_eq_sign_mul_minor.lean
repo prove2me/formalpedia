@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dd.Thm_GlobalTheory_FlagZ_exists_det_eq_sign_mul_minor
 -- name    : GlobalTheory.FlagZ.exists_det_eq_sign_mul_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:16.001579+00:00
 -- url     : https://prove2.me/theorems/31dde0ed-f754-59a0-95a8-53fc5631a7ab

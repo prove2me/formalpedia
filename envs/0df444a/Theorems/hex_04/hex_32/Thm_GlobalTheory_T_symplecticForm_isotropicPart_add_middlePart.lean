@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_32.Thm_GlobalTheory_T_symplecticForm_isotropicPart_add_middlePart
 -- name    : GlobalTheory.T.symplecticForm_isotropicPart_add_middlePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:24:09.687639+00:00
 -- url     : https://prove2.me/theorems/04329750-0a20-53cd-91b7-00e2ec8374a9

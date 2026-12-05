@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b5.Thm_GlobalTheory_T_quadraticForm_integral_of_selfDual_periodLattices
 -- name    : GlobalTheory.T.quadraticForm_integral_of_selfDual_periodLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:57.975351+00:00
 -- url     : https://prove2.me/theorems/2bb5115f-244e-5c6e-a2ab-c918e8bb5c06

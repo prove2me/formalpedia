@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5a.Thm_GlobalTheory_KernelSeminorm_thetaGrowth
 -- name    : GlobalTheory.KernelSeminorm.thetaGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:33:36.315484+00:00
 -- url     : https://prove2.me/theorems/ac5a0f6c-c0f6-576e-9e4d-b07f139605c4

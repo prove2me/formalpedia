@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a4.Thm_GlobalTheory_TwistChoice_valuesIn_of_psiOk
 -- name    : GlobalTheory.TwistChoice.valuesIn_of_psiOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:24.634155+00:00
 -- url     : https://prove2.me/theorems/b1a4ef34-1044-537e-9624-8695ca22091d

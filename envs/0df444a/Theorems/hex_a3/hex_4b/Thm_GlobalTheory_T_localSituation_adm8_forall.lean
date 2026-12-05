@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4b.Thm_GlobalTheory_T_localSituation_adm8_forall
 -- name    : GlobalTheory.T.localSituation_adm8_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:20.159221+00:00
 -- url     : https://prove2.me/theorems/a34bc13d-d5d4-5313-ae5c-17257666be7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f1.Thm_GlobalTheory_KFourier_star_mono
 -- name    : GlobalTheory.KFourier.star_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:34.151701+00:00
 -- url     : https://prove2.me/theorems/4cf16744-16a7-5455-aabb-74e2b2112733

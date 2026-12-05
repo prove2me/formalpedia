@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d1.Thm_GlobalTheory_HL_TermPhase_coef_eq
 -- name    : GlobalTheory.HL.TermPhase.coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:11:19.264683+00:00
 -- url     : https://prove2.me/theorems/d5d1ed3c-1226-50a9-847a-5497736f795a

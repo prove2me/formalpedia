@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d8.Thm_GlobalTheory_SymBridge_EntryBases_scE_add
 -- name    : GlobalTheory.SymBridge.EntryBases.scE_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:15.327319+00:00
 -- url     : https://prove2.me/theorems/10d8d318-60c1-5c21-8fb9-16720db6d283

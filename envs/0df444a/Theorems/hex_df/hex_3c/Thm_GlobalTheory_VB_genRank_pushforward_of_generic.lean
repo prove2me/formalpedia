@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3c.Thm_GlobalTheory_VB_genRank_pushforward_of_generic
 -- name    : GlobalTheory.VB.genRank_pushforward_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:43.791429+00:00
 -- url     : https://prove2.me/theorems/df3c5dc6-c4f8-5861-ac6c-27e1e09678f2

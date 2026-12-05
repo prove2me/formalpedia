@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d4.Thm_GlobalTheory_CompanionTheory_GE_PSupp_fromSpec_comp_base
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.fromSpec_comp_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:33.566022+00:00
 -- url     : https://prove2.me/theorems/e9d41333-3a8c-5a98-9a99-5dd80724827f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_94.Thm_GlobalTheory_T_pure_family_decomposition
 -- name    : GlobalTheory.T.pure_family_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:50.46219+00:00
 -- url     : https://prove2.me/theorems/a6940bed-6944-5dfc-ba22-d7b565db253e

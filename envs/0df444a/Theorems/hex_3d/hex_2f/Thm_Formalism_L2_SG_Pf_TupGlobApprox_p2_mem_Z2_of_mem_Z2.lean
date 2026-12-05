@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_2f.Thm_Formalism_L2_SG_Pf_TupGlobApprox_p2_mem_Z2_of_mem_Z2
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.p2_mem_Z2_of_mem_Z2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:08:31.742715+00:00
 -- url     : https://prove2.me/theorems/3d2fc08c-713d-58a3-8141-e2bb43e83fca

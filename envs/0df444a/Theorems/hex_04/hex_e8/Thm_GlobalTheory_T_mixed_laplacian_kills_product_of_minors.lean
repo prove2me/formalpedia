@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e8.Thm_GlobalTheory_T_mixed_laplacian_kills_product_of_minors
 -- name    : GlobalTheory.T.mixed_laplacian_kills_product_of_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:58:01.597028+00:00
 -- url     : https://prove2.me/theorems/04e8eb54-5191-5d54-9047-9836b2055082

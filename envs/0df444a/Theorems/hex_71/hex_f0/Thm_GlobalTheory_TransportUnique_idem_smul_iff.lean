@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f0.Thm_GlobalTheory_TransportUnique_idem_smul_iff
 -- name    : GlobalTheory.TransportUnique.idem_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:41.20423+00:00
 -- url     : https://prove2.me/theorems/71f02bba-bf7f-5478-bf53-8b60220b5ce0

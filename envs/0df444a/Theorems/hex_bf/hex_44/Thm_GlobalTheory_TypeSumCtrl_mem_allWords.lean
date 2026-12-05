@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_44.Thm_GlobalTheory_TypeSumCtrl_mem_allWords
 -- name    : GlobalTheory.TypeSumCtrl.mem_allWords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:37:58.564276+00:00
 -- url     : https://prove2.me/theorems/bf441c97-2f48-501e-8de0-e4a7782e762e

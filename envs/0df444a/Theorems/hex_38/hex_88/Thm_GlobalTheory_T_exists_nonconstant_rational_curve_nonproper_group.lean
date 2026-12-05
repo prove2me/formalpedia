@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_88.Thm_GlobalTheory_T_exists_nonconstant_rational_curve_nonproper_group
 -- name    : GlobalTheory.T.exists_nonconstant_rational_curve_nonproper_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:07.664924+00:00
 -- url     : https://prove2.me/theorems/388879ca-626e-5584-bd5f-fd6746d3a155

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5a.Thm_GlobalTheory_CompanionTheory_GE_KerSupp_isProper_image
 -- name    : GlobalTheory.CompanionTheory.GE.KerSupp.isProper_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:24.342824+00:00
 -- url     : https://prove2.me/theorems/d35a1e4e-a111-5914-a5ba-60e5b942375d

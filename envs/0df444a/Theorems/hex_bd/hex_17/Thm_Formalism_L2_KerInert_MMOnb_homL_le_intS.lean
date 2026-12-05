@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_17.Thm_Formalism_L2_KerInert_MMOnb_homL_le_intS
 -- name    : Formalism.L2.KerInert.MMOnb.homL_le_intS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:33.622779+00:00
 -- url     : https://prove2.me/theorems/bd178996-0cd5-593c-85ad-7da7b49b35ca

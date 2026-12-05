@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6c.Thm_GlobalTheory_SlopeRec_T_eq
 -- name    : GlobalTheory.SlopeRec.T_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:45.639794+00:00
 -- url     : https://prove2.me/theorems/646c866c-db67-5b9e-ac7e-6d525d44b3f6

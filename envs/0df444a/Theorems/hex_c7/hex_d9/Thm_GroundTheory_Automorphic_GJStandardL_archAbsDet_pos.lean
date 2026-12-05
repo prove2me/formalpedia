@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d9.Thm_GroundTheory_Automorphic_GJStandardL_archAbsDet_pos
 -- name    : GroundTheory.Automorphic.GJStandardL.archAbsDet_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:47:53.555528+00:00
 -- url     : https://prove2.me/theorems/c7d99a32-94e5-5706-bbdc-1566835eb56d

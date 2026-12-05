@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fa.Thm_GlobalTheory_ArchRec_BasisChange_cplxO_unitMap
 -- name    : GlobalTheory.ArchRec.BasisChange.cplxO_unitMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:40.379+00:00
 -- url     : https://prove2.me/theorems/b6fafed2-96f9-581e-bb88-9fcb0f12fdaf

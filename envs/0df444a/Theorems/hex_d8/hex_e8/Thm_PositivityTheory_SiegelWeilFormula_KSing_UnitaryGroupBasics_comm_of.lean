@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e8.Thm_PositivityTheory_SiegelWeilFormula_KSing_UnitaryGroupBasics_comm_of
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.UnitaryGroupBasics.comm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:05:13.827993+00:00
 -- url     : https://prove2.me/theorems/d8e8a341-6b73-593d-aa4d-e9aa6e6f227f

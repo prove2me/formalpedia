@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c3.Thm_P2M_GlobalTheory_HilbertSamuel_Geo_isSmooth__Tw_9aadc21d25e2
 -- name    : P2M_GlobalTheory_HilbertSamuel_Geo_isSmooth__Tw_9aadc21d25e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:29.901484+00:00
 -- url     : https://prove2.me/theorems/55c30ace-f008-5eb5-9d55-4a3b265c14a3

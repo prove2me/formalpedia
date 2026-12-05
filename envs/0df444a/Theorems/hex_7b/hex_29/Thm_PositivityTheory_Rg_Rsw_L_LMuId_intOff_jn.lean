@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_29.Thm_PositivityTheory_Rg_Rsw_L_LMuId_intOff_jn
 -- name    : PositivityTheory.Rg.Rsw.L.LMuId.intOff_jn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:50.80841+00:00
 -- url     : https://prove2.me/theorems/7b295382-1b7e-5371-8c34-fe1888f58e97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6d.Thm_GlobalTheory_TwistFactorCompare_exists_fin_add_real
 -- name    : GlobalTheory.TwistFactorCompare.exists_fin_add_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:37.591208+00:00
 -- url     : https://prove2.me/theorems/116de209-2481-52ac-a67c-95a59daeb7e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_bc.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_atEmb_embedding_apply
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.atEmb_embedding_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:02.174797+00:00
 -- url     : https://prove2.me/theorems/1cbc9f1a-7b85-5c1a-a63e-a8677898145b

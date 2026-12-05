@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2d.Thm_GlobalTheory_UnipRead_r1cond_of_unip
 -- name    : GlobalTheory.UnipRead.r1cond_of_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:58.011135+00:00
 -- url     : https://prove2.me/theorems/082d9216-befd-5833-94c9-c20d8d48501e

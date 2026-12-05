@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cd.Thm_GlobalTheory_SgGlob_LocModel_isOpen_coord
 -- name    : GlobalTheory.SgGlob.LocModel.isOpen_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:16.957369+00:00
 -- url     : https://prove2.me/theorems/18cdb4fc-4f9b-57d3-a86e-be9b5a652523

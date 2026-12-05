@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_db.Thm_GlobalTheory_TorsRepMap_isIota_zero
 -- name    : GlobalTheory.TorsRepMap.isIota_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:13.788472+00:00
 -- url     : https://prove2.me/theorems/1edb0bca-3644-54a4-a040-b0468aaac376

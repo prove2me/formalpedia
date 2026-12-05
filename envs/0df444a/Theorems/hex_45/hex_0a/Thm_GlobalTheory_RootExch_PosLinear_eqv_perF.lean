@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0a.Thm_GlobalTheory_RootExch_PosLinear_eqv_perF
 -- name    : GlobalTheory.RootExch.PosLinear.eqv_perF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:20:41.013622+00:00
 -- url     : https://prove2.me/theorems/450a1cc5-3222-5fb9-8c3e-1c6f242c08e7

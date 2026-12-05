@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_12.Thm_GlobalTheory_T_exists_semisimplification_matrix_rep_same_charpoly
 -- name    : GlobalTheory.T.exists_semisimplification_matrix_rep_same_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:05.532532+00:00
 -- url     : https://prove2.me/theorems/c91291a5-d892-52d5-9646-505bc6308014

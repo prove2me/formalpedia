@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9c.Thm_GlobalTheory_CrysCharJumps_hasJumps_zpow
 -- name    : GlobalTheory.CrysCharJumps.hasJumps_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:47.13747+00:00
 -- url     : https://prove2.me/theorems/359c3d32-08f6-514d-9f93-38b53838ba48

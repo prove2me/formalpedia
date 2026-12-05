@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_32.Thm_GlobalTheory_LowRowFock_deltaAt_eq
 -- name    : GlobalTheory.LowRowFock.deltaAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:08:16.773732+00:00
 -- url     : https://prove2.me/theorems/fa328130-4670-52a0-968a-fa5e20862bac

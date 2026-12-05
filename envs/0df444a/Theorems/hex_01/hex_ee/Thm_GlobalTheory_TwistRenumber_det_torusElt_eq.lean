@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ee.Thm_GlobalTheory_TwistRenumber_det_torusElt_eq
 -- name    : GlobalTheory.TwistRenumber.det_torusElt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:20.240336+00:00
 -- url     : https://prove2.me/theorems/01ee5e89-d874-55ae-8161-068696a0c819

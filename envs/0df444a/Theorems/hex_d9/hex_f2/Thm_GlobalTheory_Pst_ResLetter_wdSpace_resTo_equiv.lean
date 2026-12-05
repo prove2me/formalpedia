@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f2.Thm_GlobalTheory_Pst_ResLetter_wdSpace_resTo_equiv
 -- name    : GlobalTheory.Pst.ResLetter.wdSpace_resTo_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:05:32.473489+00:00
 -- url     : https://prove2.me/theorems/d9f2b999-94ff-5e39-b1f8-60d634a6b4e9

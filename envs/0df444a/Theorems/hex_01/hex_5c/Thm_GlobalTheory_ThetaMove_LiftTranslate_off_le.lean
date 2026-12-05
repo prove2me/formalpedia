@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5c.Thm_GlobalTheory_ThetaMove_LiftTranslate_off_le
 -- name    : GlobalTheory.ThetaMove.LiftTranslate.off_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:24.518068+00:00
 -- url     : https://prove2.me/theorems/015c33f0-c3d9-5719-b5ce-eb68973a2c1b

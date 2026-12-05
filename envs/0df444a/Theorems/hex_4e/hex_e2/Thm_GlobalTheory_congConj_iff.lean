@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e2.Thm_GlobalTheory_congConj_iff
 -- name    : GlobalTheory.congConj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:51.93514+00:00
 -- url     : https://prove2.me/theorems/4ee203c0-a7e3-55c1-8882-a1e9827d896e

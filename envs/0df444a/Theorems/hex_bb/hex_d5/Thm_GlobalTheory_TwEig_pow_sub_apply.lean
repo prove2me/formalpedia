@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d5.Thm_GlobalTheory_TwEig_pow_sub_apply
 -- name    : GlobalTheory.TwEig.pow_sub_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:57.208997+00:00
 -- url     : https://prove2.me/theorems/bbd57ba2-02fb-5760-be89-188cae3c1287

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8b.Thm_GlobalTheory_ExportSeries_DeltaExtremal_eval_extremal
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.eval_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:45.236013+00:00
 -- url     : https://prove2.me/theorems/398b45e3-b799-5b93-b15b-b1ad825933cd

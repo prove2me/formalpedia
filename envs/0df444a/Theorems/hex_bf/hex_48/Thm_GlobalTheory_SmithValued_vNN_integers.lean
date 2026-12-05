@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_48.Thm_GlobalTheory_SmithValued_vNN_integers
 -- name    : GlobalTheory.SmithValued.vNN_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:35.547497+00:00
 -- url     : https://prove2.me/theorems/bf484dc3-cd57-5176-91be-5d461422c75c

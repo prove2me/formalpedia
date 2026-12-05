@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_50.Thm_GlobalTheory_StdInfChar_exists_isKFin_ne_zero
 -- name    : GlobalTheory.StdInfChar.exists_isKFin_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:18.493154+00:00
 -- url     : https://prove2.me/theorems/26503131-704d-56f7-9db0-098ff3f7dc72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_76.Thm_GlobalTheory_TraceIncl_HidaSetting_j_inj_rat
 -- name    : GlobalTheory.TraceIncl.HidaSetting.j_inj_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:32:21.857303+00:00
 -- url     : https://prove2.me/theorems/3f767f98-b334-5303-bee3-6649c8dd0850

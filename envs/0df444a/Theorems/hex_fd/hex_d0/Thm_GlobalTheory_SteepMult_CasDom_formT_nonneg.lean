@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d0.Thm_GlobalTheory_SteepMult_CasDom_formT_nonneg
 -- name    : GlobalTheory.SteepMult.CasDom.formT_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:12.139989+00:00
 -- url     : https://prove2.me/theorems/fdd02606-d327-5c56-924c-06155b7565d2

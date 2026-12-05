@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7f.Thm_GlobalTheory_ThetaAllChar_continuous_chi
 -- name    : GlobalTheory.ThetaAllChar.continuous_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:28.887663+00:00
 -- url     : https://prove2.me/theorems/d67f3d71-dc88-5336-8ee4-339b0122d356

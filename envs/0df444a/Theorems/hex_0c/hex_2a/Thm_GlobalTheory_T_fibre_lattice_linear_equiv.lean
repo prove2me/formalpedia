@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2a.Thm_GlobalTheory_T_fibre_lattice_linear_equiv
 -- name    : GlobalTheory.T.fibre_lattice_linear_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:28:36.206148+00:00
 -- url     : https://prove2.me/theorems/0c2ae19a-8a18-5c64-a966-e6e8c53e05b6

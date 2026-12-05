@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d6.Thm_GlobalTheory_T_flag_frame_point_dimension
 -- name    : GlobalTheory.T.flag_frame_point_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:05.019718+00:00
 -- url     : https://prove2.me/theorems/d9d62490-d4b6-542f-ac3b-7f90025e2db9

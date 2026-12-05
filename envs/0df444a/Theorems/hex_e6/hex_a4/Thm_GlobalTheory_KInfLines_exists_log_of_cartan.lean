@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a4.Thm_GlobalTheory_KInfLines_exists_log_of_cartan
 -- name    : GlobalTheory.KInfLines.exists_log_of_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:37:04.115625+00:00
 -- url     : https://prove2.me/theorems/e6a40122-80c0-570e-9454-417489d231da

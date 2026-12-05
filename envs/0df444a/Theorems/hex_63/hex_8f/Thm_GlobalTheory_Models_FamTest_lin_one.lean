@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8f.Thm_GlobalTheory_Models_FamTest_lin_one
 -- name    : GlobalTheory.Models.FamTest.lin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:39.688822+00:00
 -- url     : https://prove2.me/theorems/638f38ae-73bb-51a9-b458-a9c57e10e47a

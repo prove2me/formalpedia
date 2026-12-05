@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6f.Thm_GlobalTheory_T_exists_eq_smul_brStd_of_equivariant
 -- name    : GlobalTheory.T.exists_eq_smul_brStd_of_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:22.028172+00:00
 -- url     : https://prove2.me/theorems/866f5bd0-7dc8-5657-ac86-9edc25b112c6

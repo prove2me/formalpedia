@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_44.Thm_GlobalTheory_Unfold_Inter_gram_inj
 -- name    : GlobalTheory.Unfold.Inter.gram_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:55.18241+00:00
 -- url     : https://prove2.me/theorems/d944830a-0943-5922-9c4b-def084cbda51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d1.Thm_Formalism_L2_SG_PoincareAmplitudeLowerBounds_nuQPinExists_holds
 -- name    : Formalism.L2.SG.PoincareAmplitudeLowerBounds.nuQPinExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:11:53.082453+00:00
 -- url     : https://prove2.me/theorems/a6d12300-c4b8-5652-92d8-f7ece13c2889

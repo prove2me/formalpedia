@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3c.Thm_GlobalTheory_Mem_Col2_Law_val_smul
 -- name    : GlobalTheory.Mem.Col2.Law.val_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T17:05:46.871102+00:00
 -- url     : https://prove2.me/theorems/933cfdbf-965f-5ff9-bba5-7d49eba61700

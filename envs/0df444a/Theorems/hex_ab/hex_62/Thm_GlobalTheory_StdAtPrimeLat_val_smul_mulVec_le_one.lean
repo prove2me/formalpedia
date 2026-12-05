@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_62.Thm_GlobalTheory_StdAtPrimeLat_val_smul_mulVec_le_one
 -- name    : GlobalTheory.StdAtPrimeLat.val_smul_mulVec_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:12.663717+00:00
 -- url     : https://prove2.me/theorems/ab62d6df-60ad-5d97-93d1-b07d7d335afb

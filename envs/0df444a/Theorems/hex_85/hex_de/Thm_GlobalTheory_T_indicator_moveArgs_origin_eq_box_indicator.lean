@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_de.Thm_GlobalTheory_T_indicator_moveArgs_origin_eq_box_indicator
 -- name    : GlobalTheory.T.indicator_moveArgs_origin_eq_box_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:27.75184+00:00
 -- url     : https://prove2.me/theorems/85de0ecd-91c1-586c-9949-a184805545ec

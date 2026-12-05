@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9c.Thm_GlobalTheory_CompanionTheory_TBOne_connecting_torsion
 -- name    : GlobalTheory.CompanionTheory.TBOne.connecting_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:09:17.059003+00:00
 -- url     : https://prove2.me/theorems/6d9c3c7b-b18c-5ba4-bbac-de2cfe7fb383

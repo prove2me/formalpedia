@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fe.Thm_GlobalTheory_SphTheta_LowBlocks_ordL_rev_diag
 -- name    : GlobalTheory.SphTheta.LowBlocks.ordL_rev_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:33.892106+00:00
 -- url     : https://prove2.me/theorems/edfe7614-4dfb-5b82-9b5f-b0243296e49b

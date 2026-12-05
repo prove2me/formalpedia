@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_74.Thm_GlobalTheory_MinorWeight_Filt_mul_left
 -- name    : GlobalTheory.MinorWeight.Filt.mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:34:15.442318+00:00
 -- url     : https://prove2.me/theorems/39742aa5-4b08-5f93-818f-148178fade48

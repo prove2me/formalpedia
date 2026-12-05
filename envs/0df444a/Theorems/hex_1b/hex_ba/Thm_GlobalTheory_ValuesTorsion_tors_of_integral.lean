@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ba.Thm_GlobalTheory_ValuesTorsion_tors_of_integral
 -- name    : GlobalTheory.ValuesTorsion.tors_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:04:21.164192+00:00
 -- url     : https://prove2.me/theorems/1bba22ed-6fb0-5ef3-94e9-00f0464d4bf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fb.Thm_GlobalTheory_TensorIrr_exists_op
 -- name    : GlobalTheory.TensorIrr.exists_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:39.515169+00:00
 -- url     : https://prove2.me/theorems/30fb5462-29c9-52a6-959a-fa3c8ebabb97

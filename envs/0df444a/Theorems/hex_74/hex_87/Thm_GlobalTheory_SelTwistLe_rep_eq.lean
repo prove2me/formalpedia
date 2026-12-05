@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_87.Thm_GlobalTheory_SelTwistLe_rep_eq
 -- name    : GlobalTheory.SelTwistLe.rep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:28.802598+00:00
 -- url     : https://prove2.me/theorems/748790c1-165e-5d2b-873a-1929b5b62cea

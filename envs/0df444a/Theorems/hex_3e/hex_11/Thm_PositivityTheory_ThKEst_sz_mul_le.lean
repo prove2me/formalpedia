@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_11.Thm_PositivityTheory_ThKEst_sz_mul_le
 -- name    : PositivityTheory.ThKEst.sz_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:12:52.292838+00:00
 -- url     : https://prove2.me/theorems/3e116894-c2db-5113-8f94-3449e6068a4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d6.Thm_MarketplaceScalability_comparison_chain
 -- name    : MarketplaceScalability.comparison_chain
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:52:01.454882+00:00
 -- url     : https://prove2.me/theorems/bbd68eec-ff91-4c2f-aaa8-9c1c92ab4462

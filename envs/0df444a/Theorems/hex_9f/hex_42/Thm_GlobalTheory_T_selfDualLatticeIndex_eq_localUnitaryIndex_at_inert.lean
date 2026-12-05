@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_42.Thm_GlobalTheory_T_selfDualLatticeIndex_eq_localUnitaryIndex_at_inert
 -- name    : GlobalTheory.T.selfDualLatticeIndex_eq_localUnitaryIndex_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:29.642495+00:00
 -- url     : https://prove2.me/theorems/9f4240f7-bf7b-538d-9f48-ef9298fe598e

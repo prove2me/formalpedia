@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ee.Thm_P2M_GlobalTheory_ThK_Dbl_Box_at_entry__83ad89821290
 -- name    : P2M_GlobalTheory_ThK_Dbl_Box_at_entry__83ad89821290
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:56.989173+00:00
 -- url     : https://prove2.me/theorems/0bee49ed-91ff-565b-8952-ff2427ac90ee

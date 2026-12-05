@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b0.Thm_GlobalTheory_SameInner_pr_spanE
 -- name    : GlobalTheory.SameInner.pr_spanE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:05.014555+00:00
 -- url     : https://prove2.me/theorems/18b06686-c56e-57de-b277-4144b9d20722

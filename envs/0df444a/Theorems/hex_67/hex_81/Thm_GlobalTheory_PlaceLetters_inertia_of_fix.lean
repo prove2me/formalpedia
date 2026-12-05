@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_81.Thm_GlobalTheory_PlaceLetters_inertia_of_fix
 -- name    : GlobalTheory.PlaceLetters.inertia_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:53.99751+00:00
 -- url     : https://prove2.me/theorems/6781b80a-6f15-5aed-9fa6-9ffc0fc07a59

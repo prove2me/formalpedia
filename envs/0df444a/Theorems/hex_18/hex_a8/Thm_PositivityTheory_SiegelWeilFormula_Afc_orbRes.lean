@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a8.Thm_PositivityTheory_SiegelWeilFormula_Afc_orbRes
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.orbRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:10:37.090546+00:00
 -- url     : https://prove2.me/theorems/18a8c688-d162-5612-b82a-4a8c3b0d5750

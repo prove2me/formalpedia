@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5a.Thm_GlobalTheory_Mem_SRe_exists_rowJ_and_finrank_HHX
 -- name    : GlobalTheory.Mem.SRe.exists_rowJ_and_finrank_HHX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:20:41.619482+00:00
 -- url     : https://prove2.me/theorems/5a5a4355-8456-511f-a37c-89942209a7d7

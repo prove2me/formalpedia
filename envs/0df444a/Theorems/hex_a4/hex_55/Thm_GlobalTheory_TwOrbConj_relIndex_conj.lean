@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_55.Thm_GlobalTheory_TwOrbConj_relIndex_conj
 -- name    : GlobalTheory.TwOrbConj.relIndex_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:12:58.150506+00:00
 -- url     : https://prove2.me/theorems/a45578e8-0026-5fcb-94f1-3e80661e7300

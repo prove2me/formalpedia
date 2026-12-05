@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_04.Thm_PositivityTheory_Groth_GrothendieckCommutativity_jhMult_le_contra
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.jhMult_le_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:43.732144+00:00
 -- url     : https://prove2.me/theorems/0b043325-8023-595f-87e1-40fbfc8cf42e

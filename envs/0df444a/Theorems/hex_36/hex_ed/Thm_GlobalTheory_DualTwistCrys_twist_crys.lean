@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ed.Thm_GlobalTheory_DualTwistCrys_twist_crys
 -- name    : GlobalTheory.DualTwistCrys.twist_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:52:46.772772+00:00
 -- url     : https://prove2.me/theorems/36ed3e5e-09e1-5bc0-87ab-9040d35903c2

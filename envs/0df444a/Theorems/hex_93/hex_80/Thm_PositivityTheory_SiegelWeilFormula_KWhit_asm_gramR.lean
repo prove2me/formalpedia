@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_80.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_gramR
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_gramR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:14.944431+00:00
 -- url     : https://prove2.me/theorems/938066e9-4542-503d-bced-f2e6ed80da9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7b.Thm_GlobalTheory_LvT_Built_ValLat_mem_intSpan_iff
 -- name    : GlobalTheory.LvT.Built.ValLat.mem_intSpan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:43:10.798935+00:00
 -- url     : https://prove2.me/theorems/677bbf7c-4f76-5d0f-948d-26e56fda5a5b

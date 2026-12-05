@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b6.Thm_GlobalTheory_T_formal_lift_closed_embedding
 -- name    : GlobalTheory.T.formal_lift_closed_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:54.355701+00:00
 -- url     : https://prove2.me/theorems/c5b65560-8491-5517-96cc-181e9e65883c

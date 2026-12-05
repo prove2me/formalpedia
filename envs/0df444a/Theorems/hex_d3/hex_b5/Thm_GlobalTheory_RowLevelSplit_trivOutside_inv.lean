@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b5.Thm_GlobalTheory_RowLevelSplit_trivOutside_inv
 -- name    : GlobalTheory.RowLevelSplit.trivOutside_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:48.218498+00:00
 -- url     : https://prove2.me/theorems/d3b59908-bb82-51a3-b21f-a1ef769b6154

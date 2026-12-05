@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_02.Thm_GlobalTheory_DomainDens_conn_model
 -- name    : GlobalTheory.DomainDens.conn_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:25.971478+00:00
 -- url     : https://prove2.me/theorems/b4029899-90d9-56d8-9726-fdb4e85aa4be

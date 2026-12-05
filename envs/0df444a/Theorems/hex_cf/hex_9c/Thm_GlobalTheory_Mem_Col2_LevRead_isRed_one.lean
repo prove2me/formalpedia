@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9c.Thm_GlobalTheory_Mem_Col2_LevRead_isRed_one
 -- name    : GlobalTheory.Mem.Col2.LevRead.isRed_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:07:58.852671+00:00
 -- url     : https://prove2.me/theorems/cf9cd752-e639-52ec-ad6a-d98c07fbd5ce

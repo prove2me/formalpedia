@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d8.Thm_GlobalTheory_CompanionTheory_StrongUnip_finM_adjA
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.finM_adjA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:30.328482+00:00
 -- url     : https://prove2.me/theorems/a8d82746-dfce-5f70-8722-cd2fda63c3e1

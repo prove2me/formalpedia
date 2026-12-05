@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0a.Thm_Kyprianou_Ch09_stageC_result_9_10_appell_integrable_moments
 -- name    : Kyprianou.Ch09.stageC_result_9_10_appell_integrable_moments
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T06:56:35.919595+00:00
 -- url     : https://prove2.me/theorems/880aeb72-eb93-5a7e-a307-7cef7c2586fd

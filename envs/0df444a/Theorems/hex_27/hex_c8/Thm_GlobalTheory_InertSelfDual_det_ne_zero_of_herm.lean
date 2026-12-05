@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c8.Thm_GlobalTheory_InertSelfDual_det_ne_zero_of_herm
 -- name    : GlobalTheory.InertSelfDual.det_ne_zero_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:45.62836+00:00
 -- url     : https://prove2.me/theorems/27c849e8-31de-5c3d-b71d-3a507ff42f46

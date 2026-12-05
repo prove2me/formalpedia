@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5c.Thm_GlobalTheory_BSP_AinfDiv_mem_pow
 -- name    : GlobalTheory.BSP.AinfDiv.mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:34:25.556813+00:00
 -- url     : https://prove2.me/theorems/605c7160-e0a8-4de8-b631-534f143e530a

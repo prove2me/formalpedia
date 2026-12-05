@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4b.Thm_GlobalTheory_Mem_LatGood_exists_val_ne
 -- name    : GlobalTheory.Mem.LatGood.exists_val_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:11:24.153879+00:00
 -- url     : https://prove2.me/theorems/ae4b2ec2-c15c-57b2-b8c0-48e454f32708

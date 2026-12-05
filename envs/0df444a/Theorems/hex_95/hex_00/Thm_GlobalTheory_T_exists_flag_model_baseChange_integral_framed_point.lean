@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_00.Thm_GlobalTheory_T_exists_flag_model_baseChange_integral_framed_point
 -- name    : GlobalTheory.T.exists_flag_model_baseChange_integral_framed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:58.418971+00:00
 -- url     : https://prove2.me/theorems/9500fece-d318-59b7-8a44-335fad4773d3

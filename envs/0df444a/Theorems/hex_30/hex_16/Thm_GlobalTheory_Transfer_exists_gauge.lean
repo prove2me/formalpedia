@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_16.Thm_GlobalTheory_Transfer_exists_gauge
 -- name    : GlobalTheory.Transfer.exists_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:35.940882+00:00
 -- url     : https://prove2.me/theorems/3016e1f7-9acf-54ed-ba5b-176b1972ff52

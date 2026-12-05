@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8c.Thm_GlobalTheory_SgnFun_isCuspFun_sgn_true
 -- name    : GlobalTheory.SgnFun.isCuspFun_sgn_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:46.445056+00:00
 -- url     : https://prove2.me/theorems/088c8eb2-cfb2-5d12-8a02-1944dc7ab059

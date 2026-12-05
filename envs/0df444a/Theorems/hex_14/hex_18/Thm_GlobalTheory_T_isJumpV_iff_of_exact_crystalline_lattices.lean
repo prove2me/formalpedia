@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_18.Thm_GlobalTheory_T_isJumpV_iff_of_exact_crystalline_lattices
 -- name    : GlobalTheory.T.isJumpV_iff_of_exact_crystalline_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:21:08.878048+00:00
 -- url     : https://prove2.me/theorems/1418e010-a1fa-5dfd-b676-808e87804e75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_af.Thm_GlobalTheory_SlopeRec_compMean_eq
 -- name    : GlobalTheory.SlopeRec.compMean_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:52.419191+00:00
 -- url     : https://prove2.me/theorems/9eaf4817-7e41-56be-b002-21af3656bcc5

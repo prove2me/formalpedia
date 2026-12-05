@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_81.Thm_P2M_GlobalTheory_SstPer_Cob_coef___347228c5c984
 -- name    : P2M_GlobalTheory_SstPer_Cob_coef___347228c5c984
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:08.975917+00:00
 -- url     : https://prove2.me/theorems/1381b4eb-bdd3-53eb-bc37-006661f7bc5d

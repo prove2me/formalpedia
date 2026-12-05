@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_53.Thm_GlobalTheory_Mem_Col2_BwLat_mem_localization_delAtr_fn
 -- name    : GlobalTheory.Mem.Col2.BwLat.mem_localization_delAtr_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:22:26.579827+00:00
 -- url     : https://prove2.me/theorems/79530425-afed-51da-b2e5-8a3a6253cf36

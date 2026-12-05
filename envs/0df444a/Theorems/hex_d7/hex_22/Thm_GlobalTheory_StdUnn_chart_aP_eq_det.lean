@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_22.Thm_GlobalTheory_StdUnn_chart_aP_eq_det
 -- name    : GlobalTheory.StdUnn.chart_aP_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:56.31734+00:00
 -- url     : https://prove2.me/theorems/d7221ab5-f9f7-5aa1-b628-b07c798cb21e

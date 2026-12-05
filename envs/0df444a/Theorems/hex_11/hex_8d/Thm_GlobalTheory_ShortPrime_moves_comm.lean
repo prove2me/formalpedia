@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8d.Thm_GlobalTheory_ShortPrime_moves_comm
 -- name    : GlobalTheory.ShortPrime.moves_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:04:00.21395+00:00
 -- url     : https://prove2.me/theorems/118d2237-bcac-571f-aa58-0726ec151f0e

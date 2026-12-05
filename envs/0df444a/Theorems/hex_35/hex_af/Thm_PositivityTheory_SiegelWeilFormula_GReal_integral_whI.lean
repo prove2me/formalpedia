@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_af.Thm_PositivityTheory_SiegelWeilFormula_GReal_integral_whI
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.integral_whI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:13:02.954636+00:00
 -- url     : https://prove2.me/theorems/35af3ebc-f5b2-53c2-b16a-e4ae8d692df5

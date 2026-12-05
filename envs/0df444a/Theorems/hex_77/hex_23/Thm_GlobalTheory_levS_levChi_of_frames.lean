@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_23.Thm_GlobalTheory_levS_levChi_of_frames
 -- name    : GlobalTheory.levS_levChi_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:49.521615+00:00
 -- url     : https://prove2.me/theorems/7723f032-e2fd-5d8f-a32a-d907e3a1be93

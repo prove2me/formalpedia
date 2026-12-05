@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b1.Thm_GlobalTheory_VolBr_Pair_isBallFam
 -- name    : GlobalTheory.VolBr.Pair.isBallFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:03.378368+00:00
 -- url     : https://prove2.me/theorems/88b1d072-5a09-5981-9fc7-b5dc70d614b9

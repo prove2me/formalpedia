@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_46.Thm_GlobalTheory_SpanInfDenominators_exists_smul_mem
 -- name    : GlobalTheory.SpanInfDenominators.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:46.050636+00:00
 -- url     : https://prove2.me/theorems/0546962a-15ca-571c-bc46-9d891186635a

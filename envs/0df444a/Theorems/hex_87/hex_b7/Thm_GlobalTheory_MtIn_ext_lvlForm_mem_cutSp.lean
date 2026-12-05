@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b7.Thm_GlobalTheory_MtIn_ext_lvlForm_mem_cutSp
 -- name    : GlobalTheory.MtIn.ext_lvlForm_mem_cutSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:27.852359+00:00
 -- url     : https://prove2.me/theorems/87b7af40-1bb7-51ad-8d28-43a5ccfa3790

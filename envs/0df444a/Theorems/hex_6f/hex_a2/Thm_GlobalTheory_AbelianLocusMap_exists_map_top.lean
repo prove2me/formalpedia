@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a2.Thm_GlobalTheory_AbelianLocusMap_exists_map_top
 -- name    : GlobalTheory.AbelianLocusMap.exists_map_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:10:40.704002+00:00
 -- url     : https://prove2.me/theorems/6fa28b87-6ae8-52e8-ac25-27077379a467

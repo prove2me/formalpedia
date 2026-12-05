@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b3.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_holFn_sub
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.holFn_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:28.082165+00:00
 -- url     : https://prove2.me/theorems/4fb3a80b-cf2d-527f-b665-0e9f696f3c07

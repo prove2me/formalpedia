@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8f.Thm_RegretMatching_Main_step_M5
 -- name    : RegretMatching.Main.step_M5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T23:05:28.683917+00:00
 -- url     : https://prove2.me/theorems/be8fc254-038e-4d88-ab1b-007c709d3dd2

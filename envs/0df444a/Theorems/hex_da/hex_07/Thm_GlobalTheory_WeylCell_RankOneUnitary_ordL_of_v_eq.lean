@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_07.Thm_GlobalTheory_WeylCell_RankOneUnitary_ordL_of_v_eq
 -- name    : GlobalTheory.WeylCell.RankOneUnitary.ordL_of_v_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:34.152046+00:00
 -- url     : https://prove2.me/theorems/da072069-4d87-5f2f-8a62-92d225654103

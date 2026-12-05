@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4f.Thm_GlobalTheory_RaisedTransition_isDedFrac_of_isInc
 -- name    : GlobalTheory.RaisedTransition.isDedFrac_of_isInc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:44.760324+00:00
 -- url     : https://prove2.me/theorems/cb4f45fc-70f9-5e15-ac3e-200d26b3f36a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d6.Thm_GlobalTheory_T_integerExponentSection_eq_zero_of_increasing_flag
 -- name    : GlobalTheory.T.integerExponentSection_eq_zero_of_increasing_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:39:08.848816+00:00
 -- url     : https://prove2.me/theorems/2cd6bc99-111d-5bb6-8909-f7499122733b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_97.Thm_GlobalTheory_T_exists_galoisConj_eigenSystem_congruent
 -- name    : GlobalTheory.T.exists_galoisConj_eigenSystem_congruent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:19:22.758497+00:00
 -- url     : https://prove2.me/theorems/e8977762-2a0b-56c2-9512-387d4ecde1c8

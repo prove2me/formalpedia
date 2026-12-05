@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_28.Thm_P2M_Formalism_FourierDecayAlt_P_PBASM_lenI_pos__fc5d090c2869
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBASM_lenI_pos__fc5d090c2869
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:15.651429+00:00
 -- url     : https://prove2.me/theorems/6a28af5c-c96c-5c41-90db-f3246ef49898

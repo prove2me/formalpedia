@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_97.Thm_GlobalTheory_Mem_Col2_LevRead_bc_adAt_congr
 -- name    : GlobalTheory.Mem.Col2.LevRead.bc_adAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:07:57.130684+00:00
 -- url     : https://prove2.me/theorems/f3978cd6-ac8c-5982-85b3-98618eff15fb

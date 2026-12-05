@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6e.Thm_GlobalTheory_XiTopCoef_split_lp
 -- name    : GlobalTheory.XiTopCoef.split_lp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:21.377074+00:00
 -- url     : https://prove2.me/theorems/c46e7597-5044-51e5-8db6-834f125545aa

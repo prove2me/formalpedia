@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b2.Thm_GlobalTheory_T_completion_unramified_normal
 -- name    : GlobalTheory.T.completion_unramified_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:21.599353+00:00
 -- url     : https://prove2.me/theorems/05b220b0-4417-5972-b042-d5bde7abf4d9

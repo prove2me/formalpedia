@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_eb.Thm_GlobalTheory_SphPar_divInd_dualLab_splitLab
 -- name    : GlobalTheory.SphPar.divInd_dualLab_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:23:50.132985+00:00
 -- url     : https://prove2.me/theorems/55ebdde1-a244-57f8-a9b6-ee76cf641305
