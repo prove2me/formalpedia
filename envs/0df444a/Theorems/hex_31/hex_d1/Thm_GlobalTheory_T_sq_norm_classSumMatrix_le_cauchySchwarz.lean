@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d1.Thm_GlobalTheory_T_sq_norm_classSumMatrix_le_cauchySchwarz
 -- name    : GlobalTheory.T.sq_norm_classSumMatrix_le_cauchySchwarz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:21.33111+00:00
 -- url     : https://prove2.me/theorems/31d1a50f-c85d-5088-add6-0c1fe7d441d6

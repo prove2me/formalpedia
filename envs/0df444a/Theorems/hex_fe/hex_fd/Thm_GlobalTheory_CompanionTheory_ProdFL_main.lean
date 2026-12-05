@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_fd.Thm_GlobalTheory_CompanionTheory_ProdFL_main
 -- name    : GlobalTheory.CompanionTheory.ProdFL.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:42:42.828588+00:00
 -- url     : https://prove2.me/theorems/fefdfa1f-4c09-572e-8d8b-d7fedbdc9601

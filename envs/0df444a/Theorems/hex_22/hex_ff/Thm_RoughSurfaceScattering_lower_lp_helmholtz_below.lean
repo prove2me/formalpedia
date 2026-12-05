@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ff.Thm_RoughSurfaceScattering_lower_lp_helmholtz_below
 -- name    : RoughSurfaceScattering.lower_lp_helmholtz_below
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:42:18.279343+00:00
 -- url     : https://prove2.me/theorems/22ff3c43-e9f9-55ff-816d-7db1e9c99d5c

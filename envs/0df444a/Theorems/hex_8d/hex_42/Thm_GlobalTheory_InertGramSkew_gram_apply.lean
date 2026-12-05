@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_42.Thm_GlobalTheory_InertGramSkew_gram_apply
 -- name    : GlobalTheory.InertGramSkew.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:13.1747+00:00
 -- url     : https://prove2.me/theorems/8d4250cb-19dd-500c-acbd-8ef21a6a3609

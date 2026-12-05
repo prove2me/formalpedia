@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e0.Thm_GlobalTheory_T_cosetIndicatorThetaRefinement_proof
 -- name    : GlobalTheory.T.cosetIndicatorThetaRefinement_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:46.491328+00:00
 -- url     : https://prove2.me/theorems/bce042c7-3927-5085-9ff3-3924bf74570f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7f.Thm_GlobalTheory_T_isHarishChandraParam_gridColumnRealParameter
 -- name    : GlobalTheory.T.isHarishChandraParam_gridColumnRealParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:29.735721+00:00
 -- url     : https://prove2.me/theorems/6d7f14ba-80eb-549c-8e70-2e014eba998a

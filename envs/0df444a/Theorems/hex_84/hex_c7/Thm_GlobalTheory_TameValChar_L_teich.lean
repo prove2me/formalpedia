@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c7.Thm_GlobalTheory_TameValChar_L_teich
 -- name    : GlobalTheory.TameValChar.L_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:10.322103+00:00
 -- url     : https://prove2.me/theorems/84c78bdb-4421-50bf-a25e-b4333b7c2efa

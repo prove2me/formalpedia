@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f0.Thm_GlobalTheory_T_split_torus_refined_flag
 -- name    : GlobalTheory.T.split_torus_refined_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:44.076894+00:00
 -- url     : https://prove2.me/theorems/39f03f4b-5ce8-5551-97cf-e4a076169b24

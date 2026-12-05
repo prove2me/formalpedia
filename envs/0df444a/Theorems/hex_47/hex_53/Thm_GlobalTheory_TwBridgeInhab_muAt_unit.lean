@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_53.Thm_GlobalTheory_TwBridgeInhab_muAt_unit
 -- name    : GlobalTheory.TwBridgeInhab.muAt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:09.227895+00:00
 -- url     : https://prove2.me/theorems/4753a7af-a31f-514c-9da7-977efed205e8

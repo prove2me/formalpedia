@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_72.Thm_CompanionTheory_RgGu_SRC_SrPerm_sq_left
 -- name    : CompanionTheory.RgGu.SRC.SrPerm.sq_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:59:10.794903+00:00
 -- url     : https://prove2.me/theorems/237274a4-b225-5c41-b662-dd01cd697cd2

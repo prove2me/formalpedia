@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_40.Thm_GlobalTheory_T_exists_section_nonzero_chart_of_effective_class
 -- name    : GlobalTheory.T.exists_section_nonzero_chart_of_effective_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:01.752526+00:00
 -- url     : https://prove2.me/theorems/aa4002de-38bf-5db6-9c01-d256c9a42b36

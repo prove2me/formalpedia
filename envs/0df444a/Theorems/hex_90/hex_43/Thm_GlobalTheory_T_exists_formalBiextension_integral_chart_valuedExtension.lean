@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_43.Thm_GlobalTheory_T_exists_formalBiextension_integral_chart_valuedExtension
 -- name    : GlobalTheory.T.exists_formalBiextension_integral_chart_valuedExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:31.704743+00:00
 -- url     : https://prove2.me/theorems/9043c76b-523a-52c2-bd83-9691e857c863

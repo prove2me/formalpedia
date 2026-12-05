@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1b.Thm_GlobalTheory_SgGlob_KtopLoc_mixed
 -- name    : GlobalTheory.SgGlob.KtopLoc_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:41.958721+00:00
 -- url     : https://prove2.me/theorems/691baa5e-5e51-502e-90ee-36b76965d5f5

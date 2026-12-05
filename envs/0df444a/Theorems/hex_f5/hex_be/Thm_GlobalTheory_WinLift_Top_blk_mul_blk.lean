@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_be.Thm_GlobalTheory_WinLift_Top_blk_mul_blk
 -- name    : GlobalTheory.WinLift.Top.blk_mul_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:50.968214+00:00
 -- url     : https://prove2.me/theorems/f5be38fa-4213-5d2d-b669-2386396f2fb5

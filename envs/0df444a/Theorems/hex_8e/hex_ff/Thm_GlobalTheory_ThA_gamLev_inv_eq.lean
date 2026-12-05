@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ff.Thm_GlobalTheory_ThA_gamLev_inv_eq
 -- name    : GlobalTheory.ThA.gamLev_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:40.56601+00:00
 -- url     : https://prove2.me/theorems/8eff8a7e-bf5a-5bfe-9c50-a94138961877

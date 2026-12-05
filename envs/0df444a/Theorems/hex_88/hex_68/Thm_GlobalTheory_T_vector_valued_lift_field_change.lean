@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_68.Thm_GlobalTheory_T_vector_valued_lift_field_change
 -- name    : GlobalTheory.T.vector_valued_lift_field_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:20.173572+00:00
 -- url     : https://prove2.me/theorems/88687b18-e4e1-5917-99ba-7d7c836076f1

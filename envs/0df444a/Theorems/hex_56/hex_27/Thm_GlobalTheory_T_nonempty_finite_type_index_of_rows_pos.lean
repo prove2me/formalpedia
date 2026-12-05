@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_27.Thm_GlobalTheory_T_nonempty_finite_type_index_of_rows_pos
 -- name    : GlobalTheory.T.nonempty_finite_type_index_of_rows_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:58.611248+00:00
 -- url     : https://prove2.me/theorems/56273522-762b-5565-95a1-7a168a30a22b

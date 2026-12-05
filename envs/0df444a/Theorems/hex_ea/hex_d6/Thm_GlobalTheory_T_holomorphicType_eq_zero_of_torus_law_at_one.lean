@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d6.Thm_GlobalTheory_T_holomorphicType_eq_zero_of_torus_law_at_one
 -- name    : GlobalTheory.T.holomorphicType_eq_zero_of_torus_law_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:21.921161+00:00
 -- url     : https://prove2.me/theorems/ead6e9de-fd9a-5bee-8a41-edee4cb78655

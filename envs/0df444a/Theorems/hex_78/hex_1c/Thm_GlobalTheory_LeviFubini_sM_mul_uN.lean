@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1c.Thm_GlobalTheory_LeviFubini_sM_mul_uN
 -- name    : GlobalTheory.LeviFubini.sM_mul_uN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:00:28.281997+00:00
 -- url     : https://prove2.me/theorems/781c600a-6171-589a-9ca0-98c97a1ffb48

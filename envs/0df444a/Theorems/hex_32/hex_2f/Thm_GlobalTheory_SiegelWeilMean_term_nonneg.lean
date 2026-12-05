@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2f.Thm_GlobalTheory_SiegelWeilMean_term_nonneg
 -- name    : GlobalTheory.SiegelWeilMean.term_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:24.955112+00:00
 -- url     : https://prove2.me/theorems/322ff1a6-a0bf-5b39-b561-dafab06354f2

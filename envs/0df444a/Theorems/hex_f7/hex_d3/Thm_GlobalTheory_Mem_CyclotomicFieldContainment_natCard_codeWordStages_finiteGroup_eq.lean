@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d3.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_natCard_codeWordStages_finiteGroup_eq
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.natCard_codeWordStages_finiteGroup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:21.886483+00:00
 -- url     : https://prove2.me/theorems/f7d3ef62-c374-5d0a-ac2e-62565cb0b5f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_39.Thm_GlobalTheory_T_adelic_skew_matrices_locally_compact_group
 -- name    : GlobalTheory.T.adelic_skew_matrices_locally_compact_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:17.173485+00:00
 -- url     : https://prove2.me/theorems/3239be1f-cc16-52cf-b93b-18ae6dfd64a8

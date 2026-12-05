@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0d.Thm_GlobalTheory_SlopeRec_pageOf_LL0_eq_placeRankTwoOne_LL0
 -- name    : GlobalTheory.SlopeRec.pageOf_LL0_eq_placeRankTwoOne_LL0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:20:06.462569+00:00
 -- url     : https://prove2.me/theorems/2b0dce87-85b3-50f1-8c1c-5d194f7454dd

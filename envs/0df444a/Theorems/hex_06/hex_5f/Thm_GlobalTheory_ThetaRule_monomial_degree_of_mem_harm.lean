@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5f.Thm_GlobalTheory_ThetaRule_monomial_degree_of_mem_harm
 -- name    : GlobalTheory.ThetaRule.monomial_degree_of_mem_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:52.310065+00:00
 -- url     : https://prove2.me/theorems/065f64b0-b957-5e80-b0d3-ae3010c98c3a

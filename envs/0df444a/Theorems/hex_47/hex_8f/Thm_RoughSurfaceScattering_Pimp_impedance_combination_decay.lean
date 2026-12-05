@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8f.Thm_RoughSurfaceScattering_Pimp_impedance_combination_decay
 -- name    : RoughSurfaceScattering.Pimp_impedance_combination_decay
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-05T01:56:16.843358+00:00
 -- url     : https://prove2.me/theorems/478f7258-da83-5d30-aa16-f53b8f3b0861

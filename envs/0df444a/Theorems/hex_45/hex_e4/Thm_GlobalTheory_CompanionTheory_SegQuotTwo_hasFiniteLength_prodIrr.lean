@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e4.Thm_GlobalTheory_CompanionTheory_SegQuotTwo_hasFiniteLength_prodIrr
 -- name    : GlobalTheory.CompanionTheory.SegQuotTwo.hasFiniteLength_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:04:45.736217+00:00
 -- url     : https://prove2.me/theorems/45e48019-56a8-5eba-aba8-dad6eaefe6cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f0.Thm_GlobalTheory_SnFam_CvScal_Xsp_le_Xplus
 -- name    : GlobalTheory.SnFam.CvScal.Xsp_le_Xplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:07.980787+00:00
 -- url     : https://prove2.me/theorems/7af00e41-73fe-5d9f-9728-4ce71931a457

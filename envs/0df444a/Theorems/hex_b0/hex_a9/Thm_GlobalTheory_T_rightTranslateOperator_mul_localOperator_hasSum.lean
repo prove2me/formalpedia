@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a9.Thm_GlobalTheory_T_rightTranslateOperator_mul_localOperator_hasSum
 -- name    : GlobalTheory.T.rightTranslateOperator_mul_localOperator_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:18.849523+00:00
 -- url     : https://prove2.me/theorems/b0a950e7-b174-575a-963b-f7af04173be0

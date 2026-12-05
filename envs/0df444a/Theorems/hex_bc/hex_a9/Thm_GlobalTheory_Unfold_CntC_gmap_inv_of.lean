@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a9.Thm_GlobalTheory_Unfold_CntC_gmap_inv_of
 -- name    : GlobalTheory.Unfold.CntC.gmap_inv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:48:06.189491+00:00
 -- url     : https://prove2.me/theorems/bca92eec-214a-5a2a-bbd9-eecf36750c9c

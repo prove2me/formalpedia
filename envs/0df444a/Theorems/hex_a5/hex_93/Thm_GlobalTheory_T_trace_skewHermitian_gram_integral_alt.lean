@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_93.Thm_GlobalTheory_T_trace_skewHermitian_gram_integral_alt
 -- name    : GlobalTheory.T.trace_skewHermitian_gram_integral_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:48.138535+00:00
 -- url     : https://prove2.me/theorems/a593769c-b955-5c29-a39b-c34b17cc8f7c

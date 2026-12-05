@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_70.Thm_GlobalTheory_TrFinite_continuous_coeff_charpoly
 -- name    : GlobalTheory.TrFinite.continuous_coeff_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:57.670312+00:00
 -- url     : https://prove2.me/theorems/dd701004-871e-5b74-a11a-5400a5743926

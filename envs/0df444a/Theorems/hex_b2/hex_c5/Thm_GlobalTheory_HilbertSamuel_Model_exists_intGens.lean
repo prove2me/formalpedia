@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c5.Thm_GlobalTheory_HilbertSamuel_Model_exists_intGens
 -- name    : GlobalTheory.HilbertSamuel.Model.exists_intGens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:49.251291+00:00
 -- url     : https://prove2.me/theorems/b2c5c2c4-376c-5c43-bec9-da157fe1090d

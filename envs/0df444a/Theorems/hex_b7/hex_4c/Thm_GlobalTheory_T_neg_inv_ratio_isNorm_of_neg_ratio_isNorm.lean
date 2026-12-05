@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4c.Thm_GlobalTheory_T_neg_inv_ratio_isNorm_of_neg_ratio_isNorm
 -- name    : GlobalTheory.T.neg_inv_ratio_isNorm_of_neg_ratio_isNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:23.646294+00:00
 -- url     : https://prove2.me/theorems/b74c25d9-4501-5c3a-a68d-e140d2a2714c

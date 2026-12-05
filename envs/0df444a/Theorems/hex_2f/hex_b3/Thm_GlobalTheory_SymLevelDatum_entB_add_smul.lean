@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b3.Thm_GlobalTheory_SymLevelDatum_entB_add_smul
 -- name    : GlobalTheory.SymLevelDatum.entB_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:44.624082+00:00
 -- url     : https://prove2.me/theorems/2fb36f41-6c6e-59f8-b3b2-d6c697a3a2ee

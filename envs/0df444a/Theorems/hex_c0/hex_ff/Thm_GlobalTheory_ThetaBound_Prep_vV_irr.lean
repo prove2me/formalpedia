@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ff.Thm_GlobalTheory_ThetaBound_Prep_vV_irr
 -- name    : GlobalTheory.ThetaBound.Prep.vV_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:17.387632+00:00
 -- url     : https://prove2.me/theorems/c0ff09af-cc59-544e-8544-be02b1ef82a1

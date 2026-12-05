@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ea.Thm_P2M_GlobalTheory_Mem_Col2_TC_ChiOffQ_bc_reGL__f119eada5643
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_ChiOffQ_bc_reGL__f119eada5643
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:15.417501+00:00
 -- url     : https://prove2.me/theorems/b4ea9557-4f0c-5ec7-a2b8-966e54848785

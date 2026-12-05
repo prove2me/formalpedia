@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2f.Thm_GlobalTheory_IntTerm_Term_Rep_minor_eq
 -- name    : GlobalTheory.IntTerm.Term.Rep.minor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:46.238948+00:00
 -- url     : https://prove2.me/theorems/0f2ff1fe-5613-5d9f-b665-412313a796e7

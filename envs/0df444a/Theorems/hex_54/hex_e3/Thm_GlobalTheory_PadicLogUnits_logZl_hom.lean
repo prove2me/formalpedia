@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e3.Thm_GlobalTheory_PadicLogUnits_logZl_hom
 -- name    : GlobalTheory.PadicLogUnits.logZl_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T18:20:14.992966+00:00
 -- url     : https://prove2.me/theorems/54e3c812-8730-4196-aefd-aae6dc593117

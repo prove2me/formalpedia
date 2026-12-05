@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_bc.Thm_GlobalTheory_T_unipotent_coordinate_additive
 -- name    : GlobalTheory.T.unipotent_coordinate_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:15.927101+00:00
 -- url     : https://prove2.me/theorems/66bc2ced-a9b6-5a20-813c-c6f6440652c5

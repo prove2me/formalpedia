@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7a.Thm_GlobalTheory_SphTheta_TorusVac_mul_inv_val
 -- name    : GlobalTheory.SphTheta.TorusVac.mul_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:04.429391+00:00
 -- url     : https://prove2.me/theorems/9a7aceb3-a0d7-55f8-94fb-e34a4d7ee80c

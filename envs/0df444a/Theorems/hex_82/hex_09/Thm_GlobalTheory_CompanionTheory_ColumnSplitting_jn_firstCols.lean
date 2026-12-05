@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_09.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_jn_firstCols
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.jn_firstCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:53.985196+00:00
 -- url     : https://prove2.me/theorems/820907f6-61f0-501e-9127-fb58cd57deb1

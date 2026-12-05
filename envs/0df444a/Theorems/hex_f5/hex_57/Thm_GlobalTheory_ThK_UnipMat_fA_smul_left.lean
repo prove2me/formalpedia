@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_57.Thm_GlobalTheory_ThK_UnipMat_fA_smul_left
 -- name    : GlobalTheory.ThK.UnipMat.fA_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:20.195691+00:00
 -- url     : https://prove2.me/theorems/f55758aa-9f9c-549c-9859-3beba446999a

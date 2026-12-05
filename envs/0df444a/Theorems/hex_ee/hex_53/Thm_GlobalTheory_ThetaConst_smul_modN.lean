@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_53.Thm_GlobalTheory_ThetaConst_smul_modN
 -- name    : GlobalTheory.ThetaConst.smul_modN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:34.727422+00:00
 -- url     : https://prove2.me/theorems/ee53fe35-2a96-5c78-a47d-6e0fa1436df8

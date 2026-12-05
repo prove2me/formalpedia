@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_46.Thm_GlobalTheory_T_nonzero_liftPart_type_gives_nonzero_typeVector
 -- name    : GlobalTheory.T.nonzero_liftPart_type_gives_nonzero_typeVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:11.739316+00:00
 -- url     : https://prove2.me/theorems/804600a0-880c-5409-bfa6-1d808eb97cde

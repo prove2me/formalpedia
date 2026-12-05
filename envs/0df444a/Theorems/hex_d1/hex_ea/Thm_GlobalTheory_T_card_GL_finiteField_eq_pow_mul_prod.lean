@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ea.Thm_GlobalTheory_T_card_GL_finiteField_eq_pow_mul_prod
 -- name    : GlobalTheory.T.card_GL_finiteField_eq_pow_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:30.351946+00:00
 -- url     : https://prove2.me/theorems/d1eadd9d-2589-50f7-87da-45db80acfaf2

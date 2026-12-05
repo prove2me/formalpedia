@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4b.Thm_GlobalTheory_T_fixed_conv_of_integral_flag_lattice
 -- name    : GlobalTheory.T.fixed_conv_of_integral_flag_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:51.947848+00:00
 -- url     : https://prove2.me/theorems/6d4b1e27-4cbd-530b-86a0-43db011d5e42

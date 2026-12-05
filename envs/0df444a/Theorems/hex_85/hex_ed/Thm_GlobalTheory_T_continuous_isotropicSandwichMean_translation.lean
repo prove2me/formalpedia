@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ed.Thm_GlobalTheory_T_continuous_isotropicSandwichMean_translation
 -- name    : GlobalTheory.T.continuous_isotropicSandwichMean_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:40.237106+00:00
 -- url     : https://prove2.me/theorems/85ed1e88-2891-58e5-80a5-431ef05700cb

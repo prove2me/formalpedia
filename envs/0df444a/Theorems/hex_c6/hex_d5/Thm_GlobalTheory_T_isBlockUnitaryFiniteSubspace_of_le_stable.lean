@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d5.Thm_GlobalTheory_T_isBlockUnitaryFiniteSubspace_of_le_stable
 -- name    : GlobalTheory.T.isBlockUnitaryFiniteSubspace_of_le_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:36.508822+00:00
 -- url     : https://prove2.me/theorems/c6d5992e-a555-508f-9fdb-ac3abeeb1d2f

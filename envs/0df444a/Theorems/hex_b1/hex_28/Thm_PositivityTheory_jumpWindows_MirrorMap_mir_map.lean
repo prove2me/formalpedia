@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_28.Thm_PositivityTheory_jumpWindows_MirrorMap_mir_map
 -- name    : PositivityTheory.jumpWindows.MirrorMap.mir_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:16:09.443645+00:00
 -- url     : https://prove2.me/theorems/b1282931-ab7b-5541-b1fe-d4630236c221

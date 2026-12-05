@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f1.Thm_GlobalTheory_T_unitaryRationalPointMatrixHom_surjective_onto
 -- name    : GlobalTheory.T.unitaryRationalPointMatrixHom_surjective_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:28.302241+00:00
 -- url     : https://prove2.me/theorems/0ff18fc4-22a8-54d6-94aa-60c2f2f417a8

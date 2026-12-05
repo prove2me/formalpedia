@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_83.Thm_GlobalTheory_T_surjective_isEval_tmul_of_surjective
 -- name    : GlobalTheory.T.surjective_isEval_tmul_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:00.881858+00:00
 -- url     : https://prove2.me/theorems/0e83e369-f85c-5f59-a0a7-5b56d6adb938

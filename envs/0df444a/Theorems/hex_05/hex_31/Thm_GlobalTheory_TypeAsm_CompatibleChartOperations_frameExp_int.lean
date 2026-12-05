@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_31.Thm_GlobalTheory_TypeAsm_CompatibleChartOperations_frameExp_int
 -- name    : GlobalTheory.TypeAsm.CompatibleChartOperations.frameExp_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:41.724598+00:00
 -- url     : https://prove2.me/theorems/05310830-728b-5be8-a8a5-59eb728bd5db

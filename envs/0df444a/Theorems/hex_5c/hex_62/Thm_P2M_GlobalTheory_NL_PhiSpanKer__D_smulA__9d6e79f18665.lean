@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_62.Thm_P2M_GlobalTheory_NL_PhiSpanKer__D_smulA__9d6e79f18665
 -- name    : P2M_GlobalTheory_NL_PhiSpanKer__D_smulA__9d6e79f18665
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:10.640164+00:00
 -- url     : https://prove2.me/theorems/5c62e326-77ba-5beb-9477-8bb9c4c55ba1

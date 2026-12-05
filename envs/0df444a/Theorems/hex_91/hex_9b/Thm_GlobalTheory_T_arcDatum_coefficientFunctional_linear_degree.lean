@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9b.Thm_GlobalTheory_T_arcDatum_coefficientFunctional_linear_degree
 -- name    : GlobalTheory.T.arcDatum_coefficientFunctional_linear_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:38.354464+00:00
 -- url     : https://prove2.me/theorems/919b920e-ebf4-5ee6-af1c-08d4d6b6694e

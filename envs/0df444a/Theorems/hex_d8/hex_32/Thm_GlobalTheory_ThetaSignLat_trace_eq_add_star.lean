@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_32.Thm_GlobalTheory_ThetaSignLat_trace_eq_add_star
 -- name    : GlobalTheory.ThetaSignLat.trace_eq_add_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:45.273085+00:00
 -- url     : https://prove2.me/theorems/d8327ff3-7912-53b0-a0a5-cdf6726734db

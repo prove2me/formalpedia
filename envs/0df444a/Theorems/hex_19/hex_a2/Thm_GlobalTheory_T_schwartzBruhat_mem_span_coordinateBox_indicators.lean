@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a2.Thm_GlobalTheory_T_schwartzBruhat_mem_span_coordinateBox_indicators
 -- name    : GlobalTheory.T.schwartzBruhat_mem_span_coordinateBox_indicators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:49.41227+00:00
 -- url     : https://prove2.me/theorems/19a295f7-6021-5ef5-95fa-703d6bd5d816

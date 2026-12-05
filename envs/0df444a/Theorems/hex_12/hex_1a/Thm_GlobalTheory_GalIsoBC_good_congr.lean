@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1a.Thm_GlobalTheory_GalIsoBC_good_congr
 -- name    : GlobalTheory.GalIsoBC.good_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:15.354595+00:00
 -- url     : https://prove2.me/theorems/121a6eb2-b8a0-5457-854d-4fb0745a21f0

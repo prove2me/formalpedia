@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7c.Thm_GlobalTheory_SphTheta_MixStab_sum_hi
 -- name    : GlobalTheory.SphTheta.MixStab.sum_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:44.420335+00:00
 -- url     : https://prove2.me/theorems/fb7cd2f9-589b-5261-8494-3324d5c66654

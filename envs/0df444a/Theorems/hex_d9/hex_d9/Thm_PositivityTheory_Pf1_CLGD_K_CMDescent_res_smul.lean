@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d9.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_res_smul
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.res_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:13.851701+00:00
 -- url     : https://prove2.me/theorems/d9d92179-02ca-501c-9410-d5c304e2dc50

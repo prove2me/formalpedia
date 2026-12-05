@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_47.Thm_GlobalTheory_T_latticeKernel_le_of_matrixLatticeIndex_eq
 -- name    : GlobalTheory.T.latticeKernel_le_of_matrixLatticeIndex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:35.291574+00:00
 -- url     : https://prove2.me/theorems/dd478792-0222-5b98-95a0-a50f477884a6

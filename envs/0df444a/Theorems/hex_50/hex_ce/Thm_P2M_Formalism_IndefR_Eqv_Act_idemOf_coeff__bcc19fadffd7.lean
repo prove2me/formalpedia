@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ce.Thm_P2M_Formalism_IndefR_Eqv_Act_idemOf_coeff__bcc19fadffd7
 -- name    : P2M_Formalism_IndefR_Eqv_Act_idemOf_coeff__bcc19fadffd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:41.806023+00:00
 -- url     : https://prove2.me/theorems/50ceb54d-2002-5d74-b650-c7d89472a084

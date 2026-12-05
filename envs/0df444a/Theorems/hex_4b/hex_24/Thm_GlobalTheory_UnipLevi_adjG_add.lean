@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_24.Thm_GlobalTheory_UnipLevi_adjG_add
 -- name    : GlobalTheory.UnipLevi.adjG_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:57:29.560455+00:00
 -- url     : https://prove2.me/theorems/4b24c97d-93c8-5aa6-8aa0-7761f857f931

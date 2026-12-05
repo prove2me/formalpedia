@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_93.Thm_GlobalTheory_T_local_index_frame_log_det
 -- name    : GlobalTheory.T.local_index_frame_log_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:53.112576+00:00
 -- url     : https://prove2.me/theorems/ff93344c-7d77-5664-8718-cffbc4f0365f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e7.Thm_GlobalTheory_T_injective_rank_embedding
 -- name    : GlobalTheory.T.injective_rank_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:11.005641+00:00
 -- url     : https://prove2.me/theorems/11e75c11-902c-5385-bb83-3c2cb2d5f459

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cc.Thm_GlobalTheory_CompanionTheory_RapidDecay_mul_frameLine
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.mul_frameLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:35.663907+00:00
 -- url     : https://prove2.me/theorems/61cca6ac-2572-58b4-8cb5-fa50bad27f21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ae.Thm_GlobalTheory_HeightCounting_FitRho_charpoly_fin_one
 -- name    : GlobalTheory.HeightCounting.FitRho.charpoly_fin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:14:20.359478+00:00
 -- url     : https://prove2.me/theorems/2fae737a-3bfe-51c4-90ab-bdc2e32f74e6

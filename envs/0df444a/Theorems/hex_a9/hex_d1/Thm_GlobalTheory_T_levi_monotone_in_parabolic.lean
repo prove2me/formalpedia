@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d1.Thm_GlobalTheory_T_levi_monotone_in_parabolic
 -- name    : GlobalTheory.T.levi_monotone_in_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:42:41.802035+00:00
 -- url     : https://prove2.me/theorems/a9d11b70-0603-5614-bc3c-5547ad3ce3c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a4.Thm_GlobalTheory_CompanionTheory_StrongUnip_map_cay
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.map_cay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:34.788613+00:00
 -- url     : https://prove2.me/theorems/4ca41ebe-e564-5d54-a01d-2de22bf507ba

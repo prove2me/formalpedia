@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fe.Thm_GlobalTheory_T_heisenberg_equivariant_isometry
 -- name    : GlobalTheory.T.heisenberg_equivariant_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:08.41468+00:00
 -- url     : https://prove2.me/theorems/5dfef15e-d234-5a55-b80a-2846b76a5e60

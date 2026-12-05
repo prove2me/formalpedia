@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1b.Thm_GlobalTheory_T_inner_thetaFunctions_reading_testFunction_frames
 -- name    : GlobalTheory.T.inner_thetaFunctions_reading_testFunction_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:36.928881+00:00
 -- url     : https://prove2.me/theorems/5c1bf346-ae0f-5f1f-bc24-ee1341a0e996

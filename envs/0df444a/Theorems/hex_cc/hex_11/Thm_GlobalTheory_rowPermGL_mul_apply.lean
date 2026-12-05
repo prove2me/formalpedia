@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_11.Thm_GlobalTheory_rowPermGL_mul_apply
 -- name    : GlobalTheory.rowPermGL_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:27.170719+00:00
 -- url     : https://prove2.me/theorems/cc11f3e4-a197-5476-9e0f-eebfa40bb5f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c8.Thm_GlobalTheory_TrEll_RatClasses_mapH_diagH
 -- name    : GlobalTheory.TrEll.RatClasses.mapH_diagH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:49.521619+00:00
 -- url     : https://prove2.me/theorems/51c89462-5c77-5b19-ba5d-163181dd86d5

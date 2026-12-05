@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_57.Thm_GlobalTheory_ThetaFiresLinear_exists_isThetaP
 -- name    : GlobalTheory.ThetaFiresLinear.exists_isThetaP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:14.283593+00:00
 -- url     : https://prove2.me/theorems/225782be-6b65-585c-8547-73a588c2e1d7

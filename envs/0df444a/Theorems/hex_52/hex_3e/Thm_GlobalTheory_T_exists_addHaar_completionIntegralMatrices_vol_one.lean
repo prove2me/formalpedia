@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3e.Thm_GlobalTheory_T_exists_addHaar_completionIntegralMatrices_vol_one
 -- name    : GlobalTheory.T.exists_addHaar_completionIntegralMatrices_vol_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:08.38177+00:00
 -- url     : https://prove2.me/theorems/523e6e2f-0068-5667-9e23-353da33491ab

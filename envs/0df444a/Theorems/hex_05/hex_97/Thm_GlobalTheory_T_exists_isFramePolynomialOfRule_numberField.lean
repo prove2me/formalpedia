@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_97.Thm_GlobalTheory_T_exists_isFramePolynomialOfRule_numberField
 -- name    : GlobalTheory.T.exists_isFramePolynomialOfRule_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:33.231382+00:00
 -- url     : https://prove2.me/theorems/059778dc-3b79-50a2-8962-03cec9074b22

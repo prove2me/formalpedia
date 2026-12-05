@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_56.Thm_GlobalTheory_CompanionTheory_GE_Close_thickMap_fst
 -- name    : GlobalTheory.CompanionTheory.GE.Close.thickMap_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:41.950709+00:00
 -- url     : https://prove2.me/theorems/4856a30c-a30a-5bbf-88ce-a7beacbae9f2

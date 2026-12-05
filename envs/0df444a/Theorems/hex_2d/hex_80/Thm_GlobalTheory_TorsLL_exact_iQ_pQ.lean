@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_80.Thm_GlobalTheory_TorsLL_exact_iQ_pQ
 -- name    : GlobalTheory.TorsLL.exact_iQ_pQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:40.23747+00:00
 -- url     : https://prove2.me/theorems/2d808b77-1f21-5496-a42f-72b7683c1b05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9a.Thm_GlobalTheory_RegSch_StdPos_hE_mulVec
 -- name    : GlobalTheory.RegSch.StdPos.hE_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:45.004533+00:00
 -- url     : https://prove2.me/theorems/c39a8213-d9e5-526a-a6db-4df08072895c

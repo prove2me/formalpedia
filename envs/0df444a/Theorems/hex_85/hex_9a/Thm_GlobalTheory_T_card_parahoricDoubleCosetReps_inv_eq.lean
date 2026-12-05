@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9a.Thm_GlobalTheory_T_card_parahoricDoubleCosetReps_inv_eq
 -- name    : GlobalTheory.T.card_parahoricDoubleCosetReps_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:14.87568+00:00
 -- url     : https://prove2.me/theorems/859ab735-43ac-5ead-8b67-b6d89e486108

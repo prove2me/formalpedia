@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c3.Thm_GlobalTheory_St_G_LevelConj_covBy_of_cyclic
 -- name    : GlobalTheory.St.G.LevelConj.covBy_of_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:23.947971+00:00
 -- url     : https://prove2.me/theorems/91c387c8-9eb1-5f71-ae8b-7220ae074be2

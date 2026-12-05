@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_02.Thm_GlobalTheory_St_G_DualMod_hform_mulVec_conj
 -- name    : GlobalTheory.St.G.DualMod.hform_mulVec_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:57.386512+00:00
 -- url     : https://prove2.me/theorems/ce02ef03-9d79-56ec-b441-aac4a36c1572

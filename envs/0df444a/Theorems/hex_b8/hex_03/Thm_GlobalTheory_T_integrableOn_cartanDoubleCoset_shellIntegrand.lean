@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_03.Thm_GlobalTheory_T_integrableOn_cartanDoubleCoset_shellIntegrand
 -- name    : GlobalTheory.T.integrableOn_cartanDoubleCoset_shellIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:14.688129+00:00
 -- url     : https://prove2.me/theorems/b803c6a2-acfb-5eee-bd50-6d4d709799d0

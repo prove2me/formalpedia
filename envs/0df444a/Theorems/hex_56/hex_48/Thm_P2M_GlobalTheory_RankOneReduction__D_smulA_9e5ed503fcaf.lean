@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_48.Thm_P2M_GlobalTheory_RankOneReduction__D_smulA_9e5ed503fcaf
 -- name    : P2M_GlobalTheory_RankOneReduction__D_smulA_9e5ed503fcaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:02.102161+00:00
 -- url     : https://prove2.me/theorems/5648854b-c4ce-52a9-ab65-b8521dcf17e8

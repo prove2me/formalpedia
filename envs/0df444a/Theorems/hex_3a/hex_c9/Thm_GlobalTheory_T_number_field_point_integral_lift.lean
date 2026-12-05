@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c9.Thm_GlobalTheory_T_number_field_point_integral_lift
 -- name    : GlobalTheory.T.number_field_point_integral_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:42.241482+00:00
 -- url     : https://prove2.me/theorems/3ac936ac-c0bd-55b9-ba77-d209fc844aa2

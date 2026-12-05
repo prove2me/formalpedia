@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d5.Thm_GlobalTheory_T_valuationForm_psi_balanced_symmetric_periodForm
 -- name    : GlobalTheory.T.valuationForm_psi_balanced_symmetric_periodForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:29.327821+00:00
 -- url     : https://prove2.me/theorems/b9d55313-92fe-5a60-b979-cab8302545b8

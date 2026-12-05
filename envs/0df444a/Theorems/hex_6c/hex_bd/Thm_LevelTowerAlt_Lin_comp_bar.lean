@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bd.Thm_LevelTowerAlt_Lin_comp_bar
 -- name    : LevelTowerAlt.Lin.comp_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:32.65506+00:00
 -- url     : https://prove2.me/theorems/6cbd4fb4-d1a6-5d64-a255-442f1586cab7

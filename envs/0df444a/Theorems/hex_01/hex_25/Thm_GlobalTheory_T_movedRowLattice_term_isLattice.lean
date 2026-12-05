@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_25.Thm_GlobalTheory_T_movedRowLattice_term_isLattice
 -- name    : GlobalTheory.T.movedRowLattice_term_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:28.307941+00:00
 -- url     : https://prove2.me/theorems/0125b65e-1d85-57da-a04d-e39c37653cd7

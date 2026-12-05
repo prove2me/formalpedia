@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ef.Thm_GlobalTheory_St_G_mlat_gram
 -- name    : GlobalTheory.St.G.mlat_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:59.963726+00:00
 -- url     : https://prove2.me/theorems/88ef78fa-74b7-5b1f-bce2-99ab43414b4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_34.Thm_GlobalTheory_ThetaField_exists_algHom_field
 -- name    : GlobalTheory.ThetaField.exists_algHom_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:44.166885+00:00
 -- url     : https://prove2.me/theorems/8b345d55-c2b5-5a33-8d0e-44fdbda79add

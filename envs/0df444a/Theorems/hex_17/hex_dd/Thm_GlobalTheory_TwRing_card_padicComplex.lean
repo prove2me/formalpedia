@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dd.Thm_GlobalTheory_TwRing_card_padicComplex
 -- name    : GlobalTheory.TwRing.card_padicComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:31.410431+00:00
 -- url     : https://prove2.me/theorems/17dd03ba-a491-549e-830b-48e5f5ad2d58

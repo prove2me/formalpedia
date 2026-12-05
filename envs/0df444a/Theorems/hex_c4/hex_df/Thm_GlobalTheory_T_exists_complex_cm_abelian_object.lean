@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_df.Thm_GlobalTheory_T_exists_complex_cm_abelian_object
 -- name    : GlobalTheory.T.exists_complex_cm_abelian_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:31.685499+00:00
 -- url     : https://prove2.me/theorems/c4df832c-e43c-5378-8712-cd445a98bf9b

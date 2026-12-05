@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_de.Thm_GlobalTheory_HolDict_CoefExt_diagonal_mem_Kset
 -- name    : GlobalTheory.HolDict.CoefExt.diagonal_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:11.08452+00:00
 -- url     : https://prove2.me/theorems/98de513a-05ab-5a87-9bf2-7071788dbd7f

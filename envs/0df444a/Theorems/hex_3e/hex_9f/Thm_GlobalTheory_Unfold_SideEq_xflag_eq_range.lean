@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9f.Thm_GlobalTheory_Unfold_SideEq_xflag_eq_range
 -- name    : GlobalTheory.Unfold.SideEq.xflag_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:40.233625+00:00
 -- url     : https://prove2.me/theorems/3e9ff46a-7973-5db3-81f0-3c609bcc6247

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5f.Thm_GlobalTheory_UnitaryBound_isKFinFun_mul
 -- name    : GlobalTheory.UnitaryBound.isKFinFun_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:17.389484+00:00
 -- url     : https://prove2.me/theorems/595f4fa5-13f7-533f-93a4-3213329327a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c0.Thm_GlobalTheory_T_exists_chow_cover_integral
 -- name    : GlobalTheory.T.exists_chow_cover_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:16.961219+00:00
 -- url     : https://prove2.me/theorems/bdc0d432-53c7-5447-9742-1d80a26088d6

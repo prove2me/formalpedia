@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3c.Thm_GlobalTheory_T_frobenius_lift_solves_mod_frobXi_mu
 -- name    : GlobalTheory.T.frobenius_lift_solves_mod_frobXi_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:37.348274+00:00
 -- url     : https://prove2.me/theorems/6c3c8d2c-9f13-56c2-8b2e-d96d158f8183

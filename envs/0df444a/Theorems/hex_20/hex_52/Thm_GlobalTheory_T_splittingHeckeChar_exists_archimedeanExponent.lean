@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_52.Thm_GlobalTheory_T_splittingHeckeChar_exists_archimedeanExponent
 -- name    : GlobalTheory.T.splittingHeckeChar_exists_archimedeanExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:38.196015+00:00
 -- url     : https://prove2.me/theorems/2052fbaa-11e6-5b2e-8eb8-d7824bca3d59

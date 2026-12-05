@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2c.Thm_GlobalTheory_T_localSituation_adm5_of_D7
 -- name    : GlobalTheory.T.localSituation_adm5_of_D7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:35.114622+00:00
 -- url     : https://prove2.me/theorems/f72cdb98-c072-58d2-9256-c52e78f9a5df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e4.Thm_P2M_GlobalTheory_RowOnto_intAE_le_top__6b0890eb5fc9
 -- name    : P2M_GlobalTheory_RowOnto_intAE_le_top__6b0890eb5fc9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:10.945959+00:00
 -- url     : https://prove2.me/theorems/f4e49d22-22e8-5c5c-ab9e-089eca319ed3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_57.Thm_GlobalTheory_T_archimedean_siegel_weil_measure
 -- name    : GlobalTheory.T.archimedean_siegel_weil_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:44:13.592994+00:00
 -- url     : https://prove2.me/theorems/d45783de-c410-531f-9b58-c6f3c4c89371

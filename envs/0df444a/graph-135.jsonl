@@ -252,9 +252,9 @@
 {"parent": "GlobalTheory.BCT.InertChar.ord_eq_ordL", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.InertChar.ord_eq_ordL", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryHeckeCharCMLocKNonsplitEqNegOnePow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.InertChar.ord_eq_ordL", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsMMOnb", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GlobalOrthonormalBasisFour", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsMMOnb", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GlobalOrthonormalBasisFour", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_DivisorFrames_FrameExtendsFromPullback", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsFrameOfBijectiveStalk", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormNearNegOneAtRealPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemConnectedComponentOfOneOfPos", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNormNearNegOneAtRealPlaceStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04", "via": ["statement"]}

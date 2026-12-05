@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ad.Thm_RoughSurfaceScattering_Gimp_kernel_decay_c2_upper
 -- name    : RoughSurfaceScattering.Gimp_kernel_decay_c2_upper
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:23:38.918269+00:00
 -- url     : https://prove2.me/theorems/b7add288-b715-5652-8130-7ed91dd2cb2f

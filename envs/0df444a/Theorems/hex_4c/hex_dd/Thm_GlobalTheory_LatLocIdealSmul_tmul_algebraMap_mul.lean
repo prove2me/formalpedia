@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dd.Thm_GlobalTheory_LatLocIdealSmul_tmul_algebraMap_mul
 -- name    : GlobalTheory.LatLocIdealSmul.tmul_algebraMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:47.605075+00:00
 -- url     : https://prove2.me/theorems/4cdda6a1-0122-5148-8b5f-da672e84d4fa

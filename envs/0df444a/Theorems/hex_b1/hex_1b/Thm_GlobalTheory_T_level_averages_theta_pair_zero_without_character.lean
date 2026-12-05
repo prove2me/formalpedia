@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1b.Thm_GlobalTheory_T_level_averages_theta_pair_zero_without_character
 -- name    : GlobalTheory.T.level_averages_theta_pair_zero_without_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:26:56.441304+00:00
 -- url     : https://prove2.me/theorems/b11b8bbd-749c-5756-9792-250da027c767

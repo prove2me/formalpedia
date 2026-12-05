@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_00.Thm_P2M_GlobalTheory_HeckeLifts__twE_commute_558f3879a714
 -- name    : P2M_GlobalTheory_HeckeLifts__twE_commute_558f3879a714
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:09.617617+00:00
 -- url     : https://prove2.me/theorems/a200afd8-4123-5800-996e-77058bcd200c

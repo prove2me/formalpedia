@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0d.Thm_P2M_GlobalTheory_Mem_Col2_TC_ChiOffQ_reGL_mem_UPts__abcdccda5c27
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_ChiOffQ_reGL_mem_UPts__abcdccda5c27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:15.379208+00:00
 -- url     : https://prove2.me/theorems/4e0d801c-1653-5f34-8e3a-745c98750136

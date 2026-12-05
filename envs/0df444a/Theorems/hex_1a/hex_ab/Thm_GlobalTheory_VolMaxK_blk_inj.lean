@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ab.Thm_GlobalTheory_VolMaxK_blk_inj
 -- name    : GlobalTheory.VolMaxK.blk_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:48.189566+00:00
 -- url     : https://prove2.me/theorems/1aabee3a-cbad-50ac-95e4-ff0bcf1c8c0a

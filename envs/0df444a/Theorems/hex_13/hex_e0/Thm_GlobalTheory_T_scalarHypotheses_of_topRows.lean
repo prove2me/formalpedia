@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e0.Thm_GlobalTheory_T_scalarHypotheses_of_topRows
 -- name    : GlobalTheory.T.scalarHypotheses_of_topRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:41.378614+00:00
 -- url     : https://prove2.me/theorems/13e08152-75ee-5c8c-8ff5-854b12e60105

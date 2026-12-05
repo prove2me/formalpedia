@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_GlobalTheory_Survey_ClusteredLetterwiseBoxes_inert_iff
 -- name    : GlobalTheory.Survey.ClusteredLetterwiseBoxes.inert_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:05.302312+00:00
 -- url     : https://prove2.me/theorems/37d54488-f80e-526a-b3fe-1b5b28627c71

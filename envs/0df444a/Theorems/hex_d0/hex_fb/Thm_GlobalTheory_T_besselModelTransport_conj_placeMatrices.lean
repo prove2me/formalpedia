@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fb.Thm_GlobalTheory_T_besselModelTransport_conj_placeMatrices
 -- name    : GlobalTheory.T.besselModelTransport_conj_placeMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:53.137486+00:00
 -- url     : https://prove2.me/theorems/d0fb2e55-f448-5aea-86be-4fadd61cea1d

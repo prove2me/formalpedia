@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_de.Thm_GlobalTheory_T_isIntegral_or_isEmpty_generic_member_linearSystem
 -- name    : GlobalTheory.T.isIntegral_or_isEmpty_generic_member_linearSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:46.857736+00:00
 -- url     : https://prove2.me/theorems/52deedc5-39cd-5291-a9a6-92a34376a8c6

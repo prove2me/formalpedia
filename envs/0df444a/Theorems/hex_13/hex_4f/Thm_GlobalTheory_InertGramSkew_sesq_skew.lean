@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4f.Thm_GlobalTheory_InertGramSkew_sesq_skew
 -- name    : GlobalTheory.InertGramSkew.sesq_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:44.123214+00:00
 -- url     : https://prove2.me/theorems/134fe95f-70ea-5aad-8532-7d6477c0111b

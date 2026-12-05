@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_15.Thm_GlobalTheory_T_not_injective_two_primes_equal_norm_cofinite
 -- name    : GlobalTheory.T.not_injective_two_primes_equal_norm_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:55.412517+00:00
 -- url     : https://prove2.me/theorems/fd15c36f-b6db-5051-a1ba-d6a272f4e19e

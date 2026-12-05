@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d9.Thm_GlobalTheory_T_integrable_adelicMatrix_rapid_decay_compact_finite
 -- name    : GlobalTheory.T.integrable_adelicMatrix_rapid_decay_compact_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:37.274109+00:00
 -- url     : https://prove2.me/theorems/8dd9e841-7bf2-549e-9537-6455e063f508

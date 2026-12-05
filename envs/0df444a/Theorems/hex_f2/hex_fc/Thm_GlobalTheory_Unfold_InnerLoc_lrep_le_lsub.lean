@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fc.Thm_GlobalTheory_Unfold_InnerLoc_lrep_le_lsub
 -- name    : GlobalTheory.Unfold.InnerLoc.lrep_le_lsub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:08.914057+00:00
 -- url     : https://prove2.me/theorems/f2fcc898-f2ea-553c-a581-2e4e4663e39f

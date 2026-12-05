@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9b.Thm_GlobalTheory_latticeLine_fractionalIdeal
 -- name    : GlobalTheory.latticeLine_fractionalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:23.707397+00:00
 -- url     : https://prove2.me/theorems/549bff6b-ac7d-5c0c-9fc0-f52c161ba2bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_dc.Thm_GlobalTheory_TameValChar_L_wildKill
 -- name    : GlobalTheory.TameValChar.L_wildKill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:11.861345+00:00
 -- url     : https://prove2.me/theorems/98dcd462-2e3d-5b1e-b40d-b03b1e9d2304

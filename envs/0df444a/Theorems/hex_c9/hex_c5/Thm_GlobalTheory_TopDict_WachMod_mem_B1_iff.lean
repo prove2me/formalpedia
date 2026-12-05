@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c5.Thm_GlobalTheory_TopDict_WachMod_mem_B1_iff
 -- name    : GlobalTheory.TopDict.WachMod_mem_B1_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:03.382337+00:00
 -- url     : https://prove2.me/theorems/c9c5a8c7-bc98-5bce-943a-4eb4f3dcb284

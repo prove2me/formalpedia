@@ -29317,13 +29317,13 @@
 {"parent": "GlobalTheory.GenSpread.mem_smoothLocus_of_isPullback", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_RigGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenSpread.mem_smoothLocus_of_isPullback", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsOpensSmoothOfRelativeDimensionOfFlat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenSpread.mem_smoothLocus_of_isPullback", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianAmplitudeMassProductStructure", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianAmplitudeMassProductStructureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianAmplitudeMassProductStructure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianAmplitudeMassProductStructureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PsiEDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitian_amplitude_mass_product_structure", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BlochKatoDuality.Br.cup_eq_pairing", "child": "Formalism_SharpRestriction_LevelLetterCocycles_BlochKatoDuality", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BlochKatoDuality.Br.cup_eq_pairing", "child": "Formalism_WachLatticeTwists_LatticeDualFibres_PropLocContOfLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BlochKatoDuality.Br.cup_eq_pairing", "child": "Formalism_WeaklyAdmissibleFiltrations_PhtGalois", "via": ["solution", "statement"]}
@@ -98644,14 +98644,14 @@
 {"parent": "GlobalTheory.Amp.UEmb.u_me", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsotropicLeviEmbeddingHomomorphismProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.rkC_le", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_FiniteDimensionalMram", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.rkC_le", "child": "Formalism_LocalRingCardinality_DataAmbForm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisation", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ValAtLem", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_AnChartAsm", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UniformisationComponentLatticesMarkingsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_HermitianFormAtFrameLaws", "via": ["statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ValAtLem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_AnChartAsm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UniformisationComponentLatticesMarkingsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_anFib", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_HermitianFormAtFrameLaws", "via": ["solution", "statement"]}
 {"parent": "Annulus.arm_pays", "child": "PlanksLean_Overlap_DenseDisk", "via": ["solution", "statement"]}
 {"parent": "Annulus.arm_pays", "child": "PlanksLean_Overlap_Hull", "via": ["solution", "statement"]}
 {"parent": "Annulus.arm_pays", "child": "PlanksLean_Overlap_Arm", "via": ["solution", "statement"]}

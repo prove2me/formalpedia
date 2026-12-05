@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e2.Thm_GlobalTheory_RowEx_CarryTr_oddGenerator_condition_of_rank_eq_heq
 -- name    : GlobalTheory.RowEx.CarryTr.oddGenerator_condition_of_rank_eq_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:44.007834+00:00
 -- url     : https://prove2.me/theorems/a8e23ac3-0c14-5076-8096-73cb0de6b365

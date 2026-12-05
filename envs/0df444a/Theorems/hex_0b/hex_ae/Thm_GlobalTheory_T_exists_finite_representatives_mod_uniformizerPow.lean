@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ae.Thm_GlobalTheory_T_exists_finite_representatives_mod_uniformizerPow
 -- name    : GlobalTheory.T.exists_finite_representatives_mod_uniformizerPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:23.164976+00:00
 -- url     : https://prove2.me/theorems/0bae932f-c812-5088-bde7-6242b636650d

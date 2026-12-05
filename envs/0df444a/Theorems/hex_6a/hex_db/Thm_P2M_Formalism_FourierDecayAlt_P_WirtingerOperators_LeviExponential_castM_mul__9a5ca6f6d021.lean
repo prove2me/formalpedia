@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_db.Thm_P2M_Formalism_FourierDecayAlt_P_WirtingerOperators_LeviExponential_castM_mul__9a5ca6f6d021
 -- name    : P2M_Formalism_FourierDecayAlt_P_WirtingerOperators_LeviExponential_castM_mul__9a5ca6f6d021
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:54:38.16951+00:00
 -- url     : https://prove2.me/theorems/6adbbbc9-ceec-5b0e-9081-fc40d96d18ff

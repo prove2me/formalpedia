@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2f.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_theta_theta
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.theta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:59.577036+00:00
 -- url     : https://prove2.me/theorems/692f072d-e56b-5f8f-972a-457d19352976

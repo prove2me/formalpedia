@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ed.Thm_P2M_GlobalTheory_BSP_RhoZeroNormBounds____pos_8473a4795fc6
 -- name    : P2M_GlobalTheory_BSP_RhoZeroNormBounds____pos_8473a4795fc6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:11.079804+00:00
 -- url     : https://prove2.me/theorems/faed3544-c685-5181-a790-812ebf7700e2

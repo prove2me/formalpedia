@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_29.Thm_P2M_GlobalTheory_ArcQ_arc_R_C_isUnit_cad26ffe63df
 -- name    : P2M_GlobalTheory_ArcQ_arc_R_C_isUnit_cad26ffe63df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:16.047008+00:00
 -- url     : https://prove2.me/theorems/2229481a-9626-585e-9980-e7c31a935920

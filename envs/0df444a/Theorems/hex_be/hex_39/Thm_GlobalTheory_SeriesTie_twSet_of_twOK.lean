@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_39.Thm_GlobalTheory_SeriesTie_twSet_of_twOK
 -- name    : GlobalTheory.SeriesTie.twSet_of_twOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:09.450791+00:00
 -- url     : https://prove2.me/theorems/be390c3d-e5c6-5a59-a00a-63df639a431a

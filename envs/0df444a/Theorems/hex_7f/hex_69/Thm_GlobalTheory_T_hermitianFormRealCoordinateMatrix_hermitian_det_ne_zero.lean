@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_69.Thm_GlobalTheory_T_hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero
 -- name    : GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:33.227049+00:00
 -- url     : https://prove2.me/theorems/7f698add-ba19-51a8-9ea9-78f965328522

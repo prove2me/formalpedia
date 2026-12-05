@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_47.Thm_GlobalTheory_genusMassAt_two
 -- name    : GlobalTheory.genusMassAt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:29:06.873359+00:00
 -- url     : https://prove2.me/theorems/f347d6f4-aa6c-5c79-9fdf-38ddf4c6448c

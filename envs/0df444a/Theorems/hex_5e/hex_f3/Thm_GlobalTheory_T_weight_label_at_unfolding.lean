@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f3.Thm_GlobalTheory_T_weight_label_at_unfolding
 -- name    : GlobalTheory.T.weight_label_at_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:27.546983+00:00
 -- url     : https://prove2.me/theorems/5ef378ef-29c8-5480-925c-dadd3715283d

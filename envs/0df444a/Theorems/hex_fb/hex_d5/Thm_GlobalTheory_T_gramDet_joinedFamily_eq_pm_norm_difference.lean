@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d5.Thm_GlobalTheory_T_gramDet_joinedFamily_eq_pm_norm_difference
 -- name    : GlobalTheory.T.gramDet_joinedFamily_eq_pm_norm_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:48.801233+00:00
 -- url     : https://prove2.me/theorems/fbd520bb-ef5e-5276-a11f-2f92870d4018

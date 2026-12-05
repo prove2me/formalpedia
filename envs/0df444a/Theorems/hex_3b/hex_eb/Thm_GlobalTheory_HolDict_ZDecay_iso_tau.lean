@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_eb.Thm_GlobalTheory_HolDict_ZDecay_iso_tau
 -- name    : GlobalTheory.HolDict.ZDecay.iso_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:24.813899+00:00
 -- url     : https://prove2.me/theorems/3beb0b70-c173-528b-9e40-c86f9040f293

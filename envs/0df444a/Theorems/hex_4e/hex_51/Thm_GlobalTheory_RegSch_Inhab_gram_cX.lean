@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_51.Thm_GlobalTheory_RegSch_Inhab_gram_cX
 -- name    : GlobalTheory.RegSch.Inhab.gram_cX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:29.860579+00:00
 -- url     : https://prove2.me/theorems/4e51100d-94eb-596a-b443-c4e36cee26ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2c.Thm_GlobalTheory_T_blockVacuum_latticeBasis_coordinate_eq_coordinateEquiv
 -- name    : GlobalTheory.T.blockVacuum_latticeBasis_coordinate_eq_coordinateEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:25.466967+00:00
 -- url     : https://prove2.me/theorems/c62cb885-2d1b-5093-85aa-f8abb1cf59c3

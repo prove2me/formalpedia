@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ec.Thm_GlobalTheory_T_normalized_mul_pullback_commutes_base_change
 -- name    : GlobalTheory.T.normalized_mul_pullback_commutes_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:35.176681+00:00
 -- url     : https://prove2.me/theorems/a2ecd16e-92a9-5ac0-a065-1caad462e656

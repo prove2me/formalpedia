@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c3.Thm_GlobalTheory_TopInv_entB_add
 -- name    : GlobalTheory.TopInv.entB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:32:51.488348+00:00
 -- url     : https://prove2.me/theorems/2fc3a4bf-7f2a-5a75-bc02-84e91f872cc8

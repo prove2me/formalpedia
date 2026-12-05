@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_62.Thm_PositivityTheory_ThK_PT_splA
 -- name    : PositivityTheory.ThK.PT.splA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:35.1355+00:00
 -- url     : https://prove2.me/theorems/49621f08-6abc-5421-ae27-3b5e063e83cb

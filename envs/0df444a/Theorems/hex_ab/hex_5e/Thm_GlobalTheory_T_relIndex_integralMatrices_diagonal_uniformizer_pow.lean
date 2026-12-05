@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5e.Thm_GlobalTheory_T_relIndex_integralMatrices_diagonal_uniformizer_pow
 -- name    : GlobalTheory.T.relIndex_integralMatrices_diagonal_uniformizer_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:28.339679+00:00
 -- url     : https://prove2.me/theorems/ab5e7758-19e5-5f83-8d73-5f71bde5ae09

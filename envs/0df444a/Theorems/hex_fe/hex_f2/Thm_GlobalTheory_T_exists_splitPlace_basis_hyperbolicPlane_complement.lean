@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f2.Thm_GlobalTheory_T_exists_splitPlace_basis_hyperbolicPlane_complement
 -- name    : GlobalTheory.T.exists_splitPlace_basis_hyperbolicPlane_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:59.82305+00:00
 -- url     : https://prove2.me/theorems/fef2bd4b-b69d-5fa1-86d5-62b5ad2f5cf8

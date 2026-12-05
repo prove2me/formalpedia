@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a1.Thm_GlobalTheory_T_frobenius_linearCombination_zero_left_ainfFrame
 -- name    : GlobalTheory.T.frobenius_linearCombination_zero_left_ainfFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:56.657061+00:00
 -- url     : https://prove2.me/theorems/85a11780-f869-5c33-b5d4-173d3d73c6ef

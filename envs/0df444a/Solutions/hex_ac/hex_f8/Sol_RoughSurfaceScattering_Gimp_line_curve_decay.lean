@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.Gimp_line_curve_decay
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T04:50:53.785779+00:00
 -- url     : https://prove2.me/submissions/97195d4f-b321-4bd4-b6aa-16b52c2de58c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

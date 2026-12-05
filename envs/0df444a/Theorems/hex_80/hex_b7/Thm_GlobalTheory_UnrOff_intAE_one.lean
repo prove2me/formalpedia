@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b7.Thm_GlobalTheory_UnrOff_intAE_one
 -- name    : GlobalTheory.UnrOff.intAE_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:50.639257+00:00
 -- url     : https://prove2.me/theorems/80b7fe23-85a3-5760-b6bb-edfce9831a63

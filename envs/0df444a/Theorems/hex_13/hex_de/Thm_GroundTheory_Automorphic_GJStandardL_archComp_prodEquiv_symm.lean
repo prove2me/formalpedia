@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_de.Thm_GroundTheory_Automorphic_GJStandardL_archComp_prodEquiv_symm
 -- name    : GroundTheory.Automorphic.GJStandardL.archComp_prodEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:45:55.936407+00:00
 -- url     : https://prove2.me/theorems/13de89a7-cc5c-542b-84dd-8f1e6652a113

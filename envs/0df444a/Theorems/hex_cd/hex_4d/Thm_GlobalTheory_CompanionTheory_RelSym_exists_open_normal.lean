@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4d.Thm_GlobalTheory_CompanionTheory_RelSym_exists_open_normal
 -- name    : GlobalTheory.CompanionTheory.RelSym.exists_open_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:03.434194+00:00
 -- url     : https://prove2.me/theorems/cd4d327a-f7cc-5018-b52b-73a916c4af5b

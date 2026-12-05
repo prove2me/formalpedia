@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ba.Thm_GlobalTheory_T_isEffectivePicClass_pullback_veryAmple
 -- name    : GlobalTheory.T.isEffectivePicClass_pullback_veryAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:44.187538+00:00
 -- url     : https://prove2.me/theorems/d2ba6fed-27de-531a-8768-7c5e7a81e558

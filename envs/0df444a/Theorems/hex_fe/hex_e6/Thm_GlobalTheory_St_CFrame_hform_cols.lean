@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e6.Thm_GlobalTheory_St_CFrame_hform_cols
 -- name    : GlobalTheory.St.CFrame.hform_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:10.476481+00:00
 -- url     : https://prove2.me/theorems/fee6e3b0-722c-5e18-9c7c-b5fa76ced828

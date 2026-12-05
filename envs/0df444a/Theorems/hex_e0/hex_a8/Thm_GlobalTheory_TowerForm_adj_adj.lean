@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_GlobalTheory_TowerForm_adj_adj
 -- name    : GlobalTheory.TowerForm.adj_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:13.5042+00:00
 -- url     : https://prove2.me/theorems/e0a8cf15-5ca9-501a-95f4-bf289fd3b085

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_53.Thm_GlobalTheory_T_elementaryDivisorsAtPrime_unique
 -- name    : GlobalTheory.T.elementaryDivisorsAtPrime_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:56.557336+00:00
 -- url     : https://prove2.me/theorems/28533f72-7de7-5ced-bc0b-d54fb46c00e4

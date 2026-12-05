@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_63.Thm_GlobalTheory_T_relevantTerm_norms_ge_one_and_bounded
 -- name    : GlobalTheory.T.relevantTerm_norms_ge_one_and_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:12.250197+00:00
 -- url     : https://prove2.me/theorems/1c63687e-bf6a-5e44-a21c-d47149a94977

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ba.Thm_GlobalTheory_T_finsum_pairsAbove_eq_affineHyperplane
 -- name    : GlobalTheory.T.finsum_pairsAbove_eq_affineHyperplane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:39.38276+00:00
 -- url     : https://prove2.me/theorems/47ba5135-aefe-5907-b6e2-2adc4e20914a

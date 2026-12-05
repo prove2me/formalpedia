@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5d.Thm_GlobalTheory_SplitFrameColumn_intAE_mul
 -- name    : GlobalTheory.SplitFrameColumn.intAE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:14:10.066341+00:00
 -- url     : https://prove2.me/theorems/bb5d4df6-aa29-5dc6-a0b0-ec067db6bfab

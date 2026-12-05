@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_97.Thm_GlobalTheory_BSP_DiscZero_norm_alg_pow_mul
 -- name    : GlobalTheory.BSP.DiscZero.norm_alg_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:37.244807+00:00
 -- url     : https://prove2.me/theorems/2597303e-7066-541e-98de-439cd87edf1a

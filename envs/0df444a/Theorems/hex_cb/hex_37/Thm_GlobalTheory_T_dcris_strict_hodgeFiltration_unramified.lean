@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_37.Thm_GlobalTheory_T_dcris_strict_hodgeFiltration_unramified
 -- name    : GlobalTheory.T.dcris_strict_hodgeFiltration_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:06.335358+00:00
 -- url     : https://prove2.me/theorems/cb374f5e-9406-5816-bb0a-0c1aad22c8e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_86.Thm_GlobalTheory_T_isPointOfDecoratedLattice_unique
 -- name    : GlobalTheory.T.isPointOfDecoratedLattice_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:15.765235+00:00
 -- url     : https://prove2.me/theorems/7f86c65f-270f-5cd4-bbe6-4ee4cc25c697

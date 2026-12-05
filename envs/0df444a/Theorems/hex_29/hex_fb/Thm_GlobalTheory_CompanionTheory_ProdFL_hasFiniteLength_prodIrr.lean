@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fb.Thm_GlobalTheory_CompanionTheory_ProdFL_hasFiniteLength_prodIrr
 -- name    : GlobalTheory.CompanionTheory.ProdFL.hasFiniteLength_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:44:13.840166+00:00
 -- url     : https://prove2.me/theorems/29fbf56d-ac60-5cb6-99da-e08a289e6a69

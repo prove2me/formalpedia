@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6a.Thm_GlobalTheory_T_product_modules_type_uniformisers_eq_power
 -- name    : GlobalTheory.T.product_modules_type_uniformisers_eq_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:24.462322+00:00
 -- url     : https://prove2.me/theorems/876a01f5-40de-595c-8f3b-22c693468315

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_64.Thm_GlobalTheory_T_mem_level_of_type_place_reductions
 -- name    : GlobalTheory.T.mem_level_of_type_place_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:40:21.962959+00:00
 -- url     : https://prove2.me/theorems/ef641426-d3d2-5d4e-9080-3433c15d0cb3

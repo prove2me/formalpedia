@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_55.Thm_GlobalTheory_T_tensor_noetherian_affine_open
 -- name    : GlobalTheory.T.tensor_noetherian_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:54.812486+00:00
 -- url     : https://prove2.me/theorems/25557b43-955d-5dfe-ba8a-2682884fea61

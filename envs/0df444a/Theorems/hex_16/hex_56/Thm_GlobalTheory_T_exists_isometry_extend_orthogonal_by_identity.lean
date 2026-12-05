@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_56.Thm_GlobalTheory_T_exists_isometry_extend_orthogonal_by_identity
 -- name    : GlobalTheory.T.exists_isometry_extend_orthogonal_by_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:42.457489+00:00
 -- url     : https://prove2.me/theorems/165608fa-3295-5767-909e-7980d8a288c7

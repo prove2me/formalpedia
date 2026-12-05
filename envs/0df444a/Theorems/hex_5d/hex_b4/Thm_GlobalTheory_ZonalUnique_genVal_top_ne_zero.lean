@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b4.Thm_GlobalTheory_ZonalUnique_genVal_top_ne_zero
 -- name    : GlobalTheory.ZonalUnique.genVal_top_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:36.217386+00:00
 -- url     : https://prove2.me/theorems/5db4a435-bd40-55f6-9994-b58caa7751ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_67.Thm_GlobalTheory_T_idealQuotientHilbertPoly_map_baseChange
 -- name    : GlobalTheory.T.idealQuotientHilbertPoly_map_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:01.102684+00:00
 -- url     : https://prove2.me/theorems/6367dbb7-9aac-568e-8b5e-02a5fe2dc07c

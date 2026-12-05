@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_50.Thm_GlobalTheory_TorFin_WordSpan_wop_zero
 -- name    : GlobalTheory.TorFin.WordSpan.wop_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:28.368649+00:00
 -- url     : https://prove2.me/theorems/4350d69e-3197-5280-81f8-82e91109f87b

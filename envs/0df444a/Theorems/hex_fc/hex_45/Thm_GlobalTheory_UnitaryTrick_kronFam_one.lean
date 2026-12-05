@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_45.Thm_GlobalTheory_UnitaryTrick_kronFam_one
 -- name    : GlobalTheory.UnitaryTrick.kronFam_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:19.082647+00:00
 -- url     : https://prove2.me/theorems/fc45aa62-0242-5df7-8607-d33e7bdebc39

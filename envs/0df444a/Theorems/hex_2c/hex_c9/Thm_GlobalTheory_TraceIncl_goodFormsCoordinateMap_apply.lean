@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c9.Thm_GlobalTheory_TraceIncl_goodFormsCoordinateMap_apply
 -- name    : GlobalTheory.TraceIncl.goodFormsCoordinateMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:26.761379+00:00
 -- url     : https://prove2.me/theorems/2cc9d6d8-4637-5e6d-a0ef-8e4c97b7b184

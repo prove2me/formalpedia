@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a0.Thm_GlobalTheory_T_exists_finiteAdelic_conj_selfDual_doublingCompact
 -- name    : GlobalTheory.T.exists_finiteAdelic_conj_selfDual_doublingCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:30:54.017576+00:00
 -- url     : https://prove2.me/theorems/8fa0852c-0b4e-5ada-8193-040b6643d4ae

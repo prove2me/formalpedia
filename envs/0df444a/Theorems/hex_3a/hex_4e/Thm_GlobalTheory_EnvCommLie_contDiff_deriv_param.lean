@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4e.Thm_GlobalTheory_EnvCommLie_contDiff_deriv_param
 -- name    : GlobalTheory.EnvCommLie.contDiff_deriv_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:39.324261+00:00
 -- url     : https://prove2.me/theorems/3a4e217b-650f-5cbc-a982-aa13f44feb2d

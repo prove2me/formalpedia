@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_45.Thm_GlobalTheory_T_torusTranslate_thetaCoordinate_of_realPart_law
 -- name    : GlobalTheory.T.torusTranslate_thetaCoordinate_of_realPart_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:30.372863+00:00
 -- url     : https://prove2.me/theorems/0c451576-4465-5df9-b7bf-d3ce599b1d52

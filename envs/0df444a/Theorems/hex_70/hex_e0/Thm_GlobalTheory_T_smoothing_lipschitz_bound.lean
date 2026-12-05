@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e0.Thm_GlobalTheory_T_smoothing_lipschitz_bound
 -- name    : GlobalTheory.T.smoothing_lipschitz_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:09.582753+00:00
 -- url     : https://prove2.me/theorems/70e0f429-734e-59c5-abd6-08e32d971f3f

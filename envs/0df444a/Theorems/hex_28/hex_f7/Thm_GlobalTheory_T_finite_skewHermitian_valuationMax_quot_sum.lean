@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f7.Thm_GlobalTheory_T_finite_skewHermitian_valuationMax_quot_sum
 -- name    : GlobalTheory.T.finite_skewHermitian_valuationMax_quot_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:59.018008+00:00
 -- url     : https://prove2.me/theorems/28f76fad-596f-57d4-a97e-262676c2214e

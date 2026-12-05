@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a9.Thm_PI_AprimeInfW_frob_ur
 -- name    : PI.AprimeInfW.frob_ur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:01.588087+00:00
 -- url     : https://prove2.me/theorems/65a90f51-2a9a-57dd-b99d-40d49f545062

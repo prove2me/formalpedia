@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b5.Thm_GlobalTheory_T_realIntegralUnipotent_besselModels_countable_subgroup
 -- name    : GlobalTheory.T.realIntegralUnipotent_besselModels_countable_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:17.032782+00:00
 -- url     : https://prove2.me/theorems/13b57fe5-898d-5e7b-9fd1-5c8a0ed6cc70

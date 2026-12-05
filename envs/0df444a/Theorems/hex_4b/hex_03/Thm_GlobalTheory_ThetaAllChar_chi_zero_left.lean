@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_03.Thm_GlobalTheory_ThetaAllChar_chi_zero_left
 -- name    : GlobalTheory.ThetaAllChar.chi_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:46.106204+00:00
 -- url     : https://prove2.me/theorems/4b039ac2-5774-5c79-a13f-3bfe0443e42c

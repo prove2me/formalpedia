@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_21.Thm_GlobalTheory_RealLift_PolRangePf_heisOp_twist_one
 -- name    : GlobalTheory.RealLift.PolRangePf.heisOp_twist_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:37:40.259607+00:00
 -- url     : https://prove2.me/theorems/e4218cef-c685-56a6-87ff-517fa80c2fc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_af.Thm_GlobalTheory_log_two_mul_mul_le
 -- name    : GlobalTheory.log_two_mul_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:11.744058+00:00
 -- url     : https://prove2.me/theorems/11af1ceb-d4b2-5063-8068-e12ac94f3132

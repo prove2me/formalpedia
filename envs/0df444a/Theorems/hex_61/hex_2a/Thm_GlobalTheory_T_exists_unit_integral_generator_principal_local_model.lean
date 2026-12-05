@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2a.Thm_GlobalTheory_T_exists_unit_integral_generator_principal_local_model
 -- name    : GlobalTheory.T.exists_unit_integral_generator_principal_local_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:32:27.586616+00:00
 -- url     : https://prove2.me/theorems/612a16ab-1511-5759-ade7-03d2d846919b

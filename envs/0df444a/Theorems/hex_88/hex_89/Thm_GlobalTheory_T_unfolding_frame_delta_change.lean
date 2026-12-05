@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_89.Thm_GlobalTheory_T_unfolding_frame_delta_change
 -- name    : GlobalTheory.T.unfolding_frame_delta_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:20.959037+00:00
 -- url     : https://prove2.me/theorems/88893e07-d51c-5bd0-9615-a6be709beb59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_length_stalk_ne_top
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.length_stalk_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:20.875155+00:00
 -- url     : https://prove2.me/theorems/8473bb5e-6cf5-557a-b3f8-7c68a66319c8

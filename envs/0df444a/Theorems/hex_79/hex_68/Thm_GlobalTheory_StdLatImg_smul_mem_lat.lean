@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_68.Thm_GlobalTheory_StdLatImg_smul_mem_lat
 -- name    : GlobalTheory.StdLatImg.smul_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:32.570179+00:00
 -- url     : https://prove2.me/theorems/7968ecb6-b59e-5bbc-bf6b-6e3d581cbd62

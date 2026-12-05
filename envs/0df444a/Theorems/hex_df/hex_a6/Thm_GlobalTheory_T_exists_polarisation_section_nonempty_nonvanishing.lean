@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a6.Thm_GlobalTheory_T_exists_polarisation_section_nonempty_nonvanishing
 -- name    : GlobalTheory.T.exists_polarisation_section_nonempty_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:21.296612+00:00
 -- url     : https://prove2.me/theorems/dfa6d759-14c9-567f-8750-fbf2c10fbf1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b5.Thm_GlobalTheory_StabAtPlace_comp_mul
 -- name    : GlobalTheory.StabAtPlace.comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:44.265377+00:00
 -- url     : https://prove2.me/theorems/79b55efb-d9fd-5511-8488-ffb2e2dfdc58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5b.Thm_GlobalTheory_T_ev_res_counit_compat
 -- name    : GlobalTheory.T.ev_res_counit_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:26.016151+00:00
 -- url     : https://prove2.me/theorems/2f5bb84e-31f2-5d05-8197-230fe3405b40

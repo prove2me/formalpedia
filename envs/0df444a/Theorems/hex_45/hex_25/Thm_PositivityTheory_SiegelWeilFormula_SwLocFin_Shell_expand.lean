@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_25.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_expand
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:59.129583+00:00
 -- url     : https://prove2.me/theorems/4525d17b-3ca1-5f4b-9a13-6b356f2adb4a

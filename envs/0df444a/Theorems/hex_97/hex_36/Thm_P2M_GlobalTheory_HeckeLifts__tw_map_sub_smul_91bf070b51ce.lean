@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_36.Thm_P2M_GlobalTheory_HeckeLifts__tw_map_sub_smul_91bf070b51ce
 -- name    : P2M_GlobalTheory_HeckeLifts__tw_map_sub_smul_91bf070b51ce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:10.485403+00:00
 -- url     : https://prove2.me/theorems/97368736-a980-5103-a236-2cebe2c13989

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0c.Thm_P2M_GlobalTheory_SeriesCompare_qPt_unique__e7c32f75356b
 -- name    : P2M_GlobalTheory_SeriesCompare_qPt_unique__e7c32f75356b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:09.137605+00:00
 -- url     : https://prove2.me/theorems/2b0c3880-5916-5bcc-b030-4282c1bb872c

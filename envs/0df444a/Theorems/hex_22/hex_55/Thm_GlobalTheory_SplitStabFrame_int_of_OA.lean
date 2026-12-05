@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_55.Thm_GlobalTheory_SplitStabFrame_int_of_OA
 -- name    : GlobalTheory.SplitStabFrame.int_of_OA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:36.257484+00:00
 -- url     : https://prove2.me/theorems/2255ea12-031c-50b7-98f4-c1d14d333698

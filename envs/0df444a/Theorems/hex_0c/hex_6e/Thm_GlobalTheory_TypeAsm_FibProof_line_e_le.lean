@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6e.Thm_GlobalTheory_TypeAsm_FibProof_line_e_le
 -- name    : GlobalTheory.TypeAsm.FibProof.line_e_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:48:40.718484+00:00
 -- url     : https://prove2.me/theorems/0c6e27df-f036-5973-992f-402176901826

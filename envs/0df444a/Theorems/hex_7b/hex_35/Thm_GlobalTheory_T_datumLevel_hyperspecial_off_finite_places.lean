@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_35.Thm_GlobalTheory_T_datumLevel_hyperspecial_off_finite_places
 -- name    : GlobalTheory.T.datumLevel_hyperspecial_off_finite_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:21.644586+00:00
 -- url     : https://prove2.me/theorems/7b35bccb-629c-5004-966c-5fb733ab3781

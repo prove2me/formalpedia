@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_63.Thm_GlobalTheory_T_adelicHomAction_realCoordinates_eq
 -- name    : GlobalTheory.T.adelicHomAction_realCoordinates_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:29.916048+00:00
 -- url     : https://prove2.me/theorems/6a6316a1-8fe8-571c-959e-01460001a20d

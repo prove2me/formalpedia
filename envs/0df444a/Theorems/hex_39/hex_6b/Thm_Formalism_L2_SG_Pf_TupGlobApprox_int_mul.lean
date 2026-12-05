@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6b.Thm_Formalism_L2_SG_Pf_TupGlobApprox_int_mul
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:23.64559+00:00
 -- url     : https://prove2.me/theorems/396bad5f-4a5d-5e80-b91b-12d162d039ea

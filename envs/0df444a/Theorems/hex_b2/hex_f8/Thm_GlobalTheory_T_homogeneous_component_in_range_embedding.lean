@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f8.Thm_GlobalTheory_T_homogeneous_component_in_range_embedding
 -- name    : GlobalTheory.T.homogeneous_component_in_range_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:16.516707+00:00
 -- url     : https://prove2.me/theorems/b2f8f8a2-0398-5cda-8b64-2624b84322b1

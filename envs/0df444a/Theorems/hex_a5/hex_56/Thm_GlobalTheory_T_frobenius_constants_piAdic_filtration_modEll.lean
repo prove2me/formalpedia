@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_56.Thm_GlobalTheory_T_frobenius_constants_piAdic_filtration_modEll
 -- name    : GlobalTheory.T.frobenius_constants_piAdic_filtration_modEll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:28.287333+00:00
 -- url     : https://prove2.me/theorems/a556bb1f-aaf5-5aff-b657-e994e8130e9c

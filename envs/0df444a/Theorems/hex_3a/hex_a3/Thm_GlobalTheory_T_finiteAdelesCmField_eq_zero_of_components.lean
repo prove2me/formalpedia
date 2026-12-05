@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a3.Thm_GlobalTheory_T_finiteAdelesCmField_eq_zero_of_components
 -- name    : GlobalTheory.T.finiteAdelesCmField_eq_zero_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:46.692654+00:00
 -- url     : https://prove2.me/theorems/3aa393b1-4496-5383-9cf2-1ace9537012a

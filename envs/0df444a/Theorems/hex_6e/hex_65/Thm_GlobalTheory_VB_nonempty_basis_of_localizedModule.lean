@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_65.Thm_GlobalTheory_VB_nonempty_basis_of_localizedModule
 -- name    : GlobalTheory.VB.nonempty_basis_of_localizedModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:36.151017+00:00
 -- url     : https://prove2.me/theorems/6e6507f4-ab83-5666-a0c2-7b892a524e3f

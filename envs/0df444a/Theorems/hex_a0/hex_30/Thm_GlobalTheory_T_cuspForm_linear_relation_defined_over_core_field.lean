@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_30.Thm_GlobalTheory_T_cuspForm_linear_relation_defined_over_core_field
 -- name    : GlobalTheory.T.cuspForm_linear_relation_defined_over_core_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:16.527482+00:00
 -- url     : https://prove2.me/theorems/a030f1d3-3ce4-5bc5-ae56-0001d892d912

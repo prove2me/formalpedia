@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_58.Thm_GlobalTheory_ShortLaws_sameSpace_of_lawsJ
 -- name    : GlobalTheory.ShortLaws.sameSpace_of_lawsJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:55:00.425206+00:00
 -- url     : https://prove2.me/theorems/155817ae-f887-5a1f-8010-e0015a3e0397

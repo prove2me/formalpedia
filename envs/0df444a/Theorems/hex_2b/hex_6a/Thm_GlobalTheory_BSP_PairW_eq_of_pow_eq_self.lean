@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6a.Thm_GlobalTheory_BSP_PairW_eq_of_pow_eq_self
 -- name    : GlobalTheory.BSP.PairW.eq_of_pow_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:58.321686+00:00
 -- url     : https://prove2.me/theorems/2b6a1791-a134-5200-8c64-70444aa25dc7

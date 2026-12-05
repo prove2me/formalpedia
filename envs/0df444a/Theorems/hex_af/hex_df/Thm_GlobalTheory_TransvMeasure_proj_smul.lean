@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_df.Thm_GlobalTheory_TransvMeasure_proj_smul
 -- name    : GlobalTheory.TransvMeasure.proj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:58.932827+00:00
 -- url     : https://prove2.me/theorems/afdf144d-0c78-569d-aa21-e44d4dbac304

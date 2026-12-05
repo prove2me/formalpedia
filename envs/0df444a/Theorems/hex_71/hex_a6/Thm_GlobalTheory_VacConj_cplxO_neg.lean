@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a6.Thm_GlobalTheory_VacConj_cplxO_neg
 -- name    : GlobalTheory.VacConj.cplxO_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:51.88088+00:00
 -- url     : https://prove2.me/theorems/71a6dd3e-2250-5fb1-9966-5e469b750c8e

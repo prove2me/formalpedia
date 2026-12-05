@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_68.Thm_GlobalTheory_T_tateModule_level_surjective_of_divisible
 -- name    : GlobalTheory.T.tateModule_level_surjective_of_divisible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:30.568692+00:00
 -- url     : https://prove2.me/theorems/a868f99d-6cd6-5ec4-960e-f1a90d93efd0

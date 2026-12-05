@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b0.Thm_GlobalTheory_T_base_change_isometric_embedding
 -- name    : GlobalTheory.T.base_change_isometric_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:04.735605+00:00
 -- url     : https://prove2.me/theorems/d2b0e125-c132-592c-950a-e59e31db0bb3

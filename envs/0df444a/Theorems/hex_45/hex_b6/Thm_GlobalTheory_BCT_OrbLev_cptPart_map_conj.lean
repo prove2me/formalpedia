@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b6.Thm_GlobalTheory_BCT_OrbLev_cptPart_map_conj
 -- name    : GlobalTheory.BCT.OrbLev.cptPart_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:13.89314+00:00
 -- url     : https://prove2.me/theorems/45b694f1-a209-5e09-9602-79fda911930d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_cf.Thm_GlobalTheory_T_goodAt_reduction_conjugated_unitary_element
 -- name    : GlobalTheory.T.goodAt_reduction_conjugated_unitary_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:05.319682+00:00
 -- url     : https://prove2.me/theorems/5acfd86e-b4c2-5206-8c74-d287c4c344ff

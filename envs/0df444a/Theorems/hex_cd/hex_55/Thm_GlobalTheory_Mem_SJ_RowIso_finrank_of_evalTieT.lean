@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_55.Thm_GlobalTheory_Mem_SJ_RowIso_finrank_of_evalTieT
 -- name    : GlobalTheory.Mem.SJ.RowIso.finrank_of_evalTieT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:14:13.945319+00:00
 -- url     : https://prove2.me/theorems/cd55ed06-4533-57d3-8493-45ca485f53b7

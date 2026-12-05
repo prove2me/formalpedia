@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_da.Thm_GlobalTheory_TameValChar_L_joint
 -- name    : GlobalTheory.TameValChar.L_joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:56.710614+00:00
 -- url     : https://prove2.me/theorems/fbda57d4-8289-5f5c-a8b8-9499f3f594fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_13.Thm_GlobalTheory_CompHS_dataEquiv_mem
 -- name    : GlobalTheory.CompHS.dataEquiv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:16.121904+00:00
 -- url     : https://prove2.me/theorems/49134d3c-4fa5-561c-9161-e620316164bf

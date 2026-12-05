@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b6.Thm_GlobalTheory_mult_equiv_update
 -- name    : GlobalTheory.mult_equiv_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:58.533945+00:00
 -- url     : https://prove2.me/theorems/3ab69a42-5099-5079-a3bd-00593fe74501

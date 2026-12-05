@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_87.Thm_GlobalTheory_St_G_MHat_sum_swap4
 -- name    : GlobalTheory.St.G.MHat.sum_swap4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:50.033369+00:00
 -- url     : https://prove2.me/theorems/8c878c9b-32fe-57f3-b37b-11401a3f738d

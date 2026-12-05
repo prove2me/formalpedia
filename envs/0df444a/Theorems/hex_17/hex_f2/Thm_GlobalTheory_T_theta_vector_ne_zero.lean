@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f2.Thm_GlobalTheory_T_theta_vector_ne_zero
 -- name    : GlobalTheory.T.theta_vector_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:58.433164+00:00
 -- url     : https://prove2.me/theorems/17f2f1b5-7d6e-5902-b0fb-f48f11e62d4b

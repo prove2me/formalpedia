@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f4.Thm_GlobalTheory_T_power_map_flat_semiabelian
 -- name    : GlobalTheory.T.power_map_flat_semiabelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:03.340603+00:00
 -- url     : https://prove2.me/theorems/5cf44498-4895-533d-aa46-8c6eee19fd56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e1.Thm_GlobalTheory_EnvCommLie_goodOp_mul
 -- name    : GlobalTheory.EnvCommLie.goodOp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:14.823225+00:00
 -- url     : https://prove2.me/theorems/eae17523-f0d4-55be-95a5-253a473ecb50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cf.Thm_GlobalTheory_ChernMeas_charpolyRev_map
 -- name    : GlobalTheory.ChernMeas.charpolyRev_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:19.301759+00:00
 -- url     : https://prove2.me/theorems/12cf2637-373c-5950-bde5-e3064ba952cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a5.Thm_GlobalTheory_T_frobeniusStickelbergerDeterminantDefect_on_line
 -- name    : GlobalTheory.T.frobeniusStickelbergerDeterminantDefect_on_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:32.13792+00:00
 -- url     : https://prove2.me/theorems/91a5a04d-0b3f-58ae-804f-a132c6a33784

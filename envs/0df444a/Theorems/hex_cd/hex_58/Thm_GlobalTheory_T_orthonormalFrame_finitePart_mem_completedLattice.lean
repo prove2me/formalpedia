@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_58.Thm_GlobalTheory_T_orthonormalFrame_finitePart_mem_completedLattice
 -- name    : GlobalTheory.T.orthonormalFrame_finitePart_mem_completedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:25.284406+00:00
 -- url     : https://prove2.me/theorems/cd58455f-a160-5f11-b346-426bad7cbb7e

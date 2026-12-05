@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_03.Thm_GlobalTheory_BSP_AinfDiv_flat_haus
 -- name    : GlobalTheory.BSP.AinfDiv.flat_haus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:27.003474+00:00
 -- url     : https://prove2.me/theorems/22037ce5-ece6-53fb-8dc5-e0dfdf7be109

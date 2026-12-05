@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8e.Thm_GlobalTheory_SphLabelOps_pairMult_mul_right
 -- name    : GlobalTheory.SphLabelOps.pairMult_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:11.440484+00:00
 -- url     : https://prove2.me/theorems/748e86f7-8d66-54f8-b1f6-2219ea65a5b7

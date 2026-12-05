@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b1.Thm_GlobalTheory_HkFam_IndexZero_pointwise_iff
 -- name    : GlobalTheory.HkFam.IndexZero.pointwise_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:53.444533+00:00
 -- url     : https://prove2.me/theorems/a9b108a8-dab4-5c1c-b1e5-b1534953faf0

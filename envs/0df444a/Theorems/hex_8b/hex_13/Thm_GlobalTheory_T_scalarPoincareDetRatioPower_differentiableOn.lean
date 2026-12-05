@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_13.Thm_GlobalTheory_T_scalarPoincareDetRatioPower_differentiableOn
 -- name    : GlobalTheory.T.scalarPoincareDetRatioPower_differentiableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:31.806862+00:00
 -- url     : https://prove2.me/theorems/8b137eb4-3451-5bcd-9330-3cb6310cc4bc

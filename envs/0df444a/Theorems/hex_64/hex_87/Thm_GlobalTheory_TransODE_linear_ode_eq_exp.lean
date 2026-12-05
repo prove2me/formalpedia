@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_87.Thm_GlobalTheory_TransODE_linear_ode_eq_exp
 -- name    : GlobalTheory.TransODE.linear_ode_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:01.917687+00:00
 -- url     : https://prove2.me/theorems/6487378c-ceff-5c2b-9161-1767907ced24

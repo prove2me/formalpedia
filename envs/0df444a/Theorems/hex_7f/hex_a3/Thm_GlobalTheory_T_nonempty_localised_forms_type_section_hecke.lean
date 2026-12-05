@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a3.Thm_GlobalTheory_T_nonempty_localised_forms_type_section_hecke
 -- name    : GlobalTheory.T.nonempty_localised_forms_type_section_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:53.792702+00:00
 -- url     : https://prove2.me/theorems/7fa32ab4-dd18-578c-9629-6ff8163ad332

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_35.Thm_GlobalTheory_ThetaNeZero_hf_transpose
 -- name    : GlobalTheory.ThetaNeZero.hf_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:12.020314+00:00
 -- url     : https://prove2.me/theorems/17358b96-ba98-5dc9-8a0a-dc79e8e0afb5

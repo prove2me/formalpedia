@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e6.Thm_GlobalTheory_NatAtStd_chiFac_std
 -- name    : GlobalTheory.NatAtStd.chiFac_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:34:11.43732+00:00
 -- url     : https://prove2.me/theorems/71e6a962-b2bf-5b7f-962f-e717f7f55ebd

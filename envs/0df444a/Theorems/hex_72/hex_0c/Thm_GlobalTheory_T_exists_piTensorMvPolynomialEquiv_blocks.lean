@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0c.Thm_GlobalTheory_T_exists_piTensorMvPolynomialEquiv_blocks
 -- name    : GlobalTheory.T.exists_piTensorMvPolynomialEquiv_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:58.165834+00:00
 -- url     : https://prove2.me/theorems/720c6794-7205-5da8-9a26-3fc4b2821cd6

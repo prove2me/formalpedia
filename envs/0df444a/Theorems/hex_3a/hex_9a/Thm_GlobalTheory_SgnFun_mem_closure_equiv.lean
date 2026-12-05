@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9a.Thm_GlobalTheory_SgnFun_mem_closure_equiv
 -- name    : GlobalTheory.SgnFun.mem_closure_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:11.516355+00:00
 -- url     : https://prove2.me/theorems/3a9a8247-deeb-5156-bd0f-4dfd625e5d34

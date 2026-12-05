@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_99.Thm_GlobalTheory_TwistGal_cont_twGL
 -- name    : GlobalTheory.TwistGal.cont_twGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:54:23.575935+00:00
 -- url     : https://prove2.me/theorems/2499478a-e3ba-53f5-baba-74eefef84ac2

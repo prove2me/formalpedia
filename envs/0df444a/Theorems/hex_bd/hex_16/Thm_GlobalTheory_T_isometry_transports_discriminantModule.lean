@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_16.Thm_GlobalTheory_T_isometry_transports_discriminantModule
 -- name    : GlobalTheory.T.isometry_transports_discriminantModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:51.813518+00:00
 -- url     : https://prove2.me/theorems/bd16f73d-3bb0-5674-865e-c4e1cc1d535f

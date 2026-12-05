@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_33.Thm_P2M_GlobalTheory_SeqDim__V_incl_mem_c21ebdf139dc
 -- name    : P2M_GlobalTheory_SeqDim__V_incl_mem_c21ebdf139dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:57.822518+00:00
 -- url     : https://prove2.me/theorems/6e33503d-f4c6-5a6f-87dc-852d4c34bb49

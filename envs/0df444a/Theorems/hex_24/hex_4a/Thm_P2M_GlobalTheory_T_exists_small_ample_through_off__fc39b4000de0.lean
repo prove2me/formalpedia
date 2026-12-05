@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4a.Thm_P2M_GlobalTheory_T_exists_small_ample_through_off__fc39b4000de0
 -- name    : P2M_GlobalTheory_T_exists_small_ample_through_off__fc39b4000de0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:42:09.075373+00:00
 -- url     : https://prove2.me/theorems/244a51ff-e4d9-58cd-8d65-6b11925fa1f7

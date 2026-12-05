@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_17.Thm_PositivityTheory_ThKF0_DL_inc
 -- name    : PositivityTheory.ThKF0.DL_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:23.493561+00:00
 -- url     : https://prove2.me/theorems/64177b67-4dac-5f1c-902d-9aee9cccb90e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_30.Thm_PositivityTheory_Mix_Adapt_hTens_eq_trace
 -- name    : PositivityTheory.Mix.Adapt.hTens_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:02:22.456009+00:00
 -- url     : https://prove2.me/theorems/ef30e6ea-0860-5e70-9c80-30cbb204a666

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_49.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_holFn_congr
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.holFn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:42.530213+00:00
 -- url     : https://prove2.me/theorems/5e490c22-d6ea-57e5-848a-ebafa4a03309

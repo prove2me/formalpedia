@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_57.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_coneWeight_int_be53cab4f859
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_coneWeight_int_be53cab4f859
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:45.365721+00:00
 -- url     : https://prove2.me/theorems/b85784a6-b3ca-5592-91f0-40b2aa5158e8

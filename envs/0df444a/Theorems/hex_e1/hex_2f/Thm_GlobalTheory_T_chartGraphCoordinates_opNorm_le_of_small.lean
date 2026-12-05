@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2f.Thm_GlobalTheory_T_chartGraphCoordinates_opNorm_le_of_small
 -- name    : GlobalTheory.T.chartGraphCoordinates_opNorm_le_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:58.351816+00:00
 -- url     : https://prove2.me/theorems/e12fa0e1-82d3-5714-a413-21b66c87a797

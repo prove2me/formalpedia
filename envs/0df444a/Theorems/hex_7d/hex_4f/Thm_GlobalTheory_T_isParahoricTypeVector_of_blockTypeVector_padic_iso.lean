@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4f.Thm_GlobalTheory_T_isParahoricTypeVector_of_blockTypeVector_padic_iso
 -- name    : GlobalTheory.T.isParahoricTypeVector_of_blockTypeVector_padic_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:17.838456+00:00
 -- url     : https://prove2.me/theorems/7d4f0ae1-ddd0-574a-8ef2-c5b7f0d91af0

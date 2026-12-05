@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9a.Thm_GlobalTheory_SymplSkew_herm_inv
 -- name    : GlobalTheory.SymplSkew.herm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:23:49.594565+00:00
 -- url     : https://prove2.me/theorems/c49a5445-c1de-5a74-924f-6aa50f4cbf78

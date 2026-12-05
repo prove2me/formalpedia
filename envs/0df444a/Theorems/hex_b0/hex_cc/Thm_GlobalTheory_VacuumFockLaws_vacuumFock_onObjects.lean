@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cc.Thm_GlobalTheory_VacuumFockLaws_vacuumFock_onObjects
 -- name    : GlobalTheory.VacuumFockLaws.vacuumFock_onObjects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:58:17.026907+00:00
 -- url     : https://prove2.me/theorems/b0cc25f4-b193-52e6-9367-b62744b8dee7

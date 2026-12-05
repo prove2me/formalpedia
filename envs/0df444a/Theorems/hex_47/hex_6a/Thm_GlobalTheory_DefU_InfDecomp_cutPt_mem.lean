@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6a.Thm_GlobalTheory_DefU_InfDecomp_cutPt_mem
 -- name    : GlobalTheory.DefU.InfDecomp.cutPt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:50.110154+00:00
 -- url     : https://prove2.me/theorems/476adbe5-3eaa-5f58-a6c1-d8cfeada5b58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_71.Thm_GroundTheory_Automorphic_GJStandardL_continuous_det_infiniteAdelicGL
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_det_infiniteAdelicGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:22.731242+00:00
 -- url     : https://prove2.me/theorems/fb71683f-b233-50eb-a2a7-13ccda22319b

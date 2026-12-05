@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c1.Thm_GlobalTheory_CompanionTheory_StrongUnip_finT_sigR
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.finT_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:09.049365+00:00
 -- url     : https://prove2.me/theorems/74c1a21e-8b2e-571b-b6cf-48fbc6c3c380

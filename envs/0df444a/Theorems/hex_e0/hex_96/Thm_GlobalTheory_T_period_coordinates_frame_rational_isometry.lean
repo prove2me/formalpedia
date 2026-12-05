@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_96.Thm_GlobalTheory_T_period_coordinates_frame_rational_isometry
 -- name    : GlobalTheory.T.period_coordinates_frame_rational_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:51.813975+00:00
 -- url     : https://prove2.me/theorems/e0962013-4dd6-5a6c-a2a5-949fb188c356

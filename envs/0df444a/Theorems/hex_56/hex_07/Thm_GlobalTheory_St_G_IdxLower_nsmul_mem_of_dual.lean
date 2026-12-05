@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_07.Thm_GlobalTheory_St_G_IdxLower_nsmul_mem_of_dual
 -- name    : GlobalTheory.St.G.IdxLower.nsmul_mem_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:13.30886+00:00
 -- url     : https://prove2.me/theorems/5607537c-2df8-5655-86dc-0d73ae98e0f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b3.Thm_GlobalTheory_T_finite_torsion_lattice_compact
 -- name    : GlobalTheory.T.finite_torsion_lattice_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:33:34.017879+00:00
 -- url     : https://prove2.me/theorems/58b32d6b-4634-5797-bb7f-ff76d691b47e

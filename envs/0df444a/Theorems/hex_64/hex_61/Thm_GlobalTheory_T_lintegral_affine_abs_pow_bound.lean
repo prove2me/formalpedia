@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_61.Thm_GlobalTheory_T_lintegral_affine_abs_pow_bound
 -- name    : GlobalTheory.T.lintegral_affine_abs_pow_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:04.202484+00:00
 -- url     : https://prove2.me/theorems/6461c55a-7734-5c21-accb-67a5d6dc45f7

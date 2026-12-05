@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b9.Thm_CrystallineSemistableComparison_Onto_esum
 -- name    : CrystallineSemistableComparison.Onto.esum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:04.337191+00:00
 -- url     : https://prove2.me/theorems/83b96cb1-83f3-5369-be93-b3445fea8a7f

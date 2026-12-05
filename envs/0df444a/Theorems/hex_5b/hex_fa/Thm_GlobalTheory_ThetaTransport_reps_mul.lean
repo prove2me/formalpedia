@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fa.Thm_GlobalTheory_ThetaTransport_reps_mul
 -- name    : GlobalTheory.ThetaTransport.reps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:05.177383+00:00
 -- url     : https://prove2.me/theorems/5bfa622f-c876-51a8-897e-7a82fa91f630

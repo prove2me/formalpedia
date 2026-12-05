@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4e.Thm_GlobalTheory_T_exists_coverDictionary_adelic_element_component
 -- name    : GlobalTheory.T.exists_coverDictionary_adelic_element_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:24.295838+00:00
 -- url     : https://prove2.me/theorems/604e3823-77b3-5621-884f-ae37c121b91d

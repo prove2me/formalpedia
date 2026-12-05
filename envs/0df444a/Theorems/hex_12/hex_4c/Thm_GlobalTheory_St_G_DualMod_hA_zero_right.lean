@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4c.Thm_GlobalTheory_St_G_DualMod_hA_zero_right
 -- name    : GlobalTheory.St.G.DualMod.hA_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:29.989705+00:00
 -- url     : https://prove2.me/theorems/124c05d7-6103-5912-b35f-303d47fdc615

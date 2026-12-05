@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_eb.Thm_GlobalTheory_T_isHom_nmul_of_isLaw
 -- name    : GlobalTheory.T.isHom_nmul_of_isLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:33.570298+00:00
 -- url     : https://prove2.me/theorems/c9eb86f4-ba87-5e20-99d7-a54696b5364f

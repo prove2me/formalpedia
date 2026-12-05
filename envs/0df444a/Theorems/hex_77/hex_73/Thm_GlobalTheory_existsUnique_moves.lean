@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_73.Thm_GlobalTheory_existsUnique_moves
 -- name    : GlobalTheory.existsUnique_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:52:57.964161+00:00
 -- url     : https://prove2.me/theorems/7773de07-d254-5908-91dd-378e6febf982

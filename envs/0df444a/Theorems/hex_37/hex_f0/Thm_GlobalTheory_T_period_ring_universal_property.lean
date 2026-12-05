@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_GlobalTheory_T_period_ring_universal_property
 -- name    : GlobalTheory.T.period_ring_universal_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:27.208518+00:00
 -- url     : https://prove2.me/theorems/37f0ba8f-04c8-5e41-a301-9f9277680c4b

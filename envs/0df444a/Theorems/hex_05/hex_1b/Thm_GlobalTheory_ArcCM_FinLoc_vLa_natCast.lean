@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1b.Thm_GlobalTheory_ArcCM_FinLoc_vLa_natCast
 -- name    : GlobalTheory.ArcCM.FinLoc.vLa_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:53.163865+00:00
 -- url     : https://prove2.me/theorems/051b5b56-b39b-5c93-804f-69bf155b3133

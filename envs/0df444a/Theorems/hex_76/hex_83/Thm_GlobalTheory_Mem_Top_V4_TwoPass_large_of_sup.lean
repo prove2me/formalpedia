@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_83.Thm_GlobalTheory_Mem_Top_V4_TwoPass_large_of_sup
 -- name    : GlobalTheory.Mem.Top.V4.TwoPass.large_of_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:06:09.663735+00:00
 -- url     : https://prove2.me/theorems/76837ae7-57e5-55b4-8dce-784f0fdf60a4

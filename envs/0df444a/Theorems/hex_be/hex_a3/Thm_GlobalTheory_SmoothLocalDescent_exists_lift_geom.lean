@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a3.Thm_GlobalTheory_SmoothLocalDescent_exists_lift_geom
 -- name    : GlobalTheory.SmoothLocalDescent.exists_lift_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:33.208873+00:00
 -- url     : https://prove2.me/theorems/bea3c326-8127-5f66-a5b6-627166ce20c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cf.Thm_CrystallineSemistableComparison_Onto_killR
 -- name    : CrystallineSemistableComparison.Onto.killR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:00:05.000813+00:00
 -- url     : https://prove2.me/theorems/5fcfa541-020f-55e5-8afd-e1ac1cdb5f83

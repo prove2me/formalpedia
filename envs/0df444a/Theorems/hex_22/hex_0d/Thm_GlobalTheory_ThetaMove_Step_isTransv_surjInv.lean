@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0d.Thm_GlobalTheory_ThetaMove_Step_isTransv_surjInv
 -- name    : GlobalTheory.ThetaMove.Step.isTransv_surjInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:55.623344+00:00
 -- url     : https://prove2.me/theorems/220d2051-f900-5584-a6ae-e3fc897d0979

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b4.Thm_GlobalTheory_WinLift_Top_c_divF
 -- name    : GlobalTheory.WinLift.Top.c_divF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:07.7701+00:00
 -- url     : https://prove2.me/theorems/51b4bf62-5d0f-55ee-bc5f-42883fbf383d

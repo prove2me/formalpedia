@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e1.Thm_GlobalTheory_CompanionTheory_RelSym_sub_isOpen
 -- name    : GlobalTheory.CompanionTheory.RelSym.sub_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:17.829512+00:00
 -- url     : https://prove2.me/theorems/aae1836d-5846-5173-88cd-e183ec0bc73e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_dd.Thm_GlobalTheory_T_datumDegree_eq_mul_formalDegree_gap
 -- name    : GlobalTheory.T.datumDegree_eq_mul_formalDegree_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:25.46448+00:00
 -- url     : https://prove2.me/theorems/51ddfc38-25b7-5019-8a04-ea5edd2b8cdf

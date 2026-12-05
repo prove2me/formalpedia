@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a2.Thm_P2M_GlobalTheory_TieStd_submatrix_mul_right__bb5e8b2030a8
 -- name    : P2M_GlobalTheory_TieStd_submatrix_mul_right__bb5e8b2030a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:19.993348+00:00
 -- url     : https://prove2.me/theorems/8fa2162d-7aa4-5afe-b90e-3a6040de7e26

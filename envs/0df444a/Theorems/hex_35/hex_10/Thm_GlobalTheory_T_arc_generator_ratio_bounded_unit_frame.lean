@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_10.Thm_GlobalTheory_T_arc_generator_ratio_bounded_unit_frame
 -- name    : GlobalTheory.T.arc_generator_ratio_bounded_unit_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:29.171201+00:00
 -- url     : https://prove2.me/theorems/3510dbda-d60c-5d9c-bda6-187ab3bcf9cd

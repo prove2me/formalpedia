@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_99.Thm_GlobalTheory_CongOpenSmall_coe_one_apply
 -- name    : GlobalTheory.CongOpenSmall.coe_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:16.956499+00:00
 -- url     : https://prove2.me/theorems/fd99f635-985a-5d37-9ed7-bfce6b017698

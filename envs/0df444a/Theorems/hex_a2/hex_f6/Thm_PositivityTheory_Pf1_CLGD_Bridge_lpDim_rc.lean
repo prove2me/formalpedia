@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f6.Thm_PositivityTheory_Pf1_CLGD_Bridge_lpDim_rc
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.lpDim_rc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:13.487351+00:00
 -- url     : https://prove2.me/theorems/a2f66f8b-f9d2-5e27-924c-b9b820ac661b

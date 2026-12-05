@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5b.Thm_GlobalTheory_FunObj_isRegular_parD
 -- name    : GlobalTheory.FunObj.isRegular_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:03:42.847803+00:00
 -- url     : https://prove2.me/theorems/b15b2854-f373-5d0d-a14b-39f225a1330b

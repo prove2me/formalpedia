@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1f.Thm_GlobalTheory_T_etaProductRule_value_eq_productForm_of_testRing
 -- name    : GlobalTheory.T.etaProductRule_value_eq_productForm_of_testRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:37.268009+00:00
 -- url     : https://prove2.me/theorems/661f9b73-a16a-5b7f-a6f5-9f58367d37a6

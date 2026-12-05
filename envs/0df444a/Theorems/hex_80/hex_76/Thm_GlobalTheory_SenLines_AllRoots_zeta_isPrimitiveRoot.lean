@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_76.Thm_GlobalTheory_SenLines_AllRoots_zeta_isPrimitiveRoot
 -- name    : GlobalTheory.SenLines.AllRoots.zeta_isPrimitiveRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:51.53836+00:00
 -- url     : https://prove2.me/theorems/8076532b-1ad7-5971-ba67-f244aa200196

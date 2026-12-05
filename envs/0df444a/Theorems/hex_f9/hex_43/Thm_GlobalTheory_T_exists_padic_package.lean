@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_43.Thm_GlobalTheory_T_exists_padic_package
 -- name    : GlobalTheory.T.exists_padic_package
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:37.195168+00:00
 -- url     : https://prove2.me/theorems/f94361ec-2548-5cee-b50f-7b82460ec554

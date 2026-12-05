@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1f.Thm_GlobalTheory_T_exists_archimedean_adele_CM_prescribed_embedding_values
 -- name    : GlobalTheory.T.exists_archimedean_adele_CM_prescribed_embedding_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:27:46.523196+00:00
 -- url     : https://prove2.me/theorems/711fb599-4d1f-5004-8119-3aff7f02a860

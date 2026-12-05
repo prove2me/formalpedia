@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_88.Thm_GlobalTheory_TorCompact_continuous_swapE
 -- name    : GlobalTheory.TorCompact.continuous_swapE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:07.856776+00:00
 -- url     : https://prove2.me/theorems/b58887c4-4326-5f30-b6a3-b8cd0e4bad06

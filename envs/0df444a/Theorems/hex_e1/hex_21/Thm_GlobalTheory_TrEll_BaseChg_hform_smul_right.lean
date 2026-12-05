@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_21.Thm_GlobalTheory_TrEll_BaseChg_hform_smul_right
 -- name    : GlobalTheory.TrEll.BaseChg.hform_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:09.726512+00:00
 -- url     : https://prove2.me/theorems/e1219856-5421-54ce-853b-7aeafe5c8119

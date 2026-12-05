@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ec.Thm_GlobalTheory_T_orbitSum_exp_potential_uniform_bound
 -- name    : GlobalTheory.T.orbitSum_exp_potential_uniform_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:25.607573+00:00
 -- url     : https://prove2.me/theorems/71eca1c7-b0c3-50db-9f63-d90b8f34bc7d

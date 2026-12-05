@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c3.Thm_GlobalTheory_T_unitary_irreducible_is_admissible
 -- name    : GlobalTheory.T.unitary_irreducible_is_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:30.016616+00:00
 -- url     : https://prove2.me/theorems/3fc35cd3-5a3d-5ece-941c-3ba5b6a2a7d5

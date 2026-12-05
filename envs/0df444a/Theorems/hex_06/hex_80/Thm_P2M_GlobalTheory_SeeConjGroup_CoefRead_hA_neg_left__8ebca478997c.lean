@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_80.Thm_P2M_GlobalTheory_SeeConjGroup_CoefRead_hA_neg_left__8ebca478997c
 -- name    : P2M_GlobalTheory_SeeConjGroup_CoefRead_hA_neg_left__8ebca478997c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:59.654421+00:00
 -- url     : https://prove2.me/theorems/0680fc2b-ce03-5392-909c-c93d6fb4832d

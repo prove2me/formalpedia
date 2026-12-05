@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_88.Thm_GlobalTheory_T_analyticFibreDescription_unique
 -- name    : GlobalTheory.T.analyticFibreDescription_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:19.243055+00:00
 -- url     : https://prove2.me/theorems/ca8880d8-1626-5f68-b1dd-5c63c10b0cdf

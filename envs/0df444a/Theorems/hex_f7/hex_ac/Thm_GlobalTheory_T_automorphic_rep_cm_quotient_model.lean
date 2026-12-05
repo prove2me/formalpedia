@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ac.Thm_GlobalTheory_T_automorphic_rep_cm_quotient_model
 -- name    : GlobalTheory.T.automorphic_rep_cm_quotient_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:23.825607+00:00
 -- url     : https://prove2.me/theorems/f7acb70c-eae5-5918-b013-6eb4f5b1b6d4

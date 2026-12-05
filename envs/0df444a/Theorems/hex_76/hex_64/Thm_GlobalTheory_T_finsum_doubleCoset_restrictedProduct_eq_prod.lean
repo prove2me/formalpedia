@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_64.Thm_GlobalTheory_T_finsum_doubleCoset_restrictedProduct_eq_prod
 -- name    : GlobalTheory.T.finsum_doubleCoset_restrictedProduct_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:45.485699+00:00
 -- url     : https://prove2.me/theorems/76640e0d-e958-5b62-a0c8-8a80925e4e89

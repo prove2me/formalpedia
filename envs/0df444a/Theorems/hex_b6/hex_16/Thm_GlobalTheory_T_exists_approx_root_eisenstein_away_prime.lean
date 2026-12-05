@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_GlobalTheory_T_exists_approx_root_eisenstein_away_prime
 -- name    : GlobalTheory.T.exists_approx_root_eisenstein_away_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:50:39.148478+00:00
 -- url     : https://prove2.me/theorems/b61648cb-adaa-55b1-88af-7b5a52a5a283

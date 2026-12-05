@@ -1932,10 +1932,10 @@
 {"parent": "GlobalTheory.FrameConj.levS_conj_frame", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameConj.levS_conj_frame", "child": "Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameConj.levS_conj_frame", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTopologicalRingAE", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTopologicalRingAE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianFormRealCoordinateMatrixHermitianDetNeZ", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianFormRealCoordinateMatrixHermitianDetNeZStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianFormRealCoordinateMatrixHermitianDetNeZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFormRealCoordinateMatrix_hermitian_det_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianFormRealCoordinateMatrixHermitianDetNeZStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevCong.fsmul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThPDatumEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevCong.fsmul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatticeTransportCongruenceOfFrameVectors", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k4007", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -33254,12 +33254,12 @@
 {"parent": "GlobalTheory.LevStab.exists_index_of_endo", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RegQFree", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsLiftHalfLatticeRationalStatement", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsLiftHalfLatticeRational", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsLiftHalfLatticeRationalStatement", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TranslateMomentsAll", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramHspOf", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianSelfDualLatticeSpaceFormHermitianNondeg", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_FactPrincipalDatum", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewHermitianNegTraceZeroInvHermitianUnimodular", "via": ["statement"]}
-{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_ModelLatA", "via": ["statement"]}
+{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramHspOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianSelfDualLatticeSpaceFormHermitianNondeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_FactPrincipalDatum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SkewHermitianNegTraceZeroInvHermitianUnimodular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.WeilSchrodingerSkew.psi_mem_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_ModelLatA", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.topsP_of_seenC", "child": "Formalism_LocalToGlobal_Columns_AtTLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.topsP_of_seenC", "child": "Formalism_LocalToGlobal_Columns_ColFormsLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.topsP_of_seenC", "child": "Formalism_LocalToGlobal_Columns_ScaledRamifiedLattice", "via": ["solution", "statement"]}
@@ -67789,10 +67789,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEffectivePicClassAddIntegral", "child": "GlobalTheory.AbLaw.CechOne.kerEquiv_val", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEffectivePicClassAddIntegral", "child": "GlobalTheory.powFn_secMul", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEffectivePicClassAddIntegral", "child": "GlobalTheory.powGr.map_comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_OverOfIsTermOver", "via": ["statement"]}
-{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["statement"]}
-{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Development_AbelianVarietyTheory_Counterexamples_TransversalityLocal_FramePairFixatorUnitaryAndFixesFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["statement"]}
+{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_OverOfIsTermOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FamDefs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Development_AbelianVarietyTheory_Counterexamples_TransversalityLocal_FramePairFixatorUnitaryAndFixesFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocOver.Check.move_one", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
 {"parent": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RankTwoDimensionFormula_IndexGeFull", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RankTwoDimensionFormula_IdxAUni", "via": ["statement"]}
 {"parent": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RankTwoDimensionFormula_IndexGeFull", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RankTwoDimensionFormula_IdxDChk", "via": ["statement"]}
 {"parent": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RankTwoDimensionFormula_IndexGeFull", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RankTwoDimensionFormula_IdxDcvFrameAsm", "via": ["statement"]}

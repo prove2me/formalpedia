@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_42.Thm_GlobalTheory_ShortBlock_mem_span_smul_iff
 -- name    : GlobalTheory.ShortBlock.mem_span_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:00:52.802564+00:00
 -- url     : https://prove2.me/theorems/ee422864-b49a-44ef-bfab-4fded25d9af9

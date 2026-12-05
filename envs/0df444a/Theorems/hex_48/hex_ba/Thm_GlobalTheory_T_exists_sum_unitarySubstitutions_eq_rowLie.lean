@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ba.Thm_GlobalTheory_T_exists_sum_unitarySubstitutions_eq_rowLie
 -- name    : GlobalTheory.T.exists_sum_unitarySubstitutions_eq_rowLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:33:06.577612+00:00
 -- url     : https://prove2.me/theorems/48bae4ce-5b94-53e8-bf4d-7fd001b1f56f

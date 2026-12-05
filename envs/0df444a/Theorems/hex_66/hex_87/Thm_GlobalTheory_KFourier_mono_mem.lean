@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_87.Thm_GlobalTheory_KFourier_mono_mem
 -- name    : GlobalTheory.KFourier.mono_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:58.380309+00:00
 -- url     : https://prove2.me/theorems/66870601-fb13-5659-821a-b71d9d7c06da

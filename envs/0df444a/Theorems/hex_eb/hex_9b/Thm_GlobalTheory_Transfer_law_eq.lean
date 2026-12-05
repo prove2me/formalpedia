@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9b.Thm_GlobalTheory_Transfer_law_eq
 -- name    : GlobalTheory.Transfer.law_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:00.086716+00:00
 -- url     : https://prove2.me/theorems/eb9b1ab2-05f0-590f-a962-34cf0204adc5

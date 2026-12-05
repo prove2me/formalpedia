@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ec.Thm_GlobalTheory_T_coherent_extension_surjection_open
 -- name    : GlobalTheory.T.coherent_extension_surjection_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:32.155989+00:00
 -- url     : https://prove2.me/theorems/a2ec9975-b2bc-5aed-afd6-a511dfe5df36

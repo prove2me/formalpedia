@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4c.Thm_GlobalTheory_St_G_MHat_fmat_embA
 -- name    : GlobalTheory.St.G.MHat.fmat_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:22.023791+00:00
 -- url     : https://prove2.me/theorems/164c8a1e-6d63-5294-8acc-2d0503f918d4

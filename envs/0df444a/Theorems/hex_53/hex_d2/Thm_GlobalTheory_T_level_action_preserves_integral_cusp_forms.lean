@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d2.Thm_GlobalTheory_T_level_action_preserves_integral_cusp_forms
 -- name    : GlobalTheory.T.level_action_preserves_integral_cusp_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:18.263243+00:00
 -- url     : https://prove2.me/theorems/53d2260f-3e84-5918-9c33-f9fc261f676a

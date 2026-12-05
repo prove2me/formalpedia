@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_11.Thm_GlobalTheory_TowerDifferent_differentIdeal_dvd_int
 -- name    : GlobalTheory.TowerDifferent.differentIdeal_dvd_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:09.800387+00:00
 -- url     : https://prove2.me/theorems/0f1177ff-d77d-588d-8f47-006f34f99bf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_33.Thm_P2M_GlobalTheory_CompanionTheory_GE_UV___cokOps_6877a6bdbd8e
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_UV___cokOps_6877a6bdbd8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:39.00007+00:00
 -- url     : https://prove2.me/theorems/7a332719-5138-59fd-af2d-572b5a1c4aa2

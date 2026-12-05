@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c3.Thm_GlobalTheory_ValUnit_exists_pow_eq_span
 -- name    : GlobalTheory.ValUnit.exists_pow_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:51.305489+00:00
 -- url     : https://prove2.me/theorems/5ac3e792-ec3e-52b3-8399-d0c909cab7dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_86.Thm_GlobalTheory_St_G_FirstFactorFrame_snd_of_e
 -- name    : GlobalTheory.St.G.FirstFactorFrame.snd_of_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:15.365513+00:00
 -- url     : https://prove2.me/theorems/a1860112-9b0d-56e2-af06-62b2cbbacb2b

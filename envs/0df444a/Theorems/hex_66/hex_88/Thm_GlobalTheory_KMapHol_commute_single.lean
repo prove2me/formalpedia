@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_88.Thm_GlobalTheory_KMapHol_commute_single
 -- name    : GlobalTheory.KMapHol.commute_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:54.600903+00:00
 -- url     : https://prove2.me/theorems/66887cf5-be9b-5c34-9810-787eea67bf17

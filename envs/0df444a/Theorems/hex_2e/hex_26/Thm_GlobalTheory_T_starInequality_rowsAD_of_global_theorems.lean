@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_26.Thm_GlobalTheory_T_starInequality_rowsAD_of_global_theorems
 -- name    : GlobalTheory.T.starInequality_rowsAD_of_global_theorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:27:58.55181+00:00
 -- url     : https://prove2.me/theorems/2e26f7b1-3ad2-5997-939c-263f95cb7b5b

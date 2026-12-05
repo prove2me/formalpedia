@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_80.Thm_GlobalTheory_T_voganNormSq_holomorphicLowestKType_sub_root_lt
 -- name    : GlobalTheory.T.voganNormSq_holomorphicLowestKType_sub_root_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:24.132553+00:00
 -- url     : https://prove2.me/theorems/4d80bcd6-1ea7-5cf9-b4d7-af2984fa8565

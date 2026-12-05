@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_29.Thm_GlobalTheory_T_irreducible_not_killed_by_good_projector_satisfies_H
 -- name    : GlobalTheory.T.irreducible_not_killed_by_good_projector_satisfies_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:07:12.219814+00:00
 -- url     : https://prove2.me/theorems/7a295876-9f0f-5831-9e15-cbe71de4b451

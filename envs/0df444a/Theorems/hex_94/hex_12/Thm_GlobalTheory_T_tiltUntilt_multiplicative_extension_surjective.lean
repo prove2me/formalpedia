@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_12.Thm_GlobalTheory_T_tiltUntilt_multiplicative_extension_surjective
 -- name    : GlobalTheory.T.tiltUntilt_multiplicative_extension_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:48.623886+00:00
 -- url     : https://prove2.me/theorems/94120efc-930e-5c63-8551-9bdb80b8bcfa

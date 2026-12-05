@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_26.Thm_P2M_GlobalTheory_SphConj_cA_cA__7e384f57d112
 -- name    : P2M_GlobalTheory_SphConj_cA_cA__7e384f57d112
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:58.994286+00:00
 -- url     : https://prove2.me/theorems/f226915d-4256-5512-b0a9-e860e74f1051

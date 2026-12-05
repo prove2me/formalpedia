@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bf.Thm_GlobalTheory_T_reductionTrivial_of_conjugatePlace_selfDual
 -- name    : GlobalTheory.T.reductionTrivial_of_conjugatePlace_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:03.638894+00:00
 -- url     : https://prove2.me/theorems/c9bfb34f-e48c-5ea5-8102-e3ebd51b02a9

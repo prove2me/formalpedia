@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_29.Thm_GlobalTheory_TypeStep_one_mem_parJ
 -- name    : GlobalTheory.TypeStep.one_mem_parJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:47.649945+00:00
 -- url     : https://prove2.me/theorems/04298812-f143-5886-bff0-d6860019b2a7

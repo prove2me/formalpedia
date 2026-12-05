@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6d.Thm_GlobalTheory_T_sigmaStar_cube_columns_model_parameter_series
 -- name    : GlobalTheory.T.sigmaStar_cube_columns_model_parameter_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:12.253436+00:00
 -- url     : https://prove2.me/theorems/8c6d9af0-8542-5674-b986-8090f0fd7533

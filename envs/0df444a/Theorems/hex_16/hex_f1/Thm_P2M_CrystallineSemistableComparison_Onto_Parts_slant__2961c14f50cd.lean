@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f1.Thm_P2M_CrystallineSemistableComparison_Onto_Parts_slant__2961c14f50cd
 -- name    : P2M_CrystallineSemistableComparison_Onto_Parts_slant__2961c14f50cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:41.40963+00:00
 -- url     : https://prove2.me/theorems/16f1bf30-baee-5e5e-9b55-1a0bb386ca74

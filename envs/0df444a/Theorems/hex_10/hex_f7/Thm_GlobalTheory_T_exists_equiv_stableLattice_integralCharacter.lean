@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f7.Thm_GlobalTheory_T_exists_equiv_stableLattice_integralCharacter
 -- name    : GlobalTheory.T.exists_equiv_stableLattice_integralCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:42.153688+00:00
 -- url     : https://prove2.me/theorems/10f7d32a-8c71-55d3-964e-482444a9cc05

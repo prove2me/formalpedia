@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9e.Thm_GlobalTheory_T_unipotentHaar_eq_const_smul_pi_localMeasures
 -- name    : GlobalTheory.T.unipotentHaar_eq_const_smul_pi_localMeasures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:20.804218+00:00
 -- url     : https://prove2.me/theorems/7a9ec6ae-9b79-5e3e-badd-67782dac2b9c

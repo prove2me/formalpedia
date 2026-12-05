@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b4.Thm_RegretMatching_Approach_closest_point_negOrthant
 -- name    : RegretMatching.Approach.closest_point_negOrthant
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:03:00.501186+00:00
 -- url     : https://prove2.me/theorems/1ab40ab0-3dcf-4515-8b12-4c352196f548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_42.Thm_GlobalTheory_T_sigmaStarCube_wpDeriv_model_parameter_series
 -- name    : GlobalTheory.T.sigmaStarCube_wpDeriv_model_parameter_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:42.97179+00:00
 -- url     : https://prove2.me/theorems/f942ccea-c240-512c-91f5-c585f003f479

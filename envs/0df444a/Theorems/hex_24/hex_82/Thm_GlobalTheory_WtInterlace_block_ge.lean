@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_82.Thm_GlobalTheory_WtInterlace_block_ge
 -- name    : GlobalTheory.WtInterlace.block_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:25.236333+00:00
 -- url     : https://prove2.me/theorems/24821f31-5946-56d3-8566-52a051f703a5

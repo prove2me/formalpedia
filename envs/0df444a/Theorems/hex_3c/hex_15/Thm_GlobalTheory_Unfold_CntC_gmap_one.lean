@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_15.Thm_GlobalTheory_Unfold_CntC_gmap_one
 -- name    : GlobalTheory.Unfold.CntC.gmap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:48.095313+00:00
 -- url     : https://prove2.me/theorems/3c15a406-31af-5b14-80d1-d8a69abeddf1

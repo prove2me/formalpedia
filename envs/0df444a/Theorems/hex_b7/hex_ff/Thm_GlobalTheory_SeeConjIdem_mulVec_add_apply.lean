@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ff.Thm_GlobalTheory_SeeConjIdem_mulVec_add_apply
 -- name    : GlobalTheory.SeeConjIdem.mulVec_add_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:25.716114+00:00
 -- url     : https://prove2.me/theorems/b7ff0b9c-d685-526d-8323-09d6b200e602

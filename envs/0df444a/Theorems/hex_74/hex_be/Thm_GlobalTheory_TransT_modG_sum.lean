@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_be.Thm_GlobalTheory_TransT_modG_sum
 -- name    : GlobalTheory.TransT.modG_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:48.759764+00:00
 -- url     : https://prove2.me/theorems/74be5d18-a817-5d9f-bd1f-73444ef55760

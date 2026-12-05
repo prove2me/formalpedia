@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_24.Thm_CrystallineSemistableComparison_Onto_Parts_hodgeKill
 -- name    : CrystallineSemistableComparison.Onto.Parts.hodgeKill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:56:17.306773+00:00
 -- url     : https://prove2.me/theorems/3b24c150-7b98-5f01-9e2c-446bbe425f8e

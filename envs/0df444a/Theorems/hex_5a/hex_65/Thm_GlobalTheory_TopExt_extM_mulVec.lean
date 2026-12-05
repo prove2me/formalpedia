@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_65.Thm_GlobalTheory_TopExt_extM_mulVec
 -- name    : GlobalTheory.TopExt.extM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:38.488956+00:00
 -- url     : https://prove2.me/theorems/5a65e1e4-f784-5c60-81ff-0b65cfbc20c9

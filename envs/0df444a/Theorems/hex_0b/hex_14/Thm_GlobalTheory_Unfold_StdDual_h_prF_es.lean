@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_14.Thm_GlobalTheory_Unfold_StdDual_h_prF_es
 -- name    : GlobalTheory.Unfold.StdDual.h_prF_es
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T18:43:59.371522+00:00
 -- url     : https://prove2.me/theorems/0b145323-d04d-50b0-bf58-7c27fa98e5d7

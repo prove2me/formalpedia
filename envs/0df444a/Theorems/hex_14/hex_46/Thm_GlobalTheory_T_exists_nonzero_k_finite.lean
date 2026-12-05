@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_46.Thm_GlobalTheory_T_exists_nonzero_k_finite
 -- name    : GlobalTheory.T.exists_nonzero_k_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:19.425958+00:00
 -- url     : https://prove2.me/theorems/1446e0a6-1f01-5ee8-9df1-84ef2832776b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_02.Thm_GlobalTheory_ExpImage_PosWeight_norm_nat_eq_one
 -- name    : GlobalTheory.ExpImage.PosWeight.norm_nat_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:20.105482+00:00
 -- url     : https://prove2.me/theorems/59028d13-de8d-5a21-b47b-2ced3286bf6e

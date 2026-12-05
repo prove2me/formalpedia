@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_07.Thm_GlobalTheory_CompanionTheory_ClassFin_projFin_ratEmb_val
 -- name    : GlobalTheory.CompanionTheory.ClassFin.projFin_ratEmb_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:29.717914+00:00
 -- url     : https://prove2.me/theorems/880733a2-adf9-51b5-9dbe-10a4468f969e

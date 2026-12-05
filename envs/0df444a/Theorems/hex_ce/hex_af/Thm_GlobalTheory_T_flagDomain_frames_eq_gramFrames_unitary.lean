@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_af.Thm_GlobalTheory_T_flagDomain_frames_eq_gramFrames_unitary
 -- name    : GlobalTheory.T.flagDomain_frames_eq_gramFrames_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:27.355514+00:00
 -- url     : https://prove2.me/theorems/ceafa3c2-9855-5b47-b056-4de5d995c26f

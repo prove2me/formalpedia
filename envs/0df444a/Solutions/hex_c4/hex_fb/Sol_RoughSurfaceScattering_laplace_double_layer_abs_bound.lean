@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.laplace_double_layer_abs_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T23:28:34.974064+00:00
 -- url     : https://prove2.me/submissions/3599e352-62f7-49d3-bae6-9e5c1159a52b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

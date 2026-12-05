@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_51.Thm_GlobalTheory_TorCompact_swapE_sigR
 -- name    : GlobalTheory.TorCompact.swapE_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:23.405454+00:00
 -- url     : https://prove2.me/theorems/9251f486-0e2e-511b-97fb-2802d79c2c9b

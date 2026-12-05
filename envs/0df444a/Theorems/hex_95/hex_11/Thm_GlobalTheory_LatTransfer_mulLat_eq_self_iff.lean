@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_11.Thm_GlobalTheory_LatTransfer_mulLat_eq_self_iff
 -- name    : GlobalTheory.LatTransfer.mulLat_eq_self_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:31.384322+00:00
 -- url     : https://prove2.me/theorems/95113ca1-0217-589a-bf88-73912e6fbf9f

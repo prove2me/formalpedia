@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fc.Thm_GlobalTheory_SphLabelOps_Reps_exists_left
 -- name    : GlobalTheory.SphLabelOps.Reps.exists_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:34.038399+00:00
 -- url     : https://prove2.me/theorems/5ffcbe92-0b5a-5649-bb65-5b4bc869952b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d5.Thm_GlobalTheory_BCT_FinPart_pU_injective
 -- name    : GlobalTheory.BCT.FinPart.pU_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:18.371958+00:00
 -- url     : https://prove2.me/theorems/6dd58884-a937-5e77-8a3a-15b7d5e02378

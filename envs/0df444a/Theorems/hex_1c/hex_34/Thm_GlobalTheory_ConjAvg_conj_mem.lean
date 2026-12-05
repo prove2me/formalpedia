@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_34.Thm_GlobalTheory_ConjAvg_conj_mem
 -- name    : GlobalTheory.ConjAvg.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:14.195041+00:00
 -- url     : https://prove2.me/theorems/1c34b34d-2ccf-5b3a-a22e-606845bb7813

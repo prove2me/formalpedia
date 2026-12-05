@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_10.Thm_GlobalTheory_WinLift_Top_blk_transpose
 -- name    : GlobalTheory.WinLift.Top.blk_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:53.362631+00:00
 -- url     : https://prove2.me/theorems/2c106048-8a1d-57a0-8d4d-47ae85aaaf18

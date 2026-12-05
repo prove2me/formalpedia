@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_GlobalTheory_RegSch_EisensteinPairing_meanPair_const_mul
 -- name    : GlobalTheory.RegSch.EisensteinPairing.meanPair_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:58.043551+00:00
 -- url     : https://prove2.me/theorems/d0279946-a8c9-5e42-a75e-ffb5ef47fba4

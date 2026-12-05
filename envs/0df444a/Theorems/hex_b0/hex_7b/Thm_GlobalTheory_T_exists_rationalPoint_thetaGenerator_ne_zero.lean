@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7b.Thm_GlobalTheory_T_exists_rationalPoint_thetaGenerator_ne_zero
 -- name    : GlobalTheory.T.exists_rationalPoint_thetaGenerator_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:39.989877+00:00
 -- url     : https://prove2.me/theorems/b07be4f1-9c64-5b79-a581-b5c457af97ab

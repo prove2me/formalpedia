@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_cf.Thm_GlobalTheory_HolDict_ZClosed_lintegral_average_le
 -- name    : GlobalTheory.HolDict.ZClosed.lintegral_average_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:07:35.122634+00:00
 -- url     : https://prove2.me/theorems/a5cfb8d5-55cb-59b9-9313-4f61d841f6ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e3.Thm_GlobalTheory_T_last_weight_positive
 -- name    : GlobalTheory.T.last_weight_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:00.702134+00:00
 -- url     : https://prove2.me/theorems/d0e360c8-559e-52f4-80bc-aa3c0744c10d

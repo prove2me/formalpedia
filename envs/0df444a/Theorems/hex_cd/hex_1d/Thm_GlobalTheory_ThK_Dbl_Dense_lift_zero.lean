@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1d.Thm_GlobalTheory_ThK_Dbl_Dense_lift_zero
 -- name    : GlobalTheory.ThK.Dbl.Dense.lift_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:45.291694+00:00
 -- url     : https://prove2.me/theorems/cd1d71bc-40af-5657-850c-554967639212

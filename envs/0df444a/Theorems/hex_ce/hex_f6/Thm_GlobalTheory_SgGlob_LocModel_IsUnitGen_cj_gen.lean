@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f6.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_cj_gen
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.cj_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:42.411547+00:00
 -- url     : https://prove2.me/theorems/cef6e516-8ea5-59a7-a394-54423bc94b45

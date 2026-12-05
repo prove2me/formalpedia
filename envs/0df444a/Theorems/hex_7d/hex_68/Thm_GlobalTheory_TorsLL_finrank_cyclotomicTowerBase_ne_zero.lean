@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_68.Thm_GlobalTheory_TorsLL_finrank_cyclotomicTowerBase_ne_zero
 -- name    : GlobalTheory.TorsLL.finrank_cyclotomicTowerBase_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:38.239601+00:00
 -- url     : https://prove2.me/theorems/7d68e066-ae9d-5b75-b1e9-6d6dc31988e0

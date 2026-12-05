@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0e.Thm_GlobalTheory_EisCont_Shift_differentiable_npow_sub
 -- name    : GlobalTheory.EisCont.Shift.differentiable_npow_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:52.494562+00:00
 -- url     : https://prove2.me/theorems/f70e9aac-7288-5bcb-8a7c-d9ce97bea491

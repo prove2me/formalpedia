@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_43.Thm_GlobalTheory_TwBridge_PsiRat_toLoc_comp_rect
 -- name    : GlobalTheory.TwBridge.PsiRat.toLoc_comp_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:48.321741+00:00
 -- url     : https://prove2.me/theorems/a443e6e1-24ae-55ba-ab4c-f537a896ac1f

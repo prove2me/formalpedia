@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_84.Thm_GlobalTheory_FrameStab_rowFrame_mul_conj_sub_one_eq_zero_of_fixed
 -- name    : GlobalTheory.FrameStab.rowFrame_mul_conj_sub_one_eq_zero_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:26:21.502691+00:00
 -- url     : https://prove2.me/theorems/b184c717-386f-5fee-9d04-2ccb4c1c90fd

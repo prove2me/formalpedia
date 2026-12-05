@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_GlobalTheory_CompanionTheory_RelSym_commutator_sup_normal
 -- name    : GlobalTheory.CompanionTheory.RelSym.commutator_sup_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:03.482957+00:00
 -- url     : https://prove2.me/theorems/5de93b54-a2f6-5c39-9121-ef60f1a1b8fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b1.Thm_GlobalTheory_TraceIncl_goodFormsCoordinateMap_mem_of_lifts_mem
 -- name    : GlobalTheory.TraceIncl.goodFormsCoordinateMap_mem_of_lifts_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:48.75783+00:00
 -- url     : https://prove2.me/theorems/c8b110b9-ba6f-5da4-af62-b296b0214c8e

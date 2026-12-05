@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_80.Thm_GlobalTheory_T_exists_global_matrix_approximation_mod_integral
 -- name    : GlobalTheory.T.exists_global_matrix_approximation_mod_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:53.039885+00:00
 -- url     : https://prove2.me/theorems/e8804842-4498-5be9-b3d7-a3f693bb985c

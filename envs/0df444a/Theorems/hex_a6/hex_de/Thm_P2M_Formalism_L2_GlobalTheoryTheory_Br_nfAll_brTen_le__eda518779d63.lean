@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_de.Thm_P2M_Formalism_L2_GlobalTheoryTheory_Br_nfAll_brTen_le__eda518779d63
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_Br_nfAll_brTen_le__eda518779d63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:56.135533+00:00
 -- url     : https://prove2.me/theorems/a6defe70-48b0-581d-89ce-88b483bd52f7

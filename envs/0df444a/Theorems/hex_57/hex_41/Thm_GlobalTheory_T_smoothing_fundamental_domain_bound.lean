@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_41.Thm_GlobalTheory_T_smoothing_fundamental_domain_bound
 -- name    : GlobalTheory.T.smoothing_fundamental_domain_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:39.641707+00:00
 -- url     : https://prove2.me/theorems/5741eb14-c479-488b-8ef6-6b9ae1bdf423

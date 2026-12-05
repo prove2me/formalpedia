@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c6.Thm_GlobalTheory_T_exists_massOne_cutoff_doubleCoset_integral
 -- name    : GlobalTheory.T.exists_massOne_cutoff_doubleCoset_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:19.298237+00:00
 -- url     : https://prove2.me/theorems/c5c6edf8-7f83-53c6-b0a6-5e3cd5cad344

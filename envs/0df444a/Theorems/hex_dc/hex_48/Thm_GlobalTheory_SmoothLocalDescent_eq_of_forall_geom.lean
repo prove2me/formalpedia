@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_48.Thm_GlobalTheory_SmoothLocalDescent_eq_of_forall_geom
 -- name    : GlobalTheory.SmoothLocalDescent.eq_of_forall_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:28.844664+00:00
 -- url     : https://prove2.me/theorems/dc484cf4-c8d0-55cb-8b2d-bd0234fd05c6

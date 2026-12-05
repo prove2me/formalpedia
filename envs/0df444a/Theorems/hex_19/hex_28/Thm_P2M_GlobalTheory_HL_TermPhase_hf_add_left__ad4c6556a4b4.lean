@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_28.Thm_P2M_GlobalTheory_HL_TermPhase_hf_add_left__ad4c6556a4b4
 -- name    : P2M_GlobalTheory_HL_TermPhase_hf_add_left__ad4c6556a4b4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:42.935889+00:00
 -- url     : https://prove2.me/theorems/19280eda-adce-5b48-b4eb-df96e523915f

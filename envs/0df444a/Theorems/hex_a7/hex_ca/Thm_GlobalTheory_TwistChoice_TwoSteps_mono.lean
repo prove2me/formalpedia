@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ca.Thm_GlobalTheory_TwistChoice_TwoSteps_mono
 -- name    : GlobalTheory.TwistChoice.TwoSteps.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:16.41303+00:00
 -- url     : https://prove2.me/theorems/a7cadb36-5ec3-5629-b2a1-c5a98c51f4e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f8.Thm_GlobalTheory_T_lintegral_invariant_chartSet_le_mul_fundamentalSet
 -- name    : GlobalTheory.T.lintegral_invariant_chartSet_le_mul_fundamentalSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:25.827087+00:00
 -- url     : https://prove2.me/theorems/4bf86d06-838e-56e8-941f-b0f88f8e32b7

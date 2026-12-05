@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4f.Thm_GlobalTheory_InertGram_mul_one_right
 -- name    : GlobalTheory.InertGram.mul_one_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:23.679656+00:00
 -- url     : https://prove2.me/theorems/234ff4dd-24f5-5b2f-b46c-9538705adb5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e2.Thm_GlobalTheory_TateConv_continuous_gfin
 -- name    : GlobalTheory.TateConv.continuous_gfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:27.631747+00:00
 -- url     : https://prove2.me/theorems/67e21eed-b286-5712-817d-5a4831c2cf34

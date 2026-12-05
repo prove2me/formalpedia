@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c7.Thm_GlobalTheory_CompanionTheory_Polarisation_form_monomial
 -- name    : GlobalTheory.CompanionTheory.Polarisation.form_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:26.402097+00:00
 -- url     : https://prove2.me/theorems/96c79c66-839d-5a1f-ba4d-b5c3bebe2731

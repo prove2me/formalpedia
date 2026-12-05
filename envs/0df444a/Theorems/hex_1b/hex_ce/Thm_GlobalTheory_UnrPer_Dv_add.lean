@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ce.Thm_GlobalTheory_UnrPer_Dv_add
 -- name    : GlobalTheory.UnrPer.Dv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:52.405005+00:00
 -- url     : https://prove2.me/theorems/1bce1ea4-78ae-5591-b39c-cd8863281c90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_67.Thm_GlobalTheory_T_forms_of_semilinear_alt
 -- name    : GlobalTheory.T.forms_of_semilinear_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:19.560217+00:00
 -- url     : https://prove2.me/theorems/4967f326-988d-52f7-92be-c057cb28aad1

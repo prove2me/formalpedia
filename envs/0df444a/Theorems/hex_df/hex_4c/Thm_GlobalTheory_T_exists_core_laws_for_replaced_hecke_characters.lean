@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4c.Thm_GlobalTheory_T_exists_core_laws_for_replaced_hecke_characters
 -- name    : GlobalTheory.T.exists_core_laws_for_replaced_hecke_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:41.064988+00:00
 -- url     : https://prove2.me/theorems/df4c934b-f7ae-5433-9679-6f4af34b9e2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3c.Thm_GlobalTheory_T_mem_completedLattice_columnLattice_mul_iff
 -- name    : GlobalTheory.T.mem_completedLattice_columnLattice_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:51.43664+00:00
 -- url     : https://prove2.me/theorems/663ca712-ef57-5428-aa99-0a96820d69d2

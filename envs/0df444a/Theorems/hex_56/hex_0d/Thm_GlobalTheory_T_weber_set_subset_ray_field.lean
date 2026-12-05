@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0d.Thm_GlobalTheory_T_weber_set_subset_ray_field
 -- name    : GlobalTheory.T.weber_set_subset_ray_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:40.373414+00:00
 -- url     : https://prove2.me/theorems/560d1ba7-8b43-5d8a-a299-7e81c634cafa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c9.Thm_GlobalTheory_UnitaryCharRot_embT_ct
 -- name    : GlobalTheory.UnitaryCharRot.embT_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:40.582479+00:00
 -- url     : https://prove2.me/theorems/00c969c2-db06-588d-a15d-ccc7b4bcbd8f

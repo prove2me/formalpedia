@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3f.Thm_GlobalTheory_SkewPlaneIdeal_form_smul_left
 -- name    : GlobalTheory.SkewPlaneIdeal.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:23.429174+00:00
 -- url     : https://prove2.me/theorems/573f7888-5fa0-5f3c-84ee-e9567f6bf421

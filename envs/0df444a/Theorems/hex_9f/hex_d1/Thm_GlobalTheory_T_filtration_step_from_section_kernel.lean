@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d1.Thm_GlobalTheory_T_filtration_step_from_section_kernel
 -- name    : GlobalTheory.T.filtration_step_from_section_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:28.538012+00:00
 -- url     : https://prove2.me/theorems/9fd12d4d-cf26-5c60-b362-9797c95f173c

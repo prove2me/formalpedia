@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e4.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_mul_mem_zpow
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.mul_mem_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:15:01.336272+00:00
 -- url     : https://prove2.me/theorems/b5e446d5-80ae-5ccd-9782-79a4e5980771

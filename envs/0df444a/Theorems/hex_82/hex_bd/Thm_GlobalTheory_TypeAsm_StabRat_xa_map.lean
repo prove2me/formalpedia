@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_bd.Thm_GlobalTheory_TypeAsm_StabRat_xa_map
 -- name    : GlobalTheory.TypeAsm.StabRat.xa_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:51.81976+00:00
 -- url     : https://prove2.me/theorems/82bd726c-7b4b-57e5-a2b7-4add607872e5

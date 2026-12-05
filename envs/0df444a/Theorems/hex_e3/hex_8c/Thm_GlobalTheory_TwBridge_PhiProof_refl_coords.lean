@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_GlobalTheory_TwBridge_PhiProof_refl_coords
 -- name    : GlobalTheory.TwBridge.PhiProof.refl_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:09.625397+00:00
 -- url     : https://prove2.me/theorems/e38ce00e-8330-5c8e-9022-751e180e9e18

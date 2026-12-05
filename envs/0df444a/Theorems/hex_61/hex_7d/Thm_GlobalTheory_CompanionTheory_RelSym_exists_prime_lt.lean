@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7d.Thm_GlobalTheory_CompanionTheory_RelSym_exists_prime_lt
 -- name    : GlobalTheory.CompanionTheory.RelSym.exists_prime_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:22.950223+00:00
 -- url     : https://prove2.me/theorems/617db1ba-87b9-5110-87a9-adeca3bf8b12

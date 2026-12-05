@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a5.Thm_GlobalTheory_BCT_OrbLev_conj_mem_cpt
 -- name    : GlobalTheory.BCT.OrbLev.conj_mem_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:25.049637+00:00
 -- url     : https://prove2.me/theorems/87a5ee5b-6f06-57a0-aa36-2db093acdcb1

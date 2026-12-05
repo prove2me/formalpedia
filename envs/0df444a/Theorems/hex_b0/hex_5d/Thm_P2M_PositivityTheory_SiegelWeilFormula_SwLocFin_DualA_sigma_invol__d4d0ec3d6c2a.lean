@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5d.Thm_P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_sigma_invol__d4d0ec3d6c2a
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_sigma_invol__d4d0ec3d6c2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:21.566933+00:00
 -- url     : https://prove2.me/theorems/b05d0186-eeac-58be-88e9-a3d68331a8a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c8.Thm_GlobalTheory_ThK_UnipDom_RatCentral_fA_sub_smul
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.fA_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:19.377117+00:00
 -- url     : https://prove2.me/theorems/d3c8894b-9c28-5fbd-bc6b-cf2a842589f2

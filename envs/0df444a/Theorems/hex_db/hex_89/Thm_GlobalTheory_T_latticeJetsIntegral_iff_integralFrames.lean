@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_89.Thm_GlobalTheory_T_latticeJetsIntegral_iff_integralFrames
 -- name    : GlobalTheory.T.latticeJetsIntegral_iff_integralFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:46.558709+00:00
 -- url     : https://prove2.me/theorems/db8992ef-cb5c-59e6-a523-51fff18a3348

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_80.Thm_GlobalTheory_T_exists_unitary_extension_of_cmType_family
 -- name    : GlobalTheory.T.exists_unitary_extension_of_cmType_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:25.688504+00:00
 -- url     : https://prove2.me/theorems/ec8030ec-891a-562c-bb99-bf48f825dd05

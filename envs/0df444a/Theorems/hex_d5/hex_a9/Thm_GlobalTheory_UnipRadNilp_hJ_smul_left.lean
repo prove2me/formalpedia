@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a9.Thm_GlobalTheory_UnipRadNilp_hJ_smul_left
 -- name    : GlobalTheory.UnipRadNilp.hJ_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:45.854789+00:00
 -- url     : https://prove2.me/theorems/d5a9a50c-7354-583c-bfd1-40f77ad2e5e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2c.Thm_PositivityTheory_ThK_PT_comp_incl
 -- name    : PositivityTheory.ThK.PT.comp_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:18:52.00161+00:00
 -- url     : https://prove2.me/theorems/c52c7ee4-c9fd-5219-9a07-caa716cdf761

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d3.Thm_GlobalTheory_T_unitary_swap_reduction
 -- name    : GlobalTheory.T.unitary_swap_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:19.683183+00:00
 -- url     : https://prove2.me/theorems/8fd39013-883e-50e2-b446-1fd7dd63af13

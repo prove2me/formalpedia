@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_fd.Thm_P2M_GlobalTheory_KeyRel_map_mul__86d9741dc8fe
 -- name    : P2M_GlobalTheory_KeyRel_map_mul__86d9741dc8fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:14.321619+00:00
 -- url     : https://prove2.me/theorems/8bfd8858-2cdf-568f-8315-00aff16cfd76

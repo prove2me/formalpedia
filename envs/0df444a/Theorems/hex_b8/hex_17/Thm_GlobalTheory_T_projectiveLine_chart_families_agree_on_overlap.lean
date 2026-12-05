@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_17.Thm_GlobalTheory_T_projectiveLine_chart_families_agree_on_overlap
 -- name    : GlobalTheory.T.projectiveLine_chart_families_agree_on_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:41.178577+00:00
 -- url     : https://prove2.me/theorems/b817b47e-8a52-5ceb-8e38-235fcf2e2d29

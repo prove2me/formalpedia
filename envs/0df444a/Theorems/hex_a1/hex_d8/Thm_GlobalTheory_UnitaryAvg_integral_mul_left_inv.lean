@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d8.Thm_GlobalTheory_UnitaryAvg_integral_mul_left_inv
 -- name    : GlobalTheory.UnitaryAvg.integral_mul_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:20.597221+00:00
 -- url     : https://prove2.me/theorems/a1d8361e-3754-5fb4-8086-032e208e632a

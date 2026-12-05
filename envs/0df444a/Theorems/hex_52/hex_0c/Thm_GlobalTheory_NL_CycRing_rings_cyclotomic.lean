@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_0c.Thm_GlobalTheory_NL_CycRing_rings_cyclotomic
 -- name    : GlobalTheory.NL.CycRing.rings_cyclotomic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:48:58.450053+00:00
 -- url     : https://prove2.me/theorems/520c0e2a-8c56-54d4-911e-caf14b3c82b8

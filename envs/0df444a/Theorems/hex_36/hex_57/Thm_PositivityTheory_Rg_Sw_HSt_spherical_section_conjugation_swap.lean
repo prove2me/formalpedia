@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_57.Thm_PositivityTheory_Rg_Sw_HSt_spherical_section_conjugation_swap
 -- name    : PositivityTheory.Rg.Sw.HSt.spherical_section_conjugation_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:03:55.556363+00:00
 -- url     : https://prove2.me/theorems/36575c75-e5d6-5856-8b9a-7f4cdb9d66c1

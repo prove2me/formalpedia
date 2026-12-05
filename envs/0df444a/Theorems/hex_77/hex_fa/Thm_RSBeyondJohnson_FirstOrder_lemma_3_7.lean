@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fa.Thm_RSBeyondJohnson_FirstOrder_lemma_3_7
 -- name    : RSBeyondJohnson.FirstOrder.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:32:24.758326+00:00
 -- url     : https://prove2.me/theorems/77fa5e01-ba77-4a0b-abc5-ec5d5cbbf029

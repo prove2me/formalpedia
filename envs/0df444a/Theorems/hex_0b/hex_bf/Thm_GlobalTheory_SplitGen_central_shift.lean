@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_bf.Thm_GlobalTheory_SplitGen_central_shift
 -- name    : GlobalTheory.SplitGen.central_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:32:08.342858+00:00
 -- url     : https://prove2.me/theorems/0bbfbf76-11cf-5f7b-bcc0-68258ff190b6

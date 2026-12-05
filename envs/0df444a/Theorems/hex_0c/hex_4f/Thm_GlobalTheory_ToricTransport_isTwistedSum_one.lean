@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4f.Thm_GlobalTheory_ToricTransport_isTwistedSum_one
 -- name    : GlobalTheory.ToricTransport.isTwistedSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:47:03.301541+00:00
 -- url     : https://prove2.me/theorems/0c4f4329-be18-53d3-a1d5-1036e5ebea2c

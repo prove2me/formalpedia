@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_cb.Thm_GlobalTheory_UnipRadNilp_hJ_add_left
 -- name    : GlobalTheory.UnipRadNilp.hJ_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:34.181557+00:00
 -- url     : https://prove2.me/theorems/bfcb87b8-98ca-5f95-aaae-0e01690b6543

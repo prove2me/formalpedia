@@ -9270,11 +9270,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdealCharacterOfUnitaryHeckeChar", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterUnramifiedAeAndExistsLevel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdealCharacterOfUnitaryHeckeChar", "child": "Formalism_LocalToGlobal_UnitaryNorms_IsUnitaryNormOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdealCharacterOfUnitaryHeckeChar", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RayCharacterExtendsToIdeals", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesFirstTypeAmpSqBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesFirstTypeAmpSqBoundStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesFirstTypeAmpSqBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianFrames_firstType_ampSq_bound", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesFirstTypeAmpSqBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitRank.finrank_eq_prod_of_nonempty_equiv", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_LeibnizDerivatives_GenericProdIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhitRank.finrank_eq_prod_of_nonempty_equiv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankEqProdOfNonemptyEquiv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgEisSide.side_one", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_MirabolicGenerators_SideUnfold", "via": ["solution", "statement"]}
@@ -93189,14 +93189,14 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeCombinationInHodgeFiltration", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeCombinationInHodgeFiltration", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_IsValLineLogNormAtIffEmbedding", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeCombinationInHodgeFiltration", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_IsDiffSumSmulOfIsLieComb", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsNormaliseMeanSquareOfCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["statement"]}
-{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_TiedBessel", "via": ["statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsNormaliseMeanSquareOfCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ComplexEmbeddingHermitianQuadrupleSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_CovolOneIntegralAdd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_EmbeddingXiZeroNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MixModel.ratMx_mul", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_TiedBessel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Harm.minorProd_isHomogeneous", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsWeightedHomogeneousOfMemOrbitSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensorFactorUnique.cl_eq_of_piTensor_equiv", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsCellOfIsSubquotient", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensorFactorUnique.cl_eq_of_piTensor_equiv", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TensorProductDeterminesFactorClasses", "via": ["solution", "statement"]}

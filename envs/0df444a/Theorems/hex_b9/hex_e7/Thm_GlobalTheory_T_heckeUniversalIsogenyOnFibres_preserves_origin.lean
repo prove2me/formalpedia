@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e7.Thm_GlobalTheory_T_heckeUniversalIsogenyOnFibres_preserves_origin
 -- name    : GlobalTheory.T.heckeUniversalIsogenyOnFibres_preserves_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:09.672409+00:00
 -- url     : https://prove2.me/theorems/b9e7883a-d9f9-571b-b112-eb38746df521

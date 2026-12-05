@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_87.Thm_GlobalTheory_T_exists_isotropic_vector_hermitian_rank_ge_three_indefinite
 -- name    : GlobalTheory.T.exists_isotropic_vector_hermitian_rank_ge_three_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:17.118368+00:00
 -- url     : https://prove2.me/theorems/e287dff1-71f1-55ca-9d4a-807e035aca70

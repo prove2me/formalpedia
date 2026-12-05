@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ff.Thm_GlobalTheory_T_cob1_formalLog_mem_ker_of_map_grouplike
 -- name    : GlobalTheory.T.cob1_formalLog_mem_ker_of_map_grouplike
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:20.180928+00:00
 -- url     : https://prove2.me/theorems/4eff7ede-8337-5ded-8635-5592f3ad5f09

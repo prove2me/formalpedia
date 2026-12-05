@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_73.Thm_GlobalTheory_T_wittVector_map_breuilKisin_ev_eq
 -- name    : GlobalTheory.T.wittVector_map_breuilKisin_ev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:54.375535+00:00
 -- url     : https://prove2.me/theorems/6a735900-4d49-54fc-8f96-0c888d4a6e74

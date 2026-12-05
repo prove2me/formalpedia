@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b9.Thm_GlobalTheory_SstPer_Cob_map_smul_matrix
 -- name    : GlobalTheory.SstPer.Cob.map_smul_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:26.050181+00:00
 -- url     : https://prove2.me/theorems/32b9a23d-2dcb-5ae9-8bae-d12279df3bf4

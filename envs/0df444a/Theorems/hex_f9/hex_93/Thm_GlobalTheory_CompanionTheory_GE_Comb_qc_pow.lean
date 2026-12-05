@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_93.Thm_GlobalTheory_CompanionTheory_GE_Comb_qc_pow
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.qc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:01:37.091255+00:00
 -- url     : https://prove2.me/theorems/f99311c0-80e4-5233-9808-413f2459397f

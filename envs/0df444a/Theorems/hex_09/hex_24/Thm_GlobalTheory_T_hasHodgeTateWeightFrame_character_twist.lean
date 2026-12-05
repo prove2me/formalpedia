@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_24.Thm_GlobalTheory_T_hasHodgeTateWeightFrame_character_twist
 -- name    : GlobalTheory.T.hasHodgeTateWeightFrame_character_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:01.94551+00:00
 -- url     : https://prove2.me/theorems/09249608-382f-52fb-9abc-fe83703c9408

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8c.Thm_GlobalTheory_T_exists_polynomialModel_coefficientSpace_realPoints
 -- name    : GlobalTheory.T.exists_polynomialModel_coefficientSpace_realPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:33:49.302702+00:00
 -- url     : https://prove2.me/theorems/fb8c28ba-7163-5930-ad55-8a50c242f343

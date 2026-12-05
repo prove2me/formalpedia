@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_12.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_isGenAt_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.isGenAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:31.27599+00:00
 -- url     : https://prove2.me/theorems/64124e5e-a961-5475-83f8-6cb4a018b147

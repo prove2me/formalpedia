@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f5.Thm_GlobalTheory_CovRep_isInducing_coe
 -- name    : GlobalTheory.CovRep.isInducing_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:04:13.9903+00:00
 -- url     : https://prove2.me/theorems/31f53d33-b90c-59ee-91d2-5b8625d13602

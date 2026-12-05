@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_29.Thm_GlobalTheory_T_heisenberg_coords_formula
 -- name    : GlobalTheory.T.heisenberg_coords_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:02.620995+00:00
 -- url     : https://prove2.me/theorems/fb29ae14-7a11-54b3-8c0f-7a55715cc903

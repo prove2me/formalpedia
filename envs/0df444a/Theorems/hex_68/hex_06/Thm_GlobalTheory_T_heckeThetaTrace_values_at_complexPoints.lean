@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_06.Thm_GlobalTheory_T_heckeThetaTrace_values_at_complexPoints
 -- name    : GlobalTheory.T.heckeThetaTrace_values_at_complexPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:59.313484+00:00
 -- url     : https://prove2.me/theorems/68066f38-c138-5259-9556-5f273de6afc4

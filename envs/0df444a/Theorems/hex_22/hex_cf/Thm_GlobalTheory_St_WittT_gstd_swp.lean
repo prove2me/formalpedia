@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cf.Thm_GlobalTheory_St_WittT_gstd_swp
 -- name    : GlobalTheory.St.WittT.gstd_swp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:17.401453+00:00
 -- url     : https://prove2.me/theorems/22cfb5f0-b27b-5312-a3e7-04bde50449dd

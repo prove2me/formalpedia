@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_63.Thm_GlobalTheory_TwoStepModel_tensorHalf_halfInd
 -- name    : GlobalTheory.TwoStepModel.tensorHalf_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:13:36.863588+00:00
 -- url     : https://prove2.me/theorems/bd6345c7-eee9-5d23-a402-81c1cd8b6c15

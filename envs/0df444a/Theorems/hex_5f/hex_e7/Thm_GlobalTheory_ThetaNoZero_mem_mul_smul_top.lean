@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e7.Thm_GlobalTheory_ThetaNoZero_mem_mul_smul_top
 -- name    : GlobalTheory.ThetaNoZero.mem_mul_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:39.829461+00:00
 -- url     : https://prove2.me/theorems/5fe7ff68-897e-52db-b2ef-aa5a463f94b5

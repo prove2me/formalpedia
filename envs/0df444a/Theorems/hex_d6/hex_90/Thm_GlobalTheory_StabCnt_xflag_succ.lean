@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_90.Thm_GlobalTheory_StabCnt_xflag_succ
 -- name    : GlobalTheory.StabCnt.xflag_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:08.780215+00:00
 -- url     : https://prove2.me/theorems/d690b871-ec58-5808-a990-efb3f76fb982

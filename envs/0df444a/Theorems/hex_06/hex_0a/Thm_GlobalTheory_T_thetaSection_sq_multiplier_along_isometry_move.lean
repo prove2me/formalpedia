@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0a.Thm_GlobalTheory_T_thetaSection_sq_multiplier_along_isometry_move
 -- name    : GlobalTheory.T.thetaSection_sq_multiplier_along_isometry_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:30.431011+00:00
 -- url     : https://prove2.me/theorems/060a3f4d-6092-5335-863e-b0c2e49c555b

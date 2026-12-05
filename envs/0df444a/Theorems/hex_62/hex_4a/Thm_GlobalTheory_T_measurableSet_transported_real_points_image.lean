@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4a.Thm_GlobalTheory_T_measurableSet_transported_real_points_image
 -- name    : GlobalTheory.T.measurableSet_transported_real_points_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:23.825506+00:00
 -- url     : https://prove2.me/theorems/624ae2b4-a4cc-5644-8039-1c9f05d738ee

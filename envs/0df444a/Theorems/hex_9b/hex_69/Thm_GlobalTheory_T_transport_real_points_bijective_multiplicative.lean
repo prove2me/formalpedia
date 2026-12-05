@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_69.Thm_GlobalTheory_T_transport_real_points_bijective_multiplicative
 -- name    : GlobalTheory.T.transport_real_points_bijective_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:03.081215+00:00
 -- url     : https://prove2.me/theorems/9b693847-14a0-5bcd-828c-3ad470969703

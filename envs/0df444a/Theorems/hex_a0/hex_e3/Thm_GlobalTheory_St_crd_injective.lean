@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e3.Thm_GlobalTheory_St_crd_injective
 -- name    : GlobalTheory.St.crd_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:24.469182+00:00
 -- url     : https://prove2.me/theorems/a0e39a42-3a6f-56e0-99f1-2124888f2b77

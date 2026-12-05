@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_89.Thm_GlobalTheory_T_waveGrid_liftGrid_of_layout_normaliserBound
 -- name    : GlobalTheory.T.waveGrid_liftGrid_of_layout_normaliserBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:35.513083+00:00
 -- url     : https://prove2.me/theorems/f689ef5a-65a0-5484-b4e5-8ee45133da75

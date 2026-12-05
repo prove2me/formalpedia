@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_84.Thm_GlobalTheory_ThetaTraceBC_origin_whisk
 -- name    : GlobalTheory.ThetaTraceBC.origin_whisk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:19.697182+00:00
 -- url     : https://prove2.me/theorems/2d8432f7-2363-52a9-ad92-8ca8fb500b81

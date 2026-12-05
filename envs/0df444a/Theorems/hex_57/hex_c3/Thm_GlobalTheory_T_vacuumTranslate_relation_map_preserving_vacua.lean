@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c3.Thm_GlobalTheory_T_vacuumTranslate_relation_map_preserving_vacua
 -- name    : GlobalTheory.T.vacuumTranslate_relation_map_preserving_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:51.38947+00:00
 -- url     : https://prove2.me/theorems/57c3d252-3191-5cab-9adc-a4b35b62eb7c

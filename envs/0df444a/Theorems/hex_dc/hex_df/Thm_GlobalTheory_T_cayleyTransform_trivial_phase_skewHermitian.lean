@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_df.Thm_GlobalTheory_T_cayleyTransform_trivial_phase_skewHermitian
 -- name    : GlobalTheory.T.cayleyTransform_trivial_phase_skewHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:05.099484+00:00
 -- url     : https://prove2.me/theorems/dcdf7968-f269-556a-a53e-f78ff986f6c9

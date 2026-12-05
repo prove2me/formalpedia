@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_87.Thm_GlobalTheory_TauFrame_mulMat_eq
 -- name    : GlobalTheory.TauFrame.mulMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:34.018681+00:00
 -- url     : https://prove2.me/theorems/7087264c-9804-5039-8547-d64118a1f957

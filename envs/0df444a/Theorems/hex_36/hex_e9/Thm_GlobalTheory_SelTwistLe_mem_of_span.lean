@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e9.Thm_GlobalTheory_SelTwistLe_mem_of_span
 -- name    : GlobalTheory.SelTwistLe.mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:55.725703+00:00
 -- url     : https://prove2.me/theorems/36e97629-e8e2-5657-a30d-b65b2943b079

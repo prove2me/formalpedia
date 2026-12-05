@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_de.Thm_GlobalTheory_SeeConjReord_fperm_castLE
 -- name    : GlobalTheory.SeeConjReord.fperm_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:39.316908+00:00
 -- url     : https://prove2.me/theorems/7fde0870-b77f-5b63-95e4-b546f25988a0

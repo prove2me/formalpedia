@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_63.Thm_GlobalTheory_TopInv_entB_col
 -- name    : GlobalTheory.TopInv.entB_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:23.761318+00:00
 -- url     : https://prove2.me/theorems/3e63526b-5bc2-55aa-8418-9569fd81987f

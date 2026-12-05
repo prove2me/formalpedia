@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_86.Thm_GlobalTheory_TwU_DatLoc_of_locP_eq
 -- name    : GlobalTheory.TwU.DatLoc.of_locP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:00.540855+00:00
 -- url     : https://prove2.me/theorems/8686c406-da4c-57e4-a110-8a39bee711e5

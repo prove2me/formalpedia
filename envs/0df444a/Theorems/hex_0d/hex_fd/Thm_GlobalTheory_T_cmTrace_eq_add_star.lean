@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_fd.Thm_GlobalTheory_T_cmTrace_eq_add_star
 -- name    : GlobalTheory.T.cmTrace_eq_add_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:17.795515+00:00
 -- url     : https://prove2.me/theorems/0dfd7461-9b98-5960-aa70-b911eacb7ea1

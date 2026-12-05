@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_17.Thm_GlobalTheory_TorsLL_pQ_surjective
 -- name    : GlobalTheory.TorsLL.pQ_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:43.960651+00:00
 -- url     : https://prove2.me/theorems/fd174830-07ac-5861-9504-c8bd4f1e83c2

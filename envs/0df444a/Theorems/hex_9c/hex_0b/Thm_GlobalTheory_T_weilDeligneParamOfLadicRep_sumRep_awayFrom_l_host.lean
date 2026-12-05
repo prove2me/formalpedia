@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0b.Thm_GlobalTheory_T_weilDeligneParamOfLadicRep_sumRep_awayFrom_l_host
 -- name    : GlobalTheory.T.weilDeligneParamOfLadicRep_sumRep_awayFrom_l_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:58.987308+00:00
 -- url     : https://prove2.me/theorems/9c0b13ca-c0ae-597b-b718-17ad3e0849be

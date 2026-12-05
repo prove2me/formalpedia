@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4e.Thm_GlobalTheory_ThK_UnipMat_det_J_ne
 -- name    : GlobalTheory.ThK.UnipMat.det_J_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:10.431263+00:00
 -- url     : https://prove2.me/theorems/2c4ee567-425c-5079-840c-a3f51a2b3ad8

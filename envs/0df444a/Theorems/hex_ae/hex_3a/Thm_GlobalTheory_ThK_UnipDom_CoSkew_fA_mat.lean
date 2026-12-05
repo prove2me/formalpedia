@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3a.Thm_GlobalTheory_ThK_UnipDom_CoSkew_fA_mat
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.fA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:48.982835+00:00
 -- url     : https://prove2.me/theorems/ae3a14d6-89d0-5961-9f5a-8ebe9d8f4f94

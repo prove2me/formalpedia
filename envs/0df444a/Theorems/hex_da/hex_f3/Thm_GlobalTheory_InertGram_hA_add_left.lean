@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f3.Thm_GlobalTheory_InertGram_hA_add_left
 -- name    : GlobalTheory.InertGram.hA_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:29.857584+00:00
 -- url     : https://prove2.me/theorems/daf312aa-31bf-5eee-82d9-6711c07b0040

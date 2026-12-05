@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e6.Thm_GlobalTheory_T_tame_kummer_inertia_surjective
 -- name    : GlobalTheory.T.tame_kummer_inertia_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:40.022613+00:00
 -- url     : https://prove2.me/theorems/00e6e32d-d75f-51d3-8c19-b9dd9e8c42bb

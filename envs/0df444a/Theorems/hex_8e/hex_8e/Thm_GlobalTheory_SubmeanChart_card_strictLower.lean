@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_GlobalTheory_SubmeanChart_card_strictLower
 -- name    : GlobalTheory.SubmeanChart.card_strictLower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:58.473944+00:00
 -- url     : https://prove2.me/theorems/8e8e8375-81b7-511b-89b0-1dee116cd4aa

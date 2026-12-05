@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ff.Thm_GlobalTheory_T_exists_nat_smul_matrix_mulVec_completedSelfDual
 -- name    : GlobalTheory.T.exists_nat_smul_matrix_mulVec_completedSelfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:56.041875+00:00
 -- url     : https://prove2.me/theorems/f4fffacc-fad3-582a-a285-2442ac7abda5

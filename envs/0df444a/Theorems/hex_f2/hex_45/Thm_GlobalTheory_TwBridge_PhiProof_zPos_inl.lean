@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_45.Thm_GlobalTheory_TwBridge_PhiProof_zPos_inl
 -- name    : GlobalTheory.TwBridge.PhiProof.zPos_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:40.985791+00:00
 -- url     : https://prove2.me/theorems/f245e266-f365-5a77-8ad0-f9ad4cd5a638

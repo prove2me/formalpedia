@@ -86775,7 +86775,7 @@
 {"parent": "EpsOptimalSelection.exists_band", "child": "BicausalOT_DescriptiveSetTheory_KernelIntegral", "via": ["solution", "statement"]}
 {"parent": "EpsOptimalSelection.exists_band", "child": "BicausalOT_DescriptiveSetTheory_Tree", "via": ["solution", "statement"]}
 {"parent": "EqualSubsetSum.Faster.eq_3", "child": "EqualSubsetSum_Faster_Detector", "via": ["solution", "statement"]}
-{"parent": "EqualSubsetSum.Faster.eq_41", "child": "EqualSubsetSum_Faster_Exponents", "via": ["statement"]}
+{"parent": "EqualSubsetSum.Faster.eq_41", "child": "EqualSubsetSum_Faster_Exponents", "via": ["solution", "statement"]}
 {"parent": "EqualSubsetSum.Faster.lemma_3_4", "child": "EqualSubsetSum_Faster_Cube", "via": ["statement"]}
 {"parent": "EqualSubsetSum.Faster.lemma_3_4", "child": "EqualSubsetSum_Faster_Problem", "via": ["statement"]}
 {"parent": "EqualSubsetSum.Faster.lemma_4_3", "child": "EqualSubsetSum_Faster_Detector", "via": ["statement"]}
@@ -93331,19 +93331,19 @@
 {"parent": "ErlangA.Abandonment.Supplement.theorem_3", "child": "ErlangA_Abandonment_Supplement_WaitingLaws", "via": ["statement"]}
 {"parent": "ErlangA.Abandonment.Supplement.theorem_3", "child": "ErlangA_Abandonment_Supplement_psi", "via": ["statement"]}
 {"parent": "ErlangA.Abandonment.Supplement.theorem_3", "child": "ErlangA_Diffusion_SDE", "via": ["statement"]}
-{"parent": "ErlangA.Abandonment.abandonment_balance", "child": "ErlangA_Abandonment_Model", "via": ["statement"]}
+{"parent": "ErlangA.Abandonment.abandonment_balance", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.erlang_tendsto_of_load", "child": "ErlangA_Abandonment_Model", "via": ["statement"]}
 {"parent": "ErlangA.Abandonment.erlang_tendsto_of_load", "child": "KellyStochasticNetworks_Erlang", "via": ["statement"]}
 {"parent": "ErlangA.Abandonment.jagerman_expansion", "child": "KellyStochasticNetworks_Erlang", "via": ["statement"]}
 {"parent": "ErlangA.Abandonment.probAbandon_le_erlang", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.probAbandon_le_erlang", "child": "KellyStochasticNetworks_Erlang", "via": ["solution", "statement"]}
-{"parent": "ErlangA.Abandonment.probAbandon_monotone_arrival", "child": "ErlangA_Abandonment_Model", "via": ["statement"]}
+{"parent": "ErlangA.Abandonment.probAbandon_monotone_arrival", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.probAbandon_monotone_patience", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.probAbandon_monotone_patience", "child": "KellyStochasticNetworks_Erlang", "via": ["solution"]}
 {"parent": "ErlangA.Abandonment.probAbandon_tendsto_erlang", "child": "ErlangA_Abandonment_Model", "via": ["statement"]}
 {"parent": "ErlangA.Abandonment.probAbandon_tendsto_erlang", "child": "KellyStochasticNetworks_Erlang", "via": ["statement"]}
-{"parent": "ErlangA.Abandonment.stationaryDist_isSteadyState", "child": "ErlangA_Abandonment_Model", "via": ["statement"]}
-{"parent": "ErlangA.Abandonment.stationaryDist_isSteadyState", "child": "QueueingFundamentals_BirthDeath_Balance", "via": ["statement"]}
+{"parent": "ErlangA.Abandonment.stationaryDist_isSteadyState", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
+{"parent": "ErlangA.Abandonment.stationaryDist_isSteadyState", "child": "QueueingFundamentals_BirthDeath_Balance", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.theorem_1", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.utilization_lt_one", "child": "ErlangA_Abandonment_Model", "via": ["solution", "statement"]}
 {"parent": "ErlangA.Abandonment.utilization_lt_one", "child": "KellyStochasticNetworks_Erlang", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4d.Thm_GlobalTheory_T_elementary_trace_power_cyclic_words
 -- name    : GlobalTheory.T.elementary_trace_power_cyclic_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:01.724551+00:00
 -- url     : https://prove2.me/theorems/904d7db8-28ae-545e-80ab-cbe5ca4dd661

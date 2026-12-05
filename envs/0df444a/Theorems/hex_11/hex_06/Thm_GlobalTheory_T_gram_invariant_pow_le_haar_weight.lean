@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_06.Thm_GlobalTheory_T_gram_invariant_pow_le_haar_weight
 -- name    : GlobalTheory.T.gram_invariant_pow_le_haar_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:20.638991+00:00
 -- url     : https://prove2.me/theorems/1106212b-d929-5a42-bcab-ec21e32d34ce

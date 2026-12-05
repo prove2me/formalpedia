@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_62.Thm_GlobalTheory_Unfold_GlueOrbit_img_lattice
 -- name    : GlobalTheory.Unfold.GlueOrbit.img_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:45.784388+00:00
 -- url     : https://prove2.me/theorems/c1622a58-8a96-508f-b313-aa5573e9383e

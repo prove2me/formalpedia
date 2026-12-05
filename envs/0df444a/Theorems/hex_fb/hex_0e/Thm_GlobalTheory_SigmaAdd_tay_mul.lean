@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0e.Thm_GlobalTheory_SigmaAdd_tay_mul
 -- name    : GlobalTheory.SigmaAdd.tay_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:29.283417+00:00
 -- url     : https://prove2.me/theorems/fb0e01d1-e6bf-5a8f-8610-cf708c54dc4f

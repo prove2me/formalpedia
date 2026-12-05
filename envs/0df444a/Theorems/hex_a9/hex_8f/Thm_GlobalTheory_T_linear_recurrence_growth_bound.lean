@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8f.Thm_GlobalTheory_T_linear_recurrence_growth_bound
 -- name    : GlobalTheory.T.linear_recurrence_growth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:41.190507+00:00
 -- url     : https://prove2.me/theorems/a98ffa37-3bfe-5077-a3fa-e316e5331aff

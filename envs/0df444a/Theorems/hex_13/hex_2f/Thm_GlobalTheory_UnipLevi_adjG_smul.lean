@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2f.Thm_GlobalTheory_UnipLevi_adjG_smul
 -- name    : GlobalTheory.UnipLevi.adjG_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:02:42.678243+00:00
 -- url     : https://prove2.me/theorems/132f6499-f4d2-513b-b59a-b74fc9026823

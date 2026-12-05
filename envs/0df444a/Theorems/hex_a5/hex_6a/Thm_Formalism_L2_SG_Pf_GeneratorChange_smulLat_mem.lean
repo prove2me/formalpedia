@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6a.Thm_Formalism_L2_SG_Pf_GeneratorChange_smulLat_mem
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.smulLat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:29.988297+00:00
 -- url     : https://prove2.me/theorems/a56ab258-a0ce-52b5-897a-eb3d0e3d1690

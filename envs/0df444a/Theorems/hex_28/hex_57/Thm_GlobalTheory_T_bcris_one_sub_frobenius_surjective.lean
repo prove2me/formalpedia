@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_57.Thm_GlobalTheory_T_bcris_one_sub_frobenius_surjective
 -- name    : GlobalTheory.T.bcris_one_sub_frobenius_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:14.703827+00:00
 -- url     : https://prove2.me/theorems/28573b92-deb5-5ee9-8d09-c003fc7810c9

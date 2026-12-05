@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_22.Thm_GlobalTheory_AutReps_iSup_comap_eq_top
 -- name    : GlobalTheory.AutReps.iSup_comap_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:04:55.194399+00:00
 -- url     : https://prove2.me/theorems/2322d6d1-f5f5-5af6-a326-39c62ae1cc88

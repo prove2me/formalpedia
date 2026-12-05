@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9b.Thm_GlobalTheory_UnipFin_sigR_inclE
 -- name    : GlobalTheory.UnipFin.sigR_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:54:02.267711+00:00
 -- url     : https://prove2.me/theorems/dd9b3c11-b0a3-5fdf-9ecb-f2eaf6b41a55

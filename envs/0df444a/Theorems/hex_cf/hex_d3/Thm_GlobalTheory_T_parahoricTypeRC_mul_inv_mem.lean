@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d3.Thm_GlobalTheory_T_parahoricTypeRC_mul_inv_mem
 -- name    : GlobalTheory.T.parahoricTypeRC_mul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:34.804029+00:00
 -- url     : https://prove2.me/theorems/cfd3a7cb-b842-59ce-bac9-c788537bfa2d

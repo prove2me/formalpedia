@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e6.Thm_GlobalTheory_T_memberDictionary_real_equivariant_onto_triangular
 -- name    : GlobalTheory.T.memberDictionary_real_equivariant_onto_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T22:50:53.74922+00:00
 -- url     : https://prove2.me/theorems/64e67e55-7b78-514a-a3cb-60f5d0576b9a

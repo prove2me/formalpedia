@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5d.Thm_GlobalTheory_SymCob_up_inl
 -- name    : GlobalTheory.SymCob.up_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:27.262635+00:00
 -- url     : https://prove2.me/theorems/555df8fc-92f0-53c3-a799-80cc8aefd2ca

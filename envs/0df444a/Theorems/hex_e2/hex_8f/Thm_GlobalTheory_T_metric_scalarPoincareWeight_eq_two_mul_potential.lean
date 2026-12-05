@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8f.Thm_GlobalTheory_T_metric_scalarPoincareWeight_eq_two_mul_potential
 -- name    : GlobalTheory.T.metric_scalarPoincareWeight_eq_two_mul_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:07.308498+00:00
 -- url     : https://prove2.me/theorems/e28fa9c3-5cf0-54e9-9e47-df79e435777e

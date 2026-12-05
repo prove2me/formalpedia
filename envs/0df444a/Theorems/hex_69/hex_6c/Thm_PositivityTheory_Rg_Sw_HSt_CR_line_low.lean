@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6c.Thm_PositivityTheory_Rg_Sw_HSt_CR_line_low
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.line_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:18:01.195393+00:00
 -- url     : https://prove2.me/theorems/696c2a64-0436-55d8-a5c6-eb3a50d2d39c

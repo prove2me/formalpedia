@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_43.Thm_GlobalTheory_T_pull_constant_to_point_eq_ring_image
 -- name    : GlobalTheory.T.pull_constant_to_point_eq_ring_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:26.082976+00:00
 -- url     : https://prove2.me/theorems/a1431338-d36b-502f-81eb-82fa8dbe8354

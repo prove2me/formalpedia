@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0e.Thm_GlobalTheory_UnboxQk_position_zero
 -- name    : GlobalTheory.UnboxQk.position_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:29.012161+00:00
 -- url     : https://prove2.me/theorems/0d0e6142-006c-530b-829f-dd940890b359

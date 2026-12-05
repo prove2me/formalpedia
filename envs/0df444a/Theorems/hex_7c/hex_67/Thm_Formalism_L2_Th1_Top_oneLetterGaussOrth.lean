@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_67.Thm_Formalism_L2_Th1_Top_oneLetterGaussOrth
 -- name    : Formalism.L2.Th1.Top.oneLetterGaussOrth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:37:25.409602+00:00
 -- url     : https://prove2.me/theorems/7c672ce3-3be3-53fb-a356-8afc6b75bc64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_Sloc_AdaptExpand_frame_castSucc
 -- name    : GlobalTheory.Sloc.AdaptExpand.frame_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:56:47.923998+00:00
 -- url     : https://prove2.me/theorems/6ffa3bca-1695-56c4-aca7-c010237a478a

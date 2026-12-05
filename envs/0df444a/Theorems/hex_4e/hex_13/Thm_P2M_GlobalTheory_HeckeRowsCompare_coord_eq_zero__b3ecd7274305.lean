@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_13.Thm_P2M_GlobalTheory_HeckeRowsCompare_coord_eq_zero__b3ecd7274305
 -- name    : P2M_GlobalTheory_HeckeRowsCompare_coord_eq_zero__b3ecd7274305
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:42.085519+00:00
 -- url     : https://prove2.me/theorems/4e1373d0-77cb-5f63-b26f-5bf5c9ca8473

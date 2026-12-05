@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fc.Thm_GlobalTheory_T_fock_pure_tensor_at_origin_eq_theta_series
 -- name    : GlobalTheory.T.fock_pure_tensor_at_origin_eq_theta_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:28.553063+00:00
 -- url     : https://prove2.me/theorems/56fcedf5-da70-5e1e-9d62-103cfda252a8

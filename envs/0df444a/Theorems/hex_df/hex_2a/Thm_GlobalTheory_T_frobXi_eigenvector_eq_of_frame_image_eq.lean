@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2a.Thm_GlobalTheory_T_frobXi_eigenvector_eq_of_frame_image_eq
 -- name    : GlobalTheory.T.frobXi_eigenvector_eq_of_frame_image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:32.386605+00:00
 -- url     : https://prove2.me/theorems/df2a470a-22ae-5d26-826a-2b49de1b7eca

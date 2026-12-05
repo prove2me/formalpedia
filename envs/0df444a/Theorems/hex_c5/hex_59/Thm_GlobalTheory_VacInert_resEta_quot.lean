@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_59.Thm_GlobalTheory_VacInert_resEta_quot
 -- name    : GlobalTheory.VacInert.resEta_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:26.424822+00:00
 -- url     : https://prove2.me/theorems/c55925bd-97f4-5b87-ae93-b0c8abeda120

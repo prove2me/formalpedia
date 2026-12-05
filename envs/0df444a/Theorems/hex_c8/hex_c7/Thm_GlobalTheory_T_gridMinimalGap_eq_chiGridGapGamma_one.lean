@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c7.Thm_GlobalTheory_T_gridMinimalGap_eq_chiGridGapGamma_one
 -- name    : GlobalTheory.T.gridMinimalGap_eq_chiGridGapGamma_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:35.465811+00:00
 -- url     : https://prove2.me/theorems/c8c77100-a210-59b9-86e4-7480588c5ca2

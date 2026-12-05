@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_T_cosetIndicatorTheta_torsionTranslates
 -- name    : GlobalTheory.T.cosetIndicatorTheta_torsionTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:58.94583+00:00
 -- url     : https://prove2.me/theorems/9363f3a7-3775-5545-90d0-23238065dea9

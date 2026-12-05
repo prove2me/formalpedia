@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d7.Thm_GlobalTheory_ThetaTransport_eq_zero_of_chars
 -- name    : GlobalTheory.ThetaTransport.eq_zero_of_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:16.959298+00:00
 -- url     : https://prove2.me/theorems/3ed7d672-00a3-529f-8698-fc94104fa42a

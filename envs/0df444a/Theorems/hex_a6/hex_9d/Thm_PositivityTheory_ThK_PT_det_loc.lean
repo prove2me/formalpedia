@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9d.Thm_PositivityTheory_ThK_PT_det_loc
 -- name    : PositivityTheory.ThK.PT.det_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:44.479338+00:00
 -- url     : https://prove2.me/theorems/a69d7d45-f21d-5fff-9729-f60eefa42241

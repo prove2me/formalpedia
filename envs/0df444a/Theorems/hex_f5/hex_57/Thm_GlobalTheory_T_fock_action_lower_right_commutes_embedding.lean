@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_57.Thm_GlobalTheory_T_fock_action_lower_right_commutes_embedding
 -- name    : GlobalTheory.T.fock_action_lower_right_commutes_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:21.379268+00:00
 -- url     : https://prove2.me/theorems/f5570e96-a2f9-5e26-9627-bcdfa9b18386

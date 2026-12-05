@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_70.Thm_GlobalTheory_CompanionTheory_RgEisJRat_conj_apply
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:39.176227+00:00
 -- url     : https://prove2.me/theorems/1770687d-83c5-5960-abf1-e6265b580189

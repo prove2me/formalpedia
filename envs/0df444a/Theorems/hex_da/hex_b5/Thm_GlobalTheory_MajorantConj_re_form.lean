@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b5.Thm_GlobalTheory_MajorantConj_re_form
 -- name    : GlobalTheory.MajorantConj.re_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:43.20008+00:00
 -- url     : https://prove2.me/theorems/dab51e6e-d56c-541b-bc08-86524038e74f

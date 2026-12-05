@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_96.Thm_GlobalTheory_CompanionTheory_StrongUnip_exists_entry_nhds
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.exists_entry_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:11.514604+00:00
 -- url     : https://prove2.me/theorems/d9962599-c6ad-51e3-806a-4e413c222d9a

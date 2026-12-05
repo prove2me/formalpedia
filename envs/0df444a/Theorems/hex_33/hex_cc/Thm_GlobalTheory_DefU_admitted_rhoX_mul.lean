@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cc.Thm_GlobalTheory_DefU_admitted_rhoX_mul
 -- name    : GlobalTheory.DefU.admitted.rhoX_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:53.283205+00:00
 -- url     : https://prove2.me/theorems/33cc0cff-800f-533d-ac02-40e523e7df81

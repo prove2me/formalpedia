@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a7.Thm_GlobalTheory_T_encard_selfDualLattice_bounded_majorant_le
 -- name    : GlobalTheory.T.encard_selfDualLattice_bounded_majorant_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:18.662905+00:00
 -- url     : https://prove2.me/theorems/a1a7c7bc-4a8d-5dab-9a5c-dadee84de5fe

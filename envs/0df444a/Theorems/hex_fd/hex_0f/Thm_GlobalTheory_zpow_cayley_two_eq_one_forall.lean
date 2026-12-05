@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0f.Thm_GlobalTheory_zpow_cayley_two_eq_one_forall
 -- name    : GlobalTheory.zpow_cayley_two_eq_one_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:41.78824+00:00
 -- url     : https://prove2.me/theorems/fd0f5edf-6c6b-5f42-b93b-111372c4ccbe

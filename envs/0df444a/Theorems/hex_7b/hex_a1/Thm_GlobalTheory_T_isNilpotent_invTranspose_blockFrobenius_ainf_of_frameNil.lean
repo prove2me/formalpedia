@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a1.Thm_GlobalTheory_T_isNilpotent_invTranspose_blockFrobenius_ainf_of_frameNil
 -- name    : GlobalTheory.T.isNilpotent_invTranspose_blockFrobenius_ainf_of_frameNil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:21.11077+00:00
 -- url     : https://prove2.me/theorems/7ba1ca86-d2e8-5b05-b1bd-4f673bcdfe5f

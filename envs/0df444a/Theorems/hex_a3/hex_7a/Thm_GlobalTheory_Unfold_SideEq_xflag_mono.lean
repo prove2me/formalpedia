@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7a.Thm_GlobalTheory_Unfold_SideEq_xflag_mono
 -- name    : GlobalTheory.Unfold.SideEq.xflag_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:40.750358+00:00
 -- url     : https://prove2.me/theorems/a37a2cd0-8aaf-58c1-8d49-962b932995f8

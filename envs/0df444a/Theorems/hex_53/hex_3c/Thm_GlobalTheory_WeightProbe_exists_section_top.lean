@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3c.Thm_GlobalTheory_WeightProbe_exists_section_top
 -- name    : GlobalTheory.WeightProbe.exists_section_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:06.160283+00:00
 -- url     : https://prove2.me/theorems/533ca4ed-f857-54e4-b516-283d071a11cd

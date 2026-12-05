@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e3.Thm_GlobalTheory_TypeAsm_LatticeOrthogonalComplement_X_L
 -- name    : GlobalTheory.TypeAsm.LatticeOrthogonalComplement.X_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:27:57.67725+00:00
 -- url     : https://prove2.me/theorems/62e3c940-0bb5-5243-8897-b4318364b183

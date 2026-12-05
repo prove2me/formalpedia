@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ca.Thm_GlobalTheory_CosToCoset_frMapO_eq_fr
 -- name    : GlobalTheory.CosToCoset.frMapO_eq_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:21.115391+00:00
 -- url     : https://prove2.me/theorems/0aca09a1-446f-5133-8ee3-49d4a62688a5

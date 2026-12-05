@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5f.Thm_GlobalTheory_UnramAdm_block_succ
 -- name    : GlobalTheory.UnramAdm.block_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:49.031389+00:00
 -- url     : https://prove2.me/theorems/b95f7d95-0daf-5938-8d7b-83a777de9bfd

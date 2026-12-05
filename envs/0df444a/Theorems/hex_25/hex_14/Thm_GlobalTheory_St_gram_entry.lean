@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_14.Thm_GlobalTheory_St_gram_entry
 -- name    : GlobalTheory.St.gram_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:57.463653+00:00
 -- url     : https://prove2.me/theorems/25140335-e69c-5a9c-a8d1-35da23adc626

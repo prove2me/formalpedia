@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_01.Thm_GlobalTheory_T_testGridRowZero_vertices_agree_weilData
 -- name    : GlobalTheory.T.testGridRowZero_vertices_agree_weilData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:27.789498+00:00
 -- url     : https://prove2.me/theorems/ae01bd73-27bc-5fbb-a61d-d2e4a4c1c6b7

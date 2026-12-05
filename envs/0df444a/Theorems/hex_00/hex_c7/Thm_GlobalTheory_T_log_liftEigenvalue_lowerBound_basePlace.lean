@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c7.Thm_GlobalTheory_T_log_liftEigenvalue_lowerBound_basePlace
 -- name    : GlobalTheory.T.log_liftEigenvalue_lowerBound_basePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:54.671485+00:00
 -- url     : https://prove2.me/theorems/00c7aca4-4cc8-52ca-bc88-24d249c54002

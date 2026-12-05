@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0b.Thm_GlobalTheory_HodgeAt_key_emb
 -- name    : GlobalTheory.HodgeAt.key_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:26.888139+00:00
 -- url     : https://prove2.me/theorems/490bc2f6-1cfe-5e76-8d50-6e9e76d1553e

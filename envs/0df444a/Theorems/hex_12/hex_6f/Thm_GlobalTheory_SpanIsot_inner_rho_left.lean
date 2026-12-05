@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6f.Thm_GlobalTheory_SpanIsot_inner_rho_left
 -- name    : GlobalTheory.SpanIsot.inner_rho_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:24.633685+00:00
 -- url     : https://prove2.me/theorems/126f2103-b338-517a-9214-ef645e88a261

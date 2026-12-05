@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_32.Thm_GlobalTheory_T_conj_localTwistedLFactor_ratio_inert_eq_zetaSum
 -- name    : GlobalTheory.T.conj_localTwistedLFactor_ratio_inert_eq_zetaSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:43.267878+00:00
 -- url     : https://prove2.me/theorems/0932dead-032a-58bd-be11-b52508bc653a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cb.Thm_GlobalTheory_ThK_UnipDom_CoSkew_fA_sum_left
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.fA_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:32.64474+00:00
 -- url     : https://prove2.me/theorems/14cb8787-e898-5d66-b610-58e8151b9af8

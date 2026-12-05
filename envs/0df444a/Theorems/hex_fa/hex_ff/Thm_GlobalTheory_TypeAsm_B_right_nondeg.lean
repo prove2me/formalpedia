@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ff.Thm_GlobalTheory_TypeAsm_B_right_nondeg
 -- name    : GlobalTheory.TypeAsm.B_right_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:37.912135+00:00
 -- url     : https://prove2.me/theorems/faff09b9-2f64-5b9b-ad13-25f2a2032410

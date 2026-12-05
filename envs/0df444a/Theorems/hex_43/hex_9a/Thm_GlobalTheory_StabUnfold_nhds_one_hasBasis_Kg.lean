@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_9a.Thm_GlobalTheory_StabUnfold_nhds_one_hasBasis_Kg
 -- name    : GlobalTheory.StabUnfold.nhds_one_hasBasis_Kg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:59.00862+00:00
 -- url     : https://prove2.me/theorems/439a0184-8bf7-5f96-a15b-af2bdb6b0a60

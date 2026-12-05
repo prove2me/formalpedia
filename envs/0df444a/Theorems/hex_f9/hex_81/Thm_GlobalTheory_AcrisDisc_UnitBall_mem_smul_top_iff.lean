@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_81.Thm_GlobalTheory_AcrisDisc_UnitBall_mem_smul_top_iff
 -- name    : GlobalTheory.AcrisDisc.UnitBall.mem_smul_top_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:56.902326+00:00
 -- url     : https://prove2.me/theorems/f981eefb-a64a-5ea0-8311-79abfa8c0034

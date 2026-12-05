@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_67.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_gram_A
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.gram_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:55.639726+00:00
 -- url     : https://prove2.me/theorems/d767058d-3b59-5d6b-9802-71cbf8693d54

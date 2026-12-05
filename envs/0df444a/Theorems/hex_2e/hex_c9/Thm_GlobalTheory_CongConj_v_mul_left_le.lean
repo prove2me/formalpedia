@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c9.Thm_GlobalTheory_CongConj_v_mul_left_le
 -- name    : GlobalTheory.CongConj.v_mul_left_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:34.714736+00:00
 -- url     : https://prove2.me/theorems/2ec92406-241c-51cb-8b07-a1588edc5088

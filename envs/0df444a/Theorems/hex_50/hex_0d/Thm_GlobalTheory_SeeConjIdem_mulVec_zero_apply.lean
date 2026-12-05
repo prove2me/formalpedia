@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0d.Thm_GlobalTheory_SeeConjIdem_mulVec_zero_apply
 -- name    : GlobalTheory.SeeConjIdem.mulVec_zero_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:45.503721+00:00
 -- url     : https://prove2.me/theorems/500d81f0-692c-597a-acbd-7029c77b49cf

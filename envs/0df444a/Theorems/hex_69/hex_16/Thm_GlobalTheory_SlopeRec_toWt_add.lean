@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_16.Thm_GlobalTheory_SlopeRec_toWt_add
 -- name    : GlobalTheory.SlopeRec.toWt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:51.536733+00:00
 -- url     : https://prove2.me/theorems/691605c4-5c0f-53e8-97bb-dff19eb14885

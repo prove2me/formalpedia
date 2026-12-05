@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_14.Thm_GlobalTheory_T_blockUnitary_diagonal_le_of_eigenvalue_bound
 -- name    : GlobalTheory.T.blockUnitary_diagonal_le_of_eigenvalue_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:36.258367+00:00
 -- url     : https://prove2.me/theorems/3b14a731-3705-5e62-bec7-3fd3c6558406

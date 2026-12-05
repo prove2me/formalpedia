@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_79.Thm_GlobalTheory_T_exists_nonzero_rational_lift_mem_base_part
 -- name    : GlobalTheory.T.exists_nonzero_rational_lift_mem_base_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:23.297287+00:00
 -- url     : https://prove2.me/theorems/3c793339-a9e0-5041-b6fd-1ae4a699f22f

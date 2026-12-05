@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_78.Thm_GlobalTheory_T_det_column_operations_model_parameter
 -- name    : GlobalTheory.T.det_column_operations_model_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:44.385959+00:00
 -- url     : https://prove2.me/theorems/7e788e65-7b3c-5663-bc8f-458721a5374a

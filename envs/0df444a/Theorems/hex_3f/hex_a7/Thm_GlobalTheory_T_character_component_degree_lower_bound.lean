@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a7.Thm_GlobalTheory_T_character_component_degree_lower_bound
 -- name    : GlobalTheory.T.character_component_degree_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:51.659405+00:00
 -- url     : https://prove2.me/theorems/3fa72f94-45cf-5e94-8aed-943418d0313b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d6.Thm_GlobalTheory_TameCycChoice_zpow_iff
 -- name    : GlobalTheory.TameCycChoice.zpow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:14.596733+00:00
 -- url     : https://prove2.me/theorems/08d6f289-c8b3-543e-b24f-61bbed11abb6

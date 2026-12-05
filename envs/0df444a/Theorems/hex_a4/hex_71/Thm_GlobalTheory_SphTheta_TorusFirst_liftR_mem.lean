@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_71.Thm_GlobalTheory_SphTheta_TorusFirst_liftR_mem
 -- name    : GlobalTheory.SphTheta.TorusFirst.liftR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:49.33756+00:00
 -- url     : https://prove2.me/theorems/a471e51b-a796-5177-a7ba-c4b021e50ec0

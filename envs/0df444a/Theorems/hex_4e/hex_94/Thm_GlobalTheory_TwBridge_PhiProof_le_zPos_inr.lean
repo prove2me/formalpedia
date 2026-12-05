@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_94.Thm_GlobalTheory_TwBridge_PhiProof_le_zPos_inr
 -- name    : GlobalTheory.TwBridge.PhiProof.le_zPos_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:33.288394+00:00
 -- url     : https://prove2.me/theorems/4e948add-94b7-5e2d-bfb2-dbab8e980dd9

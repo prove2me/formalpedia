@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0d.Thm_GlobalTheory_TypeSum_CasBasis_Expand_sum_product_list
 -- name    : GlobalTheory.TypeSum.CasBasis.Expand.sum_product_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:49.138511+00:00
 -- url     : https://prove2.me/theorems/6e0d4c35-bbc2-5d4b-b51a-b6dbba7ec999

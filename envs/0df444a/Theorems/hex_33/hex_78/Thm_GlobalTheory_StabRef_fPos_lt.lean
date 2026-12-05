@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_78.Thm_GlobalTheory_StabRef_fPos_lt
 -- name    : GlobalTheory.StabRef.fPos_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:36.417213+00:00
 -- url     : https://prove2.me/theorems/3378120d-442d-5e08-9c5a-0cb25c7993ad

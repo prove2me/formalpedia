@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4c.Thm_GlobalTheory_T_exists_integer_denominator_not_mem_of_valuation_le_one
 -- name    : GlobalTheory.T.exists_integer_denominator_not_mem_of_valuation_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:45.587805+00:00
 -- url     : https://prove2.me/theorems/9c4cbb47-2dc3-562b-8374-438540a932ff

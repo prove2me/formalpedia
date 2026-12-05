@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_02.Thm_GlobalTheory_SteepMult_TLie_sum_NC
 -- name    : GlobalTheory.SteepMult.TLie.sum_NC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:59.005117+00:00
 -- url     : https://prove2.me/theorems/86028ed1-5cc8-5705-8e23-763dd757720f

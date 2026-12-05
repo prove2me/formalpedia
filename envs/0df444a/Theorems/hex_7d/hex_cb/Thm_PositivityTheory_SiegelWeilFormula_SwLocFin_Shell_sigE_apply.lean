@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cb.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_sigE_apply
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.sigE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:00.855678+00:00
 -- url     : https://prove2.me/theorems/7dcb4bf1-62e0-54a3-b6f8-5f7cb9d7e6a2

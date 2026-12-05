@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_aa.Thm_GroundTheory_Automorphic_GJStandardL_map_prodEquiv_eq
 -- name    : GroundTheory.Automorphic.GJStandardL.map_prodEquiv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:19.878707+00:00
 -- url     : https://prove2.me/theorems/bdaa8ba3-8790-53f7-a118-d8dd5a587db4

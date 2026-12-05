@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e1.Thm_ErlangA_Abandonment_abandonment_balance
 -- name    : ErlangA.Abandonment.abandonment_balance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:04:42.107585+00:00
 -- url     : https://prove2.me/theorems/29e1c58e-b588-4356-889a-7f314c0fc781

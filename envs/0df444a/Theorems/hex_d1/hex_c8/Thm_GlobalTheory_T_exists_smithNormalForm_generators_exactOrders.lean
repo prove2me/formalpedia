@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c8.Thm_GlobalTheory_T_exists_smithNormalForm_generators_exactOrders
 -- name    : GlobalTheory.T.exists_smithNormalForm_generators_exactOrders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:21.222105+00:00
 -- url     : https://prove2.me/theorems/d1c86dcb-724b-5494-bd8c-4354baf723ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1e.Thm_GlobalTheory_T_higherCohomology_twist_bound_of_two_cuts
 -- name    : GlobalTheory.T.higherCohomology_twist_bound_of_two_cuts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:56.881837+00:00
 -- url     : https://prove2.me/theorems/431e524d-c924-5924-82f0-0bc93b5884f4

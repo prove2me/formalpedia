@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_05.Thm_GlobalTheory_T_adelicLine_degree_invariant_finite_extension
 -- name    : GlobalTheory.T.adelicLine_degree_invariant_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:24.665916+00:00
 -- url     : https://prove2.me/theorems/37052254-3e8a-587c-a9d5-b32a09a12994

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_16.Thm_GlobalTheory_T_padic_norm_le_one_host_base_module_at_d
 -- name    : GlobalTheory.T.padic_norm_le_one_host_base_module_at_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:11.879517+00:00
 -- url     : https://prove2.me/theorems/db16e5a7-9bc7-5803-9a24-c53e89327555

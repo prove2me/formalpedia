@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.Gimp_kernel_decay_c2_upper
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T04:50:53.193644+00:00
 -- url     : https://prove2.me/submissions/70f18bac-efba-4e11-b17b-d9b1e658f357
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

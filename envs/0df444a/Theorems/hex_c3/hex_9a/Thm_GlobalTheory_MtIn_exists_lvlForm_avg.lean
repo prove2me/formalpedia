@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9a.Thm_GlobalTheory_MtIn_exists_lvlForm_avg
 -- name    : GlobalTheory.MtIn.exists_lvlForm_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:05:04.812864+00:00
 -- url     : https://prove2.me/theorems/c39a97c8-7e9c-5a2d-a12e-d79b009db37c

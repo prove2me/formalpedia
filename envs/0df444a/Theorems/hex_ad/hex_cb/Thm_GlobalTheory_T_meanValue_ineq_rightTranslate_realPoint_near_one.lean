@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_cb.Thm_GlobalTheory_T_meanValue_ineq_rightTranslate_realPoint_near_one
 -- name    : GlobalTheory.T.meanValue_ineq_rightTranslate_realPoint_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:48.534702+00:00
 -- url     : https://prove2.me/theorems/adcb8836-e229-50f0-bb26-643fd99d8264

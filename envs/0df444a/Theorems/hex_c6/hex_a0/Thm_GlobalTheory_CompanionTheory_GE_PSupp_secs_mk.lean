@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a0.Thm_GlobalTheory_CompanionTheory_GE_PSupp_secs_mk
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.secs_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:42.693479+00:00
 -- url     : https://prove2.me/theorems/c6a03795-cf0d-5836-b1e0-263e19ea16eb

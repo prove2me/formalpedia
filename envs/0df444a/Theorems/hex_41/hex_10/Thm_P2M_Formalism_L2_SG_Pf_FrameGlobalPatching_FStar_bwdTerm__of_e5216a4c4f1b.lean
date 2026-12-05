@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__of_e5216a4c4f1b
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__of_e5216a4c4f1b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:05.905183+00:00
 -- url     : https://prove2.me/theorems/41101882-ed89-50fc-9960-b28d200b70c1

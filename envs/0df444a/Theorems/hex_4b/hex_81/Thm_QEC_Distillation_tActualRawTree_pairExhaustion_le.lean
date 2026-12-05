@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_81.Thm_QEC_Distillation_tActualRawTree_pairExhaustion_le
 -- name    : QEC.Distillation.tActualRawTree_pairExhaustion_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:32:27.228203+00:00
 -- url     : https://prove2.me/theorems/4b8171fc-bbe9-4032-8696-7f71975884be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1e.Thm_GlobalTheory_T_localAddCharComponent_trivial_integers_eventually
 -- name    : GlobalTheory.T.localAddCharComponent_trivial_integers_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:59.053433+00:00
 -- url     : https://prove2.me/theorems/691e75f8-4e29-5aa5-8fa6-cc8e7b31b63a

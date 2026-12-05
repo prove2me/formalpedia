@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ee.Thm_GlobalTheory_T_thetaShapeRelation_drop_splitPlace
 -- name    : GlobalTheory.T.thetaShapeRelation_drop_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:35.070197+00:00
 -- url     : https://prove2.me/theorems/79ee2ca6-934e-54f6-889e-202f68d12374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_70.Thm_GlobalTheory_TwistTors_lc_act
 -- name    : GlobalTheory.TwistTors.lc_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:52.676409+00:00
 -- url     : https://prove2.me/theorems/d2701aea-6bfe-5449-aa5c-198ad69c45e7

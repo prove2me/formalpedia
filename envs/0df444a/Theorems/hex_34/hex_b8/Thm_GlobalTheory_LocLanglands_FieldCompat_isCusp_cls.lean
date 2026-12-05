@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b8.Thm_GlobalTheory_LocLanglands_FieldCompat_isCusp_cls
 -- name    : GlobalTheory.LocLanglands.FieldCompat.isCusp_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:33.515701+00:00
 -- url     : https://prove2.me/theorems/34b8e367-de76-5bdd-9274-dbcd1bbc1c2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_41.Thm_GlobalTheory_ConjAvg_isHecke_zero
 -- name    : GlobalTheory.ConjAvg.isHecke_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:46.671946+00:00
 -- url     : https://prove2.me/theorems/0b41a9fc-dab9-5ec3-92fc-02426158ab8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_11.Thm_PositivityTheory_ThK_Vac_liftV_mul
 -- name    : PositivityTheory.ThK.Vac.liftV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:55:00.215251+00:00
 -- url     : https://prove2.me/theorems/771196a0-9e77-58ef-b646-7ce430872ec2

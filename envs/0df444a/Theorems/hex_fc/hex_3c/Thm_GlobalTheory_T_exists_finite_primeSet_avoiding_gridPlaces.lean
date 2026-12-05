@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3c.Thm_GlobalTheory_T_exists_finite_primeSet_avoiding_gridPlaces
 -- name    : GlobalTheory.T.exists_finite_primeSet_avoiding_gridPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:50.272482+00:00
 -- url     : https://prove2.me/theorems/fc3c51ea-a707-5a44-9567-d5568ed23ed8

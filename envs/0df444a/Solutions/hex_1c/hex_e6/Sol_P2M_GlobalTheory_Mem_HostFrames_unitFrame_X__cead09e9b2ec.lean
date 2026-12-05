@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_Mem_HostFrames_unitFrame_X__cead09e9b2ec
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T06:02:08.146076+00:00
+-- url     : https://prove2.me/submissions/d9827649-455b-4086-af17-f5f40375277c
+
+import Mathlib
+import Definitions.hex_30.hex_4a.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksDefs
+import Definitions.hex_92.hex_0f.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmQuadraticFormEqAlternatingForm
+import Definitions.hex_71.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExplicitRanksBasicBoundsLargeScale
+import Definitions.hex_32.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DiagSpacesOfOver
+import Theorems.hex_c6.hex_19.Thm_GlobalTheory_Mem_HostFrames_unitFrame_stdSpace
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.HostFrames
+open Formalism.BasicNotions Formalism.IndefR.Links GlobalTheory.EX GlobalTheory.Mem GlobalTheory.Mem.Top NumberField
+variable {R : Ranks} {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [StarRing E] [Algebra F E]
+  {S : Spaces R F E}
+theorem solution (h : DiagSpaces S) : UnitFrame S.X' := by
+  obtain ⟨hs, -, hX, -, -, -⟩ := h
+  rw [hX]; exact unitFrame_stdSpace hs _ _ _

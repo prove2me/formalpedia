@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_7f.Thm_GlobalTheory_TermCoset_trG_inv
 -- name    : GlobalTheory.TermCoset.trG_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:48.345518+00:00
 -- url     : https://prove2.me/theorems/727fe60a-fa98-5a78-88a2-14f983d03910

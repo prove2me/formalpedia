@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5b.Thm_GlobalTheory_T_etale_linear_hom_framed_point_eigenbases
 -- name    : GlobalTheory.T.etale_linear_hom_framed_point_eigenbases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:22.433962+00:00
 -- url     : https://prove2.me/theorems/e05b7ade-454d-5d81-be18-1ab29634da77

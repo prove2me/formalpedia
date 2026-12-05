@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c9.Thm_GlobalTheory_LevelEquivCompare_actLaws_congr
 -- name    : GlobalTheory.LevelEquivCompare.actLaws_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:16.900858+00:00
 -- url     : https://prove2.me/theorems/cac96e4e-e46b-5f65-b7c7-4aef71396980

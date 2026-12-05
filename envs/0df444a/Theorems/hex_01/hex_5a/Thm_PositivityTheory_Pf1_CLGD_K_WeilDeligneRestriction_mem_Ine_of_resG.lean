@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5a.Thm_PositivityTheory_Pf1_CLGD_K_WeilDeligneRestriction_mem_Ine_of_resG
 -- name    : PositivityTheory.Pf1.CLGD.K.WeilDeligneRestriction.mem_Ine_of_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:17:51.983162+00:00
 -- url     : https://prove2.me/theorems/015a96b5-e55a-50cf-b9a5-760702e62a9e

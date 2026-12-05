@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b2.Thm_GlobalTheory_T_adelicThetaDistributionSum_productFunction
 -- name    : GlobalTheory.T.adelicThetaDistributionSum_productFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:47.267112+00:00
 -- url     : https://prove2.me/theorems/00b26ddb-a1be-55c5-b6c3-da52c319e472

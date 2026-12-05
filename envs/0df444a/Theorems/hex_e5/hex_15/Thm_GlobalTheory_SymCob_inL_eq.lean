@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_15.Thm_GlobalTheory_SymCob_inL_eq
 -- name    : GlobalTheory.SymCob.inL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:31:39.178434+00:00
 -- url     : https://prove2.me/theorems/e515f100-c3da-533b-8e7d-a731d4910102

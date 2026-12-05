@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5d.Thm_GlobalTheory_T_localChar_eq_heckeChar_localComponent_of_values
 -- name    : GlobalTheory.T.localChar_eq_heckeChar_localComponent_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:44.108844+00:00
 -- url     : https://prove2.me/theorems/795d7de0-25cd-5e86-9bec-319d5f0268da

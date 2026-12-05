@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9e.Thm_GlobalTheory_TwBridge_Lev_stdAt_eq
 -- name    : GlobalTheory.TwBridge.Lev.stdAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:52.863113+00:00
 -- url     : https://prove2.me/theorems/779e0561-0f49-5a78-9f92-f633b25421ce

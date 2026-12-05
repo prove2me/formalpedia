@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_29.Thm_GlobalTheory_T_adelicSchwartzSpace_translate_mem
 -- name    : GlobalTheory.T.adelicSchwartzSpace_translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:29.092983+00:00
 -- url     : https://prove2.me/theorems/b6293448-9391-551f-9338-cb7132565fd9

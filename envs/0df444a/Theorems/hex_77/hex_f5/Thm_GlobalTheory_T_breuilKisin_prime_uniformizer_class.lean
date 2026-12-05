@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_GlobalTheory_T_breuilKisin_prime_uniformizer_class
 -- name    : GlobalTheory.T.breuilKisin_prime_uniformizer_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:05.672513+00:00
 -- url     : https://prove2.me/theorems/77f5be71-ea18-532c-bd05-7b6ecded44dc

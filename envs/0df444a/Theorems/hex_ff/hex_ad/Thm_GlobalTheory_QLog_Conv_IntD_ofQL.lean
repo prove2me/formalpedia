@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ad.Thm_GlobalTheory_QLog_Conv_IntD_ofQL
 -- name    : GlobalTheory.QLog.Conv.IntD.ofQL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:11:22.876239+00:00
 -- url     : https://prove2.me/theorems/ffad4cec-79c1-5290-99ea-1e95ecbef1c7

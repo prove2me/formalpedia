@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_21.Thm_GlobalTheory_T_realPlaces_match_cmTypeFrobenius
 -- name    : GlobalTheory.T.realPlaces_match_cmTypeFrobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:07.28941+00:00
 -- url     : https://prove2.me/theorems/9a21bb9e-25c1-5206-857f-a0277083383f

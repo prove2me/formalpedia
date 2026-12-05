@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_61.Thm_GlobalTheory_TwBridge_Model_det_toLoc
 -- name    : GlobalTheory.TwBridge.Model.det_toLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:12.530182+00:00
 -- url     : https://prove2.me/theorems/6261fa04-0819-51b8-b2b8-6a0733b4eb77

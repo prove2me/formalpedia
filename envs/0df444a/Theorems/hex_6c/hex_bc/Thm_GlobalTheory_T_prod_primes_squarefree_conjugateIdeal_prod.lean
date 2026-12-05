@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bc.Thm_GlobalTheory_T_prod_primes_squarefree_conjugateIdeal_prod
 -- name    : GlobalTheory.T.prod_primes_squarefree_conjugateIdeal_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:01.136679+00:00
 -- url     : https://prove2.me/theorems/6cbc985e-ee1e-598b-b620-9dac30cae6b1

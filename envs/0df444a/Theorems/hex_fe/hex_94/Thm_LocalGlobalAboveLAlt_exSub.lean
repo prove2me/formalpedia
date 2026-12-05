@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_94.Thm_LocalGlobalAboveLAlt_exSub
 -- name    : LocalGlobalAboveLAlt.exSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:56.150619+00:00
 -- url     : https://prove2.me/theorems/fe94f7f3-b5aa-5768-88e2-b8a02023c964

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_74.Thm_GlobalTheory_T_side_eigen_conductor
 -- name    : GlobalTheory.T.side_eigen_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:01.506749+00:00
 -- url     : https://prove2.me/theorems/1d74ad53-56b1-5647-a175-d1bf19712d8a

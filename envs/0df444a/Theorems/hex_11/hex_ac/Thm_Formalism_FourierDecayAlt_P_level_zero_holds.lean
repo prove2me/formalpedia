@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ac.Thm_Formalism_FourierDecayAlt_P_level_zero_holds
 -- name    : Formalism.FourierDecayAlt.P.level_zero_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:27:41.521943+00:00
 -- url     : https://prove2.me/theorems/11acc9cf-5cbf-48f5-92aa-d4acd66c9301

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ed.Thm_GlobalTheory_T_hermitian_vector_eigen_decomposition
 -- name    : GlobalTheory.T.hermitian_vector_eigen_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:04.795733+00:00
 -- url     : https://prove2.me/theorems/7ded1f92-44a1-5332-ad12-896d23687a3e

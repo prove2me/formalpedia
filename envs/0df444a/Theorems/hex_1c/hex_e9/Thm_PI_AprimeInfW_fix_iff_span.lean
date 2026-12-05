@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e9.Thm_PI_AprimeInfW_fix_iff_span
 -- name    : PI.AprimeInfW.fix_iff_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:01.568878+00:00
 -- url     : https://prove2.me/theorems/1ce9b5a4-32bd-5898-94bb-6061437b7eee

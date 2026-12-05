@@ -16406,8 +16406,8 @@
 {"parent": "GlobalTheory.PadicH2Separated.mem_coboundaries_of_forall_pow", "child": "GlobalTheory.PadicH2Separated.finite_primitives", "via": ["solution"]}
 {"parent": "GlobalTheory.PadicH2Separated.toZModPow_eq_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicCoboundaryOfDivisible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PadicH2Separated.toZModPow_eq_iff", "child": "Formalism_GaloisCohomology_LocalTateDualityK", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PadicLogUnits.logZl_hom", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["statement"]}
-{"parent": "GlobalTheory.PadicLogUnits.logZl_hom", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["statement"]}
+{"parent": "GlobalTheory.PadicLogUnits.logZl_hom", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PadicLogUnits.logZl_hom", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PadicLogUnits.norm_mul_sub_one", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PadicLogUnits.norm_mul_sub_one", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PadicLogUnits.norm_pow_div_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_42.Thm_P2M_GlobalTheory_TwTrLin_restrict_smul__0fac21fb7932
 -- name    : P2M_GlobalTheory_TwTrLin_restrict_smul__0fac21fb7932
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:15.207224+00:00
 -- url     : https://prove2.me/theorems/81421fa6-81b2-5c72-b4f7-eb357b20faba

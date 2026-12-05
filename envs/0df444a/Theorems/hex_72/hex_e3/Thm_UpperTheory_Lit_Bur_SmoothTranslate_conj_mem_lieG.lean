@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e3.Thm_UpperTheory_Lit_Bur_SmoothTranslate_conj_mem_lieG
 -- name    : UpperTheory.Lit.Bur.SmoothTranslate.conj_mem_lieG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:20.189227+00:00
 -- url     : https://prove2.me/theorems/72e3187f-c380-51f0-92d0-33e052d7312e

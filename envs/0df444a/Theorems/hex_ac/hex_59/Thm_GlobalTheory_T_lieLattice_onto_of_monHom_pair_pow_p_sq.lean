@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_59.Thm_GlobalTheory_T_lieLattice_onto_of_monHom_pair_pow_p_sq
 -- name    : GlobalTheory.T.lieLattice_onto_of_monHom_pair_pow_p_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:42.725506+00:00
 -- url     : https://prove2.me/theorems/ac592b60-5392-5264-b271-f101c3fdcdf2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5e.Thm_GlobalTheory_T_localChar_det_eq_one_of_congr_one_mod_pow
 -- name    : GlobalTheory.T.localChar_det_eq_one_of_congr_one_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:25.984487+00:00
 -- url     : https://prove2.me/theorems/e95e749b-afd9-5718-8aa8-54928ee7d3d2

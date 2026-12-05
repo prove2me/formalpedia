@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8c.Thm_GlobalTheory_DerivFaithful_testProd_mem_pow
 -- name    : GlobalTheory.DerivFaithful.testProd_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:08.451814+00:00
 -- url     : https://prove2.me/theorems/a28cb985-8928-52ee-840d-884f67dac552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c2.Thm_GlobalTheory_TauFrame_Ks_mono
 -- name    : GlobalTheory.TauFrame.Ks_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:13.383755+00:00
 -- url     : https://prove2.me/theorems/acc21c09-b7f6-59c0-b248-41c43421c719

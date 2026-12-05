@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_aa.Thm_GlobalTheory_TwU_RatNorm_norm_twG_int_le
 -- name    : GlobalTheory.TwU.RatNorm.norm_twG_int_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:11.551433+00:00
 -- url     : https://prove2.me/theorems/ceaa0d4b-68c2-5f0c-8872-0d08378455d2

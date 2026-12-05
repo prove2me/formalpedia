@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_26.Thm_GlobalTheory_T_formal_degree_matrix_coefficient_norm
 -- name    : GlobalTheory.T.formal_degree_matrix_coefficient_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:28:11.107514+00:00
 -- url     : https://prove2.me/theorems/9526cf1e-f96d-58dd-a1a1-0d781d879d70

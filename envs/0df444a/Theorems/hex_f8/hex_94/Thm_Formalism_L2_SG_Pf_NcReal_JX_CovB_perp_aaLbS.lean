@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_94.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_perp_aaLbS
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.perp_aaLbS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:04:43.717905+00:00
 -- url     : https://prove2.me/theorems/f894fb15-a617-5ac0-923d-d5814f225c7f

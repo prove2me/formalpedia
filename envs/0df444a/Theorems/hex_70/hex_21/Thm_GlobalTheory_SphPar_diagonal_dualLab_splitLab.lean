@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_21.Thm_GlobalTheory_SphPar_diagonal_dualLab_splitLab
 -- name    : GlobalTheory.SphPar.diagonal_dualLab_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:20.210598+00:00
 -- url     : https://prove2.me/theorems/70213c00-6331-55ca-9149-ffef6509a119

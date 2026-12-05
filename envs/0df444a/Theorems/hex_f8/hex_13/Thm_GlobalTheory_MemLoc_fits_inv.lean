@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_13.Thm_GlobalTheory_MemLoc_fits_inv
 -- name    : GlobalTheory.MemLoc.fits_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:21:40.622952+00:00
 -- url     : https://prove2.me/theorems/f81392b7-e6c7-54ab-a245-b7abee9d5cd3

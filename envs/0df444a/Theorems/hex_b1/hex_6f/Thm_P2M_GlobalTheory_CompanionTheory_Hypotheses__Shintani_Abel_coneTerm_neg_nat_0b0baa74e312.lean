@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_coneTerm_neg_nat_0b0baa74e312
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Abel_coneTerm_neg_nat_0b0baa74e312
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:58.655592+00:00
 -- url     : https://prove2.me/theorems/b16ffe88-b187-5bf6-906e-baf28b7fba10

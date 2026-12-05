@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c5.Thm_GlobalTheory_ThK_Dbl_Dense_at_reAd
 -- name    : GlobalTheory.ThK.Dbl.Dense.at_reAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:24.478404+00:00
 -- url     : https://prove2.me/theorems/77c51707-5f8f-51c5-ba23-0b92da661d86

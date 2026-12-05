@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_GlobalTheory_CompanionTheory_GE_Step_Maps_restrictTop_whole
 -- name    : GlobalTheory.CompanionTheory.GE.Step.Maps.restrictTop_whole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:22.295699+00:00
 -- url     : https://prove2.me/theorems/2ef8f971-ce9b-5f00-8b9b-695683d81301

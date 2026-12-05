@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1a.Thm_GlobalTheory_TwLast_toLoc_of_mat
 -- name    : GlobalTheory.TwLast.toLoc_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:51.845507+00:00
 -- url     : https://prove2.me/theorems/571ab5fe-2bd3-5dc5-afb0-b9fb488a8e89

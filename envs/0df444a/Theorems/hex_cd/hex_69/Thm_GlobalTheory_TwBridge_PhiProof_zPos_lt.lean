@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_69.Thm_GlobalTheory_TwBridge_PhiProof_zPos_lt
 -- name    : GlobalTheory.TwBridge.PhiProof.zPos_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:51.860208+00:00
 -- url     : https://prove2.me/theorems/cd690052-d7ec-5c0f-a62e-21a0e8110e21

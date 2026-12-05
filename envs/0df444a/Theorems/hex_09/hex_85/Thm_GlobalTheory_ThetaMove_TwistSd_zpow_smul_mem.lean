@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_85.Thm_GlobalTheory_ThetaMove_TwistSd_zpow_smul_mem
 -- name    : GlobalTheory.ThetaMove.TwistSd.zpow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:22.427602+00:00
 -- url     : https://prove2.me/theorems/09858a1c-6907-5d63-93df-daa2128881be

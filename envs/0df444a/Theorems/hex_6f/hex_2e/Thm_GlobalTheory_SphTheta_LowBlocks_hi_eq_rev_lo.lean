@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2e.Thm_GlobalTheory_SphTheta_LowBlocks_hi_eq_rev_lo
 -- name    : GlobalTheory.SphTheta.LowBlocks.hi_eq_rev_lo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:05:11.665048+00:00
 -- url     : https://prove2.me/theorems/6f2ead79-cb0d-5c81-88ef-2258e3e3ebad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3d.Thm_P2M_GlobalTheory_CompHS_WtPar_gap_u__c92aaac833bd
 -- name    : P2M_GlobalTheory_CompHS_WtPar_gap_u__c92aaac833bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:28.721572+00:00
 -- url     : https://prove2.me/theorems/293da21e-8613-523c-a4b8-e0eef6369140

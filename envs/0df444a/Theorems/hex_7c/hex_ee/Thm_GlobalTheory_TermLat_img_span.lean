@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ee.Thm_GlobalTheory_TermLat_img_span
 -- name    : GlobalTheory.TermLat.img_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:36.831345+00:00
 -- url     : https://prove2.me/theorems/7cee8bf0-50f1-521f-ba6d-cb21e17c9ee5

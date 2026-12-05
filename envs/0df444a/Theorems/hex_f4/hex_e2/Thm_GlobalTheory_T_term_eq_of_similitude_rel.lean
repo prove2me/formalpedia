@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e2.Thm_GlobalTheory_T_term_eq_of_similitude_rel
 -- name    : GlobalTheory.T.term_eq_of_similitude_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:05.020885+00:00
 -- url     : https://prove2.me/theorems/f4e252cf-f56d-5ac0-b05f-96661501e0ec

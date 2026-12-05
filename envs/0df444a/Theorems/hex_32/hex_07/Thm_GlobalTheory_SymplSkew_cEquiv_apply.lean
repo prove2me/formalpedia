@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_07.Thm_GlobalTheory_SymplSkew_cEquiv_apply
 -- name    : GlobalTheory.SymplSkew.cEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:23:33.236363+00:00
 -- url     : https://prove2.me/theorems/32075fd1-3c65-5d05-bc41-2abf13a1d414

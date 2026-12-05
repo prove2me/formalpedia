@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_dc.Thm_GlobalTheory_T_principal_good_reduction_extends
 -- name    : GlobalTheory.T.principal_good_reduction_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:26.086488+00:00
 -- url     : https://prove2.me/theorems/8ddca9dd-a4e8-5b5a-936b-15a5bffcf226

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_GlobalTheory_T_isQuasiLogarithmModIdeal_top_linearCombination
 -- name    : GlobalTheory.T.isQuasiLogarithmModIdeal_top_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:54.618483+00:00
 -- url     : https://prove2.me/theorems/94210b00-41ef-5e17-8f98-6b1a9038ba8f

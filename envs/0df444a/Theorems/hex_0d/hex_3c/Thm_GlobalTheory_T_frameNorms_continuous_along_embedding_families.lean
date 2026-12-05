@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3c.Thm_GlobalTheory_T_frameNorms_continuous_along_embedding_families
 -- name    : GlobalTheory.T.frameNorms_continuous_along_embedding_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:56.455154+00:00
 -- url     : https://prove2.me/theorems/0d3c11ef-c4d9-5ec6-bb7b-e9770414b705

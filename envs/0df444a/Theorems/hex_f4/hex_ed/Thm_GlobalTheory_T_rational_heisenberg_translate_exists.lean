@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ed.Thm_GlobalTheory_T_rational_heisenberg_translate_exists
 -- name    : GlobalTheory.T.rational_heisenberg_translate_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:34.26443+00:00
 -- url     : https://prove2.me/theorems/f4eda223-a448-52d7-aa83-88f832422529

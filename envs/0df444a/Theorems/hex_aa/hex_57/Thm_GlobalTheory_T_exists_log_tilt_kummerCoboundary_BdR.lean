@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_57.Thm_GlobalTheory_T_exists_log_tilt_kummerCoboundary_BdR
 -- name    : GlobalTheory.T.exists_log_tilt_kummerCoboundary_BdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:58.001295+00:00
 -- url     : https://prove2.me/theorems/aa5700a6-d748-537a-8052-e675ac57de24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fb.Thm_GlobalTheory_T_isSmoothAutomorphicFunction_translate_atRealPlace
 -- name    : GlobalTheory.T.isSmoothAutomorphicFunction_translate_atRealPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:21.754481+00:00
 -- url     : https://prove2.me/theorems/8dfb9f71-9b09-57fb-90ed-bf2e275f4cb8

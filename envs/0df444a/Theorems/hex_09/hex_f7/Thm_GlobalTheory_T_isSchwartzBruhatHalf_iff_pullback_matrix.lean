@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f7.Thm_GlobalTheory_T_isSchwartzBruhatHalf_iff_pullback_matrix
 -- name    : GlobalTheory.T.isSchwartzBruhatHalf_iff_pullback_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:19.224658+00:00
 -- url     : https://prove2.me/theorems/09f701cd-f97f-5648-9b54-80ab20456c11

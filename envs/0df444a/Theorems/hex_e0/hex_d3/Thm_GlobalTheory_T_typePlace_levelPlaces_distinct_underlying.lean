@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d3.Thm_GlobalTheory_T_typePlace_levelPlaces_distinct_underlying
 -- name    : GlobalTheory.T.typePlace_levelPlaces_distinct_underlying
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:23.529503+00:00
 -- url     : https://prove2.me/theorems/e0d39d71-de3c-53de-820c-b45375dfa034

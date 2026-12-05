@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7f.Thm_GlobalTheory_SnFam_CvScal_sgRel_iff
 -- name    : GlobalTheory.SnFam.CvScal.sgRel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:21.504338+00:00
 -- url     : https://prove2.me/theorems/507fb0c4-983b-5a0d-8159-4ed1566e157c

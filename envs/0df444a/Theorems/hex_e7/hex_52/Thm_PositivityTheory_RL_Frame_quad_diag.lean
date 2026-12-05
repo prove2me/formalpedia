@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_52.Thm_PositivityTheory_RL_Frame_quad_diag
 -- name    : PositivityTheory.RL.Frame.quad_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:28.822565+00:00
 -- url     : https://prove2.me/theorems/e7521622-d967-567d-bb83-f989db233d53

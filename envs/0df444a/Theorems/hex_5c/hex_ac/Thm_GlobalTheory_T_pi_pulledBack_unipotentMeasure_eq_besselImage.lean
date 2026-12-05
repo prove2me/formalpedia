@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ac.Thm_GlobalTheory_T_pi_pulledBack_unipotentMeasure_eq_besselImage
 -- name    : GlobalTheory.T.pi_pulledBack_unipotentMeasure_eq_besselImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:05.58017+00:00
 -- url     : https://prove2.me/theorems/5cac52cb-04e9-5c8e-a7b1-8d575fb64e9f

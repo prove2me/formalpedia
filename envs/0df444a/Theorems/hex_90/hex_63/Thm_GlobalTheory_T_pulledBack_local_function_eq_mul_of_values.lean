@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_63.Thm_GlobalTheory_T_pulledBack_local_function_eq_mul_of_values
 -- name    : GlobalTheory.T.pulledBack_local_function_eq_mul_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:23.727435+00:00
 -- url     : https://prove2.me/theorems/90633ffb-e18b-5323-be1c-a4df43ba375a

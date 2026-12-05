@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c4.Thm_GlobalTheory_TwoLattices_le_acts
 -- name    : GlobalTheory.TwoLattices.le_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:49.466355+00:00
 -- url     : https://prove2.me/theorems/0ac441a0-f48e-5b3d-9f2d-99937dc9459f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1f.Thm_GlobalTheory_T_cuspidal_twist_ramified_char_ne_self
 -- name    : GlobalTheory.T.cuspidal_twist_ramified_char_ne_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:14.125912+00:00
 -- url     : https://prove2.me/theorems/2e1fa198-dc88-5e1c-be73-0f501ed67c6e

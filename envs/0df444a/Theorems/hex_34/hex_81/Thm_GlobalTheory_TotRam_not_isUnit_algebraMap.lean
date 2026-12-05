@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_81.Thm_GlobalTheory_TotRam_not_isUnit_algebraMap
 -- name    : GlobalTheory.TotRam.not_isUnit_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:50.276125+00:00
 -- url     : https://prove2.me/theorems/348189ba-f12b-5245-86a4-ac12942f3880

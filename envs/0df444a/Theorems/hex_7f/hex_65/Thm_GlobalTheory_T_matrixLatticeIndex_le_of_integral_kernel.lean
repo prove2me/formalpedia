@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_65.Thm_GlobalTheory_T_matrixLatticeIndex_le_of_integral_kernel
 -- name    : GlobalTheory.T.matrixLatticeIndex_le_of_integral_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:59.269587+00:00
 -- url     : https://prove2.me/theorems/7f6535e0-300f-5d41-8979-2bfa6c6ddaa4

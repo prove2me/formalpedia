@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_26.Thm_GlobalTheory_TopSteps_ChiOne_cl_sub
 -- name    : GlobalTheory.TopSteps.ChiOne.cl_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:32.649048+00:00
 -- url     : https://prove2.me/theorems/e4261817-b17e-5be2-b43d-7cf4a9af270d

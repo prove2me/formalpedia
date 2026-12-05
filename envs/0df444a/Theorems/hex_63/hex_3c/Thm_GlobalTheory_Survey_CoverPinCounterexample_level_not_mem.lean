@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3c.Thm_GlobalTheory_Survey_CoverPinCounterexample_level_not_mem
 -- name    : GlobalTheory.Survey.CoverPinCounterexample.level_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:49.200663+00:00
 -- url     : https://prove2.me/theorems/633c24b5-004f-56a8-89a1-720d34c9aa38

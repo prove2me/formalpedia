@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5b.Thm_PI_AprimeInfW_expProdU_of_cayProdU
 -- name    : PI.AprimeInfW.expProdU_of_cayProdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:47.240498+00:00
 -- url     : https://prove2.me/theorems/545b69a4-72c2-5e37-a5cb-b44ecb604ed5

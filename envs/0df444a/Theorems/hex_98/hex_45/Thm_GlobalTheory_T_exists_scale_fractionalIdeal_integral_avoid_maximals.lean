@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_45.Thm_GlobalTheory_T_exists_scale_fractionalIdeal_integral_avoid_maximals
 -- name    : GlobalTheory.T.exists_scale_fractionalIdeal_integral_avoid_maximals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:45.750583+00:00
 -- url     : https://prove2.me/theorems/9845e31f-62ab-560c-a643-ad2e6101b5ec

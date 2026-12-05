@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_68.Thm_GlobalTheory_T_eq_zero_of_cayley_two_I_zpow_eq_one_forall
 -- name    : GlobalTheory.T.eq_zero_of_cayley_two_I_zpow_eq_one_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:27.274644+00:00
 -- url     : https://prove2.me/theorems/4868c63f-c5a9-598e-bb33-b3a5b089b06b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_SymBridge_PsiStep_joinCol_apply
 -- name    : GlobalTheory.SymBridge.PsiStep.joinCol_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:22.797265+00:00
 -- url     : https://prove2.me/theorems/d0723c4f-66d4-5a1f-8b56-bf5fc036a11e

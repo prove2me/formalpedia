@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4a.Thm_GlobalTheory_T_mem_span_tprod_of_commute_at_each_place
 -- name    : GlobalTheory.T.mem_span_tprod_of_commute_at_each_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:47.185274+00:00
 -- url     : https://prove2.me/theorems/ad4a488f-cd27-50e3-b624-cce10bae30b6

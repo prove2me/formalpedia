@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7d.Thm_GlobalTheory_GramChange_herm_sum_sum
 -- name    : GlobalTheory.GramChange.herm_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:06.246329+00:00
 -- url     : https://prove2.me/theorems/e97dc552-2eb0-5f40-aabe-e6d80bd31a73

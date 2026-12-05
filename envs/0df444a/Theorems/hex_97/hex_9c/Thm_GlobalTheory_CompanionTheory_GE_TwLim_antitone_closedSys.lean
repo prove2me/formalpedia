@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9c.Thm_GlobalTheory_CompanionTheory_GE_TwLim_antitone_closedSys
 -- name    : GlobalTheory.CompanionTheory.GE.TwLim.antitone_closedSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:50.010944+00:00
 -- url     : https://prove2.me/theorems/979c1dac-4b6f-508e-914f-073fcdcef8ab

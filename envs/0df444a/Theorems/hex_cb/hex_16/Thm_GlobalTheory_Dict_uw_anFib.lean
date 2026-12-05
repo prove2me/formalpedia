@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_16.Thm_GlobalTheory_Dict_uw_anFib
 -- name    : GlobalTheory.Dict.uw_anFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:32:00.346489+00:00
 -- url     : https://prove2.me/theorems/cb16a585-14bb-5ebb-bfbf-252e1a644ac7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_17.Thm_GlobalTheory_SmoothCyclicApprox_contDiff_expProd_entry
 -- name    : GlobalTheory.SmoothCyclicApprox.contDiff_expProd_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:59:29.156056+00:00
 -- url     : https://prove2.me/theorems/8017accd-677f-571d-ad43-0b50b5e074d9

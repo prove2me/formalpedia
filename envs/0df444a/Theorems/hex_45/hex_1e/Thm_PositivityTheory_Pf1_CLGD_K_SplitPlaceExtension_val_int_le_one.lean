@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1e.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_val_int_le_one
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.val_int_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:53:53.688693+00:00
 -- url     : https://prove2.me/theorems/451ead2a-8785-540d-88a3-3acd415071e3

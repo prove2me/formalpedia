@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e0.Thm_GlobalTheory_T_side_rational_character_data
 -- name    : GlobalTheory.T.side_rational_character_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:25.6792+00:00
 -- url     : https://prove2.me/theorems/88e06af5-fc3a-51a9-8451-1f23c9125d04

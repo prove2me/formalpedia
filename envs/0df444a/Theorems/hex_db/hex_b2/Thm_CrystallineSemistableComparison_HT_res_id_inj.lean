@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b2.Thm_CrystallineSemistableComparison_HT_res_id_inj
 -- name    : CrystallineSemistableComparison.HT.res_id_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:53.748092+00:00
 -- url     : https://prove2.me/theorems/dbb22c8b-4d52-57a5-8ccd-e82eadab6b6d

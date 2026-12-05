@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c3.Thm_GlobalTheory_T_abs_generatorRatio_eq_one_of_unitFrame_move
 -- name    : GlobalTheory.T.abs_generatorRatio_eq_one_of_unitFrame_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:23:56.633079+00:00
 -- url     : https://prove2.me/theorems/d8c332a2-e908-5f99-8359-b107a06e292b

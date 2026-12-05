@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_44.Thm_GlobalTheory_T_fockPolynomialVector_change_orthonormalBases_subst
 -- name    : GlobalTheory.T.fockPolynomialVector_change_orthonormalBases_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:20.220804+00:00
 -- url     : https://prove2.me/theorems/c5444367-f04a-5908-9344-aaeca6755d24

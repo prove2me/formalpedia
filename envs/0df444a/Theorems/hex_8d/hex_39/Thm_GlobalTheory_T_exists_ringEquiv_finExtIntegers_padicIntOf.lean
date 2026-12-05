@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_39.Thm_GlobalTheory_T_exists_ringEquiv_finExtIntegers_padicIntOf
 -- name    : GlobalTheory.T.exists_ringEquiv_finExtIntegers_padicIntOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:15.287691+00:00
 -- url     : https://prove2.me/theorems/8d390ada-9494-51fc-a2cf-897c79037fb6

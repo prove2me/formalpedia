@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ce.Thm_GlobalTheory_T_exists_level_at_each_index
 -- name    : GlobalTheory.T.exists_level_at_each_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:16.542406+00:00
 -- url     : https://prove2.me/theorems/a8ce1eb1-3262-575c-85f3-c5a60e28f74b

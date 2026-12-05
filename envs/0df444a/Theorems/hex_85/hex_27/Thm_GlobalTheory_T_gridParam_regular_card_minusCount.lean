@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_27.Thm_GlobalTheory_T_gridParam_regular_card_minusCount
 -- name    : GlobalTheory.T.gridParam_regular_card_minusCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:12.997463+00:00
 -- url     : https://prove2.me/theorems/852712c0-b7d7-5178-9920-39fe5d115606

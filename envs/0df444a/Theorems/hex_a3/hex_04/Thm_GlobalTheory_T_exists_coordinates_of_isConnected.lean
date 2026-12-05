@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_04.Thm_GlobalTheory_T_exists_coordinates_of_isConnected
 -- name    : GlobalTheory.T.exists_coordinates_of_isConnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:33:12.654246+00:00
 -- url     : https://prove2.me/theorems/a3049886-5e25-5bd4-bde9-ef28987669cc

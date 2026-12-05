@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cc.Thm_GlobalTheory_TopExt_extM_map
 -- name    : GlobalTheory.TopExt.extM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:17.186317+00:00
 -- url     : https://prove2.me/theorems/caccc780-dc7f-5929-961d-da87c19f7310

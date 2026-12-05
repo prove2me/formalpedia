@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a3.Thm_GlobalTheory_T_indefiniteUnitaryCharacter_maximalCompact_det_pow
 -- name    : GlobalTheory.T.indefiniteUnitaryCharacter_maximalCompact_det_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:24.78299+00:00
 -- url     : https://prove2.me/theorems/12a3a671-62ab-56c3-b84c-9bec455bb6b1

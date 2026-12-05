@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_80.Thm_GlobalTheory_LevelCharOrder_levEnv_chi_isOfFinOrder
 -- name    : GlobalTheory.LevelCharOrder.levEnv_chi_isOfFinOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:03:46.35486+00:00
 -- url     : https://prove2.me/theorems/8b80718c-89cf-58fc-bc19-e126052cf554

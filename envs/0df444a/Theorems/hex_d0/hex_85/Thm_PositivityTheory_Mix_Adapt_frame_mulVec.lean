@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_85.Thm_PositivityTheory_Mix_Adapt_frame_mulVec
 -- name    : PositivityTheory.Mix.Adapt.frame_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:17.03272+00:00
 -- url     : https://prove2.me/theorems/d0850872-8ef0-57aa-80e2-c5718829539a

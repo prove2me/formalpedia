@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2a.Thm_GlobalTheory_T_smith_normal_form_integral_matrix
 -- name    : GlobalTheory.T.smith_normal_form_integral_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:16.182798+00:00
 -- url     : https://prove2.me/theorems/1a2a189c-089e-54ce-8986-48713c4bd2f1

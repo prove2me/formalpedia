@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3f.Thm_GlobalTheory_SymLevelDatum_fIdx_lt
 -- name    : GlobalTheory.SymLevelDatum.fIdx_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:54.813842+00:00
 -- url     : https://prove2.me/theorems/d83fae9d-1a78-5f35-b4a6-67f1a2e3db93

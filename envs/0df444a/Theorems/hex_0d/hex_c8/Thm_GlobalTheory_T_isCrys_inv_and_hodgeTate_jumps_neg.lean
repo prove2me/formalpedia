@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c8.Thm_GlobalTheory_T_isCrys_inv_and_hodgeTate_jumps_neg
 -- name    : GlobalTheory.T.isCrys_inv_and_hodgeTate_jumps_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:17.776499+00:00
 -- url     : https://prove2.me/theorems/0dc81780-04d1-5a1c-99de-968365c159c7

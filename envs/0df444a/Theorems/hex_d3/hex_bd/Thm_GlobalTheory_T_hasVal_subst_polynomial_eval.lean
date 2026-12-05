@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bd.Thm_GlobalTheory_T_hasVal_subst_polynomial_eval
 -- name    : GlobalTheory.T.hasVal_subst_polynomial_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:13.620745+00:00
 -- url     : https://prove2.me/theorems/d3bd00e4-889b-5a4d-a8a2-14f138c030ef

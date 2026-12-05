@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6a.Thm_GlobalTheory_T_dualWeyl_schur_endomorphism
 -- name    : GlobalTheory.T.dualWeyl_schur_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:42.263536+00:00
 -- url     : https://prove2.me/theorems/236a8d2b-e5ef-5cd0-b5cb-86bf2225654b

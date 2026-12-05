@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5c.Thm_GlobalTheory_T_adjoint_action_endomorphism_weight_bound
 -- name    : GlobalTheory.T.adjoint_action_endomorphism_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:33.636734+00:00
 -- url     : https://prove2.me/theorems/235cd4f1-c440-587a-b86d-438983052ed1

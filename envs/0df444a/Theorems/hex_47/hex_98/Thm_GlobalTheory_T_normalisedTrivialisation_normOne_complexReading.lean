@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_98.Thm_GlobalTheory_T_normalisedTrivialisation_normOne_complexReading
 -- name    : GlobalTheory.T.normalisedTrivialisation_normOne_complexReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:48.475404+00:00
 -- url     : https://prove2.me/theorems/4798c8b1-4996-50c3-b1a5-6128a2bebcc5

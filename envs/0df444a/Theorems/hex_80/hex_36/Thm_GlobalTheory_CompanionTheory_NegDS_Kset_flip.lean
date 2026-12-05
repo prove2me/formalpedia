@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_36.Thm_GlobalTheory_CompanionTheory_NegDS_Kset_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.Kset_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:08.042234+00:00
 -- url     : https://prove2.me/theorems/8036f280-2530-5e92-9ed3-5fd089c15f6f

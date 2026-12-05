@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_63.Thm_GlobalTheory_WeilLevel_Bd_half_f
 -- name    : GlobalTheory.WeilLevel.Bd_half_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:12.900575+00:00
 -- url     : https://prove2.me/theorems/6e636ebe-a5d9-5ac5-853f-90b79871aa69

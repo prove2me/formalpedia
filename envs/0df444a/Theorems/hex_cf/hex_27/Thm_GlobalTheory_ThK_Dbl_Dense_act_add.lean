@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_27.Thm_GlobalTheory_ThK_Dbl_Dense_act_add
 -- name    : GlobalTheory.ThK.Dbl.Dense.act_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:37.151481+00:00
 -- url     : https://prove2.me/theorems/cf272ac6-25c5-596a-8a60-11134b96f5e4

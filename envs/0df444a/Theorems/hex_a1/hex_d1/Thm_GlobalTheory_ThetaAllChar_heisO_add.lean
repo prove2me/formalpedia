@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d1.Thm_GlobalTheory_ThetaAllChar_heisO_add
 -- name    : GlobalTheory.ThetaAllChar.heisO_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:31.172285+00:00
 -- url     : https://prove2.me/theorems/a1d161c1-fb5b-539e-906f-033ec3da64bd

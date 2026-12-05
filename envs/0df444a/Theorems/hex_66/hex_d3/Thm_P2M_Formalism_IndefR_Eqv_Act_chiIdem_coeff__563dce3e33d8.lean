@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d3.Thm_P2M_Formalism_IndefR_Eqv_Act_chiIdem_coeff__563dce3e33d8
 -- name    : P2M_Formalism_IndefR_Eqv_Act_chiIdem_coeff__563dce3e33d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:13.596015+00:00
 -- url     : https://prove2.me/theorems/66d36b3f-647c-5d1c-910c-ab7d040cd0a1

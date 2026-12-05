@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3d.Thm_GlobalTheory_SgnFun_inv_neg_sq
 -- name    : GlobalTheory.SgnFun.inv_neg_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:08.593257+00:00
 -- url     : https://prove2.me/theorems/3c3dbbc4-25b7-59cc-85c4-8c102e9de190

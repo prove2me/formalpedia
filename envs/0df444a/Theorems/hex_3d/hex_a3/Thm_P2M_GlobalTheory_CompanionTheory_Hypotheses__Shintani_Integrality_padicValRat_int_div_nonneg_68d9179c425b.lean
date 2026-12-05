@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a3.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_padicValRat_int_div_nonneg_68d9179c425b
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_padicValRat_int_div_nonneg_68d9179c425b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:51:05.324476+00:00
 -- url     : https://prove2.me/theorems/3da36bad-a28e-5991-91d5-0d81c63e2277

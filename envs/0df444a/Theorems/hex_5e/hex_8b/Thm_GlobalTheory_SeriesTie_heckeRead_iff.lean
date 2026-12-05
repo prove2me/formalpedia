@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8b.Thm_GlobalTheory_SeriesTie_heckeRead_iff
 -- name    : GlobalTheory.SeriesTie.heckeRead_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:40.784706+00:00
 -- url     : https://prove2.me/theorems/5e8ba5c3-9614-5435-a6cb-7ace160632c3

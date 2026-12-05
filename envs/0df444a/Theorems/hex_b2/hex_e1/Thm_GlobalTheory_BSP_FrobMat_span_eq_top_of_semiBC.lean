@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e1.Thm_GlobalTheory_BSP_FrobMat_span_eq_top_of_semiBC
 -- name    : GlobalTheory.BSP.FrobMat.span_eq_top_of_semiBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:29.009361+00:00
 -- url     : https://prove2.me/theorems/b2e19b48-2efd-54c7-a274-cfbeb40ea1b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fa.Thm_GlobalTheory_T_support_parahoricBiTransforming_doubleCosets
 -- name    : GlobalTheory.T.support_parahoricBiTransforming_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:01.774931+00:00
 -- url     : https://prove2.me/theorems/60fa03b5-8529-5121-a491-9ffda48dd6cf

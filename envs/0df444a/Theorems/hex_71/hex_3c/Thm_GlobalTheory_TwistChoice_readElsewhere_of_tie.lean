@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3c.Thm_GlobalTheory_TwistChoice_readElsewhere_of_tie
 -- name    : GlobalTheory.TwistChoice.readElsewhere_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:38.62985+00:00
 -- url     : https://prove2.me/theorems/713c46ad-407f-5771-a79c-a0c66bf0278c

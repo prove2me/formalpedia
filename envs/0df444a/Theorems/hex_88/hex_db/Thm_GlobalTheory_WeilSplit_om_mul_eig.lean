@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_db.Thm_GlobalTheory_WeilSplit_om_mul_eig
 -- name    : GlobalTheory.WeilSplit.om_mul_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:45.964156+00:00
 -- url     : https://prove2.me/theorems/88db37e9-bc69-55f1-9f11-e712fb1e8f14

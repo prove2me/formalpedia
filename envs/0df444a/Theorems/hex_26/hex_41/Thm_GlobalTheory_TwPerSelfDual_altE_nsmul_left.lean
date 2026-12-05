@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_41.Thm_GlobalTheory_TwPerSelfDual_altE_nsmul_left
 -- name    : GlobalTheory.TwPerSelfDual.altE_nsmul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:11.999481+00:00
 -- url     : https://prove2.me/theorems/2641989f-f3c9-526f-b4bd-a5fa65f111ee

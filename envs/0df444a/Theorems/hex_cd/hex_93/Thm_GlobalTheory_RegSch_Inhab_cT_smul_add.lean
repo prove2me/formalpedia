@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_93.Thm_GlobalTheory_RegSch_Inhab_cT_smul_add
 -- name    : GlobalTheory.RegSch.Inhab.cT_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:35.465394+00:00
 -- url     : https://prove2.me/theorems/cd93b46d-8772-5bad-be50-5f3e8d2b6a4d

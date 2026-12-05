@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cd.Thm_GlobalTheory_T_exists_compactType_in_compactStable_submodule
 -- name    : GlobalTheory.T.exists_compactType_in_compactStable_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:23.786429+00:00
 -- url     : https://prove2.me/theorems/afcde6e0-7193-5d11-b050-f6dada7f8e18

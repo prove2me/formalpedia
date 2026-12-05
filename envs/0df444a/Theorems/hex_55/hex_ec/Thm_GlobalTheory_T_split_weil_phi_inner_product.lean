@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ec.Thm_GlobalTheory_T_split_weil_phi_inner_product
 -- name    : GlobalTheory.T.split_weil_phi_inner_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:51.02869+00:00
 -- url     : https://prove2.me/theorems/55ec4e45-f3bc-5b94-90c1-6a642fca253d

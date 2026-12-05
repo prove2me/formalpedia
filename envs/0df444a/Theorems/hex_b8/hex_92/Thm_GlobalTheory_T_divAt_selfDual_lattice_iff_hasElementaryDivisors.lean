@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_92.Thm_GlobalTheory_T_divAt_selfDual_lattice_iff_hasElementaryDivisors
 -- name    : GlobalTheory.T.divAt_selfDual_lattice_iff_hasElementaryDivisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:28:51.258583+00:00
 -- url     : https://prove2.me/theorems/b8922563-27a2-5a1b-9aa4-6840d72eb9c5

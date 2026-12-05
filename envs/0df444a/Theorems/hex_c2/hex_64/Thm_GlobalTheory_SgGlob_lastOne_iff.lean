@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_64.Thm_GlobalTheory_SgGlob_lastOne_iff
 -- name    : GlobalTheory.SgGlob.lastOne_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:35.871433+00:00
 -- url     : https://prove2.me/theorems/c2640512-6b3a-5be5-a2b3-eb2ea275d69d

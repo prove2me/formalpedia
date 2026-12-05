@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_25.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_gram_inv_smul
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.gram_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:18.091384+00:00
 -- url     : https://prove2.me/theorems/29257cce-46f7-5993-af29-eb6fd26f7c48

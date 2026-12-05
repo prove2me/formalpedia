@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_91.Thm_GlobalTheory_T_integral_gl_reduction_mod_prime
 -- name    : GlobalTheory.T.integral_gl_reduction_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:19.798545+00:00
 -- url     : https://prove2.me/theorems/d4910fa3-2dd4-5d89-acae-43d5aef7bbb0

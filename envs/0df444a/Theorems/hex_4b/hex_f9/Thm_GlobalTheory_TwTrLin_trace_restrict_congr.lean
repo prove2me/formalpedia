@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f9.Thm_GlobalTheory_TwTrLin_trace_restrict_congr
 -- name    : GlobalTheory.TwTrLin.trace_restrict_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:11.800031+00:00
 -- url     : https://prove2.me/theorems/4bf9be37-a1a5-5a19-9d0a-2c02b11aec8d

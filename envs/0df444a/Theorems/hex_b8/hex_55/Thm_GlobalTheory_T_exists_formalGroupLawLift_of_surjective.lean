@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_55.Thm_GlobalTheory_T_exists_formalGroupLawLift_of_surjective
 -- name    : GlobalTheory.T.exists_formalGroupLawLift_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:54.9252+00:00
 -- url     : https://prove2.me/theorems/b8557687-d600-5ba7-8730-7dc131dde085

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7e.Thm_GlobalTheory_T_placeInvariantForm_kills_vanishing_schwartzBruhat
 -- name    : GlobalTheory.T.placeInvariantForm_kills_vanishing_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:07.356386+00:00
 -- url     : https://prove2.me/theorems/507effb9-9484-53aa-925d-66618b312f18

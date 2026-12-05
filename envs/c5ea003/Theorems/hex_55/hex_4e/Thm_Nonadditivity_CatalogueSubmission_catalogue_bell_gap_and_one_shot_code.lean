@@ -5,7 +5,7 @@
 -- created : 2026-12-04T21:07:38.476491+00:00
 -- url     : https://prove2.me/theorems/554e4ea0-7d5b-5c2b-bc76-b9b062b2f12a
 -- title:
---   The deterministic Bell advantage and one-shot code
+--   Extensive superadditivity of the classical capacity of quantum channels
 -- statement:
 --   Fix a prime $p$ with $\ln p\ge336$. Use starting width $b_*=p^2+1$ and any even $m$ at least the square of the catalogue period at that width. The catalogue specifies a single pair of channels. A Bell encoding and measurement on one joint use yield at least $C(P)+C(Q)+m/(2p)$ bits, even when the two separate blocklengths are optimized independently. The same margin lower-bounds the classical-capacity gap, the one-use Holevo gap, and the minimum-output-entropy drop. The last two quantities coincide.
 --

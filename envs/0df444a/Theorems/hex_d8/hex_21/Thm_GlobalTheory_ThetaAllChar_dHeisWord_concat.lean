@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_21.Thm_GlobalTheory_ThetaAllChar_dHeisWord_concat
 -- name    : GlobalTheory.ThetaAllChar.dHeisWord_concat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:32.679547+00:00
 -- url     : https://prove2.me/theorems/d821c2ef-46f3-560a-89bb-a4f346222dc9

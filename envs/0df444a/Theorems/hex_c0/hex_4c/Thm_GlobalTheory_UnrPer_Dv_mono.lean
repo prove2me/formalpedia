@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4c.Thm_GlobalTheory_UnrPer_Dv_mono
 -- name    : GlobalTheory.UnrPer.Dv_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:24.932098+00:00
 -- url     : https://prove2.me/theorems/c04cb0f5-c32e-54f1-8288-9126bb70ed90

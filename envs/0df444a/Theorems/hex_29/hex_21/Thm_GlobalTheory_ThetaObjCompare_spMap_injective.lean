@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_21.Thm_GlobalTheory_ThetaObjCompare_spMap_injective
 -- name    : GlobalTheory.ThetaObjCompare.spMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:12.947329+00:00
 -- url     : https://prove2.me/theorems/29216be8-2856-564b-a27c-1607e5cfaec6

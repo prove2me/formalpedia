@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_05.Thm_GlobalTheory_T_exists_normalForm_arcDatum_framedPoint_rootOfUnity
 -- name    : GlobalTheory.T.exists_normalForm_arcDatum_framedPoint_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:13.922616+00:00
 -- url     : https://prove2.me/theorems/4b05e99f-5880-5903-a13b-085119302c3b

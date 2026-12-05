@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_80.Thm_GlobalTheory_SemiTwist_cocR_add_left
 -- name    : GlobalTheory.SemiTwist.cocR_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:54:38.728217+00:00
 -- url     : https://prove2.me/theorems/5a80bd27-52e1-522b-b723-437d110b1517

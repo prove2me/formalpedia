@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d1.Thm_GlobalTheory_TopExt_extM_mul
 -- name    : GlobalTheory.TopExt.extM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:47.323263+00:00
 -- url     : https://prove2.me/theorems/1ad1710d-2f66-5c94-9b08-2a8c070af5d8

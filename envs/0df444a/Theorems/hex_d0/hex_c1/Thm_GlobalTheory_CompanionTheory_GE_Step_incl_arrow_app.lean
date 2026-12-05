@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c1.Thm_GlobalTheory_CompanionTheory_GE_Step_incl_arrow_app
 -- name    : GlobalTheory.CompanionTheory.GE.Step.incl_arrow_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:31.134602+00:00
 -- url     : https://prove2.me/theorems/d0c18a2b-ff01-5de7-8720-ef1992f87493

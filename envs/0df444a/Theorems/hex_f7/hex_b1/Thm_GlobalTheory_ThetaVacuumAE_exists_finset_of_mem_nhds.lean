@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b1.Thm_GlobalTheory_ThetaVacuumAE_exists_finset_of_mem_nhds
 -- name    : GlobalTheory.ThetaVacuumAE.exists_finset_of_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:28.265+00:00
 -- url     : https://prove2.me/theorems/f7b125e2-a6bb-5f73-a794-b2a2b7357d7f

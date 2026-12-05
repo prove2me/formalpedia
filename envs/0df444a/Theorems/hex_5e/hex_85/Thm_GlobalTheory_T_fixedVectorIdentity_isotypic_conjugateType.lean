@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_85.Thm_GlobalTheory_T_fixedVectorIdentity_isotypic_conjugateType
 -- name    : GlobalTheory.T.fixedVectorIdentity_isotypic_conjugateType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:11.806886+00:00
 -- url     : https://prove2.me/theorems/5e8578c5-62a4-565c-b93b-83578b564a84

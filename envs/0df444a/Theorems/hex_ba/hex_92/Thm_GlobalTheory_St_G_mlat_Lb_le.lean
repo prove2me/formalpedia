@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_92.Thm_GlobalTheory_St_G_mlat_Lb_le
 -- name    : GlobalTheory.St.G.mlat_Lb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:52.048935+00:00
 -- url     : https://prove2.me/theorems/ba928f54-3547-5230-bd44-f71c056ef119

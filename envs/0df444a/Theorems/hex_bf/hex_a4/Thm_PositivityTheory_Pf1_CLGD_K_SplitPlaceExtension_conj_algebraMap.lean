@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a4.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_conj_algebraMap
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.conj_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:58.928494+00:00
 -- url     : https://prove2.me/theorems/bfa4c11d-213c-595c-b352-2e2fde17f0a5

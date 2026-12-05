@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3a.Thm_GlobalTheory_ThK_UnipDom_RatCentral_form_swap
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:51.221474+00:00
 -- url     : https://prove2.me/theorems/f83a630d-e71f-5c65-a4cc-5b23deedf21a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4e.Thm_GlobalTheory_CompanionTheory_RapidDecay_cone_anti
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.cone_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:55.138509+00:00
 -- url     : https://prove2.me/theorems/964ed81e-7250-54b9-a51d-e3841a80dbe7

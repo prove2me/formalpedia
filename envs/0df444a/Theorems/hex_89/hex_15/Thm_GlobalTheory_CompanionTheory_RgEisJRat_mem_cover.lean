@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_15.Thm_GlobalTheory_CompanionTheory_RgEisJRat_mem_cover
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.mem_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:50:33.294633+00:00
 -- url     : https://prove2.me/theorems/891574b8-38b5-5420-ad6b-ef0afacf2340

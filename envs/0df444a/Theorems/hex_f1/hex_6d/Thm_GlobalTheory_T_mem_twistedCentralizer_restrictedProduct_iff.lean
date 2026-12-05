@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6d.Thm_GlobalTheory_T_mem_twistedCentralizer_restrictedProduct_iff
 -- name    : GlobalTheory.T.mem_twistedCentralizer_restrictedProduct_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:52:11.66649+00:00
 -- url     : https://prove2.me/theorems/f16db90c-2235-5306-bdec-01380ab5eb48

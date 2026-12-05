@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_51.Thm_GlobalTheory_T_exists_finiteGroupIdentification_fixedPlaces
 -- name    : GlobalTheory.T.exists_finiteGroupIdentification_fixedPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:38.405513+00:00
 -- url     : https://prove2.me/theorems/03515274-715c-5e33-8bf1-6714115ce420

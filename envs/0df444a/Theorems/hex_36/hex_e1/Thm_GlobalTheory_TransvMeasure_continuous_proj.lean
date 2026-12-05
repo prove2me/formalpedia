@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e1.Thm_GlobalTheory_TransvMeasure_continuous_proj
 -- name    : GlobalTheory.TransvMeasure.continuous_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:11.15697+00:00
 -- url     : https://prove2.me/theorems/36e1fe91-53da-58d1-902f-f3417fff10f9

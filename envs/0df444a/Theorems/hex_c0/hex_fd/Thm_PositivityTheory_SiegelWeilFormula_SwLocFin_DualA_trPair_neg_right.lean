@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fd.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_trPair_neg_right
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.trPair_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:29.069398+00:00
 -- url     : https://prove2.me/theorems/c0fdfe42-5bf7-52d7-b197-376c521a3f4d

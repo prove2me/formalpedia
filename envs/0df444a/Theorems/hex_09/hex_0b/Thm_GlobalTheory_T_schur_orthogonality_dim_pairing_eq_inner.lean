@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_T_schur_orthogonality_dim_pairing_eq_inner
 -- name    : GlobalTheory.T.schur_orthogonality_dim_pairing_eq_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:25:50.822681+00:00
 -- url     : https://prove2.me/theorems/090b695b-2440-5eb8-a938-1ac7bbb74f60

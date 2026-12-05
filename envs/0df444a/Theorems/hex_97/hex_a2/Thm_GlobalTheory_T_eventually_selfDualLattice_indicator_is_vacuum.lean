@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a2.Thm_GlobalTheory_T_eventually_selfDualLattice_indicator_is_vacuum
 -- name    : GlobalTheory.T.eventually_selfDualLattice_indicator_is_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:07:57.628385+00:00
 -- url     : https://prove2.me/theorems/97a2235c-42cd-54e1-91c8-84e3d7e3f2fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0e.Thm_GlobalTheory_TermLat_prF_es_self
 -- name    : GlobalTheory.TermLat.prF_es_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:49.503414+00:00
 -- url     : https://prove2.me/theorems/ac0e19ed-53b3-505d-bd80-84378968b999

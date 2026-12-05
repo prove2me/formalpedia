@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_49.Thm_GlobalTheory_ConjRefChar_tauE_injective
 -- name    : GlobalTheory.ConjRefChar.tauE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:02.087053+00:00
 -- url     : https://prove2.me/theorems/df498a38-ccf0-552f-9ab4-7150b725f0df

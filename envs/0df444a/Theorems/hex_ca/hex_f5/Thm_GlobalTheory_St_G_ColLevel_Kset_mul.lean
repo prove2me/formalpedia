@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f5.Thm_GlobalTheory_St_G_ColLevel_Kset_mul
 -- name    : GlobalTheory.St.G.ColLevel.Kset_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:19.809255+00:00
 -- url     : https://prove2.me/theorems/caf5b3a1-64bb-516a-b6b8-56dacee3669a

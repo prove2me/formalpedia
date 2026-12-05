@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a6.Thm_GlobalTheory_GaugeEx_XbetaScale_units_fv
 -- name    : GlobalTheory.GaugeEx.XbetaScale.units_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:41.202+00:00
 -- url     : https://prove2.me/theorems/4ea68415-02cb-5b2e-869e-7b3fa53b8a5b

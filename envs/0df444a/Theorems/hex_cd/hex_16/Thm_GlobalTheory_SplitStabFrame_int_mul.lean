@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_16.Thm_GlobalTheory_SplitStabFrame_int_mul
 -- name    : GlobalTheory.SplitStabFrame.int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:01.033663+00:00
 -- url     : https://prove2.me/theorems/cd16ab5b-44b7-5998-951d-b65ff20203d4

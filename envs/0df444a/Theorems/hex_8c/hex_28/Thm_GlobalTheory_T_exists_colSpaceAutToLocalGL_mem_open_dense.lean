@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_28.Thm_GlobalTheory_T_exists_colSpaceAutToLocalGL_mem_open_dense
 -- name    : GlobalTheory.T.exists_colSpaceAutToLocalGL_mem_open_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:01.26125+00:00
 -- url     : https://prove2.me/theorems/8c28e08c-1fbb-5f8f-bbc4-f2a18b4f92f2

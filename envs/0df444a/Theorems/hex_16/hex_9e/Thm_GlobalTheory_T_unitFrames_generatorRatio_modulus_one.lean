@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9e.Thm_GlobalTheory_T_unitFrames_generatorRatio_modulus_one
 -- name    : GlobalTheory.T.unitFrames_generatorRatio_modulus_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:03.978767+00:00
 -- url     : https://prove2.me/theorems/169ee76f-bd8a-5e94-9862-f75967f37d76

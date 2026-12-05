@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e8.Thm_GlobalTheory_IntTerm_Term_Rep_at_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.at_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:58.667484+00:00
 -- url     : https://prove2.me/theorems/2ee8b6d2-cdad-5ecc-ae74-0ec931ed8796

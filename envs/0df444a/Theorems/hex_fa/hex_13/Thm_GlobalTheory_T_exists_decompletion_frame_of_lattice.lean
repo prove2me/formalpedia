@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_13.Thm_GlobalTheory_T_exists_decompletion_frame_of_lattice
 -- name    : GlobalTheory.T.exists_decompletion_frame_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:25.898911+00:00
 -- url     : https://prove2.me/theorems/fa13d8b9-29df-5294-9b35-c7431b4ab730

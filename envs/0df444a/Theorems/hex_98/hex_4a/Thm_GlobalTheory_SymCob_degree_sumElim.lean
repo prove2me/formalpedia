@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4a.Thm_GlobalTheory_SymCob_degree_sumElim
 -- name    : GlobalTheory.SymCob.degree_sumElim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:23:04.496024+00:00
 -- url     : https://prove2.me/theorems/984a42a3-eaf7-56cb-99e5-11c4b056a181

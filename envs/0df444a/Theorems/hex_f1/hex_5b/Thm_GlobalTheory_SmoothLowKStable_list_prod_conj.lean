@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5b.Thm_GlobalTheory_SmoothLowKStable_list_prod_conj
 -- name    : GlobalTheory.SmoothLowKStable.list_prod_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:20.38722+00:00
 -- url     : https://prove2.me/theorems/f15b53b6-55c2-58d5-8f2c-dfb83faad1db

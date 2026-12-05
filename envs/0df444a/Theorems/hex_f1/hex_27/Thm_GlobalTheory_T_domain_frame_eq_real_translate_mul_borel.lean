@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_27.Thm_GlobalTheory_T_domain_frame_eq_real_translate_mul_borel
 -- name    : GlobalTheory.T.domain_frame_eq_real_translate_mul_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:47.160743+00:00
 -- url     : https://prove2.me/theorems/f1270352-b297-58c3-b9d2-1f75ceaf472b

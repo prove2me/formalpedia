@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_82.Thm_GlobalTheory_UnipFin_mulVec_flag
 -- name    : GlobalTheory.UnipFin.mulVec_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:17.003106+00:00
 -- url     : https://prove2.me/theorems/ed8285cd-c043-509d-b46e-5d237cf15185

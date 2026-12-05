@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a9.Thm_GroundTheory_Automorphic_GJStandardL_ringInverse_eq_infInv
 -- name    : GroundTheory.Automorphic.GJStandardL.ringInverse_eq_infInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:55.033646+00:00
 -- url     : https://prove2.me/theorems/67a90900-cd24-50f9-83c3-0d6bc4df218a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4a.Thm_GlobalTheory_T_frobeniusStickelberger_taylor_defect_eq_zero
 -- name    : GlobalTheory.T.frobeniusStickelberger_taylor_defect_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:17.121308+00:00
 -- url     : https://prove2.me/theorems/5b4a5af5-02c8-5c9b-afd6-c5693c5d1653

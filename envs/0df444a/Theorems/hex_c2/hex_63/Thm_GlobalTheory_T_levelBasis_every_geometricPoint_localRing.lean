@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_63.Thm_GlobalTheory_T_levelBasis_every_geometricPoint_localRing
 -- name    : GlobalTheory.T.levelBasis_every_geometricPoint_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:26.409434+00:00
 -- url     : https://prove2.me/theorems/c263110a-ec36-58e9-a280-66cd68501ffd

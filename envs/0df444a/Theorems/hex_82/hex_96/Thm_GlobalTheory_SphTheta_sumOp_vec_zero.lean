@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_96.Thm_GlobalTheory_SphTheta_sumOp_vec_zero
 -- name    : GlobalTheory.SphTheta.sumOp_vec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:08.583641+00:00
 -- url     : https://prove2.me/theorems/8296b92a-47f9-588a-91e5-d770d930402c

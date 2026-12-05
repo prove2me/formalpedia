@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_36.Thm_GlobalTheory_TwU_basePt_hatStab
 -- name    : GlobalTheory.TwU.basePt_hatStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:12.376502+00:00
 -- url     : https://prove2.me/theorems/7836795c-2720-5b63-9194-65f9092139c7

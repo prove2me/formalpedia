@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_17.Thm_GlobalTheory_T_exists_open_principal_congruence_finitely_many_primes
 -- name    : GlobalTheory.T.exists_open_principal_congruence_finitely_many_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:16:04.094545+00:00
 -- url     : https://prove2.me/theorems/4817044c-c7ea-515f-a449-aeb1cb6207c0

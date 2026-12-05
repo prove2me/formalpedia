@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d1.Thm_GlobalTheory_T_inertLocal_mem_localUnitaryGroup
 -- name    : GlobalTheory.T.inertLocal_mem_localUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:47.683297+00:00
 -- url     : https://prove2.me/theorems/53d13c71-4efb-5f63-b3fd-65621abc199c

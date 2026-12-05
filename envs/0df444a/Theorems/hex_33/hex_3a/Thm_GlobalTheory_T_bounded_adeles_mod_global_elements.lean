@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3a.Thm_GlobalTheory_T_bounded_adeles_mod_global_elements
 -- name    : GlobalTheory.T.bounded_adeles_mod_global_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:02.542336+00:00
 -- url     : https://prove2.me/theorems/333a74a0-87ad-56b8-9151-d762b19d9d76

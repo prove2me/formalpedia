@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ec.Thm_GlobalTheory_T_presentation_closed_under_bounded_combination
 -- name    : GlobalTheory.T.presentation_closed_under_bounded_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:30.744374+00:00
 -- url     : https://prove2.me/theorems/f6ec5be0-967f-5899-942e-f46ad264c653

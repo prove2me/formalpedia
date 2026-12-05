@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_92.Thm_GlobalTheory_ArchRec_Lift_equiv_iff
 -- name    : GlobalTheory.ArchRec.Lift.equiv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:11:03.557586+00:00
 -- url     : https://prove2.me/theorems/2e92126c-b1fb-504f-9795-5b5723a7813e

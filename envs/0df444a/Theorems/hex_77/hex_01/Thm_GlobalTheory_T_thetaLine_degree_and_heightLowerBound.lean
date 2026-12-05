@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_01.Thm_GlobalTheory_T_thetaLine_degree_and_heightLowerBound
 -- name    : GlobalTheory.T.thetaLine_degree_and_heightLowerBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:03.943955+00:00
 -- url     : https://prove2.me/theorems/77010223-8134-53d0-ad57-d2a2458f9658

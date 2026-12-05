@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bb.Thm_GlobalTheory_SpecialisationPts_specializes_iff_basicOpen
 -- name    : GlobalTheory.SpecialisationPts.specializes_iff_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:44.105853+00:00
 -- url     : https://prove2.me/theorems/1ebb883a-0a3f-5a49-aecc-e5e9df21d675

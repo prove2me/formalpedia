@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ac.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_map_det_bc
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.map_det_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:43.526786+00:00
 -- url     : https://prove2.me/theorems/37acf219-ba98-5bab-a2e5-a82120dd15c4

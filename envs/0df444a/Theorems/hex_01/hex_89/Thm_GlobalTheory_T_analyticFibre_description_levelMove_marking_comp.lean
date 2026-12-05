@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_89.Thm_GlobalTheory_T_analyticFibre_description_levelMove_marking_comp
 -- name    : GlobalTheory.T.analyticFibre_description_levelMove_marking_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:50.436477+00:00
 -- url     : https://prove2.me/theorems/0189a51a-e142-571a-b2d1-0e75b7a9b792

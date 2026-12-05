@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f9.Thm_GroundTheory_Global_DirichletHecke_toZModPow_eq_one_of_norm_le
 -- name    : GroundTheory.Global.DirichletHecke.toZModPow_eq_one_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:49.205471+00:00
 -- url     : https://prove2.me/theorems/39f9149c-bf02-55ba-acc4-314ca82992df

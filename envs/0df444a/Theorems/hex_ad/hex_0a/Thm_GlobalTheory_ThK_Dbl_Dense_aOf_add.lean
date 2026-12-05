@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0a.Thm_GlobalTheory_ThK_Dbl_Dense_aOf_add
 -- name    : GlobalTheory.ThK.Dbl.Dense.aOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:27.647278+00:00
 -- url     : https://prove2.me/theorems/ad0a0c4f-ad5c-5bbf-9d95-0f8deb3c2006

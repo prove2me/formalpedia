@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3b.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_satEig_top
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.satEig_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:05.258532+00:00
 -- url     : https://prove2.me/theorems/ec3bfcb2-282e-5fbe-b7d3-512166e48cc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_18.Thm_GlobalTheory_T_mem_maximalCompactUnitary_of_splitPlaceLift
 -- name    : GlobalTheory.T.mem_maximalCompactUnitary_of_splitPlaceLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:22.07444+00:00
 -- url     : https://prove2.me/theorems/17184082-6f4d-508f-a7db-c468ab0d1196

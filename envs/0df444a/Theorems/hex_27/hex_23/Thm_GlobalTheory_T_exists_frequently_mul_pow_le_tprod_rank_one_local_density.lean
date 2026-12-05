@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_23.Thm_GlobalTheory_T_exists_frequently_mul_pow_le_tprod_rank_one_local_density
 -- name    : GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:05:08.928124+00:00
 -- url     : https://prove2.me/theorems/27231ee4-3baf-5f5b-8374-46f687f7bb4d

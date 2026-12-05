@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_62.Thm_GlobalTheory_T_hodge_cpt_finite_extension
 -- name    : GlobalTheory.T.hodge_cpt_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:15.250872+00:00
 -- url     : https://prove2.me/theorems/f262fe38-94d0-52d0-a134-6f542d21e142

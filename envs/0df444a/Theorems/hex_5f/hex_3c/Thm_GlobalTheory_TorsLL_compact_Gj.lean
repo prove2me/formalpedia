@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3c.Thm_GlobalTheory_TorsLL_compact_Gj
 -- name    : GlobalTheory.TorsLL.compact_Gj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:37.761889+00:00
 -- url     : https://prove2.me/theorems/5f3cb9c9-ea1d-5f02-9938-5bdfe926ba9a

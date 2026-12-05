@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a1.Thm_GlobalTheory_ThK_UnipDom_RatPt_fm_smul_right
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.fm_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:28.392814+00:00
 -- url     : https://prove2.me/theorems/0da13be5-bd92-5475-b6b6-cb16aee573d9

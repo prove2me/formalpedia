@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f0.Thm_UpperTheory_Lit_Bur_BurPos_tz_last
 -- name    : UpperTheory.Lit.Bur.BurPos.tz_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:24:16.495629+00:00
 -- url     : https://prove2.me/theorems/6cf0f65f-7621-50e0-9a8b-635508f31295

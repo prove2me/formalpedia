@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_48.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_lu_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.lu_holds
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T12:58:31.992374+00:00
 -- url     : https://prove2.me/theorems/1648e1e6-b8bc-4607-a9f7-2a2e75942295

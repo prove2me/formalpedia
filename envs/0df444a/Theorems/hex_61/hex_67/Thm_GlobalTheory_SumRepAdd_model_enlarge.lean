@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_67.Thm_GlobalTheory_SumRepAdd_model_enlarge
 -- name    : GlobalTheory.SumRepAdd.model_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:45.734951+00:00
 -- url     : https://prove2.me/theorems/6167f005-1257-5fd2-aca8-c88852cbba07

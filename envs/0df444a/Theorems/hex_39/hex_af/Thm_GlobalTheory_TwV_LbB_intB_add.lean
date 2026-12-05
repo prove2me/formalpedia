@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_af.Thm_GlobalTheory_TwV_LbB_intB_add
 -- name    : GlobalTheory.TwV.LbB.intB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:11.644052+00:00
 -- url     : https://prove2.me/theorems/39afb1c1-d007-5ff7-a32c-8ca229316ccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_87.Thm_GlobalTheory_T_archimedean_weil_line_intertwines_heisenberg_right
 -- name    : GlobalTheory.T.archimedean_weil_line_intertwines_heisenberg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:41:48.58149+00:00
 -- url     : https://prove2.me/theorems/6c87c4d0-5527-5e37-a855-3cd917b9b96c

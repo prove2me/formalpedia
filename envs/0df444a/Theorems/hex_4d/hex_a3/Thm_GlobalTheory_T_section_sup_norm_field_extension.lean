@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a3.Thm_GlobalTheory_T_section_sup_norm_field_extension
 -- name    : GlobalTheory.T.section_sup_norm_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:16.633983+00:00
 -- url     : https://prove2.me/theorems/4da3c30b-e240-5174-9c80-5c1a8028e71c

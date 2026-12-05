@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_56.Thm_GlobalTheory_FlagAnti_swapAt_swapAt
 -- name    : GlobalTheory.FlagAnti.swapAt_swapAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:41.619515+00:00
 -- url     : https://prove2.me/theorems/8b56a824-a1b2-5888-8955-97a9a4a78b90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6b.Thm_GlobalTheory_St_G_Stabk_ic_zero
 -- name    : GlobalTheory.St.G.Stabk.ic_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:11.555276+00:00
 -- url     : https://prove2.me/theorems/636bd97b-b533-59ad-9d85-c7dfe8fd1b36

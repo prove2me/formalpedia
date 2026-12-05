@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fd.Thm_GlobalTheory_SWQ_PoissonSum_Bd_neg_right
 -- name    : GlobalTheory.SWQ.PoissonSum.Bd_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:55.771786+00:00
 -- url     : https://prove2.me/theorems/a3fd6881-f8cf-5417-95e7-7ba7d126886e

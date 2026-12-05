@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_27.Thm_GlobalTheory_T_hermitian_amplitude_mass_product_structure
 -- name    : GlobalTheory.T.hermitian_amplitude_mass_product_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:38:20.525484+00:00
 -- url     : https://prove2.me/theorems/d727069b-7251-54da-9bbc-67908f6dd993

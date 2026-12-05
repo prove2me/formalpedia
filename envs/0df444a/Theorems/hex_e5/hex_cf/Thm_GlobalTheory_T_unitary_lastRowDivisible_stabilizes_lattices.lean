@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cf.Thm_GlobalTheory_T_unitary_lastRowDivisible_stabilizes_lattices
 -- name    : GlobalTheory.T.unitary_lastRowDivisible_stabilizes_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:41.140263+00:00
 -- url     : https://prove2.me/theorems/e5cf92c0-091c-5241-ad00-6284443de0ff

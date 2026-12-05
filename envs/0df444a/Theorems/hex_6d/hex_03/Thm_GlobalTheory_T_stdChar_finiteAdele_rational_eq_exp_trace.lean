@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_03.Thm_GlobalTheory_T_stdChar_finiteAdele_rational_eq_exp_trace
 -- name    : GlobalTheory.T.stdChar_finiteAdele_rational_eq_exp_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:29.162508+00:00
 -- url     : https://prove2.me/theorems/6d03eb18-b44f-56d2-8f7f-7244715e9ead

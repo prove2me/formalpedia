@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_78.Thm_GlobalTheory_T_isEval_comul_assoc_of_isEval
 -- name    : GlobalTheory.T.isEval_comul_assoc_of_isEval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:34.261735+00:00
 -- url     : https://prove2.me/theorems/62783e84-4185-5288-af8a-c7a9063b902d

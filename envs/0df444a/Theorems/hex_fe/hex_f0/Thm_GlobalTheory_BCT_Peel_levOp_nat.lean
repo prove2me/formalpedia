@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f0.Thm_GlobalTheory_BCT_Peel_levOp_nat
 -- name    : GlobalTheory.BCT.Peel.levOp_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:40.016649+00:00
 -- url     : https://prove2.me/theorems/fef0836e-22cb-5c9d-bf28-b95eac199f4f

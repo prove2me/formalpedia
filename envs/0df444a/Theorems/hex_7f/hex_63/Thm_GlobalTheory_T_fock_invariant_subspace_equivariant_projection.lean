@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_63.Thm_GlobalTheory_T_fock_invariant_subspace_equivariant_projection
 -- name    : GlobalTheory.T.fock_invariant_subspace_equivariant_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:36.408288+00:00
 -- url     : https://prove2.me/theorems/7f633106-19fb-514b-9451-dbfacafa6274

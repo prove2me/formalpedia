@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d6.Thm_GlobalTheory_GenFiniteComp_isField_stalk_apply
 -- name    : GlobalTheory.GenFiniteComp.isField_stalk_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:22.787485+00:00
 -- url     : https://prove2.me/theorems/f3d6e937-dede-5ca6-bba7-1df67a57b324

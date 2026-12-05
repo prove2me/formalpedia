@@ -94360,10 +94360,10 @@
 {"parent": "GroundTheory.Arith.Abelian.card_torsionBy_prime_eq_one_or_eq", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_Supersingular", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.Abelian.card_torsionBy_prime_eq_one_or_eq", "child": "GroundTheory_ArithmeticGeometry_AbelianVarieties_DualIsogenyExists", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k1458", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConvergesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConverges", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConvergesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RankOneLocalDensitiesProductConverges", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_frequently_mul_pow_le_tprod_rank_one_local_density", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertTrivial.Gen.intU", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsRealSpanEqConjFixedPrimeMulRelNormStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertTrivial.Gen.intU", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertTrivial.Gen.intU", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsPrimeNatCastMem", "via": ["solution", "statement"]}

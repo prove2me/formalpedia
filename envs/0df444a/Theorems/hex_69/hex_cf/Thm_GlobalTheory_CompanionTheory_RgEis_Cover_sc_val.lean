@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cf.Thm_GlobalTheory_CompanionTheory_RgEis_Cover_sc_val
 -- name    : GlobalTheory.CompanionTheory.RgEis.Cover.sc_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:07:09.328677+00:00
 -- url     : https://prove2.me/theorems/69cf08dd-8f06-5a4c-b5ce-377229e7a6d9

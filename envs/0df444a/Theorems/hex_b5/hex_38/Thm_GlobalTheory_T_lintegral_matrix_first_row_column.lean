@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_38.Thm_GlobalTheory_T_lintegral_matrix_first_row_column
 -- name    : GlobalTheory.T.lintegral_matrix_first_row_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:02.979626+00:00
 -- url     : https://prove2.me/theorems/b538be31-df4e-51aa-9093-3271a0967f7a

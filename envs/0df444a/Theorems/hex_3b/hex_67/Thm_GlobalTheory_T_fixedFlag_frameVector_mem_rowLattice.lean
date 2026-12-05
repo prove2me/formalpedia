@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_67.Thm_GlobalTheory_T_fixedFlag_frameVector_mem_rowLattice
 -- name    : GlobalTheory.T.fixedFlag_frameVector_mem_rowLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:02.520985+00:00
 -- url     : https://prove2.me/theorems/3b673c12-e6b5-5fc0-bbf6-1e916d90ae56

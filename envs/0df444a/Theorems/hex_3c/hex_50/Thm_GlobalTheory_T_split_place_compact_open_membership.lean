@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_50.Thm_GlobalTheory_T_split_place_compact_open_membership
 -- name    : GlobalTheory.T.split_place_compact_open_membership
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:37.331798+00:00
 -- url     : https://prove2.me/theorems/3c505ab0-7ce5-596a-bfca-77e8a8baaeeb

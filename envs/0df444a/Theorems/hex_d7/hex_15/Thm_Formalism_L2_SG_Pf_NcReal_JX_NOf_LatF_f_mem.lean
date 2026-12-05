@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_15.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_f_mem
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.f_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:33.042954+00:00
 -- url     : https://prove2.me/theorems/d715d740-b9a2-50cc-a0d0-882a55d421ce

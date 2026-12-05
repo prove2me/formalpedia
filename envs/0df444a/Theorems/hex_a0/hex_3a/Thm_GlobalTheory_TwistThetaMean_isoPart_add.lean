@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3a.Thm_GlobalTheory_TwistThetaMean_isoPart_add
 -- name    : GlobalTheory.TwistThetaMean.isoPart_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:48.544485+00:00
 -- url     : https://prove2.me/theorems/a03a55aa-b881-5fc1-80f9-5f871d5dced0

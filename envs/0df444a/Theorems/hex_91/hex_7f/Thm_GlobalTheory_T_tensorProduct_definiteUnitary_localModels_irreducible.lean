@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7f.Thm_GlobalTheory_T_tensorProduct_definiteUnitary_localModels_irreducible
 -- name    : GlobalTheory.T.tensorProduct_definiteUnitary_localModels_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:41.129825+00:00
 -- url     : https://prove2.me/theorems/917fd444-17b2-5ed8-bb3c-72488d300053

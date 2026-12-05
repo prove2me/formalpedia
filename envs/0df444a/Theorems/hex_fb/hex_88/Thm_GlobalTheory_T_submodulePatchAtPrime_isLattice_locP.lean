@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_88.Thm_GlobalTheory_T_submodulePatchAtPrime_isLattice_locP
 -- name    : GlobalTheory.T.submodulePatchAtPrime_isLattice_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:38.35182+00:00
 -- url     : https://prove2.me/theorems/fb881205-505f-5347-8169-e2ec727988c2

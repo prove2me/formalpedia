@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_TwistRamLoc_finite_placesOver
 -- name    : GlobalTheory.TwistRamLoc.finite_placesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:44.185649+00:00
 -- url     : https://prove2.me/theorems/ba37877d-2209-50f2-9dcf-cbb1c0ba6561

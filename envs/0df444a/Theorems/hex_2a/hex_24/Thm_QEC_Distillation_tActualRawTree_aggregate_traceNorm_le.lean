@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_24.Thm_QEC_Distillation_tActualRawTree_aggregate_traceNorm_le
 -- name    : QEC.Distillation.tActualRawTree_aggregate_traceNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:32:35.099543+00:00
 -- url     : https://prove2.me/theorems/2a24c9ee-2b20-4cc2-8c5b-0064d3d1101b

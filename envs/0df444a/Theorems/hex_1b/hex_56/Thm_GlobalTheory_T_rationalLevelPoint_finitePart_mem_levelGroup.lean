@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_56.Thm_GlobalTheory_T_rationalLevelPoint_finitePart_mem_levelGroup
 -- name    : GlobalTheory.T.rationalLevelPoint_finitePart_mem_levelGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:53.786928+00:00
 -- url     : https://prove2.me/theorems/1b56de63-0140-51c0-ab07-6d9534f3639a

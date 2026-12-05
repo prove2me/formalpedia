@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d9.Thm_GlobalTheory_CompanionTheory_Inh_CapelliCasimir_mem_subalgebra_of_dual
 -- name    : GlobalTheory.CompanionTheory.Inh.CapelliCasimir.mem_subalgebra_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:03.577892+00:00
 -- url     : https://prove2.me/theorems/bcd91fc9-a1c3-555b-af4d-7d2c80d75547

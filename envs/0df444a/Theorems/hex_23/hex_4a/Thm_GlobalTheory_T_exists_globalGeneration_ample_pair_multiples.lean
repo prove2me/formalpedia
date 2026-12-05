@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4a.Thm_GlobalTheory_T_exists_globalGeneration_ample_pair_multiples
 -- name    : GlobalTheory.T.exists_globalGeneration_ample_pair_multiples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:23.253323+00:00
 -- url     : https://prove2.me/theorems/234aa23d-3ee7-5933-b8eb-aabd7fbc0a09

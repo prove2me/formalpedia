@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4c.Thm_GlobalTheory_IntTerm_Term_M_eq
 -- name    : GlobalTheory.IntTerm.Term.M_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:08.333772+00:00
 -- url     : https://prove2.me/theorems/494c869b-c55d-557c-a0f3-ef2517dd21a0

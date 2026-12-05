@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3e.Thm_GlobalTheory_T_finrank_rat_homology_eq_finrank_int
 -- name    : GlobalTheory.T.finrank_rat_homology_eq_finrank_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:49.005265+00:00
 -- url     : https://prove2.me/theorems/ec3eaae5-f2dc-5be3-95a3-5f8a6bdc6c0c

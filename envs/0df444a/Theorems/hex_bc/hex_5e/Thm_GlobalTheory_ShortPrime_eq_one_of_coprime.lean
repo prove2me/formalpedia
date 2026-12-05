@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5e.Thm_GlobalTheory_ShortPrime_eq_one_of_coprime
 -- name    : GlobalTheory.ShortPrime.eq_one_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:51.671778+00:00
 -- url     : https://prove2.me/theorems/bc5e3e93-b2e0-50d1-bc43-9b794998268c

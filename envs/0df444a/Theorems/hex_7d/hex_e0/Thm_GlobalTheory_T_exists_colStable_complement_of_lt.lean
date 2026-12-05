@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e0.Thm_GlobalTheory_T_exists_colStable_complement_of_lt
 -- name    : GlobalTheory.T.exists_colStable_complement_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:38.399818+00:00
 -- url     : https://prove2.me/theorems/7de07b89-a585-59ce-b30e-598f39fb50ce

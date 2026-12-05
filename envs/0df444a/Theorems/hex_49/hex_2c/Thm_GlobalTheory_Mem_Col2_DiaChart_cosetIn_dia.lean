@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2c.Thm_GlobalTheory_Mem_Col2_DiaChart_cosetIn_dia
 -- name    : GlobalTheory.Mem.Col2.DiaChart.cosetIn_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:51.349245+00:00
 -- url     : https://prove2.me/theorems/492c577a-bd19-5630-abe6-fb781654763d

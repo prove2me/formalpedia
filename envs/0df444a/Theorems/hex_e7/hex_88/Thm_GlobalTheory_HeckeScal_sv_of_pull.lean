@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_88.Thm_GlobalTheory_HeckeScal_sv_of_pull
 -- name    : GlobalTheory.HeckeScal.sv_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:53.806928+00:00
 -- url     : https://prove2.me/theorems/e788079b-036c-5d9f-b369-08fddae91ca1

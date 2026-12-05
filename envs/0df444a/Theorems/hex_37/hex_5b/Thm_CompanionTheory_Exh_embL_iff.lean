@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5b.Thm_CompanionTheory_Exh_embL_iff
 -- name    : CompanionTheory.Exh.embL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:50:49.869877+00:00
 -- url     : https://prove2.me/theorems/375b95c3-6af2-5285-942f-ef49ce8a6598

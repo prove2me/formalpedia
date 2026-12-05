@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_62.Thm_GlobalTheory_T_base_cover_frames_differ_by_rational_isometry
 -- name    : GlobalTheory.T.base_cover_frames_differ_by_rational_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:43.664874+00:00
 -- url     : https://prove2.me/theorems/e862a1d0-13a0-5737-bf14-9faf21f9efee

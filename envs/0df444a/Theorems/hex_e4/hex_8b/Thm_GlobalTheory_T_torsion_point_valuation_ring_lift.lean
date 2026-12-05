@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8b.Thm_GlobalTheory_T_torsion_point_valuation_ring_lift
 -- name    : GlobalTheory.T.torsion_point_valuation_ring_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:59.538492+00:00
 -- url     : https://prove2.me/theorems/e48bff0d-0092-564a-a727-ede77fb47f75

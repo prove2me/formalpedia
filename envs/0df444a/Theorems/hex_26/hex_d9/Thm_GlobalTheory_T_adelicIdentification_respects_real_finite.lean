@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d9.Thm_GlobalTheory_T_adelicIdentification_respects_real_finite
 -- name    : GlobalTheory.T.adelicIdentification_respects_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:49.470493+00:00
 -- url     : https://prove2.me/theorems/26d9138f-b2f8-5419-8905-da1abce8b50d

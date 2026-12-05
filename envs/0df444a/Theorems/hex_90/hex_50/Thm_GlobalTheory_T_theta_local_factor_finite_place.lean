@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_50.Thm_GlobalTheory_T_theta_local_factor_finite_place
 -- name    : GlobalTheory.T.theta_local_factor_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:06:21.874107+00:00
 -- url     : https://prove2.me/theorems/90503969-7f6b-51ff-83b0-8f235dc7d75b

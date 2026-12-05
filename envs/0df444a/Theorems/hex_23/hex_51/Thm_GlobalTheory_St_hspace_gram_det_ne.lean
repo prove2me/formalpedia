@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_51.Thm_GlobalTheory_St_hspace_gram_det_ne
 -- name    : GlobalTheory.St.hspace_gram_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:59.409466+00:00
 -- url     : https://prove2.me/theorems/23514617-c06c-507c-9490-7b40b74729de

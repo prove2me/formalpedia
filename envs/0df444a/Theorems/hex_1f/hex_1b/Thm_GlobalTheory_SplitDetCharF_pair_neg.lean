@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1b.Thm_GlobalTheory_SplitDetCharF_pair_neg
 -- name    : GlobalTheory.SplitDetCharF.pair_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:04.897486+00:00
 -- url     : https://prove2.me/theorems/1f1b0275-1ba9-5c77-a360-788011b58d61

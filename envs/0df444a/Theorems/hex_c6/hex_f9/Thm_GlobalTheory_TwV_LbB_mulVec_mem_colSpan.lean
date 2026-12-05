@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f9.Thm_GlobalTheory_TwV_LbB_mulVec_mem_colSpan
 -- name    : GlobalTheory.TwV.LbB.mulVec_mem_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:13.372174+00:00
 -- url     : https://prove2.me/theorems/c6f95ea5-e6b4-5873-a9f0-06c07b6ddb03

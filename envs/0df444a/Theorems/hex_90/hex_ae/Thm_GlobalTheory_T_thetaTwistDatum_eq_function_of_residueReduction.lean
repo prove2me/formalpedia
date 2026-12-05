@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ae.Thm_GlobalTheory_T_thetaTwistDatum_eq_function_of_residueReduction
 -- name    : GlobalTheory.T.thetaTwistDatum_eq_function_of_residueReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:34.349469+00:00
 -- url     : https://prove2.me/theorems/90aed2f2-675b-5195-8f5d-a98ff499c281

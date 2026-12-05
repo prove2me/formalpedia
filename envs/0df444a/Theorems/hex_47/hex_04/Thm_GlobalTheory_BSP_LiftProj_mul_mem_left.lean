@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_BSP_LiftProj_mul_mem_left
 -- name    : GlobalTheory.BSP.LiftProj.mul_mem_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:15.65532+00:00
 -- url     : https://prove2.me/theorems/4704d632-5409-52cb-9085-fa96bd50b41d

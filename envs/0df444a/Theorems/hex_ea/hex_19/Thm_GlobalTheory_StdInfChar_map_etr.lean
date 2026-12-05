@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_19.Thm_GlobalTheory_StdInfChar_map_etr
 -- name    : GlobalTheory.StdInfChar.map_etr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:49.862136+00:00
 -- url     : https://prove2.me/theorems/ea196ae2-dc3b-5a78-96f5-53ebc1999ed7

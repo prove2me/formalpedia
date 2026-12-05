@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0c.Thm_GlobalTheory_T_formalGroupLawCoboundary_symmCocycle_mod
 -- name    : GlobalTheory.T.formalGroupLawCoboundary_symmCocycle_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:39:29.240788+00:00
 -- url     : https://prove2.me/theorems/6a0c761e-bf58-5bea-84a4-dc26500b12b3

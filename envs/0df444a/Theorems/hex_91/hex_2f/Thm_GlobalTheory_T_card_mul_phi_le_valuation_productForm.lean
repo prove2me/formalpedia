@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2f.Thm_GlobalTheory_T_card_mul_phi_le_valuation_productForm
 -- name    : GlobalTheory.T.card_mul_phi_le_valuation_productForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:28:15.866791+00:00
 -- url     : https://prove2.me/theorems/912f3195-c625-508f-a9a5-e4b712376de9

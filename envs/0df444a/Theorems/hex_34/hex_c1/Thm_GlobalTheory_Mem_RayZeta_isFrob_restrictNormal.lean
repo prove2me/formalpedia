@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c1.Thm_GlobalTheory_Mem_RayZeta_isFrob_restrictNormal
 -- name    : GlobalTheory.Mem.RayZeta.isFrob_restrictNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:46.272923+00:00
 -- url     : https://prove2.me/theorems/34c1a7df-6bd5-5aab-b5d9-79e221e0a098

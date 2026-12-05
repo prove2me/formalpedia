@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f2.Thm_GlobalTheory_SecRelation_one_mem_sec
 -- name    : GlobalTheory.SecRelation.one_mem_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:51.077099+00:00
 -- url     : https://prove2.me/theorems/4cf20367-9507-56e1-b4f4-45bb8f8f274d

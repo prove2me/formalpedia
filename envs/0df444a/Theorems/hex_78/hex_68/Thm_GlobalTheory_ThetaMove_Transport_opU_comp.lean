@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_68.Thm_GlobalTheory_ThetaMove_Transport_opU_comp
 -- name    : GlobalTheory.ThetaMove.Transport.opU_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:51.16429+00:00
 -- url     : https://prove2.me/theorems/786896ce-1bd8-5e76-98d5-784e4b2a567b

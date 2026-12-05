@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f5.Thm_GlobalTheory_MajorantConj_cT_one
 -- name    : GlobalTheory.MajorantConj.cT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:53.417311+00:00
 -- url     : https://prove2.me/theorems/ccf5c686-cad4-5936-9a92-7187a9c39d6b

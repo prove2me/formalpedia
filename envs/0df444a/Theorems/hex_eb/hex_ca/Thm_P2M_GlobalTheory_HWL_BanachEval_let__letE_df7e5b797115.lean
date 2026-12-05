@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ca.Thm_P2M_GlobalTheory_HWL_BanachEval_let__letE_df7e5b797115
 -- name    : P2M_GlobalTheory_HWL_BanachEval_let__letE_df7e5b797115
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:33.754098+00:00
 -- url     : https://prove2.me/theorems/ebca2b47-affb-5b83-a80d-6e0fde470cfc

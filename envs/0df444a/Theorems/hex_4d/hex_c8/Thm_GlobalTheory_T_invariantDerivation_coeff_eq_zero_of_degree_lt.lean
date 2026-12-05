@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c8.Thm_GlobalTheory_T_invariantDerivation_coeff_eq_zero_of_degree_lt
 -- name    : GlobalTheory.T.invariantDerivation_coeff_eq_zero_of_degree_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:33:57.103598+00:00
 -- url     : https://prove2.me/theorems/4dc85681-9bc1-5c9e-96e0-33e2f64fdcbb

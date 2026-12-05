@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_96.Thm_GlobalTheory_T_eq_zero_of_forall_letterType_functional
 -- name    : GlobalTheory.T.eq_zero_of_forall_letterType_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:14.078734+00:00
 -- url     : https://prove2.me/theorems/c996c494-ce9c-50c1-b84e-b5cc591b6421

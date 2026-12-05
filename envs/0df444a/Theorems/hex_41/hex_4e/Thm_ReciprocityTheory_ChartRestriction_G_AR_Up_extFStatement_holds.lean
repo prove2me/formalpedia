@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_extFStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.extFStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:32:01.183609+00:00
 -- url     : https://prove2.me/theorems/414ead7a-7ee9-5011-a4dd-1d0d1739e126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fc.Thm_GlobalTheory_T_isIntegralRule_ruleBaseChangeCoeffField_iff
 -- name    : GlobalTheory.T.isIntegralRule_ruleBaseChangeCoeffField_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:57.531682+00:00
 -- url     : https://prove2.me/theorems/41fce449-12d5-5102-b1f5-fa4b0145f1c5

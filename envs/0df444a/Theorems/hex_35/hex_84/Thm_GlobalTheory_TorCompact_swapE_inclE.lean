@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_84.Thm_GlobalTheory_TorCompact_swapE_inclE
 -- name    : GlobalTheory.TorCompact.swapE_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:43.651395+00:00
 -- url     : https://prove2.me/theorems/3584382c-a157-5b76-8cf3-16079d28ebeb

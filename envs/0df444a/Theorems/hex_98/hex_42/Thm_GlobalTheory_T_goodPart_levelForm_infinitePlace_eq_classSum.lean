@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_42.Thm_GlobalTheory_T_goodPart_levelForm_infinitePlace_eq_classSum
 -- name    : GlobalTheory.T.goodPart_levelForm_infinitePlace_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:03.478425+00:00
 -- url     : https://prove2.me/theorems/9842bccc-5e85-511c-91d0-c9e4f9ade0a6

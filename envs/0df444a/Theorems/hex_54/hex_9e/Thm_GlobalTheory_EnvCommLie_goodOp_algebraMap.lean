@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9e.Thm_GlobalTheory_EnvCommLie_goodOp_algebraMap
 -- name    : GlobalTheory.EnvCommLie.goodOp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:49.614502+00:00
 -- url     : https://prove2.me/theorems/549e3fb3-78bb-55eb-8f09-f73a4de748d1

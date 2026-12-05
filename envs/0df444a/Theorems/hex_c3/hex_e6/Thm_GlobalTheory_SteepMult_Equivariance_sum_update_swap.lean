@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e6.Thm_GlobalTheory_SteepMult_Equivariance_sum_update_swap
 -- name    : GlobalTheory.SteepMult.Equivariance.sum_update_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:03.591304+00:00
 -- url     : https://prove2.me/theorems/c3e62a62-fdae-5559-829a-5c7e50504e3a

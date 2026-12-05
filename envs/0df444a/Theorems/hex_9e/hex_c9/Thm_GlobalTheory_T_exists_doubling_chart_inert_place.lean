@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c9.Thm_GlobalTheory_T_exists_doubling_chart_inert_place
 -- name    : GlobalTheory.T.exists_doubling_chart_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:13.149693+00:00
 -- url     : https://prove2.me/theorems/9ec9f23b-4a5d-5621-8eba-6f24e26b40df

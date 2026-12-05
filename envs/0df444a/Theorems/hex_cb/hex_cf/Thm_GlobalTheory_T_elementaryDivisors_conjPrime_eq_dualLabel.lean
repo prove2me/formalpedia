@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cf.Thm_GlobalTheory_T_elementaryDivisors_conjPrime_eq_dualLabel
 -- name    : GlobalTheory.T.elementaryDivisors_conjPrime_eq_dualLabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:47.721792+00:00
 -- url     : https://prove2.me/theorems/cbcf516c-f0d1-5106-b058-54d5574a6196

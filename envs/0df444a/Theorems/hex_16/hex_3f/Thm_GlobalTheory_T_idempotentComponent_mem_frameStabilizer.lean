@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3f.Thm_GlobalTheory_T_idempotentComponent_mem_frameStabilizer
 -- name    : GlobalTheory.T.idempotentComponent_mem_frameStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:03.521806+00:00
 -- url     : https://prove2.me/theorems/163f16df-202a-5329-a56d-b6b87694eacb

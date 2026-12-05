@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_15.Thm_GlobalTheory_T_exists_schwartz_heisenbergOperatorDerivative
 -- name    : GlobalTheory.T.exists_schwartz_heisenbergOperatorDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:22.400298+00:00
 -- url     : https://prove2.me/theorems/d7154bfb-dfee-5526-bd68-017f74de767b

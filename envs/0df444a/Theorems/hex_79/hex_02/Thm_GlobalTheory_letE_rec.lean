@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_02.Thm_GlobalTheory_letE_rec
 -- name    : GlobalTheory.letE_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.259315+00:00
 -- url     : https://prove2.me/theorems/79023ddb-fdf6-58de-a39d-68ee6c281436

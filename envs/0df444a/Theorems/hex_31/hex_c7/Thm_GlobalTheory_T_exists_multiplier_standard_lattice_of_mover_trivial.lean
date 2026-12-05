@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c7.Thm_GlobalTheory_T_exists_multiplier_standard_lattice_of_mover_trivial
 -- name    : GlobalTheory.T.exists_multiplier_standard_lattice_of_mover_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:45.550179+00:00
 -- url     : https://prove2.me/theorems/31c72fd5-d198-50e1-a940-88716adfd6db

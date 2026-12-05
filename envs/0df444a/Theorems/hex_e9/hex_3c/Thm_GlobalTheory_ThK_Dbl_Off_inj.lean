@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3c.Thm_GlobalTheory_ThK_Dbl_Off_inj
 -- name    : GlobalTheory.ThK.Dbl.Off.inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:32.450131+00:00
 -- url     : https://prove2.me/theorems/e93c7a8f-af70-5735-8620-a5b0d513cedf

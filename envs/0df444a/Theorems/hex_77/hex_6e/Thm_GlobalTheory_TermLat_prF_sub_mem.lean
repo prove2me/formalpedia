@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6e.Thm_GlobalTheory_TermLat_prF_sub_mem
 -- name    : GlobalTheory.TermLat.prF_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:37.187704+00:00
 -- url     : https://prove2.me/theorems/776e07f6-8e90-534b-905a-7adeca22b3c4

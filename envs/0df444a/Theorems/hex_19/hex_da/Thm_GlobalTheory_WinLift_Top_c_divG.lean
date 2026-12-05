@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_da.Thm_GlobalTheory_WinLift_Top_c_divG
 -- name    : GlobalTheory.WinLift.Top.c_divG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:50:33.515609+00:00
 -- url     : https://prove2.me/theorems/19dac3cd-a1b3-5914-a1fb-be7e04b9335c

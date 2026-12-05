@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1d.Thm_GlobalTheory_TypeAsm_BaseFrame_normal0_one
 -- name    : GlobalTheory.TypeAsm.BaseFrame.normal0_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:37.381863+00:00
 -- url     : https://prove2.me/theorems/591dea2a-885a-5941-ae78-6b7464d99401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_91.Thm_GlobalTheory_T_lubinTate_period_conj_ratio_unramified
 -- name    : GlobalTheory.T.lubinTate_period_conj_ratio_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:01.7296+00:00
 -- url     : https://prove2.me/theorems/c39163f9-def9-537c-a8e3-d27b4543e227

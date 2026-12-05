@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f3.Thm_GlobalTheory_TypeAsm_HasLabelling_norm_star
 -- name    : GlobalTheory.TypeAsm.HasLabelling.norm_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:27.010846+00:00
 -- url     : https://prove2.me/theorems/9af34fb8-a589-5064-b825-a72e7b265af1

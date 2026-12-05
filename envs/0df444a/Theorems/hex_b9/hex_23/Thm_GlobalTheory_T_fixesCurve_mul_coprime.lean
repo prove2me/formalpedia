@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_23.Thm_GlobalTheory_T_fixesCurve_mul_coprime
 -- name    : GlobalTheory.T.fixesCurve_mul_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:46.919674+00:00
 -- url     : https://prove2.me/theorems/b92313af-e8a3-56a1-bbcd-faaff49a7f42

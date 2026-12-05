@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_GlobalTheory_RegSch_StdPos_map_inclR_compInf
 -- name    : GlobalTheory.RegSch.StdPos.map_inclR_compInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:44.336794+00:00
 -- url     : https://prove2.me/theorems/a4b29fee-8f08-5ddd-bfd6-964bbf12f3eb

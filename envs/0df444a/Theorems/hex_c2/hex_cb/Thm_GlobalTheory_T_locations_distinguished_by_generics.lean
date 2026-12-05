@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cb.Thm_GlobalTheory_T_locations_distinguished_by_generics
 -- name    : GlobalTheory.T.locations_distinguished_by_generics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:54.659541+00:00
 -- url     : https://prove2.me/theorems/c2cbe6ab-a67a-55a8-b336-c37a452242eb

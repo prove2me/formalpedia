@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b9.Thm_GlobalTheory_SphLoc_fixed_ne_bot_of_mem_iSup
 -- name    : GlobalTheory.SphLoc.fixed_ne_bot_of_mem_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:57.238935+00:00
 -- url     : https://prove2.me/theorems/95b98395-c91e-5521-83c6-2c15e13da64c

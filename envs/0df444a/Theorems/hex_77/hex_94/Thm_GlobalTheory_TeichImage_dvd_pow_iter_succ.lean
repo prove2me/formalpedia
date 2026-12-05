@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_94.Thm_GlobalTheory_TeichImage_dvd_pow_iter_succ
 -- name    : GlobalTheory.TeichImage.dvd_pow_iter_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:03.565708+00:00
 -- url     : https://prove2.me/theorems/77945539-d58e-5201-bc70-6d26a2416d26

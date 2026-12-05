@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c6.Thm_GlobalTheory_Per_LangUnit_coeff_zero_frob_sub
 -- name    : GlobalTheory.Per.LangUnit.coeff_zero_frob_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:11:45.163767+00:00
 -- url     : https://prove2.me/theorems/1ec61754-6f69-5ac9-9501-85a1e385a23c

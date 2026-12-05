@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b0.Thm_PositivityTheory_PfEss_H13_isLSeg_of_eq
 -- name    : PositivityTheory.PfEss.H13.isLSeg_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:17.006283+00:00
 -- url     : https://prove2.me/theorems/65b0801c-82bb-5eb6-a849-d7fef9683f29

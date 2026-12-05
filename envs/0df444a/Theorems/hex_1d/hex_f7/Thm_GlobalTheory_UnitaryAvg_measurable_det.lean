@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f7.Thm_GlobalTheory_UnitaryAvg_measurable_det
 -- name    : GlobalTheory.UnitaryAvg.measurable_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:15.43652+00:00
 -- url     : https://prove2.me/theorems/1df736d4-09c2-5bda-aeba-111afc3d7fab

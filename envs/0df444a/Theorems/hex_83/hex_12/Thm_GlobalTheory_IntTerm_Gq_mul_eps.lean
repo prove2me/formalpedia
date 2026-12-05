@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_12.Thm_GlobalTheory_IntTerm_Gq_mul_eps
 -- name    : GlobalTheory.IntTerm.Gq_mul_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:51.076841+00:00
 -- url     : https://prove2.me/theorems/8312beff-8880-5c6d-9115-78f12b889cc3

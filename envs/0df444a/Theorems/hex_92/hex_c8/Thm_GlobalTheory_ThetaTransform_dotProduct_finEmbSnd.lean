@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c8.Thm_GlobalTheory_ThetaTransform_dotProduct_finEmbSnd
 -- name    : GlobalTheory.ThetaTransform.dotProduct_finEmbSnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:41.509265+00:00
 -- url     : https://prove2.me/theorems/92c86d99-4aa5-5882-a577-41640418a98b

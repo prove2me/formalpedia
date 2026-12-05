@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ed.Thm_GlobalTheory_T_kuenneth_swap
 -- name    : GlobalTheory.T.kuenneth_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:39.222723+00:00
 -- url     : https://prove2.me/theorems/b4ed9508-564d-54bf-ba0a-f07fa3217d31

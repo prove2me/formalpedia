@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d5.Thm_GlobalTheory_T_galois_family_places_over_real
 -- name    : GlobalTheory.T.galois_family_places_over_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:44.816533+00:00
 -- url     : https://prove2.me/theorems/8bd588b8-a699-595d-8482-5a66bd548096

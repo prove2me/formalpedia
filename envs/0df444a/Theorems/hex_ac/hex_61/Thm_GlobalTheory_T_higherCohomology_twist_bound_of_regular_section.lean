@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_61.Thm_GlobalTheory_T_higherCohomology_twist_bound_of_regular_section
 -- name    : GlobalTheory.T.higherCohomology_twist_bound_of_regular_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:36.411544+00:00
 -- url     : https://prove2.me/theorems/ac6163f5-bd4a-57d4-9213-3f4db07ab869

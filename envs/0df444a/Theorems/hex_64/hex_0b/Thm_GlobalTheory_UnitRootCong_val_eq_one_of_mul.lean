@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0b.Thm_GlobalTheory_UnitRootCong_val_eq_one_of_mul
 -- name    : GlobalTheory.UnitRootCong.val_eq_one_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:27.661261+00:00
 -- url     : https://prove2.me/theorems/640b0f0b-7727-517a-ad73-4d771b4490fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_60.Thm_GlobalTheory_StarIntegralityLemmas_star_int
 -- name    : GlobalTheory.StarIntegralityLemmas.star_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:07.667302+00:00
 -- url     : https://prove2.me/theorems/f760c631-51e4-5482-a930-5937a46fca8d

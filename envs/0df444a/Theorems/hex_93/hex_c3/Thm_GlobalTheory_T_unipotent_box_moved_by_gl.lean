@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c3.Thm_GlobalTheory_T_unipotent_box_moved_by_gl
 -- name    : GlobalTheory.T.unipotent_box_moved_by_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:29:29.006556+00:00
 -- url     : https://prove2.me/theorems/93c3366a-5379-5d2f-b8b1-c10f0b666eff

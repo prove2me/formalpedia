@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fd.Thm_GlobalTheory_T_boundedSection_tendsto_constantTerm_imaginary_flow
 -- name    : GlobalTheory.T.boundedSection_tendsto_constantTerm_imaginary_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:58.712494+00:00
 -- url     : https://prove2.me/theorems/08fd76c4-9ed1-56fa-830b-5b2df069bdf6

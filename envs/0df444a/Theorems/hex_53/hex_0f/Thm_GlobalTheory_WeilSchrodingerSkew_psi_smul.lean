@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0f.Thm_GlobalTheory_WeilSchrodingerSkew_psi_smul
 -- name    : GlobalTheory.WeilSchrodingerSkew.psi_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:21.725646+00:00
 -- url     : https://prove2.me/theorems/530faeb2-9df8-5251-a4cf-0ead4f7afd3f

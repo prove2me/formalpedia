@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d6.Thm_GlobalTheory_T_finite_place_split_idempotent_or_inert
 -- name    : GlobalTheory.T.finite_place_split_idempotent_or_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:33:50.89218+00:00
 -- url     : https://prove2.me/theorems/59d6cd66-cf3f-59c6-87cb-3c4e995b8830

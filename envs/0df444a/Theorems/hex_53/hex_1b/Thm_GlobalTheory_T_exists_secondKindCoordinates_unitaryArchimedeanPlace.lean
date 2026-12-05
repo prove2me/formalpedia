@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1b.Thm_GlobalTheory_T_exists_secondKindCoordinates_unitaryArchimedeanPlace
 -- name    : GlobalTheory.T.exists_secondKindCoordinates_unitaryArchimedeanPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:27.856032+00:00
 -- url     : https://prove2.me/theorems/531be3dc-a7b7-5e29-839c-1a965ef91c9b

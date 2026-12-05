@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e0.Thm_GlobalTheory_ArchTrigBump_exists_trace_mul_ne_zero
 -- name    : GlobalTheory.ArchTrigBump.exists_trace_mul_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:02.958766+00:00
 -- url     : https://prove2.me/theorems/23e0f5a8-b63d-5eb2-a649-7a9f7e7ead00

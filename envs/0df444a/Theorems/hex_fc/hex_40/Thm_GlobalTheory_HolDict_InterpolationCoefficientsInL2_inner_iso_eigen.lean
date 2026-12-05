@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_40.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_inner_iso_eigen
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.inner_iso_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:24.838479+00:00
 -- url     : https://prove2.me/theorems/fc408368-33c0-5d66-b9bc-4fa7fa59dcef

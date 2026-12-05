@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_85.Thm_GlobalTheory_conj_mem_and_char_eq_of_levelConjugation
 -- name    : GlobalTheory.conj_mem_and_char_eq_of_levelConjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:35.716556+00:00
 -- url     : https://prove2.me/theorems/898592f0-0966-5871-b101-a063161d0626

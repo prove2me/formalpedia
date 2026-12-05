@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d2.Thm_GlobalTheory_SysFin_genAt_mono
 -- name    : GlobalTheory.SysFin.genAt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:00.361728+00:00
 -- url     : https://prove2.me/theorems/06d25aec-11bb-5594-b73e-6a6ffaac68ca

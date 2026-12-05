@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_05.Thm_GlobalTheory_T_hermPairSections_good_shiftSecondBundleNormPair
 -- name    : GlobalTheory.T.hermPairSections_good_shiftSecondBundleNormPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:27:14.212503+00:00
 -- url     : https://prove2.me/theorems/96058014-f087-5c3a-92c2-d054f4a7b6c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_40.Thm_GlobalTheory_FlagAnti_sum_ite_lt
 -- name    : GlobalTheory.FlagAnti.sum_ite_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:56:48.212643+00:00
 -- url     : https://prove2.me/theorems/1340464e-8090-55a9-b447-276c73c4ad38

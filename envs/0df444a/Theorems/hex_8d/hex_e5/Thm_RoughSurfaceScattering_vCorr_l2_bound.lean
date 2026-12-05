@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e5.Thm_RoughSurfaceScattering_vCorr_l2_bound
 -- name    : RoughSurfaceScattering.vCorr_l2_bound
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-11-25T05:54:35.552795+00:00
 -- url     : https://prove2.me/theorems/8de59df9-b796-5af8-9b46-ce80dbd13cf3

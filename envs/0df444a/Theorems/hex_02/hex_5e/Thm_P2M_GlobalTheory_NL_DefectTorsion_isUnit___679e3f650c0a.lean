@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_5e.Thm_P2M_GlobalTheory_NL_DefectTorsion_isUnit___679e3f650c0a
 -- name    : P2M_GlobalTheory_NL_DefectTorsion_isUnit___679e3f650c0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:44.973467+00:00
 -- url     : https://prove2.me/theorems/025e8e04-816c-5537-925a-958db32fd6a0

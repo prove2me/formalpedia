@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4a.Thm_GlobalTheory_T_crystalline_potential_family
 -- name    : GlobalTheory.T.crystalline_potential_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:27.21282+00:00
 -- url     : https://prove2.me/theorems/244a5f38-09a8-5e6f-812c-2d2a7ba5a75f

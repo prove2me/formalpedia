@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_bc.Thm_GlobalTheory_T_isometry_intertwines_enveloping
 -- name    : GlobalTheory.T.isometry_intertwines_enveloping
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:03.232856+00:00
 -- url     : https://prove2.me/theorems/19bcb37f-f3bc-5818-bc61-488f79b46b7f

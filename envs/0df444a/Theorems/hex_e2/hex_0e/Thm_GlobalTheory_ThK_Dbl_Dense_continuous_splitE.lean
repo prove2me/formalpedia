@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0e.Thm_GlobalTheory_ThK_Dbl_Dense_continuous_splitE
 -- name    : GlobalTheory.ThK.Dbl.Dense.continuous_splitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:31.442677+00:00
 -- url     : https://prove2.me/theorems/e20e6173-f7a7-5592-82e2-9219e98c8391

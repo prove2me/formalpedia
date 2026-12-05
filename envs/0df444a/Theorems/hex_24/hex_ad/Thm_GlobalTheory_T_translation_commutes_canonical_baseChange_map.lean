@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ad.Thm_GlobalTheory_T_translation_commutes_canonical_baseChange_map
 -- name    : GlobalTheory.T.translation_commutes_canonical_baseChange_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:56.908772+00:00
 -- url     : https://prove2.me/theorems/24add24e-ee59-5bb9-aaab-2ad936b213f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b9.Thm_GlobalTheory_St_G_DualMod_mL_le
 -- name    : GlobalTheory.St.G.DualMod.mL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:39.571777+00:00
 -- url     : https://prove2.me/theorems/84b917d1-a828-5fde-9b2d-5e49e7eb4ca8

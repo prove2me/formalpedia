@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3e.Thm_GlobalTheory_T_fockNorm_minorProductDeltaAtEmbedding_pos
 -- name    : GlobalTheory.T.fockNorm_minorProductDeltaAtEmbedding_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:07.805418+00:00
 -- url     : https://prove2.me/theorems/993ec337-3568-5e8a-8baf-01dc5ff7c160

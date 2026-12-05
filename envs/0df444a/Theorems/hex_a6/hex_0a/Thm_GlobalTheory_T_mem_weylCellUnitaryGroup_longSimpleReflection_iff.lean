@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0a.Thm_GlobalTheory_T_mem_weylCellUnitaryGroup_longSimpleReflection_iff
 -- name    : GlobalTheory.T.mem_weylCellUnitaryGroup_longSimpleReflection_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:48.343017+00:00
 -- url     : https://prove2.me/theorems/a60a45d2-f1af-5674-a8ba-251a97607832

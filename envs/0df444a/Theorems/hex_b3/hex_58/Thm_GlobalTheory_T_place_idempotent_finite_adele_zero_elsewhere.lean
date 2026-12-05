@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_58.Thm_GlobalTheory_T_place_idempotent_finite_adele_zero_elsewhere
 -- name    : GlobalTheory.T.place_idempotent_finite_adele_zero_elsewhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:19.305872+00:00
 -- url     : https://prove2.me/theorems/b3585260-9816-597c-9be4-b8664c7071b7

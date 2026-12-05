@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_94.Thm_GlobalTheory_ExpImage_PosWeight_zeta_pow_self
 -- name    : GlobalTheory.ExpImage.PosWeight.zeta_pow_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:24.244554+00:00
 -- url     : https://prove2.me/theorems/349416b5-ee4d-50fd-b89a-21951c5c59c7

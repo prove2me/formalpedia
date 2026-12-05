@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_be.Thm_GlobalTheory_NoPr_Model_gapOK_mono
 -- name    : GlobalTheory.NoPr.Model.gapOK_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:02.170489+00:00
 -- url     : https://prove2.me/theorems/29bee5cb-d5f7-533e-8890-8b9a129c51d5

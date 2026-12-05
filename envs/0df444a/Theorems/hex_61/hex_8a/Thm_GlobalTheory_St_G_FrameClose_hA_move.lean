@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8a.Thm_GlobalTheory_St_G_FrameClose_hA_move
 -- name    : GlobalTheory.St.G.FrameClose.hA_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:26:51.076567+00:00
 -- url     : https://prove2.me/theorems/618af418-9b05-560b-8deb-365e69c6572f

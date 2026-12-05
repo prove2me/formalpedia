@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ee.Thm_GlobalTheory_ThK_UnipDom_RatCentral_inclR_algebraMap
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.inclR_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:50.373099+00:00
 -- url     : https://prove2.me/theorems/72ee139b-01f0-503f-b1df-21e170e42955

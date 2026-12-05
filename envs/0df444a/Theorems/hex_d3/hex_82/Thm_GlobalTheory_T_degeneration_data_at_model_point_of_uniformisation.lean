@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_82.Thm_GlobalTheory_T_degeneration_data_at_model_point_of_uniformisation
 -- name    : GlobalTheory.T.degeneration_data_at_model_point_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:44.039233+00:00
 -- url     : https://prove2.me/theorems/d382f9d1-fb3a-5139-b305-fdd741b4c3e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c8.Thm_GlobalTheory_Chain_RealLineKFin_finite_map
 -- name    : GlobalTheory.Chain.RealLineKFin.finite_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:37.707906+00:00
 -- url     : https://prove2.me/theorems/18c86238-328f-5455-88e8-d5cfde1d697e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e6.Thm_GlobalTheory_T_inertPlace_bigCell_local_unitary_decomposition
 -- name    : GlobalTheory.T.inertPlace_bigCell_local_unitary_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:09.418175+00:00
 -- url     : https://prove2.me/theorems/12e66826-dcb2-57f9-925e-8618484b7309

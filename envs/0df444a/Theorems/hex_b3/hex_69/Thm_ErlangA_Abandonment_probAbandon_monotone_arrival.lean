@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_69.Thm_ErlangA_Abandonment_probAbandon_monotone_arrival
 -- name    : ErlangA.Abandonment.probAbandon_monotone_arrival
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:35.066804+00:00
 -- url     : https://prove2.me/theorems/b369474b-997b-480b-834d-f011d9099c82

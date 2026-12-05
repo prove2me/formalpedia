@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_89.Thm_GlobalTheory_ShortTimesTheta_pd_mem
 -- name    : GlobalTheory.ShortTimesTheta.pd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:42.397804+00:00
 -- url     : https://prove2.me/theorems/d589f911-8991-5975-b60a-525c6691f586

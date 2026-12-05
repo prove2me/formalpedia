@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0d.Thm_GlobalTheory_T_fock_action_upper_left_commutes_embedding
 -- name    : GlobalTheory.T.fock_action_upper_left_commutes_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:40.592407+00:00
 -- url     : https://prove2.me/theorems/dd0dc430-db81-5f72-9e79-dd9ad1d41030

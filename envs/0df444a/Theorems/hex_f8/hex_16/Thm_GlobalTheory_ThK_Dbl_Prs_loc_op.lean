@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_16.Thm_GlobalTheory_ThK_Dbl_Prs_loc_op
 -- name    : GlobalTheory.ThK.Dbl.Prs.loc_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:26.951935+00:00
 -- url     : https://prove2.me/theorems/f816b1b1-e670-5352-950d-06b4fa658549

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d0.Thm_GlobalTheory_T_isotypic_heckeOperator_hyperspecial_acts_by_scalar
 -- name    : GlobalTheory.T.isotypic_heckeOperator_hyperspecial_acts_by_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:45.533382+00:00
 -- url     : https://prove2.me/theorems/b6d06131-6aa3-5402-a7c3-aac7b80829fd

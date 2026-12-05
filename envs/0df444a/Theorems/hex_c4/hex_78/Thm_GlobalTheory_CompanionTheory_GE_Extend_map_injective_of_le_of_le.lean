@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_78.Thm_GlobalTheory_CompanionTheory_GE_Extend_map_injective_of_le_of_le
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.map_injective_of_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:33.918621+00:00
 -- url     : https://prove2.me/theorems/c478d57e-0519-50ea-96a1-92ac9125d8b7

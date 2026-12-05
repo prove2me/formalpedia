@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7a.Thm_GlobalTheory_SlopeRec_thetaExp_add
 -- name    : GlobalTheory.SlopeRec.thetaExp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:01.908589+00:00
 -- url     : https://prove2.me/theorems/a57a1fb6-2783-5b3d-ae1b-491ed432be09

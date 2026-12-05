@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_87.Thm_GlobalTheory_T_besselModel_hyperbolicBasis_scaled
 -- name    : GlobalTheory.T.besselModel_hyperbolicBasis_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:22.51589+00:00
 -- url     : https://prove2.me/theorems/14874658-07b4-54b5-bf2f-e408c9464243

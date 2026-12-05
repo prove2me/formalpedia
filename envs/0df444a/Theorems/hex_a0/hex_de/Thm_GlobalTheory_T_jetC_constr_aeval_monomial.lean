@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_de.Thm_GlobalTheory_T_jetC_constr_aeval_monomial
 -- name    : GlobalTheory.T.jetC_constr_aeval_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:18.182487+00:00
 -- url     : https://prove2.me/theorems/a0de5d5c-d8d2-5a06-bddd-52de97edfdb5

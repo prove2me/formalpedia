@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_71.Thm_GlobalTheory_ThetaNeZero_pv_nsmul
 -- name    : GlobalTheory.ThetaNeZero.pv_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:23.994017+00:00
 -- url     : https://prove2.me/theorems/c2716223-6af7-5386-aa71-bfc7c38e476e

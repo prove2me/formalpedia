@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_59.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_smul_mem_O
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.smul_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:46.378606+00:00
 -- url     : https://prove2.me/theorems/aa5996e4-7290-5d46-a0a4-6c5c59c55072

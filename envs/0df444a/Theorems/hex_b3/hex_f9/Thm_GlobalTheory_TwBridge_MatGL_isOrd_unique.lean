@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f9.Thm_GlobalTheory_TwBridge_MatGL_isOrd_unique
 -- name    : GlobalTheory.TwBridge.MatGL.isOrd_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:50.137439+00:00
 -- url     : https://prove2.me/theorems/b3f9cd18-39f7-5b55-9803-a8a2a9434fe3

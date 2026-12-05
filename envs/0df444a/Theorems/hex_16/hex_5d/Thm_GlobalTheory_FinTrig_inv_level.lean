@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5d.Thm_GlobalTheory_FinTrig_inv_level
 -- name    : GlobalTheory.FinTrig.inv_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:07:49.999825+00:00
 -- url     : https://prove2.me/theorems/165d89f7-df28-5741-b0db-2997fd0b803b

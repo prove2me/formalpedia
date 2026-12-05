@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cd.Thm_GlobalTheory_T_finite_primitive_root_of_clC_le
 -- name    : GlobalTheory.T.finite_primitive_root_of_clC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:39.190358+00:00
 -- url     : https://prove2.me/theorems/afcd099d-ee58-5db3-b355-11d1b4f4bc47

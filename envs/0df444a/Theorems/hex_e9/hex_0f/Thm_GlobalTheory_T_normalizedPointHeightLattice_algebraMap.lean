@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0f.Thm_GlobalTheory_T_normalizedPointHeightLattice_algebraMap
 -- name    : GlobalTheory.T.normalizedPointHeightLattice_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:15.82566+00:00
 -- url     : https://prove2.me/theorems/e90f79f6-dd48-5f89-ae5d-3c192750fc5c

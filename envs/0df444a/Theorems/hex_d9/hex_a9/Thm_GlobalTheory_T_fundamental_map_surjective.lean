@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a9.Thm_GlobalTheory_T_fundamental_map_surjective
 -- name    : GlobalTheory.T.fundamental_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:14.838814+00:00
 -- url     : https://prove2.me/theorems/d9a92a08-0041-5cfe-be54-d8c984bf991c

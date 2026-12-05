@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_42.Thm_GlobalTheory_T_lowerUnipotent_blockDiag_cosets_distinct
 -- name    : GlobalTheory.T.lowerUnipotent_blockDiag_cosets_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:03.263204+00:00
 -- url     : https://prove2.me/theorems/bd425503-cf07-5f2b-b566-1f5b485f6730

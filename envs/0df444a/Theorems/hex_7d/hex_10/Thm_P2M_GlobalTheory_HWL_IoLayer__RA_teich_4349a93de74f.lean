@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_10.Thm_P2M_GlobalTheory_HWL_IoLayer__RA_teich_4349a93de74f
 -- name    : P2M_GlobalTheory_HWL_IoLayer__RA_teich_4349a93de74f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:45.678527+00:00
 -- url     : https://prove2.me/theorems/7d10b52a-d21b-5dd9-a141-2c8c116ce9dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_57.Thm_GlobalTheory_T_normalisedFamily_standardBases_integrality_alt
 -- name    : GlobalTheory.T.normalisedFamily_standardBases_integrality_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:18:50.90048+00:00
 -- url     : https://prove2.me/theorems/1857f568-6a9d-5b12-b195-ac82bb408513

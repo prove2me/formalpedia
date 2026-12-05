@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_92.Thm_GlobalTheory_T_untiltFrobeniusLaurentSeries_eq_polynomial_mod_prime
 -- name    : GlobalTheory.T.untiltFrobeniusLaurentSeries_eq_polynomial_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:07.445745+00:00
 -- url     : https://prove2.me/theorems/31924a2b-a0b4-5978-a891-b806a30ba1a6

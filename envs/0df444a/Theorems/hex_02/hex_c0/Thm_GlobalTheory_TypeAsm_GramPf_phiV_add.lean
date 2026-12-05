@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c0.Thm_GlobalTheory_TypeAsm_GramPf_phiV_add
 -- name    : GlobalTheory.TypeAsm.GramPf.phiV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:39:39.073458+00:00
 -- url     : https://prove2.me/theorems/02c02bdf-adc9-5e3d-b83e-b8af82975530

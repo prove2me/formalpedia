@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_58.Thm_GlobalTheory_CompanionTheory_EisJ_j_low
 -- name    : GlobalTheory.CompanionTheory.EisJ.j_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:38.760474+00:00
 -- url     : https://prove2.me/theorems/8358a6df-d4cb-5326-b4a1-5df90c92b492

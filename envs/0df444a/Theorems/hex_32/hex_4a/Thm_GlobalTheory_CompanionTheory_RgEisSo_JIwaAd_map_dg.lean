@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4a.Thm_GlobalTheory_CompanionTheory_RgEisSo_JIwaAd_map_dg
 -- name    : GlobalTheory.CompanionTheory.RgEisSo.JIwaAd.map_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:04:47.437319+00:00
 -- url     : https://prove2.me/theorems/324a5ab5-920d-56ce-a162-1808dc9cb8a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6d.Thm_GlobalTheory_UnrEuler_IdealPart_absNorm_pos
 -- name    : GlobalTheory.UnrEuler.IdealPart.absNorm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:17.852293+00:00
 -- url     : https://prove2.me/theorems/b06df9eb-e639-5da6-86b2-a72b1313c8c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_50.Thm_GlobalTheory_T_quasiLog_first_block_small_of_frobenius
 -- name    : GlobalTheory.T.quasiLog_first_block_small_of_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:44.298531+00:00
 -- url     : https://prove2.me/theorems/cc509854-f334-5ce3-937d-adaf4738d750

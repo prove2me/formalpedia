@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c5.Thm_RoughSurfaceScattering_Gimp_offdiag_decay
 -- name    : RoughSurfaceScattering.Gimp_offdiag_decay
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:50:47.762513+00:00
 -- url     : https://prove2.me/theorems/f8c54cf2-5256-5b86-a10b-ef82b0780237

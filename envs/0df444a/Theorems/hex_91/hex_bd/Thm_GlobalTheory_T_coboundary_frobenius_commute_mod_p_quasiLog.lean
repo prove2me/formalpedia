@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_bd.Thm_GlobalTheory_T_coboundary_frobenius_commute_mod_p_quasiLog
 -- name    : GlobalTheory.T.coboundary_frobenius_commute_mod_p_quasiLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:25.434736+00:00
 -- url     : https://prove2.me/theorems/91bd6bff-f6ff-58a5-bd8c-52548f015a5a

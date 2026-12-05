@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9d.Thm_GlobalTheory_T_cup_product_finite_classes_coboundary
 -- name    : GlobalTheory.T.cup_product_finite_classes_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:13.936242+00:00
 -- url     : https://prove2.me/theorems/329da8d0-04c8-534e-a428-72e1ecf72501

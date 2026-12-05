@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b0.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_perpH_subset
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.perpH_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:32.295+00:00
 -- url     : https://prove2.me/theorems/99b0aafc-dcd1-5ec8-8a08-1795761b02b2

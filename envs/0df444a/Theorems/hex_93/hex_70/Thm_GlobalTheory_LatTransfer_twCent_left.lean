@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_70.Thm_GlobalTheory_LatTransfer_twCent_left
 -- name    : GlobalTheory.LatTransfer.twCent_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:49.924115+00:00
 -- url     : https://prove2.me/theorems/93708c7e-6569-553e-9617-3960933a0331

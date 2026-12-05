@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0f.Thm_GlobalTheory_T_jacquet_module_finite_length
 -- name    : GlobalTheory.T.jacquet_module_finite_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:01:50.695341+00:00
 -- url     : https://prove2.me/theorems/0e0f962d-7426-55f2-92b6-f2e7a8c602cc

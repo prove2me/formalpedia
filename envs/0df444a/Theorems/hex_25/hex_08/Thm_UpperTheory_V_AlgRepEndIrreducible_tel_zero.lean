@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_08.Thm_UpperTheory_V_AlgRepEndIrreducible_tel_zero
 -- name    : UpperTheory.V.AlgRepEndIrreducible.tel_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:14.226486+00:00
 -- url     : https://prove2.me/theorems/250809ff-1280-5bf2-99c3-aadb9cba6855

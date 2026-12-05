@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_GlobalTheory_AcrisDisc_UnitBall_norm_pow_mul
 -- name    : GlobalTheory.AcrisDisc.UnitBall.norm_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:09.788519+00:00
 -- url     : https://prove2.me/theorems/43258908-b807-518f-a1ab-c3dacdffb97f

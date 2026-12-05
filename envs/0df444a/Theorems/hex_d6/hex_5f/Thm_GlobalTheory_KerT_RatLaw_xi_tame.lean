@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5f.Thm_GlobalTheory_KerT_RatLaw_xi_tame
 -- name    : GlobalTheory.KerT.RatLaw.xi_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:03:48.709564+00:00
 -- url     : https://prove2.me/theorems/d65f0266-e12b-5f57-9392-ab5927772c9d

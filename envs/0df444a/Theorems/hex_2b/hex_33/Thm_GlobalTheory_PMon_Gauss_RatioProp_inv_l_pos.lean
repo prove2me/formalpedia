@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_33.Thm_GlobalTheory_PMon_Gauss_RatioProp_inv_l_pos
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.inv_l_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:03:46.304607+00:00
 -- url     : https://prove2.me/theorems/2b3325bc-9201-5a2d-9f0c-3d7339d18712

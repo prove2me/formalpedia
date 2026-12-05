@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_16.Thm_GlobalTheory_T_fullFlag_common_closedPoint_of_generic
 -- name    : GlobalTheory.T.fullFlag_common_closedPoint_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:50.612496+00:00
 -- url     : https://prove2.me/theorems/1816ba17-11c5-5fc7-8b8f-3a937320e869

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5d.Thm_P2M_GlobalTheory_HWL_IoLayer__root_ne_one_2fc2ce950db8
 -- name    : P2M_GlobalTheory_HWL_IoLayer__root_ne_one_2fc2ce950db8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:52.635482+00:00
 -- url     : https://prove2.me/theorems/955dc812-4805-567a-adce-3e5c22109793

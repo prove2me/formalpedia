@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b4.Thm_GlobalTheory_T_piTensorMvPolynomial_submodule_eq_top_of_one_mul_X
 -- name    : GlobalTheory.T.piTensorMvPolynomial_submodule_eq_top_of_one_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:05.896369+00:00
 -- url     : https://prove2.me/theorems/96b4a67c-7c54-5c84-85f8-f6785cfe8691

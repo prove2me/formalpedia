@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ed.Thm_GlobalTheory_PsType_ClearBlock_triv_congr
 -- name    : GlobalTheory.PsType.ClearBlock.triv_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:26.888367+00:00
 -- url     : https://prove2.me/theorems/f5ed919d-2733-5b0a-910b-caec83d0e0ed

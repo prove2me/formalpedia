@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_90.Thm_GlobalTheory_RowEx_CarryTr_lat_eq_of_sd
 -- name    : GlobalTheory.RowEx.CarryTr.lat_eq_of_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:34.283957+00:00
 -- url     : https://prove2.me/theorems/5b9051f1-cd55-5c1f-aee8-d05a774fa379

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2d.Thm_GlobalTheory_GalLift_BaseDatum_ext_val
 -- name    : GlobalTheory.GalLift.BaseDatum.ext_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:12.508119+00:00
 -- url     : https://prove2.me/theorems/cb2df0ae-8dab-57bc-91c0-8adf102f94b8

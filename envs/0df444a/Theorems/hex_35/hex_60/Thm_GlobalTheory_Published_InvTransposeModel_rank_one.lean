@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_60.Thm_GlobalTheory_Published_InvTransposeModel_rank_one
 -- name    : GlobalTheory.Published.InvTransposeModel.rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:20:50.56362+00:00
 -- url     : https://prove2.me/theorems/3560ef0b-b960-564e-9fd3-a978693d6647

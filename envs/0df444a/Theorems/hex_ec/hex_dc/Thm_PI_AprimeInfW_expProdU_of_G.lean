@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_dc.Thm_PI_AprimeInfW_expProdU_of_G
 -- name    : PI.AprimeInfW.expProdU_of_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:15.067898+00:00
 -- url     : https://prove2.me/theorems/ecdc5d53-396c-575f-8032-03a0e9676f75

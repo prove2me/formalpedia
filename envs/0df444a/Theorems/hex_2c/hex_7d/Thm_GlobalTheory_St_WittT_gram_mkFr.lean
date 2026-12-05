@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7d.Thm_GlobalTheory_St_WittT_gram_mkFr
 -- name    : GlobalTheory.St.WittT.gram_mkFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:19.406997+00:00
 -- url     : https://prove2.me/theorems/2c7d23b4-3778-51a7-a639-c64360711fae

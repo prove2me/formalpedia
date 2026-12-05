@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_71.Thm_GlobalTheory_T_local_models_unsplit_almost_all
 -- name    : GlobalTheory.T.local_models_unsplit_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:10.096503+00:00
 -- url     : https://prove2.me/theorems/e2716a21-6b6a-5c2e-a06f-f26648f58a6a

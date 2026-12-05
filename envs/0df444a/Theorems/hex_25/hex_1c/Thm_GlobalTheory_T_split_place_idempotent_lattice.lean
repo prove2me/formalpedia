@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1c.Thm_GlobalTheory_T_split_place_idempotent_lattice
 -- name    : GlobalTheory.T.split_place_idempotent_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:16:50.814843+00:00
 -- url     : https://prove2.me/theorems/251c5dda-42e8-53fa-b518-96fc5214285f

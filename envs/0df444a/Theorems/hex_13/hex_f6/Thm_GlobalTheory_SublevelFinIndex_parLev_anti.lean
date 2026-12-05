@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f6.Thm_GlobalTheory_SublevelFinIndex_parLev_anti
 -- name    : GlobalTheory.SublevelFinIndex.parLev_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:00.911125+00:00
 -- url     : https://prove2.me/theorems/13f6bbc3-93da-5fc9-8d68-97bdaa365bb2

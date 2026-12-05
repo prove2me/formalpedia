@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_65.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_isIntegral_congr
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.isIntegral_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:08.979801+00:00
 -- url     : https://prove2.me/theorems/db652a50-83be-5c3d-96b9-240813ea4249

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d1.Thm_GlobalTheory_T_weil_integralPoint_skewLatticeUnitVector_same_eigen
 -- name    : GlobalTheory.T.weil_integralPoint_skewLatticeUnitVector_same_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:53:42.30884+00:00
 -- url     : https://prove2.me/theorems/a1d17438-5ac8-578c-a8ba-a1a594a91655

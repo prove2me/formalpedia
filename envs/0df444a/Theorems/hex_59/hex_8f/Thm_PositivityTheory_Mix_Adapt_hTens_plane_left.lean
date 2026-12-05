@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8f.Thm_PositivityTheory_Mix_Adapt_hTens_plane_left
 -- name    : PositivityTheory.Mix.Adapt.hTens_plane_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:20.740702+00:00
 -- url     : https://prove2.me/theorems/598feca6-8071-50bc-9509-881602bdf343

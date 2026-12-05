@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a4.Thm_GlobalTheory_SepReal_LieWords_one_le_of_bound
 -- name    : GlobalTheory.SepReal.LieWords.one_le_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:21.67657+00:00
 -- url     : https://prove2.me/theorems/d8a426de-be9b-54c8-953a-01babf5f01a0

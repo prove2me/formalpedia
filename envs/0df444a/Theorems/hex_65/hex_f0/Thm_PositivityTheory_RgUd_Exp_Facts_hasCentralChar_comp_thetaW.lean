@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f0.Thm_PositivityTheory_RgUd_Exp_Facts_hasCentralChar_comp_thetaW
 -- name    : PositivityTheory.RgUd.Exp.Facts.hasCentralChar_comp_thetaW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:26.9019+00:00
 -- url     : https://prove2.me/theorems/65f0fbc2-3cec-5fb4-8897-3922792b9785

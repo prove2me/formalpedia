@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_78.Thm_GlobalTheory_T_polynomial_teichmullerRoot_taylor_modFil
 -- name    : GlobalTheory.T.polynomial_teichmullerRoot_taylor_modFil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:14.54361+00:00
 -- url     : https://prove2.me/theorems/bc78f424-673e-5e7f-8d46-d9917da656c3

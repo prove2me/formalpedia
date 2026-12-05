@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b4.Thm_GlobalTheory_T_limit_node_embedding
 -- name    : GlobalTheory.T.limit_node_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:34.67329+00:00
 -- url     : https://prove2.me/theorems/71b450f7-e2a4-5a67-9e10-7c265655462b

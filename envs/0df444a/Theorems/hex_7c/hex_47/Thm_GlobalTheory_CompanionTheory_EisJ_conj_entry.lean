@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_47.Thm_GlobalTheory_CompanionTheory_EisJ_conj_entry
 -- name    : GlobalTheory.CompanionTheory.EisJ.conj_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:37.936478+00:00
 -- url     : https://prove2.me/theorems/7c47986b-9f00-5401-816a-ef2f3ee67e8e

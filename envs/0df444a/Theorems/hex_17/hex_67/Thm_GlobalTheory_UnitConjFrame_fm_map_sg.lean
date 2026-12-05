@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_67.Thm_GlobalTheory_UnitConjFrame_fm_map_sg
 -- name    : GlobalTheory.UnitConjFrame.fm_map_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:32.028819+00:00
 -- url     : https://prove2.me/theorems/1767d704-4cb1-5719-bafe-51f8dd51ef3c

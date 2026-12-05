@@ -22236,13 +22236,13 @@
 {"parent": "GlobalTheory.HeckeRowsCompare.isPrimeIdem_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_InertPlaceHeckeDoubleCosetsInverseRepsLabel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeRowsCompare.isPrimeIdem_of_inert", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_LocSplitProdRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeRowsCompare.isPrimeIdem_of_inert", "child": "Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_InertLocalIndices", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProduct", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviBlocksParabolicInductionFiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "GlobalTheory.Parabolic.mem_levi", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InductionFiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_ParabolicInductionFiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsIrreducibleSecondFactorOfIrreducibleProduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviBlocksParabolicInductionFiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "GlobalTheory.Parabolic.mem_levi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InductionFiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_ParabolicInductionFiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.diffstep.exp_div_exp_eq", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_ConjugationDifferences_ExistsNatCastConjMem", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.diffstep.exp_div_exp_eq", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_L2DecayOfCountEscape", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.diffstep.exp_div_exp_eq", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_ConjugationDifferences_ExpDivExpEq", "via": ["solution", "statement"]}
@@ -58508,13 +58508,13 @@
 {"parent": "GlobalTheory.FibreAmple.triv_theta_pull", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_RelAmpleIffVeryAmpleBy", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreAmple.triv_theta_pull", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSectionsGenerateSquareBundleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FibreAmple.triv_theta_pull", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TrivPullCompIff", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_SpOfRwRange", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowsJoinPinned", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GoodPartHasComplexCoordinates", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeqIotaIffEqTransCastAdelicGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_EvalTieTOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowLevelMatch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_SpOfRwRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowsJoinPinned", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GoodPartHasComplexCoordinates", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeqIotaIffEqTransCastAdelicGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.JIota.heq_iota_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksStage", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.PackageTie2.shT_tr", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_MassDataConc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.PackageTie2.shT_tr", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_PoincareConstantEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.PackageTie2.shT_tr", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_PackageTie", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_28.Thm_GlobalTheory_T_isLocallyBlockUnitary_pi_fin
 -- name    : GlobalTheory.T.isLocallyBlockUnitary_pi_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:48.479193+00:00
 -- url     : https://prove2.me/theorems/95285240-9eda-5348-90f9-ea2495ac18c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b4.Thm_GlobalTheory_SWQ_PoissonSum_rat_neg
 -- name    : GlobalTheory.SWQ.PoissonSum.rat_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:24.463034+00:00
 -- url     : https://prove2.me/theorems/a6b40a10-9783-54db-bd7a-6fe84aff4668

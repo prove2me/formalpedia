@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_56.Thm_GlobalTheory_T_unitary_moving_unit_vector
 -- name    : GlobalTheory.T.unitary_moving_unit_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:47:48.022879+00:00
 -- url     : https://prove2.me/theorems/8e565595-795e-5731-9413-e9c75e78b874

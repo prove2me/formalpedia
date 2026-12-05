@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8c.Thm_GlobalTheory_T_base_dictionary_exists_good_embedding
 -- name    : GlobalTheory.T.base_dictionary_exists_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:09.950681+00:00
 -- url     : https://prove2.me/theorems/168c52d0-8d1e-5675-99e4-ceb495e97317

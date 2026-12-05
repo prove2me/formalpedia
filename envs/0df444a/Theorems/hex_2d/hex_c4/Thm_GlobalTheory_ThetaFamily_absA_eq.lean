@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c4.Thm_GlobalTheory_ThetaFamily_absA_eq
 -- name    : GlobalTheory.ThetaFamily.absA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:51.499625+00:00
 -- url     : https://prove2.me/theorems/2dc47eb7-69fd-5c9c-ab67-0f31df13c41f

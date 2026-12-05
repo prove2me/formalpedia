@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_82.Thm_GlobalTheory_VolInvariant_hform_eq
 -- name    : GlobalTheory.VolInvariant.hform_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:06.734481+00:00
 -- url     : https://prove2.me/theorems/3d8289dd-e22e-5cd8-92d7-7a287b179b48

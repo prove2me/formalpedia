@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8a.Thm_GlobalTheory_LocFinU_cptPart_subset_of_comm
 -- name    : GlobalTheory.LocFinU.cptPart_subset_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:13:39.172298+00:00
 -- url     : https://prove2.me/theorems/5b8a3ee8-78ba-5f6c-b8c8-cb7b6d59b02b

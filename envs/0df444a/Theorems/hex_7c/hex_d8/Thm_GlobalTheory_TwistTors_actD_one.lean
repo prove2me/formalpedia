@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d8.Thm_GlobalTheory_TwistTors_actD_one
 -- name    : GlobalTheory.TwistTors.actD_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:59.027615+00:00
 -- url     : https://prove2.me/theorems/7cd84475-6489-5044-8f20-80dc05a68181

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_31.Thm_GlobalTheory_TraceCorrection_form_symm
 -- name    : GlobalTheory.TraceCorrection.form_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:55.643386+00:00
 -- url     : https://prove2.me/theorems/12311c47-6728-57de-82b4-e87efa7f4011

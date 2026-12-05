@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f3.Thm_GlobalTheory_TeichGalois_isPrimitiveRoot_map
 -- name    : GlobalTheory.TeichGalois.isPrimitiveRoot_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:55.361817+00:00
 -- url     : https://prove2.me/theorems/3cf3b9d0-fdd0-5943-b949-7a2d03591605

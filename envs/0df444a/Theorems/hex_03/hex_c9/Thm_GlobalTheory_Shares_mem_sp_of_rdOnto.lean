@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c9.Thm_GlobalTheory_Shares_mem_sp_of_rdOnto
 -- name    : GlobalTheory.Shares.mem_sp_of_rdOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:53:57.875479+00:00
 -- url     : https://prove2.me/theorems/03c92618-efad-5b2c-8d85-7e722420a320

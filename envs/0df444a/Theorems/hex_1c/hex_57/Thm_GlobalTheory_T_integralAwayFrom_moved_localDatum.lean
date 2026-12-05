@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_57.Thm_GlobalTheory_T_integralAwayFrom_moved_localDatum
 -- name    : GlobalTheory.T.integralAwayFrom_moved_localDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:15:34.094922+00:00
 -- url     : https://prove2.me/theorems/1c575a86-3045-5df2-b86d-c8b54669aa31

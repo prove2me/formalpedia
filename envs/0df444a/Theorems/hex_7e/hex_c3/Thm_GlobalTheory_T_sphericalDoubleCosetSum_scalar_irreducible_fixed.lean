@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c3.Thm_GlobalTheory_T_sphericalDoubleCosetSum_scalar_irreducible_fixed
 -- name    : GlobalTheory.T.sphericalDoubleCosetSum_scalar_irreducible_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:34.970268+00:00
 -- url     : https://prove2.me/theorems/7ec3abbd-4127-5a3f-9521-aa33acb657b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_23.Thm_GlobalTheory_T_dualWeylWeightSpreadBound_proof
 -- name    : GlobalTheory.T.dualWeylWeightSpreadBound_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:34.789672+00:00
 -- url     : https://prove2.me/theorems/0d234d36-fdc7-58fa-ab3d-8760e57d42c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_be.Thm_GlobalTheory_T_isOpen_mirabolicProjectionToGL
 -- name    : GlobalTheory.T.isOpen_mirabolicProjectionToGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:33.536516+00:00
 -- url     : https://prove2.me/theorems/dabe3e9d-b14e-56e2-8a6c-89a4340736cb

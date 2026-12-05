@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_80.Thm_GlobalTheory_CompanionTheory_RgDescendWall_isPar_comap
 -- name    : GlobalTheory.CompanionTheory.RgDescendWall.isPar_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:03.425865+00:00
 -- url     : https://prove2.me/theorems/f5808cac-b5e8-53a4-a98a-449c826e6b27

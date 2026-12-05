@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_de.Thm_GlobalTheory_T_galois_family_local_condition
 -- name    : GlobalTheory.T.galois_family_local_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:28.320278+00:00
 -- url     : https://prove2.me/theorems/50dec51e-d708-507a-a239-5d37886d5e4e

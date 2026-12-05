@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_10.Thm_P2M_GlobalTheory_NL_DefectTorsion__D_smulA_9692eaf291c9
 -- name    : P2M_GlobalTheory_NL_DefectTorsion__D_smulA_9692eaf291c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:02.596922+00:00
 -- url     : https://prove2.me/theorems/721089d9-63ca-57b0-827a-856f63dc79df

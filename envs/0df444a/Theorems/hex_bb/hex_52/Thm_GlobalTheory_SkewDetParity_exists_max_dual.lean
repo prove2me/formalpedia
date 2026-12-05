@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_52.Thm_GlobalTheory_SkewDetParity_exists_max_dual
 -- name    : GlobalTheory.SkewDetParity.exists_max_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:46:50.940974+00:00
 -- url     : https://prove2.me/theorems/bb523047-f29e-51c2-9d39-ad9dbcfaf911

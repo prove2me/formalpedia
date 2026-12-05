@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6d.Thm_GlobalTheory_T_leviMargin_orthonormal_chart_origin
 -- name    : GlobalTheory.T.leviMargin_orthonormal_chart_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:48.917546+00:00
 -- url     : https://prove2.me/theorems/2e6d8294-2e6e-54ae-babc-a9c42f89ace8

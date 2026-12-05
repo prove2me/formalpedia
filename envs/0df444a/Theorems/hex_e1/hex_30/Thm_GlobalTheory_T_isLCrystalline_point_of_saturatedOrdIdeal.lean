@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_30.Thm_GlobalTheory_T_isLCrystalline_point_of_saturatedOrdIdeal
 -- name    : GlobalTheory.T.isLCrystalline_point_of_saturatedOrdIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:06.230247+00:00
 -- url     : https://prove2.me/theorems/e1303ee4-745f-5b02-a2da-fe3c353edbfc

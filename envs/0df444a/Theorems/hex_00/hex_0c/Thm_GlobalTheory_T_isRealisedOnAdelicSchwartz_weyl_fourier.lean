@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0c.Thm_GlobalTheory_T_isRealisedOnAdelicSchwartz_weyl_fourier
 -- name    : GlobalTheory.T.isRealisedOnAdelicSchwartz_weyl_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:33.583614+00:00
 -- url     : https://prove2.me/theorems/000ca567-26bf-5f95-ac1d-570012f4a1e9

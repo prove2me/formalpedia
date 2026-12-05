@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7e.Thm_GlobalTheory_T_symmetricFrame_weightedEdgeSum_reindex
 -- name    : GlobalTheory.T.symmetricFrame_weightedEdgeSum_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:11.832491+00:00
 -- url     : https://prove2.me/theorems/f87ebfec-bb93-55dd-b32e-488c2c275cae

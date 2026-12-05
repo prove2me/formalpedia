@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ab.Thm_PositivityTheory_Rg_Sw_HSt_hLoc_c
 -- name    : PositivityTheory.Rg.Sw.HSt.hLoc_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:00.102553+00:00
 -- url     : https://prove2.me/theorems/9aab80da-93f7-5125-a365-d0a7e0a0d540

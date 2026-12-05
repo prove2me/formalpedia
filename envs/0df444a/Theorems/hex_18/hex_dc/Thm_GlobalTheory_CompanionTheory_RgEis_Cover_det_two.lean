@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_dc.Thm_GlobalTheory_CompanionTheory_RgEis_Cover_det_two
 -- name    : GlobalTheory.CompanionTheory.RgEis.Cover.det_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:50.667519+00:00
 -- url     : https://prove2.me/theorems/18dc6021-4d48-5149-9012-2e705b7d213a

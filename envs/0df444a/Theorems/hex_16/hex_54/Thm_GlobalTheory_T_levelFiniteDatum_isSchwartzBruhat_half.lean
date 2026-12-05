@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_54.Thm_GlobalTheory_T_levelFiniteDatum_isSchwartzBruhat_half
 -- name    : GlobalTheory.T.levelFiniteDatum_isSchwartzBruhat_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:17.678992+00:00
 -- url     : https://prove2.me/theorems/1654e6d4-3a52-53dd-979a-417540a0281b

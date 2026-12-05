@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9f.Thm_GlobalTheory_LvT_StabOrder_not_dvd_card_evGSD
 -- name    : GlobalTheory.LvT.StabOrder.not_dvd_card_evGSD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:16:53.236615+00:00
 -- url     : https://prove2.me/theorems/4a9f3ace-d851-50be-a012-d2e2b2a86aba

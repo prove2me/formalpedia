@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_06.Thm_GlobalTheory_LocFinU_continuous_cj
 -- name    : GlobalTheory.LocFinU.continuous_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:08:53.036671+00:00
 -- url     : https://prove2.me/theorems/2e06b981-f076-5117-8607-59d14b800599

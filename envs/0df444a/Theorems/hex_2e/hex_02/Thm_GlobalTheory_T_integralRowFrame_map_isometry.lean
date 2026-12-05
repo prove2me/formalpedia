@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_02.Thm_GlobalTheory_T_integralRowFrame_map_isometry
 -- name    : GlobalTheory.T.integralRowFrame_map_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:18.762112+00:00
 -- url     : https://prove2.me/theorems/2e02e727-baa1-578a-a136-481e7b17e04c

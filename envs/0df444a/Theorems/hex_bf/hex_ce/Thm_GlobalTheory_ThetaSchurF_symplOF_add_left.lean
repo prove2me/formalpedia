@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_GlobalTheory_ThetaSchurF_symplOF_add_left
 -- name    : GlobalTheory.ThetaSchurF.symplOF_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:10:44.991253+00:00
 -- url     : https://prove2.me/theorems/bfcecd6c-e59f-5be4-a3dd-d2c85511600f

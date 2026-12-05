@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4b.Thm_GlobalTheory_T_conjugate_lattice_means_posLog_area_theta_bounded
 -- name    : GlobalTheory.T.conjugate_lattice_means_posLog_area_theta_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:22.511389+00:00
 -- url     : https://prove2.me/theorems/534b827d-277e-508b-ac01-f90a1a5bcbee

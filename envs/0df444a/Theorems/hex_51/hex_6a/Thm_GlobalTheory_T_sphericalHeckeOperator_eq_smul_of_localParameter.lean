@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6a.Thm_GlobalTheory_T_sphericalHeckeOperator_eq_smul_of_localParameter
 -- name    : GlobalTheory.T.sphericalHeckeOperator_eq_smul_of_localParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:11.99136+00:00
 -- url     : https://prove2.me/theorems/516a41f7-8981-54a4-a280-d4dc76d205bc

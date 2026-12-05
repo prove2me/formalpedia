@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f1.Thm_GlobalTheory_T_integral_unitary_matrices_finite_card_le
 -- name    : GlobalTheory.T.integral_unitary_matrices_finite_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:55.611809+00:00
 -- url     : https://prove2.me/theorems/71f1d1b4-7c27-57c2-a476-576b74344471

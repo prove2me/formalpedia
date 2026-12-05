@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0e.Thm_GlobalTheory_UT_WeilAbelianPart_translT_eq
 -- name    : GlobalTheory.UT.WeilAbelianPart.translT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:20.345608+00:00
 -- url     : https://prove2.me/theorems/550e3db9-423b-5a2f-815e-1b91bbe4811e

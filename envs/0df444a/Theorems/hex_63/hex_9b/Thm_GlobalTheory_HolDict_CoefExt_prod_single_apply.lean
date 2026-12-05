@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9b.Thm_GlobalTheory_HolDict_CoefExt_prod_single_apply
 -- name    : GlobalTheory.HolDict.CoefExt.prod_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:11.861914+00:00
 -- url     : https://prove2.me/theorems/639b2981-5476-545d-a8ae-7d1ff3f1585b

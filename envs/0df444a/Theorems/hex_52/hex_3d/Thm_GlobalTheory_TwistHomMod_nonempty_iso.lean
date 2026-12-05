@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3d.Thm_GlobalTheory_TwistHomMod_nonempty_iso
 -- name    : GlobalTheory.TwistHomMod.nonempty_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:11.651315+00:00
 -- url     : https://prove2.me/theorems/523db295-2087-5ffe-92b4-e029992d221f

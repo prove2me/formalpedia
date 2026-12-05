@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_14.Thm_GlobalTheory_GLq_MirabolicComparison_isClass_of_isChar
 -- name    : GlobalTheory.GLq.MirabolicComparison.isClass_of_isChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:46.736154+00:00
 -- url     : https://prove2.me/theorems/0c14212e-5e99-58b1-9f87-4dd0c10863f6

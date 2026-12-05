@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_be.Thm_GlobalTheory_ThLoc_LocPull_blockwiseActionOnFourCopies_isometry
 -- name    : GlobalTheory.ThLoc.LocPull.blockwiseActionOnFourCopies_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:02.463812+00:00
 -- url     : https://prove2.me/theorems/4cbe806d-83c4-5170-8028-cc8429a98590

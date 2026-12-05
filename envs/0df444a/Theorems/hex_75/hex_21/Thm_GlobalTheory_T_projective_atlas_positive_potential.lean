@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_21.Thm_GlobalTheory_T_projective_atlas_positive_potential
 -- name    : GlobalTheory.T.projective_atlas_positive_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:48.201391+00:00
 -- url     : https://prove2.me/theorems/7521b799-ca58-5fc9-8d7a-2805f0773fc9

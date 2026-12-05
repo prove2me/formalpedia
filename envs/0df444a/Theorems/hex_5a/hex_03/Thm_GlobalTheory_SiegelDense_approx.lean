@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_03.Thm_GlobalTheory_SiegelDense_approx
 -- name    : GlobalTheory.SiegelDense.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:14.163369+00:00
 -- url     : https://prove2.me/theorems/5a031070-e9e3-5817-ae38-dc433838e6b6

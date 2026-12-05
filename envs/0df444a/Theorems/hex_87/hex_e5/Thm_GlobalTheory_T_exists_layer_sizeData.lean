@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e5.Thm_GlobalTheory_T_exists_layer_sizeData
 -- name    : GlobalTheory.T.exists_layer_sizeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:29.045883+00:00
 -- url     : https://prove2.me/theorems/87e5b664-11cb-5993-bc7f-6d0b4ab91c3d

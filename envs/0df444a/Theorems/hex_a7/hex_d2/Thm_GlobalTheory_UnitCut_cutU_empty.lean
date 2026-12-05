@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d2.Thm_GlobalTheory_UnitCut_cutU_empty
 -- name    : GlobalTheory.UnitCut.cutU_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:34.363486+00:00
 -- url     : https://prove2.me/theorems/a7d2b506-d4a9-5874-9bb7-a3c83709f11b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d7.Thm_GlobalTheory_SymBridge_PsiStep_q_mem
 -- name    : GlobalTheory.SymBridge.PsiStep.q_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:06.079414+00:00
 -- url     : https://prove2.me/theorems/b0d731b9-8c27-5f8c-ada3-dabeaa70893f

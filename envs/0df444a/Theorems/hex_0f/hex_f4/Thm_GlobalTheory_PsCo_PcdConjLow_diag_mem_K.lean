@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f4.Thm_GlobalTheory_PsCo_PcdConjLow_diag_mem_K
 -- name    : GlobalTheory.PsCo.PcdConjLow.diag_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:41:04.028914+00:00
 -- url     : https://prove2.me/theorems/0ff4313f-4ce5-5609-87b4-9bd0161ff5e8

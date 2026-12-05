@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_53.Thm_GlobalTheory_T_uniformization_iso_transfer
 -- name    : GlobalTheory.T.uniformization_iso_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:17.143483+00:00
 -- url     : https://prove2.me/theorems/77535d3f-6d19-595e-9714-1bb8a5e7b98a

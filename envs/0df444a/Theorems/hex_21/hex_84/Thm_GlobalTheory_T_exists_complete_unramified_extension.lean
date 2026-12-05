@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_84.Thm_GlobalTheory_T_exists_complete_unramified_extension
 -- name    : GlobalTheory.T.exists_complete_unramified_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:43.75911+00:00
 -- url     : https://prove2.me/theorems/21849a80-7a31-59b9-97b3-3a1a3d9527d7

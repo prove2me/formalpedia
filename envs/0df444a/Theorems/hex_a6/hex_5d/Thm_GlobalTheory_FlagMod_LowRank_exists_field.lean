@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5d.Thm_GlobalTheory_FlagMod_LowRank_exists_field
 -- name    : GlobalTheory.FlagMod.LowRank.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:56.099121+00:00
 -- url     : https://prove2.me/theorems/a65d2b8b-e76f-5c81-b7fb-b74023356e55

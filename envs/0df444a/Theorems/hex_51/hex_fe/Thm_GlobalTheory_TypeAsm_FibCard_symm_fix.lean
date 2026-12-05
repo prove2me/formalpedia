@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fe.Thm_GlobalTheory_TypeAsm_FibCard_symm_fix
 -- name    : GlobalTheory.TypeAsm.FibCard.symm_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:11.998509+00:00
 -- url     : https://prove2.me/theorems/51fe8403-5e7b-5ffa-a59f-3c9128122225

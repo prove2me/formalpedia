@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ad.Thm_GlobalTheory_ShortPrime_Un_mul
 -- name    : GlobalTheory.ShortPrime.Un.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:04:15.061202+00:00
 -- url     : https://prove2.me/theorems/f7ad20c6-7a30-56b9-976c-a78ff04b623d

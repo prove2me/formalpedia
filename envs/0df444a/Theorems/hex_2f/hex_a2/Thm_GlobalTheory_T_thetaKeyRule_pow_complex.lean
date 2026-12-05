@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a2.Thm_GlobalTheory_T_thetaKeyRule_pow_complex
 -- name    : GlobalTheory.T.thetaKeyRule_pow_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:39.083879+00:00
 -- url     : https://prove2.me/theorems/2fa22637-9e64-5037-bcef-c6e7dd0b85e6

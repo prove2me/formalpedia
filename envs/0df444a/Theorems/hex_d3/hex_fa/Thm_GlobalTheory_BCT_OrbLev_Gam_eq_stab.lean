@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fa.Thm_GlobalTheory_BCT_OrbLev_Gam_eq_stab
 -- name    : GlobalTheory.BCT.OrbLev.Gam_eq_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:43.734501+00:00
 -- url     : https://prove2.me/theorems/d3fa7115-7ada-5d3c-b143-ca2e9efd903b

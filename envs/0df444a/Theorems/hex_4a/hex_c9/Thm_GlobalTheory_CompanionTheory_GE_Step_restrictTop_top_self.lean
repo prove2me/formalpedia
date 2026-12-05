@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c9.Thm_GlobalTheory_CompanionTheory_GE_Step_restrictTop_top_self
 -- name    : GlobalTheory.CompanionTheory.GE.Step.restrictTop_top_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:29.183135+00:00
 -- url     : https://prove2.me/theorems/4ac99c76-6608-5b67-ad05-eb6abff870ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9b.Thm_GlobalTheory_ShortPrime_Un_pow
 -- name    : GlobalTheory.ShortPrime.Un.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:05:02.259006+00:00
 -- url     : https://prove2.me/theorems/369b26a4-0487-56d3-9367-d1289ea6aa85

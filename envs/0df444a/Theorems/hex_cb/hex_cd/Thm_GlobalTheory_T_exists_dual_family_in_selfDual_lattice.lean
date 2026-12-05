@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cd.Thm_GlobalTheory_T_exists_dual_family_in_selfDual_lattice
 -- name    : GlobalTheory.T.exists_dual_family_in_selfDual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:06.928855+00:00
 -- url     : https://prove2.me/theorems/cbcdeb41-b72e-5e97-89e5-177d97cea9e2

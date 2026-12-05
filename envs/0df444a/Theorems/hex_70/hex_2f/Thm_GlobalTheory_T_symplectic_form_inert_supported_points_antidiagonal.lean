@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2f.Thm_GlobalTheory_T_symplectic_form_inert_supported_points_antidiagonal
 -- name    : GlobalTheory.T.symplectic_form_inert_supported_points_antidiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:29:38.934541+00:00
 -- url     : https://prove2.me/theorems/702f39dc-0fbc-5bb8-8a28-f925496eed5f

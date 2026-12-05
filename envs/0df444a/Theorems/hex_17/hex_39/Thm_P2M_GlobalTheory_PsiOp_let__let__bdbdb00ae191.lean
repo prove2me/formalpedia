@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_39.Thm_P2M_GlobalTheory_PsiOp_let__let__bdbdb00ae191
 -- name    : P2M_GlobalTheory_PsiOp_let__let__bdbdb00ae191
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:09.616772+00:00
 -- url     : https://prove2.me/theorems/173905b2-df74-5a40-b9cb-86e03e5550db

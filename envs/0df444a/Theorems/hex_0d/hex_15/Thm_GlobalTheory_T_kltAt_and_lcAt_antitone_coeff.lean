@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_15.Thm_GlobalTheory_T_kltAt_and_lcAt_antitone_coeff
 -- name    : GlobalTheory.T.kltAt_and_lcAt_antitone_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:32:54.413519+00:00
 -- url     : https://prove2.me/theorems/0d155463-74e4-5d9b-b96e-a4baf35db818

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_63.Thm_GlobalTheory_T_levelCharacter_unipotentPart_of_admissibilityWitness
 -- name    : GlobalTheory.T.levelCharacter_unipotentPart_of_admissibilityWitness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:38.201113+00:00
 -- url     : https://prove2.me/theorems/40633eb3-d205-51b9-9eeb-fdba01cfab24

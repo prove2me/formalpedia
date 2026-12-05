@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_dc.Thm_GlobalTheory_TrEll_ha_ext
 -- name    : GlobalTheory.TrEll.ha_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:48:04.860021+00:00
 -- url     : https://prove2.me/theorems/10dc513c-927f-565c-88e5-34077f4735dd

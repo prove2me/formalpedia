@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_69.Thm_GlobalTheory_T_integers_dense_localIntegers_mod_g
 -- name    : GlobalTheory.T.integers_dense_localIntegers_mod_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:49.778829+00:00
 -- url     : https://prove2.me/theorems/ba693be5-90e7-5173-95ac-b2d60415bebd

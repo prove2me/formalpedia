@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bc.Thm_GlobalTheory_T_orthonormalNegFirstFamily_frame_cartan_move
 -- name    : GlobalTheory.T.orthonormalNegFirstFamily_frame_cartan_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:09.115397+00:00
 -- url     : https://prove2.me/theorems/6dbcc6ce-4fee-509c-9044-67d80bbf8d82

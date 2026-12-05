@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a1.Thm_GlobalTheory_CompanionTheory_RapidDecay_map_mul_mul_map_eq_zero
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.map_mul_mul_map_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:15.934242+00:00
 -- url     : https://prove2.me/theorems/72a1e88a-8d66-5255-9caf-453fd9d6fab6

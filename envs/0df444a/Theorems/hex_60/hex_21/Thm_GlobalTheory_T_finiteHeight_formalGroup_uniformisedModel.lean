@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_21.Thm_GlobalTheory_T_finiteHeight_formalGroup_uniformisedModel
 -- name    : GlobalTheory.T.finiteHeight_formalGroup_uniformisedModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:32:15.164789+00:00
 -- url     : https://prove2.me/theorems/602197b3-e88b-587b-89c3-707717c220b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_01.Thm_GlobalTheory_UnipRadUnit_theta_vecMulVec
 -- name    : GlobalTheory.UnipRadUnit.theta_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:04.947334+00:00
 -- url     : https://prove2.me/theorems/e50124d1-fc92-5dfb-9ee8-ec918418f199

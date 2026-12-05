@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e3.Thm_GlobalTheory_Unfold_RowCls_orth_apply
 -- name    : GlobalTheory.Unfold.RowCls.orth_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:40.609263+00:00
 -- url     : https://prove2.me/theorems/53e3f905-4e41-597d-8730-9819b9b2e2eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6c.Thm_GlobalTheory_St_G_ColLevel_inModL_zero
 -- name    : GlobalTheory.St.G.ColLevel.inModL_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:50.020102+00:00
 -- url     : https://prove2.me/theorems/7b6caf56-8216-54a4-a7c5-df948778f166

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d4.Thm_GlobalTheory_SphTrans_mem_iff_parts
 -- name    : GlobalTheory.SphTrans.mem_iff_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:59.853323+00:00
 -- url     : https://prove2.me/theorems/16d4e2aa-646d-5e6b-a35b-c533c274a8d4

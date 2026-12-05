@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7a.Thm_GlobalTheory_T_exists_dictionary_by_marking_rule
 -- name    : GlobalTheory.T.exists_dictionary_by_marking_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:50.037329+00:00
 -- url     : https://prove2.me/theorems/ce7adc47-7ca3-5951-885e-8d6a26bc02aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0c.Thm_GlobalTheory_SepPseudo_isTempered_of_isUnitEquiv
 -- name    : GlobalTheory.SepPseudo.isTempered_of_isUnitEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:26.990795+00:00
 -- url     : https://prove2.me/theorems/f20c981f-4ced-5699-8517-38c66a1eec67

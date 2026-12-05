@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8b.Thm_GroundTheory_Automorphic_GJStandardL_absDet_of_mem_integralGL
 -- name    : GroundTheory.Automorphic.GJStandardL.absDet_of_mem_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:52.594089+00:00
 -- url     : https://prove2.me/theorems/c38b1570-479b-5b41-8e91-003842e35bed

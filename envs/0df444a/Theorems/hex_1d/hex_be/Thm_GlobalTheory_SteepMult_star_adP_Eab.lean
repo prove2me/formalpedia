@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_be.Thm_GlobalTheory_SteepMult_star_adP_Eab
 -- name    : GlobalTheory.SteepMult.star_adP_Eab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:39.230256+00:00
 -- url     : https://prove2.me/theorems/1dbe57cd-1bd1-5eee-acfb-a04eb26b45ab

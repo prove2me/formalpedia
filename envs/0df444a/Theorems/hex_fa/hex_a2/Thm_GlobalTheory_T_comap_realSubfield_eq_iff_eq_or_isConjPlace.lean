@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a2.Thm_GlobalTheory_T_comap_realSubfield_eq_iff_eq_or_isConjPlace
 -- name    : GlobalTheory.T.comap_realSubfield_eq_iff_eq_or_isConjPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:33.613987+00:00
 -- url     : https://prove2.me/theorems/faa2f5a5-4b2a-539b-9e54-79a319774ce6

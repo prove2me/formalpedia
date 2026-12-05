@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2e.Thm_Formalism_L2_SG_Pf_PCount_partnerCount_holds_all
 -- name    : Formalism.L2.SG.Pf.PCount.partnerCount_holds_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:33:51.687738+00:00
 -- url     : https://prove2.me/theorems/6c2eaa99-fd90-5dc6-8a9b-7ee53fb9e8aa

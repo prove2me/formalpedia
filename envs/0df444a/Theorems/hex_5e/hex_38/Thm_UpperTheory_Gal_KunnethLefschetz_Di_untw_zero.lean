@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_38.Thm_UpperTheory_Gal_KunnethLefschetz_Di_untw_zero
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.untw_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:53.809131+00:00
 -- url     : https://prove2.me/theorems/5e388f78-22cc-5b36-9298-7b41b0ec5512

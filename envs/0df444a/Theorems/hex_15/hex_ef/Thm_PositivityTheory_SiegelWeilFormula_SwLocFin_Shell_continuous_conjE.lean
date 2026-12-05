@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ef.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_continuous_conjE
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.continuous_conjE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:06.419745+00:00
 -- url     : https://prove2.me/theorems/15ef63a2-9c62-5718-ac44-1f0d0076c0aa

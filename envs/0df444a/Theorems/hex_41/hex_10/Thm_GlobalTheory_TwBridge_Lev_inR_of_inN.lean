@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_GlobalTheory_TwBridge_Lev_inR_of_inN
 -- name    : GlobalTheory.TwBridge.Lev.inR_of_inN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:49:10.342342+00:00
 -- url     : https://prove2.me/theorems/41100f1e-3d10-5d43-bab3-8956c7e0f467

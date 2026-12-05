@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_39.Thm_GlobalTheory_StdFrameModel_incl_inj
 -- name    : GlobalTheory.StdFrameModel.incl_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:29.603984+00:00
 -- url     : https://prove2.me/theorems/e5399b5d-a7cf-595d-9c94-9ea2970d1f6b

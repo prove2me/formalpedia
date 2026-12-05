@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fb.Thm_RoughSurfaceScattering_laplace_double_layer_abs_bound
 -- name    : RoughSurfaceScattering.laplace_double_layer_abs_bound
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T14:16:18.806317+00:00
 -- url     : https://prove2.me/theorems/c4fbf387-7f1f-5c9e-a3a6-a59f3b5214a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2c.Thm_GlobalTheory_TopExt_hat_mulVec
 -- name    : GlobalTheory.TopExt.hat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:16.015404+00:00
 -- url     : https://prove2.me/theorems/192c35fa-1fc4-57fa-8fd7-df3e1f87c63e

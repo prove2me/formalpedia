@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a7.Thm_GlobalTheory_WinLift_Top_c_eig
 -- name    : GlobalTheory.WinLift.Top.c_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:15.860352+00:00
 -- url     : https://prove2.me/theorems/a8a72622-79f5-5705-9884-1f0d428bcb77

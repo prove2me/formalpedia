@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_56.Thm_GlobalTheory_T_indexNormalization_inert_norm_eq_neg
 -- name    : GlobalTheory.T.indexNormalization_inert_norm_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:43.971351+00:00
 -- url     : https://prove2.me/theorems/f456f206-b689-5dc0-acfc-e5820f885b0d

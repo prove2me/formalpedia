@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0e.Thm_CrystallineSemistableComparison_HT_lin_smul
 -- name    : CrystallineSemistableComparison.HT.lin_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:21:12.512656+00:00
 -- url     : https://prove2.me/theorems/cd0e16ed-5cc3-5713-a58c-556a61173880

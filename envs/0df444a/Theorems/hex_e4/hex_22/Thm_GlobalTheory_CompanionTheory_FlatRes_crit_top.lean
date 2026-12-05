@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_22.Thm_GlobalTheory_CompanionTheory_FlatRes_crit_top
 -- name    : GlobalTheory.CompanionTheory.FlatRes.crit_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:37.691015+00:00
 -- url     : https://prove2.me/theorems/e422fb7e-a6e7-564e-8b91-cf1d76398434

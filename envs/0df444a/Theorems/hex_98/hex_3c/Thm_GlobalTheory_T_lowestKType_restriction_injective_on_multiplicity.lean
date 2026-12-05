@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3c.Thm_GlobalTheory_T_lowestKType_restriction_injective_on_multiplicity
 -- name    : GlobalTheory.T.lowestKType_restriction_injective_on_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:17.71278+00:00
 -- url     : https://prove2.me/theorems/983c67db-1bee-5122-9020-9548349dba29

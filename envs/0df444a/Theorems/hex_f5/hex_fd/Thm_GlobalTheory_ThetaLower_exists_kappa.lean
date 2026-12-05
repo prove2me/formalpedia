@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fd.Thm_GlobalTheory_ThetaLower_exists_kappa
 -- name    : GlobalTheory.ThetaLower.exists_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:58.535142+00:00
 -- url     : https://prove2.me/theorems/f5fda66f-677a-5a0d-a847-dd5e0b72ce7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ff.Thm_GlobalTheory_TrEll_BaseChg_coordF_map
 -- name    : GlobalTheory.TrEll.BaseChg.coordF_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:52.093231+00:00
 -- url     : https://prove2.me/theorems/21ff4e98-3da6-5d68-b630-d82f0b642cfa

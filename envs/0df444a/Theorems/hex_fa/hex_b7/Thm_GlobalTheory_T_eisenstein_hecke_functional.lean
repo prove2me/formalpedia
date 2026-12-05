@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b7.Thm_GlobalTheory_T_eisenstein_hecke_functional
 -- name    : GlobalTheory.T.eisenstein_hecke_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:05.532778+00:00
 -- url     : https://prove2.me/theorems/fab73bac-884d-5666-88d5-054904baf2ef

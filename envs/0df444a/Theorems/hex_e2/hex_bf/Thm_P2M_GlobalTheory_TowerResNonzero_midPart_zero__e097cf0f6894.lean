@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bf.Thm_P2M_GlobalTheory_TowerResNonzero_midPart_zero__e097cf0f6894
 -- name    : P2M_GlobalTheory_TowerResNonzero_midPart_zero__e097cf0f6894
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:43.982533+00:00
 -- url     : https://prove2.me/theorems/e2bf1b26-c32a-5a81-a2c2-29af8ff439ae

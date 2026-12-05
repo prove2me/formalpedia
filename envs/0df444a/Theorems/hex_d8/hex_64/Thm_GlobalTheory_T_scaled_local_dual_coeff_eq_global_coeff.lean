@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_64.Thm_GlobalTheory_T_scaled_local_dual_coeff_eq_global_coeff
 -- name    : GlobalTheory.T.scaled_local_dual_coeff_eq_global_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:07.948035+00:00
 -- url     : https://prove2.me/theorems/d864ad28-7cd1-500f-bb32-719a04ecd19a

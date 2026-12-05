@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_eb.Thm_GlobalTheory_St_G_LevelConj_cmp_nsmul
 -- name    : GlobalTheory.St.G.LevelConj.cmp_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:17.41366+00:00
 -- url     : https://prove2.me/theorems/6deb8596-200e-5ac0-9c81-23331c077972

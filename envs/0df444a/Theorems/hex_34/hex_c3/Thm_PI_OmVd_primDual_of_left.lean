@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c3.Thm_PI_OmVd_primDual_of_left
 -- name    : PI.OmVd.primDual_of_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:25:53.024983+00:00
 -- url     : https://prove2.me/theorems/34c32642-5b16-5251-a4b1-d35038f86b03

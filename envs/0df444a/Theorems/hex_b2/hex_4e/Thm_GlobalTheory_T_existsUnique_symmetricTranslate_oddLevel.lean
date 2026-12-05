@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4e.Thm_GlobalTheory_T_existsUnique_symmetricTranslate_oddLevel
 -- name    : GlobalTheory.T.existsUnique_symmetricTranslate_oddLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:57.577585+00:00
 -- url     : https://prove2.me/theorems/b24eac7d-142c-5560-b3a5-a52ef49afc41

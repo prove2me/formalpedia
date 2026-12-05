@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ca.Thm_GlobalTheory_CompanionTheory_RgEisSo_JIwaAd_dg_mem_stab
 -- name    : GlobalTheory.CompanionTheory.RgEisSo.JIwaAd.dg_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:49.419864+00:00
 -- url     : https://prove2.me/theorems/8aca5082-9818-5ffb-bbf7-8bfbca6bdc8c

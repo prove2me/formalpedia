@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_05.Thm_GlobalTheory_SteepMult_Filt_comm_single_apply
 -- name    : GlobalTheory.SteepMult.Filt.comm_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:04.970485+00:00
 -- url     : https://prove2.me/theorems/c8059f97-94a5-5821-b60f-d5e62128bf27

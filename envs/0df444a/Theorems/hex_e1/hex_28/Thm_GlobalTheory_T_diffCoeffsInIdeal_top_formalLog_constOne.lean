@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_28.Thm_GlobalTheory_T_diffCoeffsInIdeal_top_formalLog_constOne
 -- name    : GlobalTheory.T.diffCoeffsInIdeal_top_formalLog_constOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:38.881319+00:00
 -- url     : https://prove2.me/theorems/e128540f-b88b-5874-be87-d04c09d04ad3

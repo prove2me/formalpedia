@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7d.Thm_GlobalTheory_TrEllMeas_mapH_diagH
 -- name    : GlobalTheory.TrEllMeas.mapH_diagH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:03.980579+00:00
 -- url     : https://prove2.me/theorems/cd7dc452-6345-5e93-aba1-c69a0f2f71cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_18.Thm_GlobalTheory_T_finite_classes_rational_isometries_bounded_denominator
 -- name    : GlobalTheory.T.finite_classes_rational_isometries_bounded_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:06.607928+00:00
 -- url     : https://prove2.me/theorems/68185603-80b5-5623-b5a3-6f1851e4ef89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d8.Thm_GlobalTheory_T_contDiff_fockGaussianFormOfLinearMap_family
 -- name    : GlobalTheory.T.contDiff_fockGaussianFormOfLinearMap_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:55.692104+00:00
 -- url     : https://prove2.me/theorems/5fd8b2f2-ed30-510b-b945-2b9f65d68e9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_33.Thm_GlobalTheory_CompanionTheory_StrongUnip_mat_projFin
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.mat_projFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:39.657998+00:00
 -- url     : https://prove2.me/theorems/91335202-a3f4-5d7a-9e98-361d46b45010

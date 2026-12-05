@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c3.Thm_GlobalTheory_ShortPrime_un_of_coprime
 -- name    : GlobalTheory.ShortPrime.un_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:19.083265+00:00
 -- url     : https://prove2.me/theorems/96c3ba8f-27f6-5521-a76a-b4355f777b91

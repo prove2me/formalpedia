@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fc.Thm_GlobalTheory_RealScalar_ext_realAd
 -- name    : GlobalTheory.RealScalar.ext_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:47:57.75317+00:00
 -- url     : https://prove2.me/theorems/12fc0023-f081-5786-bcf3-95d5ebbe5ee1

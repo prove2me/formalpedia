@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_68.Thm_GlobalTheory_CompanionTheory_FlatLevel_exists_trivial_of_smul_eq_zero
 -- name    : GlobalTheory.CompanionTheory.FlatLevel.exists_trivial_of_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:42.790237+00:00
 -- url     : https://prove2.me/theorems/9b68d37b-6359-50ff-85a7-9a05ea977608

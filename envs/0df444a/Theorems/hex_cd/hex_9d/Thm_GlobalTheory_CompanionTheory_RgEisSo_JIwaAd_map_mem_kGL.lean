@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9d.Thm_GlobalTheory_CompanionTheory_RgEisSo_JIwaAd_map_mem_kGL
 -- name    : GlobalTheory.CompanionTheory.RgEisSo.JIwaAd.map_mem_kGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:19.833112+00:00
 -- url     : https://prove2.me/theorems/cd9d9813-8537-53be-9b19-c7470abad2e6

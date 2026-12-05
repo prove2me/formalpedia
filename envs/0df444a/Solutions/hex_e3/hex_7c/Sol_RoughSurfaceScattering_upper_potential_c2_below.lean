@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.upper_potential_c2_below
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T22:48:30.325276+00:00
 -- url     : https://prove2.me/submissions/d50fc49c-c66c-4e99-8012-0659fad53cb1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

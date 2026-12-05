@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3b.Thm_GlobalTheory_UnramAdm_continuous_padicInt
 -- name    : GlobalTheory.UnramAdm.continuous_padicInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:05.692235+00:00
 -- url     : https://prove2.me/theorems/383b9099-0f3a-5bd1-a384-a13db51fcafa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_66.Thm_GlobalTheory_T_eq_of_bear_common_fullFlag
 -- name    : GlobalTheory.T.eq_of_bear_common_fullFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:32:47.529625+00:00
 -- url     : https://prove2.me/theorems/fb667695-9228-553e-bc02-e56e497ab0ed

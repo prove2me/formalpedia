@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9a.Thm_GlobalTheory_CompanionTheory_GE_Comb_secs_smul
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.secs_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:03:08.010424+00:00
 -- url     : https://prove2.me/theorems/fc9a89a6-7c97-59eb-aa03-17316ecda0cd

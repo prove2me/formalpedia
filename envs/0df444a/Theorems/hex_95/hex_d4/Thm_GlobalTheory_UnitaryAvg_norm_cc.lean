@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d4.Thm_GlobalTheory_UnitaryAvg_norm_cc
 -- name    : GlobalTheory.UnitaryAvg.norm_cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:21.772284+00:00
 -- url     : https://prove2.me/theorems/95d4203c-efd7-5662-846a-5873ce0b032c

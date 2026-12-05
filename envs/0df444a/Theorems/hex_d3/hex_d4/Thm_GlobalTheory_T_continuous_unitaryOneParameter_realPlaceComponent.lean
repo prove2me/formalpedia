@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d4.Thm_GlobalTheory_T_continuous_unitaryOneParameter_realPlaceComponent
 -- name    : GlobalTheory.T.continuous_unitaryOneParameter_realPlaceComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:04.392592+00:00
 -- url     : https://prove2.me/theorems/d3d49260-faf8-5735-bcfb-5afcf352e3eb

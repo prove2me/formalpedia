@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c1.Thm_GlobalTheory_T_scaled_unitriangular_change_eq_local_image
 -- name    : GlobalTheory.T.scaled_unitriangular_change_eq_local_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:48.337263+00:00
 -- url     : https://prove2.me/theorems/f3c15be6-5dac-541b-aaaf-3b56566ba78a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_57.Thm_GlobalTheory_T_jetOperator_bideterminantBasis_repr_isAlgebraic
 -- name    : GlobalTheory.T.jetOperator_bideterminantBasis_repr_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:01.914965+00:00
 -- url     : https://prove2.me/theorems/8457eecd-7810-5261-a8b7-79eb1488238e

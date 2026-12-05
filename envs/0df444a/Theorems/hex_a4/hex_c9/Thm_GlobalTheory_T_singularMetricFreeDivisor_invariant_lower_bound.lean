@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c9.Thm_GlobalTheory_T_singularMetricFreeDivisor_invariant_lower_bound
 -- name    : GlobalTheory.T.singularMetricFreeDivisor_invariant_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:13.882751+00:00
 -- url     : https://prove2.me/theorems/a4c9a1f0-b066-5abd-9cc8-57bc7a78864e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_PositivityTheory_Exh_embL_iff
 -- name    : PositivityTheory.Exh.embL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:51:32.089155+00:00
 -- url     : https://prove2.me/theorems/5028a564-2d72-5447-8c60-be8493dbcf89

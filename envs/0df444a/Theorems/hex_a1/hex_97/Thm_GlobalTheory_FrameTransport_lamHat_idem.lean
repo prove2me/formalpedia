@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_97.Thm_GlobalTheory_FrameTransport_lamHat_idem
 -- name    : GlobalTheory.FrameTransport.lamHat_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:18.184182+00:00
 -- url     : https://prove2.me/theorems/a1973210-7727-5978-91de-813d1d7af0a9

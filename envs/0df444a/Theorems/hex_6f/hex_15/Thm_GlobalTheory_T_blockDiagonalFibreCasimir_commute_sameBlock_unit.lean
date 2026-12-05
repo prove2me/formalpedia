@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_15.Thm_GlobalTheory_T_blockDiagonalFibreCasimir_commute_sameBlock_unit
 -- name    : GlobalTheory.T.blockDiagonalFibreCasimir_commute_sameBlock_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:40.737111+00:00
 -- url     : https://prove2.me/theorems/6f15b8ce-de49-53dd-bef9-483992fff60a

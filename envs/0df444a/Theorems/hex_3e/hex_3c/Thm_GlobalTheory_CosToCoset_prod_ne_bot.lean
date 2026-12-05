@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3c.Thm_GlobalTheory_CosToCoset_prod_ne_bot
 -- name    : GlobalTheory.CosToCoset.prod_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:11.024909+00:00
 -- url     : https://prove2.me/theorems/3e3c552e-240c-50f3-a311-8c42c4c75445

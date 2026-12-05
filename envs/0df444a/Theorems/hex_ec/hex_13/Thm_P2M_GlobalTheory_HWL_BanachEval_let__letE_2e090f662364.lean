@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_13.Thm_P2M_GlobalTheory_HWL_BanachEval_let__letE_2e090f662364
 -- name    : P2M_GlobalTheory_HWL_BanachEval_let__letE_2e090f662364
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:23.184092+00:00
 -- url     : https://prove2.me/theorems/ec13c61f-b713-5edf-837e-e215b74b6000

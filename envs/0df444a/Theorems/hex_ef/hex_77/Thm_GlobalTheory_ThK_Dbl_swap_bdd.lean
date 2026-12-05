@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_77.Thm_GlobalTheory_ThK_Dbl_swap_bdd
 -- name    : GlobalTheory.ThK.Dbl.swap_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:58.214261+00:00
 -- url     : https://prove2.me/theorems/ef770562-b994-5e62-b0ff-82850dbcf47d

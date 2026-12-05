@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a9.Thm_P2M_ChowFormHeightComparison__CF_sum_normSq_eq_ba86e0885031
 -- name    : P2M_ChowFormHeightComparison__CF_sum_normSq_eq_ba86e0885031
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:08.269391+00:00
 -- url     : https://prove2.me/theorems/dca97c23-aea8-5c7b-94eb-09134534821a

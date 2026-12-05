@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b0.Thm_GlobalTheory_ThK_UnipMat_fA_incV
 -- name    : GlobalTheory.ThK.UnipMat.fA_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:54.400019+00:00
 -- url     : https://prove2.me/theorems/86b0d82e-5a6a-5cc0-be02-8eab962ab5ba

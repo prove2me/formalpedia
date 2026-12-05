@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3b.Thm_GlobalTheory_IdTorus_isIdTorusElt_mul
 -- name    : GlobalTheory.IdTorus.isIdTorusElt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:47.536112+00:00
 -- url     : https://prove2.me/theorems/bc3bedf8-193d-5da1-909a-ee7f58bbbc04

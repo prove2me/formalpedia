@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.impedance_kernel_bounds
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T22:48:35.969823+00:00
 -- url     : https://prove2.me/submissions/44dbfcda-5d58-4455-bd2c-81b75dc0df8d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

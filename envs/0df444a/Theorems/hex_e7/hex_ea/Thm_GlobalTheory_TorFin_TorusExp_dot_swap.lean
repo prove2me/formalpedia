@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ea.Thm_GlobalTheory_TorFin_TorusExp_dot_swap
 -- name    : GlobalTheory.TorFin.TorusExp.dot_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:04.299765+00:00
 -- url     : https://prove2.me/theorems/e7eaae78-e661-54c4-bf87-45ad30fc9ff0

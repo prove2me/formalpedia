@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a5.Thm_GlobalTheory_T_hermitianClassCondition_of_chartClasses
 -- name    : GlobalTheory.T.hermitianClassCondition_of_chartClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:19:32.994346+00:00
 -- url     : https://prove2.me/theorems/05a52145-041a-5af5-91e3-de3d05687cae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_78.Thm_GlobalTheory_T_hermitianLength_image_eigenBasisVector_le
 -- name    : GlobalTheory.T.hermitianLength_image_eigenBasisVector_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:36.158103+00:00
 -- url     : https://prove2.me/theorems/b2784d85-2769-5c7c-93d9-1fb6e28b65dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_75.Thm_GlobalTheory_ThetaRatGen_incM_nabla
 -- name    : GlobalTheory.ThetaRatGen.incM_nabla
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:15.659605+00:00
 -- url     : https://prove2.me/theorems/b0758765-0dae-514a-81ef-a87e14c2c8f2

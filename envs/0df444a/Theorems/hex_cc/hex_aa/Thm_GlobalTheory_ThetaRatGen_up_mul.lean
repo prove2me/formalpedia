@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_aa.Thm_GlobalTheory_ThetaRatGen_up_mul
 -- name    : GlobalTheory.ThetaRatGen.up_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:55.397662+00:00
 -- url     : https://prove2.me/theorems/ccaaf4d8-a824-541c-94b3-ca6bab7d693c

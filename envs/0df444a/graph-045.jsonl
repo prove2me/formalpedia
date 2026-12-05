@@ -8405,8 +8405,8 @@
 {"parent": "RSBeyondJohnson.FirstOrder.lemma_3_14", "child": "RSListDecodingCapacity_AllRates_Decoding", "via": ["statement"]}
 {"parent": "RSBeyondJohnson.FirstOrder.lemma_3_16", "child": "RSBeyondJohnson_FirstOrder_Curve", "via": ["statement"]}
 {"parent": "RSBeyondJohnson.FirstOrder.lemma_3_16", "child": "RSBeyondJohnson_FirstOrder_Params", "via": ["statement"]}
-{"parent": "RSBeyondJohnson.FirstOrder.lemma_3_7", "child": "RSBeyondJohnson_FirstOrder_Interpolation", "via": ["statement"]}
-{"parent": "RSBeyondJohnson.FirstOrder.lemma_3_7", "child": "RSListDecodingCapacity_AllRates_Decoding", "via": ["statement"]}
+{"parent": "RSBeyondJohnson.FirstOrder.lemma_3_7", "child": "RSBeyondJohnson_FirstOrder_Interpolation", "via": ["solution", "statement"]}
+{"parent": "RSBeyondJohnson.FirstOrder.lemma_3_7", "child": "RSListDecodingCapacity_AllRates_Decoding", "via": ["solution", "statement"]}
 {"parent": "RSBeyondJohnson.FirstOrder.lemma_4_1", "child": "RSBeyondJohnson_FirstOrder_Agreement", "via": ["statement"]}
 {"parent": "RSBeyondJohnson.FirstOrder.lemma_4_1", "child": "RSBeyondJohnson_FirstOrder_Counting", "via": ["statement"]}
 {"parent": "RSBeyondJohnson.FirstOrder.lemma_4_1", "child": "RSBeyondJohnson_FirstOrder_Geometry", "via": ["statement"]}
@@ -8465,12 +8465,12 @@
 {"parent": "RSCapacity.corollary_7_1", "child": "RSCapacity_AffineGeometry", "via": ["statement"]}
 {"parent": "RSCapacity.corollary_7_1", "child": "RSCapacity_DiffSubst", "via": ["statement"]}
 {"parent": "RSCapacity.equation_34", "child": "RSCapacity_LocalConstraints", "via": ["statement"]}
-{"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_DiffSubst", "via": ["statement"]}
-{"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
+{"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_DiffSubst", "via": ["solution", "statement"]}
+{"parent": "RSCapacity.lemma_4_1", "child": "RSCapacity_InterpSpace", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_4_2", "child": "RSCapacity_LocalConstraints", "via": ["solution", "statement"]}
-{"parent": "RSCapacity.lemma_4_3", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
+{"parent": "RSCapacity.lemma_4_3", "child": "RSCapacity_InterpSpace", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_4_4", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
-{"parent": "RSCapacity.lemma_5_1", "child": "RSCapacity_InterpSpace", "via": ["statement"]}
+{"parent": "RSCapacity.lemma_5_1", "child": "RSCapacity_InterpSpace", "via": ["solution", "statement"]}
 {"parent": "RSCapacity.lemma_6_4", "child": "RSCapacity_AffineGeometry", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_6_6", "child": "RSCapacity_JetCoefficients", "via": ["statement"]}
 {"parent": "RSCapacity.lemma_6_7", "child": "RSCapacity_JetCoefficients", "via": ["statement"]}
@@ -56248,10 +56248,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_diffOn", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_diffOn", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_diffOn", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfC", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LminorSubmatrixCastSucc", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LminorSubmatrixCastSucc", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.BC_subset_image", "child": "Lemmata_GeneralBFactForm_Imports", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.BC_subset_image", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.lu_exists", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.BC_subset_image", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfA", "via": ["solution", "statement"]}
@@ -58645,8 +58645,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.localUnfoldB_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LocalUnfoldPfC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.localUnfoldB_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LocalUnfoldStatementPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.lu_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.lu_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfC", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.lu_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.lu_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPfC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.measInv_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.measInv_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.measInv_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfL", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_15.Thm_P2M_GlobalTheory_LiftHilbertModel_hasPeterssonInner_smul_measure__b165592fd600
 -- name    : P2M_GlobalTheory_LiftHilbertModel_hasPeterssonInner_smul_measure__b165592fd600
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:06.27738+00:00
 -- url     : https://prove2.me/theorems/4d157dbd-9a14-5f44-aae4-1b8fd42b89c0

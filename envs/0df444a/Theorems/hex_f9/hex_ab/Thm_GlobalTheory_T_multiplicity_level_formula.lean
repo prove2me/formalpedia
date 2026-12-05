@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ab.Thm_GlobalTheory_T_multiplicity_level_formula
 -- name    : GlobalTheory.T.multiplicity_level_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:50.264156+00:00
 -- url     : https://prove2.me/theorems/f9ab62ff-fb57-513c-ace7-4a624e6eda57

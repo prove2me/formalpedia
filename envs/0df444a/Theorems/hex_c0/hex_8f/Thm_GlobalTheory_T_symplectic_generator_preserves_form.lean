@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8f.Thm_GlobalTheory_T_symplectic_generator_preserves_form
 -- name    : GlobalTheory.T.symplectic_generator_preserves_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:06.858975+00:00
 -- url     : https://prove2.me/theorems/c08f9f2e-7080-5e1a-9039-4c3c14a9fb35

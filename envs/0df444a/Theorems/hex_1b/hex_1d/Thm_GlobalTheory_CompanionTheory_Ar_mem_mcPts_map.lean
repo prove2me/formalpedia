@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1d.Thm_GlobalTheory_CompanionTheory_Ar_mem_mcPts_map
 -- name    : GlobalTheory.CompanionTheory.Ar.mem_mcPts_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:00:04.421512+00:00
 -- url     : https://prove2.me/theorems/1b1d171b-d662-574b-8c1a-4d5105382e39

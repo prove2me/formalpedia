@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a5.Thm_GlobalTheory_T_reducedMatrix_of_actsAs_degree_one_prime_frame
 -- name    : GlobalTheory.T.reducedMatrix_of_actsAs_degree_one_prime_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:50.564495+00:00
 -- url     : https://prove2.me/theorems/d7a527a0-249b-5fbe-887f-f104e8188a55

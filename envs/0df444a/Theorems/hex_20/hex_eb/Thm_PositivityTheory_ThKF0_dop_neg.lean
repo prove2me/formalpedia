@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_eb.Thm_PositivityTheory_ThKF0_dop_neg
 -- name    : PositivityTheory.ThKF0.dop_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:51.614195+00:00
 -- url     : https://prove2.me/theorems/20eb02a3-5462-5a59-843a-7dd66e588d02

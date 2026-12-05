@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0d.Thm_GlobalTheory_Sloc_AdaptExpand_exists_coeff
 -- name    : GlobalTheory.Sloc.AdaptExpand.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:18.376526+00:00
 -- url     : https://prove2.me/theorems/7b0dc639-7f91-501e-992e-96c3408bdee4

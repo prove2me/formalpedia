@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f5.Thm_GlobalTheory_T_section_module_field_ext_map
 -- name    : GlobalTheory.T.section_module_field_ext_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:16.730433+00:00
 -- url     : https://prove2.me/theorems/8bf5ecd3-31b6-5e7b-bcae-e8fd9e7ebca5

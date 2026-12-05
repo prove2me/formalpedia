@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_88.Thm_GlobalTheory_Mean4O_CalcModel_continuous_form
 -- name    : GlobalTheory.Mean4O.CalcModel.continuous_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:39:30.331487+00:00
 -- url     : https://prove2.me/theorems/f388b8b3-7bf8-5fdd-aabb-5e44c345c284

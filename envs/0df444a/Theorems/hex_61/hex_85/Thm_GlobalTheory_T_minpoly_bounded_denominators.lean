@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_85.Thm_GlobalTheory_T_minpoly_bounded_denominators
 -- name    : GlobalTheory.T.minpoly_bounded_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:30.072143+00:00
 -- url     : https://prove2.me/theorems/61851dd7-1e87-5b30-aec9-738ac4493217

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_00.Thm_GlobalTheory_T_restrictedTensorProduct_irreducible_countable_dimension
 -- name    : GlobalTheory.T.restrictedTensorProduct_irreducible_countable_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:24:11.762803+00:00
 -- url     : https://prove2.me/theorems/d200d923-2eb3-53d6-9dd6-861b30535924

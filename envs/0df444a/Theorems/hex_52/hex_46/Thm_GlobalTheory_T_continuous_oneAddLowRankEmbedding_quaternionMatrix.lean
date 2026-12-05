@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_46.Thm_GlobalTheory_T_continuous_oneAddLowRankEmbedding_quaternionMatrix
 -- name    : GlobalTheory.T.continuous_oneAddLowRankEmbedding_quaternionMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:07.045258+00:00
 -- url     : https://prove2.me/theorems/52466a3d-854f-5d7b-bc43-6b0b60094021

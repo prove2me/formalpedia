@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f6.Thm_GlobalTheory_CompanionTheory_Polarisation_coef_of_degree_ne
 -- name    : GlobalTheory.CompanionTheory.Polarisation.coef_of_degree_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:18.91422+00:00
 -- url     : https://prove2.me/theorems/9af650fd-5196-596e-9573-ef6f9072ec89

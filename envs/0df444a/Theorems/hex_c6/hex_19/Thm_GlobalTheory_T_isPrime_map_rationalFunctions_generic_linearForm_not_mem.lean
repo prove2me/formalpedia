@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_GlobalTheory_T_isPrime_map_rationalFunctions_generic_linearForm_not_mem
 -- name    : GlobalTheory.T.isPrime_map_rationalFunctions_generic_linearForm_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:52.245577+00:00
 -- url     : https://prove2.me/theorems/c6191aae-1234-50ca-8203-f1d451554377

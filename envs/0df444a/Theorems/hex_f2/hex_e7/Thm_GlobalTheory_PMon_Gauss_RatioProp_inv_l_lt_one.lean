@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e7.Thm_GlobalTheory_PMon_Gauss_RatioProp_inv_l_lt_one
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.inv_l_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:19.715124+00:00
 -- url     : https://prove2.me/theorems/f2e7d4fa-78f7-533d-aa11-8cd9bb7e9403

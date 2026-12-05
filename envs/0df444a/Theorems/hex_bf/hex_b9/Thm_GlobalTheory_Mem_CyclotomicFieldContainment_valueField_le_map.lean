@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b9.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_valueField_le_map
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.valueField_le_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:13.830688+00:00
 -- url     : https://prove2.me/theorems/bfb9b17c-9a2e-515f-bcf2-96afa07ffa2e

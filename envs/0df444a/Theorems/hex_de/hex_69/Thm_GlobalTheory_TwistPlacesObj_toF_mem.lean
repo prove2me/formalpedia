@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_69.Thm_GlobalTheory_TwistPlacesObj_toF_mem
 -- name    : GlobalTheory.TwistPlacesObj.toF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:44.595055+00:00
 -- url     : https://prove2.me/theorems/de69d387-e8dc-5dca-a3d2-23451a52081e

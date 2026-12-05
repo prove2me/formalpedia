@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_18.Thm_GlobalTheory_T_zelevinskyGrothendieckPolynomialRing_of_segments
 -- name    : GlobalTheory.T.zelevinskyGrothendieckPolynomialRing_of_segments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:30.626973+00:00
 -- url     : https://prove2.me/theorems/1c181bd6-6e3c-56c3-a2ee-e1b6fe06bdc9

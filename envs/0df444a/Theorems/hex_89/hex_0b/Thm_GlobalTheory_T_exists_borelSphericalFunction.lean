@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0b.Thm_GlobalTheory_T_exists_borelSphericalFunction
 -- name    : GlobalTheory.T.exists_borelSphericalFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:58.653333+00:00
 -- url     : https://prove2.me/theorems/890b5d29-f469-5a01-976b-d656124abe91

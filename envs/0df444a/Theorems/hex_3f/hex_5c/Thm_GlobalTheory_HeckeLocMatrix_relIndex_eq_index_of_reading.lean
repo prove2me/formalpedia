@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5c.Thm_GlobalTheory_HeckeLocMatrix_relIndex_eq_index_of_reading
 -- name    : GlobalTheory.HeckeLocMatrix.relIndex_eq_index_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:41.486709+00:00
 -- url     : https://prove2.me/theorems/3f5c4c8b-219c-53b8-a5f9-2025dd0818ac

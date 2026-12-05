@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_86.Thm_GlobalTheory_Mem_SProv_delv_pos
 -- name    : GlobalTheory.Mem.SProv.delv_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:32.104133+00:00
 -- url     : https://prove2.me/theorems/db86dcfd-5021-5e31-896c-e5b6f2700aaa

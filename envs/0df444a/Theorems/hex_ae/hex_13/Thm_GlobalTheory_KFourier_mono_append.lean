@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_13.Thm_GlobalTheory_KFourier_mono_append
 -- name    : GlobalTheory.KFourier.mono_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:10.413056+00:00
 -- url     : https://prove2.me/theorems/ae130549-0bb4-5507-a193-496650aa5e77

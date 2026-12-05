@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e0.Thm_GlobalTheory_T_exists_latticeHom_approx_integralMatrix_mod
 -- name    : GlobalTheory.T.exists_latticeHom_approx_integralMatrix_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:32:15.043302+00:00
 -- url     : https://prove2.me/theorems/65e0a117-3feb-51fc-bc38-59752a3bd2c0

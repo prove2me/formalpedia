@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GlobalTheory_TrEll_BaseChg_hform_add_right
 -- name    : GlobalTheory.TrEll.BaseChg.hform_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:20.082073+00:00
 -- url     : https://prove2.me/theorems/7d5eab2a-cec4-518e-bdfb-a9305123d7af

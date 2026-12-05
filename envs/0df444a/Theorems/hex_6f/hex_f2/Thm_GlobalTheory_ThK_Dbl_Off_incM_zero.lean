@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f2.Thm_GlobalTheory_ThK_Dbl_Off_incM_zero
 -- name    : GlobalTheory.ThK.Dbl.Off.incM_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:08.481048+00:00
 -- url     : https://prove2.me/theorems/6ff20a97-5cca-5ca3-add3-2c6fccffe1de

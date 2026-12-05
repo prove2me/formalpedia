@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e7.Thm_GlobalTheory_T_semiabelian_lie_models_agree
 -- name    : GlobalTheory.T.semiabelian_lie_models_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:22.844522+00:00
 -- url     : https://prove2.me/theorems/b0e7fbc4-0e1f-58d9-bae1-d8faff28a596

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_16.Thm_GlobalTheory_T_phaseCondition_sub_integral_matrix
 -- name    : GlobalTheory.T.phaseCondition_sub_integral_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:38.976731+00:00
 -- url     : https://prove2.me/theorems/cb16e1a1-ea7b-5351-b3a8-98cc9742c2aa

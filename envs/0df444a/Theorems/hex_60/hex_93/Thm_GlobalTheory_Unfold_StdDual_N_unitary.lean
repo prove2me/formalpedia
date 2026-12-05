@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_93.Thm_GlobalTheory_Unfold_StdDual_N_unitary
 -- name    : GlobalTheory.Unfold.StdDual.N_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:37.311822+00:00
 -- url     : https://prove2.me/theorems/60932c83-9565-5b41-86f4-084099546a97

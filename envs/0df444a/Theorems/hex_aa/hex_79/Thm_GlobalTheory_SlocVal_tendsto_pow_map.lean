@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_79.Thm_GlobalTheory_SlocVal_tendsto_pow_map
 -- name    : GlobalTheory.SlocVal.tendsto_pow_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:39.437572+00:00
 -- url     : https://prove2.me/theorems/aa79b6cc-875d-5967-a7f6-1217edca0ca6

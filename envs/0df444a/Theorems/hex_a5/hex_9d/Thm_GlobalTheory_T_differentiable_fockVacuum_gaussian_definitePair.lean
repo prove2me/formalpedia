@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9d.Thm_GlobalTheory_T_differentiable_fockVacuum_gaussian_definitePair
 -- name    : GlobalTheory.T.differentiable_fockVacuum_gaussian_definitePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:32.965436+00:00
 -- url     : https://prove2.me/theorems/a59d08b2-e121-5323-b019-eb979952c193

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3a.Thm_GlobalTheory_ThetaVacuumAE_fg_int
 -- name    : GlobalTheory.ThetaVacuumAE.fg_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:33.628499+00:00
 -- url     : https://prove2.me/theorems/c83add88-e269-5317-a636-46d3e10228ca

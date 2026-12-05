@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ad.Thm_GlobalTheory_T_formGroup_testFunction_support_bounded_denominators
 -- name    : GlobalTheory.T.formGroup_testFunction_support_bounded_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:07.485769+00:00
 -- url     : https://prove2.me/theorems/e3adf466-a1ff-525f-8491-dcea83b70210

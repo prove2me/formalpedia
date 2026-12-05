@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bd.Thm_GlobalTheory_CompanionTheory_NegDS_lowK_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.lowK_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:32.666098+00:00
 -- url     : https://prove2.me/theorems/57bde7b9-c276-5fb5-963c-053f913a2f05

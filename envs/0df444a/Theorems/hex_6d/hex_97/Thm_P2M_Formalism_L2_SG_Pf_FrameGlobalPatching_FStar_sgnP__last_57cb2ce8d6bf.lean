@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_97.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_sgnP__last_57cb2ce8d6bf
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_sgnP__last_57cb2ce8d6bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:12:57.699115+00:00
 -- url     : https://prove2.me/theorems/6d9739bc-ec08-5052-a204-5a5101078707

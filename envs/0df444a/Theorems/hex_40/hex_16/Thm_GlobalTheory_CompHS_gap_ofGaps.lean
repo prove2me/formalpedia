@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_GlobalTheory_CompHS_gap_ofGaps
 -- name    : GlobalTheory.CompHS.gap_ofGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:17.564618+00:00
 -- url     : https://prove2.me/theorems/4016f182-24ff-5b56-85ff-8512696fe4d1

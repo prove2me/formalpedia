@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e3.Thm_GlobalTheory_UnitaryTrick_lastIx_eq
 -- name    : GlobalTheory.UnitaryTrick.lastIx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:53.096639+00:00
 -- url     : https://prove2.me/theorems/1de3c6a8-7be0-51ab-b62b-5847c457223c

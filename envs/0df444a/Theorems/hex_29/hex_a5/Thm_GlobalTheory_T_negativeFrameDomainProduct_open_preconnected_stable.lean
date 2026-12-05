@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a5.Thm_GlobalTheory_T_negativeFrameDomainProduct_open_preconnected_stable
 -- name    : GlobalTheory.T.negativeFrameDomainProduct_open_preconnected_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:17.038255+00:00
 -- url     : https://prove2.me/theorems/29a53ed5-dd16-5a68-93fa-5d6799b33b7d

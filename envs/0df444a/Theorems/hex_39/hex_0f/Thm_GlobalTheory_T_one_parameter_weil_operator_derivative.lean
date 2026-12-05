@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0f.Thm_GlobalTheory_T_one_parameter_weil_operator_derivative
 -- name    : GlobalTheory.T.one_parameter_weil_operator_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:06:19.678975+00:00
 -- url     : https://prove2.me/theorems/390f3383-d2ae-5d20-838c-91ade9c0b21c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_56.Thm_GlobalTheory_T_invariantMeasure_chartBall_orthonormal_lower_bound
 -- name    : GlobalTheory.T.invariantMeasure_chartBall_orthonormal_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:16.750273+00:00
 -- url     : https://prove2.me/theorems/ea5606d9-6573-5ea2-8c01-4cb36047ac44

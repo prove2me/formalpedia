@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fa.Thm_GlobalTheory_RatDenseEnd_sig_ne_id
 -- name    : GlobalTheory.RatDenseEnd.sig_ne_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:43:41.087616+00:00
 -- url     : https://prove2.me/theorems/84fac806-165c-50d8-a11d-8bab1c91e300

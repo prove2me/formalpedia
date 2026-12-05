@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_db.Thm_GlobalTheory_SeeConjRead_smallAt_of_mul
 -- name    : GlobalTheory.SeeConjRead.smallAt_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:01.272268+00:00
 -- url     : https://prove2.me/theorems/fddb779c-8279-59d7-ad88-8de638747e50

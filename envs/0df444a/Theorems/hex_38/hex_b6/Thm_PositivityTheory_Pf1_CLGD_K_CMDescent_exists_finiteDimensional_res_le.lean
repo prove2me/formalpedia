@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b6.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_exists_finiteDimensional_res_le
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.exists_finiteDimensional_res_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:29.574686+00:00
 -- url     : https://prove2.me/theorems/38b6739e-0e4a-5e3c-803d-d0a8535302a7

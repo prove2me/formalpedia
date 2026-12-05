@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_01.Thm_Formalism_L2_Col_unimodGenus_holds
 -- name    : Formalism.L2.Col.unimodGenus_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:10:48.095579+00:00
 -- url     : https://prove2.me/theorems/0e018a1c-588a-5080-b51b-fe346d15b338

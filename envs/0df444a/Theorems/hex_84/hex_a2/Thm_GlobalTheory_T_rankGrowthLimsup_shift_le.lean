@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a2.Thm_GlobalTheory_T_rankGrowthLimsup_shift_le
 -- name    : GlobalTheory.T.rankGrowthLimsup_shift_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:59.22749+00:00
 -- url     : https://prove2.me/theorems/84a20554-c310-57c1-82aa-55879b214341

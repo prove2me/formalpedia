@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_12.Thm_GlobalTheory_Transfer_act_eq
 -- name    : GlobalTheory.Transfer.act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:51.330667+00:00
 -- url     : https://prove2.me/theorems/6b12904e-1613-5c1b-8384-73e4f949d414

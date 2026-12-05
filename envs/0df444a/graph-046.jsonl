@@ -55492,20 +55492,20 @@
 {"parent": "ScatPoly.Construction.proposition_3_2", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_3", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Construction.proposition_3_3", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.proposition_3_5", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.proposition_3_5", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.proposition_3_6", "child": "ScatCaps_LinearSets_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Construction.proposition_3_6", "child": "ScatPoly_Construction_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Construction.proposition_3_5", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.proposition_3_5", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.proposition_3_6", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
+{"parent": "ScatPoly.Construction.proposition_3_6", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.scattered_iff", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.scattered_iff", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.semilinear_L_M", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.semilinear_L_M", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.theorem_3_1", "child": "ScatCaps_LinearSets_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Construction.theorem_3_1", "child": "ScatPoly_Construction_Model", "via": ["solution", "statement"]}
-{"parent": "ScatPoly.Inequiv.c_eq_zero_of_b_eq_zero", "child": "ScatPoly_Inequiv_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Inequiv.c_eq_zero_of_b_eq_zero", "child": "ScatPoly_Inequiv_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Inequiv.card_H", "child": "ScatPoly_Inequiv_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Inequiv.display_29", "child": "ScatPoly_Inequiv_Model", "via": ["statement"]}
-{"parent": "ScatPoly.Inequiv.display_37", "child": "ScatPoly_Inequiv_Model", "via": ["statement"]}
+{"parent": "ScatPoly.Inequiv.display_37", "child": "ScatPoly_Inequiv_Model", "via": ["solution", "statement"]}
 {"parent": "ScatPoly.Inequiv.lemma_2_2", "child": "ScatPoly_Inequiv_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Inequiv.lemma_5_2", "child": "ScatPoly_Inequiv_Model", "via": ["statement"]}
 {"parent": "ScatPoly.Inequiv.lemma_5_3", "child": "ScatPoly_Inequiv_Model", "via": ["statement"]}

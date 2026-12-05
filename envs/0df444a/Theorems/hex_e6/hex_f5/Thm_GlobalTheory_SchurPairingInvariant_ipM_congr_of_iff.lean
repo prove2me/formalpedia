@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f5.Thm_GlobalTheory_SchurPairingInvariant_ipM_congr_of_iff
 -- name    : GlobalTheory.SchurPairingInvariant.ipM_congr_of_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:00.797738+00:00
 -- url     : https://prove2.me/theorems/e6f5813a-60aa-57b1-b478-591129095f04

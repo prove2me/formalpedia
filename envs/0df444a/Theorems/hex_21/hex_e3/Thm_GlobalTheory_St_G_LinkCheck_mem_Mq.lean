@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e3.Thm_GlobalTheory_St_G_LinkCheck_mem_Mq
 -- name    : GlobalTheory.St.G.LinkCheck.mem_Mq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:48.954614+00:00
 -- url     : https://prove2.me/theorems/21e35442-13de-5eca-8353-cab645662ba4

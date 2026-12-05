@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_87.Thm_GlobalTheory_ThLoc_AllPlaces_smulLat_star_smulLat
 -- name    : GlobalTheory.ThLoc.AllPlaces.smulLat_star_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:11.154813+00:00
 -- url     : https://prove2.me/theorems/a1872e38-6fd1-5d9c-87d6-95ad51a56aa2

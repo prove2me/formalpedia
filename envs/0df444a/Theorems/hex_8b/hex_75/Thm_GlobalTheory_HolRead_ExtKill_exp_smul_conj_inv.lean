@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_75.Thm_GlobalTheory_HolRead_ExtKill_exp_smul_conj_inv
 -- name    : GlobalTheory.HolRead.ExtKill.exp_smul_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:46.810408+00:00
 -- url     : https://prove2.me/theorems/8b752cbc-786f-53f9-9410-9aa5bfb31e20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_16.Thm_GlobalTheory_LocalApprox_cutAt_cons
 -- name    : GlobalTheory.LocalApprox.cutAt_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T13:41:29.439838+00:00
 -- url     : https://prove2.me/theorems/9816e55c-8463-5498-b307-b3e83400db1a

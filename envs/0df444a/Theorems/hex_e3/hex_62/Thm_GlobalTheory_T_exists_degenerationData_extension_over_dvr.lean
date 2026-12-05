@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_62.Thm_GlobalTheory_T_exists_degenerationData_extension_over_dvr
 -- name    : GlobalTheory.T.exists_degenerationData_extension_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:49.731702+00:00
 -- url     : https://prove2.me/theorems/e362556f-c25b-5b99-9203-a2921cd54cdd

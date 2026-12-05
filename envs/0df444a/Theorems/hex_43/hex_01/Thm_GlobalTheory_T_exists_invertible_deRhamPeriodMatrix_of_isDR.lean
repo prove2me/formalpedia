@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_01.Thm_GlobalTheory_T_exists_invertible_deRhamPeriodMatrix_of_isDR
 -- name    : GlobalTheory.T.exists_invertible_deRhamPeriodMatrix_of_isDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:11.391194+00:00
 -- url     : https://prove2.me/theorems/43015655-0ed9-5b6a-ad40-5ca679be71e6

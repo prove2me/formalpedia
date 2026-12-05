@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5a.Thm_GlobalTheory_EPartChart_tmul_vec_mul
 -- name    : GlobalTheory.EPartChart.tmul_vec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:07:15.613927+00:00
 -- url     : https://prove2.me/theorems/895a19d6-d91a-5f60-8010-8c1e56f03a2a

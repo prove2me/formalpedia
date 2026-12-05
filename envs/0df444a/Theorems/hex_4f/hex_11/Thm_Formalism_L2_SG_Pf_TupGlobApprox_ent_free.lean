@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_11.Thm_Formalism_L2_SG_Pf_TupGlobApprox_ent_free
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.ent_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:49:38.158825+00:00
 -- url     : https://prove2.me/theorems/4f11c25c-07c0-5caa-bc53-962454efdcb1

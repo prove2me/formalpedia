@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ef.Thm_GlobalTheory_UnitaryTrick_wedge_apply
 -- name    : GlobalTheory.UnitaryTrick.wedge_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:27:08.067615+00:00
 -- url     : https://prove2.me/theorems/ccefc524-a4f4-5559-8f5b-831690e137c3

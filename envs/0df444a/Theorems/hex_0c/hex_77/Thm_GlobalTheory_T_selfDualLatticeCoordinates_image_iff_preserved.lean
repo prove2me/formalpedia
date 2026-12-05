@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_77.Thm_GlobalTheory_T_selfDualLatticeCoordinates_image_iff_preserved
 -- name    : GlobalTheory.T.selfDualLatticeCoordinates_image_iff_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:28.324957+00:00
 -- url     : https://prove2.me/theorems/0c7740c0-e2ff-5c26-b0dd-aaa09cb6288c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_50.Thm_GlobalTheory_T_unitary_divisor_dual_label
 -- name    : GlobalTheory.T.unitary_divisor_dual_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:49.398702+00:00
 -- url     : https://prove2.me/theorems/da508f71-21f1-5279-8f28-f82a5984c90e

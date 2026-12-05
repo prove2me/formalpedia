@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6c.Thm_GlobalTheory_T_isBlockUnitaryFiniteSubspace_map_intertwiner
 -- name    : GlobalTheory.T.isBlockUnitaryFiniteSubspace_map_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:38.67561+00:00
 -- url     : https://prove2.me/theorems/a16cc634-6d60-573c-a106-0583f0b480bf

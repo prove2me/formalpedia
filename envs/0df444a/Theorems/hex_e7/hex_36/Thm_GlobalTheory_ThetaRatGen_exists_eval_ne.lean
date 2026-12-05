@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_36.Thm_GlobalTheory_ThetaRatGen_exists_eval_ne
 -- name    : GlobalTheory.ThetaRatGen.exists_eval_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:34.672857+00:00
 -- url     : https://prove2.me/theorems/e7367c12-85e8-5e90-aeb6-1c1fe08ed62a

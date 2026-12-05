@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_be.Thm_GlobalTheory_T_exists_local_prime_ainf
 -- name    : GlobalTheory.T.exists_local_prime_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:58.620457+00:00
 -- url     : https://prove2.me/theorems/cfbef2ba-1c29-5949-bab0-dd5d9f522408

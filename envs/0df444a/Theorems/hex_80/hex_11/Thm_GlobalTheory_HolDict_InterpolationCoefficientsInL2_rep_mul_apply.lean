@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_11.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_rep_mul_apply
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.rep_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:52.413312+00:00
 -- url     : https://prove2.me/theorems/8011ca90-4ff9-57f9-82ab-6a36089b20d3

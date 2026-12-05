@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ce.Thm_GlobalTheory_T_exists_unit_matrix_lift_mod_tau_ainf
 -- name    : GlobalTheory.T.exists_unit_matrix_lift_mod_tau_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:40.022483+00:00
 -- url     : https://prove2.me/theorems/24ce7f23-ba7c-5693-869b-7ebff146976c

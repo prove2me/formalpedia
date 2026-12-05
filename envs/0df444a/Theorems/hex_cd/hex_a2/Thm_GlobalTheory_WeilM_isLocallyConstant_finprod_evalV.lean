@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a2.Thm_GlobalTheory_WeilM_isLocallyConstant_finprod_evalV
 -- name    : GlobalTheory.WeilM.isLocallyConstant_finprod_evalV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:38.625664+00:00
 -- url     : https://prove2.me/theorems/cda29bf3-8439-518b-90b9-840317032d70

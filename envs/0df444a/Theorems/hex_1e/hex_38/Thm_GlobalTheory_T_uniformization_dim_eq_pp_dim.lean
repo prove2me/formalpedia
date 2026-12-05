@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_38.Thm_GlobalTheory_T_uniformization_dim_eq_pp_dim
 -- name    : GlobalTheory.T.uniformization_dim_eq_pp_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:17.577568+00:00
 -- url     : https://prove2.me/theorems/1e3809ab-63fa-56b5-ba45-b9cd935ba3e7

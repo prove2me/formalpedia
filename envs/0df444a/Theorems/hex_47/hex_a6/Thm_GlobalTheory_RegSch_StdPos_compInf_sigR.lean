@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a6.Thm_GlobalTheory_RegSch_StdPos_compInf_sigR
 -- name    : GlobalTheory.RegSch.StdPos.compInf_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:06.460335+00:00
 -- url     : https://prove2.me/theorems/47a6d1e4-fa35-529a-8696-06210c6db93c

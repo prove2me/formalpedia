@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c4.Thm_GlobalTheory_T_norm_scalarPoincareDetRatio_lact_le_one
 -- name    : GlobalTheory.T.norm_scalarPoincareDetRatio_lact_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:21.931528+00:00
 -- url     : https://prove2.me/theorems/27c4f423-f1a0-5803-a541-7243d2958a92

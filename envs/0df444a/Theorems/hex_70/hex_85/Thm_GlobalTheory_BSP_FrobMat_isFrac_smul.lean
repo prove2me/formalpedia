@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_85.Thm_GlobalTheory_BSP_FrobMat_isFrac_smul
 -- name    : GlobalTheory.BSP.FrobMat.isFrac_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:17.268918+00:00
 -- url     : https://prove2.me/theorems/7085ed9a-985a-5121-8c90-41de8e77d4f2

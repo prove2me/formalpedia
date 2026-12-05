@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0c.Thm_GlobalTheory_T_generic_fibre_preimmersion_integral
 -- name    : GlobalTheory.T.generic_fibre_preimmersion_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:08:32.489816+00:00
 -- url     : https://prove2.me/theorems/610c3516-fcfd-5442-a0b8-77a0b5343aab

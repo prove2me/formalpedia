@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_32.Thm_GlobalTheory_T_lagrangian_invariant_forms_proportional_finitePlace
 -- name    : GlobalTheory.T.lagrangian_invariant_forms_proportional_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:11.636484+00:00
 -- url     : https://prove2.me/theorems/ee3206bf-7dc3-5a00-b584-0f46b80ea40d

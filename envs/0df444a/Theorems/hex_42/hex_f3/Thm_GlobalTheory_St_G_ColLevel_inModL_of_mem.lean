@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f3.Thm_GlobalTheory_St_G_ColLevel_inModL_of_mem
 -- name    : GlobalTheory.St.G.ColLevel.inModL_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:34.439218+00:00
 -- url     : https://prove2.me/theorems/42f37462-c45e-569a-9315-fdc378397dfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e6.Thm_GlobalTheory_SWQ_PoissonSum_continuous_Bd_right
 -- name    : GlobalTheory.SWQ.PoissonSum.continuous_Bd_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:31.275727+00:00
 -- url     : https://prove2.me/theorems/f8e62d88-a896-5979-b50c-1598a1b5cdf9

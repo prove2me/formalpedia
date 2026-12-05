@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_99.Thm_GlobalTheory_StringDecomp_scaleRoots_prod
 -- name    : GlobalTheory.StringDecomp.scaleRoots_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:02.097374+00:00
 -- url     : https://prove2.me/theorems/e699e9a7-830c-585c-af19-726e54beda0d

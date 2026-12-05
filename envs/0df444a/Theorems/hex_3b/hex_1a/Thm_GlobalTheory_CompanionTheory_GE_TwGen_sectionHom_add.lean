@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1a.Thm_GlobalTheory_CompanionTheory_GE_TwGen_sectionHom_add
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.sectionHom_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:10.213826+00:00
 -- url     : https://prove2.me/theorems/3b1aea24-ba2c-5e23-b4e6-73d019833ea7

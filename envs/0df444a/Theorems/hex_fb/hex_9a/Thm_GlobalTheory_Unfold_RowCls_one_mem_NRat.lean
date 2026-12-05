@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9a.Thm_GlobalTheory_Unfold_RowCls_one_mem_NRat
 -- name    : GlobalTheory.Unfold.RowCls.one_mem_NRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:20.438698+00:00
 -- url     : https://prove2.me/theorems/fb9a0183-4079-5030-ae30-ab6c6c348825

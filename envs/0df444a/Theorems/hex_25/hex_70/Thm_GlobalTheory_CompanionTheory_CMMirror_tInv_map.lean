@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_70.Thm_GlobalTheory_CompanionTheory_CMMirror_tInv_map
 -- name    : GlobalTheory.CompanionTheory.CMMirror.tInv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:29:31.139219+00:00
 -- url     : https://prove2.me/theorems/25709f43-648c-5edd-8cd7-37a864004f9f

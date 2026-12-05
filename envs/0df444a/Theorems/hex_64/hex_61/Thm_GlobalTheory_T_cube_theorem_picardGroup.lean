@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_61.Thm_GlobalTheory_T_cube_theorem_picardGroup
 -- name    : GlobalTheory.T.cube_theorem_picardGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:00.350051+00:00
 -- url     : https://prove2.me/theorems/64619717-640a-55b7-b298-bd3d83c0734f

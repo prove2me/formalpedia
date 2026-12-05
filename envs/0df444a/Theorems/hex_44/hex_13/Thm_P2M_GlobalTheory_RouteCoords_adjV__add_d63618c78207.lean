@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_13.Thm_P2M_GlobalTheory_RouteCoords_adjV__add_d63618c78207
 -- name    : P2M_GlobalTheory_RouteCoords_adjV__add_d63618c78207
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:50.576822+00:00
 -- url     : https://prove2.me/theorems/4413fc24-cfea-5a18-9d89-95d347f9aeb2

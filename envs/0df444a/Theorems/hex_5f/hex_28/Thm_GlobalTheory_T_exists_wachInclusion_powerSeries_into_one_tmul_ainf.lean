@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_28.Thm_GlobalTheory_T_exists_wachInclusion_powerSeries_into_one_tmul_ainf
 -- name    : GlobalTheory.T.exists_wachInclusion_powerSeries_into_one_tmul_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:53.59509+00:00
 -- url     : https://prove2.me/theorems/5f280b74-b638-5638-9cec-76f7af56f325

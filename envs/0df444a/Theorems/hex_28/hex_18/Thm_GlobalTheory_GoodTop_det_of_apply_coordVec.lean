@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_18.Thm_GlobalTheory_GoodTop_det_of_apply_coordVec
 -- name    : GlobalTheory.GoodTop.det_of_apply_coordVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:58.3526+00:00
 -- url     : https://prove2.me/theorems/28187aca-a269-540a-b618-a4e6becb7a7f

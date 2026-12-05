@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f2.Thm_UpperTheory_FlipInt_val_mul_le
 -- name    : UpperTheory.FlipInt.val_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:58.351257+00:00
 -- url     : https://prove2.me/theorems/3ef2a3d6-c5b6-5ee2-b886-571c4aff3595

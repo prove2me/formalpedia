@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c0.Thm_GlobalTheory_T_exists_iso_definiteUnitary_adelicUnitaryGroup
 -- name    : GlobalTheory.T.exists_iso_definiteUnitary_adelicUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:47:06.835838+00:00
 -- url     : https://prove2.me/theorems/78c0321d-81be-572b-96b1-d3b1b7b5d6f1

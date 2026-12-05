@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8d.Thm_GlobalTheory_T_trivialWedgeDecomposition_discreteSeries_largeGaps
 -- name    : GlobalTheory.T.trivialWedgeDecomposition_discreteSeries_largeGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:59.897939+00:00
 -- url     : https://prove2.me/theorems/fb8d1f09-0b79-592a-9c98-6f40ddd15e59

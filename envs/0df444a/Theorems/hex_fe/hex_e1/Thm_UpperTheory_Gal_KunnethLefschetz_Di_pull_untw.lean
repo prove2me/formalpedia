@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e1.Thm_UpperTheory_Gal_KunnethLefschetz_Di_pull_untw
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.pull_untw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:19.125377+00:00
 -- url     : https://prove2.me/theorems/fee1ffaf-a295-5e07-b736-ff205a6bd57f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_42.Thm_GlobalTheory_T_orbit_compact_mod_centralizer_separable_local
 -- name    : GlobalTheory.T.orbit_compact_mod_centralizer_separable_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:11.735979+00:00
 -- url     : https://prove2.me/theorems/6c42e41a-b9dd-533e-96f2-b1766e658917

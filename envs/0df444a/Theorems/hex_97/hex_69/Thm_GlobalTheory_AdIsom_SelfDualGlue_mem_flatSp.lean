@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_69.Thm_GlobalTheory_AdIsom_SelfDualGlue_mem_flatSp
 -- name    : GlobalTheory.AdIsom.SelfDualGlue.mem_flatSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:50.567596+00:00
 -- url     : https://prove2.me/theorems/97691c61-293f-5c7e-a196-b7a38a0be2d9

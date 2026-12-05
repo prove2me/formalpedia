@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_95.Thm_GlobalTheory_HeckeLocMatrix_mulVec_mem
 -- name    : GlobalTheory.HeckeLocMatrix.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:38.809463+00:00
 -- url     : https://prove2.me/theorems/5d955bc6-0556-57be-b7b3-508f5c7438a9

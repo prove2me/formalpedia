@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a6.Thm_GlobalTheory_FinTrig_fst_eq_zero
 -- name    : GlobalTheory.FinTrig.fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:02:54.157567+00:00
 -- url     : https://prove2.me/theorems/71a60fba-0232-4376-aeff-bd27117183a3

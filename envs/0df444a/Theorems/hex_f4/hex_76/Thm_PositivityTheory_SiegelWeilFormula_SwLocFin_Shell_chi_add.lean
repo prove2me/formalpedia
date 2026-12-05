@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_76.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_chi_add
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:50.296826+00:00
 -- url     : https://prove2.me/theorems/f4765264-3e93-5e4e-b3d3-ef512a2a439e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f8.Thm_GlobalTheory_T_const_mem_bounded_adeles
 -- name    : GlobalTheory.T.const_mem_bounded_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:37.258898+00:00
 -- url     : https://prove2.me/theorems/e2f87a51-e2d8-5f95-8978-c68632e31610

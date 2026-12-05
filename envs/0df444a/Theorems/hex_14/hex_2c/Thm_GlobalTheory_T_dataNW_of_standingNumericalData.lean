@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2c.Thm_GlobalTheory_T_dataNW_of_standingNumericalData
 -- name    : GlobalTheory.T.dataNW_of_standingNumericalData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:48:34.195808+00:00
 -- url     : https://prove2.me/theorems/142c45b3-bebb-5c28-ab7a-2f41f126f277

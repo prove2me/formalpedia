@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fa.Thm_GlobalTheory_T_theta_add_lattice_eq_of_isFn
 -- name    : GlobalTheory.T.theta_add_lattice_eq_of_isFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:02.398019+00:00
 -- url     : https://prove2.me/theorems/11fa05ad-6135-5e0b-8086-c1addcc4b860

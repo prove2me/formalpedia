@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e4.Thm_P2M_GlobalTheory_ArcRigidity_arc__C_a013cc0655a9
 -- name    : P2M_GlobalTheory_ArcRigidity_arc__C_a013cc0655a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:03.951117+00:00
 -- url     : https://prove2.me/theorems/46e4ba14-2194-57c4-95fc-ae17867153cc

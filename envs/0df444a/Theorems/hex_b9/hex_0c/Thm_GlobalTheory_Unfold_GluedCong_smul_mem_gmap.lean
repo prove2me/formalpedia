@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0c.Thm_GlobalTheory_Unfold_GluedCong_smul_mem_gmap
 -- name    : GlobalTheory.Unfold.GluedCong.smul_mem_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:07.869199+00:00
 -- url     : https://prove2.me/theorems/b90cdf65-0f4b-5134-9ddc-480928279dd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a8.Thm_GlobalTheory_T_isDeRham_of_invertible_periodMatrix
 -- name    : GlobalTheory.T.isDeRham_of_invertible_periodMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:10.914597+00:00
 -- url     : https://prove2.me/theorems/aaa8be9d-2b33-5ac1-a1ef-3f9f475b64b7

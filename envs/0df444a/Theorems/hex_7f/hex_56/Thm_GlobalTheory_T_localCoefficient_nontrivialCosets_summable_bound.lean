@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_56.Thm_GlobalTheory_T_localCoefficient_nontrivialCosets_summable_bound
 -- name    : GlobalTheory.T.localCoefficient_nontrivialCosets_summable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:18.357846+00:00
 -- url     : https://prove2.me/theorems/7f56d8b4-9ddf-5298-9a42-825fa49547e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ec.Thm_GlobalTheory_T_projector_grid_denominator_bound
 -- name    : GlobalTheory.T.projector_grid_denominator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:28.934364+00:00
 -- url     : https://prove2.me/theorems/efec8a4a-76be-5b7d-a076-e62ae0956426

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_21.Thm_Formalism_L2_SG_Pf_GeneratorChange_h_sum_left
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.h_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:21.010364+00:00
 -- url     : https://prove2.me/theorems/b3217512-9e01-54ee-84dc-e4e85ce2d97a

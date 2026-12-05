@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c2.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_grp_triv
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.grp_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:57.702314+00:00
 -- url     : https://prove2.me/theorems/81c2f9a2-edc0-5ff0-991f-62a275b771cf

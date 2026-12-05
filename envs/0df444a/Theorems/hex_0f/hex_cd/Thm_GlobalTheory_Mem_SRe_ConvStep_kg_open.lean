@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cd.Thm_GlobalTheory_Mem_SRe_ConvStep_kg_open
 -- name    : GlobalTheory.Mem.SRe.ConvStep.kg_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:13:26.463502+00:00
 -- url     : https://prove2.me/theorems/0fcd9e00-870a-58e7-b2ff-d609e93343a6

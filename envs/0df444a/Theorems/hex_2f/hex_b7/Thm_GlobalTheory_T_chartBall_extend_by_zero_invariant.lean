@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b7.Thm_GlobalTheory_T_chartBall_extend_by_zero_invariant
 -- name    : GlobalTheory.T.chartBall_extend_by_zero_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:09.244709+00:00
 -- url     : https://prove2.me/theorems/2fb738a9-6258-59e3-b90a-c72c1aee495a

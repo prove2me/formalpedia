@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_00.Thm_GlobalTheory_T_symEdge_conjWeighted_sum_eq_flag_and_unipotent_pairs
 -- name    : GlobalTheory.T.symEdge_conjWeighted_sum_eq_flag_and_unipotent_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:18:57.90676+00:00
 -- url     : https://prove2.me/theorems/ef00f682-2dde-51b0-8f7b-b1d37dc5c49c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2a.Thm_P2M_GlobalTheory_IdTorus_diagonal_sub_one__2058c6b88ff8
 -- name    : P2M_GlobalTheory_IdTorus_diagonal_sub_one__2058c6b88ff8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:00:21.599294+00:00
 -- url     : https://prove2.me/theorems/cb2aeea9-7366-5a2f-82e2-0373db8260f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c2.Thm_GlobalTheory_T_hyperbolic_pair_change_of_basis
 -- name    : GlobalTheory.T.hyperbolic_pair_change_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:32.16611+00:00
 -- url     : https://prove2.me/theorems/e7c21e6e-6735-51f3-a9d5-63bbd2b5698a

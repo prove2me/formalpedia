@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_dd.Thm_GlobalTheory_T_mem_maximalIdeal_OL_iff_norm_lt_one
 -- name    : GlobalTheory.T.mem_maximalIdeal_OL_iff_norm_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:30.51896+00:00
 -- url     : https://prove2.me/theorems/2ddd9ea6-bc40-5103-aa9d-5fa0ea82fd9d

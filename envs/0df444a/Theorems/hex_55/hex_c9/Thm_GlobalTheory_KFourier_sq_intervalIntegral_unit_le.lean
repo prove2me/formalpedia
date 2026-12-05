@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c9.Thm_GlobalTheory_KFourier_sq_intervalIntegral_unit_le
 -- name    : GlobalTheory.KFourier.sq_intervalIntegral_unit_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:59:45.0655+00:00
 -- url     : https://prove2.me/theorems/55c9390a-4765-50cc-ba85-e098217292c9

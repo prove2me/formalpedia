@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f8.Thm_GlobalTheory_T_isHarishChandraParam_gridVertexRealParameter
 -- name    : GlobalTheory.T.isHarishChandraParam_gridVertexRealParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:45.335005+00:00
 -- url     : https://prove2.me/theorems/9ef8059b-ec9a-51ce-b48f-520bbce0a86d

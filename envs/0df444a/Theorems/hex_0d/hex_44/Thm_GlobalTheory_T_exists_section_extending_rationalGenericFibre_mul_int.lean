@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_44.Thm_GlobalTheory_T_exists_section_extending_rationalGenericFibre_mul_int
 -- name    : GlobalTheory.T.exists_section_extending_rationalGenericFibre_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:13.09183+00:00
 -- url     : https://prove2.me/theorems/0d44717a-2701-5278-94e4-b0783f0f4b7d

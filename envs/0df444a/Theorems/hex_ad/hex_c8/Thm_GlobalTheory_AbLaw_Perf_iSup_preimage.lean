@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c8.Thm_GlobalTheory_AbLaw_Perf_iSup_preimage
 -- name    : GlobalTheory.AbLaw.Perf.iSup_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:42.430941+00:00
 -- url     : https://prove2.me/theorems/adc852ca-ed7a-5eff-a484-dfbbc2da4f73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c9.Thm_GlobalTheory_SignInnerAdjoint_sgn_symm
 -- name    : GlobalTheory.SignInnerAdjoint.sgn_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:55.162413+00:00
 -- url     : https://prove2.me/theorems/35c9d48a-1b75-5933-8454-57215a18e83a

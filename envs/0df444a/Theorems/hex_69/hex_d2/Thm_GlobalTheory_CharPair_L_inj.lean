@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d2.Thm_GlobalTheory_CharPair_L_inj
 -- name    : GlobalTheory.CharPair.L_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:29.356368+00:00
 -- url     : https://prove2.me/theorems/69d2e019-fe37-5692-a16f-b24bac41c3b4

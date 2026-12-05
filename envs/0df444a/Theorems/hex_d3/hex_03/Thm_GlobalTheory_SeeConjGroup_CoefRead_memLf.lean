@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_03.Thm_GlobalTheory_SeeConjGroup_CoefRead_memLf
 -- name    : GlobalTheory.SeeConjGroup.CoefRead.memLf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:44.545433+00:00
 -- url     : https://prove2.me/theorems/d303ed96-d5d6-5e04-9dd0-6b67e1116d27

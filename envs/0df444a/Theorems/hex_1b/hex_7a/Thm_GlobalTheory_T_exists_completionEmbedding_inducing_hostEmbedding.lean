@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7a.Thm_GlobalTheory_T_exists_completionEmbedding_inducing_hostEmbedding
 -- name    : GlobalTheory.T.exists_completionEmbedding_inducing_hostEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:57.491495+00:00
 -- url     : https://prove2.me/theorems/1b7a1103-ff50-5434-be67-5e1e1db0623e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e0.Thm_GlobalTheory_T_rowSplitFiniteArchimedeanParts_of_steps
 -- name    : GlobalTheory.T.rowSplitFiniteArchimedeanParts_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:07.779383+00:00
 -- url     : https://prove2.me/theorems/b9e0dfee-e226-5ab1-a4b6-2bd071aa6a4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2c.Thm_GlobalTheory_T_existsUnique_unramifiedIntegers_coords_basis
 -- name    : GlobalTheory.T.existsUnique_unramifiedIntegers_coords_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:55.88933+00:00
 -- url     : https://prove2.me/theorems/932c2338-b014-5987-9dde-da192d2c6eff

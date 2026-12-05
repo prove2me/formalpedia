@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_74.Thm_GlobalTheory_CompanionTheory_GE_Close_isClosedImmersion_thick
 -- name    : GlobalTheory.CompanionTheory.GE.Close.isClosedImmersion_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:56:38.294803+00:00
 -- url     : https://prove2.me/theorems/2874b58f-c400-50e8-a253-ba70f4f46df5

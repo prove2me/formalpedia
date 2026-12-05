@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_12.Thm_GlobalTheory_T_mem_completedHomLattice_iff_frameStabiliser_action
 -- name    : GlobalTheory.T.mem_completedHomLattice_iff_frameStabiliser_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:06.407184+00:00
 -- url     : https://prove2.me/theorems/8212916a-81a9-500d-ad03-42c3d393ac97

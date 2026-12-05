@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_36.Thm_GlobalTheory_T_universalTripleFibreKeyData_nonempty_field
 -- name    : GlobalTheory.T.universalTripleFibreKeyData_nonempty_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:52.264484+00:00
 -- url     : https://prove2.me/theorems/c936d3c8-5647-5c0e-a392-da157714c50e

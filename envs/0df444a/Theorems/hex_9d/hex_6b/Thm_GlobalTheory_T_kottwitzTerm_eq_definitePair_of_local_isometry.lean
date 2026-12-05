@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6b.Thm_GlobalTheory_T_kottwitzTerm_eq_definitePair_of_local_isometry
 -- name    : GlobalTheory.T.kottwitzTerm_eq_definitePair_of_local_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:02.890982+00:00
 -- url     : https://prove2.me/theorems/9d6b94d3-9a28-501c-a571-6e318475e8ba

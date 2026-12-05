@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e8.Thm_UpperTheory_Lit_Bur_DualCols_exists_right_inv
 -- name    : UpperTheory.Lit.Bur.DualCols.exists_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:46.676593+00:00
 -- url     : https://prove2.me/theorems/3fe86454-fc85-52fd-8b77-2b95f5f12e71

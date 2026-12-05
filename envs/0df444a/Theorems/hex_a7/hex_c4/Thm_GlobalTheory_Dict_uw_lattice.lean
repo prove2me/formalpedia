@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c4.Thm_GlobalTheory_Dict_uw_lattice
 -- name    : GlobalTheory.Dict.uw_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:40:24.479526+00:00
 -- url     : https://prove2.me/theorems/a7c4e816-d0fc-58c9-87ee-13c7ef328619

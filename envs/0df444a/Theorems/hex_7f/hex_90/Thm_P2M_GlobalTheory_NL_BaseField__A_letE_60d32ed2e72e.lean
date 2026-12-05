@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_90.Thm_P2M_GlobalTheory_NL_BaseField__A_letE_60d32ed2e72e
 -- name    : P2M_GlobalTheory_NL_BaseField__A_letE_60d32ed2e72e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:15.010042+00:00
 -- url     : https://prove2.me/theorems/7f908090-c52d-5159-beee-bae0a496afa8

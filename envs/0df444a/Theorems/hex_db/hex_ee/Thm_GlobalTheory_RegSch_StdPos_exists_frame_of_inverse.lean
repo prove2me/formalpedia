@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ee.Thm_GlobalTheory_RegSch_StdPos_exists_frame_of_inverse
 -- name    : GlobalTheory.RegSch.StdPos.exists_frame_of_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:44.299105+00:00
 -- url     : https://prove2.me/theorems/dbeed0af-cf1d-5348-b7a7-e0794b9ca2e3

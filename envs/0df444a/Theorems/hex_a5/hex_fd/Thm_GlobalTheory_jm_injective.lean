@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fd.Thm_GlobalTheory_jm_injective
 -- name    : GlobalTheory.jm_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:33.111948+00:00
 -- url     : https://prove2.me/theorems/a5fd8e90-f674-53f8-8919-c84e7b334eae

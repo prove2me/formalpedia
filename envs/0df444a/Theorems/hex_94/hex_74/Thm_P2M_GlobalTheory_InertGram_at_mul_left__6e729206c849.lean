@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_74.Thm_P2M_GlobalTheory_InertGram_at_mul_left__6e729206c849
 -- name    : P2M_GlobalTheory_InertGram_at_mul_left__6e729206c849
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:22.473483+00:00
 -- url     : https://prove2.me/theorems/9474381e-0578-5332-a79c-fc43459f94fa

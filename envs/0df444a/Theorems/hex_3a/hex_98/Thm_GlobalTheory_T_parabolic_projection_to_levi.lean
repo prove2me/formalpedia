@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_98.Thm_GlobalTheory_T_parabolic_projection_to_levi
 -- name    : GlobalTheory.T.parabolic_projection_to_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:42.270016+00:00
 -- url     : https://prove2.me/theorems/3a981f85-66c5-579a-b1ef-2e39a6c60f9d

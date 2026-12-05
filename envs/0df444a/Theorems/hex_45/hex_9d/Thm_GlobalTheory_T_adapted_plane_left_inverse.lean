@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9d.Thm_GlobalTheory_T_adapted_plane_left_inverse
 -- name    : GlobalTheory.T.adapted_plane_left_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:33.364487+00:00
 -- url     : https://prove2.me/theorems/459de11a-cdab-5e4b-aba1-47a79e66b718

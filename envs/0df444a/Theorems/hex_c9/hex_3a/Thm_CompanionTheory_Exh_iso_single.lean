@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3a.Thm_CompanionTheory_Exh_iso_single
 -- name    : CompanionTheory.Exh.iso_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:50:02.380941+00:00
 -- url     : https://prove2.me/theorems/c93ac88d-0d64-56c0-b976-9a055651f03a

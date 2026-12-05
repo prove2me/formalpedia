@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_72.Thm_GlobalTheory_UnitConjFrame_fm_transpose
 -- name    : GlobalTheory.UnitConjFrame.fm_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:15.649754+00:00
 -- url     : https://prove2.me/theorems/e37259b0-a379-5649-bcc6-7d5915a8fece

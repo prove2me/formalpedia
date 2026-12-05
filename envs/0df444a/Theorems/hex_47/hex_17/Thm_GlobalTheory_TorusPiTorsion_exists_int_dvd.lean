@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_17.Thm_GlobalTheory_TorusPiTorsion_exists_int_dvd
 -- name    : GlobalTheory.TorusPiTorsion.exists_int_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:10.137517+00:00
 -- url     : https://prove2.me/theorems/471713aa-d519-5e61-ae19-f7a9206c0fa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_92.Thm_GlobalTheory_T_levelCharacter_inv_mul_diagEmbedding_eq_char_det
 -- name    : GlobalTheory.T.levelCharacter_inv_mul_diagEmbedding_eq_char_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:13.799694+00:00
 -- url     : https://prove2.me/theorems/f99214cc-1182-5aef-b194-ae6458e193a6

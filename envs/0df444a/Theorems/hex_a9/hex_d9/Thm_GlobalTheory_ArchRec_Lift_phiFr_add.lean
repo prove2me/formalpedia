@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d9.Thm_GlobalTheory_ArchRec_Lift_phiFr_add
 -- name    : GlobalTheory.ArchRec.Lift.phiFr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:52.527813+00:00
 -- url     : https://prove2.me/theorems/a9d9f5da-757d-55e7-905d-157b3b4bd273

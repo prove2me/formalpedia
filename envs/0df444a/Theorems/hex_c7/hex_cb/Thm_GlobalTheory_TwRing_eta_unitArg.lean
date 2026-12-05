@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cb.Thm_GlobalTheory_TwRing_eta_unitArg
 -- name    : GlobalTheory.TwRing.eta_unitArg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:16.32314+00:00
 -- url     : https://prove2.me/theorems/c7cb3378-e6cd-5bf5-aef9-09dfcb80aa7f

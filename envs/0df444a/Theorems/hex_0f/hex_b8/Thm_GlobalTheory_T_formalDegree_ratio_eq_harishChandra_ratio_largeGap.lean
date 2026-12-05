@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b8.Thm_GlobalTheory_T_formalDegree_ratio_eq_harishChandra_ratio_largeGap
 -- name    : GlobalTheory.T.formalDegree_ratio_eq_harishChandra_ratio_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:33.320278+00:00
 -- url     : https://prove2.me/theorems/0fb8c59f-c5bc-5534-a0dd-05004c386793

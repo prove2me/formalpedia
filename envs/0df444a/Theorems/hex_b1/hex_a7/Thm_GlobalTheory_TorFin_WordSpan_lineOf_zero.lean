@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a7.Thm_GlobalTheory_TorFin_WordSpan_lineOf_zero
 -- name    : GlobalTheory.TorFin.WordSpan.lineOf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:12.523822+00:00
 -- url     : https://prove2.me/theorems/b1a775fd-1170-5fb8-b25d-4c2ce4c3b57c

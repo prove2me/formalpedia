@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3e.Thm_GlobalTheory_TrEll_RatEll_sig_sig
 -- name    : GlobalTheory.TrEll.RatEll.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:00.004769+00:00
 -- url     : https://prove2.me/theorems/a43e1023-a6ee-5af5-b9b5-a31ebd635d5e

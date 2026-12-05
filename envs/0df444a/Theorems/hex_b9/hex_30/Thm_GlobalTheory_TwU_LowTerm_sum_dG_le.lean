@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_30.Thm_GlobalTheory_TwU_LowTerm_sum_dG_le
 -- name    : GlobalTheory.TwU.LowTerm.sum_dG_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:02.248524+00:00
 -- url     : https://prove2.me/theorems/b9300426-cbd8-5e56-abb6-4e2bbeeb93e6

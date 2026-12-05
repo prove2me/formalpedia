@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_GlobalTheory_AutPts_l1
 -- name    : GlobalTheory.AutPts.l1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:03.766051+00:00
 -- url     : https://prove2.me/theorems/a262703c-d2f3-5877-aa1d-78b71e3a7284

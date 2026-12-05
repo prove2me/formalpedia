@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b0.Thm_GlobalTheory_GalIsoBC_spehLoc_eq
 -- name    : GlobalTheory.GalIsoBC.spehLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:27.807018+00:00
 -- url     : https://prove2.me/theorems/62b01010-d92e-5193-ae16-d284296cff5e

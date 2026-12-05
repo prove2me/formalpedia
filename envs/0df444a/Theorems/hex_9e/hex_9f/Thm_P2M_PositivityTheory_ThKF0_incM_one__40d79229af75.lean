@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9f.Thm_P2M_PositivityTheory_ThKF0_incM_one__40d79229af75
 -- name    : P2M_PositivityTheory_ThKF0_incM_one__40d79229af75
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:07.592729+00:00
 -- url     : https://prove2.me/theorems/9e9faadc-c37f-570b-8029-7b9c381b6173

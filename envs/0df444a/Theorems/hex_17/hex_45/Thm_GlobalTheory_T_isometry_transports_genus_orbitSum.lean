@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_45.Thm_GlobalTheory_T_isometry_transports_genus_orbitSum
 -- name    : GlobalTheory.T.isometry_transports_genus_orbitSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:24.62082+00:00
 -- url     : https://prove2.me/theorems/17453724-7777-5a87-919e-52b2e5361b52

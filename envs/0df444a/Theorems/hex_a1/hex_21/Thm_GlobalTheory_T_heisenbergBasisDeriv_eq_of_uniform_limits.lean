@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_GlobalTheory_T_heisenbergBasisDeriv_eq_of_uniform_limits
 -- name    : GlobalTheory.T.heisenbergBasisDeriv_eq_of_uniform_limits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:27:16.321858+00:00
 -- url     : https://prove2.me/theorems/a121b426-cd96-5442-ae7d-83cfc2731260

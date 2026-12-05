@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c4.Thm_GlobalTheory_T_genus_one_datum_model_lattice_algebraic_data
 -- name    : GlobalTheory.T.genus_one_datum_model_lattice_algebraic_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:19.885316+00:00
 -- url     : https://prove2.me/theorems/59c469a1-e9bd-5ea1-971a-9405141ccb0d

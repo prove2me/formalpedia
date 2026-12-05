@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cd.Thm_GlobalTheory_T_chi_one_away_from_type
 -- name    : GlobalTheory.T.chi_one_away_from_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:09.897923+00:00
 -- url     : https://prove2.me/theorems/d5cd8c1c-4370-5bd2-b5a6-5f74cb1501be

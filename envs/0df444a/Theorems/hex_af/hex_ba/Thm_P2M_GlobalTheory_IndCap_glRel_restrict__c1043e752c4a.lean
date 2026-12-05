@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ba.Thm_P2M_GlobalTheory_IndCap_glRel_restrict__c1043e752c4a
 -- name    : P2M_GlobalTheory_IndCap_glRel_restrict__c1043e752c4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:11.449922+00:00
 -- url     : https://prove2.me/theorems/afba5add-6e06-573b-b744-d9c191bf80ef

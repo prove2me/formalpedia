@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8f.Thm_GlobalTheory_T_exists_hodgeTateBasis_of_crystalline_over_Ks
 -- name    : GlobalTheory.T.exists_hodgeTateBasis_of_crystalline_over_Ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:51.716064+00:00
 -- url     : https://prove2.me/theorems/a48f5dcd-a8e1-5b94-a08c-648c0ab0e4d1

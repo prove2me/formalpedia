@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_sb_zero_63d7fd87b95f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_sb_zero_63d7fd87b95f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:49.053859+00:00
 -- url     : https://prove2.me/theorems/2c0bde76-15b8-502f-8bf3-75f791f1dc6f

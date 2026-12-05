@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1b.Thm_GlobalTheory_T_baseFrameLattice_invariant_under_adapted_translate
 -- name    : GlobalTheory.T.baseFrameLattice_invariant_under_adapted_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:34.84207+00:00
 -- url     : https://prove2.me/theorems/1a1b1837-ed25-5c9d-a241-49fa189b484e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_55.Thm_GlobalTheory_TwistDual_gram_ct
 -- name    : GlobalTheory.TwistDual.gram_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:24.303808+00:00
 -- url     : https://prove2.me/theorems/46558f96-5175-54ae-befe-39be16201b1e

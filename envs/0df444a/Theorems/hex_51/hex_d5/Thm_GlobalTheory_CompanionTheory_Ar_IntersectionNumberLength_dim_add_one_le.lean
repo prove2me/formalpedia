@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d5.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_dim_add_one_le
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.dim_add_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:46:40.850669+00:00
 -- url     : https://prove2.me/theorems/51d5e3bd-3e54-57eb-b905-f7df210cb835

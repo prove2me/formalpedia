@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.Gimp_far_impedance_part_decay
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-05T01:56:39.722042+00:00
 -- url     : https://prove2.me/submissions/da537218-5c44-4eb5-8251-b82533ecb923
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

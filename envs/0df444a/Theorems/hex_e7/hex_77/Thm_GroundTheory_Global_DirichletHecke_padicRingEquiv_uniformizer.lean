@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GroundTheory_Global_DirichletHecke_padicRingEquiv_uniformizer
 -- name    : GroundTheory.Global.DirichletHecke.padicRingEquiv_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:01.122156+00:00
 -- url     : https://prove2.me/theorems/e777b227-20b1-5bca-81b8-d345f97ea4db

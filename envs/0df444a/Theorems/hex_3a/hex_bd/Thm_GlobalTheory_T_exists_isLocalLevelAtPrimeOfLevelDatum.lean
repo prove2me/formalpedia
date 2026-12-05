@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_bd.Thm_GlobalTheory_T_exists_isLocalLevelAtPrimeOfLevelDatum
 -- name    : GlobalTheory.T.exists_isLocalLevelAtPrimeOfLevelDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:58.314504+00:00
 -- url     : https://prove2.me/theorems/3abd1186-db86-5a54-b38c-90a48ceebbf8

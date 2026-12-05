@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7f.Thm_GlobalTheory_SstPer_Cob_map_sum_smul_pow
 -- name    : GlobalTheory.SstPer.Cob.map_sum_smul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:32.498506+00:00
 -- url     : https://prove2.me/theorems/617fa0cd-41fb-5451-ae83-911ea61f2cc4

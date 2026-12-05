@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_98.Thm_GlobalTheory_T_card_hodgeTate_jumps_crystalline_eq_dim
 -- name    : GlobalTheory.T.card_hodgeTate_jumps_crystalline_eq_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:51.55698+00:00
 -- url     : https://prove2.me/theorems/7a98518f-86c6-5752-88ff-a054cd5fe376

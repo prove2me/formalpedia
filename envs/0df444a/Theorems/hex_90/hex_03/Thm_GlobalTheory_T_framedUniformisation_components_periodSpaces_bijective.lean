@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_03.Thm_GlobalTheory_T_framedUniformisation_components_periodSpaces_bijective
 -- name    : GlobalTheory.T.framedUniformisation_components_periodSpaces_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:05.112667+00:00
 -- url     : https://prove2.me/theorems/9003fc50-fcdb-56bb-bec3-f75843b79bd0

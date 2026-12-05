@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_90.Thm_GlobalTheory_T_fischer_pairing_adjoint_mixed_upper
 -- name    : GlobalTheory.T.fischer_pairing_adjoint_mixed_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:33.905372+00:00
 -- url     : https://prove2.me/theorems/16905d35-bfee-5b9d-9121-d331b4f5aa16

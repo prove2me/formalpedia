@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_39.Thm_GlobalTheory_ConjCoh_tr_tr
 -- name    : GlobalTheory.ConjCoh.tr_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:14:05.230439+00:00
 -- url     : https://prove2.me/theorems/2e398599-4203-58cd-8aff-b8e75c60c929

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5f.Thm_GlobalTheory_T_upwardOperator_mem_adelicForms
 -- name    : GlobalTheory.T.upwardOperator_mem_adelicForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:20.461568+00:00
 -- url     : https://prove2.me/theorems/8d5f5dd0-6c69-52a0-848c-205f0181d88a

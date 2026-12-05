@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b1.Thm_GlobalTheory_T_weilRestriction_unramified_frobeniusConjugates
 -- name    : GlobalTheory.T.weilRestriction_unramified_frobeniusConjugates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:50.355468+00:00
 -- url     : https://prove2.me/theorems/01b11f0a-010c-5290-a48a-b261c397b5f4

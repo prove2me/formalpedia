@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_49.Thm_PositivityTheory_Pf1_CLGD_Bridge_conj_mem_of_commutator_le
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.conj_mem_of_commutator_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:30.361202+00:00
 -- url     : https://prove2.me/theorems/f1493767-8c05-562e-aaf4-10771c6e11a1

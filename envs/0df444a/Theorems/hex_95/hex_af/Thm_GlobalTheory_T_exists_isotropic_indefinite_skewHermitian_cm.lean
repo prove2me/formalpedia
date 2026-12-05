@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_af.Thm_GlobalTheory_T_exists_isotropic_indefinite_skewHermitian_cm
 -- name    : GlobalTheory.T.exists_isotropic_indefinite_skewHermitian_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:24.836812+00:00
 -- url     : https://prove2.me/theorems/95afbcb3-e8ce-5e1d-99dd-b9b105b5b64e

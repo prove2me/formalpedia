@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_17.Thm_GlobalTheory_T_isProper_model_of_extends_fibreIsogeny
 -- name    : GlobalTheory.T.isProper_model_of_extends_fibreIsogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:52.342755+00:00
 -- url     : https://prove2.me/theorems/5e177fa4-3c6e-5c29-b6ef-d2eb32bf21f4

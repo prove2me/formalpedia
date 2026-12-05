@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ac.Thm_GlobalTheory_SphPar_exists_enum
 -- name    : GlobalTheory.SphPar.exists_enum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:49.283084+00:00
 -- url     : https://prove2.me/theorems/31accac7-a531-5014-a02e-3b8508c284e0

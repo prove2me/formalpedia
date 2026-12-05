@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6f.Thm_GlobalTheory_CompanionTheory_NegDS_ktype_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.ktype_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:19.425003+00:00
 -- url     : https://prove2.me/theorems/cc6f0cb0-ecef-5892-9afc-f3a83c981c91

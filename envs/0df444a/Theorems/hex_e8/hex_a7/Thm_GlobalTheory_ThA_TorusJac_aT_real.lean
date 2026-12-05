@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a7.Thm_GlobalTheory_ThA_TorusJac_aT_real
 -- name    : GlobalTheory.ThA.TorusJac.aT_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:31.685815+00:00
 -- url     : https://prove2.me/theorems/e8a78259-93b9-5b9a-88c8-e87e08549a46

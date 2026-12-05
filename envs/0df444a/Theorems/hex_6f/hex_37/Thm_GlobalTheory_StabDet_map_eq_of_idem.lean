@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_37.Thm_GlobalTheory_StabDet_map_eq_of_idem
 -- name    : GlobalTheory.StabDet.map_eq_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:21.415191+00:00
 -- url     : https://prove2.me/theorems/6f372b5b-73c0-555e-9220-b388addc2a88

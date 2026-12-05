@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_65.Thm_GlobalTheory_T_hecke_compat_finite_isometry
 -- name    : GlobalTheory.T.hecke_compat_finite_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:24.829612+00:00
 -- url     : https://prove2.me/theorems/7065f8d4-fa1f-51d8-820c-ea1e24c776b4

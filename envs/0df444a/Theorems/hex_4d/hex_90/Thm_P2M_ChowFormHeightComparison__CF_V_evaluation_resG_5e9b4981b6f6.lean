@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_90.Thm_P2M_ChowFormHeightComparison__CF_V_evaluation_resG_5e9b4981b6f6
 -- name    : P2M_ChowFormHeightComparison__CF_V_evaluation_resG_5e9b4981b6f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:54:37.445985+00:00
 -- url     : https://prove2.me/theorems/4d90859a-b855-5bae-861a-361a3edc23a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_20.Thm_GlobalTheory_SerreSections_analyticAt_eval_map
 -- name    : GlobalTheory.SerreSections.analyticAt_eval_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:11:43.731513+00:00
 -- url     : https://prove2.me/theorems/6f20d61c-2472-5fa2-a7e5-68d92daaf3ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_38.Thm_GlobalTheory_GenMass_Fibre_theta_eq_one
 -- name    : GlobalTheory.GenMass.Fibre.theta_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:13.450843+00:00
 -- url     : https://prove2.me/theorems/0a385d7a-1562-5c91-9dba-954405c7f62c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4d.Thm_P2M_GlobalTheory_RankOneReduction__A_letE_bca026e50234
 -- name    : P2M_GlobalTheory_RankOneReduction__A_letE_bca026e50234
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:25.673536+00:00
 -- url     : https://prove2.me/theorems/b84d09c5-c829-54c4-b700-26d4d3ce882a

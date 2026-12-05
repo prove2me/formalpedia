@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1d.Thm_GlobalTheory_T_cyclotomicFrobenius_system_continuation_open_disc
 -- name    : GlobalTheory.T.cyclotomicFrobenius_system_continuation_open_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:12.127487+00:00
 -- url     : https://prove2.me/theorems/681dd4f3-1028-588a-ac98-1b786a19ec60

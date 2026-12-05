@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a8.Thm_GlobalTheory_TwU_chi_toMoved
 -- name    : GlobalTheory.TwU.chi_toMoved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:29.776338+00:00
 -- url     : https://prove2.me/theorems/94a80092-e6ea-5958-9b7b-353f6522ade9

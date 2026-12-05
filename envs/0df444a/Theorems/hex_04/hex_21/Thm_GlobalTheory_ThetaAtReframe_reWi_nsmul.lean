@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_21.Thm_GlobalTheory_ThetaAtReframe_reWi_nsmul
 -- name    : GlobalTheory.ThetaAtReframe.reWi_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:31.645902+00:00
 -- url     : https://prove2.me/theorems/042170ca-5727-588b-a8ad-f4943023e20d

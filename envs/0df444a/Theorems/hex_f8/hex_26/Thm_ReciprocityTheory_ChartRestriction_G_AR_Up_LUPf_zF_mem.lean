@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_26.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_LUPf_zF_mem
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.LUPf.zF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:07:33.895389+00:00
 -- url     : https://prove2.me/theorems/f826c96a-61d2-5680-b479-61f0a93dc4c0

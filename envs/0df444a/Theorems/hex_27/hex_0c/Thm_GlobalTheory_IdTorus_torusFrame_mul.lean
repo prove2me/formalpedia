@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0c.Thm_GlobalTheory_IdTorus_torusFrame_mul
 -- name    : GlobalTheory.IdTorus.torusFrame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:42.848933+00:00
 -- url     : https://prove2.me/theorems/270cf230-8cf4-51f7-95e6-39388cad6ced

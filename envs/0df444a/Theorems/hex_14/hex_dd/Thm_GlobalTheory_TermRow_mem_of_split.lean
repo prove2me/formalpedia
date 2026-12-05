@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_dd.Thm_GlobalTheory_TermRow_mem_of_split
 -- name    : GlobalTheory.TermRow.mem_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:40.587484+00:00
 -- url     : https://prove2.me/theorems/14dd690d-a9aa-5ce8-9e51-8bfa486aaf4e

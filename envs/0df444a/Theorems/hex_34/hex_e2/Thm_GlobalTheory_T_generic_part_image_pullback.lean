@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e2.Thm_GlobalTheory_T_generic_part_image_pullback
 -- name    : GlobalTheory.T.generic_part_image_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:44.457906+00:00
 -- url     : https://prove2.me/theorems/34e2db11-64bd-5771-be33-59b4b2556ed1

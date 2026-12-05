@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cb.Thm_GlobalTheory_T_pderiv_zero_of_jet_pth_power_diff
 -- name    : GlobalTheory.T.pderiv_zero_of_jet_pth_power_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:39.365174+00:00
 -- url     : https://prove2.me/theorems/3dcb30d4-fd1f-566a-9da0-53a457c60c5a

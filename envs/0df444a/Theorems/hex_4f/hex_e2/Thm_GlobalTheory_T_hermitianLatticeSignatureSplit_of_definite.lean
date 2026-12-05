@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e2.Thm_GlobalTheory_T_hermitianLatticeSignatureSplit_of_definite
 -- name    : GlobalTheory.T.hermitianLatticeSignatureSplit_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:56:56.335419+00:00
 -- url     : https://prove2.me/theorems/4fe2409b-6942-5a6f-9296-a9c5d8698334

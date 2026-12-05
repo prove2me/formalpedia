@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f4.Thm_GlobalTheory_T_isDoubleCoset_of_smaller_level_same_local
 -- name    : GlobalTheory.T.isDoubleCoset_of_smaller_level_same_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:45.674493+00:00
 -- url     : https://prove2.me/theorems/bef4aa85-49c2-5fa2-8bd5-d3ba5a09ca65

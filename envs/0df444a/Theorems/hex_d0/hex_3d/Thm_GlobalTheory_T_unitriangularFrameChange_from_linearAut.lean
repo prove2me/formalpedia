@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3d.Thm_GlobalTheory_T_unitriangularFrameChange_from_linearAut
 -- name    : GlobalTheory.T.unitriangularFrameChange_from_linearAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:19.523013+00:00
 -- url     : https://prove2.me/theorems/d03dfc97-18b0-5133-ac78-3cb6cd868014

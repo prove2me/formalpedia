@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_01.Thm_GlobalTheory_T_linearMapChainComposite_update_smul
 -- name    : GlobalTheory.T.linearMapChainComposite_update_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:04.363147+00:00
 -- url     : https://prove2.me/theorems/e901b673-6bc5-59a0-8f71-04b01b2463b6

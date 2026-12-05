@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_68.Thm_GlobalTheory_SumRepAdd_wdAt_bridge
 -- name    : GlobalTheory.SumRepAdd.wdAt_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:47.28763+00:00
 -- url     : https://prove2.me/theorems/3e686e15-5ea9-5809-99cd-d8280d9db125

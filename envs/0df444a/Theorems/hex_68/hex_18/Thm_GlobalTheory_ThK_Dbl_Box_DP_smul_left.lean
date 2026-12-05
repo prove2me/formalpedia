@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_18.Thm_GlobalTheory_ThK_Dbl_Box_DP_smul_left
 -- name    : GlobalTheory.ThK.Dbl.Box.DP_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:39.654306+00:00
 -- url     : https://prove2.me/theorems/68186141-602f-5cf0-9f54-5ac5952c4620

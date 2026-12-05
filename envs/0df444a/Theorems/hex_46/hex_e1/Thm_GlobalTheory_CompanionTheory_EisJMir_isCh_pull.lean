@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e1.Thm_GlobalTheory_CompanionTheory_EisJMir_isCh_pull
 -- name    : GlobalTheory.CompanionTheory.EisJMir.isCh_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:47.872759+00:00
 -- url     : https://prove2.me/theorems/46e1c04b-088c-5679-a093-303e40ca8c49

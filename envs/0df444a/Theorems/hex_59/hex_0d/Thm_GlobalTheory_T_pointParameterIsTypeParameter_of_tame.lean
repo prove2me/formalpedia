@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0d.Thm_GlobalTheory_T_pointParameterIsTypeParameter_of_tame
 -- name    : GlobalTheory.T.pointParameterIsTypeParameter_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:25.365172+00:00
 -- url     : https://prove2.me/theorems/590d44b0-c05c-5c25-92be-b673f55a4f25

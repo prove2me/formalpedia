@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c5.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_bigCellStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.bigCellStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:33:04.550162+00:00
 -- url     : https://prove2.me/theorems/67c574d2-b1b5-532c-ba2e-639fb5d1fbbe

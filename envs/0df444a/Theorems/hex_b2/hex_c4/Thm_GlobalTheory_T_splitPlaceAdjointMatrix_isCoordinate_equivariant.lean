@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c4.Thm_GlobalTheory_T_splitPlaceAdjointMatrix_isCoordinate_equivariant
 -- name    : GlobalTheory.T.splitPlaceAdjointMatrix_isCoordinate_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:34.429121+00:00
 -- url     : https://prove2.me/theorems/b2c4868d-3cb1-5411-b248-60a904031547

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5b.Thm_GlobalTheory_RegSch_StdPos_map_form
 -- name    : GlobalTheory.RegSch.StdPos.map_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:12:55.731005+00:00
 -- url     : https://prove2.me/theorems/0b5b241c-a05b-5673-a8e0-4ad503364449

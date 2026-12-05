@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_cc.Thm_GlobalTheory_T_localOrderCompletion_surjective_from_integralAdeles
 -- name    : GlobalTheory.T.localOrderCompletion_surjective_from_integralAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:21.836391+00:00
 -- url     : https://prove2.me/theorems/dfcc3183-6494-5640-848b-0b465b1dd464

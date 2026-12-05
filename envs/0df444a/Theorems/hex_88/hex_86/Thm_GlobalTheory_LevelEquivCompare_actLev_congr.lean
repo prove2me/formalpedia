@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_86.Thm_GlobalTheory_LevelEquivCompare_actLev_congr
 -- name    : GlobalTheory.LevelEquivCompare.actLev_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:19:37.434919+00:00
 -- url     : https://prove2.me/theorems/888626b7-98e5-5868-98b4-b8ea08a964bc

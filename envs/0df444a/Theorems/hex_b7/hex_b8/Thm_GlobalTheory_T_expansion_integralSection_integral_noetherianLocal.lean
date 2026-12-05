@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b8.Thm_GlobalTheory_T_expansion_integralSection_integral_noetherianLocal
 -- name    : GlobalTheory.T.expansion_integralSection_integral_noetherianLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:29.076221+00:00
 -- url     : https://prove2.me/theorems/b7b8c55a-78f2-5c20-893c-77ee52b7cb56

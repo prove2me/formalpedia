@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a8.Thm_GlobalTheory_T_opNormAt_pairing_sq_le_of_value_bound
 -- name    : GlobalTheory.T.opNormAt_pairing_sq_le_of_value_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:15.287664+00:00
 -- url     : https://prove2.me/theorems/19a89029-027c-5ec6-9780-e8b3272df6ff

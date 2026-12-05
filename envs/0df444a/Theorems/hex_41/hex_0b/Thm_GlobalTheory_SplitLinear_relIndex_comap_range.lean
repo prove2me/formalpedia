@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0b.Thm_GlobalTheory_SplitLinear_relIndex_comap_range
 -- name    : GlobalTheory.SplitLinear.relIndex_comap_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:02.666477+00:00
 -- url     : https://prove2.me/theorems/410b59df-ee3d-5e61-bdd8-7cca8fcb9e2e

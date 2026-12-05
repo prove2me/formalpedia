@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_66.Thm_P2M_GlobalTheory_NL_DefectTorsion___dvd_X_daff8be5bc50
 -- name    : P2M_GlobalTheory_NL_DefectTorsion___dvd_X_daff8be5bc50
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:23.134354+00:00
 -- url     : https://prove2.me/theorems/30663b8c-14fb-50ec-9d6c-95c89790df69

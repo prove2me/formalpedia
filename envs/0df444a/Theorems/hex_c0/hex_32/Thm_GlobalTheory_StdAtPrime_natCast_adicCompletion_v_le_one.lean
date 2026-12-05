@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_32.Thm_GlobalTheory_StdAtPrime_natCast_adicCompletion_v_le_one
 -- name    : GlobalTheory.StdAtPrime.natCast_adicCompletion_v_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:33.074955+00:00
 -- url     : https://prove2.me/theorems/c032fcf9-e1f3-5ce9-94e5-709c90a89e2d

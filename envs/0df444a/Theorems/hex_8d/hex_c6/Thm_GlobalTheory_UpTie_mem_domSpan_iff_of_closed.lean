@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c6.Thm_GlobalTheory_UpTie_mem_domSpan_iff_of_closed
 -- name    : GlobalTheory.UpTie.mem_domSpan_iff_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:43.257185+00:00
 -- url     : https://prove2.me/theorems/8dc61d00-e683-5aa9-a136-c87b6d1c8fba

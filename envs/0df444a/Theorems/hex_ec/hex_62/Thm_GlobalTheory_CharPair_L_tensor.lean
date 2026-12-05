@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_62.Thm_GlobalTheory_CharPair_L_tensor
 -- name    : GlobalTheory.CharPair.L_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:37.364035+00:00
 -- url     : https://prove2.me/theorems/ec62c345-348a-5096-874e-408885e665ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_da.Thm_GlobalTheory_T_inertHeckeOperator_preserves_rightTranslationStable
 -- name    : GlobalTheory.T.inertHeckeOperator_preserves_rightTranslationStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:08.480192+00:00
 -- url     : https://prove2.me/theorems/c7da21c7-48a8-568f-975f-75c6a0d7785f

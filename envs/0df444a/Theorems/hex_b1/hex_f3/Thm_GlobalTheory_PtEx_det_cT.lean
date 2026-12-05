@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f3.Thm_GlobalTheory_PtEx_det_cT
 -- name    : GlobalTheory.PtEx.det_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:02.768436+00:00
 -- url     : https://prove2.me/theorems/b1f36134-063e-5ca5-b97b-08a9a728c82c

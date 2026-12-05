@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_85.Thm_GlobalTheory_T_inertiaInvolution_realPlacePairs
 -- name    : GlobalTheory.T.inertiaInvolution_realPlacePairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:49.357298+00:00
 -- url     : https://prove2.me/theorems/4c85e488-9d7e-55b2-a278-6d8a9dcce345

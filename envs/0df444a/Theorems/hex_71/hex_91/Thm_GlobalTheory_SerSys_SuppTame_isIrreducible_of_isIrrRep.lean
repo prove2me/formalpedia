@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_91.Thm_GlobalTheory_SerSys_SuppTame_isIrreducible_of_isIrrRep
 -- name    : GlobalTheory.SerSys.SuppTame.isIrreducible_of_isIrrRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:53:02.973435+00:00
 -- url     : https://prove2.me/theorems/719153e2-d18c-5292-b58a-0d50753daabd

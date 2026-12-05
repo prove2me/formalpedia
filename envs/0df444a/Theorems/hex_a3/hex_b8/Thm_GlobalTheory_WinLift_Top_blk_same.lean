@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b8.Thm_GlobalTheory_WinLift_Top_blk_same
 -- name    : GlobalTheory.WinLift.Top.blk_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:59.057546+00:00
 -- url     : https://prove2.me/theorems/a3b8b070-ba64-5c9f-b66f-4fb2f8916dc0

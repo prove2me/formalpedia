@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8d.Thm_GlobalTheory_TrEllMeas_isFundamentalDomain_map
 -- name    : GlobalTheory.TrEllMeas.isFundamentalDomain_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:34.457132+00:00
 -- url     : https://prove2.me/theorems/e88d0c01-89ea-5bd7-a0e0-b750cb55f04d

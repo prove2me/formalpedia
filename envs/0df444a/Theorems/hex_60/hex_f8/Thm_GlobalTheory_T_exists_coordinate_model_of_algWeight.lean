@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f8.Thm_GlobalTheory_T_exists_coordinate_model_of_algWeight
 -- name    : GlobalTheory.T.exists_coordinate_model_of_algWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:50.777099+00:00
 -- url     : https://prove2.me/theorems/60f88f28-3ed0-5910-b7fc-37891ca66e53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1f.Thm_CrystallineSemistableComparison_HT_lin_add
 -- name    : CrystallineSemistableComparison.HT.lin_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:23:06.370024+00:00
 -- url     : https://prove2.me/theorems/8b1f0773-d8d2-51b9-b657-2fe800e83c6f

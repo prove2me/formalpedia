@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_be.Thm_GlobalTheory_VacInert_infPart_cA
 -- name    : GlobalTheory.VacInert.infPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:35.512975+00:00
 -- url     : https://prove2.me/theorems/cabe8051-cb0f-5416-8c9f-f0dd60ec8eda

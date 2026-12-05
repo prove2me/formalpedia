@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_42.Thm_GlobalTheory_T_harmonic_value_integral_of_unit_discriminant
 -- name    : GlobalTheory.T.harmonic_value_integral_of_unit_discriminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:29.652822+00:00
 -- url     : https://prove2.me/theorems/ac424d83-fcc6-56f3-93d6-44557761ca0f

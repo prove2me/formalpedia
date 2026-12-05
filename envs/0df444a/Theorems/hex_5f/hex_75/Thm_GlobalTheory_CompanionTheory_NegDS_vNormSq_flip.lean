@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_75.Thm_GlobalTheory_CompanionTheory_NegDS_vNormSq_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.vNormSq_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:38.313695+00:00
 -- url     : https://prove2.me/theorems/5f750c8d-31bb-505f-a421-757786e2fc94

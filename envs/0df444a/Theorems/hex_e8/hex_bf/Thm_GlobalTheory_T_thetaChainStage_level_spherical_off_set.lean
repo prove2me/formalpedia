@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bf.Thm_GlobalTheory_T_thetaChainStage_level_spherical_off_set
 -- name    : GlobalTheory.T.thetaChainStage_level_spherical_off_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:05:29.999488+00:00
 -- url     : https://prove2.me/theorems/e8bf0cba-4a36-5bd9-9e42-08bbdaeb271f

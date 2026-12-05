@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6d.Thm_GlobalTheory_T_isUnramifiedHeightFunction_lowerBlock
 -- name    : GlobalTheory.T.isUnramifiedHeightFunction_lowerBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:06.728463+00:00
 -- url     : https://prove2.me/theorems/366d7cc5-6df4-5480-a49c-93528962c115

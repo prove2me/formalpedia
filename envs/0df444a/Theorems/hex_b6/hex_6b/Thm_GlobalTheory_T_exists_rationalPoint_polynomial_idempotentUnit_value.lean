@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6b.Thm_GlobalTheory_T_exists_rationalPoint_polynomial_idempotentUnit_value
 -- name    : GlobalTheory.T.exists_rationalPoint_polynomial_idempotentUnit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:35.007587+00:00
 -- url     : https://prove2.me/theorems/b66b4ef6-a12b-50fb-945e-68f619f5fbd7

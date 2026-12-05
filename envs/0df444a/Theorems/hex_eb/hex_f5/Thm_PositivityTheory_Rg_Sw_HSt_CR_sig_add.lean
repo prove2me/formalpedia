@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f5.Thm_PositivityTheory_Rg_Sw_HSt_CR_sig_add
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.sig_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:03:53.685068+00:00
 -- url     : https://prove2.me/theorems/ebf5c999-080c-5a3e-9a9d-f9ef2bbca0cb

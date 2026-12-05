@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e5.Thm_GlobalTheory_SumRepAdd_wdAt_sumRep
 -- name    : GlobalTheory.SumRepAdd.wdAt_sumRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:21:55.874886+00:00
 -- url     : https://prove2.me/theorems/c8e5c1ff-3014-5251-a22c-0f5fdb661818

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5a.Thm_GlobalTheory_T_latticeLevel_eq_unitary_inf_frame_stabilizer
 -- name    : GlobalTheory.T.latticeLevel_eq_unitary_inf_frame_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:46.449623+00:00
 -- url     : https://prove2.me/theorems/d55ab2ab-62bc-5bc9-84a7-91e803726a7e

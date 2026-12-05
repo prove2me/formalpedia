@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9d.Thm_GlobalTheory_ConjAtPlace_ext_of_cont
 -- name    : GlobalTheory.ConjAtPlace.ext_of_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:03.774638+00:00
 -- url     : https://prove2.me/theorems/9a9d5e4a-601d-5327-b3e1-895a6053b1c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f4.Thm_GlobalTheory_T_subobject_le_iff_affine_sections
 -- name    : GlobalTheory.T.subobject_le_iff_affine_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:56:21.352957+00:00
 -- url     : https://prove2.me/theorems/87f42651-1b73-5f26-8580-29c6442be9db

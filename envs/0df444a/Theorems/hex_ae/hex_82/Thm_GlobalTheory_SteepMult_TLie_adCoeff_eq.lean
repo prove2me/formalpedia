@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_82.Thm_GlobalTheory_SteepMult_TLie_adCoeff_eq
 -- name    : GlobalTheory.SteepMult.TLie.adCoeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:41.935245+00:00
 -- url     : https://prove2.me/theorems/ae82ed25-96df-58ce-a328-412a1ddf9033

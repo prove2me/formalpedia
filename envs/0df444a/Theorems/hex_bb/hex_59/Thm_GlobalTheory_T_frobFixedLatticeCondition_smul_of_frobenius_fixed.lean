@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_59.Thm_GlobalTheory_T_frobFixedLatticeCondition_smul_of_frobenius_fixed
 -- name    : GlobalTheory.T.frobFixedLatticeCondition_smul_of_frobenius_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:51.685167+00:00
 -- url     : https://prove2.me/theorems/bb597d84-207e-5485-90f1-28caaa8c496a

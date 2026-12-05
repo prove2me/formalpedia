@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_15.Thm_GlobalTheory_T_contDiff_prodLinearMap_upperRight_lowerRight_blocks
 -- name    : GlobalTheory.T.contDiff_prodLinearMap_upperRight_lowerRight_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:03.741991+00:00
 -- url     : https://prove2.me/theorems/0a155d18-1489-5570-bdd3-bdb51bb86030

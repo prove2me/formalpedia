@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a1.Thm_GlobalTheory_CompanionTheory_StrongUnip_continuous_finT
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.continuous_finT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:14.701232+00:00
 -- url     : https://prove2.me/theorems/5ba129e0-06ae-5f5a-94d7-de3e2230308c

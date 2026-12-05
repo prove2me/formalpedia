@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8c.Thm_GlobalTheory_T_adelicIsometryConj_differ_by_innerAutomorphism
 -- name    : GlobalTheory.T.adelicIsometryConj_differ_by_innerAutomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:30:11.836587+00:00
 -- url     : https://prove2.me/theorems/328c9fe0-6b6a-5ff3-9b02-eb4608611456

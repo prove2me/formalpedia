@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3e.Thm_PI_AprimeInfW_expProdU_of_hua
 -- name    : PI.AprimeInfW.expProdU_of_hua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:57:08.84336+00:00
 -- url     : https://prove2.me/theorems/533e988a-edb6-5042-bb2c-0aaca8c82369

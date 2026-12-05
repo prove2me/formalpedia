@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_28.Thm_GlobalTheory_T_normalizedThetaVector_isometry_isTheta
 -- name    : GlobalTheory.T.normalizedThetaVector_isometry_isTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:41.53935+00:00
 -- url     : https://prove2.me/theorems/ea281fef-3c60-5524-8a13-3e0ef27d7263

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8f.Thm_GlobalTheory_T_classTerm_converges_of_lintegral_unfolding_eq
 -- name    : GlobalTheory.T.classTerm_converges_of_lintegral_unfolding_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:47.533504+00:00
 -- url     : https://prove2.me/theorems/2d8fcdec-ce34-5796-afe4-496eb75350d6

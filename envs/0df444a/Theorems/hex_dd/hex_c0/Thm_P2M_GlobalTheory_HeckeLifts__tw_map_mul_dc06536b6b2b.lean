@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c0.Thm_P2M_GlobalTheory_HeckeLifts__tw_map_mul_dc06536b6b2b
 -- name    : P2M_GlobalTheory_HeckeLifts__tw_map_mul_dc06536b6b2b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.988537+00:00
 -- url     : https://prove2.me/theorems/ddc03f3c-f55a-5fa9-8577-82433f51682c

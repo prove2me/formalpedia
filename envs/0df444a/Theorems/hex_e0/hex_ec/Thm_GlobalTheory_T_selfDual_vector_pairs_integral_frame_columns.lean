@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ec.Thm_GlobalTheory_T_selfDual_vector_pairs_integral_frame_columns
 -- name    : GlobalTheory.T.selfDual_vector_pairs_integral_frame_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:49.493129+00:00
 -- url     : https://prove2.me/theorems/e0ec97ea-7887-592e-8227-53898580cb68

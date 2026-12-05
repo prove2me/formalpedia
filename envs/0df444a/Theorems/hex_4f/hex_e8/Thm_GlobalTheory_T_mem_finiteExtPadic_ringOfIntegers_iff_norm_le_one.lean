@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e8.Thm_GlobalTheory_T_mem_finiteExtPadic_ringOfIntegers_iff_norm_le_one
 -- name    : GlobalTheory.T.mem_finiteExtPadic_ringOfIntegers_iff_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:59.276475+00:00
 -- url     : https://prove2.me/theorems/4fe8b5ce-675e-5053-bb82-c3dbc06dfb70

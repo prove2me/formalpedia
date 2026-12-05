@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2a.Thm_GlobalTheory_T_neg_harishChandraParam_rev_eq_weylWeight_top
 -- name    : GlobalTheory.T.neg_harishChandraParam_rev_eq_weylWeight_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:20.751748+00:00
 -- url     : https://prove2.me/theorems/0a2ab011-260b-5f7a-9310-cdff3e396dc0

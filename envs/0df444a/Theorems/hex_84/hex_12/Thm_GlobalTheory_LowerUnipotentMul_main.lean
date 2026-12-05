@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_12.Thm_GlobalTheory_LowerUnipotentMul_main
 -- name    : GlobalTheory.LowerUnipotentMul.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:55:18.65148+00:00
 -- url     : https://prove2.me/theorems/8412da55-4f13-53d0-b723-bf08e0c8d5e5

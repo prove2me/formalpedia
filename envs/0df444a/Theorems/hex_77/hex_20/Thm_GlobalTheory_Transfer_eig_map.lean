@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_20.Thm_GlobalTheory_Transfer_eig_map
 -- name    : GlobalTheory.Transfer.eig_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:30.087439+00:00
 -- url     : https://prove2.me/theorems/7720552f-0a51-5318-8ff6-9e000e419478

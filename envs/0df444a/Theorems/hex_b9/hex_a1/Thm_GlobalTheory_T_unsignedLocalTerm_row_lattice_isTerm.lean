@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a1.Thm_GlobalTheory_T_unsignedLocalTerm_row_lattice_isTerm
 -- name    : GlobalTheory.T.unsignedLocalTerm_row_lattice_isTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:21.834903+00:00
 -- url     : https://prove2.me/theorems/b9a157a4-bb57-5be3-8334-0fbcfaa5078f

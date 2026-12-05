@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a3.Thm_GlobalTheory_TypeSum_CasBasis_PB_sq_inv
 -- name    : GlobalTheory.TypeSum.CasBasis.PB.sq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:52.012479+00:00
 -- url     : https://prove2.me/theorems/40a34b1b-2b61-5b3a-9c98-8cdd65cc1916

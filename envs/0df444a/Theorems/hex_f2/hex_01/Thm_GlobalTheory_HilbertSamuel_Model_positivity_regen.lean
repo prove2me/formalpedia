@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_01.Thm_GlobalTheory_HilbertSamuel_Model_positivity_regen
 -- name    : GlobalTheory.HilbertSamuel.Model.positivity_regen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:07:04.702956+00:00
 -- url     : https://prove2.me/theorems/f20121b0-11cd-54b3-8885-2d8863f278a4

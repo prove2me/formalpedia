@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_31.Thm_GlobalTheory_T_unitaryHeckeCharCM_locK_nonsplit_eq_neg_one_pow
 -- name    : GlobalTheory.T.unitaryHeckeCharCM_locK_nonsplit_eq_neg_one_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:29.196716+00:00
 -- url     : https://prove2.me/theorems/b9310f27-8d3e-553b-8730-cd483f676050

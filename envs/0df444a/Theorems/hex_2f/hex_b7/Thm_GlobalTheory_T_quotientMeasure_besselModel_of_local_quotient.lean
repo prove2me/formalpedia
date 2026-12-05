@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b7.Thm_GlobalTheory_T_quotientMeasure_besselModel_of_local_quotient
 -- name    : GlobalTheory.T.quotientMeasure_besselModel_of_local_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:34.384294+00:00
 -- url     : https://prove2.me/theorems/2fb7a156-361a-505e-afec-5d7bdd60318c

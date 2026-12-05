@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_78.Thm_GlobalTheory_CompanionTheory_NegDS_sign_eq_iff
 -- name    : GlobalTheory.CompanionTheory.NegDS.sign_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:03.970298+00:00
 -- url     : https://prove2.me/theorems/5b78740c-af15-5592-a0d6-39bc1e7bf614

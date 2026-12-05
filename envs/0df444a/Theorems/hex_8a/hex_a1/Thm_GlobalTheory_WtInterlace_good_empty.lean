@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a1.Thm_GlobalTheory_WtInterlace_good_empty
 -- name    : GlobalTheory.WtInterlace.good_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:02:32.417755+00:00
 -- url     : https://prove2.me/theorems/8aa1762d-7437-5c9c-8fa6-acff0b289487

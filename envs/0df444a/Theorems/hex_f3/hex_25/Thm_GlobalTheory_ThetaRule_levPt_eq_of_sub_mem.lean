@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_25.Thm_GlobalTheory_ThetaRule_levPt_eq_of_sub_mem
 -- name    : GlobalTheory.ThetaRule.levPt_eq_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:06.751338+00:00
 -- url     : https://prove2.me/theorems/f32544f5-eedd-5dd9-9a42-c0b13c78a72c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_13.Thm_GlobalTheory_PMon_Gauss_RatioProp_one_lt_l
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.one_lt_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:19.443489+00:00
 -- url     : https://prove2.me/theorems/e113f256-2d95-575e-8f69-8c9a804563a1

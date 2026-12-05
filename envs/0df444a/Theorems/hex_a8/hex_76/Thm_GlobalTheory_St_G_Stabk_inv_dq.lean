@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_76.Thm_GlobalTheory_St_G_Stabk_inv_dq
 -- name    : GlobalTheory.St.G.Stabk.inv_dq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:23:25.857318+00:00
 -- url     : https://prove2.me/theorems/a876c11b-c745-5c79-ae96-163d4ec61255

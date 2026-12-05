@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_af.Thm_GlobalTheory_SlopeRec_facWith_cs_nonneg
 -- name    : GlobalTheory.SlopeRec.facWith_cs_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:07:39.733017+00:00
 -- url     : https://prove2.me/theorems/c6afac82-9978-5174-bd1e-5ea3e6bb5d2f

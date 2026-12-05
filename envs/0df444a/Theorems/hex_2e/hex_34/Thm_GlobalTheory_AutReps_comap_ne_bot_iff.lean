@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_34.Thm_GlobalTheory_AutReps_comap_ne_bot_iff
 -- name    : GlobalTheory.AutReps.comap_ne_bot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:05:37.332237+00:00
 -- url     : https://prove2.me/theorems/2e344d70-358f-5f53-8ada-943d502dd516

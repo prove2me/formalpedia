@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.upper_potential_helmholtz_below
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T17:05:43.187606+00:00
 -- url     : https://prove2.me/submissions/a3e2cd13-ee81-40eb-89fc-91cffe8c7e5d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

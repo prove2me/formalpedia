@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_dd.Thm_GlobalTheory_T_quotientHeight_lower_bound_short_isotropic_vector
 -- name    : GlobalTheory.T.quotientHeight_lower_bound_short_isotropic_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:51.06771+00:00
 -- url     : https://prove2.me/theorems/a8dd5d70-4504-51a3-af28-a6210b7d4590

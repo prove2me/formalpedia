@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3c.Thm_GlobalTheory_PinScale_one_le_g
 -- name    : GlobalTheory.PinScale.one_le_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:50:18.764431+00:00
 -- url     : https://prove2.me/theorems/0a3cbd42-5bef-4350-b7fc-2c54dcaa544f

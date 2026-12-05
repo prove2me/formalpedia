@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_14.Thm_GlobalTheory_T_radialRaisingOperators_pointwiseAdjointPair
 -- name    : GlobalTheory.T.radialRaisingOperators_pointwiseAdjointPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:50.677486+00:00
 -- url     : https://prove2.me/theorems/bc1465f3-8256-5df5-bbce-1e83f21d414b

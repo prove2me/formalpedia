@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_51.Thm_GlobalTheory_jm_mul_self_uj
 -- name    : GlobalTheory.jm_mul_self_uj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:01.689828+00:00
 -- url     : https://prove2.me/theorems/de5120b2-9810-543d-b8bc-e355e812625c

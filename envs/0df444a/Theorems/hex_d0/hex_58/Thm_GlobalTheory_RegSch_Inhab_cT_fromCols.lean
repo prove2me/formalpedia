@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_58.Thm_GlobalTheory_RegSch_Inhab_cT_fromCols
 -- name    : GlobalTheory.RegSch.Inhab.cT_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:11.476667+00:00
 -- url     : https://prove2.me/theorems/d0588a8d-d155-5255-ac05-478ca61037e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c0.Thm_GlobalTheory_IdeleCongr_finPart_cA
 -- name    : GlobalTheory.IdeleCongr.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:21.287618+00:00
 -- url     : https://prove2.me/theorems/0ec04e94-d237-5fcf-8976-27134672c527

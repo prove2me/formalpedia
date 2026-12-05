@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_57.Thm_GlobalTheory_T_exists_field_element_relative_approx_completions
 -- name    : GlobalTheory.T.exists_field_element_relative_approx_completions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:54.776486+00:00
 -- url     : https://prove2.me/theorems/b5577da4-46bb-5023-8a6f-022e9ca2a79b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_99.Thm_GlobalTheory_T_pairsAmplitudeBound_of_typeBound
 -- name    : GlobalTheory.T.pairsAmplitudeBound_of_typeBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:42.216774+00:00
 -- url     : https://prove2.me/theorems/85991457-9ab5-5959-9565-b76b5245a5ea

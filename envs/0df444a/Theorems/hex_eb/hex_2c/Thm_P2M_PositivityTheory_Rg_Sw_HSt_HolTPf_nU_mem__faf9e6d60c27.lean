@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2c.Thm_P2M_PositivityTheory_Rg_Sw_HSt_HolTPf_nU_mem__faf9e6d60c27
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_HolTPf_nU_mem__faf9e6d60c27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:03.730142+00:00
 -- url     : https://prove2.me/theorems/eb2c5576-523a-5835-b0e5-44e76709ad4c

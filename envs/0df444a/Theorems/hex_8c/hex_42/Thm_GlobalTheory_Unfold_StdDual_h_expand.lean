@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_42.Thm_GlobalTheory_Unfold_StdDual_h_expand
 -- name    : GlobalTheory.Unfold.StdDual.h_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:12.726882+00:00
 -- url     : https://prove2.me/theorems/8c42bfa7-7ff2-57bd-b666-487ea4480a60

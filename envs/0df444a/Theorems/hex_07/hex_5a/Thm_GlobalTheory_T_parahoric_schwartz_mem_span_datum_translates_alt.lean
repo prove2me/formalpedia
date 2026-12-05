@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5a.Thm_GlobalTheory_T_parahoric_schwartz_mem_span_datum_translates_alt
 -- name    : GlobalTheory.T.parahoric_schwartz_mem_span_datum_translates_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:17.829993+00:00
 -- url     : https://prove2.me/theorems/075a9597-8838-5a23-b5c8-7813da1bee55

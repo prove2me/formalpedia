@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d6.Thm_GlobalTheory_FrameEq_frobW_galW
 -- name    : GlobalTheory.FrameEq.frobW_galW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:22.824988+00:00
 -- url     : https://prove2.me/theorems/36d68936-d6d7-5ed1-b15d-b3453d827c06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a2.Thm_GlobalTheory_T_chosenTwist_annihilates_selmerGroups
 -- name    : GlobalTheory.T.chosenTwist_annihilates_selmerGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:30:23.646997+00:00
 -- url     : https://prove2.me/theorems/bba28dcd-fd6e-5957-908b-ec795bbb9dfa

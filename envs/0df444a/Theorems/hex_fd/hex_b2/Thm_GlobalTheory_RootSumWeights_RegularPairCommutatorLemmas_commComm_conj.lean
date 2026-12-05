@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b2.Thm_GlobalTheory_RootSumWeights_RegularPairCommutatorLemmas_commComm_conj
 -- name    : GlobalTheory.RootSumWeights.RegularPairCommutatorLemmas.commComm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:12.767101+00:00
 -- url     : https://prove2.me/theorems/fdb2f3ef-3ae1-5e0e-b585-e0b7532e7f88

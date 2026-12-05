@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_96.Thm_GlobalTheory_T_matrix_fixes_lowRankProjector_of_fixes_rationalKernel
 -- name    : GlobalTheory.T.matrix_fixes_lowRankProjector_of_fixes_rationalKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:55.546392+00:00
 -- url     : https://prove2.me/theorems/6f9601d5-9b24-57cb-ae96-f334508dd3c8

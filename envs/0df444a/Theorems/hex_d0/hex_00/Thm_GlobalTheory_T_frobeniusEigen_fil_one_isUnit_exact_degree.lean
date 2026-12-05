@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_00.Thm_GlobalTheory_T_frobeniusEigen_fil_one_isUnit_exact_degree
 -- name    : GlobalTheory.T.frobeniusEigen_fil_one_isUnit_exact_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:23.141992+00:00
 -- url     : https://prove2.me/theorems/d0005c79-2203-50b3-a237-7970c02b3a4c

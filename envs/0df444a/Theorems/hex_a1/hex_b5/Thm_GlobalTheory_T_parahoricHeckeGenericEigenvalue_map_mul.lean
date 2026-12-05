@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b5.Thm_GlobalTheory_T_parahoricHeckeGenericEigenvalue_map_mul
 -- name    : GlobalTheory.T.parahoricHeckeGenericEigenvalue_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:41.49725+00:00
 -- url     : https://prove2.me/theorems/a1b56a08-1550-55c3-aa68-63ebd8adb986

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_39.Thm_GlobalTheory_Survey_EmbeddingValuationsAnti_embTau_injective
 -- name    : GlobalTheory.Survey.EmbeddingValuationsAnti.embTau_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:18.083478+00:00
 -- url     : https://prove2.me/theorems/d939a556-4f54-50de-af20-659d3ed7212e

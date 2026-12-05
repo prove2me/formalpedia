@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4e.Thm_GlobalTheory_EisCont_span_domSet_le
 -- name    : GlobalTheory.EisCont.span_domSet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:22.296271+00:00
 -- url     : https://prove2.me/theorems/474e01fa-e7a3-5804-bd54-21cbcf235a13

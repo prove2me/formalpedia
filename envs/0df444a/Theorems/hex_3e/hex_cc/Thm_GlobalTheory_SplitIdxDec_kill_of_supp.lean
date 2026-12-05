@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cc.Thm_GlobalTheory_SplitIdxDec_kill_of_supp
 -- name    : GlobalTheory.SplitIdxDec.kill_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:54.270483+00:00
 -- url     : https://prove2.me/theorems/3ecc2420-7cd6-5c82-8cea-ac85c30e7eb8

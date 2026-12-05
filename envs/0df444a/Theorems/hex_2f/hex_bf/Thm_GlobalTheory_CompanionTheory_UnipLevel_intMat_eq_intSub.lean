@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bf.Thm_GlobalTheory_CompanionTheory_UnipLevel_intMat_eq_intSub
 -- name    : GlobalTheory.CompanionTheory.UnipLevel.intMat_eq_intSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:34.296073+00:00
 -- url     : https://prove2.me/theorems/2fbfc4d0-f582-5b21-b42a-6a020b352ebc

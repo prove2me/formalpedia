@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d5.Thm_GlobalTheory_TrEll_hform_eq_vecMul
 -- name    : GlobalTheory.TrEll.hform_eq_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:08.990931+00:00
 -- url     : https://prove2.me/theorems/1ed53472-4ec6-59f7-8189-41082833e408

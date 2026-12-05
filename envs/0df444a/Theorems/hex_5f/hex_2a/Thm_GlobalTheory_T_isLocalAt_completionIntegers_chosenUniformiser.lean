@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2a.Thm_GlobalTheory_T_isLocalAt_completionIntegers_chosenUniformiser
 -- name    : GlobalTheory.T.isLocalAt_completionIntegers_chosenUniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:01.292488+00:00
 -- url     : https://prove2.me/theorems/5f2aa4d8-4c0f-5f9b-8910-2a686146d188

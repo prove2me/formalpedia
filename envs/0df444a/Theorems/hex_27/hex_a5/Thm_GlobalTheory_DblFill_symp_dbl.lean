@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a5.Thm_GlobalTheory_DblFill_symp_dbl
 -- name    : GlobalTheory.DblFill.symp_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:38.352728+00:00
 -- url     : https://prove2.me/theorems/27a58e46-d4a4-52c5-b756-bfa43299ba95

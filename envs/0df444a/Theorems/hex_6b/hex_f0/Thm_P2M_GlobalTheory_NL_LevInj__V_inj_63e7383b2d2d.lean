@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f0.Thm_P2M_GlobalTheory_NL_LevInj__V_inj_63e7383b2d2d
 -- name    : P2M_GlobalTheory_NL_LevInj__V_inj_63e7383b2d2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:40.111086+00:00
 -- url     : https://prove2.me/theorems/6bf017bc-bd3b-5f14-880a-e59fd3ffb575

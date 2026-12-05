@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_02.Thm_GlobalTheory_TypeAsm_CompatibleChartOperations_norm_of_star
 -- name    : GlobalTheory.TypeAsm.CompatibleChartOperations.norm_of_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:10.430974+00:00
 -- url     : https://prove2.me/theorems/2202ba90-180d-54b9-963f-d08d9475b78b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_diag_unitary
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.diag_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:36.010756+00:00
 -- url     : https://prove2.me/theorems/320d3666-0edc-530e-b626-a2c5cf0819e6

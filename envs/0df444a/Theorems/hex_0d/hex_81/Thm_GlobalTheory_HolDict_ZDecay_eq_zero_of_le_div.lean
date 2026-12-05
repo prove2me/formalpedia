@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_81.Thm_GlobalTheory_HolDict_ZDecay_eq_zero_of_le_div
 -- name    : GlobalTheory.HolDict.ZDecay.eq_zero_of_le_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:18:07.196824+00:00
 -- url     : https://prove2.me/theorems/0d81229b-f5e9-51dc-b75f-43a4464169cb

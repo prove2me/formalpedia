@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2e.Thm_P2M_GlobalTheory_RowOnto_fullStd__7b1459762a02
 -- name    : P2M_GlobalTheory_RowOnto_fullStd__7b1459762a02
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:10.194535+00:00
 -- url     : https://prove2.me/theorems/ba2e1e06-7974-5362-b990-8ead842ad7c4

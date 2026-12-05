@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5e.Thm_P2M_GlobalTheory_PsiOp_psi__mul_5f55adc0671e
 -- name    : P2M_GlobalTheory_PsiOp_psi__mul_5f55adc0671e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:36.175036+00:00
 -- url     : https://prove2.me/theorems/145ecbec-ae7d-5563-bf08-6d814ba9b1fd

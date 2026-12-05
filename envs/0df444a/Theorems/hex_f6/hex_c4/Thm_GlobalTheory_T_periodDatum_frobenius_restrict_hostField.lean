@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c4.Thm_GlobalTheory_T_periodDatum_frobenius_restrict_hostField
 -- name    : GlobalTheory.T.periodDatum_frobenius_restrict_hostField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:21.12439+00:00
 -- url     : https://prove2.me/theorems/f6c4a801-173d-5d9e-8e22-fcaec33ba27a

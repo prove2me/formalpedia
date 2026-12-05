@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ad.Thm_GlobalTheory_UnipFin_hA_incl_incl
 -- name    : GlobalTheory.UnipFin.hA_incl_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:28.378583+00:00
 -- url     : https://prove2.me/theorems/dfadfbed-3452-5501-a403-7bf70f29e4fa

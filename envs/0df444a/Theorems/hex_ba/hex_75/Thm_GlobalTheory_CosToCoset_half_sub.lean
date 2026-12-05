@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_75.Thm_GlobalTheory_CosToCoset_half_sub
 -- name    : GlobalTheory.CosToCoset.half_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:24.203726+00:00
 -- url     : https://prove2.me/theorems/ba753e9b-ca40-58e7-8224-f67d9d807603

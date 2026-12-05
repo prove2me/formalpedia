@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3f.Thm_GlobalTheory_T_conj_idempotent_sub_one_mem_placeIdeal
 -- name    : GlobalTheory.T.conj_idempotent_sub_one_mem_placeIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:31.182459+00:00
 -- url     : https://prove2.me/theorems/e63f9890-ac87-551c-80da-f6d9bac67f6f

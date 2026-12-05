@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_75.Thm_RoughSurfaceScattering_upper_lp_fubini_integrable
 -- name    : RoughSurfaceScattering.upper_lp_fubini_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:29:40.718095+00:00
 -- url     : https://prove2.me/theorems/ee750acb-24f9-596d-accd-c92be59b3437

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8f.Thm_GlobalTheory_T_fockVariableMultiplication_mem_span_heisenbergOperators
 -- name    : GlobalTheory.T.fockVariableMultiplication_mem_span_heisenbergOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:52.390785+00:00
 -- url     : https://prove2.me/theorems/c68f4444-b880-5c1c-a6ba-c25c990f2310

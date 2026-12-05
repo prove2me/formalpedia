@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9d.Thm_GlobalTheory_T_exists_numberField_heckeCharacter_sqrtNorm_values
 -- name    : GlobalTheory.T.exists_numberField_heckeCharacter_sqrtNorm_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:15:35.856344+00:00
 -- url     : https://prove2.me/theorems/5f9d67fc-4f5c-56b4-8f17-546d3c1baac1

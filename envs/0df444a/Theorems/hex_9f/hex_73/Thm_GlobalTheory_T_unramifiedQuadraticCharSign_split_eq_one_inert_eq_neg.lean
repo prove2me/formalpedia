@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_73.Thm_GlobalTheory_T_unramifiedQuadraticCharSign_split_eq_one_inert_eq_neg
 -- name    : GlobalTheory.T.unramifiedQuadraticCharSign_split_eq_one_inert_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:33.287785+00:00
 -- url     : https://prove2.me/theorems/9f738193-240c-5a0f-a9f2-bcb17d4435c1

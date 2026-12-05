@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2b.Thm_GlobalTheory_Mem_PreXModel_exists_preData_dyadicFrame
 -- name    : GlobalTheory.Mem.PreXModel.exists_preData_dyadicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:17:50.21007+00:00
 -- url     : https://prove2.me/theorems/352b1ad0-14f5-5b87-8722-fdfc9a68f5f5

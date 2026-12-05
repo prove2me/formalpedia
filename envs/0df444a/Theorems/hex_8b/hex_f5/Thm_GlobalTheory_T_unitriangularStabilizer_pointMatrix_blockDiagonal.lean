@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f5.Thm_GlobalTheory_T_unitriangularStabilizer_pointMatrix_blockDiagonal
 -- name    : GlobalTheory.T.unitriangularStabilizer_pointMatrix_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:02.451974+00:00
 -- url     : https://prove2.me/theorems/8bf52327-05d9-5972-9bf8-e1ca1b8677f2

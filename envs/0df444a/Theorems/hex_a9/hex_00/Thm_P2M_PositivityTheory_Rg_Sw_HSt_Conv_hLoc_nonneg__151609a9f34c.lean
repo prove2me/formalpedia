@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_00.Thm_P2M_PositivityTheory_Rg_Sw_HSt_Conv_hLoc_nonneg__151609a9f34c
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_Conv_hLoc_nonneg__151609a9f34c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:56.532183+00:00
 -- url     : https://prove2.me/theorems/a9005546-16cf-576d-9c92-0169a026cbb2

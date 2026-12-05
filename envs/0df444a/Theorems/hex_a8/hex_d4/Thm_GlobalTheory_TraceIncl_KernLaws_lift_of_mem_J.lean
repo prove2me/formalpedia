@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d4.Thm_GlobalTheory_TraceIncl_KernLaws_lift_of_mem_J
 -- name    : GlobalTheory.TraceIncl.KernLaws.lift_of_mem_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:03.367785+00:00
 -- url     : https://prove2.me/theorems/a8d4ed9f-2055-5873-a360-fffa12df9f5d

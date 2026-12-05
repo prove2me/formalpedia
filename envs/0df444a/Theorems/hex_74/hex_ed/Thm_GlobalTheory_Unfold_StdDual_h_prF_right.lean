@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ed.Thm_GlobalTheory_Unfold_StdDual_h_prF_right
 -- name    : GlobalTheory.Unfold.StdDual.h_prF_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:15.563153+00:00
 -- url     : https://prove2.me/theorems/74ed699a-e6f1-5c78-ac5c-0a59abd6aa04

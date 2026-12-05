@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8f.Thm_P2M_GlobalTheory_CompanionTheory_GE_Step_incl_gr__app_cb47bcc7e931
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_Step_incl_gr__app_cb47bcc7e931
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:10.912702+00:00
 -- url     : https://prove2.me/theorems/c18f9aff-5e03-5c97-a612-ef28048f0044

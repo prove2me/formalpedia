@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c4.Thm_GlobalTheory_TwEig_mem_maxGen
 -- name    : GlobalTheory.TwEig.mem_maxGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:38.132547+00:00
 -- url     : https://prove2.me/theorems/bcc44b1f-16ba-57e3-9329-05e3d6e6c5ef

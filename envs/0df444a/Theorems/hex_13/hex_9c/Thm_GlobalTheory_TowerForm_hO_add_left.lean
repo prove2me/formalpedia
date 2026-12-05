@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9c.Thm_GlobalTheory_TowerForm_hO_add_left
 -- name    : GlobalTheory.TowerForm.hO_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:53.209413+00:00
 -- url     : https://prove2.me/theorems/139c659e-9879-5e40-9444-a8c2b2e5f07e

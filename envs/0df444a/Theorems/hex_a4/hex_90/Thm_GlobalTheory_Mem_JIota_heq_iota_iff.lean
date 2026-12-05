@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_90.Thm_GlobalTheory_Mem_JIota_heq_iota_iff
 -- name    : GlobalTheory.Mem.JIota.heq_iota_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:45:32.440881+00:00
 -- url     : https://prove2.me/theorems/a490a3d6-3cb6-549b-ae83-4e04e9a88de6

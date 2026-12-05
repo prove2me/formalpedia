@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_af.Thm_GlobalTheory_SplitResidue_mem_idS_of_resS_eq_zero
 -- name    : GlobalTheory.SplitResidue.mem_idS_of_resS_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:18.531951+00:00
 -- url     : https://prove2.me/theorems/0dafa57d-5c37-5080-b0b8-e63a5e229808

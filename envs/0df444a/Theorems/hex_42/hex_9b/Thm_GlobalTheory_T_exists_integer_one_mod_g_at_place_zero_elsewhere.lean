@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9b.Thm_GlobalTheory_T_exists_integer_one_mod_g_at_place_zero_elsewhere
 -- name    : GlobalTheory.T.exists_integer_one_mod_g_at_place_zero_elsewhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:52.682634+00:00
 -- url     : https://prove2.me/theorems/429ba83f-1b8e-505e-b60c-f2772a5b78af

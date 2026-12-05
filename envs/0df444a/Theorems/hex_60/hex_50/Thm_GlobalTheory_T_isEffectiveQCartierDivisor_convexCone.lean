@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_50.Thm_GlobalTheory_T_isEffectiveQCartierDivisor_convexCone
 -- name    : GlobalTheory.T.isEffectiveQCartierDivisor_convexCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:53.175033+00:00
 -- url     : https://prove2.me/theorems/60505cac-bbeb-502c-976b-e800a6790bd3

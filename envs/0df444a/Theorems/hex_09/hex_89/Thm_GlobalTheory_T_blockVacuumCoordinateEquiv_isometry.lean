@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_89.Thm_GlobalTheory_T_blockVacuumCoordinateEquiv_isometry
 -- name    : GlobalTheory.T.blockVacuumCoordinateEquiv_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:39.832372+00:00
 -- url     : https://prove2.me/theorems/098992e5-836f-533e-ba0b-c73d5f6c7deb

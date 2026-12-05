@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9c.Thm_P2M_Formalism_IndefR_Eqv_Act_choose_congr__aa0e8e259838
 -- name    : P2M_Formalism_IndefR_Eqv_Act_choose_congr__aa0e8e259838
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:40.228489+00:00
 -- url     : https://prove2.me/theorems/619ce9c9-62f9-54e3-9c74-322a7b153ca4

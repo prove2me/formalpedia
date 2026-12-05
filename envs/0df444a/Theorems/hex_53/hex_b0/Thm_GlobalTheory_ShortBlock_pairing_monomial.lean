@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b0.Thm_GlobalTheory_ShortBlock_pairing_monomial
 -- name    : GlobalTheory.ShortBlock.pairing_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:54:05.827228+00:00
 -- url     : https://prove2.me/theorems/53b0ca02-a904-5351-876b-bae0837dfd4b

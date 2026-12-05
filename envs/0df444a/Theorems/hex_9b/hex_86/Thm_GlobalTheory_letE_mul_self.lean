@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_86.Thm_GlobalTheory_letE_mul_self
 -- name    : GlobalTheory.letE_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:13.277729+00:00
 -- url     : https://prove2.me/theorems/9b86b875-36d9-52f8-8394-9389ccbb9993

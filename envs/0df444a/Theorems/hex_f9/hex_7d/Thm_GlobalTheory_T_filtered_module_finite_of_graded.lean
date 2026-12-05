@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7d.Thm_GlobalTheory_T_filtered_module_finite_of_graded
 -- name    : GlobalTheory.T.filtered_module_finite_of_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:47.353177+00:00
 -- url     : https://prove2.me/theorems/f97de0d7-0519-5e86-9686-bec131f5b0bc

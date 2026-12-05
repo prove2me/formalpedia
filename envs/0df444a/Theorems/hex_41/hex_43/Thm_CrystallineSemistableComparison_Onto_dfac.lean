@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_43.Thm_CrystallineSemistableComparison_Onto_dfac
 -- name    : CrystallineSemistableComparison.Onto.dfac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:40.301077+00:00
 -- url     : https://prove2.me/theorems/41431b6f-b13e-599d-9d4c-8473d00df251

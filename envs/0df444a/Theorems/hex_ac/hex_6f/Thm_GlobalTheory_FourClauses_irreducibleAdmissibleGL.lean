@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6f.Thm_GlobalTheory_FourClauses_irreducibleAdmissibleGL
 -- name    : GlobalTheory.FourClauses.irreducibleAdmissibleGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:13.604478+00:00
 -- url     : https://prove2.me/theorems/ac6fe862-8306-5e36-be86-176396b0125c

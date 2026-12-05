@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bf.Thm_GlobalTheory_T_memberBadPrimes_no_conjugatePair
 -- name    : GlobalTheory.T.memberBadPrimes_no_conjugatePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:56.370392+00:00
 -- url     : https://prove2.me/theorems/96bf0020-2ef7-5a30-9683-108e91c45642

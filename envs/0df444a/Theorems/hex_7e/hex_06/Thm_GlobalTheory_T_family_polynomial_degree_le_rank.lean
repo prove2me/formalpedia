@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_06.Thm_GlobalTheory_T_family_polynomial_degree_le_rank
 -- name    : GlobalTheory.T.family_polynomial_degree_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:38.410547+00:00
 -- url     : https://prove2.me/theorems/7e066ee2-e8a0-55af-98bf-6a8db83feb92

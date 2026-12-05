@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d7.Thm_PositivityTheory_Mix_Adapt_hTens_plane_right
 -- name    : PositivityTheory.Mix.Adapt.hTens_plane_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:53.195736+00:00
 -- url     : https://prove2.me/theorems/a2d7833e-0bf6-5d5b-9eff-2e5f5644f940

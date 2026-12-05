@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8b.Thm_GlobalTheory_T_exists_nsmul_veryAmple_sub_isEffectivePicClass
 -- name    : GlobalTheory.T.exists_nsmul_veryAmple_sub_isEffectivePicClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:43.683987+00:00
 -- url     : https://prove2.me/theorems/648b8c84-eb7a-5aad-8827-aacd5e2441a3

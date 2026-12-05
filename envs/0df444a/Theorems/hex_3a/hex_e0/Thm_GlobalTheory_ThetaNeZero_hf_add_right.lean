@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e0.Thm_GlobalTheory_ThetaNeZero_hf_add_right
 -- name    : GlobalTheory.ThetaNeZero.hf_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:10.183254+00:00
 -- url     : https://prove2.me/theorems/3ae0613a-2e77-56e6-b1b7-17464695ce5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bb.Thm_GlobalTheory_EisCont_Smooth_isOpenEmbedding_val
 -- name    : GlobalTheory.EisCont.Smooth.isOpenEmbedding_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:16.194996+00:00
 -- url     : https://prove2.me/theorems/a8bb792d-5ce3-5513-aecf-a58630b2e699

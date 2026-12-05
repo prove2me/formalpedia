@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a0.Thm_GlobalTheory_StabCnt_nrat_eq_nlam
 -- name    : GlobalTheory.StabCnt.nrat_eq_nlam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:04.36446+00:00
 -- url     : https://prove2.me/theorems/6ca03130-0c14-5e24-8736-17188f78a9f1

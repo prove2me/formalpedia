@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e9.Thm_P2M_GlobalTheory_GapWedgeKappaL_eZ_injective__2da5385debf7
 -- name    : P2M_GlobalTheory_GapWedgeKappaL_eZ_injective__2da5385debf7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:48.402842+00:00
 -- url     : https://prove2.me/theorems/c2e906aa-7a83-50e2-969a-6f8d5fba542b

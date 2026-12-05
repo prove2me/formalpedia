@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_45.Thm_P2M_GlobalTheory_IntegralGerm_to__surjective_df7158f1d4e9
 -- name    : P2M_GlobalTheory_IntegralGerm_to__surjective_df7158f1d4e9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:21.335497+00:00
 -- url     : https://prove2.me/theorems/34459a17-43bf-5d9c-8615-537064b47cf4

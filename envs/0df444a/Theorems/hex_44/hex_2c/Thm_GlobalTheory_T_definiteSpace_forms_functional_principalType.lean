@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2c.Thm_GlobalTheory_T_definiteSpace_forms_functional_principalType
 -- name    : GlobalTheory.T.definiteSpace_forms_functional_principalType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:22.213906+00:00
 -- url     : https://prove2.me/theorems/442c6ace-85ed-5674-9a9d-b2775f98bf04

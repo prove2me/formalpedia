@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_30.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_half
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:21.543697+00:00
 -- url     : https://prove2.me/theorems/5d30083b-f15c-5aa6-80db-02927170c61e

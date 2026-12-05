@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e4.Thm_GlobalTheory_LineGlue_map_mul_eq_of_local
 -- name    : GlobalTheory.LineGlue.map_mul_eq_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:23.431296+00:00
 -- url     : https://prove2.me/theorems/e7e48998-bb6a-5ea4-8191-efc3693874d2

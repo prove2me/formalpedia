@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fb.Thm_GlobalTheory_SplitIdxDec_projThreeIdempotentHalves_apply
 -- name    : GlobalTheory.SplitIdxDec.projThreeIdempotentHalves_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:16.177313+00:00
 -- url     : https://prove2.me/theorems/b6fbb915-4156-57bd-beaa-5c3c1a9bbae1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_65.Thm_GlobalTheory_CompHS_WtPar_anchored
 -- name    : GlobalTheory.CompHS.WtPar.anchored
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:10.731972+00:00
 -- url     : https://prove2.me/theorems/3f65939a-4056-5c12-8f27-4c7c119fd9de

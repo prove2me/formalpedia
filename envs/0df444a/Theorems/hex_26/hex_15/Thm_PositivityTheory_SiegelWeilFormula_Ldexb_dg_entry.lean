@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_15.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_dg_entry
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.dg_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:46.320499+00:00
 -- url     : https://prove2.me/theorems/2615e239-4b7c-5f5d-91ce-05eda2dadee3

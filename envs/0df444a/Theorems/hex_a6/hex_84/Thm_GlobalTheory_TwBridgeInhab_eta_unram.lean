@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_84.Thm_GlobalTheory_TwBridgeInhab_eta_unram
 -- name    : GlobalTheory.TwBridgeInhab.eta_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:35.326475+00:00
 -- url     : https://prove2.me/theorems/a6848083-662d-5825-b792-50d49a630138

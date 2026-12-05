@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_79.Thm_GlobalTheory_T_fontaine_bounds_crystalline_deRham_concrete_rings
 -- name    : GlobalTheory.T.fontaine_bounds_crystalline_deRham_concrete_rings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:42.156784+00:00
 -- url     : https://prove2.me/theorems/c7798542-d712-5ab5-9ed0-9cc6ff2e1529

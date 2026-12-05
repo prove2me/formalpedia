@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a3.Thm_PositivityTheory_ThKG_Loc_Cone_Id_idealVal_mul
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.idealVal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:19:16.214346+00:00
 -- url     : https://prove2.me/theorems/79a31d70-75de-5931-95a6-c6ace5e60b9f

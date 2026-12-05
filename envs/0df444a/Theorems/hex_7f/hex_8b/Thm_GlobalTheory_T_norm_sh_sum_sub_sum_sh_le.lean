@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8b.Thm_GlobalTheory_T_norm_sh_sum_sub_sum_sh_le
 -- name    : GlobalTheory.T.norm_sh_sum_sub_sum_sh_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:15.401161+00:00
 -- url     : https://prove2.me/theorems/7f8bbc41-b28e-5ba5-8692-351098aafadd

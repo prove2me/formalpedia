@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_31.Thm_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_continuous_gI
 -- name    : PositivityTheory.Rg.BcB.CG.SmoothIntegrals.continuous_gI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:40:21.717546+00:00
 -- url     : https://prove2.me/theorems/98310c55-8700-5898-9f12-9a263a39e603

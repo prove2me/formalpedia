@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b3.Thm_GlobalTheory_T_sphericalVector_value_unitaryRankOne_gindikinKarpelevich
 -- name    : GlobalTheory.T.sphericalVector_value_unitaryRankOne_gindikinKarpelevich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:05.575236+00:00
 -- url     : https://prove2.me/theorems/cfb395cb-0dc7-5ad9-b04a-b9a2c63862ae

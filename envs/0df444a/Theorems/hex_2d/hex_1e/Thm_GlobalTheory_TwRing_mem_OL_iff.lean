@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1e.Thm_GlobalTheory_TwRing_mem_OL_iff
 -- name    : GlobalTheory.TwRing.mem_OL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:17.592032+00:00
 -- url     : https://prove2.me/theorems/2d1e18ea-9a90-5fb7-ae7a-aa0feae201f5

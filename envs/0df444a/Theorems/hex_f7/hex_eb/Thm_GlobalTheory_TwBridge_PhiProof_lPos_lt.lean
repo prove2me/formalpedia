@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_eb.Thm_GlobalTheory_TwBridge_PhiProof_lPos_lt
 -- name    : GlobalTheory.TwBridge.PhiProof.lPos_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:10.46113+00:00
 -- url     : https://prove2.me/theorems/f7eb3d4f-e2b1-5616-9ea7-b84f171a6b53

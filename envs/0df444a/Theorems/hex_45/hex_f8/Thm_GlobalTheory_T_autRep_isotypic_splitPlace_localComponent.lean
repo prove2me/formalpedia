@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f8.Thm_GlobalTheory_T_autRep_isotypic_splitPlace_localComponent
 -- name    : GlobalTheory.T.autRep_isotypic_splitPlace_localComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:32.412005+00:00
 -- url     : https://prove2.me/theorems/45f86b3e-1cc0-51b1-adb3-8ce8aa91e3da

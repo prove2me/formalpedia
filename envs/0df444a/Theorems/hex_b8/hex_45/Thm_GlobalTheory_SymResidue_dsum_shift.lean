@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_45.Thm_GlobalTheory_SymResidue_dsum_shift
 -- name    : GlobalTheory.SymResidue.dsum_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:57.412477+00:00
 -- url     : https://prove2.me/theorems/b8458a23-8d64-5d40-9b82-4901aef8261e

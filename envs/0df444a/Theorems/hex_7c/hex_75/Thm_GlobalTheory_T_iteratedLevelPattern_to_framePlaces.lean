@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_75.Thm_GlobalTheory_T_iteratedLevelPattern_to_framePlaces
 -- name    : GlobalTheory.T.iteratedLevelPattern_to_framePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:00.736854+00:00
 -- url     : https://prove2.me/theorems/7c758c19-ee19-5271-b7c8-a5bdb38dee17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f3.Thm_GlobalTheory_TransportCoef_mem_B1_comp
 -- name    : GlobalTheory.TransportCoef.mem_B1_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:16.858914+00:00
 -- url     : https://prove2.me/theorems/cbf33524-123e-5e63-ac27-edaafed580e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fa.Thm_GlobalTheory_T_twist_inv_transpose_det_char
 -- name    : GlobalTheory.T.twist_inv_transpose_det_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:56.443002+00:00
 -- url     : https://prove2.me/theorems/c5faa2f1-0f93-52a2-9323-fd7a3c06395b

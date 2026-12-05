@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d9.Thm_GlobalTheory_St_G_MHat_sigR_inclE
 -- name    : GlobalTheory.St.G.MHat.sigR_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:23.558725+00:00
 -- url     : https://prove2.me/theorems/d6d93d53-8a82-5b84-86ad-4895c731297a

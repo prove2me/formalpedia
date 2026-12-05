@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8a.Thm_GlobalTheory_T_normOneCharacter_modulusOne_all_embeddings
 -- name    : GlobalTheory.T.normOneCharacter_modulusOne_all_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:46.40903+00:00
 -- url     : https://prove2.me/theorems/528ad59a-6bda-53d9-be3e-ef3319619127

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_69.Thm_GlobalTheory_BCT_FinPart_map_tw
 -- name    : GlobalTheory.BCT.FinPart.map_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:13.22649+00:00
 -- url     : https://prove2.me/theorems/40699a7b-47ab-5455-9fc6-66bbd23e6131

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_71.Thm_GlobalTheory_SWQ_PoissonSum_rat_add
 -- name    : GlobalTheory.SWQ.PoissonSum.rat_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:57.345752+00:00
 -- url     : https://prove2.me/theorems/8371ff95-1041-5d71-b78a-c451305f0dac

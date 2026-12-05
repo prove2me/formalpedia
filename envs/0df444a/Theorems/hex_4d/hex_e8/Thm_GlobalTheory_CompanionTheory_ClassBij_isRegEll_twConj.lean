@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e8.Thm_GlobalTheory_CompanionTheory_ClassBij_isRegEll_twConj
 -- name    : GlobalTheory.CompanionTheory.ClassBij.isRegEll_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:36:43.675322+00:00
 -- url     : https://prove2.me/theorems/4de8e13b-30d2-5466-b9a6-9122b7a994e6

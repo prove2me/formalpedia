@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7c.Thm_GlobalTheory_T_levi_conjugates_unipotent_refined
 -- name    : GlobalTheory.T.levi_conjugates_unipotent_refined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:28.833307+00:00
 -- url     : https://prove2.me/theorems/9a7cfe90-35f8-5ce7-b95b-5c88d6527656

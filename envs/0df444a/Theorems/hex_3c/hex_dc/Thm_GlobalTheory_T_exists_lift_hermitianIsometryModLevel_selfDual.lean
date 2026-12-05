@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_dc.Thm_GlobalTheory_T_exists_lift_hermitianIsometryModLevel_selfDual
 -- name    : GlobalTheory.T.exists_lift_hermitianIsometryModLevel_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:23.546994+00:00
 -- url     : https://prove2.me/theorems/3cdc7ede-bb59-5d53-9f12-f579916bdb81

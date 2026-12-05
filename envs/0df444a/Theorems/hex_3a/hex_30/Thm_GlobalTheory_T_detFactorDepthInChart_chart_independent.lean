@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_30.Thm_GlobalTheory_T_detFactorDepthInChart_chart_independent
 -- name    : GlobalTheory.T.detFactorDepthInChart_chart_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:42.056727+00:00
 -- url     : https://prove2.me/theorems/3a30986d-d683-588c-8975-0cb31a8b8eb1

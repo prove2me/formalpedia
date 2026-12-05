@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a7.Thm_P2M_GlobalTheory_GenSecFibre_map_sub_eq_zero__b3a4b3dcceb8
 -- name    : P2M_GlobalTheory_GenSecFibre_map_sub_eq_zero__b3a4b3dcceb8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:39.329981+00:00
 -- url     : https://prove2.me/theorems/68a7639e-d3db-58a9-8440-0eae5b1e7220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e6.Thm_GlobalTheory_CompanionTheory_EisJ_det_tri
 -- name    : GlobalTheory.CompanionTheory.EisJ.det_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:59.390912+00:00
 -- url     : https://prove2.me/theorems/80e6554f-ad41-59c4-a3fc-844a2426a726

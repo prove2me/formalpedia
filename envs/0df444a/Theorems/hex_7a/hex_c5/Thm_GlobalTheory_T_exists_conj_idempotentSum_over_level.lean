@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c5.Thm_GlobalTheory_T_exists_conj_idempotentSum_over_level
 -- name    : GlobalTheory.T.exists_conj_idempotentSum_over_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:34.913109+00:00
 -- url     : https://prove2.me/theorems/7ac50438-c07c-5426-b12b-c3c4e3628429

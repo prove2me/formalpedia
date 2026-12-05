@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a1.Thm_GlobalTheory_AdSpan_TorWt_det_sgnM_ne
 -- name    : GlobalTheory.AdSpan.TorWt.det_sgnM_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:06.415402+00:00
 -- url     : https://prove2.me/theorems/92a1d5f2-e3e8-5f11-8fb4-7ba1c89aa481

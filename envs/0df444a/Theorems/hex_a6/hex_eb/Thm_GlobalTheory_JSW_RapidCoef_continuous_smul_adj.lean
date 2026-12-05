@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_eb.Thm_GlobalTheory_JSW_RapidCoef_continuous_smul_adj
 -- name    : GlobalTheory.JSW.RapidCoef.continuous_smul_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:15.078735+00:00
 -- url     : https://prove2.me/theorems/a6eb4000-d2e7-5e35-81d9-0f1e1b430f28

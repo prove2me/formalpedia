@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_48.Thm_GlobalTheory_T_weightedTermPairs_sum_le_via_rows_genusMeans
 -- name    : GlobalTheory.T.weightedTermPairs_sum_le_via_rows_genusMeans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:03.835331+00:00
 -- url     : https://prove2.me/theorems/e448d1a7-0399-5780-a085-8407418be43f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_87.Thm_GlobalTheory_LocalApprox_idemE_empty
 -- name    : GlobalTheory.LocalApprox.idemE_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:42.463485+00:00
 -- url     : https://prove2.me/theorems/d1875b44-bab7-5ec0-b731-367c9731f9d2

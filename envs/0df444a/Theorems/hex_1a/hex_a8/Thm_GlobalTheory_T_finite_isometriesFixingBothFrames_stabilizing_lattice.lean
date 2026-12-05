@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a8.Thm_GlobalTheory_T_finite_isometriesFixingBothFrames_stabilizing_lattice
 -- name    : GlobalTheory.T.finite_isometriesFixingBothFrames_stabilizing_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:28.139114+00:00
 -- url     : https://prove2.me/theorems/1aa87805-8cea-5696-bd1f-3058c5407b9a

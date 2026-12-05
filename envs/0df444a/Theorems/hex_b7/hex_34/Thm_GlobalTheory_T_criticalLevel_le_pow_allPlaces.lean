@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_34.Thm_GlobalTheory_T_criticalLevel_le_pow_allPlaces
 -- name    : GlobalTheory.T.criticalLevel_le_pow_allPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:37.789943+00:00
 -- url     : https://prove2.me/theorems/b7340326-c7bf-5f76-8d57-9d769d5bc3a8

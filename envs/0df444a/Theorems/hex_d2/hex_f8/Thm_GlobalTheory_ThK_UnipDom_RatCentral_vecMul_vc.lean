@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f8.Thm_GlobalTheory_ThK_UnipDom_RatCentral_vecMul_vc
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.vecMul_vc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:58.610664+00:00
 -- url     : https://prove2.me/theorems/d2f83545-c749-595c-860f-128697856a7a

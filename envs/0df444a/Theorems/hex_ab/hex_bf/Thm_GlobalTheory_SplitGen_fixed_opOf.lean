@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_GlobalTheory_SplitGen_fixed_opOf
 -- name    : GlobalTheory.SplitGen.fixed_opOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:38.36991+00:00
 -- url     : https://prove2.me/theorems/abbfd7d2-b273-529c-b001-611a8c7fc294

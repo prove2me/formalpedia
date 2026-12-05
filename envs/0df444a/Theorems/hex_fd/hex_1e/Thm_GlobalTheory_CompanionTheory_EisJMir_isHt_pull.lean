@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1e.Thm_GlobalTheory_CompanionTheory_EisJMir_isHt_pull
 -- name    : GlobalTheory.CompanionTheory.EisJMir.isHt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:25.941254+00:00
 -- url     : https://prove2.me/theorems/fd1e2996-2738-5573-975a-c64264f9b03b

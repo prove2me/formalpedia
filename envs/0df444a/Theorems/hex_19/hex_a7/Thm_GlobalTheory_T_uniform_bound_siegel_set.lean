@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a7.Thm_GlobalTheory_T_uniform_bound_siegel_set
 -- name    : GlobalTheory.T.uniform_bound_siegel_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:57.122496+00:00
 -- url     : https://prove2.me/theorems/19a73e59-83fc-5837-bf01-64ba1f90d779

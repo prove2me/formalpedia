@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c5.Thm_GlobalTheory_TorFin_WordSpan_wop_add
 -- name    : GlobalTheory.TorFin.WordSpan.wop_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:01.999997+00:00
 -- url     : https://prove2.me/theorems/e3c5dcad-074b-571e-9cf0-ddab40bb077a

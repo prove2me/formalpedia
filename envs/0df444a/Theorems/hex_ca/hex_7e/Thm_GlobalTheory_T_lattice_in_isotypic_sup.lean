@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7e.Thm_GlobalTheory_T_lattice_in_isotypic_sup
 -- name    : GlobalTheory.T.lattice_in_isotypic_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:02.35872+00:00
 -- url     : https://prove2.me/theorems/ca7efbff-7e50-510f-9de7-e8458c6beac4

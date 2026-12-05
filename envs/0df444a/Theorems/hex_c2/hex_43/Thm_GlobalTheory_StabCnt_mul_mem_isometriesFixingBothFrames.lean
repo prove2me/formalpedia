@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_43.Thm_GlobalTheory_StabCnt_mul_mem_isometriesFixingBothFrames
 -- name    : GlobalTheory.StabCnt.mul_mem_isometriesFixingBothFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:00.962115+00:00
 -- url     : https://prove2.me/theorems/c24321aa-f4cd-59a7-92d2-e75cc1d401a9

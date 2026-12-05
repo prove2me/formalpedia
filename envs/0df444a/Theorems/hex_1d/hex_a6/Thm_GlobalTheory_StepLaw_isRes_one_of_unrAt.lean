@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a6.Thm_GlobalTheory_StepLaw_isRes_one_of_unrAt
 -- name    : GlobalTheory.StepLaw.isRes_one_of_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:35.642063+00:00
 -- url     : https://prove2.me/theorems/1da6f007-277f-5c3c-a81e-00d290b5e60f

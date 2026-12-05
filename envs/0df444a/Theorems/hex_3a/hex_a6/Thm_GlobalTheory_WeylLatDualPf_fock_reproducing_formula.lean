@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_GlobalTheory_WeylLatDualPf_fock_reproducing_formula
 -- name    : GlobalTheory.WeylLatDualPf.fock_reproducing_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:43.285987+00:00
 -- url     : https://prove2.me/theorems/3aa69c25-73ec-5143-a539-e977459532d0

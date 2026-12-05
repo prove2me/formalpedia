@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ac.Thm_GlobalTheory_T_frameAdjoint_partAt_movedRationalPoint_row
 -- name    : GlobalTheory.T.frameAdjoint_partAt_movedRationalPoint_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:51.939801+00:00
 -- url     : https://prove2.me/theorems/a9ac2ee0-914a-5f3b-b487-9c79aed4b710

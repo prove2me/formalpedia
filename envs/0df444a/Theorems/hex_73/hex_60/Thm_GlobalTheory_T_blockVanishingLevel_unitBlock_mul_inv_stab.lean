@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_60.Thm_GlobalTheory_T_blockVanishingLevel_unitBlock_mul_inv_stab
 -- name    : GlobalTheory.T.blockVanishingLevel_unitBlock_mul_inv_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:13:40.646616+00:00
 -- url     : https://prove2.me/theorems/7360d210-03a2-5345-b395-13bb02bf5f90

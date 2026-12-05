@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_07.Thm_UpperTheory_GalN_cuspA_of_ab
 -- name    : UpperTheory.GalN.cuspA_of_ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:46.398945+00:00
 -- url     : https://prove2.me/theorems/6c072317-1847-5ea9-8feb-c15c89165e07

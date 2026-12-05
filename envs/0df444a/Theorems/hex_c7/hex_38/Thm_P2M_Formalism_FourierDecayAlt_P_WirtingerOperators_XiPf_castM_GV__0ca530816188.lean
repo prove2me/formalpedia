@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_38.Thm_P2M_Formalism_FourierDecayAlt_P_WirtingerOperators_XiPf_castM_GV__0ca530816188
 -- name    : P2M_Formalism_FourierDecayAlt_P_WirtingerOperators_XiPf_castM_GV__0ca530816188
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:16.350701+00:00
 -- url     : https://prove2.me/theorems/c7381583-e00a-5025-b51e-ee59a14cc5a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_dd.Thm_GlobalTheory_T_tprod_cyclic_modulo_spanSomeFactor
 -- name    : GlobalTheory.T.tprod_cyclic_modulo_spanSomeFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:46.450247+00:00
 -- url     : https://prove2.me/theorems/c2dd3b03-fb9a-5453-9097-2a42196ad173

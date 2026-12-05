@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_45.Thm_GlobalTheory_T_iteratedLevelPattern_of_framePlaces
 -- name    : GlobalTheory.T.iteratedLevelPattern_of_framePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:48.401479+00:00
 -- url     : https://prove2.me/theorems/9d45c6c3-72ec-5a99-b5bd-db37e145d133

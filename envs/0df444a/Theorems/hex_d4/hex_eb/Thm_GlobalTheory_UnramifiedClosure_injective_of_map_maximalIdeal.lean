@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_eb.Thm_GlobalTheory_UnramifiedClosure_injective_of_map_maximalIdeal
 -- name    : GlobalTheory.UnramifiedClosure.injective_of_map_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:53:44.218568+00:00
 -- url     : https://prove2.me/theorems/d4ebfb4f-bacb-5a33-b0a9-3c36297dc1ae

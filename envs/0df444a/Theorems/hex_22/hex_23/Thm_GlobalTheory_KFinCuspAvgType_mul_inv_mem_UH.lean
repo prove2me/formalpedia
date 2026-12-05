@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_23.Thm_GlobalTheory_KFinCuspAvgType_mul_inv_mem_UH
 -- name    : GlobalTheory.KFinCuspAvgType.mul_inv_mem_UH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:15.445515+00:00
 -- url     : https://prove2.me/theorems/22238a87-3845-59c4-af56-91e585994b8e

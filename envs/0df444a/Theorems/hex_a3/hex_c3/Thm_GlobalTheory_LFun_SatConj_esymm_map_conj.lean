@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c3.Thm_GlobalTheory_LFun_SatConj_esymm_map_conj
 -- name    : GlobalTheory.LFun.SatConj.esymm_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:22.87463+00:00
 -- url     : https://prove2.me/theorems/a3c3d0d2-e1b9-5a78-ace5-fc00ad31206d

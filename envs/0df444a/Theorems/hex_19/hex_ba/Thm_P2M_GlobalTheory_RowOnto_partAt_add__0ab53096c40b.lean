@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ba.Thm_P2M_GlobalTheory_RowOnto_partAt_add__0ab53096c40b
 -- name    : P2M_GlobalTheory_RowOnto_partAt_add__0ab53096c40b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:52.027487+00:00
 -- url     : https://prove2.me/theorems/19badbef-1d56-5364-9f15-107116d53569

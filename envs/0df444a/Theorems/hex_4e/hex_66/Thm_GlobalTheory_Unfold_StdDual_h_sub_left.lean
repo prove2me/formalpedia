@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_66.Thm_GlobalTheory_Unfold_StdDual_h_sub_left
 -- name    : GlobalTheory.Unfold.StdDual.h_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:33.806801+00:00
 -- url     : https://prove2.me/theorems/4e667cad-6be5-5f4b-9e2e-a892fbd85a25

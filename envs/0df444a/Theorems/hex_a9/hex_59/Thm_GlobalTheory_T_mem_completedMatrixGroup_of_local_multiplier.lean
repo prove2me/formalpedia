@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_59.Thm_GlobalTheory_T_mem_completedMatrixGroup_of_local_multiplier
 -- name    : GlobalTheory.T.mem_completedMatrixGroup_of_local_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:26.274881+00:00
 -- url     : https://prove2.me/theorems/a9592168-2f17-5186-a18c-329c8e157419

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_89.Thm_GlobalTheory_UnipRadNilp_spanLt_zero
 -- name    : GlobalTheory.UnipRadNilp.spanLt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:38.138867+00:00
 -- url     : https://prove2.me/theorems/34892d85-f00a-5377-8a74-1fa6f14d7f3b

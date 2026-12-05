@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0d.Thm_GlobalTheory_ThetaLawOF_trace_conjTranspose_mul
 -- name    : GlobalTheory.ThetaLawOF.trace_conjTranspose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:15.434745+00:00
 -- url     : https://prove2.me/theorems/f40d6d7e-e217-5c7c-a6e5-6d99b5db5197

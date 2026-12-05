@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_38.Thm_GlobalTheory_StabCnt_principalPolarisation_exists_unique_section
 -- name    : GlobalTheory.StabCnt.principalPolarisation_exists_unique_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:02.540985+00:00
 -- url     : https://prove2.me/theorems/7d38fe9f-1f50-5d6e-9cd5-2f7506e49c33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1c.Thm_GlobalTheory_T_sum_adelicReading_eq_of_two_baseChange_decomps_on_cover
 -- name    : GlobalTheory.T.sum_adelicReading_eq_of_two_baseChange_decomps_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:45.493741+00:00
 -- url     : https://prove2.me/theorems/801cd3d3-2367-5887-b75c-4f64126d115b

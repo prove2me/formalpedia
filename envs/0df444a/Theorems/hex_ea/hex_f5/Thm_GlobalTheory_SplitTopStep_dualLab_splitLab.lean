@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f5.Thm_GlobalTheory_SplitTopStep_dualLab_splitLab
 -- name    : GlobalTheory.SplitTopStep.dualLab_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:32.144696+00:00
 -- url     : https://prove2.me/theorems/eaf5c41b-e0ae-556f-8b18-b4a5796843c7

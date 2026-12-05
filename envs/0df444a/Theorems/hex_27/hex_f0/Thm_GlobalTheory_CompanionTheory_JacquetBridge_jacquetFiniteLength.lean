@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f0.Thm_GlobalTheory_CompanionTheory_JacquetBridge_jacquetFiniteLength
 -- name    : GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:54:00.038232+00:00
 -- url     : https://prove2.me/theorems/27f0da36-4175-58c3-a8bb-428702090d2d

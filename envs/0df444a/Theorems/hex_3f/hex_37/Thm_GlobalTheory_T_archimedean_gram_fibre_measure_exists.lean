@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_37.Thm_GlobalTheory_T_archimedean_gram_fibre_measure_exists
 -- name    : GlobalTheory.T.archimedean_gram_fibre_measure_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:26:08.00029+00:00
 -- url     : https://prove2.me/theorems/3f37b590-3c27-57ec-a37e-5eecc62b29b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_52.Thm_GlobalTheory_T_multiplicitySpace_eq_zero_of_lowestKTypes
 -- name    : GlobalTheory.T.multiplicitySpace_eq_zero_of_lowestKTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:04.26148+00:00
 -- url     : https://prove2.me/theorems/8c52f932-274f-5d56-9d9c-103da43a55d1

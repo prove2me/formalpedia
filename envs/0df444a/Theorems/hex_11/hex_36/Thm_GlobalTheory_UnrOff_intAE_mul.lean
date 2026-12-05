@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_36.Thm_GlobalTheory_UnrOff_intAE_mul
 -- name    : GlobalTheory.UnrOff.intAE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:29.406239+00:00
 -- url     : https://prove2.me/theorems/113602ab-aef3-56c7-9c3f-6d03389d66f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_bf.Thm_GlobalTheory_Unfold_RatCls_mul_mem_isometriesFixingBothFrames
 -- name    : GlobalTheory.Unfold.RatCls.mul_mem_isometriesFixingBothFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:22.271837+00:00
 -- url     : https://prove2.me/theorems/09bfbc56-1c36-5e02-9f6c-1b94ac14c6a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_27.Thm_GlobalTheory_SemilinTransport_fix_inv
 -- name    : GlobalTheory.SemilinTransport.fix_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:54:15.561788+00:00
 -- url     : https://prove2.me/theorems/3e279e1c-cd65-551e-b8d2-674581227855

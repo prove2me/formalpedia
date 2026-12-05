@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d7.Thm_GlobalTheory_T_isAmple_tensor_nef_of_nonzeroSectionPow_induction
 -- name    : GlobalTheory.T.isAmple_tensor_nef_of_nonzeroSectionPow_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:30.767602+00:00
 -- url     : https://prove2.me/theorems/48d76e6e-2018-54d8-8873-3baa306dfa3d

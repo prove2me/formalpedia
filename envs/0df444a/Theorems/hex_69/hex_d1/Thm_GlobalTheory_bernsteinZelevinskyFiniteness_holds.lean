@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d1.Thm_GlobalTheory_bernsteinZelevinskyFiniteness_holds
 -- name    : GlobalTheory.bernsteinZelevinskyFiniteness_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:36:20.671162+00:00
 -- url     : https://prove2.me/theorems/69d13e09-1aba-5711-89df-a86dd6203ed0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d9.Thm_GlobalTheory_Mem_R3_cx_XE_scal
 -- name    : GlobalTheory.Mem.R3.cx_XE_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:11:21.649185+00:00
 -- url     : https://prove2.me/theorems/17d9969e-8e3c-5165-b2ed-6d14c8c12bfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0e.Thm_GlobalTheory_T_finite_levelDatumClasses
 -- name    : GlobalTheory.T.finite_levelDatumClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:19.795225+00:00
 -- url     : https://prove2.me/theorems/f60e0861-6c1a-510a-ae71-72922389daab

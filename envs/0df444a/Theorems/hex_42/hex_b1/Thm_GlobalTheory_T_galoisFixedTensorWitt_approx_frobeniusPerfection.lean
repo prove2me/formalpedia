@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b1.Thm_GlobalTheory_T_galoisFixedTensorWitt_approx_frobeniusPerfection
 -- name    : GlobalTheory.T.galoisFixedTensorWitt_approx_frobeniusPerfection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:45.356672+00:00
 -- url     : https://prove2.me/theorems/42b1f2cd-f4b1-5654-a32c-a44010a5c77c

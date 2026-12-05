@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_84.Thm_GlobalTheory_T_isDiscreteSeries_neg_signature_of_isDiscreteSeries
 -- name    : GlobalTheory.T.isDiscreteSeries_neg_signature_of_isDiscreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:14.479903+00:00
 -- url     : https://prove2.me/theorems/40844792-aeeb-5903-931a-e2f5a89fa842

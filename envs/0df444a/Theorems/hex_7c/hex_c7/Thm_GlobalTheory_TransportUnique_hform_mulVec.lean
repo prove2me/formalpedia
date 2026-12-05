@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c7.Thm_GlobalTheory_TransportUnique_hform_mulVec
 -- name    : GlobalTheory.TransportUnique.hform_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:16.359094+00:00
 -- url     : https://prove2.me/theorems/7cc7e899-1bb9-53d9-9dc9-73955b79e058

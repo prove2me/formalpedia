@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ec.Thm_GlobalTheory_St_G_FirstFactorFrame_hR_snd_zero
 -- name    : GlobalTheory.St.G.FirstFactorFrame.hR_snd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:09.699484+00:00
 -- url     : https://prove2.me/theorems/0dec2839-79f0-5571-b63f-3958a257ee6c

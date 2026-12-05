@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_84.Thm_P2M_PositivityTheory_RL_Up_At_sub__32a18106efbd
 -- name    : P2M_PositivityTheory_RL_Up_At_sub__32a18106efbd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:54:49.33308+00:00
 -- url     : https://prove2.me/theorems/488420e4-23dc-588e-85f5-f051d452a1cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4b.Thm_GlobalTheory_SeeConjGroup_Bwd_ZD_mul
 -- name    : GlobalTheory.SeeConjGroup.Bwd.ZD_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:23.79885+00:00
 -- url     : https://prove2.me/theorems/b54b4f2c-5a9c-5059-94b5-3c999a729704

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c8.Thm_GlobalTheory_Mem_Col2_DiaRep_tr_mul_apply
 -- name    : GlobalTheory.Mem.Col2.DiaRep.tr_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:39.368865+00:00
 -- url     : https://prove2.me/theorems/a5c809a8-7ca7-564d-b37c-2f18a6501a02

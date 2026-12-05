@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_03.Thm_GlobalTheory_T_contDiff_of_continuous_quasiMultiplicative_smoothDefect
 -- name    : GlobalTheory.T.contDiff_of_continuous_quasiMultiplicative_smoothDefect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:22.771101+00:00
 -- url     : https://prove2.me/theorems/01034e7a-d500-5f64-9b2c-639e07b49c2f

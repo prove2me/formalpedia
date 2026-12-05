@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4c.Thm_GlobalTheory_St_G_Stabk_ratA_split
 -- name    : GlobalTheory.St.G.Stabk.ratA_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:18:24.505198+00:00
 -- url     : https://prove2.me/theorems/eb4c267a-2b76-57d3-83dc-8786f9b5029d

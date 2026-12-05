@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0d.Thm_GlobalTheory_T_exists_supportedAtSplitPlace_unitary_matrix_eq
 -- name    : GlobalTheory.T.exists_supportedAtSplitPlace_unitary_matrix_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:52:17.670051+00:00
 -- url     : https://prove2.me/theorems/960d61a2-47d7-566b-b771-ced3dd05c956

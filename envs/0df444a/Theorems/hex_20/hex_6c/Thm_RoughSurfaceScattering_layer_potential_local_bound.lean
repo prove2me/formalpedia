@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6c.Thm_RoughSurfaceScattering_layer_potential_local_bound
 -- name    : RoughSurfaceScattering.layer_potential_local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T13:43:29.400205+00:00
 -- url     : https://prove2.me/theorems/206cf43a-068f-5e7e-9100-3211c760a482

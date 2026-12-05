@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3f.Thm_GlobalTheory_Unfold_FixFin_img_fg_span
 -- name    : GlobalTheory.Unfold.FixFin.img_fg_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:57.844047+00:00
 -- url     : https://prove2.me/theorems/bd3ffbb2-5bf5-5fc4-8163-9e78056bbe81

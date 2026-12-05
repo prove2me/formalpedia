@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5d.Thm_GlobalTheory_T_hermitianFrames_firstType_ampSq_bound
 -- name    : GlobalTheory.T.hermitianFrames_firstType_ampSq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:55.522761+00:00
 -- url     : https://prove2.me/theorems/db5d20f0-83bb-551b-9379-457067eb8dfb

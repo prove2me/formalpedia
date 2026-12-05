@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f3.Thm_GlobalTheory_T_cusp_rep_one_eq_of_character
 -- name    : GlobalTheory.T.cusp_rep_one_eq_of_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:01.553011+00:00
 -- url     : https://prove2.me/theorems/48f31e4a-594f-598a-8bd8-6fd704a8284d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_42.Thm_GlobalTheory_CompanionTheory_QredFlat_prj_B
 -- name    : GlobalTheory.CompanionTheory.QredFlat.prj_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:01:48.904936+00:00
 -- url     : https://prove2.me/theorems/5c422724-9dd1-59b5-89e6-830af6585f9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_98.Thm_GlobalTheory_T_exists_selfDualLattice_semicharacter_vacuum
 -- name    : GlobalTheory.T.exists_selfDualLattice_semicharacter_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:10.257883+00:00
 -- url     : https://prove2.me/theorems/fc98bdca-c723-573c-8818-466f66225ca7

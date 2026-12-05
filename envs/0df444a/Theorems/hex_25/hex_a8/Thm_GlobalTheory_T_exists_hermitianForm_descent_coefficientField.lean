@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a8.Thm_GlobalTheory_T_exists_hermitianForm_descent_coefficientField
 -- name    : GlobalTheory.T.exists_hermitianForm_descent_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:05.948886+00:00
 -- url     : https://prove2.me/theorems/25a81fc2-706f-50a9-8fb9-d8b98c87337b

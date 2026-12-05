@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_92.Thm_GlobalTheory_CompanionTheory_CatPrism_sign_of_odd
 -- name    : GlobalTheory.CompanionTheory.CatPrism.sign_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:27.254743+00:00
 -- url     : https://prove2.me/theorems/0c92a8d0-884e-5598-9084-277d0a422123

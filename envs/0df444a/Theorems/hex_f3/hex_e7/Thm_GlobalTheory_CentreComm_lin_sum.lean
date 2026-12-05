@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e7.Thm_GlobalTheory_CentreComm_lin_sum
 -- name    : GlobalTheory.CentreComm.lin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:50.258872+00:00
 -- url     : https://prove2.me/theorems/f3e7c7e8-bbb0-574d-b5c3-8950850897a2

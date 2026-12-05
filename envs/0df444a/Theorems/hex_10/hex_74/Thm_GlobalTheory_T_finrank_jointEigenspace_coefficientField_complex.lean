@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_74.Thm_GlobalTheory_T_finrank_jointEigenspace_coefficientField_complex
 -- name    : GlobalTheory.T.finrank_jointEigenspace_coefficientField_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:34.433884+00:00
 -- url     : https://prove2.me/theorems/1074fb87-50ed-56af-8e47-f46b41e8e4cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_2d.Thm_GlobalTheory_T_fockJet_gaussianEntire_origin_gridFrames
 -- name    : GlobalTheory.T.fockJet_gaussianEntire_origin_gridFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:16.137884+00:00
 -- url     : https://prove2.me/theorems/3d2d56f9-d84d-54b8-b34d-79ebb7c9b044

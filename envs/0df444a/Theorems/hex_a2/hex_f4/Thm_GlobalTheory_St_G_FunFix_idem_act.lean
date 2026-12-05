@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f4.Thm_GlobalTheory_St_G_FunFix_idem_act
 -- name    : GlobalTheory.St.G.FunFix.idem_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:16:55.899122+00:00
 -- url     : https://prove2.me/theorems/a2f47dd0-a0cd-572f-bf3f-98f9503df032

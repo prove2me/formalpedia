@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8a.Thm_RoughSurfaceScattering_Phi_far_field_remainder
 -- name    : RoughSurfaceScattering.Phi_far_field_remainder
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-05T04:37:52.462572+00:00
 -- url     : https://prove2.me/theorems/098a475d-b0bb-5e3a-8fe4-f41013c93d56

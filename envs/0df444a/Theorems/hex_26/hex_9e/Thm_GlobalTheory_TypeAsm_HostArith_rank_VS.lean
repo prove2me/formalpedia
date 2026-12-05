@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9e.Thm_GlobalTheory_TypeAsm_HostArith_rank_VS
 -- name    : GlobalTheory.TypeAsm.HostArith.rank_VS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:51.199577+00:00
 -- url     : https://prove2.me/theorems/269e8fa0-1f43-51ea-8fb1-f8ef8f93c9d2

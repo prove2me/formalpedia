@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8d.Thm_GlobalTheory_T_innerPreimage_eq_of_local_innerLattice_eq
 -- name    : GlobalTheory.T.innerPreimage_eq_of_local_innerLattice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:26.345824+00:00
 -- url     : https://prove2.me/theorems/a88dec69-e1b0-523d-a7e4-e6a3f07ff466

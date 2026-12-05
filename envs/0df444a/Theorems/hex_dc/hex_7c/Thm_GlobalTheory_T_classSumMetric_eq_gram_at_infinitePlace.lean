@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7c.Thm_GlobalTheory_T_classSumMetric_eq_gram_at_infinitePlace
 -- name    : GlobalTheory.T.classSumMetric_eq_gram_at_infinitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:27:28.312798+00:00
 -- url     : https://prove2.me/theorems/dc7ca649-df80-5923-9898-a1d4a606925e

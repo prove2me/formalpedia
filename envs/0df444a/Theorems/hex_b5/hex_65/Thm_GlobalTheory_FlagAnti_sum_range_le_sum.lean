@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_65.Thm_GlobalTheory_FlagAnti_sum_range_le_sum
 -- name    : GlobalTheory.FlagAnti.sum_range_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:56:55.568223+00:00
 -- url     : https://prove2.me/theorems/b565937b-9b78-546f-841a-d0fc8b4a213d

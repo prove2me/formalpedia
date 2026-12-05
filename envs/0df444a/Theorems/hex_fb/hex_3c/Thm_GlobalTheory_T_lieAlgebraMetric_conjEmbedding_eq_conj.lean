@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_3c.Thm_GlobalTheory_T_lieAlgebraMetric_conjEmbedding_eq_conj
 -- name    : GlobalTheory.T.lieAlgebraMetric_conjEmbedding_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:51.568149+00:00
 -- url     : https://prove2.me/theorems/fb3ce1a1-9a7b-54b6-9082-f6cd4d114e76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cc.Thm_Formalism_L2_SG_Pf_TupGlobApprox_split_R
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.split_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:57.696485+00:00
 -- url     : https://prove2.me/theorems/e7cc0ace-2705-5db2-b80e-40a7a63284f6

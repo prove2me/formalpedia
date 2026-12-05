@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f2.Thm_GlobalTheory_T_map_Dcris_eq_DdR_crystalline_unramified
 -- name    : GlobalTheory.T.map_Dcris_eq_DdR_crystalline_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:13.405947+00:00
 -- url     : https://prove2.me/theorems/c8f2fac0-e3ca-551d-bcb9-00d4c3450e73

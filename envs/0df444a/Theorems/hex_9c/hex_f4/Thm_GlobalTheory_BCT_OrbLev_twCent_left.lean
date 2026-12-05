@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f4.Thm_GlobalTheory_BCT_OrbLev_twCent_left
 -- name    : GlobalTheory.BCT.OrbLev.twCent_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:24.730484+00:00
 -- url     : https://prove2.me/theorems/9cf4b32c-bb0d-5409-9f6f-742529bbb9f2

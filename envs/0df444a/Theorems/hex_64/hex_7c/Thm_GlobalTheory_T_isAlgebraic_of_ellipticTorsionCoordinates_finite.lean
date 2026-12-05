@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7c.Thm_GlobalTheory_T_isAlgebraic_of_ellipticTorsionCoordinates_finite
 -- name    : GlobalTheory.T.isAlgebraic_of_ellipticTorsionCoordinates_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:26:23.288468+00:00
 -- url     : https://prove2.me/theorems/647c8f3b-f67a-5170-9b14-a711c0b056ff

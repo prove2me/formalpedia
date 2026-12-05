@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7f.Thm_P2M_GlobalTheory_TwEig_sub_iSup__fdd161e1bc04
 -- name    : P2M_GlobalTheory_TwEig_sub_iSup__fdd161e1bc04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:52.138678+00:00
 -- url     : https://prove2.me/theorems/0e7f07a0-5990-58d0-9ff4-591247e120b5

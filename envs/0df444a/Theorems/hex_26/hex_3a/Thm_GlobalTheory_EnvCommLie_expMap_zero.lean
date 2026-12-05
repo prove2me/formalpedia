@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3a.Thm_GlobalTheory_EnvCommLie_expMap_zero
 -- name    : GlobalTheory.EnvCommLie.expMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:07:13.022998+00:00
 -- url     : https://prove2.me/theorems/263a1ec9-5475-57cb-96e5-b03d36aa1345

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_40.Thm_GlobalTheory_UnipRadNilp_hJ_sub_right
 -- name    : GlobalTheory.UnipRadNilp.hJ_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:35.657042+00:00
 -- url     : https://prove2.me/theorems/20401236-d3aa-516c-a3d8-d2e0e6ad31b9

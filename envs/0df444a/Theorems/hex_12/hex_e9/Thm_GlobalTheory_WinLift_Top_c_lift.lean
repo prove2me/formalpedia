@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e9.Thm_GlobalTheory_WinLift_Top_c_lift
 -- name    : GlobalTheory.WinLift.Top.c_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:56.606747+00:00
 -- url     : https://prove2.me/theorems/12e94fe3-eb39-5b01-8d2c-37b648361256

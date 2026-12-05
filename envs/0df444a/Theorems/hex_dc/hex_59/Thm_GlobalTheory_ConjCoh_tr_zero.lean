@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_59.Thm_GlobalTheory_ConjCoh_tr_zero
 -- name    : GlobalTheory.ConjCoh.tr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:14:33.475199+00:00
 -- url     : https://prove2.me/theorems/dc59d43c-1026-579f-8f9d-e1eb0744e28a

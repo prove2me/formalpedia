@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_65.Thm_PositivityTheory_jumpWindows_GeneralLinearEntryConvergence_tendsto_gl
 -- name    : PositivityTheory.jumpWindows.GeneralLinearEntryConvergence.tendsto_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:34.878309+00:00
 -- url     : https://prove2.me/theorems/926527a3-6244-5d14-85f5-695e59a4c0b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2f.Thm_GlobalTheory_GrassModel_TopRead_det_single_perm
 -- name    : GlobalTheory.GrassModel.TopRead.det_single_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:42.029304+00:00
 -- url     : https://prove2.me/theorems/422fffb0-52cf-54e2-8e40-c31f50aeb9fe

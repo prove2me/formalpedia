@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3a.Thm_GlobalTheory_Mass_CyclicGenus_conj_prod
 -- name    : GlobalTheory.Mass.CyclicGenus.conj_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:07:11.984489+00:00
 -- url     : https://prove2.me/theorems/df3a5f60-f496-53db-8d76-c49478d99723

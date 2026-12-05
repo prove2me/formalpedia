@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3c.Thm_GlobalTheory_T_k_stable_subspace_exponent_functional
 -- name    : GlobalTheory.T.k_stable_subspace_exponent_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:25.089594+00:00
 -- url     : https://prove2.me/theorems/123cb161-cffe-5178-8d7d-3cdced32f106

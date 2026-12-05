@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_39.Thm_GlobalTheory_T_psi_halfSymplectic_orthonormalFrame
 -- name    : GlobalTheory.T.psi_halfSymplectic_orthonormalFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:29.722145+00:00
 -- url     : https://prove2.me/theorems/733935a2-f982-529a-bf47-d83af2bfae85

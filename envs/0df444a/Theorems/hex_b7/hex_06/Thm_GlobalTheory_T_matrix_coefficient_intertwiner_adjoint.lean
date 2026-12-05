@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_06.Thm_GlobalTheory_T_matrix_coefficient_intertwiner_adjoint
 -- name    : GlobalTheory.T.matrix_coefficient_intertwiner_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:27:36.530474+00:00
 -- url     : https://prove2.me/theorems/b7060db2-8f9c-555b-9497-addee784d6ad

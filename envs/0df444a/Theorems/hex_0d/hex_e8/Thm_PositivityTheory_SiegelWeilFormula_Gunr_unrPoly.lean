@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e8.Thm_PositivityTheory_SiegelWeilFormula_Gunr_unrPoly
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.unrPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:32.436702+00:00
 -- url     : https://prove2.me/theorems/0de8de7e-d861-5fcb-858c-dbe86207063a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_46.Thm_GlobalTheory_ThLoc_ModelThree_norm_two
 -- name    : GlobalTheory.ThLoc.ModelThree.norm_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:06.686042+00:00
 -- url     : https://prove2.me/theorems/25463843-0239-56ec-844e-51b7e8adfcfa

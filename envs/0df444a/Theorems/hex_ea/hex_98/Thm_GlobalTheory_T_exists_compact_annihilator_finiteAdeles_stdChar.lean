@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_98.Thm_GlobalTheory_T_exists_compact_annihilator_finiteAdeles_stdChar
 -- name    : GlobalTheory.T.exists_compact_annihilator_finiteAdeles_stdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:20.273412+00:00
 -- url     : https://prove2.me/theorems/ea98a2ee-ad3d-5238-9709-f79c5049c6f4

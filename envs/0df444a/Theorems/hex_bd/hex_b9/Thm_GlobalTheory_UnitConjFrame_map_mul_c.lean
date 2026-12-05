@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b9.Thm_GlobalTheory_UnitConjFrame_map_mul_c
 -- name    : GlobalTheory.UnitConjFrame.map_mul_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:33.172849+00:00
 -- url     : https://prove2.me/theorems/bdb964ac-68a3-51c6-a0e9-edb93f0c373f

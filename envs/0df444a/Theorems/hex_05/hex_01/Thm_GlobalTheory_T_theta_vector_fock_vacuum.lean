@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_01.Thm_GlobalTheory_T_theta_vector_fock_vacuum
 -- name    : GlobalTheory.T.theta_vector_fock_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:04.204008+00:00
 -- url     : https://prove2.me/theorems/05016f04-d759-5cc6-829d-696d1f23694c

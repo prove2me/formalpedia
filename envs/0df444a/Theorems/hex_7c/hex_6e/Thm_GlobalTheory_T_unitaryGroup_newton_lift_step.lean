@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6e.Thm_GlobalTheory_T_unitaryGroup_newton_lift_step
 -- name    : GlobalTheory.T.unitaryGroup_newton_lift_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:40.393252+00:00
 -- url     : https://prove2.me/theorems/7c6ef5eb-6e4f-5347-aaaa-cab350f4b6e3

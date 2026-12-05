@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_52.Thm_GlobalTheory_CompanionTheory_RapidDecay_map_frameLine
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.map_frameLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:18.242482+00:00
 -- url     : https://prove2.me/theorems/00520d95-30df-5a22-bd62-91eb39a4d8a9

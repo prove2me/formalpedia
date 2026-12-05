@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_TwBridge_PhiProof_fIdx_zero
 -- name    : GlobalTheory.TwBridge.PhiProof.fIdx_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:33.178859+00:00
 -- url     : https://prove2.me/theorems/476e46c7-2dae-5998-8e8f-9418e3fb657e

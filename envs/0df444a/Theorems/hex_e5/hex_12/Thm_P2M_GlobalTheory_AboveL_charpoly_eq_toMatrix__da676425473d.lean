@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_12.Thm_P2M_GlobalTheory_AboveL_charpoly_eq_toMatrix__da676425473d
 -- name    : P2M_GlobalTheory_AboveL_charpoly_eq_toMatrix__da676425473d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:12.322385+00:00
 -- url     : https://prove2.me/theorems/e512978d-0640-5acc-9b5b-cd0717e9f385

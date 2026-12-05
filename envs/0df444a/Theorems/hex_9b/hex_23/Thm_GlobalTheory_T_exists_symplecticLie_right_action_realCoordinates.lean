@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_23.Thm_GlobalTheory_T_exists_symplecticLie_right_action_realCoordinates
 -- name    : GlobalTheory.T.exists_symplecticLie_right_action_realCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:54.171487+00:00
 -- url     : https://prove2.me/theorems/9b234c0b-6222-5ec0-aac2-91f1b67f009b

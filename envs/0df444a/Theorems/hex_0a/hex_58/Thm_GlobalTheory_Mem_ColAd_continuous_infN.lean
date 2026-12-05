@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_58.Thm_GlobalTheory_Mem_ColAd_continuous_infN
 -- name    : GlobalTheory.Mem.ColAd.continuous_infN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:33:35.783434+00:00
 -- url     : https://prove2.me/theorems/0a5866fb-a1d3-585a-a787-7b7780ae3f1d

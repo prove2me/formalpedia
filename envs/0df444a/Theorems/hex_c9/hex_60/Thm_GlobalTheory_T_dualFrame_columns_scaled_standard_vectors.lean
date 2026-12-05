@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_60.Thm_GlobalTheory_T_dualFrame_columns_scaled_standard_vectors
 -- name    : GlobalTheory.T.dualFrame_columns_scaled_standard_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:31.63087+00:00
 -- url     : https://prove2.me/theorems/c9602138-856f-5832-8463-77001f3956d3

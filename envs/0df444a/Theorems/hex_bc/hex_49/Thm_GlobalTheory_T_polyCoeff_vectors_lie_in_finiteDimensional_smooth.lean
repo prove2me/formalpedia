@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_49.Thm_GlobalTheory_T_polyCoeff_vectors_lie_in_finiteDimensional_smooth
 -- name    : GlobalTheory.T.polyCoeff_vectors_lie_in_finiteDimensional_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:42.814911+00:00
 -- url     : https://prove2.me/theorems/bc4950c6-ffcb-5532-b170-cd5cdd9d4365

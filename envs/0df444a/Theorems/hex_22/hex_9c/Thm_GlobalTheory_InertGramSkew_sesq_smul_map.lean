@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_9c.Thm_GlobalTheory_InertGramSkew_sesq_smul_map
 -- name    : GlobalTheory.InertGramSkew.sesq_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:38.086369+00:00
 -- url     : https://prove2.me/theorems/229ccfd5-c05c-549c-9f39-7a427c5c7c59

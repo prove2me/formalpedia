@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7c.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_actsAs_of_resG
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.actsAs_of_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:28.200023+00:00
 -- url     : https://prove2.me/theorems/037c2d82-4622-5c22-aa08-dd7bf4510fdd

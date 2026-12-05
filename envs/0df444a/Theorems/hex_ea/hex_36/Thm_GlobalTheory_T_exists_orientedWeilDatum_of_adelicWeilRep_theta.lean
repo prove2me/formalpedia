@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_36.Thm_GlobalTheory_T_exists_orientedWeilDatum_of_adelicWeilRep_theta
 -- name    : GlobalTheory.T.exists_orientedWeilDatum_of_adelicWeilRep_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:17:14.118064+00:00
 -- url     : https://prove2.me/theorems/ea36e630-4cae-5cb5-8b85-8b681b4d94e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_21.Thm_PI_AprimeInfW_smul_neg_tup
 -- name    : PI.AprimeInfW.smul_neg_tup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:36.796623+00:00
 -- url     : https://prove2.me/theorems/f921a03a-84c4-59a2-bdfa-b0f815d6d109

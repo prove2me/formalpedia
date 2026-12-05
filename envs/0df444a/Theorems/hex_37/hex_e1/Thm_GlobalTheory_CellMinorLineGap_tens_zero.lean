@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e1.Thm_GlobalTheory_CellMinorLineGap_tens_zero
 -- name    : GlobalTheory.CellMinorLineGap.tens_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:01:35.993308+00:00
 -- url     : https://prove2.me/theorems/37e10bfd-5ead-5993-ae48-e30c5fa27bf4

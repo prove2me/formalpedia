@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_CompanionTheory_GE_Comb_secs_mono
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.secs_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:01:35.434704+00:00
 -- url     : https://prove2.me/theorems/348fa831-71da-54f2-b255-5f1cece24965

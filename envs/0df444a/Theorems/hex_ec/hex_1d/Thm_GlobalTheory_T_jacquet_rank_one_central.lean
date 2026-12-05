@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1d.Thm_GlobalTheory_T_jacquet_rank_one_central
 -- name    : GlobalTheory.T.jacquet_rank_one_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:51.600228+00:00
 -- url     : https://prove2.me/theorems/ec1d01bd-9a43-5709-9698-69cb50e54507

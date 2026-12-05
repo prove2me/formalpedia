@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_30.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_npowU_add
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.npowU_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:57.258082+00:00
 -- url     : https://prove2.me/theorems/3330f7df-212f-567e-b9cd-3f5ff1841665

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a2.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_sigR_algebraMap
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.sigR_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:59.980429+00:00
 -- url     : https://prove2.me/theorems/83a2808e-5413-5964-abd2-2be4f70662ac

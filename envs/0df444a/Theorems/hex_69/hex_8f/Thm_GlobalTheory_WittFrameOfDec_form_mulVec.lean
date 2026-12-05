@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8f.Thm_GlobalTheory_WittFrameOfDec_form_mulVec
 -- name    : GlobalTheory.WittFrameOfDec.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:38.82913+00:00
 -- url     : https://prove2.me/theorems/698fc75a-98f4-5089-a429-6a213eeb5db8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2d.Thm_GlobalTheory_TrEll_ha_mat_gam
 -- name    : GlobalTheory.TrEll.ha_mat_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:43.305486+00:00
 -- url     : https://prove2.me/theorems/ab2da2d5-1842-5368-98e5-7ea38f2218e8

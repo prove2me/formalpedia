@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5b.Thm_GlobalTheory_Unfold_InnerLoc_hP_add_right
 -- name    : GlobalTheory.Unfold.InnerLoc.hP_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:05.285716+00:00
 -- url     : https://prove2.me/theorems/5b5b93f8-1419-53eb-8d74-4d736a4d6333

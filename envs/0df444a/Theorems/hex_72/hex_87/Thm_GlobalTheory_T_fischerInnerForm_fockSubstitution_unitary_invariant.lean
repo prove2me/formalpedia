@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_87.Thm_GlobalTheory_T_fischerInnerForm_fockSubstitution_unitary_invariant
 -- name    : GlobalTheory.T.fischerInnerForm_fockSubstitution_unitary_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:41.177052+00:00
 -- url     : https://prove2.me/theorems/7287d9f1-7567-5404-a6f1-847dadc15f15

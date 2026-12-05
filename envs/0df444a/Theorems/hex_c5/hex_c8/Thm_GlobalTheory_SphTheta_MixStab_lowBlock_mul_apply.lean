@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c8.Thm_GlobalTheory_SphTheta_MixStab_lowBlock_mul_apply
 -- name    : GlobalTheory.SphTheta.MixStab.lowBlock_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:59.123417+00:00
 -- url     : https://prove2.me/theorems/c5c8a094-8f9c-5953-bab1-c9da391fd758

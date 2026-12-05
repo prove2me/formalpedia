@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_91.Thm_GlobalTheory_SubmeanChart_nd_eq_dimFl
 -- name    : GlobalTheory.SubmeanChart.nd_eq_dimFl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:22:00.709903+00:00
 -- url     : https://prove2.me/theorems/5991463c-3564-522e-b21f-6cdc0e345997

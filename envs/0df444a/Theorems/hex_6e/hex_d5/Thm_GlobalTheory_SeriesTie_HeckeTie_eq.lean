@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d5.Thm_GlobalTheory_SeriesTie_HeckeTie_eq
 -- name    : GlobalTheory.SeriesTie.HeckeTie.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:20.855703+00:00
 -- url     : https://prove2.me/theorems/6ed5feca-da64-59fa-9e5b-41cd666294ed

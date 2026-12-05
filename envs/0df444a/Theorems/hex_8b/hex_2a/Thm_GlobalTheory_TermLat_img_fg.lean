@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2a.Thm_GlobalTheory_TermLat_img_fg
 -- name    : GlobalTheory.TermLat.img_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:40.243129+00:00
 -- url     : https://prove2.me/theorems/8b2a9c2c-973a-5037-afd9-9c1194601457

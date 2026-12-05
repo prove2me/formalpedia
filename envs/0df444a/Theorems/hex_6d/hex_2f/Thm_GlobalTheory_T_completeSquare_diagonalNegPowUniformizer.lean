@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_GlobalTheory_T_completeSquare_diagonalNegPowUniformizer
 -- name    : GlobalTheory.T.completeSquare_diagonalNegPowUniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:57.792288+00:00
 -- url     : https://prove2.me/theorems/6d2f2c4f-06e3-5d9c-83fb-2f25d847c213

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_82.Thm_GlobalTheory_T_exists_unitary_elementaryDivisors_inertPrime
 -- name    : GlobalTheory.T.exists_unitary_elementaryDivisors_inertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:58.966781+00:00
 -- url     : https://prove2.me/theorems/2b8270b0-e27a-585c-a997-b16dcfb17535

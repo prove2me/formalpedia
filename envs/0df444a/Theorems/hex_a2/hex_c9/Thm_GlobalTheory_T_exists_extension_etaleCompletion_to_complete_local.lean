@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c9.Thm_GlobalTheory_T_exists_extension_etaleCompletion_to_complete_local
 -- name    : GlobalTheory.T.exists_extension_etaleCompletion_to_complete_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:17.295174+00:00
 -- url     : https://prove2.me/theorems/a2c9a431-3d73-53f7-a752-4b356d758172

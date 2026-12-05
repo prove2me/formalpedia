@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e4.Thm_GlobalTheory_SphConj_isConjPl_conjPl
 -- name    : GlobalTheory.SphConj.isConjPl_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:59:00.109521+00:00
 -- url     : https://prove2.me/theorems/7fe49d0d-c4d7-5038-85a0-c6e47de389e2

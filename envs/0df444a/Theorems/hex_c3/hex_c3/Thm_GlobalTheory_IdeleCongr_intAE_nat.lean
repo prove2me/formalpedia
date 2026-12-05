@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c3.Thm_GlobalTheory_IdeleCongr_intAE_nat
 -- name    : GlobalTheory.IdeleCongr.intAE_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:31.88531+00:00
 -- url     : https://prove2.me/theorems/c3c306bb-ac24-5dac-9cab-96d6fd9da6a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f8.Thm_GlobalTheory_TangentIndep_powerSeriesEvalTwoGroups_add
 -- name    : GlobalTheory.TangentIndep.powerSeriesEvalTwoGroups_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:49.663776+00:00
 -- url     : https://prove2.me/theorems/d3f87313-782e-5dc8-9682-65689329b3e0

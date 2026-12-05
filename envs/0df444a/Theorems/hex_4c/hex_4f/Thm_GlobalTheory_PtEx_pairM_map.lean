@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4f.Thm_GlobalTheory_PtEx_pairM_map
 -- name    : GlobalTheory.PtEx.pairM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:56.614472+00:00
 -- url     : https://prove2.me/theorems/4c4fe015-6206-58e7-bb48-42291251dc0f

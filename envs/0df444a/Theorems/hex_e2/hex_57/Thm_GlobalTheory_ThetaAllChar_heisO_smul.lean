@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_57.Thm_GlobalTheory_ThetaAllChar_heisO_smul
 -- name    : GlobalTheory.ThetaAllChar.heisO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:05:30.34706+00:00
 -- url     : https://prove2.me/theorems/e2573c97-3d7a-5589-9ca4-acd55bc87c36

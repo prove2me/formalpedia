@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_00.Thm_GlobalTheory_TransvMeasure_map_proj
 -- name    : GlobalTheory.TransvMeasure.map_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:55.519177+00:00
 -- url     : https://prove2.me/theorems/cd00d4be-7132-5572-8c5f-05a0eff6fb69

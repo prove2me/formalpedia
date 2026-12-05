@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b7.Thm_GlobalTheory_SumRepAdd_exists_ext
 -- name    : GlobalTheory.SumRepAdd.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:31.113633+00:00
 -- url     : https://prove2.me/theorems/d8b7af56-3a1a-5374-b855-73cdcb049ec4

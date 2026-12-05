@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_73.Thm_GlobalTheory_SemiPosBir_exists_map_eq
 -- name    : GlobalTheory.SemiPosBir.exists_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:59.513951+00:00
 -- url     : https://prove2.me/theorems/7473e86d-2be7-5a75-95ac-cc4ea4d101c3

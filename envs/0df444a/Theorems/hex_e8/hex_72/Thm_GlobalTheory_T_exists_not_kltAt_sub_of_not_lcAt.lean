@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_72.Thm_GlobalTheory_T_exists_not_kltAt_sub_of_not_lcAt
 -- name    : GlobalTheory.T.exists_not_kltAt_sub_of_not_lcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:10.434792+00:00
 -- url     : https://prove2.me/theorems/e872eda2-ec1b-508a-a8e7-d1ee6ee376f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8a.Thm_GlobalTheory_FlagPlucker_det_submatrix_mul_tri
 -- name    : GlobalTheory.FlagPlucker.det_submatrix_mul_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:50.09502+00:00
 -- url     : https://prove2.me/theorems/1f8abca0-80fb-58ef-9c04-d803ba4c81b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ce.Thm_GlobalTheory_T_no_invariant_pairing_smaller_fock_discreteSeries
 -- name    : GlobalTheory.T.no_invariant_pairing_smaller_fock_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:32.39191+00:00
 -- url     : https://prove2.me/theorems/eece2220-6be3-5cbf-ac5d-f2544d25297e

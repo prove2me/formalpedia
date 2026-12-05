@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_80.Thm_GlobalTheory_SymBridge_TopAgree_zPos_lt
 -- name    : GlobalTheory.SymBridge.TopAgree.zPos_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:18.996121+00:00
 -- url     : https://prove2.me/theorems/3f8047dc-f30d-5d7f-b408-b4da49ae2396

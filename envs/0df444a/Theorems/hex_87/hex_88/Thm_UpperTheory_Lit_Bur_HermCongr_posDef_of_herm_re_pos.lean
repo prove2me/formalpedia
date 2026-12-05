@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_88.Thm_UpperTheory_Lit_Bur_HermCongr_posDef_of_herm_re_pos
 -- name    : UpperTheory.Lit.Bur.HermCongr.posDef_of_herm_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:22.569068+00:00
 -- url     : https://prove2.me/theorems/8788dde6-f9ba-5872-927b-189f0753a555

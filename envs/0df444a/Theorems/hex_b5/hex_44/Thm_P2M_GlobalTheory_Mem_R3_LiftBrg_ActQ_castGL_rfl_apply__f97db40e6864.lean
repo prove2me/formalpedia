@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_44.Thm_P2M_GlobalTheory_Mem_R3_LiftBrg_ActQ_castGL_rfl_apply__f97db40e6864
 -- name    : P2M_GlobalTheory_Mem_R3_LiftBrg_ActQ_castGL_rfl_apply__f97db40e6864
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:54.168696+00:00
 -- url     : https://prove2.me/theorems/b5440452-a8d8-5179-b7ba-0f5459d14966

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c2.Thm_GlobalTheory_BSP_FrobMat_isFrac_add
 -- name    : GlobalTheory.BSP.FrobMat.isFrac_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:22.278479+00:00
 -- url     : https://prove2.me/theorems/a9c21167-7417-53c8-8cdd-85354347bbf4

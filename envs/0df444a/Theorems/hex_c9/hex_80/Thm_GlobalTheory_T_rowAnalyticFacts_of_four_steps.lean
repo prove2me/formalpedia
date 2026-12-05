@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_80.Thm_GlobalTheory_T_rowAnalyticFacts_of_four_steps
 -- name    : GlobalTheory.T.rowAnalyticFacts_of_four_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:07.506251+00:00
 -- url     : https://prove2.me/theorems/c9806637-dfc6-53f9-bd3a-e81a07970dd0

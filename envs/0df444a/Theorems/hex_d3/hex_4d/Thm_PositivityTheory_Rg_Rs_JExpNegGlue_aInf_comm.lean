@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4d.Thm_PositivityTheory_Rg_Rs_JExpNegGlue_aInf_comm
 -- name    : PositivityTheory.Rg.Rs.JExpNegGlue.aInf_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:58.357609+00:00
 -- url     : https://prove2.me/theorems/d34da8d9-d2fc-586b-9855-5715d7d9cb30

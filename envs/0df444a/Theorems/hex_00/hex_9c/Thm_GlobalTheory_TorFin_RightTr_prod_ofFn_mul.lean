@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9c.Thm_GlobalTheory_TorFin_RightTr_prod_ofFn_mul
 -- name    : GlobalTheory.TorFin.RightTr.prod_ofFn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:27.823133+00:00
 -- url     : https://prove2.me/theorems/009cbce1-6510-583b-b8ea-7f154d2c4062

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f2.Thm_GlobalTheory_T_gap_near_placeParameter_half_noncompactGap
 -- name    : GlobalTheory.T.gap_near_placeParameter_half_noncompactGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:40.522249+00:00
 -- url     : https://prove2.me/theorems/a0f212b1-84ac-5ba2-a092-1bf7b807c050

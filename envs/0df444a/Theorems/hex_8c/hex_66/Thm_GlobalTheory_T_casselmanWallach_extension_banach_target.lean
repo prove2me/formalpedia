@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_66.Thm_GlobalTheory_T_casselmanWallach_extension_banach_target
 -- name    : GlobalTheory.T.casselmanWallach_extension_banach_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:07.51241+00:00
 -- url     : https://prove2.me/theorems/8c66d270-3a71-5b43-b6c4-959b6c116e72

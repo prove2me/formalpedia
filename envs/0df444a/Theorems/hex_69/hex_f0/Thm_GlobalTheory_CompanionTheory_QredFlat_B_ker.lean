@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f0.Thm_GlobalTheory_CompanionTheory_QredFlat_B_ker
 -- name    : GlobalTheory.CompanionTheory.QredFlat.B_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:23.403048+00:00
 -- url     : https://prove2.me/theorems/69f0c02f-2bdf-5d4c-b33d-b34c8a6c1f31

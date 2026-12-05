@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0a.Thm_GlobalTheory_T_gramClass_elementaryDivisor_columns_congr
 -- name    : GlobalTheory.T.gramClass_elementaryDivisor_columns_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:03.118206+00:00
 -- url     : https://prove2.me/theorems/6d0a0591-9ca8-5820-8a80-4e641c908fd4

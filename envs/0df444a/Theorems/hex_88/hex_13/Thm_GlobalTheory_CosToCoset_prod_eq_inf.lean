@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_13.Thm_GlobalTheory_CosToCoset_prod_eq_inf
 -- name    : GlobalTheory.CosToCoset.prod_eq_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:40.95696+00:00
 -- url     : https://prove2.me/theorems/88132f6d-5e26-5f5a-a42c-1e9396ab1b1f

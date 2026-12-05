@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_81.Thm_P2M_GlobalTheory_T_thetaExpansionRealPlaces_stdSer_of_adm__ce21810d37ee
 -- name    : P2M_GlobalTheory_T_thetaExpansionRealPlaces_stdSer_of_adm__ce21810d37ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:43:31.166484+00:00
 -- url     : https://prove2.me/theorems/7e81f3aa-8765-585b-9299-c3c95cc84a80

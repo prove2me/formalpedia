@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_98.Thm_P2M_GlobalTheory_LocOver_Check_img_one__1bb3ced53631
 -- name    : P2M_GlobalTheory_LocOver_Check_img_one__1bb3ced53631
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:45.504059+00:00
 -- url     : https://prove2.me/theorems/81981aca-4dd6-5811-b1c7-e8b024173c32

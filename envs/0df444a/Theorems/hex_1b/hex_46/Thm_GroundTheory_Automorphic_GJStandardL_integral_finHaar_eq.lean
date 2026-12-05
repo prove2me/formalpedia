@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_46.Thm_GroundTheory_Automorphic_GJStandardL_integral_finHaar_eq
 -- name    : GroundTheory.Automorphic.GJStandardL.integral_finHaar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:28.125611+00:00
 -- url     : https://prove2.me/theorems/1b46a7db-477b-5161-a70b-6304495808ca

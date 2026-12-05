@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8a.Thm_GlobalTheory_SubgroupUnfold_isIsom_of_mem
 -- name    : GlobalTheory.SubgroupUnfold.isIsom_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:29.316841+00:00
 -- url     : https://prove2.me/theorems/d78ab7cf-43f6-5eb7-be08-233d80023504

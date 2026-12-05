@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8a.Thm_GlobalTheory_T_adelicPointLattice_fg_of_full
 -- name    : GlobalTheory.T.adelicPointLattice_fg_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:27:48.318301+00:00
 -- url     : https://prove2.me/theorems/d78a94ef-c41e-5415-8fc7-5a17164d6f39

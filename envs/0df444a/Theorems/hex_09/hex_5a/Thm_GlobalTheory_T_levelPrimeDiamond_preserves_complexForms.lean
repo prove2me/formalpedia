@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5a.Thm_GlobalTheory_T_levelPrimeDiamond_preserves_complexForms
 -- name    : GlobalTheory.T.levelPrimeDiamond_preserves_complexForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:43.992744+00:00
 -- url     : https://prove2.me/theorems/095a6161-85bf-5ccb-a894-9f798218ba34

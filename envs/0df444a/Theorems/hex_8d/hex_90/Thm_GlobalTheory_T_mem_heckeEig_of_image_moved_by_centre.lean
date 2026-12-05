@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_90.Thm_GlobalTheory_T_mem_heckeEig_of_image_moved_by_centre
 -- name    : GlobalTheory.T.mem_heckeEig_of_image_moved_by_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:12.00245+00:00
 -- url     : https://prove2.me/theorems/8d90e662-e2e9-595d-af8a-6a74bcfd7c76

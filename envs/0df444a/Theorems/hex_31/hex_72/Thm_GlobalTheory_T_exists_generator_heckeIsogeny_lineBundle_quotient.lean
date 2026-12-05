@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_72.Thm_GlobalTheory_T_exists_generator_heckeIsogeny_lineBundle_quotient
 -- name    : GlobalTheory.T.exists_generator_heckeIsogeny_lineBundle_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:13.858156+00:00
 -- url     : https://prove2.me/theorems/3172831c-f64f-5120-86f8-3883e4e98fde

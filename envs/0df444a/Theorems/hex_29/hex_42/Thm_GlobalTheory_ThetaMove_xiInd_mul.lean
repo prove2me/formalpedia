@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_42.Thm_GlobalTheory_ThetaMove_xiInd_mul
 -- name    : GlobalTheory.ThetaMove.xiInd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:02.457401+00:00
 -- url     : https://prove2.me/theorems/2942838c-ebed-5854-a2a6-5e8a8934dd4c

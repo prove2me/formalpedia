@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6c.Thm_GlobalTheory_InertGram_one_one
 -- name    : GlobalTheory.InertGram.one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:24.870813+00:00
 -- url     : https://prove2.me/theorems/726c8d9c-a1db-52af-b62d-c6bfef5352c7

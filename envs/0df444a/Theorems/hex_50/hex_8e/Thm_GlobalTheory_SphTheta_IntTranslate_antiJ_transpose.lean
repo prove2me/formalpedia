@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8e.Thm_GlobalTheory_SphTheta_IntTranslate_antiJ_transpose
 -- name    : GlobalTheory.SphTheta.IntTranslate.antiJ_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:22.29194+00:00
 -- url     : https://prove2.me/theorems/508ee360-7f24-5dc7-bedb-d62dfa593a20

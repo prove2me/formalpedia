@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_86.Thm_GlobalTheory_T_cover_component_eq_implies_base_component_eq
 -- name    : GlobalTheory.T.cover_component_eq_implies_base_component_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:21.086221+00:00
 -- url     : https://prove2.me/theorems/3f86043e-396d-53c3-920e-91e298bce8cb

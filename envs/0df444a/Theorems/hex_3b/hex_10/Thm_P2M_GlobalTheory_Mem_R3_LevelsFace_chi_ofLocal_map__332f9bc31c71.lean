@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_10.Thm_P2M_GlobalTheory_Mem_R3_LevelsFace_chi_ofLocal_map__332f9bc31c71
 -- name    : P2M_GlobalTheory_Mem_R3_LevelsFace_chi_ofLocal_map__332f9bc31c71
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:07.333531+00:00
 -- url     : https://prove2.me/theorems/3b107e73-5c49-58d9-938a-c415c1edf93f

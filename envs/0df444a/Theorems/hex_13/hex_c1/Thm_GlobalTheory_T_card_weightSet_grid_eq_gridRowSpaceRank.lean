@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c1.Thm_GlobalTheory_T_card_weightSet_grid_eq_gridRowSpaceRank
 -- name    : GlobalTheory.T.card_weightSet_grid_eq_gridRowSpaceRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:26.009099+00:00
 -- url     : https://prove2.me/theorems/13c15ea7-69d8-5f93-a026-e216fcb5024e

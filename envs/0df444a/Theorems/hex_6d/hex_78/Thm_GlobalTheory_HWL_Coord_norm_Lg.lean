@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_78.Thm_GlobalTheory_HWL_Coord_norm_Lg
 -- name    : GlobalTheory.HWL.Coord.norm_Lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:03:57.041792+00:00
 -- url     : https://prove2.me/theorems/6d78c062-6643-5ec0-a205-22ee575b24e8

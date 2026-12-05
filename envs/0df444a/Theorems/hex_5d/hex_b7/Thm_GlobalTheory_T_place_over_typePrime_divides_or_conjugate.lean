@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b7.Thm_GlobalTheory_T_place_over_typePrime_divides_or_conjugate
 -- name    : GlobalTheory.T.place_over_typePrime_divides_or_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:13.671004+00:00
 -- url     : https://prove2.me/theorems/5db739e4-7af4-5d32-8020-83c36b9fc117

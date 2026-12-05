@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0a.Thm_GlobalTheory_T_exists_continuous_realScalar_character_weakWeil
 -- name    : GlobalTheory.T.exists_continuous_realScalar_character_weakWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:34.770583+00:00
 -- url     : https://prove2.me/theorems/6b0a6d1b-854d-5804-a48f-fdf348f3ecda

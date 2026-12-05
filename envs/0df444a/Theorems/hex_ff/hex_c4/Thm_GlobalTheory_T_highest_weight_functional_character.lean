@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c4.Thm_GlobalTheory_T_highest_weight_functional_character
 -- name    : GlobalTheory.T.highest_weight_functional_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:48.269786+00:00
 -- url     : https://prove2.me/theorems/ffc43d59-859e-5524-84b4-f149fed149a7

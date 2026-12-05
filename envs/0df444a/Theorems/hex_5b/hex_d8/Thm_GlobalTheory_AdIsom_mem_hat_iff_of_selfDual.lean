@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d8.Thm_GlobalTheory_AdIsom_mem_hat_iff_of_selfDual
 -- name    : GlobalTheory.AdIsom.mem_hat_iff_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:30:54.408228+00:00
 -- url     : https://prove2.me/theorems/5bd8e810-d904-5a8b-a7d3-326629f4f889

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ef.Thm_GlobalTheory_Unfold_GlueOrbit_img_one
 -- name    : GlobalTheory.Unfold.GlueOrbit.img_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:45.154834+00:00
 -- url     : https://prove2.me/theorems/51ef4f2d-52e3-5669-9d7c-6c924871f093

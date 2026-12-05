@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_40.Thm_GlobalTheory_SnFam_CvScal_Xa_of_ge
 -- name    : GlobalTheory.SnFam.CvScal.Xa_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:01.251718+00:00
 -- url     : https://prove2.me/theorems/91401743-e2a8-5b17-95d1-70a1b59baeba

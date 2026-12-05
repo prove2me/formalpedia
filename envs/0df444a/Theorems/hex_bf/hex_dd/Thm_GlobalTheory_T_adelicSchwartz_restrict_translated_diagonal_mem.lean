@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_dd.Thm_GlobalTheory_T_adelicSchwartz_restrict_translated_diagonal_mem
 -- name    : GlobalTheory.T.adelicSchwartz_restrict_translated_diagonal_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:47.851078+00:00
 -- url     : https://prove2.me/theorems/bfdd3ca6-c642-54a9-8c09-9dde78025832

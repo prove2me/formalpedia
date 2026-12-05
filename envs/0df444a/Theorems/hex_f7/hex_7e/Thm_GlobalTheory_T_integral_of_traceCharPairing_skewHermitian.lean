@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7e.Thm_GlobalTheory_T_integral_of_traceCharPairing_skewHermitian
 -- name    : GlobalTheory.T.integral_of_traceCharPairing_skewHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:03.092877+00:00
 -- url     : https://prove2.me/theorems/f77e3353-98ef-5be6-8def-ea0f2658789f

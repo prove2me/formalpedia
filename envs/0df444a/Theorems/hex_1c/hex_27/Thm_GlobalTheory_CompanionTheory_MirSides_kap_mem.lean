@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_27.Thm_GlobalTheory_CompanionTheory_MirSides_kap_mem
 -- name    : GlobalTheory.CompanionTheory.MirSides.kap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:14.912377+00:00
 -- url     : https://prove2.me/theorems/1c27f4ef-78f3-5448-ad9a-d8ca5f6df0ba

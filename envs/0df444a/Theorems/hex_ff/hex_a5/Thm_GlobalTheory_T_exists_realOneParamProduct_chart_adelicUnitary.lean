@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a5.Thm_GlobalTheory_T_exists_realOneParamProduct_chart_adelicUnitary
 -- name    : GlobalTheory.T.exists_realOneParamProduct_chart_adelicUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:52:02.997804+00:00
 -- url     : https://prove2.me/theorems/ffa5096b-5e90-5baa-b0a7-fecd8f9a36fc

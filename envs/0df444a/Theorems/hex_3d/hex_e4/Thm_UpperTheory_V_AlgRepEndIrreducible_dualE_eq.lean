@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e4.Thm_UpperTheory_V_AlgRepEndIrreducible_dualE_eq
 -- name    : UpperTheory.V.AlgRepEndIrreducible.dualE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:00.038802+00:00
 -- url     : https://prove2.me/theorems/3de44bc1-2124-51d1-a6a5-4dc9d283bd2f

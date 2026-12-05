@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_dd.Thm_GlobalTheory_SplitTorus_bJ_swap
 -- name    : GlobalTheory.SplitTorus.bJ_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:55.781833+00:00
 -- url     : https://prove2.me/theorems/9edd1734-eb14-5166-83c7-a180d8e6e3b0

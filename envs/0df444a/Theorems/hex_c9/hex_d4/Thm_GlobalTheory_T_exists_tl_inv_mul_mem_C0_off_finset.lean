@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d4.Thm_GlobalTheory_T_exists_tl_inv_mul_mem_C0_off_finset
 -- name    : GlobalTheory.T.exists_tl_inv_mul_mem_C0_off_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:03:42.327482+00:00
 -- url     : https://prove2.me/theorems/c9d43177-95c2-58d4-beef-c608df8fd6b5

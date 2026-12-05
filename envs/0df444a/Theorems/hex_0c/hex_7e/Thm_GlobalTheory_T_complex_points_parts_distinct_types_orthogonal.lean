@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7e.Thm_GlobalTheory_T_complex_points_parts_distinct_types_orthogonal
 -- name    : GlobalTheory.T.complex_points_parts_distinct_types_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:34.869887+00:00
 -- url     : https://prove2.me/theorems/0c7e9b07-6830-51b7-b297-36344fe0761f

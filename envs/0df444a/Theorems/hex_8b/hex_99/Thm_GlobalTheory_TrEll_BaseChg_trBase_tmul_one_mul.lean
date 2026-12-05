@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_99.Thm_GlobalTheory_TrEll_BaseChg_trBase_tmul_one_mul
 -- name    : GlobalTheory.TrEll.BaseChg.trBase_tmul_one_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:16.046194+00:00
 -- url     : https://prove2.me/theorems/8b990e78-6c42-5c3e-b095-27943ce18404

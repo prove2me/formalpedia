@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_07.Thm_GlobalTheory_TameInertia_exists_frobenius
 -- name    : GlobalTheory.TameInertia.exists_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:05.950685+00:00
 -- url     : https://prove2.me/theorems/17075452-78b7-51bd-8234-c947dc5e7558

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b0.Thm_GlobalTheory_T_freeAlgebra_lift_monoid_sum
 -- name    : GlobalTheory.T.freeAlgebra_lift_monoid_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:40.23371+00:00
 -- url     : https://prove2.me/theorems/10b00f74-e1ec-535d-ac6c-afca4e19ae0c

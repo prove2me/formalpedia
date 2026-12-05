@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3f.Thm_GlobalTheory_T_elementaryDivisor_columns_independentModUniformizer
 -- name    : GlobalTheory.T.elementaryDivisor_columns_independentModUniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:09.479752+00:00
 -- url     : https://prove2.me/theorems/8d3f7c99-acae-5bb9-8932-6aa7b9cc9ca4

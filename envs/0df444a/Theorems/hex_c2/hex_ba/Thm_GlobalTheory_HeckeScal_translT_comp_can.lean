@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ba.Thm_GlobalTheory_HeckeScal_translT_comp_can
 -- name    : GlobalTheory.HeckeScal.translT_comp_can
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:38.034498+00:00
 -- url     : https://prove2.me/theorems/c2ba477f-8282-53ac-bb80-cb450935a111

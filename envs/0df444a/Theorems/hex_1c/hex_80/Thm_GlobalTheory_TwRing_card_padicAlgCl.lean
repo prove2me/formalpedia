@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_80.Thm_GlobalTheory_TwRing_card_padicAlgCl
 -- name    : GlobalTheory.TwRing.card_padicAlgCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:40.806006+00:00
 -- url     : https://prove2.me/theorems/1c809340-586f-57ac-b191-7131e246cb19

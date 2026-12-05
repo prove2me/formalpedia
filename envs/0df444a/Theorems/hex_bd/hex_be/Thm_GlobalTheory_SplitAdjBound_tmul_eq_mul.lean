@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_be.Thm_GlobalTheory_SplitAdjBound_tmul_eq_mul
 -- name    : GlobalTheory.SplitAdjBound.tmul_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:13.56498+00:00
 -- url     : https://prove2.me/theorems/bdbeeb2b-7588-5610-a6f0-212352526ff1

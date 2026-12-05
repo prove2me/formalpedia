@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fc.Thm_P2M_GlobalTheory_CompanionTheory_GE_UV_kerOps_comp_ker__ec6c7468fb62
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_UV_kerOps_comp_ker__ec6c7468fb62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:31.824235+00:00
 -- url     : https://prove2.me/theorems/fafcd071-bd28-5b0b-a168-15d50e413b55

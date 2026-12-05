@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3d.Thm_GlobalTheory_TopExt_map_ext
 -- name    : GlobalTheory.TopExt.map_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:38.684976+00:00
 -- url     : https://prove2.me/theorems/223de223-d7e9-561d-985d-2ce8985f38b8

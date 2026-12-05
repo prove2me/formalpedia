@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.Pimp_impedance_combination_decay
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-05T04:38:23.526876+00:00
 -- url     : https://prove2.me/submissions/e447320f-8ad8-4a15-abeb-d64e2704d3e9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

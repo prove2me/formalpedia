@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_da.Thm_P2M_GlobalTheory_SplitLinear_off_norm__d86d987c8bdb
 -- name    : P2M_GlobalTheory_SplitLinear_off_norm__d86d987c8bdb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:49.744767+00:00
 -- url     : https://prove2.me/theorems/77da5b30-ff80-5d8b-8054-295c925f0f9b

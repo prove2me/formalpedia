@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b9.Thm_GlobalTheory_T_thetaCorrespondenceTensorLaw_both_orders_of_covers
 -- name    : GlobalTheory.T.thetaCorrespondenceTensorLaw_both_orders_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:19.777015+00:00
 -- url     : https://prove2.me/theorems/a1b95c86-8732-586b-9c12-52b4d3c1dae2

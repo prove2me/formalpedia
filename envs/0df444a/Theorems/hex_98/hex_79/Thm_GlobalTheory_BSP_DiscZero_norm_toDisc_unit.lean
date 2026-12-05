@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_79.Thm_GlobalTheory_BSP_DiscZero_norm_toDisc_unit
 -- name    : GlobalTheory.BSP.DiscZero.norm_toDisc_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:21:42.0361+00:00
 -- url     : https://prove2.me/theorems/9879d082-b123-5319-bbf5-708bcc80ee38

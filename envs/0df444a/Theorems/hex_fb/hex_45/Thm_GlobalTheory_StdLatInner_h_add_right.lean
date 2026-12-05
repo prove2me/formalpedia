@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_GlobalTheory_StdLatInner_h_add_right
 -- name    : GlobalTheory.StdLatInner.h_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:39.488939+00:00
 -- url     : https://prove2.me/theorems/fb456f23-fcf8-514c-9a68-7b524388dbbf

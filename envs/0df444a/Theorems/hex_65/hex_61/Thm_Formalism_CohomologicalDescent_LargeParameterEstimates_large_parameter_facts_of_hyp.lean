@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_61.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_large_parameter_facts_of_hyp
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.large_parameter_facts_of_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:13:39.417551+00:00
 -- url     : https://prove2.me/theorems/65616972-b9ff-5ba7-81cd-334f0e935aac

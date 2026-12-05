@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5d.Thm_GlobalTheory_SplitLinear_det_mulR
 -- name    : GlobalTheory.SplitLinear.det_mulR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:42.516237+00:00
 -- url     : https://prove2.me/theorems/ee5d0d03-d547-5463-9ff4-98edae151128

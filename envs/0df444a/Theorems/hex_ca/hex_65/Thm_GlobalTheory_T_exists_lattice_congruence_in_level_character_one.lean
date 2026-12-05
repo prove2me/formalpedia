@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_65.Thm_GlobalTheory_T_exists_lattice_congruence_in_level_character_one
 -- name    : GlobalTheory.T.exists_lattice_congruence_in_level_character_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:28.310265+00:00
 -- url     : https://prove2.me/theorems/ca65bb25-ccc2-5656-b982-f6bfa6b66663

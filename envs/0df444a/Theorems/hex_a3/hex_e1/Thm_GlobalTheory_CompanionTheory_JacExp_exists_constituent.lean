@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e1.Thm_GlobalTheory_CompanionTheory_JacExp_exists_constituent
 -- name    : GlobalTheory.CompanionTheory.JacExp.exists_constituent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:31:31.693735+00:00
 -- url     : https://prove2.me/theorems/a3e137f3-0a0b-5ddd-8af1-4b8b84bfc16d

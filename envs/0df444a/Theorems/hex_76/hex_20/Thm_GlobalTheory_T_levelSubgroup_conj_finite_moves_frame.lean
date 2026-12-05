@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_20.Thm_GlobalTheory_T_levelSubgroup_conj_finite_moves_frame
 -- name    : GlobalTheory.T.levelSubgroup_conj_finite_moves_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:52.814228+00:00
 -- url     : https://prove2.me/theorems/7620e3d1-c684-561f-8581-01edc0ce4b64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_80.Thm_GlobalTheory_SstPer_SFil_texp_sub_mem
 -- name    : GlobalTheory.SstPer.SFil.texp_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:51.834891+00:00
 -- url     : https://prove2.me/theorems/0c80a843-9dbe-52f3-8f6c-00bf45462c6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_99.Thm_CrystallineSemistableComparison_HT_sub_mulSub
 -- name    : CrystallineSemistableComparison.HT.sub_mulSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:47.325051+00:00
 -- url     : https://prove2.me/theorems/d599cadf-46a1-57f9-a400-40628d01ec15

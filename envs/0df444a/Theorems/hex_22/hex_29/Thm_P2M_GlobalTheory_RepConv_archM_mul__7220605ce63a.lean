@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_29.Thm_P2M_GlobalTheory_RepConv_archM_mul__7220605ce63a
 -- name    : P2M_GlobalTheory_RepConv_archM_mul__7220605ce63a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:06.104108+00:00
 -- url     : https://prove2.me/theorems/2229c78b-13e8-5d82-b8f6-98429287f389

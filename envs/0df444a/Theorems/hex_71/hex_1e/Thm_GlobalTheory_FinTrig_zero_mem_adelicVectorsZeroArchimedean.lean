@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1e.Thm_GlobalTheory_FinTrig_zero_mem_adelicVectorsZeroArchimedean
 -- name    : GlobalTheory.FinTrig.zero_mem_adelicVectorsZeroArchimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:12.241238+00:00
 -- url     : https://prove2.me/theorems/711e38db-6a8f-581e-b46d-78a9f10f94f6

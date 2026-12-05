@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2e.Thm_GlobalTheory_MultHol_parts_mem_lieH
 -- name    : GlobalTheory.MultHol.parts_mem_lieH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:09.174928+00:00
 -- url     : https://prove2.me/theorems/622e1b30-02a8-5254-a194-4677b59100d1

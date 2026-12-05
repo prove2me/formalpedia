@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d5.Thm_GlobalTheory_St_WittT_hypF_zmOf
 -- name    : GlobalTheory.St.WittT.hypF_zmOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:11.802382+00:00
 -- url     : https://prove2.me/theorems/ffd5bcbf-e32b-521b-b00a-534691c33cca

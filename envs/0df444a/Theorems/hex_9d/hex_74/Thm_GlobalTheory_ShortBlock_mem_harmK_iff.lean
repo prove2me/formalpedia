@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_74.Thm_GlobalTheory_ShortBlock_mem_harmK_iff
 -- name    : GlobalTheory.ShortBlock.mem_harmK_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:31.539968+00:00
 -- url     : https://prove2.me/theorems/9d74e0e6-dc47-5efc-8d94-ee1cf2db59cd

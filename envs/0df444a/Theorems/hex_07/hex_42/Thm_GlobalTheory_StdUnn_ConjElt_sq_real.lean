@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_42.Thm_GlobalTheory_StdUnn_ConjElt_sq_real
 -- name    : GlobalTheory.StdUnn.ConjElt.sq_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:25:07.668342+00:00
 -- url     : https://prove2.me/theorems/0742e573-dfe0-52b6-9c82-f2fbf5725929

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_51.Thm_GlobalTheory_T_cuspForm_frame_readings_linearIndependent
 -- name    : GlobalTheory.T.cuspForm_frame_readings_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:43.893105+00:00
 -- url     : https://prove2.me/theorems/6a51a635-b0bb-5b0a-b116-a75991cd0430

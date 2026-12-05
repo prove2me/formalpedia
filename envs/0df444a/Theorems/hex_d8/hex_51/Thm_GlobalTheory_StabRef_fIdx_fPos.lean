@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_51.Thm_GlobalTheory_StabRef_fIdx_fPos
 -- name    : GlobalTheory.StabRef.fIdx_fPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:34.907032+00:00
 -- url     : https://prove2.me/theorems/d851f203-fa60-537b-a9e4-3cc994805fb8

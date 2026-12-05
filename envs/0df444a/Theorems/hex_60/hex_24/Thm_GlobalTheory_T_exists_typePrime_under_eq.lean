@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_24.Thm_GlobalTheory_T_exists_typePrime_under_eq
 -- name    : GlobalTheory.T.exists_typePrime_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:07.819342+00:00
 -- url     : https://prove2.me/theorems/6024c8a4-4a0e-5bbd-a753-97f8af6ab11f

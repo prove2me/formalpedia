@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1b.Thm_GlobalTheory_T_cuspFormAdelicFunctions_independent_goodEmbedding
 -- name    : GlobalTheory.T.cuspFormAdelicFunctions_independent_goodEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:03.457738+00:00
 -- url     : https://prove2.me/theorems/231b7a5d-192e-5d2b-8cc9-1048a1970626

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_51.Thm_GlobalTheory_TwistPlaces_exists_toId_eq
 -- name    : GlobalTheory.TwistPlaces.exists_toId_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:07.998788+00:00
 -- url     : https://prove2.me/theorems/2051f026-bf28-58d5-8681-bc7ef1a651f3

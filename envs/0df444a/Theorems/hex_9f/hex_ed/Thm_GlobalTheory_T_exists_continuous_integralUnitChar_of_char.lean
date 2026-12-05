@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ed.Thm_GlobalTheory_T_exists_continuous_integralUnitChar_of_char
 -- name    : GlobalTheory.T.exists_continuous_integralUnitChar_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:14.52079+00:00
 -- url     : https://prove2.me/theorems/9fed2801-c730-5bb6-86b2-dcc0cdddf8ed

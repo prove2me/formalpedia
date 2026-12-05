@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ce.Thm_GlobalTheory_T_admissible_lattice_basis_exists
 -- name    : GlobalTheory.T.admissible_lattice_basis_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:23:55.143543+00:00
 -- url     : https://prove2.me/theorems/00ce6a46-0ee7-53c5-9cc6-aac4f7e7471c

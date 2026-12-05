@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bc.Thm_GlobalTheory_UnramDict_entry_mem
 -- name    : GlobalTheory.UnramDict.entry_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:40.853016+00:00
 -- url     : https://prove2.me/theorems/68bc39f9-8001-5437-94ba-1da71d4aa291

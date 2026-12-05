@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_09.Thm_GlobalTheory_SplitUniq_exists_approx
 -- name    : GlobalTheory.SplitUniq.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:50.95296+00:00
 -- url     : https://prove2.me/theorems/58098a43-0d54-5b53-baf2-aa1cd57e0710

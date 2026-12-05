@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d6.Thm_GlobalTheory_T_uniformly_negDefinite_near_of_continuous_quadForm_family
 -- name    : GlobalTheory.T.uniformly_negDefinite_near_of_continuous_quadForm_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:57.74588+00:00
 -- url     : https://prove2.me/theorems/b4d648a9-7e37-5408-b8cc-0b8eae6a3164

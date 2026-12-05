@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_81.Thm_GlobalTheory_CompanionTheory_AdeleComp_eq_zero_of_comps
 -- name    : GlobalTheory.CompanionTheory.AdeleComp.eq_zero_of_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:28:09.387376+00:00
 -- url     : https://prove2.me/theorems/5e81321b-8bda-557e-a595-be98047b0604

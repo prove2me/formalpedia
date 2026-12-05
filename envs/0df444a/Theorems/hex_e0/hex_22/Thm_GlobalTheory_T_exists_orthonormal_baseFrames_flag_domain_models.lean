@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_22.Thm_GlobalTheory_T_exists_orthonormal_baseFrames_flag_domain_models
 -- name    : GlobalTheory.T.exists_orthonormal_baseFrames_flag_domain_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:41.57048+00:00
 -- url     : https://prove2.me/theorems/e0227e72-a063-5f89-a4ba-fbd1f9cbecdc

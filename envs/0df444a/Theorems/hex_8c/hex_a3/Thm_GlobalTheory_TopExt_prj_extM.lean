@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a3.Thm_GlobalTheory_TopExt_prj_extM
 -- name    : GlobalTheory.TopExt.prj_extM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:04.364004+00:00
 -- url     : https://prove2.me/theorems/8ca3a0de-8b8a-5fd4-bf67-170f3a109571

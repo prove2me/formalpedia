@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_62.Thm_GlobalTheory_WeylLatDualPf_weylExpand
 -- name    : GlobalTheory.WeylLatDualPf.weylExpand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:52:57.281633+00:00
 -- url     : https://prove2.me/theorems/48622c67-1f82-58b0-89ad-40d87f91a2ba

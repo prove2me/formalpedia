@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_95.Thm_GlobalTheory_SumHecke_idem_det
 -- name    : GlobalTheory.SumHecke.idem_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:28.230609+00:00
 -- url     : https://prove2.me/theorems/3b956928-5e86-5ef4-a41d-ee5111d413ee

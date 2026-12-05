@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b7.Thm_GlobalTheory_ThK_Dbl_Prs_finPart_add
 -- name    : GlobalTheory.ThK.Dbl.Prs.finPart_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:42.688841+00:00
 -- url     : https://prove2.me/theorems/34b73418-05b5-5fc4-a2f9-dea3799e66c2

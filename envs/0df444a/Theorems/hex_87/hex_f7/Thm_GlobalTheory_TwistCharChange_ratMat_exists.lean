@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f7.Thm_GlobalTheory_TwistCharChange_ratMat_exists
 -- name    : GlobalTheory.TwistCharChange.ratMat_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:05.127475+00:00
 -- url     : https://prove2.me/theorems/87f78e55-0b57-57ac-97f5-083e4e634eae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5a.Thm_GlobalTheory_T_count_conj_ideal_eq_count
 -- name    : GlobalTheory.T.count_conj_ideal_eq_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:14.606475+00:00
 -- url     : https://prove2.me/theorems/dc5a8979-45bb-5fea-afbd-0daa7978928f

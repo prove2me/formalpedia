@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_21.Thm_GlobalTheory_SuppTop_entB_zero
 -- name    : GlobalTheory.SuppTop.entB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:19.15163+00:00
 -- url     : https://prove2.me/theorems/52212523-720f-5e20-baae-073ea3806f54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cd.Thm_GlobalTheory_CompanionTheory_SiegelArch_det_map_ne
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.det_map_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:03.872268+00:00
 -- url     : https://prove2.me/theorems/38cd7e7e-f864-5870-a770-a5d8d5b16f92

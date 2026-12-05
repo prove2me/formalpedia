@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d7.Thm_GlobalTheory_FrameRescale_frGL_mul
 -- name    : GlobalTheory.FrameRescale.frGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:07:39.276613+00:00
 -- url     : https://prove2.me/theorems/c0d72a39-e979-57af-9494-f40b9074c8ec

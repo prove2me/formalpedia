@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5d.Thm_GlobalTheory_T_exists_fractionalIdeal_lattice_line_coefficients
 -- name    : GlobalTheory.T.exists_fractionalIdeal_lattice_line_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:43:34.499109+00:00
 -- url     : https://prove2.me/theorems/bd5dd714-fb9c-5146-b208-69e0b9fffa75

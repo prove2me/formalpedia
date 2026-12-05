@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d1.Thm_GlobalTheory_StdFrameCong_conj_mul
 -- name    : GlobalTheory.StdFrameCong.conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:35.925574+00:00
 -- url     : https://prove2.me/theorems/87d1aaac-d135-5b88-b90a-4f765bc198a8

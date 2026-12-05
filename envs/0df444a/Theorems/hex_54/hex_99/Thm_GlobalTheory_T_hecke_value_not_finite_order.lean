@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_99.Thm_GlobalTheory_T_hecke_value_not_finite_order
 -- name    : GlobalTheory.T.hecke_value_not_finite_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:08.725908+00:00
 -- url     : https://prove2.me/theorems/5499c123-2ff0-5bfa-ba54-ea1696c2cdde

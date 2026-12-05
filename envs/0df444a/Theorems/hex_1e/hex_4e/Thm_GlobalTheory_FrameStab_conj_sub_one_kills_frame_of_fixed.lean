@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4e.Thm_GlobalTheory_FrameStab_conj_sub_one_kills_frame_of_fixed
 -- name    : GlobalTheory.FrameStab.conj_sub_one_kills_frame_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:56.668657+00:00
 -- url     : https://prove2.me/theorems/1e4e00c8-5e25-55fc-bc9a-ed8e4407dfa6

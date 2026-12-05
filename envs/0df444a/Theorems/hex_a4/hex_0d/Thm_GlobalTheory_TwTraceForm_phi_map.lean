@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_0d.Thm_GlobalTheory_TwTraceForm_phi_map
 -- name    : GlobalTheory.TwTraceForm.phi_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:56.352631+00:00
 -- url     : https://prove2.me/theorems/a40d2c43-5987-5221-8978-9c2556392f6f

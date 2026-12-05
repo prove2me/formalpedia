@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_11.Thm_GlobalTheory_CompanionTheory_SiegelArch_map_evW_fst
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.map_evW_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:20.21567+00:00
 -- url     : https://prove2.me/theorems/9e11467c-8e2f-5dad-bbfb-cab82d06a86a

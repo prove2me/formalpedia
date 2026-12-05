@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e6.Thm_P2M_PositivityTheory_Rg_BcB_E1_cutBox_of__af6847a027cd
 -- name    : P2M_PositivityTheory_Rg_BcB_E1_cutBox_of__af6847a027cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:35:09.803019+00:00
 -- url     : https://prove2.me/theorems/b4e6ff27-2a5c-50b4-a9cf-6d117015ba2d

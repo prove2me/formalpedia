@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ab.Thm_GlobalTheory_SymChain_RowShift_coords_typeFrame
 -- name    : GlobalTheory.SymChain.RowShift.coords_typeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:57.301279+00:00
 -- url     : https://prove2.me/theorems/0eab4734-486e-53bf-899f-52d022cec19b

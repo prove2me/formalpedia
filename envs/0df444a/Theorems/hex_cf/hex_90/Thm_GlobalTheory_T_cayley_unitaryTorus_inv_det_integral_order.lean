@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_90.Thm_GlobalTheory_T_cayley_unitaryTorus_inv_det_integral_order
 -- name    : GlobalTheory.T.cayley_unitaryTorus_inv_det_integral_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:59.014764+00:00
 -- url     : https://prove2.me/theorems/cf90f7f8-8abc-5931-8fd8-091012987873

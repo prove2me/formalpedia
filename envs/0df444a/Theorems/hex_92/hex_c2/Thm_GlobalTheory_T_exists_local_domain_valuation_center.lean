@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c2.Thm_GlobalTheory_T_exists_local_domain_valuation_center
 -- name    : GlobalTheory.T.exists_local_domain_valuation_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:30.804301+00:00
 -- url     : https://prove2.me/theorems/92c2989d-7972-5da3-b9e6-1ba1e9b9db45

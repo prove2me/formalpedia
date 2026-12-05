@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0c.Thm_GlobalTheory_CompanionTheory_GE_Comb_secs_sub
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.secs_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:04:22.722725+00:00
 -- url     : https://prove2.me/theorems/680c6667-9b4c-5989-ba2d-f9e8ccfb1891

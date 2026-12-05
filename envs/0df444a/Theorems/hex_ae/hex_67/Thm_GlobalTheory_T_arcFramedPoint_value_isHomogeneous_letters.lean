@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_GlobalTheory_T_arcFramedPoint_value_isHomogeneous_letters
 -- name    : GlobalTheory.T.arcFramedPoint_value_isHomogeneous_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:34.139717+00:00
 -- url     : https://prove2.me/theorems/ae674c74-b520-5ea5-9067-6fd2c188d1ff

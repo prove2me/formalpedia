@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_73.Thm_GlobalTheory_St_G_ColLevel_inModL_nat
 -- name    : GlobalTheory.St.G.ColLevel.inModL_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:34.17202+00:00
 -- url     : https://prove2.me/theorems/5f7316fa-eb3a-5aaf-97af-71afd6a1a908

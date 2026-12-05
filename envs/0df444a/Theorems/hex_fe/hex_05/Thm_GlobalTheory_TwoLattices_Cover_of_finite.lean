@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_05.Thm_GlobalTheory_TwoLattices_Cover_of_finite
 -- name    : GlobalTheory.TwoLattices.Cover.of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:53.023746+00:00
 -- url     : https://prove2.me/theorems/fe055e9b-f331-52b2-81e8-606a2151e547

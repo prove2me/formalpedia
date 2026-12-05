@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e6.Thm_P2M_GlobalTheory_Mem_HostFrames_unitFrame_X__cead09e9b2ec
 -- name    : P2M_GlobalTheory_Mem_HostFrames_unitFrame_X__cead09e9b2ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:56.092525+00:00
 -- url     : https://prove2.me/theorems/1ce6aa4b-96d3-54ca-8b21-7439f2187876

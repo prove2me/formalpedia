@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_73.Thm_GlobalTheory_T_exists_lineBundlePower_section_nonzero_at_origin
 -- name    : GlobalTheory.T.exists_lineBundlePower_section_nonzero_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:49.665792+00:00
 -- url     : https://prove2.me/theorems/d773bdde-05ac-5a57-b461-02992f9c1b06

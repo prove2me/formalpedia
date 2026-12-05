@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_LevelHecke_PairToLevel_mem_mulLat
 -- name    : GlobalTheory.LevelHecke.PairToLevel.mem_mulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:53.782673+00:00
 -- url     : https://prove2.me/theorems/348fa6bb-d3f3-5c7e-8bfa-53248f97b1b2

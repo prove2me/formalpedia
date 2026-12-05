@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1f.Thm_GlobalTheory_T_relIndex_stabilizer_eq_local_relIndex
 -- name    : GlobalTheory.T.relIndex_stabilizer_eq_local_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:05.628077+00:00
 -- url     : https://prove2.me/theorems/241f5944-8eda-5085-bb46-133d85dedb73

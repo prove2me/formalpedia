@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a5.Thm_GlobalTheory_T_complexPadic_norm_kappa_splitPrime
 -- name    : GlobalTheory.T.complexPadic_norm_kappa_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:18.993483+00:00
 -- url     : https://prove2.me/theorems/58a5a45d-2e50-5d66-9cd7-8224b9273fe2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ef.Thm_GlobalTheory_T_frameMatrixAdjoint_supported_of_conjHalf
 -- name    : GlobalTheory.T.frameMatrixAdjoint_supported_of_conjHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:36.01919+00:00
 -- url     : https://prove2.me/theorems/9fef3162-99b2-5bc0-8b1c-16ac620fee4a

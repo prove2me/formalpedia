@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_63.Thm_GlobalTheory_T_conj_principalFractional_integral_idempotentSum
 -- name    : GlobalTheory.T.conj_principalFractional_integral_idempotentSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:07.851896+00:00
 -- url     : https://prove2.me/theorems/4a6375ba-e283-5f7f-baca-57127ce74bb6

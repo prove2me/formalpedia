@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_GlobalTheory_SiegelDense_avoid
 -- name    : GlobalTheory.SiegelDense.avoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:12.428792+00:00
 -- url     : https://prove2.me/theorems/36a338c8-1879-5106-ad6b-512b531072d3

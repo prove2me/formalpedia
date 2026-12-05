@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0a.Thm_GlobalTheory_UnitaryVolume_volU_succ
 -- name    : GlobalTheory.UnitaryVolume.volU_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:54.114498+00:00
 -- url     : https://prove2.me/theorems/210a4985-338f-557d-a82a-b87be6c8d364

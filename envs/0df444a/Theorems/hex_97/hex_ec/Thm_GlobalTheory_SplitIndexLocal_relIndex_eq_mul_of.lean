@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ec.Thm_GlobalTheory_SplitIndexLocal_relIndex_eq_mul_of
 -- name    : GlobalTheory.SplitIndexLocal.relIndex_eq_mul_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:54.353711+00:00
 -- url     : https://prove2.me/theorems/97ec511a-88f5-5f86-aef4-3b44d345d0e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_79.Thm_GlobalTheory_T_idempotent_block_unipotent_identity
 -- name    : GlobalTheory.T.idempotent_block_unipotent_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:11.958154+00:00
 -- url     : https://prove2.me/theorems/4a79a929-4d8a-534f-a772-a1d4484c5bdb

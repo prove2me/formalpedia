@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_10.Thm_GlobalTheory_T_hermitianSpaces_isometric_of_rank_signature
 -- name    : GlobalTheory.T.hermitianSpaces_isometric_of_rank_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:19.885989+00:00
 -- url     : https://prove2.me/theorems/4010a086-e5c9-5c4a-af71-663262c755dd

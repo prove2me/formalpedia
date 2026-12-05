@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_90.Thm_GlobalTheory_SlopeRec_cStarInf_nonneg
 -- name    : GlobalTheory.SlopeRec.cStarInf_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:29.438697+00:00
 -- url     : https://prove2.me/theorems/e990401a-6ae1-5e94-b2cb-f868f7abbff6

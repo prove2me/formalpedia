@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ca.Thm_GlobalTheory_T_mu_dvd_lift_of_frame_matrix_equation
 -- name    : GlobalTheory.T.mu_dvd_lift_of_frame_matrix_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:50.855581+00:00
 -- url     : https://prove2.me/theorems/62caa8d4-7f04-5d0a-a759-74f56b266326

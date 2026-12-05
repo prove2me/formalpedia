@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1d.Thm_GlobalTheory_T_isSelfDualC_hyperbolicExtensionLattice_conjStable
 -- name    : GlobalTheory.T.isSelfDualC_hyperbolicExtensionLattice_conjStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:45.707761+00:00
 -- url     : https://prove2.me/theorems/691dce4a-ed17-57ab-a8bb-fdb0032eb79c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4d.Thm_GlobalTheory_T_coeff_quasiLogarithm_integral_low_degree
 -- name    : GlobalTheory.T.coeff_quasiLogarithm_integral_low_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:26:47.372434+00:00
 -- url     : https://prove2.me/theorems/9a4d415f-ed97-5e52-9e84-68501e5448af

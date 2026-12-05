@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f3.Thm_P2M_GlobalTheory_HeckeLifts__sub_inj_576208052590
 -- name    : P2M_GlobalTheory_HeckeLifts__sub_inj_576208052590
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:10.115843+00:00
 -- url     : https://prove2.me/theorems/e6f3d05c-1e68-5d9e-9342-9e04c010be82

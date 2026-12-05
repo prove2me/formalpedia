@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b2.Thm_GlobalTheory_PtEx_TF_mul_strict
 -- name    : GlobalTheory.PtEx.TF_mul_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:39.631297+00:00
 -- url     : https://prove2.me/theorems/56b216a5-f2fd-50fd-a4b3-76d03f80955c

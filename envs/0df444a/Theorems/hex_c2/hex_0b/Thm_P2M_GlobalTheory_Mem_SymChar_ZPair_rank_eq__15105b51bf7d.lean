@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0b.Thm_P2M_GlobalTheory_Mem_SymChar_ZPair_rank_eq__15105b51bf7d
 -- name    : P2M_GlobalTheory_Mem_SymChar_ZPair_rank_eq__15105b51bf7d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:41.765372+00:00
 -- url     : https://prove2.me/theorems/c20b87c3-fa42-5d5a-9f97-4663cef4099f

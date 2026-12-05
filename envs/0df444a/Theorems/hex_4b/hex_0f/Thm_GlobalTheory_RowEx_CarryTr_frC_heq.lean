@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0f.Thm_GlobalTheory_RowEx_CarryTr_frC_heq
 -- name    : GlobalTheory.RowEx.CarryTr.frC_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:54.457876+00:00
 -- url     : https://prove2.me/theorems/4b0f1669-3530-592d-a27e-c6d96bfc6c8d

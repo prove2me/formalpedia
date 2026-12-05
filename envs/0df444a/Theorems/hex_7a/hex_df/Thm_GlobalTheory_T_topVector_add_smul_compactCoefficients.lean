@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_df.Thm_GlobalTheory_T_topVector_add_smul_compactCoefficients
 -- name    : GlobalTheory.T.topVector_add_smul_compactCoefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:07.347063+00:00
 -- url     : https://prove2.me/theorems/7adfac4b-7d96-5379-bce8-043c18405f96

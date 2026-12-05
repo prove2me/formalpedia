@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4e.Thm_GlobalTheory_T_acris_series_terms_mem_prime_pow
 -- name    : GlobalTheory.T.acris_series_terms_mem_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:23:20.247492+00:00
 -- url     : https://prove2.me/theorems/bd4e0695-6fe0-5a87-9455-6fa4c15343e0

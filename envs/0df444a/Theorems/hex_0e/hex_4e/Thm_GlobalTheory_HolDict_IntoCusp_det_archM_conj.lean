@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4e.Thm_GlobalTheory_HolDict_IntoCusp_det_archM_conj
 -- name    : GlobalTheory.HolDict.IntoCusp.det_archM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:39.947622+00:00
 -- url     : https://prove2.me/theorems/0e4e833e-35d9-5664-897e-b4e2a0626af3

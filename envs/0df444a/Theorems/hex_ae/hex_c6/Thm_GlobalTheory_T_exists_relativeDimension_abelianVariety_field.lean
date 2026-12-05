@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c6.Thm_GlobalTheory_T_exists_relativeDimension_abelianVariety_field
 -- name    : GlobalTheory.T.exists_relativeDimension_abelianVariety_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:23.640008+00:00
 -- url     : https://prove2.me/theorems/aec629ea-d0b6-5454-b816-78ae2cd4207e

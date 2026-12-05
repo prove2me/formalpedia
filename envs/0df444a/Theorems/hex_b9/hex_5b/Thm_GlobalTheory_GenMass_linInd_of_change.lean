@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5b.Thm_GlobalTheory_GenMass_linInd_of_change
 -- name    : GlobalTheory.GenMass.linInd_of_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:09.318255+00:00
 -- url     : https://prove2.me/theorems/b95b46aa-a522-51ad-b14d-48083193e310

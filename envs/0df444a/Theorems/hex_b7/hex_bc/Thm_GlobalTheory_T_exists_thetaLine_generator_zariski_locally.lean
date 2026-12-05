@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bc.Thm_GlobalTheory_T_exists_thetaLine_generator_zariski_locally
 -- name    : GlobalTheory.T.exists_thetaLine_generator_zariski_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:13.813268+00:00
 -- url     : https://prove2.me/theorems/b7bcb7a4-6e5b-5451-a40e-3240e9d9bde9

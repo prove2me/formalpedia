@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7b.Thm_GlobalTheory_CompanionTheory_MirSides_lg_inv
 -- name    : GlobalTheory.CompanionTheory.MirSides.lg_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:31.653341+00:00
 -- url     : https://prove2.me/theorems/297bba0e-865e-56ba-ad47-95fa90b21bbe

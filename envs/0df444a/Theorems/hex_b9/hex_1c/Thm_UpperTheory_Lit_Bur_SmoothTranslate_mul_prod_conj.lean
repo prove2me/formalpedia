@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1c.Thm_UpperTheory_Lit_Bur_SmoothTranslate_mul_prod_conj
 -- name    : UpperTheory.Lit.Bur.SmoothTranslate.mul_prod_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:38.759218+00:00
 -- url     : https://prove2.me/theorems/b91ce8f1-dbb7-5222-be10-e3072ddfeaaf

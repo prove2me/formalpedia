@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_62.Thm_GlobalTheory_T_exists_frameChange_weakWeilRepresentation
 -- name    : GlobalTheory.T.exists_frameChange_weakWeilRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:08.918033+00:00
 -- url     : https://prove2.me/theorems/296211dc-c206-5f8f-9196-66267a290cc1

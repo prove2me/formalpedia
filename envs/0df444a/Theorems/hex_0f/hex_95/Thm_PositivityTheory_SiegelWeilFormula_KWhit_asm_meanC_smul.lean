@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_95.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_meanC_smul
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_meanC_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:51.697081+00:00
 -- url     : https://prove2.me/theorems/0f950cca-3165-52a2-8539-13b1297dbddd

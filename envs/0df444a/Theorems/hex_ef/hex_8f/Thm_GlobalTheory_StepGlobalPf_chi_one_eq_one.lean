@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8f.Thm_GlobalTheory_StepGlobalPf_chi_one_eq_one
 -- name    : GlobalTheory.StepGlobalPf.chi_one_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:00.527752+00:00
 -- url     : https://prove2.me/theorems/ef8f1e16-4467-581f-9e15-85904951469e

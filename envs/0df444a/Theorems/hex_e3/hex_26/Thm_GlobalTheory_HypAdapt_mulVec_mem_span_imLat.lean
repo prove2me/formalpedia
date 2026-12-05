@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_26.Thm_GlobalTheory_HypAdapt_mulVec_mem_span_imLat
 -- name    : GlobalTheory.HypAdapt.mulVec_mem_span_imLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:06.321889+00:00
 -- url     : https://prove2.me/theorems/e326971d-3e08-5063-92fa-57c324df920e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_96.Thm_GroundTheory_Automorphic_GJStandardL_prodConst_pos
 -- name    : GroundTheory.Automorphic.GJStandardL.prodConst_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:30.26761+00:00
 -- url     : https://prove2.me/theorems/5096e3e5-29cd-5d7e-88c0-cd2f2e1c3a82

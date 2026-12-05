@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c9.Thm_GlobalTheory_St_G_DualMod_hA_unitary
 -- name    : GlobalTheory.St.G.DualMod.hA_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:17:29.881423+00:00
 -- url     : https://prove2.me/theorems/d6c97b84-88ce-5abd-8df7-a11819f75dc6

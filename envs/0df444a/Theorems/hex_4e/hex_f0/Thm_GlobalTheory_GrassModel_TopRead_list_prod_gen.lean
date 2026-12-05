@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f0.Thm_GlobalTheory_GrassModel_TopRead_list_prod_gen
 -- name    : GlobalTheory.GrassModel.TopRead.list_prod_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:08.681376+00:00
 -- url     : https://prove2.me/theorems/4ef0bd4d-86a5-5a7f-9342-06b858e070bc

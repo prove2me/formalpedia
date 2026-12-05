@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e7.Thm_GlobalTheory_T_exists_adelicUnitary_trivialOutside_splitPlace_loc_eq
 -- name    : GlobalTheory.T.exists_adelicUnitary_trivialOutside_splitPlace_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:14.274334+00:00
 -- url     : https://prove2.me/theorems/bfe79388-0b75-506f-93dd-130cdb770ae0

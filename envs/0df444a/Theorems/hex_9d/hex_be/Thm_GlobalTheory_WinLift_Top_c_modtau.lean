@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_be.Thm_GlobalTheory_WinLift_Top_c_modtau
 -- name    : GlobalTheory.WinLift.Top.c_modtau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:27.444434+00:00
 -- url     : https://prove2.me/theorems/9dbebb21-2e1d-5ff4-9c8d-45179dd894c0

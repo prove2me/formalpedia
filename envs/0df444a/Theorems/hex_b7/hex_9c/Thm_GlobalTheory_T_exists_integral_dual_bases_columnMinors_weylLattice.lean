@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9c.Thm_GlobalTheory_T_exists_integral_dual_bases_columnMinors_weylLattice
 -- name    : GlobalTheory.T.exists_integral_dual_bases_columnMinors_weylLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:54.221759+00:00
 -- url     : https://prove2.me/theorems/b79c5706-0cbb-5da4-9b88-f38836cbd1c5

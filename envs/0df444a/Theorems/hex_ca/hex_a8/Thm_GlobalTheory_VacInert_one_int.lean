@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a8.Thm_GlobalTheory_VacInert_one_int
 -- name    : GlobalTheory.VacInert.one_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:55.922884+00:00
 -- url     : https://prove2.me/theorems/caa85d02-8e5e-5051-be23-f4df9ae191ea

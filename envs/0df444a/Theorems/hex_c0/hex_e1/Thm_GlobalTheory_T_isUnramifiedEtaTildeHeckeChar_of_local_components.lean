@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e1.Thm_GlobalTheory_T_isUnramifiedEtaTildeHeckeChar_of_local_components
 -- name    : GlobalTheory.T.isUnramifiedEtaTildeHeckeChar_of_local_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:11.69002+00:00
 -- url     : https://prove2.me/theorems/c0e1c2b3-9c19-507e-b42e-373ac9922fa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5a.Thm_GlobalTheory_TypeSumCtrl_cf_nonneg
 -- name    : GlobalTheory.TypeSumCtrl.cf_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:42.39679+00:00
 -- url     : https://prove2.me/theorems/1b5aa448-fef4-5110-888e-55bca3263d6e

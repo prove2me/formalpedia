@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f5.Thm_GlobalTheory_TwV_mem_locSp_of_natCast_smul_mem
 -- name    : GlobalTheory.TwV.mem_locSp_of_natCast_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:37.842854+00:00
 -- url     : https://prove2.me/theorems/b5f55b5d-1f4b-5992-a1c7-c70a9951a8c1

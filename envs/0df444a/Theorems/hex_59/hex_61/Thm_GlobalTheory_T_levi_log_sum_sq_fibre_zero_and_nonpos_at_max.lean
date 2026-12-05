@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_61.Thm_GlobalTheory_T_levi_log_sum_sq_fibre_zero_and_nonpos_at_max
 -- name    : GlobalTheory.T.levi_log_sum_sq_fibre_zero_and_nonpos_at_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:41.474762+00:00
 -- url     : https://prove2.me/theorems/596179fc-4285-5b3f-8d5c-0053084f4a79

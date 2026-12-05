@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_18.Thm_GlobalTheory_T_hodgeTateSymbolMatrix_isUnit_det
 -- name    : GlobalTheory.T.hodgeTateSymbolMatrix_isUnit_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:23.699973+00:00
 -- url     : https://prove2.me/theorems/f618e094-c60f-5839-8adb-53761d5a27ed

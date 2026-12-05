@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_db.Thm_GlobalTheory_T_principalLevel_relIndex_liftLevel_eq_card
 -- name    : GlobalTheory.T.principalLevel_relIndex_liftLevel_eq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:23.0616+00:00
 -- url     : https://prove2.me/theorems/81db6320-21f2-5570-bb6c-bd42148cb20e

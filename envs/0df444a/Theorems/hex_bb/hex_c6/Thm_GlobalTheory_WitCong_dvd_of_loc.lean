@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c6.Thm_GlobalTheory_WitCong_dvd_of_loc
 -- name    : GlobalTheory.WitCong.dvd_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:07.879678+00:00
 -- url     : https://prove2.me/theorems/bbc6216b-21ce-578a-884c-a1fd0feb0844

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8d.Thm_GlobalTheory_TrFinite_charpoly_conj_ratEmb
 -- name    : GlobalTheory.TrFinite.charpoly_conj_ratEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:12.408378+00:00
 -- url     : https://prove2.me/theorems/308de543-ed58-5aad-8b6e-efa40d5d01da

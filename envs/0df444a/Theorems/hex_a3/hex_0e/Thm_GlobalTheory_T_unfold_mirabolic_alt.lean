@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0e.Thm_GlobalTheory_T_unfold_mirabolic_alt
 -- name    : GlobalTheory.T.unfold_mirabolic_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:52:08.29416+00:00
 -- url     : https://prove2.me/theorems/a30e00dc-1709-549d-a9de-0a1767618e3f

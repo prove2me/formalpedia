@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e8.Thm_GlobalTheory_TwRing_vals_block
 -- name    : GlobalTheory.TwRing.vals_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:54.455071+00:00
 -- url     : https://prove2.me/theorems/4de8a217-37bf-528c-8522-c784bdee3ae6

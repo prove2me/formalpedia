@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9a.Thm_GlobalTheory_T_fundamental_domain_normalising_constants
 -- name    : GlobalTheory.T.fundamental_domain_normalising_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:42.378513+00:00
 -- url     : https://prove2.me/theorems/1d9a5f08-c6b4-5b7a-85b0-fb8776c6f255

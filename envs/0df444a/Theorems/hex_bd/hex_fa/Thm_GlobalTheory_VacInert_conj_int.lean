@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fa.Thm_GlobalTheory_VacInert_conj_int
 -- name    : GlobalTheory.VacInert.conj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:54.905533+00:00
 -- url     : https://prove2.me/theorems/bdfa3b1d-af4e-5cf5-a877-8e49b6ee3a9f

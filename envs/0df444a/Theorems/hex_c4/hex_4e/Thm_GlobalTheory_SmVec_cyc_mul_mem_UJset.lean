@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4e.Thm_GlobalTheory_SmVec_cyc_mul_mem_UJset
 -- name    : GlobalTheory.SmVec.cyc_mul_mem_UJset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:15.53048+00:00
 -- url     : https://prove2.me/theorems/c44e546b-2296-5096-9103-748b40ba8d9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_16.Thm_GlobalTheory_SplitHomBound_rdA_pairA_tmul
 -- name    : GlobalTheory.SplitHomBound.rdA_pairA_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:00.014118+00:00
 -- url     : https://prove2.me/theorems/dc164b93-81d6-5bf5-b159-2d41cfd5819b

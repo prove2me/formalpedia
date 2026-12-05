@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_58.Thm_GlobalTheory_T_fockSourceGlActionSymmetrised_opposite_signs
 -- name    : GlobalTheory.T.fockSourceGlActionSymmetrised_opposite_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:51.073003+00:00
 -- url     : https://prove2.me/theorems/5b5880d6-13b9-516b-a58c-72a3ca65daa2

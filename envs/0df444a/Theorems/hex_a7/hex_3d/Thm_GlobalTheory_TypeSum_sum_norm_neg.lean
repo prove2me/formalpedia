@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3d.Thm_GlobalTheory_TypeSum_sum_norm_neg
 -- name    : GlobalTheory.TypeSum.sum_norm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:04.181388+00:00
 -- url     : https://prove2.me/theorems/a73d6c0a-67c5-56bd-8975-e368b66b25d6

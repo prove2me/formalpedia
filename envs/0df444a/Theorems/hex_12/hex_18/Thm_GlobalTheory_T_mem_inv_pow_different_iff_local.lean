@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_18.Thm_GlobalTheory_T_mem_inv_pow_different_iff_local
 -- name    : GlobalTheory.T.mem_inv_pow_different_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:21.590227+00:00
 -- url     : https://prove2.me/theorems/1218fedb-29b4-5af4-9bc8-8f387d8745b0

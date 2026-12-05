@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_63.Thm_GlobalTheory_T_breuilKisin_eisenstein_image_teichmuller_pow
 -- name    : GlobalTheory.T.breuilKisin_eisenstein_image_teichmuller_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:33.123399+00:00
 -- url     : https://prove2.me/theorems/3763c78c-ce61-5162-bd88-98c96f3f16ff

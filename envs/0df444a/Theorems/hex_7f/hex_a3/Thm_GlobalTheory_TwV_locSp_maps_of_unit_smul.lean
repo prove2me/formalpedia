@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a3.Thm_GlobalTheory_TwV_locSp_maps_of_unit_smul
 -- name    : GlobalTheory.TwV.locSp_maps_of_unit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:24.943183+00:00
 -- url     : https://prove2.me/theorems/7fa373c6-cc0b-51ab-b113-678fb247a6b9

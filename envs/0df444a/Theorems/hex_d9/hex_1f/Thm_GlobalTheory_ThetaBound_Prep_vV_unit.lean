@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1f.Thm_GlobalTheory_ThetaBound_Prep_vV_unit
 -- name    : GlobalTheory.ThetaBound.Prep.vV_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:49.191265+00:00
 -- url     : https://prove2.me/theorems/d91f5b2c-7387-5158-a172-e185e56f2a91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_53.Thm_GlobalTheory_ClsStable_h_smul_right
 -- name    : GlobalTheory.ClsStable.h_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:47.68442+00:00
 -- url     : https://prove2.me/theorems/b053ee7f-1dce-570d-a710-ff55107a7c73

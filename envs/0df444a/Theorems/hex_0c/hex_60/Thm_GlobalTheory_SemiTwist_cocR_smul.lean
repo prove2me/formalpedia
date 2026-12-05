@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_60.Thm_GlobalTheory_SemiTwist_cocR_smul
 -- name    : GlobalTheory.SemiTwist.cocR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:00.187976+00:00
 -- url     : https://prove2.me/theorems/0c60b9d1-62e0-53d0-a22e-f63b1d4d74e2

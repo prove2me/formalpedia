@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5a.Thm_GlobalTheory_T_qdet_apply_eq_prod_of_gelfVal
 -- name    : GlobalTheory.T.qdet_apply_eq_prod_of_gelfVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:29.973369+00:00
 -- url     : https://prove2.me/theorems/e15ac3de-3834-5477-af49-3ddbf192349c

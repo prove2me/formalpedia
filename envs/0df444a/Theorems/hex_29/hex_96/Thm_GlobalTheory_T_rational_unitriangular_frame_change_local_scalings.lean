@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_96.Thm_GlobalTheory_T_rational_unitriangular_frame_change_local_scalings
 -- name    : GlobalTheory.T.rational_unitriangular_frame_change_local_scalings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:29.640761+00:00
 -- url     : https://prove2.me/theorems/299643dd-3815-5eed-b368-8522357874e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6e.Thm_GlobalTheory_T_lattice_congruence_endomorphism
 -- name    : GlobalTheory.T.lattice_congruence_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:05.113681+00:00
 -- url     : https://prove2.me/theorems/926eb703-859b-562b-9d60-45a38dbbbcf6

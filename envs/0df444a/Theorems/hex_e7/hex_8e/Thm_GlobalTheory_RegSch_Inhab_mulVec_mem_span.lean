@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8e.Thm_GlobalTheory_RegSch_Inhab_mulVec_mem_span
 -- name    : GlobalTheory.RegSch.Inhab.mulVec_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:09.560961+00:00
 -- url     : https://prove2.me/theorems/e78e1227-4484-5a60-b76f-7747f8230134

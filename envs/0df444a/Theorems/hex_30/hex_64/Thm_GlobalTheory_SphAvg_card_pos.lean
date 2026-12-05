@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_64.Thm_GlobalTheory_SphAvg_card_pos
 -- name    : GlobalTheory.SphAvg.card_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:36.976686+00:00
 -- url     : https://prove2.me/theorems/3064d05a-fa66-50f9-bb33-1fa053822880

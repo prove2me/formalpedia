@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_85.Thm_GlobalTheory_WeilVacChar_hecke_mul_inv
 -- name    : GlobalTheory.WeilVacChar.hecke_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:52.978878+00:00
 -- url     : https://prove2.me/theorems/fe85d1d4-89b1-5e44-8282-b3e230b8e3d6

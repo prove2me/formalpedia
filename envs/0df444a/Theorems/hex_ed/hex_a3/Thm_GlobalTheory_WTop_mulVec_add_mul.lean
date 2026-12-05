@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a3.Thm_GlobalTheory_WTop_mulVec_add_mul
 -- name    : GlobalTheory.WTop.mulVec_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:18.107543+00:00
 -- url     : https://prove2.me/theorems/eda3cbf2-052a-51a7-9b63-d5b29aea8d9d

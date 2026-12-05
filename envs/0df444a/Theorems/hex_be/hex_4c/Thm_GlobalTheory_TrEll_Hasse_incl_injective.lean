@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4c.Thm_GlobalTheory_TrEll_Hasse_incl_injective
 -- name    : GlobalTheory.TrEll.Hasse.incl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:34.679038+00:00
 -- url     : https://prove2.me/theorems/be4c6444-3357-5ecf-9d02-f72f622948ce

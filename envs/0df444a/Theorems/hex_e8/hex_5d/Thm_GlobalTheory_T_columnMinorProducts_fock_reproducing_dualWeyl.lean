@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5d.Thm_GlobalTheory_T_columnMinorProducts_fock_reproducing_dualWeyl
 -- name    : GlobalTheory.T.columnMinorProducts_fock_reproducing_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:11.630469+00:00
 -- url     : https://prove2.me/theorems/e85d0cfa-3060-5574-ae25-a76848eb3a73

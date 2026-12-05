@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b5.Thm_GlobalTheory_TowerForm_hO_add_right
 -- name    : GlobalTheory.TowerForm.hO_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:01.631484+00:00
 -- url     : https://prove2.me/theorems/8fb59bb3-340c-5271-bec1-787a04085d8f

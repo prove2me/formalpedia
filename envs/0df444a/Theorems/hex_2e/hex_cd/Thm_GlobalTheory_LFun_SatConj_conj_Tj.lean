@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_cd.Thm_GlobalTheory_LFun_SatConj_conj_Tj
 -- name    : GlobalTheory.LFun.SatConj.conj_Tj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:15:30.649709+00:00
 -- url     : https://prove2.me/theorems/2ecd7d62-1403-5177-9afc-c958f4f8bd56

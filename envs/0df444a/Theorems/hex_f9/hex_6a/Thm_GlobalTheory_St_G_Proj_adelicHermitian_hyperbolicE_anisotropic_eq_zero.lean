@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6a.Thm_GlobalTheory_St_G_Proj_adelicHermitian_hyperbolicE_anisotropic_eq_zero
 -- name    : GlobalTheory.St.G.Proj.adelicHermitian_hyperbolicE_anisotropic_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:40.778947+00:00
 -- url     : https://prove2.me/theorems/f96a7626-7b11-54c2-bce9-1135e5c120c7

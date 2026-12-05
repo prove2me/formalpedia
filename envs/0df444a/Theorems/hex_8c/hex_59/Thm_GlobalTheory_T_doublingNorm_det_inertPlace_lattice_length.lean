@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_GlobalTheory_T_doublingNorm_det_inertPlace_lattice_length
 -- name    : GlobalTheory.T.doublingNorm_det_inertPlace_lattice_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:11.904492+00:00
 -- url     : https://prove2.me/theorems/8c59a37c-14ee-516b-a076-dc53e1653281

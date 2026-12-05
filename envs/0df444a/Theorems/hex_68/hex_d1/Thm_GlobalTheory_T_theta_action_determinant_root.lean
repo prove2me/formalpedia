@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d1.Thm_GlobalTheory_T_theta_action_determinant_root
 -- name    : GlobalTheory.T.theta_action_determinant_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:21:14.221974+00:00
 -- url     : https://prove2.me/theorems/68d1aa71-b6af-5fdf-85bf-2a844e24e6c2

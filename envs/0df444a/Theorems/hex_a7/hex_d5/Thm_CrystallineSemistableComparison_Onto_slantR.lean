@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d5.Thm_CrystallineSemistableComparison_Onto_slantR
 -- name    : CrystallineSemistableComparison.Onto.slantR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:56:46.684288+00:00
 -- url     : https://prove2.me/theorems/a7d52488-01ec-56db-a384-5d8f6711c7ba

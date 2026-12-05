@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_75.Thm_GlobalTheory_UniLevelIndex_card_pairs_lt
 -- name    : GlobalTheory.UniLevelIndex.card_pairs_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:29.620975+00:00
 -- url     : https://prove2.me/theorems/07755dae-1e6e-5648-b244-91faa194401b

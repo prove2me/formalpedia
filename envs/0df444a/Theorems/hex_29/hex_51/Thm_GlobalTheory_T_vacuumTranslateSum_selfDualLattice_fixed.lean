@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_51.Thm_GlobalTheory_T_vacuumTranslateSum_selfDualLattice_fixed
 -- name    : GlobalTheory.T.vacuumTranslateSum_selfDualLattice_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:03.656846+00:00
 -- url     : https://prove2.me/theorems/295174f0-6178-5252-b049-4c18f7060a51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_18.Thm_GlobalTheory_StabUnfold_realUJ_eq
 -- name    : GlobalTheory.StabUnfold.realUJ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:22:30.149623+00:00
 -- url     : https://prove2.me/theorems/911800c8-27da-572b-8f4f-ba2e2771adc6

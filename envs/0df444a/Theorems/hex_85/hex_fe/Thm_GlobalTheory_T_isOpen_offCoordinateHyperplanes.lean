@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fe.Thm_GlobalTheory_T_isOpen_offCoordinateHyperplanes
 -- name    : GlobalTheory.T.isOpen_offCoordinateHyperplanes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:30.276481+00:00
 -- url     : https://prove2.me/theorems/85fe38c5-e136-555a-b0b7-5d8a1e01112d

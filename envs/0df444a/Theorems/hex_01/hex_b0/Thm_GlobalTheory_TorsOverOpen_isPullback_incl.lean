@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b0.Thm_GlobalTheory_TorsOverOpen_isPullback_incl
 -- name    : GlobalTheory.TorsOverOpen.isPullback_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:59.39812+00:00
 -- url     : https://prove2.me/theorems/01b0e6a8-c788-5b67-8426-85da43d5c8c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_53.Thm_GlobalTheory_T_adaptedBases_blockTriangular_of_reducedEtaleFiltration
 -- name    : GlobalTheory.T.adaptedBases_blockTriangular_of_reducedEtaleFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:57.269216+00:00
 -- url     : https://prove2.me/theorems/5a533686-f699-5702-a8ff-437ecc198e1e

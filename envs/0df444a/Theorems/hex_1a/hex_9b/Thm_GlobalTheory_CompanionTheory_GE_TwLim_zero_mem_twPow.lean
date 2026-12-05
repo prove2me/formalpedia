@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9b.Thm_GlobalTheory_CompanionTheory_GE_TwLim_zero_mem_twPow
 -- name    : GlobalTheory.CompanionTheory.GE.TwLim.zero_mem_twPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:03.91079+00:00
 -- url     : https://prove2.me/theorems/1a9b5486-a361-581b-a079-f49654316591

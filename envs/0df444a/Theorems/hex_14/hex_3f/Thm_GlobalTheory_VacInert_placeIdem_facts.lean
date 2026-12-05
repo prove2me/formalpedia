@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3f.Thm_GlobalTheory_VacInert_placeIdem_facts
 -- name    : GlobalTheory.VacInert.placeIdem_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:46.910503+00:00
 -- url     : https://prove2.me/theorems/143f0d52-ceee-5ab5-a259-dd492fbddfd7

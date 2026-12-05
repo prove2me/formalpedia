@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_13.Thm_GlobalTheory_SteepSpan_filt_mono
 -- name    : GlobalTheory.SteepSpan.filt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:56.251238+00:00
 -- url     : https://prove2.me/theorems/ee13f284-8a4c-5cec-83a5-fdc83f2be1e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d1.Thm_GlobalTheory_ThetaTraceBC_snd_comm
 -- name    : GlobalTheory.ThetaTraceBC.snd_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:24.606254+00:00
 -- url     : https://prove2.me/theorems/42d141d9-5d87-5a6a-95fd-fd1b029779f9

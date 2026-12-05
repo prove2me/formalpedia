@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b7.Thm_GlobalTheory_T_exists_image_aN_eq_range_sum
 -- name    : GlobalTheory.T.exists_image_aN_eq_range_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:40:33.222484+00:00
 -- url     : https://prove2.me/theorems/c0b75bf3-b202-5758-af89-858abb6ce91d

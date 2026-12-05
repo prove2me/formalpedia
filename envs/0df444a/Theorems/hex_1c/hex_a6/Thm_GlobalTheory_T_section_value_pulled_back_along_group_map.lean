@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a6.Thm_GlobalTheory_T_section_value_pulled_back_along_group_map
 -- name    : GlobalTheory.T.section_value_pulled_back_along_group_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:10.685584+00:00
 -- url     : https://prove2.me/theorems/1ca64363-c3d5-5bcf-8575-c0435b39d6fe

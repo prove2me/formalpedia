@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_df.Thm_GlobalTheory_HypAdapt_hE_eq
 -- name    : GlobalTheory.HypAdapt.hE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:44.552528+00:00
 -- url     : https://prove2.me/theorems/fedfa86b-bb26-5eaf-b8c1-ecd13879207b

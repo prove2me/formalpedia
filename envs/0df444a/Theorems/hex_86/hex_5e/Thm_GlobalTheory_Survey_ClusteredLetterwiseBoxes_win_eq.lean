@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5e.Thm_GlobalTheory_Survey_ClusteredLetterwiseBoxes_win_eq
 -- name    : GlobalTheory.Survey.ClusteredLetterwiseBoxes.win_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:15.165036+00:00
 -- url     : https://prove2.me/theorems/865e46b3-f496-5bf3-97e2-dc73c13b03ed

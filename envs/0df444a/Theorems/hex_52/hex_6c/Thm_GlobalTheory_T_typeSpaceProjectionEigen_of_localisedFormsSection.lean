@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6c.Thm_GlobalTheory_T_typeSpaceProjectionEigen_of_localisedFormsSection
 -- name    : GlobalTheory.T.typeSpaceProjectionEigen_of_localisedFormsSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:07.392825+00:00
 -- url     : https://prove2.me/theorems/526c0f08-78f0-53cb-9277-6171034a1f72

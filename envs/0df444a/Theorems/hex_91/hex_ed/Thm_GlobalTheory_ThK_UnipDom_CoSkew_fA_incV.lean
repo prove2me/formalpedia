@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ed.Thm_GlobalTheory_ThK_UnipDom_CoSkew_fA_incV
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.fA_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:48.380506+00:00
 -- url     : https://prove2.me/theorems/91edfaa9-3af5-586e-8a55-4c283037cf14

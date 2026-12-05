@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a2.Thm_GlobalTheory_ShortValueLinear_sum_support_eq_constr
 -- name    : GlobalTheory.ShortValueLinear.sum_support_eq_constr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:22.44929+00:00
 -- url     : https://prove2.me/theorems/c4a2bde5-38b6-5ea1-8e8c-155f7045cf01

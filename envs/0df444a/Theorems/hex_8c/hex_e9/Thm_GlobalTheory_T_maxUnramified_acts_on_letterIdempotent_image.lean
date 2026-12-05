@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e9.Thm_GlobalTheory_T_maxUnramified_acts_on_letterIdempotent_image
 -- name    : GlobalTheory.T.maxUnramified_acts_on_letterIdempotent_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:10.892251+00:00
 -- url     : https://prove2.me/theorems/8ce9f395-45ac-5414-9ad6-70addb345cfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_85.Thm_GlobalTheory_KFourier_mono_eq_prod_pow
 -- name    : GlobalTheory.KFourier.mono_eq_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:44:32.541399+00:00
 -- url     : https://prove2.me/theorems/8c852b4a-5d35-522b-ba44-a1a92155c4c1

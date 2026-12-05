@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fb.Thm_GlobalTheory_T_map_invariantDerivationFormalGroupLaw_iterate
 -- name    : GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:55:21.627242+00:00
 -- url     : https://prove2.me/theorems/12fb14ce-5a9a-533a-866f-f0522ef3dc36

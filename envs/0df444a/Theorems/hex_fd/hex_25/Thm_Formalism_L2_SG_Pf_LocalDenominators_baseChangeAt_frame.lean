@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_25.Thm_Formalism_L2_SG_Pf_LocalDenominators_baseChangeAt_frame
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.baseChangeAt_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:03.656724+00:00
 -- url     : https://prove2.me/theorems/fd257ed7-7938-5932-823b-021720db9371

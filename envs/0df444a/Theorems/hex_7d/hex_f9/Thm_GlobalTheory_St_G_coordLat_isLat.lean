@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f9.Thm_GlobalTheory_St_G_coordLat_isLat
 -- name    : GlobalTheory.St.G.coordLat_isLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:18:17.92609+00:00
 -- url     : https://prove2.me/theorems/7df95706-ab95-5512-885e-1604b035e31c

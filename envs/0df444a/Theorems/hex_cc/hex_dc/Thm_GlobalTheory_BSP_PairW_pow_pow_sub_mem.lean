@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dc.Thm_GlobalTheory_BSP_PairW_pow_pow_sub_mem
 -- name    : GlobalTheory.BSP.PairW.pow_pow_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:08.51774+00:00
 -- url     : https://prove2.me/theorems/ccdc7ca2-300e-5a3d-a272-34ccab70012f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_82.Thm_CrystallineSemistableComparison_HT_HomP_smulMor_pull
 -- name    : CrystallineSemistableComparison.HT.HomP.smulMor_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:09.824043+00:00
 -- url     : https://prove2.me/theorems/f382752d-539f-5fe1-915e-6e4190bc07d6

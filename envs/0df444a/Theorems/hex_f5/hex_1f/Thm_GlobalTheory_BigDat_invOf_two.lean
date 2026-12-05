@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1f.Thm_GlobalTheory_BigDat_invOf_two
 -- name    : GlobalTheory.BigDat.invOf_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:49.267472+00:00
 -- url     : https://prove2.me/theorems/f51f5e31-ffdb-52f1-9efd-9b7a3b929141

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fc.Thm_GlobalTheory_T_amplitude_le_mass_secondType_family
 -- name    : GlobalTheory.T.amplitude_le_mass_secondType_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:17:08.433122+00:00
 -- url     : https://prove2.me/theorems/19fca29b-19f4-51f1-9cbf-89380d657256

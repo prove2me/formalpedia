@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f2.Thm_GlobalTheory_TwistGal_twGL_coe
 -- name    : GlobalTheory.TwistGal.twGL_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:17.629605+00:00
 -- url     : https://prove2.me/theorems/4bf2d7c8-3027-5171-85b8-dcc446c3cffe

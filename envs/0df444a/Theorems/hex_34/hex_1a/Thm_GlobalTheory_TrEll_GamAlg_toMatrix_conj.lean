@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1a.Thm_GlobalTheory_TrEll_GamAlg_toMatrix_conj
 -- name    : GlobalTheory.TrEll.GamAlg.toMatrix_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:46.599992+00:00
 -- url     : https://prove2.me/theorems/341a0114-f8ca-52c4-9c42-fd4c682784ac

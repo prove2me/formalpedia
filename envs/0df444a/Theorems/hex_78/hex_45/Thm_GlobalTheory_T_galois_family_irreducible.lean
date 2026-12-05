@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_45.Thm_GlobalTheory_T_galois_family_irreducible
 -- name    : GlobalTheory.T.galois_family_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:12.014692+00:00
 -- url     : https://prove2.me/theorems/78457458-1389-5d0b-8d52-52ff0b6ccede

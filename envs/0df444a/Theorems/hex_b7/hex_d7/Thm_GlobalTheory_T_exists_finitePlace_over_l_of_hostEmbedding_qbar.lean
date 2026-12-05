@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d7.Thm_GlobalTheory_T_exists_finitePlace_over_l_of_hostEmbedding_qbar
 -- name    : GlobalTheory.T.exists_finitePlace_over_l_of_hostEmbedding_qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:50.846801+00:00
 -- url     : https://prove2.me/theorems/b7d77596-7b11-5aca-a8c4-cba0e2b16c62

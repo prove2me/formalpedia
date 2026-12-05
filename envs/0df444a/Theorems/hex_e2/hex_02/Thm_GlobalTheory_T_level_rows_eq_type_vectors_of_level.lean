@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_02.Thm_GlobalTheory_T_level_rows_eq_type_vectors_of_level
 -- name    : GlobalTheory.T.level_rows_eq_type_vectors_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:27.208528+00:00
 -- url     : https://prove2.me/theorems/e202cc87-8fe0-5e8c-a025-66fb7fc4374f

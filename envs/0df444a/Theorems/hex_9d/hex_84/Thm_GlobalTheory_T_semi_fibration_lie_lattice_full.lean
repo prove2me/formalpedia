@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_84.Thm_GlobalTheory_T_semi_fibration_lie_lattice_full
 -- name    : GlobalTheory.T.semi_fibration_lie_lattice_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:07:49.786278+00:00
 -- url     : https://prove2.me/theorems/9d84684d-b297-575c-adc9-28845c458ab4

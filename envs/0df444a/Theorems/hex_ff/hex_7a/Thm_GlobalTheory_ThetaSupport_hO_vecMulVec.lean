@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7a.Thm_GlobalTheory_ThetaSupport_hO_vecMulVec
 -- name    : GlobalTheory.ThetaSupport.hO_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:48.018137+00:00
 -- url     : https://prove2.me/theorems/ff7ac46a-699f-5f79-90a7-dae2476b08ff

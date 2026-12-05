@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ca.Thm_P2M_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_aaD_ne_zero__29e7a20f9912
 -- name    : P2M_Formalism_L2_SG_Pf_NcReal_JX_CovB_CovolumeSpans_aaD_ne_zero__29e7a20f9912
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:01:46.63348+00:00
 -- url     : https://prove2.me/theorems/d4ca9565-a488-5892-9405-d03a7a582874

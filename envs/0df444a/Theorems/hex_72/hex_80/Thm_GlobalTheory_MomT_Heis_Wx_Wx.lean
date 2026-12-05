@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_80.Thm_GlobalTheory_MomT_Heis_Wx_Wx
 -- name    : GlobalTheory.MomT.Heis.Wx_Wx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:27:55.668563+00:00
 -- url     : https://prove2.me/theorems/72806172-6e47-5687-b5eb-629bc1e3e024

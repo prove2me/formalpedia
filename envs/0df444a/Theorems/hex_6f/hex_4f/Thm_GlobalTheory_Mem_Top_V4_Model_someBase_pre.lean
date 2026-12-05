@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4f.Thm_GlobalTheory_Mem_Top_V4_Model_someBase_pre
 -- name    : GlobalTheory.Mem.Top.V4.Model.someBase_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:02.124045+00:00
 -- url     : https://prove2.me/theorems/6f4f06c4-1bae-5676-9120-ab9b6bd2862d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_09.Thm_GlobalTheory_T_placeIdempotent_under_eq_of_lies_over
 -- name    : GlobalTheory.T.placeIdempotent_under_eq_of_lies_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:02.288992+00:00
 -- url     : https://prove2.me/theorems/060986e5-5f5d-5d22-90bc-2d2579304286

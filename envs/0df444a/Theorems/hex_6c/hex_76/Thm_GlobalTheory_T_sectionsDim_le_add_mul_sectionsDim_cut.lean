@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_76.Thm_GlobalTheory_T_sectionsDim_le_add_mul_sectionsDim_cut
 -- name    : GlobalTheory.T.sectionsDim_le_add_mul_sectionsDim_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:35:31.483583+00:00
 -- url     : https://prove2.me/theorems/6c7628b7-04d2-56a2-96be-8a55fa06dd5f

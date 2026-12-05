@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_05.Thm_GlobalTheory_T_term_datum_orbit_unique
 -- name    : GlobalTheory.T.term_datum_orbit_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:43.600761+00:00
 -- url     : https://prove2.me/theorems/2d0599cb-ff22-5b75-bc80-d1955e06c533

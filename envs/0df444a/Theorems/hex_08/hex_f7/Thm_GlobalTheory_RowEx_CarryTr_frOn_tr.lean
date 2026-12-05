@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f7.Thm_GlobalTheory_RowEx_CarryTr_frOn_tr
 -- name    : GlobalTheory.RowEx.CarryTr.frOn_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:38.950724+00:00
 -- url     : https://prove2.me/theorems/08f75755-1f73-50ab-b1b2-c62c0bb2ba4d

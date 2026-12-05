@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d1.Thm_GlobalTheory_Mem_SProv_code_of_over
 -- name    : GlobalTheory.Mem.SProv.code_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:18.37156+00:00
 -- url     : https://prove2.me/theorems/a6d14db4-6174-5933-a816-d7c4fdfcf52d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ce.Thm_GlobalTheory_UnitaryTrick_position_conjTranspose
 -- name    : GlobalTheory.UnitaryTrick.position_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:02.861465+00:00
 -- url     : https://prove2.me/theorems/c6ced60f-0ee8-579a-aa41-234b0acd188c

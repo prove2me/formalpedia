@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_21.Thm_GlobalTheory_Mem_Col2_LevelLaw_ok_reRep
 -- name    : GlobalTheory.Mem.Col2.LevelLaw.ok_reRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:14:13.261184+00:00
 -- url     : https://prove2.me/theorems/70218931-4b88-5977-86e9-62d1768ef902

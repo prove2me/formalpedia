@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f5.Thm_GlobalTheory_TopSteps_ChiOne_cl_mem_hom
 -- name    : GlobalTheory.TopSteps.ChiOne.cl_mem_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:47.396126+00:00
 -- url     : https://prove2.me/theorems/bbf500d5-fbc4-5aa0-aebe-127acfbb3d13

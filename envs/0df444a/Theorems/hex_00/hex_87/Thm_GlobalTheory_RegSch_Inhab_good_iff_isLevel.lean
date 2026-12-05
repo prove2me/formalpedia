@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_87.Thm_GlobalTheory_RegSch_Inhab_good_iff_isLevel
 -- name    : GlobalTheory.RegSch.Inhab.good_iff_isLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:27.169737+00:00
 -- url     : https://prove2.me/theorems/008721a1-8775-568f-ab57-fc9388b94101

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c4.Thm_GlobalTheory_GalLift_BaseDatum_isThPVecOf_empty
 -- name    : GlobalTheory.GalLift.BaseDatum.isThPVecOf_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:51.56546+00:00
 -- url     : https://prove2.me/theorems/22c428d7-ff6c-58ba-9756-5393d645cc1a

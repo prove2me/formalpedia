@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c4.Thm_GlobalTheory_LevelRigid_pairing_act_kill
 -- name    : GlobalTheory.LevelRigid.pairing_act_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:33.262601+00:00
 -- url     : https://prove2.me/theorems/83c4c166-371c-5022-9340-f7c4ff4d7453

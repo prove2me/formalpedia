@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_58.Thm_GlobalTheory_T_placeIdempotent_smul_mem_completedSelfDualLattice
 -- name    : GlobalTheory.T.placeIdempotent_smul_mem_completedSelfDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:55.625476+00:00
 -- url     : https://prove2.me/theorems/5058d59a-f091-5632-96ca-01e7318bc119

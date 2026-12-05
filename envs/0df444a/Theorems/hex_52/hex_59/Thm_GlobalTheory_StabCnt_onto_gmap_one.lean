@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_59.Thm_GlobalTheory_StabCnt_onto_gmap_one
 -- name    : GlobalTheory.StabCnt.onto_gmap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:30.918484+00:00
 -- url     : https://prove2.me/theorems/52597224-e9ba-52bd-85d8-92346088a8a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c3.Thm_GlobalTheory_T_locPair_vacuum_relation_independent
 -- name    : GlobalTheory.T.locPair_vacuum_relation_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:04.561243+00:00
 -- url     : https://prove2.me/theorems/5ec35711-15f6-5ab6-9924-9fdf7a21066e

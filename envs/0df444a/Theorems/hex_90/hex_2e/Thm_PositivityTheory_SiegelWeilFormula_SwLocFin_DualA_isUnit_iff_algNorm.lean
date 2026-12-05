@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2e.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_isUnit_iff_algNorm
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.isUnit_iff_algNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:31.751751+00:00
 -- url     : https://prove2.me/theorems/902ef4dc-9e3f-5a68-9b32-784d3b115248

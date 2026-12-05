@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3d.Thm_GlobalTheory_T_glActionQuadraticRelationModulo_piTensorAtFactor
 -- name    : GlobalTheory.T.glActionQuadraticRelationModulo_piTensorAtFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:33:41.590484+00:00
 -- url     : https://prove2.me/theorems/f43d7f5d-7c9c-5b12-a375-8229ba169511

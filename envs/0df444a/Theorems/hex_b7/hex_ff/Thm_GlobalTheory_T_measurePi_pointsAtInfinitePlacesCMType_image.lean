@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ff.Thm_GlobalTheory_T_measurePi_pointsAtInfinitePlacesCMType_image
 -- name    : GlobalTheory.T.measurePi_pointsAtInfinitePlacesCMType_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:31.151465+00:00
 -- url     : https://prove2.me/theorems/b7ff37ca-82ce-5e2e-86c9-c44550645494

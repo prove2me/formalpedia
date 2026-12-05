@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_df.Thm_GlobalTheory_LocalSpan_symplO_cut
 -- name    : GlobalTheory.LocalSpan.symplO_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:01.374129+00:00
 -- url     : https://prove2.me/theorems/0ddfb9bb-6e66-5c09-a648-bb68ab2243bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_93.Thm_GlobalTheory_CompanionTheory_SiegelArch_cT_conj
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.cT_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:33.262308+00:00
 -- url     : https://prove2.me/theorems/3793ae33-f33e-5f5a-b323-9638941a970e

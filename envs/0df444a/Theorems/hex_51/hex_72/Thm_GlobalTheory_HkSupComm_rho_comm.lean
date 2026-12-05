@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_72.Thm_GlobalTheory_HkSupComm_rho_comm
 -- name    : GlobalTheory.HkSupComm.rho_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:08:03.402698+00:00
 -- url     : https://prove2.me/theorems/51720466-03b0-5c55-8c6b-603b9b4cb77f

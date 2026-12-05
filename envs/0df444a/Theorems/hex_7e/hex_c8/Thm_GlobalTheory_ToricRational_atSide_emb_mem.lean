@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c8.Thm_GlobalTheory_ToricRational_atSide_emb_mem
 -- name    : GlobalTheory.ToricRational.atSide_emb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:32.329602+00:00
 -- url     : https://prove2.me/theorems/7ec8d32f-e074-5e63-b69c-2245caf5a61d

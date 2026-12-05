@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_dd.Thm_GlobalTheory_TwistThetaMean_isoPart_rat
 -- name    : GlobalTheory.TwistThetaMean.isoPart_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:05.492462+00:00
 -- url     : https://prove2.me/theorems/20dd8aef-9614-5bdd-8e77-ecadefe71759

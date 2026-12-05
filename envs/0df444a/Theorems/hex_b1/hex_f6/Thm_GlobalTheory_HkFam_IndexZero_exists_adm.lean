@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f6.Thm_GlobalTheory_HkFam_IndexZero_exists_adm
 -- name    : GlobalTheory.HkFam.IndexZero.exists_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:58.532906+00:00
 -- url     : https://prove2.me/theorems/b1f63b04-9e37-5ef2-9df8-5634d5475bb6

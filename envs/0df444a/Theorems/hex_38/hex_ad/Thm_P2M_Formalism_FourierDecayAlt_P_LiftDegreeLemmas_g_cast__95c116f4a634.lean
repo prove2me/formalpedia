@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ad.Thm_P2M_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_g_cast__95c116f4a634
 -- name    : P2M_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_g_cast__95c116f4a634
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:03.983863+00:00
 -- url     : https://prove2.me/theorems/38adb3e2-18c2-5a00-a6a0-5092513c0113

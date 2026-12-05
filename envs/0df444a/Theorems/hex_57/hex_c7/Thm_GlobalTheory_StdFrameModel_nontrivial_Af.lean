@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c7.Thm_GlobalTheory_StdFrameModel_nontrivial_Af
 -- name    : GlobalTheory.StdFrameModel.nontrivial_Af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:58.287725+00:00
 -- url     : https://prove2.me/theorems/57c70acf-767b-5162-9cf7-6fffde3c2551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_40.Thm_GlobalTheory_TowerForm_cA_incA_sig
 -- name    : GlobalTheory.TowerForm.cA_incA_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:46:00.926579+00:00
 -- url     : https://prove2.me/theorems/4a40a1a6-1f57-53fc-92a5-248029015ead

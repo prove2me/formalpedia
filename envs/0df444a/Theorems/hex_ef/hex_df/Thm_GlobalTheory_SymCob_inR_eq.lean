@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_df.Thm_GlobalTheory_SymCob_inR_eq
 -- name    : GlobalTheory.SymCob.inR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:31:38.641943+00:00
 -- url     : https://prove2.me/theorems/efdf1e08-bd18-5c80-8159-fbe9bd4d0d41

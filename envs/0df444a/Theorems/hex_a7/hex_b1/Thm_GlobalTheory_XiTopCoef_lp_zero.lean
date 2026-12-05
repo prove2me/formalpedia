@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b1.Thm_GlobalTheory_XiTopCoef_lp_zero
 -- name    : GlobalTheory.XiTopCoef.lp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:17.554193+00:00
 -- url     : https://prove2.me/theorems/a7b1d992-d405-5d7f-8f74-af4ddeb6904b

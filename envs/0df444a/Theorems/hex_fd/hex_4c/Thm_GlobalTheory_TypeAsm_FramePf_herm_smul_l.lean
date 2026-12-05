@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4c.Thm_GlobalTheory_TypeAsm_FramePf_herm_smul_l
 -- name    : GlobalTheory.TypeAsm.FramePf.herm_smul_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:57:32.475758+00:00
 -- url     : https://prove2.me/theorems/fd4ce2d7-c4fc-544b-8a2f-2d289fbeff76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fa.Thm_GlobalTheory_AbVarRelDim_exists_relDim
 -- name    : GlobalTheory.AbVarRelDim.exists_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:30.309484+00:00
 -- url     : https://prove2.me/theorems/93fa5e1e-0a1c-5de4-8e3f-22596712f30b

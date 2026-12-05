@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ef.Thm_GlobalTheory_FamilyTieProof_chin1
 -- name    : GlobalTheory.FamilyTieProof.chin1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:06:19.73487+00:00
 -- url     : https://prove2.me/theorems/7bef2312-d874-5af9-bf4f-8e12b608a14f

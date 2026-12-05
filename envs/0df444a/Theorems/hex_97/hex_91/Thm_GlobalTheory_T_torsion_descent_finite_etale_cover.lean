@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_91.Thm_GlobalTheory_T_torsion_descent_finite_etale_cover
 -- name    : GlobalTheory.T.torsion_descent_finite_etale_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:45.218861+00:00
 -- url     : https://prove2.me/theorems/97913dda-4c39-5d2d-9003-23ed93f744c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_77.Thm_Formalism_L2_SG_Pf_FibPart_lam_of_termScal
 -- name    : Formalism.L2.SG.Pf.FibPart.lam_of_termScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:24:12.806184+00:00
 -- url     : https://prove2.me/theorems/2977d514-0716-5d70-8bcd-bd2df6c4580e

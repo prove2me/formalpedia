@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_dd.Thm_GlobalTheory_TopExt_extM_sub_one
 -- name    : GlobalTheory.TopExt.extM_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:58.264374+00:00
 -- url     : https://prove2.me/theorems/beddf305-d7fa-54ec-ab39-069fe247c28a

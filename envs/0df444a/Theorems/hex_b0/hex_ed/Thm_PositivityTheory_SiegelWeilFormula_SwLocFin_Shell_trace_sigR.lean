@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ed.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_trace_sigR
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.trace_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:41.722463+00:00
 -- url     : https://prove2.me/theorems/b0eda285-dc1b-5e42-9220-ae08d335aec6

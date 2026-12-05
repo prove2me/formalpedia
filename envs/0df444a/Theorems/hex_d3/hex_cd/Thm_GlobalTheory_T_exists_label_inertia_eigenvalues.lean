@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cd.Thm_GlobalTheory_T_exists_label_inertia_eigenvalues
 -- name    : GlobalTheory.T.exists_label_inertia_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:33:30.678411+00:00
 -- url     : https://prove2.me/theorems/d3cdc243-c27b-5cef-9da1-8635735bcd9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_01.Thm_GlobalTheory_CompanionTheory_CatPrism_up_bot
 -- name    : GlobalTheory.CompanionTheory.CatPrism.up_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:27.192531+00:00
 -- url     : https://prove2.me/theorems/dc015e8b-636c-543f-82dd-6da7814bd754

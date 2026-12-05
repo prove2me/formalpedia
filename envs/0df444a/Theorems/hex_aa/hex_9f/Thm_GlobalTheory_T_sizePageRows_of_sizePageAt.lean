@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9f.Thm_GlobalTheory_T_sizePageRows_of_sizePageAt
 -- name    : GlobalTheory.T.sizePageRows_of_sizePageAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:23.547486+00:00
 -- url     : https://prove2.me/theorems/aa9fc95b-53f3-5372-abf5-867b09ba9c46

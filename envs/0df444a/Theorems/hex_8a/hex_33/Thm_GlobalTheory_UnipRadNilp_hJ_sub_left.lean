@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_33.Thm_GlobalTheory_UnipRadNilp_hJ_sub_left
 -- name    : GlobalTheory.UnipRadNilp.hJ_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:33.334553+00:00
 -- url     : https://prove2.me/theorems/8a33c945-831c-52d8-bf17-9680423ea45d

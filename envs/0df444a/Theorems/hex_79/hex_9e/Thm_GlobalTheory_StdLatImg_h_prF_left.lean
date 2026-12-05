@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9e.Thm_GlobalTheory_StdLatImg_h_prF_left
 -- name    : GlobalTheory.StdLatImg.h_prF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:06.937655+00:00
 -- url     : https://prove2.me/theorems/799ec219-d778-5dc1-b7df-0b4e2c38ad6e

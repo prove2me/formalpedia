@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_45.Thm_GlobalTheory_T_finite_part_image_generic
 -- name    : GlobalTheory.T.finite_part_image_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:53.243097+00:00
 -- url     : https://prove2.me/theorems/f045d171-b276-5c03-a509-47b417b18cb0

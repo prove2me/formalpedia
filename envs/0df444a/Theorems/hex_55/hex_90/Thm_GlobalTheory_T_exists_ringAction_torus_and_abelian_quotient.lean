@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_90.Thm_GlobalTheory_T_exists_ringAction_torus_and_abelian_quotient
 -- name    : GlobalTheory.T.exists_ringAction_torus_and_abelian_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:35.244237+00:00
 -- url     : https://prove2.me/theorems/55901716-b759-5861-a25f-c90eeeac3bb5

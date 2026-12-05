@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b4.Thm_GlobalTheory_TauFrame_exists_sep_elem
 -- name    : GlobalTheory.TauFrame.exists_sep_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:26.500269+00:00
 -- url     : https://prove2.me/theorems/c1b41b2d-b244-5f86-a927-55c97bee46f6

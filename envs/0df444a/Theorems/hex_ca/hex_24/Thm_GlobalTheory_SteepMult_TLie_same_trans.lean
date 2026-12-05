@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_24.Thm_GlobalTheory_SteepMult_TLie_same_trans
 -- name    : GlobalTheory.SteepMult.TLie.same_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:52.514141+00:00
 -- url     : https://prove2.me/theorems/ca2481e8-ef52-5067-aa89-16ba91e95122

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e7.Thm_GlobalTheory_T_exists_totallyIsotropic_dual_family_in_lattice
 -- name    : GlobalTheory.T.exists_totallyIsotropic_dual_family_in_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:30.563125+00:00
 -- url     : https://prove2.me/theorems/f9e722cf-b7b1-5cde-986d-7ecfe13a2bf6

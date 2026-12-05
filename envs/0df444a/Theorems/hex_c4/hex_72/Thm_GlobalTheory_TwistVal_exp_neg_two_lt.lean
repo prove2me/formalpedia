@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_72.Thm_GlobalTheory_TwistVal_exp_neg_two_lt
 -- name    : GlobalTheory.TwistVal.exp_neg_two_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:47.230427+00:00
 -- url     : https://prove2.me/theorems/c472cbc3-6a62-5d5a-968a-fdcba9f39d93

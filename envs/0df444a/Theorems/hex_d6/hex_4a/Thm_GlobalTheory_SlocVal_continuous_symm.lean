@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4a.Thm_GlobalTheory_SlocVal_continuous_symm
 -- name    : GlobalTheory.SlocVal.continuous_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:13.587941+00:00
 -- url     : https://prove2.me/theorems/d64ace58-120a-5522-90c5-efc2c10bea42

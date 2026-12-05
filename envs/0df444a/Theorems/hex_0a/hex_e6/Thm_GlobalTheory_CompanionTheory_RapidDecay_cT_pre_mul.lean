@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e6.Thm_GlobalTheory_CompanionTheory_RapidDecay_cT_pre_mul
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.cT_pre_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:40.201707+00:00
 -- url     : https://prove2.me/theorems/0ae69583-a160-5739-9b45-cb386d50aa48

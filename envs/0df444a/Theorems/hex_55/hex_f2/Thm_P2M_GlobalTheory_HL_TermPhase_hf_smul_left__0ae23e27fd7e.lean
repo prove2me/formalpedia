@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f2.Thm_P2M_GlobalTheory_HL_TermPhase_hf_smul_left__0ae23e27fd7e
 -- name    : P2M_GlobalTheory_HL_TermPhase_hf_smul_left__0ae23e27fd7e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:43.321633+00:00
 -- url     : https://prove2.me/theorems/55f2874d-9da6-5676-a57e-fe26a8bc24bc

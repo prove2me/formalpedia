@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e9.Thm_GlobalTheory_T_haarMeasure_besselUnitary_eq_pullback_product
 -- name    : GlobalTheory.T.haarMeasure_besselUnitary_eq_pullback_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:44.020699+00:00
 -- url     : https://prove2.me/theorems/86e91ca7-144d-5678-9b01-b716367a3186

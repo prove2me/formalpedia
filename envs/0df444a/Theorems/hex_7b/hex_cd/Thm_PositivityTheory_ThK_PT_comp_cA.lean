@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cd.Thm_PositivityTheory_ThK_PT_comp_cA
 -- name    : PositivityTheory.ThK.PT.comp_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:18:37.504637+00:00
 -- url     : https://prove2.me/theorems/7bcd8e06-049e-56f1-8546-a1ae005ad846

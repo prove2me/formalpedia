@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_82.Thm_GlobalTheory_CompanionTheory_EisJMir_isHt_of_top
 -- name    : GlobalTheory.CompanionTheory.EisJMir.isHt_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:18.433803+00:00
 -- url     : https://prove2.me/theorems/6682436e-2f6b-54ed-91aa-8a7b234d1956

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e6.Thm_GlobalTheory_FrameEq_map_inj
 -- name    : GlobalTheory.FrameEq.map_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:24.73388+00:00
 -- url     : https://prove2.me/theorems/a3e64568-ca9c-51b9-be64-d98a793c91af

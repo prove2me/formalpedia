@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ca.Thm_GlobalTheory_ThK_Dbl_TC_Ker_meas
 -- name    : GlobalTheory.ThK.Dbl.TC.Ker.meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:55.213265+00:00
 -- url     : https://prove2.me/theorems/92ca5a44-fadd-5aee-8307-d3e06da4c23e

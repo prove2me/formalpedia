@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f0.Thm_P2M_GlobalTheory_Mem_R3_LevelsFace_level_ext___7ffcf4296f14
 -- name    : P2M_GlobalTheory_Mem_R3_LevelsFace_level_ext___7ffcf4296f14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:46.873977+00:00
 -- url     : https://prove2.me/theorems/faf0142e-176a-5c69-9ed0-15f17eb013dc

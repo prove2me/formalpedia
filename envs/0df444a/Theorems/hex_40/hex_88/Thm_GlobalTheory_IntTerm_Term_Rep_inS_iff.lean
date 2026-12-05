@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_88.Thm_GlobalTheory_IntTerm_Term_Rep_inS_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.inS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:54.640892+00:00
 -- url     : https://prove2.me/theorems/4088f7a9-5461-5170-b089-61ded91fa415

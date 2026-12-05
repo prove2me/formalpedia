@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f7.Thm_GlobalTheory_T_mem_unipotentRadical_iff_iota_mem_adelicRadical
 -- name    : GlobalTheory.T.mem_unipotentRadical_iff_iota_mem_adelicRadical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:22.224485+00:00
 -- url     : https://prove2.me/theorems/fcf74b54-bd30-55d1-8150-815f96facd5e

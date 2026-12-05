@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d2.Thm_GlobalTheory_T_inertHeckeOperator_sphericalUnit_eq_id
 -- name    : GlobalTheory.T.inertHeckeOperator_sphericalUnit_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:11.719497+00:00
 -- url     : https://prove2.me/theorems/c4d27234-3133-5d85-8452-d8ade5d46cc9

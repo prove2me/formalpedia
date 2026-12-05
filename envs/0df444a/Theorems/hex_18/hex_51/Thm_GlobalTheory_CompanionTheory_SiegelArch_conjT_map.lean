@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_51.Thm_GlobalTheory_CompanionTheory_SiegelArch_conjT_map
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.conjT_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:25.757307+00:00
 -- url     : https://prove2.me/theorems/1851c367-d25f-501f-8eb6-c3a03c697a35

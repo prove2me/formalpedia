@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1f.Thm_GlobalTheory_T_hodgeTateJump_restrict_finite_ext
 -- name    : GlobalTheory.T.hodgeTateJump_restrict_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:37.79899+00:00
 -- url     : https://prove2.me/theorems/5e1f4b35-d4fc-55c4-ab77-00942ae7f8ce

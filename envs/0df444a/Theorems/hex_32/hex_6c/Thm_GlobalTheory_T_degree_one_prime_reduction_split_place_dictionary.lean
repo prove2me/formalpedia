@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6c.Thm_GlobalTheory_T_degree_one_prime_reduction_split_place_dictionary
 -- name    : GlobalTheory.T.degree_one_prime_reduction_split_place_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:18.659668+00:00
 -- url     : https://prove2.me/theorems/326c5809-8a3c-5368-9f24-882dde875701

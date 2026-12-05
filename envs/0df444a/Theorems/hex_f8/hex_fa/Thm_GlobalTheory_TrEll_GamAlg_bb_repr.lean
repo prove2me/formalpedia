@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fa.Thm_GlobalTheory_TrEll_GamAlg_bb_repr
 -- name    : GlobalTheory.TrEll.GamAlg.bb_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:30.497914+00:00
 -- url     : https://prove2.me/theorems/f8fa3167-c414-5785-9563-29bebff26820

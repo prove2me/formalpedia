@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cc.Thm_GlobalTheory_T_torsion_point_line_bundle_unit
 -- name    : GlobalTheory.T.torsion_point_line_bundle_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:51.331787+00:00
 -- url     : https://prove2.me/theorems/aecca647-6210-550f-8296-61472389a164

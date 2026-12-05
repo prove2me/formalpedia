@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9c.Thm_GlobalTheory_T_local_galois_embedding_extension
 -- name    : GlobalTheory.T.local_galois_embedding_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:46.297556+00:00
 -- url     : https://prove2.me/theorems/d49ca204-d7a6-58f5-b81f-ff783320f551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_44.Thm_GlobalTheory_T_box_function_twisted_coinvariant
 -- name    : GlobalTheory.T.box_function_twisted_coinvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:25.550511+00:00
 -- url     : https://prove2.me/theorems/dc4446ce-cbfa-5d99-8e72-f34c04970067

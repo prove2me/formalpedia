@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6f.Thm_GlobalTheory_T_archimedeanUnitaryPoints_equiv_unitaryGroup
 -- name    : GlobalTheory.T.archimedeanUnitaryPoints_equiv_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:54.581243+00:00
 -- url     : https://prove2.me/theorems/2b6f4895-23a9-57cb-a204-9f60e299a0c6

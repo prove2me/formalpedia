@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_11.Thm_P2M_GlobalTheory_Hk3_GramConv_hform_add_right__976fcda1f860
 -- name    : P2M_GlobalTheory_Hk3_GramConv_hform_add_right__976fcda1f860
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:04.163298+00:00
 -- url     : https://prove2.me/theorems/3111c609-1152-59bd-8102-54e03a698a37

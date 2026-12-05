@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_99.Thm_GlobalTheory_TrEll_RealClasses_form_diagonal
 -- name    : GlobalTheory.TrEll.RealClasses.form_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:49.93985+00:00
 -- url     : https://prove2.me/theorems/4a998ac0-d248-5791-8a33-5934c0b8b38c

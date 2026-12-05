@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_25.Thm_GlobalTheory_T_exists_weilRepresentation_vacuum_cosetVectors_grid
 -- name    : GlobalTheory.T.exists_weilRepresentation_vacuum_cosetVectors_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:47.651063+00:00
 -- url     : https://prove2.me/theorems/ec25f86b-fff0-5f2a-94ab-0c2eb2f2e3b3

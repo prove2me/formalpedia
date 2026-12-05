@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c9.Thm_GlobalTheory_TeichImage_dvd_pow_iter
 -- name    : GlobalTheory.TeichImage.dvd_pow_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:34.94658+00:00
 -- url     : https://prove2.me/theorems/f2c977d3-4603-5327-b2f9-7565d852fdf8

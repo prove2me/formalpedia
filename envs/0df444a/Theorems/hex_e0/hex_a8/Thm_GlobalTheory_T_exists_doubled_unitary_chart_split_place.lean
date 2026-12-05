@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_GlobalTheory_T_exists_doubled_unitary_chart_split_place
 -- name    : GlobalTheory.T.exists_doubled_unitary_chart_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:34:56.800559+00:00
 -- url     : https://prove2.me/theorems/e0a8f967-7e28-5191-8513-8a3ff036a600

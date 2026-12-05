@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_59.Thm_P2M_Formalism_L2_GlobalTheoryTheory_Br_rSym_le_N__ba9f46d63ec8
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_Br_rSym_le_N__ba9f46d63ec8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:34.584476+00:00
 -- url     : https://prove2.me/theorems/1f59e75f-b8a5-5f3b-b22a-9bbb53154c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e6.Thm_GlobalTheory_T_coboundary_degree_part_cocycle_mod_ideal
 -- name    : GlobalTheory.T.coboundary_degree_part_cocycle_mod_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:05.581864+00:00
 -- url     : https://prove2.me/theorems/62e69851-7127-55f1-90c5-bd1a32d7b3a0

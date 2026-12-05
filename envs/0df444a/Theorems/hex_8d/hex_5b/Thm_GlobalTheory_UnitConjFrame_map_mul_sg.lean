@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5b.Thm_GlobalTheory_UnitConjFrame_map_mul_sg
 -- name    : GlobalTheory.UnitConjFrame.map_mul_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:38.911187+00:00
 -- url     : https://prove2.me/theorems/8d5b829a-a8fa-592c-89fd-16128c3b78d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_87.Thm_GlobalTheory_T_linearUniformisation_torsionIsomorphism
 -- name    : GlobalTheory.T.linearUniformisation_torsionIsomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:32.886427+00:00
 -- url     : https://prove2.me/theorems/7d8726cc-bba2-58d6-bcf0-dfe639c7f639

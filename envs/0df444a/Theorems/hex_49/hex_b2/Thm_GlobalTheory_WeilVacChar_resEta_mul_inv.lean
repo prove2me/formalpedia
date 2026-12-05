@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b2.Thm_GlobalTheory_WeilVacChar_resEta_mul_inv
 -- name    : GlobalTheory.WeilVacChar.resEta_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:57.084215+00:00
 -- url     : https://prove2.me/theorems/49b2bd63-0fd9-543c-95fb-3eed36900524

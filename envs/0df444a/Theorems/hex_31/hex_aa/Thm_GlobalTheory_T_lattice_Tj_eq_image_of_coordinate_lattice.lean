@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_aa.Thm_GlobalTheory_T_lattice_Tj_eq_image_of_coordinate_lattice
 -- name    : GlobalTheory.T.lattice_Tj_eq_image_of_coordinate_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:15.538514+00:00
 -- url     : https://prove2.me/theorems/31aa790f-c08c-5db2-a915-d31c454c75e4

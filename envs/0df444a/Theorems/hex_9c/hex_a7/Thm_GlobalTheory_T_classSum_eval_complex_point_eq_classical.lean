@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a7.Thm_GlobalTheory_T_classSum_eval_complex_point_eq_classical
 -- name    : GlobalTheory.T.classSum_eval_complex_point_eq_classical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:02.950963+00:00
 -- url     : https://prove2.me/theorems/9ca7a132-6833-5f0f-98af-1404a917fad6

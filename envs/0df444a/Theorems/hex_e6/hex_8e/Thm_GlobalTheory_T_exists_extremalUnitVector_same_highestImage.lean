@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_8e.Thm_GlobalTheory_T_exists_extremalUnitVector_same_highestImage
 -- name    : GlobalTheory.T.exists_extremalUnitVector_same_highestImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:33.037876+00:00
 -- url     : https://prove2.me/theorems/e68e2388-836b-5ae2-a0a5-a403dd582b38

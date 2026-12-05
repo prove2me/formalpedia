@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c1.Thm_GlobalTheory_T_columnMinorProducts_fock_reproducing_identity
 -- name    : GlobalTheory.T.columnMinorProducts_fock_reproducing_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:22.913358+00:00
 -- url     : https://prove2.me/theorems/0ac10834-2c41-5635-a7ef-f40d20249877

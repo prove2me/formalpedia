@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_70.Thm_GlobalTheory_St_G_FrameClose_hform_mulVec_mulVec
 -- name    : GlobalTheory.St.G.FrameClose.hform_mulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:57.258958+00:00
 -- url     : https://prove2.me/theorems/b87013ec-45af-5cba-ac1f-835e149b3690

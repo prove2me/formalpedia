@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b9.Thm_Formalism_L2_SG_Pf_PCountEx_locRealAt_ord
 -- name    : Formalism.L2.SG.Pf.PCountEx.locRealAt_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:10:37.241582+00:00
 -- url     : https://prove2.me/theorems/2eb9ee7d-fa5b-50ba-ae51-4d6367800072

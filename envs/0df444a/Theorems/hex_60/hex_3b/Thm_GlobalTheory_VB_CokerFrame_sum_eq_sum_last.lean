@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3b.Thm_GlobalTheory_VB_CokerFrame_sum_eq_sum_last
 -- name    : GlobalTheory.VB.CokerFrame.sum_eq_sum_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:28.560023+00:00
 -- url     : https://prove2.me/theorems/603b3ee3-6813-5226-8b17-44e34453f31e

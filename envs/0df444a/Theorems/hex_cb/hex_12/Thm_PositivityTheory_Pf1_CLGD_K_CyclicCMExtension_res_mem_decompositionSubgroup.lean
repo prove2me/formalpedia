@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_12.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_res_mem_decompositionSubgroup
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.res_mem_decompositionSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:39.066123+00:00
 -- url     : https://prove2.me/theorems/cb121983-418e-54e9-a257-4740d9d622d6

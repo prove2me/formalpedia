@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_19.Thm_GlobalTheory_TransT_mem_localization_aut
 -- name    : GlobalTheory.TransT.mem_localization_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:13.115192+00:00
 -- url     : https://prove2.me/theorems/d919dde9-c9b1-5c72-8f8a-86391a793c9a

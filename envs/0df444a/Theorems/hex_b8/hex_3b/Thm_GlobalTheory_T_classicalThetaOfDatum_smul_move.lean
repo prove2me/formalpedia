@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3b.Thm_GlobalTheory_T_classicalThetaOfDatum_smul_move
 -- name    : GlobalTheory.T.classicalThetaOfDatum_smul_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:53.227904+00:00
 -- url     : https://prove2.me/theorems/b83bc251-bc0f-5942-af96-3116fcc11695

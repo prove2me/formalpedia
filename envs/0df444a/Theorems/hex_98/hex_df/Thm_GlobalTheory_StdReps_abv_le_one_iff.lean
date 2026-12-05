@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_df.Thm_GlobalTheory_StdReps_abv_le_one_iff
 -- name    : GlobalTheory.StdReps.abv_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:27.713489+00:00
 -- url     : https://prove2.me/theorems/98df74bc-5ab2-5ab3-a190-71692c937ae2

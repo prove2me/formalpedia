@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0c.Thm_Formalism_L2_SG_Pf_PCount_partnerCount_of_iso
 -- name    : Formalism.L2.SG.Pf.PCount.partnerCount_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:51:38.449079+00:00
 -- url     : https://prove2.me/theorems/040c3f81-4a64-5446-9052-8473855df88f

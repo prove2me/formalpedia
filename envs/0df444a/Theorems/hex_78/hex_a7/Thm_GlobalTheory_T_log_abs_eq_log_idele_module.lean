@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a7.Thm_GlobalTheory_T_log_abs_eq_log_idele_module
 -- name    : GlobalTheory.T.log_abs_eq_log_idele_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:05.518523+00:00
 -- url     : https://prove2.me/theorems/78a74950-e5dd-5fb7-864d-0ba24ae9105f

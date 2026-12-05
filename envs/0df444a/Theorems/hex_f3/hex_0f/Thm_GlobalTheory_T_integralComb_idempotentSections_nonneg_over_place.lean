@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0f.Thm_GlobalTheory_T_integralComb_idempotentSections_nonneg_over_place
 -- name    : GlobalTheory.T.integralComb_idempotentSections_nonneg_over_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:47.629622+00:00
 -- url     : https://prove2.me/theorems/f30faa6b-093b-5363-b61a-cbeec2251991

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9e.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_UnitA_compInf_inclR
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.UnitA.compInf_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:00:13.711324+00:00
 -- url     : https://prove2.me/theorems/f89e8709-7483-5fd9-be43-34387911027d

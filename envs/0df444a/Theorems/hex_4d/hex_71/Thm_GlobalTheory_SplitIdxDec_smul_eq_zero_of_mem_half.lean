@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_71.Thm_GlobalTheory_SplitIdxDec_smul_eq_zero_of_mem_half
 -- name    : GlobalTheory.SplitIdxDec.smul_eq_zero_of_mem_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:56.148868+00:00
 -- url     : https://prove2.me/theorems/4d71ea42-2678-5006-be8a-00d56e445867

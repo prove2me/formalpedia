@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_63.Thm_GlobalTheory_St_G_FirstFactorFrame_fst_pair_sum
 -- name    : GlobalTheory.St.G.FirstFactorFrame.fst_pair_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:09.649993+00:00
 -- url     : https://prove2.me/theorems/4c637ff9-2cb4-5fe6-826c-717c82cef994

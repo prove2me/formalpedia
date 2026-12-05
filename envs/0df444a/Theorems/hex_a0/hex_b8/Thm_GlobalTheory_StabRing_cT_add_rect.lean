@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b8.Thm_GlobalTheory_StabRing_cT_add_rect
 -- name    : GlobalTheory.StabRing.cT_add_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:50.721559+00:00
 -- url     : https://prove2.me/theorems/a0b8f785-f237-5ccb-b0f6-45dc11d98594

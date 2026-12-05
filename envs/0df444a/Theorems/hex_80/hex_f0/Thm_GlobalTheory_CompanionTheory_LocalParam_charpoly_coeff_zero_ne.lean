@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f0.Thm_GlobalTheory_CompanionTheory_LocalParam_charpoly_coeff_zero_ne
 -- name    : GlobalTheory.CompanionTheory.LocalParam.charpoly_coeff_zero_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:17.709133+00:00
 -- url     : https://prove2.me/theorems/80f0ce55-d208-51ce-ae16-689be48abd97

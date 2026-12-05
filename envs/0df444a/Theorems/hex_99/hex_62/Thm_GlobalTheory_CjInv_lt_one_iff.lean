@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_62.Thm_GlobalTheory_CjInv_lt_one_iff
 -- name    : GlobalTheory.CjInv.lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:28.547846+00:00
 -- url     : https://prove2.me/theorems/99626dca-00c3-5e1f-8ea5-4e808fc45dc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_54.Thm_GlobalTheory_ThetaLower_norm_dmin
 -- name    : GlobalTheory.ThetaLower.norm_dmin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:37.356189+00:00
 -- url     : https://prove2.me/theorems/6a54e6fa-b97a-52e2-916f-827cd36a2833

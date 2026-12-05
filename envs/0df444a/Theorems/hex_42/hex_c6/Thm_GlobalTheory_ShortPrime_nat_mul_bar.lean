@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c6.Thm_GlobalTheory_ShortPrime_nat_mul_bar
 -- name    : GlobalTheory.ShortPrime.nat_mul_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:07.787702+00:00
 -- url     : https://prove2.me/theorems/42c684a7-87a0-52a0-b1eb-def290be0b41

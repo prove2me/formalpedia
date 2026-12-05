@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4c.Thm_GlobalTheory_ThetaAllChar_heisO_one_mul
 -- name    : GlobalTheory.ThetaAllChar.heisO_one_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:42.5384+00:00
 -- url     : https://prove2.me/theorems/244c7b72-f9dd-5478-9a1a-86d66b40875e

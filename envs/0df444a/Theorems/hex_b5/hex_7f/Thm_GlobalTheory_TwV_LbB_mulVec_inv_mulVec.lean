@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7f.Thm_GlobalTheory_TwV_LbB_mulVec_inv_mulVec
 -- name    : GlobalTheory.TwV.LbB.mulVec_inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:29.256598+00:00
 -- url     : https://prove2.me/theorems/b57fb9db-fa50-5611-b69c-a8284492ae51

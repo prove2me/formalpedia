@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_9f.Thm_GlobalTheory_StdInfChar_isGKSub_map
 -- name    : GlobalTheory.StdInfChar.isGKSub_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:43.648698+00:00
 -- url     : https://prove2.me/theorems/1f9f495a-cdae-5328-88bb-0573850cf4a9

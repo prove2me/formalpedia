@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_53.Thm_GlobalTheory_St_G_MHat_symm_inclE
 -- name    : GlobalTheory.St.G.MHat.symm_inclE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:50.435041+00:00
 -- url     : https://prove2.me/theorems/7c530cc2-1e04-5fd6-902a-e08fc5355dc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7b.Thm_GlobalTheory_ThetaTransform_continuous_finEmbSnd
 -- name    : GlobalTheory.ThetaTransform.continuous_finEmbSnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:29.880288+00:00
 -- url     : https://prove2.me/theorems/667b2f5a-e69d-5a92-8cbe-4cfc0b6ef97e

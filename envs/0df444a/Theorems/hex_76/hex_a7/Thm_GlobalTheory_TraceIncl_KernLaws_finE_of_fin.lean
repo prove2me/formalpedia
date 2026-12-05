@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a7.Thm_GlobalTheory_TraceIncl_KernLaws_finE_of_fin
 -- name    : GlobalTheory.TraceIncl.KernLaws.finE_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:38.115609+00:00
 -- url     : https://prove2.me/theorems/76a7c13d-c8c3-5c0c-8149-faffe003180e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_92.Thm_GlobalTheory_T_lowestWeight_matrixCoefficient_depends_on_weight
 -- name    : GlobalTheory.T.lowestWeight_matrixCoefficient_depends_on_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:39.386232+00:00
 -- url     : https://prove2.me/theorems/2692f95b-cb34-547f-89bf-dc8a75fdf4a7

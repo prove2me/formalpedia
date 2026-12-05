@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_83.Thm_GlobalTheory_TwBridge_PhiProof_plain_coords
 -- name    : GlobalTheory.TwBridge.PhiProof.plain_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:47.966253+00:00
 -- url     : https://prove2.me/theorems/af83bf36-1462-515c-b486-3cf46d56ee09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_03.Thm_PositivityTheory_Mix_Adapt_exists_schwartz_ne
 -- name    : PositivityTheory.Mix.Adapt.exists_schwartz_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:54.764884+00:00
 -- url     : https://prove2.me/theorems/6d03e45c-b442-5caa-a06c-91a5e1768c5d

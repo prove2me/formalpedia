@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d3.Thm_GlobalTheory_CompanionTheory_MirSides_modPow_one_eq
 -- name    : GlobalTheory.CompanionTheory.MirSides.modPow_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:49.178345+00:00
 -- url     : https://prove2.me/theorems/9dd348f1-0c59-5273-802d-da4262b9493c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fc.Thm_GlobalTheory_T_mem_open_nhd_one_of_integral_eq_one_on_finset
 -- name    : GlobalTheory.T.mem_open_nhd_one_of_integral_eq_one_on_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:31.067888+00:00
 -- url     : https://prove2.me/theorems/dbfc0f23-e5c9-5a4a-acdd-2a08385a5bcb

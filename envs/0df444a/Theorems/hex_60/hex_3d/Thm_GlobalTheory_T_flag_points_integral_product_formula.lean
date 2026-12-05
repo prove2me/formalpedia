@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3d.Thm_GlobalTheory_T_flag_points_integral_product_formula
 -- name    : GlobalTheory.T.flag_points_integral_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:08.381696+00:00
 -- url     : https://prove2.me/theorems/603d4012-adce-5073-b8f1-95f33ea80b99

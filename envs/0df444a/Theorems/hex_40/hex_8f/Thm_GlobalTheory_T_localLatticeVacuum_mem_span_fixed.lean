@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8f.Thm_GlobalTheory_T_localLatticeVacuum_mem_span_fixed
 -- name    : GlobalTheory.T.localLatticeVacuum_mem_span_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:08.621668+00:00
 -- url     : https://prove2.me/theorems/408fdd18-dd94-5a6a-b951-8c4e1ee6b6d1

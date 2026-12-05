@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ba.Thm_GlobalTheory_T_dualWeylLattice_subst_increasing_map_stable
 -- name    : GlobalTheory.T.dualWeylLattice_subst_increasing_map_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:03.42918+00:00
 -- url     : https://prove2.me/theorems/4dbaec6a-dffb-5e4b-bf4a-8f110209269e

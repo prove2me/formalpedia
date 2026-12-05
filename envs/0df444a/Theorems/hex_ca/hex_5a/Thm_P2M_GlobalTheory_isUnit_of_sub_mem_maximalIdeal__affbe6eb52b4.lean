@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5a.Thm_P2M_GlobalTheory_isUnit_of_sub_mem_maximalIdeal__affbe6eb52b4
 -- name    : P2M_GlobalTheory_isUnit_of_sub_mem_maximalIdeal__affbe6eb52b4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:53:44.058336+00:00
 -- url     : https://prove2.me/theorems/ca5acec3-5279-5bce-8dfa-f0debee2f7bf

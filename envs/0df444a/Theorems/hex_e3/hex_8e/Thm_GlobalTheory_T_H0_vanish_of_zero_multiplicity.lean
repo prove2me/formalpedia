@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8e.Thm_GlobalTheory_T_H0_vanish_of_zero_multiplicity
 -- name    : GlobalTheory.T.H0_vanish_of_zero_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:05.873539+00:00
 -- url     : https://prove2.me/theorems/e38e4b21-cbd3-54ad-9090-9c2d297a10d6

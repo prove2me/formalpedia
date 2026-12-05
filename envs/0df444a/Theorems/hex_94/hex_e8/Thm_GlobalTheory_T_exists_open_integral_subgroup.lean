@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e8.Thm_GlobalTheory_T_exists_open_integral_subgroup
 -- name    : GlobalTheory.T.exists_open_integral_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:05:26.632011+00:00
 -- url     : https://prove2.me/theorems/94e88a24-5b87-575a-8f41-fe684fab372a

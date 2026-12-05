@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_dc.Thm_GlobalTheory_T_exists_cmSkew_element_unit_at_finitePlace
 -- name    : GlobalTheory.T.exists_cmSkew_element_unit_at_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:58.50365+00:00
 -- url     : https://prove2.me/theorems/0adcaaa2-c72e-5069-99f1-4585b5032de3

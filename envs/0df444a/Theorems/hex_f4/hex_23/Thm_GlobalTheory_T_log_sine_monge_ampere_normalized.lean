@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_23.Thm_GlobalTheory_T_log_sine_monge_ampere_normalized
 -- name    : GlobalTheory.T.log_sine_monge_ampere_normalized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:59.610007+00:00
 -- url     : https://prove2.me/theorems/f4233ed1-8eba-519c-ac9a-e3d1d8a1fa48

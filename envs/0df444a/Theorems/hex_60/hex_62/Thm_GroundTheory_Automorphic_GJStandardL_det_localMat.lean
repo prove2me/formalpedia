@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_62.Thm_GroundTheory_Automorphic_GJStandardL_det_localMat
 -- name    : GroundTheory.Automorphic.GJStandardL.det_localMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:32.76263+00:00
 -- url     : https://prove2.me/theorems/606265fc-3bc8-5570-a240-537d0e840cd8

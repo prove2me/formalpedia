@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7b.Thm_GlobalTheory_RealLift_PolRangePf_exists_at_piInf
 -- name    : GlobalTheory.RealLift.PolRangePf.exists_at_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:48:39.365047+00:00
 -- url     : https://prove2.me/theorems/687b38b0-0ccb-5232-bcaf-3fa328b2a55f

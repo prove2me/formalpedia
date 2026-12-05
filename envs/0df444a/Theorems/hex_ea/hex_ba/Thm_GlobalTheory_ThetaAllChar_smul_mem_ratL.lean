@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ba.Thm_GlobalTheory_ThetaAllChar_smul_mem_ratL
 -- name    : GlobalTheory.ThetaAllChar.smul_mem_ratL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:02:13.828477+00:00
 -- url     : https://prove2.me/theorems/eabad91b-6d4b-512d-bedb-afbd9a5f88a6

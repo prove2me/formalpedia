@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_98.Thm_GlobalTheory_SecLift_integral_four
 -- name    : GlobalTheory.SecLift.integral_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:21.074483+00:00
 -- url     : https://prove2.me/theorems/f098a234-6e4d-5e9d-adc4-378dd1510159

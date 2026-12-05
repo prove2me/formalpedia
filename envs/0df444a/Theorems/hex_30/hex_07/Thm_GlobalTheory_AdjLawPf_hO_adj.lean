@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_07.Thm_GlobalTheory_AdjLawPf_hO_adj
 -- name    : GlobalTheory.AdjLawPf.hO_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:04:59.960927+00:00
 -- url     : https://prove2.me/theorems/3007e240-0558-5f81-bcfe-90b244545294

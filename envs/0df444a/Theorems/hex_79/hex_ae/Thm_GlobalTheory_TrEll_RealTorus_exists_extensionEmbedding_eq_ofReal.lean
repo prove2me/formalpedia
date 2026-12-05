@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ae.Thm_GlobalTheory_TrEll_RealTorus_exists_extensionEmbedding_eq_ofReal
 -- name    : GlobalTheory.TrEll.RealTorus.exists_extensionEmbedding_eq_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:30.47738+00:00
 -- url     : https://prove2.me/theorems/79ae8ca5-74fc-5f6f-8c60-21bc28e4c755

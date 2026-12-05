@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cb.Thm_GlobalTheory_SplitResidue_integral_image
 -- name    : GlobalTheory.SplitResidue.integral_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:18:43.949533+00:00
 -- url     : https://prove2.me/theorems/46cba6d5-7933-5c85-9ed6-4f66f449717a

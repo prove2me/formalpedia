@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_da.Thm_GlobalTheory_T_localised_base_frames_leading_minor_eq
 -- name    : GlobalTheory.T.localised_base_frames_leading_minor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:24.095411+00:00
 -- url     : https://prove2.me/theorems/8edaca6d-2d4b-5eb7-8ef2-1db16c498fed

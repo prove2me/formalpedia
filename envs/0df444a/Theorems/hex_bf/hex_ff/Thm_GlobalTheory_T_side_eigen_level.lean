@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ff.Thm_GlobalTheory_T_side_eigen_level
 -- name    : GlobalTheory.T.side_eigen_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:11.078196+00:00
 -- url     : https://prove2.me/theorems/bfff69a9-0986-5186-945b-f9d12b5762f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8a.Thm_GlobalTheory_CapFrame_qdet_frame_mem_adjoin
 -- name    : GlobalTheory.CapFrame.qdet_frame_mem_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:26.895748+00:00
 -- url     : https://prove2.me/theorems/e98aa087-48cc-578a-8232-767fb9d2578c

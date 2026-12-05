@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_47.Thm_P2M_GlobalTheory_MomT_CosetBar_lamC_zero__5337de9a808b
 -- name    : P2M_GlobalTheory_MomT_CosetBar_lamC_zero__5337de9a808b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:33.802654+00:00
 -- url     : https://prove2.me/theorems/a3471965-d626-552e-942b-c5b2ef3dac94

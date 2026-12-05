@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ac.Thm_P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_gramR_mem__7aefb35ac2b8
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_gramR_mem__7aefb35ac2b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:12.400613+00:00
 -- url     : https://prove2.me/theorems/b2acd227-e638-5d76-a98a-d16dcec63f47

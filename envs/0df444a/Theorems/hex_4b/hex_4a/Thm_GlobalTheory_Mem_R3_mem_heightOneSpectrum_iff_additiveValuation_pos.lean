@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4a.Thm_GlobalTheory_Mem_R3_mem_heightOneSpectrum_iff_additiveValuation_pos
 -- name    : GlobalTheory.Mem.R3.mem_heightOneSpectrum_iff_additiveValuation_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:10.143567+00:00
 -- url     : https://prove2.me/theorems/4b4af71f-ccb5-5fe3-aeb2-f6e2e0fdec19

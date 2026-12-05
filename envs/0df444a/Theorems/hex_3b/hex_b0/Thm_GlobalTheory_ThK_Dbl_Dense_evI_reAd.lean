@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b0.Thm_GlobalTheory_ThK_Dbl_Dense_evI_reAd
 -- name    : GlobalTheory.ThK.Dbl.Dense.evI_reAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:04.930935+00:00
 -- url     : https://prove2.me/theorems/3bb028b9-22f3-55a6-ae88-48e1f3fbbb63

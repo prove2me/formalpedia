@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b9.Thm_CrystallineSemistableComparison_HT_Mul_pow_zero_smul
 -- name    : CrystallineSemistableComparison.HT.Mul.pow_zero_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:44.961917+00:00
 -- url     : https://prove2.me/theorems/40b9393a-2e38-5af5-9412-4327ae194b59

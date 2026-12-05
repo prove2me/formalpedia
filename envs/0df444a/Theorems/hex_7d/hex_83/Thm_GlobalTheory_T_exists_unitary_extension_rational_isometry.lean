@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_83.Thm_GlobalTheory_T_exists_unitary_extension_rational_isometry
 -- name    : GlobalTheory.T.exists_unitary_extension_rational_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:31:48.763001+00:00
 -- url     : https://prove2.me/theorems/7d832ec4-c11c-556b-bbba-3a1fec1f0695

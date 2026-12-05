@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_87.Thm_GlobalTheory_T_doubledVacuumLatticeStabilizer_bigCell_factorization
 -- name    : GlobalTheory.T.doubledVacuumLatticeStabilizer_bigCell_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:21.429667+00:00
 -- url     : https://prove2.me/theorems/8287c15d-4493-5369-bd0c-9387bfd5e7fa

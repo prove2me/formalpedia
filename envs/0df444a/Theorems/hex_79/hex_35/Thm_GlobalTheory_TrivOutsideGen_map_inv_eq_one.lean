@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_35.Thm_GlobalTheory_TrivOutsideGen_map_inv_eq_one
 -- name    : GlobalTheory.TrivOutsideGen.map_inv_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:19.773316+00:00
 -- url     : https://prove2.me/theorems/79351e5e-09d3-5ab1-a65b-008b7fa83387

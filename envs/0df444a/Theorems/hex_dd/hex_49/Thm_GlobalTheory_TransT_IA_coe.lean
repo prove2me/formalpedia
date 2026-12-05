@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_49.Thm_GlobalTheory_TransT_IA_coe
 -- name    : GlobalTheory.TransT.IA_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:32:19.108463+00:00
 -- url     : https://prove2.me/theorems/dd49bfb5-5e5c-5878-8bbe-54321b8ca1e2

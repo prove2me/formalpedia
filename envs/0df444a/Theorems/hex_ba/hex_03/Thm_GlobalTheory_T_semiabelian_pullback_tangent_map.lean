@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_03.Thm_GlobalTheory_T_semiabelian_pullback_tangent_map
 -- name    : GlobalTheory.T.semiabelian_pullback_tangent_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:11.451186+00:00
 -- url     : https://prove2.me/theorems/ba034519-2c19-5e8a-882b-f9ace32cebb6

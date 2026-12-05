@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b0.Thm_GlobalTheory_DownLift_HypAvg_exists_blockGL
 -- name    : GlobalTheory.DownLift.HypAvg.exists_blockGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:06.082489+00:00
 -- url     : https://prove2.me/theorems/43b027d1-9bd1-5d0c-b3c4-cbbf84f83936

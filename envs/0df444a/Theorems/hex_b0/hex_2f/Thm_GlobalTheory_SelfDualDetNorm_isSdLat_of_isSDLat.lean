@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2f.Thm_GlobalTheory_SelfDualDetNorm_isSdLat_of_isSDLat
 -- name    : GlobalTheory.SelfDualDetNorm.isSdLat_of_isSDLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:07.040319+00:00
 -- url     : https://prove2.me/theorems/b02f2080-3e6f-5c35-a2dc-b5ed7affa13d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_84.Thm_P2M_GlobalTheory_HL_TermOrbit_ut_N__e22ce8bbc84d
 -- name    : P2M_GlobalTheory_HL_TermOrbit_ut_N__e22ce8bbc84d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:54.318181+00:00
 -- url     : https://prove2.me/theorems/aa84b814-b03d-5cec-bb0a-5cd5ad9d2733

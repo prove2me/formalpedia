@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_af.Thm_GlobalTheory_StepVec_redRel_of_isRedMap
 -- name    : GlobalTheory.StepVec.redRel_of_isRedMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:00.42067+00:00
 -- url     : https://prove2.me/theorems/07affc93-eae9-58ae-b1ee-6e9c11ba144c

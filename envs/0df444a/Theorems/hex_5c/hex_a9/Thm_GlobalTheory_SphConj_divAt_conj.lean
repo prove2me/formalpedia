@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a9.Thm_GlobalTheory_SphConj_divAt_conj
 -- name    : GlobalTheory.SphConj.divAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:59:18.225327+00:00
 -- url     : https://prove2.me/theorems/5ca99eda-bebe-51d9-8c4f-695a35c20016

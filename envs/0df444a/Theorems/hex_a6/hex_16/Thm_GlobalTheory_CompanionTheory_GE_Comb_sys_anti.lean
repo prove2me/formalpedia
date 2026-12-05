@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_16.Thm_GlobalTheory_CompanionTheory_GE_Comb_sys_anti
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.sys_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:01:44.811113+00:00
 -- url     : https://prove2.me/theorems/a6163938-1abe-537a-8df8-ad985d0bdebd

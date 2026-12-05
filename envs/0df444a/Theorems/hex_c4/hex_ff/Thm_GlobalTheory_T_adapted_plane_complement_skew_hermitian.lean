@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ff.Thm_GlobalTheory_T_adapted_plane_complement_skew_hermitian
 -- name    : GlobalTheory.T.adapted_plane_complement_skew_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:18.032472+00:00
 -- url     : https://prove2.me/theorems/c4ff7756-3996-5ffa-9dad-8fd8f5f47da3

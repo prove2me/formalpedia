@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e9.Thm_GlobalTheory_WinLift_Top_c_nilF
 -- name    : GlobalTheory.WinLift.Top.c_nilF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:35.3359+00:00
 -- url     : https://prove2.me/theorems/4be91832-c600-5f46-be37-28919ff6921f

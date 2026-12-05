@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ef.Thm_GroundTheory_Global_IdeleClassLimit_fixingSubgroup_layerField
 -- name    : GroundTheory.Global.IdeleClassLimit.fixingSubgroup_layerField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:22.505327+00:00
 -- url     : https://prove2.me/theorems/18ef73de-2577-54f7-984f-b9bcfca04159

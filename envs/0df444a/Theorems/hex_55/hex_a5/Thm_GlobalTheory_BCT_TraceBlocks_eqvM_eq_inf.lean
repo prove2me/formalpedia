@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a5.Thm_GlobalTheory_BCT_TraceBlocks_eqvM_eq_inf
 -- name    : GlobalTheory.BCT.TraceBlocks.eqvM_eq_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:02.572738+00:00
 -- url     : https://prove2.me/theorems/55a5639c-4ee6-5481-9c4b-3a7be642c177

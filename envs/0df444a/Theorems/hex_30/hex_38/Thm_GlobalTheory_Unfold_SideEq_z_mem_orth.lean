@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_38.Thm_GlobalTheory_Unfold_SideEq_z_mem_orth
 -- name    : GlobalTheory.Unfold.SideEq.z_mem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:03.824864+00:00
 -- url     : https://prove2.me/theorems/30389c42-7a81-5bb1-b7c5-f1b9f0113107

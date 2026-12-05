@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4c.Thm_GlobalTheory_T_sphericalHecke_scalarLabel_comp_eq_shiftDown_split
 -- name    : GlobalTheory.T.sphericalHecke_scalarLabel_comp_eq_shiftDown_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:14.590128+00:00
 -- url     : https://prove2.me/theorems/544c3cf5-5262-5962-9176-517a576e045e

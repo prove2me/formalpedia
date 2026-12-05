@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5e.Thm_GlobalTheory_T_selfDual_lattice_eq_unitary_mul_integralGL
 -- name    : GlobalTheory.T.selfDual_lattice_eq_unitary_mul_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:22.417537+00:00
 -- url     : https://prove2.me/theorems/665e14fc-ced0-52c1-a08c-a3f8b276721c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2b.Thm_GlobalTheory_St_G_FunFix_nsmul_mem_loc
 -- name    : GlobalTheory.St.G.FunFix.nsmul_mem_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:17:17.386583+00:00
 -- url     : https://prove2.me/theorems/e82be25b-0d77-5753-8873-0318b73c1afd

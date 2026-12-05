@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_30.Thm_GlobalTheory_AcrisPow_eventually_lt_two_pow
 -- name    : GlobalTheory.AcrisPow.eventually_lt_two_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:06:22.856698+00:00
 -- url     : https://prove2.me/theorems/04307560-54e6-52d0-8989-22cc461bcd98

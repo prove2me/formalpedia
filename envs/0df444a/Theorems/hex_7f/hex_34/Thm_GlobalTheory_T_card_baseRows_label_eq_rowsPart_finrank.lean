@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_GlobalTheory_T_card_baseRows_label_eq_rowsPart_finrank
 -- name    : GlobalTheory.T.card_baseRows_label_eq_rowsPart_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:34.847828+00:00
 -- url     : https://prove2.me/theorems/7f3472f4-0b7d-5eef-ac92-879c78014b04

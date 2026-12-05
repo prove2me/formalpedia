@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_96.Thm_GlobalTheory_Shares_sumParts_smul
 -- name    : GlobalTheory.Shares.sumParts_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:34.177392+00:00
 -- url     : https://prove2.me/theorems/bc96ae02-852e-5afd-be64-723e44be838e

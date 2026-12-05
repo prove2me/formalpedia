@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6a.Thm_GlobalTheory_T_flag_analytic_dimension_count
 -- name    : GlobalTheory.T.flag_analytic_dimension_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:25.868239+00:00
 -- url     : https://prove2.me/theorems/146a9836-d105-5335-9084-40770a7f1afc

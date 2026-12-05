@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3e.Thm_GlobalTheory_TopPair_grid_s_lt_gap
 -- name    : GlobalTheory.TopPair.grid_s_lt_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:37.965611+00:00
 -- url     : https://prove2.me/theorems/063e6a73-ed7a-580f-90c1-bd902b7aaeb7

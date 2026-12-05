@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_56.Thm_PositivityTheory_ThKG_Loc_Cone_Id_idealVal_inv
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.idealVal_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:28:19.561221+00:00
 -- url     : https://prove2.me/theorems/0756ac32-884b-443f-9c61-d130634495cb

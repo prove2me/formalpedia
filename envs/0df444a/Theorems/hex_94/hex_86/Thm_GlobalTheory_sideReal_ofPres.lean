@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_86.Thm_GlobalTheory_sideReal_ofPres
 -- name    : GlobalTheory.sideReal_ofPres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:28.212192+00:00
 -- url     : https://prove2.me/theorems/94868c9a-18d2-5f0d-8bf2-10cb7a98075b

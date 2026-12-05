@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_84.Thm_GlobalTheory_TiedUnif_equiv_smul
 -- name    : GlobalTheory.TiedUnif.equiv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:12.548787+00:00
 -- url     : https://prove2.me/theorems/ca847286-94a1-587b-9d45-a442276bf10b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bf.Thm_GlobalTheory_T_kernel_eigenfunction_bound
 -- name    : GlobalTheory.T.kernel_eigenfunction_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:33.712484+00:00
 -- url     : https://prove2.me/theorems/7bbfdf18-8d7f-5be2-843d-eed993f9439a

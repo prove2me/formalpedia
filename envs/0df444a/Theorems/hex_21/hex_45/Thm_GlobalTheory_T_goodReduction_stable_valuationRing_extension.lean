@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_45.Thm_GlobalTheory_T_goodReduction_stable_valuationRing_extension
 -- name    : GlobalTheory.T.goodReduction_stable_valuationRing_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:47.199638+00:00
 -- url     : https://prove2.me/theorems/2145d87a-4c54-5e02-ac18-c21de5ec3837

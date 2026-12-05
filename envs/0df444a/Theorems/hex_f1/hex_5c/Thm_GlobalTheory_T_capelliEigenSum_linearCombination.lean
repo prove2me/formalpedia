@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5c.Thm_GlobalTheory_T_capelliEigenSum_linearCombination
 -- name    : GlobalTheory.T.capelliEigenSum_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:27:41.858999+00:00
 -- url     : https://prove2.me/theorems/f15c759e-f8b4-5095-876b-6e5d71841d48

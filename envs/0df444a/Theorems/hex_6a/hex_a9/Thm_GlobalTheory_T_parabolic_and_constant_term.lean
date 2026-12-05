@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a9.Thm_GlobalTheory_T_parabolic_and_constant_term
 -- name    : GlobalTheory.T.parabolic_and_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:42:07.118242+00:00
 -- url     : https://prove2.me/theorems/6aa90cac-209d-51a8-90de-110fea2acb24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5d.Thm_GlobalTheory_CompanionTheory_HCRep_smL_injective
 -- name    : GlobalTheory.CompanionTheory.HCRep.smL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:53.665854+00:00
 -- url     : https://prove2.me/theorems/c55d7c5f-85c6-5cef-be01-47fcc833e4d2

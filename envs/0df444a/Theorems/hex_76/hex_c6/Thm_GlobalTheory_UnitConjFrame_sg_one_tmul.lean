@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c6.Thm_GlobalTheory_UnitConjFrame_sg_one_tmul
 -- name    : GlobalTheory.UnitConjFrame.sg_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:34.924925+00:00
 -- url     : https://prove2.me/theorems/76c6fa03-da2e-5f36-9928-535447981a9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3f.Thm_GlobalTheory_Mem_Col2_TC_ChartBase_hform_one
 -- name    : GlobalTheory.Mem.Col2.TC.ChartBase.hform_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:18.644306+00:00
 -- url     : https://prove2.me/theorems/523f7697-7a18-56de-9b86-8b03baa429ac

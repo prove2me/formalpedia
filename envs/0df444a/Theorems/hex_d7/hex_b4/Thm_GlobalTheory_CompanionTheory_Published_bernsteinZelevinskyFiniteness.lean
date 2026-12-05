@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b4.Thm_GlobalTheory_CompanionTheory_Published_bernsteinZelevinskyFiniteness
 -- name    : GlobalTheory.CompanionTheory.Published.bernsteinZelevinskyFiniteness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:20:47.315807+00:00
 -- url     : https://prove2.me/theorems/d7b493d6-61ab-5edf-8e47-3bb9462295a4

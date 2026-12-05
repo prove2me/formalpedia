@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_78.Thm_P2M_GlobalTheory_Hk3_GramConv_hform_int__62e3a56c17ec
 -- name    : P2M_GlobalTheory_Hk3_GramConv_hform_int__62e3a56c17ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:04.401266+00:00
 -- url     : https://prove2.me/theorems/8078214f-91bc-5f7d-9178-3d2a00dcd3b5

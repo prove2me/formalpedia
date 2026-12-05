@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0e.Thm_P2M_GlobalTheory_GaussCancel_untilt_zero__126bf464ec64
 -- name    : P2M_GlobalTheory_GaussCancel_untilt_zero__126bf464ec64
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:44.445801+00:00
 -- url     : https://prove2.me/theorems/360e56f8-59b7-59d7-984a-fa59de755669

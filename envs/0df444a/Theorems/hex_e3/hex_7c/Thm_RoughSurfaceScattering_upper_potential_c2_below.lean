@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7c.Thm_RoughSurfaceScattering_upper_potential_c2_below
 -- name    : RoughSurfaceScattering.upper_potential_c2_below
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T17:05:26.012048+00:00
 -- url     : https://prove2.me/theorems/e37c1d7c-8e1c-561d-9a8a-38cb3a2e2754

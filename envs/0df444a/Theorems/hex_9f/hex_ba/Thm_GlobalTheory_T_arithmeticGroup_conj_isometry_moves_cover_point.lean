@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ba.Thm_GlobalTheory_T_arithmeticGroup_conj_isometry_moves_cover_point
 -- name    : GlobalTheory.T.arithmeticGroup_conj_isometry_moves_cover_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:38.004433+00:00
 -- url     : https://prove2.me/theorems/9fba1221-6826-51fe-b5ba-8ab04e673a18

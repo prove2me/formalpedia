@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_67.Thm_P2M_GlobalTheory_ArcQ_FrAgree_fam_B_two_6e8b0af7609e
 -- name    : P2M_GlobalTheory_ArcQ_FrAgree_fam_B_two_6e8b0af7609e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:41.594207+00:00
 -- url     : https://prove2.me/theorems/a567684b-9a5e-562d-a774-32e84ddfa9d7

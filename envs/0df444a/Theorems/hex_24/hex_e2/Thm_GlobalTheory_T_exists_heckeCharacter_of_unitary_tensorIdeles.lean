@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e2.Thm_GlobalTheory_T_exists_heckeCharacter_of_unitary_tensorIdeles
 -- name    : GlobalTheory.T.exists_heckeCharacter_of_unitary_tensorIdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:52.701679+00:00
 -- url     : https://prove2.me/theorems/24e2ae9f-81f8-5e56-86fc-443cbb1f2413

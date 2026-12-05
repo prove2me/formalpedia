@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ef.Thm_GlobalTheory_T_equivalence_complementUnitaryOrbit_localInnerDatum_at_place
 -- name    : GlobalTheory.T.equivalence_complementUnitaryOrbit_localInnerDatum_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:12.436034+00:00
 -- url     : https://prove2.me/theorems/52ef86a4-130c-5805-a12b-c12f2800748e

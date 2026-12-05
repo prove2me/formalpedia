@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c5.Thm_GlobalTheory_T_ringAction_finite_etale_abelianVariety_charZero
 -- name    : GlobalTheory.T.ringAction_finite_etale_abelianVariety_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:11.159357+00:00
 -- url     : https://prove2.me/theorems/50c5edff-b1ac-58a6-a58d-0ad8ce354e97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4c.Thm_P2M_GlobalTheory_CompanionTheory_GE_UV_ker__comp_09fcc214da63
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_UV_ker__comp_09fcc214da63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:38.132982+00:00
 -- url     : https://prove2.me/theorems/3e4ce88a-0ba1-5c05-912e-d180c34edaac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d3.Thm_GroundTheory_Automorphic_GJStandardL_localComp_prodEquiv_symm
 -- name    : GroundTheory.Automorphic.GJStandardL.localComp_prodEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:15.444874+00:00
 -- url     : https://prove2.me/theorems/bad362b8-43a4-50e5-a5ad-3792a88afea8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ea.Thm_GlobalTheory_St_G_ColLevel_span_ind
 -- name    : GlobalTheory.St.G.ColLevel.span_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:36.256472+00:00
 -- url     : https://prove2.me/theorems/d0ea22ae-bcff-5d0f-b203-4e7480c74b7e

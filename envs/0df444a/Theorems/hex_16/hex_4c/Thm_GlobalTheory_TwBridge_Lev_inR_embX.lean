@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4c.Thm_GlobalTheory_TwBridge_Lev_inR_embX
 -- name    : GlobalTheory.TwBridge.Lev.inR_embX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:27.400519+00:00
 -- url     : https://prove2.me/theorems/164ca181-1b13-5603-a97b-66d4dcbc95e4

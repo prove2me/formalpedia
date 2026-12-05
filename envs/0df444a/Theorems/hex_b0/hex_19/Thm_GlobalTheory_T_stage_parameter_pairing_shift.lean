@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_19.Thm_GlobalTheory_T_stage_parameter_pairing_shift
 -- name    : GlobalTheory.T.stage_parameter_pairing_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:18.38938+00:00
 -- url     : https://prove2.me/theorems/b01907e5-4da7-5b6b-8db7-806377f23255

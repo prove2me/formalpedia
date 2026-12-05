@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_40.Thm_GlobalTheory_UnitaryTrick_sum_det_updateCol
 -- name    : GlobalTheory.UnitaryTrick.sum_det_updateCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:57.402291+00:00
 -- url     : https://prove2.me/theorems/68406e47-b9c7-5c74-ba56-72f09483273b

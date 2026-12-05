@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_49.Thm_GlobalTheory_derivation_iterate_leibniz
 -- name    : GlobalTheory.derivation_iterate_leibniz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.168909+00:00
 -- url     : https://prove2.me/theorems/ce497256-da52-5845-8b50-f3d9d3342bf3

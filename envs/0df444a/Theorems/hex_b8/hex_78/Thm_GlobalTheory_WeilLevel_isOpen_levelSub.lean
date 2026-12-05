@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_78.Thm_GlobalTheory_WeilLevel_isOpen_levelSub
 -- name    : GlobalTheory.WeilLevel.isOpen_levelSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:09.077052+00:00
 -- url     : https://prove2.me/theorems/b878e14b-6fd6-5637-949a-0a30d54be4cc

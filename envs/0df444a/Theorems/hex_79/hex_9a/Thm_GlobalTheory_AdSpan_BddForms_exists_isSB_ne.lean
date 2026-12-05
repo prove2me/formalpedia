@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9a.Thm_GlobalTheory_AdSpan_BddForms_exists_isSB_ne
 -- name    : GlobalTheory.AdSpan.BddForms.exists_isSB_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:22.509213+00:00
 -- url     : https://prove2.me/theorems/799adf12-09cd-5dc0-a823-3059a2753948

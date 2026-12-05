@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_91.Thm_GlobalTheory_HeightCounting_FitRho_isRepOf_cast
 -- name    : GlobalTheory.HeightCounting.FitRho.isRepOf_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:10:29.947288+00:00
 -- url     : https://prove2.me/theorems/1d91dd17-3af7-5e6c-a9a1-745703170e4f

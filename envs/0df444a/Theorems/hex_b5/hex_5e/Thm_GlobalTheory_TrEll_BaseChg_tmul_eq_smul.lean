@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5e.Thm_GlobalTheory_TrEll_BaseChg_tmul_eq_smul
 -- name    : GlobalTheory.TrEll.BaseChg.tmul_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:08.309879+00:00
 -- url     : https://prove2.me/theorems/b55e0b9e-5dfe-5e0d-b691-ef3ae2257a33

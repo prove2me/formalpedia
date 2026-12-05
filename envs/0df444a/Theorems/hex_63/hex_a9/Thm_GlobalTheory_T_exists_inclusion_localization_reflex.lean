@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a9.Thm_GlobalTheory_T_exists_inclusion_localization_reflex
 -- name    : GlobalTheory.T.exists_inclusion_localization_reflex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:15.322489+00:00
 -- url     : https://prove2.me/theorems/63a94963-3f3d-5430-83fe-70832d5e327b

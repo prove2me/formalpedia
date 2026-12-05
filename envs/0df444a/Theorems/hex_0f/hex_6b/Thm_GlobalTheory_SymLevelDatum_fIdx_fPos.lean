@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6b.Thm_GlobalTheory_SymLevelDatum_fIdx_fPos
 -- name    : GlobalTheory.SymLevelDatum.fIdx_fPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:46.467143+00:00
 -- url     : https://prove2.me/theorems/0f6bfbf7-5f16-5f1c-b761-b82ac8752ef8

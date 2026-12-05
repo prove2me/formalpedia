@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2a.Thm_GlobalTheory_T_bi_invariant_test_function_sum
 -- name    : GlobalTheory.T.bi_invariant_test_function_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:13.502808+00:00
 -- url     : https://prove2.me/theorems/0e2a594c-8ef4-559b-94ad-ebc8db808a24

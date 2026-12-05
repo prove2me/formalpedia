@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_08.Thm_GlobalTheory_SigmaAdd_subst_inv
 -- name    : GlobalTheory.SigmaAdd.subst_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:12.536922+00:00
 -- url     : https://prove2.me/theorems/9b089b10-3570-5031-b42a-cf2422b8679b

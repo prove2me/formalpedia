@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ce.Thm_GlobalTheory_T_local_flag_scaled_frame_eq_baseChange_flag
 -- name    : GlobalTheory.T.local_flag_scaled_frame_eq_baseChange_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:53.565681+00:00
 -- url     : https://prove2.me/theorems/09ce680e-c738-5275-8794-e726e5bffda7

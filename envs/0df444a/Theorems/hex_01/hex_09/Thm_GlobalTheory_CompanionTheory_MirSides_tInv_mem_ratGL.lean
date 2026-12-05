@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_09.Thm_GlobalTheory_CompanionTheory_MirSides_tInv_mem_ratGL
 -- name    : GlobalTheory.CompanionTheory.MirSides.tInv_mem_ratGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:05.802596+00:00
 -- url     : https://prove2.me/theorems/0109cb5c-a826-54df-82f0-3d88b12d7784

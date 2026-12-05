@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d8.Thm_GlobalTheory_SiegelSet_ConeConv_lintegral_Ici_rpow
 -- name    : GlobalTheory.SiegelSet.ConeConv.lintegral_Ici_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:09.207571+00:00
 -- url     : https://prove2.me/theorems/d6d8484c-b6bb-5952-b63b-6b04bc81c017

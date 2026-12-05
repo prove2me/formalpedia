@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b9.Thm_GlobalTheory_SympGen_J_mul_J
 -- name    : GlobalTheory.SympGen.J_mul_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:50.545704+00:00
 -- url     : https://prove2.me/theorems/8fb9fce3-df18-5891-8906-e1b20ffcf0ae

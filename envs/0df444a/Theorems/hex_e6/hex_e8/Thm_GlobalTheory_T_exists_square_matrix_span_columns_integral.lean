@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e8.Thm_GlobalTheory_T_exists_square_matrix_span_columns_integral
 -- name    : GlobalTheory.T.exists_square_matrix_span_columns_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:52.430129+00:00
 -- url     : https://prove2.me/theorems/e6e8c085-80ad-5f49-a22e-bc38ae1c47d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_de.Thm_GlobalTheory_SlopeRec_kapMinus_add_twW
 -- name    : GlobalTheory.SlopeRec.kapMinus_add_twW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:08.427036+00:00
 -- url     : https://prove2.me/theorems/dcde1603-4afa-584e-bb46-9ec81c6941f8

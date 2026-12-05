@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_GlobalTheory_T_ramifiedForms_commensurable_of_U_stable_injective
 -- name    : GlobalTheory.T.ramifiedForms_commensurable_of_U_stable_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:25.25618+00:00
 -- url     : https://prove2.me/theorems/8f887505-11cd-5557-98a1-61351bd1c066

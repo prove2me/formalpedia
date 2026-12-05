@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4d.Thm_GlobalTheory_CompanionTheory_CatPrism_val_zero
 -- name    : GlobalTheory.CompanionTheory.CatPrism.val_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:23.152876+00:00
 -- url     : https://prove2.me/theorems/e44d0e37-7ca0-5230-9ca4-a7033021f559

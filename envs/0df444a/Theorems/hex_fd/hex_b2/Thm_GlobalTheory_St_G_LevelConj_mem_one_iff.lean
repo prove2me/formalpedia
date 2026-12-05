@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b2.Thm_GlobalTheory_St_G_LevelConj_mem_one_iff
 -- name    : GlobalTheory.St.G.LevelConj.mem_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:43.423438+00:00
 -- url     : https://prove2.me/theorems/fdb22616-187b-5a86-9545-e41b40152415

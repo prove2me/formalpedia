@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_05.Thm_GroundTheory_Global_IdeleClassLimit_le_layerField
 -- name    : GroundTheory.Global.IdeleClassLimit.le_layerField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:47.22182+00:00
 -- url     : https://prove2.me/theorems/e7053db3-a609-556b-918d-b292142f12fd

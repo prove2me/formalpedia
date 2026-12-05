@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ad.Thm_P2M_GlobalTheory_NL_WCont_let__pow_const_3a9872573b3a
 -- name    : P2M_GlobalTheory_NL_WCont_let__pow_const_3a9872573b3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:17.640202+00:00
 -- url     : https://prove2.me/theorems/0cadad5a-47b7-5fb2-a29a-af1f358abf24

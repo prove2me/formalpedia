@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_be.Thm_GlobalTheory_T_inertPlace_homLattice_components_scaled_integral
 -- name    : GlobalTheory.T.inertPlace_homLattice_components_scaled_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:17.86792+00:00
 -- url     : https://prove2.me/theorems/edbedebe-ca91-58de-9795-0e9a0a8e1e1f

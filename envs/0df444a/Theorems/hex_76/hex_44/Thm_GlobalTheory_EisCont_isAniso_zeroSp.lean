@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_44.Thm_GlobalTheory_EisCont_isAniso_zeroSp
 -- name    : GlobalTheory.EisCont.isAniso_zeroSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:19.561626+00:00
 -- url     : https://prove2.me/theorems/764482c0-3e5f-5205-9305-88e0072ee3ff

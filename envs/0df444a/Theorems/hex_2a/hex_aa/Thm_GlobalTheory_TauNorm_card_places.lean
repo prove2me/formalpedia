@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_aa.Thm_GlobalTheory_TauNorm_card_places
 -- name    : GlobalTheory.TauNorm.card_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:28.321817+00:00
 -- url     : https://prove2.me/theorems/2aaa818c-3570-5af0-a963-a83415cf4a5d

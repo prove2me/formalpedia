@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e7.Thm_GlobalTheory_T_spectralRedivisionTermEquiv_keeps_term_data
 -- name    : GlobalTheory.T.spectralRedivisionTermEquiv_keeps_term_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:59.012915+00:00
 -- url     : https://prove2.me/theorems/d3e7c542-322c-54e3-be2a-ee9092939da7

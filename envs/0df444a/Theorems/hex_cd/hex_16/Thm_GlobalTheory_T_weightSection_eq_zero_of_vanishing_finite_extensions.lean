@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_16.Thm_GlobalTheory_T_weightSection_eq_zero_of_vanishing_finite_extensions
 -- name    : GlobalTheory.T.weightSection_eq_zero_of_vanishing_finite_extensions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:44.226178+00:00
 -- url     : https://prove2.me/theorems/cd16cf9b-02f9-54e4-b3c2-b7e2b35f7c80

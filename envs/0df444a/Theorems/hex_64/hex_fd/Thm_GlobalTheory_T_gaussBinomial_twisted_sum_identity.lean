@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fd.Thm_GlobalTheory_T_gaussBinomial_twisted_sum_identity
 -- name    : GlobalTheory.T.gaussBinomial_twisted_sum_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:48.977322+00:00
 -- url     : https://prove2.me/theorems/64fd1c27-4be1-5661-ae2c-c55bebaf9f79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0f.Thm_GlobalTheory_StdLatInner_h_sub_right
 -- name    : GlobalTheory.StdLatInner.h_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:44.460643+00:00
 -- url     : https://prove2.me/theorems/180f7804-f1fc-5ae1-8fa4-a7e1d81f049b

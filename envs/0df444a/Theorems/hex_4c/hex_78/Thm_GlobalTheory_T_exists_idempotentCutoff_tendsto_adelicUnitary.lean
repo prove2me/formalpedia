@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_78.Thm_GlobalTheory_T_exists_idempotentCutoff_tendsto_adelicUnitary
 -- name    : GlobalTheory.T.exists_idempotentCutoff_tendsto_adelicUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:05.991353+00:00
 -- url     : https://prove2.me/theorems/4c789184-23af-5d16-b8fd-91f44f84f7a7

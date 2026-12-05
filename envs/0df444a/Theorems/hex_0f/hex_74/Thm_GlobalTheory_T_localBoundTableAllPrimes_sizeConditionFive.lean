@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_74.Thm_GlobalTheory_T_localBoundTableAllPrimes_sizeConditionFive
 -- name    : GlobalTheory.T.localBoundTableAllPrimes_sizeConditionFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:34.196652+00:00
 -- url     : https://prove2.me/theorems/0f74b48e-c54b-5e98-a4cd-e6a2bda5e04e

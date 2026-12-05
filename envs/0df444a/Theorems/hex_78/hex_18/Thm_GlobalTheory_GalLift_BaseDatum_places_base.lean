@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_18.Thm_GlobalTheory_GalLift_BaseDatum_places_base
 -- name    : GlobalTheory.GalLift.BaseDatum.places_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:12.935062+00:00
 -- url     : https://prove2.me/theorems/7818e990-b3af-5b95-aac3-8a9a1d62a9f4

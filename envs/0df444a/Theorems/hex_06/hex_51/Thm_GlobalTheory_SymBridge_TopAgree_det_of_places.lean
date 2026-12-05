@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_51.Thm_GlobalTheory_SymBridge_TopAgree_det_of_places
 -- name    : GlobalTheory.SymBridge.TopAgree.det_of_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:18.280482+00:00
 -- url     : https://prove2.me/theorems/0651411d-2f3a-5a7c-bbe6-bcb83500d51c

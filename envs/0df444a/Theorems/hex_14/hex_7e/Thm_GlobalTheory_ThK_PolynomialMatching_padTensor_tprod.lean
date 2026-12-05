@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7e.Thm_GlobalTheory_ThK_PolynomialMatching_padTensor_tprod
 -- name    : GlobalTheory.ThK.PolynomialMatching.padTensor_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:56.715997+00:00
 -- url     : https://prove2.me/theorems/147edf57-cfc3-56d3-8941-a596fb7f1743

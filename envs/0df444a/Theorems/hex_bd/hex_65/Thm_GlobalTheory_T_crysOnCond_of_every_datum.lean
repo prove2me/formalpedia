@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_65.Thm_GlobalTheory_T_crysOnCond_of_every_datum
 -- name    : GlobalTheory.T.crysOnCond_of_every_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:08.854536+00:00
 -- url     : https://prove2.me/theorems/bd65fcbb-82be-53f4-bf99-452ff5e62f30

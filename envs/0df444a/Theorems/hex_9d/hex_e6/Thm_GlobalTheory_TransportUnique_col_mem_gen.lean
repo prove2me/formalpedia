@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e6.Thm_GlobalTheory_TransportUnique_col_mem_gen
 -- name    : GlobalTheory.TransportUnique.col_mem_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:40.963619+00:00
 -- url     : https://prove2.me/theorems/9de62590-3f6f-57d2-9be9-fa50bdf706c2

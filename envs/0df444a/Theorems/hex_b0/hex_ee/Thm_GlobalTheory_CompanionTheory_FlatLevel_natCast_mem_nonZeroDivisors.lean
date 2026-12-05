@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ee.Thm_GlobalTheory_CompanionTheory_FlatLevel_natCast_mem_nonZeroDivisors
 -- name    : GlobalTheory.CompanionTheory.FlatLevel.natCast_mem_nonZeroDivisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:51.060855+00:00
 -- url     : https://prove2.me/theorems/b0ee73cb-fff3-5eb7-9e13-ad020c047078

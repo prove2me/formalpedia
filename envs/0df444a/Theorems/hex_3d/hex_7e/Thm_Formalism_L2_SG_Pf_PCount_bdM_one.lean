@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7e.Thm_Formalism_L2_SG_Pf_PCount_bdM_one
 -- name    : Formalism.L2.SG.Pf.PCount.bdM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:34.048225+00:00
 -- url     : https://prove2.me/theorems/3d7e98f1-eab8-5a62-b845-3612a36aad07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d5.Thm_GlobalTheory_T_exists_algebraicDatum_not_matched_zero_by_localMaps
 -- name    : GlobalTheory.T.exists_algebraicDatum_not_matched_zero_by_localMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:42.521621+00:00
 -- url     : https://prove2.me/theorems/7bd54810-b3b6-562d-a1a4-d5d40593e0d1

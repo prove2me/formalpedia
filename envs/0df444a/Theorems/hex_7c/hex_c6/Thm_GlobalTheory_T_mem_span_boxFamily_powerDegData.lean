@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c6.Thm_GlobalTheory_T_mem_span_boxFamily_powerDegData
 -- name    : GlobalTheory.T.mem_span_boxFamily_powerDegData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:37.632806+00:00
 -- url     : https://prove2.me/theorems/7cc64b9d-ad9e-5115-8bbe-0b8087990e1d

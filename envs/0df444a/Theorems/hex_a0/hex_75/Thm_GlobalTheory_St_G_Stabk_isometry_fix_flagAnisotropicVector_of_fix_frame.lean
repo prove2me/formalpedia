@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_75.Thm_GlobalTheory_St_G_Stabk_isometry_fix_flagAnisotropicVector_of_fix_frame
 -- name    : GlobalTheory.St.G.Stabk.isometry_fix_flagAnisotropicVector_of_fix_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:03.930815+00:00
 -- url     : https://prove2.me/theorems/a075fd6b-02b9-5606-bdd7-dfd462130c08

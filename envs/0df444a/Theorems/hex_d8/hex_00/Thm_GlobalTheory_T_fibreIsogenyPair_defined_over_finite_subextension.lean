@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_00.Thm_GlobalTheory_T_fibreIsogenyPair_defined_over_finite_subextension
 -- name    : GlobalTheory.T.fibreIsogenyPair_defined_over_finite_subextension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:53.080419+00:00
 -- url     : https://prove2.me/theorems/d800b797-2c36-5dcd-8673-e598b5caf13d

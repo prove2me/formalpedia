@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c6.Thm_PositivityTheory_ThKEst_CS_ratH_dot
 -- name    : PositivityTheory.ThKEst.CS.ratH_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:54:15.574156+00:00
 -- url     : https://prove2.me/theorems/9cc6b6b3-b96c-5b0e-a44e-3ab643eb2e18

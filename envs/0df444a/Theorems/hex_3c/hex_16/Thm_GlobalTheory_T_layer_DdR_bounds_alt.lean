@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_16.Thm_GlobalTheory_T_layer_DdR_bounds_alt
 -- name    : GlobalTheory.T.layer_DdR_bounds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:27:05.408292+00:00
 -- url     : https://prove2.me/theorems/3c1604f7-570f-5881-8113-7f1b75b5512a

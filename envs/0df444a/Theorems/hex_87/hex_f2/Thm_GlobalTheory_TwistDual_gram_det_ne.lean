@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f2.Thm_GlobalTheory_TwistDual_gram_det_ne
 -- name    : GlobalTheory.TwistDual.gram_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:11:23.449052+00:00
 -- url     : https://prove2.me/theorems/87f2e1cb-fc17-51a9-872a-adcd1ee2f3cd

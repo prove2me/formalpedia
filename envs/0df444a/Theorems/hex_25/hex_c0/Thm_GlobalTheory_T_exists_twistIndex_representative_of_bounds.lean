@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c0.Thm_GlobalTheory_T_exists_twistIndex_representative_of_bounds
 -- name    : GlobalTheory.T.exists_twistIndex_representative_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:18.4451+00:00
 -- url     : https://prove2.me/theorems/25c0bf72-97c5-5bc0-90b5-753a59647c9e

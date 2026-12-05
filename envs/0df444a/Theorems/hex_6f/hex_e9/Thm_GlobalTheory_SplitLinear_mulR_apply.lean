@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e9.Thm_GlobalTheory_SplitLinear_mulR_apply
 -- name    : GlobalTheory.SplitLinear.mulR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:29.106106+00:00
 -- url     : https://prove2.me/theorems/6fe9cb24-784f-5c71-a019-b99095323b36

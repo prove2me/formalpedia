@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ea.Thm_GlobalTheory_BSP_RhoZeroNormBounds_norm_iS_le
 -- name    : GlobalTheory.BSP.RhoZeroNormBounds.norm_iS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:32.583477+00:00
 -- url     : https://prove2.me/theorems/deea8f79-4cb9-5a99-8d99-16ad209085b1

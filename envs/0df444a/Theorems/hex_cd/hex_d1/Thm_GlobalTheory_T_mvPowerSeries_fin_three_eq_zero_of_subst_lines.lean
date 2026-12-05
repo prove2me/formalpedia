@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d1.Thm_GlobalTheory_T_mvPowerSeries_fin_three_eq_zero_of_subst_lines
 -- name    : GlobalTheory.T.mvPowerSeries_fin_three_eq_zero_of_subst_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:06.166484+00:00
 -- url     : https://prove2.me/theorems/cdd15460-26da-5113-9edc-02e87bbadce9

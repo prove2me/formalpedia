@@ -47813,12 +47813,12 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_AnalyticLimit_measurableSet_chart_of_isOpen_6914dfb1711a", "child": "ReciprocityTheory_AnalyticForms_PotentialTheory_ContDiffAtOfIsPotential", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AnalyticLimit_measurableSet_chart_of_isOpen_6914dfb1711a", "child": "ReciprocityTheory_AnalyticForms_PotentialTheory_HessCEqZeroOfEventuallyEqZero", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AnalyticLimit_measurableSet_chart_of_isOpen_6914dfb1711a", "child": "GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_IntegrableOfTendstoOfIntegralLe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["statement"]}
-{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisation", "via": ["statement"]}
-{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_AnChartAsm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["statement"]}
-{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisationStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_AnChartAsm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.analyticFibre_unitFrame_uniformisation", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisationStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_correspondence_large_rank", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaCorrespondenceLargeRankStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_correspondence_large_rank", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_BernsteinUnitaryProductIrreducible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_correspondence_large_rank", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweDualityGL_c4f3064dc8a43034", "via": ["solution", "statement"]}

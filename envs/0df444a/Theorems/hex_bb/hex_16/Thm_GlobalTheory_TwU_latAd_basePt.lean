@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_16.Thm_GlobalTheory_TwU_latAd_basePt
 -- name    : GlobalTheory.TwU.latAd_basePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:36.314423+00:00
 -- url     : https://prove2.me/theorems/bb16d681-602d-5622-8f47-0691f62a09b5

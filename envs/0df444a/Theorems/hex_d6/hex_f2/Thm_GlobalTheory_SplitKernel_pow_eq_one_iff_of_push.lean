@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f2.Thm_GlobalTheory_SplitKernel_pow_eq_one_iff_of_push
 -- name    : GlobalTheory.SplitKernel.pow_eq_one_iff_of_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:49.303768+00:00
 -- url     : https://prove2.me/theorems/d6f23b17-f5f3-541c-8311-6828944456f3

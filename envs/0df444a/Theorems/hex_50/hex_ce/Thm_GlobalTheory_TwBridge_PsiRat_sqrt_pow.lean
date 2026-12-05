@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ce.Thm_GlobalTheory_TwBridge_PsiRat_sqrt_pow
 -- name    : GlobalTheory.TwBridge.PsiRat.sqrt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:09.225027+00:00
 -- url     : https://prove2.me/theorems/50ce1f57-fa41-5718-b2c3-a719f4023012

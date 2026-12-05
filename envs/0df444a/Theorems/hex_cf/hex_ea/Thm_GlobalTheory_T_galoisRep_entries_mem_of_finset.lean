@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ea.Thm_GlobalTheory_T_galoisRep_entries_mem_of_finset
 -- name    : GlobalTheory.T.galoisRep_entries_mem_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:28:57.796761+00:00
 -- url     : https://prove2.me/theorems/cfea2e43-3d95-5384-84da-201366e4e94e

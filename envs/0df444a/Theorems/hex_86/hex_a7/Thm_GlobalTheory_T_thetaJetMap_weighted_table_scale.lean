@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a7.Thm_GlobalTheory_T_thetaJetMap_weighted_table_scale
 -- name    : GlobalTheory.T.thetaJetMap_weighted_table_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:15.297688+00:00
 -- url     : https://prove2.me/theorems/86a78069-4575-56d2-b9de-c43d1439e99d

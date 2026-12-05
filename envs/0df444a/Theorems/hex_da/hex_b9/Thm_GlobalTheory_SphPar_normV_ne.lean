@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b9.Thm_GlobalTheory_SphPar_normV_ne
 -- name    : GlobalTheory.SphPar.normV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:03:57.957096+00:00
 -- url     : https://prove2.me/theorems/dab9b046-4e4e-5e53-9165-9dac8e4c1030

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4d.Thm_P2M_GlobalTheory_ThetaFiresLinear_exists_isThetaP__975dc70e720c
 -- name    : P2M_GlobalTheory_ThetaFiresLinear_exists_isThetaP__975dc70e720c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:03.432223+00:00
 -- url     : https://prove2.me/theorems/ba4da7bd-4bca-529a-938c-2882bbd86b85

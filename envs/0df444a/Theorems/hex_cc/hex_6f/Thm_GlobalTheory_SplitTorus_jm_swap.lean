@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6f.Thm_GlobalTheory_SplitTorus_jm_swap
 -- name    : GlobalTheory.SplitTorus.jm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:07.763344+00:00
 -- url     : https://prove2.me/theorems/cc6f558b-0eac-5b5c-900b-5fa61497113c

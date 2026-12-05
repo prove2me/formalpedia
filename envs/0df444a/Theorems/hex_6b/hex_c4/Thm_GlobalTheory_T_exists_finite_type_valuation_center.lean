@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c4.Thm_GlobalTheory_T_exists_finite_type_valuation_center
 -- name    : GlobalTheory.T.exists_finite_type_valuation_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:28.312255+00:00
 -- url     : https://prove2.me/theorems/6bc4a961-3e3c-55ee-8fa7-deb924749a99

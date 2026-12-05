@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_94.Thm_GlobalTheory_T_cartanExponents_nonneg_minusculeTop_product
 -- name    : GlobalTheory.T.cartanExponents_nonneg_minusculeTop_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:05.287049+00:00
 -- url     : https://prove2.me/theorems/a7945502-b414-56cd-b7f7-0ba4fab89add

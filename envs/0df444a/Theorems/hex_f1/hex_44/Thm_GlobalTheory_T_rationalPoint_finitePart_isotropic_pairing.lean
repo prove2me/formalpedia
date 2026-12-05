@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_44.Thm_GlobalTheory_T_rationalPoint_finitePart_isotropic_pairing
 -- name    : GlobalTheory.T.rationalPoint_finitePart_isotropic_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:31.048886+00:00
 -- url     : https://prove2.me/theorems/f144db0e-02e5-53d8-8b24-fa3b87e509d6

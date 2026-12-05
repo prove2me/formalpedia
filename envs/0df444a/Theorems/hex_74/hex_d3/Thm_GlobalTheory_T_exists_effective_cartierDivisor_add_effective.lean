@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d3.Thm_GlobalTheory_T_exists_effective_cartierDivisor_add_effective
 -- name    : GlobalTheory.T.exists_effective_cartierDivisor_add_effective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:26.392331+00:00
 -- url     : https://prove2.me/theorems/74d3dd5f-5336-5196-9ceb-7e7d30ed7aae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c1.Thm_QEC_Distillation_tDiagonalInput_traceNorm_sub_tMagicState_le
 -- name    : QEC.Distillation.tDiagonalInput_traceNorm_sub_tMagicState_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:32.139861+00:00
 -- url     : https://prove2.me/theorems/f9c1c0de-c25f-455c-bd72-001469e4c156

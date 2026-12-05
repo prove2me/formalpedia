@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_11.Thm_GlobalTheory_ZH_GoodOut_exists_hom_ker
 -- name    : GlobalTheory.ZH.GoodOut.exists_hom_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:51:29.63828+00:00
 -- url     : https://prove2.me/theorems/c11141cc-4957-5504-9623-7e6986c8f1d6

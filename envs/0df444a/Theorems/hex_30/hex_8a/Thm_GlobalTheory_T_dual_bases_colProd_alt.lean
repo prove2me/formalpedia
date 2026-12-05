@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8a.Thm_GlobalTheory_T_dual_bases_colProd_alt
 -- name    : GlobalTheory.T.dual_bases_colProd_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:03.202432+00:00
 -- url     : https://prove2.me/theorems/308a894d-052b-553d-bb76-e7725d2e5e7b

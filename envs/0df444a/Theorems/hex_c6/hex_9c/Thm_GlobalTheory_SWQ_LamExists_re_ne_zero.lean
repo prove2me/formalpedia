@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9c.Thm_GlobalTheory_SWQ_LamExists_re_ne_zero
 -- name    : GlobalTheory.SWQ.LamExists.re_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:59.733419+00:00
 -- url     : https://prove2.me/theorems/c69c338c-cfa3-537e-a333-edb635835da4

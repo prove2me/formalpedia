@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bb.Thm_GlobalTheory_T_goodForms_baseLevel_iff_goodProjection
 -- name    : GlobalTheory.T.goodForms_baseLevel_iff_goodProjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:02.143784+00:00
 -- url     : https://prove2.me/theorems/d2bb73e9-9c2b-54fd-a487-622f6af61b36

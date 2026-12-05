@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b4.Thm_GlobalTheory_UAut_DopComp_dop_eq_sum
 -- name    : GlobalTheory.UAut.DopComp.dop_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:08.585783+00:00
 -- url     : https://prove2.me/theorems/85b4dc60-f5dd-58f1-b565-18e4ba39cefe

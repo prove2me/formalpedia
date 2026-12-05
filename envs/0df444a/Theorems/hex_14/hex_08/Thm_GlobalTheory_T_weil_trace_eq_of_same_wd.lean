@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_08.Thm_GlobalTheory_T_weil_trace_eq_of_same_wd
 -- name    : GlobalTheory.T.weil_trace_eq_of_same_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:05.24895+00:00
 -- url     : https://prove2.me/theorems/14081684-1e1f-59a7-9c8d-f728d58ee134

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d3.Thm_PositivityTheory_SiegelWeilFormula_kunf_SecA_continuous_levi_block
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.SecA.continuous_levi_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:30.158467+00:00
 -- url     : https://prove2.me/theorems/2dd3c6ff-e8ee-55c7-be2c-bb4169d8053d

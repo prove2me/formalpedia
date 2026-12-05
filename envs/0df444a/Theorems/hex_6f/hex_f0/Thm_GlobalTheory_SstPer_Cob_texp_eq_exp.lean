@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f0.Thm_GlobalTheory_SstPer_Cob_texp_eq_exp
 -- name    : GlobalTheory.SstPer.Cob.texp_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:38.154478+00:00
 -- url     : https://prove2.me/theorems/6ff00867-85ad-57c3-be13-e160851e112d

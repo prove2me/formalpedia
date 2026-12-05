@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_47.Thm_GlobalTheory_RegSch_Inhab_compInf_incA
 -- name    : GlobalTheory.RegSch.Inhab.compInf_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:55.145499+00:00
 -- url     : https://prove2.me/theorems/fe47d437-153c-56ba-9d61-f1430d28d99d

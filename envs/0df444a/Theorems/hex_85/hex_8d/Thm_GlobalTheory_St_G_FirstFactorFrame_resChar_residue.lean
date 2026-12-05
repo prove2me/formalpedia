@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8d.Thm_GlobalTheory_St_G_FirstFactorFrame_resChar_residue
 -- name    : GlobalTheory.St.G.FirstFactorFrame.resChar_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:18.083474+00:00
 -- url     : https://prove2.me/theorems/858d9088-409f-5412-967d-25df10f1effe

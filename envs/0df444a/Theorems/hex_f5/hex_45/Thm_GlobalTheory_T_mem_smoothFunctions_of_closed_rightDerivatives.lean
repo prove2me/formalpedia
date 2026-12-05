@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_45.Thm_GlobalTheory_T_mem_smoothFunctions_of_closed_rightDerivatives
 -- name    : GlobalTheory.T.mem_smoothFunctions_of_closed_rightDerivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:09.034569+00:00
 -- url     : https://prove2.me/theorems/f5452b2b-9904-5e76-bc35-6ea95b797d39

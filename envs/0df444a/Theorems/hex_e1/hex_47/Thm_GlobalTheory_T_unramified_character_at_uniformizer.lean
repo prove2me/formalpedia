@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_47.Thm_GlobalTheory_T_unramified_character_at_uniformizer
 -- name    : GlobalTheory.T.unramified_character_at_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:26.264324+00:00
 -- url     : https://prove2.me/theorems/e1470cb5-5618-535c-9048-7c2f1d794f54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b4.Thm_QEC_Distillation_hActualRawTree_ideal_sourceBranch
 -- name    : QEC.Distillation.hActualRawTree_ideal_sourceBranch
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:32:06.330643+00:00
 -- url     : https://prove2.me/theorems/e4b47f19-3382-4227-af67-259f6117a037

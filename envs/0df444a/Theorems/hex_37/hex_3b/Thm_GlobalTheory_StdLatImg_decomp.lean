@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3b.Thm_GlobalTheory_StdLatImg_decomp
 -- name    : GlobalTheory.StdLatImg.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:54.175614+00:00
 -- url     : https://prove2.me/theorems/373b9153-cf4d-587b-a4b6-546bb70e129b

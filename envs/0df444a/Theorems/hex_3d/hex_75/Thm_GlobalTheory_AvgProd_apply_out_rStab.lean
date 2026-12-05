@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_75.Thm_GlobalTheory_AvgProd_apply_out_rStab
 -- name    : GlobalTheory.AvgProd.apply_out_rStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:32.443418+00:00
 -- url     : https://prove2.me/theorems/3d750454-919f-5602-8232-bfaefd54f339

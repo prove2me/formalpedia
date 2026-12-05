@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9f.Thm_UpperTheory_V_AlgRepEndIrreducible_hol_apply
 -- name    : UpperTheory.V.AlgRepEndIrreducible.hol_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:22.40095+00:00
 -- url     : https://prove2.me/theorems/f79f89b0-b190-59c5-b614-224bdd1a869c

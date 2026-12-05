@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fd.Thm_GlobalTheory_FlagMod_LowRank_nonempty_proj_of_mem
 -- name    : GlobalTheory.FlagMod.LowRank.nonempty_proj_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:13:59.956501+00:00
 -- url     : https://prove2.me/theorems/0afdcf0d-4799-5eb6-a876-d007dbf9c143

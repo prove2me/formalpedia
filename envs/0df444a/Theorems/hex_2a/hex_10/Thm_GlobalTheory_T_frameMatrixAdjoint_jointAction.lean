@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_10.Thm_GlobalTheory_T_frameMatrixAdjoint_jointAction
 -- name    : GlobalTheory.T.frameMatrixAdjoint_jointAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:21.652835+00:00
 -- url     : https://prove2.me/theorems/2a1003f1-88dd-5200-b76a-bfb005acdff5

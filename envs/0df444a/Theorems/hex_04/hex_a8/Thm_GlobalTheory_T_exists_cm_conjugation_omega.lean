@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a8.Thm_GlobalTheory_T_exists_cm_conjugation_omega
 -- name    : GlobalTheory.T.exists_cm_conjugation_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:22.605594+00:00
 -- url     : https://prove2.me/theorems/04a828c5-1537-5a68-b8c1-a3f58be59981

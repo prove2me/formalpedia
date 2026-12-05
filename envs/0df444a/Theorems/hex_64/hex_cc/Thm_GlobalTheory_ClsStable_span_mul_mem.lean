@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cc.Thm_GlobalTheory_ClsStable_span_mul_mem
 -- name    : GlobalTheory.ClsStable.span_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:27.185745+00:00
 -- url     : https://prove2.me/theorems/64cc36cd-cf90-5693-ab28-6720c28243cf

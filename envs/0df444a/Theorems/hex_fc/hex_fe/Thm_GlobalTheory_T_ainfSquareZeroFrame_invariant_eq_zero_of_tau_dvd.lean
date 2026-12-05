@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fe.Thm_GlobalTheory_T_ainfSquareZeroFrame_invariant_eq_zero_of_tau_dvd
 -- name    : GlobalTheory.T.ainfSquareZeroFrame_invariant_eq_zero_of_tau_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:43.717388+00:00
 -- url     : https://prove2.me/theorems/fcfec42c-0355-5ad5-b29e-36071e20f641

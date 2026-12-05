@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_86.Thm_GlobalTheory_T_last_side_log_bound
 -- name    : GlobalTheory.T.last_side_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:03.940317+00:00
 -- url     : https://prove2.me/theorems/01863599-d17a-5092-ac0b-9f96175db80e

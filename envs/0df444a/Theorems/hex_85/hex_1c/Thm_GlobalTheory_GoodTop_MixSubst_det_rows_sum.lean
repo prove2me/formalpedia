@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1c.Thm_GlobalTheory_GoodTop_MixSubst_det_rows_sum
 -- name    : GlobalTheory.GoodTop.MixSubst.det_rows_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:02.203092+00:00
 -- url     : https://prove2.me/theorems/851ce6f4-fa91-5b05-8f61-24a9c95bcb85

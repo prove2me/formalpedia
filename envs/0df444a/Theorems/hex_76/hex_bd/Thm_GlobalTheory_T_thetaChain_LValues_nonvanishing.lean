@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bd.Thm_GlobalTheory_T_thetaChain_LValues_nonvanishing
 -- name    : GlobalTheory.T.thetaChain_LValues_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:03:12.831771+00:00
 -- url     : https://prove2.me/theorems/76bd213c-84a6-5bc9-980c-fe4a9b0391c4

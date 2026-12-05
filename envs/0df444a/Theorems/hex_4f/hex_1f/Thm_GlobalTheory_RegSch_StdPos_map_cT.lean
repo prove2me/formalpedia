@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1f.Thm_GlobalTheory_RegSch_StdPos_map_cT
 -- name    : GlobalTheory.RegSch.StdPos.map_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:37.98522+00:00
 -- url     : https://prove2.me/theorems/4f1f8f0e-fd69-5928-a043-95cf0afef67a

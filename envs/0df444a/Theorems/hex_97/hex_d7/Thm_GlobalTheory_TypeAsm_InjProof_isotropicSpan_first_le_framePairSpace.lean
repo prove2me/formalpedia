@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d7.Thm_GlobalTheory_TypeAsm_InjProof_isotropicSpan_first_le_framePairSpace
 -- name    : GlobalTheory.TypeAsm.InjProof.isotropicSpan_first_le_framePairSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:34.749409+00:00
 -- url     : https://prove2.me/theorems/97d72c0b-13d3-520e-8732-cc11f7f5e06c

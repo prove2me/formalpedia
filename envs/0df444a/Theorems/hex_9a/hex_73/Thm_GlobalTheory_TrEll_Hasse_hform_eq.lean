@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_73.Thm_GlobalTheory_TrEll_Hasse_hform_eq
 -- name    : GlobalTheory.TrEll.Hasse.hform_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:45.612118+00:00
 -- url     : https://prove2.me/theorems/9a732dee-3cb2-590f-a14a-1f84192e9570

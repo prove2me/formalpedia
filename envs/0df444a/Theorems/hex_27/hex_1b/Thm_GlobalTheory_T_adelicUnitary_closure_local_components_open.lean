@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1b.Thm_GlobalTheory_T_adelicUnitary_closure_local_components_open
 -- name    : GlobalTheory.T.adelicUnitary_closure_local_components_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:39.508581+00:00
 -- url     : https://prove2.me/theorems/271baae5-d28f-56b7-ae8d-97ef49df463c

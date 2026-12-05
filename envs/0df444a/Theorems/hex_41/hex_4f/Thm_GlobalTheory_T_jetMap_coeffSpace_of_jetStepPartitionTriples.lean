@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4f.Thm_GlobalTheory_T_jetMap_coeffSpace_of_jetStepPartitionTriples
 -- name    : GlobalTheory.T.jetMap_coeffSpace_of_jetStepPartitionTriples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:33.15881+00:00
 -- url     : https://prove2.me/theorems/414f2178-47ea-5dc0-b21f-2859492c181f

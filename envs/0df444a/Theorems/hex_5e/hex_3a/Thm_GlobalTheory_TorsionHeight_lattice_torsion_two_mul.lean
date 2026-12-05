@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3a.Thm_GlobalTheory_TorsionHeight_lattice_torsion_two_mul
 -- name    : GlobalTheory.TorsionHeight.lattice_torsion_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:54.319723+00:00
 -- url     : https://prove2.me/theorems/5e3a42fb-f8fc-5f15-bea7-be27b648b9ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c4.Thm_GlobalTheory_StabCnt_frame_last
 -- name    : GlobalTheory.StabCnt.frame_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:18:53.163512+00:00
 -- url     : https://prove2.me/theorems/95c489a3-21d7-5a26-a9e5-e84068863a90

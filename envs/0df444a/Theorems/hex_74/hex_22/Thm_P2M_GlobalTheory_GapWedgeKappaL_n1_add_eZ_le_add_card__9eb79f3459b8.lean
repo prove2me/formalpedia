@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_22.Thm_P2M_GlobalTheory_GapWedgeKappaL_n1_add_eZ_le_add_card__9eb79f3459b8
 -- name    : P2M_GlobalTheory_GapWedgeKappaL_n1_add_eZ_le_add_card__9eb79f3459b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:07.651686+00:00
 -- url     : https://prove2.me/theorems/742232ad-1058-57ad-911e-2150830dcafb

@@ -4491,7 +4491,7 @@
 {"parent": "GlobalTheory.RingIface.phiA_teich", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_CrystallineLogarithm_MemAcris0OfFactorialMul", "via": ["solution", "statement"]}
 {"parent": "P2M_UpperTheory_Reformulated_B_SignActionTheta_sign_action_map_comm__4821f4a341e6", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_SignActionTheta", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1337", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch09.stageC_result_9_10_interlace", "child": "Kyprianou_Ch09_SourceAppell", "via": ["statement"]}
+{"parent": "Kyprianou.Ch09.stageC_result_9_10_interlace", "child": "Kyprianou_Ch09_SourceAppell", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1625", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0899", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism_AdmissibleDesigns_SelmerMatchFinal", "child": "Formalism_AdmissibleDesigns_CocZeroOfUnr", "via": ["statement"]}

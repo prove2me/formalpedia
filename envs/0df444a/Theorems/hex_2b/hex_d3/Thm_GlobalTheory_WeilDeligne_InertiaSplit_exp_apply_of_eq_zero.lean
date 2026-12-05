@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d3.Thm_GlobalTheory_WeilDeligne_InertiaSplit_exp_apply_of_eq_zero
 -- name    : GlobalTheory.WeilDeligne.InertiaSplit.exp_apply_of_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:51:14.400323+00:00
 -- url     : https://prove2.me/theorems/2bd35318-476a-57d5-ad12-00d5b58c4474

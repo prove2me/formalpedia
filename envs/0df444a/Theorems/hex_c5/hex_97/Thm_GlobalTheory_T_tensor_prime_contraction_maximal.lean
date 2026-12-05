@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_97.Thm_GlobalTheory_T_tensor_prime_contraction_maximal
 -- name    : GlobalTheory.T.tensor_prime_contraction_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:42.567066+00:00
 -- url     : https://prove2.me/theorems/c5972545-11a2-54aa-ad9f-845997cba895

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_42.Thm_GlobalTheory_T_hodge_component_holomorphic_cover
 -- name    : GlobalTheory.T.hodge_component_holomorphic_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:42.369461+00:00
 -- url     : https://prove2.me/theorems/8c42899b-ffb6-5e3d-8d79-7882edef86e2

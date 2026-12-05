@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cd.Thm_GlobalTheory_UnipFin_mem_span_image_iff
 -- name    : GlobalTheory.UnipFin.mem_span_image_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:38.530797+00:00
 -- url     : https://prove2.me/theorems/4ccd791b-7059-5c2e-bc26-d78176a0b7c1

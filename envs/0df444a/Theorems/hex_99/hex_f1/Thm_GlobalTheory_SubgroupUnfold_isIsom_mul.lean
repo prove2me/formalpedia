@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f1.Thm_GlobalTheory_SubgroupUnfold_isIsom_mul
 -- name    : GlobalTheory.SubgroupUnfold.isIsom_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:21:39.730158+00:00
 -- url     : https://prove2.me/theorems/99f1f409-8b92-5127-9283-3c619c34cf16

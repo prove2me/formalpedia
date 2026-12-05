@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_length_twists_of_strip
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.length_twists_of_strip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:04:47.979525+00:00
 -- url     : https://prove2.me/theorems/b1b4b0ae-6a03-50a5-9507-04402955db6f

@@ -22063,8 +22063,8 @@
 {"parent": "GlobalTheory.WeilReal.QuadAlg.aK_apply", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RaisingLoweringOperators", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilReal.QuadAlg.aK_apply", "child": "Formalism_LocalToGlobal_IndefiniteReal_WeilFull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilReal.QuadAlg.aK_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PderivComm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelCharOrder.levEnv_chi_isOfFinOrder", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.LevelCharOrder.levEnv_chi_isOfFinOrder", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ResidueCharIsOfFinOrder", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelCharOrder.levEnv_chi_isOfFinOrder", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevelCharOrder.levEnv_chi_isOfFinOrder", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ResidueCharIsOfFinOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelCharOrder.levEnv_chi_isOfFinOrder", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
 {"parent": "GlobalTheory.ConjPlaceOff.star_eq_hostConj", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_OffRange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjPlaceOff.star_eq_hostConj", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
@@ -44093,15 +44093,15 @@
 {"parent": "Formalism.L2.Ker.toUnit_eq_ten", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Numeric", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.NGCut.rowNGC_of_steps", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_NGData", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.NGCut.rowNGC_of_steps", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StepHeightOfNormOne", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocPrimeVNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIntegralCyclotomicChar", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormPowSubOneOfNotDvd", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankCyclotomicExtAndCyclotomicCharSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsOfLayers", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["statement"]}
-{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGammaLayerPadicCoordinates", "via": ["statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocPrimeVNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIntegralCyclotomicChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormPowSubOneOfNotDvd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankCyclotomicExtAndCyclotomicCharSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ExistsOfLayers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormUnitPowSubOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HWL.Coord.norm_Lg", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsGammaLayerPadicCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryBC.SatEx.finiteDimensional_typeU", "child": "Formalism.MainNotions.WeightAlgebra.ClosedSupNormFirstForm.fixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryBC.SatEx.finiteDimensional_typeU", "child": "Formalism.MainNotions.WeightFamilies.ClosedAbsoluteShare.fixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryBC.SatEx.finiteDimensional_typeU", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSatAtConstOne", "via": ["solution", "statement"]}

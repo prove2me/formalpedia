@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ae.Thm_GlobalTheory_SgGlob_LocModel_continuous_char
 -- name    : GlobalTheory.SgGlob.LocModel.continuous_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:04.608967+00:00
 -- url     : https://prove2.me/theorems/44ae209b-fca1-5348-a0f9-f8dd68bae2ab

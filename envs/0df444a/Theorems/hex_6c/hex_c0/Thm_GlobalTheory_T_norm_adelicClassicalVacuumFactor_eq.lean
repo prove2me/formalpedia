@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c0.Thm_GlobalTheory_T_norm_adelicClassicalVacuumFactor_eq
 -- name    : GlobalTheory.T.norm_adelicClassicalVacuumFactor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:40.894373+00:00
 -- url     : https://prove2.me/theorems/6cc05f02-37a6-5e62-94c7-18be0699f5ce

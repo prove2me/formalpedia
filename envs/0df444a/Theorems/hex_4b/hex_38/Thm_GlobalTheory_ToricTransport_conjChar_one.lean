@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_38.Thm_GlobalTheory_ToricTransport_conjChar_one
 -- name    : GlobalTheory.ToricTransport.conjChar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:59.172285+00:00
 -- url     : https://prove2.me/theorems/4b387f79-18aa-50ae-95c2-9ea19aae7fe8

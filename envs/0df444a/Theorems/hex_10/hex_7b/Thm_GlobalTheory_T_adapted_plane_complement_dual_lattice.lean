@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7b.Thm_GlobalTheory_T_adapted_plane_complement_dual_lattice
 -- name    : GlobalTheory.T.adapted_plane_complement_dual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:23:53.457502+00:00
 -- url     : https://prove2.me/theorems/107bdf47-0dbb-5788-a09e-627ac72c5d87

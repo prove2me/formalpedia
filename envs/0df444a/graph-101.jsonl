@@ -35395,11 +35395,11 @@
 {"parent": "GlobalTheory.WtPoint.sym_of_cp", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsWeightBundleTorusQuotientTowerAlgebraisatiStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WtPoint.sym_of_cp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WtPoint.sym_of_cp", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapInvariantDerivationFormalGroupLawIterate", "via": ["statement"]}
+{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapInvariantDerivationFormalGroupLawIterate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "GlobalTheory.IsBicharacter.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["statement"]}
-{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapInvariantDerivationFormalGroupLawIterateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvDer", "via": ["statement"]}
+{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapInvariantDerivationFormalGroupLawIterateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.map_invariantDerivationFormalGroupLaw_iterate", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvDer", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k3858", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.collision_cases_23", "child": "HlawkaSchatten_DiagonalConstruction_ScalarBounds", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.collision_cases_23", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s1", "via": ["solution", "statement"]}
@@ -54315,8 +54315,8 @@
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.AB.D_power_identity_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_EnergyEstimateFromParts", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.AB.D_power_identity_one", "child": "Formalism_HermitianCurvature_StatementR", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx3.AB.D_power_identity_one", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ResidueForm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MomT.CocInt.coc_add_left", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TranslateMomentsAll", "via": ["statement"]}
-{"parent": "GlobalTheory.MomT.CocInt.coc_add_left", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HeisenbergCocycleFormIntegralSelfDual", "via": ["statement"]}
+{"parent": "GlobalTheory.MomT.CocInt.coc_add_left", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TranslateMomentsAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MomT.CocInt.coc_add_left", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HeisenbergCocycleFormIntegralSelfDual", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_SecondConstantOfGaussSum", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_OneEntryMem", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_SecondConstantOfGaussSum", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_MulIntegerMemBaseLattice", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_SecondConstantOfGaussSum", "child": "Formalism_LocalToGlobal_PairingIndexBounds_SplitPairEquations_IntegralSquareRoots_SecondConstantOfTrianglesData", "via": ["statement"]}

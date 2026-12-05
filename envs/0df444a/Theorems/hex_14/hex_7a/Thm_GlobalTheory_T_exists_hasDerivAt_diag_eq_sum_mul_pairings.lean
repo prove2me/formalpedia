@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7a.Thm_GlobalTheory_T_exists_hasDerivAt_diag_eq_sum_mul_pairings
 -- name    : GlobalTheory.T.exists_hasDerivAt_diag_eq_sum_mul_pairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:22.569678+00:00
 -- url     : https://prove2.me/theorems/147adb10-d665-5992-8b4a-31b9745f0848

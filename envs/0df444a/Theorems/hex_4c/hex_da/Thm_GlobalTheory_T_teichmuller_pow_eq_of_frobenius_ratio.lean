@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_da.Thm_GlobalTheory_T_teichmuller_pow_eq_of_frobenius_ratio
 -- name    : GlobalTheory.T.teichmuller_pow_eq_of_frobenius_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:01.299842+00:00
 -- url     : https://prove2.me/theorems/4cda72ab-6047-50f8-a64b-7b1fa00154e8

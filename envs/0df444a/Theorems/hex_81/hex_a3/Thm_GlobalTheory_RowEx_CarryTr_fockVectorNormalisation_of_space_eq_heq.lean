@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a3.Thm_GlobalTheory_RowEx_CarryTr_fockVectorNormalisation_of_space_eq_heq
 -- name    : GlobalTheory.RowEx.CarryTr.fockVectorNormalisation_of_space_eq_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:41.631307+00:00
 -- url     : https://prove2.me/theorems/81a3d478-7202-5094-93c7-0c2adefd6e2b

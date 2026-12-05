@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_29.Thm_GlobalTheory_TraceInfChar_isTempered_of_unitEquiv
 -- name    : GlobalTheory.TraceInfChar.isTempered_of_unitEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:32.142976+00:00
 -- url     : https://prove2.me/theorems/b3296744-6952-5a4c-a00f-7d2819faf93a

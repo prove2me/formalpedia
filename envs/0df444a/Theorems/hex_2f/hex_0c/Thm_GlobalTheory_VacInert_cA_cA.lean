@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_0c.Thm_GlobalTheory_VacInert_cA_cA
 -- name    : GlobalTheory.VacInert.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:53.547844+00:00
 -- url     : https://prove2.me/theorems/2f0c2e95-fa22-5613-816b-5728e8813d17

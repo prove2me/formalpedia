@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c9.Thm_GlobalTheory_SplitDict_piW_cA
 -- name    : GlobalTheory.SplitDict.piW_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:53:47.162186+00:00
 -- url     : https://prove2.me/theorems/19c99beb-966e-5c60-add9-7b8ed6ccea6c

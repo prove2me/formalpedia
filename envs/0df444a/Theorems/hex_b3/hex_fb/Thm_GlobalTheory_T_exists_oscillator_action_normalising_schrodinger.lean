@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fb.Thm_GlobalTheory_T_exists_oscillator_action_normalising_schrodinger
 -- name    : GlobalTheory.T.exists_oscillator_action_normalising_schrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:51.228926+00:00
 -- url     : https://prove2.me/theorems/b3fb1aef-363b-516d-b6fa-6f07271013ee

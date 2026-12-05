@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_94.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_cj_inv
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.cj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:07.15964+00:00
 -- url     : https://prove2.me/theorems/85946d9e-9adc-5fc2-8153-f24d4851f3b4

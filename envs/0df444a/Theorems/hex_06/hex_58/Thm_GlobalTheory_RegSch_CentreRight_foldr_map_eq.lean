@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_58.Thm_GlobalTheory_RegSch_CentreRight_foldr_map_eq
 -- name    : GlobalTheory.RegSch.CentreRight.foldr_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:12.875202+00:00
 -- url     : https://prove2.me/theorems/0658949f-b73b-5f43-b263-2c5fbd5b456e

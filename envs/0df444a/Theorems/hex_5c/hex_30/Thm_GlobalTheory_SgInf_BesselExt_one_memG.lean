@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_30.Thm_GlobalTheory_SgInf_BesselExt_one_memG
 -- name    : GlobalTheory.SgInf.BesselExt.one_memG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:52:56.029553+00:00
 -- url     : https://prove2.me/theorems/5c30b616-a31e-50e9-b4b1-7d59b101449c

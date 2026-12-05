@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_1e.Thm_GlobalTheory_T_degree_succ_span_multiplication
 -- name    : GlobalTheory.T.degree_succ_span_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:10.849233+00:00
 -- url     : https://prove2.me/theorems/601e53ce-39c6-5fea-ad59-779aecebd01e

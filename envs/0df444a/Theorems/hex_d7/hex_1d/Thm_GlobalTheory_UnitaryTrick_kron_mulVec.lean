@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_1d.Thm_GlobalTheory_UnitaryTrick_kron_mulVec
 -- name    : GlobalTheory.UnitaryTrick.kron_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:49.767799+00:00
 -- url     : https://prove2.me/theorems/d71dbda5-e2cf-567d-8aaf-c29996857521

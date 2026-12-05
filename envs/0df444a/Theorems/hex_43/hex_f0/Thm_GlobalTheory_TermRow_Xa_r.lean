@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f0.Thm_GlobalTheory_TermRow_Xa_r
 -- name    : GlobalTheory.TermRow.Xa_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:43.391383+00:00
 -- url     : https://prove2.me/theorems/43f084a0-c3f5-52ff-b4c3-66a60e08e13d

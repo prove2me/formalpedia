@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_35.Thm_GlobalTheory_T_localScalar_eq_one_at_place_over_typePrimes
 -- name    : GlobalTheory.T.localScalar_eq_one_at_place_over_typePrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:15.159889+00:00
 -- url     : https://prove2.me/theorems/1535679f-3d5a-5ab3-bc62-bc4e3855a527

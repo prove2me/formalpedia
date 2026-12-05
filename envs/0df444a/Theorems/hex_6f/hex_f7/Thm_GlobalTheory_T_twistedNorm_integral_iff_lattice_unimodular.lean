@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f7.Thm_GlobalTheory_T_twistedNorm_integral_iff_lattice_unimodular
 -- name    : GlobalTheory.T.twistedNorm_integral_iff_lattice_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:06:31.131828+00:00
 -- url     : https://prove2.me/theorems/6ff7c1ff-01a0-5b08-9bbe-103a7115cb10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fd.Thm_GlobalTheory_T_weylLattice_integral_columnMinor_expansion
 -- name    : GlobalTheory.T.weylLattice_integral_columnMinor_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:19.951597+00:00
 -- url     : https://prove2.me/theorems/fbfd4e4b-d354-5430-a2c3-a89a826afac1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f8.Thm_GlobalTheory_ValuationOfMemIff_not_injective_pow
 -- name    : GlobalTheory.ValuationOfMemIff.not_injective_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:43.898001+00:00
 -- url     : https://prove2.me/theorems/59f802d3-fb81-5229-aab6-f716b87ce6dc

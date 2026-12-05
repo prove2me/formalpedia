@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_26.Thm_GlobalTheory_T_tendsto_selfIntersection_pow_tensor_div_pow
 -- name    : GlobalTheory.T.tendsto_selfIntersection_pow_tensor_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:16:29.843471+00:00
 -- url     : https://prove2.me/theorems/0a26d37a-b7b8-5cf6-8765-e821fcf464e0

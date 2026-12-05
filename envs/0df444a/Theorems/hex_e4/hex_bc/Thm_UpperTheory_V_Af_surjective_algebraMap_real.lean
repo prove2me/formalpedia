@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bc.Thm_UpperTheory_V_Af_surjective_algebraMap_real
 -- name    : UpperTheory.V.Af.surjective_algebraMap_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:28.371333+00:00
 -- url     : https://prove2.me/theorems/e4bc7738-e7ef-5f94-9782-dcb1cb4f860d

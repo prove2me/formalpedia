@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_83.Thm_GlobalTheory_NonzeroFlag_telescope
 -- name    : GlobalTheory.NonzeroFlag.telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:28.921958+00:00
 -- url     : https://prove2.me/theorems/6c835cb3-2c31-58b4-90a4-a5c3dab45971

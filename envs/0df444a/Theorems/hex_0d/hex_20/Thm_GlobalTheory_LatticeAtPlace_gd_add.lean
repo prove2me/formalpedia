@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_20.Thm_GlobalTheory_LatticeAtPlace_gd_add
 -- name    : GlobalTheory.LatticeAtPlace.gd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:11.769485+00:00
 -- url     : https://prove2.me/theorems/0d204980-b776-507a-a713-83976dfa1bbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0a.Thm_GlobalTheory_SlocTie_phi_eq
 -- name    : GlobalTheory.SlocTie.phi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:36.037419+00:00
 -- url     : https://prove2.me/theorems/330acacb-ce62-5e06-a095-a13721b290b9

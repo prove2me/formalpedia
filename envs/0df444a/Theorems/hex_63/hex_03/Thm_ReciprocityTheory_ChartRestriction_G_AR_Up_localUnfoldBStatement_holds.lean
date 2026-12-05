@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_03.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_localUnfoldBStatement_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.localUnfoldBStatement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:01:49.103188+00:00
 -- url     : https://prove2.me/theorems/6303a6e3-fad1-5248-9dc1-2afc5cf8bacd

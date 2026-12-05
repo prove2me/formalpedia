@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_da.Thm_P2M_ChowFormHeightComparison__CF_dualNorm_normOf_ab5ef9ac9841
 -- name    : P2M_ChowFormHeightComparison__CF_dualNorm_normOf_ab5ef9ac9841
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:07:07.223307+00:00
 -- url     : https://prove2.me/theorems/e2daf971-38f9-56f4-ba15-df564971f79c

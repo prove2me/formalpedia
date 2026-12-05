@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_GlobalTheory_TorsLL_iQ_equiv
 -- name    : GlobalTheory.TorsLL.iQ_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:53.681623+00:00
 -- url     : https://prove2.me/theorems/c619a9b8-00de-5711-8d36-0897d076cff9

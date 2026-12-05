@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_47.Thm_GlobalTheory_CompHS_WtPar_gap_ub
 -- name    : GlobalTheory.CompHS.WtPar.gap_ub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:13.870619+00:00
 -- url     : https://prove2.me/theorems/ce478e5d-a23c-579d-92b0-11ed5d9a78cb

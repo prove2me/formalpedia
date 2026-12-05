@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0a.Thm_GlobalTheory_LowIrr_blockOp_natAdd
 -- name    : GlobalTheory.LowIrr.blockOp_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:02.986349+00:00
 -- url     : https://prove2.me/theorems/6d0ae429-f7f3-5427-b005-9b00e3dfd222

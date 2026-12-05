@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a1.Thm_GlobalTheory_T_inertHeckeOperator_preserves_levelInvariants
 -- name    : GlobalTheory.T.inertHeckeOperator_preserves_levelInvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:16.333828+00:00
 -- url     : https://prove2.me/theorems/10a1ae24-3fc4-5b0e-9aa5-9ab3fa6ca175

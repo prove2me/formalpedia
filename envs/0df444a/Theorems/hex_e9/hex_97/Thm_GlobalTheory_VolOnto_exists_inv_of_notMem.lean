@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_97.Thm_GlobalTheory_VolOnto_exists_inv_of_notMem
 -- name    : GlobalTheory.VolOnto.exists_inv_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:59.03694+00:00
 -- url     : https://prove2.me/theorems/e9973af9-45fb-5aac-8102-5717d52c8f58

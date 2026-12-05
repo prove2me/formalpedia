@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d9.Thm_GlobalTheory_CharPair_L_proj
 -- name    : GlobalTheory.CharPair.L_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:39:31.54695+00:00
 -- url     : https://prove2.me/theorems/94d937d8-ce60-597d-8e28-1669c06be813

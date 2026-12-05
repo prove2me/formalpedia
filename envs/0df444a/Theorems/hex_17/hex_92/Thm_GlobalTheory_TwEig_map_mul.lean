@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_92.Thm_GlobalTheory_TwEig_map_mul
 -- name    : GlobalTheory.TwEig.map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:47.452069+00:00
 -- url     : https://prove2.me/theorems/17928111-4029-5f98-94f0-6d8492ca286d

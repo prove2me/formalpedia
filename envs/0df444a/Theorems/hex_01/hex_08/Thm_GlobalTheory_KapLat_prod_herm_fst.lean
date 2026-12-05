@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_08.Thm_GlobalTheory_KapLat_prod_herm_fst
 -- name    : GlobalTheory.KapLat.prod_herm_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:26:01.557958+00:00
 -- url     : https://prove2.me/theorems/0108f911-cc30-5d09-ba0d-3880662932ab

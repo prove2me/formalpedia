@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_95.Thm_GlobalTheory_TrEll_BaseChg_trBase_map
 -- name    : GlobalTheory.TrEll.BaseChg.trBase_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:11.815785+00:00
 -- url     : https://prove2.me/theorems/ad950b59-c6e6-5cd3-bdf2-878486aac8d0

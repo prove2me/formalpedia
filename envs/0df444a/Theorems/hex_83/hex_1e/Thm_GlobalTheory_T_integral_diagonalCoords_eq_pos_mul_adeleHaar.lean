@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1e.Thm_GlobalTheory_T_integral_diagonalCoords_eq_pos_mul_adeleHaar
 -- name    : GlobalTheory.T.integral_diagonalCoords_eq_pos_mul_adeleHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:54.787793+00:00
 -- url     : https://prove2.me/theorems/831e41ad-55d1-504a-842f-b40b29852f11

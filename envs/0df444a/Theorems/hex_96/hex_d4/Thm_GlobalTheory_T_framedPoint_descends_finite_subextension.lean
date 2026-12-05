@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d4.Thm_GlobalTheory_T_framedPoint_descends_finite_subextension
 -- name    : GlobalTheory.T.framedPoint_descends_finite_subextension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:24.439316+00:00
 -- url     : https://prove2.me/theorems/96d41361-d565-5210-97a6-5bc85407690b

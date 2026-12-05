@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f7.Thm_GlobalTheory_T_blockVacuumLattice_eq_comap_standardLattice
 -- name    : GlobalTheory.T.blockVacuumLattice_eq_comap_standardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:27:36.669755+00:00
 -- url     : https://prove2.me/theorems/71f78558-1d30-5a6b-a7d4-e15d75254ad7

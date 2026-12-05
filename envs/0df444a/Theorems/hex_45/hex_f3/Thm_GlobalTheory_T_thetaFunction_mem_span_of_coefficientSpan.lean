@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f3.Thm_GlobalTheory_T_thetaFunction_mem_span_of_coefficientSpan
 -- name    : GlobalTheory.T.thetaFunction_mem_span_of_coefficientSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:58.254662+00:00
 -- url     : https://prove2.me/theorems/45f3403f-fbed-5764-a74d-a6ddd726cdcf

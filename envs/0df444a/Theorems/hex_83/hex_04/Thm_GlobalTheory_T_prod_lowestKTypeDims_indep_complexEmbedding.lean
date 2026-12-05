@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_04.Thm_GlobalTheory_T_prod_lowestKTypeDims_indep_complexEmbedding
 -- name    : GlobalTheory.T.prod_lowestKTypeDims_indep_complexEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:53.694665+00:00
 -- url     : https://prove2.me/theorems/8304f0af-3b8d-5fef-885f-b58fbaab3314

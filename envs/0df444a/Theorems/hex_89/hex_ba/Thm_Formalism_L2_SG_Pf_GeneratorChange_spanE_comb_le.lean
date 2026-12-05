@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ba.Thm_Formalism_L2_SG_Pf_GeneratorChange_spanE_comb_le
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.spanE_comb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:37.397274+00:00
 -- url     : https://prove2.me/theorems/89ba6824-6674-590d-84e3-f39f6c1cf92a

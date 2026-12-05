@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9c.Thm_P2M_GlobalTheory_ThetaAllChar_continuous_smul__5eecef017cca
 -- name    : P2M_GlobalTheory_ThetaAllChar_continuous_smul__5eecef017cca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:52.470362+00:00
 -- url     : https://prove2.me/theorems/509c55ad-ea40-565c-b13a-30836e44e7fa

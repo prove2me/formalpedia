@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5b.Thm_GlobalTheory_T_lifts_equivariant_twisted_and_plain_models
 -- name    : GlobalTheory.T.lifts_equivariant_twisted_and_plain_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:38.997784+00:00
 -- url     : https://prove2.me/theorems/fb5beab5-8f02-5ad2-86b3-4c27471a224a

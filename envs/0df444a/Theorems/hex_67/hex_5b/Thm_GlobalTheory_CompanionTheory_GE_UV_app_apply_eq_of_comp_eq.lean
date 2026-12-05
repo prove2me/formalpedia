@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5b.Thm_GlobalTheory_CompanionTheory_GE_UV_app_apply_eq_of_comp_eq
 -- name    : GlobalTheory.CompanionTheory.GE.UV.app_apply_eq_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:04.426604+00:00
 -- url     : https://prove2.me/theorems/675bb884-b079-50be-b863-0faeea796861

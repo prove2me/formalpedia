@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d4.Thm_GlobalTheory_ArchRec_Lift_star_shift
 -- name    : GlobalTheory.ArchRec.Lift.star_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:00.184464+00:00
 -- url     : https://prove2.me/theorems/8dd4b147-7170-5f01-bcfd-116ff17867cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4e.Thm_GlobalTheory_TorFinKill_rho_apply_add_I
 -- name    : GlobalTheory.TorFinKill.rho_apply_add_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:44.921326+00:00
 -- url     : https://prove2.me/theorems/584ec4e1-2992-55e7-b9ab-423e25310b51

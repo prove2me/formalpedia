@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_53.Thm_GlobalTheory_Whittaker_not_isGeneric_detRep
 -- name    : GlobalTheory.Whittaker.not_isGeneric_detRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:52.427361+00:00
 -- url     : https://prove2.me/theorems/8353fc9b-05dc-5964-bbc8-f7472f0730c4

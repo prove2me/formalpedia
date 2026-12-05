@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_18.Thm_GlobalTheory_RegSch_Inhab_decomp
 -- name    : GlobalTheory.RegSch.Inhab.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:45.48503+00:00
 -- url     : https://prove2.me/theorems/d8180d3b-8356-510d-853c-4d04a83d0fb8

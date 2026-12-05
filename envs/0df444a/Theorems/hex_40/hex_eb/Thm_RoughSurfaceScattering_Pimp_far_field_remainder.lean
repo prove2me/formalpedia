@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_eb.Thm_RoughSurfaceScattering_Pimp_far_field_remainder
 -- name    : RoughSurfaceScattering.Pimp_far_field_remainder
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-05T04:37:52.784661+00:00
 -- url     : https://prove2.me/theorems/40ebd20c-5f4c-5555-a9a7-a773acf79727

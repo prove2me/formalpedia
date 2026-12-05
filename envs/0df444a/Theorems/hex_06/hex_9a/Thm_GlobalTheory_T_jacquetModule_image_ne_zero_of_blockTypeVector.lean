@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9a.Thm_GlobalTheory_T_jacquetModule_image_ne_zero_of_blockTypeVector
 -- name    : GlobalTheory.T.jacquetModule_image_ne_zero_of_blockTypeVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:35.837384+00:00
 -- url     : https://prove2.me/theorems/069a1eeb-86cb-5ac9-8ce2-8c4d6733e0c2

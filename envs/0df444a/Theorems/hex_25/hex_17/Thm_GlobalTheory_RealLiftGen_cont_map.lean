@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_17.Thm_GlobalTheory_RealLiftGen_cont_map
 -- name    : GlobalTheory.RealLiftGen.cont_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:49:16.454877+00:00
 -- url     : https://prove2.me/theorems/251783a8-c902-5578-9e51-1eb13ffb4389

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_72.Thm_GlobalTheory_St_G_MidLat_latSpanS_le_span
 -- name    : GlobalTheory.St.G.MidLat.latSpanS_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:30.103521+00:00
 -- url     : https://prove2.me/theorems/4272eb20-d589-51ab-88d2-d6c77ec27773

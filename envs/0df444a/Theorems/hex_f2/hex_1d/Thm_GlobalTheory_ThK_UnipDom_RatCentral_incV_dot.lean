@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1d.Thm_GlobalTheory_ThK_UnipDom_RatCentral_incV_dot
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.incV_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:42.836342+00:00
 -- url     : https://prove2.me/theorems/f21df394-08bd-5834-ba44-7e372f8f7a98

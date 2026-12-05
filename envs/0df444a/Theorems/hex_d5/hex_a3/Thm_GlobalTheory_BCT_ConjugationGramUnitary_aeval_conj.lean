@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a3.Thm_GlobalTheory_BCT_ConjugationGramUnitary_aeval_conj
 -- name    : GlobalTheory.BCT.ConjugationGramUnitary.aeval_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:56:26.818416+00:00
 -- url     : https://prove2.me/theorems/d5a360ae-bfe6-5251-961d-9cb17d2807ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d6.Thm_GlobalTheory_T_heckeStableLocalLattice_of_integral
 -- name    : GlobalTheory.T.heckeStableLocalLattice_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:28.114159+00:00
 -- url     : https://prove2.me/theorems/37d6d233-83cd-46df-99c1-886a6218e3d4

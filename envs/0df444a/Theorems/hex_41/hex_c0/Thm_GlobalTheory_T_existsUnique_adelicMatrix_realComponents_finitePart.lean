@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c0.Thm_GlobalTheory_T_existsUnique_adelicMatrix_realComponents_finitePart
 -- name    : GlobalTheory.T.existsUnique_adelicMatrix_realComponents_finitePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:53.237428+00:00
 -- url     : https://prove2.me/theorems/41c0ad7e-ca07-5ea6-abd2-9439cc0d2f8f

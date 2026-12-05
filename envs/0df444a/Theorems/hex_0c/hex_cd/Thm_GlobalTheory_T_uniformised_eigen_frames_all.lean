@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_cd.Thm_GlobalTheory_T_uniformised_eigen_frames_all
 -- name    : GlobalTheory.T.uniformised_eigen_frames_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:39.941741+00:00
 -- url     : https://prove2.me/theorems/0ccd23ae-ec8b-5075-84e1-2a9df866202b

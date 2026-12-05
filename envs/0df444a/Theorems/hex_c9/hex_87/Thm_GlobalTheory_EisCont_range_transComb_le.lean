@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_87.Thm_GlobalTheory_EisCont_range_transComb_le
 -- name    : GlobalTheory.EisCont.range_transComb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:22.607535+00:00
 -- url     : https://prove2.me/theorems/c9878954-5e66-5ebd-bc11-1cc8badb6683

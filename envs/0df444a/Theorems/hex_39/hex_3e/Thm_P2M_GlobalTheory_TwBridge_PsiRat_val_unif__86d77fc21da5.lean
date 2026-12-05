@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3e.Thm_P2M_GlobalTheory_TwBridge_PsiRat_val_unif__86d77fc21da5
 -- name    : P2M_GlobalTheory_TwBridge_PsiRat_val_unif__86d77fc21da5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:49.552283+00:00
 -- url     : https://prove2.me/theorems/393e7899-bf3b-52f1-b64c-7116260fba36

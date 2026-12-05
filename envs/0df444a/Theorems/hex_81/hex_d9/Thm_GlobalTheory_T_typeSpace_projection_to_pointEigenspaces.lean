@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d9.Thm_GlobalTheory_T_typeSpace_projection_to_pointEigenspaces
 -- name    : GlobalTheory.T.typeSpace_projection_to_pointEigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:58.711966+00:00
 -- url     : https://prove2.me/theorems/81d9dc38-6164-5a3f-9545-f46dc46a1047

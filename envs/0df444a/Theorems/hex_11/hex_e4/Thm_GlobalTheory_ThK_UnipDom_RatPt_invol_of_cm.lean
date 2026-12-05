@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e4.Thm_GlobalTheory_ThK_UnipDom_RatPt_invol_of_cm
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.invol_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:26.779484+00:00
 -- url     : https://prove2.me/theorems/11e4312f-d2dd-5c2c-a700-aef2ea30035a

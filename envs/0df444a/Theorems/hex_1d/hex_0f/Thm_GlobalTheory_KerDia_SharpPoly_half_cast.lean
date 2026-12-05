@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0f.Thm_GlobalTheory_KerDia_SharpPoly_half_cast
 -- name    : GlobalTheory.KerDia.SharpPoly.half_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:33.734865+00:00
 -- url     : https://prove2.me/theorems/1d0fbeeb-ebbc-5865-8d2c-6066fb6451c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_24.Thm_GlobalTheory_HypAdapt_smul_col_mem
 -- name    : GlobalTheory.HypAdapt.smul_col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:04.34534+00:00
 -- url     : https://prove2.me/theorems/65248af8-c7d3-5f82-9fe5-08d7df362a40

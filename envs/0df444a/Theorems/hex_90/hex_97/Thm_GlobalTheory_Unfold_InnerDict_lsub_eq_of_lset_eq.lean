@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_97.Thm_GlobalTheory_Unfold_InnerDict_lsub_eq_of_lset_eq
 -- name    : GlobalTheory.Unfold.InnerDict.lsub_eq_of_lset_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:54.600424+00:00
 -- url     : https://prove2.me/theorems/90972f7b-3ccd-5fa5-b998-5eb96d0e8276

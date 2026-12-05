@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_04.Thm_GlobalTheory_SWQ_PoissonSum_Bd_rat
 -- name    : GlobalTheory.SWQ.PoissonSum.Bd_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:41.00468+00:00
 -- url     : https://prove2.me/theorems/1104c26e-fecc-55b0-8429-3f52ac9a3590

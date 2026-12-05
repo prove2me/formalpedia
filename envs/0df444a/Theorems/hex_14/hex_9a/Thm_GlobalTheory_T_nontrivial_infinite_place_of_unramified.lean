@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9a.Thm_GlobalTheory_T_nontrivial_infinite_place_of_unramified
 -- name    : GlobalTheory.T.nontrivial_infinite_place_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:37:23.926219+00:00
 -- url     : https://prove2.me/theorems/149a6e39-6aec-5e57-a30f-9b2c8b1e84df

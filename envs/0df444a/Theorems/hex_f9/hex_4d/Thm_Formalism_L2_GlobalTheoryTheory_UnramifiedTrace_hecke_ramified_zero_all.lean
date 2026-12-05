@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4d.Thm_Formalism_L2_GlobalTheoryTheory_UnramifiedTrace_hecke_ramified_zero_all
 -- name    : Formalism.L2.GlobalTheoryTheory.UnramifiedTrace.hecke_ramified_zero_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:51.145479+00:00
 -- url     : https://prove2.me/theorems/f94da37d-91d1-5f70-a683-d0d9e0f37496

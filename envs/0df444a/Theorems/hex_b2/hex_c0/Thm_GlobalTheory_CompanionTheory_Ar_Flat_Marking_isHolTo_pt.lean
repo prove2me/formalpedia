@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Marking_isHolTo_pt
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Marking.isHolTo_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:58:08.277878+00:00
 -- url     : https://prove2.me/theorems/b2c07240-75b9-5fcb-9679-90c5c49be2ff

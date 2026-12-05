@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_Formalism_L2_SG_Pf_GeneratorChange_linInd_comb
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.linInd_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:56.286267+00:00
 -- url     : https://prove2.me/theorems/de040719-182c-51ac-9e3c-e145c6c77f72

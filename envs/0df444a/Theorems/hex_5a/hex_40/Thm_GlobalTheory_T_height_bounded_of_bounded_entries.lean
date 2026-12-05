@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_40.Thm_GlobalTheory_T_height_bounded_of_bounded_entries
 -- name    : GlobalTheory.T.height_bounded_of_bounded_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:56.480974+00:00
 -- url     : https://prove2.me/theorems/5a406009-1cbb-54da-a467-0ab69fb79074

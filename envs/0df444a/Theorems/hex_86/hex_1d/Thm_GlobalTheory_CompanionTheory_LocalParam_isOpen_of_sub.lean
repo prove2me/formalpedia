@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1d.Thm_GlobalTheory_CompanionTheory_LocalParam_isOpen_of_sub
 -- name    : GlobalTheory.CompanionTheory.LocalParam.isOpen_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:32.063613+00:00
 -- url     : https://prove2.me/theorems/861dab59-9f84-50ac-96f1-1e9093ae46e1

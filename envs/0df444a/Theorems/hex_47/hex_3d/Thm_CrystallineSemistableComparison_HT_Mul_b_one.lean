@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3d.Thm_CrystallineSemistableComparison_HT_Mul_b_one
 -- name    : CrystallineSemistableComparison.HT.Mul.b_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:05.95834+00:00
 -- url     : https://prove2.me/theorems/473d5f7b-eb7c-5dc3-8e64-07d6bc531bbe

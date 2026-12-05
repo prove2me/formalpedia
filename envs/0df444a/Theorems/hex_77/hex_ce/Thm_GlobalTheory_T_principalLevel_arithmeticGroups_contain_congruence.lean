@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ce.Thm_GlobalTheory_T_principalLevel_arithmeticGroups_contain_congruence
 -- name    : GlobalTheory.T.principalLevel_arithmeticGroups_contain_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:40.13282+00:00
 -- url     : https://prove2.me/theorems/77ce06f5-3236-5132-868c-c8484320a1d1

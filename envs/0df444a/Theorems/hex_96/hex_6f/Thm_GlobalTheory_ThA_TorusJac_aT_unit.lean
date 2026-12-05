@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6f.Thm_GlobalTheory_ThA_TorusJac_aT_unit
 -- name    : GlobalTheory.ThA.TorusJac.aT_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:40.652841+00:00
 -- url     : https://prove2.me/theorems/966fa089-b34e-5236-9308-caa3ea48307d

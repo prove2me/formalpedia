@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_93.Thm_GlobalTheory_TopInv_atN_add
 -- name    : GlobalTheory.TopInv.atN_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:44.128373+00:00
 -- url     : https://prove2.me/theorems/8193e86c-b608-54e8-b462-3f14084502ae

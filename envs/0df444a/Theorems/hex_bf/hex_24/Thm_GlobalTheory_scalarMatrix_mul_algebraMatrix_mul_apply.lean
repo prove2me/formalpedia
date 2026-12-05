@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_24.Thm_GlobalTheory_scalarMatrix_mul_algebraMatrix_mul_apply
 -- name    : GlobalTheory.scalarMatrix_mul_algebraMatrix_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:30.749405+00:00
 -- url     : https://prove2.me/theorems/bf24b4e1-93c9-5118-a4ae-7ac291d8f53e

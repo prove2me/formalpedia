@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4c.Thm_GlobalTheory_TypeAsm_InjProof_X_map
 -- name    : GlobalTheory.TypeAsm.InjProof.X_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:01.013382+00:00
 -- url     : https://prove2.me/theorems/b14c3d57-e3b1-5b3d-a70c-71ee740984bb

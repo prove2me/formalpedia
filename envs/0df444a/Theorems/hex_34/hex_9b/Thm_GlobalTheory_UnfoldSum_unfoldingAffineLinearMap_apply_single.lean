@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9b.Thm_GlobalTheory_UnfoldSum_unfoldingAffineLinearMap_apply_single
 -- name    : GlobalTheory.UnfoldSum.unfoldingAffineLinearMap_apply_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:52:59.814977+00:00
 -- url     : https://prove2.me/theorems/349b166c-46b9-52e0-864d-1aba8a686f44

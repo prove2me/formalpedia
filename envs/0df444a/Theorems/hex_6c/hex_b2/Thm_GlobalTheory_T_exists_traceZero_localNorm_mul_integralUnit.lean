@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b2.Thm_GlobalTheory_T_exists_traceZero_localNorm_mul_integralUnit
 -- name    : GlobalTheory.T.exists_traceZero_localNorm_mul_integralUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:04:02.254499+00:00
 -- url     : https://prove2.me/theorems/6cb21be8-3dc9-5716-aba1-4b689321f8c5

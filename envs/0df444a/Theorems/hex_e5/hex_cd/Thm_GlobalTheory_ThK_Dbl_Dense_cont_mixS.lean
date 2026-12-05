@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cd.Thm_GlobalTheory_ThK_Dbl_Dense_cont_mixS
 -- name    : GlobalTheory.ThK.Dbl.Dense.cont_mixS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:15.770967+00:00
 -- url     : https://prove2.me/theorems/e5cdf737-dee2-5a05-8381-412e388fb9e2

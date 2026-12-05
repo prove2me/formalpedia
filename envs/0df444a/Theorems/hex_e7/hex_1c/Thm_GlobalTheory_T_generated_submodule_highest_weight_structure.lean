@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1c.Thm_GlobalTheory_T_generated_submodule_highest_weight_structure
 -- name    : GlobalTheory.T.generated_submodule_highest_weight_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:22.383827+00:00
 -- url     : https://prove2.me/theorems/e71ce0d8-73fc-59ff-ae22-5cf4bb51cc0d

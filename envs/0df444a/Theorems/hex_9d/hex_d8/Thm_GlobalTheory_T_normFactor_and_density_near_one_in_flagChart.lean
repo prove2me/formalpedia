@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d8.Thm_GlobalTheory_T_normFactor_and_density_near_one_in_flagChart
 -- name    : GlobalTheory.T.normFactor_and_density_near_one_in_flagChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:29.896144+00:00
 -- url     : https://prove2.me/theorems/9dd81567-8966-5a7f-ac24-0b2e3eaa3e39

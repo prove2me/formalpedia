@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_14.Thm_GlobalTheory_T_isLattice_comap_subspace_ringOfIntegers
 -- name    : GlobalTheory.T.isLattice_comap_subspace_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:04.528453+00:00
 -- url     : https://prove2.me/theorems/79140c0b-4be0-5cba-8693-d2890d88db8d

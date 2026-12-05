@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e6.Thm_GlobalTheory_ArcCM_DescNum_epi_of_isPullback_field
 -- name    : GlobalTheory.ArcCM.DescNum.epi_of_isPullback_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:07.22325+00:00
 -- url     : https://prove2.me/theorems/19e6ecbf-9d2c-5137-9dfb-8f9e8bfdd62e

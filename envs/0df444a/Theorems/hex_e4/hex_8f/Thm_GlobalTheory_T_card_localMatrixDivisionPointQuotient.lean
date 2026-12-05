@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8f.Thm_GlobalTheory_T_card_localMatrixDivisionPointQuotient
 -- name    : GlobalTheory.T.card_localMatrixDivisionPointQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:27:44.167521+00:00
 -- url     : https://prove2.me/theorems/e48f8a75-4442-5e2b-8038-8ce4d374fdf2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c0.Thm_GlobalTheory_T_iteratedIntegral_decomp_continuous_periodic
 -- name    : GlobalTheory.T.iteratedIntegral_decomp_continuous_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:33.602819+00:00
 -- url     : https://prove2.me/theorems/6cc07fb6-286e-5db1-b0ff-d02916b70db0

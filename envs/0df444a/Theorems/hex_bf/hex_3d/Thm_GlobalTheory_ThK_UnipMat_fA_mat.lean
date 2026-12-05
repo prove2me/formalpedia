@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3d.Thm_GlobalTheory_ThK_UnipMat_fA_mat
 -- name    : GlobalTheory.ThK.UnipMat.fA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:32.958482+00:00
 -- url     : https://prove2.me/theorems/bf3d3933-33b0-541b-804d-4f53004abcd3

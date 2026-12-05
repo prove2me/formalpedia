@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4b.Thm_GlobalTheory_St_G_Stabk_crd_mem_L
 -- name    : GlobalTheory.St.G.Stabk.crd_mem_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:55.207803+00:00
 -- url     : https://prove2.me/theorems/fa4bc18a-2da5-5787-9833-a3cf26b37b27

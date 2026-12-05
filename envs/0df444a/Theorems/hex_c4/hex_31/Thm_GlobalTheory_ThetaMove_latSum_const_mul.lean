@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_31.Thm_GlobalTheory_ThetaMove_latSum_const_mul
 -- name    : GlobalTheory.ThetaMove.latSum_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:09.727621+00:00
 -- url     : https://prove2.me/theorems/c431fb28-073b-5f95-8d8c-c71d8e66acdd

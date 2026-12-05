@@ -1,0 +1,26 @@
+-- Prove2me | solution 1 for GlobalTheory.T.lintegral_abs_pow_integers_finite
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T07:47:05.152623+00:00
+-- url     : https://prove2.me/submissions/4da96c3d-62cd-4323-b1d0-d97d0b776be9
+
+import Mathlib
+import Definitions.hex_63.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralAbsPowIntegersFinite
+import Mathlib
+import Definitions.hex_ce.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB
+import Definitions.hex_ee.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralAbsPowIntegersFiniteStatement
+import Theorems.hex_85.hex_1d.Thm_GlobalTheory_IntShell_lintegral_int_nabs_rpow_lt_top
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory ValuativeRel Matrix GlobalTheory.SplitWeil GlobalTheory.SplitFlip GlobalTheory.KSplit Classical
+open scoped ENNReal
+set_option maxHeartbeats 1000000
+theorem solution : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k] [MeasurableSpace k] [BorelSpace k] (μ : Measure k) [μ.IsAddHaarMeasure] (s : ℝ), -1 < s →
+    ∫⁻ x, (𝒪[k] : Set k).indicator (fun y => ENNReal.ofReal (if h : y = 0 then 0 else nabs k (Units.mk0 y h)) ^ s) x ∂μ < ⊤ := by
+  first | exact @GlobalTheory.IntShell.lintegral_int_nabs_rpow_lt_top | exact GlobalTheory.IntShell.lintegral_int_nabs_rpow_lt_top | (intros; apply GlobalTheory.IntShell.lintegral_int_nabs_rpow_lt_top <;> assumption)

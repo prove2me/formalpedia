@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cf.Thm_PositivityTheory_Exh_iso_single
 -- name    : PositivityTheory.Exh.iso_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:57.270273+00:00
 -- url     : https://prove2.me/theorems/5fcfe7bc-12cb-5f40-8378-5b8c52fda928

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4e.Thm_GlobalTheory_CompanionTheory_NegDS_isDS_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.isDS_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:10.572592+00:00
 -- url     : https://prove2.me/theorems/d84e0847-2b66-5d3f-b90e-716f06314cbc

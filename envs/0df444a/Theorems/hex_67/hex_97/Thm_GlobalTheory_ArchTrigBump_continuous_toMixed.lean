@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_97.Thm_GlobalTheory_ArchTrigBump_continuous_toMixed
 -- name    : GlobalTheory.ArchTrigBump.continuous_toMixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:58:40.469508+00:00
 -- url     : https://prove2.me/theorems/679730d7-ad29-5cb0-8adf-85e7c9a8fd94

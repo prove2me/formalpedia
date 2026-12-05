@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_11.Thm_GlobalTheory_TorsionKill_ptOf_injective
 -- name    : GlobalTheory.TorsionKill.ptOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:50.172624+00:00
 -- url     : https://prove2.me/theorems/d611a3dc-5e8e-5c6f-86b7-4756b37cbc34

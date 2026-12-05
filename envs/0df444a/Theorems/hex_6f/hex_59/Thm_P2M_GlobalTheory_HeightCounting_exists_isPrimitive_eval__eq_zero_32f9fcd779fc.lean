@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_59.Thm_P2M_GlobalTheory_HeightCounting_exists_isPrimitive_eval__eq_zero_32f9fcd779fc
 -- name    : P2M_GlobalTheory_HeightCounting_exists_isPrimitive_eval__eq_zero_32f9fcd779fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:42.992751+00:00
 -- url     : https://prove2.me/theorems/6f59acb9-42ac-5b4e-9f4a-4987fb40bf75

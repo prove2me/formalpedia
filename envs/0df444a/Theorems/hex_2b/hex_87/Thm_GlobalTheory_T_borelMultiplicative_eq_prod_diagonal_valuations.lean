@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_87.Thm_GlobalTheory_T_borelMultiplicative_eq_prod_diagonal_valuations
 -- name    : GlobalTheory.T.borelMultiplicative_eq_prod_diagonal_valuations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:27:14.926867+00:00
 -- url     : https://prove2.me/theorems/2b8778d8-776e-56d3-b9e1-1f6a7a8acf16

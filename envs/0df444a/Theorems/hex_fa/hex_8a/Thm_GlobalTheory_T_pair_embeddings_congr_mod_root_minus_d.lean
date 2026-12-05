@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8a.Thm_GlobalTheory_T_pair_embeddings_congr_mod_root_minus_d
 -- name    : GlobalTheory.T.pair_embeddings_congr_mod_root_minus_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:47.693989+00:00
 -- url     : https://prove2.me/theorems/fa8a1dbe-8a60-55b4-af5f-543cd3620ccc

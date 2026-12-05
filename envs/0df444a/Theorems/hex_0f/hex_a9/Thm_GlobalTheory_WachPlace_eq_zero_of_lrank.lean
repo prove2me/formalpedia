@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a9.Thm_GlobalTheory_WachPlace_eq_zero_of_lrank
 -- name    : GlobalTheory.WachPlace.eq_zero_of_lrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:23.111747+00:00
 -- url     : https://prove2.me/theorems/0fa9ca7c-fb54-5956-a9b9-22eaa5ae0f6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2a.Thm_GlobalTheory_SmoothLowType_contDiff_entry
 -- name    : GlobalTheory.SmoothLowType.contDiff_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:24.263615+00:00
 -- url     : https://prove2.me/theorems/dc2abd60-db9f-5e04-82b5-a5897557b1e7

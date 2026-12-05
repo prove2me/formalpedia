@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fe.Thm_GlobalTheory_T_existsUnique_dualWeylWeightProjector
 -- name    : GlobalTheory.T.existsUnique_dualWeylWeightProjector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:04:04.285967+00:00
 -- url     : https://prove2.me/theorems/57fea1f8-a8d7-5e4a-aea5-013cfeb26f30

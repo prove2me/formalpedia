@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_46.Thm_GlobalTheory_T_definiteUnitary_localPoints_transfer_iff
 -- name    : GlobalTheory.T.definiteUnitary_localPoints_transfer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:40.09003+00:00
 -- url     : https://prove2.me/theorems/02461665-b6f2-57f3-a337-53771a7eff4b

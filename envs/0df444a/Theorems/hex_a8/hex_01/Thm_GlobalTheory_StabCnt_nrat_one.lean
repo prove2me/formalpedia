@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_01.Thm_GlobalTheory_StabCnt_nrat_one
 -- name    : GlobalTheory.StabCnt.nrat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:19:27.097483+00:00
 -- url     : https://prove2.me/theorems/a801f419-9d28-503d-aa66-d6bd3e49d00b

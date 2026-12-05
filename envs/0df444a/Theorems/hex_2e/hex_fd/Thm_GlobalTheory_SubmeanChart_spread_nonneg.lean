@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fd.Thm_GlobalTheory_SubmeanChart_spread_nonneg
 -- name    : GlobalTheory.SubmeanChart.spread_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:37.104199+00:00
 -- url     : https://prove2.me/theorems/2efda4d5-e876-5a8c-96d7-4c361699e396

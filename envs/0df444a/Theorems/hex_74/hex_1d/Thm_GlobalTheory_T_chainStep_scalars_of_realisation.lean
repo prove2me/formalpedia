@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1d.Thm_GlobalTheory_T_chainStep_scalars_of_realisation
 -- name    : GlobalTheory.T.chainStep_scalars_of_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:07:35.67491+00:00
 -- url     : https://prove2.me/theorems/741d5139-b08c-5fad-b682-75c50b84c4f8

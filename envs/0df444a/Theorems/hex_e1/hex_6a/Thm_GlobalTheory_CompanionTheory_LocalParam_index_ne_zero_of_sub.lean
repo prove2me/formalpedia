@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6a.Thm_GlobalTheory_CompanionTheory_LocalParam_index_ne_zero_of_sub
 -- name    : GlobalTheory.CompanionTheory.LocalParam.index_ne_zero_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:30.092612+00:00
 -- url     : https://prove2.me/theorems/e16a00cf-f0b5-53d5-bc03-86a70175cdfe

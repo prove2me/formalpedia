@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fb.Thm_GlobalTheory_T_localBoundTableAllPrimes_vanishing_excluded
 -- name    : GlobalTheory.T.localBoundTableAllPrimes_vanishing_excluded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:52.094241+00:00
 -- url     : https://prove2.me/theorems/29fb72fb-da73-5214-9f90-83fb29c368e2

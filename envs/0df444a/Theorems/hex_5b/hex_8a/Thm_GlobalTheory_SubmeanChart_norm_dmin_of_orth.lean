@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8a.Thm_GlobalTheory_SubmeanChart_norm_dmin_of_orth
 -- name    : GlobalTheory.SubmeanChart.norm_dmin_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:29.053655+00:00
 -- url     : https://prove2.me/theorems/5b8aff0c-1aa0-56a4-af75-3b92f113573d

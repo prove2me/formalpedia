@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_29.Thm_GlobalTheory_T_comparisonMap_intertwines_groupAlgebra_action
 -- name    : GlobalTheory.T.comparisonMap_intertwines_groupAlgebra_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:31.075126+00:00
 -- url     : https://prove2.me/theorems/c72969be-a0a3-5349-8452-70064918b328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_74.Thm_GlobalTheory_TypeAsm_CompatPf_fixedFrameOfWord_isotropic_eq_flag
 -- name    : GlobalTheory.TypeAsm.CompatPf.fixedFrameOfWord_isotropic_eq_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:45.287345+00:00
 -- url     : https://prove2.me/theorems/f574fd1f-bc5c-5523-80ba-cdadea035b66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4e.Thm_GlobalTheory_SqRootPairing_eq_of_sq_eq_of_odd
 -- name    : GlobalTheory.SqRootPairing.eq_of_sq_eq_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:16:43.581486+00:00
 -- url     : https://prove2.me/theorems/384e2f91-85e6-5135-a02c-15a0d4ed315c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3b.Thm_GlobalTheory_T_socle_of_multiplicity_one
 -- name    : GlobalTheory.T.socle_of_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:07:09.961362+00:00
 -- url     : https://prove2.me/theorems/1f3b1210-4a49-56b5-9732-394add0e32ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_08.Thm_GlobalTheory_T_cayley_transform_integral_unitary_congruent_one
 -- name    : GlobalTheory.T.cayley_transform_integral_unitary_congruent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:50.317715+00:00
 -- url     : https://prove2.me/theorems/120870e3-3a20-5898-b150-4d7d8eab01a5

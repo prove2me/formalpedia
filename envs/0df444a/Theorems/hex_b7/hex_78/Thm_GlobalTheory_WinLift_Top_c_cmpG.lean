@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_78.Thm_GlobalTheory_WinLift_Top_c_cmpG
 -- name    : GlobalTheory.WinLift.Top.c_cmpG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:09.871957+00:00
 -- url     : https://prove2.me/theorems/b778c5e5-79f1-57b7-9b27-b83595392c56

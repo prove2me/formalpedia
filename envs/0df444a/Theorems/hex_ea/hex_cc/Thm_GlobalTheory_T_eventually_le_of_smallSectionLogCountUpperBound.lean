@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cc.Thm_GlobalTheory_T_eventually_le_of_smallSectionLogCountUpperBound
 -- name    : GlobalTheory.T.eventually_le_of_smallSectionLogCountUpperBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:47.830601+00:00
 -- url     : https://prove2.me/theorems/eaccf9f6-0203-5ee2-b5b7-ef3e7754bb81

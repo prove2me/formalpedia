@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_af.Thm_GlobalTheory_ExtFock_perm_diag_perm
 -- name    : GlobalTheory.ExtFock.perm_diag_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:33.173098+00:00
 -- url     : https://prove2.me/theorems/11af4492-c4c5-58cb-ab08-869a5ff868a5

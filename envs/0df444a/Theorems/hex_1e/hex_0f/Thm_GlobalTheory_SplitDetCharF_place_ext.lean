@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0f.Thm_GlobalTheory_SplitDetCharF_place_ext
 -- name    : GlobalTheory.SplitDetCharF.place_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:20.379329+00:00
 -- url     : https://prove2.me/theorems/1e0fcac2-532e-5cee-84cd-389515752b5a

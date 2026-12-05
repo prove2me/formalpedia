@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f5.Thm_P2M_GlobalTheory_PdvKm_kmapRat_kerEntC__679681a90dfb
 -- name    : P2M_GlobalTheory_PdvKm_kmapRat_kerEntC__679681a90dfb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:53.23885+00:00
 -- url     : https://prove2.me/theorems/3bf5c1ad-e312-5b40-999b-58ebe549b16a

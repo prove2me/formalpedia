@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_60.Thm_GlobalTheory_TrEll_GamAlg_tor_comm
 -- name    : GlobalTheory.TrEll.GamAlg.tor_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:06.449733+00:00
 -- url     : https://prove2.me/theorems/fc60c537-5193-5802-8dd0-cdbe6e0c6856

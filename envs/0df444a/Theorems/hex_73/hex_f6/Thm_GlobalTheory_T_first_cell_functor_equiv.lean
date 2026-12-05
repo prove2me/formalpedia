@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f6.Thm_GlobalTheory_T_first_cell_functor_equiv
 -- name    : GlobalTheory.T.first_cell_functor_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:08.289005+00:00
 -- url     : https://prove2.me/theorems/73f6ec64-729e-5ff3-98b2-2cb8f0450b03

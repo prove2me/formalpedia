@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_69.Thm_GlobalTheory_LowIrr_blockOp_castAdd
 -- name    : GlobalTheory.LowIrr.blockOp_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:06:41.802487+00:00
 -- url     : https://prove2.me/theorems/95690f57-1a9c-5b28-bda6-5b2115d84375

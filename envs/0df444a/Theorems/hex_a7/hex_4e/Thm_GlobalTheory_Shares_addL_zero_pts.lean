@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4e.Thm_GlobalTheory_Shares_addL_zero_pts
 -- name    : GlobalTheory.Shares.addL_zero_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:23.720432+00:00
 -- url     : https://prove2.me/theorems/a74e8195-f887-52bc-95bc-e47dbc242923

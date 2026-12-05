@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b4.Thm_GlobalTheory_TrEll_Hasse_incl_toLocalPlus
 -- name    : GlobalTheory.TrEll.Hasse.incl_toLocalPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:47.271351+00:00
 -- url     : https://prove2.me/theorems/59b4c16d-8087-530f-85b2-ec0e3001ff53

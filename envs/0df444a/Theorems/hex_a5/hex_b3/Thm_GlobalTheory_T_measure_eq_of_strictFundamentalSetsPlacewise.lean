@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b3.Thm_GlobalTheory_T_measure_eq_of_strictFundamentalSetsPlacewise
 -- name    : GlobalTheory.T.measure_eq_of_strictFundamentalSetsPlacewise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:40:08.481567+00:00
 -- url     : https://prove2.me/theorems/a5b38eae-4bc1-5c1e-8dd8-57808635d98a

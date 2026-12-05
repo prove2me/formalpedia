@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3b.Thm_GlobalTheory_CompanionTheory_GE_Step_smul_mem_twPow
 -- name    : GlobalTheory.CompanionTheory.GE.Step.smul_mem_twPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:00.963812+00:00
 -- url     : https://prove2.me/theorems/3c3b689b-2e68-5d4f-a0c7-94b2c22a7940

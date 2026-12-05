@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0e.Thm_GlobalTheory_WeilLevel_adele_ext
 -- name    : GlobalTheory.WeilLevel.adele_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:13.168338+00:00
 -- url     : https://prove2.me/theorems/240ee33d-55c9-5500-b848-40be269dd005

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f8.Thm_GlobalTheory_StabCosets_unitary_map
 -- name    : GlobalTheory.StabCosets.unitary_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:29.612919+00:00
 -- url     : https://prove2.me/theorems/86f81746-e5c6-5c46-b5ef-11a92513926e

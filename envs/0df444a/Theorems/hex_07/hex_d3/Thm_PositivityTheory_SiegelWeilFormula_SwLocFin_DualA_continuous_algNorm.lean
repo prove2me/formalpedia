@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d3.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_continuous_algNorm
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.continuous_algNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:30.912537+00:00
 -- url     : https://prove2.me/theorems/07d3e062-683a-5bdb-a437-cac32ef98b29

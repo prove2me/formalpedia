@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_95.Thm_GlobalTheory_T_finite_dimensional_invariant_subspace
 -- name    : GlobalTheory.T.finite_dimensional_invariant_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:30:19.903544+00:00
 -- url     : https://prove2.me/theorems/07954f9f-206a-5acb-8bd3-4c8ae84213a9

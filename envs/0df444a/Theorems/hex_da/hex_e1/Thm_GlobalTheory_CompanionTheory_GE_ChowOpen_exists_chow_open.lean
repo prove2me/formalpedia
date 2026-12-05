@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_GlobalTheory_CompanionTheory_GE_ChowOpen_exists_chow_open
 -- name    : GlobalTheory.CompanionTheory.GE.ChowOpen.exists_chow_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:40:05.703665+00:00
 -- url     : https://prove2.me/theorems/dae13a26-4355-5c15-8bff-71b89bbe5805

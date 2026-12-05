@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_83.Thm_GlobalTheory_T_intertwiner_nonzero_on_generating_set
 -- name    : GlobalTheory.T.intertwiner_nonzero_on_generating_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:47.005245+00:00
 -- url     : https://prove2.me/theorems/fe832926-cb37-5d67-8a96-6628011fb725

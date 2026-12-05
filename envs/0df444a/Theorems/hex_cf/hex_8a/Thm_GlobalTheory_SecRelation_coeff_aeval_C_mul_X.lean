@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8a.Thm_GlobalTheory_SecRelation_coeff_aeval_C_mul_X
 -- name    : GlobalTheory.SecRelation.coeff_aeval_C_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:35.631294+00:00
 -- url     : https://prove2.me/theorems/cf8afdcd-98af-5938-9e73-c77e313ccf5d

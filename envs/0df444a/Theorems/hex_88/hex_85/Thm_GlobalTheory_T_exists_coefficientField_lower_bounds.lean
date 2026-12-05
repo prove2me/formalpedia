@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_85.Thm_GlobalTheory_T_exists_coefficientField_lower_bounds
 -- name    : GlobalTheory.T.exists_coefficientField_lower_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:09.406165+00:00
 -- url     : https://prove2.me/theorems/8885ae1b-5701-55e4-8f7a-f298d98a99d9

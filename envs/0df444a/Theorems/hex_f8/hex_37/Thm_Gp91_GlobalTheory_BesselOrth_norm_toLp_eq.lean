@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_37.Thm_Gp91_GlobalTheory_BesselOrth_norm_toLp_eq
 -- name    : Gp91.GlobalTheory.BesselOrth.norm_toLp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:55.605459+00:00
 -- url     : https://prove2.me/theorems/f8377f23-0b56-5e5d-b05f-ad7efc55137b

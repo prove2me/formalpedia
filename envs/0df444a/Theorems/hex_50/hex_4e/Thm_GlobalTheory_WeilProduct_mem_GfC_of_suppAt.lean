@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4e.Thm_GlobalTheory_WeilProduct_mem_GfC_of_suppAt
 -- name    : GlobalTheory.WeilProduct.mem_GfC_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:48:59.253241+00:00
 -- url     : https://prove2.me/theorems/504e5c28-6941-59e2-b0a2-d17642593377

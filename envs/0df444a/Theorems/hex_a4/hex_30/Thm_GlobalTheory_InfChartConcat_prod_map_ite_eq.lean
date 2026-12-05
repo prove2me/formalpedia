@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_30.Thm_GlobalTheory_InfChartConcat_prod_map_ite_eq
 -- name    : GlobalTheory.InfChartConcat.prod_map_ite_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:05.205603+00:00
 -- url     : https://prove2.me/theorems/a4306ec3-477e-55aa-a2f4-1b10e64c6f1b

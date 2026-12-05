@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_49.Thm_GlobalTheory_T_dualFrame_paired_blocks_diagonal_mod_root
 -- name    : GlobalTheory.T.dualFrame_paired_blocks_diagonal_mod_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:44.905723+00:00
 -- url     : https://prove2.me/theorems/fc497cdc-4bd4-51da-83bf-1b0d753db108

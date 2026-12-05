@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fe.Thm_GlobalTheory_SupConstSize_one_le_dE
 -- name    : GlobalTheory.SupConstSize.one_le_dE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:33.30046+00:00
 -- url     : https://prove2.me/theorems/60fe690b-3b45-57e9-8a10-0f274959bf4a

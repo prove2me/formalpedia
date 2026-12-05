@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_95.Thm_GlobalTheory_T_comb_mem_iff_alt
 -- name    : GlobalTheory.T.comb_mem_iff_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:23.08723+00:00
 -- url     : https://prove2.me/theorems/8b954b4d-657f-501c-b848-26284f8f4e3a

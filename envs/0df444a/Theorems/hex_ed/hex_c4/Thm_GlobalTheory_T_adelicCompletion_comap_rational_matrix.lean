@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c4.Thm_GlobalTheory_T_adelicCompletion_comap_rational_matrix
 -- name    : GlobalTheory.T.adelicCompletion_comap_rational_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:24:02.030332+00:00
 -- url     : https://prove2.me/theorems/edc454e5-a0b0-5cb8-bd69-3a4a4dd5b15d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2e.Thm_GlobalTheory_T_chart_firstColumns_eq_graph_times_topBlock
 -- name    : GlobalTheory.T.chart_firstColumns_eq_graph_times_topBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:07.017943+00:00
 -- url     : https://prove2.me/theorems/1f2edb80-012f-543a-aa76-c440b159e88e

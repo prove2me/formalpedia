@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_25.Thm_GlobalTheory_T_conjugate_embeddings_induce_different_primes_split
 -- name    : GlobalTheory.T.conjugate_embeddings_induce_different_primes_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:57.919482+00:00
 -- url     : https://prove2.me/theorems/e425e989-2be3-5075-b44f-450a7e7eecbd

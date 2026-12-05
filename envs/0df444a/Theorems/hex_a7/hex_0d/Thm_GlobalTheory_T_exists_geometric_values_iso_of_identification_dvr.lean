@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0d.Thm_GlobalTheory_T_exists_geometric_values_iso_of_identification_dvr
 -- name    : GlobalTheory.T.exists_geometric_values_iso_of_identification_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:30.297033+00:00
 -- url     : https://prove2.me/theorems/a70d1a4e-58e9-51a1-9f09-c4ab863d877b

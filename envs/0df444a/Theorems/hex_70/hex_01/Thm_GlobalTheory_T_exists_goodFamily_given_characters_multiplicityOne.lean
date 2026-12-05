@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_01.Thm_GlobalTheory_T_exists_goodFamily_given_characters_multiplicityOne
 -- name    : GlobalTheory.T.exists_goodFamily_given_characters_multiplicityOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:00.237722+00:00
 -- url     : https://prove2.me/theorems/70015e28-1f65-5eb3-9998-23f304b24cb4

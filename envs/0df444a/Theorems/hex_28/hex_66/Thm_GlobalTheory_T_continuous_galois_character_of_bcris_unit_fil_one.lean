@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_66.Thm_GlobalTheory_T_continuous_galois_character_of_bcris_unit_fil_one
 -- name    : GlobalTheory.T.continuous_galois_character_of_bcris_unit_fil_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:38.224478+00:00
 -- url     : https://prove2.me/theorems/28662cd3-b9dd-5c78-bb72-0d6a829c83b8

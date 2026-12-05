@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2f.Thm_GlobalTheory_T_kappa_norm_at_splitPrimes
 -- name    : GlobalTheory.T.kappa_norm_at_splitPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:03.493652+00:00
 -- url     : https://prove2.me/theorems/072fe892-8721-57b0-b445-5dc7bd5dd6fa

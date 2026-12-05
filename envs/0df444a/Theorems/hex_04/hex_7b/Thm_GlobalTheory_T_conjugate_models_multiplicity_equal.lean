@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7b.Thm_GlobalTheory_T_conjugate_models_multiplicity_equal
 -- name    : GlobalTheory.T.conjugate_models_multiplicity_equal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:28.853548+00:00
 -- url     : https://prove2.me/theorems/047bc3d7-291a-59eb-9b50-f50fce189ee2

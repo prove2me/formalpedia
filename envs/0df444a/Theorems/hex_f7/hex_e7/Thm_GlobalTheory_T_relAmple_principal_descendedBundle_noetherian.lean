@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e7.Thm_GlobalTheory_T_relAmple_principal_descendedBundle_noetherian
 -- name    : GlobalTheory.T.relAmple_principal_descendedBundle_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:37.153202+00:00
 -- url     : https://prove2.me/theorems/f7e748c0-67cf-53b7-a3e2-a1298891fff5

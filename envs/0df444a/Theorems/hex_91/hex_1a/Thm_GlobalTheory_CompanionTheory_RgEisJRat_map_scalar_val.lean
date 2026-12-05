@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1a.Thm_GlobalTheory_CompanionTheory_RgEisJRat_map_scalar_val
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.map_scalar_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:06:13.987487+00:00
 -- url     : https://prove2.me/theorems/911a548d-28e7-5a95-80ef-f906090cb4e1

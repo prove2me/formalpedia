@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_01.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_atEmb_neg
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.atEmb_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:06.226057+00:00
 -- url     : https://prove2.me/theorems/62013f0f-158b-56e3-8f73-3ca77a26f614

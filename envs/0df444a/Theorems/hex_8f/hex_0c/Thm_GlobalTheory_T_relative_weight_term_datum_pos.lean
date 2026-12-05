@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0c.Thm_GlobalTheory_T_relative_weight_term_datum_pos
 -- name    : GlobalTheory.T.relative_weight_term_datum_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:48.093948+00:00
 -- url     : https://prove2.me/theorems/8f0cd1ac-7c37-5cb3-b9b8-bbef8c931f7f

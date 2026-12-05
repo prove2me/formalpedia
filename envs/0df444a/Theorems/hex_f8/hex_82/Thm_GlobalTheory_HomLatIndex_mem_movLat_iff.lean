@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_82.Thm_GlobalTheory_HomLatIndex_mem_movLat_iff
 -- name    : GlobalTheory.HomLatIndex.mem_movLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:18.238475+00:00
 -- url     : https://prove2.me/theorems/f882c1a7-cf5f-52c8-9213-10a37990ebf2

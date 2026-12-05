@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b1.Thm_GlobalTheory_BCT_LocAE_mem_GLint_of_entries_inv
 -- name    : GlobalTheory.BCT.LocAE.mem_GLint_of_entries_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:04.212502+00:00
 -- url     : https://prove2.me/theorems/85b11354-ad97-513b-90af-b25ffdfac6d8

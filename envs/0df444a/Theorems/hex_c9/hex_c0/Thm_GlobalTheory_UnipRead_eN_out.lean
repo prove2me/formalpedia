@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c0.Thm_GlobalTheory_UnipRead_eN_out
 -- name    : GlobalTheory.UnipRead.eN_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:04.960507+00:00
 -- url     : https://prove2.me/theorems/c9c000ed-217f-5107-b07e-69e8e181965b

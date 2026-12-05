@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_47.Thm_GlobalTheory_TwistedZeta_genVal_map_mul
 -- name    : GlobalTheory.TwistedZeta.genVal_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:24:56.188235+00:00
 -- url     : https://prove2.me/theorems/ab47b505-d0d1-514a-a6e8-be6b9efbd2b4

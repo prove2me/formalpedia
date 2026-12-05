@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_97.Thm_GlobalTheory_T_exists_bdRPlus_frame_of_period_matrix
 -- name    : GlobalTheory.T.exists_bdRPlus_frame_of_period_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:05.263599+00:00
 -- url     : https://prove2.me/theorems/a1977c48-ffe5-5d40-a7aa-6a05d066d73d

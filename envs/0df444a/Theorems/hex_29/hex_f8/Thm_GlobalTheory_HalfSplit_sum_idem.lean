@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f8.Thm_GlobalTheory_HalfSplit_sum_idem
 -- name    : GlobalTheory.HalfSplit.sum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:46:40.585826+00:00
 -- url     : https://prove2.me/theorems/29f83a3a-64d5-5a1e-bb2a-271741dc2608

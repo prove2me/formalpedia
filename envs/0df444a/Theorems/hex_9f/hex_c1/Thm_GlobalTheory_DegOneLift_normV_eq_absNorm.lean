@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c1.Thm_GlobalTheory_DegOneLift_normV_eq_absNorm
 -- name    : GlobalTheory.DegOneLift.normV_eq_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:56.74066+00:00
 -- url     : https://prove2.me/theorems/9fc19f1e-5fc3-50dd-b685-bdb536ed4890

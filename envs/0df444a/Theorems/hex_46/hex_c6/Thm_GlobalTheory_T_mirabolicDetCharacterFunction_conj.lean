@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c6.Thm_GlobalTheory_T_mirabolicDetCharacterFunction_conj
 -- name    : GlobalTheory.T.mirabolicDetCharacterFunction_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:42.196331+00:00
 -- url     : https://prove2.me/theorems/46c6d733-58dc-5427-a397-11f380f1fc3a

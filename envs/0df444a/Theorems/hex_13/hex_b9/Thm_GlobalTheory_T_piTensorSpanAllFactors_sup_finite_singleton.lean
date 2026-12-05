@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b9.Thm_GlobalTheory_T_piTensorSpanAllFactors_sup_finite_singleton
 -- name    : GlobalTheory.T.piTensorSpanAllFactors_sup_finite_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:17.830678+00:00
 -- url     : https://prove2.me/theorems/13b92663-23f7-5f1e-8a66-079677e2f40d

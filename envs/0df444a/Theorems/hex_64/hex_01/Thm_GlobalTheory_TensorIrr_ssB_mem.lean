@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_01.Thm_GlobalTheory_TensorIrr_ssB_mem
 -- name    : GlobalTheory.TensorIrr.ssB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:02.814401+00:00
 -- url     : https://prove2.me/theorems/640183ba-449b-5628-aac3-0671411448af

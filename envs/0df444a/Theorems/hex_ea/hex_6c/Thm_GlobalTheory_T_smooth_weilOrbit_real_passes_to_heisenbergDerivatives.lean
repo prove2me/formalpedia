@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6c.Thm_GlobalTheory_T_smooth_weilOrbit_real_passes_to_heisenbergDerivatives
 -- name    : GlobalTheory.T.smooth_weilOrbit_real_passes_to_heisenbergDerivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:20:12.656945+00:00
 -- url     : https://prove2.me/theorems/ea6c1f86-10af-57a8-a609-c639e1ea6942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7c.Thm_GlobalTheory_PtEx_cT_add
 -- name    : GlobalTheory.PtEx.cT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:07.470215+00:00
 -- url     : https://prove2.me/theorems/b07c1b42-0bab-51b3-a572-14f78246296e

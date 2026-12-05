@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0f.Thm_GlobalTheory_St_G_MidLat_prj_perp
 -- name    : GlobalTheory.St.G.MidLat.prj_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:17.952268+00:00
 -- url     : https://prove2.me/theorems/560f6b51-ea6b-5e49-b116-e540eea1f83a

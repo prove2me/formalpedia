@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e0.Thm_GlobalTheory_CovRep_tup_inv
 -- name    : GlobalTheory.CovRep.tup_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:04:31.16884+00:00
 -- url     : https://prove2.me/theorems/f3e0bf3c-ad6c-5a34-acdd-f4e0e8d7ff14

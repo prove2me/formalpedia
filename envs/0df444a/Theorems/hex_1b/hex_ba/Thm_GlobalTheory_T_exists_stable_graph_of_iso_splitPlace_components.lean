@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ba.Thm_GlobalTheory_T_exists_stable_graph_of_iso_splitPlace_components
 -- name    : GlobalTheory.T.exists_stable_graph_of_iso_splitPlace_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:50.842902+00:00
 -- url     : https://prove2.me/theorems/1bbab10d-fff0-5c81-aff1-51d7b4b9a8fc

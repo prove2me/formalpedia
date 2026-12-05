@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ae.Thm_GlobalTheory_T_level_le_stabilizer_selfDual_lattice_frame
 -- name    : GlobalTheory.T.level_le_stabilizer_selfDual_lattice_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:24.506033+00:00
 -- url     : https://prove2.me/theorems/daaeaced-e092-5e6b-acc9-bd98fce753c0

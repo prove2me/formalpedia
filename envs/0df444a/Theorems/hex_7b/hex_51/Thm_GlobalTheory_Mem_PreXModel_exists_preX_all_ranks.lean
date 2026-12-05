@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_51.Thm_GlobalTheory_Mem_PreXModel_exists_preX_all_ranks
 -- name    : GlobalTheory.Mem.PreXModel.exists_preX_all_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:20.057835+00:00
 -- url     : https://prove2.me/theorems/7b518725-c083-5baf-9377-3c39dcd3a008

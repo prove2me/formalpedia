@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a8.Thm_GlobalTheory_T_bloch_kato_right_exact
 -- name    : GlobalTheory.T.bloch_kato_right_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:12.275256+00:00
 -- url     : https://prove2.me/theorems/4ea81201-bed3-552a-8852-bd2b3ae8f32b

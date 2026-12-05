@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_71.Thm_GlobalTheory_SWQ_FinAnnih_isCompact_scaled
 -- name    : GlobalTheory.SWQ.FinAnnih.isCompact_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:13.212898+00:00
 -- url     : https://prove2.me/theorems/4a71b0f8-bea4-5a56-8240-d61066955ff7

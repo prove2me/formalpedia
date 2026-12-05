@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e6.Thm_GlobalTheory_DefU_InfDecomp_cInf_cutPt
 -- name    : GlobalTheory.DefU.InfDecomp.cInf_cutPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:50:15.668283+00:00
 -- url     : https://prove2.me/theorems/3fe6a84e-89ef-5c44-9a7e-68841d6273c8

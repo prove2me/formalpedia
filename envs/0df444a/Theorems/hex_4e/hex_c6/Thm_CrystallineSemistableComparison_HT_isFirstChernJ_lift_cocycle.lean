@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c6.Thm_CrystallineSemistableComparison_HT_isFirstChernJ_lift_cocycle
 -- name    : CrystallineSemistableComparison.HT.isFirstChernJ_lift_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:54.400763+00:00
 -- url     : https://prove2.me/theorems/4ec69f9e-2af8-5239-896a-087926d3ef24

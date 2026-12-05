@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3f.Thm_GlobalTheory_T_exists_monodromy_frobenius_solution_fil
 -- name    : GlobalTheory.T.exists_monodromy_frobenius_solution_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:33:55.819934+00:00
 -- url     : https://prove2.me/theorems/2d3f95cc-1409-59d7-971c-e5ab2e162d53

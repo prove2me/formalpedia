@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ae.Thm_GlobalTheory_HeckeScal_exists_ratPt_sv_ne_zero
 -- name    : GlobalTheory.HeckeScal.exists_ratPt_sv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:23.733455+00:00
 -- url     : https://prove2.me/theorems/11aee0eb-b8ee-5257-a765-a3bd08dd0ec0

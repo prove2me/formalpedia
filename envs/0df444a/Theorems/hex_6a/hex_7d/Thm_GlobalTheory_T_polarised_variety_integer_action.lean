@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7d.Thm_GlobalTheory_T_polarised_variety_integer_action
 -- name    : GlobalTheory.T.polarised_variety_integer_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:40.297598+00:00
 -- url     : https://prove2.me/theorems/6a7d6977-a1a2-5315-b95e-e8360d724f8f

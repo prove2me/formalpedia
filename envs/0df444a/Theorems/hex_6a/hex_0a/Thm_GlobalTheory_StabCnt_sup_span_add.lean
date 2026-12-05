@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0a.Thm_GlobalTheory_StabCnt_sup_span_add
 -- name    : GlobalTheory.StabCnt.sup_span_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:59.300774+00:00
 -- url     : https://prove2.me/theorems/6a0a69fa-a727-50ef-9a4a-1e20d66fb4bb

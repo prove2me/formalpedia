@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d8.Thm_GlobalTheory_CompanionTheory_SocleJm_exists_isSocle_of_jm_le_one
 -- name    : GlobalTheory.CompanionTheory.SocleJm.exists_isSocle_of_jm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:31:13.154856+00:00
 -- url     : https://prove2.me/theorems/16d85aaf-db19-5dde-83b1-c085812a2368

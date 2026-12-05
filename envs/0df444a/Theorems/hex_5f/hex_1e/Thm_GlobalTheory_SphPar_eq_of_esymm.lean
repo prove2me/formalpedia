@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1e.Thm_GlobalTheory_SphPar_eq_of_esymm
 -- name    : GlobalTheory.SphPar.eq_of_esymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:03:00.251846+00:00
 -- url     : https://prove2.me/theorems/5f1ef460-ec74-5c9b-bb86-2783abccadec

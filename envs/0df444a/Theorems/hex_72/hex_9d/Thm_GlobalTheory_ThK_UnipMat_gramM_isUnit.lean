@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9d.Thm_GlobalTheory_ThK_UnipMat_gramM_isUnit
 -- name    : GlobalTheory.ThK.UnipMat.gramM_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:01.537969+00:00
 -- url     : https://prove2.me/theorems/729deccf-5a29-5db8-9884-7268feac4c0f

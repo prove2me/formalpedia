@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_20.Thm_GlobalTheory_GaugeEx_XbetaScale_units_inf
 -- name    : GlobalTheory.GaugeEx.XbetaScale.units_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:49.278922+00:00
 -- url     : https://prove2.me/theorems/c6203a8f-d4f9-548f-adf0-8dfe813e86c0

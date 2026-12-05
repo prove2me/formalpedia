@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cd.Thm_GlobalTheory_T_exists_conjugate_splitPlace_off_stableSet
 -- name    : GlobalTheory.T.exists_conjugate_splitPlace_off_stableSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:14.513912+00:00
 -- url     : https://prove2.me/theorems/53cd2caf-3fcd-552b-b32a-e85e24c7d224

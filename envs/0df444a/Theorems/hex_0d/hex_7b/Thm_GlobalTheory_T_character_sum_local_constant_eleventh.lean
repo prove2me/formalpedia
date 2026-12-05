@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7b.Thm_GlobalTheory_T_character_sum_local_constant_eleventh
 -- name    : GlobalTheory.T.character_sum_local_constant_eleventh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:58.192467+00:00
 -- url     : https://prove2.me/theorems/0d7b989b-341f-5407-9f92-06a0b56a6503

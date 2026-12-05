@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9f.Thm_GlobalTheory_T_exists_markSpec_of_recOK
 -- name    : GlobalTheory.T.exists_markSpec_of_recOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:40.76136+00:00
 -- url     : https://prove2.me/theorems/789f509b-1deb-5257-94ac-22ed30d65df2

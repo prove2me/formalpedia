@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5a.Thm_GlobalTheory_StdFrameInv_inv_col_int
 -- name    : GlobalTheory.StdFrameInv.inv_col_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:16.654571+00:00
 -- url     : https://prove2.me/theorems/045a2cdd-d09b-56c0-8c3d-59af95951b4b

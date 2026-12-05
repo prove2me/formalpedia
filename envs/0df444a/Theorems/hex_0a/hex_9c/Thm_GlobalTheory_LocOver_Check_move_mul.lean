@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9c.Thm_GlobalTheory_LocOver_Check_move_mul
 -- name    : GlobalTheory.LocOver.Check.move_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:19.511155+00:00
 -- url     : https://prove2.me/theorems/0a9c39c9-a65b-504a-b869-7e3e43134492

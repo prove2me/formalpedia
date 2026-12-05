@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_18.Thm_GlobalTheory_T_twistedThetaChain_LValue_quotientFactorization
 -- name    : GlobalTheory.T.twistedThetaChain_LValue_quotientFactorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:46.288788+00:00
 -- url     : https://prove2.me/theorems/e3187dd0-071a-560f-9682-50395d9f2d77

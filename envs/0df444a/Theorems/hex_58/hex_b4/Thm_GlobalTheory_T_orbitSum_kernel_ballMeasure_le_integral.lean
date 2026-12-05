@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b4.Thm_GlobalTheory_T_orbitSum_kernel_ballMeasure_le_integral
 -- name    : GlobalTheory.T.orbitSum_kernel_ballMeasure_le_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:12.916853+00:00
 -- url     : https://prove2.me/theorems/58b48b09-e135-543b-b642-631f09b71b1e

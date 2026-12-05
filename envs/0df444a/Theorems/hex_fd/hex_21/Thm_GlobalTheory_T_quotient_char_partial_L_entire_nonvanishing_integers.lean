@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_21.Thm_GlobalTheory_T_quotient_char_partial_L_entire_nonvanishing_integers
 -- name    : GlobalTheory.T.quotient_char_partial_L_entire_nonvanishing_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:51:57.69103+00:00
 -- url     : https://prove2.me/theorems/fd212e81-4d03-5c0c-8fa0-9d69da971305

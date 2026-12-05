@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_42.Thm_GlobalTheory_ThetaVacuumAE_continuous_tmul
 -- name    : GlobalTheory.ThetaVacuumAE.continuous_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:41.759687+00:00
 -- url     : https://prove2.me/theorems/cb4289fc-636a-5e7c-a685-6a93adb59559

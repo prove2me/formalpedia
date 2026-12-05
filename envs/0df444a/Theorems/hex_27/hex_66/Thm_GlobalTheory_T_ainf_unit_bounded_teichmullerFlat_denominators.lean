@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_66.Thm_GlobalTheory_T_ainf_unit_bounded_teichmullerFlat_denominators
 -- name    : GlobalTheory.T.ainf_unit_bounded_teichmullerFlat_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:55.797694+00:00
 -- url     : https://prove2.me/theorems/276697f6-821a-5c1e-95b8-5ac3cc2683a0

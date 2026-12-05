@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5f.Thm_GlobalTheory_SteepMult_Filt_sameBlock_trans
 -- name    : GlobalTheory.SteepMult.Filt.sameBlock_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:11.534771+00:00
 -- url     : https://prove2.me/theorems/ed5f81e3-19c8-53ab-9e9b-74054c939484

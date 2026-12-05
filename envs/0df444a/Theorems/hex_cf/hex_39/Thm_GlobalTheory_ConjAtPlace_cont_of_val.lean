@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_39.Thm_GlobalTheory_ConjAtPlace_cont_of_val
 -- name    : GlobalTheory.ConjAtPlace.cont_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:13:08.544482+00:00
 -- url     : https://prove2.me/theorems/cf391f6f-2433-52d6-a3b3-b1792523f16a

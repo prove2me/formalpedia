@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cb.Thm_GlobalTheory_T_mem_parahoric_of_trivial_reduction
 -- name    : GlobalTheory.T.mem_parahoric_of_trivial_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:43.796439+00:00
 -- url     : https://prove2.me/theorems/68cb3f5f-3365-54ea-a114-432c6c34a33c

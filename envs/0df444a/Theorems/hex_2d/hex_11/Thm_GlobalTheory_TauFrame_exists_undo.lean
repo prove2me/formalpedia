@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_11.Thm_GlobalTheory_TauFrame_exists_undo
 -- name    : GlobalTheory.TauFrame.exists_undo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:13.355821+00:00
 -- url     : https://prove2.me/theorems/2d116122-64e3-5132-837f-d1bd4945e1e5

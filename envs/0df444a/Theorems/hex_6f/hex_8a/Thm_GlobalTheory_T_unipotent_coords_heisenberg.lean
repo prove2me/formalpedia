@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8a.Thm_GlobalTheory_T_unipotent_coords_heisenberg
 -- name    : GlobalTheory.T.unipotent_coords_heisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:15.584077+00:00
 -- url     : https://prove2.me/theorems/6f8a19e7-6b57-5250-96fc-ce948ac22263

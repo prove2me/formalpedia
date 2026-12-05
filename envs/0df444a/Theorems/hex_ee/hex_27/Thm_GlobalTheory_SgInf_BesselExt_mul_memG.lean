@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_27.Thm_GlobalTheory_SgInf_BesselExt_mul_memG
 -- name    : GlobalTheory.SgInf.BesselExt.mul_memG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:50.721941+00:00
 -- url     : https://prove2.me/theorems/ee276474-b615-5dd9-962c-495e22efcf7f

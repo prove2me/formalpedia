@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_be.Thm_GlobalTheory_ThetaFiresLinear_exists_linear_choice
 -- name    : GlobalTheory.ThetaFiresLinear.exists_linear_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:40.243003+00:00
 -- url     : https://prove2.me/theorems/e2becbb6-d5f9-5f8b-8fa0-da6f9bb0f976

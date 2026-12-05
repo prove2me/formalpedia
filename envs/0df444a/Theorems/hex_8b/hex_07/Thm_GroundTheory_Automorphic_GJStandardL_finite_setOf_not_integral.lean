@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_07.Thm_GroundTheory_Automorphic_GJStandardL_finite_setOf_not_integral
 -- name    : GroundTheory.Automorphic.GJStandardL.finite_setOf_not_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:54:41.691102+00:00
 -- url     : https://prove2.me/theorems/8b071829-09e8-5ecd-acdc-54e44b839009

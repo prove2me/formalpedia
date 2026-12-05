@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d5.Thm_GlobalTheory_T_unitaryWeylSimpleReflection_rev_comm_sq_eq_one
 -- name    : GlobalTheory.T.unitaryWeylSimpleReflection_rev_comm_sq_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:01.555877+00:00
 -- url     : https://prove2.me/theorems/99d5b17b-5f0f-5f88-87b6-e8297af0cd42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0c.Thm_GlobalTheory_T_not_isOfFinOrder_heckeCharacter_value_completelySplitPrime
 -- name    : GlobalTheory.T.not_isOfFinOrder_heckeCharacter_value_completelySplitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:24.038361+00:00
 -- url     : https://prove2.me/theorems/4e0c3f5f-d576-58cb-ab5a-3bbd03a7b07c

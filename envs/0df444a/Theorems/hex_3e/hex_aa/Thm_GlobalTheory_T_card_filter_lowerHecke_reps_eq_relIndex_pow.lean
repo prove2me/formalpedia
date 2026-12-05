@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_aa.Thm_GlobalTheory_T_card_filter_lowerHecke_reps_eq_relIndex_pow
 -- name    : GlobalTheory.T.card_filter_lowerHecke_reps_eq_relIndex_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:41:43.772626+00:00
 -- url     : https://prove2.me/theorems/3eaa8d25-4c11-5ecc-9fe7-f70996236691

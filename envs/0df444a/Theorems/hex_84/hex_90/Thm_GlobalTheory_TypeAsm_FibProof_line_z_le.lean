@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_90.Thm_GlobalTheory_TypeAsm_FibProof_line_z_le
 -- name    : GlobalTheory.TypeAsm.FibProof.line_z_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:03.58332+00:00
 -- url     : https://prove2.me/theorems/84900649-fd10-5ad8-b01e-ae2346045193

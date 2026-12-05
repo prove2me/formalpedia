@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2b.Thm_GlobalTheory_T_ideal_sheaf_well_founded_gt
 -- name    : GlobalTheory.T.ideal_sheaf_well_founded_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:17.475489+00:00
 -- url     : https://prove2.me/theorems/fa2bf094-4b68-5885-82b7-c97717912b2b

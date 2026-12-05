@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_GlobalTheory_DownLift_GenSplit_heisO_injective
 -- name    : GlobalTheory.DownLift.GenSplit.heisO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:48.616665+00:00
 -- url     : https://prove2.me/theorems/2c40ff46-fc2a-5d7a-ac84-7b2bdee428cf

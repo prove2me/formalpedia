@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_56.Thm_GlobalTheory_RegSch_StdPos_exists_sqrt_half
 -- name    : GlobalTheory.RegSch.StdPos.exists_sqrt_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:14:29.547494+00:00
 -- url     : https://prove2.me/theorems/dd56e4ee-b578-5637-b5ad-d673efe047a1

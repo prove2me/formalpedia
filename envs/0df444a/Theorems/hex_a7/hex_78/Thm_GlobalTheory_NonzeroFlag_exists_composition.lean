@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_78.Thm_GlobalTheory_NonzeroFlag_exists_composition
 -- name    : GlobalTheory.NonzeroFlag.exists_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:59.899379+00:00
 -- url     : https://prove2.me/theorems/a778e2d4-6166-593d-a6da-a85f66467bdb

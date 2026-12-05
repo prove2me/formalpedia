@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_82.Thm_GlobalTheory_ZetaPartial_invSq_nonneg
 -- name    : GlobalTheory.ZetaPartial.invSq_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:43.128898+00:00
 -- url     : https://prove2.me/theorems/d9822fe3-bffc-5810-908d-046fb99404f8

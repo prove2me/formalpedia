@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bf.Thm_GlobalTheory_Mem_Col2_TC_ChartBase_sig_int
 -- name    : GlobalTheory.Mem.Col2.TC.ChartBase.sig_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:31.096476+00:00
 -- url     : https://prove2.me/theorems/f0bf34a3-28e0-5cd5-821e-3a2e38df3845

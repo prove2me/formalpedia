@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_96.Thm_GlobalTheory_T_unipotentSubgroupHaarProduct_eq_pi_localImage
 -- name    : GlobalTheory.T.unipotentSubgroupHaarProduct_eq_pi_localImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:30.50124+00:00
 -- url     : https://prove2.me/theorems/15963c68-09ca-5bed-82b5-832ec57e6386

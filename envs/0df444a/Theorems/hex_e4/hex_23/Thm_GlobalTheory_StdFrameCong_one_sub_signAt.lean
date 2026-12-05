@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_23.Thm_GlobalTheory_StdFrameCong_one_sub_signAt
 -- name    : GlobalTheory.StdFrameCong.one_sub_signAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:34.928066+00:00
 -- url     : https://prove2.me/theorems/e423e9ec-c24c-5886-b381-21bd3af8342c

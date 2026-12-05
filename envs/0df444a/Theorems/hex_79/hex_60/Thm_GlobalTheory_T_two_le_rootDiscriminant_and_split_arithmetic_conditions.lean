@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_60.Thm_GlobalTheory_T_two_le_rootDiscriminant_and_split_arithmetic_conditions
 -- name    : GlobalTheory.T.two_le_rootDiscriminant_and_split_arithmetic_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:58.052886+00:00
 -- url     : https://prove2.me/theorems/796055f1-f5bb-5f1b-9643-a007a8b8e045

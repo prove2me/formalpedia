@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_05.Thm_GlobalTheory_T_galoisRep_entries_coboundary_complexPadic
 -- name    : GlobalTheory.T.galoisRep_entries_coboundary_complexPadic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:32:56.351468+00:00
 -- url     : https://prove2.me/theorems/400500bb-c70e-5b2c-b3b5-e793a6b36ae1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2b.Thm_GlobalTheory_ClsStable_intUni_mul
 -- name    : GlobalTheory.ClsStable.intUni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:59:26.269703+00:00
 -- url     : https://prove2.me/theorems/e02b586e-655a-5fcc-ad4f-e7a413aae330

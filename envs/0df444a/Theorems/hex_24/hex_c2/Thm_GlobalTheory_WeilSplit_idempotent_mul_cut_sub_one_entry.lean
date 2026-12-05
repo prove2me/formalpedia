@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c2.Thm_GlobalTheory_WeilSplit_idempotent_mul_cut_sub_one_entry
 -- name    : GlobalTheory.WeilSplit.idempotent_mul_cut_sub_one_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:54.526927+00:00
 -- url     : https://prove2.me/theorems/24c21882-9813-52aa-a630-87fed466e2ab

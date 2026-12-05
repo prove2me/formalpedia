@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_44.Thm_GlobalTheory_T_congruence_element_decompose
 -- name    : GlobalTheory.T.congruence_element_decompose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:33.146207+00:00
 -- url     : https://prove2.me/theorems/914435e9-1e87-59a7-8386-4ea32ff0f10a

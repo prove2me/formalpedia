@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5a.Thm_GlobalTheory_SphTheta_exists_bad_entry
 -- name    : GlobalTheory.SphTheta.exists_bad_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:02:41.280797+00:00
 -- url     : https://prove2.me/theorems/9c5ae4cd-9901-575e-8fd2-a9e89d90b6c2

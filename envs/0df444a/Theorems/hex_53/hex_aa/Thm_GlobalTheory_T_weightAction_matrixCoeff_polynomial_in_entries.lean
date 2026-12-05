@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_aa.Thm_GlobalTheory_T_weightAction_matrixCoeff_polynomial_in_entries
 -- name    : GlobalTheory.T.weightAction_matrixCoeff_polynomial_in_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:21.762621+00:00
 -- url     : https://prove2.me/theorems/53aa476c-f3bf-5a19-8608-5d1c4b2e600c

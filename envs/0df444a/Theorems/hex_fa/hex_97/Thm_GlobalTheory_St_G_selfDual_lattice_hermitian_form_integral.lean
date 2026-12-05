@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_97.Thm_GlobalTheory_St_G_selfDual_lattice_hermitian_form_integral
 -- name    : GlobalTheory.St.G.selfDual_lattice_hermitian_form_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:23.452763+00:00
 -- url     : https://prove2.me/theorems/fa977214-faaf-5a88-a157-2d4ddc5aec5f

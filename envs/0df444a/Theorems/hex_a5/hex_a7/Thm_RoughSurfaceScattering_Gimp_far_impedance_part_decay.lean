@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a7.Thm_RoughSurfaceScattering_Gimp_far_impedance_part_decay
 -- name    : RoughSurfaceScattering.Gimp_far_impedance_part_decay
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-05T01:42:02.938872+00:00
 -- url     : https://prove2.me/theorems/a5a7d9c2-e141-5965-9885-2d9a9aae0d7c

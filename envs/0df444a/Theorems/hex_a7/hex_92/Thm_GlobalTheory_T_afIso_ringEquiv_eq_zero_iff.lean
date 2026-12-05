@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_92.Thm_GlobalTheory_T_afIso_ringEquiv_eq_zero_iff
 -- name    : GlobalTheory.T.afIso_ringEquiv_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:28.472086+00:00
 -- url     : https://prove2.me/theorems/a792f24f-a255-535a-a36f-d9db7befaafb

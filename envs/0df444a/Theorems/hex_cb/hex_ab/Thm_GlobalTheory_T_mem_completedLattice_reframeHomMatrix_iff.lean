@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ab.Thm_GlobalTheory_T_mem_completedLattice_reframeHomMatrix_iff
 -- name    : GlobalTheory.T.mem_completedLattice_reframeHomMatrix_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:46.748167+00:00
 -- url     : https://prove2.me/theorems/cbab3693-f3c1-56b5-9a45-daa0ee4d9b0d

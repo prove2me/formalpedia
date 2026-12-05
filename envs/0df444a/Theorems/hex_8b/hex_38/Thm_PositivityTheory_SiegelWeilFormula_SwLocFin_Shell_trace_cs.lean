@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_38.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_trace_cs
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.trace_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:51.058135+00:00
 -- url     : https://prove2.me/theorems/8b384508-8343-5412-839b-5d5560a19d1e

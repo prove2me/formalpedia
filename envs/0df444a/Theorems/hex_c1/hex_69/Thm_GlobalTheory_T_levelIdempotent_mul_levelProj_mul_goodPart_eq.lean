@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_69.Thm_GlobalTheory_T_levelIdempotent_mul_levelProj_mul_goodPart_eq
 -- name    : GlobalTheory.T.levelIdempotent_mul_levelProj_mul_goodPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:40.889647+00:00
 -- url     : https://prove2.me/theorems/c169221e-b5e0-5b75-b67d-87ee3f9de14d

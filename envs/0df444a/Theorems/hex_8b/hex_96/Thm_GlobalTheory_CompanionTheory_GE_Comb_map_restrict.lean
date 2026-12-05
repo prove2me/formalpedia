@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_96.Thm_GlobalTheory_CompanionTheory_GE_Comb_map_restrict
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.map_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:03:14.330847+00:00
 -- url     : https://prove2.me/theorems/8b96fe73-40c6-5080-a17a-c21824fe07b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a4.Thm_GlobalTheory_WeakHolFamily_exists_isModerateForm_word
 -- name    : GlobalTheory.WeakHolFamily.exists_isModerateForm_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:25.305373+00:00
 -- url     : https://prove2.me/theorems/45a4093f-5f0d-5371-8745-07327a698868

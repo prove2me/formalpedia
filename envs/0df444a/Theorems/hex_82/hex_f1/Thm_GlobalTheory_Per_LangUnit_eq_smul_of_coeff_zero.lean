@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f1.Thm_GlobalTheory_Per_LangUnit_eq_smul_of_coeff_zero
 -- name    : GlobalTheory.Per.LangUnit.eq_smul_of_coeff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:11:35.033831+00:00
 -- url     : https://prove2.me/theorems/82f17fc1-4b17-5dca-846e-1a028dfcf254

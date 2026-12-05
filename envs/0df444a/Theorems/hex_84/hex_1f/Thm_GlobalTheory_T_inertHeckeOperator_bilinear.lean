@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1f.Thm_GlobalTheory_T_inertHeckeOperator_bilinear
 -- name    : GlobalTheory.T.inertHeckeOperator_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:49.324836+00:00
 -- url     : https://prove2.me/theorems/841f3218-1aa5-51a4-b086-a3d0a10f21f4

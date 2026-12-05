@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c5.Thm_GlobalTheory_CompanionTheory_SiegelArch_kInf_le
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.kInf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:41.358323+00:00
 -- url     : https://prove2.me/theorems/27c53ce8-d95a-53c2-b3be-7972b44bc41b

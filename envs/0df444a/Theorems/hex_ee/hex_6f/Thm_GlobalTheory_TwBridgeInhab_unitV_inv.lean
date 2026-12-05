@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6f.Thm_GlobalTheory_TwBridgeInhab_unitV_inv
 -- name    : GlobalTheory.TwBridgeInhab.unitV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:30.836239+00:00
 -- url     : https://prove2.me/theorems/ee6f1b96-14fb-5418-be3a-e2bab851bc2a

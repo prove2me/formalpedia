@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4d.Thm_GlobalTheory_T_integration_by_parts_rightDerivative_adelicQuotient
 -- name    : GlobalTheory.T.integration_by_parts_rightDerivative_adelicQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:13.72802+00:00
 -- url     : https://prove2.me/theorems/ba4d6808-4e5f-5988-9f20-2e6f6d828b74

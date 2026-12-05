@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_28.Thm_GlobalTheory_T_nablaSq_upperEigenvector_weight_eq_highest
 -- name    : GlobalTheory.T.nablaSq_upperEigenvector_weight_eq_highest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:53.289456+00:00
 -- url     : https://prove2.me/theorems/f1283de0-f37d-5c02-b528-2225aa88998e

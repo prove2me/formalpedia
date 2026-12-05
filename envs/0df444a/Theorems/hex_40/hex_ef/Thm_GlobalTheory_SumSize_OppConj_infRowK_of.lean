@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ef.Thm_GlobalTheory_SumSize_OppConj_infRowK_of
 -- name    : GlobalTheory.SumSize.OppConj.infRowK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:36:32.990925+00:00
 -- url     : https://prove2.me/theorems/40ef8975-8edf-5806-ae9d-21d630450da3

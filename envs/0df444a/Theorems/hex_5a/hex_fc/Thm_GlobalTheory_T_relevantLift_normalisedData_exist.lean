@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fc.Thm_GlobalTheory_T_relevantLift_normalisedData_exist
 -- name    : GlobalTheory.T.relevantLift_normalisedData_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:57.024315+00:00
 -- url     : https://prove2.me/theorems/5afc4913-5846-5c12-8a0a-a2f407816467

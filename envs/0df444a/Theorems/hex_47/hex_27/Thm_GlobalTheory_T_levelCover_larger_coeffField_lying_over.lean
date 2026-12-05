@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_27.Thm_GlobalTheory_T_levelCover_larger_coeffField_lying_over
 -- name    : GlobalTheory.T.levelCover_larger_coeffField_lying_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:30.169292+00:00
 -- url     : https://prove2.me/theorems/472719fc-88ec-5f91-9096-a8c7041cfe71

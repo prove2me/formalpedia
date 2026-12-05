@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_31.Thm_GlobalTheory_relDim_le_of_formallyUnramified
 -- name    : GlobalTheory.relDim_le_of_formallyUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:04.629144+00:00
 -- url     : https://prove2.me/theorems/7231f0c3-448b-5ba3-83d0-b167b076a53d

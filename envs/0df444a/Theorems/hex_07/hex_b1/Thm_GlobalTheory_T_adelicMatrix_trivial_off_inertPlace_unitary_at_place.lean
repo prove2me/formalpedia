@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b1.Thm_GlobalTheory_T_adelicMatrix_trivial_off_inertPlace_unitary_at_place
 -- name    : GlobalTheory.T.adelicMatrix_trivial_off_inertPlace_unitary_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:20:42.574942+00:00
 -- url     : https://prove2.me/theorems/07b1a07c-80ec-5a48-a37f-ff5f70574780

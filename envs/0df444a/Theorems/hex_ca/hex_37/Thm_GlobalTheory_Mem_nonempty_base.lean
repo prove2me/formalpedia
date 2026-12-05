@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_37.Thm_GlobalTheory_Mem_nonempty_base
 -- name    : GlobalTheory.Mem.nonempty_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:30:09.204392+00:00
 -- url     : https://prove2.me/theorems/ca37163b-6542-5091-94ff-9e7c7c3fa001

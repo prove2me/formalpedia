@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_29.Thm_GlobalTheory_ThetaMove_LatticeFacts_exp_pi_int
 -- name    : GlobalTheory.ThetaMove.LatticeFacts.exp_pi_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:37.013062+00:00
 -- url     : https://prove2.me/theorems/3e29c9c0-8d6f-5519-b6ac-9405fbc76798

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_62.Thm_UpperTheory_Lit_Bur_BurPos_inWb_last
 -- name    : UpperTheory.Lit.Bur.BurPos.inWb_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:15.701013+00:00
 -- url     : https://prove2.me/theorems/e3623214-55b4-5de0-8cd0-533620769835

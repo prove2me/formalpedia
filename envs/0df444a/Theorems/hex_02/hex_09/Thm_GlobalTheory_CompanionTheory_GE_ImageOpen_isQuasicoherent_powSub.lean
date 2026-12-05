@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_09.Thm_GlobalTheory_CompanionTheory_GE_ImageOpen_isQuasicoherent_powSub
 -- name    : GlobalTheory.CompanionTheory.GE.ImageOpen.isQuasicoherent_powSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:41.024508+00:00
 -- url     : https://prove2.me/theorems/0209c3cb-e3bf-5b1c-99ce-7d834c30cf2b

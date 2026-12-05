@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_36.Thm_GlobalTheory_T_induced_function_l2_positive
 -- name    : GlobalTheory.T.induced_function_l2_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:47.917496+00:00
 -- url     : https://prove2.me/theorems/cc36aa0e-d9e4-5f89-8e2a-121115de3448

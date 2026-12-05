@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8e.Thm_GlobalTheory_ThetaAllChar_isExpChar_one
 -- name    : GlobalTheory.ThetaAllChar.isExpChar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:14.629347+00:00
 -- url     : https://prove2.me/theorems/0f8e3648-eba4-5324-ae88-842fa5ce371a

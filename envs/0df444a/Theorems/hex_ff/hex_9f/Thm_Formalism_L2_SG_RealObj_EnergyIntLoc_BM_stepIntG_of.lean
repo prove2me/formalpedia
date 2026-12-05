@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9f.Thm_Formalism_L2_SG_RealObj_EnergyIntLoc_BM_stepIntG_of
 -- name    : Formalism.L2.SG.RealObj.EnergyIntLoc.BM.stepIntG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:20:11.899486+00:00
 -- url     : https://prove2.me/theorems/ff9f7118-5b91-5a6f-ab4c-d7460d909dbb

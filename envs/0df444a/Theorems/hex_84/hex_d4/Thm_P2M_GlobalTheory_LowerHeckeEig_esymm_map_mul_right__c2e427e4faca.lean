@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d4.Thm_P2M_GlobalTheory_LowerHeckeEig_esymm_map_mul_right__c2e427e4faca
 -- name    : P2M_GlobalTheory_LowerHeckeEig_esymm_map_mul_right__c2e427e4faca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:27.814094+00:00
 -- url     : https://prove2.me/theorems/84d41abf-b22a-5d69-b62c-e064856fdcbd

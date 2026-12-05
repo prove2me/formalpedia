@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0b.Thm_GlobalTheory_T_galois_family_residual_image
 -- name    : GlobalTheory.T.galois_family_residual_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:58.183321+00:00
 -- url     : https://prove2.me/theorems/220b8469-56f1-57a7-ac94-31ee5fec5d5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_81.Thm_GlobalTheory_SumHecke_splitLaw_split
 -- name    : GlobalTheory.SumHecke.splitLaw_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:11.599658+00:00
 -- url     : https://prove2.me/theorems/07812164-e733-5cbc-887d-d864075672da

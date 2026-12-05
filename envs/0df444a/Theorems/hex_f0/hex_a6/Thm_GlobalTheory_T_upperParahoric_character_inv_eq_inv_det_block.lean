@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a6.Thm_GlobalTheory_T_upperParahoric_character_inv_eq_inv_det_block
 -- name    : GlobalTheory.T.upperParahoric_character_inv_eq_inv_det_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:26.243436+00:00
 -- url     : https://prove2.me/theorems/f0a627ec-c87c-5662-a7e8-6b019fd5b2c0

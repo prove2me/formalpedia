@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e6.Thm_GlobalTheory_T_exists_principal_congruence_back_triangular_frame
 -- name    : GlobalTheory.T.exists_principal_congruence_back_triangular_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:32:02.621787+00:00
 -- url     : https://prove2.me/theorems/cae6c542-6c0f-5a2f-98d3-93cbcf9c9d91

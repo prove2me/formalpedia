@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c3.Thm_GlobalTheory_CharDepth_family_cast_iff
 -- name    : GlobalTheory.CharDepth.family_cast_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:05.462781+00:00
 -- url     : https://prove2.me/theorems/14c3a3aa-7d0c-56dd-b4cc-271227927f25

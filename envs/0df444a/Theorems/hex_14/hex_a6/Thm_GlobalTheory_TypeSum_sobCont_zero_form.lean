@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a6.Thm_GlobalTheory_TypeSum_sobCont_zero_form
 -- name    : GlobalTheory.TypeSum.sobCont_zero_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:08.446524+00:00
 -- url     : https://prove2.me/theorems/14a628d9-7d45-503f-9ac5-cba6acd6d81e

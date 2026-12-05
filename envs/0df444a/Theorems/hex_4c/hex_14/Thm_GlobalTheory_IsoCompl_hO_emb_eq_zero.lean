@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_14.Thm_GlobalTheory_IsoCompl_hO_emb_eq_zero
 -- name    : GlobalTheory.IsoCompl.hO_emb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:08.290237+00:00
 -- url     : https://prove2.me/theorems/4c14ab2e-83bc-5873-b479-90aa10f4adba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_24.Thm_PositivityTheory_ThKEnd_Two_fa_add
 -- name    : PositivityTheory.ThKEnd.Two.fa_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:11.056529+00:00
 -- url     : https://prove2.me/theorems/0e248a69-5487-531e-a615-eb73752b607f

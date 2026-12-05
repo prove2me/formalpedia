@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_24.Thm_GlobalTheory_SphTheta_TorusFirst_liftR_zero
 -- name    : GlobalTheory.SphTheta.TorusFirst.liftR_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:49.044023+00:00
 -- url     : https://prove2.me/theorems/102456e3-0827-5c55-8002-bc2e3c367b86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f4.Thm_GlobalTheory_SepPseudo_wide_gap
 -- name    : GlobalTheory.SepPseudo.wide_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:04.820977+00:00
 -- url     : https://prove2.me/theorems/8cf4c767-f991-5c6d-a5d5-59f69c3412ef

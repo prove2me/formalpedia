@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8e.Thm_GlobalTheory_TransportUnique_conj_smul_eq
 -- name    : GlobalTheory.TransportUnique.conj_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:26.492405+00:00
 -- url     : https://prove2.me/theorems/188eeda9-dfeb-584f-b3ed-d7b644d9bb47

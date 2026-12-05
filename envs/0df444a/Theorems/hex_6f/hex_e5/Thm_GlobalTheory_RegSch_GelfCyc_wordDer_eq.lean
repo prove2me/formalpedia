@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e5.Thm_GlobalTheory_RegSch_GelfCyc_wordDer_eq
 -- name    : GlobalTheory.RegSch.GelfCyc.wordDer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:33.045396+00:00
 -- url     : https://prove2.me/theorems/6fe5470d-ffd1-5b25-9cd5-fa0a586dac88

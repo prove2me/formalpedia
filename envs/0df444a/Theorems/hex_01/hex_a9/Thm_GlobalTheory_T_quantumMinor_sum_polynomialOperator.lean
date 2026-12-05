@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a9.Thm_GlobalTheory_T_quantumMinor_sum_polynomialOperator
 -- name    : GlobalTheory.T.quantumMinor_sum_polynomialOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:45.494481+00:00
 -- url     : https://prove2.me/theorems/01a95d16-19c0-5535-b93c-1ddab144ee2e

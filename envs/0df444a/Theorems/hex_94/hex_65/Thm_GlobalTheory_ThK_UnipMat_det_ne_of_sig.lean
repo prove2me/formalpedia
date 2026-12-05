@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_65.Thm_GlobalTheory_ThK_UnipMat_det_ne_of_sig
 -- name    : GlobalTheory.ThK.UnipMat.det_ne_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:39.090798+00:00
 -- url     : https://prove2.me/theorems/946556f3-9705-58e3-a154-35294b27b09f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b3.Thm_GlobalTheory_T_ArchimedeanPrincipalSeries
 -- name    : GlobalTheory.T.ArchimedeanPrincipalSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:59:03.896631+00:00
 -- url     : https://prove2.me/theorems/06b33530-6636-5f97-bb4e-538eb37cb2e5

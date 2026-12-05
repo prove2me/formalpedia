@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b8.Thm_GlobalTheory_CapFrame_conj_single
 -- name    : GlobalTheory.CapFrame.conj_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:46.976743+00:00
 -- url     : https://prove2.me/theorems/23b80772-f05c-5845-a01b-9cd196a323ad

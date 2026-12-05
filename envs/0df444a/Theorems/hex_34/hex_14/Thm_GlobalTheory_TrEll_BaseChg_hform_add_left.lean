@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_14.Thm_GlobalTheory_TrEll_BaseChg_hform_add_left
 -- name    : GlobalTheory.TrEll.BaseChg.hform_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:38.54403+00:00
 -- url     : https://prove2.me/theorems/3414f3da-b801-5e9c-9f3d-0cb70ca29f55

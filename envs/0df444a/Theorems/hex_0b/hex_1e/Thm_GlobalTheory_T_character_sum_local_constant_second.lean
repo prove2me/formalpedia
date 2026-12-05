@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1e.Thm_GlobalTheory_T_character_sum_local_constant_second
 -- name    : GlobalTheory.T.character_sum_local_constant_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:42.312868+00:00
 -- url     : https://prove2.me/theorems/0b1e9445-5c06-523d-a213-2a5c00b3bacb

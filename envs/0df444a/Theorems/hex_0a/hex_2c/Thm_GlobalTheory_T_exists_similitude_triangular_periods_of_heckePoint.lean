@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_GlobalTheory_T_exists_similitude_triangular_periods_of_heckePoint
 -- name    : GlobalTheory.T.exists_similitude_triangular_periods_of_heckePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:35.465605+00:00
 -- url     : https://prove2.me/theorems/0a2cdebf-a8ec-5e73-a7df-31e33661d574

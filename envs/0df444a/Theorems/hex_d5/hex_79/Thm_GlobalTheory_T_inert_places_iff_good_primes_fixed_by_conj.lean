@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_79.Thm_GlobalTheory_T_inert_places_iff_good_primes_fixed_by_conj
 -- name    : GlobalTheory.T.inert_places_iff_good_primes_fixed_by_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:49.352125+00:00
 -- url     : https://prove2.me/theorems/d5792456-ae4e-5ba2-8bfa-a9c7eee0dd9c

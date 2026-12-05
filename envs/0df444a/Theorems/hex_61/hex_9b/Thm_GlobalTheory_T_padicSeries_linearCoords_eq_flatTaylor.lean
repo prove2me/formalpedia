@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9b.Thm_GlobalTheory_T_padicSeries_linearCoords_eq_flatTaylor
 -- name    : GlobalTheory.T.padicSeries_linearCoords_eq_flatTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:17.919592+00:00
 -- url     : https://prove2.me/theorems/619bfd77-3b9e-5c01-b6cd-583fa228266d

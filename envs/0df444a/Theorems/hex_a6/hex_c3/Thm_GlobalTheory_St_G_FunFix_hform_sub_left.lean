@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c3.Thm_GlobalTheory_St_G_FunFix_hform_sub_left
 -- name    : GlobalTheory.St.G.FunFix.hform_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:16:56.412008+00:00
 -- url     : https://prove2.me/theorems/a6c323f3-9bdd-5307-a3a2-aaf6340ebff7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_da.Thm_GlobalTheory_LocOver_Check_move_one
 -- name    : GlobalTheory.LocOver.Check.move_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:05:40.906518+00:00
 -- url     : https://prove2.me/theorems/f2dad3b7-cecd-590b-804f-71069c61c468

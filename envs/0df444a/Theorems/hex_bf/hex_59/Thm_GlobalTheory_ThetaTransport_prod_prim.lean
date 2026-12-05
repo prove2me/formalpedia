@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_59.Thm_GlobalTheory_ThetaTransport_prod_prim
 -- name    : GlobalTheory.ThetaTransport.prod_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:32.096589+00:00
 -- url     : https://prove2.me/theorems/bf59487f-e8e7-5042-b10f-fc1a4f075e35

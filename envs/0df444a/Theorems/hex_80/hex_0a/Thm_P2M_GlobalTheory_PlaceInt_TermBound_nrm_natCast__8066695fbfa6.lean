@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0a.Thm_P2M_GlobalTheory_PlaceInt_TermBound_nrm_natCast__8066695fbfa6
 -- name    : P2M_GlobalTheory_PlaceInt_TermBound_nrm_natCast__8066695fbfa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:04:46.188937+00:00
 -- url     : https://prove2.me/theorems/800ade62-b06f-5c73-aca4-195ad9093ecb

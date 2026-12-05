@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3f.Thm_GlobalTheory_T_definiteQuotientLattice_eq_image_anisotropicPart
 -- name    : GlobalTheory.T.definiteQuotientLattice_eq_image_anisotropicPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:07.988948+00:00
 -- url     : https://prove2.me/theorems/b23fa8ce-1d7c-5eac-89fe-5f824fb31115

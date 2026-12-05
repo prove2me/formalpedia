@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6d.Thm_GlobalTheory_T_isCompl_hermitianOrthogonal_of_totallyPositive
 -- name    : GlobalTheory.T.isCompl_hermitianOrthogonal_of_totallyPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:29.517146+00:00
 -- url     : https://prove2.me/theorems/a96d827f-e13c-5877-9b8e-ee0c58f36e02

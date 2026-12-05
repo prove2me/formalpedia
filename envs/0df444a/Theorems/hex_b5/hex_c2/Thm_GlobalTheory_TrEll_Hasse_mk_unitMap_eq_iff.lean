@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c2.Thm_GlobalTheory_TrEll_Hasse_mk_unitMap_eq_iff
 -- name    : GlobalTheory.TrEll.Hasse.mk_unitMap_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:52.553385+00:00
 -- url     : https://prove2.me/theorems/b5c25aee-8497-5ff7-af56-f512f599a8a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_da.Thm_GlobalTheory_ThetaConst_halfPt_pow
 -- name    : GlobalTheory.ThetaConst.halfPt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:26.078437+00:00
 -- url     : https://prove2.me/theorems/2cdad08e-80a6-515a-8f72-e8b4cf3e8b89

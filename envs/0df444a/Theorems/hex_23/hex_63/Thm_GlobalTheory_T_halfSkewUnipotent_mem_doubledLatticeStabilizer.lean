@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_63.Thm_GlobalTheory_T_halfSkewUnipotent_mem_doubledLatticeStabilizer
 -- name    : GlobalTheory.T.halfSkewUnipotent_mem_doubledLatticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:07:10.184272+00:00
 -- url     : https://prove2.me/theorems/2363b6b9-6945-54df-9dee-51a54f1bd621

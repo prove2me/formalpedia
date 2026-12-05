@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d8.Thm_GlobalTheory_SpecialisationPts_nonempty_point
 -- name    : GlobalTheory.SpecialisationPts.nonempty_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:02.816476+00:00
 -- url     : https://prove2.me/theorems/ced8651a-ab1d-5033-a28b-750a305a5000

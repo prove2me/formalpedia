@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9d.Thm_GlobalTheory_T_lattice_isometry_sign_first
 -- name    : GlobalTheory.T.lattice_isometry_sign_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:42.366145+00:00
 -- url     : https://prove2.me/theorems/d49d168a-ca69-50fd-b8c4-3f65a2a03d83

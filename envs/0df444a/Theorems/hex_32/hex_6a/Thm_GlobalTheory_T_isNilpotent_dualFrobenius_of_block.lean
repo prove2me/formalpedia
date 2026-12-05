@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6a.Thm_GlobalTheory_T_isNilpotent_dualFrobenius_of_block
 -- name    : GlobalTheory.T.isNilpotent_dualFrobenius_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:50.230007+00:00
 -- url     : https://prove2.me/theorems/326a6254-abed-5c38-bb86-aa4c4f602524

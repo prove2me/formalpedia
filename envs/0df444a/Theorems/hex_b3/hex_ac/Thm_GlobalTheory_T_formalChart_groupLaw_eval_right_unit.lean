@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ac.Thm_GlobalTheory_T_formalChart_groupLaw_eval_right_unit
 -- name    : GlobalTheory.T.formalChart_groupLaw_eval_right_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:27.496572+00:00
 -- url     : https://prove2.me/theorems/b3aca229-4460-589e-83b5-1948a2b3c6ba

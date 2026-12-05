@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_51.Thm_GlobalTheory_IntTerm_Term_G_eq_minor
 -- name    : GlobalTheory.IntTerm.Term.G_eq_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:51:24.966059+00:00
 -- url     : https://prove2.me/theorems/c051fdc4-43d5-5de1-a5c8-7b4f613d8d06

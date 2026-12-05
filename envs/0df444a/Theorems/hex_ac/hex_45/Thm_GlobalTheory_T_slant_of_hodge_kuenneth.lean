@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_45.Thm_GlobalTheory_T_slant_of_hodge_kuenneth
 -- name    : GlobalTheory.T.slant_of_hodge_kuenneth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:00.831035+00:00
 -- url     : https://prove2.me/theorems/ac457d13-b447-54bd-826c-26a6f1f0523d

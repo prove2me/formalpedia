@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_18.Thm_GlobalTheory_WeilSplit_keep_inv
 -- name    : GlobalTheory.WeilSplit.keep_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:37.437017+00:00
 -- url     : https://prove2.me/theorems/a0183ca0-e74c-562c-8abb-bcefc8959eb4

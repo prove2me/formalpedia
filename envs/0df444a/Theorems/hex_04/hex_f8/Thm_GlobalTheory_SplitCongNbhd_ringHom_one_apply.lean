@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f8.Thm_GlobalTheory_SplitCongNbhd_ringHom_one_apply
 -- name    : GlobalTheory.SplitCongNbhd.ringHom_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:14:07.12554+00:00
 -- url     : https://prove2.me/theorems/04f86ca6-7198-5a34-8397-e03a96d96159

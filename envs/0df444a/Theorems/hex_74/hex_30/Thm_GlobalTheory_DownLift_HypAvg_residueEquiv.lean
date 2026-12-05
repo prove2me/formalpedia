@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_30.Thm_GlobalTheory_DownLift_HypAvg_residueEquiv
 -- name    : GlobalTheory.DownLift.HypAvg.residueEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:03.344816+00:00
 -- url     : https://prove2.me/theorems/7430a7b4-fbbe-518a-b541-58af75722162

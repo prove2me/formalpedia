@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f6.Thm_UpperTheory_Gal_KunnethLefschetz_Di_neg_sub
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.neg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:45.036236+00:00
 -- url     : https://prove2.me/theorems/88f668ea-d9a7-531b-9c31-30349b337680

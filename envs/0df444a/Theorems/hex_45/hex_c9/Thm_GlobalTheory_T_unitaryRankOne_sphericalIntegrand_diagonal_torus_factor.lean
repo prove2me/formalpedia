@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c9.Thm_GlobalTheory_T_unitaryRankOne_sphericalIntegrand_diagonal_torus_factor
 -- name    : GlobalTheory.T.unitaryRankOne_sphericalIntegrand_diagonal_torus_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:20.045859+00:00
 -- url     : https://prove2.me/theorems/45c95495-8e8e-51a2-8d69-d38201ee862e

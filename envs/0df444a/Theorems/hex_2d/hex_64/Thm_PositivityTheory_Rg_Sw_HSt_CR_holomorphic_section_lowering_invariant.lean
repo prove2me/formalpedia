@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_64.Thm_PositivityTheory_Rg_Sw_HSt_CR_holomorphic_section_lowering_invariant
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.holomorphic_section_lowering_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:59:21.414743+00:00
 -- url     : https://prove2.me/theorems/2d64b64f-1253-556c-906c-6a3a3f8c9890

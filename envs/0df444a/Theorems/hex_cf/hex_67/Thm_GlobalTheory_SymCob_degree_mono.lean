@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_67.Thm_GlobalTheory_SymCob_degree_mono
 -- name    : GlobalTheory.SymCob.degree_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:24.19568+00:00
 -- url     : https://prove2.me/theorems/cf67525e-9304-5d33-a27e-676717cc7369

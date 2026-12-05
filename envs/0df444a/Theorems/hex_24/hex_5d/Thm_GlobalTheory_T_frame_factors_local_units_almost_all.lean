@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5d.Thm_GlobalTheory_T_frame_factors_local_units_almost_all
 -- name    : GlobalTheory.T.frame_factors_local_units_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:55.279738+00:00
 -- url     : https://prove2.me/theorems/245da6f5-82d2-5444-a33d-12da10593bfe

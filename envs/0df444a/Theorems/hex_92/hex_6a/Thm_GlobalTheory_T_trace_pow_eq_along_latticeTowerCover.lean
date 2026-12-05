@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6a.Thm_GlobalTheory_T_trace_pow_eq_along_latticeTowerCover
 -- name    : GlobalTheory.T.trace_pow_eq_along_latticeTowerCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:26.75604+00:00
 -- url     : https://prove2.me/theorems/926a1a26-be7e-5c02-a79c-cbd553ce9a29

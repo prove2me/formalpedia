@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6c.Thm_GlobalTheory_St_G_Match_nat_prime_not_mem
 -- name    : GlobalTheory.St.G.Match.nat_prime_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:59.252677+00:00
 -- url     : https://prove2.me/theorems/d66ca6d0-44a2-5989-a019-297b8fa98135

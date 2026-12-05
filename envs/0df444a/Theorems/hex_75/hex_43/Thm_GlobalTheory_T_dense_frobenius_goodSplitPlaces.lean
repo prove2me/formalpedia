@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_43.Thm_GlobalTheory_T_dense_frobenius_goodSplitPlaces
 -- name    : GlobalTheory.T.dense_frobenius_goodSplitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:44.232448+00:00
 -- url     : https://prove2.me/theorems/75433ffb-6c67-537b-b6c7-7fffa894500c

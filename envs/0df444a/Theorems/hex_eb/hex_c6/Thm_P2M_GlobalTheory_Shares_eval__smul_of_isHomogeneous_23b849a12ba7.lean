@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c6.Thm_P2M_GlobalTheory_Shares_eval__smul_of_isHomogeneous_23b849a12ba7
 -- name    : P2M_GlobalTheory_Shares_eval__smul_of_isHomogeneous_23b849a12ba7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.313377+00:00
 -- url     : https://prove2.me/theorems/ebc68129-2b9b-5b89-a5f0-f662566c4135

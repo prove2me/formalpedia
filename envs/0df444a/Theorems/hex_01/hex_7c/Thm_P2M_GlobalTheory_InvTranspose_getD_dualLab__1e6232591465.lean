@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7c.Thm_P2M_GlobalTheory_InvTranspose_getD_dualLab__1e6232591465
 -- name    : P2M_GlobalTheory_InvTranspose_getD_dualLab__1e6232591465
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:45.913499+00:00
 -- url     : https://prove2.me/theorems/017c8396-a4a5-5a7a-b0a9-4d65734e8a8f

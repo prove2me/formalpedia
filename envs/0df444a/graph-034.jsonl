@@ -69217,14 +69217,14 @@
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.uJClassMass_of_open", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfOpen", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.uJClassMass_of_open", "child": "P2M_PI_UnitaryGroupMassFormula_UJClassMass_uJClassMass_of_deep__8bf3fe32cfe9", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.uJClassMass_of_open", "child": "PI.UnitaryGroupMassFormula.UJClassFin.rational_points_dense", "via": ["solution"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LatticesCloseLocally", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LocalIntegralOfSubstitution", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermC", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermCL", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermXB", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfHerm", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UnitaryClassMass", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LatticesCloseLocally", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LocalIntegralOfSubstitution", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermC", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermCL", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermXB", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfHerm", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UnitaryClassMass", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.vinc_Fsmul", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.vinc_Fsmul", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.vinc_Fsmul", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b4.Thm_GlobalTheory_TermLat_prF_smul
 -- name    : GlobalTheory.TermLat.prF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:24.658886+00:00
 -- url     : https://prove2.me/theorems/8bb4b475-0a08-5762-9ab1-4cab772addd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1d.Thm_GlobalTheory_AdIsom_SelfDualGlue_inc_hD_flat
 -- name    : GlobalTheory.AdIsom.SelfDualGlue.inc_hD_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:50.261167+00:00
 -- url     : https://prove2.me/theorems/ac1d9f94-e16b-5ee1-9f22-69ab5027da21

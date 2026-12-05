@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_T_exists_integral_keepsDoublingDiagonal_adicCompletion
 -- name    : GlobalTheory.T.exists_integral_keepsDoublingDiagonal_adicCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:44.730026+00:00
 -- url     : https://prove2.me/theorems/0071e7a0-cf02-5728-a2c3-7ce0f3929933

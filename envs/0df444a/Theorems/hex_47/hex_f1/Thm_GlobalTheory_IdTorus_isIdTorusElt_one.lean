@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f1.Thm_GlobalTheory_IdTorus_isIdTorusElt_one
 -- name    : GlobalTheory.IdTorus.isIdTorusElt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:14:27.790126+00:00
 -- url     : https://prove2.me/theorems/47f11167-6837-5a6d-9f21-a9345e210788

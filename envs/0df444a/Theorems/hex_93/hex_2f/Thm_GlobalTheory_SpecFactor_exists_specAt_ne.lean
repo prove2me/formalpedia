@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2f.Thm_GlobalTheory_SpecFactor_exists_specAt_ne
 -- name    : GlobalTheory.SpecFactor.exists_specAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:57.345873+00:00
 -- url     : https://prove2.me/theorems/932f62f1-3c92-599c-8aa5-ec0d22d842c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_94.Thm_GlobalTheory_T_integral_periodic_compactSupport_eq_finiteSum
 -- name    : GlobalTheory.T.integral_periodic_compactSupport_eq_finiteSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:12.221211+00:00
 -- url     : https://prove2.me/theorems/e5943884-d0a0-57cc-bc85-de132cd97da8

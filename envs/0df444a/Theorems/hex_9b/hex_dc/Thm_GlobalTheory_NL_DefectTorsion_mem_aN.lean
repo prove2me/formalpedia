@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_dc.Thm_GlobalTheory_NL_DefectTorsion_mem_aN
 -- name    : GlobalTheory.NL.DefectTorsion.mem_aN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:54.289747+00:00
 -- url     : https://prove2.me/theorems/9bdc5436-80ec-5d4c-8691-cf789cffa46f

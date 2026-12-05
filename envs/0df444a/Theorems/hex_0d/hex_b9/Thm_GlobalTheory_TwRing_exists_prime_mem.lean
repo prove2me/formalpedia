@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b9.Thm_GlobalTheory_TwRing_exists_prime_mem
 -- name    : GlobalTheory.TwRing.exists_prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:47.422865+00:00
 -- url     : https://prove2.me/theorems/0db95cc6-c4e8-57ba-b052-7f266ac17467

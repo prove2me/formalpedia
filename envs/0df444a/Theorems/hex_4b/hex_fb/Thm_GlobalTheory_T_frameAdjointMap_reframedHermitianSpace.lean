@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fb.Thm_GlobalTheory_T_frameAdjointMap_reframedHermitianSpace
 -- name    : GlobalTheory.T.frameAdjointMap_reframedHermitianSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:50.84128+00:00
 -- url     : https://prove2.me/theorems/4bfb0d2e-f374-532d-8549-d0d57c5bc3d5

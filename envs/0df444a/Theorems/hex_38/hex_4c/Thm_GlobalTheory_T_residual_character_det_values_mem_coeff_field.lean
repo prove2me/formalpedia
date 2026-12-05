@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4c.Thm_GlobalTheory_T_residual_character_det_values_mem_coeff_field
 -- name    : GlobalTheory.T.residual_character_det_values_mem_coeff_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:14.193271+00:00
 -- url     : https://prove2.me/theorems/384cc5bf-6253-5aae-9f78-0bbcc81410c5

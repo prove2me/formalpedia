@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1b.Thm_GlobalTheory_TypeAsm_finrank_X
 -- name    : GlobalTheory.TypeAsm.finrank_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:28.350476+00:00
 -- url     : https://prove2.me/theorems/7b1bcf67-5b4a-53dd-93bf-f13c39204629

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fa.Thm_P2M_ChowFormHeightComparison__CF_V_isComb_single_9270704c0dc5
 -- name    : P2M_ChowFormHeightComparison__CF_V_isComb_single_9270704c0dc5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:23.087888+00:00
 -- url     : https://prove2.me/theorems/acfa7e65-2d19-551d-9dfc-bbc24e70e5e2

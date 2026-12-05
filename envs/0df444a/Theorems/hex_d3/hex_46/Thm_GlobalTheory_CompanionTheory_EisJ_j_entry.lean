@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_GlobalTheory_CompanionTheory_EisJ_j_entry
 -- name    : GlobalTheory.CompanionTheory.EisJ.j_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:49:57.919963+00:00
 -- url     : https://prove2.me/theorems/d34629e6-9e22-55b7-b9e0-6bbfb9b8bfa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cb.Thm_GlobalTheory_T_lambda_quotient_char_mul_inv_eq_one
 -- name    : GlobalTheory.T.lambda_quotient_char_mul_inv_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:19.083482+00:00
 -- url     : https://prove2.me/theorems/8fcbbf55-8b85-5e9b-8dd2-ae304eb47a5a

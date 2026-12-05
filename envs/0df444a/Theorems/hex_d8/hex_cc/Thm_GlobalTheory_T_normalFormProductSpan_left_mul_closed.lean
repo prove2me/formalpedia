@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cc.Thm_GlobalTheory_T_normalFormProductSpan_left_mul_closed
 -- name    : GlobalTheory.T.normalFormProductSpan_left_mul_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:29:26.098012+00:00
 -- url     : https://prove2.me/theorems/d8cc4764-710f-50d6-a34a-56c1cea66ef5

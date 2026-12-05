@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_df.Thm_GlobalTheory_HeckeAbsArch_archUnit_add
 -- name    : GlobalTheory.HeckeAbsArch.archUnit_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:22.533166+00:00
 -- url     : https://prove2.me/theorems/e8df9e8b-d898-5793-b9df-ba9721b3544f

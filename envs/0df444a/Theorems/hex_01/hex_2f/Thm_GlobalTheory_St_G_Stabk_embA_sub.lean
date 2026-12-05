@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2f.Thm_GlobalTheory_St_G_Stabk_embA_sub
 -- name    : GlobalTheory.St.G.Stabk.embA_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:41.980902+00:00
 -- url     : https://prove2.me/theorems/012f90f4-3786-5422-9270-d9a3674b1bda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d0.Thm_GlobalTheory_TrueTheta_det_one_add
 -- name    : GlobalTheory.TrueTheta.det_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:12.604629+00:00
 -- url     : https://prove2.me/theorems/3fd0509c-ad0f-52ee-931d-5e1eb4ef17b8

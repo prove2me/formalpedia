@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f1.Thm_PositivityTheory_Rg_Sw_HSt_CR_fderiv_zOfE_low
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.fderiv_zOfE_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:58:38.375352+00:00
 -- url     : https://prove2.me/theorems/1ff1b8e3-021f-5733-b12d-72d501273427

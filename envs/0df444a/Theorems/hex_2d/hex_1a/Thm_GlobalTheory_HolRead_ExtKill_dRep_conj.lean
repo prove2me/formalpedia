@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1a.Thm_GlobalTheory_HolRead_ExtKill_dRep_conj
 -- name    : GlobalTheory.HolRead.ExtKill.dRep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:21.620433+00:00
 -- url     : https://prove2.me/theorems/2d1adbc6-2999-5bad-9e0d-d0c317c57366

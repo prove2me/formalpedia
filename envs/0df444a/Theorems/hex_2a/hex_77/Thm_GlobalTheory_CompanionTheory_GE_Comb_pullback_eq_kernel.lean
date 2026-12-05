@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_77.Thm_GlobalTheory_CompanionTheory_GE_Comb_pullback_eq_kernel
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.pullback_eq_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:28.309289+00:00
 -- url     : https://prove2.me/theorems/2a778083-b0e8-5dfa-83c9-10c126d21e19

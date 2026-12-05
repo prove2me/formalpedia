@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_29.Thm_GlobalTheory_T_rationalUnitary_conj_splitSupported_finiteAdelicPoint
 -- name    : GlobalTheory.T.rationalUnitary_conj_splitSupported_finiteAdelicPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:34:40.048109+00:00
 -- url     : https://prove2.me/theorems/a5295eb8-4d97-513b-815a-0f27cdc81502

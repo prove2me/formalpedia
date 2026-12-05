@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f9.Thm_GlobalTheory_T_pseudocoefficient_trace_vanishes
 -- name    : GlobalTheory.T.pseudocoefficient_trace_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:02.288284+00:00
 -- url     : https://prove2.me/theorems/24f9913b-8812-58de-bd32-37a52f571c8d

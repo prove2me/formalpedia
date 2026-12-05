@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c2.Thm_PositivityTheory_ThKF0_w_vec
 -- name    : PositivityTheory.ThKF0.w_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:53.795012+00:00
 -- url     : https://prove2.me/theorems/11c225cd-2589-5941-a6e1-ad83ebcccadf

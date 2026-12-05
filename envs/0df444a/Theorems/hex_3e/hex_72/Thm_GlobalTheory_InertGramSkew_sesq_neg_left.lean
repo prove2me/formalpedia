@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_72.Thm_GlobalTheory_InertGramSkew_sesq_neg_left
 -- name    : GlobalTheory.InertGramSkew.sesq_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:42.705417+00:00
 -- url     : https://prove2.me/theorems/3e72bddc-7dde-5446-a4d9-a7103b25fd7a

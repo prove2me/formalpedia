@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cc.Thm_GlobalTheory_T_thetaJetClassSum_archimedeanBound_of_cmTheta
 -- name    : GlobalTheory.T.thetaJetClassSum_archimedeanBound_of_cmTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:32.859234+00:00
 -- url     : https://prove2.me/theorems/27cc18ae-5f05-5838-88ca-543fc5696060

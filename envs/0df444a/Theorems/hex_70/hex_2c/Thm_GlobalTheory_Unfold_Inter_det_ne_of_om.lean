@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2c.Thm_GlobalTheory_Unfold_Inter_det_ne_of_om
 -- name    : GlobalTheory.Unfold.Inter.det_ne_of_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:03.172269+00:00
 -- url     : https://prove2.me/theorems/702c71a3-99d7-502e-9227-f8a283083437

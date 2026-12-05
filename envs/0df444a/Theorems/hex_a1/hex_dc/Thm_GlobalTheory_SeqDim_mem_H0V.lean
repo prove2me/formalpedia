@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_dc.Thm_GlobalTheory_SeqDim_mem_H0V
 -- name    : GlobalTheory.SeqDim.mem_H0V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:13.362124+00:00
 -- url     : https://prove2.me/theorems/a1dc8e08-78d6-5896-b037-ff9af2a7aa88

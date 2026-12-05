@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_54.Thm_GlobalTheory_RealLift_PolRangePf_mulX_mem_span
 -- name    : GlobalTheory.RealLift.PolRangePf.mulX_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:38:54.955488+00:00
 -- url     : https://prove2.me/theorems/1f544434-d4b6-5348-be03-6060befa15e2

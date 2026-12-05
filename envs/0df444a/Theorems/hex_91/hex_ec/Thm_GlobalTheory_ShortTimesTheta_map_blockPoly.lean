@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ec.Thm_GlobalTheory_ShortTimesTheta_map_blockPoly
 -- name    : GlobalTheory.ShortTimesTheta.map_blockPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:54:27.806137+00:00
 -- url     : https://prove2.me/theorems/91ec9947-f4c1-50c8-bed5-25c67c469c80

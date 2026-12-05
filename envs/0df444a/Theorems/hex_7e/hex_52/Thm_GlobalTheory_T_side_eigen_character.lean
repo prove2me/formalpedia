@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_52.Thm_GlobalTheory_T_side_eigen_character
 -- name    : GlobalTheory.T.side_eigen_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:41.627648+00:00
 -- url     : https://prove2.me/theorems/7e52b0a8-4abb-526e-a422-e2f769eb4a19

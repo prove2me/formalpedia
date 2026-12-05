@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ab.Thm_GlobalTheory_SphPar_finite_over
 -- name    : GlobalTheory.SphPar.finite_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:57.066537+00:00
 -- url     : https://prove2.me/theorems/c4ab7fd9-2324-531e-9fe1-37ccf9c8eeec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9a.Thm_GlobalTheory_T_uniformisation_component_lattices_markings
 -- name    : GlobalTheory.T.uniformisation_component_lattices_markings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:54:28.089177+00:00
 -- url     : https://prove2.me/theorems/919a63e6-180d-4bc5-bf2f-45674183dc6e

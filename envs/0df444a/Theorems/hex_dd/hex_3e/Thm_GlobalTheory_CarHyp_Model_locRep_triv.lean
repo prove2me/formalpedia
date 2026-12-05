@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3e.Thm_GlobalTheory_CarHyp_Model_locRep_triv
 -- name    : GlobalTheory.CarHyp.Model.locRep_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:09.901161+00:00
 -- url     : https://prove2.me/theorems/dd3e4b5f-83c1-5048-8501-6507213c5145

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5f.Thm_GlobalTheory_T_exists_hilbertChain_of_level_over_tops
 -- name    : GlobalTheory.T.exists_hilbertChain_of_level_over_tops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:40.387504+00:00
 -- url     : https://prove2.me/theorems/075f571a-2518-5952-92f6-6654f5e6f017

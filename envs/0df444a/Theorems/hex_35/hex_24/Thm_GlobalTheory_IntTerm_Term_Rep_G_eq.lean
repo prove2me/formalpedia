@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_GlobalTheory_IntTerm_Term_Rep_G_eq
 -- name    : GlobalTheory.IntTerm.Term.Rep.G_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:51:16.439935+00:00
 -- url     : https://prove2.me/theorems/3524ebac-1bbf-56da-90e0-ee5ed1f79878

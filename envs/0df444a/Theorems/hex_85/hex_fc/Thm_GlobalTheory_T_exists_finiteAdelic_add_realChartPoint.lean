@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_GlobalTheory_T_exists_finiteAdelic_add_realChartPoint
 -- name    : GlobalTheory.T.exists_finiteAdelic_add_realChartPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:07:39.813819+00:00
 -- url     : https://prove2.me/theorems/85fc75ee-0186-576f-aab0-91dee2f023f6

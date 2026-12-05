@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ba.Thm_GlobalTheory_T_relIndex_integralMatrices_leftMul_unitary_KU_invariant
 -- name    : GlobalTheory.T.relIndex_integralMatrices_leftMul_unitary_KU_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:08.133484+00:00
 -- url     : https://prove2.me/theorems/b4ba98b8-0e7a-526c-925b-a08c62f6c4ed

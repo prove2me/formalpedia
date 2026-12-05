@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a5.Thm_GlobalTheory_T_ainfFrame_solution_mul_congr_Gm_transpose
 -- name    : GlobalTheory.T.ainfFrame_solution_mul_congr_Gm_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:23:50.716489+00:00
 -- url     : https://prove2.me/theorems/1ba52db1-e6de-5818-ade9-409b50c962f6

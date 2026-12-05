@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1a.Thm_GlobalTheory_ThetaStalk_hO_smul_smul
 -- name    : GlobalTheory.ThetaStalk.hO_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:13.089879+00:00
 -- url     : https://prove2.me/theorems/1b1a7aac-e3aa-5e8b-9083-88ad67986369

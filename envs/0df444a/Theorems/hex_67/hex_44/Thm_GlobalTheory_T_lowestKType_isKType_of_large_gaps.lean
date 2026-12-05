@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_44.Thm_GlobalTheory_T_lowestKType_isKType_of_large_gaps
 -- name    : GlobalTheory.T.lowestKType_isKType_of_large_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:44.995839+00:00
 -- url     : https://prove2.me/theorems/6744b841-a5b2-587f-a9b2-bfe8fcfb9f20

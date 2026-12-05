@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_27.Thm_PositivityTheory_ThKEst_W_piInf_fi
 -- name    : PositivityTheory.ThKEst.W.piInf_fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:52.909551+00:00
 -- url     : https://prove2.me/theorems/8927bad2-81e8-53c2-adb4-7dd25bd12868

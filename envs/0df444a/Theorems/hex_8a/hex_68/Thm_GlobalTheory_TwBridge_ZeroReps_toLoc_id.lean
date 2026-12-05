@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_68.Thm_GlobalTheory_TwBridge_ZeroReps_toLoc_id
 -- name    : GlobalTheory.TwBridge.ZeroReps.toLoc_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:35.415754+00:00
 -- url     : https://prove2.me/theorems/8a68f4e9-d42e-508a-9d7b-27b656a5440c

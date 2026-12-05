@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ff.Thm_GlobalTheory_kappaSplit_all
 -- name    : GlobalTheory.kappaSplit_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.842365+00:00
 -- url     : https://prove2.me/theorems/9eff9f71-326b-5d4f-9846-3ae27a9d67e5

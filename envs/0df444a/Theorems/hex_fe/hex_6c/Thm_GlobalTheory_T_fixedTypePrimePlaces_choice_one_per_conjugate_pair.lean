@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6c.Thm_GlobalTheory_T_fixedTypePrimePlaces_choice_one_per_conjugate_pair
 -- name    : GlobalTheory.T.fixedTypePrimePlaces_choice_one_per_conjugate_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:02.240202+00:00
 -- url     : https://prove2.me/theorems/fe6cb8e8-9db3-5a72-9ef8-ef58fe5bc9cd

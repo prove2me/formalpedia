@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_07.Thm_GlobalTheory_T_phaseCondition_integral_basisChange
 -- name    : GlobalTheory.T.phaseCondition_integral_basisChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:42.735369+00:00
 -- url     : https://prove2.me/theorems/f6073955-4dee-53a3-9492-72736befcf56

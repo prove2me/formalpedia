@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5a.Thm_GlobalTheory_T_exists_integer_congruent_local_mod_g_one_place
 -- name    : GlobalTheory.T.exists_integer_congruent_local_mod_g_one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:20.342378+00:00
 -- url     : https://prove2.me/theorems/ac5aba81-31cf-51fd-a18f-33bc6bcb420e

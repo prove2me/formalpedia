@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a0.Thm_GlobalTheory_T_localScalar_mul_eq_differentGen_mul_theta
 -- name    : GlobalTheory.T.localScalar_mul_eq_differentGen_mul_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:55.603648+00:00
 -- url     : https://prove2.me/theorems/50a0f414-0270-5d4d-9530-68b68638d5e6

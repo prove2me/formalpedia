@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4d.Thm_GlobalTheory_TorsLL_pQ_equiv
 -- name    : GlobalTheory.TorsLL.pQ_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:06.567286+00:00
 -- url     : https://prove2.me/theorems/9c4d4164-e5c5-5d8d-9fac-f637a79ed9f3

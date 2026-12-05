@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7a.Thm_GlobalTheory_SecLift_coord_translate
 -- name    : GlobalTheory.SecLift.coord_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:07.165459+00:00
 -- url     : https://prove2.me/theorems/2e7a685d-d9e5-5b78-8795-648e3d6810e7

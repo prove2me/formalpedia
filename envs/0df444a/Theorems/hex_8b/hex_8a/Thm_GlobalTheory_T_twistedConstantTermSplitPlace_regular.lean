@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8a.Thm_GlobalTheory_T_twistedConstantTermSplitPlace_regular
 -- name    : GlobalTheory.T.twistedConstantTermSplitPlace_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:46:22.542318+00:00
 -- url     : https://prove2.me/theorems/8b8a2110-d9b2-5470-8682-3833715c1413

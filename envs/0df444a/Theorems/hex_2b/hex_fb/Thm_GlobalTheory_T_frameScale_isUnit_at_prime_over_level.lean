@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fb.Thm_GlobalTheory_T_frameScale_isUnit_at_prime_over_level
 -- name    : GlobalTheory.T.frameScale_isUnit_at_prime_over_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:27.576479+00:00
 -- url     : https://prove2.me/theorems/2bfb92cf-b878-519b-87fe-df4e91d36fe8

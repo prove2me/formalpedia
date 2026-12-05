@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.T.unipotentSubgroupHaarProduct_eq_pi_localImage
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T06:29:08.041458+00:00
+-- url     : https://prove2.me/submissions/744ab97c-bc5b-4717-9305-c1bff042819f
+
+import Mathlib
+import Definitions.hex_8e.hex_54.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnipotentSubgroupHaarProductEqPiLocalImage
+import Mathlib
+import Definitions.hex_cc.hex_64.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_LocWSOf
+import Definitions.hex_53.hex_d1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_VolPin
+import Definitions.hex_9a.hex_3a.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_JacobianCoordinates
+import Definitions.hex_9b.hex_76.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_AmpWinLoc
+import Definitions.hex_6d.hex_57.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NinfGClosed
+import Definitions.hex_c8.hex_92.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnipotentSubgroupHaarProductEqPiLocalImageStatement
+import Theorems.hex_40.hex_ff.Thm_GlobalTheory_MuSPi_muNH_prod_pi
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped Classical ENNReal
+open Matrix MeasureTheory NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.L2.SG.HidaSetting Formalism.L2.SG.Full Formalism.L2.SG.PackageTie2 Formalism.L2.SG.LocWSOf
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open Formalism.L2.SG.Pf.AmpWinLoc
+set_option maxHeartbeats 1000000
+theorem solution : ∀ (D : D7) (X : HidaSetting D) (θ : ℝ) (C : Choice X θ) (u : D.what₂.Word) (κN κH : ℝ≥0∞), X.muN u = κN • Measure.pi (fun v => muNl C (X.pl v) v) → X.muH u = κH • Measure.pi (fun v => muHl C u (X.pl v) v) → ((X.muN u).prod (X.muH u)).map (fun p => p.1 * p.2) = (κN * κH) • Measure.pi (fun v => QPK.mulMap (muNl C (X.pl v) v) (muHl C u (X.pl v) v)) := by
+  first | exact @GlobalTheory.MuSPi.muNH_prod_pi | exact GlobalTheory.MuSPi.muNH_prod_pi | (intros; apply GlobalTheory.MuSPi.muNH_prod_pi <;> assumption)

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_10.Thm_GlobalTheory_GoodTop_MixSubst_sum_sign_prod
 -- name    : GlobalTheory.GoodTop.MixSubst.sum_sign_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:54.174903+00:00
 -- url     : https://prove2.me/theorems/f0105842-c0a1-55a4-817e-2e9904d9687f

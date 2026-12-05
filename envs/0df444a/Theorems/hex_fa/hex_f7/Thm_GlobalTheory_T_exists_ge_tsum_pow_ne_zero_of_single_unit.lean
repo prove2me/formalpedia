@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f7.Thm_GlobalTheory_T_exists_ge_tsum_pow_ne_zero_of_single_unit
 -- name    : GlobalTheory.T.exists_ge_tsum_pow_ne_zero_of_single_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:10.465927+00:00
 -- url     : https://prove2.me/theorems/faf7f01e-c1cc-521b-930d-a694d251531b

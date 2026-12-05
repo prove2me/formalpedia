@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8a.Thm_GlobalTheory_Core_Diag_gamB_eq_gamL
 -- name    : GlobalTheory.Core.Diag.gamB_eq_gamL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:51.601215+00:00
 -- url     : https://prove2.me/theorems/2a8a6981-0440-5f0e-973e-884b8e6b11a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_43.Thm_GlobalTheory_T_exists_deeper_congruence_conj_into_congruence
 -- name    : GlobalTheory.T.exists_deeper_congruence_conj_into_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:30:09.078536+00:00
 -- url     : https://prove2.me/theorems/aa439e1b-20af-53bb-bacd-7d4a0b3ef228

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_57.Thm_GlobalTheory_T_localHeisenbergSpan_preserves_type_relations
 -- name    : GlobalTheory.T.localHeisenbergSpan_preserves_type_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:16.046798+00:00
 -- url     : https://prove2.me/theorems/f0573612-af84-52f9-bf90-533b3d52fa82

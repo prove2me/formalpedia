@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1d.Thm_GlobalTheory_CompanionTheory_WordProd_col_equiv
 -- name    : GlobalTheory.CompanionTheory.WordProd.col_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:07:48.890794+00:00
 -- url     : https://prove2.me/theorems/f61d90fa-1a0c-5ca3-9376-6006d78fde24

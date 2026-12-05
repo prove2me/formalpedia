@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_72.Thm_GlobalTheory_SymBridge_PhiAgreeProof_zPos_ixSucc_inl
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.zPos_ixSucc_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:23:10.447499+00:00
 -- url     : https://prove2.me/theorems/d2720528-7da8-51db-a72a-f4ee90ea12ea

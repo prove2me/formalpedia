@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d2.Thm_GlobalTheory_ShortUnits_valuation_nat
 -- name    : GlobalTheory.ShortUnits.valuation_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:40.208455+00:00
 -- url     : https://prove2.me/theorems/33d26bcd-bbfd-50b9-9153-0d809ef1e1b8

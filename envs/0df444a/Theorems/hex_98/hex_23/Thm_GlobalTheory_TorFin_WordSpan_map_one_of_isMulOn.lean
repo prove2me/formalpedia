@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_23.Thm_GlobalTheory_TorFin_WordSpan_map_one_of_isMulOn
 -- name    : GlobalTheory.TorFin.WordSpan.map_one_of_isMulOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:23.401265+00:00
 -- url     : https://prove2.me/theorems/98230e1d-b981-52e2-8af2-3dc8d5976f06

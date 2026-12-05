@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e4.Thm_GlobalTheory_CompanionTheory_FlatThick_flat_quotientMap
 -- name    : GlobalTheory.CompanionTheory.FlatThick.flat_quotientMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:16.185504+00:00
 -- url     : https://prove2.me/theorems/7ce4b626-3692-5ef9-8dda-37dbbfca456a

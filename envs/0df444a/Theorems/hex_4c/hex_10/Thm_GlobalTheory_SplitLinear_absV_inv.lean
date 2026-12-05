@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_10.Thm_GlobalTheory_SplitLinear_absV_inv
 -- name    : GlobalTheory.SplitLinear.absV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:39.468428+00:00
 -- url     : https://prove2.me/theorems/4c1034a9-ac87-55d0-970e-7070ed5ef515

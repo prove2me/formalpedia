@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_92.Thm_GlobalTheory_TrEll_HermTrace_hform_add_left
 -- name    : GlobalTheory.TrEll.HermTrace.hform_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:49.082791+00:00
 -- url     : https://prove2.me/theorems/2992536a-9f84-5317-80b7-61e2147d7794

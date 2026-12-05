@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b5.Thm_GlobalTheory_Shares_rdg_s_apply
 -- name    : GlobalTheory.Shares.rdg_s_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:53:32.771946+00:00
 -- url     : https://prove2.me/theorems/35b57bbe-b4d6-5a07-a85b-10af16ec2913

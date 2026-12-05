@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3a.Thm_GlobalTheory_T_levi_commutes_split_torus
 -- name    : GlobalTheory.T.levi_commutes_split_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:18.727167+00:00
 -- url     : https://prove2.me/theorems/533a81ca-99bb-546b-b56d-41aa67776ad6

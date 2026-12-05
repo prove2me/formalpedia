@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bf.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_pull_span_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.pull_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:48:10.209937+00:00
 -- url     : https://prove2.me/theorems/cfbfd503-3d93-5952-a22e-5b49e00a44d8

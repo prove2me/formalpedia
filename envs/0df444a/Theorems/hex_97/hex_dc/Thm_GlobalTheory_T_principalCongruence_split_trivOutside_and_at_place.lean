@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_dc.Thm_GlobalTheory_T_principalCongruence_split_trivOutside_and_at_place
 -- name    : GlobalTheory.T.principalCongruence_split_trivOutside_and_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:06.039542+00:00
 -- url     : https://prove2.me/theorems/97dc8d30-b0ea-5687-8444-2dab25b6771e

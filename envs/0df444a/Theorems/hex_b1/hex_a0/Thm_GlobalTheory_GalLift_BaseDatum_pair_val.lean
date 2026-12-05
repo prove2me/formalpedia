@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a0.Thm_GlobalTheory_GalLift_BaseDatum_pair_val
 -- name    : GlobalTheory.GalLift.BaseDatum.pair_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:23.761534+00:00
 -- url     : https://prove2.me/theorems/b1a01986-1a61-5044-9cbd-84871d7dbc59

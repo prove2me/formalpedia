@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c2.Thm_GlobalTheory_XiTopCoef_prod_shift
 -- name    : GlobalTheory.XiTopCoef.prod_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:45:56.451477+00:00
 -- url     : https://prove2.me/theorems/6dc2b4e7-baf5-5862-b47a-254ea48a3f7f

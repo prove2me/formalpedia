@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_29.Thm_GlobalTheory_T_card_lattice_quot_prime
 -- name    : GlobalTheory.T.card_lattice_quot_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:27:31.55577+00:00
 -- url     : https://prove2.me/theorems/9929653d-b436-55cd-abf6-45cf6d13aeb7

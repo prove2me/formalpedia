@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_14.Thm_GlobalTheory_T_period_data_dual_exact
 -- name    : GlobalTheory.T.period_data_dual_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:43.290566+00:00
 -- url     : https://prove2.me/theorems/82140138-8d7b-58a8-82de-94f336a585f0

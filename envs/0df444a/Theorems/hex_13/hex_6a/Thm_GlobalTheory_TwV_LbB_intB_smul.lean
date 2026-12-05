@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6a.Thm_GlobalTheory_TwV_LbB_intB_smul
 -- name    : GlobalTheory.TwV.LbB.intB_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:08.593746+00:00
 -- url     : https://prove2.me/theorems/136a5e8f-e7b8-572a-a12f-035fae9cec50

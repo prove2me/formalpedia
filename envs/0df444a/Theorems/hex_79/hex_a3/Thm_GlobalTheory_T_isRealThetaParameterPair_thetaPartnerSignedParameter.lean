@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a3.Thm_GlobalTheory_T_isRealThetaParameterPair_thetaPartnerSignedParameter
 -- name    : GlobalTheory.T.isRealThetaParameterPair_thetaPartnerSignedParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:07:43.42539+00:00
 -- url     : https://prove2.me/theorems/79a34ef7-64a7-51ec-9f6c-aca89e252def

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_05.Thm_GlobalTheory_T_unitarySatake_eq_of_same_unramifiedBaseChange
 -- name    : GlobalTheory.T.unitarySatake_eq_of_same_unramifiedBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:04.15869+00:00
 -- url     : https://prove2.me/theorems/2705e767-05c5-5a43-a816-4ad699325325

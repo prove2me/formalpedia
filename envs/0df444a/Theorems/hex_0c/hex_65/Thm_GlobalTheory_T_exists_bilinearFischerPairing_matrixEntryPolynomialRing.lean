@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_65.Thm_GlobalTheory_T_exists_bilinearFischerPairing_matrixEntryPolynomialRing
 -- name    : GlobalTheory.T.exists_bilinearFischerPairing_matrixEntryPolynomialRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:01.725584+00:00
 -- url     : https://prove2.me/theorems/0c65a85d-81e7-5332-a518-c10069b6219d

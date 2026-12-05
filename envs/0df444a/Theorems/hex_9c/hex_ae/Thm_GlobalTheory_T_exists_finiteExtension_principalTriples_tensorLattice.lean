@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ae.Thm_GlobalTheory_T_exists_finiteExtension_principalTriples_tensorLattice
 -- name    : GlobalTheory.T.exists_finiteExtension_principalTriples_tensorLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:22.855711+00:00
 -- url     : https://prove2.me/theorems/9cae5fe0-fcf6-5a68-bff3-e3178f705032

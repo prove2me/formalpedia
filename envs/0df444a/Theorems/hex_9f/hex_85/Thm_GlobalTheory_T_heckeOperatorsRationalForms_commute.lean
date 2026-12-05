@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_85.Thm_GlobalTheory_T_heckeOperatorsRationalForms_commute
 -- name    : GlobalTheory.T.heckeOperatorsRationalForms_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:21.845437+00:00
 -- url     : https://prove2.me/theorems/9f855526-5fb5-5182-9762-2a4ce86c4b79

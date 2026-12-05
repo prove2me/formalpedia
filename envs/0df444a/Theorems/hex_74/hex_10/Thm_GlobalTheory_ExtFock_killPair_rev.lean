@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_10.Thm_GlobalTheory_ExtFock_killPair_rev
 -- name    : GlobalTheory.ExtFock.killPair_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:58.326222+00:00
 -- url     : https://prove2.me/theorems/74101003-c344-5510-ad6d-520cae8f0159

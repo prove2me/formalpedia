@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d2.Thm_GlobalTheory_T_duties_of_large_of_cheb
 -- name    : GlobalTheory.T.duties_of_large_of_cheb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:36.957013+00:00
 -- url     : https://prove2.me/theorems/98d24e1b-bfb8-534f-b543-0eb69e43b634

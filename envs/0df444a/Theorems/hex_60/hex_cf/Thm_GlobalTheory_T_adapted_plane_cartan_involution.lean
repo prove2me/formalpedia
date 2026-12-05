@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cf.Thm_GlobalTheory_T_adapted_plane_cartan_involution
 -- name    : GlobalTheory.T.adapted_plane_cartan_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:03.83665+00:00
 -- url     : https://prove2.me/theorems/60cfd215-5d67-5238-b66b-c8d4a69a3ff5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b4.Thm_GlobalTheory_ArchRec_BasisChange_fockIp_eq
 -- name    : GlobalTheory.ArchRec.BasisChange.fockIp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:21.352072+00:00
 -- url     : https://prove2.me/theorems/7bb46a9a-b68a-5412-a935-bd1d13fb9904

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_df.Thm_GlobalTheory_CompanionTheory_NegDS_rhoC_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.rhoC_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:03.449477+00:00
 -- url     : https://prove2.me/theorems/cadf22fd-c144-5557-8570-e9b80787a07b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_79.Thm_ScatPoly_Construction_proposition_3_5
 -- name    : ScatPoly.Construction.proposition_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:16:53.337143+00:00
 -- url     : https://prove2.me/theorems/9e794738-3888-400c-9fa4-585bdeb749d8

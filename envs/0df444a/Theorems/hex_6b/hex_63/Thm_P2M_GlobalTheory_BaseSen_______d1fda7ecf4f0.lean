@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_63.Thm_P2M_GlobalTheory_BaseSen_______d1fda7ecf4f0
 -- name    : P2M_GlobalTheory_BaseSen_______d1fda7ecf4f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:51:20.679747+00:00
 -- url     : https://prove2.me/theorems/6b63e472-c0ef-50b4-a1ac-617b62a0d028

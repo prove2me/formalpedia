@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_95.Thm_GlobalTheory_T_theta_series_fock_vector_invariance
 -- name    : GlobalTheory.T.theta_series_fock_vector_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:35.184701+00:00
 -- url     : https://prove2.me/theorems/47959149-8f69-5cab-aa73-8e8448a51908

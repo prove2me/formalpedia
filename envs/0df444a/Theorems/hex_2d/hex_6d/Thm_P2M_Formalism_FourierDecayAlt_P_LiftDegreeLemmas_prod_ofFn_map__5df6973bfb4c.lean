@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6d.Thm_P2M_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_prod_ofFn_map__5df6973bfb4c
 -- name    : P2M_Formalism_FourierDecayAlt_P_LiftDegreeLemmas_prod_ofFn_map__5df6973bfb4c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:23.433041+00:00
 -- url     : https://prove2.me/theorems/2d6db949-8c8e-58fe-a790-265e58318912

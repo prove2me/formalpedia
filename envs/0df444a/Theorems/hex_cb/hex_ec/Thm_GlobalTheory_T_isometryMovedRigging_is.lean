@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ec.Thm_GlobalTheory_T_isometryMovedRigging_is
 -- name    : GlobalTheory.T.isometryMovedRigging_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:32:21.845947+00:00
 -- url     : https://prove2.me/theorems/cbec6e69-7f6e-5bb8-acd5-d006427539f7

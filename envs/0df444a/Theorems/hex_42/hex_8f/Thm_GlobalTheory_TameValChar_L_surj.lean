@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8f.Thm_GlobalTheory_TameValChar_L_surj
 -- name    : GlobalTheory.TameValChar.L_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:42.160431+00:00
 -- url     : https://prove2.me/theorems/428fa0bc-b1a4-5e08-b091-72a74a810708

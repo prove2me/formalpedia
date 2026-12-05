@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_72.Thm_GlobalTheory_TateDualFil_exists_eq_bot
 -- name    : GlobalTheory.TateDualFil.exists_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:24.697085+00:00
 -- url     : https://prove2.me/theorems/a6725ac3-4462-59bc-82fd-0c606575457a

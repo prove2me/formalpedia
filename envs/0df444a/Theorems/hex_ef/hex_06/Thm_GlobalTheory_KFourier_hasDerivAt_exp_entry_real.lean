@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_06.Thm_GlobalTheory_KFourier_hasDerivAt_exp_entry_real
 -- name    : GlobalTheory.KFourier.hasDerivAt_exp_entry_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:48:15.702842+00:00
 -- url     : https://prove2.me/theorems/ef060823-39d7-5b0a-a1a0-173e157ac90f

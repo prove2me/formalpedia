@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9a.Thm_GlobalTheory_ThK_UnipDom_CoSkew_det_ne_zero
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:52.845198+00:00
 -- url     : https://prove2.me/theorems/ed9ad1e1-fe58-504a-b1e8-741addcb5263

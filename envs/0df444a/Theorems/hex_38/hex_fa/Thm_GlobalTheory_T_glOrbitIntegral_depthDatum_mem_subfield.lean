@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fa.Thm_GlobalTheory_T_glOrbitIntegral_depthDatum_mem_subfield
 -- name    : GlobalTheory.T.glOrbitIntegral_depthDatum_mem_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:25.537477+00:00
 -- url     : https://prove2.me/theorems/38fa6d8b-4f33-5c0e-ba36-ac45cf5101b6

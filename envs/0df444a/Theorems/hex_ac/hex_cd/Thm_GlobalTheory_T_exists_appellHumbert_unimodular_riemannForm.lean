@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_cd.Thm_GlobalTheory_T_exists_appellHumbert_unimodular_riemannForm
 -- name    : GlobalTheory.T.exists_appellHumbert_unimodular_riemannForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:26.579076+00:00
 -- url     : https://prove2.me/theorems/accd6501-f337-5f4d-9809-3c7d7a0bbed7

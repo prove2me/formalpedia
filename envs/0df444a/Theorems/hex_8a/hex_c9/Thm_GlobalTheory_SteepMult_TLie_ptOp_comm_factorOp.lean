@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c9.Thm_GlobalTheory_SteepMult_TLie_ptOp_comm_factorOp
 -- name    : GlobalTheory.SteepMult.TLie.ptOp_comm_factorOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:06.975483+00:00
 -- url     : https://prove2.me/theorems/8ac9ec4d-0456-5ade-93f5-b6ad5100a27e

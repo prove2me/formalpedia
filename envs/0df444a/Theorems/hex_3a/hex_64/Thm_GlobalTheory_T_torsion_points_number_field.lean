@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_64.Thm_GlobalTheory_T_torsion_points_number_field
 -- name    : GlobalTheory.T.torsion_points_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:05.619497+00:00
 -- url     : https://prove2.me/theorems/3a6411ad-a41f-5c90-8f35-8ec4a56a75af

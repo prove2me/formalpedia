@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dc.Thm_GlobalTheory_T_level_character_trivial_on_level
 -- name    : GlobalTheory.T.level_character_trivial_on_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:22.338718+00:00
 -- url     : https://prove2.me/theorems/89dcddd9-9cd5-5a49-a9d0-4e87197ffb47

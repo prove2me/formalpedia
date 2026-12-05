@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_aa.Thm_GlobalTheory_T_normalisedMeasure_eq_prod_besselRootMeasures
 -- name    : GlobalTheory.T.normalisedMeasure_eq_prod_besselRootMeasures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:16.693582+00:00
 -- url     : https://prove2.me/theorems/23aac116-13b8-5664-9a3c-17064644764e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_29.Thm_P2M_GlobalTheory_TowerResNonzero_isoPart_zero__909f5190e089
 -- name    : P2M_GlobalTheory_TowerResNonzero_isoPart_zero__909f5190e089
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:20.235512+00:00
 -- url     : https://prove2.me/theorems/b829e3ef-4a0f-5c89-872d-2ad048ecc659

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cd.Thm_GlobalTheory_ShortRuleLinear_map_mem_HHa
 -- name    : GlobalTheory.ShortRuleLinear.map_mem_HHa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:58.705332+00:00
 -- url     : https://prove2.me/theorems/20cdd867-024d-5d62-8e06-a7158d39e947

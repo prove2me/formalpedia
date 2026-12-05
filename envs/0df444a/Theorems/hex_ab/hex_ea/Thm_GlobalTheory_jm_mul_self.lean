@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ea.Thm_GlobalTheory_jm_mul_self
 -- name    : GlobalTheory.jm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:45:53.256174+00:00
 -- url     : https://prove2.me/theorems/abeaa219-61f7-5cc9-903d-bf8b439ccc51

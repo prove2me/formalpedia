@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_76.Thm_GlobalTheory_T_block_lu_decomposition_exists
 -- name    : GlobalTheory.T.block_lu_decomposition_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:58.226026+00:00
 -- url     : https://prove2.me/theorems/1976c76d-779b-53b1-9958-71bdb54ed476

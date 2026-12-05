@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b0.Thm_GlobalTheory_CompanionTheory_EisJ_compl_inr
 -- name    : GlobalTheory.CompanionTheory.EisJ.compl_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:19.608+00:00
 -- url     : https://prove2.me/theorems/4ab0a174-4c32-543b-a815-75ddc124b3f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_47.Thm_GlobalTheory_SobLoc_exists_basis
 -- name    : GlobalTheory.SobLoc.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:32.976169+00:00
 -- url     : https://prove2.me/theorems/d647df23-1665-5a80-9f8c-21c78b5b4b09

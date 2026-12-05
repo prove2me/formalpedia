@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_82.Thm_GlobalTheory_T_chartFromPointDatum_of_laws
 -- name    : GlobalTheory.T.chartFromPointDatum_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:26.298916+00:00
 -- url     : https://prove2.me/theorems/1a822ecc-e9d5-5b43-bb24-ad08cf7f96c6

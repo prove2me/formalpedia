@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_38.Thm_GlobalTheory_T_quasi_log_lift_pdiv_group_frame
 -- name    : GlobalTheory.T.quasi_log_lift_pdiv_group_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:01.094608+00:00
 -- url     : https://prove2.me/theorems/5438d95d-fb96-518d-a0b7-556a11510e1e

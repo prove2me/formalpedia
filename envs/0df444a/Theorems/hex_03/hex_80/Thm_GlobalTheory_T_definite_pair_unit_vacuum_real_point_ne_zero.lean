@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_80.Thm_GlobalTheory_T_definite_pair_unit_vacuum_real_point_ne_zero
 -- name    : GlobalTheory.T.definite_pair_unit_vacuum_real_point_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:54.938309+00:00
 -- url     : https://prove2.me/theorems/03805483-ea0c-5199-aaed-886ccb138606

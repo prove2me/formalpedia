@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4a.Thm_GroundTheory_Global_DirichletHecke_span_natCast_dvd_span_iff
 -- name    : GroundTheory.Global.DirichletHecke.span_natCast_dvd_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:43.848494+00:00
 -- url     : https://prove2.me/theorems/994a6e1e-8b8c-55ce-904b-08adba3908b7

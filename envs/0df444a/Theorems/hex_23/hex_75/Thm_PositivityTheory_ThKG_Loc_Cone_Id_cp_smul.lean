@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_75.Thm_PositivityTheory_ThKG_Loc_Cone_Id_cp_smul
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.cp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:57.060565+00:00
 -- url     : https://prove2.me/theorems/2375ed68-2e94-5682-bf39-0b71f8a0544e

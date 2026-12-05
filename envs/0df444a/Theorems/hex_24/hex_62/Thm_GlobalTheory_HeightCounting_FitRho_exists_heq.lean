@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_62.Thm_GlobalTheory_HeightCounting_FitRho_exists_heq
 -- name    : GlobalTheory.HeightCounting.FitRho.exists_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:13:52.351864+00:00
 -- url     : https://prove2.me/theorems/24623181-2a31-5f79-bc04-a6ee06d309b2

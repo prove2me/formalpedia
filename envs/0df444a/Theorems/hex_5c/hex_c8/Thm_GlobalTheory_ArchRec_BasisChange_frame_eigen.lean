@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c8.Thm_GlobalTheory_ArchRec_BasisChange_frame_eigen
 -- name    : GlobalTheory.ArchRec.BasisChange.frame_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:46:50.878603+00:00
 -- url     : https://prove2.me/theorems/5cc849ae-9ff4-5bd7-85dd-7846df1a7c8c

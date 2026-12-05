@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_91.Thm_GlobalTheory_TwRing_exists_equiv_intOf
 -- name    : GlobalTheory.TwRing.exists_equiv_intOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:34.471823+00:00
 -- url     : https://prove2.me/theorems/b1916465-63ed-57e9-aa90-d7d01a14fd71

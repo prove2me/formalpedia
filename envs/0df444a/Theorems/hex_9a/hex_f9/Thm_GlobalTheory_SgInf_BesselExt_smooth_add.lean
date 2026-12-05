@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f9.Thm_GlobalTheory_SgInf_BesselExt_smooth_add
 -- name    : GlobalTheory.SgInf.BesselExt.smooth_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:14.771117+00:00
 -- url     : https://prove2.me/theorems/9af9e7cc-28f1-570a-af84-07f88d6a8899

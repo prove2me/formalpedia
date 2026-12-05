@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_93.Thm_GlobalTheory_SeeConjRead_CyclotomicLifting_adj_mem
 -- name    : GlobalTheory.SeeConjRead.CyclotomicLifting.adj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:18.307502+00:00
 -- url     : https://prove2.me/theorems/529308fa-8cb4-58fd-9a3b-902cbd146b6d

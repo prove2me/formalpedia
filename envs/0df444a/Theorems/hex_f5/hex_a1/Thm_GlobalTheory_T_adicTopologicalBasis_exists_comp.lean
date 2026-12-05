@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a1.Thm_GlobalTheory_T_adicTopologicalBasis_exists_comp
 -- name    : GlobalTheory.T.adicTopologicalBasis_exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:15.813643+00:00
 -- url     : https://prove2.me/theorems/f5a1dba4-b63b-55dc-9c46-faa8c45e8061

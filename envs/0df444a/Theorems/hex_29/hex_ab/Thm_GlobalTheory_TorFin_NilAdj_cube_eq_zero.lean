@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ab.Thm_GlobalTheory_TorFin_NilAdj_cube_eq_zero
 -- name    : GlobalTheory.TorFin.NilAdj.cube_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:19.359354+00:00
 -- url     : https://prove2.me/theorems/29ab754d-4684-515b-91cf-e3be6b974512

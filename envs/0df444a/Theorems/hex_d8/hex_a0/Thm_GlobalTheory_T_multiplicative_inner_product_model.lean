@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a0.Thm_GlobalTheory_T_multiplicative_inner_product_model
 -- name    : GlobalTheory.T.multiplicative_inner_product_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:51.345211+00:00
 -- url     : https://prove2.me/theorems/d8a07903-f504-5f1b-8cd5-d6b7a2df25e5

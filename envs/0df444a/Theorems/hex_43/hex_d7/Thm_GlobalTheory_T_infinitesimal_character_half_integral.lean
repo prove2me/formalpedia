@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d7.Thm_GlobalTheory_T_infinitesimal_character_half_integral
 -- name    : GlobalTheory.T.infinitesimal_character_half_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:45.795313+00:00
 -- url     : https://prove2.me/theorems/43d7ddfa-8614-5120-9407-537d934e50c6

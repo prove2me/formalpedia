@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_91.Thm_PositivityTheory_SiegelWeilFormula_KWhit_lin_T_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.lin_T_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:52:17.295334+00:00
 -- url     : https://prove2.me/theorems/bb91be5f-f39c-54d5-8399-b03ca0408c5b

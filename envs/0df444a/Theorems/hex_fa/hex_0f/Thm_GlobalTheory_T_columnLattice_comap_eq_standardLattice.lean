@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0f.Thm_GlobalTheory_T_columnLattice_comap_eq_standardLattice
 -- name    : GlobalTheory.T.columnLattice_comap_eq_standardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:03.372835+00:00
 -- url     : https://prove2.me/theorems/fa0f08d5-bd65-5c61-b3a6-e7820646575c

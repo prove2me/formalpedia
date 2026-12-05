@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8d.Thm_GlobalTheory_T_exists_inverseDifferent_max_valuation
 -- name    : GlobalTheory.T.exists_inverseDifferent_max_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:13.614706+00:00
 -- url     : https://prove2.me/theorems/c88de674-3b7b-5c60-bfb2-4f355557d132

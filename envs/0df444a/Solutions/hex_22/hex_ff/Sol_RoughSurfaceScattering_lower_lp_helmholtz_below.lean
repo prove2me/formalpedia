@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.lower_lp_helmholtz_below
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T22:48:34.347006+00:00
 -- url     : https://prove2.me/submissions/5bdfb292-60c9-47dc-95be-0c40c8e25eea
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

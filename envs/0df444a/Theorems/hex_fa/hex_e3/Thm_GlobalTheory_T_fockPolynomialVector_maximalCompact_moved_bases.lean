@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e3.Thm_GlobalTheory_T_fockPolynomialVector_maximalCompact_moved_bases
 -- name    : GlobalTheory.T.fockPolynomialVector_maximalCompact_moved_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:04.991224+00:00
 -- url     : https://prove2.me/theorems/fae336b8-adfa-52d3-b9bc-6d4917939e22

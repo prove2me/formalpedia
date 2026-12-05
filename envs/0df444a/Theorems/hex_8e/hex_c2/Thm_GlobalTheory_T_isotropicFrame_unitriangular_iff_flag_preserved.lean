@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c2.Thm_GlobalTheory_T_isotropicFrame_unitriangular_iff_flag_preserved
 -- name    : GlobalTheory.T.isotropicFrame_unitriangular_iff_flag_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:43.550678+00:00
 -- url     : https://prove2.me/theorems/8ec25dfb-044b-5508-a66c-f979504d82f2

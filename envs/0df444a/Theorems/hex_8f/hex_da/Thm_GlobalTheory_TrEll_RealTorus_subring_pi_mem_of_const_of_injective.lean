@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_da.Thm_GlobalTheory_TrEll_RealTorus_subring_pi_mem_of_const_of_injective
 -- name    : GlobalTheory.TrEll.RealTorus.subring_pi_mem_of_const_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:01.789255+00:00
 -- url     : https://prove2.me/theorems/8fdabfd1-4c46-5b44-bfdb-3be6adfae182

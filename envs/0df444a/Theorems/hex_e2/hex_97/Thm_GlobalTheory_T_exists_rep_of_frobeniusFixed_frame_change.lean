@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_97.Thm_GlobalTheory_T_exists_rep_of_frobeniusFixed_frame_change
 -- name    : GlobalTheory.T.exists_rep_of_frobeniusFixed_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:33.074897+00:00
 -- url     : https://prove2.me/theorems/e297d0fb-3f38-5154-82fc-8d2279e8405a

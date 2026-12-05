@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9f.Thm_GlobalTheory_SigmaAdd_tay_scale
 -- name    : GlobalTheory.SigmaAdd.tay_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:07.725101+00:00
 -- url     : https://prove2.me/theorems/889fddba-02b9-55fd-83d8-2eae844b765b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_78.Thm_GlobalTheory_SiegelMapProper_injective_of_generic
 -- name    : GlobalTheory.SiegelMapProper.injective_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:57:59.473754+00:00
 -- url     : https://prove2.me/theorems/16781e93-9731-5379-9676-166c92e605bc

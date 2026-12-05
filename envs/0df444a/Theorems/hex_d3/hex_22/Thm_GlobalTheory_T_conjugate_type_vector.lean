@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_22.Thm_GlobalTheory_T_conjugate_type_vector
 -- name    : GlobalTheory.T.conjugate_type_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:03.189258+00:00
 -- url     : https://prove2.me/theorems/d322b90b-4beb-53b6-87ef-ad860986b4f4

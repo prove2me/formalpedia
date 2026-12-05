@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0d.Thm_GlobalTheory_T_fockHeisenbergOperator_I_signatureConj_apply_one
 -- name    : GlobalTheory.T.fockHeisenbergOperator_I_signatureConj_apply_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:17.235388+00:00
 -- url     : https://prove2.me/theorems/9e0d60dc-23bb-52f4-abc1-b8df354501a8

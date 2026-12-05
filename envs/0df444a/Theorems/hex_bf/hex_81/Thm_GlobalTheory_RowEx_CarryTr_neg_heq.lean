@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_81.Thm_GlobalTheory_RowEx_CarryTr_neg_heq
 -- name    : GlobalTheory.RowEx.CarryTr.neg_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:50:28.606225+00:00
 -- url     : https://prove2.me/theorems/bf81ff1a-ce87-55f4-bd0c-cd92336ab258

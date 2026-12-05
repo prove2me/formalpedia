@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_59.Thm_P2M_GlobalTheory_LabEq_dualLab_pairwise__33ceafbf0c2f
 -- name    : P2M_GlobalTheory_LabEq_dualLab_pairwise__33ceafbf0c2f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:33.359262+00:00
 -- url     : https://prove2.me/theorems/2e594836-23fd-5309-89a7-fda7a4ba01ba

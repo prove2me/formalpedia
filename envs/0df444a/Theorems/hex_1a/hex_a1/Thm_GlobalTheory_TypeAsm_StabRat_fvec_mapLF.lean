@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a1.Thm_GlobalTheory_TypeAsm_StabRat_fvec_mapLF
 -- name    : GlobalTheory.TypeAsm.StabRat.fvec_mapLF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:39.782062+00:00
 -- url     : https://prove2.me/theorems/1aa16648-d140-5867-9a48-772324b1f9b7

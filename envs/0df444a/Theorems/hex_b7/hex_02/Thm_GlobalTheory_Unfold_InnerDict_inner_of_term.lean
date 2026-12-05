@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_02.Thm_GlobalTheory_Unfold_InnerDict_inner_of_term
 -- name    : GlobalTheory.Unfold.InnerDict.inner_of_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:49:08.465485+00:00
 -- url     : https://prove2.me/theorems/b702bfe2-e8ad-5e07-b3d6-5b461b045312

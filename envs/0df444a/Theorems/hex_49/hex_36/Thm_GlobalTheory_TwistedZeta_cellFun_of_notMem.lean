@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_36.Thm_GlobalTheory_TwistedZeta_cellFun_of_notMem
 -- name    : GlobalTheory.TwistedZeta.cellFun_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:21.446061+00:00
 -- url     : https://prove2.me/theorems/49362137-eeae-5999-871f-cc340c067226

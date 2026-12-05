@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b4.Thm_GlobalTheory_ExpImage_IntCoc_logChi_coe
 -- name    : GlobalTheory.ExpImage.IntCoc.logChi_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:18:37.059673+00:00
 -- url     : https://prove2.me/theorems/6ab45772-c7cf-5151-a421-546bb2d7fe79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_29.Thm_GlobalTheory_T_exists_coords_for_component
 -- name    : GlobalTheory.T.exists_coords_for_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:21.135935+00:00
 -- url     : https://prove2.me/theorems/c82947fb-ceb6-5754-b32f-c0a53811997b

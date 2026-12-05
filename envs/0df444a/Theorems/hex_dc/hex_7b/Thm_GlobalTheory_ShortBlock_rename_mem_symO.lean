@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7b.Thm_GlobalTheory_ShortBlock_rename_mem_symO
 -- name    : GlobalTheory.ShortBlock.rename_mem_symO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:32.42491+00:00
 -- url     : https://prove2.me/theorems/dc7b1d8f-1ccc-55a9-ad04-be7f5538e1c2

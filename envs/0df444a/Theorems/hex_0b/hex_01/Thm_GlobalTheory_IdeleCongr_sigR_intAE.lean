@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_01.Thm_GlobalTheory_IdeleCongr_sigR_intAE
 -- name    : GlobalTheory.IdeleCongr.sigR_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:33.45161+00:00
 -- url     : https://prove2.me/theorems/0b01c2c2-4971-5723-bf95-cdb1b95e6ac8

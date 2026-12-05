@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ee.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_exists_finiteDimensional_fixingSubgroup_le
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.exists_finiteDimensional_fixingSubgroup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:54.456242+00:00
 -- url     : https://prove2.me/theorems/acee2604-4fdc-595e-a0c0-5050d8c86ba4

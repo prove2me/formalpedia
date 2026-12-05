@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_13.Thm_GlobalTheory_Mem_Col2_DiaRep_tr_one_apply
 -- name    : GlobalTheory.Mem.Col2.DiaRep.tr_one_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:48:42.965479+00:00
 -- url     : https://prove2.me/theorems/271354d9-f14e-5d24-ba53-0dfc5f099489

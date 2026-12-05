@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d2.Thm_P2M_GlobalTheory_ArcQ_IntChg_appTop_to__e42b7fd085a7
 -- name    : P2M_GlobalTheory_ArcQ_IntChg_appTop_to__e42b7fd085a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:53.429063+00:00
 -- url     : https://prove2.me/theorems/68d2a0b1-dfd2-5737-a85d-7d4990476674

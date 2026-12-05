@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1d.Thm_GlobalTheory_Mem_ColAd_near_ptOf
 -- name    : GlobalTheory.Mem.ColAd.near_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:12:06.935503+00:00
 -- url     : https://prove2.me/theorems/8f1d3d14-e412-5804-aae4-c66fa9d19246

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_99.Thm_GlobalTheory_TopSteps_FinSummandDim_sum_card_neg
 -- name    : GlobalTheory.TopSteps.FinSummandDim.sum_card_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:24.620656+00:00
 -- url     : https://prove2.me/theorems/fb9966f6-5060-5536-a19b-e69c6c11af6e

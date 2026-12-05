@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ac.Thm_P2M_Formalism_FourierDecayAlt_P_PBASM_glob_pos__20d1fd31c4ac
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBASM_glob_pos__20d1fd31c4ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:51.707505+00:00
 -- url     : https://prove2.me/theorems/5eac8cea-b784-5a75-9849-186d68f5981a

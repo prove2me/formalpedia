@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ed.Thm_GlobalTheory_UniDepthZero_proj_conj
 -- name    : GlobalTheory.UniDepthZero.proj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:36.098222+00:00
 -- url     : https://prove2.me/theorems/0eedca69-1de2-54da-b3a5-f124ae269b7e

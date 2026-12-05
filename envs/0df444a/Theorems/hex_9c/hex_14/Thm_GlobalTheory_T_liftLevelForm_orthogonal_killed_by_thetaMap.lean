@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_14.Thm_GlobalTheory_T_liftLevelForm_orthogonal_killed_by_thetaMap
 -- name    : GlobalTheory.T.liftLevelForm_orthogonal_killed_by_thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:51.816605+00:00
 -- url     : https://prove2.me/theorems/9c145ef5-c920-5e91-98d3-7ef3d35e236a

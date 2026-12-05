@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3d.Thm_GlobalTheory_T_existsRowLevelWithAnalyticFacts_of_steps
 -- name    : GlobalTheory.T.existsRowLevelWithAnalyticFacts_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:57.788026+00:00
 -- url     : https://prove2.me/theorems/1c3d5369-a700-5ce5-8735-2f4bd3e165b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cd.Thm_GlobalTheory_MajorantConj_congr_mul
 -- name    : GlobalTheory.MajorantConj.congr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:23.602413+00:00
 -- url     : https://prove2.me/theorems/c5cd4d32-83b5-58f3-8d70-f6d6dcf46292

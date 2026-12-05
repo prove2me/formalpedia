@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f3.Thm_GlobalTheory_CompanionTheory_FlatRes_tens_of_bij
 -- name    : GlobalTheory.CompanionTheory.FlatRes.tens_of_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:57.142098+00:00
 -- url     : https://prove2.me/theorems/32f3c695-dd0c-5fdc-81f7-c3ce3b0d1e39

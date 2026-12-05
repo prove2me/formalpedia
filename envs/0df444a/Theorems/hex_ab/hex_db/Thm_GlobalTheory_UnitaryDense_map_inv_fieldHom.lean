@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_db.Thm_GlobalTheory_UnitaryDense_map_inv_fieldHom
 -- name    : GlobalTheory.UnitaryDense.map_inv_fieldHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:35.799627+00:00
 -- url     : https://prove2.me/theorems/abdbb9c3-8e94-5414-88ff-1a296c72a7eb

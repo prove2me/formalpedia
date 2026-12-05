@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a3.Thm_GlobalTheory_T_bounded_adeles_subring
 -- name    : GlobalTheory.T.bounded_adeles_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:10.679485+00:00
 -- url     : https://prove2.me/theorems/c9a3760e-d3f9-5983-937f-46f3676d3d85

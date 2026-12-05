@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_04.Thm_GlobalTheory_FlagAnti_isHomogeneous_toForm
 -- name    : GlobalTheory.FlagAnti.isHomogeneous_toForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:43.345679+00:00
 -- url     : https://prove2.me/theorems/210482c5-70ea-5801-a946-a32f2b378dc3

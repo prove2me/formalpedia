@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ea.Thm_ScatPoly_Inequiv_display_37
 -- name    : ScatPoly.Inequiv.display_37
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:09:58.89921+00:00
 -- url     : https://prove2.me/theorems/08ea5e8d-f8d9-4a1d-901c-61795647ecbf

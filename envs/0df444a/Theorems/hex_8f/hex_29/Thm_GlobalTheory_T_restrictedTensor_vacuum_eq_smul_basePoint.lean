@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_29.Thm_GlobalTheory_T_restrictedTensor_vacuum_eq_smul_basePoint
 -- name    : GlobalTheory.T.restrictedTensor_vacuum_eq_smul_basePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:59.309+00:00
 -- url     : https://prove2.me/theorems/8f298628-582b-54d0-acfe-1a6aaa8848c7

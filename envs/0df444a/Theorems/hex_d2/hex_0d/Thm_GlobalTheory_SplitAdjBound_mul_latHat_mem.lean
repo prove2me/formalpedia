@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0d.Thm_GlobalTheory_SplitAdjBound_mul_latHat_mem
 -- name    : GlobalTheory.SplitAdjBound.mul_latHat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:12.523312+00:00
 -- url     : https://prove2.me/theorems/d20d4ab8-52f3-5c98-abc1-04a7ec7e0b88

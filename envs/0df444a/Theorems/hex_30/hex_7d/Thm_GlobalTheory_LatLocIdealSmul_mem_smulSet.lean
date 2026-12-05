@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7d.Thm_GlobalTheory_LatLocIdealSmul_mem_smulSet
 -- name    : GlobalTheory.LatLocIdealSmul.mem_smulSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:54.132038+00:00
 -- url     : https://prove2.me/theorems/307d0c12-35c6-582d-aef2-5047c6e76bd6

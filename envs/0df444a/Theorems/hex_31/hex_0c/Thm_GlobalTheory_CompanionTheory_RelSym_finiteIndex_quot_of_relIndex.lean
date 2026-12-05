@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0c.Thm_GlobalTheory_CompanionTheory_RelSym_finiteIndex_quot_of_relIndex
 -- name    : GlobalTheory.CompanionTheory.RelSym.finiteIndex_quot_of_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:04:06.731741+00:00
 -- url     : https://prove2.me/theorems/310c743d-64e7-552c-8b38-60b59af14208

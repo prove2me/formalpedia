@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_55.Thm_GlobalTheory_T_thetaSeries_eval_levelTrivial_mul_real
 -- name    : GlobalTheory.T.thetaSeries_eval_levelTrivial_mul_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:04.355601+00:00
 -- url     : https://prove2.me/theorems/2f5508de-2ec3-5df0-acdc-f7e80e841245

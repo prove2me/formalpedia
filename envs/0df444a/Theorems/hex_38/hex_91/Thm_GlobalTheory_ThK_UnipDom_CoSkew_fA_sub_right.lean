@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_91.Thm_GlobalTheory_ThK_UnipDom_CoSkew_fA_sub_right
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.fA_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:44.210431+00:00
 -- url     : https://prove2.me/theorems/3891bc68-6b79-5132-bd32-e63b4fc56d35

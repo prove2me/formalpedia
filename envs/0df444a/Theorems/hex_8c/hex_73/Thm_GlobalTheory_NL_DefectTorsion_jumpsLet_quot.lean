@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_73.Thm_GlobalTheory_NL_DefectTorsion_jumpsLet_quot
 -- name    : GlobalTheory.NL.DefectTorsion.jumpsLet_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:44.837377+00:00
 -- url     : https://prove2.me/theorems/8c732d01-9ea1-5f20-be66-b61ca28555bc

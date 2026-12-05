@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_16.Thm_GlobalTheory_CompanionTheory_GE_Close_mono_cokernel_desc_of_exact
 -- name    : GlobalTheory.CompanionTheory.GE.Close.mono_cokernel_desc_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:06.380677+00:00
 -- url     : https://prove2.me/theorems/f616f6c0-9381-5fff-a751-15ae2028684c

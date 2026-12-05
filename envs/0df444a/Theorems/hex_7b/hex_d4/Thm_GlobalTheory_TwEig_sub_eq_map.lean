@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_TwEig_sub_eq_map
 -- name    : GlobalTheory.TwEig.sub_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:26.987485+00:00
 -- url     : https://prove2.me/theorems/7bd4af6a-2d4f-5f9d-a144-bf3109f7251a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_07.Thm_GlobalTheory_UGraph_mem_GLint_of_entries
 -- name    : GlobalTheory.UGraph.mem_GLint_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:59.426004+00:00
 -- url     : https://prove2.me/theorems/0d073308-bba4-5fa0-957e-cbe35b8c9736

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3c.Thm_GlobalTheory_T_hilbert_inner_rowForms_eq_level_class_sum
 -- name    : GlobalTheory.T.hilbert_inner_rowForms_eq_level_class_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:20:22.581481+00:00
 -- url     : https://prove2.me/theorems/403cd168-e99d-567d-9fcb-5865c616d44d

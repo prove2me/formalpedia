@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9e.Thm_GlobalTheory_St_G_SpanMoved_map_inAt
 -- name    : GlobalTheory.St.G.SpanMoved.map_inAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:17:06.996567+00:00
 -- url     : https://prove2.me/theorems/e89ec9e9-eff6-5bef-81f5-de0976ebcd11

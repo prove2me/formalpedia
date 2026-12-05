@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f3.Thm_GlobalTheory_T_frobeniusStickelberger_defect_subst_formal_group_log
 -- name    : GlobalTheory.T.frobeniusStickelberger_defect_subst_formal_group_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:43.77057+00:00
 -- url     : https://prove2.me/theorems/31f3c911-1421-58a8-8a08-be2abca14005

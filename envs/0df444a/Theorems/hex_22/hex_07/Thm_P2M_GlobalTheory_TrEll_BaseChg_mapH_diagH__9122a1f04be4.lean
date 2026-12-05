@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_07.Thm_P2M_GlobalTheory_TrEll_BaseChg_mapH_diagH__9122a1f04be4
 -- name    : P2M_GlobalTheory_TrEll_BaseChg_mapH_diagH__9122a1f04be4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:11.224206+00:00
 -- url     : https://prove2.me/theorems/220738fc-5406-5d8b-accd-538785d29dab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2b.Thm_GlobalTheory_T_smith_normal_form_exists
 -- name    : GlobalTheory.T.smith_normal_form_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:37.973481+00:00
 -- url     : https://prove2.me/theorems/162b0828-6578-58e6-8b4f-6184ec1113d6

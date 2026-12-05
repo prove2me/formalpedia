@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ff.Thm_GlobalTheory_T_split_torus_levi_sum_vanishes
 -- name    : GlobalTheory.T.split_torus_levi_sum_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:58.059517+00:00
 -- url     : https://prove2.me/theorems/8cff75dc-156c-5f5f-aad3-547a45e3da60

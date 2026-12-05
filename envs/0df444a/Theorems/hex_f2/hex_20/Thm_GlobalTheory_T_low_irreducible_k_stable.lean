@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_20.Thm_GlobalTheory_T_low_irreducible_k_stable
 -- name    : GlobalTheory.T.low_irreducible_k_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:51.767312+00:00
 -- url     : https://prove2.me/theorems/f2208b0d-09ab-5c0c-bb2b-b97554aa7915

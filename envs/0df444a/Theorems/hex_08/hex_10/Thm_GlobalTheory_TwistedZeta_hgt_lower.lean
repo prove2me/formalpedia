@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_10.Thm_GlobalTheory_TwistedZeta_hgt_lower
 -- name    : GlobalTheory.TwistedZeta.hgt_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:03.982229+00:00
 -- url     : https://prove2.me/theorems/08108bcd-1f5c-505c-acea-e0df4a40cf9a

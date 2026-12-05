@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_11.Thm_PositivityTheory_Mix_Adapt_glue_smul
 -- name    : PositivityTheory.Mix.Adapt.glue_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:30.699029+00:00
 -- url     : https://prove2.me/theorems/c6111665-f281-5818-aae4-6a5ea17f57bf

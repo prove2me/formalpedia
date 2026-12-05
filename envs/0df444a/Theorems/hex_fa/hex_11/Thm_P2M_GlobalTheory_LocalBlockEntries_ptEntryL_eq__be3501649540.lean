@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_11.Thm_P2M_GlobalTheory_LocalBlockEntries_ptEntryL_eq__be3501649540
 -- name    : P2M_GlobalTheory_LocalBlockEntries_ptEntryL_eq__be3501649540
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:42.189977+00:00
 -- url     : https://prove2.me/theorems/fa11ff54-c25d-54b9-85ae-4afa250ff11e

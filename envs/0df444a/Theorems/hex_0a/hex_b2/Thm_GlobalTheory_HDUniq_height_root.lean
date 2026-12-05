@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b2.Thm_GlobalTheory_HDUniq_height_root
 -- name    : GlobalTheory.HDUniq.height_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:04.688489+00:00
 -- url     : https://prove2.me/theorems/0ab25eea-0461-58a4-b4c0-253e57cbfcff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_90.Thm_GlobalTheory_TraceSimilitude_trace_natSq_mul
 -- name    : GlobalTheory.TraceSimilitude.trace_natSq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:53.048307+00:00
 -- url     : https://prove2.me/theorems/959027c5-1819-5cc2-8671-ffa8ba374fe9

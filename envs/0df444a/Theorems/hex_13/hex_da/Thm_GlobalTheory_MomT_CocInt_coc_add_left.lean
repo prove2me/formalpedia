@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_da.Thm_GlobalTheory_MomT_CocInt_coc_add_left
 -- name    : GlobalTheory.MomT.CocInt.coc_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:32:27.559265+00:00
 -- url     : https://prove2.me/theorems/13daa0b5-8ec0-53cc-8173-26cc90785f84

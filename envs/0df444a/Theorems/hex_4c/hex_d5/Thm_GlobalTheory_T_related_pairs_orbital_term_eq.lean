@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d5.Thm_GlobalTheory_T_related_pairs_orbital_term_eq
 -- name    : GlobalTheory.T.related_pairs_orbital_term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:32.442197+00:00
 -- url     : https://prove2.me/theorems/4cd56af5-9371-5b1e-bd58-fbf974cb41a9

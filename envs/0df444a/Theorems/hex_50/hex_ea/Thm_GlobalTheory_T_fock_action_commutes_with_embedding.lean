@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ea.Thm_GlobalTheory_T_fock_action_commutes_with_embedding
 -- name    : GlobalTheory.T.fock_action_commutes_with_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:01.988491+00:00
 -- url     : https://prove2.me/theorems/50ea7c5f-9626-5203-8490-b02a29476abf

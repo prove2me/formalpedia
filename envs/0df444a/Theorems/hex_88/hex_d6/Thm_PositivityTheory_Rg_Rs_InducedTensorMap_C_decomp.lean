@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d6.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_C_decomp
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.C.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:11:32.166393+00:00
 -- url     : https://prove2.me/theorems/88d63910-7dab-5b36-b1ae-81802d6c8961

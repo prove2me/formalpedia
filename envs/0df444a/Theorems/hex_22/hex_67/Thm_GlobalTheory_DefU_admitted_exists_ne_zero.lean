@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_67.Thm_GlobalTheory_DefU_admitted_exists_ne_zero
 -- name    : GlobalTheory.DefU.admitted.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:15.521535+00:00
 -- url     : https://prove2.me/theorems/2267eda0-6d17-5d4e-ab8e-fa263ae2c2da

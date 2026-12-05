@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e3.Thm_GlobalTheory_SteepMult_CasDom_tAct_split
 -- name    : GlobalTheory.SteepMult.CasDom.tAct_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:59.824252+00:00
 -- url     : https://prove2.me/theorems/dbe35c25-6e3e-5685-90b9-1ba3d6e583f0

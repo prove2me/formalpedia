@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ee.Thm_GlobalTheory_ArcCM_FinLoc_exists_lift
 -- name    : GlobalTheory.ArcCM.FinLoc.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:50.307224+00:00
 -- url     : https://prove2.me/theorems/4feea36f-a183-5aeb-81d1-e92b4fcaa976

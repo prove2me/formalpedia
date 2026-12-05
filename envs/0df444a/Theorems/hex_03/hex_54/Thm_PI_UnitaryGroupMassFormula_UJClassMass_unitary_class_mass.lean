@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_54.Thm_PI_UnitaryGroupMassFormula_UJClassMass_unitary_class_mass
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.unitary_class_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:47:48.107869+00:00
 -- url     : https://prove2.me/theorems/03544dd5-06ff-5a79-93aa-08cd08bc0625

@@ -13454,10 +13454,10 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_PatchingBaseChange_SinfIso", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_PatchingBaseChange_TilMvps", "via": ["statement"]}
 {"parent": "Formalism.L2.G.Model.map_Pol", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.map_Pol", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_MemNablaLTwLetter", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InductionFiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_JacquetModuleFiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InductionFiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_JacquetModuleFiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "GroundTheory_AutomorphicForms_FiniteLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.JacquetBridge.jacquetFiniteLength", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.bbtop_mulSupport_finite", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharRat", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.bbtop_mulSupport_finite", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_SupportLoc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.bbtop_mulSupport_finite", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_SupportG", "via": ["solution", "statement"]}
@@ -83595,11 +83595,11 @@
 {"parent": "GlobalTheory.DSInequiv.param_eq_of_equiv", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_MemUnitaryGroupIffMulConjTranspose", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DSInequiv.param_eq_of_equiv", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SideFam", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p4_w0", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeLeMassSecondTypeFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeLeMassSecondTypeFamilyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
+{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeLeMassSecondTypeFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeLeMassSecondTypeFamilyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.amplitude_le_mass_secondType_family", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.LR.isom_symm_apply", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_Skeleton", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.LR.isom_symm_apply", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_Lemmas", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.BetaLUniq.LR.isom_symm_apply", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_LineReduce", "via": ["solution", "statement"]}
@@ -92131,12 +92131,12 @@
 {"parent": "GlobalTheory.FirstColumnCoord.measurable_matrix_of_section_entries", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsCoordinatesInverseFirstColumnInfiniteGL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FirstColumnCoord.measurable_matrix_of_section_entries", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_LintegralPiProdTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FirstColumnCoord.measurable_matrix_of_section_entries", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MeasurePreservingCons", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunctA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_GroupCohomology_InnerHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPair", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_NormOpen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunct", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPairDefs", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunctA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_GroupCohomology_InnerHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPair", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_NormOpen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecFunct", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_conj", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPairDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.RatModel.val_pt", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_MemRangeCompIffOfIsClosedImmersion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.RatModel.val_pt", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_InducedModelMorphismCompStructureMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZH.RatModel.val_pt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}

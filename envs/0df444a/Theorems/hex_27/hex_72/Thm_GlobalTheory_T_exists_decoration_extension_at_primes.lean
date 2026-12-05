@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_72.Thm_GlobalTheory_T_exists_decoration_extension_at_primes
 -- name    : GlobalTheory.T.exists_decoration_extension_at_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:52.289956+00:00
 -- url     : https://prove2.me/theorems/27725ab4-0b8e-5976-90de-b5a6b1c08ce9

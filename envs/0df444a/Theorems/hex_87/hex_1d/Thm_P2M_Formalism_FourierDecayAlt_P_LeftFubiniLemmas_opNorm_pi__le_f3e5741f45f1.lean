@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1d.Thm_P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_opNorm_pi__le_f3e5741f45f1
 -- name    : P2M_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_opNorm_pi__le_f3e5741f45f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:44.048036+00:00
 -- url     : https://prove2.me/theorems/871d5ce5-7d3f-5771-828e-5e84ada32354

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_10.Thm_GlobalTheory_TwistThetaMean_integral_continuous_of_bounded
 -- name    : GlobalTheory.TwistThetaMean.integral_continuous_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:21.567327+00:00
 -- url     : https://prove2.me/theorems/3f10d21a-ded3-5d3f-ab7b-9347cbc637f7

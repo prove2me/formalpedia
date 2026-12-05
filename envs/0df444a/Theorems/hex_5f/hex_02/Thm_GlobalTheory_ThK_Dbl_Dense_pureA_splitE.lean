@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_02.Thm_GlobalTheory_ThK_Dbl_Dense_pureA_splitE
 -- name    : GlobalTheory.ThK.Dbl.Dense.pureA_splitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:25.118922+00:00
 -- url     : https://prove2.me/theorems/5f02fe47-25f1-599c-9915-cecb6d6d88a5

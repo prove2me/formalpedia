@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0d.Thm_GlobalTheory_T_exists_goodLocalDatum_of_nonzero_periods_gap
 -- name    : GlobalTheory.T.exists_goodLocalDatum_of_nonzero_periods_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:13.887667+00:00
 -- url     : https://prove2.me/theorems/060de598-8c6b-5300-9ee9-daf2a2e7171a

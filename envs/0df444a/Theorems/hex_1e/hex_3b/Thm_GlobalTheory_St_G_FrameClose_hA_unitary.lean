@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3b.Thm_GlobalTheory_St_G_FrameClose_hA_unitary
 -- name    : GlobalTheory.St.G.FrameClose.hA_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:25:24.797064+00:00
 -- url     : https://prove2.me/theorems/1e3bdc98-00bc-535f-ba26-e6d9c6f3ce0c

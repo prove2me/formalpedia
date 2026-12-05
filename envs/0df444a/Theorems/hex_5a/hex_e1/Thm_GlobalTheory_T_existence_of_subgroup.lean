@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e1.Thm_GlobalTheory_T_existence_of_subgroup
 -- name    : GlobalTheory.T.existence_of_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:52.28971+00:00
 -- url     : https://prove2.me/theorems/5ae10574-ec80-55ac-8bc2-7e73f56dd79e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d6.Thm_GlobalTheory_T_uniform_bound_smoothing
 -- name    : GlobalTheory.T.uniform_bound_smoothing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:06.048018+00:00
 -- url     : https://prove2.me/theorems/bed6942a-ec77-5fe6-9f9c-b7101f8bf574

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_42.Thm_GlobalTheory_HilbertSamuel_Model_nrm_ofBasis_eq
 -- name    : GlobalTheory.HilbertSamuel.Model.nrm_ofBasis_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:52.640809+00:00
 -- url     : https://prove2.me/theorems/d042ae19-f0f7-57f6-86fb-ea30b9a1de17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b6.Thm_GlobalTheory_T_product_irreducible_finite_length
 -- name    : GlobalTheory.T.product_irreducible_finite_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:20:50.911396+00:00
 -- url     : https://prove2.me/theorems/86b6a8e0-c36c-540a-a589-e35f5cb91d3a

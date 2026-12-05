@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9c.Thm_GlobalTheory_TopDensity_RR_top_zero
 -- name    : GlobalTheory.TopDensity.RR_top_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:07.753724+00:00
 -- url     : https://prove2.me/theorems/199ce2e4-b7f4-52ba-84a5-376c730f73e9

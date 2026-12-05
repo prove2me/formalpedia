@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_32.Thm_GlobalTheory_GenMass_det_uni_eq_one
 -- name    : GlobalTheory.GenMass.det_uni_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:05.894503+00:00
 -- url     : https://prove2.me/theorems/0432631c-4c31-5690-b525-17b905623907

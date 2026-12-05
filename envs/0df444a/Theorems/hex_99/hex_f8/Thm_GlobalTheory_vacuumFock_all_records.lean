@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f8.Thm_GlobalTheory_vacuumFock_all_records
 -- name    : GlobalTheory.vacuumFock_all_records
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:39:30.267325+00:00
 -- url     : https://prove2.me/theorems/99f8a76b-301b-50e0-8384-39d7ad1db047

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4b.Thm_GlobalTheory_EulerTw_continuous_prjG
 -- name    : GlobalTheory.EulerTw.continuous_prjG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:49.387699+00:00
 -- url     : https://prove2.me/theorems/d14b72f6-ff85-5bcb-ba65-cda5c355cd8f

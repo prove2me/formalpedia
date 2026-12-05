@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1c.Thm_GlobalTheory_T_frobenius_formalLog_sub_smul_integral
 -- name    : GlobalTheory.T.frobenius_formalLog_sub_smul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:12.821528+00:00
 -- url     : https://prove2.me/theorems/cc1c7d61-4841-5622-b51e-ca15d13e7401

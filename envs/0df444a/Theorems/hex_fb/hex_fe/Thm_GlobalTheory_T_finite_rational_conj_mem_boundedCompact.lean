@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fe.Thm_GlobalTheory_T_finite_rational_conj_mem_boundedCompact
 -- name    : GlobalTheory.T.finite_rational_conj_mem_boundedCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:38.866986+00:00
 -- url     : https://prove2.me/theorems/fbfee5ff-4b75-5334-829c-dd0fd9a4749d

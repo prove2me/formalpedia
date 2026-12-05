@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_34.Thm_GlobalTheory_StdCharFromIsStd_norm_psi_inf
 -- name    : GlobalTheory.StdCharFromIsStd.norm_psi_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:40.156661+00:00
 -- url     : https://prove2.me/theorems/3e34b55b-acd9-59b4-b220-26863aae5e52

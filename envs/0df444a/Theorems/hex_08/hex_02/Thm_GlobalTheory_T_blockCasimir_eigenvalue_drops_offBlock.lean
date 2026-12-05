@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_02.Thm_GlobalTheory_T_blockCasimir_eigenvalue_drops_offBlock
 -- name    : GlobalTheory.T.blockCasimir_eigenvalue_drops_offBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:19.753581+00:00
 -- url     : https://prove2.me/theorems/080291e0-d74e-565a-9abb-229acb67edae

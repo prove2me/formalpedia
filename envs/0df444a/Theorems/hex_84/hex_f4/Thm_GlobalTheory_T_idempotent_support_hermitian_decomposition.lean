@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f4.Thm_GlobalTheory_T_idempotent_support_hermitian_decomposition
 -- name    : GlobalTheory.T.idempotent_support_hermitian_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:53.653609+00:00
 -- url     : https://prove2.me/theorems/84f4f51a-4960-5ffb-9188-1db20fd17cb2

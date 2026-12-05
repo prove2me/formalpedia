@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b4.Thm_GlobalTheory_VacInert_alg_inj
 -- name    : GlobalTheory.VacInert.alg_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:48:10.582206+00:00
 -- url     : https://prove2.me/theorems/ffb44892-f6df-50ab-8a60-74164a759b37

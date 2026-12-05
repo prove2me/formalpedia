@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_24.Thm_GlobalTheory_T_levi_block_rep_equiv_first
 -- name    : GlobalTheory.T.levi_block_rep_equiv_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:56.823591+00:00
 -- url     : https://prove2.me/theorems/2a2420f3-99a7-5a16-9de6-df76f1304879

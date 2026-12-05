@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_72.Thm_GlobalTheory_SiegelSet_ConeConv_measurableSet_cone
 -- name    : GlobalTheory.SiegelSet.ConeConv.measurableSet_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:54.969615+00:00
 -- url     : https://prove2.me/theorems/a7729072-1b5e-5e95-8286-7578ce85750c

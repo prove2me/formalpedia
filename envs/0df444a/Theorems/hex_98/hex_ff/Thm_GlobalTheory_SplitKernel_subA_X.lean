@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ff.Thm_GlobalTheory_SplitKernel_subA_X
 -- name    : GlobalTheory.SplitKernel.subA_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:14.679907+00:00
 -- url     : https://prove2.me/theorems/98ff2320-e263-5139-ba5c-97b1894a3ac5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b1.Thm_UpperTheory_V_AlgRepEndIrreducible_lieA_commute
 -- name    : UpperTheory.V.AlgRepEndIrreducible.lieA_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:11:20.985204+00:00
 -- url     : https://prove2.me/theorems/41b13214-e97c-54b4-b4ae-bfb43878ecf6

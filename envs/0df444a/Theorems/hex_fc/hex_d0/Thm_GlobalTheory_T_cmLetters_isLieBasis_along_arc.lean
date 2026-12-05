@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d0.Thm_GlobalTheory_T_cmLetters_isLieBasis_along_arc
 -- name    : GlobalTheory.T.cmLetters_isLieBasis_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:07.690222+00:00
 -- url     : https://prove2.me/theorems/fcd000e2-6c6d-5f9a-bf68-ff5538a41f2f

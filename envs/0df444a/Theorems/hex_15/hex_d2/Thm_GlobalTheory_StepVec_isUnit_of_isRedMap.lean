@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d2.Thm_GlobalTheory_StepVec_isUnit_of_isRedMap
 -- name    : GlobalTheory.StepVec.isUnit_of_isRedMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:18.523294+00:00
 -- url     : https://prove2.me/theorems/15d201b9-e5ec-5a65-b3d7-3a8e456f190f

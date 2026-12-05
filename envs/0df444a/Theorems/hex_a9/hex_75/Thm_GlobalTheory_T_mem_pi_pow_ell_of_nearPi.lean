@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_75.Thm_GlobalTheory_T_mem_pi_pow_ell_of_nearPi
 -- name    : GlobalTheory.T.mem_pi_pow_ell_of_nearPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:39:43.986563+00:00
 -- url     : https://prove2.me/theorems/a975834f-72f5-5f89-a143-74621b1dd0e0

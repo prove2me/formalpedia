@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_59.Thm_GlobalTheory_StabUnfold_RatPts_inclE_injective
 -- name    : GlobalTheory.StabUnfold.RatPts.inclE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:11.289219+00:00
 -- url     : https://prove2.me/theorems/3c598ff5-b1f8-50b2-ac93-5f29912d6b3d

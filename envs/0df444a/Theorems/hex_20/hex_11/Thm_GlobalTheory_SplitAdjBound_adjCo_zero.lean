@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_11.Thm_GlobalTheory_SplitAdjBound_adjCo_zero
 -- name    : GlobalTheory.SplitAdjBound.adjCo_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:02:25.430669+00:00
 -- url     : https://prove2.me/theorems/2011a38e-ae5b-5011-99a4-63269f3aa0c1

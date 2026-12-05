@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ef.Thm_GlobalTheory_TopExt_rhoF_incA
 -- name    : GlobalTheory.TopExt.rhoF_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:44.266018+00:00
 -- url     : https://prove2.me/theorems/ccef6a20-33f3-5995-8a1a-2208bc9d291c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4a.Thm_GlobalTheory_T_thetaSobolevSeminorm_sub_tendsto_zero_of_words_unif
 -- name    : GlobalTheory.T.thetaSobolevSeminorm_sub_tendsto_zero_of_words_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:42.495779+00:00
 -- url     : https://prove2.me/theorems/644a79c1-27a1-57c1-b309-b059bf93e412

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_27.Thm_GlobalTheory_T_rational_source_acts_on_orientedTheta_by_substitution
 -- name    : GlobalTheory.T.rational_source_acts_on_orientedTheta_by_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:41.158743+00:00
 -- url     : https://prove2.me/theorems/522780e3-8670-5390-b42b-a3b9e0098a2a

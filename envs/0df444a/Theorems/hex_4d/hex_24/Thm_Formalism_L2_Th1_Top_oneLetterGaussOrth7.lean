@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_24.Thm_Formalism_L2_Th1_Top_oneLetterGaussOrth7
 -- name    : Formalism.L2.Th1.Top.oneLetterGaussOrth7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:37:21.629747+00:00
 -- url     : https://prove2.me/theorems/4d24ba20-51b6-5052-8b0f-54071d56065b

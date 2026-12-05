@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1e.Thm_GlobalTheory_CompanionTheory_RgEisJRat_det_dg
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.det_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:38.599599+00:00
 -- url     : https://prove2.me/theorems/9a1e30f6-7af2-517c-a091-4aab9ae18620

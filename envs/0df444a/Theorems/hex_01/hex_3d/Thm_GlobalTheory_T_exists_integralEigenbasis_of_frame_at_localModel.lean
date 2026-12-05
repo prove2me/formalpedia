@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3d.Thm_GlobalTheory_T_exists_integralEigenbasis_of_frame_at_localModel
 -- name    : GlobalTheory.T.exists_integralEigenbasis_of_frame_at_localModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:57.126351+00:00
 -- url     : https://prove2.me/theorems/013db1f2-f07c-5e22-b33d-e1eaea9a38ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f1.Thm_GlobalTheory_T_isIso_windows_of_matrix_congr_mod_tau
 -- name    : GlobalTheory.T.isIso_windows_of_matrix_congr_mod_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:54.877995+00:00
 -- url     : https://prove2.me/theorems/41f10f3a-2cd6-53ba-bef0-d2f8638a3bd9

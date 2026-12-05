@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_90.Thm_GlobalTheory_TwRing_exists_padicBaseField_integral_places
 -- name    : GlobalTheory.TwRing.exists_padicBaseField_integral_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:43.667176+00:00
 -- url     : https://prove2.me/theorems/3e9064e3-7481-5091-9c6c-3acaf81b091e

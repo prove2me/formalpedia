@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d4.Thm_GlobalTheory_T_conj_localTwistedLFactor_ratio_split_eq_zetaSum
 -- name    : GlobalTheory.T.conj_localTwistedLFactor_ratio_split_eq_zetaSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:41.964876+00:00
 -- url     : https://prove2.me/theorems/59d4f97c-e526-57a9-800f-b3bfab708f75

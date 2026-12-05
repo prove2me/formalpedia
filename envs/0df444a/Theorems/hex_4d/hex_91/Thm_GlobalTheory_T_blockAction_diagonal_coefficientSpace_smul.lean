@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_91.Thm_GlobalTheory_T_blockAction_diagonal_coefficientSpace_smul
 -- name    : GlobalTheory.T.blockAction_diagonal_coefficientSpace_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:04.898506+00:00
 -- url     : https://prove2.me/theorems/4d91df91-da71-59be-bd75-f8f359d6b240

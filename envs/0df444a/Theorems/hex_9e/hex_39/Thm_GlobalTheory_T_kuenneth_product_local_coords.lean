@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_39.Thm_GlobalTheory_T_kuenneth_product_local_coords
 -- name    : GlobalTheory.T.kuenneth_product_local_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:45.356803+00:00
 -- url     : https://prove2.me/theorems/9e39319f-5cc7-5d0b-b96f-29848ccfdbc0

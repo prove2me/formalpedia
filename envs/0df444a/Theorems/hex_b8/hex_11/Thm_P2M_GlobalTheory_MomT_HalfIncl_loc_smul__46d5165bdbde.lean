@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_11.Thm_P2M_GlobalTheory_MomT_HalfIncl_loc_smul__46d5165bdbde
 -- name    : P2M_GlobalTheory_MomT_HalfIncl_loc_smul__46d5165bdbde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:34.321956+00:00
 -- url     : https://prove2.me/theorems/b811f528-5e48-52c6-847b-7784be9d6bc2

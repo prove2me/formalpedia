@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_66.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_emb_sheet
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.emb_sheet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:07.44258+00:00
 -- url     : https://prove2.me/theorems/ed66db45-d0be-5468-889c-5bea285123fb

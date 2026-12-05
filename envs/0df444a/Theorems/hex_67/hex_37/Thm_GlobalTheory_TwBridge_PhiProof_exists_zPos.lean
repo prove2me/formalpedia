@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_37.Thm_GlobalTheory_TwBridge_PhiProof_exists_zPos
 -- name    : GlobalTheory.TwBridge.PhiProof.exists_zPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:50.06347+00:00
 -- url     : https://prove2.me/theorems/6737d5e3-e2a6-5d7c-ac2c-eda6990f29e6

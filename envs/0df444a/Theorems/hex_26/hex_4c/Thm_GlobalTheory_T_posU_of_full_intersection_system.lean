@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_GlobalTheory_T_posU_of_full_intersection_system
 -- name    : GlobalTheory.T.posU_of_full_intersection_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:10.628322+00:00
 -- url     : https://prove2.me/theorems/264c3d60-8151-5999-9ae5-7b4b633aad95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b3.Thm_GlobalTheory_T_integral_row_section_exists
 -- name    : GlobalTheory.T.integral_row_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:28:40.462519+00:00
 -- url     : https://prove2.me/theorems/a5b3e289-c6a4-52c8-a59d-e5443dfb97b5

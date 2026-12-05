@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6a.Thm_GlobalTheory_XiTopCoef_exp_eq
 -- name    : GlobalTheory.XiTopCoef.exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:18.761276+00:00
 -- url     : https://prove2.me/theorems/246acdb2-ba48-5996-a39f-2bc0945a7e87

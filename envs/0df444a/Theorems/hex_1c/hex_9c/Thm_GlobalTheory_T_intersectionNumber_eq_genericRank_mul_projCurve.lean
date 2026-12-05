@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9c.Thm_GlobalTheory_T_intersectionNumber_eq_genericRank_mul_projCurve
 -- name    : GlobalTheory.T.intersectionNumber_eq_genericRank_mul_projCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:33.809486+00:00
 -- url     : https://prove2.me/theorems/1c9cced3-86a3-5310-941b-577cd49d701e

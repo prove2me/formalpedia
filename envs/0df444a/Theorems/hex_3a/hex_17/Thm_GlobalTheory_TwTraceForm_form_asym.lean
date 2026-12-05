@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_17.Thm_GlobalTheory_TwTraceForm_form_asym
 -- name    : GlobalTheory.TwTraceForm.form_asym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:24.023171+00:00
 -- url     : https://prove2.me/theorems/3a177f74-7394-51ec-89bf-73e12448481a

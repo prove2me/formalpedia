@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_39.Thm_GlobalTheory_T_exists_level_vector_goodType_stable_subspace
 -- name    : GlobalTheory.T.exists_level_vector_goodType_stable_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:47.6856+00:00
 -- url     : https://prove2.me/theorems/4039d7c3-b2c1-5c6f-878a-bc5715e20239

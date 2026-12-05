@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b1.Thm_GlobalTheory_TypeAsm_X_le_frPerp
 -- name    : GlobalTheory.TypeAsm.X_le_frPerp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:19.642223+00:00
 -- url     : https://prove2.me/theorems/e7b1ffce-33db-556d-9bdb-5956fa7e0ef8

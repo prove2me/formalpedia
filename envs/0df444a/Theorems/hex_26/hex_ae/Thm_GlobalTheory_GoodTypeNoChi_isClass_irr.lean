@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ae.Thm_GlobalTheory_GoodTypeNoChi_isClass_irr
 -- name    : GlobalTheory.GoodTypeNoChi.isClass_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:06:06.977013+00:00
 -- url     : https://prove2.me/theorems/26ae79ba-515e-5143-996e-a8b8c219d83b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cd.Thm_GlobalTheory_IntTerm_level_ne_zero
 -- name    : GlobalTheory.IntTerm.level_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:09.19608+00:00
 -- url     : https://prove2.me/theorems/91cd4ddd-8603-53c9-92a1-2ee48d44a838

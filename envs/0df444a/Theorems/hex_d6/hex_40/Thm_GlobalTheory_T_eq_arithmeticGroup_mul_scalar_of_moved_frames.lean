@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_40.Thm_GlobalTheory_T_eq_arithmeticGroup_mul_scalar_of_moved_frames
 -- name    : GlobalTheory.T.eq_arithmeticGroup_mul_scalar_of_moved_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:30.108865+00:00
 -- url     : https://prove2.me/theorems/d640ba5b-d568-5a96-be6c-9062a2392e36

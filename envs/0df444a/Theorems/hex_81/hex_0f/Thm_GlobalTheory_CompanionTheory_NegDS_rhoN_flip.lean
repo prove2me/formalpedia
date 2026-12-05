@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_0f.Thm_GlobalTheory_CompanionTheory_NegDS_rhoN_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.rhoN_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:41.744718+00:00
 -- url     : https://prove2.me/theorems/810f2680-853e-5f47-a82d-dba846c64fbd

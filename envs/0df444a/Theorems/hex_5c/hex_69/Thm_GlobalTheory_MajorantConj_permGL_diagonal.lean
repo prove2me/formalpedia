@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_69.Thm_GlobalTheory_MajorantConj_permGL_diagonal
 -- name    : GlobalTheory.MajorantConj.permGL_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:51.381487+00:00
 -- url     : https://prove2.me/theorems/5c69934f-246e-5931-a922-ea9776d59f82

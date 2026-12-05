@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2f.Thm_GlobalTheory_LatLocIdealSmul_smul_tmul_fun
 -- name    : GlobalTheory.LatLocIdealSmul.smul_tmul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:11.751775+00:00
 -- url     : https://prove2.me/theorems/2e2fd4f5-1df1-57ac-92c7-39e5b0f54d09

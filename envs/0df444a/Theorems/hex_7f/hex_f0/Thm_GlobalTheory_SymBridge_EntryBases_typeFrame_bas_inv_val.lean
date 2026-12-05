@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f0.Thm_GlobalTheory_SymBridge_EntryBases_typeFrame_bas_inv_val
 -- name    : GlobalTheory.SymBridge.EntryBases.typeFrame_bas_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:32.002816+00:00
 -- url     : https://prove2.me/theorems/7ff08ebb-bbb9-57fc-9b30-7b67ce0f4892

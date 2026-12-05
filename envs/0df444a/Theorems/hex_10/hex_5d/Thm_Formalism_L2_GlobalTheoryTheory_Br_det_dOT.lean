@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5d.Thm_Formalism_L2_GlobalTheoryTheory_Br_det_dOT
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.det_dOT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:28.192593+00:00
 -- url     : https://prove2.me/theorems/105d4641-7f3e-5f15-ae8d-d0e9ae93ea34

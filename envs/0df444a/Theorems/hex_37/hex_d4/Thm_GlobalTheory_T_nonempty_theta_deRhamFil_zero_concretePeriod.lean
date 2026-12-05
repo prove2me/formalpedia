@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d4.Thm_GlobalTheory_T_nonempty_theta_deRhamFil_zero_concretePeriod
 -- name    : GlobalTheory.T.nonempty_theta_deRhamFil_zero_concretePeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:42.945757+00:00
 -- url     : https://prove2.me/theorems/37d41b42-7d25-558c-8b37-6941efda9b9f

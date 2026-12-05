@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a3.Thm_GlobalTheory_Mem_Col2_LevelLaw_tied_reRep
 -- name    : GlobalTheory.Mem.Col2.LevelLaw.tied_reRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:12:47.006109+00:00
 -- url     : https://prove2.me/theorems/03a37ddb-0e35-54b8-bc6d-288a03cff402

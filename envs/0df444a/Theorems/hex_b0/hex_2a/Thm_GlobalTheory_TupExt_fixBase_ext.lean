@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2a.Thm_GlobalTheory_TupExt_fixBase_ext
 -- name    : GlobalTheory.TupExt.fixBase_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:06.12181+00:00
 -- url     : https://prove2.me/theorems/b02a3915-547e-5114-93a2-5c2723a0209d

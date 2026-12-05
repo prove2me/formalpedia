@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_GlobalTheory_PairInfTypes_hasInfQ_tauE
 -- name    : GlobalTheory.PairInfTypes.hasInfQ_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:52.380884+00:00
 -- url     : https://prove2.me/theorems/5c7826c5-3d63-598a-864c-3b9393f98602

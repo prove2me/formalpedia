@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b4.Thm_GlobalTheory_StabCnt_nlam_iff_nrat
 -- name    : GlobalTheory.StabCnt.nlam_iff_nrat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:18:49.764583+00:00
 -- url     : https://prove2.me/theorems/f5b4628d-a04c-5b7c-933a-3a77e8c6b9c9

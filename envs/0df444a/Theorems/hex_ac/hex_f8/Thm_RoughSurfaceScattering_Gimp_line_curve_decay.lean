@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f8.Thm_RoughSurfaceScattering_Gimp_line_curve_decay
 -- name    : RoughSurfaceScattering.Gimp_line_curve_decay
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:46:22.70291+00:00
 -- url     : https://prove2.me/theorems/acf8aee5-eb44-59fe-9f08-e500a618471f

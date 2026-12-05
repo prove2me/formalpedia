@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d9.Thm_Formalism_L2_Th1_Top_oneLetterGaussEveryOrth7
 -- name    : Formalism.L2.Th1.Top.oneLetterGaussEveryOrth7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:31:26.080575+00:00
 -- url     : https://prove2.me/theorems/1cd9c3eb-0349-5853-b88e-8099f5286a84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b4.Thm_GlobalTheory_T_level_group_congruent_of_two_lattice_moves
 -- name    : GlobalTheory.T.level_group_congruent_of_two_lattice_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:54.302366+00:00
 -- url     : https://prove2.me/theorems/87b4fd71-1a9b-561f-bec2-ccea2412a110

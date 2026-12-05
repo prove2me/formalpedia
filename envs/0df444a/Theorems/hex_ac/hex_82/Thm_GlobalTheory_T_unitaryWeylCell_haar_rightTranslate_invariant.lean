@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_82.Thm_GlobalTheory_T_unitaryWeylCell_haar_rightTranslate_invariant
 -- name    : GlobalTheory.T.unitaryWeylCell_haar_rightTranslate_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:01.877809+00:00
 -- url     : https://prove2.me/theorems/ac824e4b-140a-5141-a3b3-400faf185490

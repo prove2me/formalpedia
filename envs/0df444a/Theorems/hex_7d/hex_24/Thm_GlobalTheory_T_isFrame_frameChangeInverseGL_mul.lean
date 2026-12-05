@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_24.Thm_GlobalTheory_T_isFrame_frameChangeInverseGL_mul
 -- name    : GlobalTheory.T.isFrame_frameChangeInverseGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:27.684486+00:00
 -- url     : https://prove2.me/theorems/7d242131-cec4-5fee-9123-60466e08175d

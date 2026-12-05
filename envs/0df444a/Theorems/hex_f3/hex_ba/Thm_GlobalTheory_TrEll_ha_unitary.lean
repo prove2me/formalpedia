@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ba.Thm_GlobalTheory_TrEll_ha_unitary
 -- name    : GlobalTheory.TrEll.ha_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:10.704392+00:00
 -- url     : https://prove2.me/theorems/f3ba35ac-66db-57ac-afea-1429050a77b5

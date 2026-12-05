@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_25.Thm_GlobalTheory_HDUniq_height_apply
 -- name    : GlobalTheory.HDUniq.height_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:23.325008+00:00
 -- url     : https://prove2.me/theorems/8125ee75-a624-5369-9afe-e303f6d64890

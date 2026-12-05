@@ -52603,7 +52603,7 @@
 {"parent": "StochKolmogorov.Classify.theorem_1_3", "child": "StochKolmogorov_Persist_Model", "via": ["solution"]}
 {"parent": "StochKolmogorov.Classify.theorem_1_3", "child": "StochKolmogorov_Persist_Persistence", "via": ["solution"]}
 {"parent": "StochKolmogorov.Classify.theorem_1_3", "child": "TotalVariationDist", "via": ["solution"]}
-{"parent": "StochKolmogorov.Extinct.boundary_transience", "child": "StochKolmogorov_Extinct_Extinction", "via": ["statement"]}
+{"parent": "StochKolmogorov.Extinct.boundary_transience", "child": "StochKolmogorov_Extinct_Extinction", "via": ["solution", "statement"]}
 {"parent": "StochKolmogorov.Extinct.box_ball_window", "child": "EthierKurtz.euler_chain_steer_minorisation", "via": ["solution"]}
 {"parent": "StochKolmogorov.Extinct.box_ball_window", "child": "EthierKurtz.euler_scheme_approx_abs", "via": ["solution"]}
 {"parent": "StochKolmogorov.Extinct.box_ball_window", "child": "EthierKurtz_HasBrownianItoIntegral", "via": ["solution"]}

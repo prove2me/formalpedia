@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6b.Thm_GlobalTheory_ZH_RatModel_finiteType_constHom
 -- name    : GlobalTheory.ZH.RatModel.finiteType_constHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:55.295284+00:00
 -- url     : https://prove2.me/theorems/686be71a-74d2-5979-8f33-b68c557277d4

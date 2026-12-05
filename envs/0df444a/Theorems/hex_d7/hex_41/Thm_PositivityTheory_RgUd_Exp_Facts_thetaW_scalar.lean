@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_41.Thm_PositivityTheory_RgUd_Exp_Facts_thetaW_scalar
 -- name    : PositivityTheory.RgUd.Exp.Facts.thetaW_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:04.763641+00:00
 -- url     : https://prove2.me/theorems/d7413f10-b690-5fb6-914b-c32c08a2a564

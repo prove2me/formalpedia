@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8b.Thm_GlobalTheory_T_latticeIntertwiner_prod_orthogonal_blocks
 -- name    : GlobalTheory.T.latticeIntertwiner_prod_orthogonal_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:20.586743+00:00
 -- url     : https://prove2.me/theorems/ec8b1b8f-89ea-575f-b4ee-c40d173c0cae

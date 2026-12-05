@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4c.Thm_RoughSurfaceScattering_layer_potential_fderiv_le
 -- name    : RoughSurfaceScattering.layer_potential_fderiv_le
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T14:04:29.986088+00:00
 -- url     : https://prove2.me/theorems/424c3e29-8287-5113-b391-78ae9fcc0327

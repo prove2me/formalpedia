@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cb.Thm_GlobalTheory_TraceIncl_clSum_apply
 -- name    : GlobalTheory.TraceIncl.clSum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:08.819724+00:00
 -- url     : https://prove2.me/theorems/93cb1c7a-941d-532d-9f4e-d3adc7e3337c

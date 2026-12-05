@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1d.Thm_GlobalTheory_T_fockPolynomialVector_maximalCompact_basis_substitution
 -- name    : GlobalTheory.T.fockPolynomialVector_maximalCompact_basis_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:14.12717+00:00
 -- url     : https://prove2.me/theorems/6c1d20b1-c9c6-5277-a651-8a180706778d

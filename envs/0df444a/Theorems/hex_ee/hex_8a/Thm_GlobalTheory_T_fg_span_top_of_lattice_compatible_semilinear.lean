@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8a.Thm_GlobalTheory_T_fg_span_top_of_lattice_compatible_semilinear
 -- name    : GlobalTheory.T.fg_span_top_of_lattice_compatible_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:13.450787+00:00
 -- url     : https://prove2.me/theorems/ee8a202e-0d68-5e1d-a132-886ea02b8599

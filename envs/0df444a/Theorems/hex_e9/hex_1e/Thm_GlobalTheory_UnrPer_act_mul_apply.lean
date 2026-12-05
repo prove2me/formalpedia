@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1e.Thm_GlobalTheory_UnrPer_act_mul_apply
 -- name    : GlobalTheory.UnrPer.act_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:28.920952+00:00
 -- url     : https://prove2.me/theorems/e91ef8d5-b3f6-5edc-806c-54fef5dcc368

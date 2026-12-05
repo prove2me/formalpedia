@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bd.Thm_GlobalTheory_T_frame_pair_gram_invariant_unchanged_isometry
 -- name    : GlobalTheory.T.frame_pair_gram_invariant_unchanged_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:34:24.485576+00:00
 -- url     : https://prove2.me/theorems/96bd77ff-6538-53af-a095-e90aea4fa113

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7b.Thm_GlobalTheory_SplitTorus_act_col
 -- name    : GlobalTheory.SplitTorus.act_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:42.964903+00:00
 -- url     : https://prove2.me/theorems/0d7b4ede-6be7-564f-9083-5a73afc7d10f

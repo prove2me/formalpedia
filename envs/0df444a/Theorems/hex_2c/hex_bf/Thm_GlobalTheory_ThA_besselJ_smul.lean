@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bf.Thm_GlobalTheory_ThA_besselJ_smul
 -- name    : GlobalTheory.ThA.besselJ_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:17.534353+00:00
 -- url     : https://prove2.me/theorems/2cbfca80-b5d5-57b7-850c-5a395607c604

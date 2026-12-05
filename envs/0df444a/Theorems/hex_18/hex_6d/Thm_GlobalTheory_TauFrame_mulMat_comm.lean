@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6d.Thm_GlobalTheory_TauFrame_mulMat_comm
 -- name    : GlobalTheory.TauFrame.mulMat_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:16.398469+00:00
 -- url     : https://prove2.me/theorems/186df4ad-fbc0-5b24-9966-811a25a41db2

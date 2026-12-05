@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_36.Thm_GlobalTheory_T_isSemilinearBaseChange_localized_of_torsion_bounded
 -- name    : GlobalTheory.T.isSemilinearBaseChange_localized_of_torsion_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:51.476451+00:00
 -- url     : https://prove2.me/theorems/0e36ea93-a8df-53d6-83f1-6c4ece7a177c

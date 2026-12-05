@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e5.Thm_GlobalTheory_KFourier_polyV_mono
 -- name    : GlobalTheory.KFourier.polyV_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:59.199506+00:00
 -- url     : https://prove2.me/theorems/ebe531f7-46dc-56c0-819f-1d8497c9a8c1

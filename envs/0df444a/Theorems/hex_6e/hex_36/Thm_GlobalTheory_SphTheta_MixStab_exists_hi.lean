@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_36.Thm_GlobalTheory_SphTheta_MixStab_exists_hi
 -- name    : GlobalTheory.SphTheta.MixStab.exists_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:04:45.53248+00:00
 -- url     : https://prove2.me/theorems/6e361dd9-7586-59e7-a09d-d877faa8c12f

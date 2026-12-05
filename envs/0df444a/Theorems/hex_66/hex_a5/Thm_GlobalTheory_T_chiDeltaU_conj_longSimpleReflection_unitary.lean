@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a5.Thm_GlobalTheory_T_chiDeltaU_conj_longSimpleReflection_unitary
 -- name    : GlobalTheory.T.chiDeltaU_conj_longSimpleReflection_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:14.163876+00:00
 -- url     : https://prove2.me/theorems/66a552dd-b850-58c9-ac6b-9a338a545b2d

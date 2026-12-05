@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_eb.Thm_GlobalTheory_HeckeFrob_prod_eq_vieta
 -- name    : GlobalTheory.HeckeFrob.prod_eq_vieta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:09:19.649645+00:00
 -- url     : https://prove2.me/theorems/52eb9003-ff1a-5abf-9032-be31800a2bdf

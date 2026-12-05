@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f8.Thm_RoughSurfaceScattering_laplace_double_layer_near_bound
 -- name    : RoughSurfaceScattering.laplace_double_layer_near_bound
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:28:19.798561+00:00
 -- url     : https://prove2.me/theorems/65f890d0-3a08-5e6c-9b13-51a8702c3fe3

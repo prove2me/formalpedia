@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2e.Thm_GlobalTheory_CompanionTheory_RapidDecay_mul_firstCols_eq
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.mul_firstCols_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:04:50.80365+00:00
 -- url     : https://prove2.me/theorems/c02eb695-fc90-56f0-87ca-a05b4ca5a29d

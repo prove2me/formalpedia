@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_4a.Thm_GlobalTheory_TripleTrace_trace_of_block
 -- name    : GlobalTheory.TripleTrace.trace_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:18.317934+00:00
 -- url     : https://prove2.me/theorems/d44ab3b1-ce65-5f06-bb6e-33b7bac2b53a

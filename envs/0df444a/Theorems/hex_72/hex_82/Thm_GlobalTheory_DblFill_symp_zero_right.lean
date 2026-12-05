@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_82.Thm_GlobalTheory_DblFill_symp_zero_right
 -- name    : GlobalTheory.DblFill.symp_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:30.285426+00:00
 -- url     : https://prove2.me/theorems/7282c16a-af05-5457-a183-e4a84fb82977

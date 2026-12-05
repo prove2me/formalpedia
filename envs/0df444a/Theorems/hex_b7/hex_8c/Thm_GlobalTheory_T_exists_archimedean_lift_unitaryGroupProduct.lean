@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8c.Thm_GlobalTheory_T_exists_archimedean_lift_unitaryGroupProduct
 -- name    : GlobalTheory.T.exists_archimedean_lift_unitaryGroupProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:22.644709+00:00
 -- url     : https://prove2.me/theorems/b78cd66b-ac67-5b67-8460-3717e50e994a

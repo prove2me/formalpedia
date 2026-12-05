@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_db.Thm_GlobalTheory_T_integral_generator_baseChange_valuationRing
 -- name    : GlobalTheory.T.integral_generator_baseChange_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:33.817969+00:00
 -- url     : https://prove2.me/theorems/e6dbd70c-37c4-5d4d-bd30-48b3ca4b9c44

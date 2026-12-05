@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_31.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_exists_pow_mul_sum_c1f51afb7b98
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_Integrality_exists_pow_mul_sum_c1f51afb7b98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:33.830726+00:00
 -- url     : https://prove2.me/theorems/4f31b040-c752-5bdc-81ea-de1e22c7ba70

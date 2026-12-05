@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_37.Thm_GlobalTheory_St_G_LvlZero_finite_mem
 -- name    : GlobalTheory.St.G.LvlZero.finite_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:42.657359+00:00
 -- url     : https://prove2.me/theorems/a2371a6b-5b85-579c-9db1-a8e99a052f26

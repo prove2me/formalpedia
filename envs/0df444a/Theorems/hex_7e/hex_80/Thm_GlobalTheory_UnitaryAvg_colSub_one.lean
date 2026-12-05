@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_80.Thm_GlobalTheory_UnitaryAvg_colSub_one
 -- name    : GlobalTheory.UnitaryAvg.colSub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:29.893961+00:00
 -- url     : https://prove2.me/theorems/7e80baf2-a71a-5b12-8303-7275bdb29a47

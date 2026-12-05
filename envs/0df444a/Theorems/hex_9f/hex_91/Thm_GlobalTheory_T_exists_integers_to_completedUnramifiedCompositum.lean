@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_91.Thm_GlobalTheory_T_exists_integers_to_completedUnramifiedCompositum
 -- name    : GlobalTheory.T.exists_integers_to_completedUnramifiedCompositum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:42.788577+00:00
 -- url     : https://prove2.me/theorems/9f9136f3-32f3-5106-92b5-3e66e11082b9

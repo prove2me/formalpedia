@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e2.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_trPair_smul_left
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.trPair_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:11.069285+00:00
 -- url     : https://prove2.me/theorems/50e20e77-5cb8-5f1e-bf12-8fd5191ef188

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_80.Thm_GlobalTheory_T_mem_span_annihilated_union_class_averages
 -- name    : GlobalTheory.T.mem_span_annihilated_union_class_averages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:59.381611+00:00
 -- url     : https://prove2.me/theorems/f6804b40-7f5a-57fa-80ec-8c6670984eb1

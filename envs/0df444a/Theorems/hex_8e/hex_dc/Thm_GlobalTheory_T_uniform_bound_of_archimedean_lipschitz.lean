@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_dc.Thm_GlobalTheory_T_uniform_bound_of_archimedean_lipschitz
 -- name    : GlobalTheory.T.uniform_bound_of_archimedean_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:57.520104+00:00
 -- url     : https://prove2.me/theorems/8edceffa-fdd2-5219-a765-8059b829ee22

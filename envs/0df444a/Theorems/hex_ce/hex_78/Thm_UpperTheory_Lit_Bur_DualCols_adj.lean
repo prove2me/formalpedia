@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_78.Thm_UpperTheory_Lit_Bur_DualCols_adj
 -- name    : UpperTheory.Lit.Bur.DualCols.adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:02.883725+00:00
 -- url     : https://prove2.me/theorems/ce78e735-f5e2-5c6a-958c-0714d8c56902

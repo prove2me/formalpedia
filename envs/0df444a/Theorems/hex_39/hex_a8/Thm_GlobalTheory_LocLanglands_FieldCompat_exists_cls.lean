@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a8.Thm_GlobalTheory_LocLanglands_FieldCompat_exists_cls
 -- name    : GlobalTheory.LocLanglands.FieldCompat.exists_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:17.767032+00:00
 -- url     : https://prove2.me/theorems/39a817ee-6a7b-52da-a1f3-8b2ed280d1d6

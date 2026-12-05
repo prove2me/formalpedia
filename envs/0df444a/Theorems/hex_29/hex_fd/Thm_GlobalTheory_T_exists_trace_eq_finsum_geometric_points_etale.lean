@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fd.Thm_GlobalTheory_T_exists_trace_eq_finsum_geometric_points_etale
 -- name    : GlobalTheory.T.exists_trace_eq_finsum_geometric_points_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:22.660931+00:00
 -- url     : https://prove2.me/theorems/29fd61de-63ed-5094-abdc-c4970a806723

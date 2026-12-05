@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ee.Thm_GlobalTheory_TypeAsm_HostArith_dI_star
 -- name    : GlobalTheory.TypeAsm.HostArith.dI_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:27.502209+00:00
 -- url     : https://prove2.me/theorems/29ee8c08-38ce-516a-8457-d4efefffc88b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_14.Thm_GlobalTheory_StdPar_isConstAlong_singleton
 -- name    : GlobalTheory.StdPar.isConstAlong_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:06.415481+00:00
 -- url     : https://prove2.me/theorems/5d148193-9411-596b-93d7-8e699e459709

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_26.Thm_GlobalTheory_VacInert_hecke_quot
 -- name    : GlobalTheory.VacInert.hecke_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:54.539897+00:00
 -- url     : https://prove2.me/theorems/bc262d8e-2be4-5ce9-a93d-9e2317420928

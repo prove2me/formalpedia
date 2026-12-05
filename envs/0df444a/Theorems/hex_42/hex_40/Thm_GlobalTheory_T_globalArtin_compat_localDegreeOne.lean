@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_40.Thm_GlobalTheory_T_globalArtin_compat_localDegreeOne
 -- name    : GlobalTheory.T.globalArtin_compat_localDegreeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:15:03.734483+00:00
 -- url     : https://prove2.me/theorems/42405ce4-33b4-53d1-b355-18318989e429

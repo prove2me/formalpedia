@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0c.Thm_P2M_GlobalTheory_Mem_Col2_TwistLevel_reL_rfl__264fa78410ed
 -- name    : P2M_GlobalTheory_Mem_Col2_TwistLevel_reL_rfl__264fa78410ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:50:01.445488+00:00
 -- url     : https://prove2.me/theorems/d80c2e5a-a201-59fe-a473-49ae1d80eb46

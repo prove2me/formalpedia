@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_72.Thm_GlobalTheory_HeckeAbsArch_archUnitF_add
 -- name    : GlobalTheory.HeckeAbsArch.archUnitF_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:07:52.215877+00:00
 -- url     : https://prove2.me/theorems/d1721630-5678-5395-87ff-ed01cb777a8d

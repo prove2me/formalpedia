@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_31.Thm_GlobalTheory_T_coords_with_constants_map
 -- name    : GlobalTheory.T.coords_with_constants_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:26:42.201972+00:00
 -- url     : https://prove2.me/theorems/7e31d33f-66e2-59e3-84fc-beb2e16e8d79

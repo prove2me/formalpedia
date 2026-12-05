@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_be.Thm_P2M_GlobalTheory_AutQuot_toFun__inj_a4a5140ceefc
 -- name    : P2M_GlobalTheory_AutQuot_toFun__inj_a4a5140ceefc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:03.737823+00:00
 -- url     : https://prove2.me/theorems/bfbeb448-835c-5680-845c-1fa15e91a473

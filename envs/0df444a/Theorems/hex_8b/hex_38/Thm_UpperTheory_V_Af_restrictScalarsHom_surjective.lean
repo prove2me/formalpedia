@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_38.Thm_UpperTheory_V_Af_restrictScalarsHom_surjective
 -- name    : UpperTheory.V.Af.restrictScalarsHom_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:10:34.916496+00:00
 -- url     : https://prove2.me/theorems/8b38fa94-950c-507d-97b5-532f60152542

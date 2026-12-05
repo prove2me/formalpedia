@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_33.Thm_GlobalTheory_T_hasDerivAt_heisenbergOp_archimedean_sum_realPlaces
 -- name    : GlobalTheory.T.hasDerivAt_heisenbergOp_archimedean_sum_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:22:41.66934+00:00
 -- url     : https://prove2.me/theorems/c3336c66-0f78-53a9-984e-e7fded115397

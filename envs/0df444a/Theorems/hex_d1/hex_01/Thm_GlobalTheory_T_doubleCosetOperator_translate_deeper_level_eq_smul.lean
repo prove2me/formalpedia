@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_01.Thm_GlobalTheory_T_doubleCosetOperator_translate_deeper_level_eq_smul
 -- name    : GlobalTheory.T.doubleCosetOperator_translate_deeper_level_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:30.163611+00:00
 -- url     : https://prove2.me/theorems/d1017dd5-b312-5e75-a23b-a752064c1939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ce.Thm_GlobalTheory_RegSch_Inhab_hE_mulVec
 -- name    : GlobalTheory.RegSch.Inhab.hE_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:42.56617+00:00
 -- url     : https://prove2.me/theorems/57ce38aa-cef1-5c03-942d-a6df51e70b44

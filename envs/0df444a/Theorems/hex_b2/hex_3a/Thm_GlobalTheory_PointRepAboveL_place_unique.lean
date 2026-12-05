@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3a.Thm_GlobalTheory_PointRepAboveL_place_unique
 -- name    : GlobalTheory.PointRepAboveL.place_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:56.978706+00:00
 -- url     : https://prove2.me/theorems/b23a682a-d457-5395-bcba-16f53391f9da

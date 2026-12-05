@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e8.Thm_GlobalTheory_T_exists_geometric_half_realisation_geometric_action
 -- name    : GlobalTheory.T.exists_geometric_half_realisation_geometric_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:58.455037+00:00
 -- url     : https://prove2.me/theorems/abe85448-686d-5b18-9be2-51e9fbf25d7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1c.Thm_GlobalTheory_ArchRec_SignedRename_ren_monomial
 -- name    : GlobalTheory.ArchRec.SignedRename.ren_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:11:06.932586+00:00
 -- url     : https://prove2.me/theorems/361cbc80-9bad-5666-9099-864d9951c41a

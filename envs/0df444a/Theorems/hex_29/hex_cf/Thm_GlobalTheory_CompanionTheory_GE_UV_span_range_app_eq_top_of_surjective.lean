@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cf.Thm_GlobalTheory_CompanionTheory_GE_UV_span_range_app_eq_top_of_surjective
 -- name    : GlobalTheory.CompanionTheory.GE.UV.span_range_app_eq_top_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:23.817759+00:00
 -- url     : https://prove2.me/theorems/29cff1b2-a64b-587d-a8f0-8ad7bace1225

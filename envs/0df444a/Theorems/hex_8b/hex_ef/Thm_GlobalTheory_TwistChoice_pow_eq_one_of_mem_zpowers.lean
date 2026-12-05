@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ef.Thm_GlobalTheory_TwistChoice_pow_eq_one_of_mem_zpowers
 -- name    : GlobalTheory.TwistChoice.pow_eq_one_of_mem_zpowers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:49.371311+00:00
 -- url     : https://prove2.me/theorems/8befc5b6-bc09-5ca2-a5d5-d49b84cfd285

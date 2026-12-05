@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3c.Thm_GlobalTheory_SplitIdealMax_star_int
 -- name    : GlobalTheory.SplitIdealMax.star_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:57.032744+00:00
 -- url     : https://prove2.me/theorems/6e3c0178-76e0-57fe-9a0b-27eafedc3a33

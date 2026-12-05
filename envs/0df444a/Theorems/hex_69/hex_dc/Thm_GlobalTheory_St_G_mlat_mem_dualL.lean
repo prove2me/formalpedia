@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_dc.Thm_GlobalTheory_St_G_mlat_mem_dualL
 -- name    : GlobalTheory.St.G.mlat_mem_dualL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:11.557603+00:00
 -- url     : https://prove2.me/theorems/69dc926f-2f29-5041-b16f-a5bf23d07faa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_22.Thm_GlobalTheory_TorusLeft_zpow_rpow_half
 -- name    : GlobalTheory.TorusLeft.zpow_rpow_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:58.101788+00:00
 -- url     : https://prove2.me/theorems/4722c293-a2b3-569d-8b39-ca038a0525be

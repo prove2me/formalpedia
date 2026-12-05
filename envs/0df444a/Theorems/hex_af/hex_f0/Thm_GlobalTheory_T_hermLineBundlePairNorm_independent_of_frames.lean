@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_GlobalTheory_T_hermLineBundlePairNorm_independent_of_frames
 -- name    : GlobalTheory.T.hermLineBundlePairNorm_independent_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:03.463321+00:00
 -- url     : https://prove2.me/theorems/aff039f3-8ed4-5205-9497-c2adb336b82b

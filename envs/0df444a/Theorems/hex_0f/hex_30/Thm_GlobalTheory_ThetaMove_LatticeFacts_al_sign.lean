@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_30.Thm_GlobalTheory_ThetaMove_LatticeFacts_al_sign
 -- name    : GlobalTheory.ThetaMove.LatticeFacts.al_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:38.277549+00:00
 -- url     : https://prove2.me/theorems/0f30ebf5-6dd5-5ab0-9308-1d9ee362c9b2

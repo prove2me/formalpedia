@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_88.Thm_GlobalTheory_CompanionTheory_GE_Comb_map_inj
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.map_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:50.681262+00:00
 -- url     : https://prove2.me/theorems/a388a363-51b6-5ebf-852a-e71cd5f22bb7

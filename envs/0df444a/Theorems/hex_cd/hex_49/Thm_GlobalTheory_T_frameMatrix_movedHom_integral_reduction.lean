@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_49.Thm_GlobalTheory_T_frameMatrix_movedHom_integral_reduction
 -- name    : GlobalTheory.T.frameMatrix_movedHom_integral_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:58.406349+00:00
 -- url     : https://prove2.me/theorems/cd490685-9c61-5035-894b-ef3182a2f13b

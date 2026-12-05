@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_GlobalTheory_HolRead_ExtKill_prod_conj_inv
 -- name    : GlobalTheory.HolRead.ExtKill.prod_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:55.840439+00:00
 -- url     : https://prove2.me/theorems/28f900f4-daf6-5a01-b642-3f9e1d61f4b4

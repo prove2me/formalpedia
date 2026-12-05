@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_58.Thm_PositivityTheory_ThKEnd_Two_incV_lin
 -- name    : PositivityTheory.ThKEnd.Two.incV_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:48:00.750276+00:00
 -- url     : https://prove2.me/theorems/8058742d-704a-5d8a-a754-f1893a1430da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3c.Thm_GlobalTheory_LatticeAtPlace_gd_mul
 -- name    : GlobalTheory.LatticeAtPlace.gd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:03.39948+00:00
 -- url     : https://prove2.me/theorems/4c3c231f-5edd-5abc-8197-5845dd2784f1

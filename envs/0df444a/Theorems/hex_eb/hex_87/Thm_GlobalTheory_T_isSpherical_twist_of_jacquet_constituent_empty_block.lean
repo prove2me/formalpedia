@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_87.Thm_GlobalTheory_T_isSpherical_twist_of_jacquet_constituent_empty_block
 -- name    : GlobalTheory.T.isSpherical_twist_of_jacquet_constituent_empty_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:03.49549+00:00
 -- url     : https://prove2.me/theorems/eb873650-bdac-54c1-8235-7b55aa5bb2f2

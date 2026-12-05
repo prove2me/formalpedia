@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_29.Thm_PositivityTheory_Pf1_CLGD_K_WeilDeligneRestriction_notMem_of_place
 -- name    : PositivityTheory.Pf1.CLGD.K.WeilDeligneRestriction.notMem_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:34.866929+00:00
 -- url     : https://prove2.me/theorems/bf29b820-aa98-5bde-956e-dc4f67a9dc41

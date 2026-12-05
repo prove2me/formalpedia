@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_72.Thm_GlobalTheory_LatticeAtPlace_gd_zero
 -- name    : GlobalTheory.LatticeAtPlace.gd_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:51.548223+00:00
 -- url     : https://prove2.me/theorems/ad72a305-2792-5f12-bae9-0787a3ec5cf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fc.Thm_GlobalTheory_T_mem_smooth_of_chart_derivatives_at_identity
 -- name    : GlobalTheory.T.mem_smooth_of_chart_derivatives_at_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:58.791843+00:00
 -- url     : https://prove2.me/theorems/0ffcd6c5-5a8f-5457-99ca-4573424d58ec

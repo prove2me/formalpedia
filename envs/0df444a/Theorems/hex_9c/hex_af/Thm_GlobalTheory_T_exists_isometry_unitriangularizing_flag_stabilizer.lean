@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_af.Thm_GlobalTheory_T_exists_isometry_unitriangularizing_flag_stabilizer
 -- name    : GlobalTheory.T.exists_isometry_unitriangularizing_flag_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:45.289295+00:00
 -- url     : https://prove2.me/theorems/9caf2368-f705-552d-b013-dc3c70fa9eb6

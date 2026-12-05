@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d7.Thm_GlobalTheory_T_counit_formalChart_ev_sub_constantCoeff_dvd
 -- name    : GlobalTheory.T.counit_formalChart_ev_sub_constantCoeff_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:48.529557+00:00
 -- url     : https://prove2.me/theorems/c3d75816-ecc2-55b5-ad62-8945c045c992

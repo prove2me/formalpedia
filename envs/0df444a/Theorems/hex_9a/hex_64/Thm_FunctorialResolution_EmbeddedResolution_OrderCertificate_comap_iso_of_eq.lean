@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_64.Thm_FunctorialResolution_EmbeddedResolution_OrderCertificate_comap_iso_of_eq
 -- name    : FunctorialResolution.EmbeddedResolution.OrderCertificate.comap_iso_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:04:38.740634+00:00
 -- url     : https://prove2.me/theorems/9a64ca8d-3673-5d92-a003-c80b61cbf0b6

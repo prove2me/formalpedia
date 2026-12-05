@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_21.Thm_GlobalTheory_T_blockUpperTimesUnipotent_mul_blockDiagonal
 -- name    : GlobalTheory.T.blockUpperTimesUnipotent_mul_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:26.412967+00:00
 -- url     : https://prove2.me/theorems/4021f985-d43f-5b8e-800c-f66f3b18499b

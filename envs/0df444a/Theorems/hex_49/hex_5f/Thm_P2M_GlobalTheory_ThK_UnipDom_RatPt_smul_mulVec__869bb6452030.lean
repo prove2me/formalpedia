@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5f.Thm_P2M_GlobalTheory_ThK_UnipDom_RatPt_smul_mulVec__869bb6452030
 -- name    : P2M_GlobalTheory_ThK_UnipDom_RatPt_smul_mulVec__869bb6452030
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:22.61381+00:00
 -- url     : https://prove2.me/theorems/495fad48-c94f-50da-838a-4448ff259c59

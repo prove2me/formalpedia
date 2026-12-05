@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d5.Thm_GlobalTheory_T_lowest_degree_component_invariant
 -- name    : GlobalTheory.T.lowest_degree_component_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:09.363209+00:00
 -- url     : https://prove2.me/theorems/b1d50ba9-8e53-543e-8aba-eb840ace4259

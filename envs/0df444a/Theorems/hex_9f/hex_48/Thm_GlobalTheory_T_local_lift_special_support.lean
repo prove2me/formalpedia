@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_48.Thm_GlobalTheory_T_local_lift_special_support
 -- name    : GlobalTheory.T.local_lift_special_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:50.950825+00:00
 -- url     : https://prove2.me/theorems/9f482217-a260-597c-a8ea-eec5b4f97d92

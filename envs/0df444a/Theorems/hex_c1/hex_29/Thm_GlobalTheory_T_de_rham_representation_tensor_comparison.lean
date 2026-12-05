@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_29.Thm_GlobalTheory_T_de_rham_representation_tensor_comparison
 -- name    : GlobalTheory.T.de_rham_representation_tensor_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:42.780797+00:00
 -- url     : https://prove2.me/theorems/c129f061-2ff4-5e07-8bf9-682d0f7ef101

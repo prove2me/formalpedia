@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d0.Thm_GlobalTheory_SstPer_SFil_texp_add
 -- name    : GlobalTheory.SstPer.SFil.texp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:56:31.044957+00:00
 -- url     : https://prove2.me/theorems/e5d094fa-3dd0-51ae-82b8-881873565fdf

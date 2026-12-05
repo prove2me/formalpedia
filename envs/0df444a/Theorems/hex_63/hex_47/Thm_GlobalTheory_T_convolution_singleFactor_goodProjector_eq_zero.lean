@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_47.Thm_GlobalTheory_T_convolution_singleFactor_goodProjector_eq_zero
 -- name    : GlobalTheory.T.convolution_singleFactor_goodProjector_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:27:57.390514+00:00
 -- url     : https://prove2.me/theorems/63473aa9-a9ca-56db-9b24-feb911dbbdb4

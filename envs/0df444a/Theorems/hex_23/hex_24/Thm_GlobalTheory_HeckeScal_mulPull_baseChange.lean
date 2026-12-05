@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_GlobalTheory_HeckeScal_mulPull_baseChange
 -- name    : GlobalTheory.HeckeScal.mulPull_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:44.807144+00:00
 -- url     : https://prove2.me/theorems/23247fcd-d3e7-5568-97d8-36cd10f09284

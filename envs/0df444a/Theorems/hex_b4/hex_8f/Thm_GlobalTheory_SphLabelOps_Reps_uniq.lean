@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8f.Thm_GlobalTheory_SphLabelOps_Reps_uniq
 -- name    : GlobalTheory.SphLabelOps.Reps.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:40.36524+00:00
 -- url     : https://prove2.me/theorems/b48f68b9-3d80-556c-9929-c7d811629209

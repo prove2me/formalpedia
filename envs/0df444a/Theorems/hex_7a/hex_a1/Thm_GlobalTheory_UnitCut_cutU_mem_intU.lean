@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a1.Thm_GlobalTheory_UnitCut_cutU_mem_intU
 -- name    : GlobalTheory.UnitCut.cutU_mem_intU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:26:48.175298+00:00
 -- url     : https://prove2.me/theorems/7aa198ff-a847-5835-b346-bedc7c424f9b

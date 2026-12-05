@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_27.Thm_GlobalTheory_RowEx_CarryTr_colLat_heq
 -- name    : GlobalTheory.RowEx.CarryTr.colLat_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:31.95182+00:00
 -- url     : https://prove2.me/theorems/eb27f247-8391-5f74-a33d-a9a5fbc1c736

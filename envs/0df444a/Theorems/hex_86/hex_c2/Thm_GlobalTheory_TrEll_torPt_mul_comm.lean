@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c2.Thm_GlobalTheory_TrEll_torPt_mul_comm
 -- name    : GlobalTheory.TrEll.torPt_mul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:22.191687+00:00
 -- url     : https://prove2.me/theorems/86c28eb6-2437-58cb-9506-45b9cc983c39

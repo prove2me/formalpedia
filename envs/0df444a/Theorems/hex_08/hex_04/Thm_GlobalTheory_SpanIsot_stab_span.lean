@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_04.Thm_GlobalTheory_SpanIsot_stab_span
 -- name    : GlobalTheory.SpanIsot.stab_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:06.406615+00:00
 -- url     : https://prove2.me/theorems/080419ce-1969-5f74-9390-e6a26cf4968b

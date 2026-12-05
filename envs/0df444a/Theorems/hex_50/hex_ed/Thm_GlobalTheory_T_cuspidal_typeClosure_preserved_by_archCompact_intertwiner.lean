@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ed.Thm_GlobalTheory_T_cuspidal_typeClosure_preserved_by_archCompact_intertwiner
 -- name    : GlobalTheory.T.cuspidal_typeClosure_preserved_by_archCompact_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:27.170463+00:00
 -- url     : https://prove2.me/theorems/50edc0e8-4bb2-507a-a331-bcedf600b7d3

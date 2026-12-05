@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3d.Thm_GlobalTheory_UnipRadNilp_pow_lower
 -- name    : GlobalTheory.UnipRadNilp.pow_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:22.116596+00:00
 -- url     : https://prove2.me/theorems/d83df26e-df76-5cb3-bbed-bb21d2c14abd

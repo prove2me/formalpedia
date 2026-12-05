@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_75.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_one_mem_UG
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.one_mem_UG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:27.101727+00:00
 -- url     : https://prove2.me/theorems/227566d8-18dc-5d24-ad7e-8a4050efd88f

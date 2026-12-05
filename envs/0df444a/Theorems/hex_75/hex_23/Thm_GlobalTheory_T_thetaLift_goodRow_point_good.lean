@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_23.Thm_GlobalTheory_T_thetaLift_goodRow_point_good
 -- name    : GlobalTheory.T.thetaLift_goodRow_point_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:34:57.933184+00:00
 -- url     : https://prove2.me/theorems/7523ffe3-0054-5b3b-a032-720275ee33cb

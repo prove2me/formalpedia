@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a8.Thm_GlobalTheory_T_beta_integral_denominator_bound
 -- name    : GlobalTheory.T.beta_integral_denominator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:24:05.299901+00:00
 -- url     : https://prove2.me/theorems/3da87721-27f5-5a99-b74e-533bd09b2a6b

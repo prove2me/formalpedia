@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c1.Thm_GlobalTheory_T_complexForms_finiteDimensional
 -- name    : GlobalTheory.T.complexForms_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:18.075455+00:00
 -- url     : https://prove2.me/theorems/53c10201-f69f-5599-8fbd-e44abd641b37

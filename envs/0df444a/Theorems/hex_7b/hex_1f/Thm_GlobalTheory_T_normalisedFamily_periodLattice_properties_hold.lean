@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1f.Thm_GlobalTheory_T_normalisedFamily_periodLattice_properties_hold
 -- name    : GlobalTheory.T.normalisedFamily_periodLattice_properties_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:53.233508+00:00
 -- url     : https://prove2.me/theorems/7b1f1c8b-70fb-5710-937b-8177558a59a0

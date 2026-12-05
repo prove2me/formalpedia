@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e5.Thm_GlobalTheory_T_fockPolynomialVectors_reframeSource
 -- name    : GlobalTheory.T.fockPolynomialVectors_reframeSource
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:16.970019+00:00
 -- url     : https://prove2.me/theorems/55e5880d-ad28-598a-92da-8065595e8588

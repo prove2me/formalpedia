@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d8.Thm_GlobalTheory_TypeSum_Elliptic_wordNorm_nonneg
 -- name    : GlobalTheory.TypeSum.Elliptic.wordNorm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:56.815023+00:00
 -- url     : https://prove2.me/theorems/ccd8637f-b2da-5693-890e-9265083f6084

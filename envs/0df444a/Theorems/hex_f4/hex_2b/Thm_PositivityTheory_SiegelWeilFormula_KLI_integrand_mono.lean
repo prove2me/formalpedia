@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2b.Thm_PositivityTheory_SiegelWeilFormula_KLI_integrand_mono
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.integrand_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:31:44.731421+00:00
 -- url     : https://prove2.me/theorems/f42b165e-c12b-5401-b1cd-96e7d41650b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ff.Thm_GlobalTheory_StabCnt_xflag_ge
 -- name    : GlobalTheory.StabCnt.xflag_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:13.688757+00:00
 -- url     : https://prove2.me/theorems/a5ff0860-74ad-5b7a-8f00-1c785d9036ec

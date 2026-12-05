@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_71.Thm_GlobalTheory_ShortPrime_comp_act_nat
 -- name    : GlobalTheory.ShortPrime.comp_act_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:04:38.127667+00:00
 -- url     : https://prove2.me/theorems/49719233-919e-5256-b4df-ae553ee476fb

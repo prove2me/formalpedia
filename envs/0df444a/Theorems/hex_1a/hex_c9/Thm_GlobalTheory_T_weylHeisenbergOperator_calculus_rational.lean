@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c9.Thm_GlobalTheory_T_weylHeisenbergOperator_calculus_rational
 -- name    : GlobalTheory.T.weylHeisenbergOperator_calculus_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:22.870155+00:00
 -- url     : https://prove2.me/theorems/1ac99422-d20c-5dff-bc77-a14b8fa74bf4

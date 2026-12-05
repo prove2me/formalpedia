@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b4.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_castGL_St_redFn
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.castGL_St_redFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:50:24.957484+00:00
 -- url     : https://prove2.me/theorems/25b48121-fb2d-5891-84c9-af1a3f16821e

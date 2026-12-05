@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_50.Thm_P2M_GlobalTheory_LocOver_Check_img_mul__73ad422b382e
 -- name    : P2M_GlobalTheory_LocOver_Check_img_mul__73ad422b382e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:49:10.520775+00:00
 -- url     : https://prove2.me/theorems/c2502668-7739-58c2-913f-f425ceded619

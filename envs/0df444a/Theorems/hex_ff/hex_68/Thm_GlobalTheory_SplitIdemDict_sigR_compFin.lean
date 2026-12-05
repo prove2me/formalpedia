@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_68.Thm_GlobalTheory_SplitIdemDict_sigR_compFin
 -- name    : GlobalTheory.SplitIdemDict.sigR_compFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:44.80534+00:00
 -- url     : https://prove2.me/theorems/ff688b62-d080-5ccc-a63e-66f6ae7018a4

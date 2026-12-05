@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d5.Thm_GlobalTheory_T_isKTypeOf_lowK_of_countHyp
 -- name    : GlobalTheory.T.isKTypeOf_lowK_of_countHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:21.866457+00:00
 -- url     : https://prove2.me/theorems/28d5239d-8011-5fea-b419-2e1332f70221

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ed.Thm_GlobalTheory_T_exists_integral_skew_hermitian_lift_mod_uniformizer
 -- name    : GlobalTheory.T.exists_integral_skew_hermitian_lift_mod_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:56.60242+00:00
 -- url     : https://prove2.me/theorems/f7edabcb-5222-57b1-a803-89bd49f6c46a

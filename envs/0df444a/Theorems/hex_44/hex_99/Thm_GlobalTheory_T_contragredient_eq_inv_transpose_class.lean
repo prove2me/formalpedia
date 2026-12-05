@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_99.Thm_GlobalTheory_T_contragredient_eq_inv_transpose_class
 -- name    : GlobalTheory.T.contragredient_eq_inv_transpose_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:23.47277+00:00
 -- url     : https://prove2.me/theorems/449979a8-0405-59d5-a6c8-3e8609a20e3c

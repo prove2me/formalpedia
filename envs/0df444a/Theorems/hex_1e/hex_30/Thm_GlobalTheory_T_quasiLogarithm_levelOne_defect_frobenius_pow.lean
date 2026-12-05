@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_30.Thm_GlobalTheory_T_quasiLogarithm_levelOne_defect_frobenius_pow
 -- name    : GlobalTheory.T.quasiLogarithm_levelOne_defect_frobenius_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:59.79374+00:00
 -- url     : https://prove2.me/theorems/1e30211e-2e56-5a95-8a37-5baf4c8bf2bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a2.Thm_GlobalTheory_T_isRealisedOnAdelicSchwartz_levi_inverseTranspose
 -- name    : GlobalTheory.T.isRealisedOnAdelicSchwartz_levi_inverseTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:46.570873+00:00
 -- url     : https://prove2.me/theorems/85a2721f-e5d8-5795-b30d-c68e592a4347

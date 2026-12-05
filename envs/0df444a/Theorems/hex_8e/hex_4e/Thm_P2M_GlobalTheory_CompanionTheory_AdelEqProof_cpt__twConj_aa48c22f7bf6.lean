@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4e.Thm_P2M_GlobalTheory_CompanionTheory_AdelEqProof_cpt__twConj_aa48c22f7bf6
 -- name    : P2M_GlobalTheory_CompanionTheory_AdelEqProof_cpt__twConj_aa48c22f7bf6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:27:47.172616+00:00
 -- url     : https://prove2.me/theorems/8e4eac12-fad4-504c-be60-22f11feceb57

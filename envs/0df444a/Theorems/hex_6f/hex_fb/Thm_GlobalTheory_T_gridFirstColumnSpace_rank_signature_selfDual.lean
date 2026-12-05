@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fb.Thm_GlobalTheory_T_gridFirstColumnSpace_rank_signature_selfDual
 -- name    : GlobalTheory.T.gridFirstColumnSpace_rank_signature_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:34.589119+00:00
 -- url     : https://prove2.me/theorems/6ffb25f6-400b-55b3-b294-06f5cc26f265

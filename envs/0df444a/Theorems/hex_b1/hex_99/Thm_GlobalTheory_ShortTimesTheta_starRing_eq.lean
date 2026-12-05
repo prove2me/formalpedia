@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_99.Thm_GlobalTheory_ShortTimesTheta_starRing_eq
 -- name    : GlobalTheory.ShortTimesTheta.starRing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:57.605093+00:00
 -- url     : https://prove2.me/theorems/b1994ffd-21a4-58f9-a51f-f4f3655cb36f

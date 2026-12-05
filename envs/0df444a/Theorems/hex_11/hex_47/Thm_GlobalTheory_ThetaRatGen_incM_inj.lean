@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_47.Thm_GlobalTheory_ThetaRatGen_incM_inj
 -- name    : GlobalTheory.ThetaRatGen.incM_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:03.105855+00:00
 -- url     : https://prove2.me/theorems/114788e9-0d8a-54ab-900e-396cbdc30638

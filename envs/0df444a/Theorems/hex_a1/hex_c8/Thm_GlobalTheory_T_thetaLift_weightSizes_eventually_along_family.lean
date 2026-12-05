@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c8.Thm_GlobalTheory_T_thetaLift_weightSizes_eventually_along_family
 -- name    : GlobalTheory.T.thetaLift_weightSizes_eventually_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:36:23.447033+00:00
 -- url     : https://prove2.me/theorems/a1c8ea08-4958-5113-a42c-63a2a61a6ec9

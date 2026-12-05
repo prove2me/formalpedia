@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9c.Thm_GlobalTheory_T_finiteAdelic_mem_frameStabilizer_of_latticeTransport
 -- name    : GlobalTheory.T.finiteAdelic_mem_frameStabilizer_of_latticeTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:48.881876+00:00
 -- url     : https://prove2.me/theorems/089c2842-a54d-5b1b-84ac-ff3901288dd8

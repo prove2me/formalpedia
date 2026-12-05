@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_52.Thm_GlobalTheory_T_unitary_borel_splitting
 -- name    : GlobalTheory.T.unitary_borel_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:03.466235+00:00
 -- url     : https://prove2.me/theorems/d85288ff-c279-562b-8b27-b60633820664

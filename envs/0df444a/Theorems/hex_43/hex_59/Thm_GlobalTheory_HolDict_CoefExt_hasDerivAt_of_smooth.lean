@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_59.Thm_GlobalTheory_HolDict_CoefExt_hasDerivAt_of_smooth
 -- name    : GlobalTheory.HolDict.CoefExt.hasDerivAt_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:08.199742+00:00
 -- url     : https://prove2.me/theorems/4359a1cc-2103-5d25-8a3d-dceb417da71d

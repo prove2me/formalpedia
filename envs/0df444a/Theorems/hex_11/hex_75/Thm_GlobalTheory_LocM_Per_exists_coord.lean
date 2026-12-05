@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_75.Thm_GlobalTheory_LocM_Per_exists_coord
 -- name    : GlobalTheory.LocM.Per.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:11:23.33389+00:00
 -- url     : https://prove2.me/theorems/11755a86-0a9a-505c-b99c-f0283d8d1390

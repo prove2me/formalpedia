@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3d.Thm_GlobalTheory_CompanionTheory_BZInd_inductionFiniteLength
 -- name    : GlobalTheory.CompanionTheory.BZInd.inductionFiniteLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:46:22.857613+00:00
 -- url     : https://prove2.me/theorems/833ddd67-933b-586d-91da-1119226da14c

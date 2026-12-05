@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6e.Thm_GlobalTheory_StabUnfold_translate_inter_null
 -- name    : GlobalTheory.StabUnfold.translate_inter_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:18:49.62229+00:00
 -- url     : https://prove2.me/theorems/7f6e3f8a-61f4-5b5f-a1db-7704efc7464c

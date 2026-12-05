@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3f.Thm_GlobalTheory_T_inverseEntry_smul_capelliEigenfunction_sum
 -- name    : GlobalTheory.T.inverseEntry_smul_capelliEigenfunction_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:10.489948+00:00
 -- url     : https://prove2.me/theorems/313f6ef9-6ec4-53c9-804e-2650e8249938

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_25.Thm_GlobalTheory_T_mem_kernel_of_geometric_fibres_reduced_base
 -- name    : GlobalTheory.T.mem_kernel_of_geometric_fibres_reduced_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:10.114067+00:00
 -- url     : https://prove2.me/theorems/8525f564-916f-5020-970e-ab94bdae1bdd

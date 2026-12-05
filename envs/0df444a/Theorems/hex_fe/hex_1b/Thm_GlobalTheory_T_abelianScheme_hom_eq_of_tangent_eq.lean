@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1b.Thm_GlobalTheory_T_abelianScheme_hom_eq_of_tangent_eq
 -- name    : GlobalTheory.T.abelianScheme_hom_eq_of_tangent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:23:19.264466+00:00
 -- url     : https://prove2.me/theorems/fe1b02e2-8da3-505c-b602-a63e1f77380c

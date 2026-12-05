@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6d.Thm_GlobalTheory_ThetaMove_tw_congr
 -- name    : GlobalTheory.ThetaMove.tw_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:59.12569+00:00
 -- url     : https://prove2.me/theorems/816d757d-6de3-5501-854d-8697d635ed64

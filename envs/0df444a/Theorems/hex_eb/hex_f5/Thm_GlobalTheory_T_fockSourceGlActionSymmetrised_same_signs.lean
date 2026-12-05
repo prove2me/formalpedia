@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f5.Thm_GlobalTheory_T_fockSourceGlActionSymmetrised_same_signs
 -- name    : GlobalTheory.T.fockSourceGlActionSymmetrised_same_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:32.293267+00:00
 -- url     : https://prove2.me/theorems/ebf5f584-91ae-5959-afcc-b581a3769f66

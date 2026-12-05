@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_45.Thm_GlobalTheory_SeeConjGroup_Bwd_sub_add_mv
 -- name    : GlobalTheory.SeeConjGroup.Bwd.sub_add_mv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:44.769897+00:00
 -- url     : https://prove2.me/theorems/1a45b094-d8f9-5e88-884a-711cce0fb12c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4d.Thm_GlobalTheory_T_localOperator_scalar_on_sphericalEigenspace
 -- name    : GlobalTheory.T.localOperator_scalar_on_sphericalEigenspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:32.623467+00:00
 -- url     : https://prove2.me/theorems/114d87f6-e1e0-5755-aba7-8e10698699d8

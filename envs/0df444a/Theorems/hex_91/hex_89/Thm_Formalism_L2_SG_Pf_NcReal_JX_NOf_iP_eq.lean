@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_89.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_iP_eq
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.iP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:18.929242+00:00
 -- url     : https://prove2.me/theorems/918948a1-b555-5320-bce3-ccabb7d38bef

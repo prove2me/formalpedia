@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0c.Thm_GlobalTheory_StdFrameCong_signAt_mem_Umax
 -- name    : GlobalTheory.StdFrameCong.signAt_mem_Umax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:20.673929+00:00
 -- url     : https://prove2.me/theorems/180c2363-a08d-5999-a3dd-310c2a77b883

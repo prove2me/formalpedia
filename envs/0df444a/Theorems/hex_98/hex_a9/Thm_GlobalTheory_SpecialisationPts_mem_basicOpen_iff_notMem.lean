@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a9.Thm_GlobalTheory_SpecialisationPts_mem_basicOpen_iff_notMem
 -- name    : GlobalTheory.SpecialisationPts.mem_basicOpen_iff_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:51.312931+00:00
 -- url     : https://prove2.me/theorems/98a9c241-04f2-56bb-886c-421eaccb6bb7

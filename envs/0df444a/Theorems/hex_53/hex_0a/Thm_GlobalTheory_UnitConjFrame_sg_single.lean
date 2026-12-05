@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0a.Thm_GlobalTheory_UnitConjFrame_sg_single
 -- name    : GlobalTheory.UnitConjFrame.sg_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:25.265016+00:00
 -- url     : https://prove2.me/theorems/530a4773-574b-5481-98eb-8fc95f30dd57

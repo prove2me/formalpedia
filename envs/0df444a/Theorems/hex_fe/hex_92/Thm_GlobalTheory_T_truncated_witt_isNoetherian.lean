@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_92.Thm_GlobalTheory_T_truncated_witt_isNoetherian
 -- name    : GlobalTheory.T.truncated_witt_isNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:57.412578+00:00
 -- url     : https://prove2.me/theorems/fe9242b4-1dad-5ee3-800f-c6bf96532de8

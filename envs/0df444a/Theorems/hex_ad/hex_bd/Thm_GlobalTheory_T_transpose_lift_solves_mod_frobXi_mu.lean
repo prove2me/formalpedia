@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bd.Thm_GlobalTheory_T_transpose_lift_solves_mod_frobXi_mu
 -- name    : GlobalTheory.T.transpose_lift_solves_mod_frobXi_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:38:52.53683+00:00
 -- url     : https://prove2.me/theorems/adbdca36-cc21-5dac-8bd2-1f5a0a09d4f2

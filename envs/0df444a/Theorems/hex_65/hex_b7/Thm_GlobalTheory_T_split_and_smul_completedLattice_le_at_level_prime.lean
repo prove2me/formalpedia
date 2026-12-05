@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b7.Thm_GlobalTheory_T_split_and_smul_completedLattice_le_at_level_prime
 -- name    : GlobalTheory.T.split_and_smul_completedLattice_le_at_level_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:35:18.342039+00:00
 -- url     : https://prove2.me/theorems/65b752a0-8480-5354-b20d-ef94acedb9da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_39.Thm_GlobalTheory_T_strict_indep_pow_of_regular_pair
 -- name    : GlobalTheory.T.strict_indep_pow_of_regular_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:00.311592+00:00
 -- url     : https://prove2.me/theorems/7a392800-1493-52cd-a308-b94561e96bb4

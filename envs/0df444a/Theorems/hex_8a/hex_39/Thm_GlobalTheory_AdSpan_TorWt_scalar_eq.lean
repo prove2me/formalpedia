@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_39.Thm_GlobalTheory_AdSpan_TorWt_scalar_eq
 -- name    : GlobalTheory.AdSpan.TorWt.scalar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:52.193206+00:00
 -- url     : https://prove2.me/theorems/8a391757-b8d2-52ee-bf68-17996d086570

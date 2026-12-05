@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4d.Thm_GlobalTheory_TameCycChoice_mem_zpowers_of_tameGen
 -- name    : GlobalTheory.TameCycChoice.mem_zpowers_of_tameGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:35.533978+00:00
 -- url     : https://prove2.me/theorems/6a4d2255-ea6e-5816-9086-55f152ed65ed

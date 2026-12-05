@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cc.Thm_GlobalTheory_ThK_UnipDom_RatCentral_sig_sig
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:02.047889+00:00
 -- url     : https://prove2.me/theorems/42ccd75c-09d8-580d-9d94-704d82b7d463

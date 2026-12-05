@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_00.Thm_GlobalTheory_CompanionTheory_Polarisation_degree_cnt
 -- name    : GlobalTheory.CompanionTheory.Polarisation.degree_cnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:25.511758+00:00
 -- url     : https://prove2.me/theorems/9300a973-ddd2-5287-9744-a6ff37558b6f

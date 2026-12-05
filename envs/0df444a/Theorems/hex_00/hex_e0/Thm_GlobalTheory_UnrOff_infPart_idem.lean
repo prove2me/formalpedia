@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e0.Thm_GlobalTheory_UnrOff_infPart_idem
 -- name    : GlobalTheory.UnrOff.infPart_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:51.147575+00:00
 -- url     : https://prove2.me/theorems/00e0c406-ddb8-5162-a2c6-0c0ab3ab2cf4

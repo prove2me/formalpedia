@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e4.Thm_GlobalTheory_TypeSum_sobCont_smul_form
 -- name    : GlobalTheory.TypeSum.sobCont_smul_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:49.589478+00:00
 -- url     : https://prove2.me/theorems/70e4d527-0dba-593c-b6a7-5aa5fab87b94

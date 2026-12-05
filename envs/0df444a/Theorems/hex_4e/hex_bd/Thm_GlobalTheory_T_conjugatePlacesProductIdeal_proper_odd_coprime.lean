@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bd.Thm_GlobalTheory_T_conjugatePlacesProductIdeal_proper_odd_coprime
 -- name    : GlobalTheory.T.conjugatePlacesProductIdeal_proper_odd_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:45.174067+00:00
 -- url     : https://prove2.me/theorems/4ebd104b-440b-5869-922e-b85e50f29dfe

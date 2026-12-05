@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_84.Thm_GlobalTheory_ThK_Dbl_Dense_cs_cs
 -- name    : GlobalTheory.ThK.Dbl.Dense.cs_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:16.395511+00:00
 -- url     : https://prove2.me/theorems/0384d73f-824c-53be-b3ae-272c5d78556f

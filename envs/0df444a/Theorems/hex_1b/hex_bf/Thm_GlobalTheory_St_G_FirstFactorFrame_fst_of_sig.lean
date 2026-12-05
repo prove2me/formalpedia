@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_bf.Thm_GlobalTheory_St_G_FirstFactorFrame_fst_of_sig
 -- name    : GlobalTheory.St.G.FirstFactorFrame.fst_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:16:52.596247+00:00
 -- url     : https://prove2.me/theorems/1bbf3ea0-a60b-5b94-98fe-22d430b946fe

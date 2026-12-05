@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b5.Thm_GlobalTheory_T_quadraticOperator_eigenvector_diagonalBlock_identity
 -- name    : GlobalTheory.T.quadraticOperator_eigenvector_diagonalBlock_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:13.678731+00:00
 -- url     : https://prove2.me/theorems/8fb5130b-05a9-5dfe-858d-fe8533fc35c8

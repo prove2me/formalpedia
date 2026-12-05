@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_P2M_GlobalTheory_SameInner_perp_e__32703257ffbe
 -- name    : P2M_GlobalTheory_SameInner_perp_e__32703257ffbe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:08.441496+00:00
 -- url     : https://prove2.me/theorems/4750cf73-4278-5711-b430-a23231092d88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f6.Thm_GlobalTheory_T_infChar_conjEmbedding_neg_of_invariant_pairing
 -- name    : GlobalTheory.T.infChar_conjEmbedding_neg_of_invariant_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:28:50.506963+00:00
 -- url     : https://prove2.me/theorems/e2f67661-e0b8-5a83-aab6-b8661b3cf01c

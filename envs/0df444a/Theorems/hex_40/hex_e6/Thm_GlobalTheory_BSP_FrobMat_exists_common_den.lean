@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e6.Thm_GlobalTheory_BSP_FrobMat_exists_common_den
 -- name    : GlobalTheory.BSP.FrobMat.exists_common_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:56:06.927483+00:00
 -- url     : https://prove2.me/theorems/40e61803-e7f3-5a0d-b70f-3774376767ca

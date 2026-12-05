@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8d.Thm_GlobalTheory_SeriesTie_InRange_twSet
 -- name    : GlobalTheory.SeriesTie.InRange.twSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:59.388043+00:00
 -- url     : https://prove2.me/theorems/348da0d0-bedd-5b10-a235-9ce94d59ab7c

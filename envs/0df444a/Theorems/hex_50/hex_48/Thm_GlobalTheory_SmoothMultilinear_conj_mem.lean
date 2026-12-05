@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_48.Thm_GlobalTheory_SmoothMultilinear_conj_mem
 -- name    : GlobalTheory.SmoothMultilinear.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:17.380431+00:00
 -- url     : https://prove2.me/theorems/5048adbe-881c-5016-a31d-6ee4d288ea77

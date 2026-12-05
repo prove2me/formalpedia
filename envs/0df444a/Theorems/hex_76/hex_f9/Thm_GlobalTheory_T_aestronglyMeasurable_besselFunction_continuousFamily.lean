@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f9.Thm_GlobalTheory_T_aestronglyMeasurable_besselFunction_continuousFamily
 -- name    : GlobalTheory.T.aestronglyMeasurable_besselFunction_continuousFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:23.780452+00:00
 -- url     : https://prove2.me/theorems/76f90f5b-be90-5ddc-85fd-67a67be56b88

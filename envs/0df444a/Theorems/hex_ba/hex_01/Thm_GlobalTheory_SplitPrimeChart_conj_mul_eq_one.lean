@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_01.Thm_GlobalTheory_SplitPrimeChart_conj_mul_eq_one
 -- name    : GlobalTheory.SplitPrimeChart.conj_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:53.658366+00:00
 -- url     : https://prove2.me/theorems/ba010df4-04e3-5c2a-a0dc-62d19d1dd8fe

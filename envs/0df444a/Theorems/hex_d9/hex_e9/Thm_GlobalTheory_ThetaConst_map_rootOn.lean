@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e9.Thm_GlobalTheory_ThetaConst_map_rootOn
 -- name    : GlobalTheory.ThetaConst.map_rootOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:30.163362+00:00
 -- url     : https://prove2.me/theorems/d9e9a262-270c-573d-b6a6-9b32a5668a5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_35.Thm_GlobalTheory_T_locallyConstant_support_invariance_of_dense_rational
 -- name    : GlobalTheory.T.locallyConstant_support_invariance_of_dense_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:10.379906+00:00
 -- url     : https://prove2.me/theorems/4735c020-1113-5bad-99dc-e7d582d089f7

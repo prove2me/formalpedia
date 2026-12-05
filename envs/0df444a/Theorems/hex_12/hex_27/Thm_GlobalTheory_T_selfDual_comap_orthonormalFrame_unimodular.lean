@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_27.Thm_GlobalTheory_T_selfDual_comap_orthonormalFrame_unimodular
 -- name    : GlobalTheory.T.selfDual_comap_orthonormalFrame_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:25.930315+00:00
 -- url     : https://prove2.me/theorems/1227cf1a-1db7-56d0-b0bb-54917866d92f

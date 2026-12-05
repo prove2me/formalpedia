@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c1.Thm_GlobalTheory_T_hasProd_localTwistedLFactor_div_unitaryLocalFactor
 -- name    : GlobalTheory.T.hasProd_localTwistedLFactor_div_unitaryLocalFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:23.364395+00:00
 -- url     : https://prove2.me/theorems/27c18856-b9ca-530f-a2f7-2aae7a4af56b

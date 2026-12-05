@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c6.Thm_GlobalTheory_RegSch_Inhab_cT_fromRows
 -- name    : GlobalTheory.RegSch.Inhab.cT_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:12:44.055515+00:00
 -- url     : https://prove2.me/theorems/cac6df4d-20c5-58b7-b1d3-793fb01b2969

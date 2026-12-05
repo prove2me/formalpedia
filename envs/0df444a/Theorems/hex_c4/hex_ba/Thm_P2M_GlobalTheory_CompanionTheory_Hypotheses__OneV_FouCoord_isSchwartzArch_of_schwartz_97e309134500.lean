@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ba.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_isSchwartzArch_of_schwartz_97e309134500
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_isSchwartzArch_of_schwartz_97e309134500
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:02:15.884057+00:00
 -- url     : https://prove2.me/theorems/c4ba8099-fd78-595b-a6a7-de648971fb6c

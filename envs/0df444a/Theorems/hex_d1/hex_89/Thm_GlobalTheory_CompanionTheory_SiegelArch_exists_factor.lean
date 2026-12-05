@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_89.Thm_GlobalTheory_CompanionTheory_SiegelArch_exists_factor
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:16.942334+00:00
 -- url     : https://prove2.me/theorems/d189b2b3-aa26-5196-a1b9-5d34a412d6f2

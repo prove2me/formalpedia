@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_da.Thm_GlobalTheory_Mem_Col2_PerConj_ipVal_cev
 -- name    : GlobalTheory.Mem.Col2.PerConj.ipVal_cev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:21.082487+00:00
 -- url     : https://prove2.me/theorems/bdda79d3-94c1-5d4d-ac80-4372189397a3

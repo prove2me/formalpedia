@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_11.Thm_GlobalTheory_CompanionTheory_QredFlat_cone_B_fst
 -- name    : GlobalTheory.CompanionTheory.QredFlat.cone_B_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:59:41.95666+00:00
 -- url     : https://prove2.me/theorems/15115419-cbca-5c6b-9299-c312a3c25ab0

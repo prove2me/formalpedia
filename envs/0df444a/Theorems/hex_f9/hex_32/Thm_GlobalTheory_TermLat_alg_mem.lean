@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_32.Thm_GlobalTheory_TermLat_alg_mem
 -- name    : GlobalTheory.TermLat.alg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:52.701475+00:00
 -- url     : https://prove2.me/theorems/f9324811-a1d4-5add-83c8-c5a2b92104f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_50.Thm_GlobalTheory_HolRead_ExtKill_lie_conj_inv
 -- name    : GlobalTheory.HolRead.ExtKill.lie_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:11:58.041682+00:00
 -- url     : https://prove2.me/theorems/b15078b3-f9cf-57bd-b72b-be50ea819c4d

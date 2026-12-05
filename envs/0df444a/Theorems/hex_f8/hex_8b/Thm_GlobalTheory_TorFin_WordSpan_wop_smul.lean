@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8b.Thm_GlobalTheory_TorFin_WordSpan_wop_smul
 -- name    : GlobalTheory.TorFin.WordSpan.wop_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:51.575486+00:00
 -- url     : https://prove2.me/theorems/f88b7ef0-b7ee-5584-b188-c87c8d0124c1

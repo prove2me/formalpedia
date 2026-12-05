@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_55.Thm_P2M_GlobalTheory_LamLoc_IntLie_one_push__268a582adbf3
 -- name    : P2M_GlobalTheory_LamLoc_IntLie_one_push__268a582adbf3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:12.923399+00:00
 -- url     : https://prove2.me/theorems/a955a46c-8f60-5b03-9437-4dd50dcfb6cf

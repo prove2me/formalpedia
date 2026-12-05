@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3d.Thm_GlobalTheory_T_local_norm_infinite_place_bound
 -- name    : GlobalTheory.T.local_norm_infinite_place_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:41.872702+00:00
 -- url     : https://prove2.me/theorems/8d3d7f6e-a366-507c-a2d6-22ffa9541a3a

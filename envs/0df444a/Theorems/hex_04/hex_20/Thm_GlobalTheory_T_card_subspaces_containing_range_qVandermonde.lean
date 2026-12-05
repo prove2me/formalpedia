@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_20.Thm_GlobalTheory_T_card_subspaces_containing_range_qVandermonde
 -- name    : GlobalTheory.T.card_subspaces_containing_range_qVandermonde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:25:04.808742+00:00
 -- url     : https://prove2.me/theorems/04207855-97c1-5b05-8e8f-3e86b76655ae

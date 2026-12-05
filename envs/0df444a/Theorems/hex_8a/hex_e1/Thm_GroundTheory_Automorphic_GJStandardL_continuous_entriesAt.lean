@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e1.Thm_GroundTheory_Automorphic_GJStandardL_continuous_entriesAt
 -- name    : GroundTheory.Automorphic.GJStandardL.continuous_entriesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:16:36.774284+00:00
 -- url     : https://prove2.me/theorems/8ae1b06f-4e98-52c8-88dd-fe67f73799ac

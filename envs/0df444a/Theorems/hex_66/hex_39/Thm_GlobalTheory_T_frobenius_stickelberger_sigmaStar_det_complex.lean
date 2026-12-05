@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_39.Thm_GlobalTheory_T_frobenius_stickelberger_sigmaStar_det_complex
 -- name    : GlobalTheory.T.frobenius_stickelberger_sigmaStar_det_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:36.358438+00:00
 -- url     : https://prove2.me/theorems/66396204-eed5-5156-aca5-edd534cd9014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2f.Thm_GlobalTheory_T_nonzero_equivariant_pairing_has_form
 -- name    : GlobalTheory.T.nonzero_equivariant_pairing_has_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:21.536452+00:00
 -- url     : https://prove2.me/theorems/b42f48e0-37ee-5dd6-b924-af2723ee228f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_36.Thm_GlobalTheory_RowEx_CarryTr_isFrame_tr
 -- name    : GlobalTheory.RowEx.CarryTr.isFrame_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:49:25.735914+00:00
 -- url     : https://prove2.me/theorems/b3360d28-6959-5364-8b71-3e990e37400e

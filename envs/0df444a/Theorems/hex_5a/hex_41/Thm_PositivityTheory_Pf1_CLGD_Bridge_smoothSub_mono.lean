@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_41.Thm_PositivityTheory_Pf1_CLGD_Bridge_smoothSub_mono
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.smoothSub_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:27.535896+00:00
 -- url     : https://prove2.me/theorems/5a41443b-7f17-53ab-bc33-ef48cc540e46

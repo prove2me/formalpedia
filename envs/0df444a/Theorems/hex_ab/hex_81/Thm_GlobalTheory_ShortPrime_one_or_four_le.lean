@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_81.Thm_GlobalTheory_ShortPrime_one_or_four_le
 -- name    : GlobalTheory.ShortPrime.one_or_four_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:06.63458+00:00
 -- url     : https://prove2.me/theorems/ab817257-d6af-574f-a3db-b3e17042c8e9

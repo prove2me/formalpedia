@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a3.Thm_GlobalTheory_T_adjointFrameMatrix_add_integral_reduction
 -- name    : GlobalTheory.T.adjointFrameMatrix_add_integral_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:26:46.959767+00:00
 -- url     : https://prove2.me/theorems/90a30cde-f960-5679-abdb-f5d9f46de452

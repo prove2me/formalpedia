@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_62.Thm_GlobalTheory_T_place_over_p_induced_by_algebraic_padic_embedding
 -- name    : GlobalTheory.T.place_over_p_induced_by_algebraic_padic_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:47.333514+00:00
 -- url     : https://prove2.me/theorems/0962c461-4649-58d6-8729-ea93842cef15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1c.Thm_GlobalTheory_T_anisotropicOrthogonal_totallyPositiveDefinite
 -- name    : GlobalTheory.T.anisotropicOrthogonal_totallyPositiveDefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:03.32712+00:00
 -- url     : https://prove2.me/theorems/7a1c7471-185b-5349-a5a4-5ffe88bdccd1

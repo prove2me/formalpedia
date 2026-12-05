@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_bc.Thm_GlobalTheory_T_exists_add_isotropicSpan_mem_locallyStandardLattice
 -- name    : GlobalTheory.T.exists_add_isotropicSpan_mem_locallyStandardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:58:41.349179+00:00
 -- url     : https://prove2.me/theorems/84bc6feb-3b55-5fa8-a8ac-ae4b516e322c

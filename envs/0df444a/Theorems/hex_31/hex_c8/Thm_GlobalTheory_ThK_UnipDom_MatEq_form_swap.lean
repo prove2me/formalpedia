@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c8.Thm_GlobalTheory_ThK_UnipDom_MatEq_form_swap
 -- name    : GlobalTheory.ThK.UnipDom.MatEq.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:22.751815+00:00
 -- url     : https://prove2.me/theorems/31c8da26-60b6-5bf9-963c-da6620b2dc36

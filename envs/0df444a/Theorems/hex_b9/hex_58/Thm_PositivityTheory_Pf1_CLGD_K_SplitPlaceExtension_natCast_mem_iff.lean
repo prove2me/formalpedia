@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_58.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_natCast_mem_iff
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.natCast_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:37.835275+00:00
 -- url     : https://prove2.me/theorems/b958035c-38ae-516d-ad3e-a8518f01d2fb

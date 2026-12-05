@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c9.Thm_GlobalTheory_TypeAsm_FibProof_Ft_Xa
 -- name    : GlobalTheory.TypeAsm.FibProof.Ft_Xa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:34.461993+00:00
 -- url     : https://prove2.me/theorems/b6c99aaa-8f08-58c1-ae63-a1e175dbabe5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_04.Thm_GlobalTheory_StdInfChar_ringHom_etr
 -- name    : GlobalTheory.StdInfChar.ringHom_etr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:51.915456+00:00
 -- url     : https://prove2.me/theorems/90046146-6978-5625-880c-d9c6d7fa8ef1

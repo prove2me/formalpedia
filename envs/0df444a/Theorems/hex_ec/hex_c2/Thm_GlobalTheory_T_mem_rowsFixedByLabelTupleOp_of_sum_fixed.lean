@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c2.Thm_GlobalTheory_T_mem_rowsFixedByLabelTupleOp_of_sum_fixed
 -- name    : GlobalTheory.T.mem_rowsFixedByLabelTupleOp_of_sum_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:30.740974+00:00
 -- url     : https://prove2.me/theorems/ecc23dfa-2ae9-506d-9260-50c75a982fb7

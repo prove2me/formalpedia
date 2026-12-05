@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9a.Thm_GlobalTheory_TwU_KerMove_hK_eq_Hf
 -- name    : GlobalTheory.TwU.KerMove.hK_eq_Hf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:11.630579+00:00
 -- url     : https://prove2.me/theorems/469adc13-a75e-5b6f-b717-b1c86b126d44

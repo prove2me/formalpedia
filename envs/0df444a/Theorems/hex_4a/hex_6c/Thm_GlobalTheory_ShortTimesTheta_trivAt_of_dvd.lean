@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6c.Thm_GlobalTheory_ShortTimesTheta_trivAt_of_dvd
 -- name    : GlobalTheory.ShortTimesTheta.trivAt_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:54:10.928162+00:00
 -- url     : https://prove2.me/theorems/4a6c9960-10a7-5ccf-9650-2ed3102e9ded

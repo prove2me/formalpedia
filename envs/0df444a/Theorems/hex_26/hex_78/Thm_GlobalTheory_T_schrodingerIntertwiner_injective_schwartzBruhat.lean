@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_78.Thm_GlobalTheory_T_schrodingerIntertwiner_injective_schwartzBruhat
 -- name    : GlobalTheory.T.schrodingerIntertwiner_injective_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:35:31.35656+00:00
 -- url     : https://prove2.me/theorems/2678d4c0-bb4b-5c97-b193-5863cf9c78a4

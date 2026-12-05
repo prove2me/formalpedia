@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_25.Thm_GlobalTheory_TransportCoef_cob_comp
 -- name    : GlobalTheory.TransportCoef.cob_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:48.74899+00:00
 -- url     : https://prove2.me/theorems/6725ae1b-9b31-54ef-b987-fece62271882

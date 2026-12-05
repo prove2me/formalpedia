@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_05.Thm_GlobalTheory_T_absNorm_under_eq_of_inertiaDeg_one
 -- name    : GlobalTheory.T.absNorm_under_eq_of_inertiaDeg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:24:02.767466+00:00
 -- url     : https://prove2.me/theorems/26050285-f31a-5372-ab69-067dd8c23e98

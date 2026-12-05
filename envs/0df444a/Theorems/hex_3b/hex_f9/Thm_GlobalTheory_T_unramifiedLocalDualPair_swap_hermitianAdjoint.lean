@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f9.Thm_GlobalTheory_T_unramifiedLocalDualPair_swap_hermitianAdjoint
 -- name    : GlobalTheory.T.unramifiedLocalDualPair_swap_hermitianAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:41.27905+00:00
 -- url     : https://prove2.me/theorems/3bf91336-f07e-56c9-85e8-22b748cf9418

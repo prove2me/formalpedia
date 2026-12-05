@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f6.Thm_PositivityTheory_RL_Fock_untw_smul
 -- name    : PositivityTheory.RL.Fock.untw_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:28.795384+00:00
 -- url     : https://prove2.me/theorems/d0f695f3-8667-59d6-9b41-bdc796cd6ded

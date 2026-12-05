@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_LatTransfer_mulLat_mul
 -- name    : GlobalTheory.LatTransfer.mulLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:40.816476+00:00
 -- url     : https://prove2.me/theorems/98f7cbf8-00de-50b6-b567-e0494bfd5c03

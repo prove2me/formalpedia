@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3e.Thm_P2M_GlobalTheory_RepConv_archM_one__76a889a612f5
 -- name    : P2M_GlobalTheory_RepConv_archM_one__76a889a612f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:07.587487+00:00
 -- url     : https://prove2.me/theorems/9f3e6522-a72d-5a2f-9a46-04646ae48003

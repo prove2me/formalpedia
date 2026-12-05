@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_38.Thm_GlobalTheory_TorsOverOpen_pullback_map_pow
 -- name    : GlobalTheory.TorsOverOpen.pullback_map_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:32.744165+00:00
 -- url     : https://prove2.me/theorems/a338c7db-720d-54cf-8401-f675bc00fa5e

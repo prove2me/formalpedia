@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d2.Thm_GlobalTheory_T_concreteProjector_eq_orthogonalProjection
 -- name    : GlobalTheory.T.concreteProjector_eq_orthogonalProjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:34.281226+00:00
 -- url     : https://prove2.me/theorems/b4d26f3e-0c4f-5a07-bcea-c05fcd6146a5

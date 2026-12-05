@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b1.Thm_CrystallineSemistableComparison_HT_mulSub_mulTo
 -- name    : CrystallineSemistableComparison.HT.mulSub_mulTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:46.421179+00:00
 -- url     : https://prove2.me/theorems/22b17fdb-a41d-5071-982f-0ecaf08ebe77

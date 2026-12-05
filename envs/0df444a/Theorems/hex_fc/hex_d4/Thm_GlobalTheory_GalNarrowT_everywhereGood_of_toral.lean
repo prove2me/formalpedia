@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d4.Thm_GlobalTheory_GalNarrowT_everywhereGood_of_toral
 -- name    : GlobalTheory.GalNarrowT.everywhereGood_of_toral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:06:10.323062+00:00
 -- url     : https://prove2.me/theorems/fcd49b49-e2a8-5fda-9278-6dc28c56cb32

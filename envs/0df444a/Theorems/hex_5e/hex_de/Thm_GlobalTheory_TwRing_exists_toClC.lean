@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_de.Thm_GlobalTheory_TwRing_exists_toClC
 -- name    : GlobalTheory.TwRing.exists_toClC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:50.011665+00:00
 -- url     : https://prove2.me/theorems/5ede7338-1563-5dc1-bcd1-04f84a827d8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ab.Thm_P2M_Formalism_FourierDecayAlt_P_LevelPointCoordinates_castM_add__8ea151141307
 -- name    : P2M_Formalism_FourierDecayAlt_P_LevelPointCoordinates_castM_add__8ea151141307
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:08.342527+00:00
 -- url     : https://prove2.me/theorems/26ab979c-9817-582c-bcf1-e6b5f45f497e

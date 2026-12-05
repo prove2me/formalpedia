@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_07.Thm_GlobalTheory_SuppStage_exists_blk_eq
 -- name    : GlobalTheory.SuppStage.exists_blk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:54.981185+00:00
 -- url     : https://prove2.me/theorems/e2070f9f-f3e6-530c-8df7-e071775d7ae7

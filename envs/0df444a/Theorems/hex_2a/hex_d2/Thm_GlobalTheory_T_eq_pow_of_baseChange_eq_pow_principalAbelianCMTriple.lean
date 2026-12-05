@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d2.Thm_GlobalTheory_T_eq_pow_of_baseChange_eq_pow_principalAbelianCMTriple
 -- name    : GlobalTheory.T.eq_pow_of_baseChange_eq_pow_principalAbelianCMTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:27.191242+00:00
 -- url     : https://prove2.me/theorems/2ad233e2-f8d4-51d6-bb56-55c276bd8221

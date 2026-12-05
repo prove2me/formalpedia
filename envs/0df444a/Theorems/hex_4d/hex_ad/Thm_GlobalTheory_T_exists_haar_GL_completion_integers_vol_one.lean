@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ad.Thm_GlobalTheory_T_exists_haar_GL_completion_integers_vol_one
 -- name    : GlobalTheory.T.exists_haar_GL_completion_integers_vol_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:50.07039+00:00
 -- url     : https://prove2.me/theorems/4dadf81f-dc9a-522e-83d7-ce9f4c76e5cf

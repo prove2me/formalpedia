@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6d.Thm_GlobalTheory_T_eq_zero_of_frobenius_periodic_mem_deRhamFil_zero
 -- name    : GlobalTheory.T.eq_zero_of_frobenius_periodic_mem_deRhamFil_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:57.276621+00:00
 -- url     : https://prove2.me/theorems/196d0be9-2d40-58f2-ba7e-7339a21b3b6e

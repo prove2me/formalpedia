@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c3.Thm_GlobalTheory_TwistTors_actD_mul
 -- name    : GlobalTheory.TwistTors.actD_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:25.890087+00:00
 -- url     : https://prove2.me/theorems/b8c36042-037d-5c5f-8b52-d76fd8a8ee47

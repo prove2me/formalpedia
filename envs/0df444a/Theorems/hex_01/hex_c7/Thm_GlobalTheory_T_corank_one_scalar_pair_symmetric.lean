@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c7.Thm_GlobalTheory_T_corank_one_scalar_pair_symmetric
 -- name    : GlobalTheory.T.corank_one_scalar_pair_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:58.936121+00:00
 -- url     : https://prove2.me/theorems/01c78a2e-1ab2-5001-90b9-27d5ce95d670

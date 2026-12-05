@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_67.Thm_GlobalTheory_SphTheta_TorusFirst_dInv_mul_dTor
 -- name    : GlobalTheory.SphTheta.TorusFirst.dInv_mul_dTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:04:22.933839+00:00
 -- url     : https://prove2.me/theorems/6a677de9-0669-5548-ab46-54950fe40bf5

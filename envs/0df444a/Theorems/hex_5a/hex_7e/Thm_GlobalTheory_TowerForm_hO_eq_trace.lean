@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7e.Thm_GlobalTheory_TowerForm_hO_eq_trace
 -- name    : GlobalTheory.TowerForm.hO_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:56.368551+00:00
 -- url     : https://prove2.me/theorems/5a7ebe20-be09-5385-8719-fc5a8fd01c89

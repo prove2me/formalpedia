@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f7.Thm_GlobalTheory_SphTheta_IntTranslate_ordL_congr
 -- name    : GlobalTheory.SphTheta.IntTranslate.ordL_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:42.281075+00:00
 -- url     : https://prove2.me/theorems/21f72161-ecf2-5e00-94c7-a42d4d83d65d

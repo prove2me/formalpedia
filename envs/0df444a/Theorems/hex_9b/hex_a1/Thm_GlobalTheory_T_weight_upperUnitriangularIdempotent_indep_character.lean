@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a1.Thm_GlobalTheory_T_weight_upperUnitriangularIdempotent_indep_character
 -- name    : GlobalTheory.T.weight_upperUnitriangularIdempotent_indep_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:30.515545+00:00
 -- url     : https://prove2.me/theorems/9ba14513-2f4f-51c2-b2af-ece1a648f437

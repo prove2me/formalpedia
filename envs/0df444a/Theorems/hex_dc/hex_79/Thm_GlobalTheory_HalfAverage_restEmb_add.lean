@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_79.Thm_GlobalTheory_HalfAverage_restEmb_add
 -- name    : GlobalTheory.HalfAverage.restEmb_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:24.450572+00:00
 -- url     : https://prove2.me/theorems/dc795514-f3f3-5a7d-96d3-8d19644cca8e

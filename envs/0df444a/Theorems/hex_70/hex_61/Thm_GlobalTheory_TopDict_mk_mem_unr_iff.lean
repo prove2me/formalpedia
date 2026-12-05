@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_61.Thm_GlobalTheory_TopDict_mk_mem_unr_iff
 -- name    : GlobalTheory.TopDict.mk_mem_unr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:08.58831+00:00
 -- url     : https://prove2.me/theorems/7061badc-dc25-55be-b150-8db052841a85

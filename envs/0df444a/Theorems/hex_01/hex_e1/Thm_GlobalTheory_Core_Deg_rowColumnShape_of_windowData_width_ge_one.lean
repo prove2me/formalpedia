@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e1.Thm_GlobalTheory_Core_Deg_rowColumnShape_of_windowData_width_ge_one
 -- name    : GlobalTheory.Core.Deg.rowColumnShape_of_windowData_width_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:24.050148+00:00
 -- url     : https://prove2.me/theorems/01e16daa-15e7-5fe7-8c48-3525006f3a63

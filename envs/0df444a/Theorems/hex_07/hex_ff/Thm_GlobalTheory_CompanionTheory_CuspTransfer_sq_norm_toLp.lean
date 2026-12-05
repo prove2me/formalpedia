@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ff.Thm_GlobalTheory_CompanionTheory_CuspTransfer_sq_norm_toLp
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.sq_norm_toLp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:04:32.200396+00:00
 -- url     : https://prove2.me/theorems/07ff9de6-cb57-5045-a6dd-dad736514535

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c7.Thm_GlobalTheory_GalNarrowT_EverywhereGood_rc_algNorm_eq
 -- name    : GlobalTheory.GalNarrowT.EverywhereGood.rc_algNorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:25.369466+00:00
 -- url     : https://prove2.me/theorems/20c74e1a-dae8-5a85-b011-017c04a9d5f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_17.Thm_GlobalTheory_SstPer_Cob_sum_eq_smul_texp
 -- name    : GlobalTheory.SstPer.Cob.sum_eq_smul_texp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:06.986125+00:00
 -- url     : https://prove2.me/theorems/581766dd-d290-52a5-a2c3-6acd31a59e82

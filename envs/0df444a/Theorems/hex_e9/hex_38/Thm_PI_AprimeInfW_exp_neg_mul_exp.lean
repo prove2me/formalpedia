@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_38.Thm_PI_AprimeInfW_exp_neg_mul_exp
 -- name    : PI.AprimeInfW.exp_neg_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:00.628566+00:00
 -- url     : https://prove2.me/theorems/e9382b82-a031-508a-afeb-142e3d702902

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_18.Thm_GlobalTheory_StepLaw_not_two_primes_mem
 -- name    : GlobalTheory.StepLaw.not_two_primes_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:39.452485+00:00
 -- url     : https://prove2.me/theorems/6b18b4b5-28e8-5794-a63c-a5b9b42ab25e

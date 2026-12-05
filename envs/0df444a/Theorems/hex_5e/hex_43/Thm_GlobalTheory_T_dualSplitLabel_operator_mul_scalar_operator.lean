@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_43.Thm_GlobalTheory_T_dualSplitLabel_operator_mul_scalar_operator
 -- name    : GlobalTheory.T.dualSplitLabel_operator_mul_scalar_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:32.300167+00:00
 -- url     : https://prove2.me/theorems/5e437946-a801-53c5-8ef8-13b11b3e4c26

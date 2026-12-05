@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_96.Thm_GlobalTheory_T_exists_uniformisation_with_component_at_every_embedding
 -- name    : GlobalTheory.T.exists_uniformisation_with_component_at_every_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:12.909011+00:00
 -- url     : https://prove2.me/theorems/23967905-a5dd-51c9-8ff3-9650a77d7f89

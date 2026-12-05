@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_43.Thm_GlobalTheory_T_normalizedPointHeightLattice_smul
 -- name    : GlobalTheory.T.normalizedPointHeightLattice_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:50.342401+00:00
 -- url     : https://prove2.me/theorems/64435738-74e2-5ca9-9d23-69eef32013ef

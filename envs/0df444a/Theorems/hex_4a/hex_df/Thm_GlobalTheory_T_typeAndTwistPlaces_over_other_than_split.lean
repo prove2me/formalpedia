@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_df.Thm_GlobalTheory_T_typeAndTwistPlaces_over_other_than_split
 -- name    : GlobalTheory.T.typeAndTwistPlaces_over_other_than_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:06.79652+00:00
 -- url     : https://prove2.me/theorems/4adfad74-3c57-5c93-94ca-b9e16a47eb13

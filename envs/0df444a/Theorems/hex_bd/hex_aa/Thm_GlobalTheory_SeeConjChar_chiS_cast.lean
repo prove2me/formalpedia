@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_aa.Thm_GlobalTheory_SeeConjChar_chiS_cast
 -- name    : GlobalTheory.SeeConjChar.chiS_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:09.150909+00:00
 -- url     : https://prove2.me/theorems/bdaa1d11-ea7e-5fa7-9d23-05903254687f

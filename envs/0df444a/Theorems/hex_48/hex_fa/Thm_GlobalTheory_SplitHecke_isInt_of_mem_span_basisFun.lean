@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_fa.Thm_GlobalTheory_SplitHecke_isInt_of_mem_span_basisFun
 -- name    : GlobalTheory.SplitHecke.isInt_of_mem_span_basisFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:56.060254+00:00
 -- url     : https://prove2.me/theorems/48fae73f-a593-5810-979b-a77fd61d5ebf

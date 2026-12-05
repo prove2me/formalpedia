@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_39.Thm_GlobalTheory_TransT_one_nmem
 -- name    : GlobalTheory.TransT.one_nmem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:51.837985+00:00
 -- url     : https://prove2.me/theorems/8639b002-0689-5f63-8bb0-0905492cd963

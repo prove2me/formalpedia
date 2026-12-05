@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1b.Thm_GlobalTheory_RegSch_Inhab_cT_smul_sub
 -- name    : GlobalTheory.RegSch.Inhab.cT_smul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:58:55.610535+00:00
 -- url     : https://prove2.me/theorems/d61b626d-4b48-5df8-9377-89765bce0c5b

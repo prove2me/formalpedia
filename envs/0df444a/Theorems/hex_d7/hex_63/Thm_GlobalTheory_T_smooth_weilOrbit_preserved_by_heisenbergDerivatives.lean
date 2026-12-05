@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_63.Thm_GlobalTheory_T_smooth_weilOrbit_preserved_by_heisenbergDerivatives
 -- name    : GlobalTheory.T.smooth_weilOrbit_preserved_by_heisenbergDerivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:22.058712+00:00
 -- url     : https://prove2.me/theorems/d7636460-7396-5ebe-8c8e-a7d5b659b7b3

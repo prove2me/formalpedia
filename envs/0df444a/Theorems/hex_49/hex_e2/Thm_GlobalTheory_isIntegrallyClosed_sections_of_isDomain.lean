@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e2.Thm_GlobalTheory_isIntegrallyClosed_sections_of_isDomain
 -- name    : GlobalTheory.isIntegrallyClosed_sections_of_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:12.56262+00:00
 -- url     : https://prove2.me/theorems/49e2b7a7-8990-514f-bf9c-2de4eaddbe1b

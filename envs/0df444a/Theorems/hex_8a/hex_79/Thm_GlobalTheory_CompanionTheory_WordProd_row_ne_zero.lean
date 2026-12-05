@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_79.Thm_GlobalTheory_CompanionTheory_WordProd_row_ne_zero
 -- name    : GlobalTheory.CompanionTheory.WordProd.row_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:08:06.703005+00:00
 -- url     : https://prove2.me/theorems/8a793afc-7d26-5f3f-a017-d66618aaf83c

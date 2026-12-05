@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_53.Thm_GlobalTheory_MetricTest_exists_isMetric
 -- name    : GlobalTheory.MetricTest.exists_isMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:07:52.934896+00:00
 -- url     : https://prove2.me/theorems/c553d27d-dbe1-501e-ba16-48fecbba584a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bb.Thm_GlobalTheory_TowerForm_adj_mul
 -- name    : GlobalTheory.TowerForm.adj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:08:57.182836+00:00
 -- url     : https://prove2.me/theorems/aabb9cd7-a820-59cd-b7c6-33827eb900fd

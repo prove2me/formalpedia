@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fd.Thm_GlobalTheory_T_fundamental_domain_split_centre_product
 -- name    : GlobalTheory.T.fundamental_domain_split_centre_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:13.77193+00:00
 -- url     : https://prove2.me/theorems/4ffdc6dd-51a7-5394-9b37-fc61e42de33a

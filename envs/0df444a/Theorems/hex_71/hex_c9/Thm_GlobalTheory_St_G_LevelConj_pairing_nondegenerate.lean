@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c9.Thm_GlobalTheory_St_G_LevelConj_pairing_nondegenerate
 -- name    : GlobalTheory.St.G.LevelConj.pairing_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:55.754488+00:00
 -- url     : https://prove2.me/theorems/71c939ed-1414-509e-b679-335801cb5d2b

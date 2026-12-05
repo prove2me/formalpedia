@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_89.Thm_GlobalTheory_CompanionTheory_GE_PSupp_isClosed_badSet
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.isClosed_badSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:02:07.132577+00:00
 -- url     : https://prove2.me/theorems/b58975c8-b668-5a68-984c-d1fb2bf69789

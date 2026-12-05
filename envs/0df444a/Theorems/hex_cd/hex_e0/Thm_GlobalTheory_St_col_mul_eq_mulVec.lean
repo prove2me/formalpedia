@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e0.Thm_GlobalTheory_St_col_mul_eq_mulVec
 -- name    : GlobalTheory.St.col_mul_eq_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:09.923799+00:00
 -- url     : https://prove2.me/theorems/cde08d5c-e48d-5c71-9192-a91cf7c78ca9

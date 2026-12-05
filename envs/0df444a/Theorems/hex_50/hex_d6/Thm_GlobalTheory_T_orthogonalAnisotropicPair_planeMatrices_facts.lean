@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d6.Thm_GlobalTheory_T_orthogonalAnisotropicPair_planeMatrices_facts
 -- name    : GlobalTheory.T.orthogonalAnisotropicPair_planeMatrices_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:06.84976+00:00
 -- url     : https://prove2.me/theorems/50d69734-aadc-5a34-b6fb-39b6e1943d5f

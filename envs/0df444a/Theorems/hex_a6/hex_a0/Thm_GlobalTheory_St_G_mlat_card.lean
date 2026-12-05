@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a0.Thm_GlobalTheory_St_G_mlat_card
 -- name    : GlobalTheory.St.G.mlat_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:59.096122+00:00
 -- url     : https://prove2.me/theorems/a6a04eb4-9eb5-594d-8ae5-45fabe19f103

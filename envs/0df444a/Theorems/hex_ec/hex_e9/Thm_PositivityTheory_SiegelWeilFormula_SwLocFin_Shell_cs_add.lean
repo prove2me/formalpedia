@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e9.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_cs_add
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.cs_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:37.645405+00:00
 -- url     : https://prove2.me/theorems/ece983c4-12dc-5561-b93d-6188ea1d60a3

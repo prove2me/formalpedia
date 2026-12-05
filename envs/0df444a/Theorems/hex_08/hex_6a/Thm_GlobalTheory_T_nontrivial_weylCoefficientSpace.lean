@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6a.Thm_GlobalTheory_T_nontrivial_weylCoefficientSpace
 -- name    : GlobalTheory.T.nontrivial_weylCoefficientSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:07.590555+00:00
 -- url     : https://prove2.me/theorems/086aafee-814d-5884-9433-b0709df67ba3

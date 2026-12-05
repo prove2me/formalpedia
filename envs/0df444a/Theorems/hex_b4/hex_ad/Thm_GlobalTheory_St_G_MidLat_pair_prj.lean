@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ad.Thm_GlobalTheory_St_G_MidLat_pair_prj
 -- name    : GlobalTheory.St.G.MidLat.pair_prj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:50.858029+00:00
 -- url     : https://prove2.me/theorems/b4add938-66ef-5c13-a731-00610836d54b

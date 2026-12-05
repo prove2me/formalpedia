@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ce.Thm_GlobalTheory_SWQ_PoissonSum_countable_F
 -- name    : GlobalTheory.SWQ.PoissonSum.countable_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:13:35.18101+00:00
 -- url     : https://prove2.me/theorems/f7ce9ef7-67af-54a2-9bcc-40a907d6706a

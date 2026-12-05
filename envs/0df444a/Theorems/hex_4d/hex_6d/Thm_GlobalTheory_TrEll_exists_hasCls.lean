@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6d.Thm_GlobalTheory_TrEll_exists_hasCls
 -- name    : GlobalTheory.TrEll.exists_hasCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:09.84062+00:00
 -- url     : https://prove2.me/theorems/4d6df5a3-722e-5c02-ba41-727ef83c45f3

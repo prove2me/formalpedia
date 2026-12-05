@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_30.Thm_P2M_GlobalTheory_TrUnitLat_hform_mulVec__cdb76b6f7cc3
 -- name    : P2M_GlobalTheory_TrUnitLat_hform_mulVec__cdb76b6f7cc3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:04.192069+00:00
 -- url     : https://prove2.me/theorems/15302647-c81b-5d43-b588-1da782fbbb86

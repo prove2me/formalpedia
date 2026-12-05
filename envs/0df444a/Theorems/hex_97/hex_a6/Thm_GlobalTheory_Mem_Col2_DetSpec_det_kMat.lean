@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a6.Thm_GlobalTheory_Mem_Col2_DetSpec_det_kMat
 -- name    : GlobalTheory.Mem.Col2.DetSpec.det_kMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:21.576837+00:00
 -- url     : https://prove2.me/theorems/97a656f5-7cdb-5444-9539-75df9d3e5461

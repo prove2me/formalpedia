@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_53.Thm_GlobalTheory_SpanInhab_exists_prime_jacobi_neg
 -- name    : GlobalTheory.SpanInhab.exists_prime_jacobi_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:29.449549+00:00
 -- url     : https://prove2.me/theorems/96539853-3d08-5d0a-a068-df577b9be83a

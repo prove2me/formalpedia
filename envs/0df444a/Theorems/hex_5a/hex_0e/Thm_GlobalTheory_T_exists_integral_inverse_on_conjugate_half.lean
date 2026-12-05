@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0e.Thm_GlobalTheory_T_exists_integral_inverse_on_conjugate_half
 -- name    : GlobalTheory.T.exists_integral_inverse_on_conjugate_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:30:27.026586+00:00
 -- url     : https://prove2.me/theorems/5a0e6afd-a569-5aac-be53-3f5d80b1d53d

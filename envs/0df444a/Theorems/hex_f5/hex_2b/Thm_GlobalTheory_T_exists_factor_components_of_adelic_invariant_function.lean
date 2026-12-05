@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2b.Thm_GlobalTheory_T_exists_factor_components_of_adelic_invariant_function
 -- name    : GlobalTheory.T.exists_factor_components_of_adelic_invariant_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:49.111484+00:00
 -- url     : https://prove2.me/theorems/f52bb943-6e03-5681-9187-b96b45639c75

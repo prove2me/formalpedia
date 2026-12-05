@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_47.Thm_GlobalTheory_T_semiabelian_torus_lie_sub
 -- name    : GlobalTheory.T.semiabelian_torus_lie_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:30.697645+00:00
 -- url     : https://prove2.me/theorems/78471db7-ee7e-5ade-ad1f-68482373c499

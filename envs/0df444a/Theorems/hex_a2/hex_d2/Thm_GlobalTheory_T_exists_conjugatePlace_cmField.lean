@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d2.Thm_GlobalTheory_T_exists_conjugatePlace_cmField
 -- name    : GlobalTheory.T.exists_conjugatePlace_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:33.415753+00:00
 -- url     : https://prove2.me/theorems/a2d27a49-3bdc-5375-8a62-746186a4ce4c

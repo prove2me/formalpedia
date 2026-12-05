@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_60.Thm_GlobalTheory_T_existsObjects_of_admissibleTwistDatum
 -- name    : GlobalTheory.T.existsObjects_of_admissibleTwistDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:58.090424+00:00
 -- url     : https://prove2.me/theorems/f7607a3c-da5a-5b43-a5e8-2d0168366c63

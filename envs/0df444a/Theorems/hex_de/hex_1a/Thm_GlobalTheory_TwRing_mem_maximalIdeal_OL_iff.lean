@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1a.Thm_GlobalTheory_TwRing_mem_maximalIdeal_OL_iff
 -- name    : GlobalTheory.TwRing.mem_maximalIdeal_OL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:05.776495+00:00
 -- url     : https://prove2.me/theorems/de1a3136-0b47-5c52-9013-dc7133ab1d38

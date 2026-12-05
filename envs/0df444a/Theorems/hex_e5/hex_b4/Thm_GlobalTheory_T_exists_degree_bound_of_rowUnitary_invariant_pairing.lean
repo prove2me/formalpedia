@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b4.Thm_GlobalTheory_T_exists_degree_bound_of_rowUnitary_invariant_pairing
 -- name    : GlobalTheory.T.exists_degree_bound_of_rowUnitary_invariant_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:42.954693+00:00
 -- url     : https://prove2.me/theorems/e5b4456f-8307-5828-916f-9c6bb09e21ba

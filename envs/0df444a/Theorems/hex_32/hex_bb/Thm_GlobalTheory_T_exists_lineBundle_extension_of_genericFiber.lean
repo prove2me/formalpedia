@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bb.Thm_GlobalTheory_T_exists_lineBundle_extension_of_genericFiber
 -- name    : GlobalTheory.T.exists_lineBundle_extension_of_genericFiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:23:41.024747+00:00
 -- url     : https://prove2.me/theorems/32bb5bc6-fa3a-56a4-9756-c11b016fc8f8

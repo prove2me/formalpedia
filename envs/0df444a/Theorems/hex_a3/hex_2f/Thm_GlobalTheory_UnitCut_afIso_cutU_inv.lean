@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2f.Thm_GlobalTheory_UnitCut_afIso_cutU_inv
 -- name    : GlobalTheory.UnitCut.afIso_cutU_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:41.35617+00:00
 -- url     : https://prove2.me/theorems/a32fe746-38a8-596e-bd72-3442b21ab41c

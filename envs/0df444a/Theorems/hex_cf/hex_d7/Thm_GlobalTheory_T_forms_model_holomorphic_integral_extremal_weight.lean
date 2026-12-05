@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d7.Thm_GlobalTheory_T_forms_model_holomorphic_integral_extremal_weight
 -- name    : GlobalTheory.T.forms_model_holomorphic_integral_extremal_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:12.188145+00:00
 -- url     : https://prove2.me/theorems/cfd7c6a0-6cde-5212-953f-16815006bbeb

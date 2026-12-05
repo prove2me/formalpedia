@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b6.Thm_GlobalTheory_Whittaker_twKer_eq_twKer_twist
 -- name    : GlobalTheory.Whittaker.twKer_eq_twKer_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:26.988616+00:00
 -- url     : https://prove2.me/theorems/01b6281b-3a6f-5e8d-a5ae-4a2c4adb909a

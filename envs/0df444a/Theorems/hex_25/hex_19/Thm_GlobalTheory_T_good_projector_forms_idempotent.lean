@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_19.Thm_GlobalTheory_T_good_projector_forms_idempotent
 -- name    : GlobalTheory.T.good_projector_forms_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:31.855894+00:00
 -- url     : https://prove2.me/theorems/25198d5b-e3a8-57be-9115-5c6bd62679d4

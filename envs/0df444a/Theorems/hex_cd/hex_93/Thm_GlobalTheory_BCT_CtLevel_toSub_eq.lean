@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_93.Thm_GlobalTheory_BCT_CtLevel_toSub_eq
 -- name    : GlobalTheory.BCT.CtLevel.toSub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:07.919834+00:00
 -- url     : https://prove2.me/theorems/cd930a6a-c7aa-5a12-ac67-456dd484f2ba

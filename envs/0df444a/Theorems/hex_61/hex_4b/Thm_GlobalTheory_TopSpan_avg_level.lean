@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4b.Thm_GlobalTheory_TopSpan_avg_level
 -- name    : GlobalTheory.TopSpan.avg_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:31.1103+00:00
 -- url     : https://prove2.me/theorems/614b8862-63ad-51e2-83d2-47ecdb0dadb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_05.Thm_GlobalTheory_T_exists_ramified_eigen_lifts_of_chart_directions
 -- name    : GlobalTheory.T.exists_ramified_eigen_lifts_of_chart_directions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:55.943574+00:00
 -- url     : https://prove2.me/theorems/66054676-8a9f-507c-afe0-cbba9bccbd7c

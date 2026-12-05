@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2e.Thm_GlobalTheory_TwistFactorCompare_archM_mul
 -- name    : GlobalTheory.TwistFactorCompare.archM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:12.080486+00:00
 -- url     : https://prove2.me/theorems/212ed398-296f-5689-a792-7c6e8a50e7d3

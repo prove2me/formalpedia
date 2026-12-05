@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ed.Thm_GlobalTheory_SepReal_LieWords_rk_le
 -- name    : GlobalTheory.SepReal.LieWords.rk_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:24.976203+00:00
 -- url     : https://prove2.me/theorems/20ed3b37-cfef-5752-aad0-fafce007839f

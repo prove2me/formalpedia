@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_da.Thm_GlobalTheory_T_ideleFrameAdjointMatrix_half_idempotent_smul
 -- name    : GlobalTheory.T.ideleFrameAdjointMatrix_half_idempotent_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:19.119978+00:00
 -- url     : https://prove2.me/theorems/40da03fa-159d-5e21-93f7-a2638b95572e

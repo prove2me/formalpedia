@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4f.Thm_GlobalTheory_TrueTheta_det_mem
 -- name    : GlobalTheory.TrueTheta.det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:13.463503+00:00
 -- url     : https://prove2.me/theorems/064f206f-2a84-5ac9-9337-6043db5436dc

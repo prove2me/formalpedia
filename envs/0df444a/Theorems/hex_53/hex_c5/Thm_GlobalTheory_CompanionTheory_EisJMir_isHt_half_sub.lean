@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c5.Thm_GlobalTheory_CompanionTheory_EisJMir_isHt_half_sub
 -- name    : GlobalTheory.CompanionTheory.EisJMir.isHt_half_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:16.113346+00:00
 -- url     : https://prove2.me/theorems/53c50ce0-fa41-5c2b-86a3-e02dd0168149

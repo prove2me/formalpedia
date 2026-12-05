@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_74.Thm_GlobalTheory_EisCont_indLaw_inv
 -- name    : GlobalTheory.EisCont.indLaw_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:23:44.42729+00:00
 -- url     : https://prove2.me/theorems/c3744682-3a5c-5e2e-9297-055a34e97891

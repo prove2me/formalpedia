@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2a.Thm_GlobalTheory_UT_ThetaAverage_sumV_finset_sum
 -- name    : GlobalTheory.UT.ThetaAverage.sumV_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:34.502652+00:00
 -- url     : https://prove2.me/theorems/dd2a6126-a153-5c4b-8206-84ac70a0f8bb

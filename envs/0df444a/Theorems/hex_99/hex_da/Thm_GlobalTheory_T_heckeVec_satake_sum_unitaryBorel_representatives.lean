@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_GlobalTheory_T_heckeVec_satake_sum_unitaryBorel_representatives
 -- name    : GlobalTheory.T.heckeVec_satake_sum_unitaryBorel_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:12.089956+00:00
 -- url     : https://prove2.me/theorems/99da06ab-bd95-5510-89ac-76c3b4c83213

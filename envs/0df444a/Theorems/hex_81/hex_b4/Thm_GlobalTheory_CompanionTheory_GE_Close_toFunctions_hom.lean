@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b4.Thm_GlobalTheory_CompanionTheory_GE_Close_toFunctions_hom
 -- name    : GlobalTheory.CompanionTheory.GE.Close.toFunctions_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:57:50.364056+00:00
 -- url     : https://prove2.me/theorems/81b48a67-dc19-55f1-bbbd-7e0d993c48b7

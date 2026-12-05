@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7d.Thm_GlobalTheory_T_fockPolynomialVectors_injective_nonzero_vacuum
 -- name    : GlobalTheory.T.fockPolynomialVectors_injective_nonzero_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:13.472682+00:00
 -- url     : https://prove2.me/theorems/337d3938-bbbd-5155-9c53-430ee6732b06

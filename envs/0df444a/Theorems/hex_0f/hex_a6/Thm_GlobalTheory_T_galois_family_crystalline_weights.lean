@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a6.Thm_GlobalTheory_T_galois_family_crystalline_weights
 -- name    : GlobalTheory.T.galois_family_crystalline_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:47.188891+00:00
 -- url     : https://prove2.me/theorems/0fa69a73-1c02-56ff-8c6b-bcc1dc7331c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0c.Thm_P2M_GlobalTheory_IwConst_volU_pos__675a209d53cb
 -- name    : P2M_GlobalTheory_IwConst_volU_pos__675a209d53cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:48.882327+00:00
 -- url     : https://prove2.me/theorems/e30c42da-a549-5ecb-a8ef-40bd91713410

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_03.Thm_PositivityTheory_Rg_BcB_G8_lefschetz_pair_holds
 -- name    : PositivityTheory.Rg.BcB.G8.lefschetz_pair_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:12:48.740486+00:00
 -- url     : https://prove2.me/theorems/4103f2d4-8f07-5791-8a2a-ca17aa8b518b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_GlobalTheory_PMon_Gauss_RatioProp_rho_pos
 -- name    : GlobalTheory.PMon.Gauss.RatioProp.rho_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:19.488716+00:00
 -- url     : https://prove2.me/theorems/038ade64-94e8-5dab-a0e3-373029cdc2d8

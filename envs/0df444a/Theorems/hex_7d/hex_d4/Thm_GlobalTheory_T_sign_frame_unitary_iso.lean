@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d4.Thm_GlobalTheory_T_sign_frame_unitary_iso
 -- name    : GlobalTheory.T.sign_frame_unitary_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:25.878094+00:00
 -- url     : https://prove2.me/theorems/7dd42c47-fcd5-5e0b-af1c-8f678af55440

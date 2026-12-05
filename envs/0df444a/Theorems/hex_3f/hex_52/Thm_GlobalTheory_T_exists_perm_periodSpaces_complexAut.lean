@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_52.Thm_GlobalTheory_T_exists_perm_periodSpaces_complexAut
 -- name    : GlobalTheory.T.exists_perm_periodSpaces_complexAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:51.319262+00:00
 -- url     : https://prove2.me/theorems/3f522719-ba81-59a2-97d8-71b90e236912

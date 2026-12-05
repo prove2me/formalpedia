@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_39.Thm_GlobalTheory_T_orbital_term_point_sum
 -- name    : GlobalTheory.T.orbital_term_point_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:01.64551+00:00
 -- url     : https://prove2.me/theorems/bf395621-fd8f-58d3-a1d4-564678b58b8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_13.Thm_GlobalTheory_T_central_hecke_element_exists
 -- name    : GlobalTheory.T.central_hecke_element_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:35.027206+00:00
 -- url     : https://prove2.me/theorems/6e136ea2-6de8-531b-931a-d1f97e51790a

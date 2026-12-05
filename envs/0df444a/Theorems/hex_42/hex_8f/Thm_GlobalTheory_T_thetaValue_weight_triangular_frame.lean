@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8f.Thm_GlobalTheory_T_thetaValue_weight_triangular_frame
 -- name    : GlobalTheory.T.thetaValue_weight_triangular_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:11.468359+00:00
 -- url     : https://prove2.me/theorems/428f3f01-cfc1-5886-895d-59d9645d910d

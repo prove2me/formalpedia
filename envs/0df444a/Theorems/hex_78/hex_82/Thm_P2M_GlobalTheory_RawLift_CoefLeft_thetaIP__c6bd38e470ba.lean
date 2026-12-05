@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_82.Thm_P2M_GlobalTheory_RawLift_CoefLeft_thetaIP__c6bd38e470ba
 -- name    : P2M_GlobalTheory_RawLift_CoefLeft_thetaIP__c6bd38e470ba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:46.0898+00:00
 -- url     : https://prove2.me/theorems/7882b529-626b-5ca5-a523-a6e8a2a6b3ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_01.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_LatF_lattice_map_preserves_base
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.LatF.lattice_map_preserves_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:33.659857+00:00
 -- url     : https://prove2.me/theorems/480124f0-caf2-5900-8bec-147453f5a1cb

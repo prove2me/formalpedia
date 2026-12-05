@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_80.Thm_P2M_GlobalTheory_DblFill_at_toCols__a07caccc40a3
 -- name    : P2M_GlobalTheory_DblFill_at_toCols__a07caccc40a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:17:19.226756+00:00
 -- url     : https://prove2.me/theorems/d780bb18-24ff-5153-aead-1382b26e26ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_12.Thm_GlobalTheory_SnFam_CvScal_fd_Xsp
 -- name    : GlobalTheory.SnFam.CvScal.fd_Xsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:22.69662+00:00
 -- url     : https://prove2.me/theorems/2912c86f-0eca-51ec-aa3b-1a08f6bd6c97

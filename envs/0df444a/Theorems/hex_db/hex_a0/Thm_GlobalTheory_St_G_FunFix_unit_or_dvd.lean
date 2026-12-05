@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a0.Thm_GlobalTheory_St_G_FunFix_unit_or_dvd
 -- name    : GlobalTheory.St.G.FunFix.unit_or_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:02.61117+00:00
 -- url     : https://prove2.me/theorems/dba0af73-cf69-5132-99d0-7f0e447f2480

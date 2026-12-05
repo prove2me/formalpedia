@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9b.Thm_GlobalTheory_TypeAsm_GramPf_rv_add
 -- name    : GlobalTheory.TypeAsm.GramPf.rv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:41.875047+00:00
 -- url     : https://prove2.me/theorems/069bae2d-d28a-5349-bebd-6d3e6745e830

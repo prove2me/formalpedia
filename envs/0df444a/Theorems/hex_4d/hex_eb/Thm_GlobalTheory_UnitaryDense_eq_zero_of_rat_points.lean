@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_eb.Thm_GlobalTheory_UnitaryDense_eq_zero_of_rat_points
 -- name    : GlobalTheory.UnitaryDense.eq_zero_of_rat_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:49.946754+00:00
 -- url     : https://prove2.me/theorems/4deb3b73-5b70-571e-bff7-7e8c2e398f4e

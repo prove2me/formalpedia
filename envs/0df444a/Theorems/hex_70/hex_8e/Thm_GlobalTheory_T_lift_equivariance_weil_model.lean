@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8e.Thm_GlobalTheory_T_lift_equivariance_weil_model
 -- name    : GlobalTheory.T.lift_equivariance_weil_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:24.322741+00:00
 -- url     : https://prove2.me/theorems/708e6f54-15f8-59b0-a901-96177b047287

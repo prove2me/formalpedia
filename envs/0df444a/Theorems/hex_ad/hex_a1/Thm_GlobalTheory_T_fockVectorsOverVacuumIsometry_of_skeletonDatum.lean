@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a1.Thm_GlobalTheory_T_fockVectorsOverVacuumIsometry_of_skeletonDatum
 -- name    : GlobalTheory.T.fockVectorsOverVacuumIsometry_of_skeletonDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:55:42.763748+00:00
 -- url     : https://prove2.me/theorems/ada1eb81-d330-53ea-b001-2d7d847282e1

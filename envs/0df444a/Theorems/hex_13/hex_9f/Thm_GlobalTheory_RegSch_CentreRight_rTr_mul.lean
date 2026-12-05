@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9f.Thm_GlobalTheory_RegSch_CentreRight_rTr_mul
 -- name    : GlobalTheory.RegSch.CentreRight.rTr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:04:11.144715+00:00
 -- url     : https://prove2.me/theorems/139fd52a-6155-5cf8-95c5-bb2512eb1cf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_95.Thm_GlobalTheory_T_tameParahoricRep_splits_as_product
 -- name    : GlobalTheory.T.tameParahoricRep_splits_as_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:35:56.708323+00:00
 -- url     : https://prove2.me/theorems/de95e2b8-fd28-5bdd-a12d-dc588b229445

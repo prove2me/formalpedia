@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_eb.Thm_GlobalTheory_T_smooth_gram_schmidt_indefinite_hermitian_frames
 -- name    : GlobalTheory.T.smooth_gram_schmidt_indefinite_hermitian_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:16.862919+00:00
 -- url     : https://prove2.me/theorems/b0ebcb49-1daf-5226-9f90-e994d273caa6

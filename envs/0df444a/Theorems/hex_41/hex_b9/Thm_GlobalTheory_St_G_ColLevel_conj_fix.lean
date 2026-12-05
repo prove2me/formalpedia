@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b9.Thm_GlobalTheory_St_G_ColLevel_conj_fix
 -- name    : GlobalTheory.St.G.ColLevel.conj_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:28.743495+00:00
 -- url     : https://prove2.me/theorems/41b918a7-3b03-530d-9d8b-4d5595678914

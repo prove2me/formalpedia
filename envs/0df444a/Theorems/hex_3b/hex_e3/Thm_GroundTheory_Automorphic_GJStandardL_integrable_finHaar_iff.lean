@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e3.Thm_GroundTheory_Automorphic_GJStandardL_integrable_finHaar_iff
 -- name    : GroundTheory.Automorphic.GJStandardL.integrable_finHaar_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:58:10.415648+00:00
 -- url     : https://prove2.me/theorems/3be34ed6-833a-56c6-866f-2e9a03f28ec7

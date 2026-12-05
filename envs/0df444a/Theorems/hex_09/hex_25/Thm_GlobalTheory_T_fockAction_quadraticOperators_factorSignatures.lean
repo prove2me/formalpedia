@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_25.Thm_GlobalTheory_T_fockAction_quadraticOperators_factorSignatures
 -- name    : GlobalTheory.T.fockAction_quadraticOperators_factorSignatures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:27.89219+00:00
 -- url     : https://prove2.me/theorems/09254aab-aadc-59d5-845f-800f34ab1037

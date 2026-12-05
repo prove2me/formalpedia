@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_32.Thm_GlobalTheory_T_integral_fundamentalDomain_eq_iterated_decomp
 -- name    : GlobalTheory.T.integral_fundamentalDomain_eq_iterated_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:12.716783+00:00
 -- url     : https://prove2.me/theorems/0732cbe7-77a3-5cf2-848a-7b5e8eb2a4b5

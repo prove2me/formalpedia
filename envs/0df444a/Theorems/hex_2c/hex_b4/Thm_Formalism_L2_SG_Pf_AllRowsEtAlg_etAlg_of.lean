@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b4.Thm_Formalism_L2_SG_Pf_AllRowsEtAlg_etAlg_of
 -- name    : Formalism.L2.SG.Pf.AllRowsEtAlg.etAlg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:05:22.86059+00:00
 -- url     : https://prove2.me/theorems/2cb497a6-7492-5f84-ae39-6510753bd982

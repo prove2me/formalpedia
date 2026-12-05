@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6d.Thm_GlobalTheory_TopDensityBound_Ew_eq
 -- name    : GlobalTheory.TopDensityBound.Ew_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:36.308035+00:00
 -- url     : https://prove2.me/theorems/f96d4efd-22cc-5010-9dd8-dc0d28644ccc

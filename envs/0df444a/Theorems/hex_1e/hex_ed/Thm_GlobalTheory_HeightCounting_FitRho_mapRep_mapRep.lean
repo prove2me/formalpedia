@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ed.Thm_GlobalTheory_HeightCounting_FitRho_mapRep_mapRep
 -- name    : GlobalTheory.HeightCounting.FitRho.mapRep_mapRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:58.061144+00:00
 -- url     : https://prove2.me/theorems/1eed5721-60ad-5fc4-8683-a89827484c93

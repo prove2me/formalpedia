@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_21.Thm_P2M_GlobalTheory_Hk3_GramConv_hform_add_left__04e71a202eb0
 -- name    : P2M_GlobalTheory_Hk3_GramConv_hform_add_left__04e71a202eb0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:07.049765+00:00
 -- url     : https://prove2.me/theorems/1a21bf0c-998b-54c8-9aa8-440e3b7d5779

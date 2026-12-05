@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8c.Thm_GlobalTheory_T_nonempty_open_ideal_not_nilpotent
 -- name    : GlobalTheory.T.nonempty_open_ideal_not_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:14:13.348471+00:00
 -- url     : https://prove2.me/theorems/578c8fcb-b405-564b-a820-49fa9a1ff0a7

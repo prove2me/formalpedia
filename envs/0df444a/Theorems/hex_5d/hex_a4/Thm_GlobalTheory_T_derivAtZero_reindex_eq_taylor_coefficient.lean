@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a4.Thm_GlobalTheory_T_derivAtZero_reindex_eq_taylor_coefficient
 -- name    : GlobalTheory.T.derivAtZero_reindex_eq_taylor_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:49.34312+00:00
 -- url     : https://prove2.me/theorems/5da407c5-545e-5300-874d-0826bc96b287

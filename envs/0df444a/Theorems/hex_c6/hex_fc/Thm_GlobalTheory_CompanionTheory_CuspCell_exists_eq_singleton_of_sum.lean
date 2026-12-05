@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fc.Thm_GlobalTheory_CompanionTheory_CuspCell_exists_eq_singleton_of_sum
 -- name    : GlobalTheory.CompanionTheory.CuspCell.exists_eq_singleton_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:33.29937+00:00
 -- url     : https://prove2.me/theorems/c6fc4b1d-88d6-57d5-a8ac-228bb14d1d50

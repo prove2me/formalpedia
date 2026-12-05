@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_72.Thm_GlobalTheory_AcrisDisc_norm_lpow_mul
 -- name    : GlobalTheory.AcrisDisc.norm_lpow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:45:45.134897+00:00
 -- url     : https://prove2.me/theorems/96724379-c222-5044-a53f-c4cd6c8d7688

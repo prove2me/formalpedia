@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0c.Thm_GlobalTheory_WeightRealExt_polyMat_congr
 -- name    : GlobalTheory.WeightRealExt.polyMat_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:56.100912+00:00
 -- url     : https://prove2.me/theorems/b80c4ecb-b407-5e73-af5c-2e3aac795605

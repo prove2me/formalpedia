@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ce.Thm_GlobalTheory_T_capelliProduct_levelZeroPairing_norm_le
 -- name    : GlobalTheory.T.capelliProduct_levelZeroPairing_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:26:05.025696+00:00
 -- url     : https://prove2.me/theorems/08ce53fd-a4c6-5b4f-bf93-18f1f58c01f9

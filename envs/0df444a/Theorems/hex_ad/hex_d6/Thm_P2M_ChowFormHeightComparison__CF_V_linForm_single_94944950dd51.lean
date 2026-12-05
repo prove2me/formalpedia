@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d6.Thm_P2M_ChowFormHeightComparison__CF_V_linForm_single_94944950dd51
 -- name    : P2M_ChowFormHeightComparison__CF_V_linForm_single_94944950dd51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:12:12.470088+00:00
 -- url     : https://prove2.me/theorems/add68ac6-c5fd-52d6-b807-3a06336b4c25

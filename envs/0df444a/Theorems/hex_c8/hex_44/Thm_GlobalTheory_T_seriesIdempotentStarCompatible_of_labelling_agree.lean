@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_44.Thm_GlobalTheory_T_seriesIdempotentStarCompatible_of_labelling_agree
 -- name    : GlobalTheory.T.seriesIdempotentStarCompatible_of_labelling_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:03.703261+00:00
 -- url     : https://prove2.me/theorems/c84485b5-7c71-53a0-87cd-28b5532ef1e7

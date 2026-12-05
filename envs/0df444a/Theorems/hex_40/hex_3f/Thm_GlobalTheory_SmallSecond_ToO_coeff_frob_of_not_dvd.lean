@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3f.Thm_GlobalTheory_SmallSecond_ToO_coeff_frob_of_not_dvd
 -- name    : GlobalTheory.SmallSecond.ToO.coeff_frob_of_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:10.570949+00:00
 -- url     : https://prove2.me/theorems/403fa6a8-eba4-5560-a983-8953ab4c4908

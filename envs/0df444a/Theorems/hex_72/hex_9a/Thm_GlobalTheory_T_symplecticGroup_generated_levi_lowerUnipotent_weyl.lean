@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9a.Thm_GlobalTheory_T_symplecticGroup_generated_levi_lowerUnipotent_weyl
 -- name    : GlobalTheory.T.symplecticGroup_generated_levi_lowerUnipotent_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:02:56.862561+00:00
 -- url     : https://prove2.me/theorems/729a6975-257e-57a9-a1bd-46a50b937553

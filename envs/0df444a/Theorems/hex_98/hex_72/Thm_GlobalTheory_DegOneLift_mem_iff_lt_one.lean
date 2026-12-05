@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_72.Thm_GlobalTheory_DegOneLift_mem_iff_lt_one
 -- name    : GlobalTheory.DegOneLift.mem_iff_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:42.853092+00:00
 -- url     : https://prove2.me/theorems/9872d68a-45ff-58da-a1c2-663b8cb78e69

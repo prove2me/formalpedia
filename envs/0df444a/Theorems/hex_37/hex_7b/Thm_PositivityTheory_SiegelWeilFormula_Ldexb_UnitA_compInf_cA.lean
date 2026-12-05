@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_7b.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_UnitA_compInf_cA
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.UnitA.compInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:12.828662+00:00
 -- url     : https://prove2.me/theorems/377b311e-0e7b-50b8-a1de-2322292c4988

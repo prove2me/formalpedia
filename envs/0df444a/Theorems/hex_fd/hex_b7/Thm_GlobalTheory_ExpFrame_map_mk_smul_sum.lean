@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b7.Thm_GlobalTheory_ExpFrame_map_mk_smul_sum
 -- name    : GlobalTheory.ExpFrame.map_mk_smul_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:20.699089+00:00
 -- url     : https://prove2.me/theorems/fdb7aead-5fb8-5390-9ac3-b9ace5404e87

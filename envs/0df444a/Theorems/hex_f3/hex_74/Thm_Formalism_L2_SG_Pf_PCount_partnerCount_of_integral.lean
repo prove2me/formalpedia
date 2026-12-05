@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_74.Thm_Formalism_L2_SG_Pf_PCount_partnerCount_of_integral
 -- name    : Formalism.L2.SG.Pf.PCount.partnerCount_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:35:13.447367+00:00
 -- url     : https://prove2.me/theorems/f37457bd-dd31-5389-b6d6-575c0e98cf0c

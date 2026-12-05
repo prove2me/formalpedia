@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c9.Thm_GlobalTheory_TermLat_cj_mem
 -- name    : GlobalTheory.TermLat.cj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:40:17.315609+00:00
 -- url     : https://prove2.me/theorems/20c9b468-16fc-56f5-9e0a-e82f66f5399c

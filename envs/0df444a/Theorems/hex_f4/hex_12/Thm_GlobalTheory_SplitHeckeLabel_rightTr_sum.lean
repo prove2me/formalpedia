@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_12.Thm_GlobalTheory_SplitHeckeLabel_rightTr_sum
 -- name    : GlobalTheory.SplitHeckeLabel.rightTr_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:15.14684+00:00
 -- url     : https://prove2.me/theorems/f4124a33-508f-5f24-ae5c-16e3d2a88c21

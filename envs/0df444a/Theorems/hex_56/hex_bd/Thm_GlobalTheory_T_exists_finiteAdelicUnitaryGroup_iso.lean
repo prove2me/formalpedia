@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bd.Thm_GlobalTheory_T_exists_finiteAdelicUnitaryGroup_iso
 -- name    : GlobalTheory.T.exists_finiteAdelicUnitaryGroup_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:59.673472+00:00
 -- url     : https://prove2.me/theorems/56bde2a0-0f27-5fd3-b0a0-8ddd1cd86e9c

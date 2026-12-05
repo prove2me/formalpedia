@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9f.Thm_GlobalTheory_SheafCycle_dim_add_one_le
 -- name    : GlobalTheory.SheafCycle.dim_add_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:30.42703+00:00
 -- url     : https://prove2.me/theorems/6e9faa62-bd9c-5d9c-8a77-1d3eb35e75f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_46.Thm_GlobalTheory_T_parabolic_induction_finite_length
 -- name    : GlobalTheory.T.parabolic_induction_finite_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:07:36.830158+00:00
 -- url     : https://prove2.me/theorems/6a46cb9b-7aa4-505f-abf2-f35c3474a648

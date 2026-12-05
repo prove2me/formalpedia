@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_75.Thm_GlobalTheory_FlagAnti_swapAt_conj
 -- name    : GlobalTheory.FlagAnti.swapAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:56:59.030676+00:00
 -- url     : https://prove2.me/theorems/ea75e9f5-6011-5342-ae75-d05b0a7e25cd

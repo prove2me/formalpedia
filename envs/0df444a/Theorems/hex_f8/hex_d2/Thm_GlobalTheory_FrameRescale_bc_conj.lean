@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d2.Thm_GlobalTheory_FrameRescale_bc_conj
 -- name    : GlobalTheory.FrameRescale.bc_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:09:59.647036+00:00
 -- url     : https://prove2.me/theorems/f8d29d45-a06c-50e8-b962-1b0aba3ac0f1

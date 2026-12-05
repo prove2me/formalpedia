@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4f.Thm_P2M_Formalism_FourierDecayAlt_P_PBL_waveG_smul__940720813678
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBL_waveG_smul__940720813678
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:39.420482+00:00
 -- url     : https://prove2.me/theorems/074f4444-bff4-5d7c-8b71-0c270286e1c1

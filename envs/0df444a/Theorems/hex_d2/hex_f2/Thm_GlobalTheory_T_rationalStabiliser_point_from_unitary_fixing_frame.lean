@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f2.Thm_GlobalTheory_T_rationalStabiliser_point_from_unitary_fixing_frame
 -- name    : GlobalTheory.T.rationalStabiliser_point_from_unitary_fixing_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:34:51.565465+00:00
 -- url     : https://prove2.me/theorems/d2f2576a-dcf9-52b1-ab5d-b6b9217453b9

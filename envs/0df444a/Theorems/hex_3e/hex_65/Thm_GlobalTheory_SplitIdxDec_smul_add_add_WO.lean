@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_65.Thm_GlobalTheory_SplitIdxDec_smul_add_add_WO
 -- name    : GlobalTheory.SplitIdxDec.smul_add_add_WO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:18.644981+00:00
 -- url     : https://prove2.me/theorems/3e6520f9-c4f1-5bf7-bfe9-fe7611ceb3df

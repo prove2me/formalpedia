@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_GlobalTheory_T_exists_trivialAtLevel_unitary_transport_selfDual
 -- name    : GlobalTheory.T.exists_trivialAtLevel_unitary_transport_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:04.852912+00:00
 -- url     : https://prove2.me/theorems/f3412140-aa96-5821-86f2-d40b51f58996

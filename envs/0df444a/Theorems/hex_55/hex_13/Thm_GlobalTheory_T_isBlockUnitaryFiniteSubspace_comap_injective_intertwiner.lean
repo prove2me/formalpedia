@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_13.Thm_GlobalTheory_T_isBlockUnitaryFiniteSubspace_comap_injective_intertwiner
 -- name    : GlobalTheory.T.isBlockUnitaryFiniteSubspace_comap_injective_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:33.295492+00:00
 -- url     : https://prove2.me/theorems/55133da3-4f51-5891-8fce-800024c66146

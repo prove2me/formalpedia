@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bc.Thm_GroundTheory_Automorphic_GJStandardL_det_archMat
 -- name    : GroundTheory.Automorphic.GJStandardL.det_archMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:51.044428+00:00
 -- url     : https://prove2.me/theorems/eebc8594-effa-5d77-950d-a36c15945ad9

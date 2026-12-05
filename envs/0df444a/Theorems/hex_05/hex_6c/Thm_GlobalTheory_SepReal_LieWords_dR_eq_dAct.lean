@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6c.Thm_GlobalTheory_SepReal_LieWords_dR_eq_dAct
 -- name    : GlobalTheory.SepReal.LieWords.dR_eq_dAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:27.477555+00:00
 -- url     : https://prove2.me/theorems/056ce0b9-aea2-5c1e-a4fd-2fadde9ea026

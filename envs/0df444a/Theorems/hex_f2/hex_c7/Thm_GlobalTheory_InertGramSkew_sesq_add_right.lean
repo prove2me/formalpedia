@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c7.Thm_GlobalTheory_InertGramSkew_sesq_add_right
 -- name    : GlobalTheory.InertGramSkew.sesq_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:51.635968+00:00
 -- url     : https://prove2.me/theorems/f2c7e546-1752-52c3-ba0a-046e098cd0af

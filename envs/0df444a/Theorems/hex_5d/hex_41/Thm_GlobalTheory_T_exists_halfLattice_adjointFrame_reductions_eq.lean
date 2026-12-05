@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_41.Thm_GlobalTheory_T_exists_halfLattice_adjointFrame_reductions_eq
 -- name    : GlobalTheory.T.exists_halfLattice_adjointFrame_reductions_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:04.141713+00:00
 -- url     : https://prove2.me/theorems/5d41b390-fe22-5f49-b497-4f579aa6ebd9

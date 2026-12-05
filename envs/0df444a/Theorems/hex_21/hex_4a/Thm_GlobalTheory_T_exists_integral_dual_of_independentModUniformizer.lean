@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4a.Thm_GlobalTheory_T_exists_integral_dual_of_independentModUniformizer
 -- name    : GlobalTheory.T.exists_integral_dual_of_independentModUniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:46.340505+00:00
 -- url     : https://prove2.me/theorems/214a3db2-fdee-5eb3-b025-0413ac7ce8cc

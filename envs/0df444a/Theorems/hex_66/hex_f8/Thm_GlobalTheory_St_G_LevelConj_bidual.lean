@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f8.Thm_GlobalTheory_St_G_LevelConj_bidual
 -- name    : GlobalTheory.St.G.LevelConj.bidual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:17:15.927287+00:00
 -- url     : https://prove2.me/theorems/66f89808-b031-533c-9e20-6b2c8c73f9d7

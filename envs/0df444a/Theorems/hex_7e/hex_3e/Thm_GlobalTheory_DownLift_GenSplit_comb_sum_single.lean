@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3e.Thm_GlobalTheory_DownLift_GenSplit_comb_sum_single
 -- name    : GlobalTheory.DownLift.GenSplit.comb_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:24.741489+00:00
 -- url     : https://prove2.me/theorems/7e3e7a93-691d-52b4-aa5a-2e5b16875614

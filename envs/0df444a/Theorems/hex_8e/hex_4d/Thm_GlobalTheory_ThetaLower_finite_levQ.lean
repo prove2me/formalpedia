@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4d.Thm_GlobalTheory_ThetaLower_finite_levQ
 -- name    : GlobalTheory.ThetaLower.finite_levQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:19.785268+00:00
 -- url     : https://prove2.me/theorems/8e4dd745-653d-5cf4-9fc9-c22b32bec0d5

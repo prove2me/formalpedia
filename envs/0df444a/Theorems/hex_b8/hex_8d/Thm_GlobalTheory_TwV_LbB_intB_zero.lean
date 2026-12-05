@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8d.Thm_GlobalTheory_TwV_LbB_intB_zero
 -- name    : GlobalTheory.TwV.LbB.intB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:15.354849+00:00
 -- url     : https://prove2.me/theorems/b88da5d5-68c4-5e84-9895-800f45fbc807

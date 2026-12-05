@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c4.Thm_GlobalTheory_T_affine_restriction_functions_naturality
 -- name    : GlobalTheory.T.affine_restriction_functions_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:16.878626+00:00
 -- url     : https://prove2.me/theorems/77c47292-772c-5207-808c-5f1e9fd453ac

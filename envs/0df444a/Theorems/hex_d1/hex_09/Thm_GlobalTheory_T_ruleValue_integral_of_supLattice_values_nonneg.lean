@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_09.Thm_GlobalTheory_T_ruleValue_integral_of_supLattice_values_nonneg
 -- name    : GlobalTheory.T.ruleValue_integral_of_supLattice_values_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:46:57.630678+00:00
 -- url     : https://prove2.me/theorems/d1091a77-aac4-548f-94ad-719f5da8fbfb

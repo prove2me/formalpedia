@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b9.Thm_GlobalTheory_ShortBlock_inZh_row
 -- name    : GlobalTheory.ShortBlock.inZh_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:27.560085+00:00
 -- url     : https://prove2.me/theorems/61b96d7d-7321-564d-ae90-e4e34a13239c

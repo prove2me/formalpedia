@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e5.Thm_GlobalTheory_LocGlobDual_Model_compat_of
 -- name    : GlobalTheory.LocGlobDual.Model.compat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:12.917704+00:00
 -- url     : https://prove2.me/theorems/fee50483-b77a-5d75-b631-cb05da845c50

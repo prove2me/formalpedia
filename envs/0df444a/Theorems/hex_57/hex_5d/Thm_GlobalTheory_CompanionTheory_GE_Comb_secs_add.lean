@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5d.Thm_GlobalTheory_CompanionTheory_GE_Comb_secs_add
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.secs_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:01:54.306743+00:00
 -- url     : https://prove2.me/theorems/575dcb82-21af-51e1-9afd-80a5239d6a5d

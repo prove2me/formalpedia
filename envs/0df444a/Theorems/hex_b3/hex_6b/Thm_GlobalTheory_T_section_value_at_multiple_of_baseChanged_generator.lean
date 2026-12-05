@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6b.Thm_GlobalTheory_T_section_value_at_multiple_of_baseChanged_generator
 -- name    : GlobalTheory.T.section_value_at_multiple_of_baseChanged_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:35.410483+00:00
 -- url     : https://prove2.me/theorems/b36b14c6-d4f3-54f0-8950-15d78789a17c

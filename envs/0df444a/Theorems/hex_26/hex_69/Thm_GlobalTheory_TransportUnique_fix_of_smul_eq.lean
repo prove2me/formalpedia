@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_69.Thm_GlobalTheory_TransportUnique_fix_of_smul_eq
 -- name    : GlobalTheory.TransportUnique.fix_of_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:17.200691+00:00
 -- url     : https://prove2.me/theorems/2669c95b-f6dd-566a-9595-b8f40b859757

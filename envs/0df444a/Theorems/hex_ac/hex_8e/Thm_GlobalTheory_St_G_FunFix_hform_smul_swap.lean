@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8e.Thm_GlobalTheory_St_G_FunFix_hform_smul_swap
 -- name    : GlobalTheory.St.G.FunFix.hform_smul_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:16:45.053965+00:00
 -- url     : https://prove2.me/theorems/ac8ec316-740f-5768-a0bb-ea666dd12511

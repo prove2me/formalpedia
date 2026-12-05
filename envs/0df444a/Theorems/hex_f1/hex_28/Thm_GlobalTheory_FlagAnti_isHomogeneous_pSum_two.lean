@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_28.Thm_GlobalTheory_FlagAnti_isHomogeneous_pSum_two
 -- name    : GlobalTheory.FlagAnti.isHomogeneous_pSum_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:56:37.944945+00:00
 -- url     : https://prove2.me/theorems/f12807d5-2137-574f-8064-2b1b76d29566

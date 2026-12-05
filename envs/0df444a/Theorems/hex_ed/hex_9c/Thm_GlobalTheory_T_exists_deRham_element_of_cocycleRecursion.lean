@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9c.Thm_GlobalTheory_T_exists_deRham_element_of_cocycleRecursion
 -- name    : GlobalTheory.T.exists_deRham_element_of_cocycleRecursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:29:34.852162+00:00
 -- url     : https://prove2.me/theorems/ed9c2f50-a474-5731-b2e6-e2e6171eaa30

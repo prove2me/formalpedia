@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_db.Thm_GlobalTheory_CompanionTheory_LocalParam_trace_eq_roots_sum
 -- name    : GlobalTheory.CompanionTheory.LocalParam.trace_eq_roots_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:13:43.276925+00:00
 -- url     : https://prove2.me/theorems/3bdbbd22-c167-539a-a348-cd392de8d822

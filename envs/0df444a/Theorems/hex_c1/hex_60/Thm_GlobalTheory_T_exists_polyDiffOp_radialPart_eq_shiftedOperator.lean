@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_60.Thm_GlobalTheory_T_exists_polyDiffOp_radialPart_eq_shiftedOperator
 -- name    : GlobalTheory.T.exists_polyDiffOp_radialPart_eq_shiftedOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:31:33.510291+00:00
 -- url     : https://prove2.me/theorems/c1606c54-f13d-597f-b2a4-43172a2b19ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8d.Thm_GlobalTheory_T_picard_class_trivial_by_seesaw
 -- name    : GlobalTheory.T.picard_class_trivial_by_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:37.811583+00:00
 -- url     : https://prove2.me/theorems/3a8dd354-54ad-5b34-8fd2-070ea08b4c5a

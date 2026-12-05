@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b2.Thm_GlobalTheory_T_unramified_doubling_sum_GL_convergent_L_value
 -- name    : GlobalTheory.T.unramified_doubling_sum_GL_convergent_L_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:57.04805+00:00
 -- url     : https://prove2.me/theorems/36b22190-dc28-56f4-8e36-22144a7f9887

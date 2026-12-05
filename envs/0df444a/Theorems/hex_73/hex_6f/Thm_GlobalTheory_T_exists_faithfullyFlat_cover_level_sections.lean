@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6f.Thm_GlobalTheory_T_exists_faithfullyFlat_cover_level_sections
 -- name    : GlobalTheory.T.exists_faithfullyFlat_cover_level_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:29:30.950504+00:00
 -- url     : https://prove2.me/theorems/736f07ef-c396-5460-9300-26a8f1008da1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7e.Thm_RoughSurfaceScattering_impedance_kernel_bounds
 -- name    : RoughSurfaceScattering.impedance_kernel_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T14:04:29.30632+00:00
 -- url     : https://prove2.me/theorems/d07e3d2a-cfa5-55c5-941d-bfa39296bef8

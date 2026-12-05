@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_91.Thm_GlobalTheory_Cusp_Model_L2cusp_plane_ne_top
 -- name    : GlobalTheory.Cusp.Model.L2cusp_plane_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:25:03.569477+00:00
 -- url     : https://prove2.me/theorems/13914346-7c28-5b41-b951-ca16928cf7f8

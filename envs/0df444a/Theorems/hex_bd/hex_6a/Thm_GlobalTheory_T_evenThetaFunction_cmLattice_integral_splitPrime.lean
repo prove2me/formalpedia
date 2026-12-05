@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6a.Thm_GlobalTheory_T_evenThetaFunction_cmLattice_integral_splitPrime
 -- name    : GlobalTheory.T.evenThetaFunction_cmLattice_integral_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:26:19.876867+00:00
 -- url     : https://prove2.me/theorems/bd6af5e0-8051-5245-b84e-4f8779511726

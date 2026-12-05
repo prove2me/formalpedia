@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b0.Thm_P2M_GlobalTheory_HeckeScal_appLE_to__a544faec33dc
 -- name    : P2M_GlobalTheory_HeckeScal_appLE_to__a544faec33dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:28.624402+00:00
 -- url     : https://prove2.me/theorems/adb0ac8b-c1dc-5626-ac3d-02d71fb8c957

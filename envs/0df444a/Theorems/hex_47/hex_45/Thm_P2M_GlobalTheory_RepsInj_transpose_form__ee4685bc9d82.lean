@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_45.Thm_P2M_GlobalTheory_RepsInj_transpose_form__ee4685bc9d82
 -- name    : P2M_GlobalTheory_RepsInj_transpose_form__ee4685bc9d82
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:06.739242+00:00
 -- url     : https://prove2.me/theorems/474558ea-5a1c-5184-99f5-ad34b5f0d335

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7c.Thm_GlobalTheory_T_compact_finite_rational_denominator
 -- name    : GlobalTheory.T.compact_finite_rational_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:24.02232+00:00
 -- url     : https://prove2.me/theorems/227c2ae3-e703-555d-bee8-21072b07252c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f7.Thm_GlobalTheory_T_adelic_character_frequencies_and_conductor_product
 -- name    : GlobalTheory.T.adelic_character_frequencies_and_conductor_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:10.941486+00:00
 -- url     : https://prove2.me/theorems/35f7721e-a78c-5dcb-a7fe-dca4f51b01d3

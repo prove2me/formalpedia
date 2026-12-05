@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_GlobalTheory_T_la_tor0_stdL_eq_blkLat
 -- name    : GlobalTheory.T.la_tor0_stdL_eq_blkLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:43.979459+00:00
 -- url     : https://prove2.me/theorems/8e09e9b2-1e6a-5e0c-86f4-f3ddfe113f7d

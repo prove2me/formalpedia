@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_15.Thm_GlobalTheory_T_vacuumPhase_sub_trace_mem_integers
 -- name    : GlobalTheory.T.vacuumPhase_sub_trace_mem_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:02.59049+00:00
 -- url     : https://prove2.me/theorems/f615b541-5d5f-586e-9c73-544d572aa2d8

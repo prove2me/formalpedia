@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_92.Thm_GlobalTheory_CompanionTheory_FlatRes_bij_of_tens
 -- name    : GlobalTheory.CompanionTheory.FlatRes.bij_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:25.478883+00:00
 -- url     : https://prove2.me/theorems/94921e86-293f-53bd-9157-238349a3e667

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_79.Thm_GlobalTheory_HolDict_CoefExt_arr_bijective
 -- name    : GlobalTheory.HolDict.CoefExt.arr_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:02.104456+00:00
 -- url     : https://prove2.me/theorems/c279c3e2-2b96-5414-ba8c-30b163ac4693

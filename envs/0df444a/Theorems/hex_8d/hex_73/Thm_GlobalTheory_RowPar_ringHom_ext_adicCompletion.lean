@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_73.Thm_GlobalTheory_RowPar_ringHom_ext_adicCompletion
 -- name    : GlobalTheory.RowPar.ringHom_ext_adicCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:11.056174+00:00
 -- url     : https://prove2.me/theorems/8d730563-3e92-5fe0-aa56-a854cd86142f

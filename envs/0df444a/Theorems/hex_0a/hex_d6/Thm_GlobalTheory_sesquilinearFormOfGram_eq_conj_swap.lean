@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d6.Thm_GlobalTheory_sesquilinearFormOfGram_eq_conj_swap
 -- name    : GlobalTheory.sesquilinearFormOfGram_eq_conj_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:09.910306+00:00
 -- url     : https://prove2.me/theorems/0ad6fb5f-5055-53c3-b4bc-101bc1944663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_79.Thm_GlobalTheory_T_familyUnif_index_eq_of_marked_latticeIsometry
 -- name    : GlobalTheory.T.familyUnif_index_eq_of_marked_latticeIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:49.975025+00:00
 -- url     : https://prove2.me/theorems/af79acfd-0bf1-5684-bd25-e038a8f7dbb4

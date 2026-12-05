@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f9.Thm_GlobalTheory_T_crystallineUniversalPart_caseA
 -- name    : GlobalTheory.T.crystallineUniversalPart_caseA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:28:11.385344+00:00
 -- url     : https://prove2.me/theorems/b8f94a07-6e25-5e5d-9cd4-3f01cc1630c8

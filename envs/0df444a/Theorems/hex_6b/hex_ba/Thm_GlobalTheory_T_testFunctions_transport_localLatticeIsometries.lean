@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ba.Thm_GlobalTheory_T_testFunctions_transport_localLatticeIsometries
 -- name    : GlobalTheory.T.testFunctions_transport_localLatticeIsometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:33:33.954282+00:00
 -- url     : https://prove2.me/theorems/6bba423c-c875-5294-bfd0-47b286d1ba5d

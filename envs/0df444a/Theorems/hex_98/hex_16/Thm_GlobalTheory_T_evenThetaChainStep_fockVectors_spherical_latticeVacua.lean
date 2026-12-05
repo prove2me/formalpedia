@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_16.Thm_GlobalTheory_T_evenThetaChainStep_fockVectors_spherical_latticeVacua
 -- name    : GlobalTheory.T.evenThetaChainStep_fockVectors_spherical_latticeVacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:46:15.032884+00:00
 -- url     : https://prove2.me/theorems/9816a79f-cf9e-5a81-b844-5b1c939e5455

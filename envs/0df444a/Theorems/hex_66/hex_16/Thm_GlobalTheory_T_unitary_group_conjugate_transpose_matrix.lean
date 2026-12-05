@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_16.Thm_GlobalTheory_T_unitary_group_conjugate_transpose_matrix
 -- name    : GlobalTheory.T.unitary_group_conjugate_transpose_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:42.099907+00:00
 -- url     : https://prove2.me/theorems/6616a6b4-2b06-5397-afc6-42c8984ba022

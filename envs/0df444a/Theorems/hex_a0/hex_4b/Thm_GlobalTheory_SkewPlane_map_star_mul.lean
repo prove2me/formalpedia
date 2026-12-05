@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4b.Thm_GlobalTheory_SkewPlane_map_star_mul
 -- name    : GlobalTheory.SkewPlane.map_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:57:36.622159+00:00
 -- url     : https://prove2.me/theorems/a04b40fb-76eb-509e-9cf0-c54e0524b9cc

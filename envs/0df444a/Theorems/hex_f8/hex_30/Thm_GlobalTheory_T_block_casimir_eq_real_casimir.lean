@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_30.Thm_GlobalTheory_T_block_casimir_eq_real_casimir
 -- name    : GlobalTheory.T.block_casimir_eq_real_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:52.394675+00:00
 -- url     : https://prove2.me/theorems/f830390e-78f9-589a-ab70-c8aa4cd54f5f

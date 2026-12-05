@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8e.Thm_GlobalTheory_T_weilFock_vector_eigen_of_finite_step_eigen
 -- name    : GlobalTheory.T.weilFock_vector_eigen_of_finite_step_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:32.660047+00:00
 -- url     : https://prove2.me/theorems/4f8effb8-e078-5963-9c76-96f9b98c9716

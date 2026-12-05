@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d6.Thm_GlobalTheory_SmoothCrit_v_zero
 -- name    : GlobalTheory.SmoothCrit.v_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:58:28.297521+00:00
 -- url     : https://prove2.me/theorems/27d61b5e-6266-52b4-8bb9-80eac5e88ce9

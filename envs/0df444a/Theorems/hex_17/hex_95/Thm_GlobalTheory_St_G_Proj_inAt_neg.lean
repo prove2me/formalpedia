@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_95.Thm_GlobalTheory_St_G_Proj_inAt_neg
 -- name    : GlobalTheory.St.G.Proj.inAt_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:17:46.366789+00:00
 -- url     : https://prove2.me/theorems/1795f819-f6d4-5c37-a0eb-dd44166c59aa

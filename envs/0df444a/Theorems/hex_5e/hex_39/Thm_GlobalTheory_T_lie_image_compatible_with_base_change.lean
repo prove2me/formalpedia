@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_39.Thm_GlobalTheory_T_lie_image_compatible_with_base_change
 -- name    : GlobalTheory.T.lie_image_compatible_with_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:09.148518+00:00
 -- url     : https://prove2.me/theorems/5e39dfd9-c67f-5cc5-88b4-a426b7a42350

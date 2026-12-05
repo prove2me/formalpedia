@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e6.Thm_GlobalTheory_SeeConjReord_pmat_mulVec
 -- name    : GlobalTheory.SeeConjReord.pmat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:51:53.235249+00:00
 -- url     : https://prove2.me/theorems/d2e65e2f-9f12-5c83-b3b1-bb515dc19d19

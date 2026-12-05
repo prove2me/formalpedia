@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a9.Thm_GlobalTheory_T_model_parameter_series_deriv_transport
 -- name    : GlobalTheory.T.model_parameter_series_deriv_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:05.705745+00:00
 -- url     : https://prove2.me/theorems/6aa9f7d9-7fbd-5017-97e9-5f514017d6dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2e.Thm_GlobalTheory_T_host_existence_of_choices
 -- name    : GlobalTheory.T.host_existence_of_choices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:10.370984+00:00
 -- url     : https://prove2.me/theorems/4a2eed3a-9887-5cb8-add8-5bd2a310835a

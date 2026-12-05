@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_09.Thm_GlobalTheory_T_theta_comparison_data_independent_of_algebraic_forms
 -- name    : GlobalTheory.T.theta_comparison_data_independent_of_algebraic_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:48.809898+00:00
 -- url     : https://prove2.me/theorems/8609ac3f-ea4c-5658-bf46-52924199db0c

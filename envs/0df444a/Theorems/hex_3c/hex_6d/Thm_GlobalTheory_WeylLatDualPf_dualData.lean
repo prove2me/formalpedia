@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6d.Thm_GlobalTheory_WeylLatDualPf_dualData
 -- name    : GlobalTheory.WeylLatDualPf.dualData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:56:31.306332+00:00
 -- url     : https://prove2.me/theorems/3c6d42dd-05fe-5694-8e40-cfb04e039496

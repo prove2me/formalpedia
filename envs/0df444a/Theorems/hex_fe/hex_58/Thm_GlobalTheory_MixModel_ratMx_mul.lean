@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_58.Thm_GlobalTheory_MixModel_ratMx_mul
 -- name    : GlobalTheory.MixModel.ratMx_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:52:48.270154+00:00
 -- url     : https://prove2.me/theorems/fe582cd5-2b1a-5cae-b2d1-4f95d120851b

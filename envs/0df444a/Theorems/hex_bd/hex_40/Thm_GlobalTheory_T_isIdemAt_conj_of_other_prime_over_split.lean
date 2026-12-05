@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_40.Thm_GlobalTheory_T_isIdemAt_conj_of_other_prime_over_split
 -- name    : GlobalTheory.T.isIdemAt_conj_of_other_prime_over_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:18.548094+00:00
 -- url     : https://prove2.me/theorems/bd403166-cfed-50fb-89a0-e49ed210a1e1

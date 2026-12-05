@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_61.Thm_GlobalTheory_SphTheta_LowBlocks_ordL_one_eq
 -- name    : GlobalTheory.SphTheta.LowBlocks.ordL_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:18.506282+00:00
 -- url     : https://prove2.me/theorems/6a61da92-e589-59a8-b8ba-2e342ca295f6

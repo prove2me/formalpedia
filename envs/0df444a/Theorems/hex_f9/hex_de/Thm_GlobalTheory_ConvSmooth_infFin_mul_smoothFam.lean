@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_de.Thm_GlobalTheory_ConvSmooth_infFin_mul_smoothFam
 -- name    : GlobalTheory.ConvSmooth.infFin_mul_smoothFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:18.058702+00:00
 -- url     : https://prove2.me/theorems/f9de8859-622e-5497-a9a8-84a063013f1d

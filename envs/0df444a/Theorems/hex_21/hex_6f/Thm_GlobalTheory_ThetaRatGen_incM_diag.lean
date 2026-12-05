@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6f.Thm_GlobalTheory_ThetaRatGen_incM_diag
 -- name    : GlobalTheory.ThetaRatGen.incM_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:14.647456+00:00
 -- url     : https://prove2.me/theorems/216f95fc-12d3-5331-bde0-400d41ef58a5

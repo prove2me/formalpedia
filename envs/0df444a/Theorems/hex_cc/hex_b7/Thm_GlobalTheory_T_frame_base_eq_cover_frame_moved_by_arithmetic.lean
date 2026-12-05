@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b7.Thm_GlobalTheory_T_frame_base_eq_cover_frame_moved_by_arithmetic
 -- name    : GlobalTheory.T.frame_base_eq_cover_frame_moved_by_arithmetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:32:40.182641+00:00
 -- url     : https://prove2.me/theorems/ccb7a383-51a0-5a98-8cfd-2e1afb584444

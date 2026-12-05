@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_96.Thm_GlobalTheory_T_dictionary_character_trivial_on_principal_level
 -- name    : GlobalTheory.T.dictionary_character_trivial_on_principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:54.882497+00:00
 -- url     : https://prove2.me/theorems/de9621c5-a1e7-5c83-b87a-b6c78635d91f

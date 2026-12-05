@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3a.Thm_GlobalTheory_CosToCoset_alg_two
 -- name    : GlobalTheory.CosToCoset.alg_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:02.255326+00:00
 -- url     : https://prove2.me/theorems/953ab93e-7ac6-5a3b-bc27-953faa1a6fc9

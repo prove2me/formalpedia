@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c0.Thm_GlobalTheory_T_exists_dictionary_core_laws_baseFrame_change
 -- name    : GlobalTheory.T.exists_dictionary_core_laws_baseFrame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:21.824137+00:00
 -- url     : https://prove2.me/theorems/1dc095d7-9887-59c3-84ca-b614169fba05

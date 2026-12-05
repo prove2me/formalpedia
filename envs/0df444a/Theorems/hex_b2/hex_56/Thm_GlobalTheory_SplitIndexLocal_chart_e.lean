@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_56.Thm_GlobalTheory_SplitIndexLocal_chart_e
 -- name    : GlobalTheory.SplitIndexLocal.chart_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:06.538418+00:00
 -- url     : https://prove2.me/theorems/b2563b2f-42dc-5490-927b-0513fc8d9d46

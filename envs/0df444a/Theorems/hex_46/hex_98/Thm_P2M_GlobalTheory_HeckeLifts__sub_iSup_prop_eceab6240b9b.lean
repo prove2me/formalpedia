@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_98.Thm_P2M_GlobalTheory_HeckeLifts__sub_iSup_prop_eceab6240b9b
 -- name    : P2M_GlobalTheory_HeckeLifts__sub_iSup_prop_eceab6240b9b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:54.18479+00:00
 -- url     : https://prove2.me/theorems/469809a1-bffa-576f-989c-03360a887f91

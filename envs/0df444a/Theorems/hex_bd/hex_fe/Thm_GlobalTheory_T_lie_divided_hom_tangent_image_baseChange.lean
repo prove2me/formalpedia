@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fe.Thm_GlobalTheory_T_lie_divided_hom_tangent_image_baseChange
 -- name    : GlobalTheory.T.lie_divided_hom_tangent_image_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:04.1995+00:00
 -- url     : https://prove2.me/theorems/bdfe1487-d793-571c-8da6-95f5055678f4

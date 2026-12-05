@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a4.Thm_GlobalTheory_T_harrisTaylor_regular_conjugate_local_scalar_norm
 -- name    : GlobalTheory.T.harrisTaylor_regular_conjugate_local_scalar_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:31.168092+00:00
 -- url     : https://prove2.me/theorems/93a41844-8c52-5b40-8d8f-5f19a181967d

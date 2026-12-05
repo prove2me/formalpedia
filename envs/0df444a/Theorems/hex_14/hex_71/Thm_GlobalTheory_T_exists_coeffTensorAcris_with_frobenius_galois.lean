@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_71.Thm_GlobalTheory_T_exists_coeffTensorAcris_with_frobenius_galois
 -- name    : GlobalTheory.T.exists_coeffTensorAcris_with_frobenius_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:24.351966+00:00
 -- url     : https://prove2.me/theorems/1471d35f-9a79-5493-8351-e5c9cdba853c

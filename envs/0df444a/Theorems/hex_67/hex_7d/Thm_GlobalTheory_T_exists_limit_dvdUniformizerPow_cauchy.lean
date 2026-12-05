@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7d.Thm_GlobalTheory_T_exists_limit_dvdUniformizerPow_cauchy
 -- name    : GlobalTheory.T.exists_limit_dvdUniformizerPow_cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:52.943298+00:00
 -- url     : https://prove2.me/theorems/677dd7d6-f012-56e6-bde3-d08b86fc5a1d

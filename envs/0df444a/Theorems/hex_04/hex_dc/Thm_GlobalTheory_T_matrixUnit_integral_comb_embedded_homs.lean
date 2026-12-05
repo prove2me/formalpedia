@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_dc.Thm_GlobalTheory_T_matrixUnit_integral_comb_embedded_homs
 -- name    : GlobalTheory.T.matrixUnit_integral_comb_embedded_homs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:14.18957+00:00
 -- url     : https://prove2.me/theorems/04dc2c9a-7a01-5480-93c6-020d8660441c

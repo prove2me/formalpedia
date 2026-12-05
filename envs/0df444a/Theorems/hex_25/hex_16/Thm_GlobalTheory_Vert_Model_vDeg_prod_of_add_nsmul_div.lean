@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_16.Thm_GlobalTheory_Vert_Model_vDeg_prod_of_add_nsmul_div
 -- name    : GlobalTheory.Vert.Model.vDeg_prod_of_add_nsmul_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:34.571067+00:00
 -- url     : https://prove2.me/theorems/25160f22-75b7-5121-b685-073bf3381846

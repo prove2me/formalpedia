@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_00.Thm_UpperTheory_V_AlgRepEndIrreducible_tel_succ
 -- name    : UpperTheory.V.AlgRepEndIrreducible.tel_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:10:07.25397+00:00
 -- url     : https://prove2.me/theorems/2e000ca3-8971-521b-9b5e-a12f7caf5bd8

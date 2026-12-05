@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fa.Thm_GlobalTheory_T_unitary_fourfoldLattice_preserves_rationalVectors
 -- name    : GlobalTheory.T.unitary_fourfoldLattice_preserves_rationalVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:41:35.145988+00:00
 -- url     : https://prove2.me/theorems/dafacf34-3290-5820-acd4-51ecd3e7a3b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a7.Thm_GlobalTheory_T_finitely_generated_lattice_full_embedding
 -- name    : GlobalTheory.T.finitely_generated_lattice_full_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:59.240989+00:00
 -- url     : https://prove2.me/theorems/4ba70ed5-3f02-563f-b0f0-07ab853a7fbd

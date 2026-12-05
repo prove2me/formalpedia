@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_64.Thm_GlobalTheory_T_depthZeroSupercuspidal_cuspidalModule
 -- name    : GlobalTheory.T.depthZeroSupercuspidal_cuspidalModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:47.846302+00:00
 -- url     : https://prove2.me/theorems/6764a8fd-c7b9-581f-a724-6e3259a97787

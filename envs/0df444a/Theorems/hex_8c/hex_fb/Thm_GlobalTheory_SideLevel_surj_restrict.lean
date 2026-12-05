@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fb.Thm_GlobalTheory_SideLevel_surj_restrict
 -- name    : GlobalTheory.SideLevel.surj_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:55:25.77249+00:00
 -- url     : https://prove2.me/theorems/8cfb9d55-4435-571a-80ad-fca38b1469a8

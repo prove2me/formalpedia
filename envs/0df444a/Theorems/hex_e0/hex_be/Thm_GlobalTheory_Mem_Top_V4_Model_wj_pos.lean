@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_be.Thm_GlobalTheory_Mem_Top_V4_Model_wj_pos
 -- name    : GlobalTheory.Mem.Top.V4.Model.wj_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:36.330487+00:00
 -- url     : https://prove2.me/theorems/e0be0379-36eb-55ee-9ce8-62c052e91373

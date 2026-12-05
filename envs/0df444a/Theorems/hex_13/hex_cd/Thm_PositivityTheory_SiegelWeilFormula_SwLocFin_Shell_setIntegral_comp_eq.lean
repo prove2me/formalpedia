@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cd.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_setIntegral_comp_eq
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.setIntegral_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:07.603282+00:00
 -- url     : https://prove2.me/theorems/13cd9a2d-3aaa-53f2-b328-645d06da7b93

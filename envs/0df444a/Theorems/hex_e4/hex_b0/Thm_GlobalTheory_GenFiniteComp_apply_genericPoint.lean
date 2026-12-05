@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b0.Thm_GlobalTheory_GenFiniteComp_apply_genericPoint
 -- name    : GlobalTheory.GenFiniteComp.apply_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:19.058231+00:00
 -- url     : https://prove2.me/theorems/e4b0213e-6172-5e11-a691-5af23866e623

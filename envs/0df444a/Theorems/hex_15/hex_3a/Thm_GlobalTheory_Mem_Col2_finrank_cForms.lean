@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_GlobalTheory_Mem_Col2_finrank_cForms
 -- name    : GlobalTheory.Mem.Col2.finrank_cForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:15.171975+00:00
 -- url     : https://prove2.me/theorems/153a7c29-e8be-5216-8cb9-d476a2f7bb0a

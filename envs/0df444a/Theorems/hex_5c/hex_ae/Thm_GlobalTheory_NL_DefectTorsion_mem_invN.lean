@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ae.Thm_GlobalTheory_NL_DefectTorsion_mem_invN
 -- name    : GlobalTheory.NL.DefectTorsion.mem_invN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:56.4395+00:00
 -- url     : https://prove2.me/theorems/5cae6109-34de-5f86-8dd1-6763edcb9185

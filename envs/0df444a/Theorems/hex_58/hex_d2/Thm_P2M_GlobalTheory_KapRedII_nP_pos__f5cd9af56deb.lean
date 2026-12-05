@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d2.Thm_P2M_GlobalTheory_KapRedII_nP_pos__f5cd9af56deb
 -- name    : P2M_GlobalTheory_KapRedII_nP_pos__f5cd9af56deb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.957797+00:00
 -- url     : https://prove2.me/theorems/58d29c30-72e8-5086-b114-f8efc229054e

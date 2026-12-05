@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_71.Thm_GlobalTheory_T_trueColumn_spaces_standard_in_frameCoords
 -- name    : GlobalTheory.T.trueColumn_spaces_standard_in_frameCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:10:47.525113+00:00
 -- url     : https://prove2.me/theorems/2171c269-2cd7-5f8f-9c36-b4af6cd7837f

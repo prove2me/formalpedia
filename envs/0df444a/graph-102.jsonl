@@ -8078,12 +8078,12 @@
 {"parent": "GlobalTheory.HermTensor.lam_act", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ThetaCubIsPullCubical", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermTensor.lam_act", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermTensor.lam_act", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsLeftInverse", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsPlaceChartOfSplitIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinPartIdemMulMemIff", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsPlaceChartOfSplitIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinPartIdemMulMemIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentPrimeProjectionCorrespondence", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.compFin_cA", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentPrimeProjectionCorrespondence", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BrCompare.zcomp_lift", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockPairingLastRowMonomialReadsCoefficientStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BrCompare.zcomp_lift", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TransportedLatticeLocalizationFreeLeCoefficientS", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BrCompare.zcomp_lift", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}

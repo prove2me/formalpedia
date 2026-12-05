@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_03.Thm_GlobalTheory_ShortBlock_geoInj_append
 -- name    : GlobalTheory.ShortBlock.geoInj_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:37.319314+00:00
 -- url     : https://prove2.me/theorems/1303b614-1712-5839-b7cc-eee5071d524d

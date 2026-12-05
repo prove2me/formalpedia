@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7d.Thm_GlobalTheory_T_fockS_fockColumnSubstitution_unitary
 -- name    : GlobalTheory.T.fockS_fockColumnSubstitution_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:42.03266+00:00
 -- url     : https://prove2.me/theorems/387dd748-1a4b-5d70-8b6b-543f98557f5c

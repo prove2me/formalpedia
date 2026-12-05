@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f8.Thm_CrystallineSemistableComparison_HT_tCo_eq
 -- name    : CrystallineSemistableComparison.HT.tCo_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:02.251044+00:00
 -- url     : https://prove2.me/theorems/bff86a1c-8422-55e7-912d-5da9fa6709be

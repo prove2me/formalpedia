@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_87.Thm_GlobalTheory_T_boundary_chart_holomorphic
 -- name    : GlobalTheory.T.boundary_chart_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:48.633185+00:00
 -- url     : https://prove2.me/theorems/2a87d1b3-b414-5594-b51b-5177f0f07161

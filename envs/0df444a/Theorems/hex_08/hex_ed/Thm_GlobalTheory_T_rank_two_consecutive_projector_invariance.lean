@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ed.Thm_GlobalTheory_T_rank_two_consecutive_projector_invariance
 -- name    : GlobalTheory.T.rank_two_consecutive_projector_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:34:38.163716+00:00
 -- url     : https://prove2.me/theorems/08ed7682-3788-5fb3-982d-2df656bf0693

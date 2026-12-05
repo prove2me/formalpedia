@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bb.Thm_GlobalTheory_SplitIdx_LocIndex_toNat_sum
 -- name    : GlobalTheory.SplitIdx.LocIndex.toNat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:02.067076+00:00
 -- url     : https://prove2.me/theorems/d1bb5aff-136b-548b-bad3-f19d247a7c48

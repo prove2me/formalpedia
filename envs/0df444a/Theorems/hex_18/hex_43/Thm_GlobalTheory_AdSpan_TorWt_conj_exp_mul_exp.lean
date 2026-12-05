@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_43.Thm_GlobalTheory_AdSpan_TorWt_conj_exp_mul_exp
 -- name    : GlobalTheory.AdSpan.TorWt.conj_exp_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:12:55.717597+00:00
 -- url     : https://prove2.me/theorems/1843af14-a7b8-5479-99bd-547c5166ad13

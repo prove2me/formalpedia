@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_24.Thm_GlobalTheory_StabLatInv_intGL_mulVec_mem
 -- name    : GlobalTheory.StabLatInv.intGL_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:20:29.277033+00:00
 -- url     : https://prove2.me/theorems/ce24b638-01bb-5cea-86ff-0770e5c266aa

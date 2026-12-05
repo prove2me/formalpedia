@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b3.Thm_GlobalTheory_CompanionTheory_WordProd_sum_ite_range
 -- name    : GlobalTheory.CompanionTheory.WordProd.sum_ite_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:08:21.588217+00:00
 -- url     : https://prove2.me/theorems/6cb3b5ee-956a-5ded-a6fc-13b3d6d7fdff

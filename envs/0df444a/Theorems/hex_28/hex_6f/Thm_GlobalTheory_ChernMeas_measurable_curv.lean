@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6f.Thm_GlobalTheory_ChernMeas_measurable_curv
 -- name    : GlobalTheory.ChernMeas.measurable_curv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:45.493834+00:00
 -- url     : https://prove2.me/theorems/286f4316-7095-508c-b83c-0a402dc8114d

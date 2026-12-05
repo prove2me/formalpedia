@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9b.Thm_GlobalTheory_SphTheta_neg_one_pow_mul_self
 -- name    : GlobalTheory.SphTheta.neg_one_pow_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:26.705743+00:00
 -- url     : https://prove2.me/theorems/509bc63d-f74a-575c-8e1a-e4a4c9640cb0

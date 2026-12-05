@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bc.Thm_GlobalTheory_T_hasForm_neg_of_pair_bounds
 -- name    : GlobalTheory.T.hasForm_neg_of_pair_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:20:25.155143+00:00
 -- url     : https://prove2.me/theorems/69bc9973-68f3-5252-a811-0febd1ebe27a

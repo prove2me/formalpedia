@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2b.Thm_GlobalTheory_T_isFormalGroupLawHom_formalGroupLawNatMultiple
 -- name    : GlobalTheory.T.isFormalGroupLawHom_formalGroupLawNatMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:21.260797+00:00
 -- url     : https://prove2.me/theorems/952b4274-57aa-502c-b47d-f1519e128ec2

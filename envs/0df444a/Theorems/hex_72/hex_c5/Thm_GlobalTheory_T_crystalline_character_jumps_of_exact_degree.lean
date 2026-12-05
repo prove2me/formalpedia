@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c5.Thm_GlobalTheory_T_crystalline_character_jumps_of_exact_degree
 -- name    : GlobalTheory.T.crystalline_character_jumps_of_exact_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:21.36815+00:00
 -- url     : https://prove2.me/theorems/72c5e992-7cee-5fd4-a565-f6444d2574be

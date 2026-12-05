@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_79.Thm_GlobalTheory_T_integral_gramCorrection_skewHermitian_maximal
 -- name    : GlobalTheory.T.integral_gramCorrection_skewHermitian_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:33:50.278838+00:00
 -- url     : https://prove2.me/theorems/8479036f-aca9-5733-b207-e62af26636ba

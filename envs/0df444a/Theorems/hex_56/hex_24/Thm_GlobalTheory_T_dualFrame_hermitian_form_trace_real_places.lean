@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_24.Thm_GlobalTheory_T_dualFrame_hermitian_form_trace_real_places
 -- name    : GlobalTheory.T.dualFrame_hermitian_form_trace_real_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:35.168743+00:00
 -- url     : https://prove2.me/theorems/5624f2f4-4eac-5a50-b844-7f15ee20576e

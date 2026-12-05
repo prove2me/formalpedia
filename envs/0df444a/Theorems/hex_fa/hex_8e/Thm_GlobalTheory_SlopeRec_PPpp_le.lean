@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8e.Thm_GlobalTheory_SlopeRec_PPpp_le
 -- name    : GlobalTheory.SlopeRec.PPpp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:35.595178+00:00
 -- url     : https://prove2.me/theorems/fa8e20a5-3959-5c30-bbfc-50fded3bc1d5

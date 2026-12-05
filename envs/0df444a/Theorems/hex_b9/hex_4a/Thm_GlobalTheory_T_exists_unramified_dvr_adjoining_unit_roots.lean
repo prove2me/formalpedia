@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4a.Thm_GlobalTheory_T_exists_unramified_dvr_adjoining_unit_roots
 -- name    : GlobalTheory.T.exists_unramified_dvr_adjoining_unit_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:29:28.056907+00:00
 -- url     : https://prove2.me/theorems/b94a5da6-0e47-5b52-b858-8060a00b9305

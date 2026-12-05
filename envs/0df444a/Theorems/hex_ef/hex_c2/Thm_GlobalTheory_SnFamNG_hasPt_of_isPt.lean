@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c2.Thm_GlobalTheory_SnFamNG_hasPt_of_isPt
 -- name    : GlobalTheory.SnFamNG.hasPt_of_isPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:33.990487+00:00
 -- url     : https://prove2.me/theorems/efc2c925-7314-51d8-9624-0fa6354efa1c

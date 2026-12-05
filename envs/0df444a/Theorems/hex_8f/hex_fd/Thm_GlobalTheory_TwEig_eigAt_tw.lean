@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_fd.Thm_GlobalTheory_TwEig_eigAt_tw
 -- name    : GlobalTheory.TwEig.eigAt_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:33.535989+00:00
 -- url     : https://prove2.me/theorems/8ffd670b-129d-522a-b6e4-040ee860f11a

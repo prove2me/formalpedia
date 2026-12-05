@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2e.Thm_GlobalTheory_TwBridgeInhab_delta_tame
 -- name    : GlobalTheory.TwBridgeInhab.delta_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:51.994098+00:00
 -- url     : https://prove2.me/theorems/222ea2fe-c2eb-5c0b-8105-894daf8e8d6b

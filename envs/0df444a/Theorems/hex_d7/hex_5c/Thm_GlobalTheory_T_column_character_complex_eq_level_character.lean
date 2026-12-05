@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5c.Thm_GlobalTheory_T_column_character_complex_eq_level_character
 -- name    : GlobalTheory.T.column_character_complex_eq_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:31.440542+00:00
 -- url     : https://prove2.me/theorems/d75c7734-6dbb-5247-9322-7a249ceb7e49

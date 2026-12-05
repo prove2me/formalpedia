@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a7.Thm_GlobalTheory_T_productFunctionOnSumCoords_mem_adelicSchwartzSpace
 -- name    : GlobalTheory.T.productFunctionOnSumCoords_mem_adelicSchwartzSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:23:59.548262+00:00
 -- url     : https://prove2.me/theorems/4ca7c92c-b8ac-5a09-a9e5-e4ab284ea5f5

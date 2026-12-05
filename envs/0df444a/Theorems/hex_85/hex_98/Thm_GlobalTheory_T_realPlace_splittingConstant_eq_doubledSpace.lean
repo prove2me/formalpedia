@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_98.Thm_GlobalTheory_T_realPlace_splittingConstant_eq_doubledSpace
 -- name    : GlobalTheory.T.realPlace_splittingConstant_eq_doubledSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:43:43.757098+00:00
 -- url     : https://prove2.me/theorems/859864f5-af49-589e-bf4a-cf1634e5c64e

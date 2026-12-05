@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e1.Thm_GlobalTheory_Unfold_AdmGlued_gS_pos
 -- name    : GlobalTheory.Unfold.AdmGlued.gS_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:32.4011+00:00
 -- url     : https://prove2.me/theorems/f6e17976-02b9-5868-9027-672148fb7a9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_73.Thm_GlobalTheory_T_schwartzBruhat_matrices_invariant_supported_eq_smul
 -- name    : GlobalTheory.T.schwartzBruhat_matrices_invariant_supported_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:28:47.511469+00:00
 -- url     : https://prove2.me/theorems/917354b9-dd22-5e03-a766-a51b24c69c7e

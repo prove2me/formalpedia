@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0e.Thm_GlobalTheory_Mem_Col2_TC_spaces_in_coordinates
 -- name    : GlobalTheory.Mem.Col2.TC.spaces_in_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:14:45.88371+00:00
 -- url     : https://prove2.me/theorems/1a0edd3e-16d4-5e28-ae57-9475fee2c1fd

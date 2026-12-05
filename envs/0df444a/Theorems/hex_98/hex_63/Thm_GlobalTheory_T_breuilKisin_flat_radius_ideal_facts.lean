@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_63.Thm_GlobalTheory_T_breuilKisin_flat_radius_ideal_facts
 -- name    : GlobalTheory.T.breuilKisin_flat_radius_ideal_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:08:12.275641+00:00
 -- url     : https://prove2.me/theorems/98633af9-c347-5414-b5c2-6edd3ae9ab50

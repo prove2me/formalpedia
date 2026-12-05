@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_GlobalTheory_T_exists_theta_deRhamFiltration_acris
 -- name    : GlobalTheory.T.exists_theta_deRhamFiltration_acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:21.644229+00:00
 -- url     : https://prove2.me/theorems/70a59fb1-5ac0-5dea-8ec1-98d000b35cf7

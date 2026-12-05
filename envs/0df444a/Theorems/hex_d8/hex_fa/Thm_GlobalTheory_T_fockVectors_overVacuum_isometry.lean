@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fa.Thm_GlobalTheory_T_fockVectors_overVacuum_isometry
 -- name    : GlobalTheory.T.fockVectors_overVacuum_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:19:30.397534+00:00
 -- url     : https://prove2.me/theorems/d8fa8452-3b31-542f-8916-4bded68cbe29

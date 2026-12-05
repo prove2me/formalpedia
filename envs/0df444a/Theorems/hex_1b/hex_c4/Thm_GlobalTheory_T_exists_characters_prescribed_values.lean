@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c4.Thm_GlobalTheory_T_exists_characters_prescribed_values
 -- name    : GlobalTheory.T.exists_characters_prescribed_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:29:44.251483+00:00
 -- url     : https://prove2.me/theorems/1bc4b2bc-0886-559f-9f2c-6a157e6c5c5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c3.Thm_GlobalTheory_T_exists_good_fixed_vector_of_type_occurring_in_rows
 -- name    : GlobalTheory.T.exists_good_fixed_vector_of_type_occurring_in_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:56.986516+00:00
 -- url     : https://prove2.me/theorems/80c32482-70f3-5ac3-aa51-97c75b128222

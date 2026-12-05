@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_58.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_inner_rep_one
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.inner_rep_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:30.372976+00:00
 -- url     : https://prove2.me/theorems/8e58054c-d01e-5bf5-bfa1-b40cb75374ab

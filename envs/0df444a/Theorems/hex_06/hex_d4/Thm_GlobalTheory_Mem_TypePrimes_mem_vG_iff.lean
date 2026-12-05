@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_GlobalTheory_Mem_TypePrimes_mem_vG_iff
 -- name    : GlobalTheory.Mem.TypePrimes.mem_vG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:00.368931+00:00
 -- url     : https://prove2.me/theorems/06d489a0-c397-53ec-8e05-c3021448fbf8

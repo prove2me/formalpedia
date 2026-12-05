@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_00.Thm_GlobalTheory_T_isSmoothThetaFunction_reframeFunctionOnHoms
 -- name    : GlobalTheory.T.isSmoothThetaFunction_reframeFunctionOnHoms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:38:21.023482+00:00
 -- url     : https://prove2.me/theorems/4900c5e5-dfba-577f-9a66-7270f569a4de

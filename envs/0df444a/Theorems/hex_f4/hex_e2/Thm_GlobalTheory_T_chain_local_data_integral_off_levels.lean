@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e2.Thm_GlobalTheory_T_chain_local_data_integral_off_levels
 -- name    : GlobalTheory.T.chain_local_data_integral_off_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:27:49.539771+00:00
 -- url     : https://prove2.me/theorems/f4e2f08c-18f0-507b-9fe3-9e3d1a723129

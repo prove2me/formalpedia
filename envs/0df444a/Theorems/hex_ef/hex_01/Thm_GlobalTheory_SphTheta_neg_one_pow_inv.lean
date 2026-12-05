@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_01.Thm_GlobalTheory_SphTheta_neg_one_pow_inv
 -- name    : GlobalTheory.SphTheta.neg_one_pow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:02:11.978487+00:00
 -- url     : https://prove2.me/theorems/ef010b15-81ad-520b-9492-90f079162a96

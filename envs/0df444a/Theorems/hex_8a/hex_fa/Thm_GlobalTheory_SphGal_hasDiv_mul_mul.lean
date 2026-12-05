@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fa.Thm_GlobalTheory_SphGal_hasDiv_mul_mul
 -- name    : GlobalTheory.SphGal.hasDiv_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:33.036944+00:00
 -- url     : https://prove2.me/theorems/8afab6b8-ec6f-5336-ab22-696c1285e145

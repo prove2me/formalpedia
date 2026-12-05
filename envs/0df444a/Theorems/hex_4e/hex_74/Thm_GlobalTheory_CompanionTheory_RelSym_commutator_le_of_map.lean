@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_74.Thm_GlobalTheory_CompanionTheory_RelSym_commutator_le_of_map
 -- name    : GlobalTheory.CompanionTheory.RelSym.commutator_le_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:05:36.1638+00:00
 -- url     : https://prove2.me/theorems/4e74b1de-0c93-5b95-99d8-1fd335056ff0

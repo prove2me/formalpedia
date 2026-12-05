@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9b.Thm_GlobalTheory_VacInert_finPart_cA
 -- name    : GlobalTheory.VacInert.finPart_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:54.50255+00:00
 -- url     : https://prove2.me/theorems/cb9b7fff-52ee-5f5a-b1eb-c6a9622a4f5d

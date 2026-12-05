@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e7.Thm_GlobalTheory_T_negTranspose_fockSecondAction_quadratic_mod_coinvariants
 -- name    : GlobalTheory.T.negTranspose_fockSecondAction_quadratic_mod_coinvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:37:27.827951+00:00
 -- url     : https://prove2.me/theorems/76e7c9da-adbd-5fc6-9692-ee9fad24ff63

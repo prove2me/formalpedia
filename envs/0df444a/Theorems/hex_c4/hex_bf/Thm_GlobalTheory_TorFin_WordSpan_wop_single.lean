@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bf.Thm_GlobalTheory_TorFin_WordSpan_wop_single
 -- name    : GlobalTheory.TorFin.WordSpan.wop_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:41.475427+00:00
 -- url     : https://prove2.me/theorems/c4bf5293-2631-5006-a5d0-d381afcbbc40

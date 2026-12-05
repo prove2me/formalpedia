@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_aa.Thm_GlobalTheory_T_etaTilde_isUnitArg_at_cmType_places
 -- name    : GlobalTheory.T.etaTilde_isUnitArg_at_cmType_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:25:41.684099+00:00
 -- url     : https://prove2.me/theorems/2baa6d6f-37ee-5ac6-a1d3-039bf84dd4ea

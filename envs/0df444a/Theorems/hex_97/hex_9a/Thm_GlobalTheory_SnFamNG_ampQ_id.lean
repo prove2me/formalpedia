@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9a.Thm_GlobalTheory_SnFamNG_ampQ_id
 -- name    : GlobalTheory.SnFamNG.ampQ_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:28.096484+00:00
 -- url     : https://prove2.me/theorems/979a48b8-1608-5324-b7e4-81e8f080db2f

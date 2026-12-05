@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cb.Thm_GlobalTheory_T_detCharacterLabel_root_of_harishChandraConstituent
 -- name    : GlobalTheory.T.detCharacterLabel_root_of_harishChandraConstituent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:25:48.779069+00:00
 -- url     : https://prove2.me/theorems/81cb2d9d-ae0d-5a31-a158-92ba1502e3ba

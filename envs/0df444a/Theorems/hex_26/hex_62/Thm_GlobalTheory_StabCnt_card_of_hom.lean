@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_62.Thm_GlobalTheory_StabCnt_card_of_hom
 -- name    : GlobalTheory.StabCnt.card_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:12.715954+00:00
 -- url     : https://prove2.me/theorems/26623496-10d0-5747-8f2d-762d620219b5

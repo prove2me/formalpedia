@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b9.Thm_GlobalTheory_ArchRec_Lift_phi_sub
 -- name    : GlobalTheory.ArchRec.Lift.phi_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:11:23.701579+00:00
 -- url     : https://prove2.me/theorems/3fb997b2-608a-5551-be10-ead5dc7c9b8b

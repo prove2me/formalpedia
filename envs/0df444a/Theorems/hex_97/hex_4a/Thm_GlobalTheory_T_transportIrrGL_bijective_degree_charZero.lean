@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4a.Thm_GlobalTheory_T_transportIrrGL_bijective_degree_charZero
 -- name    : GlobalTheory.T.transportIrrGL_bijective_degree_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:28.185575+00:00
 -- url     : https://prove2.me/theorems/974a9e83-dec1-58d7-a168-3deaad97d985

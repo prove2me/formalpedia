@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_cf.Thm_GlobalTheory_CompanionTheory_GE_Step_Maps_factors_of_le_pullback
 -- name    : GlobalTheory.CompanionTheory.GE.Step.Maps.factors_of_le_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:58:13.040772+00:00
 -- url     : https://prove2.me/theorems/a6cfc541-6a16-51e3-8f72-f6e8e45c4acb

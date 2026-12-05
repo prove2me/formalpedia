@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9e.Thm_GlobalTheory_St_CFrame_card_eq
 -- name    : GlobalTheory.St.CFrame.card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:10.546075+00:00
 -- url     : https://prove2.me/theorems/6d9e449b-8d52-5a9b-a71f-f3d78e0acc0f

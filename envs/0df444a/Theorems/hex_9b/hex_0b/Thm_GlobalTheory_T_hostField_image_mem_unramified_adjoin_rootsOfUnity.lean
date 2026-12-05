@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0b.Thm_GlobalTheory_T_hostField_image_mem_unramified_adjoin_rootsOfUnity
 -- name    : GlobalTheory.T.hostField_image_mem_unramified_adjoin_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:50.738211+00:00
 -- url     : https://prove2.me/theorems/9b0b6836-8216-5898-a9de-4effe46e2552

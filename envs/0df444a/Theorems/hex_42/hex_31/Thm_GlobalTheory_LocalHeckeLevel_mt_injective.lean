@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_31.Thm_GlobalTheory_LocalHeckeLevel_mt_injective
 -- name    : GlobalTheory.LocalHeckeLevel.mt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:51.203428+00:00
 -- url     : https://prove2.me/theorems/4231151b-689a-50cb-a9be-b8307abee2b1

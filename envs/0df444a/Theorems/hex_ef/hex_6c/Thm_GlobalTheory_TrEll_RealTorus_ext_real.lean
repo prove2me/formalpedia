@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6c.Thm_GlobalTheory_TrEll_RealTorus_ext_real
 -- name    : GlobalTheory.TrEll.RealTorus.ext_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:38.590962+00:00
 -- url     : https://prove2.me/theorems/ef6c6dcf-2372-5ebd-94eb-840be722b3bf

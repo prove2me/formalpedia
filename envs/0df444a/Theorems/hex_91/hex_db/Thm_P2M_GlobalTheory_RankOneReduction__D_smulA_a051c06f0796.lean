@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_db.Thm_P2M_GlobalTheory_RankOneReduction__D_smulA_a051c06f0796
 -- name    : P2M_GlobalTheory_RankOneReduction__D_smulA_a051c06f0796
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:35.283646+00:00
 -- url     : https://prove2.me/theorems/91db7905-0f27-547e-8354-d35c5b787622

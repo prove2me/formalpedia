@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_16.Thm_GlobalTheory_CompanionTheory_SW_SplitIdeals_sigR_incl
 -- name    : GlobalTheory.CompanionTheory.SW.SplitIdeals.sigR_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:00.553716+00:00
 -- url     : https://prove2.me/theorems/af16897e-fed3-5a6b-8d06-f8461a5dcb80

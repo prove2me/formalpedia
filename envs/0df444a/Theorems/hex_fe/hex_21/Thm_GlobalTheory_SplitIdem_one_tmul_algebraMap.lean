@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_21.Thm_GlobalTheory_SplitIdem_one_tmul_algebraMap
 -- name    : GlobalTheory.SplitIdem.one_tmul_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:52.680913+00:00
 -- url     : https://prove2.me/theorems/fe214424-0543-5ac7-aa7d-c1be1e81b69c

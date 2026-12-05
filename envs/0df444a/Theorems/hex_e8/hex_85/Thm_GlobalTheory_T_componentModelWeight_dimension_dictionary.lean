@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_85.Thm_GlobalTheory_T_componentModelWeight_dimension_dictionary
 -- name    : GlobalTheory.T.componentModelWeight_dimension_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:35.079076+00:00
 -- url     : https://prove2.me/theorems/e885248a-c53a-5c60-bf89-571f836e388b

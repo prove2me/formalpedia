@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_57.Thm_GlobalTheory_T_exists_anti_involution_of_chars
 -- name    : GlobalTheory.T.exists_anti_involution_of_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:04.175325+00:00
 -- url     : https://prove2.me/theorems/4c575456-8af2-5036-b832-8a5fe2c879af

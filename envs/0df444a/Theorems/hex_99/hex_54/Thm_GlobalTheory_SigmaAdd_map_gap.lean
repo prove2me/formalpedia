@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_54.Thm_GlobalTheory_SigmaAdd_map_gap
 -- name    : GlobalTheory.SigmaAdd.map_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:18.815272+00:00
 -- url     : https://prove2.me/theorems/99547c7e-e4ad-54d7-a68b-602933ccc384

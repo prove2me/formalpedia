@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PlaceOrd_tr_eq_span_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PlaceOrd.tr_eq_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:57:43.06567+00:00
 -- url     : https://prove2.me/theorems/d2926d17-e0d4-5bc5-b63f-7b7d55bd270e

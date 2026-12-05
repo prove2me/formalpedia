@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_35.Thm_GlobalTheory_SpecFactor_eval_specAt
 -- name    : GlobalTheory.SpecFactor.eval_specAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:57.604387+00:00
 -- url     : https://prove2.me/theorems/8035b700-55fb-5667-8249-9ac3a91889e9

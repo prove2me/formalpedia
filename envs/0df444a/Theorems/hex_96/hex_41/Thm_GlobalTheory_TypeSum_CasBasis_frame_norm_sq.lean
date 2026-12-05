@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_41.Thm_GlobalTheory_TypeSum_CasBasis_frame_norm_sq
 -- name    : GlobalTheory.TypeSum.CasBasis.frame_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:07.618373+00:00
 -- url     : https://prove2.me/theorems/964168f6-3ab2-5db1-bad7-4c005724a665

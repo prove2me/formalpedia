@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_10.Thm_GlobalTheory_MomT_Heis_calculus
 -- name    : GlobalTheory.MomT.Heis.calculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:29:21.816424+00:00
 -- url     : https://prove2.me/theorems/de105214-3659-5dec-865b-1eea9b1c453c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1f.Thm_GlobalTheory_NonzeroFlag_measurableSet_simplexH
 -- name    : GlobalTheory.NonzeroFlag.measurableSet_simplexH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:06.849517+00:00
 -- url     : https://prove2.me/theorems/3e1f11b2-04ab-5186-ab15-d14d87e0fef3

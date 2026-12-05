@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_54.Thm_GlobalTheory_KFourier_star_coord
 -- name    : GlobalTheory.KFourier.star_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:58:14.193953+00:00
 -- url     : https://prove2.me/theorems/7854adb2-42af-5742-8d9b-21b37e34e24c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c5.Thm_GlobalTheory_T_theta_word_limits_smooth_along_real_points
 -- name    : GlobalTheory.T.theta_word_limits_smooth_along_real_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:48.470734+00:00
 -- url     : https://prove2.me/theorems/0ac583ba-90bf-5695-9d16-4e8929d49951

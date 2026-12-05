@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_37.Thm_GlobalTheory_CompanionTheory_RelSym_commutator_zpowers_self
 -- name    : GlobalTheory.CompanionTheory.RelSym.commutator_zpowers_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:03:01.907541+00:00
 -- url     : https://prove2.me/theorems/8437000a-9a0f-5aea-bfd2-4fbe58f2ee1c

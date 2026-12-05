@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6f.Thm_GlobalTheory_VolMaxK_exists_equiv
 -- name    : GlobalTheory.VolMaxK.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:44.376898+00:00
 -- url     : https://prove2.me/theorems/c56fa2fa-51eb-5277-a447-02b30e34c71f

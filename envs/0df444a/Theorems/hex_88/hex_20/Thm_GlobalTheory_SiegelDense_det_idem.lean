@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_20.Thm_GlobalTheory_SiegelDense_det_idem
 -- name    : GlobalTheory.SiegelDense.det_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:44.24457+00:00
 -- url     : https://prove2.me/theorems/8820b636-0c67-5aab-b994-8db80161300f

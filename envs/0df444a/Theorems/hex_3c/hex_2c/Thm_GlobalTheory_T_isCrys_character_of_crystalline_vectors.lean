@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2c.Thm_GlobalTheory_T_isCrys_character_of_crystalline_vectors
 -- name    : GlobalTheory.T.isCrys_character_of_crystalline_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:38.111867+00:00
 -- url     : https://prove2.me/theorems/3c2c7fd3-2049-5df3-9fbe-fc00eaafe764

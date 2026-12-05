@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3d.Thm_GlobalTheory_T_eq_matrixCoeff_of_locallyUniform_limit_kFinite
 -- name    : GlobalTheory.T.eq_matrixCoeff_of_locallyUniform_limit_kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:00:32.673481+00:00
 -- url     : https://prove2.me/theorems/b83d54c6-42cd-53f2-9fef-c3b37ed70218

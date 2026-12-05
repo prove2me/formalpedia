@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f6.Thm_ErlangA_Staffing_palm_identity
 -- name    : ErlangA.Staffing.palm_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:09:04.998963+00:00
 -- url     : https://prove2.me/theorems/6ff6d32c-1e3f-4f21-aa39-21278064b960

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d7.Thm_QEC_Distillation_bk05TProducesTraceCloseResource
 -- name    : QEC.Distillation.bk05TProducesTraceCloseResource
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-20T21:26:30.9012+00:00
 -- url     : https://prove2.me/theorems/9fd75a00-424e-4b26-b1a1-a4b8ef3bdbb1

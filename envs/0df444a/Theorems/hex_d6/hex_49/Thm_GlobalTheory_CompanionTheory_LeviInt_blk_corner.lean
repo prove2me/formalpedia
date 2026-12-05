@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_49.Thm_GlobalTheory_CompanionTheory_LeviInt_blk_corner
 -- name    : GlobalTheory.CompanionTheory.LeviInt.blk_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:41.459885+00:00
 -- url     : https://prove2.me/theorems/d649083b-34f8-50a8-8300-7916f2ad1287

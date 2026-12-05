@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_13.Thm_GlobalTheory_St_G_LvlZero_not_both_mem
 -- name    : GlobalTheory.St.G.LvlZero.not_both_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:17:09.62618+00:00
 -- url     : https://prove2.me/theorems/cb13afac-2154-5224-9916-83f0a972a89e

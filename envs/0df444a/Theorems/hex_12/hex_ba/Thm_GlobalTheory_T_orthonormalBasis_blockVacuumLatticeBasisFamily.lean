@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ba.Thm_GlobalTheory_T_orthonormalBasis_blockVacuumLatticeBasisFamily
 -- name    : GlobalTheory.T.orthonormalBasis_blockVacuumLatticeBasisFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:39:39.369483+00:00
 -- url     : https://prove2.me/theorems/12bacddb-bf46-581c-8640-960ae762dd70

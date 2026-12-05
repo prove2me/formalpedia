@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_33.Thm_GlobalTheory_St_G_FrameFull_mL_div
 -- name    : GlobalTheory.St.G.FrameFull.mL_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:08.597573+00:00
 -- url     : https://prove2.me/theorems/d533bcf6-5419-539b-91d8-186fc519916d

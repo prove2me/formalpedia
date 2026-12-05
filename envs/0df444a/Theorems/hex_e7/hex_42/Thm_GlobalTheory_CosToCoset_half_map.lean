@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_42.Thm_GlobalTheory_CosToCoset_half_map
 -- name    : GlobalTheory.CosToCoset.half_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:57.954696+00:00
 -- url     : https://prove2.me/theorems/e742f41e-9f09-5d2a-8235-1c96e4ada242

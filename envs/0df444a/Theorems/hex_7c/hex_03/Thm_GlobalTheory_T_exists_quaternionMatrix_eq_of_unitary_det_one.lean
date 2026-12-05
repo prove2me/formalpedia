@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_03.Thm_GlobalTheory_T_exists_quaternionMatrix_eq_of_unitary_det_one
 -- name    : GlobalTheory.T.exists_quaternionMatrix_eq_of_unitary_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:34.836166+00:00
 -- url     : https://prove2.me/theorems/7c0346d6-6830-5a1f-84d3-bddd27af4dee

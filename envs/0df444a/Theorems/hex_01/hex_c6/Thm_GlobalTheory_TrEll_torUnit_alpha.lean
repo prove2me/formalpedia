@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c6.Thm_GlobalTheory_TrEll_torUnit_alpha
 -- name    : GlobalTheory.TrEll.torUnit_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:30.151802+00:00
 -- url     : https://prove2.me/theorems/01c6806e-fb05-5f6b-b80b-4cacddbfe5ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8d.Thm_GlobalTheory_TwBridgeInhab_exists_near
 -- name    : GlobalTheory.TwBridgeInhab.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:10.752602+00:00
 -- url     : https://prove2.me/theorems/c48d7fe1-d5db-5405-81fa-0286d0383216

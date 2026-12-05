@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ac.Thm_GlobalTheory_T_homogeneous_ideal_filtration_saturated
 -- name    : GlobalTheory.T.homogeneous_ideal_filtration_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:15.776571+00:00
 -- url     : https://prove2.me/theorems/40ac826b-bfe5-5e0e-97a4-ad8e28699bd7

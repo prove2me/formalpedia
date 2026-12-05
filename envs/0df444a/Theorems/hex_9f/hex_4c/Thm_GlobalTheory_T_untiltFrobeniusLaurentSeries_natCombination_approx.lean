@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4c.Thm_GlobalTheory_T_untiltFrobeniusLaurentSeries_natCombination_approx
 -- name    : GlobalTheory.T.untiltFrobeniusLaurentSeries_natCombination_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:41.57339+00:00
 -- url     : https://prove2.me/theorems/9f4c03f1-5861-57c4-97b1-2e942ec29a41

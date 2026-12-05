@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_96.Thm_GlobalTheory_TorFin_NilAdj_sq_mem
 -- name    : GlobalTheory.TorFin.NilAdj.sq_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:21.529619+00:00
 -- url     : https://prove2.me/theorems/d8968bb6-9b17-51da-bc85-90ae21c14558

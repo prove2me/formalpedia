@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_01.Thm_RoughSurfaceScattering_upper_lp_helmholtz_above
 -- name    : RoughSurfaceScattering.upper_lp_helmholtz_above
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:35:15.288522+00:00
 -- url     : https://prove2.me/theorems/a0013339-1793-5e68-803f-4561db60bfd5

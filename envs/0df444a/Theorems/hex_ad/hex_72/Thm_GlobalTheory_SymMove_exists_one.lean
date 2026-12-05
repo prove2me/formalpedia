@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_72.Thm_GlobalTheory_SymMove_exists_one
 -- name    : GlobalTheory.SymMove.exists_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:09.169161+00:00
 -- url     : https://prove2.me/theorems/ad72db32-5c48-58b6-aecb-cc9894a92a85

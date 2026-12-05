@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1c.Thm_GlobalTheory_T_finiteUnitaryPart_isInvertibleUnitaryAdelic
 -- name    : GlobalTheory.T.finiteUnitaryPart_isInvertibleUnitaryAdelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:12.434932+00:00
 -- url     : https://prove2.me/theorems/261c27e1-fc6b-559b-a649-1f5c186b2257

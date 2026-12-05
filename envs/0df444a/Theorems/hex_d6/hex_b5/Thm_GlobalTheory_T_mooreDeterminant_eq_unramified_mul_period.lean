@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_GlobalTheory_T_mooreDeterminant_eq_unramified_mul_period
 -- name    : GlobalTheory.T.mooreDeterminant_eq_unramified_mul_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:51.024971+00:00
 -- url     : https://prove2.me/theorems/d6b50204-c46a-5376-aa6d-c75e6cfdcef4

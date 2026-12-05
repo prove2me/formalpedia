@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_43.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_length_stalk_eq_zero_of_notMem
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.length_stalk_eq_zero_of_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:38.976817+00:00
 -- url     : https://prove2.me/theorems/3843745e-a17e-5124-8eaa-cf21db2ed0a1

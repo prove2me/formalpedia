@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6a.Thm_GlobalTheory_T_kernel_expansion_absolute_convergence_equal_words
 -- name    : GlobalTheory.T.kernel_expansion_absolute_convergence_equal_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:53.307537+00:00
 -- url     : https://prove2.me/theorems/d36afb92-9ff1-5063-bbe3-53c3321367ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c8.Thm_GlobalTheory_RegSch_Inhab_compInf_cA
 -- name    : GlobalTheory.RegSch.Inhab.compInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:39.492181+00:00
 -- url     : https://prove2.me/theorems/36c8e0b5-02df-5d82-98ba-5fb945d18ced

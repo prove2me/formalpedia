@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c6.Thm_GlobalTheory_TensorIrr_sqAct_one_of_mem
 -- name    : GlobalTheory.TensorIrr.sqAct_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:06.771699+00:00
 -- url     : https://prove2.me/theorems/36c66355-ad21-50db-bf04-5ce0ad565247

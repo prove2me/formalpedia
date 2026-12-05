@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1b.Thm_GlobalTheory_T_hasSum_innerProduct_finsupp_localCosetFamilies
 -- name    : GlobalTheory.T.hasSum_innerProduct_finsupp_localCosetFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:34:10.972003+00:00
 -- url     : https://prove2.me/theorems/851b0aa0-cdb9-5ada-a433-5be7ad3955a0

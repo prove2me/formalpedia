@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4f.Thm_GlobalTheory_T_fixedFrame_mem_rowLattices_of_word
 -- name    : GlobalTheory.T.fixedFrame_mem_rowLattices_of_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:29:29.452129+00:00
 -- url     : https://prove2.me/theorems/d24f3cae-39b5-5735-b1f2-6b66aeb53855

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6a.Thm_GlobalTheory_Unfold_InnerLoc_hP_zero_right
 -- name    : GlobalTheory.Unfold.InnerLoc.hP_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:05.377789+00:00
 -- url     : https://prove2.me/theorems/f66a03aa-e9e5-54c2-9852-496fe5d9c2b9

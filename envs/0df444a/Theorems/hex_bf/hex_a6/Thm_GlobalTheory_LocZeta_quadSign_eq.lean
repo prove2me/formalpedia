@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a6.Thm_GlobalTheory_LocZeta_quadSign_eq
 -- name    : GlobalTheory.LocZeta.quadSign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:21.422543+00:00
 -- url     : https://prove2.me/theorems/bfa6fc4b-ff5b-5bf5-b3b0-00fd631d34dd

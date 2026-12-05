@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_20.Thm_GlobalTheory_T_local_lattice_image_open
 -- name    : GlobalTheory.T.local_lattice_image_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:45.101+00:00
 -- url     : https://prove2.me/theorems/832035d3-bb60-5d5f-9e47-7918f86c89cc

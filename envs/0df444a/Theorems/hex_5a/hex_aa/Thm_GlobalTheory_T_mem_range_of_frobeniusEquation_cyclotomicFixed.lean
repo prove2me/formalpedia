@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_aa.Thm_GlobalTheory_T_mem_range_of_frobeniusEquation_cyclotomicFixed
 -- name    : GlobalTheory.T.mem_range_of_frobeniusEquation_cyclotomicFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:49.155835+00:00
 -- url     : https://prove2.me/theorems/5aaa0ede-f049-5bbf-bb05-d59f63927459

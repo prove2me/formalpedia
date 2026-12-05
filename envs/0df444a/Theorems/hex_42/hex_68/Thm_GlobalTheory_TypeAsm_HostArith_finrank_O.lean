@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_68.Thm_GlobalTheory_TypeAsm_HostArith_finrank_O
 -- name    : GlobalTheory.TypeAsm.HostArith.finrank_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:27.998743+00:00
 -- url     : https://prove2.me/theorems/42681ac9-ae01-5a18-91b8-7210944035b0

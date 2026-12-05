@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_db.Thm_GlobalTheory_T_torsion_sum_zeta_bound_delta
 -- name    : GlobalTheory.T.torsion_sum_zeta_bound_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:40:16.203455+00:00
 -- url     : https://prove2.me/theorems/48db9e77-2545-5664-b51e-39a9dd79df68

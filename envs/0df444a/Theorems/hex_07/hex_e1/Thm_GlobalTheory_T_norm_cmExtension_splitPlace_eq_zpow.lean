@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e1.Thm_GlobalTheory_T_norm_cmExtension_splitPlace_eq_zpow
 -- name    : GlobalTheory.T.norm_cmExtension_splitPlace_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:04.037702+00:00
 -- url     : https://prove2.me/theorems/07e1e73e-a027-500c-bb9c-2f3121bd505f

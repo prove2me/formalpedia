@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_63.Thm_GlobalTheory_SplitIdemDict_compFin_cA
 -- name    : GlobalTheory.SplitIdemDict.compFin_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:16:06.071728+00:00
 -- url     : https://prove2.me/theorems/4663a86f-3c17-55c7-90e8-1171a85b1e79

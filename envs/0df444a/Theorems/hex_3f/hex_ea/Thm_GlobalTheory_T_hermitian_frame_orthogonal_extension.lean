@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ea.Thm_GlobalTheory_T_hermitian_frame_orthogonal_extension
 -- name    : GlobalTheory.T.hermitian_frame_orthogonal_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:56.467548+00:00
 -- url     : https://prove2.me/theorems/3feaf2d2-909c-543a-841c-1f58604de1c3

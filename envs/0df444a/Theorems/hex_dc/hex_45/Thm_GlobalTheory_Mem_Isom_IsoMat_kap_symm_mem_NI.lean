@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_45.Thm_GlobalTheory_Mem_Isom_IsoMat_kap_symm_mem_NI
 -- name    : GlobalTheory.Mem.Isom.IsoMat.kap_symm_mem_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:39.462364+00:00
 -- url     : https://prove2.me/theorems/dc45047e-29a1-51bd-bd1e-30bb3303bee5

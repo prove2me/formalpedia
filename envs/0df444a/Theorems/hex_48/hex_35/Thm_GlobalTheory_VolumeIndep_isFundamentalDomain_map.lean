@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_35.Thm_GlobalTheory_VolumeIndep_isFundamentalDomain_map
 -- name    : GlobalTheory.VolumeIndep.isFundamentalDomain_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:31.945584+00:00
 -- url     : https://prove2.me/theorems/48354fad-eec4-5ba0-9bce-75b7ed2e1c49

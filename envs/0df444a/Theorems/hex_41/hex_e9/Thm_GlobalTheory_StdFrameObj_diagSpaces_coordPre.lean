@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e9.Thm_GlobalTheory_StdFrameObj_diagSpaces_coordPre
 -- name    : GlobalTheory.StdFrameObj.diagSpaces_coordPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:16:19.37703+00:00
 -- url     : https://prove2.me/theorems/41e9f135-692a-531a-8ad0-0d9d5cec3e49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_aa.Thm_GlobalTheory_T_finrank_maximal_real_even
 -- name    : GlobalTheory.T.finrank_maximal_real_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:14:37.282264+00:00
 -- url     : https://prove2.me/theorems/86aa8b26-31e2-5f75-aa03-8b9a348068ac

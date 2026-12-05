@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_80.Thm_GlobalTheory_ZH_GoodOut_snd_sect
 -- name    : GlobalTheory.ZH.GoodOut.snd_sect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:06.975736+00:00
 -- url     : https://prove2.me/theorems/6e800a05-c05a-5c26-a27c-e63258d19efc

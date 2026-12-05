@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f1.Thm_GlobalTheory_WeylCell_U21HeisenbergElement_chiDeltaU_one
 -- name    : GlobalTheory.WeylCell.U21HeisenbergElement.chiDeltaU_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:15.989014+00:00
 -- url     : https://prove2.me/theorems/01f1c2da-ccfe-5072-a29b-008d4b3e9a18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3e.Thm_GlobalTheory_T_fourierCoefficient_familyPullback_fractionField
 -- name    : GlobalTheory.T.fourierCoefficient_familyPullback_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:34.848476+00:00
 -- url     : https://prove2.me/theorems/d63e2b6a-04a7-5596-bf65-3c9b04202e88

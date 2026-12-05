@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_04.Thm_GlobalTheory_InertGram_mul_lat_mem
 -- name    : GlobalTheory.InertGram.mul_lat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:43.59819+00:00
 -- url     : https://prove2.me/theorems/1904684b-73ee-5e0b-925d-ddf50d4e6ed5

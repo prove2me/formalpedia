@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c3.Thm_PositivityTheory_Rg_Rsw_L_LGenK_det_map_u
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.det_map_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:49.619099+00:00
 -- url     : https://prove2.me/theorems/37c350e1-ed95-5f3b-8cbe-7763d248b1b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_14.Thm_GlobalTheory_HeightCounting_FitRho_fracMap_eq
 -- name    : GlobalTheory.HeightCounting.FitRho.fracMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:01.091676+00:00
 -- url     : https://prove2.me/theorems/a2149a2b-e47c-57c4-b930-d146e20512c8

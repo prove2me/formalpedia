@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_54.Thm_GlobalTheory_T_latticeIntertwiner_comap_linear_isometry
 -- name    : GlobalTheory.T.latticeIntertwiner_comap_linear_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:49.600392+00:00
 -- url     : https://prove2.me/theorems/2154f452-d0a4-551f-b447-fafac7f2c50b

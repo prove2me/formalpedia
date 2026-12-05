@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_56.Thm_GlobalTheory_schwartz_integrable_sq_norm_of_addHaar
 -- name    : GlobalTheory.schwartz_integrable_sq_norm_of_addHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:48:37.851276+00:00
 -- url     : https://prove2.me/theorems/7356c849-e105-5350-add6-9eb2f09098df

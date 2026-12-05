@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ae.Thm_GlobalTheory_CompanionTheory_RgEisJRat_map_map_rat
 -- name    : GlobalTheory.CompanionTheory.RgEisJRat.map_map_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:05:26.708702+00:00
 -- url     : https://prove2.me/theorems/1eae1da6-a430-5a51-8e42-9bcc4edc4491

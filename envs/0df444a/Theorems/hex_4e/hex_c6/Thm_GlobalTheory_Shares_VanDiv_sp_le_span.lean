@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c6.Thm_GlobalTheory_Shares_VanDiv_sp_le_span
 -- name    : GlobalTheory.Shares.VanDiv.sp_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:16.043367+00:00
 -- url     : https://prove2.me/theorems/4ec6d49c-8fc9-52d5-ad7e-1cddc1c8a517

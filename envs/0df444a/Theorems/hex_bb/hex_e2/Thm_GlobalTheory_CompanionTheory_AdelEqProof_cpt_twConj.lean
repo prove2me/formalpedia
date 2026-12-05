@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_CompanionTheory_AdelEqProof_cpt_twConj
 -- name    : GlobalTheory.CompanionTheory.AdelEqProof.cpt_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:26:04.872076+00:00
 -- url     : https://prove2.me/theorems/bbe285f0-3e5f-56cb-ae95-853b6727df77

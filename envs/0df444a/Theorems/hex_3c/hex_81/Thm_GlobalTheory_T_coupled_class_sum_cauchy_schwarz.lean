@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_81.Thm_GlobalTheory_T_coupled_class_sum_cauchy_schwarz
 -- name    : GlobalTheory.T.coupled_class_sum_cauchy_schwarz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:22.047778+00:00
 -- url     : https://prove2.me/theorems/3c81387f-8597-517d-ac0e-85ecf295d4d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cf.Thm_GlobalTheory_GenFiniteComp_finrank_comp
 -- name    : GlobalTheory.GenFiniteComp.finrank_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:27.952396+00:00
 -- url     : https://prove2.me/theorems/4acf26af-86be-530c-8c8c-c0cf3d9118c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e4.Thm_GlobalTheory_BigDat_genPt_subset
 -- name    : GlobalTheory.BigDat.genPt_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:48:08.898395+00:00
 -- url     : https://prove2.me/theorems/d5e45ef8-cd83-5b52-8465-02a622b92870

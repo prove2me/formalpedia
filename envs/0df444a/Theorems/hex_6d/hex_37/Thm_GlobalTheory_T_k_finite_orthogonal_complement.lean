@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_37.Thm_GlobalTheory_T_k_finite_orthogonal_complement
 -- name    : GlobalTheory.T.k_finite_orthogonal_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:27.94111+00:00
 -- url     : https://prove2.me/theorems/6d37eaf1-41aa-52b9-b018-9404464c248e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fe.Thm_P2M_ChowFormHeightComparison__CF_V_evaluation_algX_122673a25d02
 -- name    : P2M_ChowFormHeightComparison__CF_V_evaluation_algX_122673a25d02
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:48:21.592169+00:00
 -- url     : https://prove2.me/theorems/affe8953-f1f9-57ae-b86c-60517f12f7ac

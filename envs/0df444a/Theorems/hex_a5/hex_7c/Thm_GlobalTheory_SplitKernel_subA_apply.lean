@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7c.Thm_GlobalTheory_SplitKernel_subA_apply
 -- name    : GlobalTheory.SplitKernel.subA_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:36.037324+00:00
 -- url     : https://prove2.me/theorems/a57c77fe-465c-5528-82c4-1e708fc65d6e

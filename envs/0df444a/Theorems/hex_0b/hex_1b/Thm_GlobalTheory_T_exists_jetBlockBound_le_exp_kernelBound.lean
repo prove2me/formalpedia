@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1b.Thm_GlobalTheory_T_exists_jetBlockBound_le_exp_kernelBound
 -- name    : GlobalTheory.T.exists_jetBlockBound_le_exp_kernelBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:31:14.923771+00:00
 -- url     : https://prove2.me/theorems/0b1b28e0-da4f-5aa3-a65b-d0883cf4d059

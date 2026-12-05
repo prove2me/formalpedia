@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_92.Thm_GlobalTheory_St_G_Proj_adelicHermitian_anisotropic_self_eq_neg_norm
 -- name    : GlobalTheory.St.G.Proj.adelicHermitian_anisotropic_self_eq_neg_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:54.652199+00:00
 -- url     : https://prove2.me/theorems/8a925009-4e02-5ce2-9b5d-f7a1553dcf16

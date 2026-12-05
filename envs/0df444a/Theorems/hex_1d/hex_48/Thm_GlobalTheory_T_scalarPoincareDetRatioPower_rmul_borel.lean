@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_48.Thm_GlobalTheory_T_scalarPoincareDetRatioPower_rmul_borel
 -- name    : GlobalTheory.T.scalarPoincareDetRatioPower_rmul_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:39.240746+00:00
 -- url     : https://prove2.me/theorems/1d482485-f5d8-5f6e-8489-cb497c9c81ce

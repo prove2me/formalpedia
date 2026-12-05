@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b0.Thm_ErlangA_Abandonment_stationaryDist_isSteadyState
 -- name    : ErlangA.Abandonment.stationaryDist_isSteadyState
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:39.091104+00:00
 -- url     : https://prove2.me/theorems/7bb06c8d-3d00-4a58-855f-ba655895b161

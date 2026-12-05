@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a6.Thm_GlobalTheory_Survey_NumericBoundConstants_row_r
 -- name    : GlobalTheory.Survey.NumericBoundConstants.row_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:20.380011+00:00
 -- url     : https://prove2.me/theorems/12a6422c-173d-5d8d-a1ba-1915f0096b7a

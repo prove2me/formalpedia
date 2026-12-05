@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fd.Thm_GlobalTheory_HodgeAt_phiS_map_emb
 -- name    : GlobalTheory.HodgeAt.phiS_map_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:35.310463+00:00
 -- url     : https://prove2.me/theorems/a8fd83e7-5f0d-5b12-ae9c-367f8fa65deb

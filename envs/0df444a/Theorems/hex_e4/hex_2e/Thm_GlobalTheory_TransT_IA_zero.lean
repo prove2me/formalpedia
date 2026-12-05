@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2e.Thm_GlobalTheory_TransT_IA_zero
 -- name    : GlobalTheory.TransT.IA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:17:17.540773+00:00
 -- url     : https://prove2.me/theorems/e42eab45-5400-5193-a2e3-73b1a4349cb4

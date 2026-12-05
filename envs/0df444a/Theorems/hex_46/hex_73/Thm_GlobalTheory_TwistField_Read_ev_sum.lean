@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_73.Thm_GlobalTheory_TwistField_Read_ev_sum
 -- name    : GlobalTheory.TwistField.Read.ev_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:43.014658+00:00
 -- url     : https://prove2.me/theorems/4673fb8e-9e51-5b5c-8eb9-784a9e30ec8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_58.Thm_GlobalTheory_T_level_character_trivial_on_subgroup
 -- name    : GlobalTheory.T.level_character_trivial_on_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:44.870478+00:00
 -- url     : https://prove2.me/theorems/265820ea-2878-50ab-acf5-fd2500df5cf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_58.Thm_P2M_GlobalTheory_RowOnto_partAt_of_isHalf__baad87c6e6fb
 -- name    : P2M_GlobalTheory_RowOnto_partAt_of_isHalf__baad87c6e6fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:11.65786+00:00
 -- url     : https://prove2.me/theorems/7158b9aa-cde1-5638-a702-65c70e7e440c

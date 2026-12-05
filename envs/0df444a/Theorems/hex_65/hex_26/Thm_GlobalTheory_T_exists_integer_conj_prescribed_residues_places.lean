@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_26.Thm_GlobalTheory_T_exists_integer_conj_prescribed_residues_places
 -- name    : GlobalTheory.T.exists_integer_conj_prescribed_residues_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:31.686037+00:00
 -- url     : https://prove2.me/theorems/6526642e-176d-5317-a55d-57eda479e947

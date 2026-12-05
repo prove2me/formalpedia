@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9f.Thm_GlobalTheory_RowPar_lpDim_locRec
 -- name    : GlobalTheory.RowPar.lpDim_locRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:48.554383+00:00
 -- url     : https://prove2.me/theorems/f19f0f18-575a-560b-9fab-c24076ae7e71

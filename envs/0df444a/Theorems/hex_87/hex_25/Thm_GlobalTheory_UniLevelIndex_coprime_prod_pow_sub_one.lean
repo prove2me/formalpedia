@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_25.Thm_GlobalTheory_UniLevelIndex_coprime_prod_pow_sub_one
 -- name    : GlobalTheory.UniLevelIndex.coprime_prod_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:22.875698+00:00
 -- url     : https://prove2.me/theorems/87257209-5348-5cc9-b745-adfb34d9be73

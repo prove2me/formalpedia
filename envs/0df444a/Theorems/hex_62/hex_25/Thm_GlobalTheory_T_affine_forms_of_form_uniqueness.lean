@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_25.Thm_GlobalTheory_T_affine_forms_of_form_uniqueness
 -- name    : GlobalTheory.T.affine_forms_of_form_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:24:14.891101+00:00
 -- url     : https://prove2.me/theorems/6225dca4-521c-5d49-b719-b1f4bc544331

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e3.Thm_GlobalTheory_T_mapPowerSeriesFamilyToFractions_formalGroupLawNatMultiple
 -- name    : GlobalTheory.T.mapPowerSeriesFamilyToFractions_formalGroupLawNatMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:27.493949+00:00
 -- url     : https://prove2.me/theorems/52e38866-07be-5ff7-98aa-a98fa3e9d35c

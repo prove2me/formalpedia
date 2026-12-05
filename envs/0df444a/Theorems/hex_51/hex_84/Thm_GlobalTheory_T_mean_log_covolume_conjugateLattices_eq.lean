@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_84.Thm_GlobalTheory_T_mean_log_covolume_conjugateLattices_eq
 -- name    : GlobalTheory.T.mean_log_covolume_conjugateLattices_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:37:30.23452+00:00
 -- url     : https://prove2.me/theorems/51848748-9b65-5f97-aea2-54e1fb0dc963

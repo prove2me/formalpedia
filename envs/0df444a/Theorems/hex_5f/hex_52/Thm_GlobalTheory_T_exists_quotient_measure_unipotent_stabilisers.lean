@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_52.Thm_GlobalTheory_T_exists_quotient_measure_unipotent_stabilisers
 -- name    : GlobalTheory.T.exists_quotient_measure_unipotent_stabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:31:20.042884+00:00
 -- url     : https://prove2.me/theorems/5f527bc6-f512-527d-be3a-da11780f4628

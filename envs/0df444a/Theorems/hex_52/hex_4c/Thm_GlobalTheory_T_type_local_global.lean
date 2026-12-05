@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4c.Thm_GlobalTheory_T_type_local_global
 -- name    : GlobalTheory.T.type_local_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:56.18166+00:00
 -- url     : https://prove2.me/theorems/524c9711-d7d9-56c6-a5d7-84fabd925d60

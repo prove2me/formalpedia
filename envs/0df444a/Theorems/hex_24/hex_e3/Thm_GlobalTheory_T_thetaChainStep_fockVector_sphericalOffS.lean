@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e3.Thm_GlobalTheory_T_thetaChainStep_fockVector_sphericalOffS
 -- name    : GlobalTheory.T.thetaChainStep_fockVector_sphericalOffS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:29:51.121492+00:00
 -- url     : https://prove2.me/theorems/24e3b75e-4aed-5c64-8534-28529085cc30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_61.Thm_GlobalTheory_ZonalSum_eq_of_isRepsK
 -- name    : GlobalTheory.ZonalSum.eq_of_isRepsK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:01.022385+00:00
 -- url     : https://prove2.me/theorems/1d619d6e-4817-5365-92c4-b32d91c46b2c

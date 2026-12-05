@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_54.Thm_GlobalTheory_TwistRatBij_inclR_lid
 -- name    : GlobalTheory.TwistRatBij.inclR_lid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:53.330463+00:00
 -- url     : https://prove2.me/theorems/c654261a-a96c-5830-a8ce-9c321db7ef9f

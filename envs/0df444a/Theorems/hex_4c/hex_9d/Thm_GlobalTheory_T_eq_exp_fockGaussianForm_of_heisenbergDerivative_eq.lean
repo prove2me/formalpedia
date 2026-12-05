@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9d.Thm_GlobalTheory_T_eq_exp_fockGaussianForm_of_heisenbergDerivative_eq
 -- name    : GlobalTheory.T.eq_exp_fockGaussianForm_of_heisenbergDerivative_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:25:47.488308+00:00
 -- url     : https://prove2.me/theorems/4c9dca77-2b2a-592d-a56a-23e25c476630

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a3.Thm_GlobalTheory_Mem_GelfParts_map_gelfA
 -- name    : GlobalTheory.Mem.GelfParts.map_gelfA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:23:39.32186+00:00
 -- url     : https://prove2.me/theorems/fca3ca52-c73a-5861-b250-7659911d5b17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e7.Thm_GlobalTheory_ThetaSupport_mt_mul_inv
 -- name    : GlobalTheory.ThetaSupport.mt_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:10:25.533721+00:00
 -- url     : https://prove2.me/theorems/98e79042-7fd5-5114-a364-1c45878c37e2

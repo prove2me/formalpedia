@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_dc.Thm_PositivityTheory_ThK_Vac_trF_incV
 -- name    : PositivityTheory.ThK.Vac.trF_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:56.828153+00:00
 -- url     : https://prove2.me/theorems/b7dc3d40-d1f7-5ad2-8570-31cbbabf3947

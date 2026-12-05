@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ec.Thm_GlobalTheory_SplitDict_piW_algebraMap
 -- name    : GlobalTheory.SplitDict.piW_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:09.052614+00:00
 -- url     : https://prove2.me/theorems/a1eccbdc-0970-5808-a28d-7800eba3342c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_de.Thm_GlobalTheory_T_unitriangular_mul_inv_superdiagonalSum_sub
 -- name    : GlobalTheory.T.unitriangular_mul_inv_superdiagonalSum_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:22.334949+00:00
 -- url     : https://prove2.me/theorems/87de5d13-6256-5f7b-8541-afa97856f17f

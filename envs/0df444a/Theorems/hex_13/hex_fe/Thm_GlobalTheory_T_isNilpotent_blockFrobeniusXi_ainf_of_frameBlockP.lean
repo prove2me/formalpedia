@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fe.Thm_GlobalTheory_T_isNilpotent_blockFrobeniusXi_ainf_of_frameBlockP
 -- name    : GlobalTheory.T.isNilpotent_blockFrobeniusXi_ainf_of_frameBlockP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:28.769048+00:00
 -- url     : https://prove2.me/theorems/13feccc3-63f1-5f2a-a208-78e3a5b2176b

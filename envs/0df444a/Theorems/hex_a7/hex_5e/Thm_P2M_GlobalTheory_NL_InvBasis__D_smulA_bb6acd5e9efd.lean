@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5e.Thm_P2M_GlobalTheory_NL_InvBasis__D_smulA_bb6acd5e9efd
 -- name    : P2M_GlobalTheory_NL_InvBasis__D_smulA_bb6acd5e9efd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:39.330022+00:00
 -- url     : https://prove2.me/theorems/a75e3690-1dd3-5943-9bbb-5f6c3dd23ef7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1f.Thm_GlobalTheory_ThetaRatSum_dot_elim_rat
 -- name    : GlobalTheory.ThetaRatSum.dot_elim_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:44.78528+00:00
 -- url     : https://prove2.me/theorems/991fd7d1-1aa6-538b-81ea-29827e62268f

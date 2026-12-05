@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_82.Thm_GlobalTheory_SkewPlaneIdeal_form_add_right
 -- name    : GlobalTheory.SkewPlaneIdeal.form_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:48:06.884191+00:00
 -- url     : https://prove2.me/theorems/4a827029-d7a0-591a-909d-de87f9cd80fe

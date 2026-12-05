@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_32.Thm_GlobalTheory_T_isKsForm_of_algebraicFormsIso
 -- name    : GlobalTheory.T.isKsForm_of_algebraicFormsIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:40.041158+00:00
 -- url     : https://prove2.me/theorems/6632cf46-b920-52c1-840d-14676b619264

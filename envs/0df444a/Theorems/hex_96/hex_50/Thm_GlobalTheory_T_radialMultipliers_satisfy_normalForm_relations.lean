@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_50.Thm_GlobalTheory_T_radialMultipliers_satisfy_normalForm_relations
 -- name    : GlobalTheory.T.radialMultipliers_satisfy_normalForm_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:33.918832+00:00
 -- url     : https://prove2.me/theorems/9650d95f-cd3d-59b3-a4cf-ca29051db507

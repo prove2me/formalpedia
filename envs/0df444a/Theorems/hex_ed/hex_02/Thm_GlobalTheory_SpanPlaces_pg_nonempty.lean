@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_02.Thm_GlobalTheory_SpanPlaces_pg_nonempty
 -- name    : GlobalTheory.SpanPlaces.pg_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:22.227665+00:00
 -- url     : https://prove2.me/theorems/ed02139f-f5ec-50a8-b048-97d22d571872

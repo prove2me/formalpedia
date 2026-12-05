@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1f.Thm_GlobalTheory_BCT_LevOpTmul_term_mk
 -- name    : GlobalTheory.BCT.LevOpTmul.term_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:11:01.812836+00:00
 -- url     : https://prove2.me/theorems/371ffd20-d834-5049-a7ba-5370c2bc10e3

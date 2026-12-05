@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_25.Thm_GlobalTheory_ThK_UnipDom_RatPt_fm_neg_left
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.fm_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:28.339715+00:00
 -- url     : https://prove2.me/theorems/a5251c6c-38e6-5b20-86ab-81412d87ff75

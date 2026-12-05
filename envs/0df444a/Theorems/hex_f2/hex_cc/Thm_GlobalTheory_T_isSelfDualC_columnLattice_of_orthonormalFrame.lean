@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cc.Thm_GlobalTheory_T_isSelfDualC_columnLattice_of_orthonormalFrame
 -- name    : GlobalTheory.T.isSelfDualC_columnLattice_of_orthonormalFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:37:55.546947+00:00
 -- url     : https://prove2.me/theorems/f2cc5636-af9b-5fc1-a1e0-053514bf5d1f

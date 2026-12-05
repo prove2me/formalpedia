@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6b.Thm_GlobalTheory_SobAtOne_ofReal_list_sum
 -- name    : GlobalTheory.SobAtOne.ofReal_list_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:58:45.016558+00:00
 -- url     : https://prove2.me/theorems/c26b58b7-b00e-50d5-99d2-d28d705f1c87

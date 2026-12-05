@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6c.Thm_GlobalTheory_T_prismaticFCrystal_value_localPrism_ainf_wittTensor
 -- name    : GlobalTheory.T.prismaticFCrystal_value_localPrism_ainf_wittTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:41:48.829475+00:00
 -- url     : https://prove2.me/theorems/806c8321-2809-5495-ab94-f4d104037e3d

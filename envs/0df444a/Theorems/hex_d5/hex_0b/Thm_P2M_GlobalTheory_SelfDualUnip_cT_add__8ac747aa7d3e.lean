@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0b.Thm_P2M_GlobalTheory_SelfDualUnip_cT_add__8ac747aa7d3e
 -- name    : P2M_GlobalTheory_SelfDualUnip_cT_add__8ac747aa7d3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:31.311927+00:00
 -- url     : https://prove2.me/theorems/d50be384-cde4-5d16-b864-56ff345f4ec5

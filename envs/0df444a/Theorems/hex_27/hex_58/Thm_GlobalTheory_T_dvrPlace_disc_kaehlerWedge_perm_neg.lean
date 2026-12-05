@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_58.Thm_GlobalTheory_T_dvrPlace_disc_kaehlerWedge_perm_neg
 -- name    : GlobalTheory.T.dvrPlace_disc_kaehlerWedge_perm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:52:06.972662+00:00
 -- url     : https://prove2.me/theorems/2758c171-d7f2-5254-85c0-31fba64dbffa

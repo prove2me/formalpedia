@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_34.Thm_GlobalTheory_T_flat_acris_truncated_witt
 -- name    : GlobalTheory.T.flat_acris_truncated_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:57.926496+00:00
 -- url     : https://prove2.me/theorems/be34e113-7bcb-523c-b8d0-98e86ab1ea92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d4.Thm_GlobalTheory_SiegelSet_Model_aniso_one
 -- name    : GlobalTheory.SiegelSet.Model.aniso_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:09.174222+00:00
 -- url     : https://prove2.me/theorems/aad45c1d-0d3b-51d5-bc64-b777bedb66b0

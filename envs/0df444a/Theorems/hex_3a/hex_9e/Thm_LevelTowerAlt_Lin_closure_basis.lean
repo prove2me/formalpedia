@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9e.Thm_LevelTowerAlt_Lin_closure_basis
 -- name    : LevelTowerAlt.Lin.closure_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:35.330625+00:00
 -- url     : https://prove2.me/theorems/3a9ead82-01e5-51cd-b4e0-8da7dc4a6f86

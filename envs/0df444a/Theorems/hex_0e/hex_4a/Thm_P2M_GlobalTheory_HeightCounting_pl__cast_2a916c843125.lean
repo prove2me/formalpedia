@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4a.Thm_P2M_GlobalTheory_HeightCounting_pl__cast_2a916c843125
 -- name    : P2M_GlobalTheory_HeightCounting_pl__cast_2a916c843125
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:14.995726+00:00
 -- url     : https://prove2.me/theorems/0e4ae46c-06fb-5cc7-ba63-054fe1a0a6a9

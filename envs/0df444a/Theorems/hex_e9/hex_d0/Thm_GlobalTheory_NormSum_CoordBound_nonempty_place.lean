@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d0.Thm_GlobalTheory_NormSum_CoordBound_nonempty_place
 -- name    : GlobalTheory.NormSum.CoordBound.nonempty_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:02.201145+00:00
 -- url     : https://prove2.me/theorems/e9d0604c-a723-58c6-9260-613112a4faba

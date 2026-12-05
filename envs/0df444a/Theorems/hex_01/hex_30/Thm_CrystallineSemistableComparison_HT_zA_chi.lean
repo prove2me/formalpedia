@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_30.Thm_CrystallineSemistableComparison_HT_zA_chi
 -- name    : CrystallineSemistableComparison.HT.zA_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:21:48.452518+00:00
 -- url     : https://prove2.me/theorems/01306435-e1e7-5af6-a473-0fa754f34fc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cc.Thm_GlobalTheory_SumHecke_heisL_add_half_iso
 -- name    : GlobalTheory.SumHecke.heisL_add_half_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:17.396263+00:00
 -- url     : https://prove2.me/theorems/2fccf84d-065f-5726-82e4-6378a9aa9280

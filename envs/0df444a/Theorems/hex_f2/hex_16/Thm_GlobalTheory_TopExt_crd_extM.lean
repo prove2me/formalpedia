@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_16.Thm_GlobalTheory_TopExt_crd_extM
 -- name    : GlobalTheory.TopExt.crd_extM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:45.174063+00:00
 -- url     : https://prove2.me/theorems/f2168799-6264-5ad5-9aac-cf5310f9ba83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_03.Thm_GlobalTheory_T_dual_local_bases_pair_dual_mod_root_minus_d
 -- name    : GlobalTheory.T.dual_local_bases_pair_dual_mod_root_minus_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:54.206411+00:00
 -- url     : https://prove2.me/theorems/1903fa21-9b7c-5e5e-9e2a-1bdf82c08cb2

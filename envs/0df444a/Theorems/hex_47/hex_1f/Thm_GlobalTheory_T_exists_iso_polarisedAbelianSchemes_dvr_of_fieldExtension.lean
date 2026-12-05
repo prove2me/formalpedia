@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1f.Thm_GlobalTheory_T_exists_iso_polarisedAbelianSchemes_dvr_of_fieldExtension
 -- name    : GlobalTheory.T.exists_iso_polarisedAbelianSchemes_dvr_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:38.930033+00:00
 -- url     : https://prove2.me/theorems/471f842c-8294-588e-acef-947ac2705ebd

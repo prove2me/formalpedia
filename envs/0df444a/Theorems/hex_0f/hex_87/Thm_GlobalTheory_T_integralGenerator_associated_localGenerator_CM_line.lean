@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_87.Thm_GlobalTheory_T_integralGenerator_associated_localGenerator_CM_line
 -- name    : GlobalTheory.T.integralGenerator_associated_localGenerator_CM_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:56:19.962673+00:00
 -- url     : https://prove2.me/theorems/0f872765-a3f0-5941-9855-b60425330742

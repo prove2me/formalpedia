@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d0.Thm_GlobalTheory_T_gramDifference_entry_mem_uniformizerPow_integers
 -- name    : GlobalTheory.T.gramDifference_entry_mem_uniformizerPow_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:13.153311+00:00
 -- url     : https://prove2.me/theorems/7bd03b2e-d3f2-5f22-a0ab-da7207b82d6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_48.Thm_GlobalTheory_ArchRec_Lift_pair_ext
 -- name    : GlobalTheory.ArchRec.Lift.pair_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:52.506164+00:00
 -- url     : https://prove2.me/theorems/2648e243-860b-5f58-977b-2f0461f282f0

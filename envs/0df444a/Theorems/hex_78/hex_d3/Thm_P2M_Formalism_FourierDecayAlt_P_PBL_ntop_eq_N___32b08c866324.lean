@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_P2M_Formalism_FourierDecayAlt_P_PBL_ntop_eq_N___32b08c866324
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBL_ntop_eq_N___32b08c866324
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:35.344871+00:00
 -- url     : https://prove2.me/theorems/78d3c2af-bb32-5b00-baed-6ec517f83d78

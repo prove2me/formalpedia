@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_be.Thm_GlobalTheory_TypeAsm_LatticeOrthogonalComplement_X_wSp
 -- name    : GlobalTheory.TypeAsm.LatticeOrthogonalComplement.X_wSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:57:13.626075+00:00
 -- url     : https://prove2.me/theorems/ecbe9327-4a37-59c4-8cb2-4c34f0678f2a

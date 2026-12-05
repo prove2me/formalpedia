@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_44.Thm_GlobalTheory_SignInnerAdjoint_inner_E_right
 -- name    : GlobalTheory.SignInnerAdjoint.inner_E_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:18.848056+00:00
 -- url     : https://prove2.me/theorems/7b4422d9-4761-553a-b902-54f0080cd24e

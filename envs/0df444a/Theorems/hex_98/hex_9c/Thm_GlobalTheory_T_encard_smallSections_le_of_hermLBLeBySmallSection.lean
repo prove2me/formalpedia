@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9c.Thm_GlobalTheory_T_encard_smallSections_le_of_hermLBLeBySmallSection
 -- name    : GlobalTheory.T.encard_smallSections_le_of_hermLBLeBySmallSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:28.524697+00:00
 -- url     : https://prove2.me/theorems/989c603e-7686-5029-9965-f3a30079f485

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_68.Thm_GlobalTheory_StepLaw_TameOn_mul_inv_one
 -- name    : GlobalTheory.StepLaw.TameOn.mul_inv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:33.056336+00:00
 -- url     : https://prove2.me/theorems/5068224f-a5c4-5921-8145-459cec73acd4

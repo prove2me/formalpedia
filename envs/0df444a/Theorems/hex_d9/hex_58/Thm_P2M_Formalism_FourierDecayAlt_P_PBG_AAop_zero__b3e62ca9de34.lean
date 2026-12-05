@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_58.Thm_P2M_Formalism_FourierDecayAlt_P_PBG_AAop_zero__b3e62ca9de34
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBG_AAop_zero__b3e62ca9de34
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:54.656537+00:00
 -- url     : https://prove2.me/theorems/d9581a1f-9857-5169-8703-f125ca9765bf

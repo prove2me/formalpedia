@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_45.Thm_GlobalTheory_ChernMeas_C_mem
 -- name    : GlobalTheory.ChernMeas.C_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:56:57.280934+00:00
 -- url     : https://prove2.me/theorems/d44590bf-b42a-56a7-b396-f53c0a8d0a65

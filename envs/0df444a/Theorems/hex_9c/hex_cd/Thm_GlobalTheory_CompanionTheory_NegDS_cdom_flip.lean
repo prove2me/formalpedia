@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cd.Thm_GlobalTheory_CompanionTheory_NegDS_cdom_flip
 -- name    : GlobalTheory.CompanionTheory.NegDS.cdom_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:14.680471+00:00
 -- url     : https://prove2.me/theorems/9ccde789-9d22-512a-a790-0db5b8cf42d8

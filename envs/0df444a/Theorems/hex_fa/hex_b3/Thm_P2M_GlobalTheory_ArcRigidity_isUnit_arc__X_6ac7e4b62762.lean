@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b3.Thm_P2M_GlobalTheory_ArcRigidity_isUnit_arc__X_6ac7e4b62762
 -- name    : P2M_GlobalTheory_ArcRigidity_isUnit_arc__X_6ac7e4b62762
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:01.814208+00:00
 -- url     : https://prove2.me/theorems/fab3495b-0afb-55a2-9dfc-c6be060564ea

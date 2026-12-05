@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a7.Thm_GlobalTheory_SigmaAdd_mv_subst_subst
 -- name    : GlobalTheory.SigmaAdd.mv_subst_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:25.512855+00:00
 -- url     : https://prove2.me/theorems/03a7f78e-5c85-5dc8-96a4-0bde75b07430

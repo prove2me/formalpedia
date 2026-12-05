@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9d.Thm_GlobalTheory_TameValChar_L_move
 -- name    : GlobalTheory.TameValChar.L_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:48.539383+00:00
 -- url     : https://prove2.me/theorems/ab9d5a89-7a3f-55c6-b487-5ebb199b0582

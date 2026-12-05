@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_82.Thm_GlobalTheory_TwistRenumber_reGL_symm_reGL
 -- name    : GlobalTheory.TwistRenumber.reGL_symm_reGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:14.811355+00:00
 -- url     : https://prove2.me/theorems/d782d17b-891f-5898-ac14-b5776d75bdef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fc.Thm_GlobalTheory_TiePlace_int_map_eq_zero_iff
 -- name    : GlobalTheory.TiePlace.int_map_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:35.990906+00:00
 -- url     : https://prove2.me/theorems/ecfcb525-a6d4-5edd-867f-e5ad6d97f356

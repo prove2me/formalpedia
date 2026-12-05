@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_50.Thm_GlobalTheory_T_degreeOne_prime_CMField_over_split_maxRealSubfield
 -- name    : GlobalTheory.T.degreeOne_prime_CMField_over_split_maxRealSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:50:42.625141+00:00
 -- url     : https://prove2.me/theorems/6f50b29f-8d89-575a-b9e4-c4fa917a4d12

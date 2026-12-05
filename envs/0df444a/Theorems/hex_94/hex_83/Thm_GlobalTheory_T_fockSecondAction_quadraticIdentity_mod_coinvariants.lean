@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_83.Thm_GlobalTheory_T_fockSecondAction_quadraticIdentity_mod_coinvariants
 -- name    : GlobalTheory.T.fockSecondAction_quadraticIdentity_mod_coinvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:30:52.801915+00:00
 -- url     : https://prove2.me/theorems/9483b390-4972-5442-8bc1-0bc54a03462f

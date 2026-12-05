@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ad.Thm_GlobalTheory_ThK_Dbl_Prs_countable_compactOpen
 -- name    : GlobalTheory.ThK.Dbl.Prs.countable_compactOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:43.658931+00:00
 -- url     : https://prove2.me/theorems/50ad9a6d-c341-5028-abb4-6be7b8c2348b

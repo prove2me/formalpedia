@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_78.Thm_GlobalTheory_StdFrameCong_swap_mul_single
 -- name    : GlobalTheory.StdFrameCong.swap_mul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:18:50.37323+00:00
 -- url     : https://prove2.me/theorems/b47883f3-76a5-54a1-a48c-af5bcd43aebd

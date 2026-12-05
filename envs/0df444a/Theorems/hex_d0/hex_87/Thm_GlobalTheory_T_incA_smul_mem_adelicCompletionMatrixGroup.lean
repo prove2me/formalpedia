@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_87.Thm_GlobalTheory_T_incA_smul_mem_adelicCompletionMatrixGroup
 -- name    : GlobalTheory.T.incA_smul_mem_adelicCompletionMatrixGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:17.863037+00:00
 -- url     : https://prove2.me/theorems/d087b8e5-d73c-5118-8248-ebf9825f4856

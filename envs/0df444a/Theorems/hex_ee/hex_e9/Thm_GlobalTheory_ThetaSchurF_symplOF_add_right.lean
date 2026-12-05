@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e9.Thm_GlobalTheory_ThetaSchurF_symplOF_add_right
 -- name    : GlobalTheory.ThetaSchurF.symplOF_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:10:40.012685+00:00
 -- url     : https://prove2.me/theorems/eee9a086-44e9-5093-8296-d1f1ecac51a3

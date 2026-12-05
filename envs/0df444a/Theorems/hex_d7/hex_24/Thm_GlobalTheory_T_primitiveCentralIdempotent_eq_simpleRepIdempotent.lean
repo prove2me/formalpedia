@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_24.Thm_GlobalTheory_T_primitiveCentralIdempotent_eq_simpleRepIdempotent
 -- name    : GlobalTheory.T.primitiveCentralIdempotent_eq_simpleRepIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:58.367972+00:00
 -- url     : https://prove2.me/theorems/d7240307-e999-549e-8f87-ba1f64f4c538

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_90.Thm_GlobalTheory_TameRes_val_int_le_one
 -- name    : GlobalTheory.TameRes.val_int_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:50.46253+00:00
 -- url     : https://prove2.me/theorems/ce90d9bd-3e99-55a2-9510-ebbdecd435ae

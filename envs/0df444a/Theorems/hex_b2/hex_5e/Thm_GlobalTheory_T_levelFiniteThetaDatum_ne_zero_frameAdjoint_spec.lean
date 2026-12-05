@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5e.Thm_GlobalTheory_T_levelFiniteThetaDatum_ne_zero_frameAdjoint_spec
 -- name    : GlobalTheory.T.levelFiniteThetaDatum_ne_zero_frameAdjoint_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:05.694375+00:00
 -- url     : https://prove2.me/theorems/b25e1145-ff0a-5f68-9c52-c3ab2d6932ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_97.Thm_GlobalTheory_ReadingOver_inV_of_valV_le_one
 -- name    : GlobalTheory.ReadingOver.inV_of_valV_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:59:58.672358+00:00
 -- url     : https://prove2.me/theorems/3b976f94-788c-5796-8f2d-d31fff4dded4

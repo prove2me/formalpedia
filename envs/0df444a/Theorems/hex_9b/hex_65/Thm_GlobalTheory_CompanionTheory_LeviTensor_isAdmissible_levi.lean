@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_65.Thm_GlobalTheory_CompanionTheory_LeviTensor_isAdmissible_levi
 -- name    : GlobalTheory.CompanionTheory.LeviTensor.isAdmissible_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:42:15.596104+00:00
 -- url     : https://prove2.me/theorems/9b656f19-d49a-56f7-9728-90cdac6ddeab

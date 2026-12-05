@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_8d.Thm_GlobalTheory_TwU_inj_at
 -- name    : GlobalTheory.TwU.inj_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:44.65825+00:00
 -- url     : https://prove2.me/theorems/c58d4931-4fc1-5e85-b175-8d1c2e0c3487

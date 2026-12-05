@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.layer_potential_local_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T14:05:45.849101+00:00
 -- url     : https://prove2.me/submissions/c6d30a1e-4c6d-4f9c-9c29-c5b29c9a119f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

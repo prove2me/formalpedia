@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7c.Thm_GlobalTheory_T_centralIntegral_preserves_localisedLatticeImage
 -- name    : GlobalTheory.T.centralIntegral_preserves_localisedLatticeImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:59.031203+00:00
 -- url     : https://prove2.me/theorems/2b7cacf0-542f-5238-8bfc-fb56ea111950

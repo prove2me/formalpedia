@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_56.Thm_GlobalTheory_TypeAsm_CovTrans_cont_uMat
 -- name    : GlobalTheory.TypeAsm.CovTrans.cont_uMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:18.402364+00:00
 -- url     : https://prove2.me/theorems/12567305-2b81-5f39-97bd-069cdc2d34ef

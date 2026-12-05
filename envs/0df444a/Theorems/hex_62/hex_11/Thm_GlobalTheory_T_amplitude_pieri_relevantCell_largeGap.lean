@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_11.Thm_GlobalTheory_T_amplitude_pieri_relevantCell_largeGap
 -- name    : GlobalTheory.T.amplitude_pieri_relevantCell_largeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:35.418731+00:00
 -- url     : https://prove2.me/theorems/6211dd84-3bd4-530e-8b93-79a6210baf8f

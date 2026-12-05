@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_69.Thm_GlobalTheory_T_refined_flag_half_sum_of_roots
 -- name    : GlobalTheory.T.refined_flag_half_sum_of_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:36:29.141201+00:00
 -- url     : https://prove2.me/theorems/6869cab2-59c0-58eb-8ae0-bf857e4e7829

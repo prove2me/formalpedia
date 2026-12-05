@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f3.Thm_GlobalTheory_T_existsUnique_normalisedPullback_rational_norm
 -- name    : GlobalTheory.T.existsUnique_normalisedPullback_rational_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:24:59.882567+00:00
 -- url     : https://prove2.me/theorems/2af39e37-6386-56ee-8d49-53f7e42874d8

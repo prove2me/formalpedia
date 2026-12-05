@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_23.Thm_GlobalTheory_CentreComm_lin_opPow
 -- name    : GlobalTheory.CentreComm.lin_opPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:21:24.474156+00:00
 -- url     : https://prove2.me/theorems/3e233814-3609-5309-8463-62000223f01f

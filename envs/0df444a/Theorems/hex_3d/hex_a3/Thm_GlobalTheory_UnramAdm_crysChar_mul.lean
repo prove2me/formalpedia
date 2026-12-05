@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a3.Thm_GlobalTheory_UnramAdm_crysChar_mul
 -- name    : GlobalTheory.UnramAdm.crysChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:46.385499+00:00
 -- url     : https://prove2.me/theorems/3da36701-7a30-54f7-a4e9-4edbf80849ec

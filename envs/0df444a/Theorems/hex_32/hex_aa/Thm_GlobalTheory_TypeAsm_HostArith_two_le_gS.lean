@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_aa.Thm_GlobalTheory_TypeAsm_HostArith_two_le_gS
 -- name    : GlobalTheory.TypeAsm.HostArith.two_le_gS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:44.827678+00:00
 -- url     : https://prove2.me/theorems/32aaa78e-0cca-5417-8d12-7f3574ad1bde

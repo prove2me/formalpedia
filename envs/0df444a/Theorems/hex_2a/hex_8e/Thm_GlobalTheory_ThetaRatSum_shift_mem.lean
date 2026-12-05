@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8e.Thm_GlobalTheory_ThetaRatSum_shift_mem
 -- name    : GlobalTheory.ThetaRatSum.shift_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:54:21.58464+00:00
 -- url     : https://prove2.me/theorems/2a8e1e08-889f-51d9-8c52-2bc80522c7f4

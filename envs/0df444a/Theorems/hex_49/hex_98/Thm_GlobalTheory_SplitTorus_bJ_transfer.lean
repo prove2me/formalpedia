@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_98.Thm_GlobalTheory_SplitTorus_bJ_transfer
 -- name    : GlobalTheory.SplitTorus.bJ_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:21.773309+00:00
 -- url     : https://prove2.me/theorems/49987dda-6ce6-526a-a602-fcb1701036c3

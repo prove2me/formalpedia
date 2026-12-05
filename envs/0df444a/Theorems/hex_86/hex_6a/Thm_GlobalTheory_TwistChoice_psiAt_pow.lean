@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6a.Thm_GlobalTheory_TwistChoice_psiAt_pow
 -- name    : GlobalTheory.TwistChoice.psiAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:22.096018+00:00
 -- url     : https://prove2.me/theorems/866a3c7f-d9cc-5ad8-a872-cd66afc6de63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6d.Thm_GlobalTheory_UnrPer_Dv_smul
 -- name    : GlobalTheory.UnrPer.Dv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:55.113032+00:00
 -- url     : https://prove2.me/theorems/646dc3af-6de0-56ae-b909-b0a6d22878a1

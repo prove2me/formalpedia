@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4b.Thm_GlobalTheory_StdFrameModel_conj_diag
 -- name    : GlobalTheory.StdFrameModel.conj_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:02.804472+00:00
 -- url     : https://prove2.me/theorems/1e4b9cf3-9ae9-560a-b83d-a6a8984ff063

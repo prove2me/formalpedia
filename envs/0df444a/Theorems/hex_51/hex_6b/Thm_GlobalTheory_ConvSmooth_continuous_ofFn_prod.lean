@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6b.Thm_GlobalTheory_ConvSmooth_continuous_ofFn_prod
 -- name    : GlobalTheory.ConvSmooth.continuous_ofFn_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:42.336196+00:00
 -- url     : https://prove2.me/theorems/516b5056-49ac-5319-a140-bfb782d1292a

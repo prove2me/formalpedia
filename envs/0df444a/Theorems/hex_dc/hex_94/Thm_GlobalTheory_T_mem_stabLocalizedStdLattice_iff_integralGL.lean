@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_94.Thm_GlobalTheory_T_mem_stabLocalizedStdLattice_iff_integralGL
 -- name    : GlobalTheory.T.mem_stabLocalizedStdLattice_iff_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:37:36.735463+00:00
 -- url     : https://prove2.me/theorems/dc94b682-dfb0-592f-a177-b5b6838ffc63

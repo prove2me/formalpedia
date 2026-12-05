@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e9.Thm_GlobalTheory_CompanionTheory_LeftInv_isLeftInvariant_of_isAutForm
 -- name    : GlobalTheory.CompanionTheory.LeftInv.isLeftInvariant_of_isAutForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:18:52.760484+00:00
 -- url     : https://prove2.me/theorems/fce9abfa-99cb-574b-9153-7b9da5741a62

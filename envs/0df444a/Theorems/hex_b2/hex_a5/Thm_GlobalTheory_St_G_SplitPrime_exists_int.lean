@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a5.Thm_GlobalTheory_St_G_SplitPrime_exists_int
 -- name    : GlobalTheory.St.G.SplitPrime.exists_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:18:44.3903+00:00
 -- url     : https://prove2.me/theorems/b2a5a52b-65c5-55ff-8e83-e7ff6687e73f

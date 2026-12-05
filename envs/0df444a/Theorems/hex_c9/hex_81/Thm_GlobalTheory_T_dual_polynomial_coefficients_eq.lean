@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_81.Thm_GlobalTheory_T_dual_polynomial_coefficients_eq
 -- name    : GlobalTheory.T.dual_polynomial_coefficients_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:38.356586+00:00
 -- url     : https://prove2.me/theorems/c9812105-6967-5bcc-b2b2-abe8c0eef099

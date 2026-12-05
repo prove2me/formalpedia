@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_60.Thm_GlobalTheory_SplitStabFrame_inv_eq_of_unitary
 -- name    : GlobalTheory.SplitStabFrame.inv_eq_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:47.220894+00:00
 -- url     : https://prove2.me/theorems/81602675-6a4b-5af3-bace-5cf288753aa9

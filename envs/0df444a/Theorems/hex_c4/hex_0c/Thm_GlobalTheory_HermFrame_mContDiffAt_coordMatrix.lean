@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0c.Thm_GlobalTheory_HermFrame_mContDiffAt_coordMatrix
 -- name    : GlobalTheory.HermFrame.mContDiffAt_coordMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:16.123245+00:00
 -- url     : https://prove2.me/theorems/c40c2750-4bc5-5733-8dee-51d53643f2f8

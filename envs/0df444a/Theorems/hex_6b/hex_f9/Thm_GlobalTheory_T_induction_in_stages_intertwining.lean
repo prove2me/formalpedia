@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f9.Thm_GlobalTheory_T_induction_in_stages_intertwining
 -- name    : GlobalTheory.T.induction_in_stages_intertwining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:33.26175+00:00
 -- url     : https://prove2.me/theorems/6bf90102-d0f9-5a68-a0c4-a9f59b49ede9

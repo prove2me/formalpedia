@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9e.Thm_GlobalTheory_TwistTors_toCoc_inj
 -- name    : GlobalTheory.TwistTors.toCoc_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:24.306663+00:00
 -- url     : https://prove2.me/theorems/da9e32bb-a51f-59b2-a561-2cd6cb80bd8f

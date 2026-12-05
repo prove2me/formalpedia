@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_29.Thm_GlobalTheory_Mem_BesselIntegrable_measure_le_of_cover
 -- name    : GlobalTheory.Mem.BesselIntegrable.measure_le_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:23:07.783394+00:00
 -- url     : https://prove2.me/theorems/1b29b61e-1ba9-5991-adc9-d808ec4b5b62

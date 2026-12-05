@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cc.Thm_GlobalTheory_Mem_Col2_finrank_MtP
 -- name    : GlobalTheory.Mem.Col2.finrank_MtP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:35:14.69057+00:00
 -- url     : https://prove2.me/theorems/e2ccdb38-8b48-5909-a67a-013606344d4f

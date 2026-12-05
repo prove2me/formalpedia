@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_29.Thm_GlobalTheory_TypeAsm_HasLabelling_frameExp_cast
 -- name    : GlobalTheory.TypeAsm.HasLabelling.frameExp_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:58.322545+00:00
 -- url     : https://prove2.me/theorems/cb29d6df-9ef4-534e-88d4-9d6cdf21511d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7c.Thm_GlobalTheory_SplitProj_proj_eq_lift_compAt
 -- name    : GlobalTheory.SplitProj.proj_eq_lift_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:01.118481+00:00
 -- url     : https://prove2.me/theorems/767c8d32-33f0-5c04-9332-e8ac3b34d1fa

@@ -52677,15 +52677,15 @@
 {"parent": "UpperTheory.V.X.So.dualEmb", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PrimitiveFrobeniusFixed_QocEquiv", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.X.So.dualEmb", "child": "UpperTheory.V.ThmBab.a", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.X.So.dualEmb", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LevelCohomology_SoDualEmb", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ContinuousRmulPair", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CmTypeLetterFrameColumnDictionary", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_AnChartAsm", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_HermFormConjDiag", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UniformisationComponentLatticesMarkings", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.uw_lattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LatticeSpanMembership", "via": ["statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ContinuousRmulPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CmTypeLetterFrameColumnDictionary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_AnChartAsm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_HermFormConjDiag", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UniformisationComponentLatticesMarkings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.uw_lattice", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LatticeSpanMembership", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.WeightAlgebra.DomAt.mono", "child": "Formalism.MainNotions.FamP.Large.mono", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.WeightAlgebra.DomAt.mono", "child": "Formalism_SharpRestriction_Divisibility_ModuliIntegralCharts", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.WeightAlgebra.DomAt.mono", "child": "Formalism.BasicNotions.Loc.GoodCoef.mono", "via": ["statement"]}

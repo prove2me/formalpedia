@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_36.Thm_GlobalTheory_T_integralThetaSection_exists_and_baseChange
 -- name    : GlobalTheory.T.integralThetaSection_exists_and_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:23.081216+00:00
 -- url     : https://prove2.me/theorems/f236f0ae-bf44-50dc-91c2-f8ddd941f2c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_79.Thm_RoughSurfaceScattering_upper_potential_helmholtz_eq_below
 -- name    : RoughSurfaceScattering.upper_potential_helmholtz_eq_below
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T17:05:26.802131+00:00
 -- url     : https://prove2.me/theorems/057973e2-3f85-53ec-a929-f263814f4ac0

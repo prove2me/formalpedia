@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_fc.Thm_GlobalTheory_TwU_hasSubst_coordZA
 -- name    : GlobalTheory.TwU.hasSubst_coordZA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:48.013199+00:00
 -- url     : https://prove2.me/theorems/18fc9246-7cba-5b16-a3c1-0ee6aa73ffa7

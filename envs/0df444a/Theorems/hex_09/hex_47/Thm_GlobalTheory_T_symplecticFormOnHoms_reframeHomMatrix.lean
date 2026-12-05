@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_47.Thm_GlobalTheory_T_symplecticFormOnHoms_reframeHomMatrix
 -- name    : GlobalTheory.T.symplecticFormOnHoms_reframeHomMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:36:49.736879+00:00
 -- url     : https://prove2.me/theorems/0947f440-3b5e-55ec-99be-c921d0a775b2

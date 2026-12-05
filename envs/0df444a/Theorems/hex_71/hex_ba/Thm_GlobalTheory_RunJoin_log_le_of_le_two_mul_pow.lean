@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ba.Thm_GlobalTheory_RunJoin_log_le_of_le_two_mul_pow
 -- name    : GlobalTheory.RunJoin.log_le_of_le_two_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:42.213316+00:00
 -- url     : https://prove2.me/theorems/71ba1864-1e6e-58b7-9734-d0adfab3e730

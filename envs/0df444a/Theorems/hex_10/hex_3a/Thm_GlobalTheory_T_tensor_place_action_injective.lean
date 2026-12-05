@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3a.Thm_GlobalTheory_T_tensor_place_action_injective
 -- name    : GlobalTheory.T.tensor_place_action_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:36:27.267967+00:00
 -- url     : https://prove2.me/theorems/103a1e6c-4db8-5dc7-8166-0c2b38c0daf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6b.Thm_GlobalTheory_T_hermitianForm_integral_preimage_lattice
 -- name    : GlobalTheory.T.hermitianForm_integral_preimage_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:02.73325+00:00
 -- url     : https://prove2.me/theorems/666b14bd-c31b-553f-aa66-0332ee823942

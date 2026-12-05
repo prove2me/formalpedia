@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4f.Thm_GlobalTheory_ThLoc_LocStd_cmTheta_odd
 -- name    : GlobalTheory.ThLoc.LocStd.cmTheta_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:46.256207+00:00
 -- url     : https://prove2.me/theorems/734f2277-195d-582a-8029-d9c53976b2db

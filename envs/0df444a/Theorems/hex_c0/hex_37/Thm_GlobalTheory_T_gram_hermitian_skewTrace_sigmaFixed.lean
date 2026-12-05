@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_37.Thm_GlobalTheory_T_gram_hermitian_skewTrace_sigmaFixed
 -- name    : GlobalTheory.T.gram_hermitian_skewTrace_sigmaFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:32.221419+00:00
 -- url     : https://prove2.me/theorems/c037d461-34bc-57b7-bdf6-044dc01d46d8

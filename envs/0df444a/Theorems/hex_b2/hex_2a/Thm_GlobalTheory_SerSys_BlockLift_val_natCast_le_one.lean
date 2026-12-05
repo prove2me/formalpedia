@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2a.Thm_GlobalTheory_SerSys_BlockLift_val_natCast_le_one
 -- name    : GlobalTheory.SerSys.BlockLift.val_natCast_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:23.645847+00:00
 -- url     : https://prove2.me/theorems/b22a94b6-f9ef-5897-ae22-aa151c30acf1

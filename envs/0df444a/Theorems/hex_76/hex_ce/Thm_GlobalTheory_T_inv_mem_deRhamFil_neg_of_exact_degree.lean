@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ce.Thm_GlobalTheory_T_inv_mem_deRhamFil_neg_of_exact_degree
 -- name    : GlobalTheory.T.inv_mem_deRhamFil_neg_of_exact_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:34:09.902544+00:00
 -- url     : https://prove2.me/theorems/76ce3b1b-51bc-5f75-a643-45f4b2174324

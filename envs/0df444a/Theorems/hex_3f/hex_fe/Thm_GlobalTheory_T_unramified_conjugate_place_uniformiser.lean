@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fe.Thm_GlobalTheory_T_unramified_conjugate_place_uniformiser
 -- name    : GlobalTheory.T.unramified_conjugate_place_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:43.835467+00:00
 -- url     : https://prove2.me/theorems/3ffe6c20-e37b-5dc5-bfea-1584e3b5e6c0

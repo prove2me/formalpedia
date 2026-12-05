@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8d.Thm_PositivityTheory_Mix_Adapt_dec
 -- name    : PositivityTheory.Mix.Adapt.dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:51:14.190467+00:00
 -- url     : https://prove2.me/theorems/cf8da074-0da7-59b0-99a3-91a714167089

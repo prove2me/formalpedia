@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_12.Thm_GlobalTheory_TransT_IA_one
 -- name    : GlobalTheory.TransT.IA_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:40.671658+00:00
 -- url     : https://prove2.me/theorems/8412a889-8696-5433-b2c9-c817fe4e0600

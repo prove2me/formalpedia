@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_38.Thm_GlobalTheory_T_gridGivenPathTensor_mem_subfield
 -- name    : GlobalTheory.T.gridGivenPathTensor_mem_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:59:50.312412+00:00
 -- url     : https://prove2.me/theorems/6c383128-6df1-56aa-8f25-4dd447b5d7b2

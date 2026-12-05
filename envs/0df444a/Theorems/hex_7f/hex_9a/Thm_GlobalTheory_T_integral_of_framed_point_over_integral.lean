@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9a.Thm_GlobalTheory_T_integral_of_framed_point_over_integral
 -- name    : GlobalTheory.T.integral_of_framed_point_over_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:34:24.808817+00:00
 -- url     : https://prove2.me/theorems/7f9a13db-770f-50e8-a137-0fcf2873155b

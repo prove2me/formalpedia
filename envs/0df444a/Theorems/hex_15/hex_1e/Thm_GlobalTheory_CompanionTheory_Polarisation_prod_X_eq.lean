@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1e.Thm_GlobalTheory_CompanionTheory_Polarisation_prod_X_eq
 -- name    : GlobalTheory.CompanionTheory.Polarisation.prod_X_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:12:41.241843+00:00
 -- url     : https://prove2.me/theorems/151e8d6e-6f77-574c-885c-8668b434be3f

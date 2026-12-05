@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c7.Thm_GlobalTheory_CompanionTheory_GE_UV_app_comp_apply
 -- name    : GlobalTheory.CompanionTheory.GE.UV.app_comp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:56.530169+00:00
 -- url     : https://prove2.me/theorems/05c7f12d-6158-5396-99a5-7c63fce15ccb

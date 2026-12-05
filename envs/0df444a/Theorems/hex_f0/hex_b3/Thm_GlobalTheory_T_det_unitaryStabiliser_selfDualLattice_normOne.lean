@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_T_det_unitaryStabiliser_selfDualLattice_normOne
 -- name    : GlobalTheory.T.det_unitaryStabiliser_selfDualLattice_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:03.370488+00:00
 -- url     : https://prove2.me/theorems/f0b39c2c-d339-5f51-8d34-67b5bee33824

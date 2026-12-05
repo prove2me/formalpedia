@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4e.Thm_GlobalTheory_TermCoset_trG_mul
 -- name    : GlobalTheory.TermCoset.trG_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:10.110251+00:00
 -- url     : https://prove2.me/theorems/994ea602-fd1e-539b-8fd4-7c21b14922bd

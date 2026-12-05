@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3e.Thm_GroundTheory_PAdicHodge_WABridge_extNorm_rep
 -- name    : GroundTheory.PAdicHodge.WABridge.extNorm_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:03:54.413823+00:00
 -- url     : https://prove2.me/theorems/963ebc9d-37f2-5c9c-bebd-ac6385c37881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_55.Thm_GlobalTheory_VacInert_cA_alg
 -- name    : GlobalTheory.VacInert.cA_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:26.980575+00:00
 -- url     : https://prove2.me/theorems/44558e80-6562-558a-b5f9-39135c4367ec

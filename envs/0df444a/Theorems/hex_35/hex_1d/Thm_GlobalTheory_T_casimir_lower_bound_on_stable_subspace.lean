@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1d.Thm_GlobalTheory_T_casimir_lower_bound_on_stable_subspace
 -- name    : GlobalTheory.T.casimir_lower_bound_on_stable_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:27:15.710985+00:00
 -- url     : https://prove2.me/theorems/351d5cad-34bf-5c77-a068-9af47c6ae7de

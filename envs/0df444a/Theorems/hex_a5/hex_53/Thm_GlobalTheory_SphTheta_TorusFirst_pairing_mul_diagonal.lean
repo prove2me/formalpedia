@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_53.Thm_GlobalTheory_SphTheta_TorusFirst_pairing_mul_diagonal
 -- name    : GlobalTheory.SphTheta.TorusFirst.pairing_mul_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:03:41.351042+00:00
 -- url     : https://prove2.me/theorems/a553d725-f9ba-5afe-88e7-c0ea439642bc

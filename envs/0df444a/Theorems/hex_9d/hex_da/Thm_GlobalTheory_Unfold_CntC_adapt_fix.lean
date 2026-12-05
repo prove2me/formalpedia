@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_da.Thm_GlobalTheory_Unfold_CntC_adapt_fix
 -- name    : GlobalTheory.Unfold.CntC.adapt_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:45.164309+00:00
 -- url     : https://prove2.me/theorems/9dda88b7-f422-585a-af29-a7977a3a98e7

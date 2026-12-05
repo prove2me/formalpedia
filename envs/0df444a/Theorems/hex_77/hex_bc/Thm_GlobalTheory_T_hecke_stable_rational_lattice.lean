@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bc.Thm_GlobalTheory_T_hecke_stable_rational_lattice
 -- name    : GlobalTheory.T.hecke_stable_rational_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:36:39.196477+00:00
 -- url     : https://prove2.me/theorems/77bcdf81-74ac-510f-8ff7-f870693d412f

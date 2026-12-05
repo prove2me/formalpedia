@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_82.Thm_GlobalTheory_ThmBFromScal_eEp3_eq
 -- name    : GlobalTheory.ThmBFromScal.eEp3_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:43.80195+00:00
 -- url     : https://prove2.me/theorems/1582027c-8ea0-58d5-b1fe-876c6232a7cb

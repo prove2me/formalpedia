@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d8.Thm_GlobalTheory_T_exists_finiteEtale_heckeKernel_lists
 -- name    : GlobalTheory.T.exists_finiteEtale_heckeKernel_lists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:30:08.67414+00:00
 -- url     : https://prove2.me/theorems/8bd8b829-a304-5b75-8f5d-c2d139f9e01d

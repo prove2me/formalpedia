@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_be.Thm_GlobalTheory_T_cuspidal_pair_irreducible_product
 -- name    : GlobalTheory.T.cuspidal_pair_irreducible_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:51.550657+00:00
 -- url     : https://prove2.me/theorems/cfbeba83-07f5-5f6f-b1d9-c8efb5f30138

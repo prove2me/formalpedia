@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ba.Thm_GlobalTheory_TopInv_redP_det_congr
 -- name    : GlobalTheory.TopInv.redP_det_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:09.27679+00:00
 -- url     : https://prove2.me/theorems/67bab689-dfc0-5375-b294-79f956f6500d

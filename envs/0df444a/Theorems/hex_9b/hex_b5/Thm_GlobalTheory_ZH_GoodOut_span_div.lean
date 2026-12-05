@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b5.Thm_GlobalTheory_ZH_GoodOut_span_div
 -- name    : GlobalTheory.ZH.GoodOut.span_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:02.427806+00:00
 -- url     : https://prove2.me/theorems/9bb5300b-d01c-5429-81c9-47c1c6003bd9

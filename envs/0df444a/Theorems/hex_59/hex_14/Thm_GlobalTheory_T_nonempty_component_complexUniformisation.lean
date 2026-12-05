@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_14.Thm_GlobalTheory_T_nonempty_component_complexUniformisation
 -- name    : GlobalTheory.T.nonempty_component_complexUniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:18.123928+00:00
 -- url     : https://prove2.me/theorems/591410da-1856-59a0-bf16-7635ee1a320e

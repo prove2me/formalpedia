@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6d.Thm_GlobalTheory_T_unipotent_right_change_moves_flag_complement
 -- name    : GlobalTheory.T.unipotent_right_change_moves_flag_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:38:45.325284+00:00
 -- url     : https://prove2.me/theorems/fa6d8e82-c825-59ef-b576-656b78c0a775

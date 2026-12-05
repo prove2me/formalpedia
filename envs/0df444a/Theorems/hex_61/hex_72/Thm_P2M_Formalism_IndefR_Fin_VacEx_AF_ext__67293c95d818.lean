@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_72.Thm_P2M_Formalism_IndefR_Fin_VacEx_AF_ext__67293c95d818
 -- name    : P2M_Formalism_IndefR_Fin_VacEx_AF_ext__67293c95d818
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:44.56063+00:00
 -- url     : https://prove2.me/theorems/61726e46-0cf3-52a5-9a16-f3aecf3687bb

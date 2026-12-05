@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0e.Thm_GlobalTheory_TorFin_compFin_extZeroArch
 -- name    : GlobalTheory.TorFin.compFin_extZeroArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:55:27.639774+00:00
 -- url     : https://prove2.me/theorems/930e18f9-0901-52c9-8844-df0f1c07b9ee

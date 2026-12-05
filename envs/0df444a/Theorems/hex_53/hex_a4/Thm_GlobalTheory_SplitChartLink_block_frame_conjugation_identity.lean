@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a4.Thm_GlobalTheory_SplitChartLink_block_frame_conjugation_identity
 -- name    : GlobalTheory.SplitChartLink.block_frame_conjugation_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:03:21.566702+00:00
 -- url     : https://prove2.me/theorems/53a44f91-d659-5dd4-b165-b49058f85832

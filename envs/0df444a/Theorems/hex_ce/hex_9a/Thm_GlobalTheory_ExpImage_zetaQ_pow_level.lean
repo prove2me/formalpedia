@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9a.Thm_GlobalTheory_ExpImage_zetaQ_pow_level
 -- name    : GlobalTheory.ExpImage.zetaQ_pow_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:16.739645+00:00
 -- url     : https://prove2.me/theorems/ce9ae022-2927-5c73-84c6-cb7ba8046643

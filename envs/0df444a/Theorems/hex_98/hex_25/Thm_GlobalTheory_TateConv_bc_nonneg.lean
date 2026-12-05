@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_25.Thm_GlobalTheory_TateConv_bc_nonneg
 -- name    : GlobalTheory.TateConv.bc_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:30.535476+00:00
 -- url     : https://prove2.me/theorems/98255254-6033-512c-8dd7-e24297cba8bf

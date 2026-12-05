@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_28.Thm_GlobalTheory_T_effective_scaled_weight_of_retraction
 -- name    : GlobalTheory.T.effective_scaled_weight_of_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:25:51.196191+00:00
 -- url     : https://prove2.me/theorems/08284f3b-dd22-5023-98c5-0bbe175b1e9d

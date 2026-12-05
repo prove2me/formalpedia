@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b8.Thm_GlobalTheory_T_eventually_block_val_at_and_exists_inv_eq
 -- name    : GlobalTheory.T.eventually_block_val_at_and_exists_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:51.489134+00:00
 -- url     : https://prove2.me/theorems/f0b8defd-4724-5c3e-bc7a-e8894a5086ba

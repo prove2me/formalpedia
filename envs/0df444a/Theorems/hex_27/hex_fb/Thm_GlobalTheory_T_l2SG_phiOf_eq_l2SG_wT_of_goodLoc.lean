@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fb.Thm_GlobalTheory_T_l2SG_phiOf_eq_l2SG_wT_of_goodLoc
 -- name    : GlobalTheory.T.l2SG_phiOf_eq_l2SG_wT_of_goodLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:15.326971+00:00
 -- url     : https://prove2.me/theorems/27fbe285-73b2-5bb5-afec-af2a855135a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2a.Thm_GlobalTheory_T_holomorphicType_of_smooth_borelKilled
 -- name    : GlobalTheory.T.holomorphicType_of_smooth_borelKilled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:39.295335+00:00
 -- url     : https://prove2.me/theorems/002aa75c-c7bd-591b-8921-add01be7c2b4

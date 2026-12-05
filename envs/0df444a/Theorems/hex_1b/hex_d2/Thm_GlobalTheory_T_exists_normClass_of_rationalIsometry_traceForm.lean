@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d2.Thm_GlobalTheory_T_exists_normClass_of_rationalIsometry_traceForm
 -- name    : GlobalTheory.T.exists_normClass_of_rationalIsometry_traceForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:31:27.084236+00:00
 -- url     : https://prove2.me/theorems/1bd23670-5ec1-5a92-9d57-fc24007c51bb

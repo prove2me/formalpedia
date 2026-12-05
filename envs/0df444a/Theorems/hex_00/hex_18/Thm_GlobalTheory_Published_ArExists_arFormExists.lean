@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_18.Thm_GlobalTheory_Published_ArExists_arFormExists
 -- name    : GlobalTheory.Published.ArExists.arFormExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:08:38.493302+00:00
 -- url     : https://prove2.me/theorems/0018b457-78a3-5eba-b4a8-55b04f193101

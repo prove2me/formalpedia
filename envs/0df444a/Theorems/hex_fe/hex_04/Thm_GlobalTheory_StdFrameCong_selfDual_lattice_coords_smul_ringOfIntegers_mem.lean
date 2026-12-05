@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_04.Thm_GlobalTheory_StdFrameCong_selfDual_lattice_coords_smul_ringOfIntegers_mem
 -- name    : GlobalTheory.StdFrameCong.selfDual_lattice_coords_smul_ringOfIntegers_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:23.749571+00:00
 -- url     : https://prove2.me/theorems/fe046e04-056f-5899-9ee2-ed5f9427240a

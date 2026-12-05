@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6b.Thm_GlobalTheory_T_testGridPlaceData_of_levelChoiceGrid
 -- name    : GlobalTheory.T.testGridPlaceData_of_levelChoiceGrid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:42.25066+00:00
 -- url     : https://prove2.me/theorems/e36b5ccc-506c-53a8-a318-bcf3bd6e885c

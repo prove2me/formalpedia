@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_38.Thm_GlobalTheory_HeckeFrob_heckeD_zero
 -- name    : GlobalTheory.HeckeFrob.heckeD_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:09:02.529732+00:00
 -- url     : https://prove2.me/theorems/2438cd31-af68-5fb2-89bf-990e34aa64d1

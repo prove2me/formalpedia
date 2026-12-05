@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_11.Thm_GlobalTheory_T_siegelEisenstein_spherical_moderateGrowth_real_point
 -- name    : GlobalTheory.T.siegelEisenstein_spherical_moderateGrowth_real_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:02:05.007735+00:00
 -- url     : https://prove2.me/theorems/3b11b72a-75ce-52c8-9c09-26ad99960e7a

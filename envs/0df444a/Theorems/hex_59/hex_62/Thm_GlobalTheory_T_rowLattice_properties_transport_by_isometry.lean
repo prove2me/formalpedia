@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_62.Thm_GlobalTheory_T_rowLattice_properties_transport_by_isometry
 -- name    : GlobalTheory.T.rowLattice_properties_transport_by_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:15.498465+00:00
 -- url     : https://prove2.me/theorems/59624877-6c56-51ce-97a1-b15b90a5d4e6

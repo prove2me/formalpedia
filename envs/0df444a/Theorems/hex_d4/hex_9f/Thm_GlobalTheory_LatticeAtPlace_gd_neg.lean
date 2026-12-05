@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9f.Thm_GlobalTheory_LatticeAtPlace_gd_neg
 -- name    : GlobalTheory.LatticeAtPlace.gd_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:26.218405+00:00
 -- url     : https://prove2.me/theorems/d49f0b73-bf23-5fad-acc9-5fcc1fee8e71

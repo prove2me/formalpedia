@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3e.Thm_GlobalTheory_T_cuspidal_unipotent_vanishing
 -- name    : GlobalTheory.T.cuspidal_unipotent_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:26:27.182404+00:00
 -- url     : https://prove2.me/theorems/223e2a81-a282-5a8b-996f-b7eff27fc4f2

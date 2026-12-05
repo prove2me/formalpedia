@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_31.Thm_GlobalTheory_WeilSchrodingerSkew_herm_smul
 -- name    : GlobalTheory.WeilSchrodingerSkew.herm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:51:49.091748+00:00
 -- url     : https://prove2.me/theorems/f73126a5-1666-5ec5-bfb4-0cd6d974b898

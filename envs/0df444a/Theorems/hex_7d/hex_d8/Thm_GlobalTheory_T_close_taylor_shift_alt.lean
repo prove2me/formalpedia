@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d8.Thm_GlobalTheory_T_close_taylor_shift_alt
 -- name    : GlobalTheory.T.close_taylor_shift_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:26:20.547782+00:00
 -- url     : https://prove2.me/theorems/7dd8b1c6-bfb0-5ec1-b84c-090640246150

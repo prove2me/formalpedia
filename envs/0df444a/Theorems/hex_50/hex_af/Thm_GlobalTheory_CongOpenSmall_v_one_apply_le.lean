@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_af.Thm_GlobalTheory_CongOpenSmall_v_one_apply_le
 -- name    : GlobalTheory.CongOpenSmall.v_one_apply_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:13.859261+00:00
 -- url     : https://prove2.me/theorems/50afb531-a3ae-5008-9d39-31736397ff91

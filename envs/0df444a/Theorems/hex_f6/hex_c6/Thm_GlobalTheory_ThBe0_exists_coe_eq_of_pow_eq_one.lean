@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c6.Thm_GlobalTheory_ThBe0_exists_coe_eq_of_pow_eq_one
 -- name    : GlobalTheory.ThBe0.exists_coe_eq_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:20.003314+00:00
 -- url     : https://prove2.me/theorems/f6c6bcca-df74-5c5e-8a4a-09bb8df7e3c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_93.Thm_GlobalTheory_ThetaMove_int_mul_mem_lamOf
 -- name    : GlobalTheory.ThetaMove.int_mul_mem_lamOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:45.642998+00:00
 -- url     : https://prove2.me/theorems/dd932038-2453-5d56-a5e8-f03a4e0134d1

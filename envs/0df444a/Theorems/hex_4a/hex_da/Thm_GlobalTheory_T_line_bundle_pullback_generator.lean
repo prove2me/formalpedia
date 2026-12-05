@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_da.Thm_GlobalTheory_T_line_bundle_pullback_generator
 -- name    : GlobalTheory.T.line_bundle_pullback_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:51.7986+00:00
 -- url     : https://prove2.me/theorems/4ada4c46-bd26-5254-a6f9-55f658b2e245

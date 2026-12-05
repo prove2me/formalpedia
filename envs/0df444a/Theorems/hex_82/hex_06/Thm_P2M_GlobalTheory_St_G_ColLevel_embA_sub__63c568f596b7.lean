@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_06.Thm_P2M_GlobalTheory_St_G_ColLevel_embA_sub__63c568f596b7
 -- name    : P2M_GlobalTheory_St_G_ColLevel_embA_sub__63c568f596b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:01.585324+00:00
 -- url     : https://prove2.me/theorems/8206e46e-a529-5343-abcf-955d2b6411a7

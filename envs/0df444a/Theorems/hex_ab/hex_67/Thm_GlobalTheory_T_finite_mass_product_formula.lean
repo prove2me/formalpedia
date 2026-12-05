@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_67.Thm_GlobalTheory_T_finite_mass_product_formula
 -- name    : GlobalTheory.T.finite_mass_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:47.138842+00:00
 -- url     : https://prove2.me/theorems/ab67205c-cd44-58aa-842c-90f6d7b755db

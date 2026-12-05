@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4f.Thm_GlobalTheory_T_parts_adjoint_intertwiner_eq_joint_eigenspaces
 -- name    : GlobalTheory.T.parts_adjoint_intertwiner_eq_joint_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:17.608667+00:00
 -- url     : https://prove2.me/theorems/ce4fb5af-9949-5412-8f5b-db513b14e072

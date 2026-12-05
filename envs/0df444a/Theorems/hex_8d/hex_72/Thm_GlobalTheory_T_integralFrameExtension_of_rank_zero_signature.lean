@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_72.Thm_GlobalTheory_T_integralFrameExtension_of_rank_zero_signature
 -- name    : GlobalTheory.T.integralFrameExtension_of_rank_zero_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:19.458818+00:00
 -- url     : https://prove2.me/theorems/8d722f49-e596-5411-a4be-1d38151b5734

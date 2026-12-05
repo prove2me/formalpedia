@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fa.Thm_GlobalTheory_TameFinitePart_loc_eq
 -- name    : GlobalTheory.TameFinitePart.loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:18.285637+00:00
 -- url     : https://prove2.me/theorems/fafa71bb-5295-547e-b069-28b7d6383387

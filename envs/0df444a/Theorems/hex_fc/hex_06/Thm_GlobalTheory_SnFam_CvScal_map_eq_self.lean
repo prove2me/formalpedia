@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_06.Thm_GlobalTheory_SnFam_CvScal_map_eq_self
 -- name    : GlobalTheory.SnFam.CvScal.map_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:00.864563+00:00
 -- url     : https://prove2.me/theorems/fc06a404-9549-5456-9d82-49539bb454ad

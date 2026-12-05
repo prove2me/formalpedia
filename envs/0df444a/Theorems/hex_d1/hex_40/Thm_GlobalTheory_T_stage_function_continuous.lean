@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_40.Thm_GlobalTheory_T_stage_function_continuous
 -- name    : GlobalTheory.T.stage_function_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:20.833998+00:00
 -- url     : https://prove2.me/theorems/d1408ae7-0c41-5322-aad3-b6f9f42ef2f6

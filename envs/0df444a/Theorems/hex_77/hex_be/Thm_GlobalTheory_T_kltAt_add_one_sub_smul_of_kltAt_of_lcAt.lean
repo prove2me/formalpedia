@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_be.Thm_GlobalTheory_T_kltAt_add_one_sub_smul_of_kltAt_of_lcAt
 -- name    : GlobalTheory.T.kltAt_add_one_sub_smul_of_kltAt_of_lcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:40:23.435985+00:00
 -- url     : https://prove2.me/theorems/77be5ed9-3c30-539a-8776-b5912e352a44

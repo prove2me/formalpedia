@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1d.Thm_GlobalTheory_TowerForm_trace_swap
 -- name    : GlobalTheory.TowerForm.trace_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:33.62278+00:00
 -- url     : https://prove2.me/theorems/bf1d68ab-7895-55b1-97f9-77fc29dd4b55

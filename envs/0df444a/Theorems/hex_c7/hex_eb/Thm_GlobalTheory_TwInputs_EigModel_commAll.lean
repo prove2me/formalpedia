@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_eb.Thm_GlobalTheory_TwInputs_EigModel_commAll
 -- name    : GlobalTheory.TwInputs.EigModel.commAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:23.946261+00:00
 -- url     : https://prove2.me/theorems/c7ebc29f-a860-5523-8f45-d0454122e1b5

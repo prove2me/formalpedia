@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b5.Thm_GlobalTheory_WeilSchrodingerSkew_psi_mem_iff
 -- name    : GlobalTheory.WeilSchrodingerSkew.psi_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:25:45.323524+00:00
 -- url     : https://prove2.me/theorems/d0b51f3b-b1cc-51dd-9b0d-4dba0938900e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_66.Thm_GlobalTheory_StepVec_exists_isLocLevel
 -- name    : GlobalTheory.StepVec.exists_isLocLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:42.444517+00:00
 -- url     : https://prove2.me/theorems/ad660d70-deb5-56a3-8263-7fbbfe849c99

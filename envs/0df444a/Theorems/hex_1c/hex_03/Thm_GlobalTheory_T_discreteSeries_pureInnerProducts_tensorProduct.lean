@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_03.Thm_GlobalTheory_T_discreteSeries_pureInnerProducts_tensorProduct
 -- name    : GlobalTheory.T.discreteSeries_pureInnerProducts_tensorProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:22.103+00:00
 -- url     : https://prove2.me/theorems/1c039c1a-1dc2-5da4-a6e5-c86bd703b423

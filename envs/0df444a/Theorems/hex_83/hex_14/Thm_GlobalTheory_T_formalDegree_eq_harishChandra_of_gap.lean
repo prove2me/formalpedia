@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_14.Thm_GlobalTheory_T_formalDegree_eq_harishChandra_of_gap
 -- name    : GlobalTheory.T.formalDegree_eq_harishChandra_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:32:05.251383+00:00
 -- url     : https://prove2.me/theorems/8314369a-f040-5799-992a-69f923207b2c

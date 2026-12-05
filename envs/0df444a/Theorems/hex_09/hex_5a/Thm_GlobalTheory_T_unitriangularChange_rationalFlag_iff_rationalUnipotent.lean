@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5a.Thm_GlobalTheory_T_unitriangularChange_rationalFlag_iff_rationalUnipotent
 -- name    : GlobalTheory.T.unitriangularChange_rationalFlag_iff_rationalUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:12:22.686483+00:00
 -- url     : https://prove2.me/theorems/095a23d7-b5d0-5cd8-9242-903a6f98c4ce

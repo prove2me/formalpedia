@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a0.Thm_GlobalTheory_T_frames_differ_by_isometry_of_triangular_periods
 -- name    : GlobalTheory.T.frames_differ_by_isometry_of_triangular_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:59.110574+00:00
 -- url     : https://prove2.me/theorems/12a008ca-b32a-50de-a03e-1b198232cbab

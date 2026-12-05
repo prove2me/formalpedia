@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d4.Thm_GlobalTheory_AdSpan_TorWt_rho_add_smul
 -- name    : GlobalTheory.AdSpan.TorWt.rho_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:43.172758+00:00
 -- url     : https://prove2.me/theorems/71d487b9-92e3-5864-98eb-64378f216647

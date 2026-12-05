@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_7a.Thm_GlobalTheory_ArchRec_BasisChange_lsub_homog
 -- name    : GlobalTheory.ArchRec.BasisChange.lsub_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:33.870985+00:00
 -- url     : https://prove2.me/theorems/727a84fb-ed2c-5313-be6e-e1403d7c57a1

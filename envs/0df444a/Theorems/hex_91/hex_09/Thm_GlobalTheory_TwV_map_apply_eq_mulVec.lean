@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_09.Thm_GlobalTheory_TwV_map_apply_eq_mulVec
 -- name    : GlobalTheory.TwV.map_apply_eq_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:39.648478+00:00
 -- url     : https://prove2.me/theorems/91095e1b-ba08-5115-8571-ac0c512e9099

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3c.Thm_GlobalTheory_T_mem_piTensorSpanAllFactors_of_jointKernel
 -- name    : GlobalTheory.T.mem_piTensorSpanAllFactors_of_jointKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:36.484601+00:00
 -- url     : https://prove2.me/theorems/ac3c25b8-3ec8-5c70-9947-095add5a7736

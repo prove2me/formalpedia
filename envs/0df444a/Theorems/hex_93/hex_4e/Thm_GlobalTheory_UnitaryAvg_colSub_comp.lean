@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4e.Thm_GlobalTheory_UnitaryAvg_colSub_comp
 -- name    : GlobalTheory.UnitaryAvg.colSub_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:16.915812+00:00
 -- url     : https://prove2.me/theorems/934e9253-cbee-5e75-94af-f04be721e7e0

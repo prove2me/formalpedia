@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_78.Thm_GlobalTheory_T_levelCharacter_teichmullerLabel_of_goodTypes
 -- name    : GlobalTheory.T.levelCharacter_teichmullerLabel_of_goodTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:09.506756+00:00
 -- url     : https://prove2.me/theorems/eb78b5ce-8760-53f8-a69a-0974b69bcc66

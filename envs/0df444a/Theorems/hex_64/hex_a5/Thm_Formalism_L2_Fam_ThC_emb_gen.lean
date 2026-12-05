@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a5.Thm_Formalism_L2_Fam_ThC_emb_gen
 -- name    : Formalism.L2.Fam.ThC.emb_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:48.477993+00:00
 -- url     : https://prove2.me/theorems/64a5e2c8-82e1-568e-a17c-a11f4720514e

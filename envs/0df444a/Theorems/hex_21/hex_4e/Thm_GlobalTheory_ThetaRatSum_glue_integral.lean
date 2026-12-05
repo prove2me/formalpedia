@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4e.Thm_GlobalTheory_ThetaRatSum_glue_integral
 -- name    : GlobalTheory.ThetaRatSum.glue_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:32.055509+00:00
 -- url     : https://prove2.me/theorems/214e0d75-67af-5672-a224-a0102bc0af69

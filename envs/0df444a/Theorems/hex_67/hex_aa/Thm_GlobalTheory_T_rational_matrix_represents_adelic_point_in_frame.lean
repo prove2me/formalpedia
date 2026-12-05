@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_aa.Thm_GlobalTheory_T_rational_matrix_represents_adelic_point_in_frame
 -- name    : GlobalTheory.T.rational_matrix_represents_adelic_point_in_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:35:46.802384+00:00
 -- url     : https://prove2.me/theorems/67aac1a3-3f17-5c7d-ae54-870855bfa529

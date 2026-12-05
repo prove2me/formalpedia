@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0b.Thm_GlobalTheory_Unfold_RatCls_principalPolarisation_exists_unique_section
 -- name    : GlobalTheory.Unfold.RatCls.principalPolarisation_exists_unique_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:31.751154+00:00
 -- url     : https://prove2.me/theorems/040bb3ef-1dc0-55d8-81e4-b02ff9ec4436

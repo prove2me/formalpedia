@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a8.Thm_GlobalTheory_T_matrix_frobenius_sub_one_bijective_mod_subring
 -- name    : GlobalTheory.T.matrix_frobenius_sub_one_bijective_mod_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:27.817623+00:00
 -- url     : https://prove2.me/theorems/57a8e53f-ff25-503d-87b2-a0c618e9b74b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b4.Thm_GlobalTheory_UnitaryCharRot_inPlane_ct
 -- name    : GlobalTheory.UnitaryCharRot.inPlane_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:50:41.38208+00:00
 -- url     : https://prove2.me/theorems/efb45d7e-616b-5b82-b2bc-57c1df7d65aa

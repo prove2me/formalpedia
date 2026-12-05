@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_33.Thm_GlobalTheory_T_isHomogeneous_and_hilbertPoly_eq_of_prime_in_saturation
 -- name    : GlobalTheory.T.isHomogeneous_and_hilbertPoly_eq_of_prime_in_saturation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:38:55.302287+00:00
 -- url     : https://prove2.me/theorems/4a33ca2b-8a7d-506f-bee3-8590c1ce288d

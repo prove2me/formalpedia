@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_78.Thm_GlobalTheory_WeilProduct_isHeckeChar_pow
 -- name    : GlobalTheory.WeilProduct.isHeckeChar_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:53:46.11248+00:00
 -- url     : https://prove2.me/theorems/cc78bf65-8953-5fa2-aba6-cd4e35edcc79

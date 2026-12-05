@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8c.Thm_GlobalTheory_CompanionTheory_FlatRes_nil_l
 -- name    : GlobalTheory.CompanionTheory.FlatRes.nil_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:00:03.174754+00:00
 -- url     : https://prove2.me/theorems/8c8c29b9-d97d-5c3f-9968-695e6133bfda

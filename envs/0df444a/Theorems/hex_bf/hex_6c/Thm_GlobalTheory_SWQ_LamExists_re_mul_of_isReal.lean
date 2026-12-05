@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6c.Thm_GlobalTheory_SWQ_LamExists_re_mul_of_isReal
 -- name    : GlobalTheory.SWQ.LamExists.re_mul_of_isReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:23.341546+00:00
 -- url     : https://prove2.me/theorems/bf6c40e4-678b-55f0-8090-a8548e3c5332

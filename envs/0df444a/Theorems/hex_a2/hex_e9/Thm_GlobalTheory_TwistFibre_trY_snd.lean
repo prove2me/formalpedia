@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e9.Thm_GlobalTheory_TwistFibre_trY_snd
 -- name    : GlobalTheory.TwistFibre.trY_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:12.412676+00:00
 -- url     : https://prove2.me/theorems/a2e9b3d1-e552-5848-8bdc-4b0848b69c3b

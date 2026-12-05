@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_05.Thm_GlobalTheory_TraceConjugationCover_tup_mem_latT
 -- name    : GlobalTheory.TraceConjugationCover.tup_mem_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:46.384489+00:00
 -- url     : https://prove2.me/theorems/dd05b6be-7b37-551f-ad01-38b89ee0c61c

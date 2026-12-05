@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_aa.Thm_GlobalTheory_IntMatOpen_coe_intLat
 -- name    : GlobalTheory.IntMatOpen.coe_intLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:14.676192+00:00
 -- url     : https://prove2.me/theorems/dfaa956d-7562-5bbb-8727-61846e95bf4f

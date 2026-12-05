@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_19.Thm_GlobalTheory_Mem_Top_V4_TwoPass_ev_mono
 -- name    : GlobalTheory.Mem.Top.V4.TwoPass.ev_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:04:30.530573+00:00
 -- url     : https://prove2.me/theorems/b51935b3-100f-5c7a-812e-fd4bcd6d35df

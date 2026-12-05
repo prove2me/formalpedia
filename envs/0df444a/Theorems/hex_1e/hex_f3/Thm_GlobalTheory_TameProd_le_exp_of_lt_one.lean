@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f3.Thm_GlobalTheory_TameProd_le_exp_of_lt_one
 -- name    : GlobalTheory.TameProd.le_exp_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:27.583971+00:00
 -- url     : https://prove2.me/theorems/1ef321ad-978c-502a-aeda-58d0ce448590

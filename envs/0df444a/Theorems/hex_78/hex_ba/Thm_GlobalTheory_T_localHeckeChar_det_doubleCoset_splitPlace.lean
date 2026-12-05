@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ba.Thm_GlobalTheory_T_localHeckeChar_det_doubleCoset_splitPlace
 -- name    : GlobalTheory.T.localHeckeChar_det_doubleCoset_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:38:42.482494+00:00
 -- url     : https://prove2.me/theorems/78bac5fa-bfa3-568f-af7d-ab48a7650cf5

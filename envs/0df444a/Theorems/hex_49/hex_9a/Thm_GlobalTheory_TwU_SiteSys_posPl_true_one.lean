@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9a.Thm_GlobalTheory_TwU_SiteSys_posPl_true_one
 -- name    : GlobalTheory.TwU.SiteSys.posPl_true_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:27.078477+00:00
 -- url     : https://prove2.me/theorems/499a73ac-ca53-5447-af2a-44745eeae569

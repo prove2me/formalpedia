@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5f.Thm_P2M_ChowFormHeightComparison__CF_V_le_ker_constantCoeff_a51601bb10d8
 -- name    : P2M_ChowFormHeightComparison__CF_V_le_ker_constantCoeff_a51601bb10d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:54:51.007622+00:00
 -- url     : https://prove2.me/theorems/2c5fb344-51d2-54ec-9c63-79a2a9a03363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0d.Thm_GlobalTheory_Chain_IoLift_TensorFormProof_contr_tmul
 -- name    : GlobalTheory.Chain.IoLift.TensorFormProof.contr_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:52.814305+00:00
 -- url     : https://prove2.me/theorems/800d44f8-c7df-5410-a922-b0454e73a1af

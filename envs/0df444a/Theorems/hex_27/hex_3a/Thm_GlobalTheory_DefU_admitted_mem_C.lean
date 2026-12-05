@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3a.Thm_GlobalTheory_DefU_admitted_mem_C
 -- name    : GlobalTheory.DefU.admitted.mem_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:26.969094+00:00
 -- url     : https://prove2.me/theorems/273a2d20-b59d-56e3-9e17-64ce17b5ec64

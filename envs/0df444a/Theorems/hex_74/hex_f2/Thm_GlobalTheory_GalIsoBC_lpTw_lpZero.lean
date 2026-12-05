@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f2.Thm_GlobalTheory_GalIsoBC_lpTw_lpZero
 -- name    : GlobalTheory.GalIsoBC.lpTw_lpZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:30.971375+00:00
 -- url     : https://prove2.me/theorems/74f28b6e-94fd-5916-b70d-1df5b8a3dc83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cd.Thm_GlobalTheory_T_unitaryTorusEllipticElements_of_localLatticeIsometry
 -- name    : GlobalTheory.T.unitaryTorusEllipticElements_of_localLatticeIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:17.348217+00:00
 -- url     : https://prove2.me/theorems/69cd101d-e9c3-510e-92c5-0e5663269fea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_86.Thm_GlobalTheory_TopBridge_mem_levelSubgroup_withP_iff
 -- name    : GlobalTheory.TopBridge.mem_levelSubgroup_withP_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:27.203645+00:00
 -- url     : https://prove2.me/theorems/16864558-ae07-58c0-81e5-2d26e170ace5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f0.Thm_GlobalTheory_locGen_val_eq
 -- name    : GlobalTheory.locGen_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:55.97684+00:00
 -- url     : https://prove2.me/theorems/4af0eb53-2572-5f0b-9470-069051a4f3c5

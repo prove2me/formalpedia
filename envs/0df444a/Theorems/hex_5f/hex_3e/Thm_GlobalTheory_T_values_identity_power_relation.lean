@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3e.Thm_GlobalTheory_T_values_identity_power_relation
 -- name    : GlobalTheory.T.values_identity_power_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:39:48.305672+00:00
 -- url     : https://prove2.me/theorems/5f3e1ea3-e035-54f0-aa60-539545967c42

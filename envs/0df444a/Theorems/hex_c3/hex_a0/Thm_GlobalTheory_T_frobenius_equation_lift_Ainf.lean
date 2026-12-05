@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a0.Thm_GlobalTheory_T_frobenius_equation_lift_Ainf
 -- name    : GlobalTheory.T.frobenius_equation_lift_Ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:30:16.755241+00:00
 -- url     : https://prove2.me/theorems/c3a0c3ad-5900-558d-88cd-c5fe75b171a2

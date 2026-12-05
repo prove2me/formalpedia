@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6f.Thm_GlobalTheory_T_hermitianLatticeTransport_preserves_selfDual
 -- name    : GlobalTheory.T.hermitianLatticeTransport_preserves_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:09.214225+00:00
 -- url     : https://prove2.me/theorems/816f7a21-17ac-5588-b9dc-efaf7065d96d

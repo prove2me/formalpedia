@@ -1,0 +1,22 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Published.bernsteinZelevinskyFiniteness
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-05T07:08:09.365852+00:00
+-- url     : https://prove2.me/submissions/b9c0a143-bf25-4196-81ef-73601a7b2b60
+
+import Mathlib
+import Definitions.hex_c0.hex_5e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible
+import Definitions.hex_8f.hex_c7.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_BernsteinZelevinskyFiniteness
+import Definitions.hex_85.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IrreducibleSmoothAdmissibleGLStatement
+import Definitions.hex_ce.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_JacquetModuleFiniteLengthStatement
+import Definitions.hex_ca.hex_df.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_ParabolicInductionContragredientStatement
+import Definitions.hex_db.hex_15.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_ParabolicInductionFiniteLengthStatement
+import Theorems.hex_09.hex_fc.Thm_GlobalTheory_T_irreducible_smooth_admissible_GL
+import Theorems.hex_0e.hex_0f.Thm_GlobalTheory_T_jacquet_module_finite_length
+import Theorems.hex_5d.hex_b3.Thm_GlobalTheory_T_parabolic_induction_contragredient
+import Theorems.hex_6a.hex_46.Thm_GlobalTheory_T_parabolic_induction_finite_length
+
+set_option autoImplicit false
+
+theorem solution : GlobalTheory.Published.BernsteinZelevinskyFiniteness :=
+  fun k _ _ _ _ => ⟨GlobalTheory.T.irreducible_smooth_admissible_GL k, GlobalTheory.T.jacquet_module_finite_length k, GlobalTheory.T.parabolic_induction_finite_length k, GlobalTheory.T.parabolic_induction_contragredient k⟩

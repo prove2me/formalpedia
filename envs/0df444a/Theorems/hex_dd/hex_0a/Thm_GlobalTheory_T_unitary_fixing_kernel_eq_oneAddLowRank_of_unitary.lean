@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0a.Thm_GlobalTheory_T_unitary_fixing_kernel_eq_oneAddLowRank_of_unitary
 -- name    : GlobalTheory.T.unitary_fixing_kernel_eq_oneAddLowRank_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:39:57.590174+00:00
 -- url     : https://prove2.me/theorems/dd0aa63a-20fd-5b6e-9d95-fe9c048a2815

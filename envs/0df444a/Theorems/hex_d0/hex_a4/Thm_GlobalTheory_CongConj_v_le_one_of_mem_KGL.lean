@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a4.Thm_GlobalTheory_CongConj_v_le_one_of_mem_KGL
 -- name    : GlobalTheory.CongConj.v_le_one_of_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:25.578613+00:00
 -- url     : https://prove2.me/theorems/d0a450f3-2164-5c1b-8ea3-e540d03efb25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_3f.Thm_GlobalTheory_T_local_height_base_pair_eq_module_product
 -- name    : GlobalTheory.T.local_height_base_pair_eq_module_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:56.697106+00:00
 -- url     : https://prove2.me/theorems/743f36ec-fb07-5517-b4f3-a9bd6b819336

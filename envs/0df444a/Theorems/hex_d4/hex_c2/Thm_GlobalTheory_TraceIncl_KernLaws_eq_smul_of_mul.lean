@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c2.Thm_GlobalTheory_TraceIncl_KernLaws_eq_smul_of_mul
 -- name    : GlobalTheory.TraceIncl.KernLaws.eq_smul_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:09.107294+00:00
 -- url     : https://prove2.me/theorems/d4c247d7-f467-5ff9-b0c0-2f8c34f42a27

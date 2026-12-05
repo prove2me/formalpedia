@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_47.Thm_GlobalTheory_T_lastThetaChainStep_exponents_and_nonzero_vacuum
 -- name    : GlobalTheory.T.lastThetaChainStep_exponents_and_nonzero_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:19:56.54148+00:00
 -- url     : https://prove2.me/theorems/ed4732e0-40ec-53a9-83d1-30839a02dcf6

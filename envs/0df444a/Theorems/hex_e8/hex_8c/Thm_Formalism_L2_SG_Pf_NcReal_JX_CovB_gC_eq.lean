@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8c.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_gC_eq
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.gC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:50.400556+00:00
 -- url     : https://prove2.me/theorems/e88c2fd4-12ec-56b9-90d5-77d71aa052c4

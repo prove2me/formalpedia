@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d2.Thm_GlobalTheory_T_flagPairingTable_diagonal_modSmall
 -- name    : GlobalTheory.T.flagPairingTable_diagonal_modSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:32:35.602201+00:00
 -- url     : https://prove2.me/theorems/b6d25ea2-e669-5e07-842a-d5982835ca68

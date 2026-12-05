@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_13.Thm_GlobalTheory_T_lastMapHalf_recNums_of_log_levelPrime_le
 -- name    : GlobalTheory.T.lastMapHalf_recNums_of_log_levelPrime_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:08.300483+00:00
 -- url     : https://prove2.me/theorems/7113afe0-16d0-5444-a06a-3989e872d37b

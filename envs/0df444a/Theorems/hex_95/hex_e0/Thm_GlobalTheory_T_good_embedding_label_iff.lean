@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e0.Thm_GlobalTheory_T_good_embedding_label_iff
 -- name    : GlobalTheory.T.good_embedding_label_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:29:25.76171+00:00
 -- url     : https://prove2.me/theorems/95e0bd58-8b47-55ab-91c9-d8be78e51776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7f.Thm_GlobalTheory_AboveL_trace_eq_of_charpoly_eq
 -- name    : GlobalTheory.AboveL.trace_eq_of_charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:08.485403+00:00
 -- url     : https://prove2.me/theorems/aa7fb31a-8c16-57c9-b2bb-3136cd028736

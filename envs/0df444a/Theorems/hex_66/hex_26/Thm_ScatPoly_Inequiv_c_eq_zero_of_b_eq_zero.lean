@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_26.Thm_ScatPoly_Inequiv_c_eq_zero_of_b_eq_zero
 -- name    : ScatPoly.Inequiv.c_eq_zero_of_b_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:09:58.805196+00:00
 -- url     : https://prove2.me/theorems/66269527-b894-4e6c-9eb5-6fab6697422a

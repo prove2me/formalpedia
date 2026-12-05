@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b1.Thm_GlobalTheory_T_hermitian_cocycle_integral_of_local
 -- name    : GlobalTheory.T.hermitian_cocycle_integral_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:40.010672+00:00
 -- url     : https://prove2.me/theorems/acb15586-79b1-5068-8ebb-91f4915ebf29

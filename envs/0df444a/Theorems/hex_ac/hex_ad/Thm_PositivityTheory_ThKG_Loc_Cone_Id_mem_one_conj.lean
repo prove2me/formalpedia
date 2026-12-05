@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ad.Thm_PositivityTheory_ThKG_Loc_Cone_Id_mem_one_conj
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.mem_one_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:06.748727+00:00
 -- url     : https://prove2.me/theorems/acad8c43-38fa-5932-893c-586377d3f2fa

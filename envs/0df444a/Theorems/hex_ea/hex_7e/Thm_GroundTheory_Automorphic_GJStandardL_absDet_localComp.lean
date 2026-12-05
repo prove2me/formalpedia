@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7e.Thm_GroundTheory_Automorphic_GJStandardL_absDet_localComp
 -- name    : GroundTheory.Automorphic.GJStandardL.absDet_localComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:24.422476+00:00
 -- url     : https://prove2.me/theorems/ea7e870b-4c27-5917-ac33-0652d1054fa8

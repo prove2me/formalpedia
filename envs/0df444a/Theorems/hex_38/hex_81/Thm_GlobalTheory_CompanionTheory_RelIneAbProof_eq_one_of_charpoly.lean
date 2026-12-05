@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_81.Thm_GlobalTheory_CompanionTheory_RelIneAbProof_eq_one_of_charpoly
 -- name    : GlobalTheory.CompanionTheory.RelIneAbProof.eq_one_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:05:13.595782+00:00
 -- url     : https://prove2.me/theorems/3881b3e1-c305-5b2e-bad6-90e21b419128

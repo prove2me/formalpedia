@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_96.Thm_Formalism_L2_SG_Pf_TupGlobApprox_map3
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.map3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:08:19.13258+00:00
 -- url     : https://prove2.me/theorems/59966f8e-5b4f-53a4-b722-327e52c08662

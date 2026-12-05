@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_57.Thm_GlobalTheory_ZetaPartial_invSq_le_half
 -- name    : GlobalTheory.ZetaPartial.invSq_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:46.340145+00:00
 -- url     : https://prove2.me/theorems/13571412-b72a-565e-9e01-9abb8fe50049

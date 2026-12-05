@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8e.Thm_GlobalTheory_T_principalFormsSubspace_eq_good_forms
 -- name    : GlobalTheory.T.principalFormsSubspace_eq_good_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:38:49.271746+00:00
 -- url     : https://prove2.me/theorems/f28edad9-7959-59cc-a43d-d0ecc3696e56

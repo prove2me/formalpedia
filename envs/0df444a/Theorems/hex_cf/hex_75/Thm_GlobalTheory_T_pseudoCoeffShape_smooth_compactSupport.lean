@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_75.Thm_GlobalTheory_T_pseudoCoeffShape_smooth_compactSupport
 -- name    : GlobalTheory.T.pseudoCoeffShape_smooth_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:09.016884+00:00
 -- url     : https://prove2.me/theorems/cf756f8f-3b58-5e57-b400-99644f030647

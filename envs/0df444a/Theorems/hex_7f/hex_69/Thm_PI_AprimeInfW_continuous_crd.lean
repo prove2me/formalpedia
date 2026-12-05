@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_69.Thm_PI_AprimeInfW_continuous_crd
 -- name    : PI.AprimeInfW.continuous_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:36.40292+00:00
 -- url     : https://prove2.me/theorems/7f69a35c-168d-5a90-b7d8-f7f3bbcf87b1

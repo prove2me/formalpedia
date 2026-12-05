@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_15.Thm_GlobalTheory_T_darboux_rational_basis_compatible
 -- name    : GlobalTheory.T.darboux_rational_basis_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:58.974998+00:00
 -- url     : https://prove2.me/theorems/7c15a753-c19d-55e0-a72f-2d178e85c025

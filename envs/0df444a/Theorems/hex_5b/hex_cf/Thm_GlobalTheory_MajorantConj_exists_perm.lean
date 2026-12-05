@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cf.Thm_GlobalTheory_MajorantConj_exists_perm
 -- name    : GlobalTheory.MajorantConj.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:24.187577+00:00
 -- url     : https://prove2.me/theorems/5bcfac81-e9cb-5e96-8b74-b9fc5022453c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_95.Thm_GlobalTheory_CompanionTheory_WordProd_interleave_embed
 -- name    : GlobalTheory.CompanionTheory.WordProd.interleave_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:07:51.10948+00:00
 -- url     : https://prove2.me/theorems/65951513-5686-5a99-8fe4-e1c5e53c5588

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c1.Thm_GlobalTheory_Mem_Top_V4_Model_lidx_zero
 -- name    : GlobalTheory.Mem.Top.V4.Model.lidx_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:14:34.324763+00:00
 -- url     : https://prove2.me/theorems/15c19da1-d074-5937-8a77-2b91929cb031

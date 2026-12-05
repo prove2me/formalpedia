@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_2d.Thm_GlobalTheory_T_pDivGroupChart_integral_additive_series_eq_zero
 -- name    : GlobalTheory.T.pDivGroupChart_integral_additive_series_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:02.363983+00:00
 -- url     : https://prove2.me/theorems/1d2d6058-d1a0-5822-852c-456a57f21985

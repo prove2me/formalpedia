@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c8.Thm_GlobalTheory_TraceConjugationCover_tup_mul_smul
 -- name    : GlobalTheory.TraceConjugationCover.tup_mul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:00.457825+00:00
 -- url     : https://prove2.me/theorems/97c82673-68d5-5333-bb75-24694aa41f65

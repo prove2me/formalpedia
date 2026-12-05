@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_de.Thm_GlobalTheory_T_formalChart_evalSquare_properties
 -- name    : GlobalTheory.T.formalChart_evalSquare_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:30:07.945349+00:00
 -- url     : https://prove2.me/theorems/a0deab55-831a-5998-86d5-7e9628db8f67

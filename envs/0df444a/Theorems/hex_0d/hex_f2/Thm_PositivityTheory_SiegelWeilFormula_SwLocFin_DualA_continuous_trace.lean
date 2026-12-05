@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f2.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_continuous_trace
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.continuous_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:34.017179+00:00
 -- url     : https://prove2.me/theorems/0df2f74f-cf02-5a83-92b5-4363184addd8

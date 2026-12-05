@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e9.Thm_GlobalTheory_T_local_group_action_inert_supported_points_frames
 -- name    : GlobalTheory.T.local_group_action_inert_supported_points_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:29:05.576584+00:00
 -- url     : https://prove2.me/theorems/75e9eb1c-8160-557c-aa66-06d422e94b2d

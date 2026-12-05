@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_72.Thm_GlobalTheory_T_induction_in_stages_restriction
 -- name    : GlobalTheory.T.induction_in_stages_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:34:32.667647+00:00
 -- url     : https://prove2.me/theorems/e072b5a7-40f2-59b8-a44b-54c8719b54a3

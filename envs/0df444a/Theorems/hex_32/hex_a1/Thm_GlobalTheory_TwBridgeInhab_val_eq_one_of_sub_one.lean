@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a1.Thm_GlobalTheory_TwBridgeInhab_val_eq_one_of_sub_one
 -- name    : GlobalTheory.TwBridgeInhab.val_eq_one_of_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:33.695914+00:00
 -- url     : https://prove2.me/theorems/32a1731b-24c1-52f0-ab33-d382cf1473e1

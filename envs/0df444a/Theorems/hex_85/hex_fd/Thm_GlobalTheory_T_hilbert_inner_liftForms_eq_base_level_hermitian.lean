@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fd.Thm_GlobalTheory_T_hilbert_inner_liftForms_eq_base_level_hermitian
 -- name    : GlobalTheory.T.hilbert_inner_liftForms_eq_base_level_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:36:48.18237+00:00
 -- url     : https://prove2.me/theorems/85fded03-a280-5be5-8690-0a1e5e429b1b

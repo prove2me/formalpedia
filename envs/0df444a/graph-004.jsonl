@@ -37027,7 +37027,7 @@
 {"parent": "CookPvsNP.comp_setup_frame", "child": "CookPvsNP_CompFrames", "via": ["solution", "statement"]}
 {"parent": "CookPvsNP.drop_polyTime", "child": "CookPvsNP.stack_program_polytime", "via": ["solution"]}
 {"parent": "CookPvsNP.drop_polyTime", "child": "CookPvsNP_defs", "via": ["statement"]}
-{"parent": "CookPvsNP.mem_NP_of_polyReducible", "child": "CookPvsNP_defs", "via": ["statement"]}
+{"parent": "CookPvsNP.mem_NP_of_polyReducible", "child": "CookPvsNP_defs", "via": ["solution", "statement"]}
 {"parent": "CookPvsNP.mem_P_of_polyReducible", "child": "CookPvsNP_defs", "via": ["solution", "statement"]}
 {"parent": "CookPvsNP.nat_pow_add_le_pow_add", "child": "CookPvsNP_defs", "via": ["solution", "statement"]}
 {"parent": "CookPvsNP.npComplete_of_polyReducible", "child": "CookPvsNP.polyReducible_trans", "via": ["solution"]}

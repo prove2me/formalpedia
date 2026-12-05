@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4a.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_half_mul_two
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.half_mul_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:17:09.138635+00:00
 -- url     : https://prove2.me/theorems/ef4a033a-6481-5492-b6f8-73625d56ae6b

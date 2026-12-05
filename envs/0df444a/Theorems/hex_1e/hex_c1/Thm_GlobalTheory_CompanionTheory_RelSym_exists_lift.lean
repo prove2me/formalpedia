@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c1.Thm_GlobalTheory_CompanionTheory_RelSym_exists_lift
 -- name    : GlobalTheory.CompanionTheory.RelSym.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:04:13.759113+00:00
 -- url     : https://prove2.me/theorems/1ec145c2-6ffb-5e05-bc51-a1f86ef841f8

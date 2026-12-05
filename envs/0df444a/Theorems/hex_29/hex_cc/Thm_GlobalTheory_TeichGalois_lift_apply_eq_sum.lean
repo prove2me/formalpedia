@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cc.Thm_GlobalTheory_TeichGalois_lift_apply_eq_sum
 -- name    : GlobalTheory.TeichGalois.lift_apply_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:14.413015+00:00
 -- url     : https://prove2.me/theorems/29cc05dd-522d-595c-99dd-f1da061a98a8

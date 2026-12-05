@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c1.Thm_GlobalTheory_St_repF_of_rational
 -- name    : GlobalTheory.St.repF_of_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:36.545484+00:00
 -- url     : https://prove2.me/theorems/ccc166c9-d457-56c4-96f3-00d6a31cc36c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_26.Thm_GlobalTheory_BSP_AinfDiv_flat_ne
 -- name    : GlobalTheory.BSP.AinfDiv.flat_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:44.691277+00:00
 -- url     : https://prove2.me/theorems/9126e613-b34a-5e4f-90ed-5315d3bb931f

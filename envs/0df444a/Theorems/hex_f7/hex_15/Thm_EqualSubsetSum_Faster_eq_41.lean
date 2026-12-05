@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_EqualSubsetSum_Faster_eq_41
 -- name    : EqualSubsetSum.Faster.eq_41
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T23:23:48.835207+00:00
 -- url     : https://prove2.me/theorems/f71545bf-79d9-42c1-b332-e608ccc439d0

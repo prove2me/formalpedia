@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_76.Thm_GlobalTheory_CompanionTheory_GE_TwLim_twSecs_sub_mem
 -- name    : GlobalTheory.CompanionTheory.GE.TwLim.twSecs_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:04.644269+00:00
 -- url     : https://prove2.me/theorems/9c760057-2944-58b6-9bf5-32bec2b4fe51

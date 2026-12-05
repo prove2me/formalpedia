@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_GlobalTheory_TeichImage_coprime_pow_sub_one
 -- name    : GlobalTheory.TeichImage.coprime_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:39:34.923604+00:00
 -- url     : https://prove2.me/theorems/cc6050f3-77a5-55fe-8fdf-63ebcdbc1a78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_00.Thm_GlobalTheory_T_lattice_base_change_line_degree
 -- name    : GlobalTheory.T.lattice_base_change_line_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:38:06.267249+00:00
 -- url     : https://prove2.me/theorems/13001849-5fb5-5ae0-a22b-5f4170a85320

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_cc.Thm_GlobalTheory_T_action_linear_logCoordinates_integral
 -- name    : GlobalTheory.T.action_linear_logCoordinates_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:04.45315+00:00
 -- url     : https://prove2.me/theorems/76cc5fb9-3506-5559-a589-c0e504054c61

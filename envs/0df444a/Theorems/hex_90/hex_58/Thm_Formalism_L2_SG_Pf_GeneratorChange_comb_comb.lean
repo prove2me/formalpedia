@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_58.Thm_Formalism_L2_SG_Pf_GeneratorChange_comb_comb
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:43.768946+00:00
 -- url     : https://prove2.me/theorems/9058927a-315c-5ee3-984f-ee83ee33884d

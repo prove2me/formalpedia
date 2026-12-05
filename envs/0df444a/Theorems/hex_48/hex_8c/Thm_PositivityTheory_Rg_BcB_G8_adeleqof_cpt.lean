@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8c.Thm_PositivityTheory_Rg_BcB_G8_adeleqof_cpt
 -- name    : PositivityTheory.Rg.BcB.G8.adeleqof_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:33:22.093852+00:00
 -- url     : https://prove2.me/theorems/488c32bb-a15b-5a2a-8e7d-232c504e921a

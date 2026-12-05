@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6f.Thm_GlobalTheory_SymBridge_PhiAgreeProof_det_mem_of_intM
 -- name    : GlobalTheory.SymBridge.PhiAgreeProof.det_mem_of_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:41.565596+00:00
 -- url     : https://prove2.me/theorems/b36f0704-6b7d-5c7a-a116-8895b7c4fcea

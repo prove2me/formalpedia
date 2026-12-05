@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_22.Thm_GlobalTheory_T_exists_diagonal_conj_edgeSum_addChar_finiteField
 -- name    : GlobalTheory.T.exists_diagonal_conj_edgeSum_addChar_finiteField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:47.552617+00:00
 -- url     : https://prove2.me/theorems/6122cf1b-6972-5836-824e-3ef66a72b406

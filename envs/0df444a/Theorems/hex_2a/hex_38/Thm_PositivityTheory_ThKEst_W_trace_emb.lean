@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_38.Thm_PositivityTheory_ThKEst_W_trace_emb
 -- name    : PositivityTheory.ThKEst.W.trace_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:28.296484+00:00
 -- url     : https://prove2.me/theorems/2a380dad-3b31-5826-97f4-5daf3b2c97f9

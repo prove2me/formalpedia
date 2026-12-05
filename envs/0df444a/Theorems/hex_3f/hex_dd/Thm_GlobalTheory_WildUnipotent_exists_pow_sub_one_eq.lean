@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_dd.Thm_GlobalTheory_WildUnipotent_exists_pow_sub_one_eq
 -- name    : GlobalTheory.WildUnipotent.exists_pow_sub_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:59.295641+00:00
 -- url     : https://prove2.me/theorems/3fdddb0f-3e99-5ca5-b3c4-2c5821a01865

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_39.Thm_GlobalTheory_coeff_mem_of_poly_values_mem
 -- name    : GlobalTheory.coeff_mem_of_poly_values_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:54:45.999623+00:00
 -- url     : https://prove2.me/theorems/ef39b218-0c5a-5cd7-b5b6-056703197480

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_GlobalTheory_TowerForm_adj_zero
 -- name    : GlobalTheory.TowerForm.adj_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:09:16.450545+00:00
 -- url     : https://prove2.me/theorems/264c8a4a-d827-5d6d-87b2-fa86e3db8d4b

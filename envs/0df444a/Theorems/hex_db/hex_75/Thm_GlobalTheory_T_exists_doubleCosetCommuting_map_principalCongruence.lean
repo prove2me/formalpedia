@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_75.Thm_GlobalTheory_T_exists_doubleCosetCommuting_map_principalCongruence
 -- name    : GlobalTheory.T.exists_doubleCosetCommuting_map_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:30:26.606477+00:00
 -- url     : https://prove2.me/theorems/db755275-7241-596d-8ee0-44cecd49669b

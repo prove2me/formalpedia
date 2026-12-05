@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_9d.Thm_GlobalTheory_T_weil_deligne_rank_one_local_param
 -- name    : GlobalTheory.T.weil_deligne_rank_one_local_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:05.896203+00:00
 -- url     : https://prove2.me/theorems/6a9d3004-f1fe-5e71-a129-f4019b3961eb

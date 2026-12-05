@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ae.Thm_GlobalTheory_T_exists_refined_flagChart_integral_points_in_open
 -- name    : GlobalTheory.T.exists_refined_flagChart_integral_points_in_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:31:44.941483+00:00
 -- url     : https://prove2.me/theorems/84aeb56b-49c5-5f99-862e-6a43094e7d7b

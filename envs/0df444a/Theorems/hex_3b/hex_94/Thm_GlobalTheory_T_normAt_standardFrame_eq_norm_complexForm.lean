@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_94.Thm_GlobalTheory_T_normAt_standardFrame_eq_norm_complexForm
 -- name    : GlobalTheory.T.normAt_standardFrame_eq_norm_complexForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:19.991893+00:00
 -- url     : https://prove2.me/theorems/3b9480ad-d980-5939-b803-d4755733e848

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0c.Thm_GlobalTheory_EnvCommLie_goodOp_add
 -- name    : GlobalTheory.EnvCommLie.goodOp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:04:41.773581+00:00
 -- url     : https://prove2.me/theorems/f60c08b4-a824-5307-9938-a9b6a749c25c

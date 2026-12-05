@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6d.Thm_P2M_GlobalTheory_T_not_lcAt_add_of_isNkltCentre__81e801d82225
 -- name    : P2M_GlobalTheory_T_not_lcAt_add_of_isNkltCentre__81e801d82225
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:46.785459+00:00
 -- url     : https://prove2.me/theorems/0f6d4ea3-ade1-557a-a05f-d496edbfe221

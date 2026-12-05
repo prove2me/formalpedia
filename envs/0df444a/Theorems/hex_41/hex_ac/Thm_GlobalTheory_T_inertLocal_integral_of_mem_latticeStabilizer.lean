@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ac.Thm_GlobalTheory_T_inertLocal_integral_of_mem_latticeStabilizer
 -- name    : GlobalTheory.T.inertLocal_integral_of_mem_latticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:33:53.875318+00:00
 -- url     : https://prove2.me/theorems/41acd829-ffc3-5c8e-b853-95649c69b311

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_75.Thm_GlobalTheory_T_diffCoeffsInIdeal_top_powerSeries_log
 -- name    : GlobalTheory.T.diffCoeffsInIdeal_top_powerSeries_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:25:49.417957+00:00
 -- url     : https://prove2.me/theorems/d0753ef1-2ed2-50ea-acf1-2d007a5c93f4

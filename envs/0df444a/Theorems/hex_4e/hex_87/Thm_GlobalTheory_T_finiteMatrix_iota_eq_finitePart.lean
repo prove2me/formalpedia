@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_87.Thm_GlobalTheory_T_finiteMatrix_iota_eq_finitePart
 -- name    : GlobalTheory.T.finiteMatrix_iota_eq_finitePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:32:06.060157+00:00
 -- url     : https://prove2.me/theorems/4e870c7d-59d4-5c6c-8199-27772d3fa093

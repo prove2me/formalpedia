@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bd.Thm_GlobalTheory_T_isometry_sub_one_orthogonal_le_coordinates
 -- name    : GlobalTheory.T.isometry_sub_one_orthogonal_le_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:37:23.821604+00:00
 -- url     : https://prove2.me/theorems/d2bd69ba-91f2-5471-96c2-cb4593affae3
