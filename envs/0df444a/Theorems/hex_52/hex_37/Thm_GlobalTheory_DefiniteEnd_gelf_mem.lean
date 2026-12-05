@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_37.Thm_GlobalTheory_DefiniteEnd_gelf_mem
 -- name    : GlobalTheory.DefiniteEnd.gelf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:55.287321+00:00
 -- url     : https://prove2.me/theorems/5237f370-f6b5-56ac-bda9-7a403b450b1d

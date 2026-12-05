@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e9.Thm_GlobalTheory_LiftCentral_trv_unitary
 -- name    : GlobalTheory.LiftCentral.trv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:21.088071+00:00
 -- url     : https://prove2.me/theorems/55e96795-c4ac-53cc-86b2-067f13f1e711

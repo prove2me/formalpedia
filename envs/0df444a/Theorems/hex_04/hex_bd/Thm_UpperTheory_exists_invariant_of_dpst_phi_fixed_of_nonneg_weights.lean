@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_bd.Thm_UpperTheory_exists_invariant_of_dpst_phi_fixed_of_nonneg_weights
 -- name    : UpperTheory.exists_invariant_of_dpst_phi_fixed_of_nonneg_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:42.52267+00:00
 -- url     : https://prove2.me/theorems/04bd9528-29ad-547c-89b8-538f0d0622e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8d.Thm_GlobalTheory_ReadingEquivGood_actW_mem
 -- name    : GlobalTheory.ReadingEquivGood.actW_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:33.247662+00:00
 -- url     : https://prove2.me/theorems/bd8dbd93-5b2d-5d90-9ba9-64aa18e0af30

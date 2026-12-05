@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_49.Thm_CompanionTheory_Groth_jSeg
 -- name    : CompanionTheory.Groth.jSeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:03:55.818716+00:00
 -- url     : https://prove2.me/theorems/f34912a6-349a-529d-a002-c838ed37547a

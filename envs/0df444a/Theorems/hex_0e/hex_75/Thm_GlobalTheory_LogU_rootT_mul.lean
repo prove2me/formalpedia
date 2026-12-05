@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_75.Thm_GlobalTheory_LogU_rootT_mul
 -- name    : GlobalTheory.LogU.rootT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:25:57.276659+00:00
 -- url     : https://prove2.me/theorems/0e75b140-49dd-540e-a969-3be31cce1bf6

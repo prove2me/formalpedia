@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_3e.Thm_GlobalTheory_PureFactor_comp_add_of_at
 -- name    : GlobalTheory.PureFactor.comp_add_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:52.585884+00:00
 -- url     : https://prove2.me/theorems/a83ef3a3-ad1c-56ea-94ee-b05796470b15

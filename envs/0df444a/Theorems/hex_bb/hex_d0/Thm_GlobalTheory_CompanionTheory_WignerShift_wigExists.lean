@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d0.Thm_GlobalTheory_CompanionTheory_WignerShift_wigExists
 -- name    : GlobalTheory.CompanionTheory.WignerShift.wigExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:45.357858+00:00
 -- url     : https://prove2.me/theorems/bbd01051-09d7-5f0c-9418-8b443ad00796

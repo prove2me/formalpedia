@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d1.Thm_GlobalTheory_LeviCut_RankTwoProof_rankTwo
 -- name    : GlobalTheory.LeviCut.RankTwoProof.rankTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:47.903575+00:00
 -- url     : https://prove2.me/theorems/17d1bceb-2bbd-5a6e-aa73-58b60f37b958

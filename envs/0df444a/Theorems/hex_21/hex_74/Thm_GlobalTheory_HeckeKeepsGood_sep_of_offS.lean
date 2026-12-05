@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_74.Thm_GlobalTheory_HeckeKeepsGood_sep_of_offS
 -- name    : GlobalTheory.HeckeKeepsGood.sep_of_offS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:03.212823+00:00
 -- url     : https://prove2.me/theorems/2174af4a-c365-5128-b6ee-ee33d8204e66

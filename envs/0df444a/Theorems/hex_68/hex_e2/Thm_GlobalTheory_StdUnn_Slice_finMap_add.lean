@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e2.Thm_GlobalTheory_StdUnn_Slice_finMap_add
 -- name    : GlobalTheory.StdUnn.Slice.finMap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:45:40.992621+00:00
 -- url     : https://prove2.me/theorems/68e2ea48-4671-50d3-8dbc-41ab0fe78283

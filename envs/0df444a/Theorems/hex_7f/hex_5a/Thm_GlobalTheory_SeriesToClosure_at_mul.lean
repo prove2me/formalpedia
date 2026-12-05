@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5a.Thm_GlobalTheory_SeriesToClosure_at_mul
 -- name    : GlobalTheory.SeriesToClosure.at_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:46:23.27459+00:00
 -- url     : https://prove2.me/theorems/7f5a3dba-4009-5fed-af9c-79b6846161ea

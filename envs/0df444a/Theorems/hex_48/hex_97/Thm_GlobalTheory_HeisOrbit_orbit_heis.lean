@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_97.Thm_GlobalTheory_HeisOrbit_orbit_heis
 -- name    : GlobalTheory.HeisOrbit.orbit_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:48.08869+00:00
 -- url     : https://prove2.me/theorems/48970a84-9b9a-51c5-a97c-57766fe6cc9d

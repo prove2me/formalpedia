@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_47.Thm_GlobalTheory_SepCusp_exists_threshold
 -- name    : GlobalTheory.SepCusp.exists_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:36.561101+00:00
 -- url     : https://prove2.me/theorems/5d470413-86e0-56aa-8b25-84a5655616db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f5.Thm_GlobalTheory_SelfDualUnip_int_of_left_inv
 -- name    : GlobalTheory.SelfDualUnip.int_of_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:50:57.830331+00:00
 -- url     : https://prove2.me/theorems/eaf55fcd-78fc-519f-b737-f6f8d90f5d4d

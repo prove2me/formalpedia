@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3c.Thm_GlobalTheory_TwistCoords_repr_eq_trace
 -- name    : GlobalTheory.TwistCoords.repr_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:42:30.608347+00:00
 -- url     : https://prove2.me/theorems/893cf07b-5516-57d8-9cc2-fa18da084a7b

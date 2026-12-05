@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_54.Thm_FullForesight_main_results
 -- name    : FullForesight.main_results
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-13T15:09:07.307745+00:00
 -- url     : https://prove2.me/theorems/9a54db04-d4c5-48c1-bf9b-7c1287605395

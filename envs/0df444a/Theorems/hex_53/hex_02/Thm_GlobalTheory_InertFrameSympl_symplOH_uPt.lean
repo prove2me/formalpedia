@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_02.Thm_GlobalTheory_InertFrameSympl_symplOH_uPt
 -- name    : GlobalTheory.InertFrameSympl.symplOH_uPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:54:08.066585+00:00
 -- url     : https://prove2.me/theorems/5302fb91-94bb-53f0-84ae-79c6b4ccbb5c

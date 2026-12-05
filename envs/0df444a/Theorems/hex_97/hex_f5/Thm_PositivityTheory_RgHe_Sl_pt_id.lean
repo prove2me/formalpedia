@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f5.Thm_PositivityTheory_RgHe_Sl_pt_id
 -- name    : PositivityTheory.RgHe.Sl.pt_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:43:48.388899+00:00
 -- url     : https://prove2.me/theorems/97f56195-1181-528f-b1bf-5f71b214cdde

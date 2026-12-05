@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_86.Thm_GlobalTheory_RowTieRead_eW_pos
 -- name    : GlobalTheory.RowTieRead.eW_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:15.164572+00:00
 -- url     : https://prove2.me/theorems/7d8615df-7d51-5144-9de1-a1a3f2e6193a

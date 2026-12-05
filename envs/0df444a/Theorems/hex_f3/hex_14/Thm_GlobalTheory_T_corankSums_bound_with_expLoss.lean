@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_14.Thm_GlobalTheory_T_corankSums_bound_with_expLoss
 -- name    : GlobalTheory.T.corankSums_bound_with_expLoss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:21:22.356457+00:00
 -- url     : https://prove2.me/theorems/f3149acd-123f-5984-b026-c1afca5f74a7

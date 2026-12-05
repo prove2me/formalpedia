@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0f.Thm_GlobalTheory_HeckeKeepsGood_sphericalOperator_commute_levelFiniteGroup
 -- name    : GlobalTheory.HeckeKeepsGood.sphericalOperator_commute_levelFiniteGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:05.319469+00:00
 -- url     : https://prove2.me/theorems/4f0f50b1-799a-5e37-9087-86ce2bb5e650

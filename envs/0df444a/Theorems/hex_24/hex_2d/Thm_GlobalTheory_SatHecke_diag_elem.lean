@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2d.Thm_GlobalTheory_SatHecke_diag_elem
 -- name    : GlobalTheory.SatHecke.diag_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:28.712326+00:00
 -- url     : https://prove2.me/theorems/242d763c-54a4-545d-84f6-1f2dd4451303

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_34.Thm_GlobalTheory_T_traceSymplectic_self_zero_splitSupported
 -- name    : GlobalTheory.T.traceSymplectic_self_zero_splitSupported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:18:02.367475+00:00
 -- url     : https://prove2.me/theorems/6434aa24-bbae-5e61-b3dd-8a95e58a34fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f7.Thm_GlobalTheory_Mem_TypePrimes_Red_lowIdeal_isPrime
 -- name    : GlobalTheory.Mem.TypePrimes.Red.lowIdeal_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:54.334044+00:00
 -- url     : https://prove2.me/theorems/1af7f07c-a58c-552f-a9d2-41360f0e6b74

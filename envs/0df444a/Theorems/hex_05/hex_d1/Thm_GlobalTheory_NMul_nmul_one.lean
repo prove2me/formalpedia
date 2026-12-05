@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d1.Thm_GlobalTheory_NMul_nmul_one
 -- name    : GlobalTheory.NMul.nmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:34:00.402485+00:00
 -- url     : https://prove2.me/theorems/05d1f1ac-2d8e-5380-a2f2-98f746507760

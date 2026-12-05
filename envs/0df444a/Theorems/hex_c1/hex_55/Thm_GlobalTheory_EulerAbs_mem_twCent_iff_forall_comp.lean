@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_55.Thm_GlobalTheory_EulerAbs_mem_twCent_iff_forall_comp
 -- name    : GlobalTheory.EulerAbs.mem_twCent_iff_forall_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:47:42.345627+00:00
 -- url     : https://prove2.me/theorems/c15529d6-3512-5359-acce-5b7fe769f7f4

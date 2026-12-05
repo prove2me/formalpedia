@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_33.Thm_UpperTheory_norm_locPow_sub_one_le_of_valuation_sub_one_le
 -- name    : UpperTheory.norm_locPow_sub_one_le_of_valuation_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:09.643571+00:00
 -- url     : https://prove2.me/theorems/0933b0e7-2276-5d87-bc02-ca4715d6ab12

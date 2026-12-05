@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_90.Thm_PositivityTheory_ThK_Vac_trace_incl
 -- name    : PositivityTheory.ThK.Vac.trace_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:54:13.72824+00:00
 -- url     : https://prove2.me/theorems/e190d434-53a7-5346-adfe-064115bd3714

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_81.Thm_GlobalTheory_T_exists_height_doublingEmbedding_le_pow_mul_heights
 -- name    : GlobalTheory.T.exists_height_doublingEmbedding_le_pow_mul_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:40:38.933626+00:00
 -- url     : https://prove2.me/theorems/bb816a13-2f03-5490-a1d3-1334896f7f28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_94.Thm_GlobalTheory_MinkowskiTate_dv_one_of_nsmul
 -- name    : GlobalTheory.MinkowskiTate.dv_one_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:47.813491+00:00
 -- url     : https://prove2.me/theorems/7b94afd6-a34a-5591-978a-94b5af4b09d2

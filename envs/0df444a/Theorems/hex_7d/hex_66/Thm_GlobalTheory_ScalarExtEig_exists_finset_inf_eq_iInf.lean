@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_66.Thm_GlobalTheory_ScalarExtEig_exists_finset_inf_eq_iInf
 -- name    : GlobalTheory.ScalarExtEig.exists_finset_inf_eq_iInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:34.028196+00:00
 -- url     : https://prove2.me/theorems/7d66bfa5-afe4-564f-953a-f71ded7fe9c7

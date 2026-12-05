@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8f.Thm_GlobalTheory_T_exists_haar_fundamentalDomain_isometryTransport
 -- name    : GlobalTheory.T.exists_haar_fundamentalDomain_isometryTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:44:47.154035+00:00
 -- url     : https://prove2.me/theorems/a88fb043-0b52-55f1-b8b3-3f49329d194f

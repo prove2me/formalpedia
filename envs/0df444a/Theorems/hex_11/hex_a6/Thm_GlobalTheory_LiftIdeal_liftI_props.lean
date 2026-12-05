@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a6.Thm_GlobalTheory_LiftIdeal_liftI_props
 -- name    : GlobalTheory.LiftIdeal.liftI_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:25:46.260491+00:00
 -- url     : https://prove2.me/theorems/11a633ea-f9f2-51af-b218-bc3b3b514385

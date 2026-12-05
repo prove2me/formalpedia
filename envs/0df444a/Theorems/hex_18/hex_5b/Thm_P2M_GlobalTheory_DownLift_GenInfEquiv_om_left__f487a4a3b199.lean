@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5b.Thm_P2M_GlobalTheory_DownLift_GenInfEquiv_om_left__f487a4a3b199
 -- name    : P2M_GlobalTheory_DownLift_GenInfEquiv_om_left__f487a4a3b199
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:46.396901+00:00
 -- url     : https://prove2.me/theorems/185b1ad1-b567-5913-b864-d03327ab58a3

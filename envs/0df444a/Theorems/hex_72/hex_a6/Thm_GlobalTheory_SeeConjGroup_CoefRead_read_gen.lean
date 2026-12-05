@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a6.Thm_GlobalTheory_SeeConjGroup_CoefRead_read_gen
 -- name    : GlobalTheory.SeeConjGroup.CoefRead.read_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:52:05.940681+00:00
 -- url     : https://prove2.me/theorems/72a6c784-71b8-5a86-8906-7d959afdc7f1

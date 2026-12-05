@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_57.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_exists_finiteDimensional_res_le
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.exists_finiteDimensional_res_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:39.658329+00:00
 -- url     : https://prove2.me/theorems/83575afa-5e40-5a95-b2c1-0eab0ee5d7e7

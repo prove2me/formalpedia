@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2e.Thm_PositivityTheory_Exh_shuffle_two_single
 -- name    : PositivityTheory.Exh.shuffle_two_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:40:11.718506+00:00
 -- url     : https://prove2.me/theorems/6f2e0c92-757f-5642-885d-4db04604e9c6

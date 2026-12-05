@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8d.Thm_PositivityTheory_jumpWindows_WeilJacquetShalikaLaw_law
 -- name    : PositivityTheory.jumpWindows.WeilJacquetShalikaLaw.law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:51:35.557533+00:00
 -- url     : https://prove2.me/theorems/b58da60a-c967-5040-8c79-bc67ed4f1192

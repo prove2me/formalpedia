@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_GlobalTheory_JointHarm_FMul_fockL_lsub_adj
 -- name    : GlobalTheory.JointHarm.FMul.fockL_lsub_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:46:21.961817+00:00
 -- url     : https://prove2.me/theorems/e52b18f3-80c9-55c8-8f3e-ddf316fdf610

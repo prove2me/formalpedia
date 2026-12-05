@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_20.Thm_UpperTheory_Lit_Bur_BesselFrame_frameMat_of_gt
 -- name    : UpperTheory.Lit.Bur.BesselFrame.frameMat_of_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:44:08.348785+00:00
 -- url     : https://prove2.me/theorems/ed2086c5-19b7-58a6-9188-6e93f700b460

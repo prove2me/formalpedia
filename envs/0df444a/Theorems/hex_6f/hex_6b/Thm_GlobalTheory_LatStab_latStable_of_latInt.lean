@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6b.Thm_GlobalTheory_LatStab_latStable_of_latInt
 -- name    : GlobalTheory.LatStab.latStable_of_latInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:54.597707+00:00
 -- url     : https://prove2.me/theorems/6f6b852b-4bdb-5af6-bbf6-a9ec8ea515cd

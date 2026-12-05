@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a3.Thm_GlobalTheory_RowTieRead_weightedInner_eq
 -- name    : GlobalTheory.RowTieRead.weightedInner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:30.29+00:00
 -- url     : https://prove2.me/theorems/d6a3559f-26b2-5922-8267-56ee61ba9aed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_cc.Thm_GlobalTheory_SelfInterGrowth_main
 -- name    : GlobalTheory.SelfInterGrowth.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:42:34.117125+00:00
 -- url     : https://prove2.me/theorems/f3cce5ff-c46c-5ea4-bf32-918512f828c1

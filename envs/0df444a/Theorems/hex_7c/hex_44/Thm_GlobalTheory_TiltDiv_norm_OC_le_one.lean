@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_44.Thm_GlobalTheory_TiltDiv_norm_OC_le_one
 -- name    : GlobalTheory.TiltDiv.norm_OC_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:54.91136+00:00
 -- url     : https://prove2.me/theorems/7c448080-281a-5c02-ae86-4072ee1fdd5c

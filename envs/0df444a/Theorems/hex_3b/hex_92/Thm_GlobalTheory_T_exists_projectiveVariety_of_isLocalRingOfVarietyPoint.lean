@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_92.Thm_GlobalTheory_T_exists_projectiveVariety_of_isLocalRingOfVarietyPoint
 -- name    : GlobalTheory.T.exists_projectiveVariety_of_isLocalRingOfVarietyPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:38:26.622092+00:00
 -- url     : https://prove2.me/theorems/3b923fd8-8a19-53e5-bd53-eb50ffca0732

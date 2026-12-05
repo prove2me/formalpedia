@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_be.Thm_GlobalTheory_PairLift_LowAllPf_kernel_add
 -- name    : GlobalTheory.PairLift.LowAllPf.kernel_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:40.435072+00:00
 -- url     : https://prove2.me/theorems/2bbeb6c1-7591-556b-9c76-b856f3892899

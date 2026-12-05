@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b6.Thm_GlobalTheory_LTExt_ext_profinite
 -- name    : GlobalTheory.LTExt.ext_profinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:45:50.854835+00:00
 -- url     : https://prove2.me/theorems/52b63ab4-6e43-5223-889e-5a5f74bc7983

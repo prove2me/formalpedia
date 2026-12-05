@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bc.Thm_GlobalTheory_ConjExt_pow_eq_one_of_chrEq
 -- name    : GlobalTheory.ConjExt.pow_eq_one_of_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:44.430171+00:00
 -- url     : https://prove2.me/theorems/cebc0582-c775-57d9-ab22-3fb1027a8c8d

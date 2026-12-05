@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a5.Thm_GlobalTheory_T_gelfand_pair_irreducible_pairing_symmetric
 -- name    : GlobalTheory.T.gelfand_pair_irreducible_pairing_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:29:53.663581+00:00
 -- url     : https://prove2.me/theorems/89a56b34-64e3-5296-8ca0-f2ef3c78046d

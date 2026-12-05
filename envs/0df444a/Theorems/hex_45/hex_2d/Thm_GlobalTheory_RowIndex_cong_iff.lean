@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2d.Thm_GlobalTheory_RowIndex_cong_iff
 -- name    : GlobalTheory.RowIndex.cong_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:23:34.575822+00:00
 -- url     : https://prove2.me/theorems/452dda88-0f47-5d7b-940a-33f273580312

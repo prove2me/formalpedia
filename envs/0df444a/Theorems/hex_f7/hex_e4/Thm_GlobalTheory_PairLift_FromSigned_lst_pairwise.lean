@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e4.Thm_GlobalTheory_PairLift_FromSigned_lst_pairwise
 -- name    : GlobalTheory.PairLift.FromSigned.lst_pairwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:43.142783+00:00
 -- url     : https://prove2.me/theorems/f7e454ad-09a3-5dab-8efa-35c4f5d4d014

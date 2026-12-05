@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b7.Thm_GlobalTheory_CompRatModel_neg_of_p_zero
 -- name    : GlobalTheory.CompRatModel.neg_of_p_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:26.613575+00:00
 -- url     : https://prove2.me/theorems/adb75af8-0250-555a-b626-939568f865a9

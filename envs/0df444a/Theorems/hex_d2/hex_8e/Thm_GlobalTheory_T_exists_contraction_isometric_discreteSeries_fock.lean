@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8e.Thm_GlobalTheory_T_exists_contraction_isometric_discreteSeries_fock
 -- name    : GlobalTheory.T.exists_contraction_isometric_discreteSeries_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:00:09.11298+00:00
 -- url     : https://prove2.me/theorems/d28ea130-0a23-5c86-a688-67ff496a14b8

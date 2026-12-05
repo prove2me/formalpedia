@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e4.Thm_CompanionTheory_RgGu_NR_HermB_eqv
 -- name    : CompanionTheory.RgGu.NR.HermB.eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:36.795998+00:00
 -- url     : https://prove2.me/theorems/17e4c5b5-6384-5935-aecd-9e03747d3a9d

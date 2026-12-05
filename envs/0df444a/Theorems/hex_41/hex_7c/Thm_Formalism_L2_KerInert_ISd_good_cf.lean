@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7c.Thm_Formalism_L2_KerInert_ISd_good_cf
 -- name    : Formalism.L2.KerInert.ISd.good_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:15.493553+00:00
 -- url     : https://prove2.me/theorems/417c942b-8a44-5c4e-b3c2-e01b283b1498

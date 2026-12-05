@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_07.Thm_GlobalTheory_UAut_IsConstTermOn_continuous
 -- name    : GlobalTheory.UAut.IsConstTermOn.continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:28:38.119852+00:00
 -- url     : https://prove2.me/theorems/5e07943b-7261-58a9-8a9b-953ae076d204

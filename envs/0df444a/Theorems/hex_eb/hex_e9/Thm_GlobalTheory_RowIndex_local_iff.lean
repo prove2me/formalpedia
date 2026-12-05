@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e9.Thm_GlobalTheory_RowIndex_local_iff
 -- name    : GlobalTheory.RowIndex.local_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:03:15.321135+00:00
 -- url     : https://prove2.me/theorems/ebe935b6-b6fe-5fa2-ae0a-1cf91d158a0c

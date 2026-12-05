@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9b.Thm_GlobalTheory_ExportSeries_HarmInj_fockL_fockSubst_adj
 -- name    : GlobalTheory.ExportSeries.HarmInj.fockL_fockSubst_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:54:30.960385+00:00
 -- url     : https://prove2.me/theorems/799ba159-ce9f-59b4-929e-7986e96f04d7

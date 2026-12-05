@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d2.Thm_GlobalTheory_HolRead_KCpt_isWtOn_root
 -- name    : GlobalTheory.HolRead.KCpt.isWtOn_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:06.033654+00:00
 -- url     : https://prove2.me/theorems/cfd221e8-c06f-577b-b9f9-c6e81c0361b7

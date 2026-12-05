@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_08.Thm_UpperTheory_Lit_Bur_BesselFrame_entry_eq
 -- name    : UpperTheory.Lit.Bur.BesselFrame.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:07.720004+00:00
 -- url     : https://prove2.me/theorems/bc089420-ba53-58b8-98db-e3d365eb7f7a

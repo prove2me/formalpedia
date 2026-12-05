@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_62.Thm_PositivityTheory_RgUd_TP_Nil_Fib1_lat_index_smul
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib1.lat_index_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:28:38.428479+00:00
 -- url     : https://prove2.me/theorems/1d620419-aded-5e21-9d91-ca190e9a32ee

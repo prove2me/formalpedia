@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_90.Thm_GlobalTheory_IntTerm_Transp_sameFlag_iff
 -- name    : GlobalTheory.IntTerm.Transp.sameFlag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:20.475323+00:00
 -- url     : https://prove2.me/theorems/4290ea26-8d3a-5f20-886a-3b74067e5c57

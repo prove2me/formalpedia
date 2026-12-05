@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5d.Thm_GlobalTheory_LKRes_ResSplit_pow_pow_eq_of_zmod
 -- name    : GlobalTheory.LKRes.ResSplit.pow_pow_eq_of_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:47:04.268144+00:00
 -- url     : https://prove2.me/theorems/d15d9a34-0774-5938-83c6-f9389c335765

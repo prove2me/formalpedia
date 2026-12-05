@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_df.Thm_GlobalTheory_SatBcInj_eq_zero_of_triangular
 -- name    : GlobalTheory.SatBcInj.eq_zero_of_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:48.789715+00:00
 -- url     : https://prove2.me/theorems/cadf5e90-1680-5c3b-8a58-9fc2dd5f711e

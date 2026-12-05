@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2c.Thm_GlobalTheory_IntTate_small_top
 -- name    : GlobalTheory.IntTate.small_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T22:38:17.108539+00:00
 -- url     : https://prove2.me/theorems/362ce079-0818-5268-b2c7-79b7728d32ca

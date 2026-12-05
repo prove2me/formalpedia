@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bc.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_theta_facts_hold
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.theta_facts_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:06:38.976315+00:00
 -- url     : https://prove2.me/theorems/c1bc3ac4-27c6-549d-bf86-ec9a2f549cfc

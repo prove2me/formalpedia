@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_38.Thm_GlobalTheory_OriginBox_vol_box
 -- name    : GlobalTheory.OriginBox.vol_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:02:11.564665+00:00
 -- url     : https://prove2.me/theorems/7e38e12e-fbb5-533b-84ff-32cbe0323db4

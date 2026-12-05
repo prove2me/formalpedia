@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d3.Thm_Formalism_L2_KerInert_ISd_good_zero
 -- name    : Formalism.L2.KerInert.ISd.good_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:21:34.829509+00:00
 -- url     : https://prove2.me/theorems/c1d31c96-bf81-5cef-b88a-62b2aef9052d

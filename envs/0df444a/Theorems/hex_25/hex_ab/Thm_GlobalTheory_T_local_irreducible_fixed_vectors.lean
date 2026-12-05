@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ab.Thm_GlobalTheory_T_local_irreducible_fixed_vectors
 -- name    : GlobalTheory.T.local_irreducible_fixed_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:40:15.960981+00:00
 -- url     : https://prove2.me/theorems/25ab0526-9c4e-57ed-826e-adaffc4a2dd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_94.Thm_GlobalTheory_Published_NefRiemannRoch_tendsto
 -- name    : GlobalTheory.Published.NefRiemannRoch.tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:30.122715+00:00
 -- url     : https://prove2.me/theorems/a1946ab3-91f8-5777-a7dd-40eed070375d

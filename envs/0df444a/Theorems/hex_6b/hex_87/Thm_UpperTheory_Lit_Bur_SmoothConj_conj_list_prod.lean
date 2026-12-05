@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_87.Thm_UpperTheory_Lit_Bur_SmoothConj_conj_list_prod
 -- name    : UpperTheory.Lit.Bur.SmoothConj.conj_list_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:44.382549+00:00
 -- url     : https://prove2.me/theorems/6b875c36-2ad2-5b8a-83a5-cdc2f2d96858

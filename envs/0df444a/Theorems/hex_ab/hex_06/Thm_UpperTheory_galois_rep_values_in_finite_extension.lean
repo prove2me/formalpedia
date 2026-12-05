@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_06.Thm_UpperTheory_galois_rep_values_in_finite_extension
 -- name    : UpperTheory.galois_rep_values_in_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:29.819693+00:00
 -- url     : https://prove2.me/theorems/ab0650b2-2200-5b15-bff3-db6053656ef6

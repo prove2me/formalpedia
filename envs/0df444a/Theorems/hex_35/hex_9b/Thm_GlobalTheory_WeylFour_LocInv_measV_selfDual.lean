@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9b.Thm_GlobalTheory_WeylFour_LocInv_measV_selfDual
 -- name    : GlobalTheory.WeylFour.LocInv.measV_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:49.150737+00:00
 -- url     : https://prove2.me/theorems/359b8728-c1d0-56e0-8371-725fe2008645

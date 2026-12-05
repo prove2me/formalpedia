@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f1.Thm_GlobalTheory_LevTrans_transport
 -- name    : GlobalTheory.LevTrans.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T14:01:45.857563+00:00
 -- url     : https://prove2.me/theorems/52f1f7a1-1d7c-53ff-a948-7282490051d2

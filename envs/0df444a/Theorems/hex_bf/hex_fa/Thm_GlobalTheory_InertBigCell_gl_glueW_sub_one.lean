@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_fa.Thm_GlobalTheory_InertBigCell_gl_glueW_sub_one
 -- name    : GlobalTheory.InertBigCell.gl_glueW_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:14.341741+00:00
 -- url     : https://prove2.me/theorems/bffa8c81-a8e5-5840-bd09-1b099d25a073

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5b.Thm_GlobalTheory_CompanionTheory_IrredMod_exists_finiteDimensional_zalg_lie_stable
 -- name    : GlobalTheory.CompanionTheory.IrredMod.exists_finiteDimensional_zalg_lie_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:16:38.654742+00:00
 -- url     : https://prove2.me/theorems/7c5b21e0-781f-573b-9c5b-45122667e481

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d9.Thm_CompanionTheory_RgGu_NR_HermB_congrProd
 -- name    : CompanionTheory.RgGu.NR.HermB.congrProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:45.558693+00:00
 -- url     : https://prove2.me/theorems/61d9d968-8d26-5183-be11-bde06fd59433

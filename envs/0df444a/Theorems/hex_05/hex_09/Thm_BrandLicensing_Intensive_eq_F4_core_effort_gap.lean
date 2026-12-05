@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_09.Thm_BrandLicensing_Intensive_eq_F4_core_effort_gap
 -- name    : BrandLicensing.Intensive.eq_F4_core_effort_gap
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:19.521414+00:00
 -- url     : https://prove2.me/theorems/0509d036-0143-4c15-a472-dec51c7a8730

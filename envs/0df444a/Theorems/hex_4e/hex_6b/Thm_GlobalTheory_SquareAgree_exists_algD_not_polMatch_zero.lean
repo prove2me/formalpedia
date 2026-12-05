@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6b.Thm_GlobalTheory_SquareAgree_exists_algD_not_polMatch_zero
 -- name    : GlobalTheory.SquareAgree.exists_algD_not_polMatch_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:58.590312+00:00
 -- url     : https://prove2.me/theorems/4e6b8b38-8016-5c80-ad9c-57e1975c9f71

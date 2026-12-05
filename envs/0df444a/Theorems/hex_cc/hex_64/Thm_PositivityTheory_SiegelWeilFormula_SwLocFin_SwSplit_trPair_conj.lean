@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_64.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_SwSplit_trPair_conj
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.SwSplit.trPair_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:02:17.250755+00:00
 -- url     : https://prove2.me/theorems/cc64e5f0-b7ff-55c6-849b-ffca4c5ff605

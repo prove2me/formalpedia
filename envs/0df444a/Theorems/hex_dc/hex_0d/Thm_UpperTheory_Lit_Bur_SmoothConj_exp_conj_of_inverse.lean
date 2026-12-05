@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0d.Thm_UpperTheory_Lit_Bur_SmoothConj_exp_conj_of_inverse
 -- name    : UpperTheory.Lit.Bur.SmoothConj.exp_conj_of_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:57.187932+00:00
 -- url     : https://prove2.me/theorems/dc0d2c31-2caa-52c9-9d93-d2d76d9f9b05

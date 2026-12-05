@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7b.Thm_PositivityTheory_SiegelWeilFormula_Avac_det_emb
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.det_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:25:54.127623+00:00
 -- url     : https://prove2.me/theorems/587b7595-4c3a-506e-9e82-b80705371db6

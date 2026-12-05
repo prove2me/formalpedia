@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_27.Thm_GlobalTheory_UAut_IsCentral_add
 -- name    : GlobalTheory.UAut.IsCentral.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:07.437407+00:00
 -- url     : https://prove2.me/theorems/6c275d73-17ae-56d7-ba3d-846d68487902

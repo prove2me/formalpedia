@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a5.Thm_GlobalTheory_Mem_Isom_IsoMat_kap_mem_NI
 -- name    : GlobalTheory.Mem.Isom.IsoMat.kap_mem_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:13:53.704076+00:00
 -- url     : https://prove2.me/theorems/eba5118e-babe-5390-8481-9cdfdfaaa6dd

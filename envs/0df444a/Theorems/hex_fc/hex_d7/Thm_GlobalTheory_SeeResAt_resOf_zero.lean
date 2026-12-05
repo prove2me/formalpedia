@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d7.Thm_GlobalTheory_SeeResAt_resOf_zero
 -- name    : GlobalTheory.SeeResAt.resOf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:04.027876+00:00
 -- url     : https://prove2.me/theorems/fcd7eb7c-f1a2-5172-aad7-c9ac27be4b18

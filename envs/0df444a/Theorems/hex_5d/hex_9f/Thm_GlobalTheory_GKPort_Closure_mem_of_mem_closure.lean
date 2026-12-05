@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9f.Thm_GlobalTheory_GKPort_Closure_mem_of_mem_closure
 -- name    : GlobalTheory.GKPort.Closure.mem_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:32:30.500405+00:00
 -- url     : https://prove2.me/theorems/5d9ff3a3-c172-5b9e-bae1-2b54eb1ff854

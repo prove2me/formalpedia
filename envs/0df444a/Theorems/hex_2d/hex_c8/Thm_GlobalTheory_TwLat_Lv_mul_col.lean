@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c8.Thm_GlobalTheory_TwLat_Lv_mul_col
 -- name    : GlobalTheory.TwLat.Lv.mul_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:15:20.387883+00:00
 -- url     : https://prove2.me/theorems/2dc83136-ddb1-590d-9d1b-b861da29bdca

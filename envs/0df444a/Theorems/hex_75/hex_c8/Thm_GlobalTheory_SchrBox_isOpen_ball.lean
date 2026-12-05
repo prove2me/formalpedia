@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c8.Thm_GlobalTheory_SchrBox_isOpen_ball
 -- name    : GlobalTheory.SchrBox.isOpen_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:49:46.490191+00:00
 -- url     : https://prove2.me/theorems/75c8059d-c3cd-5b8d-aff3-6a31f706ee46

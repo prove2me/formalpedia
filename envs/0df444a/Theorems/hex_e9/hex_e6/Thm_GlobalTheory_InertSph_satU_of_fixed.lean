@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e6.Thm_GlobalTheory_InertSph_satU_of_fixed
 -- name    : GlobalTheory.InertSph.satU_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:18:46.050543+00:00
 -- url     : https://prove2.me/theorems/e9e6921b-caa1-557a-9a29-4c431cbc3a93

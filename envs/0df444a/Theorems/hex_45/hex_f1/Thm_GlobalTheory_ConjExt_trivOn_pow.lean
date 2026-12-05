@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f1.Thm_GlobalTheory_ConjExt_trivOn_pow
 -- name    : GlobalTheory.ConjExt.trivOn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:45.883711+00:00
 -- url     : https://prove2.me/theorems/45f1509b-c46b-534c-8028-9727d5b5a00d

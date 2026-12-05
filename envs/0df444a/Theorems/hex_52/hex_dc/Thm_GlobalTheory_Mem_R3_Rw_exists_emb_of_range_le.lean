@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_GlobalTheory_Mem_R3_Rw_exists_emb_of_range_le
 -- name    : GlobalTheory.Mem.R3.Rw.exists_emb_of_range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:28.08195+00:00
 -- url     : https://prove2.me/theorems/52dcb5bd-52b7-5a3b-a7b4-9e47bc065869

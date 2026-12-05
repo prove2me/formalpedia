@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_71.Thm_GlobalTheory_DefTransfer_Glob_exists_iso
 -- name    : GlobalTheory.DefTransfer.Glob.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:30:07.620657+00:00
 -- url     : https://prove2.me/theorems/277145f5-14c8-502f-aa60-82101548148b

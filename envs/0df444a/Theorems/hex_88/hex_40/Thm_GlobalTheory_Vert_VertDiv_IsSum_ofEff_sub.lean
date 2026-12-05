@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_40.Thm_GlobalTheory_Vert_VertDiv_IsSum_ofEff_sub
 -- name    : GlobalTheory.Vert.VertDiv.IsSum.ofEff_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:53.797176+00:00
 -- url     : https://prove2.me/theorems/88404c5d-a0b2-5932-b87d-fd8bf0a12791

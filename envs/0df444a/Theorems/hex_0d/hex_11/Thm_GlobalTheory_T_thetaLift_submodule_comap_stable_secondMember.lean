@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_11.Thm_GlobalTheory_T_thetaLift_submodule_comap_stable_secondMember
 -- name    : GlobalTheory.T.thetaLift_submodule_comap_stable_secondMember
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:05:02.538298+00:00
 -- url     : https://prove2.me/theorems/0d11d191-ab66-5e10-bdff-35308540a664

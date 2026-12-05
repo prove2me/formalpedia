@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_92.Thm_GlobalTheory_OriginBox_measurableSet_box
 -- name    : GlobalTheory.OriginBox.measurableSet_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:04:28.012797+00:00
 -- url     : https://prove2.me/theorems/9292e6eb-48e3-5d19-9fac-1342228e23bf

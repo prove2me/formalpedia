@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c8.Thm_GlobalTheory_CompanionTheory_GE_RingCompat_overBase_appTop
 -- name    : GlobalTheory.CompanionTheory.GE.RingCompat.overBase_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:02:14.858988+00:00
 -- url     : https://prove2.me/theorems/65c8e8e4-1b57-5a7d-b8d5-5f498b442773

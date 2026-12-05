@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e3.Thm_GlobalTheory_ArchRec_JointTransfer_hasWt_iff
 -- name    : GlobalTheory.ArchRec.JointTransfer.hasWt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:35.640505+00:00
 -- url     : https://prove2.me/theorems/61e35296-4f3d-5d41-82df-085a83df4701

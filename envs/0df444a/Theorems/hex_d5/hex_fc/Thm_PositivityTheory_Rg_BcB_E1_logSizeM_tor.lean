@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_fc.Thm_PositivityTheory_Rg_BcB_E1_logSizeM_tor
 -- name    : PositivityTheory.Rg.BcB.E1.logSizeM_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:44.248256+00:00
 -- url     : https://prove2.me/theorems/d5fc7850-e4ee-55ae-a6db-fb94a0ca9d26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_67.Thm_GlobalTheory_RunWeightTest_isL_lWt
 -- name    : GlobalTheory.RunWeightTest.isL_lWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:24.252614+00:00
 -- url     : https://prove2.me/theorems/e767c2aa-b7a2-56d6-9b51-80ce1e9fda48

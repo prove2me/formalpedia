@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_54.Thm_GlobalTheory_LiftDatComb_conjI_isMax
 -- name    : GlobalTheory.LiftDatComb.conjI_isMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:12:38.145572+00:00
 -- url     : https://prove2.me/theorems/8d5431a0-b356-5176-aa9e-688af6fca5f3

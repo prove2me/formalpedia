@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ed.Thm_GlobalTheory_IsoCompl_smat_mulVec
 -- name    : GlobalTheory.IsoCompl.smat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:03.059348+00:00
 -- url     : https://prove2.me/theorems/a6edaf5c-789b-5517-aaca-cfda5f612189

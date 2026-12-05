@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_63.Thm_PositivityTheory_RgHe_SM_WordSpaces_pj_words
 -- name    : PositivityTheory.RgHe.SM.WordSpaces.pj_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:13:32.101466+00:00
 -- url     : https://prove2.me/theorems/8463fe69-53e8-53ab-aac2-c370633e92aa

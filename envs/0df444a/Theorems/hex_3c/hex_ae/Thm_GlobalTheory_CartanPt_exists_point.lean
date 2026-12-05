@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ae.Thm_GlobalTheory_CartanPt_exists_point
 -- name    : GlobalTheory.CartanPt.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:56:01.999658+00:00
 -- url     : https://prove2.me/theorems/3caec6f8-4e19-5efe-bd3b-21e67ff83bef

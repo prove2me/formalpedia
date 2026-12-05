@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bb.Thm_GlobalTheory_BSP_WDiv_alg_mem_ball
 -- name    : GlobalTheory.BSP.WDiv.alg_mem_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:43.773331+00:00
 -- url     : https://prove2.me/theorems/97bb8b35-8fa6-5a9f-82a0-d14709f2e2de

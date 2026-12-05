@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7b.Thm_GlobalTheory_SobolevGrowth_integral_le_of_count
 -- name    : GlobalTheory.SobolevGrowth.integral_le_of_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:34:59.883246+00:00
 -- url     : https://prove2.me/theorems/dc7be678-a68f-57b9-a079-5df48a6b26f1

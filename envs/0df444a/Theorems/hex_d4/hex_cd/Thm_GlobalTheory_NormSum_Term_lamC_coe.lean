@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cd.Thm_GlobalTheory_NormSum_Term_lamC_coe
 -- name    : GlobalTheory.NormSum.Term.lamC_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:57:40.633784+00:00
 -- url     : https://prove2.me/theorems/d4cd0dcd-1817-50f6-a023-2e350e110fc1

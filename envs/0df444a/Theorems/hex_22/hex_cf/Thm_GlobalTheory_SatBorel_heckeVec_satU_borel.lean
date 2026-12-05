@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cf.Thm_GlobalTheory_SatBorel_heckeVec_satU_borel
 -- name    : GlobalTheory.SatBorel.heckeVec_satU_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:49:46.99938+00:00
 -- url     : https://prove2.me/theorems/22cf7a06-3408-59a9-b0ed-ed024c13f64f

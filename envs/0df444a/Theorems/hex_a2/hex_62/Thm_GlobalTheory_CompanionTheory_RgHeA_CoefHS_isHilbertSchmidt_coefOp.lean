@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_GlobalTheory_CompanionTheory_RgHeA_CoefHS_isHilbertSchmidt_coefOp
 -- name    : GlobalTheory.CompanionTheory.RgHeA.CoefHS.isHilbertSchmidt_coefOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:37.098821+00:00
 -- url     : https://prove2.me/theorems/a26287d4-ef97-5ea4-b2c3-2666e896b109

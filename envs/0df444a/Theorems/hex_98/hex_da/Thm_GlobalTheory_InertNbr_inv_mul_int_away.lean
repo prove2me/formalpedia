@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_da.Thm_GlobalTheory_InertNbr_inv_mul_int_away
 -- name    : GlobalTheory.InertNbr.inv_mul_int_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:25:06.51182+00:00
 -- url     : https://prove2.me/theorems/98da0b80-61f3-56f4-8168-8c222c2bbab4

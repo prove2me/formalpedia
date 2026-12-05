@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e0.Thm_GlobalTheory_RowTieRead_eXW_val
 -- name    : GlobalTheory.RowTieRead.eXW_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:46:51.058951+00:00
 -- url     : https://prove2.me/theorems/90e0f297-0996-5ca9-b38f-5dc9b9d1f52f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6a.Thm_GlobalTheory_etale_coords_baseChange
 -- name    : GlobalTheory.etale_coords_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:48:09.994889+00:00
 -- url     : https://prove2.me/theorems/536ab81f-234d-51bf-958a-b2cd15553a19

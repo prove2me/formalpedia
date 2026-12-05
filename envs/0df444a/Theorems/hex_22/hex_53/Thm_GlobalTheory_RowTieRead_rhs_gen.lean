@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_53.Thm_GlobalTheory_RowTieRead_rhs_gen
 -- name    : GlobalTheory.RowTieRead.rhs_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:32.294087+00:00
 -- url     : https://prove2.me/theorems/22536b0b-ea78-5aae-b8b4-5e4f8e312c38

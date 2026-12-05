@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ab.Thm_GlobalTheory_HSNef_LeCard_encard_smallSec_le
 -- name    : GlobalTheory.HSNef.LeCard.encard_smallSec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:08.687199+00:00
 -- url     : https://prove2.me/theorems/9dab2f34-7af4-5c5d-b513-255e76bac236

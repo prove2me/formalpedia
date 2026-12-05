@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_60.Thm_GlobalTheory_InertTwoFac_mul_mem_KAt
 -- name    : GlobalTheory.InertTwoFac.mul_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:04:39.635232+00:00
 -- url     : https://prove2.me/theorems/d26005f2-c779-5179-b7d7-478b659b3758

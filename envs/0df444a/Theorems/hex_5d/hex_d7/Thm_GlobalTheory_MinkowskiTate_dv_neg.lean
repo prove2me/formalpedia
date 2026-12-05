@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d7.Thm_GlobalTheory_MinkowskiTate_dv_neg
 -- name    : GlobalTheory.MinkowskiTate.dv_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:12.991886+00:00
 -- url     : https://prove2.me/theorems/5dd7b606-9f55-506e-9ac6-3c36eecb4af8

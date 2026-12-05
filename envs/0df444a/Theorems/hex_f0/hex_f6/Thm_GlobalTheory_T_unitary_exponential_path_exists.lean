@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f6.Thm_GlobalTheory_T_unitary_exponential_path_exists
 -- name    : GlobalTheory.T.unitary_exponential_path_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:47:15.423764+00:00
 -- url     : https://prove2.me/theorems/f0f6b6fe-07f9-5f33-aa59-b240905760b3

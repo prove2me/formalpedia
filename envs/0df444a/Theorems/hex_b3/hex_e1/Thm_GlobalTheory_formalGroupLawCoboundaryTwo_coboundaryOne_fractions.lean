@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e1.Thm_GlobalTheory_formalGroupLawCoboundaryTwo_coboundaryOne_fractions
 -- name    : GlobalTheory.formalGroupLawCoboundaryTwo_coboundaryOne_fractions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:02.937894+00:00
 -- url     : https://prove2.me/theorems/b3e1aada-33eb-54d2-84d2-c59e618c8fca

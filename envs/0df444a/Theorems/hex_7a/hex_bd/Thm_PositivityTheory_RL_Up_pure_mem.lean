@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bd.Thm_PositivityTheory_RL_Up_pure_mem
 -- name    : PositivityTheory.RL.Up.pure_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:10.955732+00:00
 -- url     : https://prove2.me/theorems/7abd02de-787f-573f-88ee-1b617f5a5a82

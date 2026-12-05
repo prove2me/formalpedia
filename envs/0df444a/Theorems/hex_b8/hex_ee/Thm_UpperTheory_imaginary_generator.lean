@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ee.Thm_UpperTheory_imaginary_generator
 -- name    : UpperTheory.imaginary_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:28.992852+00:00
 -- url     : https://prove2.me/theorems/b8ee4b72-a599-5f45-ba12-91466005fb95

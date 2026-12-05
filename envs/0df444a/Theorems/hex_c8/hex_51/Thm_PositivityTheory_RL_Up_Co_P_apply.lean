@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_51.Thm_PositivityTheory_RL_Up_Co_P_apply
 -- name    : PositivityTheory.RL.Up.Co.P_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:45.918451+00:00
 -- url     : https://prove2.me/theorems/c8517d5c-9c7c-5d89-a374-9fcb5cfc0635

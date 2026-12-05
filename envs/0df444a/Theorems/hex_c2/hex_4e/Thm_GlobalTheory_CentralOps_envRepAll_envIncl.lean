@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4e.Thm_GlobalTheory_CentralOps_envRepAll_envIncl
 -- name    : GlobalTheory.CentralOps.envRepAll_envIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:10.650078+00:00
 -- url     : https://prove2.me/theorems/c24e54e5-efd2-5233-8a59-dcfad643c324

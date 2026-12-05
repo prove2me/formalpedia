@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_GlobalTheory_ShortMove_fixesDatum_of_congAt
 -- name    : GlobalTheory.ShortMove.fixesDatum_of_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:24:55.828209+00:00
 -- url     : https://prove2.me/theorems/653ea186-3db5-595f-9b5b-3e63cc9f342d

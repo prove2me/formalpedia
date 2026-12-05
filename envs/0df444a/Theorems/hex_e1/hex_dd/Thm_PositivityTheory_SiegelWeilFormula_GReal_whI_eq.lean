@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_dd.Thm_PositivityTheory_SiegelWeilFormula_GReal_whI_eq
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.whI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:13:22.120783+00:00
 -- url     : https://prove2.me/theorems/e1dd08cc-50a4-5135-adf1-315d50c858e8

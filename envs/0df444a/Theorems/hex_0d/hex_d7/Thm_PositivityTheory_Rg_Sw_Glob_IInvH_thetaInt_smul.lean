@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d7.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_thetaInt_smul
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.thetaInt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:45.704314+00:00
 -- url     : https://prove2.me/theorems/0dd79dc7-bc7b-5e67-8b57-4b0fe9de79cf

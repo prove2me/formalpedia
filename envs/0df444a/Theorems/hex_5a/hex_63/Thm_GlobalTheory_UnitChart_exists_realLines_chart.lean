@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_63.Thm_GlobalTheory_UnitChart_exists_realLines_chart
 -- name    : GlobalTheory.UnitChart.exists_realLines_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:41.079383+00:00
 -- url     : https://prove2.me/theorems/5a63e835-661e-5f8d-b5c9-4b4112eeb40d

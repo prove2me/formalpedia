@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f4.Thm_GlobalTheory_StdCharFromIsStd_psi_pairA
 -- name    : GlobalTheory.StdCharFromIsStd.psi_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:16:46.888705+00:00
 -- url     : https://prove2.me/theorems/cdf444e5-c338-59b4-9c66-ed78df1f160c

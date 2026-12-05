@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_65.Thm_GlobalTheory_PlaceLetters_exists_extend
 -- name    : GlobalTheory.PlaceLetters.exists_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:23.371886+00:00
 -- url     : https://prove2.me/theorems/a6658607-b986-5b2c-a209-cd3bf0352dd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_42.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_comap_coordIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.EtaleChart.comap_coordIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:33.895954+00:00
 -- url     : https://prove2.me/theorems/5b42cdf0-fc9a-5734-9918-ef1e1a18f03d

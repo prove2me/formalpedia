@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7a.Thm_GlobalTheory_InertRank_two_mul_length_le
 -- name    : GlobalTheory.InertRank.two_mul_length_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:55:06.043321+00:00
 -- url     : https://prove2.me/theorems/f97a894c-6c02-50a5-b696-4b30236a401c

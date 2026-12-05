@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d4.Thm_Formalism_L2_GlobalTheoryTheory_Br_blkDg_mul
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blkDg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:03.726591+00:00
 -- url     : https://prove2.me/theorems/8ad492a2-bffd-571a-a93e-9733bfab0b89

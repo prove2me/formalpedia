@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_af.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_isIso_pullbackFiberToHypersurface_of_eq_one
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.isIso_pullbackFiberToHypersurface_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:37.230561+00:00
 -- url     : https://prove2.me/theorems/f7af6b8b-4245-588d-a212-597036621191

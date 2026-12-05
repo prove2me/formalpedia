@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7b.Thm_KeySchedules_Iterative_eq_11
 -- name    : KeySchedules.Iterative.eq_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:50:56.271169+00:00
 -- url     : https://prove2.me/theorems/1a7b72eb-5065-45ca-86e0-f920e0d0fc35

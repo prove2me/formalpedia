@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_0d.hex_e8.Thm_PositivityTheory_SiegelWeilFormula_Gunr_unrPoly
+-- name    : PositivityTheory.SiegelWeilFormula.Gunr.unrPoly
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-04T23:17:32.436702+00:00
+-- url     : https://prove2.me/theorems/0de8de7e-d861-5fcb-858c-dbe86207063a
+-- title:
+--   Gunr: unr Poly
+-- statement:
+--   The Gunr construction uses the unr Poly property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/UnramifiedWhittaker/CFinal.lean#L20-L20
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/UnramifiedWhittaker/CFinal.lean#L20-L20
+
+import Definitions.hex_b7.hex_46.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_LocCMain
+import Definitions.hex_ea.hex_2c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedFormulaPolynomialGenStatement
+import Definitions.hex_bb.hex_70.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedLocalFormulaStatement
+import Definitions.hex_88.hex_f7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetIntegralUnramifiedStatement
+import Definitions.hex_7f.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TsumExhaustionUnramifiedStatement
+import Definitions.hex_32.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityPowerFormulaStatement
+import Definitions.hex_54.hex_e8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityBoundUnramifiedStatement
+import Definitions.hex_93.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LevelCharactersUnramifiedStatement
+import Definitions.hex_02.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralHermitianVolumeOneStatement
+import Definitions.hex_16.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LevelJointReductionStatement
+import Definitions.hex_f5.hex_13.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityLevelFormulaStatement
+import Definitions.hex_ea.hex_23.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterLevelFormulaStatement
+import Definitions.hex_40.hex_10.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LevelExhaustionStatement
+import Definitions.hex_40.hex_ff.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClassLevelFormulaStatement
+import Definitions.hex_37.hex_0e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralHermitianInvarianceStatement
+import Definitions.hex_00.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetMeasureFormulaStatement
+import Definitions.hex_e8.hex_76.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_CFinal
+import Theorems.hex_37.hex_07.Thm_GlobalTheory_CompanionTheory_SiegLoc_UnimodSeries_unrPoly
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Gunr
+
+theorem PositivityTheory.SiegelWeilFormula.Gunr.unrPoly : PositivityTheory.SiegelWeilFormula.Gen.UnrPoly := by sorry

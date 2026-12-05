@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_70.Thm_GlobalTheory_Mum_exists_secB_generating
 -- name    : GlobalTheory.Mum.exists_secB_generating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:43.05313+00:00
 -- url     : https://prove2.me/theorems/7b706925-d33b-5aed-8709-91457f061b61

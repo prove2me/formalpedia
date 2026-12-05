@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b8.Thm_GlobalTheory_PairLift_FromSigned_real_gap
 -- name    : GlobalTheory.PairLift.FromSigned.real_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:03.725273+00:00
 -- url     : https://prove2.me/theorems/ebb858d0-757e-5d7f-bfd1-ae630cc5b326

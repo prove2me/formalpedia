@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_aa.Thm_GlobalTheory_LocDegOne_artin_of_placeIso
 -- name    : GlobalTheory.LocDegOne.artin_of_placeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:51:30.267185+00:00
 -- url     : https://prove2.me/theorems/c6aaf617-0a42-5973-9b69-b2ecc4bb9832

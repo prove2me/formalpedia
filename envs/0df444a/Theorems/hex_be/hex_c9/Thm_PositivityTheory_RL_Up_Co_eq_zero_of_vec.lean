@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c9.Thm_PositivityTheory_RL_Up_Co_eq_zero_of_vec
 -- name    : PositivityTheory.RL.Up.Co.eq_zero_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:28.047397+00:00
 -- url     : https://prove2.me/theorems/bec98c6b-6fbb-5bf2-bd9c-382790ca0cf4

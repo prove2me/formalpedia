@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9c.Thm_GlobalTheory_ChernScale_restrict_iSup_eq
 -- name    : GlobalTheory.ChernScale.restrict_iSup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:54.993105+00:00
 -- url     : https://prove2.me/theorems/b59c99ce-d610-5075-86dc-526b6b0007e9

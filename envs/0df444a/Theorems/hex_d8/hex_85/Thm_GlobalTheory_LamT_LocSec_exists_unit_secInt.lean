@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_85.Thm_GlobalTheory_LamT_LocSec_exists_unit_secInt
 -- name    : GlobalTheory.LamT.LocSec.exists_unit_secInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:21.520134+00:00
 -- url     : https://prove2.me/theorems/d885c58e-a8f5-55c5-b754-fd559677c7c9

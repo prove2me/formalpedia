@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_05.Thm_GlobalTheory_SmallFieldPieces_qb_eq_of_map
 -- name    : GlobalTheory.SmallFieldPieces.qb_eq_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:51.466334+00:00
 -- url     : https://prove2.me/theorems/4a05b2ac-c197-54f4-9005-f0c148d0bdde

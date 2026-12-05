@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fe.Thm_P2M_GlobalTheory_CompanionTheory_GE_RingCompat_morphismRestrict_appTop___9c6ae4e42d30
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_RingCompat_morphismRestrict_appTop___9c6ae4e42d30
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:25.340997+00:00
 -- url     : https://prove2.me/theorems/02fe1031-ac77-5884-9e50-c54221cd1ecb

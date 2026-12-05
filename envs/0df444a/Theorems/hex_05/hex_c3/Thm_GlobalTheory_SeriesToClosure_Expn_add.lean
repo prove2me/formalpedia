@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c3.Thm_GlobalTheory_SeriesToClosure_Expn_add
 -- name    : GlobalTheory.SeriesToClosure.Expn.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:56.697132+00:00
 -- url     : https://prove2.me/theorems/05c3376d-c6e1-58cc-a14f-62774aedbd1e

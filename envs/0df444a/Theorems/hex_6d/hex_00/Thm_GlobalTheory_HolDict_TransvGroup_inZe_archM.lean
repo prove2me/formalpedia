@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_00.Thm_GlobalTheory_HolDict_TransvGroup_inZe_archM
 -- name    : GlobalTheory.HolDict.TransvGroup.inZe_archM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:37:03.100676+00:00
 -- url     : https://prove2.me/theorems/6d008e50-696c-5948-b68f-c79a4af78170

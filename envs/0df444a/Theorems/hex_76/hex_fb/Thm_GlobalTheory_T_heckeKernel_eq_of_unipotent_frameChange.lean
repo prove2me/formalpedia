@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fb.Thm_GlobalTheory_T_heckeKernel_eq_of_unipotent_frameChange
 -- name    : GlobalTheory.T.heckeKernel_eq_of_unipotent_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:45:27.94208+00:00
 -- url     : https://prove2.me/theorems/76fb2b45-bd3f-57da-b5a3-9403f99645f3

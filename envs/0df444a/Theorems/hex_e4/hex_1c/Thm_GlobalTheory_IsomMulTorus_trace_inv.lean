@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1c.Thm_GlobalTheory_IsomMulTorus_trace_inv
 -- name    : GlobalTheory.IsomMulTorus.trace_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:31.606653+00:00
 -- url     : https://prove2.me/theorems/e41c68a0-c195-59c8-a460-5a8cdb3261a8

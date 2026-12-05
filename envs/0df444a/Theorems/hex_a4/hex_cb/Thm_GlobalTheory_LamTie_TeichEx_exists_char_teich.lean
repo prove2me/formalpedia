@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cb.Thm_GlobalTheory_LamTie_TeichEx_exists_char_teich
 -- name    : GlobalTheory.LamTie.TeichEx.exists_char_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:13.518915+00:00
 -- url     : https://prove2.me/theorems/a4cbc0a3-cfeb-5682-a0e9-e4f74c0d2fa7

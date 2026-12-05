@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_40.Thm_MarketplaceScalability_seller_service_choice
 -- name    : MarketplaceScalability.seller_service_choice
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:50:43.975366+00:00
 -- url     : https://prove2.me/theorems/3640801b-dcd6-4ef4-86b7-0ecd96f3fc2b

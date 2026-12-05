@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a4.Thm_GlobalTheory_ScalarModulus_norm_eq_one_of_locK
 -- name    : GlobalTheory.ScalarModulus.norm_eq_one_of_locK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:05.996106+00:00
 -- url     : https://prove2.me/theorems/6fa48079-aafc-5447-ac03-4e5423c5e6db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8a.Thm_P2M_GlobalTheory_LatPlaneSplit_vecMulVec_neg__a76d00d08bb5
 -- name    : P2M_GlobalTheory_LatPlaneSplit_vecMulVec_neg__a76d00d08bb5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:42:48.687946+00:00
 -- url     : https://prove2.me/theorems/928ab050-f901-528e-b3e3-6690a4b0bb0c

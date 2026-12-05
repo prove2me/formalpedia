@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b9.Thm_GlobalTheory_DecayCoord_herm_key
 -- name    : GlobalTheory.DecayCoord.herm_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:00.586562+00:00
 -- url     : https://prove2.me/theorems/abb9b319-5a32-5a53-90c6-136fac3d32db

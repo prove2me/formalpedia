@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e9.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_okp_intPair
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.okp_intPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:28:12.49381+00:00
 -- url     : https://prove2.me/theorems/bae951a7-ddae-53eb-9449-75ad068a6fd8

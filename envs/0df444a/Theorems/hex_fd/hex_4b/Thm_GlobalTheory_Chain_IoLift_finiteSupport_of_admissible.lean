@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4b.Thm_GlobalTheory_Chain_IoLift_finiteSupport_of_admissible
 -- name    : GlobalTheory.Chain.IoLift.finiteSupport_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:28:16.867498+00:00
 -- url     : https://prove2.me/theorems/fd4bb674-10cd-5396-a498-290a670aa347

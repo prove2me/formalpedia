@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d0.Thm_PositivityTheory_Mix_Adapt_continuous_glue
 -- name    : PositivityTheory.Mix.Adapt.continuous_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:28.637511+00:00
 -- url     : https://prove2.me/theorems/03d05b92-8000-51fd-b2a2-7de6ff10a1ee

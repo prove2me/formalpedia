@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5c.Thm_GlobalTheory_LevRead_eq_pow_mul_of_norm_one
 -- name    : GlobalTheory.LevRead.eq_pow_mul_of_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:05.663493+00:00
 -- url     : https://prove2.me/theorems/2d5cf771-4092-55a6-b6b6-be768e3da138

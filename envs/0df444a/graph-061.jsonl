@@ -85983,18 +85983,18 @@
 {"parent": "PI.WUN.exp_entry_hasSum", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BesselDecayBounds_BesselUnitNorm_BesselNormSteps_UnitNorm_UnrealifyRealify", "via": ["solution", "statement"]}
 {"parent": "PI.WUN.exp_entry_hasSum", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_RelevantZeroGramTerms", "via": ["solution", "statement"]}
 {"parent": "PI.WUN.exp_entry_hasSum", "child": "Formalism_FormalDegreeBessel_FinalG", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeLeMassSecondTypeFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsSymmInvariantKernelHermitianFramesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermInvariantsIndependentOfWitnesses", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFiniteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormOrbitSumLeOfSymmKernel", "via": ["statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeLeMassSecondTypeFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetTermBasicFacts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsSymmInvariantKernelHermitianFramesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermInvariantsIndependentOfWitnesses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesStabilizerActsOnTermsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFiniteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_CommonStabilizerStabilizersCommensurableVolumeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TermExponentsNonnegAndDefectGroupBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HL.AmpCancel.amp_le_mass", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormOrbitSumLeOfSymmKernel", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgBcC.LfSt.Kchain.KbDer.derOne_at", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_ContDiffAtMatmul", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgBcC.LfSt.Kchain.KbDer.derOne_at", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_HasDerivAtFderivLine", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.AbsSt.Far.sec_bound", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_ContinuousSecondCayleyBlockMap", "via": ["solution", "statement"]}

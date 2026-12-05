@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_97.Thm_GlobalTheory_CompanionTheory_GunrLevChars_levChars
 -- name    : GlobalTheory.CompanionTheory.GunrLevChars.levChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:12:41.893552+00:00
 -- url     : https://prove2.me/theorems/2c971d70-40b0-5f82-b9f8-d91fe4f32be3

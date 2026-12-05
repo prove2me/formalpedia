@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_17.Thm_GlobalTheory_BrRat_brPair_mem_range
 -- name    : GlobalTheory.BrRat.brPair_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:51.628665+00:00
 -- url     : https://prove2.me/theorems/08177683-0852-594a-b738-d1cd7cb5022a

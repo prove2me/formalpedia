@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c3.Thm_GlobalTheory_TriMoveConst_integrableOn_move
 -- name    : GlobalTheory.TriMoveConst.integrableOn_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:27.507058+00:00
 -- url     : https://prove2.me/theorems/1dc3ddfe-e2b5-5b64-8925-12c0f5187e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c9.Thm_GlobalTheory_Mem_SRe_TrPt_core_unif
 -- name    : GlobalTheory.Mem.SRe.TrPt.core_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:04.009743+00:00
 -- url     : https://prove2.me/theorems/b9c99220-c6ee-540e-a8da-7add4d5d0c66

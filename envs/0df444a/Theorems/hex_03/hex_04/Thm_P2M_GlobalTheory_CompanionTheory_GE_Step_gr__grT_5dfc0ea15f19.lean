@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_04.Thm_P2M_GlobalTheory_CompanionTheory_GE_Step_gr__grT_5dfc0ea15f19
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_Step_gr__grT_5dfc0ea15f19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:55:49.184249+00:00
 -- url     : https://prove2.me/theorems/03048e4f-1503-5ec2-b7d0-11c4799efb82

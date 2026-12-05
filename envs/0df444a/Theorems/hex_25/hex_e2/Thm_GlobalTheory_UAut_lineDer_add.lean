@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e2.Thm_GlobalTheory_UAut_lineDer_add
 -- name    : GlobalTheory.UAut.lineDer_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:57:22.755046+00:00
 -- url     : https://prove2.me/theorems/25e29030-99be-559a-a780-1ae82704c174

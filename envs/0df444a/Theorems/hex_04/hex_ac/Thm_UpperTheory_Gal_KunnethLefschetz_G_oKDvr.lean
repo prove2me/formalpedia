@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ac.Thm_UpperTheory_Gal_KunnethLefschetz_G_oKDvr
 -- name    : UpperTheory.Gal.KunnethLefschetz.G.oKDvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:27.677687+00:00
 -- url     : https://prove2.me/theorems/04ac1509-2ae7-5661-86af-e2d17af446f1

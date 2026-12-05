@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_34.Thm_GlobalTheory_LiftTypePrime_Jets_taylor_sum
 -- name    : GlobalTheory.LiftTypePrime.Jets.taylor_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:52:11.449149+00:00
 -- url     : https://prove2.me/theorems/ba349754-a783-57ab-8866-fb3742df2edf

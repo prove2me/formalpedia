@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1c.Thm_GlobalTheory_DefU_ClassFin_continuous_adMap
 -- name    : GlobalTheory.DefU.ClassFin.continuous_adMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:44.905022+00:00
 -- url     : https://prove2.me/theorems/9c1cfc2a-1c2a-5a0c-948d-6fe97004cb51

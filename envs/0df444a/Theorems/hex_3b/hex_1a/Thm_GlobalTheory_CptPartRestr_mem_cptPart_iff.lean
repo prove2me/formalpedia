@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1a.Thm_GlobalTheory_CptPartRestr_mem_cptPart_iff
 -- name    : GlobalTheory.CptPartRestr.mem_cptPart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:57.455204+00:00
 -- url     : https://prove2.me/theorems/3b1ab392-e3fd-5ea7-ad17-8e1d7b747159

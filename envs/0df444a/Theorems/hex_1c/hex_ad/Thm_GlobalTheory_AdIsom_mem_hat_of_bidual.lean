@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ad.Thm_GlobalTheory_AdIsom_mem_hat_of_bidual
 -- name    : GlobalTheory.AdIsom.mem_hat_of_bidual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:30:57.56957+00:00
 -- url     : https://prove2.me/theorems/1cadc3a5-3347-5f7b-81a8-8623098de661

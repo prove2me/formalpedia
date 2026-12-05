@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_44.Thm_GlobalTheory_DomainDens_mdel_hP
 -- name    : GlobalTheory.DomainDens.mdel_hP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:02.706059+00:00
 -- url     : https://prove2.me/theorems/1b445d95-edae-555b-b6cf-4d5921856bfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9e.Thm_GlobalTheory_DefU_ClassFin_toGL_rat
 -- name    : GlobalTheory.DefU.ClassFin.toGL_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:15.210937+00:00
 -- url     : https://prove2.me/theorems/489ef919-91bc-5b67-8313-e5bf8e3769bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fa.Thm_GlobalTheory_DiffCoprimeP_count_diffE_eq_zero
 -- name    : GlobalTheory.DiffCoprimeP.count_diffE_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:12.08809+00:00
 -- url     : https://prove2.me/theorems/88fa9dce-820a-5356-b989-4697217fef2d

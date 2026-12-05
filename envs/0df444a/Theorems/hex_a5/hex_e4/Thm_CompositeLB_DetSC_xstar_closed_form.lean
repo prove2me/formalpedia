@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e4.Thm_CompositeLB_DetSC_xstar_closed_form
 -- name    : CompositeLB.DetSC.xstar_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:24:58.070979+00:00
 -- url     : https://prove2.me/theorems/a5e4fd45-3f89-4c98-8a56-9fa4219590da

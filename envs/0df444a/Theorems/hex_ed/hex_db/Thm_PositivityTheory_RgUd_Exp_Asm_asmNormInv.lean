@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_db.Thm_PositivityTheory_RgUd_Exp_Asm_asmNormInv
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmNormInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:41.885491+00:00
 -- url     : https://prove2.me/theorems/eddbf2a8-94ea-58b8-bcb6-d0147b2ba23c

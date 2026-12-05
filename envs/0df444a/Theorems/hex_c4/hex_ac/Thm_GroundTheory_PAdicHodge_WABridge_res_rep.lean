@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ac.Thm_GroundTheory_PAdicHodge_WABridge_res_rep
 -- name    : GroundTheory.PAdicHodge.WABridge.res_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:50:07.358477+00:00
 -- url     : https://prove2.me/theorems/c4ac20e6-e824-5d15-9a1b-e41e4b06002b

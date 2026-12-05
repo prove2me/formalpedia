@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e5.Thm_GlobalTheory_UAut_dop_single
 -- name    : GlobalTheory.UAut.dop_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:59:58.196249+00:00
 -- url     : https://prove2.me/theorems/bbe543ad-8312-59b2-9d19-6864aedd9895

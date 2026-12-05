@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_12.Thm_GlobalTheory_SatInd_cosetT_tMat_unit
 -- name    : GlobalTheory.SatInd.cosetT_tMat_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:49:30.199594+00:00
 -- url     : https://prove2.me/theorems/72127751-19e5-5f19-bde9-c1b7f74b1864

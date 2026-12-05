@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5a.Thm_GlobalTheory_TwOrbLat_lat_le_iff
 -- name    : GlobalTheory.TwOrbLat.lat_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:43.081584+00:00
 -- url     : https://prove2.me/theorems/6d5ac3d6-bdb0-5f5e-b2e4-8e45f4143a45

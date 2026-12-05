@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fd.Thm_GlobalTheory_SmallFInF_smallF_mem
 -- name    : GlobalTheory.SmallFInF.smallF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:38.422712+00:00
 -- url     : https://prove2.me/theorems/27fdaf15-23d6-54e2-9800-8f7707d17ca9

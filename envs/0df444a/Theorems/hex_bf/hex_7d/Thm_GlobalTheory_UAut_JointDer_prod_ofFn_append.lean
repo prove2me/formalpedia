@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7d.Thm_GlobalTheory_UAut_JointDer_prod_ofFn_append
 -- name    : GlobalTheory.UAut.JointDer.prod_ofFn_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:03:36.651343+00:00
 -- url     : https://prove2.me/theorems/bf7d9433-4002-5035-8b42-fa7ed36d7352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bc.Thm_GlobalTheory_ThK_Dbl_Frame_map_dbl
 -- name    : GlobalTheory.ThK.Dbl.Frame.map_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:04:01.214601+00:00
 -- url     : https://prove2.me/theorems/d7bc0ec1-e0f3-5188-96ac-c77e97a2598c

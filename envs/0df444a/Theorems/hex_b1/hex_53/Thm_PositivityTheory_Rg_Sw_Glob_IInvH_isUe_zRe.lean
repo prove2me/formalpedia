@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_53.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_isUe_zRe
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.isUe_zRe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:04:05.127978+00:00
 -- url     : https://prove2.me/theorems/b15340b9-9806-5021-8de5-eebbbd0f9c1e

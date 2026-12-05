@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_GlobalTheory_DownLift_GenSplit_SupportBound_rdQ_ne_zero
 -- name    : GlobalTheory.DownLift.GenSplit.SupportBound.rdQ_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:02.437735+00:00
 -- url     : https://prove2.me/theorems/70c73fc5-2c4b-5287-be94-f5787345fc69

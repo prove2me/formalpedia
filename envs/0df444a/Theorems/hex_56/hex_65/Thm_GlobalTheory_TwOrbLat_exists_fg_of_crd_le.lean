@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_65.Thm_GlobalTheory_TwOrbLat_exists_fg_of_crd_le
 -- name    : GlobalTheory.TwOrbLat.exists_fg_of_crd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:02:31.254423+00:00
 -- url     : https://prove2.me/theorems/5665d051-313d-501e-8fc9-14f892f15cdb

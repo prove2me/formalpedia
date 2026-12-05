@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e4.Thm_PositivityTheory_Pf1_SegRepC_Perm_exists_perm_of_cell
 -- name    : PositivityTheory.Pf1.SegRepC.Perm.exists_perm_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:17:21.379477+00:00
 -- url     : https://prove2.me/theorems/87e4f0f7-c1da-54ef-8939-7ba636bbef32

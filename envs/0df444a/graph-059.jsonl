@@ -45884,14 +45884,14 @@
 {"parent": "PositivityTheory.LocalParametersCuspidal.DepthZeroGlueing.mem_fixed_iff_le", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_DepthZeroCuspidal_IsLevelOne", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.LocalParametersCuspidal.DepthZeroGlueing.mem_fixed_iff_le", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_EmbedsLevelZeroDepthZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.LocalParametersCuspidal.DepthZeroGlueing.mem_fixed_iff_le", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroCuspidalLL_1bce63c678141676", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SplitAnisotropic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FundamentalDomainTransportCongruentFormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeBlockOneExtensionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeInductionCompactSum", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SplitAnisotropic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FundamentalDomainTransportCongruentFormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeBlockOneExtensionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeInductionCompactSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CountGen.finite_count", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolExt.peak_lt", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HolomorphicExtensionCompactRep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolExt.peak_lt", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolExt.peak_lt", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IntegralAgainstLinearApply", "via": ["solution", "statement"]}

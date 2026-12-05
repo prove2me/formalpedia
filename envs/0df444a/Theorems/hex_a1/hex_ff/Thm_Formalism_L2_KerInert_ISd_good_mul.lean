@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ff.Thm_Formalism_L2_KerInert_ISd_good_mul
 -- name    : Formalism.L2.KerInert.ISd.good_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:44.992902+00:00
 -- url     : https://prove2.me/theorems/a1ff56d2-6c30-571e-ace3-1618aa59475c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d4.Thm_GlobalTheory_FunObj_ClassReps_neat
 -- name    : GlobalTheory.FunObj.ClassReps.neat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:55:41.518454+00:00
 -- url     : https://prove2.me/theorems/28d448cd-6874-5abb-95a9-f355add4d5f3

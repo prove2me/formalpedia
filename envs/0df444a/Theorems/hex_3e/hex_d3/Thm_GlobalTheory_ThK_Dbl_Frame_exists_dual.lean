@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_GlobalTheory_ThK_Dbl_Frame_exists_dual
 -- name    : GlobalTheory.ThK.Dbl.Frame.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:02:57.132481+00:00
 -- url     : https://prove2.me/theorems/3ed385e3-914a-514f-abe5-60b51fdeb73e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ea.Thm_GlobalTheory_ShapeSmoothFinite_mem_ccMat_and_isBiFinite
 -- name    : GlobalTheory.ShapeSmoothFinite.mem_ccMat_and_isBiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:27.375579+00:00
 -- url     : https://prove2.me/theorems/33eae73d-78c2-57fa-968f-f4b7db43fff4

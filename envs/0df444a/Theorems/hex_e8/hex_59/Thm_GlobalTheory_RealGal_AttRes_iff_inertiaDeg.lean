@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_59.Thm_GlobalTheory_RealGal_AttRes_iff_inertiaDeg
 -- name    : GlobalTheory.RealGal.AttRes.iff_inertiaDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:19.556306+00:00
 -- url     : https://prove2.me/theorems/e85918b4-1b29-5ff4-b3cc-2ca75841b41a

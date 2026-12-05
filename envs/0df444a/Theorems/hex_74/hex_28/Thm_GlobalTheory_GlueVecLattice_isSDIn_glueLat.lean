@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_28.Thm_GlobalTheory_GlueVecLattice_isSDIn_glueLat
 -- name    : GlobalTheory.GlueVecLattice.isSDIn_glueLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:56:09.071481+00:00
 -- url     : https://prove2.me/theorems/742890bb-c3b3-5365-9889-b89d07fb19b1

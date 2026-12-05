@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e3.Thm_PositivityTheory_Rg_Sw_Glob_Vac_trace_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:24:44.820039+00:00
 -- url     : https://prove2.me/theorems/b0e31448-fe64-5467-a777-bfad59bcb2dc

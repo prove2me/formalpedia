@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_88.Thm_GlobalTheory_T_levi_idempotent_splitting
 -- name    : GlobalTheory.T.levi_idempotent_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:47:48.448504+00:00
 -- url     : https://prove2.me/theorems/e588eae9-9159-593f-a1de-f7b9c6d57259

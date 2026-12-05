@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_GlobalTheory_EulerTw_Fact_finprod_orb
 -- name    : GlobalTheory.EulerTw.Fact.finprod_orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:19.109938+00:00
 -- url     : https://prove2.me/theorems/5de98f4f-469a-524d-b6e0-4c108a4bae33

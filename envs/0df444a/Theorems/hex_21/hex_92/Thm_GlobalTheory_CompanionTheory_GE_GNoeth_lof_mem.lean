@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_92.Thm_GlobalTheory_CompanionTheory_GE_GNoeth_lof_mem
 -- name    : GlobalTheory.CompanionTheory.GE.GNoeth.lof_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:09.117216+00:00
 -- url     : https://prove2.me/theorems/219213d1-f600-5fba-95b2-6bf1d6e922b1

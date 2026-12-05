@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_77.Thm_GlobalTheory_VacRestr_ext_dot
 -- name    : GlobalTheory.VacRestr.ext_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:47:18.203756+00:00
 -- url     : https://prove2.me/theorems/11770fa6-1ff1-523e-9822-d9e03df8f766

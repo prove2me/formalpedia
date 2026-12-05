@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_GlobalTheory_SchrBox_exists_cut
 -- name    : GlobalTheory.SchrBox.exists_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:54.419537+00:00
 -- url     : https://prove2.me/theorems/6d968df6-f981-524a-8f78-f18acd21d423

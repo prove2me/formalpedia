@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_da.Thm_GlobalTheory_QuotNoMax_exists_dir
 -- name    : GlobalTheory.QuotNoMax.exists_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:16.71658+00:00
 -- url     : https://prove2.me/theorems/a7dadfc4-1a15-5ece-bf8e-3226317b68a9

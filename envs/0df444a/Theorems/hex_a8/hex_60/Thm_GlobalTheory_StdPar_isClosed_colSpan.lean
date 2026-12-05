@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_60.Thm_GlobalTheory_StdPar_isClosed_colSpan
 -- name    : GlobalTheory.StdPar.isClosed_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:45.053436+00:00
 -- url     : https://prove2.me/theorems/a860b4b5-191a-5e4f-9da0-863d871b56e2

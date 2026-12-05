@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_15.Thm_GlobalTheory_PlaceInt_TermBound_totalDegree_of_rowDeg
 -- name    : GlobalTheory.PlaceInt.TermBound.totalDegree_of_rowDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:47.374428+00:00
 -- url     : https://prove2.me/theorems/5315807e-a69e-5c89-b42d-b493857eaad7

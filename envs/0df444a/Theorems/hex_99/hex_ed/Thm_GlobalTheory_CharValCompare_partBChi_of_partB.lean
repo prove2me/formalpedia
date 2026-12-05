@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ed.Thm_GlobalTheory_CharValCompare_partBChi_of_partB
 -- name    : GlobalTheory.CharValCompare.partBChi_of_partB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T16:46:11.839246+00:00
 -- url     : https://prove2.me/theorems/99edf2a9-6c8e-51e8-8b6e-5592842f83a7

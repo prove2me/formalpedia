@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_69.Thm_GlobalTheory_RunPrimeData_auxiliaryCuspFormConstant_monotone
 -- name    : GlobalTheory.RunPrimeData.auxiliaryCuspFormConstant_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:35.779083+00:00
 -- url     : https://prove2.me/theorems/d9691bdf-843d-54ba-acfe-7426a01de3a5

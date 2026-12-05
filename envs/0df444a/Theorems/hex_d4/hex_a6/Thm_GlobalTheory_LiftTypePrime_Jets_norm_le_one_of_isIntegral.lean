@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a6.Thm_GlobalTheory_LiftTypePrime_Jets_norm_le_one_of_isIntegral
 -- name    : GlobalTheory.LiftTypePrime.Jets.norm_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:52:51.080309+00:00
 -- url     : https://prove2.me/theorems/d4a6cb11-cbea-5b31-9051-71586dbb462d

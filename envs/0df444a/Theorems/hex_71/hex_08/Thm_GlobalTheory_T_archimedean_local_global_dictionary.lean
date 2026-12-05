@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_08.Thm_GlobalTheory_T_archimedean_local_global_dictionary
 -- name    : GlobalTheory.T.archimedean_local_global_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:00.313385+00:00
 -- url     : https://prove2.me/theorems/7108e0c5-fd41-5063-a63f-68250d979201

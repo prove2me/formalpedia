@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_dd.Thm_PositivityTheory_Exh_emb_of_iso
 -- name    : PositivityTheory.Exh.emb_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:52:05.551181+00:00
 -- url     : https://prove2.me/theorems/30dd6850-d1c7-5135-86a0-4b0dac9e5a93

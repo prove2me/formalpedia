@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_84.Thm_GlobalTheory_FieldPair_disc_dForm_perm_neg
 -- name    : GlobalTheory.FieldPair.disc_dForm_perm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:53:37.222378+00:00
 -- url     : https://prove2.me/theorems/cd84dbd4-f20d-5527-94d8-bdaf12702f16

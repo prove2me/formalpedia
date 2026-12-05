@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cc.Thm_GlobalTheory_PlaceOrbit_exists_emb_norm
 -- name    : GlobalTheory.PlaceOrbit.exists_emb_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:40.986577+00:00
 -- url     : https://prove2.me/theorems/1acc3d5b-0824-56dc-84e8-ff7976164051

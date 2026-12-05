@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_66.Thm_GlobalTheory_SeeConjGroup_CoefRead_resS_zero_of
 -- name    : GlobalTheory.SeeConjGroup.CoefRead.resS_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:59.835056+00:00
 -- url     : https://prove2.me/theorems/31660e9b-4c9f-5aac-a16a-5b1481300483

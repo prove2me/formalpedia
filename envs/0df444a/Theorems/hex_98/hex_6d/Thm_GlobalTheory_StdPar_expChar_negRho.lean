@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6d.Thm_GlobalTheory_StdPar_expChar_negRho
 -- name    : GlobalTheory.StdPar.expChar_negRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:13.274343+00:00
 -- url     : https://prove2.me/theorems/986d8754-4051-55dd-bf6c-c160b317ef98

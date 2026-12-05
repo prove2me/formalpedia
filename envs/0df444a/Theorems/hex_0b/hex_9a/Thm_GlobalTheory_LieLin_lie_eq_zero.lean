@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9a.Thm_GlobalTheory_LieLin_lie_eq_zero
 -- name    : GlobalTheory.LieLin.lie_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:54:41.56698+00:00
 -- url     : https://prove2.me/theorems/0b9a23bd-0f15-58e8-9b10-634e45b577e0

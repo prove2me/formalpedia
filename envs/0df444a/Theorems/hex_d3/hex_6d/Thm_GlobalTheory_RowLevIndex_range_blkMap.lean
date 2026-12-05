@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6d.Thm_GlobalTheory_RowLevIndex_range_blkMap
 -- name    : GlobalTheory.RowLevIndex.range_blkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:40.520671+00:00
 -- url     : https://prove2.me/theorems/d36d72e0-2603-57d0-b2c3-e65df25e8fc0

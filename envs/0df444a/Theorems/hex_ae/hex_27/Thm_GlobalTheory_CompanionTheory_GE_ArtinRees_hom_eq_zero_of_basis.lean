@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_27.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_hom_eq_zero_of_basis
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.hom_eq_zero_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:47.377499+00:00
 -- url     : https://prove2.me/theorems/ae27fa20-6fea-51fa-b309-325029a56ece

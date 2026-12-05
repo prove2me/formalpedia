@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1b.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_ker_pullbackFiberToHypersurface_le_idealOnHypersurface
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.ker_pullbackFiberToHypersurface_le_idealOnHypersurface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:37.750803+00:00
 -- url     : https://prove2.me/theorems/2b1bfffb-3c6a-5a6e-9f91-817d1d333374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_37.Thm_GlobalTheory_LamF_LenOne_form_image_le
 -- name    : GlobalTheory.LamF.LenOne.form_image_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:59.966274+00:00
 -- url     : https://prove2.me/theorems/58374a2b-e2ee-520c-817f-0c84c463d948

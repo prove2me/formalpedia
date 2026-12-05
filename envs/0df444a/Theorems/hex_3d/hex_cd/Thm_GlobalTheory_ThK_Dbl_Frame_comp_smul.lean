@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cd.Thm_GlobalTheory_ThK_Dbl_Frame_comp_smul
 -- name    : GlobalTheory.ThK.Dbl.Frame.comp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:21.576624+00:00
 -- url     : https://prove2.me/theorems/3dcdf5bd-3c1f-5614-9a99-6f20f34cce95

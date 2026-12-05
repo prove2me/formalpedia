@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4e.Thm_PositivityTheory_Rg_BcB_G8_translation_existence_holds
 -- name    : PositivityTheory.Rg.BcB.G8.translation_existence_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:12:08.687334+00:00
 -- url     : https://prove2.me/theorems/964e8b96-423d-5009-9f61-00b485571925

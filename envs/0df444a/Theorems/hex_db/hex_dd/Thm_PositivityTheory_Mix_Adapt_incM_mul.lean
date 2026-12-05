@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dd.Thm_PositivityTheory_Mix_Adapt_incM_mul
 -- name    : PositivityTheory.Mix.Adapt.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:09.793162+00:00
 -- url     : https://prove2.me/theorems/dbdd30d8-b4e6-5ae3-9d75-8e357f6c470b

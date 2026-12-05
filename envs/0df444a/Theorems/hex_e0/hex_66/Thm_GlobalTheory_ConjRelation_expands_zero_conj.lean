@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_66.Thm_GlobalTheory_ConjRelation_expands_zero_conj
 -- name    : GlobalTheory.ConjRelation.expands_zero_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:18:01.093757+00:00
 -- url     : https://prove2.me/theorems/e066c258-15e0-5ccb-9602-83c26cd57365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1e.Thm_GlobalTheory_JetAlg_repr_jetOp_isAlgebraic
 -- name    : GlobalTheory.JetAlg.repr_jetOp_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:23.168574+00:00
 -- url     : https://prove2.me/theorems/b21ebfde-6374-5718-bb2c-fd267da6967d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5f.Thm_GlobalTheory_T_finprod_finiteHeight_transposeGramUnitary_le
 -- name    : GlobalTheory.T.finprod_finiteHeight_transposeGramUnitary_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:24:26.408121+00:00
 -- url     : https://prove2.me/theorems/455f0ee6-e7a1-5cf0-95d5-5feb6ca27d23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cd.Thm_GlobalTheory_HL_NoCancellation_ampSq_le_of_zero
 -- name    : GlobalTheory.HL.NoCancellation.ampSq_le_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:53.690117+00:00
 -- url     : https://prove2.me/theorems/51cdd70e-7289-5475-8243-9a66b287d64f

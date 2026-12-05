@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_GlobalTheory_PlaceLetters_norm_algHom
 -- name    : GlobalTheory.PlaceLetters.norm_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:25.745068+00:00
 -- url     : https://prove2.me/theorems/ce083954-b8f5-5c73-858f-fcb1178f19d2

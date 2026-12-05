@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_49.Thm_GlobalTheory_QCartCone_isQCart_cone
 -- name    : GlobalTheory.QCartCone.isQCart_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:43.107483+00:00
 -- url     : https://prove2.me/theorems/544951e8-fa80-585c-bc84-1ca03a5d2460

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_91.Thm_GlobalTheory_InertiaRestrict_mem_inertia_of_sub_lt_one
 -- name    : GlobalTheory.InertiaRestrict.mem_inertia_of_sub_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:15:09.135162+00:00
 -- url     : https://prove2.me/theorems/2f91594e-fc5e-5d5d-a2d7-891d68b76528

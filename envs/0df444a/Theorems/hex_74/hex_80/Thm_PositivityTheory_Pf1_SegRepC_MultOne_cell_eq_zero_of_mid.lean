@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_80.Thm_PositivityTheory_Pf1_SegRepC_MultOne_cell_eq_zero_of_mid
 -- name    : PositivityTheory.Pf1.SegRepC.MultOne.cell_eq_zero_of_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:40:33.199354+00:00
 -- url     : https://prove2.me/theorems/7480b166-8f36-5575-b8ec-889a0b09cfde

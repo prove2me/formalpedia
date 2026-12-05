@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1d.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_FS_stabilizer_fixes_section_embedding
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.FS.stabilizer_fixes_section_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:24:40.1613+00:00
 -- url     : https://prove2.me/theorems/271d846d-86d2-555f-b894-bc2194849bf0

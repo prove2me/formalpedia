@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_eb.Thm_CrystallineSemistableComparison_HT_pd_pull_eq
 -- name    : CrystallineSemistableComparison.HT.pd_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:03.431741+00:00
 -- url     : https://prove2.me/theorems/45eb4069-abe8-56b6-8323-083885f22f1b

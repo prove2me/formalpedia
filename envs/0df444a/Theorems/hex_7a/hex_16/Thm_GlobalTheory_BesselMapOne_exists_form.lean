@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_16.Thm_GlobalTheory_BesselMapOne_exists_form
 -- name    : GlobalTheory.BesselMapOne.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:04.655451+00:00
 -- url     : https://prove2.me/theorems/7a162429-0a33-53f6-8559-5f7626e17a2c

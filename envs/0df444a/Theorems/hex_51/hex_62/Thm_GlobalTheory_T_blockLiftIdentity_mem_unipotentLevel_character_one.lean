@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_62.Thm_GlobalTheory_T_blockLiftIdentity_mem_unipotentLevel_character_one
 -- name    : GlobalTheory.T.blockLiftIdentity_mem_unipotentLevel_character_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:07.5855+00:00
 -- url     : https://prove2.me/theorems/5162f876-046f-5b11-87cd-d716883fcb41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_21.Thm_GlobalTheory_T_finite_gamma_bound
 -- name    : GlobalTheory.T.finite_gamma_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:19:22.927809+00:00
 -- url     : https://prove2.me/theorems/de219827-c3c3-5685-9d61-ded2d243e717

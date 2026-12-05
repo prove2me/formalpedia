@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_90.Thm_GlobalTheory_FixLevOpen_mem_of_isOpen_of_eq_one_on_finset
 -- name    : GlobalTheory.FixLevOpen.mem_of_isOpen_of_eq_one_on_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:48.31321+00:00
 -- url     : https://prove2.me/theorems/8a90442a-8e61-5ca0-9d91-dc8f8daffd6a

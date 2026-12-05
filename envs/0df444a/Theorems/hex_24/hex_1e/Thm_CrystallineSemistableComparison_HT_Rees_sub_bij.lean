@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1e.Thm_CrystallineSemistableComparison_HT_Rees_sub_bij
 -- name    : CrystallineSemistableComparison.HT.Rees.sub_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:48:07.933303+00:00
 -- url     : https://prove2.me/theorems/241effba-ffe2-5cb4-bc3a-9f4202bd7d83

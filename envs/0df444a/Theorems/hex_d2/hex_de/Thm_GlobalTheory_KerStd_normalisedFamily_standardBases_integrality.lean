@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_de.Thm_GlobalTheory_KerStd_normalisedFamily_standardBases_integrality
 -- name    : GlobalTheory.KerStd.normalisedFamily_standardBases_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:09:52.939028+00:00
 -- url     : https://prove2.me/theorems/d2de5f49-48e3-5a74-b8ff-7a441c4b14d9

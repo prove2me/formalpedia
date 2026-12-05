@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ab.Thm_GlobalTheory_OriginBox_rank_le_bigN
 -- name    : GlobalTheory.OriginBox.rank_le_bigN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:53:39.120164+00:00
 -- url     : https://prove2.me/theorems/13abb0c0-f234-5c33-933c-6d754b9d9f1c

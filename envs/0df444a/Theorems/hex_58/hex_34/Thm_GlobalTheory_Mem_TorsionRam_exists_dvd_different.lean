@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_34.Thm_GlobalTheory_Mem_TorsionRam_exists_dvd_different
 -- name    : GlobalTheory.Mem.TorsionRam.exists_dvd_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:16.429015+00:00
 -- url     : https://prove2.me/theorems/583497ea-0ba1-5314-8d8d-a4a5030938b8

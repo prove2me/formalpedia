@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_71.Thm_GlobalTheory_SatExists_trivOutside_mul
 -- name    : GlobalTheory.SatExists.trivOutside_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:50:12.272144+00:00
 -- url     : https://prove2.me/theorems/897121f4-26eb-5848-836b-885211412fdd

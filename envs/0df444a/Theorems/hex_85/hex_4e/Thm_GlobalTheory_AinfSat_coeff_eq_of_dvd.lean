@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4e.Thm_GlobalTheory_AinfSat_coeff_eq_of_dvd
 -- name    : GlobalTheory.AinfSat.coeff_eq_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:20:34.571516+00:00
 -- url     : https://prove2.me/theorems/854e8e8e-2c76-59c9-a592-b524f599dee3

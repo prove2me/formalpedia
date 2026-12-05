@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_GlobalTheory_PlaceTop_thetaScalar_ne_zero
 -- name    : GlobalTheory.PlaceTop.thetaScalar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:08:42.580718+00:00
 -- url     : https://prove2.me/theorems/264c4bde-63f2-58de-bf30-66c78ef8e027

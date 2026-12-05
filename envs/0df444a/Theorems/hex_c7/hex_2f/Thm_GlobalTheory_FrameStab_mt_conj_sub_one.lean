@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2f.Thm_GlobalTheory_FrameStab_mt_conj_sub_one
 -- name    : GlobalTheory.FrameStab.mt_conj_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:49.390476+00:00
 -- url     : https://prove2.me/theorems/c72f086e-1322-542d-925a-387122662c8b

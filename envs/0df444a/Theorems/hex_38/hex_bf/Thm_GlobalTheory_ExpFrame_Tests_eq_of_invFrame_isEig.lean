@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_bf.Thm_GlobalTheory_ExpFrame_Tests_eq_of_invFrame_isEig
 -- name    : GlobalTheory.ExpFrame.Tests.eq_of_invFrame_isEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:23.3813+00:00
 -- url     : https://prove2.me/theorems/38bfe4eb-bf21-5ba1-aa7a-0eb85dd40ef7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_17.Thm_GlobalTheory_SemilocalClasses_finite_card_le
 -- name    : GlobalTheory.SemilocalClasses.finite_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T19:16:10.054849+00:00
 -- url     : https://prove2.me/theorems/a117b13b-cd5f-5325-90ab-1f68c97fd051

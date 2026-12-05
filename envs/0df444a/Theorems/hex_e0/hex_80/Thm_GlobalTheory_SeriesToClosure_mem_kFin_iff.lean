@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_80.Thm_GlobalTheory_SeriesToClosure_mem_kFin_iff
 -- name    : GlobalTheory.SeriesToClosure.mem_kFin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:28.607066+00:00
 -- url     : https://prove2.me/theorems/e080696b-911f-5b4a-b641-cc7f87439ed2

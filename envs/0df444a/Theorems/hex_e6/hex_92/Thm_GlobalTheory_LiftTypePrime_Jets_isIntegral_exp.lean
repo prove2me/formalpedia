@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_92.Thm_GlobalTheory_LiftTypePrime_Jets_isIntegral_exp
 -- name    : GlobalTheory.LiftTypePrime.Jets.isIntegral_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:38.614518+00:00
 -- url     : https://prove2.me/theorems/e692dad2-c210-5928-9554-55f841501ca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a6.Thm_GlobalTheory_SmallFieldPieces_squarefree_modulus
 -- name    : GlobalTheory.SmallFieldPieces.squarefree_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:27.929101+00:00
 -- url     : https://prove2.me/theorems/03a6817a-8886-51ee-b42b-736604600e39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_67.Thm_PositivityTheory_Rg_Cz_whitLie_holds
 -- name    : PositivityTheory.Rg.Cz.whitLie_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:57:39.69331+00:00
 -- url     : https://prove2.me/theorems/3b67e021-d7b6-5ea1-9060-d86bc3c4b5cf

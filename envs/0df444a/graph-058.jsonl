@@ -56778,11 +56778,11 @@
 {"parent": "Development_EtaleCohomology_CohomologicalPurity_LeafEqvOfExcPf", "child": "GroundTheory.ProfCoh.isDiscreteRep_apply", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_CohomologicalPurity_LeafEqvOfExcPf", "child": "P2M_GroundTheory_ProfCoh_cup_cohomology__693c574bced6", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_CohomologicalPurity_LeafEqvOfExcPf", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafExcLevelPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecUnr", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPair", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_InflationH2InjectiveOfSameRamification", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPairDefs", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecUnr", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPair", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_InflationH2InjectiveOfSameRamification", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ur_cocycle", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_RecPairDefs", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.UnitaryThreeInertia.TorStep.tor_chr_apply", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_IsCharZeroPt", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.UnitaryThreeInertia.TorStep.tor_chr_apply", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_TorStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockCompare.RealChart.tensor_span", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_StarPurelyImaginaryEqNeg", "via": ["solution", "statement"]}

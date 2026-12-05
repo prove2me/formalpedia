@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8b.Thm_GlobalTheory_T_ratFnFamilySmall_pullback_birationalModel
 -- name    : GlobalTheory.T.ratFnFamilySmall_pullback_birationalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:44:17.75271+00:00
 -- url     : https://prove2.me/theorems/eb8b9831-d52d-58a6-9198-40536f7fe0df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4c.Thm_GlobalTheory_LocOver_MoveTerm_prim_img
 -- name    : GlobalTheory.LocOver.MoveTerm.prim_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:47.76953+00:00
 -- url     : https://prove2.me/theorems/904c473f-7d56-5e6c-8428-cc200aa727fd

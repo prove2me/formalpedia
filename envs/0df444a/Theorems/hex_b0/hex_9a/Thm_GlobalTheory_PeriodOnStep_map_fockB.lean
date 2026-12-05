@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9a.Thm_GlobalTheory_PeriodOnStep_map_fockB
 -- name    : GlobalTheory.PeriodOnStep.map_fockB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:44.832702+00:00
 -- url     : https://prove2.me/theorems/b09a8900-cb7b-5ffd-9bc9-b0c7673faae2

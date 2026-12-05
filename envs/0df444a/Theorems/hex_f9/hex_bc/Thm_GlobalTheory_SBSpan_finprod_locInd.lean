@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bc.Thm_GlobalTheory_SBSpan_finprod_locInd
 -- name    : GlobalTheory.SBSpan.finprod_locInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:28.431415+00:00
 -- url     : https://prove2.me/theorems/f9bca1fb-ce42-5b31-bffc-d810f6599898

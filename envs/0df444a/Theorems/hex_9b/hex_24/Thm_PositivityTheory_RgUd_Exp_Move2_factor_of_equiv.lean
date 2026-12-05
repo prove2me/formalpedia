@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_24.Thm_PositivityTheory_RgUd_Exp_Move2_factor_of_equiv
 -- name    : PositivityTheory.RgUd.Exp.Move2.factor_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:58.107792+00:00
 -- url     : https://prove2.me/theorems/9b246431-03f4-5f30-a02b-2a318f405b58

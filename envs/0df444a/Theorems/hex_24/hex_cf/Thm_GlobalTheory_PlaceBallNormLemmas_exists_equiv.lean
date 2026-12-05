@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cf.Thm_GlobalTheory_PlaceBallNormLemmas_exists_equiv
 -- name    : GlobalTheory.PlaceBallNormLemmas.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:16:33.204549+00:00
 -- url     : https://prove2.me/theorems/24cfc735-7660-5477-bcfa-eb55d21eea16

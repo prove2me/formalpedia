@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_20.Thm_GlobalTheory_PairStep_kltAt_lcAt_of_le_coeff
 -- name    : GlobalTheory.PairStep.kltAt_lcAt_of_le_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:14:16.62981+00:00
 -- url     : https://prove2.me/theorems/b920a66a-e484-576e-96b1-afad3aaaa25a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3d.Thm_GlobalTheory_LevelHecke_pm_gen
 -- name    : GlobalTheory.LevelHecke.pm_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:27.454489+00:00
 -- url     : https://prove2.me/theorems/e73dc971-8be4-5ccf-9ea9-b38c4f065bb3

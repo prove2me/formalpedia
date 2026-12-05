@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_88.Thm_GlobalTheory_GoodProjHypH_hypH_of_goodProj
 -- name    : GlobalTheory.GoodProjHypH.hypH_of_goodProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:49.882885+00:00
 -- url     : https://prove2.me/theorems/b0881b28-92cd-5128-8077-99291b7fb88b

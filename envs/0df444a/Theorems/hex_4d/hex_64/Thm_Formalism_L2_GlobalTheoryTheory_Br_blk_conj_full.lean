@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_64.Thm_Formalism_L2_GlobalTheoryTheory_Br_blk_conj_full
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blk_conj_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:52:43.092545+00:00
 -- url     : https://prove2.me/theorems/4d64d40d-8652-5f6e-b617-4532567939db

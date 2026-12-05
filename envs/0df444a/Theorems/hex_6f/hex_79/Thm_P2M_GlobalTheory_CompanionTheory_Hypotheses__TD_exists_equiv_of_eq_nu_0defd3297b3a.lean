@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_79.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_exists_equiv_of_eq_nu_0defd3297b3a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_exists_equiv_of_eq_nu_0defd3297b3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:30.131633+00:00
 -- url     : https://prove2.me/theorems/6f799390-8e74-5e84-8c0a-40bd0d995ae0

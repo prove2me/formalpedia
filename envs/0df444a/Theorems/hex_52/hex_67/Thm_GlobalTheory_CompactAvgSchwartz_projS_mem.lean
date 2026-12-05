@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_67.Thm_GlobalTheory_CompactAvgSchwartz_projS_mem
 -- name    : GlobalTheory.CompactAvgSchwartz.projS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:58.607483+00:00
 -- url     : https://prove2.me/theorems/5267d07d-e2d4-5bed-b665-707d66c9c3c4

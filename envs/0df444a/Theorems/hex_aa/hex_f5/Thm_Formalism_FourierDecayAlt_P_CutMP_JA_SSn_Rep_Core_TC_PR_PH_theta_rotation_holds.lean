@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f5.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_PH_theta_rotation_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.PH.theta_rotation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:24:38.93142+00:00
 -- url     : https://prove2.me/theorems/aaf55e06-7bef-52d4-acd7-627f5adcde01

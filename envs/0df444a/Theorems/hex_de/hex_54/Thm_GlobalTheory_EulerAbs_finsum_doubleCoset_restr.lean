@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_54.Thm_GlobalTheory_EulerAbs_finsum_doubleCoset_restr
 -- name    : GlobalTheory.EulerAbs.finsum_doubleCoset_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:45.260886+00:00
 -- url     : https://prove2.me/theorems/de549641-d117-501a-b965-ebca78733555

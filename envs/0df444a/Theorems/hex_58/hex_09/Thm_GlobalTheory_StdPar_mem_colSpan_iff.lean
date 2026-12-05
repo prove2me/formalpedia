@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_09.Thm_GlobalTheory_StdPar_mem_colSpan_iff
 -- name    : GlobalTheory.StdPar.mem_colSpan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:07.94963+00:00
 -- url     : https://prove2.me/theorems/5809fefb-9c90-55fd-8dd5-6c2638693ae4

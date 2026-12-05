@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6a.Thm_GlobalTheory_HolDictModel_weight_eq_zero_of_const
 -- name    : GlobalTheory.HolDictModel.weight_eq_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:19:26.193487+00:00
 -- url     : https://prove2.me/theorems/e86aa7df-526f-5adf-bdd4-b93b2d6819c0

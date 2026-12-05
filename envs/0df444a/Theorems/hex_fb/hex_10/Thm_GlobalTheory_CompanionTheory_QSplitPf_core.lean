@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_10.Thm_GlobalTheory_CompanionTheory_QSplitPf_core
 -- name    : GlobalTheory.CompanionTheory.QSplitPf.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:37:45.341577+00:00
 -- url     : https://prove2.me/theorems/fb10fbaf-5a27-56b8-ab0a-766d6ee8fd36

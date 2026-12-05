@@ -57898,12 +57898,12 @@
 {"parent": "EarlyInspect.Align.eq_9", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.lemma_1", "child": "EarlyInspect_Align_Model", "via": ["statement"]}
 {"parent": "EarlyInspect.Align.lemma_1", "child": "InventoryControl_newsboy", "via": ["statement"]}
-{"parent": "EarlyInspect.Align.newsvendor_optimum", "child": "EarlyInspect_Align_Model", "via": ["statement"]}
-{"parent": "EarlyInspect.Align.newsvendor_optimum", "child": "InventoryControl_newsboy", "via": ["statement"]}
+{"parent": "EarlyInspect.Align.newsvendor_optimum", "child": "EarlyInspect_Align_Model", "via": ["solution", "statement"]}
+{"parent": "EarlyInspect.Align.newsvendor_optimum", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.proposition_2", "child": "EarlyInspect_Align_Model", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.proposition_2", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
-{"parent": "EarlyInspect.Align.proposition_2_tau", "child": "EarlyInspect_Align_Model", "via": ["statement"]}
-{"parent": "EarlyInspect.Align.proposition_2_tau", "child": "InventoryControl_newsboy", "via": ["statement"]}
+{"parent": "EarlyInspect.Align.proposition_2_tau", "child": "EarlyInspect_Align_Model", "via": ["solution", "statement"]}
+{"parent": "EarlyInspect.Align.proposition_2_tau", "child": "InventoryControl_newsboy", "via": ["solution", "statement"]}
 {"parent": "EarlyInspect.Align.theorem_3_part_1", "child": "EarlyInspect_Align_Model", "via": ["statement"]}
 {"parent": "EarlyInspect.Align.theorem_3_part_1", "child": "InventoryControl_newsboy", "via": ["statement"]}
 {"parent": "EarlyInspect_Align_Model", "child": "InventoryControl_newsboy", "via": ["statement"]}

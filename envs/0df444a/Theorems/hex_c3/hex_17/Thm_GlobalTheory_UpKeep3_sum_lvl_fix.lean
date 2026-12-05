@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_17.Thm_GlobalTheory_UpKeep3_sum_lvl_fix
 -- name    : GlobalTheory.UpKeep3.sum_lvl_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:46:13.824564+00:00
 -- url     : https://prove2.me/theorems/c31759e6-2ec7-5588-945b-f3ce1a4af54a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e1.Thm_Formalism_L2_GenusGluing_Gen_unimodGenus_iff
 -- name    : Formalism.L2.GenusGluing.Gen.unimodGenus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:50:39.410186+00:00
 -- url     : https://prove2.me/theorems/21e1f8e9-f599-5dd6-9d6c-30aafc1d54f5

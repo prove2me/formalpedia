@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_81.Thm_GlobalTheory_CompanionTheory_DualAct_invT_toUnits
 -- name    : GlobalTheory.CompanionTheory.DualAct.invT_toUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:24.698104+00:00
 -- url     : https://prove2.me/theorems/16810cc4-b2e3-52b7-ab61-a59249f5bf52

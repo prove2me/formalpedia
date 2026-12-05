@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_CrystallineSemistableComparison_HT_inv_gb
 -- name    : CrystallineSemistableComparison.HT.inv_gb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:54:27.836631+00:00
 -- url     : https://prove2.me/theorems/9d95d8f9-a2a2-52c3-9b20-141265bcef5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_84.Thm_GlobalTheory_SplitUnitLift_liftU_mem_UAt
 -- name    : GlobalTheory.SplitUnitLift.liftU_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:29:18.410865+00:00
 -- url     : https://prove2.me/theorems/5984e258-da68-5d8d-af95-821c43af109a

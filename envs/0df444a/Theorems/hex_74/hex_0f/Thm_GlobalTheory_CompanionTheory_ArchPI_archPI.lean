@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0f.Thm_GlobalTheory_CompanionTheory_ArchPI_archPI
 -- name    : GlobalTheory.CompanionTheory.ArchPI.archPI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:22:37.783679+00:00
 -- url     : https://prove2.me/theorems/740fc8dd-9d96-5d18-baef-4bf2ebb1623b

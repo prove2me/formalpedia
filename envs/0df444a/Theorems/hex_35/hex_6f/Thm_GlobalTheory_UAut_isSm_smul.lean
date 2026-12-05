@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6f.Thm_GlobalTheory_UAut_isSm_smul
 -- name    : GlobalTheory.UAut.isSm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:58:59.499104+00:00
 -- url     : https://prove2.me/theorems/356f6e83-7df4-5672-ae47-46498ae2b410

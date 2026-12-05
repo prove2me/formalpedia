@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_da.Thm_PositivityTheory_RL_Up_Co_qPart_vec
 -- name    : PositivityTheory.RL.Up.Co.qPart_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:06.698184+00:00
 -- url     : https://prove2.me/theorems/eadadda2-251c-5c9e-a67f-e54aa901a12f

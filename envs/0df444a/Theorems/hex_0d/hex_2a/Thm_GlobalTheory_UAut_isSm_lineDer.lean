@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_2a.Thm_GlobalTheory_UAut_isSm_lineDer
 -- name    : GlobalTheory.UAut.isSm_lineDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:58:09.28608+00:00
 -- url     : https://prove2.me/theorems/0d2a0c57-b338-5fec-aefd-b511ecd01e0a

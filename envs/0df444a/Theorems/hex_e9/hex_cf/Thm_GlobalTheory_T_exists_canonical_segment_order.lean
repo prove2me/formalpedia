@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cf.Thm_GlobalTheory_T_exists_canonical_segment_order
 -- name    : GlobalTheory.T.exists_canonical_segment_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:39.860574+00:00
 -- url     : https://prove2.me/theorems/e9cf1dc2-229c-5714-b98b-f9e876046890

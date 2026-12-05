@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_39.Thm_Formalism_L2_SG_Pf_ZsVolGrp_intLow_inv
 -- name    : Formalism.L2.SG.Pf.ZsVolGrp.intLow_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:40:28.958741+00:00
 -- url     : https://prove2.me/theorems/b1391e32-156f-5c47-91ee-b3eedd66dcef

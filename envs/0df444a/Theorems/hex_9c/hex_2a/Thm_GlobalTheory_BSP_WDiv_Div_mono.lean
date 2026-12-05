@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2a.Thm_GlobalTheory_BSP_WDiv_Div_mono
 -- name    : GlobalTheory.BSP.WDiv.Div.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:59:20.304289+00:00
 -- url     : https://prove2.me/theorems/9c2a7e7e-5624-5cff-add7-0b26f5736067

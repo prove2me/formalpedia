@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_54.Thm_BiasVarianceMinimax_closed_form_67
 -- name    : BiasVarianceMinimax.closed_form_67
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T11:33:53.63466+00:00
 -- url     : https://prove2.me/theorems/4454b93b-0fee-4eb6-b00e-bfc4002d21f9

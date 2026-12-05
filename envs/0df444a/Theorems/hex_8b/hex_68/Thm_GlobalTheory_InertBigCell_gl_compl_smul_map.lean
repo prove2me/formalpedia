@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_68.Thm_GlobalTheory_InertBigCell_gl_compl_smul_map
 -- name    : GlobalTheory.InertBigCell.gl_compl_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:57:01.581935+00:00
 -- url     : https://prove2.me/theorems/8b68c034-e0b5-5f42-b0fb-d48bd15024d4

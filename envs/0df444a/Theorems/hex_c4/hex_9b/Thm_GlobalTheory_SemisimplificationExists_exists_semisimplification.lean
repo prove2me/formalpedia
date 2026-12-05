@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9b.Thm_GlobalTheory_SemisimplificationExists_exists_semisimplification
 -- name    : GlobalTheory.SemisimplificationExists.exists_semisimplification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:54.971485+00:00
 -- url     : https://prove2.me/theorems/c49bd288-014f-5521-ac09-c19cb71b6146

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ed.Thm_GlobalTheory_SeeConjRead_colMat_entry
 -- name    : GlobalTheory.SeeConjRead.colMat_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:21.381502+00:00
 -- url     : https://prove2.me/theorems/31ed24e9-ca80-5e2b-a023-54cfc78c63b5

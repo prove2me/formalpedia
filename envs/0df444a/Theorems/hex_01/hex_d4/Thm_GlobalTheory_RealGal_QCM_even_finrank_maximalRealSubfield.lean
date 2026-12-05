@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d4.Thm_GlobalTheory_RealGal_QCM_even_finrank_maximalRealSubfield
 -- name    : GlobalTheory.RealGal.QCM.even_finrank_maximalRealSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:05:45.542336+00:00
 -- url     : https://prove2.me/theorems/01d4305a-f1b2-5a73-be72-4933d4caed2b

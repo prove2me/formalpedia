@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_dd.Thm_GlobalTheory_LiftHeisW_exists_ratU_heis
 -- name    : GlobalTheory.LiftHeisW.exists_ratU_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:33:42.567117+00:00
 -- url     : https://prove2.me/theorems/f2ddb6dc-cdbd-5b59-8254-c09f7d6e69fd

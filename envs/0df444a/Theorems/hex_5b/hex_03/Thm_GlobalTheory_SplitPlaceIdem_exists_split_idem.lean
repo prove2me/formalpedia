@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_03.Thm_GlobalTheory_SplitPlaceIdem_exists_split_idem
 -- name    : GlobalTheory.SplitPlaceIdem.exists_split_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:43:21.896117+00:00
 -- url     : https://prove2.me/theorems/5b03bcea-1975-5e70-a111-8ce1be22929d

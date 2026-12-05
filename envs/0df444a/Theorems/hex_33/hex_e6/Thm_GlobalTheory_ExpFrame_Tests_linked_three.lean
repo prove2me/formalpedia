@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e6.Thm_GlobalTheory_ExpFrame_Tests_linked_three
 -- name    : GlobalTheory.ExpFrame.Tests.linked_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:24.979692+00:00
 -- url     : https://prove2.me/theorems/33e60381-f216-5645-b132-adb1b2f168a1

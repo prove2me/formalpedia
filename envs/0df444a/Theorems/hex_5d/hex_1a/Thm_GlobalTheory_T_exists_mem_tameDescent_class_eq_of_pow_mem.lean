@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1a.Thm_GlobalTheory_T_exists_mem_tameDescent_class_eq_of_pow_mem
 -- name    : GlobalTheory.T.exists_mem_tameDescent_class_eq_of_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:37:33.6881+00:00
 -- url     : https://prove2.me/theorems/5d1ac413-c09d-516d-9660-1669c5dc9b07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_74.Thm_GlobalTheory_LevelCompare_approx
 -- name    : GlobalTheory.LevelCompare.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:26.206075+00:00
 -- url     : https://prove2.me/theorems/4274c8db-0dc6-555b-a4fd-3354b0819d70

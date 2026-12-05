@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1b.Thm_GlobalTheory_GramTwistNorm_gram_map_conj
 -- name    : GlobalTheory.GramTwistNorm.gram_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:43:37.70051+00:00
 -- url     : https://prove2.me/theorems/231bc175-8d10-5faf-9f67-de14567c2e5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d9.Thm_GlobalTheory_SeeConjGroup_Bwd_inv_unip
 -- name    : GlobalTheory.SeeConjGroup.Bwd.inv_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:59.614256+00:00
 -- url     : https://prove2.me/theorems/ead96560-619a-5b85-8713-4e0ca823ec6b

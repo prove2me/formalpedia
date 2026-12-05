@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_dd.Thm_GlobalTheory_T_casimir_lt_add_root
 -- name    : GlobalTheory.T.casimir_lt_add_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:14:24.995238+00:00
 -- url     : https://prove2.me/theorems/f0ddfc60-7cd9-514d-91ce-f4274804e45c

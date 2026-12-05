@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d2.Thm_PI_AprimeInfW_MuB_betaI_q
 -- name    : PI.AprimeInfW.MuB.betaI_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:56:14.382713+00:00
 -- url     : https://prove2.me/theorems/dad26cf3-ab18-5406-a511-19f0242c9336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_79.Thm_GlobalTheory_InertExist_exists_suppF_divAt
 -- name    : GlobalTheory.InertExist.exists_suppF_divAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T17:05:32.636639+00:00
 -- url     : https://prove2.me/theorems/a979a4aa-732d-5943-862b-bb19c23b8ef8

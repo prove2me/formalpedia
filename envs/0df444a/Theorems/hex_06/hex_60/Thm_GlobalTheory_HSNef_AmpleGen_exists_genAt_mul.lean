@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_60.Thm_GlobalTheory_HSNef_AmpleGen_exists_genAt_mul
 -- name    : GlobalTheory.HSNef.AmpleGen.exists_genAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:05.273209+00:00
 -- url     : https://prove2.me/theorems/066019aa-9319-5c74-a250-7343615648cb

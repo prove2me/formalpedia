@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cf.Thm_GlobalTheory_DownLift_GenSplit_heisO_smul_fun
 -- name    : GlobalTheory.DownLift.GenSplit.heisO_smul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:17.209347+00:00
 -- url     : https://prove2.me/theorems/00cf3f7c-62eb-5160-ac2f-8863b12f71e1

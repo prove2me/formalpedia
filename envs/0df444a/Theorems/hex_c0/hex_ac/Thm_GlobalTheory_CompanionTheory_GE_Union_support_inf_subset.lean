@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ac.Thm_GlobalTheory_CompanionTheory_GE_Union_support_inf_subset
 -- name    : GlobalTheory.CompanionTheory.GE.Union.support_inf_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:35.791557+00:00
 -- url     : https://prove2.me/theorems/c0ac10a3-e786-5676-b3e1-36dac3bd2561

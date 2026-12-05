@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1b.Thm_GlobalTheory_StdPar_isAutOn_empty
 -- name    : GlobalTheory.StdPar.isAutOn_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:11.551404+00:00
 -- url     : https://prove2.me/theorems/3b1b0a41-e2d5-5100-9902-6e0f7aef6804

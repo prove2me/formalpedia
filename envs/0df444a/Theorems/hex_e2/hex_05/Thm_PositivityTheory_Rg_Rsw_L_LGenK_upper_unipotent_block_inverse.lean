@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_05.Thm_PositivityTheory_Rg_Rsw_L_LGenK_upper_unipotent_block_inverse
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.upper_unipotent_block_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:59.98254+00:00
 -- url     : https://prove2.me/theorems/e2053350-471c-53ea-b2bf-cf80ce9ba9d3

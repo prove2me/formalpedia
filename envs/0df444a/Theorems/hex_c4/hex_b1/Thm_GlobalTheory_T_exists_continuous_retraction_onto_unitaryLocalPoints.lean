@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b1.Thm_GlobalTheory_T_exists_continuous_retraction_onto_unitaryLocalPoints
 -- name    : GlobalTheory.T.exists_continuous_retraction_onto_unitaryLocalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:44.824705+00:00
 -- url     : https://prove2.me/theorems/c4b1cb93-d7f2-5368-9b34-209528485001

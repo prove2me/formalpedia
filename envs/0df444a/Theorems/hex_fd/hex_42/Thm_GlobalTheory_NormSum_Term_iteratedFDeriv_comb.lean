@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_42.Thm_GlobalTheory_NormSum_Term_iteratedFDeriv_comb
 -- name    : GlobalTheory.NormSum.Term.iteratedFDeriv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:45.174382+00:00
 -- url     : https://prove2.me/theorems/fd4261cd-ed06-53e4-a168-85c5fd9d83da

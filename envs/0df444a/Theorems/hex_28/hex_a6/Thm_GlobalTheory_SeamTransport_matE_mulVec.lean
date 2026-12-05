@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a6.Thm_GlobalTheory_SeamTransport_matE_mulVec
 -- name    : GlobalTheory.SeamTransport.matE_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:56.174674+00:00
 -- url     : https://prove2.me/theorems/28a6734c-e641-57d3-9c75-b1a949ddd513

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_dd.Thm_PositivityTheory_RgUd_Exp_Move2_comp_lastPerm
 -- name    : PositivityTheory.RgUd.Exp.Move2.comp_lastPerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:30.798099+00:00
 -- url     : https://prove2.me/theorems/c6dde7d1-8a39-58b0-812a-86fa879eb906

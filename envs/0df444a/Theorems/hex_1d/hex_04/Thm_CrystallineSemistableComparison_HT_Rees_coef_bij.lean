@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_04.Thm_CrystallineSemistableComparison_HT_Rees_coef_bij
 -- name    : CrystallineSemistableComparison.HT.Rees.coef_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:47:47.802457+00:00
 -- url     : https://prove2.me/theorems/1d0420a7-b18a-52e9-b982-138759d85590

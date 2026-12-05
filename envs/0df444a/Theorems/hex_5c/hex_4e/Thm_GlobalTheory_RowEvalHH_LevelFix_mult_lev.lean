@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4e.Thm_GlobalTheory_RowEvalHH_LevelFix_mult_lev
 -- name    : GlobalTheory.RowEvalHH.LevelFix.mult_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:40.385522+00:00
 -- url     : https://prove2.me/theorems/5c4e75a7-3f91-5396-adaf-3a5592d8746d

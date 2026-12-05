@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_99.Thm_GlobalTheory_LevelHecke_DualConj_dualL_mulLat
 -- name    : GlobalTheory.LevelHecke.DualConj.dualL_mulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:31:08.982494+00:00
 -- url     : https://prove2.me/theorems/c4994c07-509a-5aeb-9506-4a5fe1a33750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bb.Thm_GlobalTheory_QuotientMax_quot_far
 -- name    : GlobalTheory.QuotientMax.quot_far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:42.056425+00:00
 -- url     : https://prove2.me/theorems/ffbb899f-6231-5130-9d67-1ca7653842e9

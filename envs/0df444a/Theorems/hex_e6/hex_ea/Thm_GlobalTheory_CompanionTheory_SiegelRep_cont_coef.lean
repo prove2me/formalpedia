@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ea.Thm_GlobalTheory_CompanionTheory_SiegelRep_cont_coef
 -- name    : GlobalTheory.CompanionTheory.SiegelRep.cont_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:28:10.992364+00:00
 -- url     : https://prove2.me/theorems/e6eaec33-7e52-58ae-ae05-e5c6619c137d

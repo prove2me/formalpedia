@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9f.Thm_GlobalTheory_Mem_SymChar_Comb_weighted_sum_eq
 -- name    : GlobalTheory.Mem.SymChar.Comb.weighted_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:26.067538+00:00
 -- url     : https://prove2.me/theorems/dd9f55d3-74ef-5ae6-9afc-e2b1c2bbc9ee

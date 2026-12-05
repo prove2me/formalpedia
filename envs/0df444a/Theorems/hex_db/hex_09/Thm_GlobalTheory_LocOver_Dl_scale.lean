@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_09.Thm_GlobalTheory_LocOver_Dl_scale
 -- name    : GlobalTheory.LocOver.Dl_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:38:03.867099+00:00
 -- url     : https://prove2.me/theorems/db09f305-07ce-5d00-a6e9-059bc3584317

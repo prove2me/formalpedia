@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5b.Thm_UpperTheory_weilDeligne_triangular_initial_segment
 -- name    : UpperTheory.weilDeligne_triangular_initial_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:45:23.480552+00:00
 -- url     : https://prove2.me/theorems/725b8d49-398c-59f1-a217-0aa6685e047a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_99.Thm_Formalism_L2_Ker_latSum_eq
 -- name    : Formalism.L2.Ker.latSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:15.110982+00:00
 -- url     : https://prove2.me/theorems/2699f2fe-4574-55b3-8457-2766101fab83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_74.Thm_GlobalTheory_SectionBasis_basis_descends_record
 -- name    : GlobalTheory.SectionBasis.basis_descends_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:36.779083+00:00
 -- url     : https://prove2.me/theorems/05746321-5dbe-52d8-b325-1d1456c875a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a3.Thm_GlobalTheory_ArchLineSum_hasDerivAt_realAd_smul
 -- name    : GlobalTheory.ArchLineSum.hasDerivAt_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:49.515585+00:00
 -- url     : https://prove2.me/theorems/1ea33bf3-e1ba-5013-8011-244ad02683b0

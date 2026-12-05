@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6b.Thm_GlobalTheory_T_asymptotic_riemannRoch_ample_coherent
 -- name    : GlobalTheory.T.asymptotic_riemannRoch_ample_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:06.685393+00:00
 -- url     : https://prove2.me/theorems/b56b885e-4e45-5050-aee9-bdb956e51f68

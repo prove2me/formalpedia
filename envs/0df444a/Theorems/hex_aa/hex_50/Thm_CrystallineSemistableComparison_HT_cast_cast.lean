@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_50.Thm_CrystallineSemistableComparison_HT_cast_cast
 -- name    : CrystallineSemistableComparison.HT.cast_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:24.965257+00:00
 -- url     : https://prove2.me/theorems/aa501565-077b-560a-89f8-2cd6b43a0186

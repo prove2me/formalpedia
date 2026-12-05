@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_69.Thm_GlobalTheory_LatMulAd_mem_hatL_colLat_mul
 -- name    : GlobalTheory.LatMulAd.mem_hatL_colLat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:56:10.259733+00:00
 -- url     : https://prove2.me/theorems/5669332c-df5d-53c6-8676-64329c46d5f7

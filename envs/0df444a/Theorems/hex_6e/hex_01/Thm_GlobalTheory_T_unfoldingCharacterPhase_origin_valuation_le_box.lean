@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_01.Thm_GlobalTheory_T_unfoldingCharacterPhase_origin_valuation_le_box
 -- name    : GlobalTheory.T.unfoldingCharacterPhase_origin_valuation_le_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:24:57.865539+00:00
 -- url     : https://prove2.me/theorems/6e01d62a-ad4f-568c-a33a-b0f14ac15588

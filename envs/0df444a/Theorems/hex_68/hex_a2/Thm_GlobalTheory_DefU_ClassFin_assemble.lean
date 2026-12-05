@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a2.Thm_GlobalTheory_DefU_ClassFin_assemble
 -- name    : GlobalTheory.DefU.ClassFin.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:16.076186+00:00
 -- url     : https://prove2.me/theorems/68a22770-7085-56a2-8dbc-86351d8b4406

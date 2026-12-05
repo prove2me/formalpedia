@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_de.Thm_GlobalTheory_IotaLocA_q_le_NgX
 -- name    : GlobalTheory.IotaLocA.q_le_NgX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:55:58.806479+00:00
 -- url     : https://prove2.me/theorems/c7deff26-cbaa-50b5-804a-853f2503f839

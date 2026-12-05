@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5e.Thm_PositivityTheory_Pf1_SegRepC_SegTwo_isIrreducible_segTensor
 -- name    : PositivityTheory.Pf1.SegRepC.SegTwo.isIrreducible_segTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:10:22.03114+00:00
 -- url     : https://prove2.me/theorems/445e4552-1b0b-56b0-bf43-4807fb60ea8e

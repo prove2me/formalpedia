@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_02.Thm_GlobalTheory_T_intersectionNumber_nonneg_of_nef_ample_add_nef
 -- name    : GlobalTheory.T.intersectionNumber_nonneg_of_nef_ample_add_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:52.863481+00:00
 -- url     : https://prove2.me/theorems/9a020f1e-3f39-5256-a21f-999a8b905b1d

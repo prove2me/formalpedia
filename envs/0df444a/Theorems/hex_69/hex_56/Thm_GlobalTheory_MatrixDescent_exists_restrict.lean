@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_56.Thm_GlobalTheory_MatrixDescent_exists_restrict
 -- name    : GlobalTheory.MatrixDescent.exists_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:58.331739+00:00
 -- url     : https://prove2.me/theorems/695636b7-9602-5e96-ae88-a5c010e44587

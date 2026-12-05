@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_29.Thm_CompanionTheory_RgGu_NR_redCl_ofC
 -- name    : CompanionTheory.RgGu.NR.redCl_ofC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:07.954222+00:00
 -- url     : https://prove2.me/theorems/53297ab2-5a47-5d60-884b-75247d88a9a7

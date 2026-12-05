@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_28.Thm_GlobalTheory_HeckeModel_mem_of_isDC
 -- name    : GlobalTheory.HeckeModel.mem_of_isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:45.946806+00:00
 -- url     : https://prove2.me/theorems/d8286ba0-5f24-5255-8112-62ba19c58e2b

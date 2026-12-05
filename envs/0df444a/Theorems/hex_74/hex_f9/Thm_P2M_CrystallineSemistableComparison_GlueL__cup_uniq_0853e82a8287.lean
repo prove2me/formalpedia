@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f9.Thm_P2M_CrystallineSemistableComparison_GlueL__cup_uniq_0853e82a8287
 -- name    : P2M_CrystallineSemistableComparison_GlueL__cup_uniq_0853e82a8287
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:48.246482+00:00
 -- url     : https://prove2.me/theorems/74f9f86a-086d-5a84-b80c-a28c4c942f8d

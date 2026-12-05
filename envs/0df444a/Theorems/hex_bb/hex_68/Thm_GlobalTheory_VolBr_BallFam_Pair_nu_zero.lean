@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_68.Thm_GlobalTheory_VolBr_BallFam_Pair_nu_zero
 -- name    : GlobalTheory.VolBr.BallFam.Pair.nu_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:01:59.056316+00:00
 -- url     : https://prove2.me/theorems/bb68b09b-5ed6-5563-a62c-5adf2d5e69e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_87.Thm_GlobalTheory_LValNe_half_abs_neg_two_mul
 -- name    : GlobalTheory.LValNe.half_abs_neg_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:20.735956+00:00
 -- url     : https://prove2.me/theorems/c18712b5-e09f-59db-adb4-a91ca55edf47

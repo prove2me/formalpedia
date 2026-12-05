@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ff.Thm_GlobalTheory_ThetaGLSub_SumProper_exists_max
 -- name    : GlobalTheory.ThetaGLSub.SumProper.exists_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:42.984604+00:00
 -- url     : https://prove2.me/theorems/9bff9ab3-5fe5-5abf-8be1-7a94615681af

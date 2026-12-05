@@ -9538,13 +9538,13 @@
 {"parent": "MarketplaceScalability.comparison_chain", "child": "MarketplaceScalability_Params_pi", "via": ["statement"]}
 {"parent": "MarketplaceScalability.comparison_chain", "child": "MarketplaceScalability_Params_piM", "via": ["statement"]}
 {"parent": "MarketplaceScalability.comparison_chain", "child": "MarketplaceScalability_Params_piO", "via": ["statement"]}
-{"parent": "MarketplaceScalability.cutoff_price", "child": "MarketplaceScalability_Model", "via": ["statement"]}
+{"parent": "MarketplaceScalability.cutoff_price", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.foc_output", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.hasDerivAt_pi", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.hasDerivAt_pi", "child": "MarketplaceScalability_Params_pi", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.hasDerivAt_q", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
-{"parent": "MarketplaceScalability.hasDerivAt_ratio", "child": "MarketplaceScalability_Model", "via": ["statement"]}
-{"parent": "MarketplaceScalability.hasDerivAt_ratio", "child": "MarketplaceScalability_Params_pi", "via": ["statement"]}
+{"parent": "MarketplaceScalability.hasDerivAt_ratio", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.hasDerivAt_ratio", "child": "MarketplaceScalability_Params_pi", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.margins_rewritten", "child": "MarketplaceScalability_Model", "via": ["statement"]}
 {"parent": "MarketplaceScalability.margins_rewritten", "child": "MarketplaceScalability_Params_IN", "via": ["statement"]}
 {"parent": "MarketplaceScalability.margins_rewritten", "child": "MarketplaceScalability_Params_IS", "via": ["statement"]}
@@ -9553,19 +9553,19 @@
 {"parent": "MarketplaceScalability.output_and_platform_profit", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.output_and_platform_profit", "child": "MarketplaceScalability_Params_piM", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.output_and_platform_profit", "child": "MarketplaceScalability_Params_piO", "via": ["solution", "statement"]}
-{"parent": "MarketplaceScalability.piS_eq", "child": "MarketplaceScalability_Model", "via": ["statement"]}
-{"parent": "MarketplaceScalability.piS_eq", "child": "MarketplaceScalability_Params_piS", "via": ["statement"]}
-{"parent": "MarketplaceScalability.price_comparison", "child": "MarketplaceScalability_Model", "via": ["statement"]}
-{"parent": "MarketplaceScalability.price_comparison", "child": "MarketplaceScalability_Params_pi", "via": ["statement"]}
+{"parent": "MarketplaceScalability.piS_eq", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.piS_eq", "child": "MarketplaceScalability_Params_piS", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.price_comparison", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.price_comparison", "child": "MarketplaceScalability_Params_pi", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.profit_jump", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.profit_jump", "child": "MarketplaceScalability_Params_piN", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.profit_jump", "child": "MarketplaceScalability_Params_qm", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Model", "via": ["statement"]}
 {"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Params_IN", "via": ["statement"]}
 {"parent": "MarketplaceScalability.proposition_1", "child": "MarketplaceScalability_Params_IS", "via": ["statement"]}
-{"parent": "MarketplaceScalability.quasiconcave_pi", "child": "MarketplaceScalability_Model", "via": ["statement"]}
-{"parent": "MarketplaceScalability.quasiconcave_pi", "child": "MarketplaceScalability_Params_pi", "via": ["statement"]}
-{"parent": "MarketplaceScalability.seller_service_choice", "child": "MarketplaceScalability_Model", "via": ["statement"]}
+{"parent": "MarketplaceScalability.quasiconcave_pi", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.quasiconcave_pi", "child": "MarketplaceScalability_Params_pi", "via": ["solution", "statement"]}
+{"parent": "MarketplaceScalability.seller_service_choice", "child": "MarketplaceScalability_Model", "via": ["solution", "statement"]}
 {"parent": "MarketplaceScalability_Model", "child": "MarketplaceScalability_Params_J", "via": ["statement"]}
 {"parent": "MarketplaceScalability_Model", "child": "MarketplaceScalability_Params_sellerPayoff", "via": ["statement"]}
 {"parent": "MarketplaceScalability_Params_IN", "child": "MarketplaceScalability_Params_piN", "via": ["statement"]}

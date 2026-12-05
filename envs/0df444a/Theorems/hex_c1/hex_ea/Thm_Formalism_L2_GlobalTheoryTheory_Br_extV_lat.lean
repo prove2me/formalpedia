@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ea.Thm_Formalism_L2_GlobalTheoryTheory_Br_extV_lat
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.extV_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:18:33.683704+00:00
 -- url     : https://prove2.me/theorems/c1ead491-617a-5902-ba18-bf6783562899

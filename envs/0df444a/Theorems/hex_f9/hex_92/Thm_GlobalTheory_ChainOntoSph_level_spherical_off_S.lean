@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_92.Thm_GlobalTheory_ChainOntoSph_level_spherical_off_S
 -- name    : GlobalTheory.ChainOntoSph.level_spherical_off_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:33:29.059786+00:00
 -- url     : https://prove2.me/theorems/f99248a5-62ea-5f3b-b746-53b3640ad297

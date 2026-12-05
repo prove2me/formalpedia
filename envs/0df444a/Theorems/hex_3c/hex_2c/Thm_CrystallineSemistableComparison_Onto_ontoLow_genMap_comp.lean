@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2c.Thm_CrystallineSemistableComparison_Onto_ontoLow_genMap_comp
 -- name    : CrystallineSemistableComparison.Onto.ontoLow_genMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:12.849012+00:00
 -- url     : https://prove2.me/theorems/3c2caadb-542b-5c89-a44f-4b3712bcfdb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b7.Thm_GlobalTheory_RootsSplitTest_geoExhaust_of_field
 -- name    : GlobalTheory.RootsSplitTest.geoExhaust_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:47.762549+00:00
 -- url     : https://prove2.me/theorems/51b71e63-69b6-564f-8ef7-20578fb92fc3

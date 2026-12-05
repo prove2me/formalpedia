@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b1.Thm_GlobalTheory_BSP_DiscRem_norm_toDisc_l_le
 -- name    : GlobalTheory.BSP.DiscRem.norm_toDisc_l_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:56.557478+00:00
 -- url     : https://prove2.me/theorems/30b1b052-740b-5302-a15b-5f3d932c30d4

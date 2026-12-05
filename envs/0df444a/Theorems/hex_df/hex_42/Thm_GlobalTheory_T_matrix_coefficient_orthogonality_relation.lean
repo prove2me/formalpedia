@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_42.Thm_GlobalTheory_T_matrix_coefficient_orthogonality_relation
 -- name    : GlobalTheory.T.matrix_coefficient_orthogonality_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:28:19.529427+00:00
 -- url     : https://prove2.me/theorems/df42b0eb-9ff8-5799-a5cf-b61a2b2bfb18

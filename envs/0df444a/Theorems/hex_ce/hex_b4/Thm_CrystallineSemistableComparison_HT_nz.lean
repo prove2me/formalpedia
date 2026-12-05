@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b4.Thm_CrystallineSemistableComparison_HT_nz
 -- name    : CrystallineSemistableComparison.HT.nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:08.883165+00:00
 -- url     : https://prove2.me/theorems/ceb48452-5301-5ffa-93f6-7675b6c8775a

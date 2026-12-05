@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_61.Thm_GlobalTheory_HookDiagram_hookOf_pos_log
 -- name    : GlobalTheory.HookDiagram.hookOf_pos_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:52:47.281418+00:00
 -- url     : https://prove2.me/theorems/e161744c-5430-5d08-8445-8cd8ffdda5c2

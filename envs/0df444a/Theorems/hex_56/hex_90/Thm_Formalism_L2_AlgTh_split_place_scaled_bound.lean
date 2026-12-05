@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_90.Thm_Formalism_L2_AlgTh_split_place_scaled_bound
 -- name    : Formalism.L2.AlgTh.split_place_scaled_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:21:16.46188+00:00
 -- url     : https://prove2.me/theorems/5690decd-e8d5-50e6-a647-7196d27e6bb1

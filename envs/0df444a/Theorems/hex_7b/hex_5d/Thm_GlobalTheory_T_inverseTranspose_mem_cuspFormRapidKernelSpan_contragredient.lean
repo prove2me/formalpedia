@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5d.Thm_GlobalTheory_T_inverseTranspose_mem_cuspFormRapidKernelSpan_contragredient
 -- name    : GlobalTheory.T.inverseTranspose_mem_cuspFormRapidKernelSpan_contragredient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:07:24.478494+00:00
 -- url     : https://prove2.me/theorems/7b5d5f40-ea8c-5ee9-9862-cd5e7b8f1baa

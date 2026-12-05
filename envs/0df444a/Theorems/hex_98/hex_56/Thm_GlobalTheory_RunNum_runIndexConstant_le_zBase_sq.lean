@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_56.Thm_GlobalTheory_RunNum_runIndexConstant_le_zBase_sq
 -- name    : GlobalTheory.RunNum.runIndexConstant_le_zBase_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:34.011384+00:00
 -- url     : https://prove2.me/theorems/9856e87a-3e5c-525a-a9d8-47d01b9cd8ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ce.Thm_GlobalTheory_LevelProduct_mem_of_cmp_mem
 -- name    : GlobalTheory.LevelProduct.mem_of_cmp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T17:05:08.896255+00:00
 -- url     : https://prove2.me/theorems/fcce1238-3b5f-50e7-a29e-9d2ce3955c81

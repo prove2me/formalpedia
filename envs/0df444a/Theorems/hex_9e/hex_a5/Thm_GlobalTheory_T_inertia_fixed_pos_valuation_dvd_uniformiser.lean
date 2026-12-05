@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a5.Thm_GlobalTheory_T_inertia_fixed_pos_valuation_dvd_uniformiser
 -- name    : GlobalTheory.T.inertia_fixed_pos_valuation_dvd_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:01:23.282555+00:00
 -- url     : https://prove2.me/theorems/9ea50b80-f30b-5af7-806f-7146a71e33d3

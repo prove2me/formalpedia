@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2b.Thm_GlobalTheory_RealAverage_continuous_normInf_atTau
 -- name    : GlobalTheory.RealAverage.continuous_normInf_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:27.22848+00:00
 -- url     : https://prove2.me/theorems/a52bcc9d-0fbb-5532-91b2-e8452c96c9da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b5.Thm_FunctorialResolution_EmbeddedResolution_ChartPushforward_inr_totalSpaceIso_hom
 -- name    : FunctorialResolution.EmbeddedResolution.ChartPushforward.inr_totalSpaceIso_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:21:35.644112+00:00
 -- url     : https://prove2.me/theorems/85b5cdd4-27e5-531f-bc88-bd3adec47e2d

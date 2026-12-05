@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4f.Thm_GlobalTheory_DiscSMO_IsTensorOf_res_lie
 -- name    : GlobalTheory.DiscSMO.IsTensorOf.res_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:34:46.108633+00:00
 -- url     : https://prove2.me/theorems/d54fdb84-56fb-5d64-9c6e-10780ac22c90

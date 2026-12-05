@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_91.Thm_BlockchainMarketPower_util_nb
 -- name    : BlockchainMarketPower.util_nb
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:27:12.889993+00:00
 -- url     : https://prove2.me/theorems/8e91ef5c-ff5d-4790-ac52-dafc7700a4cd

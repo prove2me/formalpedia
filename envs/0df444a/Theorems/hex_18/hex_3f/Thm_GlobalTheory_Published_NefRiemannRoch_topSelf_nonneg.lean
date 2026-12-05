@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3f.Thm_GlobalTheory_Published_NefRiemannRoch_topSelf_nonneg
 -- name    : GlobalTheory.Published.NefRiemannRoch.topSelf_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:14:55.715301+00:00
 -- url     : https://prove2.me/theorems/183f9fc2-acd0-53e5-a637-951994fc8872

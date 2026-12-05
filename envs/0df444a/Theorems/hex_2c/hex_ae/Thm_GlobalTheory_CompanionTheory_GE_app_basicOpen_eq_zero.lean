@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ae.Thm_GlobalTheory_CompanionTheory_GE_app_basicOpen_eq_zero
 -- name    : GlobalTheory.CompanionTheory.GE.app_basicOpen_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:55.007838+00:00
 -- url     : https://prove2.me/theorems/2cae3ad0-9ab6-586d-a529-d0b87fe7ca24

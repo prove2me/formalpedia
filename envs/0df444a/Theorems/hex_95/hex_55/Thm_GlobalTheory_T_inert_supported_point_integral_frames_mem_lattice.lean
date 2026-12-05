@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_55.Thm_GlobalTheory_T_inert_supported_point_integral_frames_mem_lattice
 -- name    : GlobalTheory.T.inert_supported_point_integral_frames_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:31:15.636374+00:00
 -- url     : https://prove2.me/theorems/9555ab8a-f86d-515e-a7e1-8ba5806f7551

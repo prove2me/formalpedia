@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_66.Thm_GlobalTheory_ExportPin_Model_exists_reads
 -- name    : GlobalTheory.ExportPin.Model.exists_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:38.627498+00:00
 -- url     : https://prove2.me/theorems/f866c743-fc12-5e85-9de0-21a9eedf0380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_89.Thm_GlobalTheory_LamLoc_LieIntBC_dual_alg
 -- name    : GlobalTheory.LamLoc.LieIntBC.dual_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:18:34.407494+00:00
 -- url     : https://prove2.me/theorems/9789eb89-8363-53e1-bab3-fc623c3d2e63

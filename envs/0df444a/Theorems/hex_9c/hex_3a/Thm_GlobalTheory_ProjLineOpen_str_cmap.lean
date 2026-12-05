@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3a.Thm_GlobalTheory_ProjLineOpen_str_cmap
 -- name    : GlobalTheory.ProjLineOpen.str_cmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:54.632164+00:00
 -- url     : https://prove2.me/theorems/9c3aefe6-2582-5884-8e21-d49416688768

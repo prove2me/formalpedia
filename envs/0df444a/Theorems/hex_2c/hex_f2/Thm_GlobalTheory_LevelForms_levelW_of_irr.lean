@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f2.Thm_GlobalTheory_LevelForms_levelW_of_irr
 -- name    : GlobalTheory.LevelForms.levelW_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T16:48:05.001221+00:00
 -- url     : https://prove2.me/theorems/2cf28f69-186f-5fdd-9d81-c780f78a392b

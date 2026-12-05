@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cd.Thm_GlobalTheory_LatticeLocal_wAt_mem_latO
 -- name    : GlobalTheory.LatticeLocal.wAt_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T10:57:03.052185+00:00
 -- url     : https://prove2.me/theorems/28cd4e28-3d77-560a-b84e-018bd18be119

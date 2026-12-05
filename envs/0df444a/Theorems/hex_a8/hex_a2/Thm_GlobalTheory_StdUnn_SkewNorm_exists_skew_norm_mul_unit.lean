@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a2.Thm_GlobalTheory_StdUnn_SkewNorm_exists_skew_norm_mul_unit
 -- name    : GlobalTheory.StdUnn.SkewNorm.exists_skew_norm_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:09:44.453228+00:00
 -- url     : https://prove2.me/theorems/a8a2011d-a5b7-59b6-96ba-a6736e4d2a4d

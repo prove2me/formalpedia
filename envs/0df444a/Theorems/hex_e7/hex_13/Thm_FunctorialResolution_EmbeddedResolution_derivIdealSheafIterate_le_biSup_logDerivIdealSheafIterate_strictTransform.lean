@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_13.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheafIterate_le_biSup_logDerivIdealSheafIterate_strictTransform
 -- name    : FunctorialResolution.EmbeddedResolution.derivIdealSheafIterate_le_biSup_logDerivIdealSheafIterate_strictTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:12:57.93025+00:00
 -- url     : https://prove2.me/theorems/e713b4d8-c307-5b87-9cd9-0e0132cf45f1

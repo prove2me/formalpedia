@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2d.Thm_GlobalTheory_Member_dict_real_equivariant_onto
 -- name    : GlobalTheory.Member.dict_real_equivariant_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:40:27.925014+00:00
 -- url     : https://prove2.me/theorems/bd2d21a3-cba9-5b49-ba4f-00eb9bf150fb

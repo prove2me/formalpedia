@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3d.Thm_GlobalTheory_PairLift_FromSigned_gap_bound
 -- name    : GlobalTheory.PairLift.FromSigned.gap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:14.00003+00:00
 -- url     : https://prove2.me/theorems/8b3d02c0-8417-5637-a5eb-e53560c79466

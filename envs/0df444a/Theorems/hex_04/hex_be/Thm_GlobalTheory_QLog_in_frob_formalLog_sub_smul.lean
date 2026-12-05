@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_be.Thm_GlobalTheory_QLog_in_frob_formalLog_sub_smul
 -- name    : GlobalTheory.QLog.in_frob_formalLog_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:15.667065+00:00
 -- url     : https://prove2.me/theorems/04bed64c-22bf-5ffd-867d-5956ec03b327

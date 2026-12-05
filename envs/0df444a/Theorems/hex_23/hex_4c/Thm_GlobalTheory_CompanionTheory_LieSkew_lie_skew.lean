@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_4c.Thm_GlobalTheory_CompanionTheory_LieSkew_lie_skew
 -- name    : GlobalTheory.CompanionTheory.LieSkew.lie_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:54:47.308514+00:00
 -- url     : https://prove2.me/theorems/234c3f72-0388-5a0d-9b1c-81243b93d1f2

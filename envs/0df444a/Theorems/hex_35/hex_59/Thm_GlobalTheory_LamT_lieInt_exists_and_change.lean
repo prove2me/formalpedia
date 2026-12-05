@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_59.Thm_GlobalTheory_LamT_lieInt_exists_and_change
 -- name    : GlobalTheory.LamT.lieInt_exists_and_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:22.497596+00:00
 -- url     : https://prove2.me/theorems/35596f80-4352-5bd9-bff8-6abbb68c8cd0

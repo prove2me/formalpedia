@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f8.Thm_GlobalTheory_DownLift_GenSplit_levG_levChi_of_red
 -- name    : GlobalTheory.DownLift.GenSplit.levG_levChi_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:07.99627+00:00
 -- url     : https://prove2.me/theorems/41f8c60a-0a71-5b90-8f69-9c7f2902092d

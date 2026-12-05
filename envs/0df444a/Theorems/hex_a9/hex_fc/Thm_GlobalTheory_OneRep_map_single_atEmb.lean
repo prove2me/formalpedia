@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fc.Thm_GlobalTheory_OneRep_map_single_atEmb
 -- name    : GlobalTheory.OneRep.map_single_atEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:27:54.340184+00:00
 -- url     : https://prove2.me/theorems/a9fce664-e4f6-5b18-a66c-824aafc2832d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_07.Thm_GlobalTheory_RowIndex_exists_frame_of_dual
 -- name    : GlobalTheory.RowIndex.exists_frame_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:17.915422+00:00
 -- url     : https://prove2.me/theorems/8d078f5c-21c7-5a09-bbd1-3566d51193a7

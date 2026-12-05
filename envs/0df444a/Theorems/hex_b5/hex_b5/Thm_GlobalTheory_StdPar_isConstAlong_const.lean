@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b5.Thm_GlobalTheory_StdPar_isConstAlong_const
 -- name    : GlobalTheory.StdPar.isConstAlong_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:32.717552+00:00
 -- url     : https://prove2.me/theorems/b5b5df54-c785-536d-bfb8-f9377653dcd7

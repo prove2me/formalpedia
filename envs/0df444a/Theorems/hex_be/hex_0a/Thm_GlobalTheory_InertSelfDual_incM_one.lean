@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0a.Thm_GlobalTheory_InertSelfDual_incM_one
 -- name    : GlobalTheory.InertSelfDual.incM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:44.712921+00:00
 -- url     : https://prove2.me/theorems/be0a782b-967d-59d2-8b8f-2b5dad18505e

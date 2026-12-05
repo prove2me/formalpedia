@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_24.Thm_GlobalTheory_NormalCore_UnipMove_exists_unip_move
 -- name    : GlobalTheory.NormalCore.UnipMove.exists_unip_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:57:18.059486+00:00
 -- url     : https://prove2.me/theorems/49248c78-c525-5f58-a2c1-e087321cff13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_95.Thm_GlobalTheory_LamF_deg_eigLat_eq_of_iso
 -- name    : GlobalTheory.LamF.deg_eigLat_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:12.926589+00:00
 -- url     : https://prove2.me/theorems/25958ce9-a531-57d5-a813-55854bdf8c34

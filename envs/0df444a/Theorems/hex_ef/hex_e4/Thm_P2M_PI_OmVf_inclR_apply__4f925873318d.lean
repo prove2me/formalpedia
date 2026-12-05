@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e4.Thm_P2M_PI_OmVf_inclR_apply__4f925873318d
 -- name    : P2M_PI_OmVf_inclR_apply__4f925873318d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:09.659491+00:00
 -- url     : https://prove2.me/theorems/efe45305-6b87-5cc3-8544-7bed36564284

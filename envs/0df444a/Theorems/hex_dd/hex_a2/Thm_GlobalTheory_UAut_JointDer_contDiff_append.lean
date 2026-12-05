@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a2.Thm_GlobalTheory_UAut_JointDer_contDiff_append
 -- name    : GlobalTheory.UAut.JointDer.contDiff_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:23.696997+00:00
 -- url     : https://prove2.me/theorems/dda2e0fa-174b-5771-aa0c-97022b4f570a

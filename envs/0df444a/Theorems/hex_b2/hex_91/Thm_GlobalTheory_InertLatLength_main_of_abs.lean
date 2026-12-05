@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_91.Thm_GlobalTheory_InertLatLength_main_of_abs
 -- name    : GlobalTheory.InertLatLength.main_of_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:01:49.904962+00:00
 -- url     : https://prove2.me/theorems/b291fd45-138a-590f-a06c-aed8239af42e

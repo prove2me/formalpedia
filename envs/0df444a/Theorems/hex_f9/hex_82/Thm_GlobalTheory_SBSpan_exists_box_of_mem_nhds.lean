@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_82.Thm_GlobalTheory_SBSpan_exists_box_of_mem_nhds
 -- name    : GlobalTheory.SBSpan.exists_box_of_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:51.005878+00:00
 -- url     : https://prove2.me/theorems/f9821a0b-9980-5471-b864-f60491222a1f

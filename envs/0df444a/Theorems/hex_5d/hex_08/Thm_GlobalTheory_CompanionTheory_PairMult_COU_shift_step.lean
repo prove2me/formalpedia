@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_08.Thm_GlobalTheory_CompanionTheory_PairMult_COU_shift_step
 -- name    : GlobalTheory.CompanionTheory.PairMult.COU.shift_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:00:18.065123+00:00
 -- url     : https://prove2.me/theorems/5d08ace8-839e-5ad8-b95b-3b468abde7e0

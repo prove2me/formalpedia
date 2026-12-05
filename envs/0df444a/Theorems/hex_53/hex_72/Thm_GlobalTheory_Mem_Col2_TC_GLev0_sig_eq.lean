@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_72.Thm_GlobalTheory_Mem_Col2_TC_GLev0_sig_eq
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.sig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:41.989602+00:00
 -- url     : https://prove2.me/theorems/537248b5-b6ac-59cf-b0f2-66c716703b37

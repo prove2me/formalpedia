@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_59.Thm_GlobalTheory_EntryTest_exists_right_inv
 -- name    : GlobalTheory.EntryTest.exists_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:32.670386+00:00
 -- url     : https://prove2.me/theorems/e659b74c-79d8-5ef2-80ba-8b48d135642a

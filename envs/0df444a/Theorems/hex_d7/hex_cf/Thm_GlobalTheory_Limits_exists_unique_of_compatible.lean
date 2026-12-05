@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cf.Thm_GlobalTheory_Limits_exists_unique_of_compatible
 -- name    : GlobalTheory.Limits.exists_unique_of_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:02.76926+00:00
 -- url     : https://prove2.me/theorems/d7cf6e4c-ee66-5649-ae23-d8ecc079e74e

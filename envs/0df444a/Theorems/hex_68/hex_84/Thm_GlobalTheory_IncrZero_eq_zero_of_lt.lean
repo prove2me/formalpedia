@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_84.Thm_GlobalTheory_IncrZero_eq_zero_of_lt
 -- name    : GlobalTheory.IncrZero.eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:23:00.604649+00:00
 -- url     : https://prove2.me/theorems/68842c27-78fc-5398-974e-e9a61b8070eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_83.Thm_PositivityTheory_ThKR_commute_of_good_position
 -- name    : PositivityTheory.ThKR.commute_of_good_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:17:11.238332+00:00
 -- url     : https://prove2.me/theorems/28831fc3-1812-5e7d-b62a-628b55ee0fc7

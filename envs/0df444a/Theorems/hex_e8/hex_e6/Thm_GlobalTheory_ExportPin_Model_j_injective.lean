@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e6.Thm_GlobalTheory_ExportPin_Model_j_injective
 -- name    : GlobalTheory.ExportPin.Model.j_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:50:26.692926+00:00
 -- url     : https://prove2.me/theorems/e8e69788-88b1-5ebf-8e1a-e2c52423c8f7

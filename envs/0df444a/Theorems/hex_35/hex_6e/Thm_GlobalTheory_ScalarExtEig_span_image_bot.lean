@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6e.Thm_GlobalTheory_ScalarExtEig_span_image_bot
 -- name    : GlobalTheory.ScalarExtEig.span_image_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:32.379601+00:00
 -- url     : https://prove2.me/theorems/356eb31e-7f19-5fc9-b606-6271d433eecb

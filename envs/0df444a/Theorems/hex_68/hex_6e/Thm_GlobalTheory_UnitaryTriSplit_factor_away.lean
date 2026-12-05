@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6e.Thm_GlobalTheory_UnitaryTriSplit_factor_away
 -- name    : GlobalTheory.UnitaryTriSplit.factor_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:29:52.101708+00:00
 -- url     : https://prove2.me/theorems/686e48db-3093-55cd-b98b-38bd0d9615ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_13.Thm_UpperTheory_V_Z_Sym_Sig_Lev_dg_mem
 -- name    : UpperTheory.V.Z.Sym.Sig.Lev.dg_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:59:30.461838+00:00
 -- url     : https://prove2.me/theorems/0f134c65-bcb4-5bdb-839e-cfefe8939078

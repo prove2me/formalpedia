@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_56.Thm_CompanionTheory_Rg_Fl_B_locPI
 -- name    : CompanionTheory.Rg.Fl.B.locPI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:26:35.595627+00:00
 -- url     : https://prove2.me/theorems/fa567f82-be4c-5a70-9d09-b0373bce692b

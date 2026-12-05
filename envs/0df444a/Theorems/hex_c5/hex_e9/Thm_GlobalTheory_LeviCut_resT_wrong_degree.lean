@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e9.Thm_GlobalTheory_LeviCut_resT_wrong_degree
 -- name    : GlobalTheory.LeviCut.resT_wrong_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:46.992485+00:00
 -- url     : https://prove2.me/theorems/c5e9e1e1-f479-5ac6-9056-b5f8031366f8

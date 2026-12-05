@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_56.Thm_GlobalTheory_LatVacArith_symp_neg_left
 -- name    : GlobalTheory.LatVacArith.symp_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:17:07.538975+00:00
 -- url     : https://prove2.me/theorems/b056f34b-60c1-5d63-a429-58c3e23e50f2

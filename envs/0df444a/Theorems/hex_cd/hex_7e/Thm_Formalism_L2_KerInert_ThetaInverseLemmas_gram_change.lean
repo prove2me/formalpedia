@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7e.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_gram_change
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.gram_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:22.111827+00:00
 -- url     : https://prove2.me/theorems/cd7e463f-46b8-5f72-a9c2-2fae3c2b7506

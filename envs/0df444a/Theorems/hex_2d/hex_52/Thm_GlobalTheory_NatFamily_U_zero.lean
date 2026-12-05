@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_52.Thm_GlobalTheory_NatFamily_U_zero
 -- name    : GlobalTheory.NatFamily.U_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:46:13.210992+00:00
 -- url     : https://prove2.me/theorems/2d52e9e2-6125-59dc-ba94-f57c565a6804

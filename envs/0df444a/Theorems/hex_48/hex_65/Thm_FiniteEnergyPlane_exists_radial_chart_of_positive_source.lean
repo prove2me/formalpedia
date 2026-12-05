@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_65.Thm_FiniteEnergyPlane_exists_radial_chart_of_positive_source
 -- name    : FiniteEnergyPlane.exists_radial_chart_of_positive_source
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T21:31:50.23394+00:00
 -- url     : https://prove2.me/theorems/486524dc-1ce0-5435-838f-cd82f01f9ec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6d.Thm_TwoSidedMatching_Statics_lemma_S_5
 -- name    : TwoSidedMatching.Statics.lemma_S_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T09:27:45.720887+00:00
 -- url     : https://prove2.me/theorems/ef6d8a77-cccd-4f2d-8c50-29bab5c1da48

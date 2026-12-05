@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b5.Thm_GlobalTheory_BSP_DiscRem_coeff_mul_disc
 -- name    : GlobalTheory.BSP.DiscRem.coeff_mul_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:14.849032+00:00
 -- url     : https://prove2.me/theorems/25b54226-b86c-5b63-a92f-218064ca7ebd

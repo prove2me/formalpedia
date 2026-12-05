@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6e.Thm_GlobalTheory_T_subgroup_one_parameter_closed_eq_top
 -- name    : GlobalTheory.T.subgroup_one_parameter_closed_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:19:36.089206+00:00
 -- url     : https://prove2.me/theorems/b16e2ae1-5ec6-587c-801d-23437f2367ab

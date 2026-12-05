@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c8.Thm_GlobalTheory_StdUnn_Conj_mem_KAd_iff_of_conj
 -- name    : GlobalTheory.StdUnn.Conj.mem_KAd_iff_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:52.362247+00:00
 -- url     : https://prove2.me/theorems/cac8ccd3-e41b-5f16-8c36-32077f6c375a

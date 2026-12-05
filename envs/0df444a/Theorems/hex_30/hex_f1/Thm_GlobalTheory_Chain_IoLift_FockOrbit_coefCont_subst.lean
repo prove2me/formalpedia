@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f1.Thm_GlobalTheory_Chain_IoLift_FockOrbit_coefCont_subst
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.coefCont_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:11.149515+00:00
 -- url     : https://prove2.me/theorems/30f15d25-9e0a-51d3-82fe-32cfa7e1afab

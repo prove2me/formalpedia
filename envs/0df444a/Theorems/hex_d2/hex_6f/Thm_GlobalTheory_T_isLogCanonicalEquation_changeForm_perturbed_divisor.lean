@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6f.Thm_GlobalTheory_T_isLogCanonicalEquation_changeForm_perturbed_divisor
 -- name    : GlobalTheory.T.isLogCanonicalEquation_changeForm_perturbed_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:26:34.050308+00:00
 -- url     : https://prove2.me/theorems/d26fc55a-af9f-5341-8baf-6d90ba796b92

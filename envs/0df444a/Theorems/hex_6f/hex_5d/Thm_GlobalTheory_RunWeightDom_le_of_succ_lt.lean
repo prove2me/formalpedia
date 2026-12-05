@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5d.Thm_GlobalTheory_RunWeightDom_le_of_succ_lt
 -- name    : GlobalTheory.RunWeightDom.le_of_succ_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:46:03.565273+00:00
 -- url     : https://prove2.me/theorems/6f5d432e-bb53-55ef-9e22-890b5c751ed8

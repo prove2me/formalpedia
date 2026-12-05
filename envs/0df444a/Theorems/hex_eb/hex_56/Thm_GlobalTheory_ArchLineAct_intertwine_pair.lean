@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_56.Thm_GlobalTheory_ArchLineAct_intertwine_pair
 -- name    : GlobalTheory.ArchLineAct.intertwine_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:06:33.647649+00:00
 -- url     : https://prove2.me/theorems/eb5669ac-9daf-54f5-9d77-915c659f67f1

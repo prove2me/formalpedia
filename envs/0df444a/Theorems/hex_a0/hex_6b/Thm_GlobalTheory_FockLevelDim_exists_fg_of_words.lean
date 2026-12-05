@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6b.Thm_GlobalTheory_FockLevelDim_exists_fg_of_words
 -- name    : GlobalTheory.FockLevelDim.exists_fg_of_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:15.638161+00:00
 -- url     : https://prove2.me/theorems/a06b5f2f-9c16-55ed-9133-cd30e0256255

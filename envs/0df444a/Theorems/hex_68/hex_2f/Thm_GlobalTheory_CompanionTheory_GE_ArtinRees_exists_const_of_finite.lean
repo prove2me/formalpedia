@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2f.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_exists_const_of_finite
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.exists_const_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:24.695755+00:00
 -- url     : https://prove2.me/theorems/682f4ba8-1c47-5f3b-8cd4-9aebbe30c196

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_bf.Thm_GlobalTheory_SeamTransport_pt_matE
 -- name    : GlobalTheory.SeamTransport.pt_matE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:11.683663+00:00
 -- url     : https://prove2.me/theorems/88bf0839-6f7e-5047-a9bc-2a66594299fa

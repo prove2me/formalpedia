@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2d.Thm_CrystallineSemistableComparison_HT_Rees_cmp_putr_ne
 -- name    : CrystallineSemistableComparison.HT.Rees.cmp_putr_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:25.447541+00:00
 -- url     : https://prove2.me/theorems/c62da7ff-cef2-5cd7-b731-f0b48a11e552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c0.Thm_GlobalTheory_HTLat_bijective_pairT_of_lev
 -- name    : GlobalTheory.HTLat.bijective_pairT_of_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:36:52.506728+00:00
 -- url     : https://prove2.me/theorems/a4c070ac-469e-5c6a-8e20-cf6f5826421b

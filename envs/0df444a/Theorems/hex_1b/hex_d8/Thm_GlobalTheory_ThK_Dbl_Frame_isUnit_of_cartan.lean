@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d8.Thm_GlobalTheory_ThK_Dbl_Frame_isUnit_of_cartan
 -- name    : GlobalTheory.ThK.Dbl.Frame.isUnit_of_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:22.089346+00:00
 -- url     : https://prove2.me/theorems/1bd88bbe-d7ad-5ed2-bc51-37f61b477baf

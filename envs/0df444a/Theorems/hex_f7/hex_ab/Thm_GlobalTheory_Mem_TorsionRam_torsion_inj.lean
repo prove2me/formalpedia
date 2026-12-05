@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ab.Thm_GlobalTheory_Mem_TorsionRam_torsion_inj
 -- name    : GlobalTheory.Mem.TorsionRam.torsion_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:18.594196+00:00
 -- url     : https://prove2.me/theorems/f7ab7ee7-845e-50a4-b052-d97a309047d5

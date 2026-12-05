@@ -40892,7 +40892,7 @@
 {"parent": "PolarizedLearning.expectedPosterior_informative", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.expectedPosterior_props", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.limit_bias", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
-{"parent": "PolarizedLearning.mlProjection_eq", "child": "PolarizedLearning_Model", "via": ["statement"]}
+{"parent": "PolarizedLearning.mlProjection_eq", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.piMinus_lt_one", "child": "PolarizedLearning_Model", "via": ["solution", "statement"]}
 {"parent": "PolarizedLearning.theorem_2", "child": "PolarizedLearning_Model", "via": ["statement"]}
 {"parent": "PolicyGradTheory.ChainLB.chain_suboptimality", "child": "FoundationsML_ReinforcementLearning_IsOptimalPolicy", "via": ["solution", "statement"]}
@@ -69969,9 +69969,9 @@
 {"parent": "PricingInvCensored.eq_EC16", "child": "PricingInvCensored_Controller", "via": ["solution", "statement"]}
 {"parent": "PricingInvCensored.eq_EC16", "child": "PricingInvCensored_Model", "via": ["solution", "statement"]}
 {"parent": "PricingInvCensored.eq_EC17_first_term", "child": "PricingInvCensored_Model", "via": ["solution", "statement"]}
-{"parent": "PricingInvCensored.proposition_1_item_1", "child": "PricingInvCensored_Model", "via": ["statement"]}
-{"parent": "PricingInvCensored.proposition_1_item_2", "child": "PricingInvCensored_Model", "via": ["statement"]}
-{"parent": "PricingInvCensored.proposition_1_item_3", "child": "PricingInvCensored_Model", "via": ["statement"]}
+{"parent": "PricingInvCensored.proposition_1_item_1", "child": "PricingInvCensored_Model", "via": ["solution", "statement"]}
+{"parent": "PricingInvCensored.proposition_1_item_2", "child": "PricingInvCensored_Model", "via": ["solution", "statement"]}
+{"parent": "PricingInvCensored.proposition_1_item_3", "child": "PricingInvCensored_Model", "via": ["solution", "statement"]}
 {"parent": "PricingInvCensored.theorem_1", "child": "PricingInvCensored_Controller", "via": ["statement"]}
 {"parent": "PricingInvCensored.theorem_1", "child": "PricingInvCensored_Model", "via": ["statement"]}
 {"parent": "PricingInvCensored.theorem_1", "child": "PricingInvCensored_Run", "via": ["statement"]}

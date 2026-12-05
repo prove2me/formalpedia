@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b4.Thm_GlobalTheory_IotaReal_iotaX_real_finite
 -- name    : GlobalTheory.IotaReal.iotaX_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:34:11.659645+00:00
 -- url     : https://prove2.me/theorems/dab4c382-0ac5-5877-a887-393fad1f9210

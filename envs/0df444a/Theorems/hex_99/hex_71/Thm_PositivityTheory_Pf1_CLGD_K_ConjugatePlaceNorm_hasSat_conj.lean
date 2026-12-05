@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_71.Thm_PositivityTheory_Pf1_CLGD_K_ConjugatePlaceNorm_hasSat_conj
 -- name    : PositivityTheory.Pf1.CLGD.K.ConjugatePlaceNorm.hasSat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:02:55.395252+00:00
 -- url     : https://prove2.me/theorems/9971767c-0fe8-515e-a137-9d0b587ad4e7

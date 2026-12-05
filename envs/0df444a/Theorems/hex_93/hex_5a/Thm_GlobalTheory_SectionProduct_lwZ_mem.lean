@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5a.Thm_GlobalTheory_SectionProduct_lwZ_mem
 -- name    : GlobalTheory.SectionProduct.lwZ_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:22.347967+00:00
 -- url     : https://prove2.me/theorems/935aa34c-5676-5642-899b-b12298a90710

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a0.Thm_GlobalTheory_CompanionTheory_GE_ChowOpen_exists_chow_open_projective
 -- name    : GlobalTheory.CompanionTheory.GE.ChowOpen.exists_chow_open_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:40:20.256641+00:00
 -- url     : https://prove2.me/theorems/04a049b5-34a6-5077-a457-b4946a92c35b

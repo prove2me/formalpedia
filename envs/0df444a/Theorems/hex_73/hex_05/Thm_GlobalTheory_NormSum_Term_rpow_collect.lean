@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_05.Thm_GlobalTheory_NormSum_Term_rpow_collect
 -- name    : GlobalTheory.NormSum.Term.rpow_collect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:23.661675+00:00
 -- url     : https://prove2.me/theorems/73056a6b-0723-5628-84e2-bf7241b6e2b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_96.Thm_GlobalTheory_ScalarAnnih_exists_compact_of_annih
 -- name    : GlobalTheory.ScalarAnnih.exists_compact_of_annih
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:35.159781+00:00
 -- url     : https://prove2.me/theorems/df9639c6-20df-5140-85b2-182734b8392a

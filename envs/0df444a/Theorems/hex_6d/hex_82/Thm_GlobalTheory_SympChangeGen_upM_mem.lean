@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_82.Thm_GlobalTheory_SympChangeGen_upM_mem
 -- name    : GlobalTheory.SympChangeGen.upM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:44:26.170793+00:00
 -- url     : https://prove2.me/theorems/6d820052-224a-505f-a520-a6a6d80cf39e

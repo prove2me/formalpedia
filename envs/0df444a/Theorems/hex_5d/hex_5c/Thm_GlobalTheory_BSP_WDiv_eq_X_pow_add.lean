@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5c.Thm_GlobalTheory_BSP_WDiv_eq_X_pow_add
 -- name    : GlobalTheory.BSP.WDiv.eq_X_pow_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:41.076782+00:00
 -- url     : https://prove2.me/theorems/5d5c15cd-9022-568e-9788-a16b02ea789b

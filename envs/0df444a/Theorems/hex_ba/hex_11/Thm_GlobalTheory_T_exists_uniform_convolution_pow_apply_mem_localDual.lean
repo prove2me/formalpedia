@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_11.Thm_GlobalTheory_T_exists_uniform_convolution_pow_apply_mem_localDual
 -- name    : GlobalTheory.T.exists_uniform_convolution_pow_apply_mem_localDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:41:11.471486+00:00
 -- url     : https://prove2.me/theorems/ba116902-0492-51da-8b41-c8ce4cf21436

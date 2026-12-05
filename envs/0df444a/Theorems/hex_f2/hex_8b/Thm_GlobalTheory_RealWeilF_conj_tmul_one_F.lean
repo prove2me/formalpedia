@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8b.Thm_GlobalTheory_RealWeilF_conj_tmul_one_F
 -- name    : GlobalTheory.RealWeilF.conj_tmul_one_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:14.103897+00:00
 -- url     : https://prove2.me/theorems/f28b45ee-e7b6-5f85-b8fb-07e55328ac5b

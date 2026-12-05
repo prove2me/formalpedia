@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1b.Thm_GlobalTheory_T_thetaSeries_translated_datum_at_translated_class
 -- name    : GlobalTheory.T.thetaSeries_translated_datum_at_translated_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:57:19.001935+00:00
 -- url     : https://prove2.me/theorems/791be41d-1232-537b-b3e6-377986488f32

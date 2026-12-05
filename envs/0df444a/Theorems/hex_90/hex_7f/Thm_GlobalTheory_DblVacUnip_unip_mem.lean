@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7f.Thm_GlobalTheory_DblVacUnip_unip_mem
 -- name    : GlobalTheory.DblVacUnip.unip_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:17:14.447371+00:00
 -- url     : https://prove2.me/theorems/907fedcd-11ce-5aeb-95f9-f12c3b0e73e9

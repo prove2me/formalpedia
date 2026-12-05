@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_46.Thm_GlobalTheory_T_idempotent_mem_placeIdealSpan_of_ne_one
 -- name    : GlobalTheory.T.idempotent_mem_placeIdealSpan_of_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:25:34.80584+00:00
 -- url     : https://prove2.me/theorems/8d463718-918f-5d51-959c-60f1067b41de

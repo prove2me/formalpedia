@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f9.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_finite_adicCompletion
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.finite_adicCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:59:35.640607+00:00
 -- url     : https://prove2.me/theorems/b0f96d36-54d9-548e-8f30-eccd1cb29c96

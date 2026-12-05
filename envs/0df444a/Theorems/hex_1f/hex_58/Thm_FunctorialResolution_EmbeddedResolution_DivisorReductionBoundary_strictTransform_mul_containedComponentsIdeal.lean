@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_58.Thm_FunctorialResolution_EmbeddedResolution_DivisorReductionBoundary_strictTransform_mul_containedComponentsIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReductionBoundary.strictTransform_mul_containedComponentsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:21:56.607176+00:00
 -- url     : https://prove2.me/theorems/1f58def5-6829-5081-bc9f-929cf756c644

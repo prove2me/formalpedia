@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b3.Thm_GlobalTheory_LineConst_lineMap_scaled
 -- name    : GlobalTheory.LineConst.lineMap_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:56.488348+00:00
 -- url     : https://prove2.me/theorems/12b384b1-d31f-5e11-bbab-52db74bb94be

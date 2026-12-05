@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d0.Thm_GlobalTheory_T_fourierInversion_zero_compactQuotient_summable
 -- name    : GlobalTheory.T.fourierInversion_zero_compactQuotient_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:02:07.543333+00:00
 -- url     : https://prove2.me/theorems/0ad0ad2b-ab28-5bec-9c00-e531091746da

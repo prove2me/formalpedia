@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3e.Thm_GlobalTheory_SeriesToClosure_Expn_smul
 -- name    : GlobalTheory.SeriesToClosure.Expn.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:30.601575+00:00
 -- url     : https://prove2.me/theorems/373efbb8-9a5d-544d-b749-3251dd72efc5

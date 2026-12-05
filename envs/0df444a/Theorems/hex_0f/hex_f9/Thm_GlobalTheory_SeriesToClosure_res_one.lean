@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f9.Thm_GlobalTheory_SeriesToClosure_res_one
 -- name    : GlobalTheory.SeriesToClosure.res_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:45:27.259406+00:00
 -- url     : https://prove2.me/theorems/0ff91d70-c349-50b0-8a73-f9fc9d197249

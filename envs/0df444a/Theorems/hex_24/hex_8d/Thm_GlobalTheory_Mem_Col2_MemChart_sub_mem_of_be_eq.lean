@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8d.Thm_GlobalTheory_Mem_Col2_MemChart_sub_mem_of_be_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.sub_mem_of_be_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:49.848352+00:00
 -- url     : https://prove2.me/theorems/248dd4d0-7aba-5f11-a7c4-02f9fcedb99c

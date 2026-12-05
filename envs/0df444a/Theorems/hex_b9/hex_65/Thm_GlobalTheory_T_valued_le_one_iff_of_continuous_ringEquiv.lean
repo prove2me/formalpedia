@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_65.Thm_GlobalTheory_T_valued_le_one_iff_of_continuous_ringEquiv
 -- name    : GlobalTheory.T.valued_le_one_iff_of_continuous_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:44:12.612458+00:00
 -- url     : https://prove2.me/theorems/b965d4ab-4da3-54c7-8d56-62ea9fdc517a

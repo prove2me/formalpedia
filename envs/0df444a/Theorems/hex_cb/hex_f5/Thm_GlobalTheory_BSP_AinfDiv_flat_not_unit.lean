@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f5.Thm_GlobalTheory_BSP_AinfDiv_flat_not_unit
 -- name    : GlobalTheory.BSP.AinfDiv.flat_not_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:19:42.372486+00:00
 -- url     : https://prove2.me/theorems/cbf5dc87-acf6-5e7b-bab3-aa559cde30de

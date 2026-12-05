@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1a.Thm_P2M_GlobalTheory_LiftLevel_cong_of_redFn__15bda6d26c14
 -- name    : P2M_GlobalTheory_LiftLevel_cong_of_redFn__15bda6d26c14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:48:49.459338+00:00
 -- url     : https://prove2.me/theorems/d81ab0e5-8132-5cda-9a0f-f60b0cdfebde

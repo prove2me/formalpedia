@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_69.Thm_GlobalTheory_T_absNorm_modEq_one_of_principal_rayClass
 -- name    : GlobalTheory.T.absNorm_modEq_one_of_principal_rayClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:31.933569+00:00
 -- url     : https://prove2.me/theorems/906946d5-9aa3-511e-b673-b5a7962da313

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_56.Thm_UpperTheory_exists_common_eigenvector_of_charpoly_split_characters
 -- name    : UpperTheory.exists_common_eigenvector_of_charpoly_split_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:31.724331+00:00
 -- url     : https://prove2.me/theorems/6c563c45-df59-52bd-8145-10dd7c2c2262

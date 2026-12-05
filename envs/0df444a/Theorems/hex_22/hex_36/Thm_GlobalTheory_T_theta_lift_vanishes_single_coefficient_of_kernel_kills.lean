@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_36.Thm_GlobalTheory_T_theta_lift_vanishes_single_coefficient_of_kernel_kills
 -- name    : GlobalTheory.T.theta_lift_vanishes_single_coefficient_of_kernel_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:29:44.236067+00:00
 -- url     : https://prove2.me/theorems/2236c8d2-655c-5524-b459-967bb47baf65

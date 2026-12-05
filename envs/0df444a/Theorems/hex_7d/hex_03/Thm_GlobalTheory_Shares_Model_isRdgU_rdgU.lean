@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_03.Thm_GlobalTheory_Shares_Model_isRdgU_rdgU
 -- name    : GlobalTheory.Shares.Model.isRdgU_rdgU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:27.724393+00:00
 -- url     : https://prove2.me/theorems/7d03087a-e132-5c5c-99c0-ccc23c5adfec

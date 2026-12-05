@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6d.Thm_CrystallineSemistableComparison_Onto_retractPt_str
 -- name    : CrystallineSemistableComparison.Onto.retractPt_str
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:08:01.819795+00:00
 -- url     : https://prove2.me/theorems/e06d1f06-4cd5-5ff0-8796-678e62d6b4a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6a.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_Loc_dvd_of_pow_sub_one_dvd
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.Loc.dvd_of_pow_sub_one_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:09.675163+00:00
 -- url     : https://prove2.me/theorems/e76a583c-eb36-5771-bdeb-6ca48d1dbcd2

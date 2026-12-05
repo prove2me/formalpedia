@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e4.Thm_GlobalTheory_UAut_JointDer_iteratedFDeriv_slice
 -- name    : GlobalTheory.UAut.JointDer.iteratedFDeriv_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:32.421921+00:00
 -- url     : https://prove2.me/theorems/afe4f806-3a05-54e4-8057-957471af005c

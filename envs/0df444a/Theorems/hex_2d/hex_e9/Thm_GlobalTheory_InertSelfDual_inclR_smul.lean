@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e9.Thm_GlobalTheory_InertSelfDual_inclR_smul
 -- name    : GlobalTheory.InertSelfDual.inclR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:52:29.403704+00:00
 -- url     : https://prove2.me/theorems/2de9df79-e7e3-5561-b3bd-99ace17e77cf

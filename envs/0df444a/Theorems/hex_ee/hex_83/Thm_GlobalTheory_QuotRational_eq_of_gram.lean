@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_83.Thm_GlobalTheory_QuotRational_eq_of_gram
 -- name    : GlobalTheory.QuotRational.eq_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:32.882428+00:00
 -- url     : https://prove2.me/theorems/ee83990f-0f23-50dc-8b7f-ebe8529e9ecb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9b.Thm_GlobalTheory_LatVacSign_heisO_smul_fix
 -- name    : GlobalTheory.LatVacSign.heisO_smul_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:19.194481+00:00
 -- url     : https://prove2.me/theorems/889bc56a-34c2-577c-814d-1919741c0be3

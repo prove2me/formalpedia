@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0c.Thm_GlobalTheory_EisLine_isModerateForm_proj
 -- name    : GlobalTheory.EisLine.isModerateForm_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:05.092391+00:00
 -- url     : https://prove2.me/theorems/620c1e90-7433-5360-9ae7-3aef5145582e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_17.Thm_GlobalTheory_LeviCut_nablaSchur
 -- name    : GlobalTheory.LeviCut.nablaSchur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:49.820428+00:00
 -- url     : https://prove2.me/theorems/1817b940-642e-5ae6-9ec4-d3f4c711f410

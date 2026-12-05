@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a1.Thm_GlobalTheory_KerT_below_finite_nonempty
 -- name    : GlobalTheory.KerT.below_finite_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:19:24.078498+00:00
 -- url     : https://prove2.me/theorems/eba181e4-b038-588c-8b62-e16491d9f0d2

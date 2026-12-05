@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0b.Thm_GlobalTheory_SameAtOfLoc_exists_smul_mem_of_le_locP
 -- name    : GlobalTheory.SameAtOfLoc.exists_smul_mem_of_le_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:50.541283+00:00
 -- url     : https://prove2.me/theorems/d90ba1e6-1bd7-5a21-ac71-71474630cece

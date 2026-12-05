@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8a.Thm_GlobalTheory_ShellSumEqv_exists_integrable
 -- name    : GlobalTheory.ShellSumEqv.exists_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:53.086606+00:00
 -- url     : https://prove2.me/theorems/b08a969c-5870-5aa6-b47f-da4897353957

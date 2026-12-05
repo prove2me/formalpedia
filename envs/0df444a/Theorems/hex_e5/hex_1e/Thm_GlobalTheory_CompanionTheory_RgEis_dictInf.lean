@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1e.Thm_GlobalTheory_CompanionTheory_RgEis_dictInf
 -- name    : GlobalTheory.CompanionTheory.RgEis.dictInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:42:40.074718+00:00
 -- url     : https://prove2.me/theorems/e51e4c3c-1f81-5682-8598-244b25ab6a2a

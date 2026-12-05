@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e5.Thm_GlobalTheory_SplitTransvection_det_eq_one
 -- name    : GlobalTheory.SplitTransvection.det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:55:39.943044+00:00
 -- url     : https://prove2.me/theorems/71e536d0-875f-59b5-9c59-703b2a50bf99

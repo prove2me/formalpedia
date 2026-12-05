@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d3.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_cor_pairBr
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_cor_pairBr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:32:07.507064+00:00
 -- url     : https://prove2.me/theorems/d8d373a5-ad88-5bdc-8723-438e6264152f

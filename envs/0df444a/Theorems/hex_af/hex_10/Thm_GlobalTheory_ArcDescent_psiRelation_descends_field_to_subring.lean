@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_10.Thm_GlobalTheory_ArcDescent_psiRelation_descends_field_to_subring
 -- name    : GlobalTheory.ArcDescent.psiRelation_descends_field_to_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:22:18.141993+00:00
 -- url     : https://prove2.me/theorems/af103738-9d98-5733-9931-138362d1cf7b

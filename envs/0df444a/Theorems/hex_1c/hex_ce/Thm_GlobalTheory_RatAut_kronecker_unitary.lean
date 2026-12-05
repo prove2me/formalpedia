@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ce.Thm_GlobalTheory_RatAut_kronecker_unitary
 -- name    : GlobalTheory.RatAut.kronecker_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:41.325912+00:00
 -- url     : https://prove2.me/theorems/1cceeee5-e7b8-5a2b-9942-6b55a065db76

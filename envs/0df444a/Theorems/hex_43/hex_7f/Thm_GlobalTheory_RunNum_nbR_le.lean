@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7f.Thm_GlobalTheory_RunNum_nbR_le
 -- name    : GlobalTheory.RunNum.nbR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:56.302914+00:00
 -- url     : https://prove2.me/theorems/437f31b4-1a84-5adc-8cdc-c2b0c80a0d64

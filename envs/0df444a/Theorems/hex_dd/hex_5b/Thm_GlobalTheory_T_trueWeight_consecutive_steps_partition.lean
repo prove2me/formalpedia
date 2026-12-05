@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5b.Thm_GlobalTheory_T_trueWeight_consecutive_steps_partition
 -- name    : GlobalTheory.T.trueWeight_consecutive_steps_partition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:43.191546+00:00
 -- url     : https://prove2.me/theorems/dd5b7435-8c67-5141-a03a-eaa60470bc82

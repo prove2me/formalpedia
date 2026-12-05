@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2c.Thm_GlobalTheory_DownLift_GenSplit_SupportBound_exists_pow_le
 -- name    : GlobalTheory.DownLift.GenSplit.SupportBound.exists_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:46.501022+00:00
 -- url     : https://prove2.me/theorems/ac2c7619-3fad-5463-881a-75b51858a430

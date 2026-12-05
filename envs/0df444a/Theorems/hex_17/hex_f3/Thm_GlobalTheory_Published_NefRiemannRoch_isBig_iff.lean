@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f3.Thm_GlobalTheory_Published_NefRiemannRoch_isBig_iff
 -- name    : GlobalTheory.Published.NefRiemannRoch.isBig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:16:49.932485+00:00
 -- url     : https://prove2.me/theorems/17f3e159-55bd-54d9-99c0-69553c860bd8

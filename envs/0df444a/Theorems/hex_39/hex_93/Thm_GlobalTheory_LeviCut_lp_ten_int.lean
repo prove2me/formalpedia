@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_93.Thm_GlobalTheory_LeviCut_lp_ten_int
 -- name    : GlobalTheory.LeviCut.lp_ten_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:29:45.588477+00:00
 -- url     : https://prove2.me/theorems/3993e98c-e883-5ec0-b109-77be5e166efc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a9.Thm_GlobalTheory_CompanionTheory_GE_Globalize_exists_pow_smul_uniform
 -- name    : GlobalTheory.CompanionTheory.GE.Globalize.exists_pow_smul_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:36.721291+00:00
 -- url     : https://prove2.me/theorems/2da91776-23cc-5ecd-84e1-46e7c47d56ac

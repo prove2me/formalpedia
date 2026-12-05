@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_07.Thm_PositivityTheory_Sph_finAt_sph
 -- name    : PositivityTheory.Sph.finAt_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:28:58.47368+00:00
 -- url     : https://prove2.me/theorems/d6079ae3-1bcf-524e-90bc-44f32633f6f6

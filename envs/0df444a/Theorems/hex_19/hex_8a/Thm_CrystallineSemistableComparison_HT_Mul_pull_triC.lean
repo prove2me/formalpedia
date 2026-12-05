@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8a.Thm_CrystallineSemistableComparison_HT_Mul_pull_triC
 -- name    : CrystallineSemistableComparison.HT.Mul.pull_triC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:47.028951+00:00
 -- url     : https://prove2.me/theorems/198a878d-44c7-59f0-a819-c81f671f598f

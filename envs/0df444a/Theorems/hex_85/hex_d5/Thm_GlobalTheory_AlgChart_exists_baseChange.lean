@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d5.Thm_GlobalTheory_AlgChart_exists_baseChange
 -- name    : GlobalTheory.AlgChart.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:45:22.803096+00:00
 -- url     : https://prove2.me/theorems/85d56f73-e743-5de3-8b44-4a2fa6b9d6ef

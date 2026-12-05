@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2d.Thm_GlobalTheory_ModelIndep_norm_eq_of_dvr
 -- name    : GlobalTheory.ModelIndep.norm_eq_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:46:05.302091+00:00
 -- url     : https://prove2.me/theorems/9e2da5a8-ca85-530e-bc3e-69d63480e0fe

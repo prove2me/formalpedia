@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_24.Thm_GlobalTheory_DownLift_GenSplit_actO_sigma_of_grpCo
 -- name    : GlobalTheory.DownLift.GenSplit.actO_sigma_of_grpCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:23.666081+00:00
 -- url     : https://prove2.me/theorems/8b245954-a0be-526b-bee0-22cc705f9e4e

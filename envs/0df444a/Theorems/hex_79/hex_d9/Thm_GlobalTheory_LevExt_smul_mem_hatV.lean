@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d9.Thm_GlobalTheory_LevExt_smul_mem_hatV
 -- name    : GlobalTheory.LevExt.smul_mem_hatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:37:57.019532+00:00
 -- url     : https://prove2.me/theorems/79d944dd-fde9-5437-96fb-5330ea39aeb1

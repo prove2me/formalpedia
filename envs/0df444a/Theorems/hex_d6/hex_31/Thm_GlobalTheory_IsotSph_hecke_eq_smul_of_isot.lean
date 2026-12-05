@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_31.Thm_GlobalTheory_IsotSph_hecke_eq_smul_of_isot
 -- name    : GlobalTheory.IsotSph.hecke_eq_smul_of_isot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:56:30.774174+00:00
 -- url     : https://prove2.me/theorems/d6319aa4-be37-5da0-9a86-8bfa64514bd7

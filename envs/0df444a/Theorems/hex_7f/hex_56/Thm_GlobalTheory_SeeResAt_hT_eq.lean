@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_56.Thm_GlobalTheory_SeeResAt_hT_eq
 -- name    : GlobalTheory.SeeResAt.hT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:28.838375+00:00
 -- url     : https://prove2.me/theorems/7f56a25e-89f4-5553-a48d-18b6c02bf065

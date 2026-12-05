@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_07.Thm_GlobalTheory_T_mem_latticeStabilizer_of_local_integral_inBasis
 -- name    : GlobalTheory.T.mem_latticeStabilizer_of_local_integral_inBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:55:35.435228+00:00
 -- url     : https://prove2.me/theorems/d407d330-f000-54cd-9d31-be3edfb3870c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_be.Thm_GlobalTheory_RadicalOrb_mul_val
 -- name    : GlobalTheory.RadicalOrb.mul_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:50.474962+00:00
 -- url     : https://prove2.me/theorems/5fbee3d1-5e26-5d19-8e55-7672ee2a1578

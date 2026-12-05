@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ff.Thm_GlobalTheory_T_local_fourier_schrodinger_intertwine
 -- name    : GlobalTheory.T.local_fourier_schrodinger_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:29:07.392317+00:00
 -- url     : https://prove2.me/theorems/c6ffc64f-9b44-5c32-94f2-4d5f13efd2ba

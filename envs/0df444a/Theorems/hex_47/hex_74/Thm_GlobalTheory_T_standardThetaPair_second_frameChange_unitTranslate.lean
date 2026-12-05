@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_74.Thm_GlobalTheory_T_standardThetaPair_second_frameChange_unitTranslate
 -- name    : GlobalTheory.T.standardThetaPair_second_frameChange_unitTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:24:16.042028+00:00
 -- url     : https://prove2.me/theorems/477416d8-4278-57e7-93ad-c9bd5abe8665

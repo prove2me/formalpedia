@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b4.Thm_GlobalTheory_VacRestr_ext_add
 -- name    : GlobalTheory.VacRestr.ext_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:26.035485+00:00
 -- url     : https://prove2.me/theorems/2eb4a2a3-427b-5e9a-994f-3debb1f111b4

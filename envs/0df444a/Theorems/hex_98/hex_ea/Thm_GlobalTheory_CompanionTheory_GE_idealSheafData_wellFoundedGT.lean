@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ea.Thm_GlobalTheory_CompanionTheory_GE_idealSheafData_wellFoundedGT
 -- name    : GlobalTheory.CompanionTheory.GE.idealSheafData_wellFoundedGT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:48.636086+00:00
 -- url     : https://prove2.me/theorems/98ea9ebf-891f-5cea-8b8f-5a83c724c09b

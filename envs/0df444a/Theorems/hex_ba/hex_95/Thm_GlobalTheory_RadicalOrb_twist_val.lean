@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_95.Thm_GlobalTheory_RadicalOrb_twist_val
 -- name    : GlobalTheory.RadicalOrb.twist_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:50.458982+00:00
 -- url     : https://prove2.me/theorems/ba95a73e-9bf9-5615-af5d-a034bd867f74

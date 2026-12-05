@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7f.Thm_BrandLicensing_Intensive_eq_F6_extension_effort_gap
 -- name    : BrandLicensing.Intensive.eq_F6_extension_effort_gap
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:07.399394+00:00
 -- url     : https://prove2.me/theorems/bf7f0527-90cb-429b-b01e-5ba72b9f280f

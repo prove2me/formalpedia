@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b7.Thm_GlobalTheory_BCT_HintInv_hint_comp_equiv
 -- name    : GlobalTheory.BCT.HintInv.hint_comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:32.980685+00:00
 -- url     : https://prove2.me/theorems/95b7889b-2d46-5d40-b8ee-38fc17263398

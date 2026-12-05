@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5c.Thm_GlobalTheory_Mem_SRe_eRT_keeps_term_data
 -- name    : GlobalTheory.Mem.SRe.eRT_keeps_term_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:37.752645+00:00
 -- url     : https://prove2.me/theorems/c45c8651-048c-5d47-892f-ab26bee57890

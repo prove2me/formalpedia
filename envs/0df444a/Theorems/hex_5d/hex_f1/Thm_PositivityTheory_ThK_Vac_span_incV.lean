@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f1.Thm_PositivityTheory_ThK_Vac_span_incV
 -- name    : PositivityTheory.ThK.Vac.span_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:53:09.600541+00:00
 -- url     : https://prove2.me/theorems/5df13850-c13d-5c8c-b489-aa3f66ffaac4

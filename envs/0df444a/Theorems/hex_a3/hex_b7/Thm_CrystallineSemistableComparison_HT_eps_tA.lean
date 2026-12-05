@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b7.Thm_CrystallineSemistableComparison_HT_eps_tA
 -- name    : CrystallineSemistableComparison.HT.eps_tA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:32.921303+00:00
 -- url     : https://prove2.me/theorems/a3b7ba85-5c90-5091-a8ba-1aea2e9b3d15

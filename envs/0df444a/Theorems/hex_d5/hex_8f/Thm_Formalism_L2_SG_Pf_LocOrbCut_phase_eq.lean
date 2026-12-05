@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8f.Thm_Formalism_L2_SG_Pf_LocOrbCut_phase_eq
 -- name    : Formalism.L2.SG.Pf.LocOrbCut.phase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:51:00.410581+00:00
 -- url     : https://prove2.me/theorems/d58fe814-5b74-5930-85cb-f19e90b2e9a1

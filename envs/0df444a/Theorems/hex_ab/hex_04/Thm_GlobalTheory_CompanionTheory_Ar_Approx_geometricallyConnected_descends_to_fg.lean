@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_04.Thm_GlobalTheory_CompanionTheory_Ar_Approx_geometricallyConnected_descends_to_fg
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.geometricallyConnected_descends_to_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T05:31:55.526595+00:00
 -- url     : https://prove2.me/theorems/ab04bfa8-fe2b-58c9-95fd-fe4237dd0851

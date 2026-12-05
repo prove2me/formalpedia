@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_00.Thm_GlobalTheory_T_schurProduct_typings_agree_thetaChain
 -- name    : GlobalTheory.T.schurProduct_typings_agree_thetaChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:02:51.480859+00:00
 -- url     : https://prove2.me/theorems/180030ff-5c21-524f-b733-13ced410b023

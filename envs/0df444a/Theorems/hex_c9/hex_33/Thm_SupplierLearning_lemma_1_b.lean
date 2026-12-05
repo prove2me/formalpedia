@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_33.Thm_SupplierLearning_lemma_1_b
 -- name    : SupplierLearning.lemma_1_b
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:49:01.101908+00:00
 -- url     : https://prove2.me/theorems/c933e6a5-3609-41e0-b0b7-65ee59800e60

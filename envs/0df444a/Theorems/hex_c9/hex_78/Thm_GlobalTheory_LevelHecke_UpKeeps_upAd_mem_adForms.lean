@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_78.Thm_GlobalTheory_LevelHecke_UpKeeps_upAd_mem_adForms
 -- name    : GlobalTheory.LevelHecke.UpKeeps.upAd_mem_adForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:22:57.191488+00:00
 -- url     : https://prove2.me/theorems/c9785f04-8d6f-517a-a027-9c39ef6c7732

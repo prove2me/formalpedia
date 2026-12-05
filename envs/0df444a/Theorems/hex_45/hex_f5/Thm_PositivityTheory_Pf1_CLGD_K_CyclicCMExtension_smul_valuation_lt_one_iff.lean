@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f5.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_smul_valuation_lt_one_iff
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.smul_valuation_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:52.061606+00:00
 -- url     : https://prove2.me/theorems/45f5c110-bbbe-57dd-81ad-5342ccd1e416

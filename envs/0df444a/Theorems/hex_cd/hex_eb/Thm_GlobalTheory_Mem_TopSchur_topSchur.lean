@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_eb.Thm_GlobalTheory_Mem_TopSchur_topSchur
 -- name    : GlobalTheory.Mem.TopSchur.topSchur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:01.172975+00:00
 -- url     : https://prove2.me/theorems/cdeb0af5-1bca-5bc1-bab9-dc7938636558

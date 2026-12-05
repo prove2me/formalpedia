@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7e.Thm_GlobalTheory_LevelForms_eOp_idem_comm
 -- name    : GlobalTheory.LevelForms.eOp_idem_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T17:06:39.746169+00:00
 -- url     : https://prove2.me/theorems/f17eae9b-efa8-57d7-91ff-6ca65f89aa41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_19.Thm_GlobalTheory_SmallFieldPieces_finrank_qb
 -- name    : GlobalTheory.SmallFieldPieces.finrank_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:48.678111+00:00
 -- url     : https://prove2.me/theorems/4719b56d-1594-5955-8563-8b36b86d19ad

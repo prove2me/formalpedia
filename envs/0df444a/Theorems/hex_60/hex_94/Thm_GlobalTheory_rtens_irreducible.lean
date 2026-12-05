@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_94.Thm_GlobalTheory_rtens_irreducible
 -- name    : GlobalTheory.rtens_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:54.537024+00:00
 -- url     : https://prove2.me/theorems/60943351-5284-57dd-9f9e-6583d841de39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e0.Thm_GlobalTheory_RowClassSum_adInner_g0Act
 -- name    : GlobalTheory.RowClassSum.adInner_g0Act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:42.591478+00:00
 -- url     : https://prove2.me/theorems/cbe0dbac-8429-504e-af86-d39b763ea76a

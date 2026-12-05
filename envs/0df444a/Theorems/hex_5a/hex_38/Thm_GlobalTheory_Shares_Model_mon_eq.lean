@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_38.Thm_GlobalTheory_Shares_Model_mon_eq
 -- name    : GlobalTheory.Shares.Model.mon_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:16:51.79766+00:00
 -- url     : https://prove2.me/theorems/5a38dd8d-ef29-52d5-aac7-6148c86cf75f

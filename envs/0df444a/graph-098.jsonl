@@ -72247,10 +72247,10 @@
 {"parent": "GlobalTheory.CompanionTheory.AltForm.Rep.zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FormAlternating", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AltForm.Rep.zero", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.AltForm.Rep.zero", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CupAssocC", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilMatrixComponentAtPlaceMemCompletedLatticeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilMatrixComponentAtPlaceMemCompletedLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilMatrixComponentAtPlaceMemCompletedLatticeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilMatrixComponentAtPlaceMemCompletedLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1901", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Adelic.LinSys.valR_algebraMap", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_FiniteCohPushforwardIffOfIsClosedImmersion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Adelic.LinSys.valR_algebraMap", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverCompOfIsClosedImmersion", "via": ["solution", "statement"]}

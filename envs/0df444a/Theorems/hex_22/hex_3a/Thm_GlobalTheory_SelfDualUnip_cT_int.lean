@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3a.Thm_GlobalTheory_SelfDualUnip_cT_int
 -- name    : GlobalTheory.SelfDualUnip.cT_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:50:32.803639+00:00
 -- url     : https://prove2.me/theorems/223ad5f4-8d87-5209-887a-872c65313800

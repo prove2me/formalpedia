@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f9.Thm_GlobalTheory_LKRes_ResSplit_Tau_frob_pow_mod
 -- name    : GlobalTheory.LKRes.ResSplit.Tau.frob_pow_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:51:39.494501+00:00
 -- url     : https://prove2.me/theorems/e2f9c655-4095-53fb-be49-3a1dce1f4a57

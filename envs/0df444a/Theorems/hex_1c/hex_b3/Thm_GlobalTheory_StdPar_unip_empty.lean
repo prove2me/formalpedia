@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b3.Thm_GlobalTheory_StdPar_unip_empty
 -- name    : GlobalTheory.StdPar.unip_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:51.825193+00:00
 -- url     : https://prove2.me/theorems/1cb3f200-7ce3-59a2-ad06-1f064a0242ec

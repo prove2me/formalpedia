@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_27.Thm_GlobalTheory_Cusp_SmoothParam_aestronglyMeasurable_out
 -- name    : GlobalTheory.Cusp.SmoothParam.aestronglyMeasurable_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:28.171971+00:00
 -- url     : https://prove2.me/theorems/e427585e-ea6d-57b6-8bef-68e028a5afbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_Formalism_L2_GlobalTheoryTheory_Br_blockAct_eq_blkRow
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blockAct_eq_blkRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:55.556359+00:00
 -- url     : https://prove2.me/theorems/7b85b6a9-227b-56ef-b847-554501dbd633

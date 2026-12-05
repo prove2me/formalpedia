@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bd.Thm_UpperTheory_quadratic_complex_multiplication
 -- name    : UpperTheory.quadratic_complex_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:45:20.274487+00:00
 -- url     : https://prove2.me/theorems/5ebd4610-8428-5585-a4a1-189ef0f054b4

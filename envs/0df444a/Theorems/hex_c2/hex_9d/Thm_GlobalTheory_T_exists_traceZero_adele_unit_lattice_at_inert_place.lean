@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9d.Thm_GlobalTheory_T_exists_traceZero_adele_unit_lattice_at_inert_place
 -- name    : GlobalTheory.T.exists_traceZero_adele_unit_lattice_at_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:47:38.390564+00:00
 -- url     : https://prove2.me/theorems/c29d9caf-54b8-5317-9400-a9f6f75c5a4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ef.Thm_GlobalTheory_RatWeilOp_schr_mulVec_transpose
 -- name    : GlobalTheory.RatWeilOp.schr_mulVec_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:06.116347+00:00
 -- url     : https://prove2.me/theorems/5def7282-4d2d-5199-8686-398529fe5b5a

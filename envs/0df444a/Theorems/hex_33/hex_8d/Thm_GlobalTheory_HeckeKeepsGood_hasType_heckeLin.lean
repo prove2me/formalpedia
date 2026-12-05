@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8d.Thm_GlobalTheory_HeckeKeepsGood_hasType_heckeLin
 -- name    : GlobalTheory.HeckeKeepsGood.hasType_heckeLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:15:01.701115+00:00
 -- url     : https://prove2.me/theorems/338da01a-ba4b-593e-a682-d639a04c2948

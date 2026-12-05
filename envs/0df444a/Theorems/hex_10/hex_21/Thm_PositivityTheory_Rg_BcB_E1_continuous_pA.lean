@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_21.Thm_PositivityTheory_Rg_BcB_E1_continuous_pA
 -- name    : PositivityTheory.Rg.BcB.E1.continuous_pA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:41.657854+00:00
 -- url     : https://prove2.me/theorems/1021df92-a072-5035-8fb4-8c8c4a0e8680

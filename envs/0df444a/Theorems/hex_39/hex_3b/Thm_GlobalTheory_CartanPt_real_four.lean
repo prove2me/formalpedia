@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3b.Thm_GlobalTheory_CartanPt_real_four
 -- name    : GlobalTheory.CartanPt.real_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:27.863422+00:00
 -- url     : https://prove2.me/theorems/393b884d-3819-5168-b65b-95856a595f86

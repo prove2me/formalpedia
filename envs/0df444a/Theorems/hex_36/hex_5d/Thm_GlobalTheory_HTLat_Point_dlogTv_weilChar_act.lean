@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5d.Thm_GlobalTheory_HTLat_Point_dlogTv_weilChar_act
 -- name    : GlobalTheory.HTLat.Point.dlogTv_weilChar_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:42.036355+00:00
 -- url     : https://prove2.me/theorems/365dfad3-82b4-57c9-bf7f-f384474f7ae3

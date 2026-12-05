@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_63.Thm_GlobalTheory_CompanionTheory_RapidDecay_ratio_pos
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.ratio_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:38.270481+00:00
 -- url     : https://prove2.me/theorems/0c632387-98b7-5681-8d43-4902dae6b187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_97.Thm_GlobalTheory_Mix_part_const
 -- name    : GlobalTheory.Mix.part_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:34.914594+00:00
 -- url     : https://prove2.me/theorems/43973139-17c0-5daa-ab5f-bf507d578712

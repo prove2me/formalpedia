@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_96.Thm_GlobalTheory_Mem_SpectralModel_exists_sStage_unconditional
 -- name    : GlobalTheory.Mem.SpectralModel.exists_sStage_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:18:28.803338+00:00
 -- url     : https://prove2.me/theorems/a896fc69-7b06-5949-a127-a7d18aac2577

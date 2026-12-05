@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8d.Thm_GlobalTheory_VacResNonvan_hTens_vecMulVec_gen
 -- name    : GlobalTheory.VacResNonvan.hTens_vecMulVec_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:44.020136+00:00
 -- url     : https://prove2.me/theorems/5d8de974-1c68-5248-ac04-040076c96a2f

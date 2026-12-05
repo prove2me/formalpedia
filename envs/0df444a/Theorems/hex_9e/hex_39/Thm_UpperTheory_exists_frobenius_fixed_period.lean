@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_39.Thm_UpperTheory_exists_frobenius_fixed_period
 -- name    : UpperTheory.exists_frobenius_fixed_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:00.446175+00:00
 -- url     : https://prove2.me/theorems/9e390eae-70b9-58de-8597-c82c53a5b221

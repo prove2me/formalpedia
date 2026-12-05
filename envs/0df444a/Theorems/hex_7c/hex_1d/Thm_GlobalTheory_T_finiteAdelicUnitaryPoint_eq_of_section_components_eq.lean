@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1d.Thm_GlobalTheory_T_finiteAdelicUnitaryPoint_eq_of_section_components_eq
 -- name    : GlobalTheory.T.finiteAdelicUnitaryPoint_eq_of_section_components_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:03:57.975041+00:00
 -- url     : https://prove2.me/theorems/7c1dda12-ad28-5d33-98da-28a4b0b48076

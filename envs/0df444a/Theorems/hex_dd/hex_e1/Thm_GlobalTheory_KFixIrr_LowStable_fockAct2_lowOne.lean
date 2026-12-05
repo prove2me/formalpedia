@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e1.Thm_GlobalTheory_KFixIrr_LowStable_fockAct2_lowOne
 -- name    : GlobalTheory.KFixIrr.LowStable.fockAct2_lowOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:04.773865+00:00
 -- url     : https://prove2.me/theorems/dde1c1af-041e-505f-a3d5-68cd7496aa5a

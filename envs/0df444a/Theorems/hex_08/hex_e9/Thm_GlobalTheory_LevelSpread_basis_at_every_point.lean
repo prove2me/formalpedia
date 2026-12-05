@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e9.Thm_GlobalTheory_LevelSpread_basis_at_every_point
 -- name    : GlobalTheory.LevelSpread.basis_at_every_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:23.822579+00:00
 -- url     : https://prove2.me/theorems/08e9c049-5b02-54b0-abb4-2597876f5601

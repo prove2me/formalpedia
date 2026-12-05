@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a6.Thm_GlobalTheory_EvenOnto_fock_sph_vac
 -- name    : GlobalTheory.EvenOnto.fock_sph_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:17:25.91046+00:00
 -- url     : https://prove2.me/theorems/90a6d8ee-cb2e-59a0-a9eb-eae42f9050e6

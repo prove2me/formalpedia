@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e1.Thm_P2M_CrystallineSemistableComparison_GlueB__f_inj__afbf5e2a9f5b
 -- name    : P2M_CrystallineSemistableComparison_GlueB__f_inj__afbf5e2a9f5b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:27.816638+00:00
 -- url     : https://prove2.me/theorems/37e128f2-a505-5543-8128-e83c127db76e

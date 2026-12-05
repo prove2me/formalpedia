@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_46.Thm_P2M_PositivityTheory_RL_Up_Co_P_P__2872dc9b8b95
 -- name    : P2M_PositivityTheory_RL_Up_Co_P_P__2872dc9b8b95
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:24.626154+00:00
 -- url     : https://prove2.me/theorems/0f466e88-f67c-547d-9499-e45627ecd1a1

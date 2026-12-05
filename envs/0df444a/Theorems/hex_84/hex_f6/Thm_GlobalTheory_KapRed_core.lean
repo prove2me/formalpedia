@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f6.Thm_GlobalTheory_KapRed_core
 -- name    : GlobalTheory.KapRed.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:25.339395+00:00
 -- url     : https://prove2.me/theorems/84f65584-9aa3-5cf2-a3d0-348258d015ad

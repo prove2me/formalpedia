@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_80.Thm_GlobalTheory_T_de_rham_cocycle_dimension_compare
 -- name    : GlobalTheory.T.de_rham_cocycle_dimension_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:27:34.587696+00:00
 -- url     : https://prove2.me/theorems/fd8051e6-d3f9-51bb-9f32-e2e36897fa42

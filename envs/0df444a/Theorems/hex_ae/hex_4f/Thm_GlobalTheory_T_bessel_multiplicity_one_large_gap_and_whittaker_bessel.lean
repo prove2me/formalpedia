@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4f.Thm_GlobalTheory_T_bessel_multiplicity_one_large_gap_and_whittaker_bessel
 -- name    : GlobalTheory.T.bessel_multiplicity_one_large_gap_and_whittaker_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:47:28.76824+00:00
 -- url     : https://prove2.me/theorems/ae4f2500-66da-5df3-992f-b9328129c8ad

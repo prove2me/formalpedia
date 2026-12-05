@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e8.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_const_mono
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.const_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:17.818401+00:00
 -- url     : https://prove2.me/theorems/4ce820ed-43ab-5b9a-8c0e-bfe5f9be190c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_db.Thm_GlobalTheory_transport_irrGL_bijective
 -- name    : GlobalTheory.transport_irrGL_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:21:24.759302+00:00
 -- url     : https://prove2.me/theorems/ecdb5274-159b-5b63-ad8b-73a5d227e0b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b9.Thm_P2M_period_ring_base_continuous___1971d7583fb0
 -- name    : P2M_period_ring_base_continuous___1971d7583fb0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:23.138492+00:00
 -- url     : https://prove2.me/theorems/6cb9afc8-5c5f-5e58-aeac-d5aa5069c626

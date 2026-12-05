@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f3.Thm_GlobalTheory_Ker_LevMove_levK_of_rat_moves
 -- name    : GlobalTheory.Ker.LevMove.levK_of_rat_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:32.864644+00:00
 -- url     : https://prove2.me/theorems/19f36b3a-be84-56c0-be10-0dfa932a4d36

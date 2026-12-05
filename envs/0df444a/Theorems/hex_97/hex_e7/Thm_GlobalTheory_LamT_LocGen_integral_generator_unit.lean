@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e7.Thm_GlobalTheory_LamT_LocGen_integral_generator_unit
 -- name    : GlobalTheory.LamT.LocGen.integral_generator_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:05.410777+00:00
 -- url     : https://prove2.me/theorems/97e7f492-1589-5774-b614-7b64087db281

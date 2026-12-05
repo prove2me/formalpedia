@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_cc.Thm_GlobalTheory_LawDer_MonoIter_coeff_subst_zero_X
 -- name    : GlobalTheory.LawDer.MonoIter.coeff_subst_zero_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:08.301255+00:00
 -- url     : https://prove2.me/theorems/11cc8e50-1352-5fd8-9080-1c53054c5f0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_53.Thm_P2M_GlobalTheory_TriMoveConst_integrableOn__move_fdfb600e6439
 -- name    : P2M_GlobalTheory_TriMoveConst_integrableOn__move_fdfb600e6439
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:32:24.461342+00:00
 -- url     : https://prove2.me/theorems/60538690-8450-5609-b2ce-5e9273f93d63

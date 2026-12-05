@@ -12368,17 +12368,17 @@
 {"parent": "BianchiIX_TerminalConnectionData", "child": "BianchiIX_Dynamics_EntranceReturn", "via": ["statement"]}
 {"parent": "BianchiIX_TerminalConnectionData", "child": "BianchiIX_Dynamics_ProjectiveState", "via": ["statement"]}
 {"parent": "BianchiIX_TerminalConnectionData", "child": "BianchiIX_EntrancePhaseResponseData", "via": ["statement"]}
-{"parent": "BiasVarianceMinimax.closed_form_67", "child": "BiasVarianceMinimax_IsOptimal", "via": ["statement"]}
-{"parent": "BiasVarianceMinimax.closed_form_67", "child": "BiasVarianceMinimax_weightStar", "via": ["statement"]}
+{"parent": "BiasVarianceMinimax.closed_form_67", "child": "BiasVarianceMinimax_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "BiasVarianceMinimax.closed_form_67", "child": "BiasVarianceMinimax_weightStar", "via": ["solution", "statement"]}
 {"parent": "BiasVarianceMinimax.errors_negligible_81_82", "child": "BiasVarianceMinimax_IsOptimal", "via": ["statement"]}
 {"parent": "BiasVarianceMinimax.errors_negligible_81_82", "child": "BiasVarianceMinimax_weightStar", "via": ["statement"]}
 {"parent": "BiasVarianceMinimax.limit_76_77_80", "child": "BiasVarianceMinimax_IsOptimal", "via": ["statement"]}
 {"parent": "BiasVarianceMinimax.limit_76_77_80", "child": "BiasVarianceMinimax_weightStar", "via": ["statement"]}
-{"parent": "BiasVarianceMinimax.mse_weighted_bias_variance", "child": "BiasVarianceMinimax_mseWeighted", "via": ["statement"]}
+{"parent": "BiasVarianceMinimax.mse_weighted_bias_variance", "child": "BiasVarianceMinimax_mseWeighted", "via": ["solution", "statement"]}
 {"parent": "BiasVarianceMinimax.no_better_configuration", "child": "BiasVarianceMinimax_riskRatio", "via": ["statement"]}
 {"parent": "BiasVarianceMinimax.phi_asymptotics", "child": "BiasVarianceMinimax_xi", "via": ["solution", "statement"]}
-{"parent": "BiasVarianceMinimax.reduction_60_74", "child": "BiasVarianceMinimax_IsOptimal", "via": ["statement"]}
-{"parent": "BiasVarianceMinimax.reduction_60_74", "child": "BiasVarianceMinimax_weightStar", "via": ["statement"]}
+{"parent": "BiasVarianceMinimax.reduction_60_74", "child": "BiasVarianceMinimax_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "BiasVarianceMinimax.reduction_60_74", "child": "BiasVarianceMinimax_weightStar", "via": ["solution", "statement"]}
 {"parent": "BiasVarianceMinimax.risk_ratio_at_optimal_weights", "child": "BiasVarianceMinimax_IsOptimal", "via": ["statement"]}
 {"parent": "BiasVarianceMinimax.risk_ratio_at_optimal_weights", "child": "BiasVarianceMinimax_weightStar", "via": ["statement"]}
 {"parent": "BiasVarianceMinimax.theorem_1", "child": "BiasVarianceMinimax_mseBaseline", "via": ["statement"]}
@@ -21378,20 +21378,20 @@
 {"parent": "BlockSSM_coverDim", "child": "BlockSSM_IrrepDegreesLE", "via": ["statement"]}
 {"parent": "BlockSSM_trackerDim", "child": "BlockSSM_Tracker_IsFiniteState", "via": ["statement"]}
 {"parent": "BlockSSM_trackerDim", "child": "BlockSSM_Tracker_Tracks", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.accepts_nb", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
+{"parent": "BlockchainMarketPower.accepts_nb", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower.demand_eq", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower.effort_b", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
-{"parent": "BlockchainMarketPower.effort_nb", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
+{"parent": "BlockchainMarketPower.effort_nb", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower.f_antitone_param", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
-{"parent": "BlockchainMarketPower.f_strictConcaveOn", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
+{"parent": "BlockchainMarketPower.f_strictConcaveOn", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower.f_strictMonoOn_price", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
-{"parent": "BlockchainMarketPower.proposition_3_1", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.proposition_3_1_manufacturer", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.proposition_4_1", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.psi_star", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.util_b", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.util_nb", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
-{"parent": "BlockchainMarketPower.welfare_chain", "child": "BlockchainMarketPower_Model", "via": ["statement"]}
+{"parent": "BlockchainMarketPower.proposition_3_1", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
+{"parent": "BlockchainMarketPower.proposition_3_1_manufacturer", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
+{"parent": "BlockchainMarketPower.proposition_4_1", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
+{"parent": "BlockchainMarketPower.psi_star", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
+{"parent": "BlockchainMarketPower.util_b", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
+{"parent": "BlockchainMarketPower.util_nb", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
+{"parent": "BlockchainMarketPower.welfare_chain", "child": "BlockchainMarketPower_Model", "via": ["solution", "statement"]}
 {"parent": "BlockchainMarketPower_Model", "child": "BlockchainMarketPower_BernoulliProduct", "via": ["statement"]}
 {"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_IsModel", "via": ["statement"]}
 {"parent": "BlockchainNV.blockchain_expected_profit", "child": "BlockchainNV_Params", "via": ["statement"]}
@@ -63850,15 +63850,15 @@
 {"parent": "BranchWiseLittlestoneDim_ge_VCDim", "child": "MistakeTree.fromList_depth", "via": ["solution"]}
 {"parent": "BranchWiseLittlestoneDim_ge_VCDim", "child": "MistakeTree.fromList_shattered", "via": ["solution"]}
 {"parent": "BrandLicensing.Intensive.eq_12_licensee_effort", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
-{"parent": "BrandLicensing.Intensive.eq_13_royalty", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
-{"parent": "BrandLicensing.Intensive.eq_15_B1_B2_licensing_spe", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
+{"parent": "BrandLicensing.Intensive.eq_13_royalty", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
+{"parent": "BrandLicensing.Intensive.eq_15_B1_B2_licensing_spe", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_4_6_pricing_stage", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_A1_A2_inHouse_eq", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.eq_A3_inHouse_profit", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
-{"parent": "BrandLicensing.Intensive.eq_B3_licensing_profit", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
-{"parent": "BrandLicensing.Intensive.eq_F2_intensive_margin", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
-{"parent": "BrandLicensing.Intensive.eq_F4_core_effort_gap", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
-{"parent": "BrandLicensing.Intensive.eq_F6_extension_effort_gap", "child": "BrandLicensing_Intensive_Model", "via": ["statement"]}
+{"parent": "BrandLicensing.Intensive.eq_B3_licensing_profit", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
+{"parent": "BrandLicensing.Intensive.eq_F2_intensive_margin", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
+{"parent": "BrandLicensing.Intensive.eq_F4_core_effort_gap", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
+{"parent": "BrandLicensing.Intensive.eq_F6_extension_effort_gap", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandLicensing.Intensive.proposition_3", "child": "BrandLicensing_Intensive_Model", "via": ["solution", "statement"]}
 {"parent": "BrandSpillover.Commitment.appendix_b_quantities", "child": "BrandSpillover_Commitment_Model", "via": ["solution", "statement"]}
 {"parent": "BrandSpillover.Commitment.committed_game", "child": "BrandSpillover_Commitment_Model", "via": ["solution", "statement"]}

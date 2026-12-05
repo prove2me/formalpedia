@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6e.Thm_GlobalTheory_LiftCentral_trv_mul_basQ
 -- name    : GlobalTheory.LiftCentral.trv_mul_basQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:29:54.812011+00:00
 -- url     : https://prove2.me/theorems/016e6009-4fb1-5aea-9ede-6fef049db2ae

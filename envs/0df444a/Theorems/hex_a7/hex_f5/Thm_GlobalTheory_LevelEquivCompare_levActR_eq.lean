@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f5.Thm_GlobalTheory_LevelEquivCompare_levActR_eq
 -- name    : GlobalTheory.LevelEquivCompare.levActR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:21:04.140687+00:00
 -- url     : https://prove2.me/theorems/a7f59abd-a89a-5d45-a502-9905327a62f0

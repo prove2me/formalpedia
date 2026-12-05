@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_PositivityTheory_Rg_Sw_Glob_fockA_le_schwartzA
 -- name    : PositivityTheory.Rg.Sw.Glob.fockA_le_schwartzA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:05:36.77625+00:00
 -- url     : https://prove2.me/theorems/5188e6eb-b4ee-537b-b8c9-16960debefca

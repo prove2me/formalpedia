@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_97.Thm_PositivityTheory_RL_Up_trace_emb
 -- name    : PositivityTheory.RL.Up.trace_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:14.515729+00:00
 -- url     : https://prove2.me/theorems/5c9728b8-4378-537b-a806-115ed0f5f470

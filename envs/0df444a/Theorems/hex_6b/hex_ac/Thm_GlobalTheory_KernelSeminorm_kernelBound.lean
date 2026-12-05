@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ac.Thm_GlobalTheory_KernelSeminorm_kernelBound
 -- name    : GlobalTheory.KernelSeminorm.kernelBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:33:35.802153+00:00
 -- url     : https://prove2.me/theorems/6bacabac-f1d3-5b00-8241-0b04cb106459

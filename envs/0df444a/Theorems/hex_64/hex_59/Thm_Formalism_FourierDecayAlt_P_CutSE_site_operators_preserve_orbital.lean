@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_59.Thm_Formalism_FourierDecayAlt_P_CutSE_site_operators_preserve_orbital
 -- name    : Formalism.FourierDecayAlt.P.CutSE.site_operators_preserve_orbital
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:23:19.198376+00:00
 -- url     : https://prove2.me/theorems/6459482e-6b37-5962-b70c-2be31c2d2ecc

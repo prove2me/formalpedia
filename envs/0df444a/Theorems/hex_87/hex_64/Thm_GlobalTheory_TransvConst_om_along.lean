@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_64.Thm_GlobalTheory_TransvConst_om_along
 -- name    : GlobalTheory.TransvConst.om_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:53:57.754714+00:00
 -- url     : https://prove2.me/theorems/8764a302-875a-5c3b-8edf-f0c80ff0afc7

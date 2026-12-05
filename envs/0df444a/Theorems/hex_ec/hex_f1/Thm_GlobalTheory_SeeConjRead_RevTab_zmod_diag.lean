@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f1.Thm_GlobalTheory_SeeConjRead_RevTab_zmod_diag
 -- name    : GlobalTheory.SeeConjRead.RevTab.zmod_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:51:34.39414+00:00
 -- url     : https://prove2.me/theorems/ecf190bb-4ada-5ed0-b57b-6fffba53f991

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_13.Thm_CrystallineSemistableComparison_Pb_LsG_modF_sW
 -- name    : CrystallineSemistableComparison.Pb.LsG.modF_sW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:54:20.190146+00:00
 -- url     : https://prove2.me/theorems/7313f949-f26d-528d-85d4-c64789f5fdd0

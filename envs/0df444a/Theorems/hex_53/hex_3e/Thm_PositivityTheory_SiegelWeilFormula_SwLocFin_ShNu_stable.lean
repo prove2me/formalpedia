@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3e.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_ShNu_stable
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.ShNu.stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:59:58.089393+00:00
 -- url     : https://prove2.me/theorems/533ef9a6-25af-55f9-8abb-b0b95a68eaa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1e.Thm_GlobalTheory_SeriesToClosure_res_conj
 -- name    : GlobalTheory.SeriesToClosure.res_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:05.39719+00:00
 -- url     : https://prove2.me/theorems/241ea815-22b2-5a2d-a990-45dc6e76149a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fc.Thm_GlobalTheory_SelfDualFinite_sigR_hR
 -- name    : GlobalTheory.SelfDualFinite.sigR_hR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:15.748488+00:00
 -- url     : https://prove2.me/theorems/8dfcfefa-82bd-5442-a76e-40e811674f22

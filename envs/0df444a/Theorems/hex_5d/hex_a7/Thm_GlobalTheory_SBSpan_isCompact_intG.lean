@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a7.Thm_GlobalTheory_SBSpan_isCompact_intG
 -- name    : GlobalTheory.SBSpan.isCompact_intG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:33.834584+00:00
 -- url     : https://prove2.me/theorems/5da7f6cf-b1bf-5836-b07e-818941ca5b76

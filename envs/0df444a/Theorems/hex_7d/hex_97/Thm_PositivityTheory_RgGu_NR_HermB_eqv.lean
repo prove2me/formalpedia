@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_97.Thm_PositivityTheory_RgGu_NR_HermB_eqv
 -- name    : PositivityTheory.RgGu.NR.HermB.eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:48.222014+00:00
 -- url     : https://prove2.me/theorems/7d97cc80-5092-5b76-a67c-553e36770f2e

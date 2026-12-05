@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_84.Thm_GlobalTheory_BCT_CtLevel_blk_mul_dgM
 -- name    : GlobalTheory.BCT.CtLevel.blk_mul_dgM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:15:25.751887+00:00
 -- url     : https://prove2.me/theorems/e18496d9-ff5a-5c05-81c6-0481846197ab

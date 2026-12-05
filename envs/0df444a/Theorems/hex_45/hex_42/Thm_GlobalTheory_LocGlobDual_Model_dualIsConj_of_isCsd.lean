@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_42.Thm_GlobalTheory_LocGlobDual_Model_dualIsConj_of_isCsd
 -- name    : GlobalTheory.LocGlobDual.Model.dualIsConj_of_isCsd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:18:39.433848+00:00
 -- url     : https://prove2.me/theorems/4542381a-01dc-5730-a6d5-a22f32aa84a6

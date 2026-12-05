@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e3.Thm_GlobalTheory_ExpFrame_Tests_invFrame_isEig
 -- name    : GlobalTheory.ExpFrame.Tests.invFrame_isEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:20.539588+00:00
 -- url     : https://prove2.me/theorems/13e3bd9c-ea6d-5fee-afb4-d3d589b874d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9d.Thm_P2M_GlobalTheory_LiftOther_loc_eq_one_of_compAt__e565613e9fbb
 -- name    : P2M_GlobalTheory_LiftOther_loc_eq_one_of_compAt__e565613e9fbb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:20:01.141647+00:00
 -- url     : https://prove2.me/theorems/d99dfad9-cd97-532f-bfed-104f341d8dda

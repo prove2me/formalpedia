@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_66.Thm_GlobalTheory_SeriesCompare_SameMatch_rational_iff
 -- name    : GlobalTheory.SeriesCompare.SameMatch.rational_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:17.0275+00:00
 -- url     : https://prove2.me/theorems/b8667b99-a1d9-5ae7-acca-254312f238bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5a.Thm_UpperTheory_V_WeylC_eOf_piK
 -- name    : UpperTheory.V.WeylC.eOf_piK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:51:46.257813+00:00
 -- url     : https://prove2.me/theorems/745a9f08-e67d-56c2-bc39-15950fe42540

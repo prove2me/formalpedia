@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_06.Thm_GlobalTheory_RunIn_exists_finset_span_top_of_span
 -- name    : GlobalTheory.RunIn.exists_finset_span_top_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:28.783247+00:00
 -- url     : https://prove2.me/theorems/33065cce-b0bd-5b99-88f0-14412be177fa

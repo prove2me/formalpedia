@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_94.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_exists_coord
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:13.451708+00:00
 -- url     : https://prove2.me/theorems/4a94ce75-9c76-5b9b-9167-744c51a6487e

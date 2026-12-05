@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5c.Thm_GlobalTheory_T_coefficients_bounded_roots_unity
 -- name    : GlobalTheory.T.coefficients_bounded_roots_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:39.092908+00:00
 -- url     : https://prove2.me/theorems/a65c44d0-063c-5f81-a092-32bbb93c311f

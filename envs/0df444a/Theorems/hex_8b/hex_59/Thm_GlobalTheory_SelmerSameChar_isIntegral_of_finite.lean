@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_59.Thm_GlobalTheory_SelmerSameChar_isIntegral_of_finite
 -- name    : GlobalTheory.SelmerSameChar.isIntegral_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:38.154732+00:00
 -- url     : https://prove2.me/theorems/8b598e79-8fa3-503d-907d-b5a50c4e6ed0

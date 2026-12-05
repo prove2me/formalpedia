@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_GlobalTheory_CompanionTheory_GL3BlockMatrixLocal_blk_zero_eq
 -- name    : GlobalTheory.CompanionTheory.GL3BlockMatrixLocal.blk_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:29:12.61761+00:00
 -- url     : https://prove2.me/theorems/3ed36134-4607-5799-9bd5-7bcf73a67a10

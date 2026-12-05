@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_50.Thm_GlobalTheory_RatAut_isHeis_gamQ
 -- name    : GlobalTheory.RatAut.isHeis_gamQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:43.740975+00:00
 -- url     : https://prove2.me/theorems/4050377c-c97c-57fb-b782-dc22c1e6dd6d

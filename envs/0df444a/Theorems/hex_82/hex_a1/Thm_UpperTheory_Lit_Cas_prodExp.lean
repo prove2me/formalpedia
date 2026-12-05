@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a1.Thm_UpperTheory_Lit_Cas_prodExp
 -- name    : UpperTheory.Lit.Cas.prodExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:38.726987+00:00
 -- url     : https://prove2.me/theorems/82a1bdb3-ffd5-5328-bb76-a3eb5d6de235

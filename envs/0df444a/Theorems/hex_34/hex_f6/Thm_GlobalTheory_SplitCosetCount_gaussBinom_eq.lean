@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f6.Thm_GlobalTheory_SplitCosetCount_gaussBinom_eq
 -- name    : GlobalTheory.SplitCosetCount.gaussBinom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:51.924895+00:00
 -- url     : https://prove2.me/theorems/34f622b5-442e-5161-bac3-8361a68cf26a

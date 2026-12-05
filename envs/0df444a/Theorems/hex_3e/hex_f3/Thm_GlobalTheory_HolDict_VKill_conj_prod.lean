@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f3.Thm_GlobalTheory_HolDict_VKill_conj_prod
 -- name    : GlobalTheory.HolDict.VKill.conj_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:58:32.097604+00:00
 -- url     : https://prove2.me/theorems/3ef3ddf9-ec34-5d43-b573-b952b72f519b

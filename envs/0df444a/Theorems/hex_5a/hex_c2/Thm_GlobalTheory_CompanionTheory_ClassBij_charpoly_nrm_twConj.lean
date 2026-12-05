@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c2.Thm_GlobalTheory_CompanionTheory_ClassBij_charpoly_nrm_twConj
 -- name    : GlobalTheory.CompanionTheory.ClassBij.charpoly_nrm_twConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:35:55.132433+00:00
 -- url     : https://prove2.me/theorems/5ac2e0ca-4d5b-5b07-8a83-2f7e0dd0eb2c

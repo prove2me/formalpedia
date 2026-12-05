@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a4.Thm_GlobalTheory_ContRead_exists_continuous_read
 -- name    : GlobalTheory.ContRead.exists_continuous_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:44:43.896703+00:00
 -- url     : https://prove2.me/theorems/10a48b6b-fec8-5691-a760-9e15ff082a11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_67.Thm_GlobalTheory_T_parabolic_induction_column_false
 -- name    : GlobalTheory.T.parabolic_induction_column_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:16.441865+00:00
 -- url     : https://prove2.me/theorems/ab67f7f5-12b4-527e-8f2e-628eeb5db561

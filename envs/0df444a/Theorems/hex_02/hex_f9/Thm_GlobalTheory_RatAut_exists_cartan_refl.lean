@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f9.Thm_GlobalTheory_RatAut_exists_cartan_refl
 -- name    : GlobalTheory.RatAut.exists_cartan_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:30.547657+00:00
 -- url     : https://prove2.me/theorems/02f93ff5-9a2e-56c8-bb30-cef3de8afd06

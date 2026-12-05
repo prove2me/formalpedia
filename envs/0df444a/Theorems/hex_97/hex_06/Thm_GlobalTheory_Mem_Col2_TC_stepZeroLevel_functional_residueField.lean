@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_06.Thm_GlobalTheory_Mem_Col2_TC_stepZeroLevel_functional_residueField
 -- name    : GlobalTheory.Mem.Col2.TC.stepZeroLevel_functional_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:43:47.505073+00:00
 -- url     : https://prove2.me/theorems/9706225d-eacb-5111-94df-71f4dd4d0d57

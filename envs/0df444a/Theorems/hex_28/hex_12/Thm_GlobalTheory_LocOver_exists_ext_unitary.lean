@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_12.Thm_GlobalTheory_LocOver_exists_ext_unitary
 -- name    : GlobalTheory.LocOver.exists_ext_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:17.886622+00:00
 -- url     : https://prove2.me/theorems/2812c780-ba2c-5cbd-994b-ab3e260674aa

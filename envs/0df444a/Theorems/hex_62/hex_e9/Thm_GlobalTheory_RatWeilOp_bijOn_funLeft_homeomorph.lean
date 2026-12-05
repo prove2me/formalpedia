@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e9.Thm_GlobalTheory_RatWeilOp_bijOn_funLeft_homeomorph
 -- name    : GlobalTheory.RatWeilOp.bijOn_funLeft_homeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:54:54.546728+00:00
 -- url     : https://prove2.me/theorems/62e9c88c-5b6b-519c-819f-fd7475409bf4

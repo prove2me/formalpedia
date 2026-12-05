@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_12.Thm_GlobalTheory_SeeConjRead_RevTab_pairTable_of
 -- name    : GlobalTheory.SeeConjRead.RevTab.pairTable_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:20.546+00:00
 -- url     : https://prove2.me/theorems/35128bf5-27ee-54fe-9f99-e9aac561b894

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_48.Thm_GlobalTheory_LowRowFock_hookOf_eq_hookProd
 -- name    : GlobalTheory.LowRowFock.hookOf_eq_hookProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:29.654482+00:00
 -- url     : https://prove2.me/theorems/bf4843bf-1ced-55ce-8837-472cb6af6523

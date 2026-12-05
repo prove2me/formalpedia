@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_77.Thm_GlobalTheory_Mem_Col2_TC_ChiOffQ_clause2_alg
 -- name    : GlobalTheory.Mem.Col2.TC.ChiOffQ.clause2_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:18.451942+00:00
 -- url     : https://prove2.me/theorems/57776e27-bc8c-5066-bdac-7b2c865e98f3

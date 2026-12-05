@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_58.Thm_PositivityTheory_Rg_Rsw_L_LGenK_mat_unit
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.mat_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:53.107964+00:00
 -- url     : https://prove2.me/theorems/7c58ded5-6efc-5115-910f-7237f33583d2

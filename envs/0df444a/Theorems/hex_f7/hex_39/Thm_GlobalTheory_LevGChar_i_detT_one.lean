@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_39.Thm_GlobalTheory_LevGChar_i_detT_one
 -- name    : GlobalTheory.LevGChar.i_detT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:36:22.553923+00:00
 -- url     : https://prove2.me/theorems/f739d0ca-802d-5358-a8e1-e74d783d1464

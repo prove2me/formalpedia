@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f1.Thm_GlobalTheory_T_geometricLemma_cell_semisimplification_GL
 -- name    : GlobalTheory.T.geometricLemma_cell_semisimplification_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:23.646795+00:00
 -- url     : https://prove2.me/theorems/36f1a066-5075-5649-8244-94c16c7d7957

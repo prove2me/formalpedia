@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5e.Thm_GlobalTheory_PlaceLetters_norm_gal
 -- name    : GlobalTheory.PlaceLetters.norm_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:58.558512+00:00
 -- url     : https://prove2.me/theorems/265e0514-e75e-5216-ae03-b61a38e3ebf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9d.Thm_PositivityTheory_RgUd_Exp_Move2_exists_pair_first
 -- name    : PositivityTheory.RgUd.Exp.Move2.exists_pair_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:31.720903+00:00
 -- url     : https://prove2.me/theorems/ae9d9b31-9af5-5ded-811c-a09569b253d6

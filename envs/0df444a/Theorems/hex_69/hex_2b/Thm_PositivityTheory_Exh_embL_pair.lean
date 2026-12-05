@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2b.Thm_PositivityTheory_Exh_embL_pair
 -- name    : PositivityTheory.Exh.embL_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:39.084639+00:00
 -- url     : https://prove2.me/theorems/692bca06-32de-5e9d-b13b-89c076827a9d

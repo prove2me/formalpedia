@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_12.Thm_GlobalTheory_RowTieRead_eW_zero_coe
 -- name    : GlobalTheory.RowTieRead.eW_zero_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:57.58233+00:00
 -- url     : https://prove2.me/theorems/c412f694-357f-51f3-83e9-02dc03ecb13c

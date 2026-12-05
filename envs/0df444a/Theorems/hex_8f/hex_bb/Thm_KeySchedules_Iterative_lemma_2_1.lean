@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bb.Thm_KeySchedules_Iterative_lemma_2_1
 -- name    : KeySchedules.Iterative.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:51:24.083085+00:00
 -- url     : https://prove2.me/theorems/8fbb2226-b1ab-442d-af5f-35fe72210b78

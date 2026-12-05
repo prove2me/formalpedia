@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_22.Thm_GlobalTheory_CompanionTheory_DiagProperProof_continuous_tr
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.continuous_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:36:22.149478+00:00
 -- url     : https://prove2.me/theorems/dc223dc9-bf0a-53ba-aa1b-3c1319d0ac57

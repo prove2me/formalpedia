@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e4.Thm_GlobalTheory_LatStab_actO_mem
 -- name    : GlobalTheory.LatStab.actO_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:04:58.423398+00:00
 -- url     : https://prove2.me/theorems/d6e46a8a-2b79-5fe4-b26f-0261d7f3b8c4

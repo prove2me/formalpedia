@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e8.Thm_GlobalTheory_LeviCut_resT_mem_lTensor
 -- name    : GlobalTheory.LeviCut.resT_mem_lTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:45.762423+00:00
 -- url     : https://prove2.me/theorems/71e8f6c5-70d4-5291-855f-61a5da7ccf78

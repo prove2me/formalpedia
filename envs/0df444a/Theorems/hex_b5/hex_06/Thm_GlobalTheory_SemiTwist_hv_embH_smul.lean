@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_06.Thm_GlobalTheory_SemiTwist_hv_embH_smul
 -- name    : GlobalTheory.SemiTwist.hv_embH_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:54.387381+00:00
 -- url     : https://prove2.me/theorems/b50610a4-202b-5cc6-86b7-cc756207a7aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a7.Thm_GlobalTheory_RatWeilOp_evIHom_apply
 -- name    : GlobalTheory.RatWeilOp.evIHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:53:51.534696+00:00
 -- url     : https://prove2.me/theorems/49a7f992-460c-52c0-a870-6fa64852d4a7

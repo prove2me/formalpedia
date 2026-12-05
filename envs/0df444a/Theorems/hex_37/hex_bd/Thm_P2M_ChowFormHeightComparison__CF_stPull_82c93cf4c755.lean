@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bd.Thm_P2M_ChowFormHeightComparison__CF_stPull_82c93cf4c755
 -- name    : P2M_ChowFormHeightComparison__CF_stPull_82c93cf4c755
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:58.761603+00:00
 -- url     : https://prove2.me/theorems/37bdcdb6-b4ac-52e1-96d0-4457831caafd

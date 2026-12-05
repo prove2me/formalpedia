@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_00.Thm_BiasVarianceMinimax_reduction_60_74
 -- name    : BiasVarianceMinimax.reduction_60_74
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T11:34:17.04372+00:00
 -- url     : https://prove2.me/theorems/34007356-2e6d-4385-8069-b7cda90328a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5a.Thm_GlobalTheory_LatTransport_isTestFin_transport
 -- name    : GlobalTheory.LatTransport.isTestFin_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:59:12.931168+00:00
 -- url     : https://prove2.me/theorems/7b5aa762-b016-5348-a56d-b10bc4b61062

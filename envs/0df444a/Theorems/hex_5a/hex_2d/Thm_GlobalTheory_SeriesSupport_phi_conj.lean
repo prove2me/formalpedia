@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2d.Thm_GlobalTheory_SeriesSupport_phi_conj
 -- name    : GlobalTheory.SeriesSupport.phi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:37.456071+00:00
 -- url     : https://prove2.me/theorems/5a2d683f-ede6-5f77-b7a4-ea15291a3feb

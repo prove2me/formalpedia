@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0a.Thm_PositivityTheory_Exh_sq_pr_iff
 -- name    : PositivityTheory.Exh.sq_pr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:53:56.82372+00:00
 -- url     : https://prove2.me/theorems/c80ac537-aba6-5224-a24b-e5d343a5caf7

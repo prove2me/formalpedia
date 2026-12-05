@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4b.Thm_FunctorialResolution_EmbeddedResolution_comap_strictTransform_eq_strictTransform_of_comp_eq
 -- name    : FunctorialResolution.EmbeddedResolution.comap_strictTransform_eq_strictTransform_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:45.10848+00:00
 -- url     : https://prove2.me/theorems/b44b6338-c22b-5c3d-8c75-138baa9eed54

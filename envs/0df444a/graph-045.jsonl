@@ -9751,9 +9751,9 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_ch04_ch04C", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_ch04_ch04LambertTerm", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_4_4_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05Continuants", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05P", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05Q", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05Continuants", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05P", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_5_2_1", "child": "RamanujanLostNotebook_PartI_ch05_ch05Q", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_1", "child": "RamanujanLostNotebook_PartI_ch06_ch6Continuants", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_1", "child": "RamanujanLostNotebook_PartI_ch06_ch6G", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_1", "child": "RamanujanLostNotebook_PartI_ch06_ch6HasCF", "via": ["statement"]}

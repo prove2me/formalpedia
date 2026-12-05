@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_03.Thm_PositivityTheory_Rg_BcB_G8_Fin_DcCount_pf
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.DcCount_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:08:33.046303+00:00
 -- url     : https://prove2.me/theorems/5f03d1b4-a699-5229-a167-df4d16d4004e

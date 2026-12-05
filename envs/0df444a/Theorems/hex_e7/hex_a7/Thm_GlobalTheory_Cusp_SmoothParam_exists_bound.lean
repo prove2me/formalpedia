@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a7.Thm_GlobalTheory_Cusp_SmoothParam_exists_bound
 -- name    : GlobalTheory.Cusp.SmoothParam.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:49.331476+00:00
 -- url     : https://prove2.me/theorems/e7a7b184-5235-583f-82ef-e3a993eebcd1

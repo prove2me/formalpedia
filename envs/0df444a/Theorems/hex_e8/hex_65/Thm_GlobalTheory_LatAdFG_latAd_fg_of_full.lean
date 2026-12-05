@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_65.Thm_GlobalTheory_LatAdFG_latAd_fg_of_full
 -- name    : GlobalTheory.LatAdFG.latAd_fg_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:17:01.081883+00:00
 -- url     : https://prove2.me/theorems/e86517cd-6e33-53c1-9545-9eb4f910997c

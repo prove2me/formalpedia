@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f9.Thm_UpperTheory_ConvolutionTheory_G2_realProd
 -- name    : UpperTheory.ConvolutionTheory.G2.realProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:09.61924+00:00
 -- url     : https://prove2.me/theorems/30f93576-7d8c-5add-af5f-4191e96fe669

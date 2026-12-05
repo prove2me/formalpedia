@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_48.Thm_GlobalTheory_SatInd_hecke_comp_of_inverse
 -- name    : GlobalTheory.SatInd.hecke_comp_of_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:49:33.899368+00:00
 -- url     : https://prove2.me/theorems/0d48b362-480e-5c27-a139-5872a9b7e3a7

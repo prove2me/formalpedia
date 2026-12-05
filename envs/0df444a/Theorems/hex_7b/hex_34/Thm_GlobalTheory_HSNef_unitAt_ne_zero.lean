@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_34.Thm_GlobalTheory_HSNef_unitAt_ne_zero
 -- name    : GlobalTheory.HSNef.unitAt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:47:10.950308+00:00
 -- url     : https://prove2.me/theorems/7b347e9c-303e-5623-8ec4-ff80e8e50a36

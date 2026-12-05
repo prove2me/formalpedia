@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_TraceDual_exists_trace_rep
 -- name    : GlobalTheory.TraceDual.exists_trace_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:38:09.672345+00:00
 -- url     : https://prove2.me/theorems/abb5bf51-f627-5ed3-a953-8a77e9347b09

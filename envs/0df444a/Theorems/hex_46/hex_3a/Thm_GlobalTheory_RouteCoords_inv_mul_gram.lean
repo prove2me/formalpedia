@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3a.Thm_GlobalTheory_RouteCoords_inv_mul_gram
 -- name    : GlobalTheory.RouteCoords.inv_mul_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:02.042866+00:00
 -- url     : https://prove2.me/theorems/463a5f12-917a-511c-be4a-781cdf28c74c

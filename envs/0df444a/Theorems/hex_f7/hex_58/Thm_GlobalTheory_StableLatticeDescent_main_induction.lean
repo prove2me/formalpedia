@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_58.Thm_GlobalTheory_StableLatticeDescent_main_induction
 -- name    : GlobalTheory.StableLatticeDescent.main_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:27:36.654683+00:00
 -- url     : https://prove2.me/theorems/f758d3b2-668b-5e85-9272-f32e1fb44ee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ec.Thm_GlobalTheory_ScalChoice_offEq_withScal
 -- name    : GlobalTheory.ScalChoice.offEq_withScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:25.129477+00:00
 -- url     : https://prove2.me/theorems/85ecc52d-80e0-5614-a9ad-daa559112e84

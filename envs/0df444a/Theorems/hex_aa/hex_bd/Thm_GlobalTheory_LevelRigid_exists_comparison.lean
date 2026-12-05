@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bd.Thm_GlobalTheory_LevelRigid_exists_comparison
 -- name    : GlobalTheory.LevelRigid.exists_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:53.794406+00:00
 -- url     : https://prove2.me/theorems/aabd4c79-ba90-512e-908e-636743f9f8eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_19.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_map_orderEmb_6e2754c81d1c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_map_orderEmb_6e2754c81d1c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:51:20.326909+00:00
 -- url     : https://prove2.me/theorems/0f195781-eef9-5b2d-9558-e1c6f36141e9

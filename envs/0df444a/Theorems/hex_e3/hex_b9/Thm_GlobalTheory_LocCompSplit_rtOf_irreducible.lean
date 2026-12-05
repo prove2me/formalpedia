@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b9.Thm_GlobalTheory_LocCompSplit_rtOf_irreducible
 -- name    : GlobalTheory.LocCompSplit.rtOf_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:50:56.584771+00:00
 -- url     : https://prove2.me/theorems/e3b9c421-81c3-5b5c-b5d3-d12b19e1a98d

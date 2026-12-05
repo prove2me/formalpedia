@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_85.Thm_GlobalTheory_TwOrbCent_sf_crd
 -- name    : GlobalTheory.TwOrbCent.sf_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:04:40.821858+00:00
 -- url     : https://prove2.me/theorems/b385f076-2f45-5b0c-a374-b4cc63f08a07

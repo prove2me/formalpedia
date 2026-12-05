@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c3.Thm_GlobalTheory_SS_ArcInf_exists_rational_family
 -- name    : GlobalTheory.SS.ArcInf.exists_rational_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:24:42.239505+00:00
 -- url     : https://prove2.me/theorems/01c3c86a-0607-5917-a41b-e3d9fabb64b5

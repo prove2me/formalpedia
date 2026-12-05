@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a9.Thm_P2M_ChowFormHeightComparison__CF_P_Ch_germ_eval_51c5be844a79
 -- name    : P2M_ChowFormHeightComparison__CF_P_Ch_germ_eval_51c5be844a79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:57.998233+00:00
 -- url     : https://prove2.me/theorems/9ca9d45e-cc50-5f12-b78c-84cd5e39a31c

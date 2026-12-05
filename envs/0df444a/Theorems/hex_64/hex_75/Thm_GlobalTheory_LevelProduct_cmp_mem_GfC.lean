@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_75.Thm_GlobalTheory_LevelProduct_cmp_mem_GfC
 -- name    : GlobalTheory.LevelProduct.cmp_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T15:21:50.152407+00:00
 -- url     : https://prove2.me/theorems/64759e78-72d1-5330-b253-7e7440329329

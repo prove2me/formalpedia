@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ad.Thm_GlobalTheory_SmGL_RowOneCell_piTensor_colRep_apply
 -- name    : GlobalTheory.SmGL.RowOneCell.piTensor_colRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:27:22.727957+00:00
 -- url     : https://prove2.me/theorems/9aad845c-93b5-5f19-a99b-049237cc1dbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8f.Thm_GlobalTheory_UnramDiscr_unramIn_iff_natAbs_discr
 -- name    : GlobalTheory.UnramDiscr.unramIn_iff_natAbs_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:53.844833+00:00
 -- url     : https://prove2.me/theorems/7c8fdb51-9e25-5f29-8549-dfcf5d1b3ac4

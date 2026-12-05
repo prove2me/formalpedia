@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_24.Thm_GlobalTheory_RelIdxRestr_index_pi_univ
 -- name    : GlobalTheory.RelIdxRestr.index_pi_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:26.097877+00:00
 -- url     : https://prove2.me/theorems/71249e4f-877b-5ab3-b217-ea92227d43a2

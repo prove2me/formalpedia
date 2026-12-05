@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_03.Thm_GlobalTheory_MinorFrame_fockS_colSub_unitary
 -- name    : GlobalTheory.MinorFrame.fockS_colSub_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:58:03.211153+00:00
 -- url     : https://prove2.me/theorems/4b0331da-ed5d-58a3-9bf6-b7476f07963f

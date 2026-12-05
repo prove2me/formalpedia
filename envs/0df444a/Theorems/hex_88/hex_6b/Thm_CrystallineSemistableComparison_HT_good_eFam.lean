@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6b.Thm_CrystallineSemistableComparison_HT_good_eFam
 -- name    : CrystallineSemistableComparison.HT.good_eFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:49.797628+00:00
 -- url     : https://prove2.me/theorems/886b95ff-cb3e-5038-8535-56759eafbfdd

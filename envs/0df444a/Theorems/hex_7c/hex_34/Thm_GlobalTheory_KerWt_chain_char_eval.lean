@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_34.Thm_GlobalTheory_KerWt_chain_char_eval
 -- name    : GlobalTheory.KerWt.chain_char_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:24.853574+00:00
 -- url     : https://prove2.me/theorems/7c342e7f-c5f0-5399-8138-dfe7666d4960

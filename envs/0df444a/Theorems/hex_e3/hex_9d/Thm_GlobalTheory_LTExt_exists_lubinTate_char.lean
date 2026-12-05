@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9d.Thm_GlobalTheory_LTExt_exists_lubinTate_char
 -- name    : GlobalTheory.LTExt.exists_lubinTate_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:59.739681+00:00
 -- url     : https://prove2.me/theorems/e39da513-632f-54a0-b3a0-d28afc043f53

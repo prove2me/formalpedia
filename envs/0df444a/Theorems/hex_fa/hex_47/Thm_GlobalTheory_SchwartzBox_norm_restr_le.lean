@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_47.Thm_GlobalTheory_SchwartzBox_norm_restr_le
 -- name    : GlobalTheory.SchwartzBox.norm_restr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:33.867199+00:00
 -- url     : https://prove2.me/theorems/fa47a62b-4f30-5f45-bb1d-1ca8f0bc61db

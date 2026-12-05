@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_GlobalTheory_SemiStableId_unit_mem_fibre
 -- name    : GlobalTheory.SemiStableId.unit_mem_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:45:03.594322+00:00
 -- url     : https://prove2.me/theorems/19ccf615-4f9a-5890-87e3-011c1362141f

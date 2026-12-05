@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d2.Thm_PositivityTheory_RgUd_Exp_Move2_prodIrr_cast
 -- name    : PositivityTheory.RgUd.Exp.Move2.prodIrr_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:02.135919+00:00
 -- url     : https://prove2.me/theorems/55d26787-9cdb-5fb1-a1f6-010755e28127

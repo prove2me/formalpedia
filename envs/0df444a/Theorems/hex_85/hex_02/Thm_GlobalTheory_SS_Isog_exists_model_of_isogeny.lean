@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_02.Thm_GlobalTheory_SS_Isog_exists_model_of_isogeny
 -- name    : GlobalTheory.SS.Isog.exists_model_of_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:39:50.391132+00:00
 -- url     : https://prove2.me/theorems/8502a0dd-24ba-5314-8454-bb0e0e8a367e

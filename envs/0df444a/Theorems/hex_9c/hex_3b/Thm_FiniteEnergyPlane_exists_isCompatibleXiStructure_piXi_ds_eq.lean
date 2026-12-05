@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3b.Thm_FiniteEnergyPlane_exists_isCompatibleXiStructure_piXi_ds_eq
 -- name    : FiniteEnergyPlane.exists_isCompatibleXiStructure_piXi_ds_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T21:36:04.587876+00:00
 -- url     : https://prove2.me/theorems/9c3ba2a1-36b5-5491-8105-30298b6c1e6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_39.Thm_GlobalTheory_SatHecke_coset_of_elem
 -- name    : GlobalTheory.SatHecke.coset_of_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:49:44.012849+00:00
 -- url     : https://prove2.me/theorems/3339b132-b915-53d9-b41d-e021479fd82f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_27.Thm_PositivityTheory_ThK_Vac_form_eq
 -- name    : PositivityTheory.ThK.Vac.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:55:47.551808+00:00
 -- url     : https://prove2.me/theorems/fe27eb5a-df62-56e6-8e86-e55c99403df8

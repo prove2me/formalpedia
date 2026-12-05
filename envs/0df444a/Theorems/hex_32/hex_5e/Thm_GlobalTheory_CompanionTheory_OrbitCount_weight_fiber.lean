@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5e.Thm_GlobalTheory_CompanionTheory_OrbitCount_weight_fiber
 -- name    : GlobalTheory.CompanionTheory.OrbitCount.weight_fiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:55.710939+00:00
 -- url     : https://prove2.me/theorems/325ebd2b-7905-50d9-a132-0e2c04f89303

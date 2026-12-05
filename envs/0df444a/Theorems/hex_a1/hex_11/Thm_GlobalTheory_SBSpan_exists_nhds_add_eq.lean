@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_11.Thm_GlobalTheory_SBSpan_exists_nhds_add_eq
 -- name    : GlobalTheory.SBSpan.exists_nhds_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:08.012602+00:00
 -- url     : https://prove2.me/theorems/a1118ff1-5ba4-54fb-b058-ef2a7ec78628

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_75.Thm_GlobalTheory_UAut_dop_smul_comb
 -- name    : GlobalTheory.UAut.dop_smul_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:11.821965+00:00
 -- url     : https://prove2.me/theorems/26752ff6-3805-51b9-b776-ebe2811091bc

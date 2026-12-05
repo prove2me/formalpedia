@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fd.Thm_GlobalTheory_RatWeilOp_evI_algebraMap
 -- name    : GlobalTheory.RatWeilOp.evI_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:56:00.653428+00:00
 -- url     : https://prove2.me/theorems/bcfdfbb9-ecf2-5497-b164-d560702a2f39

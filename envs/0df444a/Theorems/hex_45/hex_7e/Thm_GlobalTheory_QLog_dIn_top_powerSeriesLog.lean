@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7e.Thm_GlobalTheory_QLog_dIn_top_powerSeriesLog
 -- name    : GlobalTheory.QLog.dIn_top_powerSeriesLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:38.97914+00:00
 -- url     : https://prove2.me/theorems/457e438b-f3be-573d-8c72-2490960833c6

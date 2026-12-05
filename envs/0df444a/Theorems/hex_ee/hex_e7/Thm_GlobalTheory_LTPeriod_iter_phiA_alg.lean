@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e7.Thm_GlobalTheory_LTPeriod_iter_phiA_alg
 -- name    : GlobalTheory.LTPeriod.iter_phiA_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:35.01511+00:00
 -- url     : https://prove2.me/theorems/eee78b58-7acf-52d0-ac57-fb1f476461d3

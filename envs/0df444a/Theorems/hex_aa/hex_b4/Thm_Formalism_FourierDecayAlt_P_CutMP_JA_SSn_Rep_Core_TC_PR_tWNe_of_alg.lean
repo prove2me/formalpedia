@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_tWNe_of_alg
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.tWNe_of_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:33:30.332549+00:00
 -- url     : https://prove2.me/theorems/aab4482e-7d58-57f6-82a4-a1c606893753

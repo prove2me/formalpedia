@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_88.Thm_GlobalTheory_VacMove_isThetaFunO_trH
 -- name    : GlobalTheory.VacMove.isThetaFunO_trH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:54:05.183491+00:00
 -- url     : https://prove2.me/theorems/6b88f58f-cce2-5258-948f-50055f77e63c

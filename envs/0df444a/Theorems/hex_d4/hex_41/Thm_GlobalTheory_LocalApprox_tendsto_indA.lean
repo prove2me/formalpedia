@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_41.Thm_GlobalTheory_LocalApprox_tendsto_indA
 -- name    : GlobalTheory.LocalApprox.tendsto_indA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:38.826735+00:00
 -- url     : https://prove2.me/theorems/d441bbf8-8345-5856-bddd-09a25d4d0501

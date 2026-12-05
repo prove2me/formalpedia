@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6a.Thm_GlobalTheory_GluedCmp_isGlued_glueLat
 -- name    : GlobalTheory.GluedCmp.isGlued_glueLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:37:13.157268+00:00
 -- url     : https://prove2.me/theorems/3f6a7881-c32a-537d-80fb-aea39818b7ea

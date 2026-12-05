@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8f.Thm_GlobalTheory_T_exists_ne_zero_of_twistedOrbitalPointTerm_ne_zero
 -- name    : GlobalTheory.T.exists_ne_zero_of_twistedOrbitalPointTerm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:43.193437+00:00
 -- url     : https://prove2.me/theorems/2d8f04ef-3a08-5b81-9794-da2bf6686bc0

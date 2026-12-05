@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8f.Thm_Formalism_L2_SG_Pf_AllRowsPCount_charIdem_Ep
 -- name    : Formalism.L2.SG.Pf.AllRowsPCount.charIdem_Ep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:55:09.311142+00:00
 -- url     : https://prove2.me/theorems/4b8fd826-aad4-5c5a-9a8e-9a56d1d38e58

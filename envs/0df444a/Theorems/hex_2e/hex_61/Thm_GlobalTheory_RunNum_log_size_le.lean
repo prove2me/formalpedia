@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_61.Thm_GlobalTheory_RunNum_log_size_le
 -- name    : GlobalTheory.RunNum.log_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:50.308602+00:00
 -- url     : https://prove2.me/theorems/2e6152b5-f6ca-5f40-a55c-5696700636b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_16.Thm_P2M_GlobalTheory_CrisSec_map_sub__7774c4b341d4
 -- name    : P2M_GlobalTheory_CrisSec_map_sub__7774c4b341d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:49:41.575657+00:00
 -- url     : https://prove2.me/theorems/971608b1-bdbe-5936-adc8-a9b084f91f9f

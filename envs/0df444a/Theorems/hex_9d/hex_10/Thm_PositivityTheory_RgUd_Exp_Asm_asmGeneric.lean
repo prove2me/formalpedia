@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_10.Thm_PositivityTheory_RgUd_Exp_Asm_asmGeneric
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:23.562337+00:00
 -- url     : https://prove2.me/theorems/9d1025a3-b13d-52cb-94b4-29bfd000baa4

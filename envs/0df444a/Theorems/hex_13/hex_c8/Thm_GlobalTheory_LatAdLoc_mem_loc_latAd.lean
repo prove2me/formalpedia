@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c8.Thm_GlobalTheory_LatAdLoc_mem_loc_latAd
 -- name    : GlobalTheory.LatAdLoc.mem_loc_latAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:44:14.789496+00:00
 -- url     : https://prove2.me/theorems/13c84280-2dee-5b85-9e47-30124ed1fa47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3d.Thm_GlobalTheory_LFun_exists_isHeckeOpFull
 -- name    : GlobalTheory.LFun.exists_isHeckeOpFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:07.441837+00:00
 -- url     : https://prove2.me/theorems/1c3d6041-3a9d-5c13-aec7-2b1a1db9bb82

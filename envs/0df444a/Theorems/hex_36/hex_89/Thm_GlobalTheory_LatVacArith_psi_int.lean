@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_89.Thm_GlobalTheory_LatVacArith_psi_int
 -- name    : GlobalTheory.LatVacArith.psi_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:31:22.73652+00:00
 -- url     : https://prove2.me/theorems/3689a377-5520-496f-b7a3-7d542643b6d8

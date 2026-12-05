@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ce.Thm_CommitFrontRun_unthreatened_value
 -- name    : CommitFrontRun.unthreatened_value
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:44:52.130986+00:00
 -- url     : https://prove2.me/theorems/7fce7179-f9db-4154-8a9c-f73becf8c967

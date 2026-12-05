@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e5.Thm_GlobalTheory_RowsOrb_Basic_mem_hdual_iff
 -- name    : GlobalTheory.RowsOrb.Basic.mem_hdual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:33.062473+00:00
 -- url     : https://prove2.me/theorems/a0e51444-84a6-572f-8910-d0e5b6e6ebd2

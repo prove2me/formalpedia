@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c7.Thm_CrystallineSemistableComparison_HT_Rees_inc_cmpS
 -- name    : CrystallineSemistableComparison.HT.Rees.inc_cmpS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:45:55.115317+00:00
 -- url     : https://prove2.me/theorems/c7c7734c-e9d3-50a7-9c72-cdb0bb69ed8b

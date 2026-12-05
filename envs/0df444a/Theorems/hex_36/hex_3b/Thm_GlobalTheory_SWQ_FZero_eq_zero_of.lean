@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3b.Thm_GlobalTheory_SWQ_FZero_eq_zero_of
 -- name    : GlobalTheory.SWQ.FZero.eq_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:46.801955+00:00
 -- url     : https://prove2.me/theorems/363be0e7-606e-5926-9b31-884968b12cf2

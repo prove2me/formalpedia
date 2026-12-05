@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f1.Thm_GlobalTheory_T_arcDatum_sectionValue_coeff_eq_fourierJacobi
 -- name    : GlobalTheory.T.arcDatum_sectionValue_coeff_eq_fourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:32:17.996485+00:00
 -- url     : https://prove2.me/theorems/35f19da2-9f5d-5853-b2be-dcff9deb1700

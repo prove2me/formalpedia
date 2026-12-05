@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_02.Thm_GlobalTheory_LastStepVac_last_step
 -- name    : GlobalTheory.LastStepVac.last_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:01.7168+00:00
 -- url     : https://prove2.me/theorems/83029129-5f99-55a3-ac4b-3c7b72b3eb2b

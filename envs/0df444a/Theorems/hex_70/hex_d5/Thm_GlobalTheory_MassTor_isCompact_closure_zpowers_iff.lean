@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d5.Thm_GlobalTheory_MassTor_isCompact_closure_zpowers_iff
 -- name    : GlobalTheory.MassTor.isCompact_closure_zpowers_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:42.649103+00:00
 -- url     : https://prove2.me/theorems/70d533fd-5a20-55af-8623-2dc9c28e71d6

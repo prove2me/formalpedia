@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b9.Thm_PositivityTheory_Rg_Sw_Glob_tens_fP_smul
 -- name    : PositivityTheory.Rg.Sw.Glob.tens_fP_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:06:56.83123+00:00
 -- url     : https://prove2.me/theorems/6fb9b384-0d28-52f6-8052-bf6a02ac1de2

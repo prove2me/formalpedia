@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_cc.Thm_GlobalTheory_T_multiplicity_bound_unramified
 -- name    : GlobalTheory.T.multiplicity_bound_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:00.960061+00:00
 -- url     : https://prove2.me/theorems/27cc4607-21d6-58fa-a56f-310b006b5523

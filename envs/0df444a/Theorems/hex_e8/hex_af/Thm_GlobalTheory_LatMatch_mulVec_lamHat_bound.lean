@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_af.Thm_GlobalTheory_LatMatch_mulVec_lamHat_bound
 -- name    : GlobalTheory.LatMatch.mulVec_lamHat_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:24.069486+00:00
 -- url     : https://prove2.me/theorems/e8af01bf-2756-54ee-8b49-2ecf7a6c3ac2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a4.Thm_GlobalTheory_SatBcInj_symJ_coact
 -- name    : GlobalTheory.SatBcInj.symJ_coact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:49:45.14348+00:00
 -- url     : https://prove2.me/theorems/96a43ddf-408f-50e9-9024-fd0b26ebf1a5

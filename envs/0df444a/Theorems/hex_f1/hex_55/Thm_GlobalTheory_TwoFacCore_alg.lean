@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_55.Thm_GlobalTheory_TwoFacCore_alg
 -- name    : GlobalTheory.TwoFacCore.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:20.357024+00:00
 -- url     : https://prove2.me/theorems/f1550dd9-0bbb-5268-b1a3-1ca3b501b436

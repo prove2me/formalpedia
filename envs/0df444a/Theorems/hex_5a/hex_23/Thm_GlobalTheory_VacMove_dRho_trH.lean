@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_23.Thm_GlobalTheory_VacMove_dRho_trH
 -- name    : GlobalTheory.VacMove.dRho_trH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:54:06.128554+00:00
 -- url     : https://prove2.me/theorems/5a23caf8-7fad-5f17-b0fa-2b9f94bb4e64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9c.Thm_P2M_GlobalTheory_CompanionTheory_GE_KerSeq_kerOp___c30d8eca17b8
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_KerSeq_kerOp___c30d8eca17b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:22.915797+00:00
 -- url     : https://prove2.me/theorems/bf9cb10b-a5db-5394-aaa6-d7a89f04d947

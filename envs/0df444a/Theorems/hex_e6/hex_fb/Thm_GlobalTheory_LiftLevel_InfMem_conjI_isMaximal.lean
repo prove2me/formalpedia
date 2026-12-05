@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_GlobalTheory_LiftLevel_InfMem_conjI_isMaximal
 -- name    : GlobalTheory.LiftLevel.InfMem.conjI_isMaximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:20:53.811156+00:00
 -- url     : https://prove2.me/theorems/e6fb9dcf-aedb-5a6e-99ea-376c66897527

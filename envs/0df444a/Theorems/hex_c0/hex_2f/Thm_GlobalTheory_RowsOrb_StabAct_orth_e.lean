@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2f.Thm_GlobalTheory_RowsOrb_StabAct_orth_e
 -- name    : GlobalTheory.RowsOrb.StabAct.orth_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:45.08165+00:00
 -- url     : https://prove2.me/theorems/c02f53fa-cba4-5fb3-a706-0c26ac60f6a9

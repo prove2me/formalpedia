@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_56.Thm_GlobalTheory_BSP_WDiv_lpow_mem
 -- name    : GlobalTheory.BSP.WDiv.lpow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:03.7128+00:00
 -- url     : https://prove2.me/theorems/9856f39f-6e93-5db0-a78f-7b5f983a91da

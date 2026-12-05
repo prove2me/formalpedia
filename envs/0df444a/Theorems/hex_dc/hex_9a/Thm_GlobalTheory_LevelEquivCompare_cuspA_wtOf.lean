@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9a.Thm_GlobalTheory_LevelEquivCompare_cuspA_wtOf
 -- name    : GlobalTheory.LevelEquivCompare.cuspA_wtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:48:06.446949+00:00
 -- url     : https://prove2.me/theorems/dc9a9f28-cb66-589c-afc5-fc882bc363a7

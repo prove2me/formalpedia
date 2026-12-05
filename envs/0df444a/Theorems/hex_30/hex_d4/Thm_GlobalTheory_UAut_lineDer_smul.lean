@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d4.Thm_GlobalTheory_UAut_lineDer_smul
 -- name    : GlobalTheory.UAut.lineDer_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:57:30.381275+00:00
 -- url     : https://prove2.me/theorems/30d4725c-eb73-58cc-9cdf-5b8f2a0badcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c2.Thm_GlobalTheory_DecayCoord_exists_right_inv
 -- name    : GlobalTheory.DecayCoord.exists_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:36.460418+00:00
 -- url     : https://prove2.me/theorems/9dc24644-d3c5-53b4-b9b0-b7e2e6b48c19

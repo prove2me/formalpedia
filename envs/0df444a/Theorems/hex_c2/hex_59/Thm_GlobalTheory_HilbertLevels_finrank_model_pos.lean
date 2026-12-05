@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_59.Thm_GlobalTheory_HilbertLevels_finrank_model_pos
 -- name    : GlobalTheory.HilbertLevels.finrank_model_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:20:04.385878+00:00
 -- url     : https://prove2.me/theorems/c259f5a2-9968-5ed0-9d03-54be52658334

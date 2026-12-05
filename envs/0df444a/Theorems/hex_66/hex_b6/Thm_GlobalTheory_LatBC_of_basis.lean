@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b6.Thm_GlobalTheory_LatBC_of_basis
 -- name    : GlobalTheory.LatBC.of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:54.782947+00:00
 -- url     : https://prove2.me/theorems/66b656ca-3bb6-53f3-a560-bcd4b2153803

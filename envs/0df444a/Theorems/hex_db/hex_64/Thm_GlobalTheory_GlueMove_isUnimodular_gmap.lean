@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_64.Thm_GlobalTheory_GlueMove_isUnimodular_gmap
 -- name    : GlobalTheory.GlueMove.isUnimodular_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:09:10.407689+00:00
 -- url     : https://prove2.me/theorems/db64877d-35a4-590f-aee1-38f82e1b708c

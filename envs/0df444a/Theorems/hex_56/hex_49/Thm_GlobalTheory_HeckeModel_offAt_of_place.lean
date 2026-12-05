@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_49.Thm_GlobalTheory_HeckeModel_offAt_of_place
 -- name    : GlobalTheory.HeckeModel.offAt_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:40.129027+00:00
 -- url     : https://prove2.me/theorems/56491f9e-7f00-5d3a-8ed0-48c64319a6ac

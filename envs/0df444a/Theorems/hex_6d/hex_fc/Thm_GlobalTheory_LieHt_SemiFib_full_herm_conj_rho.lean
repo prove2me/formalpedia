@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fc.Thm_GlobalTheory_LieHt_SemiFib_full_herm_conj_rho
 -- name    : GlobalTheory.LieHt.SemiFib.full_herm_conj_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:59:36.171418+00:00
 -- url     : https://prove2.me/theorems/6dfc238c-ca29-5430-84f9-a2fac04cd7b6

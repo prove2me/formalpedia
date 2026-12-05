@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_46.Thm_GlobalTheory_PsiProd_intFin_nsmul
 -- name    : GlobalTheory.PsiProd.intFin_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:37:35.515729+00:00
 -- url     : https://prove2.me/theorems/bd46e4d0-8020-5b10-ba2b-ed4cae73fbd3

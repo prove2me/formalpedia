@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f5.Thm_GlobalTheory_Published_ToroidalCharts_exists_model
 -- name    : GlobalTheory.Published.ToroidalCharts.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:49:18.798151+00:00
 -- url     : https://prove2.me/theorems/33f5c60f-2209-565e-9bed-a834d2e95399

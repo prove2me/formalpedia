@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e0.Thm_PositivityTheory_Rg_Rsw_L_LGenK_bD_map
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.bD_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:50.429807+00:00
 -- url     : https://prove2.me/theorems/07e0c612-572b-5d9f-adec-4d601e078156

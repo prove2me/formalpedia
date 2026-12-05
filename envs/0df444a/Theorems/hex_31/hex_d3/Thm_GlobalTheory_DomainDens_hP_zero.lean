@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d3.Thm_GlobalTheory_DomainDens_hP_zero
 -- name    : GlobalTheory.DomainDens.hP_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:52.858721+00:00
 -- url     : https://prove2.me/theorems/31d3c208-e676-587f-a9ce-90e484e04061

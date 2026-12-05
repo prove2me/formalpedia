@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9a.Thm_CrystallineSemistableComparison_HT_Rees_inc_inj
 -- name    : CrystallineSemistableComparison.HT.Rees.inc_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:45:26.060133+00:00
 -- url     : https://prove2.me/theorems/049ac9b6-012e-538d-8e14-5ec09d3c2f08

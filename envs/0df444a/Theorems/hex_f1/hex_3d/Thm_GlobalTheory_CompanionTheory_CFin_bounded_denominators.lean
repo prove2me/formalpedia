@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3d.Thm_GlobalTheory_CompanionTheory_CFin_bounded_denominators
 -- name    : GlobalTheory.CompanionTheory.CFin.bounded_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:52.431682+00:00
 -- url     : https://prove2.me/theorems/f13d7351-9c4f-52d9-bb36-13e946b2c521

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f0.Thm_GlobalTheory_LevelUnram_notMem_sq
 -- name    : GlobalTheory.LevelUnram.notMem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:38:18.459724+00:00
 -- url     : https://prove2.me/theorems/6cf07ed9-2c2c-59ac-b4be-2cd5d21854d2

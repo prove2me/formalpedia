@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_52.Thm_GlobalTheory_T_h1_dim_bound_of_no_sections_nonneg_interNum
 -- name    : GlobalTheory.T.h1_dim_bound_of_no_sections_nonneg_interNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:59.065542+00:00
 -- url     : https://prove2.me/theorems/6352c386-7da7-5323-9d83-b0ace70c7619

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_af.Thm_GlobalTheory_RunJoin_InhAll_ncAt_ka
 -- name    : GlobalTheory.RunJoin.InhAll.ncAt_ka
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:06.277708+00:00
 -- url     : https://prove2.me/theorems/acaf1cea-1149-55b9-bc7c-fbdc9a9cac80

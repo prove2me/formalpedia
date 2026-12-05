@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_35.Thm_GlobalTheory_PlaceLetters_isInduced_embOf
 -- name    : GlobalTheory.PlaceLetters.isInduced_embOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:19.91883+00:00
 -- url     : https://prove2.me/theorems/d3352f89-af7c-5d35-a7c4-ad4f5330c1a1

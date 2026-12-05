@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e9.Thm_GlobalTheory_CompanionTheory_GE_RingCompat_appIso_hom_res
 -- name    : GlobalTheory.CompanionTheory.GE.RingCompat.appIso_hom_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:02:12.179297+00:00
 -- url     : https://prove2.me/theorems/09e9ed0b-bc92-5b6e-9ed0-0dd9ebc5a048

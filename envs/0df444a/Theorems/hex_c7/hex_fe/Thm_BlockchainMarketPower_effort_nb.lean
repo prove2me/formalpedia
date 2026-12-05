@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fe.Thm_BlockchainMarketPower_effort_nb
 -- name    : BlockchainMarketPower.effort_nb
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:26:38.713838+00:00
 -- url     : https://prove2.me/theorems/c7fe6dac-a32e-47fe-bb64-16fee14ad966

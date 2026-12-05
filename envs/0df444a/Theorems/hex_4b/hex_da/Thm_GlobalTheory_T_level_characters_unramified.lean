@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_da.Thm_GlobalTheory_T_level_characters_unramified
 -- name    : GlobalTheory.T.level_characters_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:43:26.137523+00:00
 -- url     : https://prove2.me/theorems/4bdaed75-28fb-55ea-8594-74ff90be1991

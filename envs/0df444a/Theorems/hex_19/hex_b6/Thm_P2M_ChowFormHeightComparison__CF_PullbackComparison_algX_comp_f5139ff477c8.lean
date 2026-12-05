@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b6.Thm_P2M_ChowFormHeightComparison__CF_PullbackComparison_algX_comp_f5139ff477c8
 -- name    : P2M_ChowFormHeightComparison__CF_PullbackComparison_algX_comp_f5139ff477c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:33.359483+00:00
 -- url     : https://prove2.me/theorems/19b6e411-7f01-591b-8e9d-a21625111519

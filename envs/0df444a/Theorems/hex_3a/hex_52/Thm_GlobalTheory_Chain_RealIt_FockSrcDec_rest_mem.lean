@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_52.Thm_GlobalTheory_Chain_RealIt_FockSrcDec_rest_mem
 -- name    : GlobalTheory.Chain.RealIt.FockSrcDec.rest_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:55:31.245083+00:00
 -- url     : https://prove2.me/theorems/3a527386-d339-5603-82ab-27bb90eb8cdf

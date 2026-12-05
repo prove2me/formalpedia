@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fb.Thm_GlobalTheory_DefU_ClassFin_AEq_symm_sig
 -- name    : GlobalTheory.DefU.ClassFin.AEq_symm_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:52.984853+00:00
 -- url     : https://prove2.me/theorems/22fbadc5-86bb-51b5-bdb6-50ade3259edb

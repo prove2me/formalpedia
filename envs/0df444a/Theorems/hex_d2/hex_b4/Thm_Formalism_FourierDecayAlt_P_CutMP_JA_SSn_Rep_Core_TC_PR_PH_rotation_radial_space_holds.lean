@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b4.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_PH_rotation_radial_space_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.PH.rotation_radial_space_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:53:30.334563+00:00
 -- url     : https://prove2.me/theorems/d2b44202-baac-5c32-9f07-65c3c6c129d9

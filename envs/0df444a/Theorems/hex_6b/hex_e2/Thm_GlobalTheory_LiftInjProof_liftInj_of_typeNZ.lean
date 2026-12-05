@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e2.Thm_GlobalTheory_LiftInjProof_liftInj_of_typeNZ
 -- name    : GlobalTheory.LiftInjProof.liftInj_of_typeNZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:43:33.040302+00:00
 -- url     : https://prove2.me/theorems/6be27d08-cb32-586b-b546-413c63013e75

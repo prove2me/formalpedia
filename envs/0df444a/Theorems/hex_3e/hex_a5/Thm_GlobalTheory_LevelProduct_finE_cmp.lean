@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a5.Thm_GlobalTheory_LevelProduct_finE_cmp
 -- name    : GlobalTheory.LevelProduct.finE_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T14:23:19.102331+00:00
 -- url     : https://prove2.me/theorems/3ea59e4f-4a85-555c-997a-f20ca61258f6

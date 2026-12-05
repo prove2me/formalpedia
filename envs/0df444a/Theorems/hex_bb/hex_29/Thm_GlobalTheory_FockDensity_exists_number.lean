@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_29.Thm_GlobalTheory_FockDensity_exists_number
 -- name    : GlobalTheory.FockDensity.exists_number
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:00:49.436556+00:00
 -- url     : https://prove2.me/theorems/bb29d9a8-c61e-574c-881a-7dc5e657c001

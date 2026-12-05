@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bc.Thm_GlobalTheory_SqTop_FieldDatPf_isBaseCond_condF
 -- name    : GlobalTheory.SqTop.FieldDatPf.isBaseCond_condF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:50.523348+00:00
 -- url     : https://prove2.me/theorems/e3bc4e4a-16b5-5d33-b6f7-d6ddf063f6e4

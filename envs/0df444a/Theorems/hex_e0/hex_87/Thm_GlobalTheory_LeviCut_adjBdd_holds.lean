@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_87.Thm_GlobalTheory_LeviCut_adjBdd_holds
 -- name    : GlobalTheory.LeviCut.adjBdd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:37.146025+00:00
 -- url     : https://prove2.me/theorems/e087e2f6-7a35-5b8f-b839-b64842fd8779

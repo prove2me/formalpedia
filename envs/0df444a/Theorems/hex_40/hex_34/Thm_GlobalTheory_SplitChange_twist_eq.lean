@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_34.Thm_GlobalTheory_SplitChange_twist_eq
 -- name    : GlobalTheory.SplitChange.twist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:38:05.372026+00:00
 -- url     : https://prove2.me/theorems/4034414d-82b6-56d2-8bfa-53423c1e58a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6b.Thm_PositivityTheory_RL_Up_exists_adm
 -- name    : PositivityTheory.RL.Up.exists_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:55.749459+00:00
 -- url     : https://prove2.me/theorems/2e6bdbbb-b7e3-5215-9cc7-007b71cbb29e

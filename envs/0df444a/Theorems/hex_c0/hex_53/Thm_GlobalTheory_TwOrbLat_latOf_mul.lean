@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_53.Thm_GlobalTheory_TwOrbLat_latOf_mul
 -- name    : GlobalTheory.TwOrbLat.latOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:27:10.559436+00:00
 -- url     : https://prove2.me/theorems/c0539737-036c-5d72-8032-8175439eec32

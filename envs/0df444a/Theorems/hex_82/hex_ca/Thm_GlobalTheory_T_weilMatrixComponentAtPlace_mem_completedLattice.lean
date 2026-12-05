@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ca.Thm_GlobalTheory_T_weilMatrixComponentAtPlace_mem_completedLattice
 -- name    : GlobalTheory.T.weilMatrixComponentAtPlace_mem_completedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T08:26:51.746361+00:00
 -- url     : https://prove2.me/theorems/82ca4445-ef88-5b42-b695-f453d8796664

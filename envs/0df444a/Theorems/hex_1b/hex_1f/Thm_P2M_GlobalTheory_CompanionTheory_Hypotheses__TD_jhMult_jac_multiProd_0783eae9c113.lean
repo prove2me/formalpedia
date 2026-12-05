@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_jhMult_jac_multiProd_0783eae9c113
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_jhMult_jac_multiProd_0783eae9c113
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:58.476414+00:00
 -- url     : https://prove2.me/theorems/1b1f0d1a-dd63-5295-bddf-5c29b8d58efc

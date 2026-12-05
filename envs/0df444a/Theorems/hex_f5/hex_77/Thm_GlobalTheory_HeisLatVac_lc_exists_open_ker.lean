@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_77.Thm_GlobalTheory_HeisLatVac_lc_exists_open_ker
 -- name    : GlobalTheory.HeisLatVac.lc_exists_open_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:40.589743+00:00
 -- url     : https://prove2.me/theorems/f577d312-4177-59bc-b21b-8f8813c3c96e

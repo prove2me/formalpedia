@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c5.Thm_GlobalTheory_SeeConjGroup_CoefRead_redV_of
 -- name    : GlobalTheory.SeeConjGroup.CoefRead.redV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:23.252497+00:00
 -- url     : https://prove2.me/theorems/dfc55a5f-9711-55a1-b697-896432af16a2

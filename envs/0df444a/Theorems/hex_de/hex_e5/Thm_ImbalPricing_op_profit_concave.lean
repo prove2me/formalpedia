@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e5.Thm_ImbalPricing_op_profit_concave
 -- name    : ImbalPricing.op_profit_concave
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:37:22.705849+00:00
 -- url     : https://prove2.me/theorems/dee59669-2188-4d6a-8df3-80c2059fc756

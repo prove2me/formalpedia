@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b9.Thm_GlobalTheory_CompanionTheory_SecInf_exists_section_ring
 -- name    : GlobalTheory.CompanionTheory.SecInf.exists_section_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:11.207559+00:00
 -- url     : https://prove2.me/theorems/4db92326-92ca-51c6-90cf-8605df8c1e71

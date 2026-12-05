@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_dd.Thm_FunctorialResolution_EmbeddedResolution_TransportedDivisor_iteratedComap_zero
 -- name    : FunctorialResolution.EmbeddedResolution.TransportedDivisor.iteratedComap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:05.17275+00:00
 -- url     : https://prove2.me/theorems/fedde2e1-0a4c-596e-b8c8-08d255073be1

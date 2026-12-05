@@ -28750,12 +28750,12 @@
 {"parent": "Relation.RelatesInSteps.succ_iff", "child": "MIPRE_Cslib_Foundations_Data_RelatesInSteps", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.bonus_formula", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.de_binding_propagates", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
-{"parent": "RelationalReciprocity.Dynamics.deviation_effort", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
+{"parent": "RelationalReciprocity.Dynamics.deviation_effort", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.final_period_comparison", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
-{"parent": "RelationalReciprocity.Dynamics.kkt_monotone", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
+{"parent": "RelationalReciprocity.Dynamics.kkt_monotone", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_1", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_2_existence", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
-{"parent": "RelationalReciprocity.Dynamics.lemma_3", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
+{"parent": "RelationalReciprocity.Dynamics.lemma_3", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_4", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_5", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.proposition_1", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
@@ -32196,10 +32196,10 @@
 {"parent": "ReservationPolicy.eq_32", "child": "ReservationPolicy_Params_dStar", "via": ["solution"]}
 {"parent": "ReservationPolicy.eq_32", "child": "ReservationPolicy_Params_kappaStar", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.eq_4", "child": "ReservationPolicy_admitProb", "via": ["solution", "statement"]}
-{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_IsNoInvestBenchmark", "via": ["statement"]}
-{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_Params_Valid", "via": ["statement"]}
-{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_Params_kappaDoubleHat", "via": ["statement"]}
-{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_Params_kappaStar", "via": ["statement"]}
+{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_IsNoInvestBenchmark", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_Params_Valid", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_Params_kappaDoubleHat", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.eq_45", "child": "ReservationPolicy_Params_kappaStar", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.eq_47", "child": "ReservationPolicy_IsInvestCandidate", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.eq_47", "child": "ReservationPolicy_Params_Valid", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.eq_47", "child": "ReservationPolicy_Params_dStar", "via": ["solution"]}
@@ -32230,10 +32230,10 @@
 {"parent": "ReservationPolicy.lemma_1", "child": "ReservationPolicy_Params_dX", "via": ["solution"]}
 {"parent": "ReservationPolicy.lemma_1", "child": "ReservationPolicy_Params_dY", "via": ["solution"]}
 {"parent": "ReservationPolicy.lemma_1", "child": "ReservationPolicy_welfare", "via": ["solution"]}
-{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_IsInvestBenchmark", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_IsNoInvestBenchmark", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_Params_Valid", "via": ["statement"]}
-{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_Params_kappaHat", "via": ["statement"]}
+{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_IsInvestBenchmark", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_IsNoInvestBenchmark", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_Params_Valid", "via": ["solution", "statement"]}
+{"parent": "ReservationPolicy.proposition_1", "child": "ReservationPolicy_Params_kappaHat", "via": ["solution", "statement"]}
 {"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_Feasible", "via": ["statement"]}
 {"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_IsInvestCandidate", "via": ["statement"]}
 {"parent": "ReservationPolicy.proposition_5", "child": "ReservationPolicy_IsPolicyEq", "via": ["statement"]}

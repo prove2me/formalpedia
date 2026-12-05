@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_25.Thm_CompanionTheory_RgGu_NR_NuP_nontrivial_of_irr
 -- name    : CompanionTheory.RgGu.NR.NuP.nontrivial_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:52:14.444296+00:00
 -- url     : https://prove2.me/theorems/7d253474-4cf7-55e7-91b1-29eac01a87ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4f.Thm_FunctorialResolution_EmbeddedResolution_logDerivIdealSheafIterate_iSup_le
 -- name    : FunctorialResolution.EmbeddedResolution.logDerivIdealSheafIterate_iSup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:22:18.391902+00:00
 -- url     : https://prove2.me/theorems/fa4f24bc-2e19-5ab0-b713-e05a8dc65dbb

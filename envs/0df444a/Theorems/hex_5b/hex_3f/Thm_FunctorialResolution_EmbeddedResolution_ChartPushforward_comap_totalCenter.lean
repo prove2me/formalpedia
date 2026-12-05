@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3f.Thm_FunctorialResolution_EmbeddedResolution_ChartPushforward_comap_totalCenter
 -- name    : FunctorialResolution.EmbeddedResolution.ChartPushforward.comap_totalCenter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:21:21.28827+00:00
 -- url     : https://prove2.me/theorems/5b3f029c-81de-56a1-acc8-0716198d3b06

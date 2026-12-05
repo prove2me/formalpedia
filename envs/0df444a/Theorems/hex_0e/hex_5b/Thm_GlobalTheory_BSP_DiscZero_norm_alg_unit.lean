@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5b.Thm_GlobalTheory_BSP_DiscZero_norm_alg_unit
 -- name    : GlobalTheory.BSP.DiscZero.norm_alg_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:35.307485+00:00
 -- url     : https://prove2.me/theorems/0e5b0ace-f42a-5cfb-af1c-bd73693da7d4

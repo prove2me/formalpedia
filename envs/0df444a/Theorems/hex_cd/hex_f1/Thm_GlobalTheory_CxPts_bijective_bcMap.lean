@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f1.Thm_GlobalTheory_CxPts_bijective_bcMap
 -- name    : GlobalTheory.CxPts.bijective_bcMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:55.058475+00:00
 -- url     : https://prove2.me/theorems/cdf14f76-b6a5-54d7-be10-216cf1b5449c

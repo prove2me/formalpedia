@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_12.Thm_GlobalTheory_ProdLevCompactC_bdAt_cP
 -- name    : GlobalTheory.ProdLevCompactC.bdAt_cP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:23.149302+00:00
 -- url     : https://prove2.me/theorems/0a1284c2-b0e0-52a5-89de-3797ce6fcf7e

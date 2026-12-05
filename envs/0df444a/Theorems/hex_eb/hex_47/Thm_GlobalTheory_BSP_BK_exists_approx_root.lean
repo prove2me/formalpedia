@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_47.Thm_GlobalTheory_BSP_BK_exists_approx_root
 -- name    : GlobalTheory.BSP.BK.exists_approx_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:29:46.386368+00:00
 -- url     : https://prove2.me/theorems/eb477785-9367-5eee-a8a6-4091eb7b4a26

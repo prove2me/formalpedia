@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ab.Thm_P2M_GlobalTheory_CompanionTheory_BZSegComm_ind__swap_equiv_comp_invT_86f50f801e7e
 -- name    : P2M_GlobalTheory_CompanionTheory_BZSegComm_ind__swap_equiv_comp_invT_86f50f801e7e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:07:03.184878+00:00
 -- url     : https://prove2.me/theorems/f1ab5ff4-f639-5a92-8832-bc9029b8c1cd

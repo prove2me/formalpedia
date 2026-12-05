@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_66.Thm_PositivityTheory_Exh_deg3
 -- name    : PositivityTheory.Exh.deg3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:52:29.932335+00:00
 -- url     : https://prove2.me/theorems/0c66ee7b-9c73-59a9-93c3-b03ba0aa7f96

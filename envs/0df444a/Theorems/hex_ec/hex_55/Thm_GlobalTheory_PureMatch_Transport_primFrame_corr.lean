@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_55.Thm_GlobalTheory_PureMatch_Transport_primFrame_corr
 -- name    : GlobalTheory.PureMatch.Transport.primFrame_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:02:58.308228+00:00
 -- url     : https://prove2.me/theorems/ec558c2a-8951-590d-a52f-f91663ad42f1

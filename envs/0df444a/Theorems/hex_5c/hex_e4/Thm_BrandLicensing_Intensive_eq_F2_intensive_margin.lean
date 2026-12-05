@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e4.Thm_BrandLicensing_Intensive_eq_F2_intensive_margin
 -- name    : BrandLicensing.Intensive.eq_F2_intensive_margin
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:05.849991+00:00
 -- url     : https://prove2.me/theorems/5ce47467-3c5e-4978-87ce-6a176d0557c9

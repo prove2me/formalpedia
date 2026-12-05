@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_62.Thm_GlobalTheory_LocExt_locEquiv_unitary
 -- name    : GlobalTheory.LocExt.locEquiv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:24:36.07553+00:00
 -- url     : https://prove2.me/theorems/356216e5-fa0d-5536-995c-2a5b3b96a4ec

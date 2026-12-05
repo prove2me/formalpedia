@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_82.Thm_GlobalTheory_ExpFrame_Tests_not_linked_three
 -- name    : GlobalTheory.ExpFrame.Tests.not_linked_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:05.353326+00:00
 -- url     : https://prove2.me/theorems/a582762b-9ed1-5b80-9029-6234a6860162

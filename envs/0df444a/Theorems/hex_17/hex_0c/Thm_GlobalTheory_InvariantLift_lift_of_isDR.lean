@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_GlobalTheory_InvariantLift_lift_of_isDR
 -- name    : GlobalTheory.InvariantLift.lift_of_isDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:26.723044+00:00
 -- url     : https://prove2.me/theorems/170cba53-92fd-5aa6-bdcd-92bb727a544b

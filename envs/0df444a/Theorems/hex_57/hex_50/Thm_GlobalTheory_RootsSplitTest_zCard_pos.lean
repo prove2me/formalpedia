@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_50.Thm_GlobalTheory_RootsSplitTest_zCard_pos
 -- name    : GlobalTheory.RootsSplitTest.zCard_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:35.899748+00:00
 -- url     : https://prove2.me/theorems/57505592-87f9-5eb7-979b-064fc20e0ee1

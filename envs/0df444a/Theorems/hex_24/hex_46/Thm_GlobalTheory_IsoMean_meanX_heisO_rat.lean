@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_46.Thm_GlobalTheory_IsoMean_meanX_heisO_rat
 -- name    : GlobalTheory.IsoMean.meanX_heisO_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:24:25.573247+00:00
 -- url     : https://prove2.me/theorems/2446b15b-4e68-5ebe-9781-39e9fd956337

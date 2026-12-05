@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f4.Thm_GlobalTheory_HeckeParts_isMultMap_heckeOn
 -- name    : GlobalTheory.HeckeParts.isMultMap_heckeOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:15:22.076964+00:00
 -- url     : https://prove2.me/theorems/bdf43de1-a78c-5e96-9821-b922d2c6e826

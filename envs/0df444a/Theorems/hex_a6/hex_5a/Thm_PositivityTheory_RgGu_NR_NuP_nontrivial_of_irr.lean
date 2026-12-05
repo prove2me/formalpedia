@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5a.Thm_PositivityTheory_RgGu_NR_NuP_nontrivial_of_irr
 -- name    : PositivityTheory.RgGu.NR.NuP.nontrivial_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:44:14.272716+00:00
 -- url     : https://prove2.me/theorems/a65ab649-6820-5252-a955-193b964a0741

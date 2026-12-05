@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_53.Thm_GlobalTheory_KapLevel_kap_mem_parLev
 -- name    : GlobalTheory.KapLevel.kap_mem_parLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:14.990293+00:00
 -- url     : https://prove2.me/theorems/88537873-94ae-538c-8653-7aaa03cc24c9

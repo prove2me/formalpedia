@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8a.Thm_GlobalTheory_FieldPair_Model_projectiveSpace
 -- name    : GlobalTheory.FieldPair.Model.projectiveSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:48:48.606733+00:00
 -- url     : https://prove2.me/theorems/b88a6406-5e8a-5217-93ce-566d358c08c4

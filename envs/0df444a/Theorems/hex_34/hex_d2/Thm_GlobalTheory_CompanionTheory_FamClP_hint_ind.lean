@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d2.Thm_GlobalTheory_CompanionTheory_FamClP_hint_ind
 -- name    : GlobalTheory.CompanionTheory.FamClP.hint_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:40.420583+00:00
 -- url     : https://prove2.me/theorems/34d24bea-1fe7-5419-90b7-70394e1661e0

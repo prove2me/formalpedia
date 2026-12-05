@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_de.Thm_GlobalTheory_CompanionTheory_EllipticTwist_ellDiag
 -- name    : GlobalTheory.CompanionTheory.EllipticTwist.ellDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:35:41.935+00:00
 -- url     : https://prove2.me/theorems/f2de373c-3504-563a-87bc-f68ac6f6bf7a

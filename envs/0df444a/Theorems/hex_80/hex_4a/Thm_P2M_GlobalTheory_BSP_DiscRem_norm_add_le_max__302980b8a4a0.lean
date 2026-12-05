@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4a.Thm_P2M_GlobalTheory_BSP_DiscRem_norm_add_le_max__302980b8a4a0
 -- name    : P2M_GlobalTheory_BSP_DiscRem_norm_add_le_max__302980b8a4a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:47.758088+00:00
 -- url     : https://prove2.me/theorems/804ac115-20a9-53da-94a4-bd8987a107b7

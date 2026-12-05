@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9c.Thm_UpperTheory_Lit_Bur_BesselFrame_pos_cases
 -- name    : UpperTheory.Lit.Bur.BesselFrame.pos_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:16.960171+00:00
 -- url     : https://prove2.me/theorems/bc9cfee6-85be-5882-9a98-eb08fcce4746

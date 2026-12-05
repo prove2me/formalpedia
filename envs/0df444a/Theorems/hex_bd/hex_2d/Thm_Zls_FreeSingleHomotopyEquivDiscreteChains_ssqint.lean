@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2d.Thm_Zls_FreeSingleHomotopyEquivDiscreteChains_ssqint
 -- name    : Zls.FreeSingleHomotopyEquivDiscreteChains.ssqint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:10.924323+00:00
 -- url     : https://prove2.me/theorems/bd2d4faf-906c-5cfd-a1f1-3d776a0a4729

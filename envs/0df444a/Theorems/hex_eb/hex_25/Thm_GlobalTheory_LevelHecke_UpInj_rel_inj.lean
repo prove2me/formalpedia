@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_GlobalTheory_LevelHecke_UpInj_rel_inj
 -- name    : GlobalTheory.LevelHecke.UpInj.rel_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:27.337646+00:00
 -- url     : https://prove2.me/theorems/eb2529c9-bdd2-541f-9043-cd12c524d034

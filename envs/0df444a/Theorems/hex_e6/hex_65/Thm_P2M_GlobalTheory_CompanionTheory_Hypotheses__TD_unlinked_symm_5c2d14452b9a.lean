@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_65.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_unlinked_symm_5c2d14452b9a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_unlinked_symm_5c2d14452b9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:13.865919+00:00
 -- url     : https://prove2.me/theorems/e6652524-0cc2-5c59-8765-412300c810b8

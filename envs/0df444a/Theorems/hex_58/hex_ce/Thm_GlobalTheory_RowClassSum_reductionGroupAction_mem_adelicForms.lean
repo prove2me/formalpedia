@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ce.Thm_GlobalTheory_RowClassSum_reductionGroupAction_mem_adelicForms
 -- name    : GlobalTheory.RowClassSum.reductionGroupAction_mem_adelicForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:09.87736+00:00
 -- url     : https://prove2.me/theorems/58ce8631-4587-571e-b841-3a318a5fc011

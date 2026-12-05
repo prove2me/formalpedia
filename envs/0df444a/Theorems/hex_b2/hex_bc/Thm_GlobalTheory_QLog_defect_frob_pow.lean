@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bc.Thm_GlobalTheory_QLog_defect_frob_pow
 -- name    : GlobalTheory.QLog.defect_frob_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:35.336834+00:00
 -- url     : https://prove2.me/theorems/b2bcde6a-e12c-5632-a545-e6213e2aa744

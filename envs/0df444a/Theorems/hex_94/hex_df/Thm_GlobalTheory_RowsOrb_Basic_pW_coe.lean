@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_GlobalTheory_RowsOrb_Basic_pW_coe
 -- name    : GlobalTheory.RowsOrb.Basic.pW_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:02.501114+00:00
 -- url     : https://prove2.me/theorems/94dfbb3d-81a7-55c8-a653-3c13807c55af

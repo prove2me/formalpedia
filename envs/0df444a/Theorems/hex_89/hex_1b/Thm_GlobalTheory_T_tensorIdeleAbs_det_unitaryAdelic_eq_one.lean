@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1b.Thm_GlobalTheory_T_tensorIdeleAbs_det_unitaryAdelic_eq_one
 -- name    : GlobalTheory.T.tensorIdeleAbs_det_unitaryAdelic_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:01.434483+00:00
 -- url     : https://prove2.me/theorems/891b4b77-3c3a-5e29-b77c-a7338ac59348

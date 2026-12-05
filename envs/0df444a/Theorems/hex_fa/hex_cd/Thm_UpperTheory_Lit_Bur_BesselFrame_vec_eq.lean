@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cd.Thm_UpperTheory_Lit_Bur_BesselFrame_vec_eq
 -- name    : UpperTheory.Lit.Bur.BesselFrame.vec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:36.8268+00:00
 -- url     : https://prove2.me/theorems/facd9edd-69f5-5f69-8dee-0e52bac093ff

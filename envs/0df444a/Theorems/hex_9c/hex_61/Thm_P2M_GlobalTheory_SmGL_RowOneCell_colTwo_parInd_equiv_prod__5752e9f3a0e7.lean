@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_61.Thm_P2M_GlobalTheory_SmGL_RowOneCell_colTwo_parInd_equiv_prod__5752e9f3a0e7
 -- name    : P2M_GlobalTheory_SmGL_RowOneCell_colTwo_parInd_equiv_prod__5752e9f3a0e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:18.392282+00:00
 -- url     : https://prove2.me/theorems/9c613a60-3e20-5519-bd9e-da7dd7dc2598

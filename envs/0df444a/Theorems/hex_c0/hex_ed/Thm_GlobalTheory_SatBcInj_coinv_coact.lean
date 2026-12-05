@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ed.Thm_GlobalTheory_SatBcInj_coinv_coact
 -- name    : GlobalTheory.SatBcInj.coinv_coact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:42.873544+00:00
 -- url     : https://prove2.me/theorems/c0ed2357-877b-58bd-ae6d-56ac860f845d

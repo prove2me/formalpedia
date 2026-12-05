@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_22.Thm_P2M_GlobalTheory_PlacesOverG_conjPrime_conjPrime__ef3448866856
 -- name    : P2M_GlobalTheory_PlacesOverG_conjPrime_conjPrime__ef3448866856
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:00.72484+00:00
 -- url     : https://prove2.me/theorems/d922450e-0dcb-5524-a0a9-452d43439d92

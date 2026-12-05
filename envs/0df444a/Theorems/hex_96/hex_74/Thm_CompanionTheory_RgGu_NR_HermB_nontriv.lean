@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_74.Thm_CompanionTheory_RgGu_NR_HermB_nontriv
 -- name    : CompanionTheory.RgGu.NR.HermB.nontriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:35.584919+00:00
 -- url     : https://prove2.me/theorems/96744540-9328-5e69-881a-ad2c4e1e0bb2

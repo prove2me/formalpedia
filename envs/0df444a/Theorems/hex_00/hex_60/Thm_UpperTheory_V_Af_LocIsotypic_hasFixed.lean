@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_60.Thm_UpperTheory_V_Af_LocIsotypic_hasFixed
 -- name    : UpperTheory.V.Af.LocIsotypic.hasFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:24.658073+00:00
 -- url     : https://prove2.me/theorems/0060aeb5-4541-5679-9f03-8b95df1d1409

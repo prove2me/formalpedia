@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_13.Thm_GlobalTheory_IntTerm_Transp_liesAt_iff
 -- name    : GlobalTheory.IntTerm.Transp.liesAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:15.704649+00:00
 -- url     : https://prove2.me/theorems/d7137654-e70d-54b8-9d79-f055484dfa08

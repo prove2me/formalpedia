@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fc.Thm_GlobalTheory_Mem_TopIntegrand_emb_moderate
 -- name    : GlobalTheory.Mem.TopIntegrand.emb_moderate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:02:10.70828+00:00
 -- url     : https://prove2.me/theorems/5afc87a3-4396-54c6-8be0-0cc243b69f5e

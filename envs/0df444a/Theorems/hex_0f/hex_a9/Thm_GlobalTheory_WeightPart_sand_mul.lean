@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a9.Thm_GlobalTheory_WeightPart_sand_mul
 -- name    : GlobalTheory.WeightPart.sand_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:29.384049+00:00
 -- url     : https://prove2.me/theorems/0fa9c6d5-65a0-5958-b8e8-a96384ec33da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_98.Thm_GlobalTheory_LatBC_bc_grp
 -- name    : GlobalTheory.LatBC.bc_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:17:59.605244+00:00
 -- url     : https://prove2.me/theorems/6198af1c-ea3c-52e9-bb85-972c15aebb7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4c.Thm_GlobalTheory_CuspQuot_oneBlock
 -- name    : GlobalTheory.CuspQuot.oneBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:55:01.425486+00:00
 -- url     : https://prove2.me/theorems/a84c1d84-d56e-5509-8cb2-2cb73f54bd21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_42.Thm_GlobalTheory_InertFrameAct_actO_uPt
 -- name    : GlobalTheory.InertFrameAct.actO_uPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:55:03.095737+00:00
 -- url     : https://prove2.me/theorems/c6421563-7410-5378-8736-762350ad02af

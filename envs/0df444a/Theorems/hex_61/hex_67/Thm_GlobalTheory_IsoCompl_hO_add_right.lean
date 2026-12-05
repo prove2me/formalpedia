@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_67.Thm_GlobalTheory_IsoCompl_hO_add_right
 -- name    : GlobalTheory.IsoCompl.hO_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:04.266839+00:00
 -- url     : https://prove2.me/theorems/61670fa2-8488-584e-8cc1-e730f2c13482

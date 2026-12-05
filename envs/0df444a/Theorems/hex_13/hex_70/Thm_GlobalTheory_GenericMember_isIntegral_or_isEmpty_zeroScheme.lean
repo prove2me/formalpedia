@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_70.Thm_GlobalTheory_GenericMember_isIntegral_or_isEmpty_zeroScheme
 -- name    : GlobalTheory.GenericMember.isIntegral_or_isEmpty_zeroScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:08.685421+00:00
 -- url     : https://prove2.me/theorems/13702659-4ced-5903-a5c5-502dbb47011c

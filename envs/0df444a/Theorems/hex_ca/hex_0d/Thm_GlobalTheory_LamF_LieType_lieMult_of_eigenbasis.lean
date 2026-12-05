@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0d.Thm_GlobalTheory_LamF_LieType_lieMult_of_eigenbasis
 -- name    : GlobalTheory.LamF.LieType.lieMult_of_eigenbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:26:38.332481+00:00
 -- url     : https://prove2.me/theorems/ca0dc8f2-9a03-5bca-9f68-697a324ed89e

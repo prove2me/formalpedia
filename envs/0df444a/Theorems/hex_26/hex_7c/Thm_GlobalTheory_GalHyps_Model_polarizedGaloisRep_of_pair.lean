@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7c.Thm_GlobalTheory_GalHyps_Model_polarizedGaloisRep_of_pair
 -- name    : GlobalTheory.GalHyps.Model.polarizedGaloisRep_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:14:58.958556+00:00
 -- url     : https://prove2.me/theorems/267cf7aa-1f44-551f-9726-4ac0ee992992

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e7.Thm_GlobalTheory_SmallFieldPieces_discr_qb
 -- name    : GlobalTheory.SmallFieldPieces.discr_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:24.741482+00:00
 -- url     : https://prove2.me/theorems/f4e79415-1cec-5d52-873b-08dc37a5ac9f

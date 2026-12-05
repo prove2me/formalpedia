@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_72.Thm_GlobalTheory_GenSecInt_main
 -- name    : GlobalTheory.GenSecInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:53:35.666794+00:00
 -- url     : https://prove2.me/theorems/dc72f63d-c3ff-520d-8c17-607248da0f99

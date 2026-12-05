@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a4.Thm_CompanionTheory_RgGu_NR_HermB_theta_contra
 -- name    : CompanionTheory.RgGu.NR.HermB.theta_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:54.375307+00:00
 -- url     : https://prove2.me/theorems/c8a40255-e179-5aec-9f3e-89a81d772d24

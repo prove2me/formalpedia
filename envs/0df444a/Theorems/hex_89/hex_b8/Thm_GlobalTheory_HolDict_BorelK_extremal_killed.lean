@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b8.Thm_GlobalTheory_HolDict_BorelK_extremal_killed
 -- name    : GlobalTheory.HolDict.BorelK.extremal_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:38.682305+00:00
 -- url     : https://prove2.me/theorems/89b8cdf9-3ddd-5a9f-936b-038cbf478238

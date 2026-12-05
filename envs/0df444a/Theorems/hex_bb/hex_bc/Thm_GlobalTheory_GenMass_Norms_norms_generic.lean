@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bc.Thm_GlobalTheory_GenMass_Norms_norms_generic
 -- name    : GlobalTheory.GenMass.Norms.norms_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:59.206056+00:00
 -- url     : https://prove2.me/theorems/bbbc6fd3-89ec-57e6-a929-8ed02a678ef9

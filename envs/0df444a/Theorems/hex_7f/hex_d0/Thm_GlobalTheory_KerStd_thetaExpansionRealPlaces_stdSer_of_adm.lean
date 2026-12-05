@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d0.Thm_GlobalTheory_KerStd_thetaExpansionRealPlaces_stdSer_of_adm
 -- name    : GlobalTheory.KerStd.thetaExpansionRealPlaces_stdSer_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:23:31.95867+00:00
 -- url     : https://prove2.me/theorems/7fd0aaa8-759b-5ed7-95cb-3b5294655909

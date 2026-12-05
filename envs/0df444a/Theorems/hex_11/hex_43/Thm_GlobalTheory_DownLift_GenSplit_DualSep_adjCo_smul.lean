@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_43.Thm_GlobalTheory_DownLift_GenSplit_DualSep_adjCo_smul
 -- name    : GlobalTheory.DownLift.GenSplit.DualSep.adjCo_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:43.007931+00:00
 -- url     : https://prove2.me/theorems/1143d674-666e-550f-a818-7b0606a1f7ab

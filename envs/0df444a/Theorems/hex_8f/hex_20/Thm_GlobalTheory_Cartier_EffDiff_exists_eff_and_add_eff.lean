@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_20.Thm_GlobalTheory_Cartier_EffDiff_exists_eff_and_add_eff
 -- name    : GlobalTheory.Cartier.EffDiff.exists_eff_and_add_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:22:06.772634+00:00
 -- url     : https://prove2.me/theorems/8f200366-d5fc-5c72-a7af-bdb9ec67c01d

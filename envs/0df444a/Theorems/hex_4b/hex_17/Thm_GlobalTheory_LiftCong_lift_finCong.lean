@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_17.Thm_GlobalTheory_LiftCong_lift_finCong
 -- name    : GlobalTheory.LiftCong.lift_finCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:31:31.223846+00:00
 -- url     : https://prove2.me/theorems/4b17b1f2-fb57-59f9-830d-ddb3032cab04

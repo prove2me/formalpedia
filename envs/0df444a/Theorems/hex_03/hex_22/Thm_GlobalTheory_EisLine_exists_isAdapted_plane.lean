@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_22.Thm_GlobalTheory_EisLine_exists_isAdapted_plane
 -- name    : GlobalTheory.EisLine.exists_isAdapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:02:01.342+00:00
 -- url     : https://prove2.me/theorems/032239d2-e9f0-5b8a-bcbf-c67c7e50d10e

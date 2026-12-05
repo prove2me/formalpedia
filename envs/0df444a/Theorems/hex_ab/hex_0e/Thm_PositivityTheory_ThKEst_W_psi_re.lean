@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0e.Thm_PositivityTheory_ThKEst_W_psi_re
 -- name    : PositivityTheory.ThKEst.W.psi_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:01:51.990068+00:00
 -- url     : https://prove2.me/theorems/ab0e79f1-23e0-5b30-96a2-304d1355f01d

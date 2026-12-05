@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0e.Thm_GlobalTheory_DefU_ClassFin_finGL_pFin
 -- name    : GlobalTheory.DefU.ClassFin.finGL_pFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:19.704642+00:00
 -- url     : https://prove2.me/theorems/8a0e2f98-58d0-52f9-b8ef-e46acab7d643

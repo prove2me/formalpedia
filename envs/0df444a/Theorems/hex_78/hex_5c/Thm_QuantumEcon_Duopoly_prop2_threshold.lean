@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5c.Thm_QuantumEcon_Duopoly_prop2_threshold
 -- name    : QuantumEcon.Duopoly.prop2_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T09:41:53.986221+00:00
 -- url     : https://prove2.me/theorems/785c9582-8fe2-44ca-8f54-c743af0b8583

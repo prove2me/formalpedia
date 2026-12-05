@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_35.Thm_Formalism_L2_SG_Pf_LocalDenominators_loc_locF
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.loc_locF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:06.712669+00:00
 -- url     : https://prove2.me/theorems/133591ee-923d-5860-88cf-742d71a460e2

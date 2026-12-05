@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_89.Thm_GlobalTheory_TwLatCoset_mem_lat
 -- name    : GlobalTheory.TwLatCoset.mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:41:03.589977+00:00
 -- url     : https://prove2.me/theorems/30893d11-57d9-50c7-b064-0a1699b1262d

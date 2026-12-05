@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_cb.Thm_GlobalTheory_DownLift_GenSplit_FinFourier_interp_of_sep
 -- name    : GlobalTheory.DownLift.GenSplit.FinFourier.interp_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:51.398187+00:00
 -- url     : https://prove2.me/theorems/76cb21f3-8ff2-580e-b8ac-8b88b4a2fbcc

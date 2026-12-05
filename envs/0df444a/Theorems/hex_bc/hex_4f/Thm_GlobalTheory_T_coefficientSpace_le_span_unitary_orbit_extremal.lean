@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4f.Thm_GlobalTheory_T_coefficientSpace_le_span_unitary_orbit_extremal
 -- name    : GlobalTheory.T.coefficientSpace_le_span_unitary_orbit_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:14:27.602037+00:00
 -- url     : https://prove2.me/theorems/bc4f410d-8eb7-558a-b8d4-a1199f75fe8f

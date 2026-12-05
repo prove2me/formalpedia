@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_00.Thm_PositivityTheory_Mix_T_extend_by_zero_mem_schA
 -- name    : PositivityTheory.Mix.T.extend_by_zero_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:24.398077+00:00
 -- url     : https://prove2.me/theorems/8b00de60-d426-5c48-a8b3-94db03fa1563

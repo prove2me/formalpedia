@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4f.Thm_PositivityTheory_Mix_Adapt_bijective_of_symp
 -- name    : PositivityTheory.Mix.Adapt.bijective_of_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:27.968704+00:00
 -- url     : https://prove2.me/theorems/da4ff88d-1e80-5a12-bd86-e654a7ee79ad

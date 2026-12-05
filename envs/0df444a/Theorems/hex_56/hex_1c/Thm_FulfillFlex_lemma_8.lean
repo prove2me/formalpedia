@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1c.Thm_FulfillFlex_lemma_8
 -- name    : FulfillFlex.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:27:14.218786+00:00
 -- url     : https://prove2.me/theorems/561c0301-a9f9-42b7-b47e-b27597665d06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6c.Thm_GlobalTheory_CompanionTheory_GE_Present_exists_coherent_epi_restrict
 -- name    : GlobalTheory.CompanionTheory.GE.Present.exists_coherent_epi_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:05:31.080499+00:00
 -- url     : https://prove2.me/theorems/7c6c9878-7856-5591-960f-fbaea5b018d4

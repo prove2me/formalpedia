@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b0.Thm_GlobalTheory_T_tsum_exhaustion_unramified
 -- name    : GlobalTheory.T.tsum_exhaustion_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:41.090509+00:00
 -- url     : https://prove2.me/theorems/b3b0cf1e-a7c1-5154-8975-8d433c0b633f

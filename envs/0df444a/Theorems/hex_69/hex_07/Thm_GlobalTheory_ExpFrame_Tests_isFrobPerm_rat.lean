@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_07.Thm_GlobalTheory_ExpFrame_Tests_isFrobPerm_rat
 -- name    : GlobalTheory.ExpFrame.Tests.isFrobPerm_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:59.327614+00:00
 -- url     : https://prove2.me/theorems/6907221c-ef6d-5057-9940-5eed3a0a6403

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f4.Thm_GlobalTheory_ChernScale_glueMeas_restrict_eq
 -- name    : GlobalTheory.ChernScale.glueMeas_restrict_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:47.429485+00:00
 -- url     : https://prove2.me/theorems/62f46d31-f94d-538f-8fab-0381117b0253

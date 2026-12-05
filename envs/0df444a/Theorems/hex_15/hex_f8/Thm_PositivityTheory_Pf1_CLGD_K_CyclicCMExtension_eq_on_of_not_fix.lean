@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f8.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_eq_on_of_not_fix
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.eq_on_of_not_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:16:07.187425+00:00
 -- url     : https://prove2.me/theorems/15f84067-b6c6-54a4-9542-5b10410063a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0b.Thm_GlobalTheory_DownLift_GenSplit_map_symm_mulVec_comp
 -- name    : GlobalTheory.DownLift.GenSplit.map_symm_mulVec_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:37.297786+00:00
 -- url     : https://prove2.me/theorems/2b0b59fc-e940-50de-827a-29fbefe93af3

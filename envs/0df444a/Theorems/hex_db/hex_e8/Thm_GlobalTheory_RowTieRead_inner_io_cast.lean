@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e8.Thm_GlobalTheory_RowTieRead_inner_io_cast
 -- name    : GlobalTheory.RowTieRead.inner_io_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:09.78326+00:00
 -- url     : https://prove2.me/theorems/dbe8660c-0954-53f1-a0e0-aa4e1eb27981

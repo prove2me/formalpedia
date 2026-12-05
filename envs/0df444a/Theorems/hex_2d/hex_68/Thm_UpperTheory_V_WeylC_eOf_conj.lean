@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_68.Thm_UpperTheory_V_WeylC_eOf_conj
 -- name    : UpperTheory.V.WeylC.eOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:38.057332+00:00
 -- url     : https://prove2.me/theorems/2d688e21-d2df-561b-a688-d8dab9f39a7c

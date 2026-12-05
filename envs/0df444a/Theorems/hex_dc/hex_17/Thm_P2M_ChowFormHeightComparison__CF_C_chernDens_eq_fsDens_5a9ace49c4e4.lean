@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_17.Thm_P2M_ChowFormHeightComparison__CF_C_chernDens_eq_fsDens_5a9ace49c4e4
 -- name    : P2M_ChowFormHeightComparison__CF_C_chernDens_eq_fsDens_5a9ace49c4e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:51:11.791274+00:00
 -- url     : https://prove2.me/theorems/dc170a9c-a296-527d-907f-f252b02bace7

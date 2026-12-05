@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_de.Thm_GlobalTheory_T_haar_fundamentalDomain_map_isometry_conj
 -- name    : GlobalTheory.T.haar_fundamentalDomain_map_isometry_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:57:00.841739+00:00
 -- url     : https://prove2.me/theorems/83de36a3-9a22-5628-aad5-40159d2ad54b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a9.Thm_GlobalTheory_T_exists_splitSupported_oppositeLagrangian_coordinate
 -- name    : GlobalTheory.T.exists_splitSupported_oppositeLagrangian_coordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:29:10.663512+00:00
 -- url     : https://prove2.me/theorems/c3a901d3-0aa0-549d-9816-351194bfdcca

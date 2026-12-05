@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f0.Thm_GlobalTheory_RunJoin_weight_add_eq_smul_of_G2
 -- name    : GlobalTheory.RunJoin.weight_add_eq_smul_of_G2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:06.3517+00:00
 -- url     : https://prove2.me/theorems/26f06d13-2cc4-549f-841d-4cd2d56522f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3d.Thm_GlobalTheory_RowLin_cA_incA
 -- name    : GlobalTheory.RowLin.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:46:37.682479+00:00
 -- url     : https://prove2.me/theorems/183d7aa4-e2a8-50c3-930e-488ed93b053b

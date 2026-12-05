@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e6.Thm_P2M_Formalism_L2_SG_PoincareAmplitudeLowerBounds_rowsSumC_of__3e56c60573fb
 -- name    : P2M_Formalism_L2_SG_PoincareAmplitudeLowerBounds_rowsSumC_of__3e56c60573fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:02:30.239589+00:00
 -- url     : https://prove2.me/theorems/6ce6d23d-5cc8-54e5-95d0-560eb0b8731b

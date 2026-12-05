@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_54.Thm_Formalism_L2_GlobalTheoryTheory_Br_blkFockLe
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blkFockLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:07.031348+00:00
 -- url     : https://prove2.me/theorems/c954a0b0-7ff6-5677-bdfa-09f57688da81

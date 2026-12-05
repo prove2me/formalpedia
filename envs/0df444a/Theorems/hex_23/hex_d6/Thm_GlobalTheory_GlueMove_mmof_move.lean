@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d6.Thm_GlobalTheory_GlueMove_mmof_move
 -- name    : GlobalTheory.GlueMove.mmof_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:37:15.164321+00:00
 -- url     : https://prove2.me/theorems/23d62878-6a13-5768-bec0-c73df9102d75

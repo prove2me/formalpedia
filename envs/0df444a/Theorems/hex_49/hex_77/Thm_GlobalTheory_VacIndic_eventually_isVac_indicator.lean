@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_77.Thm_GlobalTheory_VacIndic_eventually_isVac_indicator
 -- name    : GlobalTheory.VacIndic.eventually_isVac_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:08:46.43208+00:00
 -- url     : https://prove2.me/theorems/49778660-9ad2-57ff-9509-f1bb606ea260

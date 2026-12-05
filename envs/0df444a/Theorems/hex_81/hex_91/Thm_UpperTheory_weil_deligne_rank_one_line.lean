@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_91.Thm_UpperTheory_weil_deligne_rank_one_line
 -- name    : UpperTheory.weil_deligne_rank_one_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:35.259526+00:00
 -- url     : https://prove2.me/theorems/81910cad-f672-5905-993b-10937db9179d

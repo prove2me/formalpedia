@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bf.Thm_GlobalTheory_FlagBundle_exists_valuation_point_var
 -- name    : GlobalTheory.FlagBundle.exists_valuation_point_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:07.892603+00:00
 -- url     : https://prove2.me/theorems/6ebf67de-bebe-5679-b203-198d9fc14208

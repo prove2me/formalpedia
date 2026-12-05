@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9e.Thm_GlobalTheory_PairLift_FromSigned_cube_bound
 -- name    : GlobalTheory.PairLift.FromSigned.cube_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:11.984263+00:00
 -- url     : https://prove2.me/theorems/929ed347-9acb-5519-a442-dbeb817ec5d3

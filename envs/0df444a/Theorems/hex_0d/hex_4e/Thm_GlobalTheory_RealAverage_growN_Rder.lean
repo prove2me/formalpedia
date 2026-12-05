@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4e.Thm_GlobalTheory_RealAverage_growN_Rder
 -- name    : GlobalTheory.RealAverage.growN_Rder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:38.290932+00:00
 -- url     : https://prove2.me/theorems/0d4e966d-198d-571e-982c-381dd90d9c2f

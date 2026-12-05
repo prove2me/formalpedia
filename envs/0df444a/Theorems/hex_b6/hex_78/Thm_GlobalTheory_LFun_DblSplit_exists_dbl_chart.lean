@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_78.Thm_GlobalTheory_LFun_DblSplit_exists_dbl_chart
 -- name    : GlobalTheory.LFun.DblSplit.exists_dbl_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:57:06.701982+00:00
 -- url     : https://prove2.me/theorems/b6780cf0-8b66-59ff-bfa8-9c1efd6af8be

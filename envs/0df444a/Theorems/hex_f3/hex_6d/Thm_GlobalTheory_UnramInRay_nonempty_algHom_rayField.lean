@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6d.Thm_GlobalTheory_UnramInRay_nonempty_algHom_rayField
 -- name    : GlobalTheory.UnramInRay.nonempty_algHom_rayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:41:05.739918+00:00
 -- url     : https://prove2.me/theorems/f36d4b2d-5775-525b-9c32-8d04a033965b

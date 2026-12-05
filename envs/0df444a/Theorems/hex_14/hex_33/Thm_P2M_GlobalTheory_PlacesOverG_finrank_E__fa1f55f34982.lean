@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_33.Thm_P2M_GlobalTheory_PlacesOverG_finrank_E__fa1f55f34982
 -- name    : P2M_GlobalTheory_PlacesOverG_finrank_E__fa1f55f34982
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:18.026068+00:00
 -- url     : https://prove2.me/theorems/14331d3f-7648-5e42-a546-a12d6fe581f0

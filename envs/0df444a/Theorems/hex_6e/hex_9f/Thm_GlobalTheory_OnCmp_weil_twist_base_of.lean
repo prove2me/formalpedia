@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9f.Thm_GlobalTheory_OnCmp_weil_twist_base_of
 -- name    : GlobalTheory.OnCmp.weil_twist_base_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:00:15.902848+00:00
 -- url     : https://prove2.me/theorems/6e9f892a-0648-5b2d-ae9d-8ac8682b7806

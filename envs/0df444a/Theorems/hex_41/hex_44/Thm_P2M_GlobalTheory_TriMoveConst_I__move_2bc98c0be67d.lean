@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_44.Thm_P2M_GlobalTheory_TriMoveConst_I__move_2bc98c0be67d
 -- name    : P2M_GlobalTheory_TriMoveConst_I__move_2bc98c0be67d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:31:53.707158+00:00
 -- url     : https://prove2.me/theorems/4144d54d-01df-595b-809d-6b67e92bc8f4

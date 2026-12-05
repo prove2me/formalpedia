@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_78.Thm_Formalism_L2_SG_Pf_PCount_partnerCount_of_shUnit
 -- name    : Formalism.L2.SG.Pf.PCount.partnerCount_of_shUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:42:20.28516+00:00
 -- url     : https://prove2.me/theorems/5d78538d-232a-586a-a3de-3a5f576ab26d

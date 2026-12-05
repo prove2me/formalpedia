@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_70.Thm_GlobalTheory_SeeConjRead_CyclotomicLifting_glob
 -- name    : GlobalTheory.SeeConjRead.CyclotomicLifting.glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:20.992616+00:00
 -- url     : https://prove2.me/theorems/ec7039f1-1e51-53ba-8134-f2a6cfeba929

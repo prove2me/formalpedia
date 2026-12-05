@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_95.Thm_GlobalTheory_PairLift_LowAllPf_eq_zero_of_le_mul_all
 -- name    : GlobalTheory.PairLift.LowAllPf.eq_zero_of_le_mul_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:28.131473+00:00
 -- url     : https://prove2.me/theorems/73956893-6f55-541b-b9aa-3709b1890ed8

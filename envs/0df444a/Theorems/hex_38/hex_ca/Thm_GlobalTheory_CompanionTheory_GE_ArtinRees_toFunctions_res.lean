@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ca.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_toFunctions_res
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.toFunctions_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:28.093756+00:00
 -- url     : https://prove2.me/theorems/38ca8b1c-44a4-5a81-817d-98d0a6c0f4d2

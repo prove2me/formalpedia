@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_66.Thm_GlobalTheory_CompanionTheory_RgHeA_TwPf_coefOp_translate
 -- name    : GlobalTheory.CompanionTheory.RgHeA.TwPf.coefOp_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:04.257954+00:00
 -- url     : https://prove2.me/theorems/b86696f9-c690-5491-9593-7a4172ec7038

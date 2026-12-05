@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1c.Thm_GlobalTheory_Core_Rk_LatMove_exists_conj_KAd_of_selfDual
 -- name    : GlobalTheory.Core.Rk.LatMove.exists_conj_KAd_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:57:32.310611+00:00
 -- url     : https://prove2.me/theorems/dc1c60b3-c07f-54c9-838f-60ca5c7f5a23

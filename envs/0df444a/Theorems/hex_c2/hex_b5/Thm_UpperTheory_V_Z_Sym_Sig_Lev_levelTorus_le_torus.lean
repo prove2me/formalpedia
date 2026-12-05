@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b5.Thm_UpperTheory_V_Z_Sym_Sig_Lev_levelTorus_le_torus
 -- name    : UpperTheory.V.Z.Sym.Sig.Lev.levelTorus_le_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:40.692486+00:00
 -- url     : https://prove2.me/theorems/c2b5d2d3-b787-5ed8-bdd7-5580feb66981

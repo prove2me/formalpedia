@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_66.Thm_GlobalTheory_WeightPart_ext_sand
 -- name    : GlobalTheory.WeightPart.ext_sand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:37.773473+00:00
 -- url     : https://prove2.me/theorems/7766ca00-f0c2-5026-9dcd-c34797eed035

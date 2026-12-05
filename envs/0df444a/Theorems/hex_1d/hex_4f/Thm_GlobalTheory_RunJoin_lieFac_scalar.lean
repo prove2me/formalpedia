@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4f.Thm_GlobalTheory_RunJoin_lieFac_scalar
 -- name    : GlobalTheory.RunJoin.lieFac_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:59.115819+00:00
 -- url     : https://prove2.me/theorems/1d4fc723-f595-5b58-ba2e-ef88e38e9909

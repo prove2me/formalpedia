@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c4.Thm_GlobalTheory_RepTrivial_iso_mod
 -- name    : GlobalTheory.RepTrivial.iso_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:15.450533+00:00
 -- url     : https://prove2.me/theorems/fdc4784d-ba1c-523d-9209-9b60224ea1cd

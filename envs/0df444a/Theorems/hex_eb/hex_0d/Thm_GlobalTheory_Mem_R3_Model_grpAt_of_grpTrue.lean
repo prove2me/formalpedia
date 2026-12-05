@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0d.Thm_GlobalTheory_Mem_R3_Model_grpAt_of_grpTrue
 -- name    : GlobalTheory.Mem.R3.Model.grpAt_of_grpTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:12:20.652214+00:00
 -- url     : https://prove2.me/theorems/eb0de00b-6c92-531e-ad13-291bdc1f676f

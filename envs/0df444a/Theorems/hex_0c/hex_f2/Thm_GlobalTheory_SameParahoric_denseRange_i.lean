@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f2.Thm_GlobalTheory_SameParahoric_denseRange_i
 -- name    : GlobalTheory.SameParahoric.denseRange_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:41.904813+00:00
 -- url     : https://prove2.me/theorems/0cf2d50f-f4c5-5e54-bbcd-8508110c3575

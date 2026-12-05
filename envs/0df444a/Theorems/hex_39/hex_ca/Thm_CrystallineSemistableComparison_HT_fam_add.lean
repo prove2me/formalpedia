@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ca.Thm_CrystallineSemistableComparison_HT_fam_add
 -- name    : CrystallineSemistableComparison.HT.fam_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:45:26.580647+00:00
 -- url     : https://prove2.me/theorems/39ca048c-bb3d-514f-adb9-794974aa6745

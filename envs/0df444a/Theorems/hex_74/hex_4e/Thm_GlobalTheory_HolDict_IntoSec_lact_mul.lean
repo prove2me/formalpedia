@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4e.Thm_GlobalTheory_HolDict_IntoSec_lact_mul
 -- name    : GlobalTheory.HolDict.IntoSec.lact_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:29.909572+00:00
 -- url     : https://prove2.me/theorems/744e61c5-cc7e-5cff-9f52-e78a9459372b

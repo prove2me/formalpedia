@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_09.Thm_GlobalTheory_IsoCompl_trace_single_mul
 -- name    : GlobalTheory.IsoCompl.trace_single_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:39.331457+00:00
 -- url     : https://prove2.me/theorems/06099abf-1133-5bf0-8cca-49795f1a988a

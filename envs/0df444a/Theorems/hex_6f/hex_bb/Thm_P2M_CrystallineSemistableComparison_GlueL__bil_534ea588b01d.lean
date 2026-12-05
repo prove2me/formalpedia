@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bb.Thm_P2M_CrystallineSemistableComparison_GlueL__bil_534ea588b01d
 -- name    : P2M_CrystallineSemistableComparison_GlueL__bil_534ea588b01d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:23.896128+00:00
 -- url     : https://prove2.me/theorems/6fbb6e36-d225-5907-aba5-84ed2264549c

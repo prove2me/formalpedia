@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_28.Thm_GlobalTheory_LocCoincide_main
 -- name    : GlobalTheory.LocCoincide.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:40:02.68117+00:00
 -- url     : https://prove2.me/theorems/4a2859e6-7872-5fb2-89b9-2c6813446fc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_40.Thm_GlobalTheory_BcSpehCompare_exists_hasSatAt
 -- name    : GlobalTheory.BcSpehCompare.exists_hasSatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:31:21.42426+00:00
 -- url     : https://prove2.me/theorems/a74082a7-6d38-5d7d-ba6e-475e3dac0958

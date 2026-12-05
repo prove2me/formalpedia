@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_da.Thm_GlobalTheory_RatAut_exists_idempotentUnitEmbeddings_character_relation
 -- name    : GlobalTheory.RatAut.exists_idempotentUnitEmbeddings_character_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:26.774409+00:00
 -- url     : https://prove2.me/theorems/a8dab41b-e88e-5391-b02d-ba8d317d3979

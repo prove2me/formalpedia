@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_74.Thm_GlobalTheory_SpGen_symplectic_generated_levi_lower_weyl
 -- name    : GlobalTheory.SpGen.symplectic_generated_levi_lower_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:36:20.714341+00:00
 -- url     : https://prove2.me/theorems/89744403-2064-5ed0-8b69-2b5634406e2c

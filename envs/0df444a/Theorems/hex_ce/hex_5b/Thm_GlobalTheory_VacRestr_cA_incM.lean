@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5b.Thm_GlobalTheory_VacRestr_cA_incM
 -- name    : GlobalTheory.VacRestr.cA_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:12.374859+00:00
 -- url     : https://prove2.me/theorems/ce5b6abf-51ae-5076-a308-5cd5fb1f245d

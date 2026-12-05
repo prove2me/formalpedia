@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f9.Thm_GlobalTheory_Published_InvTransposeModel_eq_triv
 -- name    : GlobalTheory.Published.InvTransposeModel.eq_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:44.35449+00:00
 -- url     : https://prove2.me/theorems/03f9d4be-879c-5d33-a7c2-40c02b770588

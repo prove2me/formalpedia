@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d8.Thm_P2M_GlobalTheory_LatPlaneSplit_smul_vecMulVec__753109a53369
 -- name    : P2M_GlobalTheory_LatPlaneSplit_smul_vecMulVec__753109a53369
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:34.323929+00:00
 -- url     : https://prove2.me/theorems/e1d8b217-f6fc-5640-8ee5-8fe8772022ef

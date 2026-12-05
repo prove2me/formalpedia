@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c5.Thm_PositivityTheory_Mix_Adapt_glue_map
 -- name    : PositivityTheory.Mix.Adapt.glue_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:21.653791+00:00
 -- url     : https://prove2.me/theorems/f8c5c177-a63f-5318-aa9f-661ab7987862

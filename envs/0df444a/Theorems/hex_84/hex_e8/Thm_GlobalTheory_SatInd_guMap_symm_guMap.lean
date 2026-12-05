@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e8.Thm_GlobalTheory_SatInd_guMap_symm_guMap
 -- name    : GlobalTheory.SatInd.guMap_symm_guMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:49:33.534+00:00
 -- url     : https://prove2.me/theorems/84e83781-5fcd-5792-9102-72621d265ec3

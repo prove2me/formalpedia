@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3b.Thm_GlobalTheory_HilbertSamuel_Data_MulStable_mulBoundAt_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Data.MulStable.mulBoundAt_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:50.07711+00:00
 -- url     : https://prove2.me/theorems/fc3baa85-020e-5797-b8c8-39aa3aa80971

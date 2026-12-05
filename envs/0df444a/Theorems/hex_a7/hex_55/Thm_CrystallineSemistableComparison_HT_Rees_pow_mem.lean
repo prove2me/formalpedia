@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_55.Thm_CrystallineSemistableComparison_HT_Rees_pow_mem
 -- name    : CrystallineSemistableComparison.HT.Rees.pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:54.389319+00:00
 -- url     : https://prove2.me/theorems/a755a82b-3b3a-53f6-af8d-d5f7fbca09fc

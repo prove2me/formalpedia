@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6b.Thm_GlobalTheory_Mem_ValPow_locK_eq_one
 -- name    : GlobalTheory.Mem.ValPow.locK_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:49.343772+00:00
 -- url     : https://prove2.me/theorems/886bc057-eb18-5c5f-b2f8-692d368cd855

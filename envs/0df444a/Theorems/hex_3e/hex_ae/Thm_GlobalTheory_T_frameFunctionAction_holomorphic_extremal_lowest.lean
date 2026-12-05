@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ae.Thm_GlobalTheory_T_frameFunctionAction_holomorphic_extremal_lowest
 -- name    : GlobalTheory.T.frameFunctionAction_holomorphic_extremal_lowest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:16:45.875201+00:00
 -- url     : https://prove2.me/theorems/3eae67b7-4709-53e9-81ee-b95473c6075b

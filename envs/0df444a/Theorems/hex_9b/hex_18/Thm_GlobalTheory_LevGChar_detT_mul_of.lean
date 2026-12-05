@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_18.Thm_GlobalTheory_LevGChar_detT_mul_of
 -- name    : GlobalTheory.LevGChar.detT_mul_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:37:34.346082+00:00
 -- url     : https://prove2.me/theorems/9b18f156-613a-5dbd-a1eb-9f84b5f2e151

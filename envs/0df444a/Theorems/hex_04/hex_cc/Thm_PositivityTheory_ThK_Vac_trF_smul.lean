@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cc.Thm_PositivityTheory_ThK_Vac_trF_smul
 -- name    : PositivityTheory.ThK.Vac.trF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:38.754703+00:00
 -- url     : https://prove2.me/theorems/04cc8b63-3691-5598-bbba-c60a7a7979d6

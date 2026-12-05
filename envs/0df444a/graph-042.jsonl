@@ -24933,10 +24933,10 @@
 {"parent": "QuantumEcon.Duopoly.eq14_15_second_order", "child": "QuantumEcon_Duopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumEcon.Duopoly.eq3_4_stage2_equilibrium", "child": "QuantumEcon_Duopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumEcon.Duopoly.eq5_6_spe_investments", "child": "QuantumEcon_Duopoly_Setting", "via": ["statement"]}
-{"parent": "QuantumEcon.Duopoly.lemma_1", "child": "QuantumEcon_Duopoly_Setting", "via": ["statement"]}
+{"parent": "QuantumEcon.Duopoly.lemma_1", "child": "QuantumEcon_Duopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumEcon.Duopoly.optimal_profits", "child": "QuantumEcon_Duopoly_Setting", "via": ["statement"]}
 {"parent": "QuantumEcon.Duopoly.prop2_instance", "child": "QuantumEcon_Duopoly_Setting", "via": ["solution", "statement"]}
-{"parent": "QuantumEcon.Duopoly.prop2_threshold", "child": "QuantumEcon_Duopoly_Setting", "via": ["statement"]}
+{"parent": "QuantumEcon.Duopoly.prop2_threshold", "child": "QuantumEcon_Duopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumEcon.Duopoly.proposition_1", "child": "QuantumEcon_Duopoly_Setting", "via": ["statement"]}
 {"parent": "QuantumEcon.Duopoly.proposition_2", "child": "QuantumEcon_Duopoly_Setting", "via": ["solution", "statement"]}
 {"parent": "QuantumEcon_Duopoly_Setting", "child": "SupplierAudit_Competition_CournotDuopoly", "via": ["statement"]}

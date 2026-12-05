@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_db.Thm_GlobalTheory_LeviCut_GridProof_keeps_rootP_far
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_rootP_far
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:45:56.057489+00:00
 -- url     : https://prove2.me/theorems/c7dbc64f-6266-54fe-a30a-7e2565174464

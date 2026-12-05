@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d6.Thm_PI_OmVf_zi_iff
 -- name    : PI.OmVf.zi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:56.256028+00:00
 -- url     : https://prove2.me/theorems/efd63d0e-03f5-5aeb-881f-fc8b32802fc5

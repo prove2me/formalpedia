@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d1.Thm_P2M_CrystallineSemistableComparison_HT_constant_weight_sum_bound_toJ___f22f10d951b9
 -- name    : P2M_CrystallineSemistableComparison_HT_constant_weight_sum_bound_toJ___f22f10d951b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:21.684804+00:00
 -- url     : https://prove2.me/theorems/8fd19e86-dd4a-523f-901f-e87868158c50

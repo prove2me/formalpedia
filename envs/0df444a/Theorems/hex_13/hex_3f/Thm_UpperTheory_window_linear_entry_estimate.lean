@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3f.Thm_UpperTheory_window_linear_entry_estimate
 -- name    : UpperTheory.window_linear_entry_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:53.857328+00:00
 -- url     : https://prove2.me/theorems/133f935a-2b46-5e3e-9298-489597398b93

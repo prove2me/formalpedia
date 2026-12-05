@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_99.Thm_GlobalTheory_T_card_stableLatticeSubgroups_eq_gaussianBinomial
 -- name    : GlobalTheory.T.card_stableLatticeSubgroups_eq_gaussianBinomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:28:20.088091+00:00
 -- url     : https://prove2.me/theorems/cb9929d6-36b3-5cdd-a019-91f9a2cdd94e

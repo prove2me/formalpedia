@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_db.Thm_GlobalTheory_EntryTest_exists_left_inv
 -- name    : GlobalTheory.EntryTest.exists_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:45.860647+00:00
 -- url     : https://prove2.me/theorems/6adb2a41-5cf8-5fd3-9e53-77653d811280

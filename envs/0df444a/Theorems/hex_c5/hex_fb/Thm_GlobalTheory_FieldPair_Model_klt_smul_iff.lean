@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fb.Thm_GlobalTheory_FieldPair_Model_klt_smul_iff
 -- name    : GlobalTheory.FieldPair.Model.klt_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:48:10.160379+00:00
 -- url     : https://prove2.me/theorems/c5fb8e19-af26-5c8c-8dd9-61d254d20530

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b1.Thm_GlobalTheory_RowActLift_levelCharacter_rowDatum_eq_one_of_reduction_one
 -- name    : GlobalTheory.RowActLift.levelCharacter_rowDatum_eq_one_of_reduction_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:07.493824+00:00
 -- url     : https://prove2.me/theorems/85b1c0bb-8875-5527-bea6-0fc870344960

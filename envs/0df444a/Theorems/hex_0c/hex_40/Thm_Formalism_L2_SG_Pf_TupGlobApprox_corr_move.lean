@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_40.Thm_Formalism_L2_SG_Pf_TupGlobApprox_corr_move
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.corr_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:08:08.133699+00:00
 -- url     : https://prove2.me/theorems/0c4065dd-e27e-58ed-afde-36982346d5d1

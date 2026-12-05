@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_IsoCompl_trace_nondeg
 -- name    : GlobalTheory.IsoCompl.trace_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:39.442196+00:00
 -- url     : https://prove2.me/theorems/38e4cb53-e26d-597e-a1d6-fef846d19e59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_43.Thm_GlobalTheory_MultAction_exists_principalLevelMultiplicity_finiteGroup_image
 -- name    : GlobalTheory.MultAction.exists_principalLevelMultiplicity_finiteGroup_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:35:05.236564+00:00
 -- url     : https://prove2.me/theorems/2e432800-31a8-5d37-a695-3354c0bd1a25

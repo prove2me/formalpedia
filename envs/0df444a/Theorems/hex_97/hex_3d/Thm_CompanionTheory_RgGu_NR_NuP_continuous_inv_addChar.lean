@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3d.Thm_CompanionTheory_RgGu_NR_NuP_continuous_inv_addChar
 -- name    : CompanionTheory.RgGu.NR.NuP.continuous_inv_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:51:59.86708+00:00
 -- url     : https://prove2.me/theorems/973db802-7dd5-52c8-a673-55e92a78ff7d

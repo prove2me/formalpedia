@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_41.Thm_P2M_GlobalTheory_LatPlaneSplit_mulVec_vecMulVec__150d6b0b532b
 -- name    : P2M_GlobalTheory_LatPlaneSplit_mulVec_vecMulVec__150d6b0b532b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:42:59.177583+00:00
 -- url     : https://prove2.me/theorems/c3416be6-65ef-59d3-bf26-b5a9ff007e47

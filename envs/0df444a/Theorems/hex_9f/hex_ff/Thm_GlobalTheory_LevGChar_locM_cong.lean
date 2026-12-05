@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ff.Thm_GlobalTheory_LevGChar_locM_cong
 -- name    : GlobalTheory.LevGChar.locM_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:37:18.789063+00:00
 -- url     : https://prove2.me/theorems/9fffca5e-08b8-56ab-aac8-7b8c5ce93213

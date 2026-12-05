@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_98.Thm_GlobalTheory_KapVal_norm_eq_one_of_val
 -- name    : GlobalTheory.KapVal.norm_eq_one_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:21:17.601133+00:00
 -- url     : https://prove2.me/theorems/eb982e94-d32c-5154-996f-4b381e05efb7

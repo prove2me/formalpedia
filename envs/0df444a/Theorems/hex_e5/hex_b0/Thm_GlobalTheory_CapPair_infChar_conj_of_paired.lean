@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b0.Thm_GlobalTheory_CapPair_infChar_conj_of_paired
 -- name    : GlobalTheory.CapPair.infChar_conj_of_paired
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:51:28.542092+00:00
 -- url     : https://prove2.me/theorems/e5b00a78-fadb-511a-900d-f48ee4372fc8

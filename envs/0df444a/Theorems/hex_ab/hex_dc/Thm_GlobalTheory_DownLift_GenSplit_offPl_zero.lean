@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_dc.Thm_GlobalTheory_DownLift_GenSplit_offPl_zero
 -- name    : GlobalTheory.DownLift.GenSplit.offPl_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:12.382751+00:00
 -- url     : https://prove2.me/theorems/abdcf56b-a8ea-59c9-9dd1-7890ff3e52a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_85.Thm_GlobalTheory_T_polynomial_det_hermitian_sum_zero
 -- name    : GlobalTheory.T.polynomial_det_hermitian_sum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:11.059574+00:00
 -- url     : https://prove2.me/theorems/7d858ce8-cef8-54e1-b284-7881c4b10b99

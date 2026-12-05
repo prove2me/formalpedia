@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f6.Thm_GlobalTheory_LineConst_famMap_loc_eq
 -- name    : GlobalTheory.LineConst.famMap_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:25.720939+00:00
 -- url     : https://prove2.me/theorems/06f638e9-8947-5904-bc5c-0087d4e09045

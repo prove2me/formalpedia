@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ee.Thm_GlobalTheory_TwoFacCore_selfAdj_pow
 -- name    : GlobalTheory.TwoFacCore.selfAdj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:17:10.264387+00:00
 -- url     : https://prove2.me/theorems/3bee1c6f-b6bb-597a-aa37-59f19c65ffab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0d.Thm_GlobalTheory_LocZetaSplit_conj_LvTw_div_dLoc
 -- name    : GlobalTheory.LocZetaSplit.conj_LvTw_div_dLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:52.512223+00:00
 -- url     : https://prove2.me/theorems/b80d768a-61cf-54f8-bd42-3f362fefe73a

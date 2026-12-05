@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_44.Thm_GlobalTheory_ExportPin_Model_not_pinFor
 -- name    : GlobalTheory.ExportPin.Model.not_pinFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:49:55.776066+00:00
 -- url     : https://prove2.me/theorems/cb445d00-3b0f-52cf-9742-0aa3ef401935

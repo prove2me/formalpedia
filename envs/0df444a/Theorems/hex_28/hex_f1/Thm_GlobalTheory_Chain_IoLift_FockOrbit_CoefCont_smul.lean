@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f1.Thm_GlobalTheory_Chain_IoLift_FockOrbit_CoefCont_smul
 -- name    : GlobalTheory.Chain.IoLift.FockOrbit.CoefCont.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:18:40.00617+00:00
 -- url     : https://prove2.me/theorems/28f137b5-ea34-5395-a789-be85cc5363a5

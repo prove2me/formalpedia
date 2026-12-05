@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_84.Thm_PositivityTheory_Xgn_SpecialFibreConnected_appTop_injective
 -- name    : PositivityTheory.Xgn.SpecialFibreConnected.appTop_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:57.370109+00:00
 -- url     : https://prove2.me/theorems/09847b27-9338-5ac5-ae05-ff5fee23e66f

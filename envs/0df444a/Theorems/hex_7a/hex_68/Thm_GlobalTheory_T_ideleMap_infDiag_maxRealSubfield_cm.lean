@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_68.Thm_GlobalTheory_T_ideleMap_infDiag_maxRealSubfield_cm
 -- name    : GlobalTheory.T.ideleMap_infDiag_maxRealSubfield_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:09:48.431692+00:00
 -- url     : https://prove2.me/theorems/7a681359-16b0-5af0-9629-cd38d7c5baa5

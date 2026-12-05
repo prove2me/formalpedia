@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e1.Thm_GlobalTheory_Mem_Isom_IsoMat_symplOH_phi
 -- name    : GlobalTheory.Mem.Isom.IsoMat.symplOH_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:09:23.862613+00:00
 -- url     : https://prove2.me/theorems/dde15352-6eeb-52d2-95a5-02b12f375266

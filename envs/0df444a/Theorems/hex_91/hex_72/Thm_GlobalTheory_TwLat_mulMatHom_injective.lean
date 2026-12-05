@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_72.Thm_GlobalTheory_TwLat_mulMatHom_injective
 -- name    : GlobalTheory.TwLat.mulMatHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:41:13.812489+00:00
 -- url     : https://prove2.me/theorems/91721880-bc22-5829-9543-976b3c653d34

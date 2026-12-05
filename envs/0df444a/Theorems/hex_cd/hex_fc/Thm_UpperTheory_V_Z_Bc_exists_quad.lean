@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fc.Thm_UpperTheory_V_Z_Bc_exists_quad
 -- name    : UpperTheory.V.Z.Bc.exists_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:48.685258+00:00
 -- url     : https://prove2.me/theorems/cdfc9e5e-ae3a-5a75-93d3-eb0a53ebd29b

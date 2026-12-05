@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d0.Thm_GlobalTheory_DefU_ClassFin_cT_pFin
 -- name    : GlobalTheory.DefU.ClassFin.cT_pFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:59.943266+00:00
 -- url     : https://prove2.me/theorems/dcd0f1d5-34b9-5fee-9999-734129a42a19

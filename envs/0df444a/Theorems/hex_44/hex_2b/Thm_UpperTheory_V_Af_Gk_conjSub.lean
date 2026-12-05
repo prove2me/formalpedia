@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2b.Thm_UpperTheory_V_Af_Gk_conjSub
 -- name    : UpperTheory.V.Af.Gk.conjSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:20.534324+00:00
 -- url     : https://prove2.me/theorems/442ba2b6-7013-59bb-8600-3d595658e73a

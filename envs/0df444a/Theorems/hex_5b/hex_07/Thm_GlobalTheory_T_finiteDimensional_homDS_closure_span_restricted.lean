@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_07.Thm_GlobalTheory_T_finiteDimensional_homDS_closure_span_restricted
 -- name    : GlobalTheory.T.finiteDimensional_homDS_closure_span_restricted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:46:46.523818+00:00
 -- url     : https://prove2.me/theorems/5b07dd06-4e03-5788-bab8-0613d581e240

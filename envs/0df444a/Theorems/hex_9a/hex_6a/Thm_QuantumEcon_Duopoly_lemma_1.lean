@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6a.Thm_QuantumEcon_Duopoly_lemma_1
 -- name    : QuantumEcon.Duopoly.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T09:41:45.112521+00:00
 -- url     : https://prove2.me/theorems/9a6a429f-921d-4013-af4a-6125f2dd612e

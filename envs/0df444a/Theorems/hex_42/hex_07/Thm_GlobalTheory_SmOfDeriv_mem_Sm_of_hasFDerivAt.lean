@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_GlobalTheory_SmOfDeriv_mem_Sm_of_hasFDerivAt
 -- name    : GlobalTheory.SmOfDeriv.mem_Sm_of_hasFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:15:42.077226+00:00
 -- url     : https://prove2.me/theorems/4207a1d9-5aa0-515a-9907-41748249debd

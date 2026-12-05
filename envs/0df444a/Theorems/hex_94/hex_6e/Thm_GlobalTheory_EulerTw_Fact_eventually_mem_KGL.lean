@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6e.Thm_GlobalTheory_EulerTw_Fact_eventually_mem_KGL
 -- name    : GlobalTheory.EulerTw.Fact.eventually_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:13.181766+00:00
 -- url     : https://prove2.me/theorems/946edcb7-9b27-5c07-9349-3cba296d460d

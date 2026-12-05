@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_48.Thm_GlobalTheory_SplitUnitLift_liftU_piW_comp
 -- name    : GlobalTheory.SplitUnitLift.liftU_piW_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:32:22.203429+00:00
 -- url     : https://prove2.me/theorems/19489649-a854-52a5-8ff9-3807fa306f7a

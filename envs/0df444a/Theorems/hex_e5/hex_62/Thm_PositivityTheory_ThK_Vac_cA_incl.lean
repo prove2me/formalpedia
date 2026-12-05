@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_62.Thm_PositivityTheory_ThK_Vac_cA_incl
 -- name    : PositivityTheory.ThK.Vac.cA_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:56:17.222834+00:00
 -- url     : https://prove2.me/theorems/e562066b-5695-5860-9725-c7cd60740fea

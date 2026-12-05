@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f2.Thm_GlobalTheory_HSNef_regAt_div_unitAt
 -- name    : GlobalTheory.HSNef.regAt_div_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:41.582964+00:00
 -- url     : https://prove2.me/theorems/eaf28b5e-abe7-53f3-9362-8843730013ad

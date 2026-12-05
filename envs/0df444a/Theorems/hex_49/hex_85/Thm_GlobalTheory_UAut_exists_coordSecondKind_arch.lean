@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_85.Thm_GlobalTheory_UAut_exists_coordSecondKind_arch
 -- name    : GlobalTheory.UAut.exists_coordSecondKind_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:06:42.029493+00:00
 -- url     : https://prove2.me/theorems/4985d6e8-2ca3-5308-b703-286eedfacbda

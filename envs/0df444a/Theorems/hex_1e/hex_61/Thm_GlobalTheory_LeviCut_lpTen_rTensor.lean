@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_61.Thm_GlobalTheory_LeviCut_lpTen_rTensor
 -- name    : GlobalTheory.LeviCut.lpTen_rTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:41.461506+00:00
 -- url     : https://prove2.me/theorems/1e61652f-7b96-5158-a688-6cd604348c1f

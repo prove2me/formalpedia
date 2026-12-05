@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_11.Thm_GlobalTheory_transv_of_eq
 -- name    : GlobalTheory.transv_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:53:09.987949+00:00
 -- url     : https://prove2.me/theorems/05110462-2e0a-5043-9e74-6f7f40c322d3

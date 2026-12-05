@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_GlobalTheory_CompanionTheory_GE_PSupp_subset_of_closedFibre
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.subset_of_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:47.791639+00:00
 -- url     : https://prove2.me/theorems/4a4941ae-7ce1-59c3-9960-e62779c6ddf9

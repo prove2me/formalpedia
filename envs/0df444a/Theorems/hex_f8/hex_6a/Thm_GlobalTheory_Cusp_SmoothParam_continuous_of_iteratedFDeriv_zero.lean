@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6a.Thm_GlobalTheory_Cusp_SmoothParam_continuous_of_iteratedFDeriv_zero
 -- name    : GlobalTheory.Cusp.SmoothParam.continuous_of_iteratedFDeriv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:32.057026+00:00
 -- url     : https://prove2.me/theorems/f86a4e8b-a3bd-5e54-8105-b5fe276fc858

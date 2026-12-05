@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d7.Thm_FulfillFlex_lost_sales_bound
 -- name    : FulfillFlex.lost_sales_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:27:34.142983+00:00
 -- url     : https://prove2.me/theorems/44d77f1d-7c77-427c-8b8a-5f4ff67f8a7c

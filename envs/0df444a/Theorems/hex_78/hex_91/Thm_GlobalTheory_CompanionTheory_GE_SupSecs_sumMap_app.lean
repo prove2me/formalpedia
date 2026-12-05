@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_91.Thm_GlobalTheory_CompanionTheory_GE_SupSecs_sumMap_app
 -- name    : GlobalTheory.CompanionTheory.GE.SupSecs.sumMap_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:45.426634+00:00
 -- url     : https://prove2.me/theorems/7891bb58-a82f-5e72-aee9-fbdd114f30dd

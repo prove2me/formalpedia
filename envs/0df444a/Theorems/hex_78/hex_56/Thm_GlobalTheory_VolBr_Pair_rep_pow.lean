@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_56.Thm_GlobalTheory_VolBr_Pair_rep_pow
 -- name    : GlobalTheory.VolBr.Pair.rep_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:41:51.942888+00:00
 -- url     : https://prove2.me/theorems/7856c9a5-5f3b-5acb-96fb-ebf629016023

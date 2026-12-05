@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_69.Thm_P2M_PositivityTheory_RL_Up_Co_P__P_7b9ed389ee74
 -- name    : P2M_PositivityTheory_RL_Up_Co_P__P_7b9ed389ee74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:02:32.126901+00:00
 -- url     : https://prove2.me/theorems/6169b14d-74a3-5e3a-8238-e720f6cd8d8e

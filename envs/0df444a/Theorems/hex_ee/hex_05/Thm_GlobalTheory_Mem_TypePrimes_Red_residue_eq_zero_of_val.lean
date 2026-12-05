@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_05.Thm_GlobalTheory_Mem_TypePrimes_Red_residue_eq_zero_of_val
 -- name    : GlobalTheory.Mem.TypePrimes.Red.residue_eq_zero_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:40.987159+00:00
 -- url     : https://prove2.me/theorems/ee053e5d-2348-578f-8a24-5e83b81b2b61

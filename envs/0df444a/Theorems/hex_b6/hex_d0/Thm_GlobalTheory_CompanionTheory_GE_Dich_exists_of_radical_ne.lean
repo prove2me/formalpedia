@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d0.Thm_GlobalTheory_CompanionTheory_GE_Dich_exists_of_radical_ne
 -- name    : GlobalTheory.CompanionTheory.GE.Dich.exists_of_radical_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:53.471872+00:00
 -- url     : https://prove2.me/theorems/b6d036b4-94fd-550d-b5ac-7f667d2af995

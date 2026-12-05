@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f4.Thm_PositivityTheory_RgGu_SRC_SrPerm_sq_right
 -- name    : PositivityTheory.RgGu.SRC.SrPerm.sq_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:51.242253+00:00
 -- url     : https://prove2.me/theorems/99f40c83-0b81-5baf-a205-3f8543a9298e

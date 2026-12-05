@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e2.Thm_Formalism_L2_GlobalTheoryTheory_Br_latS_prV
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.latS_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:34:38.254688+00:00
 -- url     : https://prove2.me/theorems/b4e228e9-da1f-562f-b3bb-b89e6cd92b8f

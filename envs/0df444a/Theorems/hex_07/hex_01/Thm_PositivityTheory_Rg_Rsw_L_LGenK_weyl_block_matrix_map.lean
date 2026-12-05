@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_01.Thm_PositivityTheory_Rg_Rsw_L_LGenK_weyl_block_matrix_map
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.weyl_block_matrix_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:19.344922+00:00
 -- url     : https://prove2.me/theorems/0701df09-066f-5d82-b79b-a4944746d2f6

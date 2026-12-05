@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_48.Thm_PositivityTheory_Rg_Rsw_L_LGenK_block_matrix_mul_upper_unipotent
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.block_matrix_mul_upper_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:43.620473+00:00
 -- url     : https://prove2.me/theorems/ff48a264-c96d-5a10-99c4-6d8161340136

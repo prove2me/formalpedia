@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_da.Thm_GlobalTheory_Mem_TypePrimes_conjO_piG_ne
 -- name    : GlobalTheory.Mem.TypePrimes.conjO_piG_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:46:33.050009+00:00
 -- url     : https://prove2.me/theorems/90da941c-b846-5c6f-aaf0-83528a2fd151

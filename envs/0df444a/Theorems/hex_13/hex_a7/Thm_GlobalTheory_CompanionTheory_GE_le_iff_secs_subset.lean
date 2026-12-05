@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a7.Thm_GlobalTheory_CompanionTheory_GE_le_iff_secs_subset
 -- name    : GlobalTheory.CompanionTheory.GE.le_iff_secs_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:29:18.373937+00:00
 -- url     : https://prove2.me/theorems/13a71c4b-9ef2-55f8-abca-ac9469376113

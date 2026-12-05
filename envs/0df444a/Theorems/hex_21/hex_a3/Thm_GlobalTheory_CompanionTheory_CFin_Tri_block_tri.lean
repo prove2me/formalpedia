@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a3.Thm_GlobalTheory_CompanionTheory_CFin_Tri_block_tri
 -- name    : GlobalTheory.CompanionTheory.CFin.Tri.block_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:19:23.287989+00:00
 -- url     : https://prove2.me/theorems/21a33517-1550-5a2b-8a00-5b580f1f91f6

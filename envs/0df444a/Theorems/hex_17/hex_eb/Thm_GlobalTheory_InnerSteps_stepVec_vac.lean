@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_eb.Thm_GlobalTheory_InnerSteps_stepVec_vac
 -- name    : GlobalTheory.InnerSteps.stepVec_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:21:57.393581+00:00
 -- url     : https://prove2.me/theorems/17ebe5fb-04cd-5d77-af6d-b82751bc6f99

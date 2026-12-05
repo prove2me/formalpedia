@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_45.Thm_GlobalTheory_ThetaSchurBdd_thetaFunction_eq_zero_of_meanSquare_zero
 -- name    : GlobalTheory.ThetaSchurBdd.thetaFunction_eq_zero_of_meanSquare_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:37:05.828006+00:00
 -- url     : https://prove2.me/theorems/c245f223-4fe9-5142-8aac-07447efaac8b

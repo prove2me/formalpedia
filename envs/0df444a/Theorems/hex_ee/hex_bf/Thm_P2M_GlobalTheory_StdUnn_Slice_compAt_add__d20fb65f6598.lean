@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bf.Thm_P2M_GlobalTheory_StdUnn_Slice_compAt_add__d20fb65f6598
 -- name    : P2M_GlobalTheory_StdUnn_Slice_compAt_add__d20fb65f6598
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:46:01.574286+00:00
 -- url     : https://prove2.me/theorems/eebf2816-ff29-59f9-bf97-848cc877f91a

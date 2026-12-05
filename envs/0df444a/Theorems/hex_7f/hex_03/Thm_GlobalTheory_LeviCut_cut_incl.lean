@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_03.Thm_GlobalTheory_LeviCut_cut_incl
 -- name    : GlobalTheory.LeviCut.cut_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:27.235843+00:00
 -- url     : https://prove2.me/theorems/7f039158-5c5b-59e1-827b-51c02fd37d8e

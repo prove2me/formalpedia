@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b2.Thm_GlobalTheory_HeckeFrameShift_im_hermForm_perVec
 -- name    : GlobalTheory.HeckeFrameShift.im_hermForm_perVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:06.800511+00:00
 -- url     : https://prove2.me/theorems/4cb27ac6-31b6-5511-b809-25b4b20a18b8

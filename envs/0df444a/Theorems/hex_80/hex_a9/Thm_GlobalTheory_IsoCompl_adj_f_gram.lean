@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a9.Thm_GlobalTheory_IsoCompl_adj_f_gram
 -- name    : GlobalTheory.IsoCompl.adj_f_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:11.496134+00:00
 -- url     : https://prove2.me/theorems/80a97ddf-7e54-5333-915f-f29c1b539c31

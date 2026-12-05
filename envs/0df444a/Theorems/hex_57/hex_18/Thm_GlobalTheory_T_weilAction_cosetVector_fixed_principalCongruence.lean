@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_18.Thm_GlobalTheory_T_weilAction_cosetVector_fixed_principalCongruence
 -- name    : GlobalTheory.T.weilAction_cosetVector_fixed_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:16:34.963546+00:00
 -- url     : https://prove2.me/theorems/57180232-717e-535f-b639-3721f459baff

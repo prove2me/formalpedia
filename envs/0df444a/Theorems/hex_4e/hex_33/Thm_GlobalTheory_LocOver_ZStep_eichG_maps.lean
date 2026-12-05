@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_33.Thm_GlobalTheory_LocOver_ZStep_eichG_maps
 -- name    : GlobalTheory.LocOver.ZStep.eichG_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:19.832698+00:00
 -- url     : https://prove2.me/theorems/4e33e164-858a-5be7-b1e6-415018772d11

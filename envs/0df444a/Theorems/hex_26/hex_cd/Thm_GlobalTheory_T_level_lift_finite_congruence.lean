@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cd.Thm_GlobalTheory_T_level_lift_finite_congruence
 -- name    : GlobalTheory.T.level_lift_finite_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:20:47.650847+00:00
 -- url     : https://prove2.me/theorems/26cd9acd-9a95-5b59-9aa3-2fa0c79037af

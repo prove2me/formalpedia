@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e0.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_avgInfN_tendsto
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.avgInfN_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:52:33.803542+00:00
 -- url     : https://prove2.me/theorems/11e0ce8b-f93e-527a-a00b-23643df6af41

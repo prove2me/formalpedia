@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_02.Thm_GlobalTheory_ThK_Dbl_Frame_exists_arch
 -- name    : GlobalTheory.ThK.Dbl.Frame.exists_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:52:52.031317+00:00
 -- url     : https://prove2.me/theorems/c402c8ad-ec13-593f-a422-b96371a33d7d

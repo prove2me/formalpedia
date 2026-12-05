@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_74.Thm_CrystallineSemistableComparison_Onto_rank_equality
 -- name    : CrystallineSemistableComparison.Onto.rank_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:48:23.77657+00:00
 -- url     : https://prove2.me/theorems/f674a837-2e6c-56f5-965e-06cdf6208de2

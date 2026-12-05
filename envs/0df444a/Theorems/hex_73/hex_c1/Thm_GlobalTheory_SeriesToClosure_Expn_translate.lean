@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c1.Thm_GlobalTheory_SeriesToClosure_Expn_translate
 -- name    : GlobalTheory.SeriesToClosure.Expn.translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:17.301239+00:00
 -- url     : https://prove2.me/theorems/73c1cd6e-0f78-57e3-b4e6-1a0482cdefce

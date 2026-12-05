@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9b.Thm_GlobalTheory_SchrodTheta_HasTheta_thetaSum_eq
 -- name    : GlobalTheory.SchrodTheta.HasTheta.thetaSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:49:51.277383+00:00
 -- url     : https://prove2.me/theorems/aa9b58ea-d017-517f-ab5d-48868fee26ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_90.Thm_GlobalTheory_ExportPin_Model_covered_of_allPlaces
 -- name    : GlobalTheory.ExportPin.Model.covered_of_allPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:50:52.056094+00:00
 -- url     : https://prove2.me/theorems/3290092a-5d3a-5578-bc38-2e44f1f21808

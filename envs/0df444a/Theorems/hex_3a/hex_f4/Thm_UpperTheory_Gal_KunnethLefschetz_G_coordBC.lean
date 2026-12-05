@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f4.Thm_UpperTheory_Gal_KunnethLefschetz_G_coordBC
 -- name    : UpperTheory.Gal.KunnethLefschetz.G.coordBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:46.055071+00:00
 -- url     : https://prove2.me/theorems/3af43581-9b7d-5b06-82da-2529fd052393

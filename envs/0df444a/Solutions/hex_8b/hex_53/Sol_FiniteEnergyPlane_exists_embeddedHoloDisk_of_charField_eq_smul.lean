@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_embeddedHoloDisk_of_charField_eq_smul
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T21:37:49.757969+00:00
 -- url     : https://prove2.me/submissions/8d938efc-066d-472d-b7e1-9f0c0bffdee4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_c2.hex_ba.Thm_FiniteEnergyPlane_dbarJ_exp_smul_eq_zero_of_liouville

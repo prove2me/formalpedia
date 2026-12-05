@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_79.Thm_GlobalTheory_GlueVecLattice_mem_iff_coords
 -- name    : GlobalTheory.GlueVecLattice.mem_iff_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:45:07.226798+00:00
 -- url     : https://prove2.me/theorems/20799573-4547-5624-af1b-cf7aeb2f7f02

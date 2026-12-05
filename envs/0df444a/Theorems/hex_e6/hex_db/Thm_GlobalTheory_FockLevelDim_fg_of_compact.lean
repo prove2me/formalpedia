@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_db.Thm_GlobalTheory_FockLevelDim_fg_of_compact
 -- name    : GlobalTheory.FockLevelDim.fg_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:40.077868+00:00
 -- url     : https://prove2.me/theorems/e6dbdc87-4e70-5411-aab5-ab97087b828d

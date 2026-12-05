@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8d.Thm_GlobalTheory_JetPoint_closureIntegral
 -- name    : GlobalTheory.JetPoint.closureIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:36:31.671399+00:00
 -- url     : https://prove2.me/theorems/5d8d560f-dddd-5bb7-84d3-0af7eb379c62

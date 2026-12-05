@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_96.Thm_GlobalTheory_LKRes_ResSplit_Tau_pow_fix
 -- name    : GlobalTheory.LKRes.ResSplit.Tau.pow_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:51.976775+00:00
 -- url     : https://prove2.me/theorems/0a9647fc-70e3-5d3b-9f5b-c7957a870be6

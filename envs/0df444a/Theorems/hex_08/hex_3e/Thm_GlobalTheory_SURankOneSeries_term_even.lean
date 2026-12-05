@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3e.Thm_GlobalTheory_SURankOneSeries_term_even
 -- name    : GlobalTheory.SURankOneSeries.term_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:50.064794+00:00
 -- url     : https://prove2.me/theorems/083e21b5-ad5e-5dc6-8f3a-f7339e2af7a4

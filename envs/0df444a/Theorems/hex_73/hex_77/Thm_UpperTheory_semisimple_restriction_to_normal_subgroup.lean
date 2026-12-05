@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_77.Thm_UpperTheory_semisimple_restriction_to_normal_subgroup
 -- name    : UpperTheory.semisimple_restriction_to_normal_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:45:18.330556+00:00
 -- url     : https://prove2.me/theorems/73778209-612d-5707-bc32-cc810cca41b6

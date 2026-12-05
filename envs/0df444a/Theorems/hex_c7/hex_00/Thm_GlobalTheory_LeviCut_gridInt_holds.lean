@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_00.Thm_GlobalTheory_LeviCut_gridInt_holds
 -- name    : GlobalTheory.LeviCut.gridInt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:55.678084+00:00
 -- url     : https://prove2.me/theorems/c7003e8e-be82-5a74-a45c-61603d85f716

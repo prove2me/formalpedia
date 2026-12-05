@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ae.Thm_GlobalTheory_DefiniteEnd_exists_open_level
 -- name    : GlobalTheory.DefiniteEnd.exists_open_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:30:36.096779+00:00
 -- url     : https://prove2.me/theorems/edae00a0-4331-59ce-8b86-f4d9f3f7b422

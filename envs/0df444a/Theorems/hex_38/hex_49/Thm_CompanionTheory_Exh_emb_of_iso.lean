@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_49.Thm_CompanionTheory_Exh_emb_of_iso
 -- name    : CompanionTheory.Exh.emb_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:50:13.848385+00:00
 -- url     : https://prove2.me/theorems/3849720e-0682-5665-a4dc-2b77b0bee9ff

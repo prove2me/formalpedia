@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_80.Thm_GlobalTheory_RealGal_QCM_gauss_K
 -- name    : GlobalTheory.RealGal.QCM.gauss_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:47.617667+00:00
 -- url     : https://prove2.me/theorems/df804d52-4d6d-5d34-bb4e-07a1565497d0

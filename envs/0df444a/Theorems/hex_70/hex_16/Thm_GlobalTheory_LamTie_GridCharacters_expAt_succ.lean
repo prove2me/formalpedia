@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_16.Thm_GlobalTheory_LamTie_GridCharacters_expAt_succ
 -- name    : GlobalTheory.LamTie.GridCharacters.expAt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:29:47.124269+00:00
 -- url     : https://prove2.me/theorems/7016c2d6-da4d-5007-8768-2f3c45f93a08

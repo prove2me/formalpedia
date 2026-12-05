@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f3.Thm_GlobalTheory_T_local_component_continuous_iso_fixed
 -- name    : GlobalTheory.T.local_component_continuous_iso_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:37:31.212879+00:00
 -- url     : https://prove2.me/theorems/30f3411f-8d3a-553b-af0b-92367b17b53e

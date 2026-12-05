@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_19.Thm_GlobalTheory_ModelIndep_exists_extension
 -- name    : GlobalTheory.ModelIndep.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:53.027079+00:00
 -- url     : https://prove2.me/theorems/8519456a-1676-5893-be75-2cdc5f019adb

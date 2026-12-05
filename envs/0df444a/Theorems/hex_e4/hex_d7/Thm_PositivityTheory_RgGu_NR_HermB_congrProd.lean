@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d7.Thm_PositivityTheory_RgGu_NR_HermB_congrProd
 -- name    : PositivityTheory.RgGu.NR.HermB.congrProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:20.217466+00:00
 -- url     : https://prove2.me/theorems/e4d73d49-0cc1-5cdf-ba80-1a5e55c545db

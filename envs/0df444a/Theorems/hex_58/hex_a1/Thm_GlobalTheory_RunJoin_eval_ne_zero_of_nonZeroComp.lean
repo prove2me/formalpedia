@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_GlobalTheory_RunJoin_eval_ne_zero_of_nonZeroComp
 -- name    : GlobalTheory.RunJoin.eval_ne_zero_of_nonZeroComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:46:15.082743+00:00
 -- url     : https://prove2.me/theorems/58a1038e-d505-56b9-8f07-17b9aa815e06

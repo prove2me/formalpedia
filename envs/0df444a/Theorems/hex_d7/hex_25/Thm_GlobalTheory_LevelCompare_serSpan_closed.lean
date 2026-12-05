@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_25.Thm_GlobalTheory_LevelCompare_serSpan_closed
 -- name    : GlobalTheory.LevelCompare.serSpan_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:46:22.858858+00:00
 -- url     : https://prove2.me/theorems/d7250488-2af4-5767-81e1-8a99ba02c5ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b5.Thm_GlobalTheory_KapSplitNorm_norm_kappa_split
 -- name    : GlobalTheory.KapSplitNorm.norm_kappa_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:37.473542+00:00
 -- url     : https://prove2.me/theorems/c3b5506c-136c-5697-bb83-e73a9d1c3fb4

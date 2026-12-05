@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8e.Thm_UpperTheory_Lit_Bur_BesselFrame_hpk_ss
 -- name    : UpperTheory.Lit.Bur.BesselFrame.hpk_ss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:42:49.803293+00:00
 -- url     : https://prove2.me/theorems/d78e4a66-5504-5e1c-8dc9-8a2ccdc1f8e0

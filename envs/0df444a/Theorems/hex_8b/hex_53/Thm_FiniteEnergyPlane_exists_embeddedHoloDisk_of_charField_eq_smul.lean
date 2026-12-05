@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_53.Thm_FiniteEnergyPlane_exists_embeddedHoloDisk_of_charField_eq_smul
 -- name    : FiniteEnergyPlane.exists_embeddedHoloDisk_of_charField_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T20:55:06.626111+00:00
 -- url     : https://prove2.me/theorems/8b5316ef-5e1a-5c3c-8f88-5f9773510e4d

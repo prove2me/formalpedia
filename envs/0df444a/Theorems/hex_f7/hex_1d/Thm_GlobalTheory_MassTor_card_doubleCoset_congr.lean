@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1d.Thm_GlobalTheory_MassTor_card_doubleCoset_congr
 -- name    : GlobalTheory.MassTor.card_doubleCoset_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:49.497493+00:00
 -- url     : https://prove2.me/theorems/f71dfc1e-28dd-5717-8b30-796913ee9a09

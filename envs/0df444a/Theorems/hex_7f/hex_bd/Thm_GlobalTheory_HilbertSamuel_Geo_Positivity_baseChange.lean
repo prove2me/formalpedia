@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_bd.Thm_GlobalTheory_HilbertSamuel_Geo_Positivity_baseChange
 -- name    : GlobalTheory.HilbertSamuel.Geo.Positivity.baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:30:34.898892+00:00
 -- url     : https://prove2.me/theorems/7fbd3eb4-15c9-547a-8a0c-036da97a37b5

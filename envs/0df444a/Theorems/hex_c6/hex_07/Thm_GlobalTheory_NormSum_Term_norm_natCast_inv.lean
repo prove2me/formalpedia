@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_07.Thm_GlobalTheory_NormSum_Term_norm_natCast_inv
 -- name    : GlobalTheory.NormSum.Term.norm_natCast_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:51:44.179836+00:00
 -- url     : https://prove2.me/theorems/c6076c39-66bd-5e64-a0a3-19abe6f76230

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_40.Thm_PositivityTheory_Groth_GrothendieckCommutativity_jhMult_le_comp
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.jhMult_le_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:26.674829+00:00
 -- url     : https://prove2.me/theorems/9c40f6c4-0f58-58da-8ef2-b5b8ac73bc6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8e.Thm_GlobalTheory_LevelIntegralStep_waveG_at_zero
 -- name    : GlobalTheory.LevelIntegralStep.waveG_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:00:00.34271+00:00
 -- url     : https://prove2.me/theorems/4d8e6774-e1e9-5074-a6f0-31d6dea5782e

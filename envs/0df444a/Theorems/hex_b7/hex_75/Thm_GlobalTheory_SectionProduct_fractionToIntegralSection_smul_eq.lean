@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_75.Thm_GlobalTheory_SectionProduct_fractionToIntegralSection_smul_eq
 -- name    : GlobalTheory.SectionProduct.fractionToIntegralSection_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:07.87021+00:00
 -- url     : https://prove2.me/theorems/b7755e14-813d-502c-b39b-b5df8c046da5

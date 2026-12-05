@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_98.Thm_GlobalTheory_SeeMatchOnto_fmat_eq_of_bridge
 -- name    : GlobalTheory.SeeMatchOnto.fmat_eq_of_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:16.20334+00:00
 -- url     : https://prove2.me/theorems/83982dab-7bb8-58ef-87a9-adb77acd775e

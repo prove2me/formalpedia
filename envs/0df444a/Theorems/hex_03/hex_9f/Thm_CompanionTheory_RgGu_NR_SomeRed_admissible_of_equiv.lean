@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9f.Thm_CompanionTheory_RgGu_NR_SomeRed_admissible_of_equiv
 -- name    : CompanionTheory.RgGu.NR.SomeRed.admissible_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:52:29.727557+00:00
 -- url     : https://prove2.me/theorems/039f2171-0867-5be5-835c-9ce378bf0cf0

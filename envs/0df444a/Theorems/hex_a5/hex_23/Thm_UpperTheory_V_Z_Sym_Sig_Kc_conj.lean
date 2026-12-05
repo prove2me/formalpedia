@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_23.Thm_UpperTheory_V_Z_Sym_Sig_Kc_conj
 -- name    : UpperTheory.V.Z.Sym.Sig.Kc_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:58.909736+00:00
 -- url     : https://prove2.me/theorems/a52329de-a98b-59bf-b8e0-f99ea6a9615d

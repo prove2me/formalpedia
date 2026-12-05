@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_53.Thm_PositivityTheory_Mix_Adapt_glue_zero
 -- name    : PositivityTheory.Mix.Adapt.glue_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:42.582084+00:00
 -- url     : https://prove2.me/theorems/fb5363ce-db2c-534e-bf83-6eb7a968ba2f

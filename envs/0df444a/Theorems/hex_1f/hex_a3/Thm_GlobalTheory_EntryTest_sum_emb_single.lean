@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a3.Thm_GlobalTheory_EntryTest_sum_emb_single
 -- name    : GlobalTheory.EntryTest.sum_emb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:37.079357+00:00
 -- url     : https://prove2.me/theorems/1fa326ba-c517-5395-8502-3b1abf86f014

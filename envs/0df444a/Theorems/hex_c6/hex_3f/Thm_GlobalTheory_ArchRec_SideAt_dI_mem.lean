@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3f.Thm_GlobalTheory_ArchRec_SideAt_dI_mem
 -- name    : GlobalTheory.ArchRec.SideAt.dI_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:19.717694+00:00
 -- url     : https://prove2.me/theorems/c63f67cc-c566-5160-a918-bd0b94dfa13c

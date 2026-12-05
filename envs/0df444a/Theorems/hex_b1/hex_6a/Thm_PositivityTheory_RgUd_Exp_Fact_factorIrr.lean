@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6a.Thm_PositivityTheory_RgUd_Exp_Fact_factorIrr
 -- name    : PositivityTheory.RgUd.Exp.Fact.factorIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:44:09.016205+00:00
 -- url     : https://prove2.me/theorems/b16adc73-e187-535c-98c7-d95f5b335af3

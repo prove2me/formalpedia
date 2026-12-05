@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6a.Thm_CompanionTheory_Exh_sq_pr_iff
 -- name    : CompanionTheory.Exh.sq_pr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:51:04.568101+00:00
 -- url     : https://prove2.me/theorems/506acd40-996e-5de8-8a92-e1a620c99542

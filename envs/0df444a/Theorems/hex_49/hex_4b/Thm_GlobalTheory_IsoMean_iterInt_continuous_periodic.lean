@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4b.Thm_GlobalTheory_IsoMean_iterInt_continuous_periodic
 -- name    : GlobalTheory.IsoMean.iterInt_continuous_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:48:38.568753+00:00
 -- url     : https://prove2.me/theorems/494b213d-3f21-593c-b2a1-cbc4f68e9750

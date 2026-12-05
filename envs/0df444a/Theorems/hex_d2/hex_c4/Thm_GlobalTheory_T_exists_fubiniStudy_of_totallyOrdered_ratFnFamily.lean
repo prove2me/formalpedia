@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c4.Thm_GlobalTheory_T_exists_fubiniStudy_of_totallyOrdered_ratFnFamily
 -- name    : GlobalTheory.T.exists_fubiniStudy_of_totallyOrdered_ratFnFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:30.688287+00:00
 -- url     : https://prove2.me/theorems/d2c4f3f2-b040-54ab-80f3-87937a49422c

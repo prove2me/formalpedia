@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_be.Thm_GlobalTheory_T_exists_unitary_integral_of_splitPlace_component
 -- name    : GlobalTheory.T.exists_unitary_integral_of_splitPlace_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:03.213149+00:00
 -- url     : https://prove2.me/theorems/01be6e51-2aca-5279-b3e5-6256400b2a1c

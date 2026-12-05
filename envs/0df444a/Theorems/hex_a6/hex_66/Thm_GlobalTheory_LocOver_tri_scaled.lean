@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_66.Thm_GlobalTheory_LocOver_tri_scaled
 -- name    : GlobalTheory.LocOver.tri_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:24:42.929105+00:00
 -- url     : https://prove2.me/theorems/a666b74a-78d3-5fef-8b3c-2d41770c498d

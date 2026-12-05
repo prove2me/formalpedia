@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_26.Thm_PricingInvCensored_proposition_1_item_2
 -- name    : PricingInvCensored.proposition_1_item_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:51:15.172356+00:00
 -- url     : https://prove2.me/theorems/39269348-9067-4df1-9cfa-c3f76e993765

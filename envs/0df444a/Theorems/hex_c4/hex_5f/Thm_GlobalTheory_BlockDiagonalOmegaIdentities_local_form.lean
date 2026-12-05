@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5f.Thm_GlobalTheory_BlockDiagonalOmegaIdentities_local_form
 -- name    : GlobalTheory.BlockDiagonalOmegaIdentities.local_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:44:51.257004+00:00
 -- url     : https://prove2.me/theorems/c45f64e4-7154-5268-a558-1b3b770b887e

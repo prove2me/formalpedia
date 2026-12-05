@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c5.Thm_GlobalTheory_LevelHecke_pc_isKer
 -- name    : GlobalTheory.LevelHecke.pc_isKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:56:05.339787+00:00
 -- url     : https://prove2.me/theorems/e9c5286f-86de-551c-a790-e4fd7ace1b89

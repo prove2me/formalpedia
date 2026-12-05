@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_24.Thm_GlobalTheory_DblInert_exists_dblChart
 -- name    : GlobalTheory.DblInert.exists_dblChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:49:30.608947+00:00
 -- url     : https://prove2.me/theorems/8e24c3b3-e01f-55aa-a78f-ed6419edd053

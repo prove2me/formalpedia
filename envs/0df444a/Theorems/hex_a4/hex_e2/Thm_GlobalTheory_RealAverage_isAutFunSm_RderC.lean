@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e2.Thm_GlobalTheory_RealAverage_isAutFunSm_RderC
 -- name    : GlobalTheory.RealAverage.isAutFunSm_RderC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:38.02498+00:00
 -- url     : https://prove2.me/theorems/a4e28cdb-88d2-5190-9b49-44ac6744c4e0

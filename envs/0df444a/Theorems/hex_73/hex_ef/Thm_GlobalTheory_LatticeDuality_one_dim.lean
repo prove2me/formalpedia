@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ef.Thm_GlobalTheory_LatticeDuality_one_dim
 -- name    : GlobalTheory.LatticeDuality.one_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:21.292899+00:00
 -- url     : https://prove2.me/theorems/73ef816b-94ba-5bce-9122-1107e3244f1a

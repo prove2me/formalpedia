@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e7.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_isPullback_inactiveTotalMap
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.isPullback_inactiveTotalMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:52:34.309588+00:00
 -- url     : https://prove2.me/theorems/fae7fb52-ca5f-5f1b-b026-91634e446958

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2b.Thm_GlobalTheory_SchrodSubst_wave_actO
 -- name    : GlobalTheory.SchrodSubst.wave_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:50:07.981693+00:00
 -- url     : https://prove2.me/theorems/6b2b0dd7-2b57-5a18-b19f-e8528f8ed101

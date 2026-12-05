@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_bf.Thm_GlobalTheory_RowTieRead_ipXP_eq
 -- name    : GlobalTheory.RowTieRead.ipXP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:34.70662+00:00
 -- url     : https://prove2.me/theorems/19bfdd23-4d4b-5b84-8a73-23fcbbb5a4d5

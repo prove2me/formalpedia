@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a2.Thm_PositivityTheory_RgUd_Exp_Move2_exists_pair_last
 -- name    : PositivityTheory.RgUd.Exp.Move2.exists_pair_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:39.734956+00:00
 -- url     : https://prove2.me/theorems/00a2ce40-d105-560d-9435-6262cb07d12c

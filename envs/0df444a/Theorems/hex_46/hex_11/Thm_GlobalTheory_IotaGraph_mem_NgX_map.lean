@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_11.Thm_GlobalTheory_IotaGraph_mem_NgX_map
 -- name    : GlobalTheory.IotaGraph.mem_NgX_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:54:25.470891+00:00
 -- url     : https://prove2.me/theorems/46113b37-dab8-5b9e-9287-d5f404092cc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_03.Thm_GlobalTheory_InertSelfDual_differentIdeal_eq_top_of_unram
 -- name    : GlobalTheory.InertSelfDual.differentIdeal_eq_top_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:53:41.883828+00:00
 -- url     : https://prove2.me/theorems/250379a9-741b-501f-bfc0-5ad85a789449

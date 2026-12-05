@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_44.Thm_UpperTheory_Gal_KunnethLefschetz_adicTop_holds
 -- name    : UpperTheory.Gal.KunnethLefschetz.adicTop_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:53:24.296011+00:00
 -- url     : https://prove2.me/theorems/a044b3b1-69e2-59c1-977c-f8897935e611

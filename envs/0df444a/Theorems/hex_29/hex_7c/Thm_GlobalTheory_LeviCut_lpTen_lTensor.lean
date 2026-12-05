@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7c.Thm_GlobalTheory_LeviCut_lpTen_lTensor
 -- name    : GlobalTheory.LeviCut.lpTen_lTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:30.442986+00:00
 -- url     : https://prove2.me/theorems/297cbb10-f4c5-57ef-95ac-7d2d51d046b2

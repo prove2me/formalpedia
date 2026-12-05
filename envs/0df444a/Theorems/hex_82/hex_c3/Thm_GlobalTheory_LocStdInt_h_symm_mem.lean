@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c3.Thm_GlobalTheory_LocStdInt_h_symm_mem
 -- name    : GlobalTheory.LocStdInt.h_symm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:41.192664+00:00
 -- url     : https://prove2.me/theorems/82c3ddd6-0b0f-5c0e-b5d5-2107ae027e8d

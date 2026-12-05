@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6b.Thm_GlobalTheory_LatVac_DualLoc_map_selfDual
 -- name    : GlobalTheory.LatVac.DualLoc.map_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:40:36.500419+00:00
 -- url     : https://prove2.me/theorems/fb6b4011-c990-53f1-a67e-d265684f1423

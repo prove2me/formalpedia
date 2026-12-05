@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_35.Thm_GlobalTheory_CompanionTheory_DiagProperProof_tr_eq
 -- name    : GlobalTheory.CompanionTheory.DiagProperProof.tr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:37:16.449992+00:00
 -- url     : https://prove2.me/theorems/9d3568f3-f589-5385-83c4-6b619092b23a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c6.Thm_GlobalTheory_AmbMetric_cInfAt_prod
 -- name    : GlobalTheory.AmbMetric.cInfAt_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:13:26.579009+00:00
 -- url     : https://prove2.me/theorems/76c6fc05-2011-5720-868b-1792300d3467

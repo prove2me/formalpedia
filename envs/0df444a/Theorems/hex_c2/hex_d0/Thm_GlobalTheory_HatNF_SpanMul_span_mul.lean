@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d0.Thm_GlobalTheory_HatNF_SpanMul_span_mul
 -- name    : GlobalTheory.HatNF.SpanMul.span_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:14:29.19006+00:00
 -- url     : https://prove2.me/theorems/c2d0d8e8-c211-5763-bbaa-593929df9c9b

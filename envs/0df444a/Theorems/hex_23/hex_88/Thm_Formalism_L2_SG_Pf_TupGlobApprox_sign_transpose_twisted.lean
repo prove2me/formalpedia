@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_88.Thm_Formalism_L2_SG_Pf_TupGlobApprox_sign_transpose_twisted
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.sign_transpose_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:08:27.51465+00:00
 -- url     : https://prove2.me/theorems/238870a9-6918-5cd4-911c-9a1035bdf31c

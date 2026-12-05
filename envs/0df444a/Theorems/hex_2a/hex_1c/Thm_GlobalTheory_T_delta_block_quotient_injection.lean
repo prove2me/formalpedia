@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_T_delta_block_quotient_injection
 -- name    : GlobalTheory.T.delta_block_quotient_injection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:29:12.559266+00:00
 -- url     : https://prove2.me/theorems/2a1c854c-46d9-570b-843e-b0c50e575c65

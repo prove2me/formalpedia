@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9c.Thm_GlobalTheory_StdPar_continuous_mat
 -- name    : GlobalTheory.StdPar.continuous_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:08.395392+00:00
 -- url     : https://prove2.me/theorems/539ce7f1-6571-5ae6-aeab-ea486aec01e5

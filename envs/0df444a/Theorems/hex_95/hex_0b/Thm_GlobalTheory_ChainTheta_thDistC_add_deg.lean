@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0b.Thm_GlobalTheory_ChainTheta_thDistC_add_deg
 -- name    : GlobalTheory.ChainTheta.thDistC_add_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:56:19.201803+00:00
 -- url     : https://prove2.me/theorems/950be250-0e5e-59d5-b3c6-4f44f6126c5e

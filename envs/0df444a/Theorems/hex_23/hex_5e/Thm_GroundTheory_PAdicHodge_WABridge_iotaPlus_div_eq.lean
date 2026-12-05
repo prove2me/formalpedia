@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5e.Thm_GroundTheory_PAdicHodge_WABridge_iotaPlus_div_eq
 -- name    : GroundTheory.PAdicHodge.WABridge.iotaPlus_div_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:12.696398+00:00
 -- url     : https://prove2.me/theorems/235e2599-e513-5eb7-8dae-5f135ae150a6

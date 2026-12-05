@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ef.Thm_GlobalTheory_BCT_absHalf_blockDet_KGL_invariant
 -- name    : GlobalTheory.BCT.absHalf_blockDet_KGL_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:03.964204+00:00
 -- url     : https://prove2.me/theorems/43ef5dc2-83ea-50e8-a69a-15d8b4465e2a

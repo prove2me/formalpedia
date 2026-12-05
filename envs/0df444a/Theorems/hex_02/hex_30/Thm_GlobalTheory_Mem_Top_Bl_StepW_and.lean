@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_30.Thm_GlobalTheory_Mem_Top_Bl_StepW_and
 -- name    : GlobalTheory.Mem.Top.Bl.StepW.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:36:17.555271+00:00
 -- url     : https://prove2.me/theorems/0230014d-0100-59d0-9521-3699f01cb115

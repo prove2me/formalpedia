@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a8.Thm_GlobalTheory_SaturationClosed_adjEnt_rmul
 -- name    : GlobalTheory.SaturationClosed.adjEnt_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:47.471908+00:00
 -- url     : https://prove2.me/theorems/a4a8a3c5-09be-5cbe-a109-7b12309697ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f6.Thm_GroundTheory_Automorphic_GJStandardL_coe_archComp
 -- name    : GroundTheory.Automorphic.GJStandardL.coe_archComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:30.492898+00:00
 -- url     : https://prove2.me/theorems/c6f6f448-5e9e-5269-b736-43422c9e386f

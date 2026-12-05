@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c4.Thm_FunctorialResolution_EmbeddedResolution_DivisorReductionBoundary_isSmoothDivisor_containedComponentsIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReductionBoundary.isSmoothDivisor_containedComponentsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:21:41.709482+00:00
 -- url     : https://prove2.me/theorems/6fc4f59e-70a4-58fc-aff2-3f4267c29a2e

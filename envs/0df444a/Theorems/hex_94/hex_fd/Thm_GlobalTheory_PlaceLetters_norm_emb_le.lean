@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_GlobalTheory_PlaceLetters_norm_emb_le
 -- name    : GlobalTheory.PlaceLetters.norm_emb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:31.472272+00:00
 -- url     : https://prove2.me/theorems/94fd4229-2fd3-5ba6-88a0-5bd92e563b57

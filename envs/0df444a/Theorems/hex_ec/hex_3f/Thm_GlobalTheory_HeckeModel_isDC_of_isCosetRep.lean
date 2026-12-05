@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3f.Thm_GlobalTheory_HeckeModel_isDC_of_isCosetRep
 -- name    : GlobalTheory.HeckeModel.isDC_of_isCosetRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:53.559513+00:00
 -- url     : https://prove2.me/theorems/ec3fbc18-9131-5811-8cdc-a811bda6e6e7

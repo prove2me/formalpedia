@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_9a.Thm_Formalism_FourierDecayAlt_P_CutSE_rr_picC
 -- name    : Formalism.FourierDecayAlt.P.CutSE.rr_picC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:54:10.411052+00:00
 -- url     : https://prove2.me/theorems/1f9ae7dc-938c-59a9-b4c4-7f964f53c2f4

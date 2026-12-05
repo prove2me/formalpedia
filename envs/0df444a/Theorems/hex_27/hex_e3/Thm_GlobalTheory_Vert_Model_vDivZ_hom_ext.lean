@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e3.Thm_GlobalTheory_Vert_Model_vDivZ_hom_ext
 -- name    : GlobalTheory.Vert.Model.vDivZ_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:40:58.85549+00:00
 -- url     : https://prove2.me/theorems/27e3c61c-6b7d-5548-bf59-039ee792ffee

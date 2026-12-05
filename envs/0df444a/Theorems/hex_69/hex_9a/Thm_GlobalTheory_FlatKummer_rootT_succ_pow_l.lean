@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9a.Thm_GlobalTheory_FlatKummer_rootT_succ_pow_l
 -- name    : GlobalTheory.FlatKummer.rootT_succ_pow_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:23.197147+00:00
 -- url     : https://prove2.me/theorems/699a47f9-f6b5-540b-8d76-50e7fe9622a0

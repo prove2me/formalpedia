@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e6.Thm_GlobalTheory_HolDict_VKill_jm_det
 -- name    : GlobalTheory.HolDict.VKill.jm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:32.090486+00:00
 -- url     : https://prove2.me/theorems/52e6b7c1-1780-593a-84f0-7d9dfc810164

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_11.Thm_GlobalTheory_T_fixedByCyclotomicKernel_etalePhi_solution_mem_wach
 -- name    : GlobalTheory.T.fixedByCyclotomicKernel_etalePhi_solution_mem_wach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:59:23.534217+00:00
 -- url     : https://prove2.me/theorems/801178f3-51af-5a7f-91f6-76e5bac5f865

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cf.Thm_Formalism_L2_Ker_mk_lrep
 -- name    : Formalism.L2.Ker.mk_lrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:33.030898+00:00
 -- url     : https://prove2.me/theorems/d6cf9076-d2f2-52da-a051-a6b210cd12f0

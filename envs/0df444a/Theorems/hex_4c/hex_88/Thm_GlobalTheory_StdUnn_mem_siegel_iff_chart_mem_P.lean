@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_88.Thm_GlobalTheory_StdUnn_mem_siegel_iff_chart_mem_P
 -- name    : GlobalTheory.StdUnn.mem_siegel_iff_chart_mem_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:06:53.98192+00:00
 -- url     : https://prove2.me/theorems/4c88ca8d-1adf-5e0f-a11b-007192cbe984

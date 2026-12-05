@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_31.Thm_GlobalTheory_T_exists_witt_complement_frame
 -- name    : GlobalTheory.T.exists_witt_complement_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:54.957255+00:00
 -- url     : https://prove2.me/theorems/9c31c30c-44ae-5710-a382-987929005dd5

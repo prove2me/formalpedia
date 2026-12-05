@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a4.Thm_GlobalTheory_GKPort_Closure_vAct_of_mem
 -- name    : GlobalTheory.GKPort.Closure.vAct_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:30:36.509004+00:00
 -- url     : https://prove2.me/theorems/bda4d92b-0549-5fbb-935a-79ab120dd76e

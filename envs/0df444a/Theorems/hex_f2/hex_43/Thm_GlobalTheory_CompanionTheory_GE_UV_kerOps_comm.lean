@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_43.Thm_GlobalTheory_CompanionTheory_GE_UV_kerOps_comm
 -- name    : GlobalTheory.CompanionTheory.GE.UV.kerOps_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:12.0379+00:00
 -- url     : https://prove2.me/theorems/f2435319-8aeb-5847-ac7a-d625a9c1a16a

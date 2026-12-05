@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a9.Thm_GlobalTheory_LamLoc_chartCoverF_of_secBaseChange
 -- name    : GlobalTheory.LamLoc.chartCoverF_of_secBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:05.771846+00:00
 -- url     : https://prove2.me/theorems/c8a98e7e-81d6-5c94-9d8a-e9733675ee73

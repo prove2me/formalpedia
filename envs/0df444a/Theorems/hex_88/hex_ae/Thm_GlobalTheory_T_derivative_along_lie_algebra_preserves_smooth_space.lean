@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ae.Thm_GlobalTheory_T_derivative_along_lie_algebra_preserves_smooth_space
 -- name    : GlobalTheory.T.derivative_along_lie_algebra_preserves_smooth_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:46:41.317784+00:00
 -- url     : https://prove2.me/theorems/88ae5927-8701-5a69-b329-3935f5c8f550

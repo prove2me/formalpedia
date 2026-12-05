@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cc.Thm_GlobalTheory_LamT_evR_mem_range_of_valSet_nonneg
 -- name    : GlobalTheory.LamT.evR_mem_range_of_valSet_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:19.178324+00:00
 -- url     : https://prove2.me/theorems/d7cccbf4-286f-54db-9db6-28c1fa623925

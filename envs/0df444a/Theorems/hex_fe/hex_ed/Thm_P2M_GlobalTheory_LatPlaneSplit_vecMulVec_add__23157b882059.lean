@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ed.Thm_P2M_GlobalTheory_LatPlaneSplit_vecMulVec_add__23157b882059
 -- name    : P2M_GlobalTheory_LatPlaneSplit_vecMulVec_add__23157b882059
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:43:47.88429+00:00
 -- url     : https://prove2.me/theorems/feed3b11-d441-5913-af63-d0a3713efbf9

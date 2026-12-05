@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0d.Thm_GlobalTheory_WeilProduct_eventually_smul
 -- name    : GlobalTheory.WeilProduct.eventually_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:26:26.505031+00:00
 -- url     : https://prove2.me/theorems/0f0d377f-cbc1-56ee-802f-71434a7d8ba1

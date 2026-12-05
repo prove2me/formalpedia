@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4a.Thm_GlobalTheory_StdUnn_FockSlice_exists_finset_inf_eq_iInf
 -- name    : GlobalTheory.StdUnn.FockSlice.exists_finset_inf_eq_iInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:17.710202+00:00
 -- url     : https://prove2.me/theorems/684a5eb0-bdc7-5b9b-821f-d1b847f8820a

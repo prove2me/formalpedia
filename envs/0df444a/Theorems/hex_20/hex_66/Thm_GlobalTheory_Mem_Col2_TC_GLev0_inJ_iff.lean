@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_66.Thm_GlobalTheory_Mem_Col2_TC_GLev0_inJ_iff
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.inJ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:42.54924+00:00
 -- url     : https://prove2.me/theorems/20660274-9d06-5aaf-bb09-50be5ccc36ed

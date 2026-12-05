@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ec.Thm_GlobalTheory_T_finrank_finite_le_exponential_cocycles
 -- name    : GlobalTheory.T.finrank_finite_le_exponential_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:06.678605+00:00
 -- url     : https://prove2.me/theorems/0bec7097-a0a6-5669-81c8-519ae7c79761

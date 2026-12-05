@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0b.Thm_GlobalTheory_SelfDualUnip_v_det_eq_one
 -- name    : GlobalTheory.SelfDualUnip.v_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:50:59.352766+00:00
 -- url     : https://prove2.me/theorems/da0be30b-54cb-5129-b7d1-84b07c2b0e27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e2.Thm_GlobalTheory_SchrBox_exists_sep
 -- name    : GlobalTheory.SchrBox.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:42.871648+00:00
 -- url     : https://prove2.me/theorems/08e29170-70ac-5584-8a2a-dfd178c5e25d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d9.Thm_GlobalTheory_IsoMeanSmear_continuous_emb
 -- name    : GlobalTheory.IsoMeanSmear.continuous_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:43.991532+00:00
 -- url     : https://prove2.me/theorems/06d97ebc-5d6e-5696-82fa-9cbc632fa875

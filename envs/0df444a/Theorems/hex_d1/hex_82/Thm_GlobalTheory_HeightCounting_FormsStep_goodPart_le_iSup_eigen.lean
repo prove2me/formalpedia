@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_82.Thm_GlobalTheory_HeightCounting_FormsStep_goodPart_le_iSup_eigen
 -- name    : GlobalTheory.HeightCounting.FormsStep.goodPart_le_iSup_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:20:24.216314+00:00
 -- url     : https://prove2.me/theorems/d18266fe-781b-5e9d-9e72-3b86a55a75a6

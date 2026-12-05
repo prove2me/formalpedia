@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a2.Thm_GlobalTheory_PlaceBallNormLemmas_exists_bridge
 -- name    : GlobalTheory.PlaceBallNormLemmas.exists_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:59.768361+00:00
 -- url     : https://prove2.me/theorems/1aa2fe2c-8e52-5809-9a89-276c2da7de7a

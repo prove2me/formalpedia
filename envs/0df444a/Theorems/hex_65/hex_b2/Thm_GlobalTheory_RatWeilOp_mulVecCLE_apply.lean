@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b2.Thm_GlobalTheory_RatWeilOp_mulVecCLE_apply
 -- name    : GlobalTheory.RatWeilOp.mulVecCLE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:54:32.000712+00:00
 -- url     : https://prove2.me/theorems/65b2ac91-3f82-54d6-ab23-b1487490fce5

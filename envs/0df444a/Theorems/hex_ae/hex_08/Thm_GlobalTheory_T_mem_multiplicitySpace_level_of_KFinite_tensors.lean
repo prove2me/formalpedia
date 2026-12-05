@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_08.Thm_GlobalTheory_T_mem_multiplicitySpace_level_of_KFinite_tensors
 -- name    : GlobalTheory.T.mem_multiplicitySpace_level_of_KFinite_tensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:17:55.146946+00:00
 -- url     : https://prove2.me/theorems/ae087a54-5eff-5b95-8d85-7c06cf83b0a9

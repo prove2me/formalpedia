@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_30.Thm_GlobalTheory_T_exists_ampleSection_clearing_rationalFunction_denominator
 -- name    : GlobalTheory.T.exists_ampleSection_clearing_rationalFunction_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:24:18.168168+00:00
 -- url     : https://prove2.me/theorems/18305056-1cad-5a2d-a77d-f752fade7228

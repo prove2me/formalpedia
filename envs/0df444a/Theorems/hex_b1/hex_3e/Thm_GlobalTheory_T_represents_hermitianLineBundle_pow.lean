@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3e.Thm_GlobalTheory_T_represents_hermitianLineBundle_pow
 -- name    : GlobalTheory.T.represents_hermitianLineBundle_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:20:17.153122+00:00
 -- url     : https://prove2.me/theorems/b13e2512-4c50-5b83-8aad-f371d71aacec

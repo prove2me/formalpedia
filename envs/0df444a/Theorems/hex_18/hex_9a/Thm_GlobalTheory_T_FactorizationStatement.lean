@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_9a.Thm_GlobalTheory_T_FactorizationStatement
 -- name    : GlobalTheory.T.FactorizationStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:27:21.339233+00:00
 -- url     : https://prove2.me/theorems/189acba1-c40b-50bb-863d-b6d8d337cf43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0f.Thm_GlobalTheory_T_adelicForm_values_near_point_spec
 -- name    : GlobalTheory.T.adelicForm_values_near_point_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:22:11.405821+00:00
 -- url     : https://prove2.me/theorems/190f6053-7830-5bd8-aae5-9141097a11df

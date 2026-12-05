@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_50.Thm_GlobalTheory_CompanionTheory_GE_exists_limit_of_finite
 -- name    : GlobalTheory.CompanionTheory.GE.exists_limit_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:24.761774+00:00
 -- url     : https://prove2.me/theorems/5350cb4e-c135-520d-b8a3-af006d7c6064

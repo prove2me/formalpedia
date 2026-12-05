@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d6.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_phiS_of_mem
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.phiS_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:04:13.823568+00:00
 -- url     : https://prove2.me/theorems/42d6eb6e-a2ed-51e0-a536-27c9e1a6afbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_49.Thm_GlobalTheory_SeeConjGroup_Bwd_hA_neg_left
 -- name    : GlobalTheory.SeeConjGroup.Bwd.hA_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:40.142317+00:00
 -- url     : https://prove2.me/theorems/2c4984b0-eebb-5a28-81a4-4c485534ff66

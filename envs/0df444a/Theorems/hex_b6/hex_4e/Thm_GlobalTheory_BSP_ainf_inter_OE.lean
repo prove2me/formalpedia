@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4e.Thm_GlobalTheory_BSP_ainf_inter_OE
 -- name    : GlobalTheory.BSP.ainf_inter_OE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:06:15.835126+00:00
 -- url     : https://prove2.me/theorems/b64e4e8e-e6f8-5d06-b021-e2c39f40e483

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c5.Thm_GlobalTheory_LocOver_UnipLevi_eich_gen
 -- name    : GlobalTheory.LocOver.UnipLevi.eich_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:56.037356+00:00
 -- url     : https://prove2.me/theorems/89c5c6df-bd63-50e8-aacc-1f8acf14c764

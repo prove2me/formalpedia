@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_be.Thm_GlobalTheory_LevGeo_laws_of_coreJ
 -- name    : GlobalTheory.LevGeo.laws_of_coreJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:51:36.613555+00:00
 -- url     : https://prove2.me/theorems/4dbed8d5-b796-5b04-b45e-cede1fae6d36

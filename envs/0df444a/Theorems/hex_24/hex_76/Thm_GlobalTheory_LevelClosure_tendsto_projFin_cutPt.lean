@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_76.Thm_GlobalTheory_LevelClosure_tendsto_projFin_cutPt
 -- name    : GlobalTheory.LevelClosure.tendsto_projFin_cutPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:38:25.744477+00:00
 -- url     : https://prove2.me/theorems/247628fa-22d1-5e1b-87a7-23e3829aca3a

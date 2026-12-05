@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d5.Thm_GlobalTheory_DiffCoprimeP_not_le_differentIdeal_of_psiUnr
 -- name    : GlobalTheory.DiffCoprimeP.not_le_differentIdeal_of_psiUnr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:53:12.996341+00:00
 -- url     : https://prove2.me/theorems/c1d5b465-0d79-57b1-9245-1ffe0583edcb

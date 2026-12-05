@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_87.Thm_GlobalTheory_LeviSign_levi_le_levi_singleton
 -- name    : GlobalTheory.LeviSign.levi_le_levi_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:16:40.524758+00:00
 -- url     : https://prove2.me/theorems/5b870e64-9f54-5c20-be3a-ddbe33c67f3a

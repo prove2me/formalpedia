@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c3.Thm_GlobalTheory_RawLift_Graphs_graphLag_bot
 -- name    : GlobalTheory.RawLift.Graphs.graphLag_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:50.639317+00:00
 -- url     : https://prove2.me/theorems/48c3c442-b4ff-54bb-836e-ec3b20b37ec1

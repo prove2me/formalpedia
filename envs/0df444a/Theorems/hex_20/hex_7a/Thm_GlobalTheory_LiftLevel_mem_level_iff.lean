@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7a.Thm_GlobalTheory_LiftLevel_mem_level_iff
 -- name    : GlobalTheory.LiftLevel.mem_level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T13:58:08.624593+00:00
 -- url     : https://prove2.me/theorems/207ab9b1-aa0f-5353-a6c0-988f8e7548e5

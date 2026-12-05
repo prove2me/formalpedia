@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c1.Thm_GlobalTheory_CompanionTheory_SW_IsoMain_integral_isotropic_lines_le_flow_sum
 -- name    : GlobalTheory.CompanionTheory.SW.IsoMain.integral_isotropic_lines_le_flow_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T20:19:46.737439+00:00
 -- url     : https://prove2.me/theorems/57c141f7-ac35-52c3-9758-1285148d8369

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f8.Thm_GlobalTheory_UAut_NoLower_abstract_no_lower
 -- name    : GlobalTheory.UAut.NoLower.abstract_no_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:25.578275+00:00
 -- url     : https://prove2.me/theorems/58f8ff2b-32dd-5243-966b-d93d0cc7f87d

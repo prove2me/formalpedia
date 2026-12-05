@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_GlobalTheory_RowTieRead_rhs_cast
 -- name    : GlobalTheory.RowTieRead.rhs_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:22.772522+00:00
 -- url     : https://prove2.me/theorems/5d5b37ea-456f-5879-ade9-1137d179b312

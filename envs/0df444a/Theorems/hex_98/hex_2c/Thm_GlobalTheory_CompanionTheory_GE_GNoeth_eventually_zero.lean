@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2c.Thm_GlobalTheory_CompanionTheory_GE_GNoeth_eventually_zero
 -- name    : GlobalTheory.CompanionTheory.GE.GNoeth.eventually_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:01:06.805033+00:00
 -- url     : https://prove2.me/theorems/982c275b-c7bf-50b0-b748-927bc6559bc9

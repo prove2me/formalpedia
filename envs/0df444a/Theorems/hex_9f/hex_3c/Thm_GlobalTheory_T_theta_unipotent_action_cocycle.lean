@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3c.Thm_GlobalTheory_T_theta_unipotent_action_cocycle
 -- name    : GlobalTheory.T.theta_unipotent_action_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:33:03.102778+00:00
 -- url     : https://prove2.me/theorems/9f3c1eb5-bae8-50df-86eb-8d8c44568c95

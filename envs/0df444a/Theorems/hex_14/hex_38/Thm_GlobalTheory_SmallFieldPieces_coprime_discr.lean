@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_38.Thm_GlobalTheory_SmallFieldPieces_coprime_discr
 -- name    : GlobalTheory.SmallFieldPieces.coprime_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:48.245084+00:00
 -- url     : https://prove2.me/theorems/143877aa-32bb-5e49-9d10-824f4a0e6469

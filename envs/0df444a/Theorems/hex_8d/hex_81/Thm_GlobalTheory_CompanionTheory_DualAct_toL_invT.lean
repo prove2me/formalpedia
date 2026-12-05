@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_81.Thm_GlobalTheory_CompanionTheory_DualAct_toL_invT
 -- name    : GlobalTheory.CompanionTheory.DualAct.toL_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:33.032688+00:00
 -- url     : https://prove2.me/theorems/8d812d6b-0cc3-56a6-909c-0710a285c1d3

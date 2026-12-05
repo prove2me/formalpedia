@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7b.Thm_GlobalTheory_StdUnn_ConjElt_sq_real_of_majorant
 -- name    : GlobalTheory.StdUnn.ConjElt.sq_real_of_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:24:45.90118+00:00
 -- url     : https://prove2.me/theorems/3f7bf47a-4358-5e76-bbc1-d7a0ab4d35da

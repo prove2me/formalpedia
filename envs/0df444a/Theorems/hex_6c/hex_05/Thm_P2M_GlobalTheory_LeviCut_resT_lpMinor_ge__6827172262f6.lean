@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_P2M_GlobalTheory_LeviCut_resT_lpMinor_ge__6827172262f6
 -- name    : P2M_GlobalTheory_LeviCut_resT_lpMinor_ge__6827172262f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:19.719962+00:00
 -- url     : https://prove2.me/theorems/6c05d2de-a7c1-5b2a-9f1c-dee6bf36d64b

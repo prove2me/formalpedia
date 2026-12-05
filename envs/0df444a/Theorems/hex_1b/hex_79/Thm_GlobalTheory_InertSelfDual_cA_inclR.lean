@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_79.Thm_GlobalTheory_InertSelfDual_cA_inclR
 -- name    : GlobalTheory.InertSelfDual.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:52:06.388187+00:00
 -- url     : https://prove2.me/theorems/1b79c72c-a897-528d-b6cb-8d0ad7cc8bb6

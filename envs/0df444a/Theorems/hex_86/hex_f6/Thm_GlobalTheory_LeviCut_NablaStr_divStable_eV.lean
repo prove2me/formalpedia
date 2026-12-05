@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f6.Thm_GlobalTheory_LeviCut_NablaStr_divStable_eV
 -- name    : GlobalTheory.LeviCut.NablaStr.divStable_eV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:32.777134+00:00
 -- url     : https://prove2.me/theorems/86f6ed21-69ca-52c2-a08d-93f79c87235a

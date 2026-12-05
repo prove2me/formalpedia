@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_60.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_nonzeroOnComponents_ker_pullbackFiberToHypersurface
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.nonzeroOnComponents_ker_pullbackFiberToHypersurface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:37.970658+00:00
 -- url     : https://prove2.me/theorems/eb60c1b0-e73e-56fb-874a-53df315ab25f

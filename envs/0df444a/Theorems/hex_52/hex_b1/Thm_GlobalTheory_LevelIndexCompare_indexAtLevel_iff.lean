@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b1.Thm_GlobalTheory_LevelIndexCompare_indexAtLevel_iff
 -- name    : GlobalTheory.LevelIndexCompare.indexAtLevel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:39:55.994241+00:00
 -- url     : https://prove2.me/theorems/52b152db-c141-58a3-8dce-5a4c11d95191

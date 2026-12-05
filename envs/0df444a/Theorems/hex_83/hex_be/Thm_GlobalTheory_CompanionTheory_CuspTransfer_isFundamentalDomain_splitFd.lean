@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_be.Thm_GlobalTheory_CompanionTheory_CuspTransfer_isFundamentalDomain_splitFd
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.isFundamentalDomain_splitFd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:16:12.764076+00:00
 -- url     : https://prove2.me/theorems/83befb2a-bd82-588e-8fbf-cd14aa5d0e79

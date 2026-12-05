@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b8.Thm_GlobalTheory_StdPar_ring_facts
 -- name    : GlobalTheory.StdPar.ring_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:25.268028+00:00
 -- url     : https://prove2.me/theorems/31b84b75-1a03-5bd6-b1d2-c3861dfd3300

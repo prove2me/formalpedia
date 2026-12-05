@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_69.Thm_GlobalTheory_CompanionTheory_JmTrans_jm_le_jm_concat
 -- name    : GlobalTheory.CompanionTheory.JmTrans.jm_le_jm_concat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:04:45.522164+00:00
 -- url     : https://prove2.me/theorems/7669d162-8c55-52d7-b375-b4074aa7c667

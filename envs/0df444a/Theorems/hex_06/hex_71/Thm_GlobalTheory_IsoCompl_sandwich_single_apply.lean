@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_71.Thm_GlobalTheory_IsoCompl_sandwich_single_apply
 -- name    : GlobalTheory.IsoCompl.sandwich_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:47.139471+00:00
 -- url     : https://prove2.me/theorems/0671ed63-fa14-514d-9d38-400673389285

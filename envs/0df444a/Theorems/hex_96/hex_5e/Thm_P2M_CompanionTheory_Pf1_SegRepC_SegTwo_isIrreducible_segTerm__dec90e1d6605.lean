@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5e.Thm_P2M_CompanionTheory_Pf1_SegRepC_SegTwo_isIrreducible_segTerm__dec90e1d6605
 -- name    : P2M_CompanionTheory_Pf1_SegRepC_SegTwo_isIrreducible_segTerm__dec90e1d6605
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:08.797949+00:00
 -- url     : https://prove2.me/theorems/965eb3c4-17d9-5557-b8af-18db2ad9de34

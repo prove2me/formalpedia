@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_72.Thm_GlobalTheory_Core_Int_Model_fam_colGeOn
 -- name    : GlobalTheory.Core.Int.Model.fam_colGeOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:17:06.488396+00:00
 -- url     : https://prove2.me/theorems/9072ce8e-dc4d-5da2-9281-f3440b5732bc

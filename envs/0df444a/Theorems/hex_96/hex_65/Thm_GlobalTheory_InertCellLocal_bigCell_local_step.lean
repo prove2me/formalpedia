@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_65.Thm_GlobalTheory_InertCellLocal_bigCell_local_step
 -- name    : GlobalTheory.InertCellLocal.bigCell_local_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:26.539709+00:00
 -- url     : https://prove2.me/theorems/96651a6e-58d0-5d75-a10e-82256e23fbbb

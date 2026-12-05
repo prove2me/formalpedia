@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_11.Thm_GlobalTheory_RowTieRead_eW_incl
 -- name    : GlobalTheory.RowTieRead.eW_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:06.419157+00:00
 -- url     : https://prove2.me/theorems/3911c14a-ad56-5735-92ab-177823fdfe0a

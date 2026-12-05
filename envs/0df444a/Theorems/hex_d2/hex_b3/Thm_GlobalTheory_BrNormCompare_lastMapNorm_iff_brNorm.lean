@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b3.Thm_GlobalTheory_BrNormCompare_lastMapNorm_iff_brNorm
 -- name    : GlobalTheory.BrNormCompare.lastMapNorm_iff_brNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:00:49.831977+00:00
 -- url     : https://prove2.me/theorems/d2b3c7db-ccf1-5721-a72f-412bbf05c965

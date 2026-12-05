@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_19.Thm_GlobalTheory_mass_pairingClass_bounds
 -- name    : GlobalTheory.mass_pairingClass_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:37:25.648504+00:00
 -- url     : https://prove2.me/theorems/f819835c-1562-5063-a4dd-35fef304a7fe

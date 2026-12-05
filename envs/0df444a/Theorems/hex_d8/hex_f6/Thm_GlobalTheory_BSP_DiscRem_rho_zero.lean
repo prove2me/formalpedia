@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f6.Thm_GlobalTheory_BSP_DiscRem_rho_zero
 -- name    : GlobalTheory.BSP.DiscRem.rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:14.045411+00:00
 -- url     : https://prove2.me/theorems/d8f6063c-fc6f-5f45-8d64-f78424b61802

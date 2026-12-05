@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_cc.Thm_GlobalTheory_ChainOnto_fock_sph
 -- name    : GlobalTheory.ChainOnto.fock_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:45:54.84548+00:00
 -- url     : https://prove2.me/theorems/4bcc9306-b27d-51ac-ac8f-0a4b749a903b

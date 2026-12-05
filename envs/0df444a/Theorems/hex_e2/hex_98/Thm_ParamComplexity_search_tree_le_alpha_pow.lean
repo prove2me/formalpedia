@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_98.Thm_ParamComplexity_search_tree_le_alpha_pow
 -- name    : ParamComplexity.search_tree_le_alpha_pow
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T22:22:46.315471+00:00
 -- url     : https://prove2.me/theorems/e29838c0-a058-59d7-b0cf-0822d5a96d13

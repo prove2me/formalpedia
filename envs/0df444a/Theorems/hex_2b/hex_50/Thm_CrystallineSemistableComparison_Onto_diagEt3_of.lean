@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_50.Thm_CrystallineSemistableComparison_Onto_diagEt3_of
 -- name    : CrystallineSemistableComparison.Onto.diagEt3_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:39.764608+00:00
 -- url     : https://prove2.me/theorems/2b50400b-480f-5310-8274-2f625ac398cb

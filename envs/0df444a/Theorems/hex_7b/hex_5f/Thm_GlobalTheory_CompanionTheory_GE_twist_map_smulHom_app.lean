@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5f.Thm_GlobalTheory_CompanionTheory_GE_twist_map_smulHom_app
 -- name    : GlobalTheory.CompanionTheory.GE.twist_map_smulHom_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:54.898009+00:00
 -- url     : https://prove2.me/theorems/7b5f605b-461d-546f-8d8f-362bae605911

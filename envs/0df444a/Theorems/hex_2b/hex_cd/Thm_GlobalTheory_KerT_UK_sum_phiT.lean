@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cd.Thm_GlobalTheory_KerT_UK_sum_phiT
 -- name    : GlobalTheory.KerT.UK.sum_phiT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:32.119487+00:00
 -- url     : https://prove2.me/theorems/2bcdecfb-2c3d-50bb-9ccd-a30ebfc70bae

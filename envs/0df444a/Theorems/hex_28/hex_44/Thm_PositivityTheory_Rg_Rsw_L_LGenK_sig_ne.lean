@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_44.Thm_PositivityTheory_Rg_Rsw_L_LGenK_sig_ne
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.sig_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:39.082434+00:00
 -- url     : https://prove2.me/theorems/2844a215-c251-5faf-8801-7b334efe4c42

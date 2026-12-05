@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_52.Thm_GlobalTheory_JacBlock_unipRad_inf_KO_le_stab
 -- name    : GlobalTheory.JacBlock.unipRad_inf_KO_le_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:25.810211+00:00
 -- url     : https://prove2.me/theorems/9d52632c-a247-5a74-923a-ccd505a15fee

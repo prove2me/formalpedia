@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8d.Thm_GlobalTheory_GenMass_GlueLoc_unimod_of_loc
 -- name    : GlobalTheory.GenMass.GlueLoc.unimod_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:33.223664+00:00
 -- url     : https://prove2.me/theorems/6f8d4ff7-f5ce-54a9-b8e5-f9d38be7d7ab

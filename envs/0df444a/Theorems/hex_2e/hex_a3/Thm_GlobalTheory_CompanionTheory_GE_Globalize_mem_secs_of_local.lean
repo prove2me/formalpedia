@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a3.Thm_GlobalTheory_CompanionTheory_GE_Globalize_mem_secs_of_local
 -- name    : GlobalTheory.CompanionTheory.GE.Globalize.mem_secs_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:35.011776+00:00
 -- url     : https://prove2.me/theorems/2ea3e901-78d9-5da9-973a-8cc9e8a35142

@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.HT.inv_gb
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-04T22:48:08.997699+00:00
+-- url     : https://prove2.me/submissions/0492c23b-2432-41a7-baa9-8543ed6a0ac6
+
+import Mathlib
+import Definitions.hex_55.hex_30.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_EtDefs
+import Definitions.hex_e0.hex_ec.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_FirstChernUnique
+import Definitions.hex_a6.hex_00.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_Formal
+import Definitions.hex_66.hex_e6.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HodgeTateResidues_FirstChernCocycleAllLevels
+import Theorems.hex_7d.hex_e7.Thm_GroundTheory_LocalField_FormalGroup_IsTwistedLift_map
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite GroundTheory.PAdicHodge
+open CrystallineSemistableComparison CrystallineSemistableComparison.HT
+open CH GlobalTheory.EtC E E.Main
+variable {l : ℕ} [Fact l.Prime] {K : IntermediateField ℚ_[l] (PadicAlgCl l)}
+namespace CrystallineSemistableComparison.HT
+theorem _root_.solution (r : Roots l) (M : Model l K) (n : ℕ) : GlobalTheory.EtC.Inv (l ^ n) (sch.obj (gb M)) :=
+  fun U ⟨x⟩ => (Prim.map (show U ⟶ gb M from x).appTop.hom (r.zetaX M n)).2.1
+end CrystallineSemistableComparison.HT

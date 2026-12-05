@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ac.Thm_GlobalTheory_LevelRigid_weilIs_iff
 -- name    : GlobalTheory.LevelRigid.weilIs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:53.166678+00:00
 -- url     : https://prove2.me/theorems/88ac174f-4e5d-5bfd-aa0c-76b28a743bbb

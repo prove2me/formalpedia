@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_67.Thm_GlobalTheory_T_witt_frame_rank_le_witt_index
 -- name    : GlobalTheory.T.witt_frame_rank_le_witt_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:37.703327+00:00
 -- url     : https://prove2.me/theorems/b567e53e-9c93-5021-8f6f-e821c680084b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b1.Thm_GlobalTheory_EulerAbs_avg_const_one
 -- name    : GlobalTheory.EulerAbs.avg_const_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:50.945628+00:00
 -- url     : https://prove2.me/theorems/28b121cf-4aad-5f8a-99b6-1778d245ea18

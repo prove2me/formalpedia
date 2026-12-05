@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_60.Thm_GlobalTheory_ExportPin_Model_heckePin_iff
 -- name    : GlobalTheory.ExportPin.Model.heckePin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:14.660805+00:00
 -- url     : https://prove2.me/theorems/fc607dc2-5f3e-5578-9287-765f2f510b1d

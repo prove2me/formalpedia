@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9f.Thm_GroundTheory_Automorphic_GJStandardL_eventually_localComp_mem
 -- name    : GroundTheory.Automorphic.GJStandardL.eventually_localComp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:31.318425+00:00
 -- url     : https://prove2.me/theorems/5c9f2dbb-224a-59b7-b2a4-be01809a64de

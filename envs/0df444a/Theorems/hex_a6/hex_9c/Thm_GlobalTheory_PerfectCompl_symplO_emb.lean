@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9c.Thm_GlobalTheory_PerfectCompl_symplO_emb
 -- name    : GlobalTheory.PerfectCompl.symplO_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:58.765973+00:00
 -- url     : https://prove2.me/theorems/a69c6301-4a89-5d69-8a2c-ac633a71e75a

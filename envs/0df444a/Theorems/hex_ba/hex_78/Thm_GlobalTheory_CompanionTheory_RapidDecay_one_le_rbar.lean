@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_78.Thm_GlobalTheory_CompanionTheory_RapidDecay_one_le_rbar
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.one_le_rbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:59:30.798423+00:00
 -- url     : https://prove2.me/theorems/ba78ac42-d0f1-5bf9-a1f7-8a8a7496cb5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4c.Thm_UpperTheory_irreducible_constituent_of_level_weilDeligne_eq_character
 -- name    : UpperTheory.irreducible_constituent_of_level_weilDeligne_eq_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:51:49.869646+00:00
 -- url     : https://prove2.me/theorems/c24c415e-9fba-5e6c-b199-ad4a9ab9e1f2

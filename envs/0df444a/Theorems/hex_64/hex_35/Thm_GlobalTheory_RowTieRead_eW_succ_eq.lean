@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_35.Thm_GlobalTheory_RowTieRead_eW_succ_eq
 -- name    : GlobalTheory.RowTieRead.eW_succ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:58.523476+00:00
 -- url     : https://prove2.me/theorems/64352e3e-38be-55cd-8a75-0e7dbddfa0c9

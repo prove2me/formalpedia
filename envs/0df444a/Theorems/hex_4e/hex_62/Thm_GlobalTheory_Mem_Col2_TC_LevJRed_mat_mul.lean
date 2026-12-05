@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_62.Thm_GlobalTheory_Mem_Col2_TC_LevJRed_mat_mul
 -- name    : GlobalTheory.Mem.Col2.TC.LevJRed.mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:41.878834+00:00
 -- url     : https://prove2.me/theorems/4e622f9a-6800-5401-9ee0-4839e29d86fc

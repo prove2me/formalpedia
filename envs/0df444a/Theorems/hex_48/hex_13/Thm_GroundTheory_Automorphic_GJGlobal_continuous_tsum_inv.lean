@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_13.Thm_GroundTheory_Automorphic_GJGlobal_continuous_tsum_inv
 -- name    : GroundTheory.Automorphic.GJGlobal.continuous_tsum_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:24.964638+00:00
 -- url     : https://prove2.me/theorems/481359a5-cd55-5bad-bb30-4ce4ae42df01

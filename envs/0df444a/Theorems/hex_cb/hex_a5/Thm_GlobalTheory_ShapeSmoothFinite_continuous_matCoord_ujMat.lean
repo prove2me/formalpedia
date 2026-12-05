@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_GlobalTheory_ShapeSmoothFinite_continuous_matCoord_ujMat
 -- name    : GlobalTheory.ShapeSmoothFinite.continuous_matCoord_ujMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:28.47021+00:00
 -- url     : https://prove2.me/theorems/cba556bd-4baa-5499-837d-afe69d9daf67

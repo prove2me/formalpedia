@@ -80690,16 +80690,16 @@
 {"parent": "Formalism.L2.DIV.DefFam3.side_positive", "child": "Formalism_LocalToGlobal_Divisibility_RowLatLemmas", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.DefFam3.side_positive", "child": "Formalism_LocalToGlobal_Divisibility_InertRationalAdjoint", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.DIV.DefFam3.side_positive", "child": "Formalism_LocalToGlobal_Divisibility_InertPartitionLePartF", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharUniq", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharUniq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsHalfOfBasePins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftLevel.mem_level_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBN.JA.rw_clm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBN.JA.rw_clm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ComposeDifferentialOperators", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBN.JA.rw_clm", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BigCellZetaMinors", "via": ["solution", "statement"]}
@@ -85850,9 +85850,9 @@
 {"parent": "Formalism.L2.KerInert.ModelP.msubst_psubst", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GenusOneWittExistsOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.ModelP.msubst_psubst", "child": "Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_AdditionIdentityOfSigmaFormulaUnit", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp08_k3672", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocOver.UnipOnto.eich_mem", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.LocOver.UnipOnto.eich_mem", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameDualUnipotentGroupActsUnitriangularOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.LocOver.UnipOnto.eich_mem", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["statement"]}
+{"parent": "GlobalTheory.LocOver.UnipOnto.eich_mem", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocOver.UnipOnto.eich_mem", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameDualUnipotentGroupActsUnitriangularOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocOver.UnipOnto.eich_mem", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.values_at_translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_VRatioGtStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.values_at_translate", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsCommonField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.values_at_translate", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsGenOfSection", "via": ["solution", "statement"]}

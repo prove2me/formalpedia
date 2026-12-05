@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_93.Thm_Formalism_L2_KerInert_ISd_good_of_pow
 -- name    : Formalism.L2.KerInert.ISd.good_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:20:25.093167+00:00
 -- url     : https://prove2.me/theorems/e893fb85-2e30-5936-9ece-2e2385261c11

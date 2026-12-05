@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7d.Thm_GlobalTheory_MirTower_unfold_mirabolic
 -- name    : GlobalTheory.MirTower.unfold_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:09:00.581673+00:00
 -- url     : https://prove2.me/theorems/347dcf68-9c32-53fa-8593-170ff0f162ca

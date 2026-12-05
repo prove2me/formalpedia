@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6f.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_sat_add
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.sat_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:13.786098+00:00
 -- url     : https://prove2.me/theorems/c56fc61c-f862-59ee-92f9-cf1293f75dbc

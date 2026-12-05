@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a9.Thm_GlobalTheory_StdPar_isCuspOn_univ
 -- name    : GlobalTheory.StdPar.isCuspOn_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:12.744299+00:00
 -- url     : https://prove2.me/theorems/dca9c5d3-352d-53f1-8332-f0fcbaf5b477

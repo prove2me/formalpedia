@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e4.Thm_GlobalTheory_T_dvrPlace_topForm_orders_api
 -- name    : GlobalTheory.T.dvrPlace_topForm_orders_api
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:51:28.93671+00:00
 -- url     : https://prove2.me/theorems/47e46a79-f6ba-5cd0-82d3-d48489f83348

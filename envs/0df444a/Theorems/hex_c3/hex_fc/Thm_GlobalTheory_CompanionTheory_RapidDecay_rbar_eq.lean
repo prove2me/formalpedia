@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fc.Thm_GlobalTheory_CompanionTheory_RapidDecay_rbar_eq
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.rbar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:02:23.60212+00:00
 -- url     : https://prove2.me/theorems/c3fc65ee-0ae3-5dbb-b6cd-4df51f8d61b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f5.Thm_GlobalTheory_HeckeModel_exists_lift
 -- name    : GlobalTheory.HeckeModel.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:02.26569+00:00
 -- url     : https://prove2.me/theorems/25f5a8dd-92e1-58a7-bf9b-544dc19ae579

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_53.Thm_GlobalTheory_LocOver_ZStep_eichG_isom
 -- name    : GlobalTheory.LocOver.ZStep.eichG_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:30.222814+00:00
 -- url     : https://prove2.me/theorems/57538e7d-51af-5301-80ab-efc9f03e68ff

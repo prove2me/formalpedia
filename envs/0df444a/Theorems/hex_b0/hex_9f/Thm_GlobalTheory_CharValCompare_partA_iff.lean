@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9f.Thm_GlobalTheory_CharValCompare_partA_iff
 -- name    : GlobalTheory.CharValCompare.partA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T16:46:19.012059+00:00
 -- url     : https://prove2.me/theorems/b09f7857-86b1-5402-99fc-eb26a4dd6080

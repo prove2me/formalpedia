@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b1.Thm_GlobalTheory_Mem_Col2_KerRat_lower_ev
 -- name    : GlobalTheory.Mem.Col2.KerRat.lower_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:44:51.696659+00:00
 -- url     : https://prove2.me/theorems/ffb1cd8c-9e4e-533e-ac40-44c70cf93218

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_90.Thm_GlobalTheory_SWQ_FinAnnih_scaled_eq_image
 -- name    : GlobalTheory.SWQ.FinAnnih.scaled_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:34.09086+00:00
 -- url     : https://prove2.me/theorems/3290f3ca-e9ab-52d1-90ae-64738437b3ae

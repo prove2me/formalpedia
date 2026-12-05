@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e6.Thm_GlobalTheory_CompanionTheory_FineL_len_eq_one
 -- name    : GlobalTheory.CompanionTheory.FineL.len_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:41:14.718205+00:00
 -- url     : https://prove2.me/theorems/7de600bd-a54c-5fd1-8a56-5a421e8727ba

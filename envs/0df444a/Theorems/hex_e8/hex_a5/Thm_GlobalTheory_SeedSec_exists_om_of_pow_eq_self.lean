@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a5.Thm_GlobalTheory_SeedSec_exists_om_of_pow_eq_self
 -- name    : GlobalTheory.SeedSec.exists_om_of_pow_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:00.558197+00:00
 -- url     : https://prove2.me/theorems/e8a502ef-c1a2-5b33-8f9b-e38db58537f6

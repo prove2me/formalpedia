@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_76.Thm_PositivityTheory_SiegelWeilFormula_MOne_form_res
 -- name    : PositivityTheory.SiegelWeilFormula.MOne.form_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:18.000955+00:00
 -- url     : https://prove2.me/theorems/fc766f8d-2812-5cdf-b895-0d5169667430

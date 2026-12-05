@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_21.Thm_GlobalTheory_TypeAsm_covN_muNB_one
 -- name    : GlobalTheory.TypeAsm.covN_muNB_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:41:10.451481+00:00
 -- url     : https://prove2.me/theorems/ae21f7eb-0cc4-5ec3-84ad-55503aa6fd61

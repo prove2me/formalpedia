@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_25.Thm_GlobalTheory_WeilDeligne_TemperedCharPol_map_wtSpace
 -- name    : GlobalTheory.WeilDeligne.TemperedCharPol.map_wtSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:24.823996+00:00
 -- url     : https://prove2.me/theorems/c2250db6-0bab-5f30-92d7-f311989d4596

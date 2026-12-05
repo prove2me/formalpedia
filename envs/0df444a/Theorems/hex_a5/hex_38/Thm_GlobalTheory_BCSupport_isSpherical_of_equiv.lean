@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_38.Thm_GlobalTheory_BCSupport_isSpherical_of_equiv
 -- name    : GlobalTheory.BCSupport.isSpherical_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:05.244967+00:00
 -- url     : https://prove2.me/theorems/a5380785-3099-5ba2-91c0-a4ed6cf80d21

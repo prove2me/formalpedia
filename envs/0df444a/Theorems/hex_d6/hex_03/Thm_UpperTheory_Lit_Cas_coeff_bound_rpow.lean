@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_03.Thm_UpperTheory_Lit_Cas_coeff_bound_rpow
 -- name    : UpperTheory.Lit.Cas.coeff_bound_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:08.09812+00:00
 -- url     : https://prove2.me/theorems/d60352f3-722a-55bf-a5a2-b84911a3acad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_11.Thm_GlobalTheory_CompanionTheory_GE_Krull_exists_mul_eq_of_germ_eq
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.exists_mul_eq_of_germ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:06:31.512471+00:00
 -- url     : https://prove2.me/theorems/47118f26-9c76-5b98-83e0-49673cd1f73c

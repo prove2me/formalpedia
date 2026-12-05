@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_52.Thm_CompanionTheory_Exh_shuffle_two_single
 -- name    : CompanionTheory.Exh.shuffle_two_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:30.67579+00:00
 -- url     : https://prove2.me/theorems/67528d62-ebc2-5a06-ac12-507792b0a4d3

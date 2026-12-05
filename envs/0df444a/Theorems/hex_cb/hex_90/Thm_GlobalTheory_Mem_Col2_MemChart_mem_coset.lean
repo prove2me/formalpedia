@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_90.Thm_GlobalTheory_Mem_Col2_MemChart_mem_coset
 -- name    : GlobalTheory.Mem.Col2.MemChart.mem_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:27.840328+00:00
 -- url     : https://prove2.me/theorems/cb90687f-b62c-5072-b0ad-ba0bc8f51878

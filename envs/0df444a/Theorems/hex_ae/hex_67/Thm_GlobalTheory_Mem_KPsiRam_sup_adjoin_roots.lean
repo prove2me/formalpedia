@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_GlobalTheory_Mem_KPsiRam_sup_adjoin_roots
 -- name    : GlobalTheory.Mem.KPsiRam.sup_adjoin_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:16.078478+00:00
 -- url     : https://prove2.me/theorems/ae67a605-1d39-59c4-9a90-6e3a1e8a462b

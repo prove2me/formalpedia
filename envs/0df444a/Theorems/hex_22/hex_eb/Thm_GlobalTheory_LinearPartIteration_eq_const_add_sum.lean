@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_eb.Thm_GlobalTheory_LinearPartIteration_eq_const_add_sum
 -- name    : GlobalTheory.LinearPartIteration.eq_const_add_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:02.174668+00:00
 -- url     : https://prove2.me/theorems/22ebdd97-bc4c-55fd-bfa4-db08d7d1c223

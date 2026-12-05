@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7f.Thm_PositivityTheory_ThKEst_CS_exists_dom
 -- name    : PositivityTheory.ThKEst.CS.exists_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:54:20.138918+00:00
 -- url     : https://prove2.me/theorems/9d7fbc64-f71a-53ab-a58c-c8e656c97c3b

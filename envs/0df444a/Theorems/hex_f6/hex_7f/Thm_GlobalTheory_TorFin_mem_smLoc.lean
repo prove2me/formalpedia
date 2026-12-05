@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7f.Thm_GlobalTheory_TorFin_mem_smLoc
 -- name    : GlobalTheory.TorFin.mem_smLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:57:02.598466+00:00
 -- url     : https://prove2.me/theorems/f67f8414-8d2d-59fa-be86-65e948aba877

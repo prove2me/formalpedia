@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d1.Thm_P2M_GlobalTheory_GaugeSdMain_hR_one_mulVec__a7868db3fd4d
 -- name    : P2M_GlobalTheory_GaugeSdMain_hR_one_mulVec__a7868db3fd4d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:41:57.345479+00:00
 -- url     : https://prove2.me/theorems/74d1816a-21b4-5ef2-867c-e7d94192251e

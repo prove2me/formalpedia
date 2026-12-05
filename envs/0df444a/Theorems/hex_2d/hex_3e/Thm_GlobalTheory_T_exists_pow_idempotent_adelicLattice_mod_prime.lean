@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3e.Thm_GlobalTheory_T_exists_pow_idempotent_adelicLattice_mod_prime
 -- name    : GlobalTheory.T.exists_pow_idempotent_adelicLattice_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:04.831765+00:00
 -- url     : https://prove2.me/theorems/2d3ec860-f24a-5107-bdb5-9fbf7602093b

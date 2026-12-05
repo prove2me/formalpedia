@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_21.Thm_GlobalTheory_T_exists_full_torsion_isometry_of_tateIsoQ
 -- name    : GlobalTheory.T.exists_full_torsion_isometry_of_tateIsoQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:45:45.116266+00:00
 -- url     : https://prove2.me/theorems/31212c62-c90b-563e-b576-2b144eb72441

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_20.Thm_GlobalTheory_T_thetaMatrixCoeff_eq_zero_unless_character_trivial
 -- name    : GlobalTheory.T.thetaMatrixCoeff_eq_zero_unless_character_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:06:02.058483+00:00
 -- url     : https://prove2.me/theorems/e820afdf-4445-5dc4-b2c3-6444f3120c6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_93.Thm_Formalism_L2_GlobalTheoryTheory_Br_sum_blkDg
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.sum_blkDg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:58.782733+00:00
 -- url     : https://prove2.me/theorems/77936a40-f969-52c2-bda8-fbf777513931

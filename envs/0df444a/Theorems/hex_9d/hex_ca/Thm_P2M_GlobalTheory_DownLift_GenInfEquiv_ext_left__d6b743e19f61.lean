@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ca.Thm_P2M_GlobalTheory_DownLift_GenInfEquiv_ext_left__d6b743e19f61
 -- name    : P2M_GlobalTheory_DownLift_GenInfEquiv_ext_left__d6b743e19f61
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:20.590535+00:00
 -- url     : https://prove2.me/theorems/9dcaf141-edda-5769-818e-e2f4188226be

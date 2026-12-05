@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_05.Thm_GlobalTheory_RowEvalHH_LevelFix_castGA_symm_mem
 -- name    : GlobalTheory.RowEvalHH.LevelFix.castGA_symm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:18.441339+00:00
 -- url     : https://prove2.me/theorems/4605415f-aa42-59aa-9eaf-877428db872d

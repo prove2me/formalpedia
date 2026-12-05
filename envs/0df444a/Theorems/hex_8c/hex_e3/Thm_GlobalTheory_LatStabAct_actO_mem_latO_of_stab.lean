@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e3.Thm_GlobalTheory_LatStabAct_actO_mem_latO_of_stab
 -- name    : GlobalTheory.LatStabAct.actO_mem_latO_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:39:12.112478+00:00
 -- url     : https://prove2.me/theorems/8ce3ecdb-5ca0-5a48-9bd6-37391a583eda

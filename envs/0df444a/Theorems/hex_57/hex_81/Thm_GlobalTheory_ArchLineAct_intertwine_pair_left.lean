@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_81.Thm_GlobalTheory_ArchLineAct_intertwine_pair_left
 -- name    : GlobalTheory.ArchLineAct.intertwine_pair_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:04:24.439486+00:00
 -- url     : https://prove2.me/theorems/5781495d-8dc3-51c1-a318-672bfb896728

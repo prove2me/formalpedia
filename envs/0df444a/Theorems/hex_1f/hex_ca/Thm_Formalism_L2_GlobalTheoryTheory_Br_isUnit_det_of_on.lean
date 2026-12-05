@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_Formalism_L2_GlobalTheoryTheory_Br_isUnit_det_of_on
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.isUnit_det_of_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:54.02477+00:00
 -- url     : https://prove2.me/theorems/1fcaa09a-6874-5e01-a866-5f8b8824fb38

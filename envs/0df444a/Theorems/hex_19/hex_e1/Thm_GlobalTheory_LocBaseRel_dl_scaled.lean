@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_GlobalTheory_LocBaseRel_dl_scaled
 -- name    : GlobalTheory.LocBaseRel.dl_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:54.445471+00:00
 -- url     : https://prove2.me/theorems/19e17d44-beec-59ae-bc2f-ec16ab2bc676

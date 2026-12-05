@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_45.Thm_GlobalTheory_CrisSec_pow_canc
 -- name    : GlobalTheory.CrisSec.pow_canc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:49:22.835646+00:00
 -- url     : https://prove2.me/theorems/9a454f66-f19a-54ed-bad0-cfbb65529723

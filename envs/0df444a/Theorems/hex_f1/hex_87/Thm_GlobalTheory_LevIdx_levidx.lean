@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_87.Thm_GlobalTheory_LevIdx_levidx
 -- name    : GlobalTheory.LevIdx.levidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:28:53.000293+00:00
 -- url     : https://prove2.me/theorems/f187890a-b995-5edf-87d1-221ac28a340a

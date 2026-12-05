@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_be.Thm_PositivityTheory_SiegelWeilFormula_Gunr_locC_of_steps
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.locC_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:08:18.876362+00:00
 -- url     : https://prove2.me/theorems/80be3dd4-d0ca-5c18-9222-9208266c6770

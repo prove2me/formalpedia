@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e7.Thm_GlobalTheory_T_existsUnique_selfDual_haar_measure_infinite_adeles
 -- name    : GlobalTheory.T.existsUnique_selfDual_haar_measure_infinite_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:42.772758+00:00
 -- url     : https://prove2.me/theorems/88e783c6-a9ca-5184-b998-adf81041f88f

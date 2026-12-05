@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3a.Thm_Formalism_L2_SG_Pf_Coef_SplitCoefficientComponents_cross_zhatLoc
 -- name    : Formalism.L2.SG.Pf.Coef.SplitCoefficientComponents.cross_zhatLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:41:10.590371+00:00
 -- url     : https://prove2.me/theorems/ca3a73c3-7e78-5dc9-8b1b-17c8fcce42b4

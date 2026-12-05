@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_80.Thm_GlobalTheory_HeisOrbitReal_orbit_heis_real
 -- name    : GlobalTheory.HeisOrbitReal.orbit_heis_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:54:54.711534+00:00
 -- url     : https://prove2.me/theorems/1980a462-9577-53d5-b3e4-c9abbe3110c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3f.Thm_GlobalTheory_RawLift_Graphs_graphSub_injective
 -- name    : GlobalTheory.RawLift.Graphs.graphSub_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:43.429113+00:00
 -- url     : https://prove2.me/theorems/4f3fd712-61af-57b0-bf47-926b01079c4c

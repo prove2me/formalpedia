@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_53.Thm_GlobalTheory_RowsSign_negSign_mul_self
 -- name    : GlobalTheory.RowsSign.negSign_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:46:07.09957+00:00
 -- url     : https://prove2.me/theorems/8553fcee-95e1-5c3b-9f51-aa4b0ea0bd54

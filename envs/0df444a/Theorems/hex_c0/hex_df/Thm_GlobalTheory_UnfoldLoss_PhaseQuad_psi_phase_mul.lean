@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_df.Thm_GlobalTheory_UnfoldLoss_PhaseQuad_psi_phase_mul
 -- name    : GlobalTheory.UnfoldLoss.PhaseQuad.psi_phase_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:32:06.389361+00:00
 -- url     : https://prove2.me/theorems/c0dfaeea-646e-5471-aee5-772b87cf8ebe

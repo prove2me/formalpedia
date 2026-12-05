@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_09.Thm_GlobalTheory_RatWeilOp_levi_transpose_mul
 -- name    : GlobalTheory.RatWeilOp.levi_transpose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:54:35.214727+00:00
 -- url     : https://prove2.me/theorems/8409987c-212f-529b-909d-eecf1a7a26b3

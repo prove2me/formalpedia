@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d0.Thm_GlobalTheory_SeeConjZMod_g_coprime
 -- name    : GlobalTheory.SeeConjZMod.g_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:17.7046+00:00
 -- url     : https://prove2.me/theorems/87d03681-f856-5e6c-976c-2eba20bdcb19

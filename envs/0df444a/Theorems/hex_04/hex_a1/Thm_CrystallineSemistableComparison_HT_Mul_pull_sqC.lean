@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a1.Thm_CrystallineSemistableComparison_HT_Mul_pull_sqC
 -- name    : CrystallineSemistableComparison.HT.Mul.pull_sqC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:06.426828+00:00
 -- url     : https://prove2.me/theorems/04a1b3a6-9848-5004-b0a7-8a112c8c752b

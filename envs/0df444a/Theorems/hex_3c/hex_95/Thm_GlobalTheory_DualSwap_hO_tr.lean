@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_95.Thm_GlobalTheory_DualSwap_hO_tr
 -- name    : GlobalTheory.DualSwap.hO_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:34:10.837135+00:00
 -- url     : https://prove2.me/theorems/3c9584a5-719b-53ad-9cdc-3bad3db2a919

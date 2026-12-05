@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_85.Thm_GlobalTheory_LocOver_TermLat_zhat_change
 -- name    : GlobalTheory.LocOver.TermLat.zhat_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:53.879182+00:00
 -- url     : https://prove2.me/theorems/47856587-19a9-5e19-8da0-2642cead5b2c

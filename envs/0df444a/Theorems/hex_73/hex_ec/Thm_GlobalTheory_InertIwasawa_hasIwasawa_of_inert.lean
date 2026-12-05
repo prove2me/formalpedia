@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ec.Thm_GlobalTheory_InertIwasawa_hasIwasawa_of_inert
 -- name    : GlobalTheory.InertIwasawa.hasIwasawa_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:14.796663+00:00
 -- url     : https://prove2.me/theorems/73ecb021-25f8-5dd4-ab1a-eb6b6bfa44d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1c.Thm_GlobalTheory_RowsSign_degree_of_colWeight
 -- name    : GlobalTheory.RowsSign.degree_of_colWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:53.819718+00:00
 -- url     : https://prove2.me/theorems/c71cd335-6e9d-5da7-bbfc-a88316060330

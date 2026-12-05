@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_12.Thm_GlobalTheory_RowsOrb_ModelIso_corr_mem
 -- name    : GlobalTheory.RowsOrb.ModelIso.corr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:15.458573+00:00
 -- url     : https://prove2.me/theorems/fa1215e0-84c5-5ed2-b89e-6b0d32cdd468

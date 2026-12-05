@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3d.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_map_toFunctions_res
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.map_toFunctions_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:31.175592+00:00
 -- url     : https://prove2.me/theorems/873d2675-4086-5142-8662-3baf5f389763

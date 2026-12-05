@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_82.Thm_GlobalTheory_SchwartzTranslate_SB_translate
 -- name    : GlobalTheory.SchwartzTranslate.SB_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:39.892887+00:00
 -- url     : https://prove2.me/theorems/d0828692-b5ae-5350-b8b0-dfed4c7331d0

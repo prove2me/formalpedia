@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_86.Thm_GlobalTheory_RealWeilF_exists_realZero_add_iotaVF
 -- name    : GlobalTheory.RealWeilF.exists_realZero_add_iotaVF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:01.445634+00:00
 -- url     : https://prove2.me/theorems/2686052c-574a-5881-8649-dd4404ecb8f5

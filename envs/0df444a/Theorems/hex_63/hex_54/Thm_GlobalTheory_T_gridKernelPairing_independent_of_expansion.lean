@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_54.Thm_GlobalTheory_T_gridKernelPairing_independent_of_expansion
 -- name    : GlobalTheory.T.gridKernelPairing_independent_of_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:28:20.599468+00:00
 -- url     : https://prove2.me/theorems/63541abe-8206-5227-ad5d-f7a83e5b02c6

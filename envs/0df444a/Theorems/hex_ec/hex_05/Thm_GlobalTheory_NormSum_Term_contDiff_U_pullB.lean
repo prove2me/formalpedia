@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_05.Thm_GlobalTheory_NormSum_Term_contDiff_U_pullB
 -- name    : GlobalTheory.NormSum.Term.contDiff_U_pullB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:53:22.333597+00:00
 -- url     : https://prove2.me/theorems/ec05ac56-3a03-5ba3-afdf-4f17378bc8d4

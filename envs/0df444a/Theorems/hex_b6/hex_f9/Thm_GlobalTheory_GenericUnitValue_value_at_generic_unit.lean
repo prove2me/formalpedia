@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f9.Thm_GlobalTheory_GenericUnitValue_value_at_generic_unit
 -- name    : GlobalTheory.GenericUnitValue.value_at_generic_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:05:33.325511+00:00
 -- url     : https://prove2.me/theorems/b6f96f8b-6656-5370-8819-278c33ab7151

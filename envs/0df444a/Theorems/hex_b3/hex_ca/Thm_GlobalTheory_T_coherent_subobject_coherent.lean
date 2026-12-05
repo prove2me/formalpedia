@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ca.Thm_GlobalTheory_T_coherent_subobject_coherent
 -- name    : GlobalTheory.T.coherent_subobject_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:59:02.316658+00:00
 -- url     : https://prove2.me/theorems/b3cadadc-0b4d-5bd6-8a65-23bc80f694b6

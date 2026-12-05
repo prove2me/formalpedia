@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_88.Thm_GlobalTheory_CMSplitValue_not_isOfFinOrder_val
 -- name    : GlobalTheory.CMSplitValue.not_isOfFinOrder_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:00.739334+00:00
 -- url     : https://prove2.me/theorems/fe887da0-f9d1-5e7b-a7c9-ad4ab7994b2c

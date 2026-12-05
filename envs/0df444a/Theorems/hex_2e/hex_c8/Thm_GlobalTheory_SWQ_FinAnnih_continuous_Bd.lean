@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c8.Thm_GlobalTheory_SWQ_FinAnnih_continuous_Bd
 -- name    : GlobalTheory.SWQ.FinAnnih.continuous_Bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:58.646736+00:00
 -- url     : https://prove2.me/theorems/2ec8890e-dd9f-5220-ab46-fb6aae2743cd

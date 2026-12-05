@@ -17645,13 +17645,13 @@
 {"parent": "SingleExpBisect_Main_NodeData", "child": "SingleExpBisect_Main_FormalSeries", "via": ["statement"]}
 {"parent": "SingleFactorPricing.LogBound.aggregateProfit_factor_eq", "child": "SingleFactorPricing_LogBound_aggregateProfit", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.aggregateProfit_factor_eq", "child": "SingleFactorPricing_LogBound_factorDemand", "via": ["solution", "statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_eq_integral", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_eq_integral", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_eq_integral", "child": "SingleFactorPricing_LogBound_priceRatios", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_filterIndicator", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["statement"]}
-{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_priceRatios", "via": ["statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_eq_integral", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_eq_integral", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_eq_integral", "child": "SingleFactorPricing_LogBound_priceRatios", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_filterIndicator", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_personalizedProfit", "via": ["solution", "statement"]}
+{"parent": "SingleFactorPricing.LogBound.personalizedProfit_split", "child": "SingleFactorPricing_LogBound_priceRatios", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.pointwise_bound", "child": "SingleFactorPricing_LogBound_AssumptionA1", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.pointwise_bound", "child": "SingleFactorPricing_LogBound_IsSingleFactorOptimum", "via": ["solution", "statement"]}
 {"parent": "SingleFactorPricing.LogBound.pointwise_bound", "child": "SingleFactorPricing_LogBound_filteredDemand", "via": ["solution", "statement"]}
@@ -47514,7 +47514,7 @@
 {"parent": "StableFA_Discounted_Supplement_PairAverager", "child": "BertsekasSSPModel", "via": ["statement"]}
 {"parent": "StableFA_Discounted_Supplement_QBackup", "child": "BertsekasSSPModel", "via": ["statement"]}
 {"parent": "StableFees.UserGain.deviation_profitable", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
-{"parent": "StableFees.UserGain.expected_gain_le", "child": "StableFees_UserGain_Model", "via": ["statement"]}
+{"parent": "StableFees.UserGain.expected_gain_le", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.expected_spacing_tendsto_zero", "child": "StableFees_UserGain_Model", "via": ["statement"]}
 {"parent": "StableFees.UserGain.gain_le_spacing", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
 {"parent": "StableFees.UserGain.no_gain_below", "child": "StableFees_UserGain_Model", "via": ["solution", "statement"]}
@@ -68638,15 +68638,15 @@
 {"parent": "SupplierAudit.Joint.proposition_3", "child": "SupplierAudit_Joint_Model", "via": ["solution", "statement"]}
 {"parent": "SupplierAudit_Competition_Model", "child": "SupplierAudit_Competition_CournotDuopoly", "via": ["statement"]}
 {"parent": "SupplierAudit_Joint_Model", "child": "SupplierAudit_Competition_Model", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Contract", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_Feasible", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_IsOptimal", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_Standing", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_U", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_buyerPayoff", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_supplierPayoff", "via": ["statement"]}
-{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_typeSurplus", "via": ["statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Contract", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_Feasible", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_U", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_buyerPayoff", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_supplierPayoff", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.claim_1", "child": "SupplierLearning_Params_typeSurplus", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.claim_2", "child": "SupplierLearning_Contract", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.claim_2", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.claim_2", "child": "SupplierLearning_Params_Feasible", "via": ["solution", "statement"]}
@@ -68705,17 +68705,17 @@
 {"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_reducedValue", "via": ["statement"]}
 {"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_slopeGap", "via": ["statement"]}
 {"parent": "SupplierLearning.kink_and_position", "child": "SupplierLearning_Params_slopeRight", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_Standing", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestOne", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestTerm", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestTwo", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_publicPayoff", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_rate", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_termBuyerPayoff", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_typeSurplus", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_SupplierType", "via": ["statement"]}
-{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Term", "via": ["statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_Standing", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestOne", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestTerm", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_firstBestTwo", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_publicPayoff", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_rate", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_termBuyerPayoff", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Params_typeSurplus", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_SupplierType", "via": ["solution", "statement"]}
+{"parent": "SupplierLearning.lemma_1_b", "child": "SupplierLearning_Term", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.lowest_rent", "child": "SupplierLearning_Contract", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.lowest_rent", "child": "SupplierLearning_Params", "via": ["solution", "statement"]}
 {"parent": "SupplierLearning.lowest_rent", "child": "SupplierLearning_Params_Feasible", "via": ["solution", "statement"]}

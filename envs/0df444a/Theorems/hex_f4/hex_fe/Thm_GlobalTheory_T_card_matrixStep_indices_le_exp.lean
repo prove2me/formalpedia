@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fe.Thm_GlobalTheory_T_card_matrixStep_indices_le_exp
 -- name    : GlobalTheory.T.card_matrixStep_indices_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:10.793884+00:00
 -- url     : https://prove2.me/theorems/f4fe1e0f-b7a1-5200-9aa5-94ed675ffa17

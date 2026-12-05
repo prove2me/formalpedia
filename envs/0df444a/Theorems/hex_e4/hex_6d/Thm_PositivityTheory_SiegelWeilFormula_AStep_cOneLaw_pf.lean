@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6d.Thm_PositivityTheory_SiegelWeilFormula_AStep_cOneLaw_pf
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.cOneLaw_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:44:56.39848+00:00
 -- url     : https://prove2.me/theorems/e46d518d-67ea-5b67-95d8-18938ae505e0

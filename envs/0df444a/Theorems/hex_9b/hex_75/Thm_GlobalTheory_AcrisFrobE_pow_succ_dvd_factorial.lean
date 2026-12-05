@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_75.Thm_GlobalTheory_AcrisFrobE_pow_succ_dvd_factorial
 -- name    : GlobalTheory.AcrisFrobE.pow_succ_dvd_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:22:55.969587+00:00
 -- url     : https://prove2.me/theorems/9b75795a-8d36-5fb2-b369-fefaadadcbba

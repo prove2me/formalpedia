@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7a.Thm_GlobalTheory_RouteCoords_incM_neg_one_smul
 -- name    : GlobalTheory.RouteCoords.incM_neg_one_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:36.615149+00:00
 -- url     : https://prove2.me/theorems/3c7ae58a-9deb-5557-a95b-3ee3b7a0c476

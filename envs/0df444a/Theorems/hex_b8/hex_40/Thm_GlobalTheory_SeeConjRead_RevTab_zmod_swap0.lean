@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_40.Thm_GlobalTheory_SeeConjRead_RevTab_zmod_swap0
 -- name    : GlobalTheory.SeeConjRead.RevTab.zmod_swap0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:28.379202+00:00
 -- url     : https://prove2.me/theorems/b840bd09-3b60-5099-8f30-c14df5bb4d01

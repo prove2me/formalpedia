@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e9.Thm_GlobalTheory_T_exists_finset_reps_maximalIdealMatrix_mod_mul
 -- name    : GlobalTheory.T.exists_finset_reps_maximalIdealMatrix_mod_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:40:16.630236+00:00
 -- url     : https://prove2.me/theorems/f7e9aa44-a31e-5a2e-9019-0d17f1b49c52

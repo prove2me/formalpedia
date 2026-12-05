@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_36.Thm_GlobalTheory_PolarFlat_polar
 -- name    : GlobalTheory.PolarFlat.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:23:55.222481+00:00
 -- url     : https://prove2.me/theorems/94368724-cba1-5136-a6b1-4a57c411989e

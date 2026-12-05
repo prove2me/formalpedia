@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_70.Thm_GlobalTheory_KFixIrr_EvenStepTens_key
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:54:25.812726+00:00
 -- url     : https://prove2.me/theorems/9f70e887-f96e-55c2-8948-3df643d97ed0

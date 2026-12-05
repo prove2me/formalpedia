@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_37.Thm_GlobalTheory_CompanionTheory_TwistCent_mem_twCent_iff_ratF
 -- name    : GlobalTheory.CompanionTheory.TwistCent.mem_twCent_iff_ratF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:34.818431+00:00
 -- url     : https://prove2.me/theorems/953755e0-773a-585b-bda9-7ce5275e741a

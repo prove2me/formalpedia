@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bf.Thm_UpperTheory_V_Z_Sym_Sig_val_ord
 -- name    : UpperTheory.V.Z.Sym.Sig.val_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:59:37.00272+00:00
 -- url     : https://prove2.me/theorems/a5bf58ef-053e-5109-b37e-be804b25c8ab

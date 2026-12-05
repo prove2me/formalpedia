@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_80.Thm_GlobalTheory_Mem_LevZero_exists_colLevel
 -- name    : GlobalTheory.Mem.LevZero.exists_colLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:41:55.8379+00:00
 -- url     : https://prove2.me/theorems/7380d9e8-36d9-5ceb-b6d0-efdb09a50187

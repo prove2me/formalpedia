@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f1.Thm_GlobalTheory_ThetaGLSub_SumProper_rhoQ_mk
 -- name    : GlobalTheory.ThetaGLSub.SumProper.rhoQ_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:26.895583+00:00
 -- url     : https://prove2.me/theorems/a9f18bb2-07ed-5404-b37e-6afb394c1594

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_44.Thm_GlobalTheory_SmallFieldPieces_qb_mono
 -- name    : GlobalTheory.SmallFieldPieces.qb_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:50.385342+00:00
 -- url     : https://prove2.me/theorems/47446f9c-1c24-5e17-bca3-5134cea7fbfa

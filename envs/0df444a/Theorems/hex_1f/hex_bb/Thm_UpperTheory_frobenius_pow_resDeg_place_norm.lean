@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bb.Thm_UpperTheory_frobenius_pow_resDeg_place_norm
 -- name    : UpperTheory.frobenius_pow_resDeg_place_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:21.183405+00:00
 -- url     : https://prove2.me/theorems/1fbbec91-4717-5785-82a5-d0e2d94dba49

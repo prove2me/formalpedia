@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_62.Thm_GlobalTheory_CompanionTheory_AvgFree_exhaust_density
 -- name    : GlobalTheory.CompanionTheory.AvgFree.exhaust_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:01.331251+00:00
 -- url     : https://prove2.me/theorems/4362d8a7-4f17-5fee-a15d-6c690a242c9b

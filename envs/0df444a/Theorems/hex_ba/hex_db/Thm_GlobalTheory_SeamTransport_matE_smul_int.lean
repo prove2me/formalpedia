@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_db.Thm_GlobalTheory_SeamTransport_matE_smul_int
 -- name    : GlobalTheory.SeamTransport.matE_smul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:29.547475+00:00
 -- url     : https://prove2.me/theorems/badbb5bb-3c8e-5d33-9693-8b724e66a9ff

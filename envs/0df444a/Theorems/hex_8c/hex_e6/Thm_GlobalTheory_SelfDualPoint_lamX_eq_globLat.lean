@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e6.Thm_GlobalTheory_SelfDualPoint_lamX_eq_globLat
 -- name    : GlobalTheory.SelfDualPoint.lamX_eq_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:50:57.391856+00:00
 -- url     : https://prove2.me/theorems/8ce6a895-3986-5f56-a750-8250ede2cd4d

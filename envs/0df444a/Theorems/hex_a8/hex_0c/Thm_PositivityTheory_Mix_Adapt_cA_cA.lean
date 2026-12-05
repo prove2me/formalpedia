@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0c.Thm_PositivityTheory_Mix_Adapt_cA_cA
 -- name    : PositivityTheory.Mix.Adapt.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:18.11407+00:00
 -- url     : https://prove2.me/theorems/a80caca5-11b1-56c5-bf31-9df0356924e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9a.Thm_BlockchainMarketPower_f_strictConcaveOn
 -- name    : BlockchainMarketPower.f_strictConcaveOn
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:26:52.636307+00:00
 -- url     : https://prove2.me/theorems/8c9a3512-752b-4a70-ac23-f031a898a71c

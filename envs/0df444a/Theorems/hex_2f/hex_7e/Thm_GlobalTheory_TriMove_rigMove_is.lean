@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7e.Thm_GlobalTheory_TriMove_rigMove_is
 -- name    : GlobalTheory.TriMove.rigMove_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:56:38.514148+00:00
 -- url     : https://prove2.me/theorems/2f7eb257-3cb3-5f30-addc-51d3b0ec722f

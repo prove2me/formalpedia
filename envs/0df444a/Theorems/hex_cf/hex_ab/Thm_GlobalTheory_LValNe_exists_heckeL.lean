@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ab.Thm_GlobalTheory_LValNe_exists_heckeL
 -- name    : GlobalTheory.LValNe.exists_heckeL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:54.959486+00:00
 -- url     : https://prove2.me/theorems/cfab5646-eff9-5b10-88e7-be3085e96c5f

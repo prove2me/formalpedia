@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cd.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_polyH_nil
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.polyH_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:10.3768+00:00
 -- url     : https://prove2.me/theorems/72cd5e38-5447-5e2a-8e84-24d3038627ea

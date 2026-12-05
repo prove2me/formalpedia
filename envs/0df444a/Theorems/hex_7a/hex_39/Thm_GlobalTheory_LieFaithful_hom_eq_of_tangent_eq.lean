@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_39.Thm_GlobalTheory_LieFaithful_hom_eq_of_tangent_eq
 -- name    : GlobalTheory.LieFaithful.hom_eq_of_tangent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:55.802581+00:00
 -- url     : https://prove2.me/theorems/7a393681-7a55-5365-bfb7-ee523edb1f2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c8.Thm_GlobalTheory_T_placeOver_splitPlace_eq_chosen_or_conjugate
 -- name    : GlobalTheory.T.placeOver_splitPlace_eq_chosen_or_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:45.640206+00:00
 -- url     : https://prove2.me/theorems/bcc80373-636b-517e-8ab1-fc3c820d5ea3

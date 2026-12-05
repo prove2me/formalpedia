@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ae.Thm_GlobalTheory_QLog_small_first_of_frob
 -- name    : GlobalTheory.QLog.small_first_of_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:52.946323+00:00
 -- url     : https://prove2.me/theorems/6fae55f1-8b70-54dd-b76c-d8caff69a13a

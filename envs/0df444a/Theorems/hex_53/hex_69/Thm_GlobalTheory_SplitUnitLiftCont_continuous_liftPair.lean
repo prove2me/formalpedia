@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_69.Thm_GlobalTheory_SplitUnitLiftCont_continuous_liftPair
 -- name    : GlobalTheory.SplitUnitLiftCont.continuous_liftPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:03:49.338419+00:00
 -- url     : https://prove2.me/theorems/53697080-8799-592e-b7ec-6d4dd4fb6798

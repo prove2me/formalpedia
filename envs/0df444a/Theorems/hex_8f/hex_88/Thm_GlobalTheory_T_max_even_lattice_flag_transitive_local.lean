@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_GlobalTheory_T_max_even_lattice_flag_transitive_local
 -- name    : GlobalTheory.T.max_even_lattice_flag_transitive_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:03:06.060849+00:00
 -- url     : https://prove2.me/theorems/8f88696e-6d6b-5791-85ce-01ed2943f4d4

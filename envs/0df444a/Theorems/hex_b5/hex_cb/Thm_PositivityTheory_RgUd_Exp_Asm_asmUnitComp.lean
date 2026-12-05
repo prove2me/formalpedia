@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cb.Thm_PositivityTheory_RgUd_Exp_Asm_asmUnitComp
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmUnitComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:52.512047+00:00
 -- url     : https://prove2.me/theorems/b5cb7765-a766-5ca9-9536-25d6dcda842c

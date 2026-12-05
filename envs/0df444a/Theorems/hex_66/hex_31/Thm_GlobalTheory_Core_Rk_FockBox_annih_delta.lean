@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_31.Thm_GlobalTheory_Core_Rk_FockBox_annih_delta
 -- name    : GlobalTheory.Core.Rk.FockBox.annih_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:37:13.39087+00:00
 -- url     : https://prove2.me/theorems/663182da-90d6-536d-8979-ca72888c5922

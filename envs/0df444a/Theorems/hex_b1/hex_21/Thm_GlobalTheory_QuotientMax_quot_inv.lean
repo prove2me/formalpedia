@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_21.Thm_GlobalTheory_QuotientMax_quot_inv
 -- name    : GlobalTheory.QuotientMax.quot_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:34.238507+00:00
 -- url     : https://prove2.me/theorems/b121e291-5d0b-525b-909b-d76f6170b29d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6a.Thm_GlobalTheory_SchANonzero_isClosed_intPts
 -- name    : GlobalTheory.SchANonzero.isClosed_intPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:49.480649+00:00
 -- url     : https://prove2.me/theorems/3d6afc42-cbe2-56da-ae33-92295a2b347c

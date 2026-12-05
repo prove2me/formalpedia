@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bf.Thm_GlobalTheory_SplitCosetCount_card_image_section
 -- name    : GlobalTheory.SplitCosetCount.card_image_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:56.978393+00:00
 -- url     : https://prove2.me/theorems/b9bfb0f7-b5b7-567b-9d5e-8ff19dd29220

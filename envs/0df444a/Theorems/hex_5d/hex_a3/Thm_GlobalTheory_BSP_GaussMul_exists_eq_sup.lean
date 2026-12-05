@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a3.Thm_GlobalTheory_BSP_GaussMul_exists_eq_sup
 -- name    : GlobalTheory.BSP.GaussMul.exists_eq_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:57:58.788284+00:00
 -- url     : https://prove2.me/theorems/5da36cc3-14f0-52bc-a007-5e35b5c10f15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fe.Thm_UpperTheory_crystalline_period_ring_properties
 -- name    : UpperTheory.crystalline_period_ring_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:45:32.087105+00:00
 -- url     : https://prove2.me/theorems/5cfe58f5-b8f3-5b94-b78b-f829f53b63fd

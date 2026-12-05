@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_42.Thm_GlobalTheory_TwLat_BetaEx_sf_mul_u
 -- name    : GlobalTheory.TwLat.BetaEx.sf_mul_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:40:52.868307+00:00
 -- url     : https://prove2.me/theorems/7c42db0f-bf21-5162-8b6c-f95f0c905e2a

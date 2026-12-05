@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_17.Thm_PositivityTheory_Groth_SegJ_jmL_seg
 -- name    : PositivityTheory.Groth.SegJ.jmL_seg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:06:16.38796+00:00
 -- url     : https://prove2.me/theorems/8b173e8e-babc-5354-ab5b-42abf746ed28

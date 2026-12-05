@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1d.Thm_GlobalTheory_CompanionTheory_GoodHerm_isCompact_integral_hermitian
 -- name    : GlobalTheory.CompanionTheory.GoodHerm.isCompact_integral_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:11:53.867479+00:00
 -- url     : https://prove2.me/theorems/2a1d343b-56b2-5d0e-843c-92565892532f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c7.Thm_GlobalTheory_Proof_parabolic_and_constant_term_testFnConstTermVanish
 -- name    : GlobalTheory.Proof.parabolic_and_constant_term.testFnConstTermVanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:36:59.350243+00:00
 -- url     : https://prove2.me/theorems/9ac75e58-a539-525e-8a04-115ffdf2ab62

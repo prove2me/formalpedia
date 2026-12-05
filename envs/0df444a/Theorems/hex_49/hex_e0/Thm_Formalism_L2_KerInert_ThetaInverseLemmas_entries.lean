@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e0.Thm_Formalism_L2_KerInert_ThetaInverseLemmas_entries
 -- name    : Formalism.L2.KerInert.ThetaInverseLemmas.entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:20:18.174722+00:00
 -- url     : https://prove2.me/theorems/49e00772-7d21-507b-95fb-ebf50ccf308b

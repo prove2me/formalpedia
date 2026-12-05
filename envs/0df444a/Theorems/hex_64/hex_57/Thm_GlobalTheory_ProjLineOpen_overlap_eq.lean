@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_57.Thm_GlobalTheory_ProjLineOpen_overlap_eq
 -- name    : GlobalTheory.ProjLineOpen.overlap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:25.612329+00:00
 -- url     : https://prove2.me/theorems/645758f6-baf2-5a69-b79a-bfabb606c113

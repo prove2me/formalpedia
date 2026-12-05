@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7e.Thm_FunctorialResolution_EmbeddedResolution_hasStrictNormalCrossingsWith_containedComponentsIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.hasStrictNormalCrossingsWith_containedComponentsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:17:03.646054+00:00
 -- url     : https://prove2.me/theorems/d37ec0e4-a883-5814-9813-4bff00fa1930

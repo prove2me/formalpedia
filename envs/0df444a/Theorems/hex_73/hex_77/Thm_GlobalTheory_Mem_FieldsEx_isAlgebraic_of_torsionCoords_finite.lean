@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_77.Thm_GlobalTheory_Mem_FieldsEx_isAlgebraic_of_torsionCoords_finite
 -- name    : GlobalTheory.Mem.FieldsEx.isAlgebraic_of_torsionCoords_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:16.330843+00:00
 -- url     : https://prove2.me/theorems/7377ac7a-d3c1-50b3-b1eb-944adefb558d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6d.Thm_GlobalTheory_Mem_DiscRoot_fourth_root_mem
 -- name    : GlobalTheory.Mem.DiscRoot.fourth_root_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:40:59.861476+00:00
 -- url     : https://prove2.me/theorems/176db6fd-cbcb-5c2c-b001-d608ba8236ab

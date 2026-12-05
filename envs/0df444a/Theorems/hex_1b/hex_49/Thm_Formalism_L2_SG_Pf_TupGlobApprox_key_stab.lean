@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_49.Thm_Formalism_L2_SG_Pf_TupGlobApprox_key_stab
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.key_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:08:27.011932+00:00
 -- url     : https://prove2.me/theorems/1b491977-9440-5fe8-a988-d4abb96e4282

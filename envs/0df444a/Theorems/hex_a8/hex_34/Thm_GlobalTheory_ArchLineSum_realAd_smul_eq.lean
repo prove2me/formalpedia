@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_34.Thm_GlobalTheory_ArchLineSum_realAd_smul_eq
 -- name    : GlobalTheory.ArchLineSum.realAd_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:54:49.631359+00:00
 -- url     : https://prove2.me/theorems/a834b0a3-8d14-5b90-8827-8b49b51f65ad

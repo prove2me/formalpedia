@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_GlobalTheory_LatStab_mem_latO_iff_actO_mem
 -- name    : GlobalTheory.LatStab.mem_latO_iff_actO_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:58:02.765161+00:00
 -- url     : https://prove2.me/theorems/4f903ff7-7f44-5fe6-b5f8-a362f89dcb5e

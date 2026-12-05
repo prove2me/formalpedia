@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_91.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_image_add_zero
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.image_add_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:43:08.574272+00:00
 -- url     : https://prove2.me/theorems/8791aa7e-dabe-5959-830b-508cf538e4d4

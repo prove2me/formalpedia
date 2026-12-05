@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0a.Thm_GlobalTheory_FockLevelDim_annihilation_eq
 -- name    : GlobalTheory.FockLevelDim.annihilation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:21.067032+00:00
 -- url     : https://prove2.me/theorems/b50aa416-4895-563e-8a21-8a600912471e

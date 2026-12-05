@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a4.Thm_FunctorialResolution_EmbeddedResolution_isBlowupAlongIdealSheaf_id_containedComponentsIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.isBlowupAlongIdealSheaf_id_containedComponentsIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:55.959093+00:00
 -- url     : https://prove2.me/theorems/f1a4d742-4a9f-509e-800d-5a777628bf08

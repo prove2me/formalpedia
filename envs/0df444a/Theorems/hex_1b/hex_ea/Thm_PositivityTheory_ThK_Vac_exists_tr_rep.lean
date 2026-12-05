@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ea.Thm_PositivityTheory_ThK_Vac_exists_tr_rep
 -- name    : PositivityTheory.ThK.Vac.exists_tr_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:54:25.385036+00:00
 -- url     : https://prove2.me/theorems/1beacde4-0c42-53ec-b802-06279ff66201

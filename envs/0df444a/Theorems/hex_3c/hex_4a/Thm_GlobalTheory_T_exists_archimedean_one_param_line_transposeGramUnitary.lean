@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4a.Thm_GlobalTheory_T_exists_archimedean_one_param_line_transposeGramUnitary
 -- name    : GlobalTheory.T.exists_archimedean_one_param_line_transposeGramUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:16:48.777999+00:00
 -- url     : https://prove2.me/theorems/3c4a27ab-f1d1-5ee1-a22f-ca009b1ca272

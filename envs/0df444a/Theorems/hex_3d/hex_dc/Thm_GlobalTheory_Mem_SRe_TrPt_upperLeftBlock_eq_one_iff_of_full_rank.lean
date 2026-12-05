@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_dc.Thm_GlobalTheory_Mem_SRe_TrPt_upperLeftBlock_eq_one_iff_of_full_rank
 -- name    : GlobalTheory.Mem.SRe.TrPt.upperLeftBlock_eq_one_iff_of_full_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:48:02.39554+00:00
 -- url     : https://prove2.me/theorems/3ddc6dcf-9bb5-549a-8f6f-8c116aad321c

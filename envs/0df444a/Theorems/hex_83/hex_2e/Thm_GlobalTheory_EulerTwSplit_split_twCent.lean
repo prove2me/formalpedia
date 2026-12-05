@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2e.Thm_GlobalTheory_EulerTwSplit_split_twCent
 -- name    : GlobalTheory.EulerTwSplit.split_twCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:06:49.994391+00:00
 -- url     : https://prove2.me/theorems/832e574a-5a21-5ba2-a886-7fec3a136206

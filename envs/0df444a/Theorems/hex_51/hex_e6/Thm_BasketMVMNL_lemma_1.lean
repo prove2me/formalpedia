@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e6.Thm_BasketMVMNL_lemma_1
 -- name    : BasketMVMNL.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T10:31:31.002707+00:00
 -- url     : https://prove2.me/theorems/51e6989b-58dc-4f70-acb5-b65bc07be601

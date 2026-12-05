@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4f.Thm_GlobalTheory_CompanionTheory_TBOne_cob_of_strict
 -- name    : GlobalTheory.CompanionTheory.TBOne.cob_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:09:35.294063+00:00
 -- url     : https://prove2.me/theorems/184ffe80-0f8c-5993-8a6e-1f7b0ee5d728

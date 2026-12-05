@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_96.Thm_GlobalTheory_HolDict_VKill_jm_herm
 -- name    : GlobalTheory.HolDict.VKill.jm_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:14.879186+00:00
 -- url     : https://prove2.me/theorems/d496d999-1afa-5cab-8519-66a5d3108135

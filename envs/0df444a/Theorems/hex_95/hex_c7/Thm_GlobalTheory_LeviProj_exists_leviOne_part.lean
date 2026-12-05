@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c7.Thm_GlobalTheory_LeviProj_exists_leviOne_part
 -- name    : GlobalTheory.LeviProj.exists_leviOne_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:42:01.921843+00:00
 -- url     : https://prove2.me/theorems/95c74fec-b0c7-56db-94df-65d45de8332e

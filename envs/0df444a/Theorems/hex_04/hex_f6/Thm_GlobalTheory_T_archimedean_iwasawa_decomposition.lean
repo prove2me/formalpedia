@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f6.Thm_GlobalTheory_T_archimedean_iwasawa_decomposition
 -- name    : GlobalTheory.T.archimedean_iwasawa_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:39:04.864954+00:00
 -- url     : https://prove2.me/theorems/04f6d87c-7fcb-5dda-8a8f-3feb9aee1363

@@ -23091,8 +23091,8 @@
 {"parent": "ImbalPricing.lemma_1", "child": "ImbalPricing_Market", "via": ["solution", "statement"]}
 {"parent": "ImbalPricing.op_profit_closed_form", "child": "ImbalPricing_Market", "via": ["solution", "statement"]}
 {"parent": "ImbalPricing.op_profit_closed_form", "child": "ImbalPricing_OPMechanism", "via": ["solution", "statement"]}
-{"parent": "ImbalPricing.op_profit_concave", "child": "ImbalPricing_Market", "via": ["statement"]}
-{"parent": "ImbalPricing.op_profit_concave", "child": "ImbalPricing_OPMechanism", "via": ["statement"]}
+{"parent": "ImbalPricing.op_profit_concave", "child": "ImbalPricing_Market", "via": ["solution", "statement"]}
+{"parent": "ImbalPricing.op_profit_concave", "child": "ImbalPricing_OPMechanism", "via": ["solution", "statement"]}
 {"parent": "ImbalPricing.theorem_5", "child": "ImbalPricing_ExpectedDWL", "via": ["statement"]}
 {"parent": "ImbalPricing.theorem_5", "child": "ImbalPricing_Market", "via": ["statement"]}
 {"parent": "ImbalPricing.theorem_5", "child": "ImbalPricing_OPMechanism", "via": ["statement"]}
@@ -24220,7 +24220,7 @@
 {"parent": "IncrementalER.lemma_3_8", "child": "IncrementalER_scCond", "via": ["statement"]}
 {"parent": "IncrementalER.lemma_4_11", "child": "IncrementalER_mwuWeight", "via": ["statement"]}
 {"parent": "IncrementalER.lemma_4_13", "child": "IncrementalER_scCond", "via": ["statement"]}
-{"parent": "IncrementalER.lemma_4_3", "child": "IncrementalER_mwuWeight", "via": ["statement"]}
+{"parent": "IncrementalER.lemma_4_3", "child": "IncrementalER_mwuWeight", "via": ["solution", "statement"]}
 {"parent": "IncrementalER.lemma_4_4", "child": "IncrementalER_scCond", "via": ["statement"]}
 {"parent": "IncrementalER.lemma_4_8", "child": "IncrementalER_scCond", "via": ["statement"]}
 {"parent": "IncrementalER.lemma_4_9", "child": "IncrementalER_scCond", "via": ["statement"]}
@@ -26317,10 +26317,10 @@
 {"parent": "InputSparsity.Regress.theorem_39", "child": "InputSparsity_Regress_Basic", "via": ["solution", "statement"]}
 {"parent": "InputSparsity_Regress_Basic", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["statement"]}
 {"parent": "InsiderDonations.donor_foc", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
-{"parent": "InsiderDonations.eq_A3", "child": "InsiderDonations_Model", "via": ["statement"]}
+{"parent": "InsiderDonations.eq_A3", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.eq_A4", "child": "InsiderDonations_Model", "via": ["statement"]}
 {"parent": "InsiderDonations.eq_A6", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
-{"parent": "InsiderDonations.eta_mse", "child": "InsiderDonations_Model", "via": ["statement"]}
+{"parent": "InsiderDonations.eta_mse", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.price_recast", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.proposition_1", "child": "InsiderDonations_Model", "via": ["statement"]}
 {"parent": "InsiderDonations.proposition_3", "child": "InsiderDonations_Model", "via": ["statement"]}
@@ -57509,11 +57509,11 @@
 {"parent": "KeskinZeevi_SufficientConditions_Regret", "child": "KeskinZeevi_SufficientConditions_Policy", "via": ["statement"]}
 {"parent": "Kesten.isAmenableAction_iff_limsup_stepProb_rpow_eq_one", "child": "IntervalExchange", "via": ["solution", "statement"]}
 {"parent": "KeySchedules.Iterative.eq_10", "child": "KeySchedules_Iterative_Schedule", "via": ["solution", "statement"]}
-{"parent": "KeySchedules.Iterative.eq_11", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
+{"parent": "KeySchedules.Iterative.eq_11", "child": "KeySchedules_Iterative_Schedule", "via": ["solution", "statement"]}
 {"parent": "KeySchedules.Iterative.eq_12", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
-{"parent": "KeySchedules.Iterative.eq_7", "child": "KeySchedules_Iterative_KeyedGames", "via": ["statement"]}
-{"parent": "KeySchedules.Iterative.eq_7", "child": "KeySchedules_Iterative_Oracles", "via": ["statement"]}
-{"parent": "KeySchedules.Iterative.lemma_2_1", "child": "KeySchedules_Iterative_Oracles", "via": ["statement"]}
+{"parent": "KeySchedules.Iterative.eq_7", "child": "KeySchedules_Iterative_KeyedGames", "via": ["solution", "statement"]}
+{"parent": "KeySchedules.Iterative.eq_7", "child": "KeySchedules_Iterative_Oracles", "via": ["solution", "statement"]}
+{"parent": "KeySchedules.Iterative.lemma_2_1", "child": "KeySchedules_Iterative_Oracles", "via": ["solution", "statement"]}
 {"parent": "KeySchedules.Iterative.lemma_3_2", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
 {"parent": "KeySchedules.Iterative.step_2", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}
 {"parent": "KeySchedules.Iterative.step_3_cond_moment", "child": "KeySchedules_Iterative_Schedule", "via": ["statement"]}

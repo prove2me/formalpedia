@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6f.Thm_GlobalTheory_Mem_SymChar_sigA_ew_sub_one_mem_wInt
 -- name    : GlobalTheory.Mem.SymChar.sigA_ew_sub_one_mem_wInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:16:40.633809+00:00
 -- url     : https://prove2.me/theorems/b16fa3b4-ec22-5175-b08f-0f15a65b96bf

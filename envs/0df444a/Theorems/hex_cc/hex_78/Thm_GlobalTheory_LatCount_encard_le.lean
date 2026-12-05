@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_78.Thm_GlobalTheory_LatCount_encard_le
 -- name    : GlobalTheory.LatCount.encard_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:30.341589+00:00
 -- url     : https://prove2.me/theorems/cc785600-4d5b-5859-9a53-45084d1fea07

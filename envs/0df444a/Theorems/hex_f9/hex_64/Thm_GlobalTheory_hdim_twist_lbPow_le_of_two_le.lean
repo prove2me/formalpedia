@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_64.Thm_GlobalTheory_hdim_twist_lbPow_le_of_two_le
 -- name    : GlobalTheory.hdim_twist_lbPow_le_of_two_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:26.645551+00:00
 -- url     : https://prove2.me/theorems/f9648841-df1b-5cfd-acc9-9e67456d1d12

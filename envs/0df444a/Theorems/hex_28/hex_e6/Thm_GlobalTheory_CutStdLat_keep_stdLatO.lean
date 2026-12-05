@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e6.Thm_GlobalTheory_CutStdLat_keep_stdLatO
 -- name    : GlobalTheory.CutStdLat.keep_stdLatO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:02:01.846171+00:00
 -- url     : https://prove2.me/theorems/28e62d7d-ec37-5ba6-9963-822ae220f5f9

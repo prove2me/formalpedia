@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b8.Thm_RelationalReciprocity_Dynamics_lemma_3
 -- name    : RelationalReciprocity.Dynamics.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:17:33.466001+00:00
 -- url     : https://prove2.me/theorems/d1b8e9cc-5838-411b-a6e5-fec137152245

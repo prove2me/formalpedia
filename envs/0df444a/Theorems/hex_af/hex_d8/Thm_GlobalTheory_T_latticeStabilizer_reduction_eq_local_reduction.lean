@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d8.Thm_GlobalTheory_T_latticeStabilizer_reduction_eq_local_reduction
 -- name    : GlobalTheory.T.latticeStabilizer_reduction_eq_local_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:54:32.624387+00:00
 -- url     : https://prove2.me/theorems/afd8748d-fa7a-5984-9eb0-1d829482f024

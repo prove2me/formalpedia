@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a3.Thm_Formalism_L2_SG_Pf_LocalDenominators_finite_over
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.finite_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:20.171314+00:00
 -- url     : https://prove2.me/theorems/eaa3b88b-2452-5433-a483-9796e694b29a

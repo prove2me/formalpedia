@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_5d.Thm_GlobalTheory_BSP_DiscZero_norm_l_pow_mul
 -- name    : GlobalTheory.BSP.DiscZero.norm_l_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:14:35.26138+00:00
 -- url     : https://prove2.me/theorems/225dbba0-f41c-510f-9222-d794c961bd37

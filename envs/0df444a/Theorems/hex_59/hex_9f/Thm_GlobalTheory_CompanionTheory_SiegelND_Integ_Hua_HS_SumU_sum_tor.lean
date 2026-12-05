@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9f.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_SumU_sum_tor
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.SumU.sum_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:05:11.10358+00:00
 -- url     : https://prove2.me/theorems/599f4bb2-0cc0-5e7a-838c-9000373fbb30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_CrystallineSemistableComparison_HT_EtP_isFirstChern_of_etale_class
 -- name    : CrystallineSemistableComparison.HT.EtP.isFirstChern_of_etale_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:52:14.846484+00:00
 -- url     : https://prove2.me/theorems/228cc4c3-575e-5361-858b-74d036f4d989

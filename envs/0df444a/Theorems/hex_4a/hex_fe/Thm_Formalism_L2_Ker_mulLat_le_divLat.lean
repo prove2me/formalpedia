@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fe.Thm_Formalism_L2_Ker_mulLat_le_divLat
 -- name    : Formalism.L2.Ker.mulLat_le_divLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:34.587277+00:00
 -- url     : https://prove2.me/theorems/4afec840-7b3d-598e-b76c-90002c9ec52d

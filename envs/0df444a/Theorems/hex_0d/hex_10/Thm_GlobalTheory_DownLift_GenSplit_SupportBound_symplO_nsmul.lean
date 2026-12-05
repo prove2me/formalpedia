@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_10.Thm_GlobalTheory_DownLift_GenSplit_SupportBound_symplO_nsmul
 -- name    : GlobalTheory.DownLift.GenSplit.SupportBound.symplO_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:44.801483+00:00
 -- url     : https://prove2.me/theorems/0d10a7da-478c-5f6a-8e9a-9c9181e71ebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_66.Thm_UpperTheory_tridiagonal_weil_deligne
 -- name    : UpperTheory.tridiagonal_weil_deligne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:25.724113+00:00
 -- url     : https://prove2.me/theorems/d066e2e3-4405-54d7-94a4-74445c4df742

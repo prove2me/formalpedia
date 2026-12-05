@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_73.Thm_GlobalTheory_CompanionTheory_GL3BlockMatrixLocal_blocks_mem_KGL
 -- name    : GlobalTheory.CompanionTheory.GL3BlockMatrixLocal.blocks_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:33:43.005113+00:00
 -- url     : https://prove2.me/theorems/3e7316d3-cc35-5d49-9881-2750d18bdda0

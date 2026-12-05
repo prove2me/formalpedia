@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2b.Thm_GlobalTheory_TiltDiv_mk_untilt_iterate
 -- name    : GlobalTheory.TiltDiv.mk_untilt_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:35.398027+00:00
 -- url     : https://prove2.me/theorems/582b8ad3-e106-5bce-8291-b8c9214922c6

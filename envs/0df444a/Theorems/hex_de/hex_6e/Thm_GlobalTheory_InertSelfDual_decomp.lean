@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6e.Thm_GlobalTheory_InertSelfDual_decomp
 -- name    : GlobalTheory.InertSelfDual.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:52:51.967212+00:00
 -- url     : https://prove2.me/theorems/de6e18c6-8aa1-5710-974e-b86a779c36dc

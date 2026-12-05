@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d9.Thm_GlobalTheory_RallisCusp_ngAct_mul
 -- name    : GlobalTheory.RallisCusp.ngAct_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:33.218625+00:00
 -- url     : https://prove2.me/theorems/74d9b507-91a3-5d03-bc00-03f00b662682

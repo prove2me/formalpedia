@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8c.Thm_PositivityTheory_RgGu_NR_NuP_continuous_inv_addChar
 -- name    : PositivityTheory.RgGu.NR.NuP.continuous_inv_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:09.766247+00:00
 -- url     : https://prove2.me/theorems/128cc3c8-f201-50d7-b5e9-32576193adae

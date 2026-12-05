@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_71.Thm_GlobalTheory_LeviDesc_UnipMean_blk_one_zero
 -- name    : GlobalTheory.LeviDesc.UnipMean.blk_one_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:15.636218+00:00
 -- url     : https://prove2.me/theorems/fa716aa5-6d08-564e-9ad8-babd458c16e5

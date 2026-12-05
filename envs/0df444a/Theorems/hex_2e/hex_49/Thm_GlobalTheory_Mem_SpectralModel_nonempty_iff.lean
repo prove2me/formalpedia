@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_49.Thm_GlobalTheory_Mem_SpectralModel_nonempty_iff
 -- name    : GlobalTheory.Mem.SpectralModel.nonempty_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:14:42.192294+00:00
 -- url     : https://prove2.me/theorems/2e49e4a7-a89e-5ef2-98bc-ca53522f6c1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_37.Thm_GlobalTheory_Vert_Model_vDeg_ofEff_prod
 -- name    : GlobalTheory.Vert.Model.vDeg_ofEff_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:32:44.896927+00:00
 -- url     : https://prove2.me/theorems/8637e687-a8e7-5f9c-9348-300c3fc8f301

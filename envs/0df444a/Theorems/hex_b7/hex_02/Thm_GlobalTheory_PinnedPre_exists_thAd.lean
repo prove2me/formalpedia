@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_02.Thm_GlobalTheory_PinnedPre_exists_thAd
 -- name    : GlobalTheory.PinnedPre.exists_thAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:46:26.413251+00:00
 -- url     : https://prove2.me/theorems/b7029387-29ec-5ef0-aae5-2afc8517adc8

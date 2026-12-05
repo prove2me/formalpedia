@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_19.Thm_GlobalTheory_T_exists_breuilKisin_eval_teichmuller_tilt
 -- name    : GlobalTheory.T.exists_breuilKisin_eval_teichmuller_tilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:18.976961+00:00
 -- url     : https://prove2.me/theorems/441941e9-42fb-5dcc-87fc-524dfdac308d

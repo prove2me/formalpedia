@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0c.Thm_GlobalTheory_LevelRigid_pairing_act_nat
 -- name    : GlobalTheory.LevelRigid.pairing_act_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:34.416216+00:00
 -- url     : https://prove2.me/theorems/d60c9df2-5b61-5fb1-b492-038ee5223d25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c4.Thm_GlobalTheory_LKRes_ResSplit_pow_sub_one_ne_zero
 -- name    : GlobalTheory.LKRes.ResSplit.pow_sub_one_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:13.000429+00:00
 -- url     : https://prove2.me/theorems/f6c4ce96-948a-578a-a0c5-d243d7f6a837

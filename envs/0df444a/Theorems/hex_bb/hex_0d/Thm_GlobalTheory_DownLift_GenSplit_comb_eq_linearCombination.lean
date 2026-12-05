@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0d.Thm_GlobalTheory_DownLift_GenSplit_comb_eq_linearCombination
 -- name    : GlobalTheory.DownLift.GenSplit.comb_eq_linearCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:40.788663+00:00
 -- url     : https://prove2.me/theorems/bb0d6920-a794-530b-a281-cf58b536b7c5

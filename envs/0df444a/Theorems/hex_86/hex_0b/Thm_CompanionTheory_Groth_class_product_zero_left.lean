@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0b.Thm_CompanionTheory_Groth_class_product_zero_left
 -- name    : CompanionTheory.Groth.class_product_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:53:08.910055+00:00
 -- url     : https://prove2.me/theorems/860b97dd-550c-5e0e-b34f-7c7f6eb291af

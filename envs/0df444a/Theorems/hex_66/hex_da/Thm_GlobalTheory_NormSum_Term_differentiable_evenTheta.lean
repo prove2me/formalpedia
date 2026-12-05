@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_da.Thm_GlobalTheory_NormSum_Term_differentiable_evenTheta
 -- name    : GlobalTheory.NormSum.Term.differentiable_evenTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:53:51.291532+00:00
 -- url     : https://prove2.me/theorems/66da62da-dfa3-52f5-80a6-b78bba51173a

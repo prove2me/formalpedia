@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_fe.Thm_Formalism_L2_GlobalTheoryTheory_Br_map_brTenL
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.map_brTenL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:17:02.304513+00:00
 -- url     : https://prove2.me/theorems/78feb3d3-63f0-51ae-a8ab-d9cd09127416

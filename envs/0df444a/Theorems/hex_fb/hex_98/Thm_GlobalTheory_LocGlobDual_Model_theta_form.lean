@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_98.Thm_GlobalTheory_LocGlobDual_Model_theta_form
 -- name    : GlobalTheory.LocGlobDual.Model.theta_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:25.480763+00:00
 -- url     : https://prove2.me/theorems/fb984751-719f-5a61-b5b5-3369529c4854

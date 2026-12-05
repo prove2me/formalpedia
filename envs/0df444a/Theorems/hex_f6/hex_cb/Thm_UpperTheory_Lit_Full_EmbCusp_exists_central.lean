@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cb.Thm_UpperTheory_Lit_Full_EmbCusp_exists_central
 -- name    : UpperTheory.Lit.Full.EmbCusp.exists_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:30.971802+00:00
 -- url     : https://prove2.me/theorems/f6cb5c35-242f-5977-a370-b5320b91b644

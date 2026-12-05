@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8a.Thm_GlobalTheory_isAmpleLB_tens_of_nef_of_hasNonzeroSec_pow_step
 -- name    : GlobalTheory.isAmpleLB_tens_of_nef_of_hasNonzeroSec_pow_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:47.278596+00:00
 -- url     : https://prove2.me/theorems/ae8ae8ce-7d0e-57a0-a5bd-1e2e8aa65375

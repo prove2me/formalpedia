@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4b.Thm_GlobalTheory_Mem_Col2_LevTwist_fun_transport
 -- name    : GlobalTheory.Mem.Col2.LevTwist.fun_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:48:39.935646+00:00
 -- url     : https://prove2.me/theorems/cc4b313d-f759-51b3-8227-7b19f970a1fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e0.Thm_GlobalTheory_OmPhiInt_intOff_omPhi
 -- name    : GlobalTheory.OmPhiInt.intOff_omPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:46:26.720298+00:00
 -- url     : https://prove2.me/theorems/43e05eb5-86ad-5216-a79b-5c3af3f18b0f

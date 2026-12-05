@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c7.Thm_PositivityTheory_SiegelWeilFormula_KWhit_relAlg_pf
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.relAlg_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:34:01.107289+00:00
 -- url     : https://prove2.me/theorems/48c7e310-8247-5c04-8ce5-baca64284b5f

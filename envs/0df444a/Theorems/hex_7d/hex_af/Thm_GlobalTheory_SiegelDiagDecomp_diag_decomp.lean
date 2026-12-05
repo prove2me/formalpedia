@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_af.Thm_GlobalTheory_SiegelDiagDecomp_diag_decomp
 -- name    : GlobalTheory.SiegelDiagDecomp.diag_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:07:46.210262+00:00
 -- url     : https://prove2.me/theorems/7daf78de-6a89-5385-95fd-30106d9078db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0a.Thm_P2M_GlobalTheory_LKRes_ResSplit_Tau_pow_eq_pow_of_modEq__4e0e1eccf8db
 -- name    : P2M_GlobalTheory_LKRes_ResSplit_Tau_pow_eq_pow_of_modEq__4e0e1eccf8db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:51:03.010874+00:00
 -- url     : https://prove2.me/theorems/1e0ae90f-6b19-55c8-ab65-6a16480aaf1b

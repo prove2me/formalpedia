@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2f.Thm_GlobalTheory_SameInner_G_X
 -- name    : GlobalTheory.SameInner.G_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:26.981861+00:00
 -- url     : https://prove2.me/theorems/d12f9140-0cd2-5306-8304-6523a3ddaad3

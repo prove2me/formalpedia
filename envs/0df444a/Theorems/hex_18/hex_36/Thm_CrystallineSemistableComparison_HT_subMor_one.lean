@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_36.Thm_CrystallineSemistableComparison_HT_subMor_one
 -- name    : CrystallineSemistableComparison.HT.subMor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:53:51.516088+00:00
 -- url     : https://prove2.me/theorems/18367cf4-1060-56fa-b715-cd29d822e8b7

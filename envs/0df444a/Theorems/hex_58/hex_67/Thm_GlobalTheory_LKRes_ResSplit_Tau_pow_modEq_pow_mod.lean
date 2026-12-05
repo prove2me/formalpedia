@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_GlobalTheory_LKRes_ResSplit_Tau_pow_modEq_pow_mod
 -- name    : GlobalTheory.LKRes.ResSplit.Tau.pow_modEq_pow_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:53.261198+00:00
 -- url     : https://prove2.me/theorems/58670c9f-19a1-5345-9281-a6ec50a73fe3

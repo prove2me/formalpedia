@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_44.Thm_UpperTheory_window_integer_gap_bound
 -- name    : UpperTheory.window_integer_gap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:29.628232+00:00
 -- url     : https://prove2.me/theorems/41441f58-cd62-5829-9bc5-9991096f7d41

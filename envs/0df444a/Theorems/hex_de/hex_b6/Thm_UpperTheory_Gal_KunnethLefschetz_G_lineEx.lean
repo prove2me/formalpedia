@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b6.Thm_UpperTheory_Gal_KunnethLefschetz_G_lineEx
 -- name    : UpperTheory.Gal.KunnethLefschetz.G.lineEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:10.407921+00:00
 -- url     : https://prove2.me/theorems/deb64a9c-2c9e-515b-bed5-69e003b8c0a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_65.Thm_PositivityTheory_Exh_embedding_middle_factor_triple
 -- name    : PositivityTheory.Exh.embedding_middle_factor_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:22.332153+00:00
 -- url     : https://prove2.me/theorems/a9652675-9791-5a7c-b90d-0db8baaaa3e3

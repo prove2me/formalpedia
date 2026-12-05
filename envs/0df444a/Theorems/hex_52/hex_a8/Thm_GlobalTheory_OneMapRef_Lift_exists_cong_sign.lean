@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a8.Thm_GlobalTheory_OneMapRef_Lift_exists_cong_sign
 -- name    : GlobalTheory.OneMapRef.Lift.exists_cong_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:16.37848+00:00
 -- url     : https://prove2.me/theorems/52a86516-7fb6-51cd-b2dc-3f52248608b0

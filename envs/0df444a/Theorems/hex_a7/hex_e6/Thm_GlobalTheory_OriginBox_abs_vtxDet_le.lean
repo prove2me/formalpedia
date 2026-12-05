@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e6.Thm_GlobalTheory_OriginBox_abs_vtxDet_le
 -- name    : GlobalTheory.OriginBox.abs_vtxDet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:23:25.628388+00:00
 -- url     : https://prove2.me/theorems/a7e684f7-8662-5010-8e59-166c434afb1c

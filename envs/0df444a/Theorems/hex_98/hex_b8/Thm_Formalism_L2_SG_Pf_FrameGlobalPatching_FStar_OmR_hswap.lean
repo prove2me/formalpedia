@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b8.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_OmR_hswap
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.OmR.hswap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:41:55.70307+00:00
 -- url     : https://prove2.me/theorems/98b85232-78aa-5c29-8fb7-c0a832fd7c73

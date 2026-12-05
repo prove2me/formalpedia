@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_33.Thm_P2M_GlobalTheory_LKRes_ResSplit_Tau_pow_apply_root__8d69d553f66c
 -- name    : P2M_GlobalTheory_LKRes_ResSplit_Tau_pow_apply_root__8d69d553f66c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:22.363853+00:00
 -- url     : https://prove2.me/theorems/2533fd31-0341-5992-b6e6-e2238af43104

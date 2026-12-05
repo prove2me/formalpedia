@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5e.Thm_GlobalTheory_InvTransposeTwist_main
 -- name    : GlobalTheory.InvTransposeTwist.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:46:03.776817+00:00
 -- url     : https://prove2.me/theorems/235e6b5f-d850-54a5-86a0-2a88c244fa50

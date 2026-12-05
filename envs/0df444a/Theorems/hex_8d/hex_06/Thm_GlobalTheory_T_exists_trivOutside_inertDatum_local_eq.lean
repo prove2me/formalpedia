@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_06.Thm_GlobalTheory_T_exists_trivOutside_inertDatum_local_eq
 -- name    : GlobalTheory.T.exists_trivOutside_inertDatum_local_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:46:28.114537+00:00
 -- url     : https://prove2.me/theorems/8d068f58-877f-5c07-b184-374df4408753

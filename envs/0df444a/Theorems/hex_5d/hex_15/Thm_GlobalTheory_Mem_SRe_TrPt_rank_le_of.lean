@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_15.Thm_GlobalTheory_Mem_SRe_TrPt_rank_le_of
 -- name    : GlobalTheory.Mem.SRe.TrPt.rank_le_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:03.111461+00:00
 -- url     : https://prove2.me/theorems/5d152592-72f3-58da-be82-50dadec062d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_71.Thm_GlobalTheory_KerT_UK_moveScal_dnN
 -- name    : GlobalTheory.KerT.UK.moveScal_dnN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:26:38.916658+00:00
 -- url     : https://prove2.me/theorems/7571e49d-b072-56a2-9334-b9e6353e0e81

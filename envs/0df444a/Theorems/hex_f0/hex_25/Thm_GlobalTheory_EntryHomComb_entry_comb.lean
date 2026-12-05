@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_25.Thm_GlobalTheory_EntryHomComb_entry_comb
 -- name    : GlobalTheory.EntryHomComb.entry_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:43:17.31656+00:00
 -- url     : https://prove2.me/theorems/f025f4d8-3396-558a-b29b-92e73da3a3aa

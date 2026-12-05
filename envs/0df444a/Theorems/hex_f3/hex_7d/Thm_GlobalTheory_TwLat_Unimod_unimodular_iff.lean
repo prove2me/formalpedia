@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7d.Thm_GlobalTheory_TwLat_Unimod_unimodular_iff
 -- name    : GlobalTheory.TwLat.Unimod.unimodular_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:27:06.89448+00:00
 -- url     : https://prove2.me/theorems/f37d1c99-f280-5076-8fb5-6c02a4a05e13

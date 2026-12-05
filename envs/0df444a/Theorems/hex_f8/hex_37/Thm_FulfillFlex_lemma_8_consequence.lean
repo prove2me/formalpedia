@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_37.Thm_FulfillFlex_lemma_8_consequence
 -- name    : FulfillFlex.lemma_8_consequence
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:27:06.879455+00:00
 -- url     : https://prove2.me/theorems/f837927a-96c0-44f5-9cae-1b6b1be2ece7

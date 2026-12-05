@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e3.Thm_GlobalTheory_T_gaussian_mul_multilinear_diagonal_mem_schwartzSubmodule
 -- name    : GlobalTheory.T.gaussian_mul_multilinear_diagonal_mem_schwartzSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:04.25201+00:00
 -- url     : https://prove2.me/theorems/c4e3ba16-82e8-5d21-8a37-eea48da2a43d

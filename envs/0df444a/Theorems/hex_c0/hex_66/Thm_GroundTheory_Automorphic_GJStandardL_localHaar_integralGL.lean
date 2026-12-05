@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_66.Thm_GroundTheory_Automorphic_GJStandardL_localHaar_integralGL
 -- name    : GroundTheory.Automorphic.GJStandardL.localHaar_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:49.768415+00:00
 -- url     : https://prove2.me/theorems/c066a115-5919-5b9f-b4be-83e0c4dbaa33

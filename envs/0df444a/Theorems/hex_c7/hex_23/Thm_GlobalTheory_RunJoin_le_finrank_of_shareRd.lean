@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_23.Thm_GlobalTheory_RunJoin_le_finrank_of_shareRd
 -- name    : GlobalTheory.RunJoin.le_finrank_of_shareRd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:03.814602+00:00
 -- url     : https://prove2.me/theorems/c7231448-9771-52fc-acb3-22a9e1004c76

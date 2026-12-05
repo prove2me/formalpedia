@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e8.Thm_GlobalTheory_EvenTheta_transl_int
 -- name    : GlobalTheory.EvenTheta.transl_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:55:06.115076+00:00
 -- url     : https://prove2.me/theorems/c8e8fbb1-6dfd-5064-999e-d0fd65703fde

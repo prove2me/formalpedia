@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f9.Thm_Arxiv2608_05214_true_amplitude_least_squares
 -- name    : Arxiv2608_05214.true_amplitude_least_squares
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:17:48.938809+00:00
 -- url     : https://prove2.me/theorems/c3f97655-0ed8-5f77-8354-68fcf233d293

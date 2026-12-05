@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c6.Thm_GlobalTheory_GeoTie_NumPt_exists_vV_map
 -- name    : GlobalTheory.GeoTie.NumPt.exists_vV_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:50.594603+00:00
 -- url     : https://prove2.me/theorems/93c6327e-d0bb-5a2e-839f-4896b5ab2d26

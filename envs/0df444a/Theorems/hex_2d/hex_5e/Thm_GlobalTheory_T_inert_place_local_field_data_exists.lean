@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5e.Thm_GlobalTheory_T_inert_place_local_field_data_exists
 -- name    : GlobalTheory.T.inert_place_local_field_data_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:47:09.514528+00:00
 -- url     : https://prove2.me/theorems/2d5ed25b-2b04-5c10-8ad6-671d87425e4b

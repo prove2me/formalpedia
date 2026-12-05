@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b2.Thm_GlobalTheory_RowClassSum_twistedTranslate_apply_eq_inv_smul
 -- name    : GlobalTheory.RowClassSum.twistedTranslate_apply_eq_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:09.381317+00:00
 -- url     : https://prove2.me/theorems/9fb2c543-de72-545e-aa6b-42b99e2f02c9

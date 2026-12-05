@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_36.Thm_GlobalTheory_VolIdent_vol_integrableOn_iff
 -- name    : GlobalTheory.VolIdent.vol_integrableOn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:35:54.998353+00:00
 -- url     : https://prove2.me/theorems/2636e5bf-1187-509e-bcaf-2720eea06dbf

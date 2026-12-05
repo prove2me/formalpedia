@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1c.Thm_CrystallineSemistableComparison_Onto_ontoLow_h_basis
 -- name    : CrystallineSemistableComparison.Onto.ontoLow_h_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:27.481396+00:00
 -- url     : https://prove2.me/theorems/aa1cad1d-cc17-558c-98e0-6b9d6dff3650

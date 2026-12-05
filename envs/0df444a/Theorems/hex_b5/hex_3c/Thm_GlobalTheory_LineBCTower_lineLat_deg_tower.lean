@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3c.Thm_GlobalTheory_LineBCTower_lineLat_deg_tower
 -- name    : GlobalTheory.LineBCTower.lineLat_deg_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:38.868062+00:00
 -- url     : https://prove2.me/theorems/b53cbb08-81d6-5fc4-8dc1-50aa6c36980b

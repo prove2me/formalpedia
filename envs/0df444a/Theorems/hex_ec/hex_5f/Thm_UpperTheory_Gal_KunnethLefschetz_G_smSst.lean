@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5f.Thm_UpperTheory_Gal_KunnethLefschetz_G_smSst
 -- name    : UpperTheory.Gal.KunnethLefschetz.G.smSst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:05.941363+00:00
 -- url     : https://prove2.me/theorems/ec5f771d-385a-518e-a7fa-8640f845e980

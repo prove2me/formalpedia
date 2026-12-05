@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ca.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_map_of_top_53a7cd5622f1
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_map_of_top_53a7cd5622f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:14:57.356479+00:00
 -- url     : https://prove2.me/theorems/3eca8cee-faaf-5ca2-b6c1-b837bbbb0240

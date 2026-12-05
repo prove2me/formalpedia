@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_02.Thm_GlobalTheory_RestrSchA_mem_schA_comp_extend
 -- name    : GlobalTheory.RestrSchA.mem_schA_comp_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:24:36.30715+00:00
 -- url     : https://prove2.me/theorems/f602d138-0e1e-56c4-a51f-58c9edb90e5d

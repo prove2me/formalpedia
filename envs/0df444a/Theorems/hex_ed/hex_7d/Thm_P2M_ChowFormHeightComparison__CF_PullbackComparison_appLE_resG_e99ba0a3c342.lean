@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7d.Thm_P2M_ChowFormHeightComparison__CF_PullbackComparison_appLE_resG_e99ba0a3c342
 -- name    : P2M_ChowFormHeightComparison__CF_PullbackComparison_appLE_resG_e99ba0a3c342
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:37.566701+00:00
 -- url     : https://prove2.me/theorems/ed7d1bfa-851f-57c7-9364-88bcd38c5bfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_41.Thm_GlobalTheory_T_exists_maxLevel_unitary_congr_mod_ideal
 -- name    : GlobalTheory.T.exists_maxLevel_unitary_congr_mod_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:01:41.464202+00:00
 -- url     : https://prove2.me/theorems/6d41914d-ffdd-5452-be63-11744b79a40b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fb.Thm_GlobalTheory_DefiniteEnd_contDiff_oneP
 -- name    : GlobalTheory.DefiniteEnd.contDiff_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:22.755487+00:00
 -- url     : https://prove2.me/theorems/98fbd16f-fa26-5c59-b8d5-264749307076

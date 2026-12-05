@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_19.Thm_GlobalTheory_Chain_IoLift_FinTensor_kFinTensor
 -- name    : GlobalTheory.Chain.IoLift.FinTensor.kFinTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:38.137985+00:00
 -- url     : https://prove2.me/theorems/1019c2c8-1159-596e-ad6f-5e347fc5d82e

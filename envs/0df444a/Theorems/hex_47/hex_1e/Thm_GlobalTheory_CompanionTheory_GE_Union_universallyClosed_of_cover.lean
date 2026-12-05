@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1e.Thm_GlobalTheory_CompanionTheory_GE_Union_universallyClosed_of_cover
 -- name    : GlobalTheory.CompanionTheory.GE.Union.universallyClosed_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:48:41.937038+00:00
 -- url     : https://prove2.me/theorems/471ea570-79ae-574f-842c-14b5d20ecd66

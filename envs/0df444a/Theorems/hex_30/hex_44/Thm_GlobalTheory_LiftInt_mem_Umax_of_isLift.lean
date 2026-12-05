@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_44.Thm_GlobalTheory_LiftInt_mem_Umax_of_isLift
 -- name    : GlobalTheory.LiftInt.mem_Umax_of_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:18:29.57648+00:00
 -- url     : https://prove2.me/theorems/3044eaa3-5d34-5295-90b9-206799c25792

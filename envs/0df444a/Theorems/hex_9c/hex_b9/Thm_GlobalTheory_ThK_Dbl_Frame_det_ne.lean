@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b9.Thm_GlobalTheory_ThK_Dbl_Frame_det_ne
 -- name    : GlobalTheory.ThK.Dbl.Frame.det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:02:47.455833+00:00
 -- url     : https://prove2.me/theorems/9cb9cb4f-bfd4-5fc3-83ad-270a95a92741

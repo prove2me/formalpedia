@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4d.Thm_GlobalTheory_SelfDualUnip_det_cT
 -- name    : GlobalTheory.SelfDualUnip.det_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:13.514482+00:00
 -- url     : https://prove2.me/theorems/b84df192-777b-5950-9251-c171249df4bb

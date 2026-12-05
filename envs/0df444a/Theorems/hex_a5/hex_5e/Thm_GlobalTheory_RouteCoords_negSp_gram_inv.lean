@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5e.Thm_GlobalTheory_RouteCoords_negSp_gram_inv
 -- name    : GlobalTheory.RouteCoords.negSp_gram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:00.505933+00:00
 -- url     : https://prove2.me/theorems/a55ef4a8-e5f0-53ec-b8c1-f3974ddf032a

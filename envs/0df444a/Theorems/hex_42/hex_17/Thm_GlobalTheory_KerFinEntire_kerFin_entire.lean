@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_17.Thm_GlobalTheory_KerFinEntire_kerFin_entire
 -- name    : GlobalTheory.KerFinEntire.kerFin_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:03:44.803796+00:00
 -- url     : https://prove2.me/theorems/42175c57-0ee2-5e06-9f2d-4675dadbc209

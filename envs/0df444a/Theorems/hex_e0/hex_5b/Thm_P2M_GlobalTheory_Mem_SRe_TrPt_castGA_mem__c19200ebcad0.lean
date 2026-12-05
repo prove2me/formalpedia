@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5b.Thm_P2M_GlobalTheory_Mem_SRe_TrPt_castGA_mem__c19200ebcad0
 -- name    : P2M_GlobalTheory_Mem_SRe_TrPt_castGA_mem__c19200ebcad0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:58.458734+00:00
 -- url     : https://prove2.me/theorems/e05b6057-b896-5f74-9032-7061b33a92da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_37.Thm_GlobalTheory_SerSys_continuous_glMap
 -- name    : GlobalTheory.SerSys.continuous_glMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:51:36.065917+00:00
 -- url     : https://prove2.me/theorems/be3772b6-de92-59a2-bc24-578aaf75f344

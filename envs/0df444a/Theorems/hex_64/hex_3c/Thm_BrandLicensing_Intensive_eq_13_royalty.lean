@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3c.Thm_BrandLicensing_Intensive_eq_13_royalty
 -- name    : BrandLicensing.Intensive.eq_13_royalty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:22.65253+00:00
 -- url     : https://prove2.me/theorems/643cc096-eff1-4f5a-811f-ef0ed9f50e5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c8.Thm_GlobalTheory_T_exists_diagOneNegOne_conj_antidiagonalStabilizer_mem
 -- name    : GlobalTheory.T.exists_diagOneNegOne_conj_antidiagonalStabilizer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:18:11.413382+00:00
 -- url     : https://prove2.me/theorems/62c8ae75-c5a0-5d87-90fb-99cf0fd1d443

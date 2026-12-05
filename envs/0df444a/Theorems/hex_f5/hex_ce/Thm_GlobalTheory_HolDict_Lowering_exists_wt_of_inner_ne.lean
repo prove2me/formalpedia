@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ce.Thm_GlobalTheory_HolDict_Lowering_exists_wt_of_inner_ne
 -- name    : GlobalTheory.HolDict.Lowering.exists_wt_of_inner_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:24:32.305677+00:00
 -- url     : https://prove2.me/theorems/f5cea8be-8fb8-59d6-93b7-199d00ea96c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_19.Thm_GlobalTheory_RatCls_hasCls_of_ratIsom
 -- name    : GlobalTheory.RatCls.hasCls_of_ratIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:01:15.94149+00:00
 -- url     : https://prove2.me/theorems/2d1968f0-fe5d-521b-b4c2-28a8c9f95f5b

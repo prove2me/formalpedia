@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c6.Thm_Formalism_L2_Ker_fin_mul
 -- name    : Formalism.L2.Ker.fin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:30.241483+00:00
 -- url     : https://prove2.me/theorems/6ec6a99d-ba6f-59d0-93a7-905e75619195

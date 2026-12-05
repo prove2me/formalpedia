@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_90.Thm_GlobalTheory_RunJoin_thR_pos
 -- name    : GlobalTheory.RunJoin.thR_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:46:38.441147+00:00
 -- url     : https://prove2.me/theorems/d3900e8a-39e3-5026-b1ed-4cbdef3022ff

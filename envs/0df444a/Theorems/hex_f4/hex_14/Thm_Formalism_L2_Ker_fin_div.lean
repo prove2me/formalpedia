@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_14.Thm_Formalism_L2_Ker_fin_div
 -- name    : Formalism.L2.Ker.fin_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:13.172522+00:00
 -- url     : https://prove2.me/theorems/f414a4df-7d17-5842-ac64-4e036426380c

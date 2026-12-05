@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4a.Thm_PositivityTheory_RgHe3_restriction_holds
 -- name    : PositivityTheory.RgHe3.restriction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:03:03.272573+00:00
 -- url     : https://prove2.me/theorems/a94a45aa-0338-5ffa-b973-d8e3b1ac3703

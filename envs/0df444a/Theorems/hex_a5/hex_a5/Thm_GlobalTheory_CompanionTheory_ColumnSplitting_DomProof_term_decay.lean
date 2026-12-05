@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a5.Thm_GlobalTheory_CompanionTheory_ColumnSplitting_DomProof_term_decay
 -- name    : GlobalTheory.CompanionTheory.ColumnSplitting.DomProof.term_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:36.260795+00:00
 -- url     : https://prove2.me/theorems/a5a57340-61c4-5441-a7b6-1d3f8fa2b689

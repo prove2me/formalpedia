@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c3.Thm_GlobalTheory_IsoCompl_hO_sub_left
 -- name    : GlobalTheory.IsoCompl.hO_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:04.460608+00:00
 -- url     : https://prove2.me/theorems/d3c3efbf-8f03-55cd-912f-886f7bb0da22

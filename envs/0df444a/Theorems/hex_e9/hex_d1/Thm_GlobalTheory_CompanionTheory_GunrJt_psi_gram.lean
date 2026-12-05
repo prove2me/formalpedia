@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d1.Thm_GlobalTheory_CompanionTheory_GunrJt_psi_gram
 -- name    : GlobalTheory.CompanionTheory.GunrJt.psi_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:26:46.168357+00:00
 -- url     : https://prove2.me/theorems/e9d194fa-f548-576a-b06d-104790393758

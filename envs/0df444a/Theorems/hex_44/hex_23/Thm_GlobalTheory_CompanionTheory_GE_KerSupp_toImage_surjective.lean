@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_23.Thm_GlobalTheory_CompanionTheory_GE_KerSupp_toImage_surjective
 -- name    : GlobalTheory.CompanionTheory.GE.KerSupp.toImage_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:58.209591+00:00
 -- url     : https://prove2.me/theorems/4423a65e-088e-5808-947c-29dcca4c983e

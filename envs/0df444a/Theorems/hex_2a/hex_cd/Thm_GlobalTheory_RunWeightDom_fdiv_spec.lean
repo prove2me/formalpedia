@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_cd.Thm_GlobalTheory_RunWeightDom_fdiv_spec
 -- name    : GlobalTheory.RunWeightDom.fdiv_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:41.07248+00:00
 -- url     : https://prove2.me/theorems/2acd4e5a-307f-5298-9faf-28ad4da2644e

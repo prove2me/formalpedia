@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e5.Thm_GlobalTheory_CompanionTheory_EisSec_tri_mem_k
 -- name    : GlobalTheory.CompanionTheory.EisSec.tri_mem_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:42.322585+00:00
 -- url     : https://prove2.me/theorems/bee5ba02-f3f9-55b3-bd7b-c2fc186264fe

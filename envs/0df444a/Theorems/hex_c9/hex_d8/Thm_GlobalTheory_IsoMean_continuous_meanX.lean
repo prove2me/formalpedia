@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d8.Thm_GlobalTheory_IsoMean_continuous_meanX
 -- name    : GlobalTheory.IsoMean.continuous_meanX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:35:09.571011+00:00
 -- url     : https://prove2.me/theorems/c9d85bb5-88c3-52dd-b04a-84140a17cb2b

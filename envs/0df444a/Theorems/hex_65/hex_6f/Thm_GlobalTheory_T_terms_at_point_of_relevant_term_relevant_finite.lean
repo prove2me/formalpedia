@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6f.Thm_GlobalTheory_T_terms_at_point_of_relevant_term_relevant_finite
 -- name    : GlobalTheory.T.terms_at_point_of_relevant_term_relevant_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:41:57.300949+00:00
 -- url     : https://prove2.me/theorems/656f1b34-4db8-51d5-95f1-268bb5e54991

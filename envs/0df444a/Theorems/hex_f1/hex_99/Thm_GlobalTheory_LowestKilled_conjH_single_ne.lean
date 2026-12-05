@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_99.Thm_GlobalTheory_LowestKilled_conjH_single_ne
 -- name    : GlobalTheory.LowestKilled.conjH_single_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:36.248122+00:00
 -- url     : https://prove2.me/theorems/f1990daf-9934-579e-a349-5b421a4d2d37

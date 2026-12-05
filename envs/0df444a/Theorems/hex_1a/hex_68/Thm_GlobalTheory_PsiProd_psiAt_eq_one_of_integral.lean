@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_68.Thm_GlobalTheory_PsiProd_psiAt_eq_one_of_integral
 -- name    : GlobalTheory.PsiProd.psiAt_eq_one_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:37:47.222211+00:00
 -- url     : https://prove2.me/theorems/1a6893b6-e8b4-5c4c-97e7-f97e92b852e8

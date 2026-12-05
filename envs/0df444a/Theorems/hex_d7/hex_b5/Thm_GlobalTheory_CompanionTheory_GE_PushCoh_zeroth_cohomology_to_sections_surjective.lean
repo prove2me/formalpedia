@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b5.Thm_GlobalTheory_CompanionTheory_GE_PushCoh_zeroth_cohomology_to_sections_surjective
 -- name    : GlobalTheory.CompanionTheory.GE.PushCoh.zeroth_cohomology_to_sections_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:08:38.066612+00:00
 -- url     : https://prove2.me/theorems/d7b5fb12-79be-5a9a-ba5b-b6908a40572e

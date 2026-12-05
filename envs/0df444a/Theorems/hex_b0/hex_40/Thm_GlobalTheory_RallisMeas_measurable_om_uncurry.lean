@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_40.Thm_GlobalTheory_RallisMeas_measurable_om_uncurry
 -- name    : GlobalTheory.RallisMeas.measurable_om_uncurry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:27.199091+00:00
 -- url     : https://prove2.me/theorems/b040a3ab-0602-5457-9e10-5037b0c86828

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ed.Thm_GlobalTheory_RealLift_VacBox_heisOp_rot_one
 -- name    : GlobalTheory.RealLift.VacBox.heisOp_rot_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:53:56.370389+00:00
 -- url     : https://prove2.me/theorems/77ed5308-87c7-5549-b76b-0230f2efd948

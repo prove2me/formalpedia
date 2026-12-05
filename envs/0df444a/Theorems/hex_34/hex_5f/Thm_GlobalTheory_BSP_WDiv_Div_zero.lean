@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5f.Thm_GlobalTheory_BSP_WDiv_Div_zero
 -- name    : GlobalTheory.BSP.WDiv.Div.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:59:14.355407+00:00
 -- url     : https://prove2.me/theorems/345fa30f-90fc-5ac2-b4c5-6940d172b91a

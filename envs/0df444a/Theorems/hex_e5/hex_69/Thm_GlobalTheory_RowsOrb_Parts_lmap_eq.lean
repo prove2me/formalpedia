@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_69.Thm_GlobalTheory_RowsOrb_Parts_lmap_eq
 -- name    : GlobalTheory.RowsOrb.Parts.lmap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:43.815669+00:00
 -- url     : https://prove2.me/theorems/e56966f4-32fd-5172-9ce0-a7196db310ab

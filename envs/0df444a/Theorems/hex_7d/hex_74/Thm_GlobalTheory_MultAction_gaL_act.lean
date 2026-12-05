@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_74.Thm_GlobalTheory_MultAction_gaL_act
 -- name    : GlobalTheory.MultAction.gaL_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:35:07.295923+00:00
 -- url     : https://prove2.me/theorems/7d744b30-b282-50f5-8d4b-9432853a4847

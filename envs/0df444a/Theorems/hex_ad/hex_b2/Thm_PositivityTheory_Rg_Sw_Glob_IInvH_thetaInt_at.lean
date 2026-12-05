@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b2.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_thetaInt_at
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.thetaInt_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:54.664032+00:00
 -- url     : https://prove2.me/theorems/adb2038c-9090-520b-a223-59a6cd54f873

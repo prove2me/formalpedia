@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1d.Thm_GlobalTheory_PlaceLetters_norm_sub_lt_one
 -- name    : GlobalTheory.PlaceLetters.norm_sub_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:32.522064+00:00
 -- url     : https://prove2.me/theorems/b81dbd76-3bc7-5b65-aeff-bed32b49d553

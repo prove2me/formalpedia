@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8a.Thm_GlobalTheory_CompanionTheory_GE_PullSupp_exists_proper_preimage
 -- name    : GlobalTheory.CompanionTheory.GE.PullSupp.exists_proper_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:34.803314+00:00
 -- url     : https://prove2.me/theorems/8b8aa9fc-f7a8-57e8-a7b0-d0d177cd937f

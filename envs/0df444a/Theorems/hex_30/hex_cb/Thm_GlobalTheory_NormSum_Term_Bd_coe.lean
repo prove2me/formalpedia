@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cb.Thm_GlobalTheory_NormSum_Term_Bd_coe
 -- name    : GlobalTheory.NormSum.Term.Bd.coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:52:43.116663+00:00
 -- url     : https://prove2.me/theorems/30cb7b4f-5b25-5416-ac9c-f18d50a4b18b

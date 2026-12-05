@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e9.Thm_GlobalTheory_CompanionTheory_Conc_LevelU_exists_level
 -- name    : GlobalTheory.CompanionTheory.Conc.LevelU.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:53:30.920161+00:00
 -- url     : https://prove2.me/theorems/91e9b205-0b4b-58fb-866c-940f8d29652d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7d.Thm_Formalism_L2_GlobalTheoryTheory_Br_forms_of_kernel_extension
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.forms_of_kernel_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:29:58.197348+00:00
 -- url     : https://prove2.me/theorems/7d7d0c1a-6ae1-5077-8c2a-5dee81bfa83a

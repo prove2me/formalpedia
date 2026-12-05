@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c1.Thm_PositivityTheory_RgUd_Exp_Comm_isIrreducible_comp_invT
 -- name    : PositivityTheory.RgUd.Exp.Comm.isIrreducible_comp_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:42:24.249714+00:00
 -- url     : https://prove2.me/theorems/0bc1d152-7f97-54c1-9ade-0d750b96b078

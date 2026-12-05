@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a0.Thm_PositivityTheory_Rg_DzCount_depth_zero_intermediate_holds
 -- name    : PositivityTheory.Rg.DzCount.depth_zero_intermediate_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:26.764302+00:00
 -- url     : https://prove2.me/theorems/25a099de-344f-565d-b8bc-2ad56c5eeba9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_09.Thm_GlobalTheory_RowTieRead_fdW_pos
 -- name    : GlobalTheory.RowTieRead.fdW_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:05.51397+00:00
 -- url     : https://prove2.me/theorems/cc0905c4-3e3b-5f21-957c-49ace68debb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6e.Thm_GlobalTheory_InertSph_Invert_latV_le
 -- name    : GlobalTheory.InertSph.Invert.latV_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:01:42.894993+00:00
 -- url     : https://prove2.me/theorems/936e0397-a726-5781-b099-f02f099ee95e

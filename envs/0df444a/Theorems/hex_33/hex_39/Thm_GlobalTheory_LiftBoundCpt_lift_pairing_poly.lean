@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_39.Thm_GlobalTheory_LiftBoundCpt_lift_pairing_poly
 -- name    : GlobalTheory.LiftBoundCpt.lift_pairing_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:40:14.864887+00:00
 -- url     : https://prove2.me/theorems/33397288-1624-5caa-8482-8f8019859cd5

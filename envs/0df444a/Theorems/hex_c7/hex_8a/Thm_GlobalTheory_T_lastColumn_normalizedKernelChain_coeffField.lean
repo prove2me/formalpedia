@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8a.Thm_GlobalTheory_T_lastColumn_normalizedKernelChain_coeffField
 -- name    : GlobalTheory.T.lastColumn_normalizedKernelChain_coeffField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:12.175152+00:00
 -- url     : https://prove2.me/theorems/c78aff5f-cd82-5da6-beb3-509354f84a7a

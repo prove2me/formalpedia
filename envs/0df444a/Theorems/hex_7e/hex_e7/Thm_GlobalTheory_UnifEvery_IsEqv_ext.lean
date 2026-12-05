@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e7.Thm_GlobalTheory_UnifEvery_IsEqv_ext
 -- name    : GlobalTheory.UnifEvery.IsEqv.ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:43:01.26111+00:00
 -- url     : https://prove2.me/theorems/7ee72415-aadb-559b-a9b7-eb25a8ffaab4

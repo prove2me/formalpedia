@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_07.Thm_GlobalTheory_ThetaDens_WeilCompact_actO_actO_inv
 -- name    : GlobalTheory.ThetaDens.WeilCompact.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:07.864992+00:00
 -- url     : https://prove2.me/theorems/4b075e19-a6f4-5759-bb74-870995becfe0

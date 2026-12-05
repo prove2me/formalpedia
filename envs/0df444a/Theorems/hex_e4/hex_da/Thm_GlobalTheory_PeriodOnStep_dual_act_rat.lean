@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_da.Thm_GlobalTheory_PeriodOnStep_dual_act_rat
 -- name    : GlobalTheory.PeriodOnStep.dual_act_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:05.104486+00:00
 -- url     : https://prove2.me/theorems/e4dac257-ff0a-5f1c-9d76-ea2b2fddfdcc

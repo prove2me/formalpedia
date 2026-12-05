@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0c.Thm_GlobalTheory_T_doublingHeightAtRealPlace_continuous_pos_le_one
 -- name    : GlobalTheory.T.doublingHeightAtRealPlace_continuous_pos_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:11:31.293066+00:00
 -- url     : https://prove2.me/theorems/970cb535-93af-581e-8975-598b283eece5

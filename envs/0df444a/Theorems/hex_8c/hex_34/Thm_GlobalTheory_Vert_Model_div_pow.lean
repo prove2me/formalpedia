@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_34.Thm_GlobalTheory_Vert_Model_div_pow
 -- name    : GlobalTheory.Vert.Model.div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:28:28.7371+00:00
 -- url     : https://prove2.me/theorems/8c3481f9-b022-59c3-b501-10e2c7a46462

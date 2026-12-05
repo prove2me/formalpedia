@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_78.Thm_GlobalTheory_SumSize_OppConj_infRowAt_of
 -- name    : GlobalTheory.SumSize.OppConj.infRowAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:48:11.730943+00:00
 -- url     : https://prove2.me/theorems/2e7897ee-8917-5fa0-895c-97578aab01de

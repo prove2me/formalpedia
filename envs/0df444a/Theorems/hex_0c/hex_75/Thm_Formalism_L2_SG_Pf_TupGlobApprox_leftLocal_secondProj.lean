@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_75.Thm_Formalism_L2_SG_Pf_TupGlobApprox_leftLocal_secondProj
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.leftLocal_secondProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:08:12.394394+00:00
 -- url     : https://prove2.me/theorems/0c7511d5-2cb2-57b3-a7e3-ea367c207e38

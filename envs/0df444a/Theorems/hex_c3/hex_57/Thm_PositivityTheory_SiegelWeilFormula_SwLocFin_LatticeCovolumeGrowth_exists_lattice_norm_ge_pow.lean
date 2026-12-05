@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_57.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_LatticeCovolumeGrowth_exists_lattice_norm_ge_pow
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.LatticeCovolumeGrowth.exists_lattice_norm_ge_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:29:28.498302+00:00
 -- url     : https://prove2.me/theorems/c3575359-974a-5ea3-a8b8-0106f0ed47eb

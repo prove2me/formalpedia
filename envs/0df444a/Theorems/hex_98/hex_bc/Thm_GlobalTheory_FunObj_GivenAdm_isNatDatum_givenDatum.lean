@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bc.Thm_GlobalTheory_FunObj_GivenAdm_isNatDatum_givenDatum
 -- name    : GlobalTheory.FunObj.GivenAdm.isNatDatum_givenDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:53.639215+00:00
 -- url     : https://prove2.me/theorems/98bc25e4-575c-5f8d-bc8c-a4835a0b6f5b

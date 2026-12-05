@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a7.Thm_GlobalTheory_FlagBundle_coBear_closedPoint
 -- name    : GlobalTheory.FlagBundle.coBear_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:54:48.87312+00:00
 -- url     : https://prove2.me/theorems/99a73704-703e-5b72-8d44-0da44e06d17a

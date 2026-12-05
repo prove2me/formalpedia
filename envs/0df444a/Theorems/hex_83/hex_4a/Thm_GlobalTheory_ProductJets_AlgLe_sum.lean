@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4a.Thm_GlobalTheory_ProductJets_AlgLe_sum
 -- name    : GlobalTheory.ProductJets.AlgLe.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:22:29.005502+00:00
 -- url     : https://prove2.me/theorems/834a3c6d-d6e1-5945-963e-72089d4530db

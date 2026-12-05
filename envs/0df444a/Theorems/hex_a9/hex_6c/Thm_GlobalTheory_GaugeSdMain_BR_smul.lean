@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6c.Thm_GlobalTheory_GaugeSdMain_BR_smul
 -- name    : GlobalTheory.GaugeSdMain.BR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:53:36.390022+00:00
 -- url     : https://prove2.me/theorems/a96cc621-742e-5a89-89f7-f7002627090b

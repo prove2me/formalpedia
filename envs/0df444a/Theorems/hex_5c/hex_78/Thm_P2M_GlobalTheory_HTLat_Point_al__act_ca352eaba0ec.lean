@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_P2M_GlobalTheory_HTLat_Point_al__act_ca352eaba0ec
 -- name    : P2M_GlobalTheory_HTLat_Point_al__act_ca352eaba0ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:45:17.94655+00:00
 -- url     : https://prove2.me/theorems/5c78873c-7876-5a57-950f-d4b5dd0658ed

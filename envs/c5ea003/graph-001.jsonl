@@ -20879,5 +20879,68 @@
 {"parent": "ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.exists_positiveAttachedOutwardCap", "child": "RectangleTilingsUniformParkedCollectorCenterBudget", "via": ["solution"]}
 {"parent": "ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.exists_positiveAttachedOutwardCap", "child": "RectangleTilingsPlacedArrayCharge", "via": ["solution"]}
 {"parent": "ContinuousRectangleTilings.ActualDirectionalMoviePlan.Prepared.exists_positiveAttachedOutwardCap", "child": "RectangleTilingsWideCapBudget", "via": ["solution"]}
-{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["statement"]}
-{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "CapacityGap_DeterministicCatalogue", "via": ["statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "CapacityGap_DeterministicCatalogue", "via": ["solution", "statement"]}
+{"parent": "CapacityGap_Affinity", "child": "Nonadditivity_ChannelExtensions", "via": ["statement"]}
+{"parent": "CapacityGap_Affinity", "child": "Nonadditivity_Entropy", "via": ["statement"]}
+{"parent": "CapacityGap_Affinity", "child": "Nonadditivity_Channels", "via": ["statement"]}
+{"parent": "CapacityGap_Affinity", "child": "CapacityGap_Flagged", "via": ["statement"]}
+{"parent": "CapacityGap_Affinity", "child": "Nonadditivity_StateEnsembles", "via": ["statement"]}
+{"parent": "Nonadditivity.Affinity.spectral_pair", "child": "Nonadditivity_ChannelExtensions", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.spectral_pair", "child": "Nonadditivity_Entropy", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.spectral_pair", "child": "Nonadditivity_Channels", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.spectral_pair", "child": "CapacityGap_Flagged", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.spectral_pair", "child": "CapacityGap_Affinity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.spectral_pair", "child": "Nonadditivity_StateEnsembles", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "Nonadditivity_ChannelExtensions", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "Nonadditivity_Entropy", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "Nonadditivity_Channels", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "CapacityGap_Flagged", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "CapacityGap_Affinity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "Nonadditivity_StateEnsembles", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Channels.KrausChannel.productEnsemble_information", "child": "CapacityGap_ProductOutputEnsembles", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_alternating_nonsingular", "child": "CapacityGap_DeterministicCatalogue", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "Nonadditivity_ChannelExtensions", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "Nonadditivity_Entropy", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "Nonadditivity_Channels", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "CapacityGap_Flagged", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "CapacityGap_Affinity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "Nonadditivity_StateEnsembles", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "Nonadditivity_ChannelExtensions", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "Nonadditivity_Entropy", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "Nonadditivity_Channels", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "CapacityGap_Flagged", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "CapacityGap_Affinity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "Nonadditivity_StateEnsembles", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "Nonadditivity_ChannelExtensions", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "Nonadditivity_Entropy", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "Nonadditivity_Channels", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "CapacityGap_Flagged", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "CapacityGap_Affinity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "Nonadditivity_StateEnsembles", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_physical_rates_and_noise_supports", "child": "CapacityGap_DeterministicCatalogue", "via": ["statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_physical_rates_and_noise_supports", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["statement"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "Nonadditivity_ChannelExtensions", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "Nonadditivity_Entropy", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "Nonadditivity_Channels", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "CapacityGap_Flagged", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "CapacityGap_Affinity", "via": ["solution", "statement"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "Nonadditivity_StateEnsembles", "via": ["solution", "statement"]}
+{"parent": "CapacityGap_Flagged", "child": "Nonadditivity_Entropy", "via": ["statement"]}
+{"parent": "CapacityGap_Flagged", "child": "Nonadditivity_Channels", "via": ["statement"]}
+{"parent": "CapacityGap_Flagged", "child": "Nonadditivity_ChannelExtensions", "via": ["statement"]}
+{"parent": "CapacityGap_Flagged", "child": "Nonadditivity_StateEnsembles", "via": ["statement"]}
+{"parent": "CapacityGap_ProductOutputEnsembles", "child": "Nonadditivity_HolevoTensorSuperadditivity", "via": ["statement"]}
+{"parent": "CapacityGap_ProductOutputEnsembles", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["statement"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "Nonadditivity.CatalogueSubmission.catalogue_physical_rates_and_noise_supports", "via": ["solution"]}
+{"parent": "Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code", "child": "Nonadditivity.OneShot.flagged_linear_code_maximal_error", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.relativeEntropy_pairs", "child": "Nonadditivity.Affinity.spectral_pair", "via": ["solution"]}
+{"parent": "Nonadditivity.Channels.KrausChannel.productEnsemble_information", "child": "Nonadditivity_HolevoTensorSuperadditivity", "via": ["solution"]}
+{"parent": "Nonadditivity.Channels.KrausChannel.productEnsemble_information", "child": "CapacityGap_RegularizedClassicalCapacity", "via": ["solution"]}
+{"parent": "Nonadditivity.CatalogueSubmission.flagged_noise_support_error", "child": "Nonadditivity.CatalogueSubmission.noise_support_error_exponent", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "child": "Nonadditivity.Affinity.spectral_pair", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "Nonadditivity.Affinity.kernel_orthogonality_of_le", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.positive_half_collision", "child": "Nonadditivity.Affinity.spectral_pair", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.positive_half_jensen", "child": "Nonadditivity.Affinity.relativeEntropy_pairs", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "Nonadditivity.Affinity.relativeEntropy_pairs", "via": ["solution"]}
+{"parent": "Nonadditivity.Affinity.jensen_affinity", "child": "Nonadditivity.Affinity.spectral_pair", "via": ["solution"]}

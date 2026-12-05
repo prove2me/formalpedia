@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_24.Thm_GlobalTheory_T_unramified_nonsplit_exists_conj_involution_uniformiser
 -- name    : GlobalTheory.T.unramified_nonsplit_exists_conj_involution_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:54:09.635521+00:00
 -- url     : https://prove2.me/theorems/3c2489aa-1fd7-5ea4-b102-a74ab24d9d30

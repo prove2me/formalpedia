@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0e.Thm_GlobalTheory_LevelHecke_ratSpan_blockAct
 -- name    : GlobalTheory.LevelHecke.ratSpan_blockAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:25.118995+00:00
 -- url     : https://prove2.me/theorems/af0ec839-032a-5d43-823e-d99d3d6cd903

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bf.Thm_GlobalTheory_SplitFullyUnr_not_le_differentIdeal
 -- name    : GlobalTheory.SplitFullyUnr.not_le_differentIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:43:55.41701+00:00
 -- url     : https://prove2.me/theorems/dfbf823f-84cb-5c58-8c13-d717c5bd5244

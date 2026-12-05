@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e7.Thm_PositivityTheory_RgUd_Exp_Move2_comp_firstPerm
 -- name    : PositivityTheory.RgUd.Exp.Move2.comp_firstPerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:49.207814+00:00
 -- url     : https://prove2.me/theorems/22e7398a-6cdc-5082-8dec-7b1195519155

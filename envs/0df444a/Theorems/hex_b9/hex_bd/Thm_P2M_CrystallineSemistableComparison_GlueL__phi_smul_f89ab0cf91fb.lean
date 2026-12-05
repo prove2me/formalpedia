@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bd.Thm_P2M_CrystallineSemistableComparison_GlueL__phi_smul_f89ab0cf91fb
 -- name    : P2M_CrystallineSemistableComparison_GlueL__phi_smul_f89ab0cf91fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:27.914361+00:00
 -- url     : https://prove2.me/theorems/b9bd524a-ce5b-5e87-9478-38c496519283

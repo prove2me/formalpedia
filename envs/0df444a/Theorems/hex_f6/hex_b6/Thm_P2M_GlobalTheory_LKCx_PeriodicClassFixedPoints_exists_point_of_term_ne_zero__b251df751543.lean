@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b6.Thm_P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_exists_point_of_term_ne_zero__b251df751543
 -- name    : P2M_GlobalTheory_LKCx_PeriodicClassFixedPoints_exists_point_of_term_ne_zero__b251df751543
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:42:28.923493+00:00
 -- url     : https://prove2.me/theorems/f6b689af-1176-59e1-a7c8-8def4617798e

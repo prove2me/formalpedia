@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c0.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_RecCyc_pairBr_eq_layerInf
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.RecCyc.pairBr_eq_layerInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:33:32.482907+00:00
 -- url     : https://prove2.me/theorems/51c06420-b8dc-4e27-9c41-92f20b6b0658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f4.Thm_GlobalTheory_BCT_CtReg_ctMu_regAt2
 -- name    : GlobalTheory.BCT.CtReg.ctMu_regAt2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:34:30.913373+00:00
 -- url     : https://prove2.me/theorems/aff408b7-a094-5fb9-8949-7424a4df2bee

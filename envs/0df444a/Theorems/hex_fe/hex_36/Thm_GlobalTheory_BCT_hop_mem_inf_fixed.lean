@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_36.Thm_GlobalTheory_BCT_hop_mem_inf_fixed
 -- name    : GlobalTheory.BCT.hop_mem_inf_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:07.702774+00:00
 -- url     : https://prove2.me/theorems/fe36ca80-55a1-58f4-b6a9-c055cd99427f

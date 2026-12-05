@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_17.Thm_GlobalTheory_FormsFromXi_form_eq_sum_beta
 -- name    : GlobalTheory.FormsFromXi.form_eq_sum_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:47.095141+00:00
 -- url     : https://prove2.me/theorems/4917abe8-9bb9-5d65-9da6-dd339a51ad60

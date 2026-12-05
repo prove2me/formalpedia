@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2a.Thm_UpperTheory_Lit_Bur_SmoothConj_conj_mem_lieG_of_gram
 -- name    : UpperTheory.Lit.Bur.SmoothConj.conj_mem_lieG_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:54.837377+00:00
 -- url     : https://prove2.me/theorems/812a6929-2158-5e44-9439-ff726061c0d3

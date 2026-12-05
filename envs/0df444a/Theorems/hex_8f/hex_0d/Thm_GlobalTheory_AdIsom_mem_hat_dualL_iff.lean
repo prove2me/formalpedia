@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0d.Thm_GlobalTheory_AdIsom_mem_hat_dualL_iff
 -- name    : GlobalTheory.AdIsom.mem_hat_dualL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:36:12.721099+00:00
 -- url     : https://prove2.me/theorems/8f0ded66-c652-5cd4-b803-04840e5afe74

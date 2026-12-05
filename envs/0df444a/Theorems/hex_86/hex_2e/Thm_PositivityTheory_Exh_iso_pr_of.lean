@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2e.Thm_PositivityTheory_Exh_iso_pr_of
 -- name    : PositivityTheory.Exh.iso_pr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:52.422977+00:00
 -- url     : https://prove2.me/theorems/862ed4db-271d-5b1c-8aa6-7206042a644c

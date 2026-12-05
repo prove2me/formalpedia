@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2b.Thm_GlobalTheory_T_nonempty_algHom_completion_of_split_place
 -- name    : GlobalTheory.T.nonempty_algHom_completion_of_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:46:11.434639+00:00
 -- url     : https://prove2.me/theorems/bd2b85fb-874b-59df-a706-cf4a3c946407

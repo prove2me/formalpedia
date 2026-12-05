@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_32.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_tens_add_smul
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.tens_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:25.57194+00:00
 -- url     : https://prove2.me/theorems/c6324dd2-c9ce-58a6-834b-cf7b0b1c0b53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1b.Thm_GlobalTheory_LevTrans_finE_unitary
 -- name    : GlobalTheory.LevTrans.finE_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T17:04:51.96052+00:00
 -- url     : https://prove2.me/theorems/de1b6b0a-365a-5179-bc35-baded90c19d6

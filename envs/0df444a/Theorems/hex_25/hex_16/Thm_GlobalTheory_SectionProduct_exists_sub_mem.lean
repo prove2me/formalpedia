@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_16.Thm_GlobalTheory_SectionProduct_exists_sub_mem
 -- name    : GlobalTheory.SectionProduct.exists_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:17.848721+00:00
 -- url     : https://prove2.me/theorems/2516f06e-7702-5088-ab68-52b4cb9e5cc1

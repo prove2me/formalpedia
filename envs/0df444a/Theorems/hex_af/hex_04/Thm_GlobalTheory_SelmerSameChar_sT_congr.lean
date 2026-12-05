@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_04.Thm_GlobalTheory_SelmerSameChar_sT_congr
 -- name    : GlobalTheory.SelmerSameChar.sT_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:52:00.907549+00:00
 -- url     : https://prove2.me/theorems/af0463bf-b234-53f8-af4c-f88531cfd32f

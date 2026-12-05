@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_47.Thm_CommitFrontRun_lemma_1
 -- name    : CommitFrontRun.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:45:16.291902+00:00
 -- url     : https://prove2.me/theorems/35470d80-e6ad-46a0-b5e1-b4b80de6a0d3

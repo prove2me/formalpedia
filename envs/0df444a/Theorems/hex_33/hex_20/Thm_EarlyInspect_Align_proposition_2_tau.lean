@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_20.Thm_EarlyInspect_Align_proposition_2_tau
 -- name    : EarlyInspect.Align.proposition_2_tau
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:33:26.911479+00:00
 -- url     : https://prove2.me/theorems/3320b60f-0a6c-4da3-a12d-864929b28b64

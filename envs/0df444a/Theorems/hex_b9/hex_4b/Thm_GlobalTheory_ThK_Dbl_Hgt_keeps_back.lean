@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4b.Thm_GlobalTheory_ThK_Dbl_Hgt_keeps_back
 -- name    : GlobalTheory.ThK.Dbl.Hgt.keeps_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:46:08.164272+00:00
 -- url     : https://prove2.me/theorems/b94be132-2078-5023-9f1c-25462eee3e4a

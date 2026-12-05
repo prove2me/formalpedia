@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8a.Thm_GlobalTheory_InertSelfDual_trace_inclR
 -- name    : GlobalTheory.InertSelfDual.trace_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:52:49.942087+00:00
 -- url     : https://prove2.me/theorems/808a2b6a-c2f5-5a88-9c22-32ef8f6b2725

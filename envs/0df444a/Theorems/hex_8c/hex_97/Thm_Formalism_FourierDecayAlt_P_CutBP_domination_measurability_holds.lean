@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_97.Thm_Formalism_FourierDecayAlt_P_CutBP_domination_measurability_holds
 -- name    : Formalism.FourierDecayAlt.P.CutBP.domination_measurability_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:14.054425+00:00
 -- url     : https://prove2.me/theorems/8c97dd17-baba-5f9e-928e-029d4df252af

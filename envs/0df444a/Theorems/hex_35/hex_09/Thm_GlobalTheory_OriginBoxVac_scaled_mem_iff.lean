@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_09.Thm_GlobalTheory_OriginBoxVac_scaled_mem_iff
 -- name    : GlobalTheory.OriginBoxVac.scaled_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:37.731276+00:00
 -- url     : https://prove2.me/theorems/3509f588-0848-58d7-af35-d1d994c3ef26

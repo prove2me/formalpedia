@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_81.Thm_GlobalTheory_SeeConjRead_CyclotomicLifting_res_eq
 -- name    : GlobalTheory.SeeConjRead.CyclotomicLifting.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:46.0036+00:00
 -- url     : https://prove2.me/theorems/3a816ac1-40e8-5dfe-930c-37e687bfcb16

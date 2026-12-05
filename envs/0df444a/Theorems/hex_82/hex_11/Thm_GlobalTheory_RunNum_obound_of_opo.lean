@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_11.Thm_GlobalTheory_RunNum_obound_of_opo
 -- name    : GlobalTheory.RunNum.obound_of_opo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:50.635279+00:00
 -- url     : https://prove2.me/theorems/821157f1-7044-5efe-8ee0-3d0b1366a4e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_30.Thm_GlobalTheory_SeeResAt_resOf_one
 -- name    : GlobalTheory.SeeResAt.resOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:36:31.135836+00:00
 -- url     : https://prove2.me/theorems/76304763-1617-5f40-886d-59cbd6d51f68

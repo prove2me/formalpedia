@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_56.Thm_GlobalTheory_Vanishing_cval_pullChart
 -- name    : GlobalTheory.Vanishing.cval_pullChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:31.899381+00:00
 -- url     : https://prove2.me/theorems/56565fbd-c5c2-5238-a25a-1e76d828e432

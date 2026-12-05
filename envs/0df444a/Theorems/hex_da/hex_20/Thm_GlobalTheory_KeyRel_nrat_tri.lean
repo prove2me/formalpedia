@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_20.Thm_GlobalTheory_KeyRel_nrat_tri
 -- name    : GlobalTheory.KeyRel.nrat_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:43:48.650026+00:00
 -- url     : https://prove2.me/theorems/da209125-2e27-5bfd-81b9-b537dfe67ed7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_35.Thm_GlobalTheory_CompanionTheory_FamClP_hint_left
 -- name    : GlobalTheory.CompanionTheory.FamClP.hint_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:08:21.134841+00:00
 -- url     : https://prove2.me/theorems/a635285d-19a4-5344-b8ca-fe30645cd2bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a8.Thm_GlobalTheory_TypeSum_CoefClos_eq_coef_of_closure
 -- name    : GlobalTheory.TypeSum.CoefClos.eq_coef_of_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:47:55.037483+00:00
 -- url     : https://prove2.me/theorems/35a8e7ff-1365-5b53-a0cd-709bd850610d

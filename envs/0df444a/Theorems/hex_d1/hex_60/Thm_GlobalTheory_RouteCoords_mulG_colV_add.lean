@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_60.Thm_GlobalTheory_RouteCoords_mulG_colV_add
 -- name    : GlobalTheory.RouteCoords.mulG_colV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:27.674896+00:00
 -- url     : https://prove2.me/theorems/d16010ca-a6ae-56a8-8383-f72c2508b361

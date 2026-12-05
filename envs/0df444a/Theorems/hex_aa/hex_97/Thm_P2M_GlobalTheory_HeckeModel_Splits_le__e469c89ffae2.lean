@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_97.Thm_P2M_GlobalTheory_HeckeModel_Splits_le__e469c89ffae2
 -- name    : P2M_GlobalTheory_HeckeModel_Splits_le__e469c89ffae2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:59.075847+00:00
 -- url     : https://prove2.me/theorems/aa9703c5-379a-5e7d-938e-83cd498aaaf2

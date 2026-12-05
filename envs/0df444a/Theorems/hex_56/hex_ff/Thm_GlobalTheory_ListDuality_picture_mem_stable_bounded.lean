@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ff.Thm_GlobalTheory_ListDuality_picture_mem_stable_bounded
 -- name    : GlobalTheory.ListDuality.picture_mem_stable_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:35:09.848659+00:00
 -- url     : https://prove2.me/theorems/56ffe37d-b31b-5afe-8eb8-e53a1491d423

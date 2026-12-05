@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2c.Thm_GlobalTheory_T_character_part_tensor_span
 -- name    : GlobalTheory.T.character_part_tensor_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:11:29.765934+00:00
 -- url     : https://prove2.me/theorems/882c6304-8489-50dd-9538-b1a3801eeeba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c9.Thm_PositivityTheory_Rg_Sw_Glob_thetaInt_smul
 -- name    : PositivityTheory.Rg.Sw.Glob.thetaInt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:06:55.198043+00:00
 -- url     : https://prove2.me/theorems/c5c95bab-f356-518f-81e2-247fdd1fc266

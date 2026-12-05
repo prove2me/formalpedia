@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_07.Thm_GlobalTheory_LocOver_orbit_over_unique
 -- name    : GlobalTheory.LocOver.orbit_over_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:37:53.677977+00:00
 -- url     : https://prove2.me/theorems/ae07fff7-5537-52df-a3bd-3d53fe0af886

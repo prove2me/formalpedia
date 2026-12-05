@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f7.Thm_GlobalTheory_LevelProduct_redFn_piece_eq_one
 -- name    : GlobalTheory.LevelProduct.redFn_piece_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:22:05.849289+00:00
 -- url     : https://prove2.me/theorems/cff71e71-e303-5082-a154-5925bd875e24

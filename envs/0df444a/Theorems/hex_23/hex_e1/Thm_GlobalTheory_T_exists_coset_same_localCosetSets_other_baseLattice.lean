@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e1.Thm_GlobalTheory_T_exists_coset_same_localCosetSets_other_baseLattice
 -- name    : GlobalTheory.T.exists_coset_same_localCosetSets_other_baseLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:25:03.551562+00:00
 -- url     : https://prove2.me/theorems/23e1f451-4236-5fe3-96a0-919d990d93c0

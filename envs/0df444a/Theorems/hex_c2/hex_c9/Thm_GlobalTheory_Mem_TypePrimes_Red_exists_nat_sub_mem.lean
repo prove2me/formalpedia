@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c9.Thm_GlobalTheory_Mem_TypePrimes_Red_exists_nat_sub_mem
 -- name    : GlobalTheory.Mem.TypePrimes.Red.exists_nat_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:18.02709+00:00
 -- url     : https://prove2.me/theorems/c2c93833-c4c3-5a3c-86ad-d87ef1c4c774

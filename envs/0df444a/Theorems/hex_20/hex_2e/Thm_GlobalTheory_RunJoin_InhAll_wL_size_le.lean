@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2e.Thm_GlobalTheory_RunJoin_InhAll_wL_size_le
 -- name    : GlobalTheory.RunJoin.InhAll.wL_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:41.342153+00:00
 -- url     : https://prove2.me/theorems/202e7b0a-4a3f-561e-84a8-0dd70ba19541

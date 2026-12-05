@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0f.Thm_GlobalTheory_CompanionTheory_GE_secs_powSub
 -- name    : GlobalTheory.CompanionTheory.GE.secs_powSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:28:29.55401+00:00
 -- url     : https://prove2.me/theorems/eb0ffb50-6862-5a7b-8558-dc14f01c88bf

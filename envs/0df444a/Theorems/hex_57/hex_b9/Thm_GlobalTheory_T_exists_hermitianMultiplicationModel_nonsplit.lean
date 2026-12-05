@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b9.Thm_GlobalTheory_T_exists_hermitianMultiplicationModel_nonsplit
 -- name    : GlobalTheory.T.exists_hermitianMultiplicationModel_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:38.680916+00:00
 -- url     : https://prove2.me/theorems/57b9c2a6-b726-5f18-8bef-6a050a179625

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d2.Thm_GlobalTheory_RawLift_Graphs_incA_injective
 -- name    : GlobalTheory.RawLift.Graphs.incA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:56.561724+00:00
 -- url     : https://prove2.me/theorems/2fd24d93-54c9-5efb-b38f-13cf934178f9

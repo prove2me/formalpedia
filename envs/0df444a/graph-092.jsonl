@@ -15686,7 +15686,7 @@
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave31_chunk232", "child": "syracuseSevenMod32New30Step14Wave31Chunk232Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave31_chunk232", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k1628", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0659", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0659", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.collision_cases_Split55S2Tgcf", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s1", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.collision_cases_Split55S2Tgcf", "child": "HlawkaSchatten_DiagonalConstruction_Normalization", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.collision_cases_Split55S2Tgcf", "child": "HlawkaSchatten_GapComparison", "via": ["solution", "statement"]}
@@ -37447,7 +37447,7 @@
 {"parent": "GlobalTheory.WtSizes.sizes", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WtSizes.sizes", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_RamifiedDiscriminants_LogQdLeRd", "via": ["solution", "statement"]}
 {"parent": "OAI.DefocusingNLS.radialMatchedWeak_core", "child": "OAIQ533NLSB010", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0746", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0746", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.mixed_cases_Split358B0S0_Split358B0S2_Split358B2S0_Split358B2S1_Split358B3S0", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s1", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.mixed_cases_Split358B0S0_Split358B0S2_Split358B2S0_Split358B2S1_Split358B3S0", "child": "HlawkaSchatten.DiagonalCutoff4.ordered_majorant", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.mixed_cases_Split358B0S0_Split358B0S2_Split358B2S0_Split358B2S1_Split358B3S0", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s9", "via": ["solution", "statement"]}
@@ -66702,7 +66702,7 @@
 {"parent": "GraphCoveringTheory.freeGroupoid_end_free_basis", "child": "GraphCoveringTheory_SchreierCover", "via": ["solution", "statement"]}
 {"parent": "LucknerPhilpott2026.first_brier_tus_prime", "child": "LucknerPhilpott2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2310", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0249", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0249", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave51_chunk314", "child": "syracuseSevenMod32New32Step18Wave51Chunk314Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave51_chunk314", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "UnitaryProducts.PaperProof.Spin.spectrum_pair_of_trace_det", "child": "UnitaryProducts_PaperProof_OddResonance", "via": ["solution", "statement"]}

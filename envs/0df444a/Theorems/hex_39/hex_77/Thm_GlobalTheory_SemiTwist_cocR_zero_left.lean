@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_77.Thm_GlobalTheory_SemiTwist_cocR_zero_left
 -- name    : GlobalTheory.SemiTwist.cocR_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:53:16.946016+00:00
 -- url     : https://prove2.me/theorems/397704cd-164b-5c6c-9615-02b91dc561c3

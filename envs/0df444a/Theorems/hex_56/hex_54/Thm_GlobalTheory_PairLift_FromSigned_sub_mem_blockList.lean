@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_54.Thm_GlobalTheory_PairLift_FromSigned_sub_mem_blockList
 -- name    : GlobalTheory.PairLift.FromSigned.sub_mem_blockList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:28.130127+00:00
 -- url     : https://prove2.me/theorems/56547a1e-2afc-5e2f-a94a-ed7a39179364

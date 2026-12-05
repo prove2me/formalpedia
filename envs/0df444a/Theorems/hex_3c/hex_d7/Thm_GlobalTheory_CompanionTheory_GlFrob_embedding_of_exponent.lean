@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d7.Thm_GlobalTheory_CompanionTheory_GlFrob_embedding_of_exponent
 -- name    : GlobalTheory.CompanionTheory.GlFrob.embedding_of_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:13.723934+00:00
 -- url     : https://prove2.me/theorems/3cd76118-1503-5ebf-a6bf-9371696d693c

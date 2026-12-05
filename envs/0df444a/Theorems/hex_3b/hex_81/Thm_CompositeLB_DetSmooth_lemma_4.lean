@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_81.Thm_CompositeLB_DetSmooth_lemma_4
 -- name    : CompositeLB.DetSmooth.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:31:44.527431+00:00
 -- url     : https://prove2.me/theorems/3b813aa1-1b83-4d58-9505-9db5e98fad15

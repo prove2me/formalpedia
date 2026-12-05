@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_90.Thm_GlobalTheory_SatInd_guMap_mem_KU
 -- name    : GlobalTheory.SatInd.guMap_mem_KU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:49:33.0491+00:00
 -- url     : https://prove2.me/theorems/71900425-4746-51d2-9f1e-36692fdef374

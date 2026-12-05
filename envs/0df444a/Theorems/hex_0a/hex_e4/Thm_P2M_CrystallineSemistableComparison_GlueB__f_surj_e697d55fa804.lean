@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e4.Thm_P2M_CrystallineSemistableComparison_GlueB__f_surj_e697d55fa804
 -- name    : P2M_CrystallineSemistableComparison_GlueB__f_surj_e697d55fa804
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:38.489618+00:00
 -- url     : https://prove2.me/theorems/0ae400a9-399e-59ce-b241-d19601df222e

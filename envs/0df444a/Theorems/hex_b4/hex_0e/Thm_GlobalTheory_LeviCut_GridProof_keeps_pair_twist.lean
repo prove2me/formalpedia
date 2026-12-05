@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0e.Thm_GlobalTheory_LeviCut_GridProof_keeps_pair_twist
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_pair_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:45:49.194489+00:00
 -- url     : https://prove2.me/theorems/b40e4351-ba69-5a3f-b7eb-f7144d38ab79

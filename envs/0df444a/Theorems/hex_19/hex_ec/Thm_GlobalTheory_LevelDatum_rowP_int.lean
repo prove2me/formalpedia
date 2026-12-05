@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ec.Thm_GlobalTheory_LevelDatum_rowP_int
 -- name    : GlobalTheory.LevelDatum.rowP_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:04:54.478174+00:00
 -- url     : https://prove2.me/theorems/19ecd924-0aba-5024-86f1-02a89aae7853

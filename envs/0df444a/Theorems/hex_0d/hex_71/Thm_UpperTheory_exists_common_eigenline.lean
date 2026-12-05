@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_71.Thm_UpperTheory_exists_common_eigenline
 -- name    : UpperTheory.exists_common_eigenline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:45:20.568486+00:00
 -- url     : https://prove2.me/theorems/0d71d613-ac91-5b78-87e8-8fd29d694b39

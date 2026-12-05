@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_59.Thm_GlobalTheory_CompRatModel_splitLat_of_q_zero
 -- name    : GlobalTheory.CompRatModel.splitLat_of_q_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T09:56:28.924207+00:00
 -- url     : https://prove2.me/theorems/f859b7b1-3ee3-51a7-8bac-3a470a205d70

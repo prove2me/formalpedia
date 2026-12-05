@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_03.Thm_GlobalTheory_UAut_isSm_foldr
 -- name    : GlobalTheory.UAut.isSm_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:57:55.455881+00:00
 -- url     : https://prove2.me/theorems/bf031bd6-c1b9-5fe4-8028-ef59e7e0d3a8

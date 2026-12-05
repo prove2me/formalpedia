@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_19.Thm_GlobalTheory_BotPairSmall_BlockK_blockJ_unitBlock
 -- name    : GlobalTheory.BotPairSmall.BlockK.blockJ_unitBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:02:31.156273+00:00
 -- url     : https://prove2.me/theorems/3a19bc65-7908-5146-a860-86fa4c45b6a9

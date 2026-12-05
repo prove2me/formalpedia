@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cb.Thm_GlobalTheory_CompanionTheory_GE_PullSupp_supportedIn_pullback
 -- name    : GlobalTheory.CompanionTheory.GE.PullSupp.supportedIn_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:26.097368+00:00
 -- url     : https://prove2.me/theorems/12cbcb30-046f-548f-878f-07f3c7e02283

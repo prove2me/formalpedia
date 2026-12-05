@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_94.Thm_GlobalTheory_T_integralUnipotentRadical_conj_to_square_inertPlace
 -- name    : GlobalTheory.T.integralUnipotentRadical_conj_to_square_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:32.511685+00:00
 -- url     : https://prove2.me/theorems/0094b4e6-2927-5d18-b850-e9e40c7c55ab

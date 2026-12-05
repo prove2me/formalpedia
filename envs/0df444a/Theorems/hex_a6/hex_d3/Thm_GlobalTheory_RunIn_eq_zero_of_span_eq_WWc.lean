@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d3.Thm_GlobalTheory_RunIn_eq_zero_of_span_eq_WWc
 -- name    : GlobalTheory.RunIn.eq_zero_of_span_eq_WWc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:47:01.513463+00:00
 -- url     : https://prove2.me/theorems/a6d3fa47-dc83-5f16-b668-ab9ccd6eac52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7c.Thm_GlobalTheory_LeviCut_lp_hw
 -- name    : GlobalTheory.LeviCut.lp_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:37:44.134275+00:00
 -- url     : https://prove2.me/theorems/277c6c3a-1d27-5c39-8243-0412d3359b07

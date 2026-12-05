@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_17.Thm_GlobalTheory_LinUnit_fac_sq_mul
 -- name    : GlobalTheory.LinUnit.fac_sq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:34:56.110514+00:00
 -- url     : https://prove2.me/theorems/ef1785ee-5afd-5a67-9a1b-1df976a7255e

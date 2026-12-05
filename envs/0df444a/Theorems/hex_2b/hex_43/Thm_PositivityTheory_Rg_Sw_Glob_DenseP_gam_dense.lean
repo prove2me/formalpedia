@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_43.Thm_PositivityTheory_Rg_Sw_Glob_DenseP_gam_dense
 -- name    : PositivityTheory.Rg.Sw.Glob.DenseP.gam_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:30:26.663604+00:00
 -- url     : https://prove2.me/theorems/2b43974e-38c3-5cb2-8fe2-9cc7c86ca518

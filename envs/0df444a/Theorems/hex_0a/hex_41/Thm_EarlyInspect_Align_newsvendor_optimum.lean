@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_41.Thm_EarlyInspect_Align_newsvendor_optimum
 -- name    : EarlyInspect.Align.newsvendor_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:33:24.128728+00:00
 -- url     : https://prove2.me/theorems/0a414c51-1ad9-45fc-b84a-77826b3d24f3

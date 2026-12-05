@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_71.Thm_PositivityTheory_Groth_class_product_irreducibles
 -- name    : PositivityTheory.Groth.class_product_irreducibles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:39:31.850168+00:00
 -- url     : https://prove2.me/theorems/ce71e3c2-354a-55a8-93d5-c3cb2db492aa

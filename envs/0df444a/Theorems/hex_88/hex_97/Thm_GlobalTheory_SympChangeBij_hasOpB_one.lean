@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_97.Thm_GlobalTheory_SympChangeBij_hasOpB_one
 -- name    : GlobalTheory.SympChangeBij.hasOpB_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:33.643485+00:00
 -- url     : https://prove2.me/theorems/88976458-8871-5eab-b13d-562f78580fcc

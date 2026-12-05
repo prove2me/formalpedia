@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1a.Thm_GlobalTheory_StdPar_mem_colPerp_iff
 -- name    : GlobalTheory.StdPar.mem_colPerp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:14.511022+00:00
 -- url     : https://prove2.me/theorems/b51a9de6-6666-5997-8516-200d6fcdd5bb

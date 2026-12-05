@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_95.Thm_GlobalTheory_ReadingEquivGood_actW_apply
 -- name    : GlobalTheory.ReadingEquivGood.actW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:10.923224+00:00
 -- url     : https://prove2.me/theorems/f1954606-a386-5769-a2bd-ee7c8229dc59

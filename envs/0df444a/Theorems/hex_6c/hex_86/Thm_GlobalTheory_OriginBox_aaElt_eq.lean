@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_86.Thm_GlobalTheory_OriginBox_aaElt_eq
 -- name    : GlobalTheory.OriginBox.aaElt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:53:16.630267+00:00
 -- url     : https://prove2.me/theorems/6c869d18-ddda-5f97-a940-570c2e0d7281

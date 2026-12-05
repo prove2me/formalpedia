@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_95.Thm_GlobalTheory_T_subobject_pullback_sections
 -- name    : GlobalTheory.T.subobject_pullback_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:01.635241+00:00
 -- url     : https://prove2.me/theorems/1c95f0e0-6589-5cb2-ba8f-7fedb25c678b

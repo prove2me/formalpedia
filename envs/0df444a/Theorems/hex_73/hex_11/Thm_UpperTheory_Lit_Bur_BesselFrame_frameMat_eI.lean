@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_11.Thm_UpperTheory_Lit_Bur_BesselFrame_frameMat_eI
 -- name    : UpperTheory.Lit.Bur.BesselFrame.frameMat_eI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:44:26.200365+00:00
 -- url     : https://prove2.me/theorems/73112971-127c-52d5-b058-bbacad01e8f7

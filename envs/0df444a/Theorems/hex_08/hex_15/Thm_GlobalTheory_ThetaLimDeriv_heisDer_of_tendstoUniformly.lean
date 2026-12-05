@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_15.Thm_GlobalTheory_ThetaLimDeriv_heisDer_of_tendstoUniformly
 -- name    : GlobalTheory.ThetaLimDeriv.heisDer_of_tendstoUniformly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:13:07.569467+00:00
 -- url     : https://prove2.me/theorems/0815e2bc-075a-55d8-9d05-4a46173acca3

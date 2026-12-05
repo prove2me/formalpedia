@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bc.Thm_GlobalTheory_LocGlobAll_Model_compat_triv
 -- name    : GlobalTheory.LocGlobAll.Model.compat_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:38:31.526566+00:00
 -- url     : https://prove2.me/theorems/15bc14c1-0ee3-54c7-925e-1997f717dc5f

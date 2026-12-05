@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0d.Thm_GlobalTheory_RowsMean_inv_card_eq
 -- name    : GlobalTheory.RowsMean.inv_card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:46:57.605135+00:00
 -- url     : https://prove2.me/theorems/470d396f-e671-5e2d-b6d5-bc173c597fa1

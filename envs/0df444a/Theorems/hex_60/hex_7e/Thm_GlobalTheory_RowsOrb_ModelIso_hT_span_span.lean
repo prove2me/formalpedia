@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_7e.Thm_GlobalTheory_RowsOrb_ModelIso_hT_span_span
 -- name    : GlobalTheory.RowsOrb.ModelIso.hT_span_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:55.092551+00:00
 -- url     : https://prove2.me/theorems/607ecf44-338c-5205-bccb-a540456f62e2

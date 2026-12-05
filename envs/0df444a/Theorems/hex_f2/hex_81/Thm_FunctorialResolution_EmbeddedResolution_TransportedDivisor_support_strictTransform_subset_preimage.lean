@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_81.Thm_FunctorialResolution_EmbeddedResolution_TransportedDivisor_support_strictTransform_subset_preimage
 -- name    : FunctorialResolution.EmbeddedResolution.TransportedDivisor.support_strictTransform_subset_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:22.913716+00:00
 -- url     : https://prove2.me/theorems/f281c15d-22d9-565b-8e81-3518e2a820c7

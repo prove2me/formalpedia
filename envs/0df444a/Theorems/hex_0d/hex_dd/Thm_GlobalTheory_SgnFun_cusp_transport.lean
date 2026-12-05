@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_dd.Thm_GlobalTheory_SgnFun_cusp_transport
 -- name    : GlobalTheory.SgnFun.cusp_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:13.465479+00:00
 -- url     : https://prove2.me/theorems/0dddfdcf-bc85-5f11-8273-64e4184e5105

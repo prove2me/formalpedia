@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e5.Thm_GlobalTheory_NL_LowLevel_low_span
 -- name    : GlobalTheory.NL.LowLevel.low_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:55:02.582846+00:00
 -- url     : https://prove2.me/theorems/cee5bd40-3ec9-5626-bb7e-3bab16940b53

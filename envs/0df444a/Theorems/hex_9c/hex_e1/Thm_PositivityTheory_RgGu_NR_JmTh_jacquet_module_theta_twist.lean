@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e1.Thm_PositivityTheory_RgGu_NR_JmTh_jacquet_module_theta_twist
 -- name    : PositivityTheory.RgGu.NR.JmTh.jacquet_module_theta_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:06:38.279495+00:00
 -- url     : https://prove2.me/theorems/9ce14ecd-4790-522e-912a-58b89a7fdc69

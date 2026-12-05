@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_00.Thm_GlobalTheory_MinkowskiTate_pow_nsmul_cancel
 -- name    : GlobalTheory.MinkowskiTate.pow_nsmul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:27.080684+00:00
 -- url     : https://prove2.me/theorems/c1001eec-af43-5ae2-83b2-e5ac3ed9f698

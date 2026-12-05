@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f7.Thm_GlobalTheory_LevelType_IsLift_apply_eq
 -- name    : GlobalTheory.LevelType.IsLift.apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:38:02.723387+00:00
 -- url     : https://prove2.me/theorems/18f785e5-f366-563c-878e-e5ca9e1a6285

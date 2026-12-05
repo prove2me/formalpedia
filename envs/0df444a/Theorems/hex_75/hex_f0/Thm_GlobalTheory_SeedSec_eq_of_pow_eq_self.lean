@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f0.Thm_GlobalTheory_SeedSec_eq_of_pow_eq_self
 -- name    : GlobalTheory.SeedSec.eq_of_pow_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:33.872853+00:00
 -- url     : https://prove2.me/theorems/75f0c82f-ec57-515c-9fa0-79e2e31ab9a1

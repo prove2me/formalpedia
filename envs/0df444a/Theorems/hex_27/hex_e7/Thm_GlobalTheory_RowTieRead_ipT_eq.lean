@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e7.Thm_GlobalTheory_RowTieRead_ipT_eq
 -- name    : GlobalTheory.RowTieRead.ipT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:48.889965+00:00
 -- url     : https://prove2.me/theorems/27e78b91-23f1-5cd9-9be2-2baf6e5050df

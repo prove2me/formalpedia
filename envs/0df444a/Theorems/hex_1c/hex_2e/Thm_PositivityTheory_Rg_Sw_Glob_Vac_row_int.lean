@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2e.Thm_PositivityTheory_Rg_Sw_Glob_Vac_row_int
 -- name    : PositivityTheory.Rg.Sw.Glob.Vac.row_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:55.690312+00:00
 -- url     : https://prove2.me/theorems/1c2e4353-693d-5699-8bd5-fb241a64b9a8

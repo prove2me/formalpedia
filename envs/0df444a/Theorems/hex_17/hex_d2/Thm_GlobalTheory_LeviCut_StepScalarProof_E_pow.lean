@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d2.Thm_GlobalTheory_LeviCut_StepScalarProof_E_pow
 -- name    : GlobalTheory.LeviCut.StepScalarProof.E_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:36:19.451634+00:00
 -- url     : https://prove2.me/theorems/17d2e2ae-65b1-585f-b601-c3658b58d20a

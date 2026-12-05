@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_df.Thm_GlobalTheory_SemilocalClasses_card_finset_le
 -- name    : GlobalTheory.SemilocalClasses.card_finset_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:00.132359+00:00
 -- url     : https://prove2.me/theorems/26df9fec-0484-523e-bb6c-dad06f3ef7ec

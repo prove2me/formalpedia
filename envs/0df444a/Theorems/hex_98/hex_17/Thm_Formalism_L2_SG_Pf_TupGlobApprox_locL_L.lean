@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_17.Thm_Formalism_L2_SG_Pf_TupGlobApprox_locL_L
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.locL_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:08:09.832411+00:00
 -- url     : https://prove2.me/theorems/9817a1b8-d3f9-5dee-9467-4f3106f1b71a

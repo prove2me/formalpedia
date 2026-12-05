@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_df.Thm_GlobalTheory_T_fifteen_not_mem_and_delta_inertia_order_divides_fifteen_pow
 -- name    : GlobalTheory.T.fifteen_not_mem_and_delta_inertia_order_divides_fifteen_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:38:43.136628+00:00
 -- url     : https://prove2.me/theorems/cfdf6a34-43e1-5883-8e34-de63cf6a2462

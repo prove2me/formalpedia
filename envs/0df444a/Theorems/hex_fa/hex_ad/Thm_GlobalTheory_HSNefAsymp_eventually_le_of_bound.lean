@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ad.Thm_GlobalTheory_HSNefAsymp_eventually_le_of_bound
 -- name    : GlobalTheory.HSNefAsymp.eventually_le_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:53:49.176579+00:00
 -- url     : https://prove2.me/theorems/faad42c6-03f5-5392-bbf7-840a7e4363d3

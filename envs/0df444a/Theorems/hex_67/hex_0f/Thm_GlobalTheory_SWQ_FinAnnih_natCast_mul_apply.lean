@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0f.Thm_GlobalTheory_SWQ_FinAnnih_natCast_mul_apply
 -- name    : GlobalTheory.SWQ.FinAnnih.natCast_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:04.019458+00:00
 -- url     : https://prove2.me/theorems/670f44a8-fff0-538e-a288-e7020f97945c

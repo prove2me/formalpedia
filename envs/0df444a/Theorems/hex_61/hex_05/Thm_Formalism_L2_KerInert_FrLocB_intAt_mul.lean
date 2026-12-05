@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_05.Thm_Formalism_L2_KerInert_FrLocB_intAt_mul
 -- name    : Formalism.L2.KerInert.FrLocB.intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:13:43.502931+00:00
 -- url     : https://prove2.me/theorems/6105f6cd-c00e-5411-8cf6-518d4c93e8b3

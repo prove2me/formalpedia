@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_78.Thm_GlobalTheory_HolDict_VKill_conjH_conj
 -- name    : GlobalTheory.HolDict.VKill.conjH_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:39.071486+00:00
 -- url     : https://prove2.me/theorems/8278aefd-8d3d-594f-9b40-5ff75d53be86

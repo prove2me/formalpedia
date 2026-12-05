@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_70.Thm_GlobalTheory_RankCoinv_boxFn_mem_lowRank_succ_sup_twistSpan_of_zero_row
 -- name    : GlobalTheory.RankCoinv.boxFn_mem_lowRank_succ_sup_twistSpan_of_zero_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:21.402638+00:00
 -- url     : https://prove2.me/theorems/cb705420-0173-5f03-a7fb-3455c1b85e46

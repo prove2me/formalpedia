@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5d.Thm_P2M_FunctorialResolution_EmbeddedResolution_ker_preimage___comp_eq_strictTransform_of_isClopen_6b8a06e1a43c
 -- name    : P2M_FunctorialResolution_EmbeddedResolution_ker_preimage___comp_eq_strictTransform_of_isClopen_6b8a06e1a43c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:21:26.494964+00:00
 -- url     : https://prove2.me/theorems/525d7aa8-9ffb-5ef1-8210-7db7605095a1

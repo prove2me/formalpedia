@@ -77736,7 +77736,7 @@
 {"parent": "Arxiv2608_05214.single_interface_reflection", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2608_05214.surface_decomposition_angle", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2608_05214.traveltime_webster_horn", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv2608_05214.true_amplitude_least_squares", "child": "Arxiv2608_05214_Basic", "via": ["statement"]}
+{"parent": "Arxiv2608_05214.true_amplitude_least_squares", "child": "Arxiv2608_05214_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2610_39302.bad_views_capture_nuisance", "child": "Arxiv2610_39302_Basic", "via": ["statement"]}
 {"parent": "Arxiv2610_39302.good_views_ignore_nuisance", "child": "Arxiv2610_39302_Basic", "via": ["statement"]}
 {"parent": "Arxiv2610_39302.k_pairs_identify_rotation", "child": "Arxiv2610_39302_Basic", "via": ["solution", "statement"]}

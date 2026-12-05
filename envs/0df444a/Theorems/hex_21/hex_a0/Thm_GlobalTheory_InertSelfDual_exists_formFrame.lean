@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a0.Thm_GlobalTheory_InertSelfDual_exists_formFrame
 -- name    : GlobalTheory.InertSelfDual.exists_formFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:15.28606+00:00
 -- url     : https://prove2.me/theorems/21a04da1-300c-57f7-9107-95fcc64469b2

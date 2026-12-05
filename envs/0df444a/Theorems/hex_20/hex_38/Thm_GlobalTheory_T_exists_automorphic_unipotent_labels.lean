@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_38.Thm_GlobalTheory_T_exists_automorphic_unipotent_labels
 -- name    : GlobalTheory.T.exists_automorphic_unipotent_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:08:40.318788+00:00
 -- url     : https://prove2.me/theorems/20384d37-bcd4-5a4e-972f-e76cd117fdf2

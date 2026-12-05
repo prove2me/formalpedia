@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_42.Thm_GlobalTheory_T_hermPair_pow_section_mem_and_norm_pow
 -- name    : GlobalTheory.T.hermPair_pow_section_mem_and_norm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:29:12.604644+00:00
 -- url     : https://prove2.me/theorems/8d424517-437e-54c5-9ee5-9d490fc7095e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e0.Thm_GlobalTheory_LatSplit_exists_proj
 -- name    : GlobalTheory.LatSplit.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:29:54.992479+00:00
 -- url     : https://prove2.me/theorems/2ee03b63-1a4e-5037-8cdf-437c4d2ea0b4

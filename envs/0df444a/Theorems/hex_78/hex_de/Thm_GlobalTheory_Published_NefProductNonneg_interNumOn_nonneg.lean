@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_de.Thm_GlobalTheory_Published_NefProductNonneg_interNumOn_nonneg
 -- name    : GlobalTheory.Published.NefProductNonneg.interNumOn_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:24:34.479433+00:00
 -- url     : https://prove2.me/theorems/78de6f1c-cebc-5dcb-8ec3-b4e135a1b8e8

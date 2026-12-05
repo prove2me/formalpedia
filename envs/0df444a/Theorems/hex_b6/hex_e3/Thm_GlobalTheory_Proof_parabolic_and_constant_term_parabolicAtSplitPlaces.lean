@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e3.Thm_GlobalTheory_Proof_parabolic_and_constant_term_parabolicAtSplitPlaces
 -- name    : GlobalTheory.Proof.parabolic_and_constant_term.parabolicAtSplitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:31:38.532141+00:00
 -- url     : https://prove2.me/theorems/b6e30d44-dfd2-5adc-a1a4-86f1ac3ffeeb

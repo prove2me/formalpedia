@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_82.Thm_GlobalTheory_Mem_GroupLoc_Dual_comb
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:27:31.527887+00:00
 -- url     : https://prove2.me/theorems/d982f314-1ec2-5faa-b071-2733d9eedf28

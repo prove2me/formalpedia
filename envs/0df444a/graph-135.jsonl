@@ -366,10 +366,10 @@
 {"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "GlobalTheory.DescentPairing.exists_triv", "via": ["statement"]}
 {"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StandardLatticesGL3", "via": ["statement"]}
 {"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsTriv", "via": ["statement"]}
-{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["statement"]}
-{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NatCastMemPlaceAt", "via": ["statement"]}
-{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_HeckePrimeDetection", "via": ["statement"]}
-{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNormEqOfMemClosure", "via": ["statement"]}
+{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NatCastMemPlaceAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_HeckePrimeDetection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNormEqOfMemClosure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrientedCoord.heisO_coord", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SumEqTraceOriented", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrientedCoord.heisO_coord", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_AllTied", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrientedCoord.heisO_coord", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnitaryOnTheta", "via": ["solution", "statement"]}

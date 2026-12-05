@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_66.Thm_ReservationPolicy_proposition_1
 -- name    : ReservationPolicy.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T20:27:32.628721+00:00
 -- url     : https://prove2.me/theorems/c16607d3-42e0-420f-b4c2-332304a04f2e

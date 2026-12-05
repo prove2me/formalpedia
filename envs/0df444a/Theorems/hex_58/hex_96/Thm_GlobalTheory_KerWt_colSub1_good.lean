@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_96.Thm_GlobalTheory_KerWt_colSub1_good
 -- name    : GlobalTheory.KerWt.colSub1_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:33:47.616257+00:00
 -- url     : https://prove2.me/theorems/5896bddb-0473-5ac1-82a0-ce28993b4ee0

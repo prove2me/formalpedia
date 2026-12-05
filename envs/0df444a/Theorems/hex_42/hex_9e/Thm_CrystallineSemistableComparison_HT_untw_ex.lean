@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9e.Thm_CrystallineSemistableComparison_HT_untw_ex
 -- name    : CrystallineSemistableComparison.HT.untw_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:54:53.575526+00:00
 -- url     : https://prove2.me/theorems/429e9531-0421-5acd-89c7-201cb28db98b

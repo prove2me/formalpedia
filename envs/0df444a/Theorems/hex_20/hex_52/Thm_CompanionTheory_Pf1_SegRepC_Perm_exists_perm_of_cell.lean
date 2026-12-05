@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_52.Thm_CompanionTheory_Pf1_SegRepC_Perm_exists_perm_of_cell
 -- name    : CompanionTheory.Pf1.SegRepC.Perm.exists_perm_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:22.30889+00:00
 -- url     : https://prove2.me/theorems/20528b6b-c8d9-59cc-b0de-7b100af24077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f9.Thm_GlobalTheory_LocalFactorUnitary_actO_gAt_of_wAt_eq_zero
 -- name    : GlobalTheory.LocalFactorUnitary.actO_gAt_of_wAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:03:26.567554+00:00
 -- url     : https://prove2.me/theorems/03f9a306-88dd-5537-9f31-199185cc6fbb

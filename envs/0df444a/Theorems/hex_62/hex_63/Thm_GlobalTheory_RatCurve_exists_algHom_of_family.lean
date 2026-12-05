@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_63.Thm_GlobalTheory_RatCurve_exists_algHom_of_family
 -- name    : GlobalTheory.RatCurve.exists_algHom_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:12.068211+00:00
 -- url     : https://prove2.me/theorems/6263e4ac-3cfe-5a51-b4b3-823187182206

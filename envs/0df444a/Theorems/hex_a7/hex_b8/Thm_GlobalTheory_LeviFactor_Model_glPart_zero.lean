@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b8.Thm_GlobalTheory_LeviFactor_Model_glPart_zero
 -- name    : GlobalTheory.LeviFactor.Model.glPart_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:50.015279+00:00
 -- url     : https://prove2.me/theorems/a7b8852d-75ef-5a6a-9aaa-63f3f2c1d152

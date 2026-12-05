@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1f.Thm_GlobalTheory_WachRoots_lines_zero_eq
 -- name    : GlobalTheory.WachRoots.lines_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:20.149509+00:00
 -- url     : https://prove2.me/theorems/ea1f065b-81f2-580b-b4cc-5d4a7716c6af

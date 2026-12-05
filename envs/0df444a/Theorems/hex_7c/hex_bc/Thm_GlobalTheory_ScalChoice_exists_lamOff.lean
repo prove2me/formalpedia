@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bc.Thm_GlobalTheory_ScalChoice_exists_lamOff
 -- name    : GlobalTheory.ScalChoice.exists_lamOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:08.568356+00:00
 -- url     : https://prove2.me/theorems/7cbcf25b-93bb-5d34-b1f1-2a597101b2d1

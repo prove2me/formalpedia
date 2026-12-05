@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7b.Thm_GlobalTheory_CrisSec_haus
 -- name    : GlobalTheory.CrisSec.haus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:49:28.451474+00:00
 -- url     : https://prove2.me/theorems/2c7b8ec3-9abe-5c29-a4b6-b8cda171b592

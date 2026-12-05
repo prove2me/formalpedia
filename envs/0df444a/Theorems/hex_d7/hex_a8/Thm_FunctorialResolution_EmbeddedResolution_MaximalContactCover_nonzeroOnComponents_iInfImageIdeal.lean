@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a8.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_nonzeroOnComponents_iInfImageIdeal
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.nonzeroOnComponents_iInfImageIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:36.194499+00:00
 -- url     : https://prove2.me/theorems/d7a872bf-408d-5d63-bdcc-c328560e1a0f

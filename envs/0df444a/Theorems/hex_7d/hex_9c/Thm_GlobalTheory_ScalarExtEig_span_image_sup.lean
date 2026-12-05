@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9c.Thm_GlobalTheory_ScalarExtEig_span_image_sup
 -- name    : GlobalTheory.ScalarExtEig.span_image_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:52.174598+00:00
 -- url     : https://prove2.me/theorems/7d9c88f5-101e-50e7-83c3-766968f83eb4

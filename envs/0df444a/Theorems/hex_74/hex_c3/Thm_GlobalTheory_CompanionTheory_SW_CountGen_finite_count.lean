@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c3.Thm_GlobalTheory_CompanionTheory_SW_CountGen_finite_count
 -- name    : GlobalTheory.CompanionTheory.SW.CountGen.finite_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T20:23:45.017715+00:00
 -- url     : https://prove2.me/theorems/74c34f5b-532c-5db9-852f-82224d0f93af

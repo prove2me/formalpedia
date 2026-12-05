@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_eb.Thm_GlobalTheory_exists_blockLower_mul_blockUpper
 -- name    : GlobalTheory.exists_blockLower_mul_blockUpper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:14:53.366088+00:00
 -- url     : https://prove2.me/theorems/f4ebf850-d193-5d80-b74f-4d8905a57513

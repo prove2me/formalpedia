@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_06.Thm_GlobalTheory_Mem_Col2_ResF_res_algebraMap_surjective
 -- name    : GlobalTheory.Mem.Col2.ResF.res_algebraMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:20.842187+00:00
 -- url     : https://prove2.me/theorems/370669b0-8440-5009-8c17-8bdf3d3fcd44

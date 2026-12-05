@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ac.Thm_GlobalTheory_AmpTK_J_eq_orbInt
 -- name    : GlobalTheory.AmpTK.J_eq_orbInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:43.156099+00:00
 -- url     : https://prove2.me/theorems/96ac3aa9-0079-5803-8e6f-e446e0dfb473

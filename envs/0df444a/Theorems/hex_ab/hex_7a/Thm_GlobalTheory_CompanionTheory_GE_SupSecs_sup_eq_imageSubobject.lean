@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7a.Thm_GlobalTheory_CompanionTheory_GE_SupSecs_sup_eq_imageSubobject
 -- name    : GlobalTheory.CompanionTheory.GE.SupSecs.sup_eq_imageSubobject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:48.227241+00:00
 -- url     : https://prove2.me/theorems/ab7a4ac1-cd68-5493-bdaa-b28c2d97ca51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fb.Thm_P2M_GlobalTheory_CompanionTheory_SiegelRep_rho_w__2b9fbdccba8b
 -- name    : P2M_GlobalTheory_CompanionTheory_SiegelRep_rho_w__2b9fbdccba8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:20.500536+00:00
 -- url     : https://prove2.me/theorems/3ffb7b27-00c1-51cb-a711-47d54af85911

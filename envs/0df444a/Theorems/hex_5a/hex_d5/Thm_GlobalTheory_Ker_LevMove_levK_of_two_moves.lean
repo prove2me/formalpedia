@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d5.Thm_GlobalTheory_Ker_LevMove_levK_of_two_moves
 -- name    : GlobalTheory.Ker.LevMove.levK_of_two_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:56:31.800866+00:00
 -- url     : https://prove2.me/theorems/5ad58cd8-5319-5590-b356-55608f51c9c8

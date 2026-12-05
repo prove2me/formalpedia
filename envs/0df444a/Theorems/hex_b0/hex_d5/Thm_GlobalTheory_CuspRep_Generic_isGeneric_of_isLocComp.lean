@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d5.Thm_GlobalTheory_CuspRep_Generic_isGeneric_of_isLocComp
 -- name    : GlobalTheory.CuspRep.Generic.isGeneric_of_isLocComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:39.144664+00:00
 -- url     : https://prove2.me/theorems/b0d5e942-262d-5302-9b0f-78d844ec29e8

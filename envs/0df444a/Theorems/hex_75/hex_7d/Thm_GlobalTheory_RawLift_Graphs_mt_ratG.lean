@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7d.Thm_GlobalTheory_RawLift_Graphs_mt_ratG
 -- name    : GlobalTheory.RawLift.Graphs.mt_ratG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:48.202928+00:00
 -- url     : https://prove2.me/theorems/757dd402-7396-55ee-9246-dc7ed97aa4cc

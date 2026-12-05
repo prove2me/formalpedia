@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c3.Thm_GlobalTheory_HeckeModel_sum_eq_of_isDC
 -- name    : GlobalTheory.HeckeModel.sum_eq_of_isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:09.761947+00:00
 -- url     : https://prove2.me/theorems/b3c38963-e08f-5f8f-ab51-d7173a2628c1

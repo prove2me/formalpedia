@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a7.Thm_UpperTheory_tilt_frobenius_teichmuller_action
 -- name    : UpperTheory.tilt_frobenius_teichmuller_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:08.611754+00:00
 -- url     : https://prove2.me/theorems/bea78de9-683d-5e41-bd8b-dcca7248348e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ce.Thm_GlobalTheory_T_finite_half_of_twist
 -- name    : GlobalTheory.T.finite_half_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:06.380046+00:00
 -- url     : https://prove2.me/theorems/f0ce694c-c88f-5235-b480-56ec9885ed18

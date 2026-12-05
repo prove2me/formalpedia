@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_14.Thm_GlobalTheory_CompanionTheory_WordCount_T_canon
 -- name    : GlobalTheory.CompanionTheory.WordCount.T_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:56:01.124079+00:00
 -- url     : https://prove2.me/theorems/8014f4c3-3567-55a2-8019-ede7a6dc4267

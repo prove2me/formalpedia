@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b9.Thm_P2M_Formalism_L2_SG_Pf_TupGlobApprox_ptMat_mono__53cec7204af5
 -- name    : P2M_Formalism_L2_SG_Pf_TupGlobApprox_ptMat_mono__53cec7204af5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:08:12.063842+00:00
 -- url     : https://prove2.me/theorems/38b9be69-fe95-5860-a05e-e0c8bc75bfea

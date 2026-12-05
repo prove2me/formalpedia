@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_76.Thm_GlobalTheory_LocLanglands_EpsUnique_eps_eq_of_charPol
 -- name    : GlobalTheory.LocLanglands.EpsUnique.eps_eq_of_charPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:20.266067+00:00
 -- url     : https://prove2.me/theorems/c2767dcc-8abd-5821-8976-5c0b3133d097

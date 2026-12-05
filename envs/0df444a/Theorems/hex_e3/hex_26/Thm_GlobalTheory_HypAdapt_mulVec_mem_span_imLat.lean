@@ -1,0 +1,47 @@
+-- Prove2me | Theorems.hex_e3.hex_26.Thm_GlobalTheory_HypAdapt_mulVec_mem_span_imLat
+-- name    : GlobalTheory.HypAdapt.mulVec_mem_span_imLat
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-04T23:23:06.321889+00:00
+-- url     : https://prove2.me/theorems/e326971d-3e08-5063-92fa-57c324df920e
+-- title:
+--   Hyp Adapt: mul Vec mem span im Lat
+-- statement:
+--   The Hyp Adapt construction uses the mul Vec mem span im Lat property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ExistsAdaptedLatticeFrame.lean#L108-L110
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/ExistsAdaptedLatticeFrame.lean#L108-L110
+
+import Mathlib
+import Definitions.hex_91.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ContinuesConst
+import Definitions.hex_af.hex_12.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937
+import Definitions.hex_6c.hex_e8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelEisensteinContinuationOfDoublingMethod_c7975a4d50dc59a4
+import Definitions.hex_8d.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixSDblDecZero
+import Definitions.hex_a0.hex_65.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsIsLatticeFrameIsMajorantFrame
+import Definitions.hex_18.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDualFamilyOfIsLattice
+import Definitions.hex_d9.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsAdaptedLatticeFrame
+import Theorems.hex_08.hex_d0.Thm_Formalism_L2_Pj_OverLa_bc
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped NNReal Matrix TensorProduct Topology
+open Filter NumberField IsDedekindDomain Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.L2.Pj GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont GlobalTheory.MixModel GlobalTheory.RegSW GlobalTheory.EisCont GlobalTheory.SiegelSet GlobalTheory.UAut GlobalTheory.EisLine
+open GlobalTheory.Core.Rk.SWLaw (dblDec zeroSp)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+noncomputable section
+open GlobalTheory GlobalTheory.HypAdapt
+open Formalism.UG (cT bc cT_mul cT_one)
+open Matrix
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] (σ : E →ₐ[F] E) {n r m : ℕ}
+  (J : Matrix (Fin n) (Fin n) E)
+omit [NumberField E]
+
+theorem GlobalTheory.HypAdapt.mulVec_mem_span_imLat (P : Matrix (Fin n) (Fin m) E) {L : Submodule (𝓞 E) (Fin m → E)} (hL : Submodule.IsLattice E L)
+    (u : Fin m → E) : P *ᵥ u ∈ Submodule.span E (imLat P L : Set (Fin n → E)) := by sorry

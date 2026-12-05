@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_40.Thm_PositivityTheory_SiegelWeilFormula_Avac_mkG
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.mkG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:10.948591+00:00
 -- url     : https://prove2.me/theorems/27401d7a-dd13-5524-a3f3-8df8395c7bc6

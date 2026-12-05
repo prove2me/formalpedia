@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_cd.Thm_PositivityTheory_Rg_Rsw_L_LGenK_exists_G
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.exists_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:07.659095+00:00
 -- url     : https://prove2.me/theorems/1fcd2a95-0501-5e21-b69e-e8bfea750154

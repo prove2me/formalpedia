@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_92.Thm_GlobalTheory_IsoCompl_map_id_eq
 -- name    : GlobalTheory.IsoCompl.map_id_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:46:42.603481+00:00
 -- url     : https://prove2.me/theorems/5e92dcde-988d-555e-b59b-51a3602a2dec

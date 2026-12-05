@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e7.Thm_GlobalTheory_MinkowskiTate_dv_pow_sub
 -- name    : GlobalTheory.MinkowskiTate.dv_pow_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:23.516968+00:00
 -- url     : https://prove2.me/theorems/55e7d384-6d42-5f44-b50b-ca3c602e7b00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ad.Thm_GlobalTheory_CompanionTheory_AutLevel_exists_open_level
 -- name    : GlobalTheory.CompanionTheory.AutLevel.exists_open_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:37.281477+00:00
 -- url     : https://prove2.me/theorems/30ad6c2d-256e-5e5f-b60c-08f9ea842ddd

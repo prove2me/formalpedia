@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_79.Thm_GlobalTheory_SgGlob_LocModel_IsUnitGen_trace_eq
 -- name    : GlobalTheory.SgGlob.LocModel.IsUnitGen.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:57.554706+00:00
 -- url     : https://prove2.me/theorems/a779e2f6-8c03-506a-af1a-91e6ad6d4023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_04.Thm_GlobalTheory_LiftLevel_liftL_nsmul_mem_latO
 -- name    : GlobalTheory.LiftLevel.liftL_nsmul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:34:09.091548+00:00
 -- url     : https://prove2.me/theorems/d0042d7c-1749-5657-b846-006de1cee74a

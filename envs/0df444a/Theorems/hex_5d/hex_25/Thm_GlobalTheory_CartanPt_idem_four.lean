@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_25.Thm_GlobalTheory_CartanPt_idem_four
 -- name    : GlobalTheory.CartanPt.idem_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:56:14.040569+00:00
 -- url     : https://prove2.me/theorems/5d2520a4-2e09-55fc-aa90-1214ebfd3760

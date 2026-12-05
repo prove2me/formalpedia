@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3e.Thm_GlobalTheory_ArchRec_TensLawOf_tensLaw_of
 -- name    : GlobalTheory.ArchRec.TensLawOf.tensLaw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:54:22.944371+00:00
 -- url     : https://prove2.me/theorems/ea3ef1e1-b909-5f5f-bb3f-4b9479971f18

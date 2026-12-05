@@ -96826,17 +96826,17 @@
 {"parent": "BasisWeightLearning_Exact_TerminalData", "child": "BasisWeightLearning_Exact_PolynomialWeights", "via": ["statement"]}
 {"parent": "BasisWeightLearning_Exact_WeightRecursion", "child": "BasisWeightLearning_Exact_PolynomialData", "via": ["statement"]}
 {"parent": "BasisWeightLearning_Exact_WeightRecursion", "child": "BasisWeightLearning_Exact_TerminalData", "via": ["statement"]}
-{"parent": "BasketMVMNL.M_bound", "child": "BasketMVMNL_Model", "via": ["statement"]}
-{"parent": "BasketMVMNL.M_bound", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
+{"parent": "BasketMVMNL.M_bound", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
+{"parent": "BasketMVMNL.M_bound", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.algorithm_U1_dp", "child": "BasketMVMNL_Algorithm", "via": ["statement"]}
 {"parent": "BasketMVMNL.algorithm_U1_dp", "child": "BasketMVMNL_Model", "via": ["statement"]}
 {"parent": "BasketMVMNL.algorithm_U1_dp", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
-{"parent": "BasketMVMNL.eq_5", "child": "BasketMVMNL_Model", "via": ["statement"]}
-{"parent": "BasketMVMNL.eq_5", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
+{"parent": "BasketMVMNL.eq_5", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
+{"parent": "BasketMVMNL.eq_5", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.eq_7", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.eq_7", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
-{"parent": "BasketMVMNL.eq_EC_1", "child": "BasketMVMNL_Model", "via": ["statement"]}
-{"parent": "BasketMVMNL.eq_EC_1", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
+{"parent": "BasketMVMNL.eq_EC_1", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
+{"parent": "BasketMVMNL.eq_EC_1", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.eq_EC_5", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.eq_EC_5", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.eq_EC_6", "child": "BasketMVMNL_Algorithm", "via": ["statement"]}
@@ -96845,10 +96845,10 @@
 {"parent": "BasketMVMNL.feasible_K_eq_J", "child": "BasketMVMNL_Algorithm", "via": ["statement"]}
 {"parent": "BasketMVMNL.feasible_K_eq_J", "child": "BasketMVMNL_Model", "via": ["statement"]}
 {"parent": "BasketMVMNL.feasible_K_eq_J", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
-{"parent": "BasketMVMNL.lemma_1", "child": "BasketMVMNL_Model", "via": ["statement"]}
-{"parent": "BasketMVMNL.lemma_1", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
-{"parent": "BasketMVMNL.lemma_2", "child": "BasketMVMNL_Model", "via": ["statement"]}
-{"parent": "BasketMVMNL.lemma_2", "child": "BasketMVMNL_Rounding", "via": ["statement"]}
+{"parent": "BasketMVMNL.lemma_1", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
+{"parent": "BasketMVMNL.lemma_1", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
+{"parent": "BasketMVMNL.lemma_2", "child": "BasketMVMNL_Model", "via": ["solution", "statement"]}
+{"parent": "BasketMVMNL.lemma_2", "child": "BasketMVMNL_Rounding", "via": ["solution", "statement"]}
 {"parent": "BasketMVMNL.running_time_JM", "child": "BasketMVMNL_Algorithm", "via": ["statement"]}
 {"parent": "BasketMVMNL.running_time_JM", "child": "BasketMVMNL_Model", "via": ["statement"]}
 {"parent": "BasketMVMNL.running_time_JM", "child": "BasketMVMNL_Rounding", "via": ["statement"]}

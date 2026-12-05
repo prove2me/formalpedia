@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_13.Thm_GlobalTheory_DefiniteEnd_rder_mem
 -- name    : GlobalTheory.DefiniteEnd.rder_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:27:37.18371+00:00
 -- url     : https://prove2.me/theorems/d613f5c2-97dd-5ace-a428-87614f3700fa

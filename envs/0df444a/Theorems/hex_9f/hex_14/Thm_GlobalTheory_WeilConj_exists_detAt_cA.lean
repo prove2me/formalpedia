@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_14.Thm_GlobalTheory_WeilConj_exists_detAt_cA
 -- name    : GlobalTheory.WeilConj.exists_detAt_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:53.835054+00:00
 -- url     : https://prove2.me/theorems/9f145283-45c7-5cc1-85e8-1010d057e5ea

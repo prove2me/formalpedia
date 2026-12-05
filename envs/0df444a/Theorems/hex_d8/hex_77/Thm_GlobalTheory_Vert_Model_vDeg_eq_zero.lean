@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_77.Thm_GlobalTheory_Vert_Model_vDeg_eq_zero
 -- name    : GlobalTheory.Vert.Model.vDeg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:33:39.21928+00:00
 -- url     : https://prove2.me/theorems/d8773740-78ff-5d86-af28-eef3ffa920e1

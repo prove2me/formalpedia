@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_72.Thm_PositivityTheory_ThK_Vac_sigma_sigma
 -- name    : PositivityTheory.ThK.Vac.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:55:12.882279+00:00
 -- url     : https://prove2.me/theorems/f17270dd-654c-555f-8f9a-4f4ffb73fae2

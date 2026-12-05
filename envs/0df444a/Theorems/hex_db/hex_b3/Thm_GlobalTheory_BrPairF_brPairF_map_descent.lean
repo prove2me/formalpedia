@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b3.Thm_GlobalTheory_BrPairF_brPairF_map_descent
 -- name    : GlobalTheory.BrPairF.brPairF_map_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:53:31.109496+00:00
 -- url     : https://prove2.me/theorems/dbb3ea83-6fdf-5cb3-87f1-3e1b224987ea

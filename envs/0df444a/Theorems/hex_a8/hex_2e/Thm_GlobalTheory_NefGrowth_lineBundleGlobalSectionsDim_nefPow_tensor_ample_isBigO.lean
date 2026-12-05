@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2e.Thm_GlobalTheory_NefGrowth_lineBundleGlobalSectionsDim_nefPow_tensor_ample_isBigO
 -- name    : GlobalTheory.NefGrowth.lineBundleGlobalSectionsDim_nefPow_tensor_ample_isBigO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:01:04.464285+00:00
 -- url     : https://prove2.me/theorems/a82e669c-4366-555f-9252-3a6299df7985

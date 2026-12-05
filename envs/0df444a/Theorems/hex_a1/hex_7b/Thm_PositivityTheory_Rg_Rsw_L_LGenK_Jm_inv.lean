@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7b.Thm_PositivityTheory_Rg_Rsw_L_LGenK_Jm_inv
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.Jm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:22.197977+00:00
 -- url     : https://prove2.me/theorems/a17be276-ed5b-54a5-8c71-381ad966a035

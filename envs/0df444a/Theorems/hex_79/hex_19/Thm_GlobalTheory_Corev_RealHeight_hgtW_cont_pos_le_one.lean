@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_GlobalTheory_Corev_RealHeight_hgtW_cont_pos_le_one
 -- name    : GlobalTheory.Corev.RealHeight.hgtW_cont_pos_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:39:57.695798+00:00
 -- url     : https://prove2.me/theorems/79196def-49e6-562a-970f-86c6db46ff80

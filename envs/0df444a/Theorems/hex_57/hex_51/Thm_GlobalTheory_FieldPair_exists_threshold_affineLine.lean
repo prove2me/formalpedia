@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_51.Thm_GlobalTheory_FieldPair_exists_threshold_affineLine
 -- name    : GlobalTheory.FieldPair.exists_threshold_affineLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:03:33.422322+00:00
 -- url     : https://prove2.me/theorems/575162f9-a7f8-529e-9c9f-c85b01e6aad5

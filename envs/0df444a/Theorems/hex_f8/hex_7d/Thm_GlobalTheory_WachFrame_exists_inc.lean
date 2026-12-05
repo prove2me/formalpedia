@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7d.Thm_GlobalTheory_WachFrame_exists_inc
 -- name    : GlobalTheory.WachFrame.exists_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:52:07.643818+00:00
 -- url     : https://prove2.me/theorems/f87d7dea-8237-55a5-a8f3-c248e6cdcc05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_04.Thm_GlobalTheory_T_weil_operator_for_levi_matrix
 -- name    : GlobalTheory.T.weil_operator_for_levi_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:16:55.088476+00:00
 -- url     : https://prove2.me/theorems/a9040b37-8a3a-5348-ada0-bd3449980c37

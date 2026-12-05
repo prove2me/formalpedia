@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_69.Thm_GlobalTheory_UAut_JointDer_commute_prod_realLine
 -- name    : GlobalTheory.UAut.JointDer.commute_prod_realLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:05.153282+00:00
 -- url     : https://prove2.me/theorems/a6697212-334a-5b70-8048-07038bdcf845

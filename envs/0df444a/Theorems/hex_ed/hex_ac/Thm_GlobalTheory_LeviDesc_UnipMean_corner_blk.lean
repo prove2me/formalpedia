@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ac.Thm_GlobalTheory_LeviDesc_UnipMean_corner_blk
 -- name    : GlobalTheory.LeviDesc.UnipMean.corner_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:09.801153+00:00
 -- url     : https://prove2.me/theorems/edac12fd-0f0a-51f8-96f3-cece2be0063e

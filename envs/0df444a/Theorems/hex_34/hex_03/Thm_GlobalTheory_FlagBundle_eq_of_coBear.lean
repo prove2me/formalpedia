@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_03.Thm_GlobalTheory_FlagBundle_eq_of_coBear
 -- name    : GlobalTheory.FlagBundle.eq_of_coBear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:07:28.09621+00:00
 -- url     : https://prove2.me/theorems/3403127f-d983-5746-9016-45bdd8d44065

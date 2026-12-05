@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9d.Thm_GlobalTheory_UAut_OppFlagWeight_weight_of_triangular
 -- name    : GlobalTheory.UAut.OppFlagWeight.weight_of_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:35.286973+00:00
 -- url     : https://prove2.me/theorems/119d453e-6b39-562c-8d5a-d134143d3163

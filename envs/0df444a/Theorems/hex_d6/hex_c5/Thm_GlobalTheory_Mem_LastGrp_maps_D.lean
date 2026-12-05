@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c5.Thm_GlobalTheory_Mem_LastGrp_maps_D
 -- name    : GlobalTheory.Mem.LastGrp.maps_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:41:59.881291+00:00
 -- url     : https://prove2.me/theorems/d6c5bbd5-5490-5430-886e-350ff8de6318

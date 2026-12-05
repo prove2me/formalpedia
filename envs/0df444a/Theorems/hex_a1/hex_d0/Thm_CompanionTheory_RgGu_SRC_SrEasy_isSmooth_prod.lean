@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d0.Thm_CompanionTheory_RgGu_SRC_SrEasy_isSmooth_prod
 -- name    : CompanionTheory.RgGu.SRC.SrEasy.isSmooth_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:40.697518+00:00
 -- url     : https://prove2.me/theorems/a1d09b51-adc2-5264-b542-9898a9557e4f

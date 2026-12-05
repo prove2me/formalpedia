@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5b.Thm_GlobalTheory_CompanionTheory_DualAct_map_invT
 -- name    : GlobalTheory.CompanionTheory.DualAct.map_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:48:53.63367+00:00
 -- url     : https://prove2.me/theorems/0f5b1d6e-5f9c-50b0-8a3e-eb3d05227073

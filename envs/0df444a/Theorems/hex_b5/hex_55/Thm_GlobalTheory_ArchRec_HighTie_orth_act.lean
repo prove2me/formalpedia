@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_55.Thm_GlobalTheory_ArchRec_HighTie_orth_act
 -- name    : GlobalTheory.ArchRec.HighTie.orth_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:22:19.54383+00:00
 -- url     : https://prove2.me/theorems/b55550ba-ef83-5735-9b84-8d167cd63ec5

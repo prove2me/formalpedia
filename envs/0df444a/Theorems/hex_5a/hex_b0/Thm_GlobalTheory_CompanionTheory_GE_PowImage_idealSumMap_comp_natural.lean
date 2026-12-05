@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b0.Thm_GlobalTheory_CompanionTheory_GE_PowImage_idealSumMap_comp_natural
 -- name    : GlobalTheory.CompanionTheory.GE.PowImage.idealSumMap_comp_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:32.526366+00:00
 -- url     : https://prove2.me/theorems/5ab0a6c4-3d8c-5238-a3fa-47c91db48fb1

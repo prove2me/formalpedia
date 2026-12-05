@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ed.Thm_PositivityTheory_RL_Up_evI_pt
 -- name    : PositivityTheory.RL.Up.evI_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:30.239538+00:00
 -- url     : https://prove2.me/theorems/5fedfe33-cf2e-5bee-8bb0-b97844459a2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d5.Thm_GlobalTheory_SWQ_FinAnnih_pairA_add
 -- name    : GlobalTheory.SWQ.FinAnnih.pairA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:41.613516+00:00
 -- url     : https://prove2.me/theorems/43d5aec7-0e20-5ee9-be5a-a3e13cd9d050

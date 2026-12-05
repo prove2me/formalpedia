@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_33.Thm_GlobalTheory_LeviFactor_Model_neg_mem_glPart_iff
 -- name    : GlobalTheory.LeviFactor.Model.neg_mem_glPart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:43.081324+00:00
 -- url     : https://prove2.me/theorems/d933d3fc-eead-5da9-83d1-2c1b1314f9db

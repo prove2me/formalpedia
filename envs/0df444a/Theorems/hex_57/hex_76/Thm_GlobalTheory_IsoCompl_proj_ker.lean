@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_76.Thm_GlobalTheory_IsoCompl_proj_ker
 -- name    : GlobalTheory.IsoCompl.proj_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:32.232241+00:00
 -- url     : https://prove2.me/theorems/57763400-de6a-547d-bb8a-8b8221ac4718

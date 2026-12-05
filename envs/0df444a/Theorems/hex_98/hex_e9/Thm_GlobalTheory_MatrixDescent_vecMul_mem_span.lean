@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e9.Thm_GlobalTheory_MatrixDescent_vecMul_mem_span
 -- name    : GlobalTheory.MatrixDescent.vecMul_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:38.391031+00:00
 -- url     : https://prove2.me/theorems/98e984a0-1121-5eed-a9ca-0db1555c6a96

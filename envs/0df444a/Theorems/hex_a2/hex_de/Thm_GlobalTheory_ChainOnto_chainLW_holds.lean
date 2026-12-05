@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_de.Thm_GlobalTheory_ChainOnto_chainLW_holds
 -- name    : GlobalTheory.ChainOnto.chainLW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:18:32.006455+00:00
 -- url     : https://prove2.me/theorems/a2de9cf2-9a24-5cd9-9d17-9dcb5cf4c36e

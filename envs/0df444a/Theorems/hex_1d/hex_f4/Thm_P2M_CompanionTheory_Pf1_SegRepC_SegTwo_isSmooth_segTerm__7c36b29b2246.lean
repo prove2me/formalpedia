@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f4.Thm_P2M_CompanionTheory_Pf1_SegRepC_SegTwo_isSmooth_segTerm__7c36b29b2246
 -- name    : P2M_CompanionTheory_Pf1_SegRepC_SegTwo_isSmooth_segTerm__7c36b29b2246
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:15.182561+00:00
 -- url     : https://prove2.me/theorems/1df4066b-9e4f-5df9-80ff-7dad4c767433

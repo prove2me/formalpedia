@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a3.Thm_GlobalTheory_ArchRec_SideAt_bar_mem
 -- name    : GlobalTheory.ArchRec.SideAt.bar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:26.52112+00:00
 -- url     : https://prove2.me/theorems/35a3bcd8-319e-575c-94e9-ae4f20c9ae5b

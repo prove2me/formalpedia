@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_35.Thm_GlobalTheory_RunDepth_k_le_sub_one_of_lt
 -- name    : GlobalTheory.RunDepth.k_le_sub_one_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:19.457486+00:00
 -- url     : https://prove2.me/theorems/d7353e9f-25e7-5708-9a7f-7e6f06825e0d

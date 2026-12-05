@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ea.Thm_GlobalTheory_IdemLat_lamHat_idem
 -- name    : GlobalTheory.IdemLat.lamHat_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:12:13.599227+00:00
 -- url     : https://prove2.me/theorems/e8ea8ad4-21c6-56c4-a4d9-1916db25f6fe

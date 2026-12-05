@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a6.Thm_GlobalTheory_AmbMetric_exists_transport
 -- name    : GlobalTheory.AmbMetric.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:34:09.504185+00:00
 -- url     : https://prove2.me/theorems/0ea661b2-65f2-557d-8921-ff86651e883f

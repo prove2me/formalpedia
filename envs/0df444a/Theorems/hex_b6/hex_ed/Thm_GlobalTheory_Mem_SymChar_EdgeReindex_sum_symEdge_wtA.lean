@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ed.Thm_GlobalTheory_Mem_SymChar_EdgeReindex_sum_symEdge_wtA
 -- name    : GlobalTheory.Mem.SymChar.EdgeReindex.sum_symEdge_wtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:04:07.878952+00:00
 -- url     : https://prove2.me/theorems/b6ed6cd2-65a9-5bdb-9c9c-27777028b951

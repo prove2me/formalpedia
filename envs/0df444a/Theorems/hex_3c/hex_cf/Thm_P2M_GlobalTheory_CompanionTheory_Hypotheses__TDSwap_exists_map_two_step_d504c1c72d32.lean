@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_cf.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_map_two_step_d504c1c72d32
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_map_two_step_d504c1c72d32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:41:32.473232+00:00
 -- url     : https://prove2.me/theorems/3ccfd371-0836-53d7-82b2-48ba69cb5f76

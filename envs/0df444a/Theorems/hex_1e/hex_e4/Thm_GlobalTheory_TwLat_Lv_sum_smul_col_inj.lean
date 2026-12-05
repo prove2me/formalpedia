@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e4.Thm_GlobalTheory_TwLat_Lv_sum_smul_col_inj
 -- name    : GlobalTheory.TwLat.Lv.sum_smul_col_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:16:15.000315+00:00
 -- url     : https://prove2.me/theorems/1ee49c36-20e6-5c91-a5db-7cec2d736ed6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cd.Thm_GlobalTheory_InvolutionTraceUnit_norm_unit
 -- name    : GlobalTheory.InvolutionTraceUnit.norm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:38:30.275944+00:00
 -- url     : https://prove2.me/theorems/0bcd641a-dd82-5f9e-afc1-07e02ac1eeb6

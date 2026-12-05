@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_7f.Thm_GlobalTheory_Mem_HFld_qC_subset
 -- name    : GlobalTheory.Mem.HFld.qC_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:49:07.960726+00:00
 -- url     : https://prove2.me/theorems/357f716b-7041-51e6-bb55-20941dda331c

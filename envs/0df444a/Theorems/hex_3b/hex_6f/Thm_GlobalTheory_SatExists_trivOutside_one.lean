@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6f.Thm_GlobalTheory_SatExists_trivOutside_one
 -- name    : GlobalTheory.SatExists.trivOutside_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:50:20.01762+00:00
 -- url     : https://prove2.me/theorems/3b6f4843-4960-5ea4-8332-c8ac5f878e7d

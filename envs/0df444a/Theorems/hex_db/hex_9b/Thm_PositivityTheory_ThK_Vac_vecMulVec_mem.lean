@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9b.Thm_PositivityTheory_ThK_Vac_vecMulVec_mem
 -- name    : PositivityTheory.ThK.Vac.vecMulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:53:32.772524+00:00
 -- url     : https://prove2.me/theorems/db9babc0-2983-59ea-8fe7-37bb0dda7c60

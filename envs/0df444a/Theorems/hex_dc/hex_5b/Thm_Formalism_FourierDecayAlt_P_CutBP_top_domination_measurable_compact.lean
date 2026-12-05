@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5b.Thm_Formalism_FourierDecayAlt_P_CutBP_top_domination_measurable_compact
 -- name    : Formalism.FourierDecayAlt.P.CutBP.top_domination_measurable_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:53:46.112485+00:00
 -- url     : https://prove2.me/theorems/dc5b9f64-12cb-504f-a3d3-62b13f1ef1e2

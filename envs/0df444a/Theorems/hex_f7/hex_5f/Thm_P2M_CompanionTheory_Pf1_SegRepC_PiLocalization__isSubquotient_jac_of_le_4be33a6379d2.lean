@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5f.Thm_P2M_CompanionTheory_Pf1_SegRepC_PiLocalization__isSubquotient_jac_of_le_4be33a6379d2
 -- name    : P2M_CompanionTheory_Pf1_SegRepC_PiLocalization__isSubquotient_jac_of_le_4be33a6379d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:10.996627+00:00
 -- url     : https://prove2.me/theorems/f75f4800-4067-5d2c-9407-60ad2766b265

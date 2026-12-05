@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3a.Thm_GlobalTheory_SemilocalBasis_isPrincipalIdealRing_awayFrom
 -- name    : GlobalTheory.SemilocalBasis.isPrincipalIdealRing_awayFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:56.264045+00:00
 -- url     : https://prove2.me/theorems/633a0dea-d31c-5c66-968a-31af4d897249

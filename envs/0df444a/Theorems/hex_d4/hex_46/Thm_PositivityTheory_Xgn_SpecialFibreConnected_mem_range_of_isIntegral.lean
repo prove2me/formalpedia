@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_46.Thm_PositivityTheory_Xgn_SpecialFibreConnected_mem_range_of_isIntegral
 -- name    : PositivityTheory.Xgn.SpecialFibreConnected.mem_range_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:13.846619+00:00
 -- url     : https://prove2.me/theorems/d446cf56-8219-562a-81bd-49012c5793c5

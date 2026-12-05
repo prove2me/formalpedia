@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fa.Thm_GlobalTheory_VolBr_nu_eq
 -- name    : GlobalTheory.VolBr.nu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:43:14.824672+00:00
 -- url     : https://prove2.me/theorems/7cfa3b3c-e03b-5c26-8598-6356d44fe107

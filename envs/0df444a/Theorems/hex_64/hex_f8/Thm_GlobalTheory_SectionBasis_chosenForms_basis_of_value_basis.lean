@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f8.Thm_GlobalTheory_SectionBasis_chosenForms_basis_of_value_basis
 -- name    : GlobalTheory.SectionBasis.chosenForms_basis_of_value_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:25.466627+00:00
 -- url     : https://prove2.me/theorems/64f8f176-96c7-552b-95ec-5dc70f996823

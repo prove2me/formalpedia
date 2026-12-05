@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2d.Thm_GlobalTheory_OriginBox_colDiag_eq_one
 -- name    : GlobalTheory.OriginBox.colDiag_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:53:53.154011+00:00
 -- url     : https://prove2.me/theorems/8a2db5d2-71b4-5662-a9cc-ed5e534f0bdc

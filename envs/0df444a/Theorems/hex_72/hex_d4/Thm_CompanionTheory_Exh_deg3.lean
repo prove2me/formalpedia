@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d4.Thm_CompanionTheory_Exh_deg3
 -- name    : CompanionTheory.Exh.deg3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:50:28.613013+00:00
 -- url     : https://prove2.me/theorems/72d41cc8-ef99-5831-9f47-9076a483b54d

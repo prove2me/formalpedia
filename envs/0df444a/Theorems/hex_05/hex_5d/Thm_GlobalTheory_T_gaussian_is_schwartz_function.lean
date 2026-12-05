@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5d.Thm_GlobalTheory_T_gaussian_is_schwartz_function
 -- name    : GlobalTheory.T.gaussian_is_schwartz_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:40.34931+00:00
 -- url     : https://prove2.me/theorems/055d012c-a7c1-5bac-8106-c611669340ae

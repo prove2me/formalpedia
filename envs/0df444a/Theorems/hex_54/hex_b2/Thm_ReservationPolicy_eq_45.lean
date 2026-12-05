@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b2.Thm_ReservationPolicy_eq_45
 -- name    : ReservationPolicy.eq_45
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T20:25:58.591469+00:00
 -- url     : https://prove2.me/theorems/54b2d133-e106-4f13-9d8a-d0cbeffb0fbf

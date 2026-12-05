@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4d.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_psi_lift
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.psi_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:15:51.627947+00:00
 -- url     : https://prove2.me/theorems/bf4d0cef-a30b-53bf-a67a-55b1dfc3c954

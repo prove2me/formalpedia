@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_44.Thm_GlobalTheory_Mem_Col2_DiaChart_mv_dia
 -- name    : GlobalTheory.Mem.Col2.DiaChart.mv_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:59:49.66298+00:00
 -- url     : https://prove2.me/theorems/e744fe50-0fa0-5545-a67e-17d835700886

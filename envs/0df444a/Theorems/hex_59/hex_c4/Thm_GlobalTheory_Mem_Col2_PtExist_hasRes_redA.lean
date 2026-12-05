@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c4.Thm_GlobalTheory_Mem_Col2_PtExist_hasRes_redA
 -- name    : GlobalTheory.Mem.Col2.PtExist.hasRes_redA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:32:12.566477+00:00
 -- url     : https://prove2.me/theorems/59c4f888-a2b7-5dc6-812e-a02712e9aa21

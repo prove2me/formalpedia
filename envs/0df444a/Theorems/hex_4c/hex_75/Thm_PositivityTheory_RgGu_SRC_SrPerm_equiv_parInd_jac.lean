@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_75.Thm_PositivityTheory_RgGu_SRC_SrPerm_equiv_parInd_jac
 -- name    : PositivityTheory.RgGu.SRC.SrPerm.equiv_parInd_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:14.16296+00:00
 -- url     : https://prove2.me/theorems/4c75638f-5ffb-582d-9446-c3876561b9cb

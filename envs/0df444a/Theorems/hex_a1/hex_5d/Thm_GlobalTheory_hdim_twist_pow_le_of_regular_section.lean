@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5d.Thm_GlobalTheory_hdim_twist_pow_le_of_regular_section
 -- name    : GlobalTheory.hdim_twist_pow_le_of_regular_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:20.423808+00:00
 -- url     : https://prove2.me/theorems/a15dca77-e3cb-5194-9b9c-fc01093ce886

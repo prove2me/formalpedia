@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_06.Thm_GlobalTheory_SDFrameCompletion_exists_isSDFrame_of_isSelfDualC
 -- name    : GlobalTheory.SDFrameCompletion.exists_isSDFrame_of_isSelfDualC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:39.7253+00:00
 -- url     : https://prove2.me/theorems/9206d62e-60f3-514b-8b20-c0fb080b34b7

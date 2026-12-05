@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6b.Thm_GlobalTheory_TwLatInj_dlt_eq_iff
 -- name    : GlobalTheory.TwLatInj.dlt_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:08.314828+00:00
 -- url     : https://prove2.me/theorems/f86bfbdb-6afb-5db4-aa12-03af40e35a64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0e.Thm_GlobalTheory_HeckeModel_sum_inv_of_isDC
 -- name    : GlobalTheory.HeckeModel.sum_inv_of_isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:35.143014+00:00
 -- url     : https://prove2.me/theorems/480e60c6-1c7a-52a6-82fa-bd86f3c91ca8

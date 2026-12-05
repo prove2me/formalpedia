@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_77.Thm_GlobalTheory_Published_HeckeFEModel_hypotheses_inhabited
 -- name    : GlobalTheory.Published.HeckeFEModel.hypotheses_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:04:10.966989+00:00
 -- url     : https://prove2.me/theorems/b27754c0-633f-5c27-84c2-142ff454a5b5

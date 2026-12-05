@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_aa.Thm_PositivityTheory_RgGu_NR_NuP_dualCl_fst
 -- name    : PositivityTheory.RgGu.NR.NuP.dualCl_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:06.009781+00:00
 -- url     : https://prove2.me/theorems/e1aa6fe9-52db-5db9-af5a-eb8f1f086d5b

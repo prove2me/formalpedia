@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_17.Thm_GlobalTheory_ChainTw_lFull_holds
 -- name    : GlobalTheory.ChainTw.lFull_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:25.469009+00:00
 -- url     : https://prove2.me/theorems/0717f530-22d5-51b0-a340-6ce4da77c1a4

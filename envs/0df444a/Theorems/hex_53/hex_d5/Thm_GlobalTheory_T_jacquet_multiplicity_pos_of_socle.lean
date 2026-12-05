@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d5.Thm_GlobalTheory_T_jacquet_multiplicity_pos_of_socle
 -- name    : GlobalTheory.T.jacquet_multiplicity_pos_of_socle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:39:50.180483+00:00
 -- url     : https://prove2.me/theorems/53d56f34-8e2f-5da4-a409-5920680b0fdb

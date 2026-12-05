@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_81.Thm_Formalism_L2_SG_Pf_ZsVolGrp_intUp_inv
 -- name    : Formalism.L2.SG.Pf.ZsVolGrp.intUp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:40:54.432012+00:00
 -- url     : https://prove2.me/theorems/8881af55-3975-54f3-bf86-512eff1cefd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_31.Thm_GlobalTheory_LineConst_scale_inv_of_famMap
 -- name    : GlobalTheory.LineConst.scale_inv_of_famMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:25:49.73231+00:00
 -- url     : https://prove2.me/theorems/d8316231-d23f-5028-817f-082046bceae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8e.Thm_GlobalTheory_GoodIdemTie_coeff_eq_mapDomain
 -- name    : GlobalTheory.GoodIdemTie.coeff_eq_mapDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:37.106726+00:00
 -- url     : https://prove2.me/theorems/ab8e3737-b93b-5429-9773-6775bcfd6138

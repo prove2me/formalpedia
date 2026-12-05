@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_53.Thm_GlobalTheory_ProdLevCompactC_exists_compact_of_bd
 -- name    : GlobalTheory.ProdLevCompactC.exists_compact_of_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:52.018486+00:00
 -- url     : https://prove2.me/theorems/fb531f07-244a-5d47-ad16-efe8620acb79

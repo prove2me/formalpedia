@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_75.Thm_CompanionTheory_Exh_mid_gen
 -- name    : CompanionTheory.Exh.mid_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:18:03.836301+00:00
 -- url     : https://prove2.me/theorems/8e75ad7f-5793-57f3-a5ab-34fffe071635

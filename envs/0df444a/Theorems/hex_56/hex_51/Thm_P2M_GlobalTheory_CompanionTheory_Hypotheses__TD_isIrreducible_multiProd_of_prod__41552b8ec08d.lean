@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_51.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_isIrreducible_multiProd_of_prod__41552b8ec08d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_isIrreducible_multiProd_of_prod__41552b8ec08d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:29.880004+00:00
 -- url     : https://prove2.me/theorems/56512087-2212-5fb3-9bc3-30714615a7c2

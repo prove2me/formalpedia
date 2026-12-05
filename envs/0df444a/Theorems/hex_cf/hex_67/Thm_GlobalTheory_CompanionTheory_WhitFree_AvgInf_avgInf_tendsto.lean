@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_67.Thm_GlobalTheory_CompanionTheory_WhitFree_AvgInf_avgInf_tendsto
 -- name    : GlobalTheory.CompanionTheory.WhitFree.AvgInf.avgInf_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:09.045217+00:00
 -- url     : https://prove2.me/theorems/cf67b05c-4559-5a22-ac18-a236ae71fbcc

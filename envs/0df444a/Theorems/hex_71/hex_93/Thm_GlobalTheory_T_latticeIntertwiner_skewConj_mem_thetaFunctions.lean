@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_93.Thm_GlobalTheory_T_latticeIntertwiner_skewConj_mem_thetaFunctions
 -- name    : GlobalTheory.T.latticeIntertwiner_skewConj_mem_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:57:01.537477+00:00
 -- url     : https://prove2.me/theorems/7193899a-f1cb-57c1-80eb-59134cb0fdd6

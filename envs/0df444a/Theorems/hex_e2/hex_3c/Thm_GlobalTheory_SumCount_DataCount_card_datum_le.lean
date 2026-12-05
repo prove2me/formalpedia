@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3c.Thm_GlobalTheory_SumCount_DataCount_card_datum_le
 -- name    : GlobalTheory.SumCount.DataCount.card_datum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:24:12.246144+00:00
 -- url     : https://prove2.me/theorems/e23c3819-b5e9-57c8-abcc-c48270d44112

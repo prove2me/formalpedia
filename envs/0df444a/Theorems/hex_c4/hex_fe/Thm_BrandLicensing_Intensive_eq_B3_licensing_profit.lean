@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fe.Thm_BrandLicensing_Intensive_eq_B3_licensing_profit
 -- name    : BrandLicensing.Intensive.eq_B3_licensing_profit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:05.53261+00:00
 -- url     : https://prove2.me/theorems/c4fe8b69-1870-4635-84c6-fa623e1b5195

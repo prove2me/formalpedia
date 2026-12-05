@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c9.Thm_GlobalTheory_AdelicIntegrable_integrable_of_rapid_decay
 -- name    : GlobalTheory.AdelicIntegrable.integrable_of_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:47.485569+00:00
 -- url     : https://prove2.me/theorems/12c90f5d-1178-5453-87bb-6cfc2b3b9821

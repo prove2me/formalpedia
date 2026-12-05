@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7c.Thm_GlobalTheory_FunObj_funRel_act
 -- name    : GlobalTheory.FunObj.funRel_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:38:11.06892+00:00
 -- url     : https://prove2.me/theorems/237c0320-8bfb-56da-a383-7b5fbb42c4e8

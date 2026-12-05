@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1a.Thm_GlobalTheory_LocSplitFinite_split_finite
 -- name    : GlobalTheory.LocSplitFinite.split_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:30.221494+00:00
 -- url     : https://prove2.me/theorems/bb1a6b47-f4dd-5354-9153-603ee9154478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c9.Thm_GlobalTheory_DownLift_GenSplit_heisO_fun_zero
 -- name    : GlobalTheory.DownLift.GenSplit.heisO_fun_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:35.91026+00:00
 -- url     : https://prove2.me/theorems/4dc90ac4-85a4-563b-8b7b-48604a42b64f

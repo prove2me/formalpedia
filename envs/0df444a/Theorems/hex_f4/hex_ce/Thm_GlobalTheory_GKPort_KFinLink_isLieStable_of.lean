@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ce.Thm_GlobalTheory_GKPort_KFinLink_isLieStable_of
 -- name    : GlobalTheory.GKPort.KFinLink.isLieStable_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:32:25.293599+00:00
 -- url     : https://prove2.me/theorems/f4ce1184-b94a-53b3-b06b-bf8e7a8644bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4a.Thm_GlobalTheory_GlueUnique_exists_lattice
 -- name    : GlobalTheory.GlueUnique.exists_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:27:03.067481+00:00
 -- url     : https://prove2.me/theorems/af4ac072-294c-590f-bc83-ca93b7e17d2e

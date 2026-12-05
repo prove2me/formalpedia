@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_74.Thm_GlobalTheory_SchwartzBox_boxFun_zero_left
 -- name    : GlobalTheory.SchwartzBox.boxFun_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:32.427013+00:00
 -- url     : https://prove2.me/theorems/80746e5f-640e-55ae-a19f-a7007d34196b

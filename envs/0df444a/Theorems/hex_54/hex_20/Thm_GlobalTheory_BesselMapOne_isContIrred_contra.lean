@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_20.Thm_GlobalTheory_BesselMapOne_isContIrred_contra
 -- name    : GlobalTheory.BesselMapOne.isContIrred_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:11:44.171486+00:00
 -- url     : https://prove2.me/theorems/542010a6-3134-5ee0-b2f4-b57d39db386c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_da.Thm_GlobalTheory_RunNum_Gc_le
 -- name    : GlobalTheory.RunNum.Gc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:41.235544+00:00
 -- url     : https://prove2.me/theorems/c6da354b-9afc-57a4-b352-05473ea85e0a

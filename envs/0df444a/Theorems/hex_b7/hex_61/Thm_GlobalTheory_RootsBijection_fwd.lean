@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_61.Thm_GlobalTheory_RootsBijection_fwd
 -- name    : GlobalTheory.RootsBijection.fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:00.751943+00:00
 -- url     : https://prove2.me/theorems/b7616577-570b-599c-b96e-57935ee543b8

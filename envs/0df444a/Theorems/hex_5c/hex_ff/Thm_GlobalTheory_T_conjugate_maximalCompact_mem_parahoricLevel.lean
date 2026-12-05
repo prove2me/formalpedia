@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ff.Thm_GlobalTheory_T_conjugate_maximalCompact_mem_parahoricLevel
 -- name    : GlobalTheory.T.conjugate_maximalCompact_mem_parahoricLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:30:22.722024+00:00
 -- url     : https://prove2.me/theorems/5cff3ba5-9a9c-5d45-876a-949efced8425

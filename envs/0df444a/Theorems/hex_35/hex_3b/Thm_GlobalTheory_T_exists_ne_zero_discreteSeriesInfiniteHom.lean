@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3b.Thm_GlobalTheory_T_exists_ne_zero_discreteSeriesInfiniteHom
 -- name    : GlobalTheory.T.exists_ne_zero_discreteSeriesInfiniteHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:58:11.220894+00:00
 -- url     : https://prove2.me/theorems/353be843-66bd-5a46-b843-cfcfc9c6b2ed

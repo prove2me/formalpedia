@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7d.Thm_GlobalTheory_Mem_TypePrimes_under_of_isOver
 -- name    : GlobalTheory.Mem.TypePrimes.under_of_isOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:32.675638+00:00
 -- url     : https://prove2.me/theorems/707d2b9d-8138-53e2-b8f1-4e8515c4bf25

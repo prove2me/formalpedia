@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d2.Thm_GlobalTheory_SatInd_cosetT_le_of_nonunit
 -- name    : GlobalTheory.SatInd.cosetT_le_of_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:45.697484+00:00
 -- url     : https://prove2.me/theorems/f5d21763-5cf2-5144-9eff-bf1be121b209

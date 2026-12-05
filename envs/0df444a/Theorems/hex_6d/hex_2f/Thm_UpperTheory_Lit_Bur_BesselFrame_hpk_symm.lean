@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_UpperTheory_Lit_Bur_BesselFrame_hpk_symm
 -- name    : UpperTheory.Lit.Bur.BesselFrame.hpk_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:42:51.923167+00:00
 -- url     : https://prove2.me/theorems/6d2fa161-8934-549e-9a9d-5beda3581b7d

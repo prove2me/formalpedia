@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_43.Thm_TwoAgentLateDP2004_LateLate_lemma_7_2
 -- name    : TwoAgentLateDP2004.LateLate.lemma_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:49:16.176914+00:00
 -- url     : https://prove2.me/theorems/d7433bbe-a331-41d0-b4cd-ecbd1fd71f9f

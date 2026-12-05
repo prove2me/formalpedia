@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_19.Thm_P2M_GlobalTheory_LatPlaneSplit_vecMulVec_zero__c760d08067a8
 -- name    : P2M_GlobalTheory_LatPlaneSplit_vecMulVec_zero__c760d08067a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:42:24.007016+00:00
 -- url     : https://prove2.me/theorems/32191ac4-ab2b-59a9-9a18-a41260624ca7

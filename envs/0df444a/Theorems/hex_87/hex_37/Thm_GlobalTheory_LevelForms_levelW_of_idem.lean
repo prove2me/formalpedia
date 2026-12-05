@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_37.Thm_GlobalTheory_LevelForms_levelW_of_idem
 -- name    : GlobalTheory.LevelForms.levelW_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:31:32.134494+00:00
 -- url     : https://prove2.me/theorems/8737bb09-fa50-5de4-9691-5d4783ea30b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d5.Thm_BasketMVMNL_eq_EC_1
 -- name    : BasketMVMNL.eq_EC_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T10:31:37.445989+00:00
 -- url     : https://prove2.me/theorems/d0d531ce-7b1e-4c66-b1a4-d635e42a93a4

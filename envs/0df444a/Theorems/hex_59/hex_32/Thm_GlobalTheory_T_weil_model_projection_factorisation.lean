@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_32.Thm_GlobalTheory_T_weil_model_projection_factorisation
 -- name    : GlobalTheory.T.weil_model_projection_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:29.297067+00:00
 -- url     : https://prove2.me/theorems/59329d87-7696-572f-8e5e-e4f40fe4ccf7

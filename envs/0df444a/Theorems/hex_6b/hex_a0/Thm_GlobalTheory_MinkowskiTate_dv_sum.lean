@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a0.Thm_GlobalTheory_MinkowskiTate_dv_sum
 -- name    : GlobalTheory.MinkowskiTate.dv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:29.936091+00:00
 -- url     : https://prove2.me/theorems/6ba0567a-12e0-57d2-94fd-3bc0bbece876

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_be.Thm_GlobalTheory_DownLift_GenSplit_FinFourier_finite_cover_pow
 -- name    : GlobalTheory.DownLift.GenSplit.FinFourier.finite_cover_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:51.104504+00:00
 -- url     : https://prove2.me/theorems/00be5c36-f367-50cd-b784-5db7c8694a4e

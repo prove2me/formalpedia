@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_31.Thm_GlobalTheory_T_frameIdempotentCutMatrix_mem_stabiliser_reduction
 -- name    : GlobalTheory.T.frameIdempotentCutMatrix_mem_stabiliser_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:44:49.229983+00:00
 -- url     : https://prove2.me/theorems/58317162-ab82-5780-8ad7-0b9a2555534f

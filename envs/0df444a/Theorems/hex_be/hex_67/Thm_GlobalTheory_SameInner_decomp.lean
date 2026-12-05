@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_67.Thm_GlobalTheory_SameInner_decomp
 -- name    : GlobalTheory.SameInner.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:45:01.197904+00:00
 -- url     : https://prove2.me/theorems/be672f17-65fd-5e03-be06-70d3187b5c27

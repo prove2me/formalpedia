@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_81.Thm_GlobalTheory_LabFix_mem_VT_of_sum_fixed
 -- name    : GlobalTheory.LabFix.mem_VT_of_sum_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:39.099373+00:00
 -- url     : https://prove2.me/theorems/8881c966-9eb9-52e0-9f57-eae40988bb94

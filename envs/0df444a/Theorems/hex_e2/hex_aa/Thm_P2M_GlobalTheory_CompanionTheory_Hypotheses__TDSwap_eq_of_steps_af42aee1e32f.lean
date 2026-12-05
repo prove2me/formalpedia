@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_aa.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_eq_of_steps_af42aee1e32f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_eq_of_steps_af42aee1e32f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:22.94001+00:00
 -- url     : https://prove2.me/theorems/e2aa0580-5ecd-5fb1-818e-7b1e99b57cd5

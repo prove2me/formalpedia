@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a0.Thm_GlobalTheory_SmallFieldPieces_map_qb
 -- name    : GlobalTheory.SmallFieldPieces.map_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:09.692244+00:00
 -- url     : https://prove2.me/theorems/baa0b3e3-87f8-5d9b-848a-b16ca8d2a725

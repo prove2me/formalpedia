@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b3.Thm_GlobalTheory_T_continuous_thetaMatrixCoeff_along_sandwich
 -- name    : GlobalTheory.T.continuous_thetaMatrixCoeff_along_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:03:00.501932+00:00
 -- url     : https://prove2.me/theorems/aab3cca2-17ae-506d-aa77-a3d5dc8e64ec

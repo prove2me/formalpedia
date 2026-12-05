@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_da.Thm_FunctorialResolution_EmbeddedResolution_comap_logDerivIdealSheafIterate_le_exceptionalIdeal_pow_mul
 -- name    : FunctorialResolution.EmbeddedResolution.comap_logDerivIdealSheafIterate_le_exceptionalIdeal_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:18:14.367642+00:00
 -- url     : https://prove2.me/theorems/eddadb03-6d79-554d-8959-5889242d5070

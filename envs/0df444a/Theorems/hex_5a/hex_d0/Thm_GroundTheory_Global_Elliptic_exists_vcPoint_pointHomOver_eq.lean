@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d0.Thm_GroundTheory_Global_Elliptic_exists_vcPoint_pointHomOver_eq
 -- name    : GroundTheory.Global.Elliptic.exists_vcPoint_pointHomOver_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:05.27624+00:00
 -- url     : https://prove2.me/theorems/5ad03b4b-3112-5f03-bc0a-41c7bf047f49

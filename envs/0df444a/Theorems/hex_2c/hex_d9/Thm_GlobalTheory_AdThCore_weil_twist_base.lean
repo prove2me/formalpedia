@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d9.Thm_GlobalTheory_AdThCore_weil_twist_base
 -- name    : GlobalTheory.AdThCore.weil_twist_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:51:54.891615+00:00
 -- url     : https://prove2.me/theorems/2cd929cd-f591-5416-bacb-43358c003b38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_eb.Thm_P2M_GlobalTheory_CompanionTheory_RgHeA_integrable_star__28375a0c04f7
 -- name    : P2M_GlobalTheory_CompanionTheory_RgHeA_integrable_star__28375a0c04f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:29.66831+00:00
 -- url     : https://prove2.me/theorems/96eb4d3f-1586-5d92-bc5d-848897a2491b

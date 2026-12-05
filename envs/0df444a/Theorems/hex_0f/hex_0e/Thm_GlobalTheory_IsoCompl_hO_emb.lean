@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0e.Thm_GlobalTheory_IsoCompl_hO_emb
 -- name    : GlobalTheory.IsoCompl.hO_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:46:29.633264+00:00
 -- url     : https://prove2.me/theorems/0f0e1fd2-7c86-5afe-a9d0-0b6bd45c30e5

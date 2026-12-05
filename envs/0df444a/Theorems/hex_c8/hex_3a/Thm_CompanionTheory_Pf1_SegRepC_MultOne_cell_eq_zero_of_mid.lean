@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3a.Thm_CompanionTheory_Pf1_SegRepC_MultOne_cell_eq_zero_of_mid
 -- name    : CompanionTheory.Pf1.SegRepC.MultOne.cell_eq_zero_of_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:15.844647+00:00
 -- url     : https://prove2.me/theorems/c83a604a-6f60-5d9b-a0da-9e687e357b8c

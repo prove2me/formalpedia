@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_49.Thm_CompositeLB_DetSmooth_lemma_5
 -- name    : CompositeLB.DetSmooth.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:31:38.631859+00:00
 -- url     : https://prove2.me/theorems/be49b64b-ce1d-4471-a815-44c8c98c0941

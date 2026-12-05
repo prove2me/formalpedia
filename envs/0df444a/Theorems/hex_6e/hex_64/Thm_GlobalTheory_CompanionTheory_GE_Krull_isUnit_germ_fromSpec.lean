@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_64.Thm_GlobalTheory_CompanionTheory_GE_Krull_isUnit_germ_fromSpec
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.isUnit_germ_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:05:49.073829+00:00
 -- url     : https://prove2.me/theorems/6e64b369-6b9d-5eee-9e92-72b141a4af34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d3.Thm_GlobalTheory_RealAverage_famSpan_Rder
 -- name    : GlobalTheory.RealAverage.famSpan_Rder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:28:46.393098+00:00
 -- url     : https://prove2.me/theorems/d5d3c13e-2c85-54eb-8d76-502c19376a2d

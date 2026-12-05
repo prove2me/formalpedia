@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_90.Thm_GlobalTheory_CompanionTheory_GE_ArtinRees_isUnit_resO_basicOpen
 -- name    : GlobalTheory.CompanionTheory.GE.ArtinRees.isUnit_resO_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:59:55.063182+00:00
 -- url     : https://prove2.me/theorems/5a90cc45-b920-5a8a-9ab4-d27404d5bbcf

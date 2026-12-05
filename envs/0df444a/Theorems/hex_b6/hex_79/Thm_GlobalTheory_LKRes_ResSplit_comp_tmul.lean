@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_79.Thm_GlobalTheory_LKRes_ResSplit_comp_tmul
 -- name    : GlobalTheory.LKRes.ResSplit.comp_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:16:15.053137+00:00
 -- url     : https://prove2.me/theorems/b6799bf5-2a2d-5aa6-ab18-fb42b977f5e2

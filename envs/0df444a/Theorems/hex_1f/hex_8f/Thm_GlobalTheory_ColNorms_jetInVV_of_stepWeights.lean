@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8f.Thm_GlobalTheory_ColNorms_jetInVV_of_stepWeights
 -- name    : GlobalTheory.ColNorms.jetInVV_of_stepWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:05:30.96741+00:00
 -- url     : https://prove2.me/theorems/1f8fc079-f8fc-5b40-91aa-9fea1714b7c4

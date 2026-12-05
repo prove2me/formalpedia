@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5b.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:28:54.507486+00:00
 -- url     : https://prove2.me/theorems/a95bf2fa-f5b0-5638-969a-40a71d03465a

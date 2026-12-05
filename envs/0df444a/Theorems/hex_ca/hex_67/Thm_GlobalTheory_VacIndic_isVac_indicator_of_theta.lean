@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_67.Thm_GlobalTheory_VacIndic_isVac_indicator_of_theta
 -- name    : GlobalTheory.VacIndic.isVac_indicator_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:08:31.016476+00:00
 -- url     : https://prove2.me/theorems/ca6714a6-37cb-5f4b-8ab2-55a22d7c660a

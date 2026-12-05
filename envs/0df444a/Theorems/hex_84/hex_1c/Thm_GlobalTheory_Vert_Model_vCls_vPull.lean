@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1c.Thm_GlobalTheory_Vert_Model_vCls_vPull
 -- name    : GlobalTheory.Vert.Model.vCls_vPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:35:33.773189+00:00
 -- url     : https://prove2.me/theorems/841c1e7a-03c7-51ef-b487-b5fd18e66591

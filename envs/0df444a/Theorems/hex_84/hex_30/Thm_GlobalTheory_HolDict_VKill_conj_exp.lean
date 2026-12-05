@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_30.Thm_GlobalTheory_HolDict_VKill_conj_exp
 -- name    : GlobalTheory.HolDict.VKill.conj_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:44.13576+00:00
 -- url     : https://prove2.me/theorems/8430f33f-22ec-5c56-8f78-399cf5900571

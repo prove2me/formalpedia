@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_01.Thm_GlobalTheory_HeckeLevelFree_isHeckeOpFull_imp
 -- name    : GlobalTheory.HeckeLevelFree.isHeckeOpFull_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:08.740429+00:00
 -- url     : https://prove2.me/theorems/4c0188d1-fc81-5f17-ac96-0d56f12f19b0

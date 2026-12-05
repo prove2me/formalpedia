@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_86.Thm_GlobalTheory_ContraPair_Model_paired_invTOp
 -- name    : GlobalTheory.ContraPair.Model.paired_invTOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:44:37.862332+00:00
 -- url     : https://prove2.me/theorems/11865f4a-5c5f-54c3-a3f0-6bb21f185480

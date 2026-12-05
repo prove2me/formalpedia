@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ec.Thm_GlobalTheory_FunObj_EigUnit_eig_unit
 -- name    : GlobalTheory.FunObj.EigUnit.eig_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:40:14.391003+00:00
 -- url     : https://prove2.me/theorems/cfecbac3-028d-5842-8c9a-c99deea55ee6

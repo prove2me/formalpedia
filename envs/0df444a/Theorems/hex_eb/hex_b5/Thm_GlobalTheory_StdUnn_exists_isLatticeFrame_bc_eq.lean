@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b5.Thm_GlobalTheory_StdUnn_exists_isLatticeFrame_bc_eq
 -- name    : GlobalTheory.StdUnn.exists_isLatticeFrame_bc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:21:16.853497+00:00
 -- url     : https://prove2.me/theorems/ebb5cfd3-8e01-51dd-b28d-6bd2bba0f5d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_19.Thm_GlobalTheory_HeisLineTheta_rho_zero
 -- name    : GlobalTheory.HeisLineTheta.rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:26.60246+00:00
 -- url     : https://prove2.me/theorems/2a19d27e-d41e-543e-ac53-c23839ffe5f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1b.Thm_GlobalTheory_BSP_GaussMul_norm_sum_lt_of_ultra
 -- name    : GlobalTheory.BSP.GaussMul.norm_sum_lt_of_ultra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:58:55.573421+00:00
 -- url     : https://prove2.me/theorems/781bd0d1-f56f-5a2a-b51d-19810395db8d

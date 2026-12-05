@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1b.Thm_GlobalTheory_CompanionTheory_GunrVol_mem_of_dual
 -- name    : GlobalTheory.CompanionTheory.GunrVol.mem_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:56:38.484633+00:00
 -- url     : https://prove2.me/theorems/7b1b1fe9-fe63-5170-9465-01af0eb5f9c1

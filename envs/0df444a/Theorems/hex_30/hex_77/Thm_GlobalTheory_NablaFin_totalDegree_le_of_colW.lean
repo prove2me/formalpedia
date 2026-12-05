@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_77.Thm_GlobalTheory_NablaFin_totalDegree_le_of_colW
 -- name    : GlobalTheory.NablaFin.totalDegree_le_of_colW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:36.577665+00:00
 -- url     : https://prove2.me/theorems/3077002e-86f5-5130-af99-4203cc85a23d

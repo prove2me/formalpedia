@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a7.Thm_PositivityTheory_Rg_BcB_G8_adeleqof_cV_thetaA
 -- name    : PositivityTheory.Rg.BcB.G8.adeleqof_cV_thetaA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:37:18.287677+00:00
 -- url     : https://prove2.me/theorems/7da732d3-ada5-5f59-b7e6-66c66fe5ba04

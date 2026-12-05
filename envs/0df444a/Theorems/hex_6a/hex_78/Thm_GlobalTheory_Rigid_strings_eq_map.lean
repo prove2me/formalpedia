@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_78.Thm_GlobalTheory_Rigid_strings_eq_map
 -- name    : GlobalTheory.Rigid.strings_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:59.760394+00:00
 -- url     : https://prove2.me/theorems/6a78739e-88cd-5c8c-bb69-2a45af651a92

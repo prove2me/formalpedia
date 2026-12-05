@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ce.Thm_GlobalTheory_SchANonzero_isOpen_intPts
 -- name    : GlobalTheory.SchANonzero.isOpen_intPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:37.845317+00:00
 -- url     : https://prove2.me/theorems/48ce8aca-18c3-54b2-abfd-37724ae7e5a8

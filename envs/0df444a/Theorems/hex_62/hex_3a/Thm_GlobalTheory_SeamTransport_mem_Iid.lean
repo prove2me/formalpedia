@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3a.Thm_GlobalTheory_SeamTransport_mem_Iid
 -- name    : GlobalTheory.SeamTransport.mem_Iid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:50:10.282604+00:00
 -- url     : https://prove2.me/theorems/623ab52f-56eb-5d58-9ecf-aaaacd8229b0

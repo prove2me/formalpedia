@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7c.Thm_GlobalTheory_CompanionTheory_SiegelCone_cone_integral_zero_vars_lt_top
 -- name    : GlobalTheory.CompanionTheory.SiegelCone.cone_integral_zero_vars_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:49.173715+00:00
 -- url     : https://prove2.me/theorems/397c4cb3-a5ce-56a3-a4b2-44f65ad58fa4

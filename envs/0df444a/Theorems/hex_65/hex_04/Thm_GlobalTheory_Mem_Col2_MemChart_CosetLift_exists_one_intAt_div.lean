@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_04.Thm_GlobalTheory_Mem_Col2_MemChart_CosetLift_exists_one_intAt_div
 -- name    : GlobalTheory.Mem.Col2.MemChart.CosetLift.exists_one_intAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:41:09.101902+00:00
 -- url     : https://prove2.me/theorems/650459f7-de2f-552a-a0df-da2ccafb2694

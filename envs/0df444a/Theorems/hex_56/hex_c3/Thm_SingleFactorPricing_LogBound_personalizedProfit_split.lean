@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c3.Thm_SingleFactorPricing_LogBound_personalizedProfit_split
 -- name    : SingleFactorPricing.LogBound.personalizedProfit_split
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:17:47.03363+00:00
 -- url     : https://prove2.me/theorems/56c3e554-f16c-4caf-a356-fc32c89de899

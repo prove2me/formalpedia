@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2f.Thm_GlobalTheory_SaturationClosed_lact_lact
 -- name    : GlobalTheory.SaturationClosed.lact_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:50:30.057483+00:00
 -- url     : https://prove2.me/theorems/1f2f5e4d-9955-530b-9653-9ccddc2510b0

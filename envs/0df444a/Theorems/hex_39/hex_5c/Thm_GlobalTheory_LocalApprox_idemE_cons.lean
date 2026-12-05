@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5c.Thm_GlobalTheory_LocalApprox_idemE_cons
 -- name    : GlobalTheory.LocalApprox.idemE_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:49.795587+00:00
 -- url     : https://prove2.me/theorems/395c17c5-d61a-53ef-942d-c5554a3e50d0

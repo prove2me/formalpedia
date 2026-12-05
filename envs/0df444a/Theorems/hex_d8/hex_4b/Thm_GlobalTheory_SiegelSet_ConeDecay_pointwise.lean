@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4b.Thm_GlobalTheory_SiegelSet_ConeDecay_pointwise
 -- name    : GlobalTheory.SiegelSet.ConeDecay.pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:25:32.62209+00:00
 -- url     : https://prove2.me/theorems/d84b76a2-62d9-56a6-88b4-b2ba43152dbf

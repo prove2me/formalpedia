@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0b.Thm_GlobalTheory_StdPar_isSqIntOn_empty
 -- name    : GlobalTheory.StdPar.isSqIntOn_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:57.46915+00:00
 -- url     : https://prove2.me/theorems/d50b09d1-ff6e-5d5a-b2b3-02722d9add07

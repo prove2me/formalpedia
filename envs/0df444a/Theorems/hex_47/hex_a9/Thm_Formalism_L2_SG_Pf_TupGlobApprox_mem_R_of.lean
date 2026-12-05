@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a9.Thm_Formalism_L2_SG_Pf_TupGlobApprox_mem_R_of
 -- name    : Formalism.L2.SG.Pf.TupGlobApprox.mem_R_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:08:01.412513+00:00
 -- url     : https://prove2.me/theorems/47a954f0-cd50-5cbc-abaa-245608a8373a

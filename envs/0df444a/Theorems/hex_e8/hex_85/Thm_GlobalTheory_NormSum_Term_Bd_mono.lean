@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_85.Thm_GlobalTheory_NormSum_Term_Bd_mono
 -- name    : GlobalTheory.NormSum.Term.Bd.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:52:51.172809+00:00
 -- url     : https://prove2.me/theorems/e885c118-d4f5-5d08-8e14-b69217dfbfa3

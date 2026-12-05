@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2d.Thm_GlobalTheory_DivPtLocal_Count_card_locQ
 -- name    : GlobalTheory.DivPtLocal.Count.card_locQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:24:32.833939+00:00
 -- url     : https://prove2.me/theorems/e82d51f8-9214-5e7a-aaad-4d828c34faf9

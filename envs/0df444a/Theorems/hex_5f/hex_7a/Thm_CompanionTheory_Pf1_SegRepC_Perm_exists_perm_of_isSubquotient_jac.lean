@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7a.Thm_CompanionTheory_Pf1_SegRepC_Perm_exists_perm_of_isSubquotient_jac
 -- name    : CompanionTheory.Pf1.SegRepC.Perm.exists_perm_of_isSubquotient_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:20.642387+00:00
 -- url     : https://prove2.me/theorems/5f7a601b-6fac-5aaf-afe8-8143c9a78212

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_29.Thm_GlobalTheory_OriginBox_abs_boxExp_le
 -- name    : GlobalTheory.OriginBox.abs_boxExp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:24:28.185673+00:00
 -- url     : https://prove2.me/theorems/89296075-d7e2-55ec-bb24-a413a2992384

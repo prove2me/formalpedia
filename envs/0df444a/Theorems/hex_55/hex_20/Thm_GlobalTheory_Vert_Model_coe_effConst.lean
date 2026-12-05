@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_20.Thm_GlobalTheory_Vert_Model_coe_effConst
 -- name    : GlobalTheory.Vert.Model.coe_effConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:00.566305+00:00
 -- url     : https://prove2.me/theorems/552068d4-4361-5bff-9875-2dbe25d2494f

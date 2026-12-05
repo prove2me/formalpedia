@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cc.Thm_GlobalTheory_SchrodTheta_IsPureSum_sum
 -- name    : GlobalTheory.SchrodTheta.IsPureSum.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T13:33:46.845146+00:00
 -- url     : https://prove2.me/theorems/b8ccb2fb-4e10-50a6-8180-31be8aadaefa

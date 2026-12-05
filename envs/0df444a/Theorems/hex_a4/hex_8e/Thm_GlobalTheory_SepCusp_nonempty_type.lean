@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8e.Thm_GlobalTheory_SepCusp_nonempty_type
 -- name    : GlobalTheory.SepCusp.nonempty_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:52:08.773786+00:00
 -- url     : https://prove2.me/theorems/a48ed843-5b4c-5c3b-b6c9-4a6015ec8cae

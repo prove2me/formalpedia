@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7a.Thm_GlobalTheory_StdPar_unip_singleton
 -- name    : GlobalTheory.StdPar.unip_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:56.555109+00:00
 -- url     : https://prove2.me/theorems/ed7a49c1-d1e7-5b49-ac8a-ba636ba9366f

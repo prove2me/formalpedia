@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_15.Thm_GlobalTheory_ArchRec_SideAt_jm_reindex
 -- name    : GlobalTheory.ArchRec.SideAt.jm_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:22:48.51047+00:00
 -- url     : https://prove2.me/theorems/7e1527c2-8b16-50e2-917a-37a79774cf87

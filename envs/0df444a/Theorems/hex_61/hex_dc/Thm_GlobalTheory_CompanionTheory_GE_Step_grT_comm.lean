@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dc.Thm_GlobalTheory_CompanionTheory_GE_Step_grT_comm
 -- name    : GlobalTheory.CompanionTheory.GE.Step.grT_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:55:59.944914+00:00
 -- url     : https://prove2.me/theorems/61dc41eb-b747-54d4-8a51-79e832015eee

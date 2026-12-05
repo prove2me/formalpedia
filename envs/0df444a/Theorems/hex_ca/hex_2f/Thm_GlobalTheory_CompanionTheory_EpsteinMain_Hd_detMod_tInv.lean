@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2f.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_detMod_tInv
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.detMod_tInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:15.587076+00:00
 -- url     : https://prove2.me/theorems/ca2fc8b1-6469-5b9a-a57d-4d0c59eccbdc

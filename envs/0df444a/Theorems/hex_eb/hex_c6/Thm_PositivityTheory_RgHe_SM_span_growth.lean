@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c6.Thm_PositivityTheory_RgHe_SM_span_growth
 -- name    : PositivityTheory.RgHe.SM.span_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:05:20.853567+00:00
 -- url     : https://prove2.me/theorems/ebc6062f-54bd-5ad3-a4bf-f410c1874601

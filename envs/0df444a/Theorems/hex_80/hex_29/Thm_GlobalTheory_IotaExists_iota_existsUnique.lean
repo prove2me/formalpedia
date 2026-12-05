@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_29.Thm_GlobalTheory_IotaExists_iota_existsUnique
 -- name    : GlobalTheory.IotaExists.iota_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:55:15.668738+00:00
 -- url     : https://prove2.me/theorems/8029edea-02bf-511c-aeb8-12f1d2c0a1c3

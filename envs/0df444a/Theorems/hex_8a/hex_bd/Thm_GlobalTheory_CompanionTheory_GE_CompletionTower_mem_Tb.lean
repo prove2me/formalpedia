@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_bd.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_mem_Tb
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.mem_Tb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:06.071159+00:00
 -- url     : https://prove2.me/theorems/8abd6399-d897-515c-8da0-b888e10192fa

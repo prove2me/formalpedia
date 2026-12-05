@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c4.Thm_GlobalTheory_IsoCompl_exists_right_inv
 -- name    : GlobalTheory.IsoCompl.exists_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:08.83347+00:00
 -- url     : https://prove2.me/theorems/b3c48731-fe65-55f6-b79b-221d141a0c99

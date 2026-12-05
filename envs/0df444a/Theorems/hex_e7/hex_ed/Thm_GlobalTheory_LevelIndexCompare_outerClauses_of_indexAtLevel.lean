@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ed.Thm_GlobalTheory_LevelIndexCompare_outerClauses_of_indexAtLevel
 -- name    : GlobalTheory.LevelIndexCompare.outerClauses_of_indexAtLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:40:01.935263+00:00
 -- url     : https://prove2.me/theorems/e7ed242e-409c-5126-a55c-dbcc71094cc8

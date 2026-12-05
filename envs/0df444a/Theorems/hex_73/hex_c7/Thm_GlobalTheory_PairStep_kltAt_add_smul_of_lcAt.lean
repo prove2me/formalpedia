@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c7.Thm_GlobalTheory_PairStep_kltAt_add_smul_of_lcAt
 -- name    : GlobalTheory.PairStep.kltAt_add_smul_of_lcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:14:57.543484+00:00
 -- url     : https://prove2.me/theorems/73c78be6-f470-5dc3-9e87-8d369230209e

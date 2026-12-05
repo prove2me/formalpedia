@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_57.Thm_P2M_CrystallineSemistableComparison_GlueL__act_smul_8161745cbac4
 -- name    : P2M_CrystallineSemistableComparison_GlueL__act_smul_8161745cbac4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:25.418748+00:00
 -- url     : https://prove2.me/theorems/3457095b-c8a8-53cd-97b8-192914209b2a

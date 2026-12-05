@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cd.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_two_le_jhMult_590d926d25ff
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_two_le_jhMult_590d926d25ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:39.522821+00:00
 -- url     : https://prove2.me/theorems/53cd4c43-988a-5e81-a764-fc6ef6af1403

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_be.Thm_GlobalTheory_IntTerm_Gq_mul
 -- name    : GlobalTheory.IntTerm.Gq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T14:25:54.729621+00:00
 -- url     : https://prove2.me/theorems/cebe1d34-c95f-5065-9e99-139bba403dbc

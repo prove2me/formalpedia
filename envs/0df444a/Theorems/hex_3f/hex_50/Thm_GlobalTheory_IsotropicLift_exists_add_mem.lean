@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_50.Thm_GlobalTheory_IsotropicLift_exists_add_mem
 -- name    : GlobalTheory.IsotropicLift.exists_add_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:49:06.647492+00:00
 -- url     : https://prove2.me/theorems/3f502e95-ff2a-57fe-8132-03b1e9c37741

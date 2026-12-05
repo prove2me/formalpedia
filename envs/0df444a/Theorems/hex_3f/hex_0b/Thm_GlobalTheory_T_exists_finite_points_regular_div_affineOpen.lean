@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0b.Thm_GlobalTheory_T_exists_finite_points_regular_div_affineOpen
 -- name    : GlobalTheory.T.exists_finite_points_regular_div_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:03.125102+00:00
 -- url     : https://prove2.me/theorems/3f0b2e43-a702-5309-8241-4af40511239f

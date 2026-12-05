@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_41.Thm_GlobalTheory_FunObj_ProdOpen_tendsto_inBasis
 -- name    : GlobalTheory.FunObj.ProdOpen.tendsto_inBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:37:17.51753+00:00
 -- url     : https://prove2.me/theorems/0841f692-15f7-508a-977f-72bc77dac127

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_91.Thm_GlobalTheory_PlaceOrbit_orderOf_frob
 -- name    : GlobalTheory.PlaceOrbit.orderOf_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:27.080624+00:00
 -- url     : https://prove2.me/theorems/ce915d07-21e2-5fd8-bc50-e77994e34574

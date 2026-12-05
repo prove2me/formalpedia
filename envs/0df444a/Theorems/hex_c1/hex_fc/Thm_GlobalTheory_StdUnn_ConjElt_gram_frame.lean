@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fc.Thm_GlobalTheory_StdUnn_ConjElt_gram_frame
 -- name    : GlobalTheory.StdUnn.ConjElt.gram_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:27:05.504676+00:00
 -- url     : https://prove2.me/theorems/c1fc4519-870f-5f9f-a5e4-8d43df9b9da6

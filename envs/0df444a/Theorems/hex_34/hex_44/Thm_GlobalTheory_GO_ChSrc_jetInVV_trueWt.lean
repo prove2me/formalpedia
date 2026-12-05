@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_44.Thm_GlobalTheory_GO_ChSrc_jetInVV_trueWt
 -- name    : GlobalTheory.GO.ChSrc.jetInVV_trueWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T13:41:18.65461+00:00
 -- url     : https://prove2.me/theorems/34445deb-a690-5a9d-94f3-5761686b58d6

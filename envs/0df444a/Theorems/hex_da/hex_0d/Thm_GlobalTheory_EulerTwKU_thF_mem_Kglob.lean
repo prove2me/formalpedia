@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0d.Thm_GlobalTheory_EulerTwKU_thF_mem_Kglob
 -- name    : GlobalTheory.EulerTwKU.thF_mem_Kglob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:24:28.717431+00:00
 -- url     : https://prove2.me/theorems/da0d5d4d-7fd4-5745-990f-b862aedd4a70

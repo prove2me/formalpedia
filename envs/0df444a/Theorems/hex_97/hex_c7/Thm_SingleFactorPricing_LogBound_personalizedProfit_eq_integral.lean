@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c7.Thm_SingleFactorPricing_LogBound_personalizedProfit_eq_integral
 -- name    : SingleFactorPricing.LogBound.personalizedProfit_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:18:05.601316+00:00
 -- url     : https://prove2.me/theorems/97c7defc-4431-4292-8996-94ecc7f79afd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b0.Thm_PositivityTheory_ThK_Vac_eq_liftV
 -- name    : PositivityTheory.ThK.Vac.eq_liftV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:54:50.160485+00:00
 -- url     : https://prove2.me/theorems/67b08c52-c169-5c7d-bde2-767855d82208

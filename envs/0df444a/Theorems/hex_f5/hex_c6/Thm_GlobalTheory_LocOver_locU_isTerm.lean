@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c6.Thm_GlobalTheory_LocOver_locU_isTerm
 -- name    : GlobalTheory.LocOver.locU_isTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:44:56.953911+00:00
 -- url     : https://prove2.me/theorems/f5c6518c-b4ff-5dd7-a99f-acff312e2357

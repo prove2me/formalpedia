@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_32.Thm_GlobalTheory_RowsOrb_StabAct_transport
 -- name    : GlobalTheory.RowsOrb.StabAct.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:29.960652+00:00
 -- url     : https://prove2.me/theorems/e93242f1-36e7-5961-bd0c-70ae1d7751ef

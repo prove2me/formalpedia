@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_4b.Thm_CrystallineSemistableComparison_HT_roots_eq
 -- name    : CrystallineSemistableComparison.HT.roots_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:35.434544+00:00
 -- url     : https://prove2.me/theorems/864bd616-e84d-5158-a77b-19ca8155a269

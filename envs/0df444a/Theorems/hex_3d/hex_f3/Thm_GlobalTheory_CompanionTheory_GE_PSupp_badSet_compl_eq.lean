@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f3.Thm_GlobalTheory_CompanionTheory_GE_PSupp_badSet_compl_eq
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.badSet_compl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:01.746872+00:00
 -- url     : https://prove2.me/theorems/3df3644e-d67f-5867-864e-5da7a89d00c3

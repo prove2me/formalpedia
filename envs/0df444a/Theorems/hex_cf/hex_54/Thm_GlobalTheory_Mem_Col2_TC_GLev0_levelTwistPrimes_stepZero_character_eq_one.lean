@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_54.Thm_GlobalTheory_Mem_Col2_TC_GLev0_levelTwistPrimes_stepZero_character_eq_one
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.levelTwistPrimes_stepZero_character_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:26.559248+00:00
 -- url     : https://prove2.me/theorems/cf540c45-2853-5751-a776-6cdc0ce11f08

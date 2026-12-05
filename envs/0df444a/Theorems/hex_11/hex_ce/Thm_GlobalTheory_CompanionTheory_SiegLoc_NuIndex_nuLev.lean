@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ce.Thm_GlobalTheory_CompanionTheory_SiegLoc_NuIndex_nuLev
 -- name    : GlobalTheory.CompanionTheory.SiegLoc.NuIndex.nuLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:12:36.179341+00:00
 -- url     : https://prove2.me/theorems/11ce121a-08fe-5615-b189-70ea544a7a7d

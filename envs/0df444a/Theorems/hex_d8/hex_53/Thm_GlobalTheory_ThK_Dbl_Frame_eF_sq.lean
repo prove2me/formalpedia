@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_53.Thm_GlobalTheory_ThK_Dbl_Frame_eF_sq
 -- name    : GlobalTheory.ThK.Dbl.Frame.eF_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:38.696577+00:00
 -- url     : https://prove2.me/theorems/d85346fd-ef97-5f66-952b-cb060e45ea97

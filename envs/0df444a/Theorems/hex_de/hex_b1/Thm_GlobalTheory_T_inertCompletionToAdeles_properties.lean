@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b1.Thm_GlobalTheory_T_inertCompletionToAdeles_properties
 -- name    : GlobalTheory.T.inertCompletionToAdeles_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:27:49.087988+00:00
 -- url     : https://prove2.me/theorems/deb1d456-a727-56c7-bb37-e3e44af7d1cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_12.Thm_GlobalTheory_FourierLocBij_translate_fourier
 -- name    : GlobalTheory.FourierLocBij.translate_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:32.996476+00:00
 -- url     : https://prove2.me/theorems/21128802-db69-58fb-b7f9-f859bb7a52ce

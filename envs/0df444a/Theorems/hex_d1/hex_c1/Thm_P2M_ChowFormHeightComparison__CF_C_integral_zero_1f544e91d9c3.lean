@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c1.Thm_P2M_ChowFormHeightComparison__CF_C_integral_zero_1f544e91d9c3
 -- name    : P2M_ChowFormHeightComparison__CF_C_integral_zero_1f544e91d9c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:20:39.126621+00:00
 -- url     : https://prove2.me/theorems/d1c1f9d3-9a0f-59c0-8a18-3c918060853b

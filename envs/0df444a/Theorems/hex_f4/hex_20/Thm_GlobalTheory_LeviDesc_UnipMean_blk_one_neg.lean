@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_20.Thm_GlobalTheory_LeviDesc_UnipMean_blk_one_neg
 -- name    : GlobalTheory.LeviDesc.UnipMean.blk_one_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:33:29.657377+00:00
 -- url     : https://prove2.me/theorems/f420a8a3-016e-59f8-8b2e-fb603560615c

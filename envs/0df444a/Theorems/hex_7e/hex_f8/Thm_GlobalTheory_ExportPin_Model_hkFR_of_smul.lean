@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f8.Thm_GlobalTheory_ExportPin_Model_hkFR_of_smul
 -- name    : GlobalTheory.ExportPin.Model.hkFR_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:50:47.998696+00:00
 -- url     : https://prove2.me/theorems/7ef88295-c478-5312-893d-7fc74042145e

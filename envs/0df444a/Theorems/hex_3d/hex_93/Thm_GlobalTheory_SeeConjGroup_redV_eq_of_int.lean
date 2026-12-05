@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_GlobalTheory_SeeConjGroup_redV_eq_of_int
 -- name    : GlobalTheory.SeeConjGroup.redV_eq_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:34.392734+00:00
 -- url     : https://prove2.me/theorems/3d931fea-1a7c-5e4b-acf0-d50c4a92ed48

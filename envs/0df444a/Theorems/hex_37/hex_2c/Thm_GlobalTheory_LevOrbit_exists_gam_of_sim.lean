@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2c.Thm_GlobalTheory_LevOrbit_exists_gam_of_sim
 -- name    : GlobalTheory.LevOrbit.exists_gam_of_sim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:17.511483+00:00
 -- url     : https://prove2.me/theorems/372c0b1e-3307-5715-b7e7-49e7f3cadf61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5b.Thm_GlobalTheory_CompanionTheory_WeilTheta_schwartzA_continuous_and_dominated
 -- name    : GlobalTheory.CompanionTheory.WeilTheta.schwartzA_continuous_and_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:43.183553+00:00
 -- url     : https://prove2.me/theorems/045bdc4c-3b00-52ac-8d5c-d73a9cc4b7e1

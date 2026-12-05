@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b7.Thm_GlobalTheory_RatAnnihF_cAF_incAF
 -- name    : GlobalTheory.RatAnnihF.cAF_incAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:00.158864+00:00
 -- url     : https://prove2.me/theorems/61b745e9-ff37-53ba-ba52-bc01326b11d3

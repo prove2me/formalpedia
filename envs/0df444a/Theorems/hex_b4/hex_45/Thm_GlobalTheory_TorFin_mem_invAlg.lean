@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_45.Thm_GlobalTheory_TorFin_mem_invAlg
 -- name    : GlobalTheory.TorFin.mem_invAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:57:34.343263+00:00
 -- url     : https://prove2.me/theorems/b445a502-30a6-5fed-8330-f3a9dfd1f037

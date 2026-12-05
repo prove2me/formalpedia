@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_66.Thm_PositivityTheory_ThKF0_exists_dual_den
 -- name    : PositivityTheory.ThKF0.exists_dual_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:35.74855+00:00
 -- url     : https://prove2.me/theorems/9e669b31-c4d8-5580-b6ad-61d4d70f3076

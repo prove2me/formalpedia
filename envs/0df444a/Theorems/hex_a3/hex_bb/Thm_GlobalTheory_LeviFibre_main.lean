@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bb.Thm_GlobalTheory_LeviFibre_main
 -- name    : GlobalTheory.LeviFibre.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:11:14.243737+00:00
 -- url     : https://prove2.me/theorems/a3bbddf6-572b-5f32-b7fe-50c99fde5f6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_47.Thm_Formalism_FourierDecayAlt_P_CutSE_slDom_of_loc
 -- name    : Formalism.FourierDecayAlt.P.CutSE.slDom_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:09:14.857054+00:00
 -- url     : https://prove2.me/theorems/3f474972-ea83-513d-ac76-95fa3242bd14

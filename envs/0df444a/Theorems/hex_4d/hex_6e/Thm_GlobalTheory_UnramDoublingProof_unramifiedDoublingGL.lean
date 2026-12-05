@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6e.Thm_GlobalTheory_UnramDoublingProof_unramifiedDoublingGL
 -- name    : GlobalTheory.UnramDoublingProof.unramifiedDoublingGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:07:27.582682+00:00
 -- url     : https://prove2.me/theorems/4d6ec68d-2d5f-534a-b8c8-5bf119d26624

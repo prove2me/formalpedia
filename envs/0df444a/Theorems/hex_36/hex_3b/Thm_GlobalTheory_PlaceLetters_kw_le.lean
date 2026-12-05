@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3b.Thm_GlobalTheory_PlaceLetters_kw_le
 -- name    : GlobalTheory.PlaceLetters.kw_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:04.094486+00:00
 -- url     : https://prove2.me/theorems/363bfcd3-b271-5c5a-9213-bb07613f5b28

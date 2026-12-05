@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ConstantsRegular_full_759c170d5083
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ConstantsRegular_full_759c170d5083
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:14:37.381212+00:00
 -- url     : https://prove2.me/theorems/27a4579b-b351-5a9c-808d-898adaa6b5f9

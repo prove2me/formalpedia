@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_UAut_dop_zero_comb
 -- name    : GlobalTheory.UAut.dop_zero_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:55.770849+00:00
 -- url     : https://prove2.me/theorems/38e45af4-56f2-55c3-89b5-eb408c9de338

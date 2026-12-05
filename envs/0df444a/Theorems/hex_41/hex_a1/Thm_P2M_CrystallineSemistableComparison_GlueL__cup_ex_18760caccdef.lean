@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a1.Thm_P2M_CrystallineSemistableComparison_GlueL__cup_ex_18760caccdef
 -- name    : P2M_CrystallineSemistableComparison_GlueL__cup_ex_18760caccdef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:32.838184+00:00
 -- url     : https://prove2.me/theorems/41a15997-1bf9-5280-8807-5ad7bfa1fd28

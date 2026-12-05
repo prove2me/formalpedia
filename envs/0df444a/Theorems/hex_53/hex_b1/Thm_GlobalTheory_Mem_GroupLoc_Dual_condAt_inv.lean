@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b1.Thm_GlobalTheory_Mem_GroupLoc_Dual_condAt_inv
 -- name    : GlobalTheory.Mem.GroupLoc.Dual.condAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:26:24.341967+00:00
 -- url     : https://prove2.me/theorems/53b18d64-8ead-571d-8020-3a4a29d54fa9

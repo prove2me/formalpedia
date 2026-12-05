@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_98.Thm_GlobalTheory_CxPts_ev_appLE_of_comp
 -- name    : GlobalTheory.CxPts.ev_appLE_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:45:22.619641+00:00
 -- url     : https://prove2.me/theorems/ab989d24-d9c3-5193-a578-9142e34c5ed3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_c3.Thm_GlobalTheory_Mem_TypePrimes_vG_disjoint
 -- name    : GlobalTheory.Mem.TypePrimes.vG_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:45.854458+00:00
 -- url     : https://prove2.me/theorems/5cc312ae-76ff-5542-8a7e-e7ad266998fc

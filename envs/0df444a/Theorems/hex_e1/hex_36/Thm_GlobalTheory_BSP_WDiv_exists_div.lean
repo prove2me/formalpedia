@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_36.Thm_GlobalTheory_BSP_WDiv_exists_div
 -- name    : GlobalTheory.BSP.WDiv.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:13.556025+00:00
 -- url     : https://prove2.me/theorems/e136aec2-ebb8-5d60-b0c1-790958e25f3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ae.Thm_PositivityTheory_SiegelWeilFormula_Avac_unit_int
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.unit_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:56.136089+00:00
 -- url     : https://prove2.me/theorems/e6ae756b-a9ee-5b5b-a24b-1034b6ea7a24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8b.Thm_GlobalTheory_T_absHalf_blockDet_integralGL_invariant
 -- name    : GlobalTheory.T.absHalf_blockDet_integralGL_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:53.365294+00:00
 -- url     : https://prove2.me/theorems/0f8b7e79-c6d8-5aee-bf15-e28852ac2c2c

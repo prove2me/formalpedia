@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_76.Thm_UpperTheory_continuous_character_compact_unit_values
 -- name    : UpperTheory.continuous_character_compact_unit_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:42.027401+00:00
 -- url     : https://prove2.me/theorems/5b767191-86e4-5799-8d96-4545c73fe991

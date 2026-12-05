@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ad.Thm_GlobalTheory_CompanionTheory_GE_KerSupp_supportedIn_cokernel_kernelSubobject
 -- name    : GlobalTheory.CompanionTheory.GE.KerSupp.supportedIn_cokernel_kernelSubobject
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:28.117132+00:00
 -- url     : https://prove2.me/theorems/77ad357a-a212-5e74-b3bc-9f5880f38ef6

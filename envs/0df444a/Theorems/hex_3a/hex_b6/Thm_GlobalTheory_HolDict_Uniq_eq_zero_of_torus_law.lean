@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b6.Thm_GlobalTheory_HolDict_Uniq_eq_zero_of_torus_law
 -- name    : GlobalTheory.HolDict.Uniq.eq_zero_of_torus_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T15:29:41.586151+00:00
 -- url     : https://prove2.me/theorems/3ab66123-5d63-400e-858f-17d6bcd56a33

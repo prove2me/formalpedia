@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3e.Thm_GlobalTheory_SeeMatchOnto_mem_hatL_iff_of_St
 -- name    : GlobalTheory.SeeMatchOnto.mem_hatL_iff_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:16:12.460823+00:00
 -- url     : https://prove2.me/theorems/763e18b6-8441-5a98-9346-6eb78d517382

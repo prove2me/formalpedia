@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_aa.Thm_GlobalTheory_SplitCosetCount_card_le_of_isDC
 -- name    : GlobalTheory.SplitCosetCount.card_le_of_isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:47:07.60883+00:00
 -- url     : https://prove2.me/theorems/64aafd70-5e56-5b92-9dfa-ce8a24f7082c

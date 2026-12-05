@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_ee.hex_02.Thm_UpperTheory_V_Z_Sym_Sig_root_left
+-- name    : UpperTheory.V.Z.Sym.Sig.root_left
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-04T22:48:35.819576+00:00
+-- url     : https://prove2.me/theorems/ee02af26-ec62-515e-a7a1-01fe04ddd3de
+-- title:
+--   Sig: root left
+-- statement:
+--   The Sig construction uses the root left property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/SymmetricPowerTransfer/SignatureIntegrality/QuaternionDoubleCosetIndicator.lean#L36-L36
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/SymmetricPowerTransfer/SignatureIntegrality/QuaternionDoubleCosetIndicator.lean#L36-L36
+
+import Definitions.hex_55.hex_82.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_SignatureIntegrality_UnitaryHyperbolicOrbitCount
+import Definitions.hex_d3.hex_b8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_GlobalUnitaryForms_LevelTwoFiniteIndex
+import Definitions.hex_79.hex_90.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_SignatureIntegrality_QuaternionDoubleCosetIndicator
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open ValuativeRel Matrix Polynomial GlobalTheory.SmGL GlobalTheory.SplitWeil UpperTheory.V.Hi UpperTheory.V.AlgebraTools
+open UpperTheory UpperTheory.V UpperTheory.V.Z UpperTheory.V.Z.Sym UpperTheory.V.Z.Sym.Sig
+open Classical Loc Glob
+variable {K : Type} [Field K] {Δ s : K}
+
+theorem UpperTheory.V.Z.Sym.Sig.root_left (a : Kˣ) : (a : K) * a = ((a : K) + (a⁻¹ : Kˣ)) * a - 1 := by sorry

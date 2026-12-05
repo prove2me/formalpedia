@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_64.Thm_GlobalTheory_LevModel_eq_mul_scalar_of_moved
 -- name    : GlobalTheory.LevModel.eq_mul_scalar_of_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:49.151488+00:00
 -- url     : https://prove2.me/theorems/91649fae-6261-52e9-b8ed-2f1a46d1d691

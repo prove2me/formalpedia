@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_22.Thm_GlobalTheory_T_lastRowVertex_adjacentSteps_translate_frames
 -- name    : GlobalTheory.T.lastRowVertex_adjacentSteps_translate_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:31:04.379592+00:00
 -- url     : https://prove2.me/theorems/19224e7d-4cfd-59fe-a165-3177bd157e82

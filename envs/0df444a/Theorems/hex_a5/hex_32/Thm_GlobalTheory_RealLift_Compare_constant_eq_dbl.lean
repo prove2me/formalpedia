@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_32.Thm_GlobalTheory_RealLift_Compare_constant_eq_dbl
 -- name    : GlobalTheory.RealLift.Compare.constant_eq_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:31:59.388793+00:00
 -- url     : https://prove2.me/theorems/a5322640-64e6-5243-960b-719ddb687f70

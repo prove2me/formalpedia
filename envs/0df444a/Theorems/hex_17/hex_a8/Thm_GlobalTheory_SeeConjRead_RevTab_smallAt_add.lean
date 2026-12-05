@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a8.Thm_GlobalTheory_SeeConjRead_RevTab_smallAt_add
 -- name    : GlobalTheory.SeeConjRead.RevTab.smallAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:16.720846+00:00
 -- url     : https://prove2.me/theorems/17a81100-a6e4-59a1-bfe6-3d6534be4024

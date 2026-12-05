@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1b.Thm_GlobalTheory_Vert_Model_div_eq_addVal_smul
 -- name    : GlobalTheory.Vert.Model.div_eq_addVal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:42.292327+00:00
 -- url     : https://prove2.me/theorems/341bef22-152e-5371-801d-7063caa9a872

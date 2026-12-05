@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_00.Thm_UpperTheory_cyclotomicChar_eq_locPow_of_localArtin_unit
 -- name    : UpperTheory.cyclotomicChar_eq_locPow_of_localArtin_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:21.445183+00:00
 -- url     : https://prove2.me/theorems/4c00d106-a935-526a-9800-d911c894b1e8

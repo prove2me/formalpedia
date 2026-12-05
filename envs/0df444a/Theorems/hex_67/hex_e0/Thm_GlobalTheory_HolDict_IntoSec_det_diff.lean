@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e0.Thm_GlobalTheory_HolDict_IntoSec_det_diff
 -- name    : GlobalTheory.HolDict.IntoSec.det_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:51.186351+00:00
 -- url     : https://prove2.me/theorems/67e0c9fd-3af7-5364-9af6-aa6c2e6bfc82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f8.Thm_GlobalTheory_T_smul_mem_hermitianLatticeAdelicCompletion_of_smul_le
 -- name    : GlobalTheory.T.smul_mem_hermitianLatticeAdelicCompletion_of_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:07:57.568621+00:00
 -- url     : https://prove2.me/theorems/0bf82eba-2ca1-5b9c-b6ba-c1c782aa2628

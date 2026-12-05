@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_31.Thm_GlobalTheory_VolAt_ClosureLat_exists_doubleIndex_box_subset_nhds_const_of_antitone
 -- name    : GlobalTheory.VolAt.ClosureLat.exists_doubleIndex_box_subset_nhds_const_of_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:13.342615+00:00
 -- url     : https://prove2.me/theorems/e931d1d3-5692-5913-a2cd-8dc49de9215c

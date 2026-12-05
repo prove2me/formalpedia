@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bc.Thm_GroundTheory_PAdicHodge_WABridge_mem_allRad_of_tildeFrob_eq
 -- name    : GroundTheory.PAdicHodge.WABridge.mem_allRad_of_tildeFrob_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:17.711888+00:00
 -- url     : https://prove2.me/theorems/9ebc55a9-6541-5f67-a3e5-6a06ba84782e

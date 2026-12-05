@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1c.Thm_GlobalTheory_DownLift_SplitIntLift_exists_lift
 -- name    : GlobalTheory.DownLift.SplitIntLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:34.858699+00:00
 -- url     : https://prove2.me/theorems/d01c9f93-da83-595a-a626-7f90422e0bd9

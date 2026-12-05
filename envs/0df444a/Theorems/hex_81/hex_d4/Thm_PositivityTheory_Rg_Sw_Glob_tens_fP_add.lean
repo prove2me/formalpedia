@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d4.Thm_PositivityTheory_Rg_Sw_Glob_tens_fP_add
 -- name    : PositivityTheory.Rg.Sw.Glob.tens_fP_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:07:23.397164+00:00
 -- url     : https://prove2.me/theorems/81d4de64-06a2-5ec7-a2a3-b141d1a75090

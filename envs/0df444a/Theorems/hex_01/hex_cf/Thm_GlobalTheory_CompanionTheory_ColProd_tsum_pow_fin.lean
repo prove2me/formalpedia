@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_cf.Thm_GlobalTheory_CompanionTheory_ColProd_tsum_pow_fin
 -- name    : GlobalTheory.CompanionTheory.ColProd.tsum_pow_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:46:52.317389+00:00
 -- url     : https://prove2.me/theorems/01cfb95f-1df0-5a39-aaaa-506877900ded

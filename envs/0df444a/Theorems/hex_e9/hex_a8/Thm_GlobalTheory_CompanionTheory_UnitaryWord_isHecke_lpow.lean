@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a8.Thm_GlobalTheory_CompanionTheory_UnitaryWord_isHecke_lpow
 -- name    : GlobalTheory.CompanionTheory.UnitaryWord.isHecke_lpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:18:24.728958+00:00
 -- url     : https://prove2.me/theorems/e9a82f78-360c-5a02-9a06-e4c692436b0b

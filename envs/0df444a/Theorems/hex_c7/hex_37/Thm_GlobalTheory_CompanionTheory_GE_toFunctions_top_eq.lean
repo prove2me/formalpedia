@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_37.Thm_GlobalTheory_CompanionTheory_GE_toFunctions_top_eq
 -- name    : GlobalTheory.CompanionTheory.GE.toFunctions_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:37.005789+00:00
 -- url     : https://prove2.me/theorems/c737ecc1-8afb-5bcd-8e5c-ca6edfaceeee

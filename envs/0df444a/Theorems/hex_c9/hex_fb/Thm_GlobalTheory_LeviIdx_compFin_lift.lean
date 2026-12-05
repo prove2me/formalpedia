@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fb.Thm_GlobalTheory_LeviIdx_compFin_lift
 -- name    : GlobalTheory.LeviIdx.compFin_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:29.694484+00:00
 -- url     : https://prove2.me/theorems/c9fb18a4-08b8-5c57-8819-9cfbae997420

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_69.Thm_GlobalTheory_LawTrace_support_term_finite
 -- name    : GlobalTheory.LawTrace.support_term_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:18:14.944477+00:00
 -- url     : https://prove2.me/theorems/7e691756-622c-5be6-a476-c063a32ad10d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_da.Thm_GlobalTheory_TwoFacCore_surj_of_isUnit
 -- name    : GlobalTheory.TwoFacCore.surj_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:50.282474+00:00
 -- url     : https://prove2.me/theorems/55dab5fc-2da1-5216-a282-d026dc471e4b

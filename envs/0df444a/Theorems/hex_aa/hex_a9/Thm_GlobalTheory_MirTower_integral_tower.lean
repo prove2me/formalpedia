@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a9.Thm_GlobalTheory_MirTower_integral_tower
 -- name    : GlobalTheory.MirTower.integral_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:57:57.110032+00:00
 -- url     : https://prove2.me/theorems/aaa9d108-0e52-5319-a010-fe467c1cb47d

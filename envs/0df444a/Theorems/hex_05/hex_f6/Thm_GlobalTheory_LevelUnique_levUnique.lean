@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f6.Thm_GlobalTheory_LevelUnique_levUnique
 -- name    : GlobalTheory.LevelUnique.levUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:37.117578+00:00
 -- url     : https://prove2.me/theorems/05f65144-84a2-50a2-aa0f-f9c2004f3462

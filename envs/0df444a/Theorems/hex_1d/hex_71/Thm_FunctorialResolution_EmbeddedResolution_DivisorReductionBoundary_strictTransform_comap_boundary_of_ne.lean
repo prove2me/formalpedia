@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_71.Thm_FunctorialResolution_EmbeddedResolution_DivisorReductionBoundary_strictTransform_comap_boundary_of_ne
 -- name    : FunctorialResolution.EmbeddedResolution.DivisorReductionBoundary.strictTransform_comap_boundary_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:21:43.252989+00:00
 -- url     : https://prove2.me/theorems/1d719045-eaa0-5afc-a5a8-dcca2f180c93

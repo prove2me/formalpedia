@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_7f.Thm_GlobalTheory_KFixIrr_EvenStepTens_witness
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:56.66049+00:00
 -- url     : https://prove2.me/theorems/9c7fdca5-8b89-5506-b772-84936ffb6570

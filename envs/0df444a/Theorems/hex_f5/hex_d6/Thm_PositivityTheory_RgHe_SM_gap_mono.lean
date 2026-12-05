@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d6.Thm_PositivityTheory_RgHe_SM_gap_mono
 -- name    : PositivityTheory.RgHe.SM.gap_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:10.117509+00:00
 -- url     : https://prove2.me/theorems/f5d6a64f-f0ab-527c-8984-a21575fbe227

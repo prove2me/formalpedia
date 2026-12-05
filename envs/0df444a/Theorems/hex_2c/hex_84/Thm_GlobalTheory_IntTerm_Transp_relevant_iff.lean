@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_84.Thm_GlobalTheory_IntTerm_Transp_relevant_iff
 -- name    : GlobalTheory.IntTerm.Transp.relevant_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T19:17:19.638986+00:00
 -- url     : https://prove2.me/theorems/2c847369-637e-5136-ad6b-d06df0986b93

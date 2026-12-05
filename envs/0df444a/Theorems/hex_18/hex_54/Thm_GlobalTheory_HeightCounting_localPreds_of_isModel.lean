@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_54.Thm_GlobalTheory_HeightCounting_localPreds_of_isModel
 -- name    : GlobalTheory.HeightCounting.localPreds_of_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:12.037119+00:00
 -- url     : https://prove2.me/theorems/1854447a-bf59-5ce9-b45a-4e0a9ff9bf18

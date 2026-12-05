@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8b.Thm_GlobalTheory_JetBase_map_jetMap_eq
 -- name    : GlobalTheory.JetBase.map_jetMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:57:35.220964+00:00
 -- url     : https://prove2.me/theorems/508b9109-6e1b-5e11-8e78-f41547343337

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_89.Thm_GlobalTheory_DownLift_GenSplit_DualSep_algebraMap_OI
 -- name    : GlobalTheory.DownLift.GenSplit.DualSep.algebraMap_OI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:44.10008+00:00
 -- url     : https://prove2.me/theorems/9489708b-b02e-5e6f-827f-5c59f04e3d26

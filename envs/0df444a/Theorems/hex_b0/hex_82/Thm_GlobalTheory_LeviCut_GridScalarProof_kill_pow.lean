@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_82.Thm_GlobalTheory_LeviCut_GridScalarProof_kill_pow
 -- name    : GlobalTheory.LeviCut.GridScalarProof.kill_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:22:21.999829+00:00
 -- url     : https://prove2.me/theorems/b0821c6a-5d30-5b66-ac27-8b70bf268949

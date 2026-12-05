@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_63.Thm_GlobalTheory_CompanionTheory_DualAct_invT_infGL
 -- name    : GlobalTheory.CompanionTheory.DualAct.invT_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:07.511258+00:00
 -- url     : https://prove2.me/theorems/33639c9d-d1d4-5a96-8d81-cddd9750fbc2

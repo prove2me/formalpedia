@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_23.Thm_GlobalTheory_LocOver_UnipLevi_comb_mem
 -- name    : GlobalTheory.LocOver.UnipLevi.comb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:37:57.456479+00:00
 -- url     : https://prove2.me/theorems/7f230272-01cb-5129-b24c-6e4960db4949

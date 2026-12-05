@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_94.Thm_GlobalTheory_RawLift_Graphs_ratG_mem
 -- name    : GlobalTheory.RawLift.Graphs.ratG_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:42.35721+00:00
 -- url     : https://prove2.me/theorems/8d94f9e7-1100-5630-942f-95d90e7e61ad

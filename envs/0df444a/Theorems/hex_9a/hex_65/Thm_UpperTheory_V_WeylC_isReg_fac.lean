@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_65.Thm_UpperTheory_V_WeylC_isReg_fac
 -- name    : UpperTheory.V.WeylC.isReg_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:19:10.544776+00:00
 -- url     : https://prove2.me/theorems/9a659aff-23ff-5566-a926-4d5d3cded13d

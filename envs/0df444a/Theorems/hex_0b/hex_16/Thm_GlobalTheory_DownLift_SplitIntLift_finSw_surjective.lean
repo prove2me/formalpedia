@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_16.Thm_GlobalTheory_DownLift_SplitIntLift_finSw_surjective
 -- name    : GlobalTheory.DownLift.SplitIntLift.finSw_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:01:35.765015+00:00
 -- url     : https://prove2.me/theorems/0b16b4b7-c87b-5529-b6b7-03138dce5edc

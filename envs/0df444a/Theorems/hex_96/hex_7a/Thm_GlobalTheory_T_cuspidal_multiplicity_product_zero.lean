@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7a.Thm_GlobalTheory_T_cuspidal_multiplicity_product_zero
 -- name    : GlobalTheory.T.cuspidal_multiplicity_product_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:18.418967+00:00
 -- url     : https://prove2.me/theorems/967a8e75-5c1e-5d5d-aac9-ce81ed6ce9cf

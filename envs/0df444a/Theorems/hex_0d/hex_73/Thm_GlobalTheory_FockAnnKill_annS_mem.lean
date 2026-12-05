@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_73.Thm_GlobalTheory_FockAnnKill_annS_mem
 -- name    : GlobalTheory.FockAnnKill.annS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:09:29.539246+00:00
 -- url     : https://prove2.me/theorems/0d73ba6c-acc9-51d7-b23e-acf2ad16556d

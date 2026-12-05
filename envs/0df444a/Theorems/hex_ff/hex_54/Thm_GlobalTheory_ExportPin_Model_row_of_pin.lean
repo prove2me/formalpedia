@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_54.Thm_GlobalTheory_ExportPin_Model_row_of_pin
 -- name    : GlobalTheory.ExportPin.Model.row_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:50:10.188798+00:00
 -- url     : https://prove2.me/theorems/ff54dbc6-ee56-50f3-a0bf-8a2c8a0bc666

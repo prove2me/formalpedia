@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_44.Thm_GlobalTheory_LamTie_TrueList_teichTriv_of_split
 -- name    : GlobalTheory.LamTie.TrueList.teichTriv_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:20:54.928062+00:00
 -- url     : https://prove2.me/theorems/1f443e71-34da-51c7-a9a5-31302f8b50e8

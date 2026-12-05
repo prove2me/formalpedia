@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_GlobalTheory_InertSelfDual_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.InertSelfDual.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:55:23.183309+00:00
 -- url     : https://prove2.me/theorems/28be9b3c-b176-5f54-a9cf-dab916d5f66f

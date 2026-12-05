@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_CompositeLB_DetSC_ratio_bound
 -- name    : CompositeLB.DetSC.ratio_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:26:06.787847+00:00
 -- url     : https://prove2.me/theorems/f7155a6f-fc87-4cb4-b3bc-6f092a36fb36

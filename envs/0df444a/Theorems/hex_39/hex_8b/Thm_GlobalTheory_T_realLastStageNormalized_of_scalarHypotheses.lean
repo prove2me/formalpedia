@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8b.Thm_GlobalTheory_T_realLastStageNormalized_of_scalarHypotheses
 -- name    : GlobalTheory.T.realLastStageNormalized_of_scalarHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:06:13.460134+00:00
 -- url     : https://prove2.me/theorems/398b2e09-0f33-5591-a0a9-f1a5d721cd34

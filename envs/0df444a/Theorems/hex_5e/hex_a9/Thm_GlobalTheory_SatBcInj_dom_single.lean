@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a9.Thm_GlobalTheory_SatBcInj_dom_single
 -- name    : GlobalTheory.SatBcInj.dom_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:47.252718+00:00
 -- url     : https://prove2.me/theorems/5ea96362-8161-5c42-958d-645ed8e09731

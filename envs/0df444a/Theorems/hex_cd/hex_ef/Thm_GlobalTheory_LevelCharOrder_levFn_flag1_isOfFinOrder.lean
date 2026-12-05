@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ef.Thm_GlobalTheory_LevelCharOrder_levFn_flag1_isOfFinOrder
 -- name    : GlobalTheory.LevelCharOrder.levFn_flag1_isOfFinOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:31.421736+00:00
 -- url     : https://prove2.me/theorems/cdef5eb3-cdca-52ab-82d4-d181ee82c721

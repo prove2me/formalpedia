@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_11.Thm_GlobalTheory_KeyGroup_keyEq_transport
 -- name    : GlobalTheory.KeyGroup.keyEq_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:29:57.097484+00:00
 -- url     : https://prove2.me/theorems/7011678e-3ec1-5b4a-9b92-15c0d4a4c87f

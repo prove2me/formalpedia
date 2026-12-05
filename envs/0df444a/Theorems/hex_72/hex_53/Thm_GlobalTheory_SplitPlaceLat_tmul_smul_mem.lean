@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_GlobalTheory_SplitPlaceLat_tmul_smul_mem
 -- name    : GlobalTheory.SplitPlaceLat.tmul_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:22:38.973374+00:00
 -- url     : https://prove2.me/theorems/72535649-1bc6-59ec-9fce-8a8605f9d941

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a3.Thm_GlobalTheory_T_isCartanInv_standardInvolution_doubledGram
 -- name    : GlobalTheory.T.isCartanInv_standardInvolution_doubledGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:22:20.856266+00:00
 -- url     : https://prove2.me/theorems/6ea3c5ab-f7ba-5938-a205-191cd4c28fe4

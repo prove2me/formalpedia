@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_59.Thm_GlobalTheory_UAut_TorusLevi_prodTens_ext
 -- name    : GlobalTheory.UAut.TorusLevi.prodTens_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:06:26.440604+00:00
 -- url     : https://prove2.me/theorems/f159944a-72a4-5bd1-b582-bb598ea37c93

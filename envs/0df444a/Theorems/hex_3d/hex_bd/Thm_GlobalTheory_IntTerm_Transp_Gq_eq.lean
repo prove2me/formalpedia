@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bd.Thm_GlobalTheory_IntTerm_Transp_Gq_eq
 -- name    : GlobalTheory.IntTerm.Transp.Gq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:22:02.869517+00:00
 -- url     : https://prove2.me/theorems/3dbdfadc-b634-54df-810a-1cc15dd77da6

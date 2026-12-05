@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a5.Thm_GlobalTheory_PairStep_not_lcAt_add_of_isNkltCentre
 -- name    : GlobalTheory.PairStep.not_lcAt_add_of_isNkltCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:40.926695+00:00
 -- url     : https://prove2.me/theorems/7fa5e477-032f-5880-8103-d939f61dd7b6

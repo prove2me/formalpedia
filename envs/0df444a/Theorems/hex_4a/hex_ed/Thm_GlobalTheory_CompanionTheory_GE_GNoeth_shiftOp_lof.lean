@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ed.Thm_GlobalTheory_CompanionTheory_GE_GNoeth_shiftOp_lof
 -- name    : GlobalTheory.CompanionTheory.GE.GNoeth.shiftOp_lof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:59:35.324274+00:00
 -- url     : https://prove2.me/theorems/4aed7a17-6fa5-5dfd-a66a-404aa1cc54df

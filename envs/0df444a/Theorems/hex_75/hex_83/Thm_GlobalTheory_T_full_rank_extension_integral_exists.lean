@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_83.Thm_GlobalTheory_T_full_rank_extension_integral_exists
 -- name    : GlobalTheory.T.full_rank_extension_integral_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:19:25.424134+00:00
 -- url     : https://prove2.me/theorems/7583cdef-84ad-5662-b4b5-321aecae5e31

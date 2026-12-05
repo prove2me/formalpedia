@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a9.Thm_GlobalTheory_UAut_IsConstTermOn_leftInv
 -- name    : GlobalTheory.UAut.IsConstTermOn.leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:28:28.087325+00:00
 -- url     : https://prove2.me/theorems/a4a9d256-f5d8-5a61-910a-f0da00bbad82

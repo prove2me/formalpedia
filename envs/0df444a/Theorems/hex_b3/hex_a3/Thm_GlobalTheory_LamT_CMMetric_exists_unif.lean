@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a3.Thm_GlobalTheory_LamT_CMMetric_exists_unif
 -- name    : GlobalTheory.LamT.CMMetric.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:32.906853+00:00
 -- url     : https://prove2.me/theorems/b3a320e3-f2d2-5514-b6a4-d61b77513f47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_13.Thm_GlobalTheory_SchrBox_adjoin_mul_mem
 -- name    : GlobalTheory.SchrBox.adjoin_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:47.077807+00:00
 -- url     : https://prove2.me/theorems/3e13caaf-f663-5553-949a-00cd2c9186d9

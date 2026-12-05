@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_GlobalTheory_HL_FirstType_first_type_bound
 -- name    : GlobalTheory.HL.FirstType.first_type_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:11:05.668693+00:00
 -- url     : https://prove2.me/theorems/7f00814d-0ec7-5ec1-9b3d-45ae99f712a2

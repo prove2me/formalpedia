@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d0.Thm_PositivityTheory_Exh_emb_pr_iff
 -- name    : PositivityTheory.Exh.emb_pr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:53:37.285063+00:00
 -- url     : https://prove2.me/theorems/aed02e86-0739-5a36-b8da-293b2af4040f

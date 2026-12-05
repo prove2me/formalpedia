@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_86.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairBr_conj
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairBr_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:32:09.503126+00:00
 -- url     : https://prove2.me/theorems/4e86a2d8-8982-5aff-a78a-621d51a68438

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_period_ring_base_base_orbit
 -- name    : period_ring_base.base_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:23:12.664477+00:00
 -- url     : https://prove2.me/theorems/2ef4c71d-a7d6-54d0-8669-921c327c9f64

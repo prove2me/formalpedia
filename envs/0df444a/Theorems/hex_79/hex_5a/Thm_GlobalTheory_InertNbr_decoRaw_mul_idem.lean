@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5a.Thm_GlobalTheory_InertNbr_decoRaw_mul_idem
 -- name    : GlobalTheory.InertNbr.decoRaw_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:07.678559+00:00
 -- url     : https://prove2.me/theorems/795ab001-7512-5f0c-949c-8b7b604688fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_de.Thm_FunctorialResolution_EmbeddedResolution_MaximalContactCover_hasEtaleCoordCodim_pullbackFiberToHypersurface
 -- name    : FunctorialResolution.EmbeddedResolution.MaximalContactCover.hasEtaleCoordCodim_pullbackFiberToHypersurface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:21:37.451277+00:00
 -- url     : https://prove2.me/theorems/d6de47b5-a8cd-5464-821b-b12df174c06c

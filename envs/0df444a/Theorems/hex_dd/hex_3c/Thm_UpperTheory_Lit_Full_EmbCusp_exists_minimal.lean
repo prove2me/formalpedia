@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3c.Thm_UpperTheory_Lit_Full_EmbCusp_exists_minimal
 -- name    : UpperTheory.Lit.Full.EmbCusp.exists_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:40.766032+00:00
 -- url     : https://prove2.me/theorems/dd3cbdd2-15d8-5ab4-9706-a8c032df8ade

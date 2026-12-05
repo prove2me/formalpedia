@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_aa.Thm_GlobalTheory_LevelCusp_Transport_lact_flow
 -- name    : GlobalTheory.LevelCusp.Transport.lact_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:26:14.389038+00:00
 -- url     : https://prove2.me/theorems/c8aa0b8b-51ef-521f-80c0-67c47fc1fa24

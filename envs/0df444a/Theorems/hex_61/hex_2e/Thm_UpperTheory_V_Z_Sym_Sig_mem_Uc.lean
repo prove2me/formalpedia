@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_2e.Thm_UpperTheory_V_Z_Sym_Sig_mem_Uc
 -- name    : UpperTheory.V.Z.Sym.Sig.mem_Uc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:35.839206+00:00
 -- url     : https://prove2.me/theorems/612e08b9-9138-5319-9638-bdb3a079637d

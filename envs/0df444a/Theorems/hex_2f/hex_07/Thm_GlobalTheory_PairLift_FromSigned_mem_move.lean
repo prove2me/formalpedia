@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_07.Thm_GlobalTheory_PairLift_FromSigned_mem_move
 -- name    : GlobalTheory.PairLift.FromSigned.mem_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:00.775823+00:00
 -- url     : https://prove2.me/theorems/2f071f68-56b7-5c5a-be95-7b4755575bdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_dc.Thm_GlobalTheory_CompanionTheory_RestT_eventually_line
 -- name    : GlobalTheory.CompanionTheory.RestT.eventually_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:17:31.998096+00:00
 -- url     : https://prove2.me/theorems/b4dcce1a-8d25-57a7-bf08-2b40b02989f2

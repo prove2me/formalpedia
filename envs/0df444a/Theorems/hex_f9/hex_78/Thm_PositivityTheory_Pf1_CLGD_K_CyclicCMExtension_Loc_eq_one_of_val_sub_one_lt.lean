@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_Loc_eq_one_of_val_sub_one_lt
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.Loc.eq_one_of_val_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:34.825055+00:00
 -- url     : https://prove2.me/theorems/f9780721-6a0e-5f5d-b1ae-88f4cca63994

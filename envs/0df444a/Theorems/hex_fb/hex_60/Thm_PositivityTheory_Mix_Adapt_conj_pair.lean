@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_60.Thm_PositivityTheory_Mix_Adapt_conj_pair
 -- name    : PositivityTheory.Mix.Adapt.conj_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:01:05.050189+00:00
 -- url     : https://prove2.me/theorems/fb607765-300b-58bb-84d7-ef2bb997606c

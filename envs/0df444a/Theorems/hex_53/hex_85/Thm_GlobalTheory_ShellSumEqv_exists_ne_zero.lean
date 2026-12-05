@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_85.Thm_GlobalTheory_ShellSumEqv_exists_ne_zero
 -- name    : GlobalTheory.ShellSumEqv.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:37:38.146279+00:00
 -- url     : https://prove2.me/theorems/538533e8-1c50-5b02-972c-526d4a957a48

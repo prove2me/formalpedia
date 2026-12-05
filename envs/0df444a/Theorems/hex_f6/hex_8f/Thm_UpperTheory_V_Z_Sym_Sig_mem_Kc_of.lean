@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8f.Thm_UpperTheory_V_Z_Sym_Sig_mem_Kc_of
 -- name    : UpperTheory.V.Z.Sym.Sig.mem_Kc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:59:49.604858+00:00
 -- url     : https://prove2.me/theorems/f68f4474-4775-5807-b2f6-28808ab6e686

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_fd.Thm_GlobalTheory_FlatKummer_isPrimitiveRoot_of_seq
 -- name    : GlobalTheory.FlatKummer.isPrimitiveRoot_of_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:39.778478+00:00
 -- url     : https://prove2.me/theorems/bffd66b9-318d-5a82-8293-f940f775f249

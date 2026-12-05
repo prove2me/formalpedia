@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_68.Thm_FunctorialResolution_EmbeddedResolution_hasLocalCoordsOnSmoothHypersurface_of_comap
 -- name    : FunctorialResolution.EmbeddedResolution.hasLocalCoordsOnSmoothHypersurface_of_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:14:48.714722+00:00
 -- url     : https://prove2.me/theorems/d56812cf-dc31-5da8-86da-fc92aaf7a8bd

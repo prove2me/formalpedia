@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_UpperTheory_Lit_Full_EmbCusp_exists_sub_le
 -- name    : UpperTheory.Lit.Full.EmbCusp.exists_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:47.540522+00:00
 -- url     : https://prove2.me/theorems/f82e91d9-7ab0-52c8-802f-57ca50c4f7cb

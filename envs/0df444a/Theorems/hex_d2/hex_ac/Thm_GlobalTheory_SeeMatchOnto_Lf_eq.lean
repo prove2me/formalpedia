@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ac.Thm_GlobalTheory_SeeMatchOnto_Lf_eq
 -- name    : GlobalTheory.SeeMatchOnto.Lf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:16:04.081622+00:00
 -- url     : https://prove2.me/theorems/d2ace5ca-0186-528e-a572-122d493daf23

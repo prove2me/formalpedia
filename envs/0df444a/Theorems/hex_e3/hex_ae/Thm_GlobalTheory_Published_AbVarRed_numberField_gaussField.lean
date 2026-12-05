@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ae.Thm_GlobalTheory_Published_AbVarRed_numberField_gaussField
 -- name    : GlobalTheory.Published.AbVarRed.numberField_gaussField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:01:53.14436+00:00
 -- url     : https://prove2.me/theorems/e3ae3662-bb6d-5421-830a-2707f2039d20

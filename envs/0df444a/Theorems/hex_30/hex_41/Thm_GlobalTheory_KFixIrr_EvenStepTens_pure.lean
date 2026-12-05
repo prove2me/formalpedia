@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_41.Thm_GlobalTheory_KFixIrr_EvenStepTens_pure
 -- name    : GlobalTheory.KFixIrr.EvenStepTens.pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:09:56.657493+00:00
 -- url     : https://prove2.me/theorems/3041ba19-f5da-5355-99ea-88514912a62e

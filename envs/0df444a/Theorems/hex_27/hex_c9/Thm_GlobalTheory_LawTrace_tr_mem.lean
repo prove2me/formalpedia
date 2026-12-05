@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c9.Thm_GlobalTheory_LawTrace_tr_mem
 -- name    : GlobalTheory.LawTrace.tr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:18.928292+00:00
 -- url     : https://prove2.me/theorems/27c9d118-96de-581b-9a7a-1a78da53bc62

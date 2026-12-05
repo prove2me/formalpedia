@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_92.Thm_GlobalTheory_LevelCompare_map_gradedSer
 -- name    : GlobalTheory.LevelCompare.map_gradedSer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:37:41.715376+00:00
 -- url     : https://prove2.me/theorems/e2926e17-8401-56c3-9838-73a94e761cf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_87.Thm_GlobalTheory_WachRoots_exists_levOne
 -- name    : GlobalTheory.WachRoots.exists_levOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:17:07.419979+00:00
 -- url     : https://prove2.me/theorems/dc870b86-b95e-5309-8def-3445bf5118c2

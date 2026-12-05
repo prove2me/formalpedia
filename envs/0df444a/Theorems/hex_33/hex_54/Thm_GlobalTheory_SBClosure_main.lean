@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_54.Thm_GlobalTheory_SBClosure_main
 -- name    : GlobalTheory.SBClosure.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:24:02.245086+00:00
 -- url     : https://prove2.me/theorems/3354fcb7-90a4-5b80-822e-4d14637c850c

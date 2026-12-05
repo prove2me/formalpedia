@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_01.Thm_GlobalTheory_ProductJets_coordL_sum
 -- name    : GlobalTheory.ProductJets.coordL_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:24:21.106629+00:00
 -- url     : https://prove2.me/theorems/910184ef-ff64-5241-bd89-67d855c79171

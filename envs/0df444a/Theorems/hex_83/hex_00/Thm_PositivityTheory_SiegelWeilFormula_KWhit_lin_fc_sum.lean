@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_00.Thm_PositivityTheory_SiegelWeilFormula_KWhit_lin_fc_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.lin_fc_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:52:37.343479+00:00
 -- url     : https://prove2.me/theorems/8300e8dd-2672-5a49-968a-54622893e7d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_63.Thm_GlobalTheory_ArcDescent_exists_subTate
 -- name    : GlobalTheory.ArcDescent.exists_subTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:22:15.388973+00:00
 -- url     : https://prove2.me/theorems/05636ebb-432e-5a81-bf1e-3a993ada9ae4

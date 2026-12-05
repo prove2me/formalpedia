@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dc.Thm_GlobalTheory_JetPoint_jetMap_mem
 -- name    : GlobalTheory.JetPoint.jetMap_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T11:38:09.223921+00:00
 -- url     : https://prove2.me/theorems/c8dcb4c1-c6d1-5247-8b56-dde83bd55972

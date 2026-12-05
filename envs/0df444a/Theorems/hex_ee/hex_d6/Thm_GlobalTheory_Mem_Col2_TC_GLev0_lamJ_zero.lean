@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d6.Thm_GlobalTheory_Mem_Col2_TC_GLev0_lamJ_zero
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.lamJ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:51.774486+00:00
 -- url     : https://prove2.me/theorems/eed63ccb-afdc-572e-b64e-66c15361f565

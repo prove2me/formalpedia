@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_11.Thm_P2M_GlobalTheory_CrisSec_map_smul__a5f03e9b85c6
 -- name    : P2M_GlobalTheory_CrisSec_map_smul__a5f03e9b85c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:49:53.549382+00:00
 -- url     : https://prove2.me/theorems/8f1141c5-4007-556a-9cdc-30b5523cd718

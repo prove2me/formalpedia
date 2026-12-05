@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_76.Thm_GlobalTheory_DownLift_GenFinite_avgLaw
 -- name    : GlobalTheory.DownLift.GenFinite.avgLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:47:53.768278+00:00
 -- url     : https://prove2.me/theorems/6176755c-cbfe-54e0-ab3a-61c8d432d981

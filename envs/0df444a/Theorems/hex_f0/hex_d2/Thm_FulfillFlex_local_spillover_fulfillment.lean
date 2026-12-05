@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d2.Thm_FulfillFlex_local_spillover_fulfillment
 -- name    : FulfillFlex.local_spillover_fulfillment
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:27:39.444351+00:00
 -- url     : https://prove2.me/theorems/f0d299ae-d5e2-4bee-969f-d0870c06f786

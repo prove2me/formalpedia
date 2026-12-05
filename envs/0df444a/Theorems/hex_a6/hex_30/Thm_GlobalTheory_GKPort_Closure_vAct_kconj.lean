@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_30.Thm_GlobalTheory_GKPort_Closure_vAct_kconj
 -- name    : GlobalTheory.GKPort.Closure.vAct_kconj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:31:40.460595+00:00
 -- url     : https://prove2.me/theorems/a63010a0-e1f0-50c4-9182-d282d009fe07

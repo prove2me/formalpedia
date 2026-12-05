@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b7.Thm_GlobalTheory_TorFin_mem_nilRad
 -- name    : GlobalTheory.TorFin.mem_nilRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:56:19.063247+00:00
 -- url     : https://prove2.me/theorems/9db7e9f7-4236-58e8-aef4-95fe801f8069

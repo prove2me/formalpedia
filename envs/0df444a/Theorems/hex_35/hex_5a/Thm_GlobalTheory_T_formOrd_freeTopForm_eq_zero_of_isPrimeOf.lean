@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5a.Thm_GlobalTheory_T_formOrd_freeTopForm_eq_zero_of_isPrimeOf
 -- name    : GlobalTheory.T.formOrd_freeTopForm_eq_zero_of_isPrimeOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:54:18.513702+00:00
 -- url     : https://prove2.me/theorems/355aba0b-79fe-5192-999b-585f9de3a377

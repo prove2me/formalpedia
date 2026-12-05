@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_84.Thm_Formalism_L2_GlobalTheoryTheory_Br_stabLF_of
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stabLF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:23:23.501597+00:00
 -- url     : https://prove2.me/theorems/65845e34-4683-528c-a664-67fc95825ae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_28.Thm_GlobalTheory_Adelic_HermSys_weight_baseChange
 -- name    : GlobalTheory.Adelic.HermSys.weight_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:09.761389+00:00
 -- url     : https://prove2.me/theorems/88282b57-913c-5ca9-9755-8cc92d82480f

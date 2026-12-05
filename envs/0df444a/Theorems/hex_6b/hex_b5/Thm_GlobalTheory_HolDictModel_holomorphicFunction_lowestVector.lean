@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b5.Thm_GlobalTheory_HolDictModel_holomorphicFunction_lowestVector
 -- name    : GlobalTheory.HolDictModel.holomorphicFunction_lowestVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:50.698437+00:00
 -- url     : https://prove2.me/theorems/6bb57292-969f-524d-a91b-27d7072c35bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d3.Thm_GlobalTheory_ProductJets_AlgLe_prod
 -- name    : GlobalTheory.ProductJets.AlgLe.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:24:33.303308+00:00
 -- url     : https://prove2.me/theorems/3cd34cff-5501-50f3-9872-227179943f05

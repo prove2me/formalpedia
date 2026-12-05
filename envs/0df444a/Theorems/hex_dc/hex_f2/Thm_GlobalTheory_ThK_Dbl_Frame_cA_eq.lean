@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f2.Thm_GlobalTheory_ThK_Dbl_Frame_cA_eq
 -- name    : GlobalTheory.ThK.Dbl.Frame.cA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:02:31.647652+00:00
 -- url     : https://prove2.me/theorems/dcf20eb4-cb49-5512-b1c3-8dfc63327e71

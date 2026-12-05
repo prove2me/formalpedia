@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_SmallFieldPieces_abelOver_of_isAbelianGalois
 -- name    : GlobalTheory.SmallFieldPieces.abelOver_of_isAbelianGalois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:03:00.85749+00:00
 -- url     : https://prove2.me/theorems/ef13e8e4-3f17-55ac-8ed6-b78b6151e2f2

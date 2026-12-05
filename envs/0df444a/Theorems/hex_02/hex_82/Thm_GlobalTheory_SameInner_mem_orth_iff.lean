@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_82.Thm_GlobalTheory_SameInner_mem_orth_iff
 -- name    : GlobalTheory.SameInner.mem_orth_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:35.667406+00:00
 -- url     : https://prove2.me/theorems/02822adf-65f4-52a5-991b-d934bbff7d99

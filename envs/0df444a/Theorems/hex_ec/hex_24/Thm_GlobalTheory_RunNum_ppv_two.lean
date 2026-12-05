@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_24.Thm_GlobalTheory_RunNum_ppv_two
 -- name    : GlobalTheory.RunNum.ppv_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:30.830342+00:00
 -- url     : https://prove2.me/theorems/ec24707c-9d15-5d09-8353-9c41a0b22d53

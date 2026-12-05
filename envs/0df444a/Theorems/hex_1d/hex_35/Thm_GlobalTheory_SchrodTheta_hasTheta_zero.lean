@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_35.Thm_GlobalTheory_SchrodTheta_hasTheta_zero
 -- name    : GlobalTheory.SchrodTheta.hasTheta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:49:32.940048+00:00
 -- url     : https://prove2.me/theorems/1d35a44f-7779-5287-b491-1cf373bbe055

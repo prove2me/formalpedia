@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2f.Thm_PositivityTheory_RgHe_LowestKTypeModel_ofInt
 -- name    : PositivityTheory.RgHe.LowestKTypeModel.ofInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:08.34249+00:00
 -- url     : https://prove2.me/theorems/482f2f8b-8f7d-508e-adf0-9eeee4c80c13

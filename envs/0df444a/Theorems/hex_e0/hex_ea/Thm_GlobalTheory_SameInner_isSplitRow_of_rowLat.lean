@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ea.Thm_GlobalTheory_SameInner_isSplitRow_of_rowLat
 -- name    : GlobalTheory.SameInner.isSplitRow_of_rowLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:48.187454+00:00
 -- url     : https://prove2.me/theorems/e0eaee14-2ff2-5949-ad4b-0da266eec135

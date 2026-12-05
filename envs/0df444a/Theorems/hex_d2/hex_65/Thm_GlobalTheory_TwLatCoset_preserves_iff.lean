@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_65.Thm_GlobalTheory_TwLatCoset_preserves_iff
 -- name    : GlobalTheory.TwLatCoset.preserves_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:40:49.813184+00:00
 -- url     : https://prove2.me/theorems/d265429a-8746-500f-9918-88aed6277819

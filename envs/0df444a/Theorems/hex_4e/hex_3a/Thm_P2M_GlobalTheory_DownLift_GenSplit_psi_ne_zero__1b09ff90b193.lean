@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3a.Thm_P2M_GlobalTheory_DownLift_GenSplit_psi_ne_zero__1b09ff90b193
 -- name    : P2M_GlobalTheory_DownLift_GenSplit_psi_ne_zero__1b09ff90b193
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:04.60414+00:00
 -- url     : https://prove2.me/theorems/4e3a1790-b57f-5d96-a172-6d7415ed5bbb

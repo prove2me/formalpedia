@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_10.Thm_GlobalTheory_LayerJumps_layer_DdR_bounds
 -- name    : GlobalTheory.LayerJumps.layer_DdR_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:39:15.068712+00:00
 -- url     : https://prove2.me/theorems/ed10608e-0377-5eef-9e57-29ec9ddd2d6d

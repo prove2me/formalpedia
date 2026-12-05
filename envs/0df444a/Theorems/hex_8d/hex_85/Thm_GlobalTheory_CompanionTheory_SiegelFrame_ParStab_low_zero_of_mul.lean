@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_85.Thm_GlobalTheory_CompanionTheory_SiegelFrame_ParStab_low_zero_of_mul
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.ParStab.low_zero_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:26:23.815952+00:00
 -- url     : https://prove2.me/theorems/8d85dc9e-d415-53da-af50-0f54ef31ac32

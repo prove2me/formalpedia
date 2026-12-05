@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ad.Thm_PositivityTheory_SiegelWeilFormula_GReal_card_places
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.card_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:53.32058+00:00
 -- url     : https://prove2.me/theorems/dcadd85e-8749-5f60-8bdb-737679285be2

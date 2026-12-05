@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f1.Thm_PositivityTheory_ThKEst_CS_ratH_apply
 -- name    : PositivityTheory.ThKEst.CS.ratH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:56:03.305691+00:00
 -- url     : https://prove2.me/theorems/a5f18778-9bb3-5d91-bf0f-625e51468632

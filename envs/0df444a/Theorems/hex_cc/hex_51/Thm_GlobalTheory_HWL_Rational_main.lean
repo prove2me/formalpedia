@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_51.Thm_GlobalTheory_HWL_Rational_main
 -- name    : GlobalTheory.HWL.Rational.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:51:10.836391+00:00
 -- url     : https://prove2.me/theorems/cc512acf-c7b3-5f5a-973e-d7853a7fe654

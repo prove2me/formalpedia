@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fd.Thm_GlobalTheory_LevCong_mem_of_span
 -- name    : GlobalTheory.LevCong.mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:31:43.644238+00:00
 -- url     : https://prove2.me/theorems/b7fdc18a-a571-5c07-aeb3-8901f131a7a9

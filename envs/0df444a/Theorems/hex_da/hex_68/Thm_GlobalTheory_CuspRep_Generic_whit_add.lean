@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_68.Thm_GlobalTheory_CuspRep_Generic_whit_add
 -- name    : GlobalTheory.CuspRep.Generic.whit_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:35.483683+00:00
 -- url     : https://prove2.me/theorems/da68ff58-c7be-5e5a-85d5-ca83e4f10b52

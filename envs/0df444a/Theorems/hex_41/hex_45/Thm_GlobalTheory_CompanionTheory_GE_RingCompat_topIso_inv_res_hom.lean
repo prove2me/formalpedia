@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_45.Thm_GlobalTheory_CompanionTheory_GE_RingCompat_topIso_inv_res_hom
 -- name    : GlobalTheory.CompanionTheory.GE.RingCompat.topIso_inv_res_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:38.751879+00:00
 -- url     : https://prove2.me/theorems/414537c4-6f9d-55f7-bcba-cf62b6cb6b79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7f.Thm_GlobalTheory_FlatRowMove_flat_move
 -- name    : GlobalTheory.FlatRowMove.flat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:27:21.070615+00:00
 -- url     : https://prove2.me/theorems/7d7f468a-ed53-544a-9863-a12bf915fcc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_34.Thm_GlobalTheory_ScalarExtEig_span_image_iSup
 -- name    : GlobalTheory.ScalarExtEig.span_image_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:39.18157+00:00
 -- url     : https://prove2.me/theorems/dc341f81-483d-5b76-b2b3-4391c020fb8f

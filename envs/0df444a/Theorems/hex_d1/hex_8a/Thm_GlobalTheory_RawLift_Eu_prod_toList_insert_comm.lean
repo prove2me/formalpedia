@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8a.Thm_GlobalTheory_RawLift_Eu_prod_toList_insert_comm
 -- name    : GlobalTheory.RawLift.Eu.prod_toList_insert_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:35.614926+00:00
 -- url     : https://prove2.me/theorems/d18abe82-b9ac-5f84-9a19-f1a2e184e9f3

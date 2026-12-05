@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_46.Thm_GlobalTheory_JointHarm_DeltaEig_fsub_delta
 -- name    : GlobalTheory.JointHarm.DeltaEig.fsub_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:46:40.405714+00:00
 -- url     : https://prove2.me/theorems/e5463e4d-87af-5e34-adeb-ddb83ee17cdb

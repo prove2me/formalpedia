@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f0.Thm_Formalism_L2_GlobalTheoryTheory_Br_rSym_le_N
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.rSym_le_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:45:48.119963+00:00
 -- url     : https://prove2.me/theorems/d7f078ab-d7c4-517b-8521-d4a8828ed35f

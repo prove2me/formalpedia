@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ba.Thm_PositivityTheory_CW_DerivativeContinuity_continuousOn_Dw
 -- name    : PositivityTheory.CW.DerivativeContinuity.continuousOn_Dw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:53:50.578068+00:00
 -- url     : https://prove2.me/theorems/e9bad34c-9c6b-5bf7-9153-de929f5a4407

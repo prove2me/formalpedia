@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2d.Thm_GlobalTheory_RouteCoords_symp_eq
 -- name    : GlobalTheory.RouteCoords.symp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:41.146646+00:00
 -- url     : https://prove2.me/theorems/ce2d1d34-53db-5b60-ae25-75fab1e963ee

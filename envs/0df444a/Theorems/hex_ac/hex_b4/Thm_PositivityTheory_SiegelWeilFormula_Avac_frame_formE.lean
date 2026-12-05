@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b4.Thm_PositivityTheory_SiegelWeilFormula_Avac_frame_formE
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.frame_formE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:48.913994+00:00
 -- url     : https://prove2.me/theorems/acb434b5-eab9-5fbe-a133-4a66f4b3adb9

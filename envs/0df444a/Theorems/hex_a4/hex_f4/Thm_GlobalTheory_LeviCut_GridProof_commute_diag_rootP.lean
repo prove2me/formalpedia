@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f4.Thm_GlobalTheory_LeviCut_GridProof_commute_diag_rootP
 -- name    : GlobalTheory.LeviCut.GridProof.commute_diag_rootP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:23:18.715156+00:00
 -- url     : https://prove2.me/theorems/a4f4097e-3d80-515a-8f86-56628709fc30

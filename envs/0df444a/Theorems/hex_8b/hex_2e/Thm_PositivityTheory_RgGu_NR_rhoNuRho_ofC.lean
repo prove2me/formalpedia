@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_PositivityTheory_RgGu_NR_rhoNuRho_ofC
 -- name    : PositivityTheory.RgGu.NR.rhoNuRho_ofC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:14.633121+00:00
 -- url     : https://prove2.me/theorems/8b2ea6ce-3bc1-58da-a641-9e51325fb7a4

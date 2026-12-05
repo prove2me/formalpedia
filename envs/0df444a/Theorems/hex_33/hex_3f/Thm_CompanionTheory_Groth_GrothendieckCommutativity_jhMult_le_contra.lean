@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3f.Thm_CompanionTheory_Groth_GrothendieckCommutativity_jhMult_le_contra
 -- name    : CompanionTheory.Groth.GrothendieckCommutativity.jhMult_le_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:19:35.42806+00:00
 -- url     : https://prove2.me/theorems/333f49e5-be53-5836-9054-a8c9d1ffb1da

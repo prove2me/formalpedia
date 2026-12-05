@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_44.Thm_GlobalTheory_RawLift_Eu_rep_commute
 -- name    : GlobalTheory.RawLift.Eu.rep_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:40.063662+00:00
 -- url     : https://prove2.me/theorems/f9440cd6-dd4e-51bc-a623-1f8766d1479f

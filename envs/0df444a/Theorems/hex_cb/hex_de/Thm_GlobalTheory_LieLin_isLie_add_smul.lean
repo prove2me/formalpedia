@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_de.Thm_GlobalTheory_LieLin_isLie_add_smul
 -- name    : GlobalTheory.LieLin.isLie_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:50:11.399486+00:00
 -- url     : https://prove2.me/theorems/cbdea670-4912-574a-bc29-3f4f0c00e736

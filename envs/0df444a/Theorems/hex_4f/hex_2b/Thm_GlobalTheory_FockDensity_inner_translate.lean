@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2b.Thm_GlobalTheory_FockDensity_inner_translate
 -- name    : GlobalTheory.FockDensity.inner_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:04:31.121277+00:00
 -- url     : https://prove2.me/theorems/4f2b40ae-f389-5967-b791-e4d0c214875e

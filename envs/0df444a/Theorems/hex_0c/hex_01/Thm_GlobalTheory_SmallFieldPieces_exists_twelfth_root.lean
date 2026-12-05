@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_01.Thm_GlobalTheory_SmallFieldPieces_exists_twelfth_root
 -- name    : GlobalTheory.SmallFieldPieces.exists_twelfth_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:55.211471+00:00
 -- url     : https://prove2.me/theorems/0c0152f6-928b-5692-90e8-b60a2259aab8

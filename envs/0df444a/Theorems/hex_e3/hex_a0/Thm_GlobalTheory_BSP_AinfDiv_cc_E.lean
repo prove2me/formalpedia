@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a0.Thm_GlobalTheory_BSP_AinfDiv_cc_E
 -- name    : GlobalTheory.BSP.AinfDiv.cc_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:31.044683+00:00
 -- url     : https://prove2.me/theorems/e3a0668d-0072-5425-9f5d-7a2979e34cd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e0.Thm_PositivityTheory_RgUd_Exp_Asm_asmZero
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:50.370519+00:00
 -- url     : https://prove2.me/theorems/70e06432-0a9b-5335-82eb-28c8cec5750e

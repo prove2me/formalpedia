@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f9.Thm_GlobalTheory_TypeAsm_covN_arith
 -- name    : GlobalTheory.TypeAsm.covN_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:42:48.381892+00:00
 -- url     : https://prove2.me/theorems/06f9958f-7053-54d2-a426-598f0bb94f42

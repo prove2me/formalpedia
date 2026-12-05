@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8b.Thm_GlobalTheory_HeisDense_approx_uniform
 -- name    : GlobalTheory.HeisDense.approx_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:25:18.976422+00:00
 -- url     : https://prove2.me/theorems/7f8b9582-c066-588c-94be-1f2ab050e6ca

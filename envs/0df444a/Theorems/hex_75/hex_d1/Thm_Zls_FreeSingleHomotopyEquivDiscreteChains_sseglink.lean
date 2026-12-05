@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d1.Thm_Zls_FreeSingleHomotopyEquivDiscreteChains_sseglink
 -- name    : Zls.FreeSingleHomotopyEquivDiscreteChains.sseglink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:07.452563+00:00
 -- url     : https://prove2.me/theorems/75d1f71b-cb64-589d-9ad6-fe441abd4c01

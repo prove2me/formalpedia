@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7a.Thm_GlobalTheory_SeeResAt_resOf_mul
 -- name    : GlobalTheory.SeeResAt.resOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:52.254601+00:00
 -- url     : https://prove2.me/theorems/e87a1fa5-505e-57ec-b40d-10187e03e706

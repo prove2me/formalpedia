@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_20.Thm_GlobalTheory_ArchLineAct_intertwine
 -- name    : GlobalTheory.ArchLineAct.intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:32:19.800557+00:00
 -- url     : https://prove2.me/theorems/0920768e-0b6b-5caa-97a0-6a11188feffe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3a.Thm_GlobalTheory_CompanionTheory_GE_FormalShift_restrict_idealPow_lift
 -- name    : GlobalTheory.CompanionTheory.GE.FormalShift.restrict_idealPow_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:06:07.501693+00:00
 -- url     : https://prove2.me/theorems/0a3af883-04f6-5b6d-b757-843d511abd28

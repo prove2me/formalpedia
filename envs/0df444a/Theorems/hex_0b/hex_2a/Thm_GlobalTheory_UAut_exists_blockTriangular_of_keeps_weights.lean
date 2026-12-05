@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2a.Thm_GlobalTheory_UAut_exists_blockTriangular_of_keeps_weights
 -- name    : GlobalTheory.UAut.exists_blockTriangular_of_keeps_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:36.36101+00:00
 -- url     : https://prove2.me/theorems/0b2afd51-ddec-502d-99f3-3fe4d9e4089d

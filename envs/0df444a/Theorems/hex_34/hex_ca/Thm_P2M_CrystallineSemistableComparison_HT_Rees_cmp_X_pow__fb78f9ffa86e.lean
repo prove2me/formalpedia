@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ca.Thm_P2M_CrystallineSemistableComparison_HT_Rees_cmp_X_pow__fb78f9ffa86e
 -- name    : P2M_CrystallineSemistableComparison_HT_Rees_cmp_X_pow__fb78f9ffa86e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:43.38084+00:00
 -- url     : https://prove2.me/theorems/34ca72ab-ba6f-5a7a-bd5d-bc856f4c2e3d

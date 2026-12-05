@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2c.Thm_GlobalTheory_RatLocMove_localExtension_isometryFixingFrames_mem_localUnitary
 -- name    : GlobalTheory.RatLocMove.localExtension_isometryFixingFrames_mem_localUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:04:56.213076+00:00
 -- url     : https://prove2.me/theorems/622c9d36-f5fd-5c7e-b047-3269d4a5634b

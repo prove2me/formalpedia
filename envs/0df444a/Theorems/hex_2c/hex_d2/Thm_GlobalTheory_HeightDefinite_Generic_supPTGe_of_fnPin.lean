@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d2.Thm_GlobalTheory_HeightDefinite_Generic_supPTGe_of_fnPin
 -- name    : GlobalTheory.HeightDefinite.Generic.supPTGe_of_fnPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:23:47.101632+00:00
 -- url     : https://prove2.me/theorems/2cd24fb4-ed89-5e87-8bd8-2fc0d44a2826

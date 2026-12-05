@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d6.Thm_GlobalTheory_CompanionTheory_StdQuot_whitChar_thetaW
 -- name    : GlobalTheory.CompanionTheory.StdQuot.whitChar_thetaW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:24.864717+00:00
 -- url     : https://prove2.me/theorems/c7d6f0ec-d309-5dc7-a43c-81876c72bbb8

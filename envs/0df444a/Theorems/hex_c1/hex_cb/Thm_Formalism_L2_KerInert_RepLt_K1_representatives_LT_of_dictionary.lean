@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cb.Thm_Formalism_L2_KerInert_RepLt_K1_representatives_LT_of_dictionary
 -- name    : Formalism.L2.KerInert.RepLt.K1_representatives_LT_of_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:52:33.893515+00:00
 -- url     : https://prove2.me/theorems/c1cb09c7-b589-50a6-abe6-45d6d983bc07

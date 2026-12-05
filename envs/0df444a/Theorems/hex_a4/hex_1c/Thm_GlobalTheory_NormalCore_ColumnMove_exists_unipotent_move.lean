@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1c.Thm_GlobalTheory_NormalCore_ColumnMove_exists_unipotent_move
 -- name    : GlobalTheory.NormalCore.ColumnMove.exists_unipotent_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:59:03.238479+00:00
 -- url     : https://prove2.me/theorems/a41c6d02-00f4-598c-acff-06be67349cab

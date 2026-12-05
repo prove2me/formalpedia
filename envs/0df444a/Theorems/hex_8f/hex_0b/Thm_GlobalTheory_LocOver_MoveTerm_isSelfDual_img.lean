@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0b.Thm_GlobalTheory_LocOver_MoveTerm_isSelfDual_img
 -- name    : GlobalTheory.LocOver.MoveTerm.isSelfDual_img
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:39:31.409496+00:00
 -- url     : https://prove2.me/theorems/8f0bbc2e-6c1e-555e-b238-78464d13de16

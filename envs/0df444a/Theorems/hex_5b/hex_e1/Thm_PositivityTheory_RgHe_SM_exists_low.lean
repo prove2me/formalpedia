@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e1.Thm_PositivityTheory_RgHe_SM_exists_low
 -- name    : PositivityTheory.RgHe.SM.exists_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:04.82019+00:00
 -- url     : https://prove2.me/theorems/5be198b6-8844-51da-8ee2-994799693859

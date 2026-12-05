@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_74.Thm_GlobalTheory_PlaceOrbit_exists_locId_of_completions
 -- name    : GlobalTheory.PlaceOrbit.exists_locId_of_completions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:06.476459+00:00
 -- url     : https://prove2.me/theorems/cc74bbc8-36fb-5d19-9f23-00b8af27d0d5

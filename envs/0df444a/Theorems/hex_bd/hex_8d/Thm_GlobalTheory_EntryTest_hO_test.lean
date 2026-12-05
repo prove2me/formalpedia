@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8d.Thm_GlobalTheory_EntryTest_hO_test
 -- name    : GlobalTheory.EntryTest.hO_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:27.092799+00:00
 -- url     : https://prove2.me/theorems/bd8d6ea6-5da2-5e5e-b0d3-09ac796b0a4a

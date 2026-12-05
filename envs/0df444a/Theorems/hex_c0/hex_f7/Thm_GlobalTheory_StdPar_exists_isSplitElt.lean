@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f7.Thm_GlobalTheory_StdPar_exists_isSplitElt
 -- name    : GlobalTheory.StdPar.exists_isSplitElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:02:03.93078+00:00
 -- url     : https://prove2.me/theorems/c0f791c0-ec3f-5269-aa22-0e9a114af518

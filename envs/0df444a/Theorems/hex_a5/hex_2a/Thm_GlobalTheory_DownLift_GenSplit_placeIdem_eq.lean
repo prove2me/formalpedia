@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2a.Thm_GlobalTheory_DownLift_GenSplit_placeIdem_eq
 -- name    : GlobalTheory.DownLift.GenSplit.placeIdem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:33:56.16348+00:00
 -- url     : https://prove2.me/theorems/a52ae8ab-f1d3-5327-b12a-5920bfcc5d7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3b.Thm_PositivityTheory_Rg_Rsw_L_LGenK_unit_fromBlocks
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.unit_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:56.065484+00:00
 -- url     : https://prove2.me/theorems/e03b4f52-9441-5b82-a59a-ea62d14afe34

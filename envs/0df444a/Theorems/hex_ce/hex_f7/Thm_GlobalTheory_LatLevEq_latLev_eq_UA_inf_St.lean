@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f7.Thm_GlobalTheory_LatLevEq_latLev_eq_UA_inf_St
 -- name    : GlobalTheory.LatLevEq.latLev_eq_UA_inf_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:26:47.980925+00:00
 -- url     : https://prove2.me/theorems/cef7d169-171e-5b33-9008-82419b8e2738

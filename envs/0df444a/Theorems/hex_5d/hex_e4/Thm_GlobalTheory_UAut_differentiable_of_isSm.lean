@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e4.Thm_GlobalTheory_UAut_differentiable_of_isSm
 -- name    : GlobalTheory.UAut.differentiable_of_isSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:57:41.127482+00:00
 -- url     : https://prove2.me/theorems/5de4ae0b-205e-57cd-98ed-3ef101436550

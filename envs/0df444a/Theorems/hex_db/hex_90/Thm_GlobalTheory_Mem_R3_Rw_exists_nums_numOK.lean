@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_90.Thm_GlobalTheory_Mem_R3_Rw_exists_nums_numOK
 -- name    : GlobalTheory.Mem.R3.Rw.exists_nums_numOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:02:17.918885+00:00
 -- url     : https://prove2.me/theorems/db90e721-5cf9-511e-9eaf-00819a7e5cec

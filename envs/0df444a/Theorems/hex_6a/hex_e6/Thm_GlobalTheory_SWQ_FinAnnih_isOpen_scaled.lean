@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e6.Thm_GlobalTheory_SWQ_FinAnnih_isOpen_scaled
 -- name    : GlobalTheory.SWQ.FinAnnih.isOpen_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:22.903955+00:00
 -- url     : https://prove2.me/theorems/6ae67a96-04fd-5641-97b1-ca83507486eb

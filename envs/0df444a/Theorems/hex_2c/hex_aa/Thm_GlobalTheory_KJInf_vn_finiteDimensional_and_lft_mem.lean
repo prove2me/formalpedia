@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_aa.Thm_GlobalTheory_KJInf_vn_finiteDimensional_and_lft_mem
 -- name    : GlobalTheory.KJInf.vn_finiteDimensional_and_lft_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:10:12.637368+00:00
 -- url     : https://prove2.me/theorems/2caa59f7-732c-5e65-be29-d52a87a6f340

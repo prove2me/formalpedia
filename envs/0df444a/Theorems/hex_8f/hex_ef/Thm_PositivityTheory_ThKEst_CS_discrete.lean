@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ef.Thm_PositivityTheory_ThKEst_CS_discrete
 -- name    : PositivityTheory.ThKEst.CS.discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:55:34.07734+00:00
 -- url     : https://prove2.me/theorems/8fefe4d8-26af-5441-97ed-237c9975c860

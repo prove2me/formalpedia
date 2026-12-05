@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_57.Thm_PositivityTheory_RgUd_Exp_Asm_asmSmoothTheta
 -- name    : PositivityTheory.RgUd.Exp.Asm.asmSmoothTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:27.972078+00:00
 -- url     : https://prove2.me/theorems/4e571cff-9477-5c15-9265-1678f29ea6ce

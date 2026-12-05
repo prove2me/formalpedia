@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_11.Thm_P2M_CrystallineSemistableComparison_GlueL__one_uniq_ff75df8aeb18
 -- name    : P2M_CrystallineSemistableComparison_GlueL__one_uniq_ff75df8aeb18
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:43:09.591026+00:00
 -- url     : https://prove2.me/theorems/9211257e-648d-5f4b-9763-f2275112002c

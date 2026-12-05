@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c6.Thm_GlobalTheory_ChainOnto_CayleyVac_cayley_of_coeff
 -- name    : GlobalTheory.ChainOnto.CayleyVac.cayley_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:17:26.936518+00:00
 -- url     : https://prove2.me/theorems/54c6c967-4297-5fec-a936-d74d1752e24d

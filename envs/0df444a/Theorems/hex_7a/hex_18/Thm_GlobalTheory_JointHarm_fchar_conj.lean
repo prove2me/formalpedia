@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_18.Thm_GlobalTheory_JointHarm_fchar_conj
 -- name    : GlobalTheory.JointHarm.fchar_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:09:42.635835+00:00
 -- url     : https://prove2.me/theorems/7a183816-8543-5260-870c-eb44c457b8a5

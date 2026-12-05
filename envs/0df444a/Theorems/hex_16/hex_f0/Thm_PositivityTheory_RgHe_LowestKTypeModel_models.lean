@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f0.Thm_PositivityTheory_RgHe_LowestKTypeModel_models
 -- name    : PositivityTheory.RgHe.LowestKTypeModel.models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:16.754809+00:00
 -- url     : https://prove2.me/theorems/16f06df8-6be8-5ec7-9902-4f707d618d9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_63.Thm_GlobalTheory_MemLoc_localGap_nonempty
 -- name    : GlobalTheory.MemLoc.localGap_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:07:07.230561+00:00
 -- url     : https://prove2.me/theorems/bd63ee97-a630-5930-a00c-95659a21d277

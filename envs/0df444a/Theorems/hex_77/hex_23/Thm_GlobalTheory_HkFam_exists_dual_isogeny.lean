@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_23.Thm_GlobalTheory_HkFam_exists_dual_isogeny
 -- name    : GlobalTheory.HkFam.exists_dual_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:10.230643+00:00
 -- url     : https://prove2.me/theorems/77233f63-9509-5998-b6ee-89ef8caa5138

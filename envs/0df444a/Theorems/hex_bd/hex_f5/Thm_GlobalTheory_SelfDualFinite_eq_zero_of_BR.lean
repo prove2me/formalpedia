@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f5.Thm_GlobalTheory_SelfDualFinite_eq_zero_of_BR
 -- name    : GlobalTheory.SelfDualFinite.eq_zero_of_BR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:18.49211+00:00
 -- url     : https://prove2.me/theorems/bdf5e0c1-3385-5df5-bf0f-abae9c0e655d

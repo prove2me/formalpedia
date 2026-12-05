@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4e.Thm_PositivityTheory_Exh_iso_one_pr
 -- name    : PositivityTheory.Exh.iso_one_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:53:10.40379+00:00
 -- url     : https://prove2.me/theorems/7c4e68ec-9672-562f-8e99-1ff72dbcb0e4

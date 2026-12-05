@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6b.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_res_smul
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.res_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:16:18.127293+00:00
 -- url     : https://prove2.me/theorems/076b93fc-c27a-52a1-99e0-4c60269a1fcc

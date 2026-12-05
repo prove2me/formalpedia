@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_34.Thm_GlobalTheory_CrisSec_smod_iff
 -- name    : GlobalTheory.CrisSec.smod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:21.794036+00:00
 -- url     : https://prove2.me/theorems/81343728-57e2-50ef-9e41-bce7c8bcf02c

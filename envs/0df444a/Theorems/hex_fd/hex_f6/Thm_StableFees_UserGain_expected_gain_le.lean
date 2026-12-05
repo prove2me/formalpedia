@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f6.Thm_StableFees_UserGain_expected_gain_le
 -- name    : StableFees.UserGain.expected_gain_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:35:34.507485+00:00
 -- url     : https://prove2.me/theorems/fdf6a3bf-fa18-494c-80d8-b8188eec89e6

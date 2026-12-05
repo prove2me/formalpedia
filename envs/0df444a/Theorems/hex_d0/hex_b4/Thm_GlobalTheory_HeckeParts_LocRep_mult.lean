@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b4.Thm_GlobalTheory_HeckeParts_LocRep_mult
 -- name    : GlobalTheory.HeckeParts.LocRep.mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:51.030657+00:00
 -- url     : https://prove2.me/theorems/d0b4616c-2f1d-5841-9d58-0c168665ae90

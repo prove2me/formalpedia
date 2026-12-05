@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_28.Thm_Formalism_L2_SG_Pf_ZsVolGrp_intLow_mul
 -- name    : Formalism.L2.SG.Pf.ZsVolGrp.intLow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:34.721481+00:00
 -- url     : https://prove2.me/theorems/832815d1-b397-5b4f-a9ec-ccfe8467c57b

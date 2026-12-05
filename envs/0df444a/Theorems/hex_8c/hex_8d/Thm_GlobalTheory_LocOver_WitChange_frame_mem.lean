@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8d.Thm_GlobalTheory_LocOver_WitChange_frame_mem
 -- name    : GlobalTheory.LocOver.WitChange.frame_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:06.775579+00:00
 -- url     : https://prove2.me/theorems/8c8d4735-e5ab-5ab9-9953-0ebce9739a2d

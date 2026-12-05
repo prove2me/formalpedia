@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4a.Thm_CrystallineSemistableComparison_HT_Mul_i_c
 -- name    : CrystallineSemistableComparison.HT.Mul.i_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:51.993078+00:00
 -- url     : https://prove2.me/theorems/6b4a95c0-5415-5599-9c3f-36bd6960aef7

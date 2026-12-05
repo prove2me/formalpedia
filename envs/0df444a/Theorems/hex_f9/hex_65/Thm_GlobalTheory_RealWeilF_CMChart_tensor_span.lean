@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_65.Thm_GlobalTheory_RealWeilF_CMChart_tensor_span
 -- name    : GlobalTheory.RealWeilF.CMChart.tensor_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:55.09129+00:00
 -- url     : https://prove2.me/theorems/f9659f25-a88e-5050-8e62-b9e507ec1132

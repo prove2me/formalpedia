@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_29.Thm_GlobalTheory_HeckeTraceIndep_twTr_linearIndependent
 -- name    : GlobalTheory.HeckeTraceIndep.twTr_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:37:43.443918+00:00
 -- url     : https://prove2.me/theorems/4929d19b-32c8-5e6a-a865-12db8507a128

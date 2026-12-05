@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_59.Thm_GlobalTheory_HL_NoCancellation_ampSq_defect_le
 -- name    : GlobalTheory.HL.NoCancellation.ampSq_defect_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:53:52.171152+00:00
 -- url     : https://prove2.me/theorems/4e596916-0983-563d-a932-1fa451435558

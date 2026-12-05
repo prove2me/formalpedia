@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1b.Thm_GlobalTheory_SelfDualStabConj_exists_orthonormal_frame
 -- name    : GlobalTheory.SelfDualStabConj.exists_orthonormal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:08.901094+00:00
 -- url     : https://prove2.me/theorems/e01b9505-dd6d-5616-b142-923804b0c3f2

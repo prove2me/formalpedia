@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9b.Thm_PositivityTheory_SiegelWeilFormula_KWhit_section_linear_finset_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.section_linear_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:52:11.855475+00:00
 -- url     : https://prove2.me/theorems/ad9b740d-d29f-585b-89ad-e4e838adeb19

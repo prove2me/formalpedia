@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e3.Thm_GlobalTheory_RatAut_finRat_sandw
 -- name    : GlobalTheory.RatAut.finRat_sandw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:47.856974+00:00
 -- url     : https://prove2.me/theorems/6ee3a300-585a-5772-b594-4f9f41a1367e

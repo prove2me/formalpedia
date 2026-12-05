@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ac.Thm_GlobalTheory_Mem_SRe_TrPt_redK_entry
 -- name    : GlobalTheory.Mem.SRe.TrPt.redK_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:14.735296+00:00
 -- url     : https://prove2.me/theorems/f6aca453-fb75-58c7-bf80-c10fafc7ba21

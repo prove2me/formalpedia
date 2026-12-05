@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8f.Thm_GlobalTheory_LevelActAnyField_mem_idS_prod
 -- name    : GlobalTheory.LevelActAnyField.mem_idS_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:02.249201+00:00
 -- url     : https://prove2.me/theorems/1a8fb1ce-5bc8-5f93-b287-4288d5d1e5cf

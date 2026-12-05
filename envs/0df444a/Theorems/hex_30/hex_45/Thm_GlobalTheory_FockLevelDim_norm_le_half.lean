@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_45.Thm_GlobalTheory_FockLevelDim_norm_le_half
 -- name    : GlobalTheory.FockLevelDim.norm_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:57:48.999839+00:00
 -- url     : https://prove2.me/theorems/3045be29-6d0f-5050-aeb4-2d49f1c53609

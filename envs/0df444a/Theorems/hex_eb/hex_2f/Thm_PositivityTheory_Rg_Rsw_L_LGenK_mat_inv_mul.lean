@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2f.Thm_PositivityTheory_Rg_Rsw_L_LGenK_mat_inv_mul
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.mat_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:41:48.414074+00:00
 -- url     : https://prove2.me/theorems/eb2f1883-e823-502b-b18d-64cedeac323f

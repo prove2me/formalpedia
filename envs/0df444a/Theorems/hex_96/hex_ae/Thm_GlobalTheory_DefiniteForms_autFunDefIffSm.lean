@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ae.Thm_GlobalTheory_DefiniteForms_autFunDefIffSm
 -- name    : GlobalTheory.DefiniteForms.autFunDefIffSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:15.791472+00:00
 -- url     : https://prove2.me/theorems/96aef020-fc9c-57f7-89d4-bae731ccfb1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_99.Thm_GlobalTheory_IsoCompl_giA_adj_g
 -- name    : GlobalTheory.IsoCompl.giA_adj_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:20.70267+00:00
 -- url     : https://prove2.me/theorems/23998094-3aad-5a2b-a8a6-23113c6870fd

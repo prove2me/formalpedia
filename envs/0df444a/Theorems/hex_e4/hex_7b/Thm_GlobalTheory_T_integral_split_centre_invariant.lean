@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7b.Thm_GlobalTheory_T_integral_split_centre_invariant
 -- name    : GlobalTheory.T.integral_split_centre_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:06:56.51193+00:00
 -- url     : https://prove2.me/theorems/e47b148d-50f0-5be8-a4cf-ab2486f5a328

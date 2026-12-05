@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cd.Thm_GlobalTheory_T_schwartz_unitary_intertwiner_scalar
 -- name    : GlobalTheory.T.schwartz_unitary_intertwiner_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:03:53.267416+00:00
 -- url     : https://prove2.me/theorems/f4cd93a1-f383-5900-89d9-ec8cd7c8cc12

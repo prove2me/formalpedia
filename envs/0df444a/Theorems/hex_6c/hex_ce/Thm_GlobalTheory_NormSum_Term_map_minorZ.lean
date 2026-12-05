@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ce.Thm_GlobalTheory_NormSum_Term_map_minorZ
 -- name    : GlobalTheory.NormSum.Term.map_minorZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:33.816159+00:00
 -- url     : https://prove2.me/theorems/6ccec949-9ebb-5122-baa5-9596eecc0fdc

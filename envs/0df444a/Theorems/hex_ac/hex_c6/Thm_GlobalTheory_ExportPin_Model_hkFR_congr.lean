@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c6.Thm_GlobalTheory_ExportPin_Model_hkFR_congr
 -- name    : GlobalTheory.ExportPin.Model.hkFR_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:57.178004+00:00
 -- url     : https://prove2.me/theorems/acc61e6d-f8b1-5d02-8bdd-c38e4b222d6c

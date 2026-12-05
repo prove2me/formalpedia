@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c4.Thm_GlobalTheory_HolDict_flowInv
 -- name    : GlobalTheory.HolDict.flowInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:36:50.185515+00:00
 -- url     : https://prove2.me/theorems/4cc4190e-ab72-5004-9a83-7e3a0c447c34

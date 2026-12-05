@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_39.Thm_GlobalTheory_T_mem_besselExchangeGroup_iff_rootExchange
 -- name    : GlobalTheory.T.mem_besselExchangeGroup_iff_rootExchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:14:18.208384+00:00
 -- url     : https://prove2.me/theorems/de391581-0a9c-508c-bebf-0cf56e304ce9

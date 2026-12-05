@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ef.Thm_PI_OmVf_gam_int
 -- name    : PI.OmVf.gam_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:24.84656+00:00
 -- url     : https://prove2.me/theorems/55efb7ae-eaf2-5e21-a3f1-1089d9d77649

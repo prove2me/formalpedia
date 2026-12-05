@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2e.Thm_GlobalTheory_SchrBox_exists_ball_subset
 -- name    : GlobalTheory.SchrBox.exists_ball_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:06.077648+00:00
 -- url     : https://prove2.me/theorems/462ec3b8-b70b-5116-a425-4a311cec13bf

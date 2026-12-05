@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d0.Thm_GlobalTheory_SeeConjRead_RevTab_zmod_swap_delta
 -- name    : GlobalTheory.SeeConjRead.RevTab.zmod_swap_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:42.31678+00:00
 -- url     : https://prove2.me/theorems/38d003d9-e9a9-5736-821d-724f874620eb

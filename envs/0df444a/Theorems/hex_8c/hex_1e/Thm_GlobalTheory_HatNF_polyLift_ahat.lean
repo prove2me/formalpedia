@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1e.Thm_GlobalTheory_HatNF_polyLift_ahat
 -- name    : GlobalTheory.HatNF.polyLift_ahat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:10.134098+00:00
 -- url     : https://prove2.me/theorems/8c1e703b-2e0a-5759-bf63-c11e22629891

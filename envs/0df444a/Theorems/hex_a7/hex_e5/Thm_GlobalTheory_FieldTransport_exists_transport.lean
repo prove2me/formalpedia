@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e5.Thm_GlobalTheory_FieldTransport_exists_transport
 -- name    : GlobalTheory.FieldTransport.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:20:20.478483+00:00
 -- url     : https://prove2.me/theorems/a7e54ecd-96b8-5bcf-b126-95c391118fe5

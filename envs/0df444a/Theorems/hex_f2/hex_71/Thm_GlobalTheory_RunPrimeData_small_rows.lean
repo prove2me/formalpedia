@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_71.Thm_GlobalTheory_RunPrimeData_small_rows
 -- name    : GlobalTheory.RunPrimeData.small_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:14.206893+00:00
 -- url     : https://prove2.me/theorems/f27181e5-c01d-5a07-8bb0-ddb0a8c493e9

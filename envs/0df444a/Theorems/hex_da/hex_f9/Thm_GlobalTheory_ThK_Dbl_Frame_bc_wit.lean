@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f9.Thm_GlobalTheory_ThK_Dbl_Frame_bc_wit
 -- name    : GlobalTheory.ThK.Dbl.Frame.bc_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:04:05.588916+00:00
 -- url     : https://prove2.me/theorems/daf95f11-511e-5320-bae6-6e7df89b170a

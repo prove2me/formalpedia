@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_71.Thm_GlobalTheory_RowTieRead_rhs_zero
 -- name    : GlobalTheory.RowTieRead.rhs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:48:07.039204+00:00
 -- url     : https://prove2.me/theorems/3971054d-dc06-53e3-9e13-bc1a2d48f2d1

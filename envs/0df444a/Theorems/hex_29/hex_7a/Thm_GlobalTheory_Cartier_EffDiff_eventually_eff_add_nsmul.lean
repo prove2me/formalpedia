@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7a.Thm_GlobalTheory_Cartier_EffDiff_eventually_eff_add_nsmul
 -- name    : GlobalTheory.Cartier.EffDiff.eventually_eff_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:14:49.539837+00:00
 -- url     : https://prove2.me/theorems/297a5ccc-a74a-5592-808a-2a30aa048670

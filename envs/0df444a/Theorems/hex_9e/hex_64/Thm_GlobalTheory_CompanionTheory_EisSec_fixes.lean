@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_GlobalTheory_CompanionTheory_EisSec_fixes
 -- name    : GlobalTheory.CompanionTheory.EisSec.fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:16:27.419816+00:00
 -- url     : https://prove2.me/theorems/9e649e7a-144c-52d3-8f69-1e4eef162a44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_db.Thm_GlobalTheory_T_extend_by_zero_mem_schA
 -- name    : GlobalTheory.T.extend_by_zero_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:09:09.681234+00:00
 -- url     : https://prove2.me/theorems/11db3803-2176-527c-94a2-3b90114933df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6c.Thm_PositivityTheory_ThKF_W_exists_infLin
 -- name    : PositivityTheory.ThKF.W.exists_infLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:52:05.02503+00:00
 -- url     : https://prove2.me/theorems/016c9eb3-be9c-5849-97fe-d7e69aef1fd9

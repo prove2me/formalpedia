@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c1.Thm_PositivityTheory_SiegelWeilFormula_Avac_sub_form
 -- name    : PositivityTheory.SiegelWeilFormula.Avac.sub_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:17.331453+00:00
 -- url     : https://prove2.me/theorems/90c18188-9971-541b-91e7-bddad0198ea6

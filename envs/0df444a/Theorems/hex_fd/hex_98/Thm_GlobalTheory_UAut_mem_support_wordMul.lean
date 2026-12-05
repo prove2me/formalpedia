@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_98.Thm_GlobalTheory_UAut_mem_support_wordMul
 -- name    : GlobalTheory.UAut.mem_support_wordMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:00:15.2652+00:00
 -- url     : https://prove2.me/theorems/fd9857bf-a0e6-537b-87bf-c88d1b742b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_94.Thm_GlobalTheory_DblVacFactor_factor
 -- name    : GlobalTheory.DblVacFactor.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:42:46.871588+00:00
 -- url     : https://prove2.me/theorems/29944206-5cef-5fd4-a5ae-390ce4ca63df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_GlobalTheory_T_isAdmissibleCMBaseData_of_squareTupleStanding
 -- name    : GlobalTheory.T.isAdmissibleCMBaseData_of_squareTupleStanding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:39:02.454541+00:00
 -- url     : https://prove2.me/theorems/78dc6a09-6ce9-5606-995c-efdcdf8d232c

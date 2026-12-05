@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e4.Thm_GlobalTheory_CompanionTheory_GunrJt_image_ker
 -- name    : GlobalTheory.CompanionTheory.GunrJt.image_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:26:36.069765+00:00
 -- url     : https://prove2.me/theorems/14e4acd7-948d-5280-bab1-356572daf84a

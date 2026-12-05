@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a2.Thm_GlobalTheory_LevelPrimePoint_exists_minor_harm
 -- name    : GlobalTheory.LevelPrimePoint.exists_minor_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:16:27.347183+00:00
 -- url     : https://prove2.me/theorems/b5a2cb52-4655-50e0-992c-22c33837c612

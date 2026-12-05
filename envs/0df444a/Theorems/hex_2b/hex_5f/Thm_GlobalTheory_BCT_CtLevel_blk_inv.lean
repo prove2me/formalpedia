@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5f.Thm_GlobalTheory_BCT_CtLevel_blk_inv
 -- name    : GlobalTheory.BCT.CtLevel.blk_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:32:54.172306+00:00
 -- url     : https://prove2.me/theorems/2b5f1af8-e83c-5d23-adf7-fd2838ebaff4

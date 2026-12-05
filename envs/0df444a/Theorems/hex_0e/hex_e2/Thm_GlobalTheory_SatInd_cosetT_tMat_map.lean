@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e2.Thm_GlobalTheory_SatInd_cosetT_tMat_map
 -- name    : GlobalTheory.SatInd.cosetT_tMat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:49:33.810585+00:00
 -- url     : https://prove2.me/theorems/0ee2deed-370c-5675-8d93-3b06c0a01cce

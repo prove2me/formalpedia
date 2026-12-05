@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_36.Thm_PositivityTheory_RgGu_NR_RedC_irr_tw
 -- name    : PositivityTheory.RgGu.NR.RedC.irr_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:42:46.771172+00:00
 -- url     : https://prove2.me/theorems/f6364093-3f96-5801-9d38-0cba3bd75252

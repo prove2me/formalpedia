@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a9.Thm_MainStatements_WeightKernel_cuspAny
 -- name    : MainStatements.WeightKernel.cuspAny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:02:01.539726+00:00
 -- url     : https://prove2.me/theorems/5fa9754b-f419-566b-9306-01b2552d99d5

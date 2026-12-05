@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_71.Thm_GlobalTheory_WachBlock_adapted_bases_of_redFilt
 -- name    : GlobalTheory.WachBlock.adapted_bases_of_redFilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:06:33.372471+00:00
 -- url     : https://prove2.me/theorems/5d71a2be-b902-599a-b623-898422af7471

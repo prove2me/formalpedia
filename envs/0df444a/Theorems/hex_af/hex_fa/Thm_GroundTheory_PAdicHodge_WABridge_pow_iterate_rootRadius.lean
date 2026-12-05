@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fa.Thm_GroundTheory_PAdicHodge_WABridge_pow_iterate_rootRadius
 -- name    : GroundTheory.PAdicHodge.WABridge.pow_iterate_rootRadius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:15:04.956878+00:00
 -- url     : https://prove2.me/theorems/affa28c0-45b0-5762-9cd7-258fcc9b17ab

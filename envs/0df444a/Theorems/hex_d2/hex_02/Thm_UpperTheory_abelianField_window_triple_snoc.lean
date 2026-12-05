@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_02.Thm_UpperTheory_abelianField_window_triple_snoc
 -- name    : UpperTheory.abelianField_window_triple_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:44:25.10166+00:00
 -- url     : https://prove2.me/theorems/d202f042-8b2f-5f79-8e61-0ca4b5cb49ed

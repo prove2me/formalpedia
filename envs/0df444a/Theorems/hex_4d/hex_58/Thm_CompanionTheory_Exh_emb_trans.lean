@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_58.Thm_CompanionTheory_Exh_emb_trans
 -- name    : CompanionTheory.Exh.emb_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:50:36.432023+00:00
 -- url     : https://prove2.me/theorems/4d589772-4ada-5e88-8191-77c8a8db7a44

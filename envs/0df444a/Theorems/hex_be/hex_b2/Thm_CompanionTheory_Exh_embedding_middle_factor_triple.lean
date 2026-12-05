@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b2.Thm_CompanionTheory_Exh_embedding_middle_factor_triple
 -- name    : CompanionTheory.Exh.embedding_middle_factor_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:50:26.161487+00:00
 -- url     : https://prove2.me/theorems/beb28d02-da33-506e-9913-6950ef94bf78

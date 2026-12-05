@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_GlobalTheory_SeeMatchOnto_fst_eq_one_of_bridge
 -- name    : GlobalTheory.SeeMatchOnto.fst_eq_one_of_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:25:36.377836+00:00
 -- url     : https://prove2.me/theorems/d00cc42f-bcb9-52b1-b9af-da5cd90170ed

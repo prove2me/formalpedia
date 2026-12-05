@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_52.Thm_GlobalTheory_PlaceTop_vLa_int_mul_natCast
 -- name    : GlobalTheory.PlaceTop.vLa_int_mul_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:28.611421+00:00
 -- url     : https://prove2.me/theorems/48527421-8423-5fb0-8ac8-f4ae239c0e66

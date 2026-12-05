@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_98.Thm_GlobalTheory_HolDictModel_killedFn_pow
 -- name    : GlobalTheory.HolDictModel.killedFn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:01.440854+00:00
 -- url     : https://prove2.me/theorems/21986f1e-ae84-512c-9659-a1dbdf6266d1

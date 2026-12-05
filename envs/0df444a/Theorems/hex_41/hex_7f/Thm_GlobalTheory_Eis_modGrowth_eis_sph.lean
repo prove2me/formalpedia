@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_GlobalTheory_Eis_modGrowth_eis_sph
 -- name    : GlobalTheory.Eis.modGrowth_eis_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:32.411852+00:00
 -- url     : https://prove2.me/theorems/417f4c57-75c6-52ed-80ee-31e2f3c50cc7

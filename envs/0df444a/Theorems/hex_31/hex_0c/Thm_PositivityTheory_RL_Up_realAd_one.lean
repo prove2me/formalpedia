@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0c.Thm_PositivityTheory_RL_Up_realAd_one
 -- name    : PositivityTheory.RL.Up.realAd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:35.134056+00:00
 -- url     : https://prove2.me/theorems/310c4d5d-6102-5ddc-937f-28ce9d48b09a

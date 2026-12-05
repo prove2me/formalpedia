@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_99.Thm_GlobalTheory_T_order_differential_form_et_tower
 -- name    : GlobalTheory.T.order_differential_form_et_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:06:13.136009+00:00
 -- url     : https://prove2.me/theorems/7799e70f-a69c-50f6-b11e-b20c8220943b

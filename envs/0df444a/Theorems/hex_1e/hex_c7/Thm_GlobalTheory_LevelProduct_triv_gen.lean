@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c7.Thm_GlobalTheory_LevelProduct_triv_gen
 -- name    : GlobalTheory.LevelProduct.triv_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:25.104961+00:00
 -- url     : https://prove2.me/theorems/1ec71c51-4ad0-57c8-8495-6a3f6e9cd619

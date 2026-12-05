@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9e.Thm_GlobalTheory_DownLift_GenSplit_isHalf_one_sub
 -- name    : GlobalTheory.DownLift.GenSplit.isHalf_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:00.551927+00:00
 -- url     : https://prove2.me/theorems/ce9ec21b-8399-5a7d-9474-ec70c5349bd0

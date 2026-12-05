@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_22.Thm_GlobalTheory_CompanionTheory_GE_Krull_stalkMap_germ_appLE
 -- name    : GlobalTheory.CompanionTheory.GE.Krull.stalkMap_germ_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:05:50.233319+00:00
 -- url     : https://prove2.me/theorems/4e222edb-5b16-58a9-80e5-d4c171aec732

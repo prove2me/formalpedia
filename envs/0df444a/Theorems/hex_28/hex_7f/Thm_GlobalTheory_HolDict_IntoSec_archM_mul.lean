@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7f.Thm_GlobalTheory_HolDict_IntoSec_archM_mul
 -- name    : GlobalTheory.HolDict.IntoSec.archM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:27.003108+00:00
 -- url     : https://prove2.me/theorems/287f197d-d532-510b-9ec3-eb792da90089

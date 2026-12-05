@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6b.Thm_PositivityTheory_RgGu_SRC_SrPerm_sq_left
 -- name    : PositivityTheory.RgGu.SRC.SrPerm.sq_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:32.230322+00:00
 -- url     : https://prove2.me/theorems/d76b45c7-ac08-5ae7-878e-ac767da7dd34

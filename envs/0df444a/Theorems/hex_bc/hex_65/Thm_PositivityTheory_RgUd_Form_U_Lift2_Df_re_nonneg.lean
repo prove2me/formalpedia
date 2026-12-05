@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_PositivityTheory_RgUd_Form_U_Lift2_Df_re_nonneg
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.Df_re_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:47:03.114374+00:00
 -- url     : https://prove2.me/theorems/bc655ab2-3c35-5a22-9bb8-39591dfe2948

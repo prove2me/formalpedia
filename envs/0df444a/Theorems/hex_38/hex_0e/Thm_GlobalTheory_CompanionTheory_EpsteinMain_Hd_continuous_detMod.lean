@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0e.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_continuous_detMod
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.continuous_detMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:14:15.193035+00:00
 -- url     : https://prove2.me/theorems/380e4d7d-a76b-51ab-ab9e-aadeaaa3fffd

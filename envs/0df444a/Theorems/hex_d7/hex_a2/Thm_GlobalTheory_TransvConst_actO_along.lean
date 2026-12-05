@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a2.Thm_GlobalTheory_TransvConst_actO_along
 -- name    : GlobalTheory.TransvConst.actO_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:54:16.381317+00:00
 -- url     : https://prove2.me/theorems/d7a257f3-0657-56bb-a12b-258d02294413

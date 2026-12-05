@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a9.Thm_GlobalTheory_DownLift_GenSplit_exists_suppAt_grpCo_eq
 -- name    : GlobalTheory.DownLift.GenSplit.exists_suppAt_grpCo_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:07:11.322144+00:00
 -- url     : https://prove2.me/theorems/dea90a33-4bf5-5a7e-980f-6000d8cdb7d8

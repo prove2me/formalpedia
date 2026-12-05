@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3a.Thm_GlobalTheory_PerRedTw_petersson_eq_sum_restrict_twist
 -- name    : GlobalTheory.PerRedTw.petersson_eq_sum_restrict_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:26:49.55182+00:00
 -- url     : https://prove2.me/theorems/7d3ac711-9084-5203-8964-f44629756eb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e4.Thm_GlobalTheory_RatAut_exists_isRat
 -- name    : GlobalTheory.RatAut.exists_isRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:45:18.860348+00:00
 -- url     : https://prove2.me/theorems/6ee41b1d-c818-5138-a228-94f8f67fc84a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_77.Thm_GlobalTheory_Shares_Model_archAt_empty_of_rho_zero
 -- name    : GlobalTheory.Shares.Model.archAt_empty_of_rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:55.251277+00:00
 -- url     : https://prove2.me/theorems/ba77dc58-bd61-55d9-9727-256659901a94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fe.Thm_GlobalTheory_Mem_R3_Rw_parAt_enl
 -- name    : GlobalTheory.Mem.R3.Rw.parAt_enl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:58.864121+00:00
 -- url     : https://prove2.me/theorems/70fe365f-76cb-5a8e-a405-658cfd6d69d9

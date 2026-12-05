@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_29.Thm_GlobalTheory_T_real_doubling_norm
 -- name    : GlobalTheory.T.real_doubling_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:23.034547+00:00
 -- url     : https://prove2.me/theorems/36292ee8-6a3b-5c34-b9fc-951c4f5e4456

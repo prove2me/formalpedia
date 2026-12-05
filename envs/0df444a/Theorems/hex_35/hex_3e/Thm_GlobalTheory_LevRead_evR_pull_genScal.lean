@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3e.Thm_GlobalTheory_LevRead_evR_pull_genScal
 -- name    : GlobalTheory.LevRead.evR_pull_genScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:24:16.434585+00:00
 -- url     : https://prove2.me/theorems/353e537e-e624-597f-8125-3342ca484768

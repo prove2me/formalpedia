@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_38.Thm_GlobalTheory_RunIn_Check_exists_xi
 -- name    : GlobalTheory.RunIn.Check.exists_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:58.669493+00:00
 -- url     : https://prove2.me/theorems/94381237-7a9e-506c-9146-20c52c2a1343

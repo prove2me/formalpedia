@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_61.Thm_UpperTheory_V_Z_Sym_Sig_Lev_N_le
 -- name    : UpperTheory.V.Z.Sym.Sig.Lev.N_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:05.911323+00:00
 -- url     : https://prove2.me/theorems/f8619c93-db17-52af-bae6-45c3bab56425

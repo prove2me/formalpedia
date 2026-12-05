@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d2.Thm_GlobalTheory_Mem_ValPow_count_span_int
 -- name    : GlobalTheory.Mem.ValPow.count_span_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:45:04.788043+00:00
 -- url     : https://prove2.me/theorems/5cd246ff-7fd5-5faa-a067-f41f137f4f37

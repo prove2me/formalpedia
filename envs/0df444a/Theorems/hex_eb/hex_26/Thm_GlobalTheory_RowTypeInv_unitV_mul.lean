@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_26.Thm_GlobalTheory_RowTypeInv_unitV_mul
 -- name    : GlobalTheory.RowTypeInv.unitV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:48.549526+00:00
 -- url     : https://prove2.me/theorems/eb266eb5-cc40-5811-973e-1f747a11af37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c3.Thm_P2M_GlobalTheory_Mem_SRe_TrPt_iotaX_symm_eq__5507798341a1
 -- name    : P2M_GlobalTheory_Mem_SRe_TrPt_iotaX_symm_eq__5507798341a1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:48:59.60637+00:00
 -- url     : https://prove2.me/theorems/35c306b4-228a-56da-a489-bad50405bc7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0b.Thm_GlobalTheory_RealWeilF_compAtF_fin
 -- name    : GlobalTheory.RealWeilF.compAtF_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:10.478411+00:00
 -- url     : https://prove2.me/theorems/9a0b12fa-52d8-569f-92c2-bc88c1effa09

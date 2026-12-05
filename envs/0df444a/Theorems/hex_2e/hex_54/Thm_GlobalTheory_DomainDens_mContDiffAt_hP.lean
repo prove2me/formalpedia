@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_54.Thm_GlobalTheory_DomainDens_mContDiffAt_hP
 -- name    : GlobalTheory.DomainDens.mContDiffAt_hP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:14:42.688607+00:00
 -- url     : https://prove2.me/theorems/2e543fd7-5918-5737-83d9-d9fd0c60747c

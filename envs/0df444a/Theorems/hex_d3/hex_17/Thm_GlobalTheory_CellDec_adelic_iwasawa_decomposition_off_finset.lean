@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_17.Thm_GlobalTheory_CellDec_adelic_iwasawa_decomposition_off_finset
 -- name    : GlobalTheory.CellDec.adelic_iwasawa_decomposition_off_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:16:34.031719+00:00
 -- url     : https://prove2.me/theorems/d31782b7-b5a6-5f09-8617-a7b7f7eb8ef1

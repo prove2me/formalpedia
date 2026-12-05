@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_74.Thm_GlobalTheory_T_full_rank_zeta_kernel
 -- name    : GlobalTheory.T.full_rank_zeta_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:03.142492+00:00
 -- url     : https://prove2.me/theorems/ee7441aa-c852-5c5e-a588-b0c7cce4e78f

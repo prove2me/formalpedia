@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_factor_stair
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.factor_stair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:54:27.436134+00:00
 -- url     : https://prove2.me/theorems/4a6bc9a2-67b4-53da-90a0-228bd93ef937

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fa.Thm_P2M_GlobalTheory_CentralOps_envIncl___540a30388700
 -- name    : P2M_GlobalTheory_CentralOps_envIncl___540a30388700
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:59:55.614831+00:00
 -- url     : https://prove2.me/theorems/5cfac325-8017-5449-ac77-f67366beff1c

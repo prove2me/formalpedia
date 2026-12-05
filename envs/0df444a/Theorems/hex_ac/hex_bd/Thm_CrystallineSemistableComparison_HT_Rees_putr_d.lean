@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bd.Thm_CrystallineSemistableComparison_HT_Rees_putr_d
 -- name    : CrystallineSemistableComparison.HT.Rees.putr_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:47:54.958366+00:00
 -- url     : https://prove2.me/theorems/acbd9fb7-eada-523c-8bbe-f5533e4daec8

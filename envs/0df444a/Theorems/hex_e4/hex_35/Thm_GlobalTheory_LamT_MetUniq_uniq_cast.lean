@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_35.Thm_GlobalTheory_LamT_MetUniq_uniq_cast
 -- name    : GlobalTheory.LamT.MetUniq.uniq_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:45:01.721055+00:00
 -- url     : https://prove2.me/theorems/e4356fd6-1390-5e04-8ceb-1034c10a55a5

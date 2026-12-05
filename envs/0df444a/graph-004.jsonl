@@ -17273,9 +17273,9 @@
 {"parent": "CommissionsSubscriptions_revenue", "child": "CommissionsSubscriptions_Fees", "via": ["statement"]}
 {"parent": "CommissionsSubscriptions_revenue", "child": "CommissionsSubscriptions_Market", "via": ["statement"]}
 {"parent": "CommitFrontRun.equilibrium_exists", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["statement"]}
-{"parent": "CommitFrontRun.guess_value", "child": "CommitFrontRun_Model_payoffB", "via": ["statement"]}
-{"parent": "CommitFrontRun.guess_value", "child": "CommitFrontRun_Model_piValue", "via": ["statement"]}
-{"parent": "CommitFrontRun.lemma_1", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["statement"]}
+{"parent": "CommitFrontRun.guess_value", "child": "CommitFrontRun_Model_payoffB", "via": ["solution", "statement"]}
+{"parent": "CommitFrontRun.guess_value", "child": "CommitFrontRun_Model_piValue", "via": ["solution", "statement"]}
+{"parent": "CommitFrontRun.lemma_1", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["statement"]}
 {"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_frontRunOnPath", "via": ["statement"]}
 {"parent": "CommitFrontRun.proposition_2", "child": "CommitFrontRun_Model_piValue", "via": ["statement"]}
@@ -17283,8 +17283,8 @@
 {"parent": "CommitFrontRun.reveal_rule", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.unthreatened_reply", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun.unthreatened_reply", "child": "CommitFrontRun_Model_sends", "via": ["solution", "statement"]}
-{"parent": "CommitFrontRun.unthreatened_value", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["statement"]}
-{"parent": "CommitFrontRun.unthreatened_value", "child": "CommitFrontRun_Model_stateValueA", "via": ["statement"]}
+{"parent": "CommitFrontRun.unthreatened_value", "child": "CommitFrontRun_Model_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "CommitFrontRun.unthreatened_value", "child": "CommitFrontRun_Model_stateValueA", "via": ["solution", "statement"]}
 {"parent": "CommitFrontRun_Model_IsEquilibrium", "child": "CommitFrontRun_Model_payoffA", "via": ["statement"]}
 {"parent": "CommitFrontRun_Model_IsEquilibrium", "child": "CommitFrontRun_Model_payoffB", "via": ["statement"]}
 {"parent": "CommitFrontRun_Model_PA", "child": "CommitFrontRun_Model", "via": ["statement"]}
@@ -30376,15 +30376,15 @@
 {"parent": "CompositeLB.DetLip.theorem_1", "child": "CompositeLB_DetLip_Model", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.avgF_closed_form", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.final_count", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
-{"parent": "CompositeLB.DetSC.ratio_bound", "child": "CompositeLB_DetSC_HardInstance", "via": ["statement"]}
+{"parent": "CompositeLB.DetSC.ratio_bound", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.ratio_eps_bound", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSC.ratio_exp_bound", "child": "CompositeLB_DetSC_HardInstance", "via": ["statement"]}
 {"parent": "CompositeLB.DetSC.theorem_4", "child": "CompositeLB_DetSmooth_Model", "via": ["statement"]}
-{"parent": "CompositeLB.DetSC.xstar_closed_form", "child": "CompositeLB_DetSC_HardInstance", "via": ["statement"]}
+{"parent": "CompositeLB.DetSC.xstar_closed_form", "child": "CompositeLB_DetSC_HardInstance", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSmooth.Fsum_eq", "child": "CompositeLB_DetSmooth_Construction", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSmooth.large_eps_lower_bound", "child": "CompositeLB_DetSmooth_Model", "via": ["statement"]}
-{"parent": "CompositeLB.DetSmooth.lemma_4", "child": "CompositeLB_DetSmooth_Construction", "via": ["statement"]}
-{"parent": "CompositeLB.DetSmooth.lemma_5", "child": "CompositeLB_DetSmooth_Construction", "via": ["statement"]}
+{"parent": "CompositeLB.DetSmooth.lemma_4", "child": "CompositeLB_DetSmooth_Construction", "via": ["solution", "statement"]}
+{"parent": "CompositeLB.DetSmooth.lemma_5", "child": "CompositeLB_DetSmooth_Construction", "via": ["solution", "statement"]}
 {"parent": "CompositeLB.DetSmooth.suboptimality_bound", "child": "CompositeLB_DetSmooth_Construction", "via": ["statement"]}
 {"parent": "CompositeLB.DetSmooth.theorem_3", "child": "CompositeLB_DetSmooth_Model", "via": ["statement"]}
 {"parent": "CompositeLB.DetSmooth.xstar_closed_form", "child": "CompositeLB_DetSmooth_Construction", "via": ["solution", "statement"]}

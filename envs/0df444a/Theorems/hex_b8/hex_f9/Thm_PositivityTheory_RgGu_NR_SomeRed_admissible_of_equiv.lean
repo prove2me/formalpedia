@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f9.Thm_PositivityTheory_RgGu_NR_SomeRed_admissible_of_equiv
 -- name    : PositivityTheory.RgGu.NR.SomeRed.admissible_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:06:39.548276+00:00
 -- url     : https://prove2.me/theorems/b8f92d82-912b-5a4b-8550-0e3c6f857061

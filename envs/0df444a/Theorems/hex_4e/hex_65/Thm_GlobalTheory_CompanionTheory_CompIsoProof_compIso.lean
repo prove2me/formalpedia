@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_65.Thm_GlobalTheory_CompanionTheory_CompIsoProof_compIso
 -- name    : GlobalTheory.CompanionTheory.CompIsoProof.compIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:37:07.147482+00:00
 -- url     : https://prove2.me/theorems/4e6584a5-5d55-55e1-bb88-ea86111addf5

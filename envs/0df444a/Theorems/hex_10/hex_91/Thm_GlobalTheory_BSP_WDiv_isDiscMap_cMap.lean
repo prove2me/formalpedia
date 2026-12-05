@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_91.Thm_GlobalTheory_BSP_WDiv_isDiscMap_cMap
 -- name    : GlobalTheory.BSP.WDiv.isDiscMap_cMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:12.488432+00:00
 -- url     : https://prove2.me/theorems/10917dde-1710-5e45-a34e-3aafafcee882

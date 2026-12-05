@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_11.Thm_GlobalTheory_InertSelfDual_incM_mul
 -- name    : GlobalTheory.InertSelfDual.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:54:28.988401+00:00
 -- url     : https://prove2.me/theorems/5211eefe-7c1d-526e-8e28-a7e639e17d96

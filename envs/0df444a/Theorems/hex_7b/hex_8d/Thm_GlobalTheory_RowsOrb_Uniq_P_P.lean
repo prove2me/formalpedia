@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8d.Thm_GlobalTheory_RowsOrb_Uniq_P_P
 -- name    : GlobalTheory.RowsOrb.Uniq.P_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:37.909371+00:00
 -- url     : https://prove2.me/theorems/7b8d5115-86b5-595a-86da-3777fbca931c

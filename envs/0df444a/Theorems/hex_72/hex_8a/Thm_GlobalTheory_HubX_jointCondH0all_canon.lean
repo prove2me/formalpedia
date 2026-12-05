@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8a.Thm_GlobalTheory_HubX_jointCondH0all_canon
 -- name    : GlobalTheory.HubX.jointCondH0all_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:33.208724+00:00
 -- url     : https://prove2.me/theorems/728a09ad-33af-5356-bd4a-acc0051adb52

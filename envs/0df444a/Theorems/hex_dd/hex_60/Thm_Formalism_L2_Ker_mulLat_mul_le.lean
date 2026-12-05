@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_Formalism_L2_Ker_mulLat_mul_le
 -- name    : Formalism.L2.Ker.mulLat_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:49:25.241515+00:00
 -- url     : https://prove2.me/theorems/dd60e230-da6b-51fc-a04a-77dcc938c90a

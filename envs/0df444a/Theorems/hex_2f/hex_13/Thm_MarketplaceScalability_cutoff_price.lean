@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_13.Thm_MarketplaceScalability_cutoff_price
 -- name    : MarketplaceScalability.cutoff_price
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:51:04.679452+00:00
 -- url     : https://prove2.me/theorems/2f1380f5-55cc-4ba6-b8a5-7e323444a3de

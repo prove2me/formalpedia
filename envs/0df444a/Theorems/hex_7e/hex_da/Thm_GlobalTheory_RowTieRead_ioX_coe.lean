@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_da.Thm_GlobalTheory_RowTieRead_ioX_coe
 -- name    : GlobalTheory.RowTieRead.ioX_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:06.769823+00:00
 -- url     : https://prove2.me/theorems/7eda1c3d-dac9-5cb4-99e8-b2f7482681f0

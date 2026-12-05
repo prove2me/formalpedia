@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_13.Thm_Formalism_FourierDecayAlt_P_CutSE_SiteC_first_minor_double_coset_invariant
 -- name    : Formalism.FourierDecayAlt.P.CutSE.SiteC.first_minor_double_coset_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:18.491535+00:00
 -- url     : https://prove2.me/theorems/2e13639f-2620-5533-9a0a-5b05fa33b9ac

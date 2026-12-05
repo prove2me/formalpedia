@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b8.Thm_GlobalTheory_LeviDesc_intertwiner_eq_zero_of_isCoprime
 -- name    : GlobalTheory.LeviDesc.intertwiner_eq_zero_of_isCoprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:06.747326+00:00
 -- url     : https://prove2.me/theorems/7db88384-390b-5ed6-937a-4c3eeef93a99

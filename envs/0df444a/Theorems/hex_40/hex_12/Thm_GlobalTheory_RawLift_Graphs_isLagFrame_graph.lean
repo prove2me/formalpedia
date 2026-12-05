@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_12.Thm_GlobalTheory_RawLift_Graphs_isLagFrame_graph
 -- name    : GlobalTheory.RawLift.Graphs.isLagFrame_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:26.616024+00:00
 -- url     : https://prove2.me/theorems/40125afb-9ac1-5662-aa5a-abdca5a47a2e

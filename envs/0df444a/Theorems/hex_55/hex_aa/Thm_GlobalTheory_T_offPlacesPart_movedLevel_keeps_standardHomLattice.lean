@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_aa.Thm_GlobalTheory_T_offPlacesPart_movedLevel_keeps_standardHomLattice
 -- name    : GlobalTheory.T.offPlacesPart_movedLevel_keeps_standardHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:12:23.534681+00:00
 -- url     : https://prove2.me/theorems/55aa594f-1198-56b7-80b2-a10deaebbea3

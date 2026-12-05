@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d7.Thm_GlobalTheory_LiftLevel_swap_cong_iff
 -- name    : GlobalTheory.LiftLevel.swap_cong_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:05:03.258258+00:00
 -- url     : https://prove2.me/theorems/05d7575c-c6f2-536e-a354-a15a552d7b38

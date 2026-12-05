@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a8.Thm_PositivityTheory_RgGu_SRC_SrEasy_isSmooth_prod
 -- name    : PositivityTheory.RgGu.SRC.SrEasy.isSmooth_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:59.281663+00:00
 -- url     : https://prove2.me/theorems/0aa8902f-68ac-536f-be46-a7697f3218d1

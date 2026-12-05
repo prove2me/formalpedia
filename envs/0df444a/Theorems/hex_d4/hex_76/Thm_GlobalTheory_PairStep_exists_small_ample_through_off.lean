@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_76.Thm_GlobalTheory_PairStep_exists_small_ample_through_off
 -- name    : GlobalTheory.PairStep.exists_small_ample_through_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:10.528547+00:00
 -- url     : https://prove2.me/theorems/d476bd42-0e76-50a5-8fca-9d689d104eaf

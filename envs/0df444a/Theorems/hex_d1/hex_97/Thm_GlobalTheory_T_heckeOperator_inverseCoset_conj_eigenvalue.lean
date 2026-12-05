@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_97.Thm_GlobalTheory_T_heckeOperator_inverseCoset_conj_eigenvalue
 -- name    : GlobalTheory.T.heckeOperator_inverseCoset_conj_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:29:58.09934+00:00
 -- url     : https://prove2.me/theorems/d197a07a-a708-5fec-a303-b8cb981ff060

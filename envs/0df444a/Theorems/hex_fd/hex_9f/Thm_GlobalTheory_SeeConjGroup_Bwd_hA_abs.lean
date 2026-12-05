@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9f.Thm_GlobalTheory_SeeConjGroup_Bwd_hA_abs
 -- name    : GlobalTheory.SeeConjGroup.Bwd.hA_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:01.638568+00:00
 -- url     : https://prove2.me/theorems/fd9fa7d1-95b9-5cf4-a0ee-21ab4c9771ea

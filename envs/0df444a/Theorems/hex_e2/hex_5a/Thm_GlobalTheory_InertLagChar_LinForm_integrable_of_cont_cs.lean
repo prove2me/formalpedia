@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5a.Thm_GlobalTheory_InertLagChar_LinForm_integrable_of_cont_cs
 -- name    : GlobalTheory.InertLagChar.LinForm.integrable_of_cont_cs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:03:54.692656+00:00
 -- url     : https://prove2.me/theorems/e25a920f-a400-5602-9580-665dd850ecf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_33.Thm_GlobalTheory_OneFormTest_throughGood
 -- name    : GlobalTheory.OneFormTest.throughGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:45:54.29448+00:00
 -- url     : https://prove2.me/theorems/c93331fe-1b33-5be9-bee3-ef28918395f8

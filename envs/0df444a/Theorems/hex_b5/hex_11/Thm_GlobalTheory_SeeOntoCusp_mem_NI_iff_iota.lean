@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_11.Thm_GlobalTheory_SeeOntoCusp_mem_NI_iff_iota
 -- name    : GlobalTheory.SeeOntoCusp.mem_NI_iff_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:04.986887+00:00
 -- url     : https://prove2.me/theorems/b511d892-0ada-5734-afaf-4aa9ea60cc9b

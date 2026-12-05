@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_43.Thm_GlobalTheory_BSP_le_one_of_mul_pow_le_one
 -- name    : GlobalTheory.BSP.le_one_of_mul_pow_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:34.308509+00:00
 -- url     : https://prove2.me/theorems/0d433ea2-0761-5418-b108-b156f50b9990

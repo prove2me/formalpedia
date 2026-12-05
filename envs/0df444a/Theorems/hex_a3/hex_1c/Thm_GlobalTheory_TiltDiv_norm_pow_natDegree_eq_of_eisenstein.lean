@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1c.Thm_GlobalTheory_TiltDiv_norm_pow_natDegree_eq_of_eisenstein
 -- name    : GlobalTheory.TiltDiv.norm_pow_natDegree_eq_of_eisenstein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:01:10.408132+00:00
 -- url     : https://prove2.me/theorems/a31cd84b-000d-5364-9e2b-f82613be9b1c

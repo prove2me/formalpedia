@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_53.Thm_GlobalTheory_UAut_eq_one_of_powers_compact
 -- name    : GlobalTheory.UAut.eq_one_of_powers_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:41:06.902816+00:00
 -- url     : https://prove2.me/theorems/27536fba-767c-548e-b2bf-4adb6ed17474

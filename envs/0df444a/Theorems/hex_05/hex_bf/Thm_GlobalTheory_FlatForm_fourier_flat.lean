@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_bf.Thm_GlobalTheory_FlatForm_fourier_flat
 -- name    : GlobalTheory.FlatForm.fourier_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:59:19.748503+00:00
 -- url     : https://prove2.me/theorems/05bf6965-7895-54d7-9a2c-84f682bda6a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dc.Thm_GlobalTheory_Reidx_datum_isLocallyConstant
 -- name    : GlobalTheory.Reidx.datum_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:50:08.709341+00:00
 -- url     : https://prove2.me/theorems/11dc4794-85d8-5c04-9d91-901e0857061b

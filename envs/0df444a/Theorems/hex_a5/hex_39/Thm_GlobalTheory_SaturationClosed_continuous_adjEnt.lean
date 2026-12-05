@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_39.Thm_GlobalTheory_SaturationClosed_continuous_adjEnt
 -- name    : GlobalTheory.SaturationClosed.continuous_adjEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:35.052901+00:00
 -- url     : https://prove2.me/theorems/a5393e1e-d20a-58a7-8268-3af6c2a334e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e4.Thm_GlobalTheory_ParHecke_StringEig_map_coe_segL
 -- name    : GlobalTheory.ParHecke.StringEig.map_coe_segL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:46:07.901421+00:00
 -- url     : https://prove2.me/theorems/08e45bae-1431-5f32-bdec-c0268311d5ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_98.Thm_GlobalTheory_BCT_inertChar_muLocK
 -- name    : GlobalTheory.BCT.inertChar_muLocK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:36:53.651831+00:00
 -- url     : https://prove2.me/theorems/a6986f64-e465-5db7-a10f-6a90bbd7d10a

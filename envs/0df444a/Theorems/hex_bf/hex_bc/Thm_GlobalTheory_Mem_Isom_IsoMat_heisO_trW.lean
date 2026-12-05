@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_bc.Thm_GlobalTheory_Mem_Isom_IsoMat_heisO_trW
 -- name    : GlobalTheory.Mem.Isom.IsoMat.heisO_trW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:51:44.327475+00:00
 -- url     : https://prove2.me/theorems/bfbcaa71-71b5-54f5-b0f7-96b1f2ea8a44

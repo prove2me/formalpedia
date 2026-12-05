@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a0.Thm_CrystallineSemistableComparison_HT_Red_reduction_commutes_tMor
 -- name    : CrystallineSemistableComparison.HT.Red.reduction_commutes_tMor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:36:36.097232+00:00
 -- url     : https://prove2.me/theorems/bfa0e47f-a2da-5201-8daf-c574ea06c16e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_43.Thm_PositivityTheory_ThKEst_CuspR_core
 -- name    : PositivityTheory.ThKEst.CuspR.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:05:54.199964+00:00
 -- url     : https://prove2.me/theorems/f34307ea-05fb-5b5e-be11-227b7360f30b

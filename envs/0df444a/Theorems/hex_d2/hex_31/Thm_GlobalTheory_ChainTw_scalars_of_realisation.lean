@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_31.Thm_GlobalTheory_ChainTw_scalars_of_realisation
 -- name    : GlobalTheory.ChainTw.scalars_of_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:17:01.766871+00:00
 -- url     : https://prove2.me/theorems/d2317eb3-c35b-5c92-af59-c09fcb5988a2

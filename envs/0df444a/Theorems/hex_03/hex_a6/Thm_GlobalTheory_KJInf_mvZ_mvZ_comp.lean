@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a6.Thm_GlobalTheory_KJInf_mvZ_mvZ_comp
 -- name    : GlobalTheory.KJInf.mvZ_mvZ_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:58:45.82852+00:00
 -- url     : https://prove2.me/theorems/03a6da8f-5cc3-57d1-a576-dcfc83144cf7

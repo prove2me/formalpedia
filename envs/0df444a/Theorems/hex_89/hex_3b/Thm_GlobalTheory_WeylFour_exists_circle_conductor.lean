@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3b.Thm_GlobalTheory_WeylFour_exists_circle_conductor
 -- name    : GlobalTheory.WeylFour.exists_circle_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:52.068709+00:00
 -- url     : https://prove2.me/theorems/893bd993-0899-569b-89fc-46f3f44e3f65

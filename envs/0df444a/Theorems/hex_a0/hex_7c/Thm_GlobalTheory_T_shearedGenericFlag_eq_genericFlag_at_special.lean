@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7c.Thm_GlobalTheory_T_shearedGenericFlag_eq_genericFlag_at_special
 -- name    : GlobalTheory.T.shearedGenericFlag_eq_genericFlag_at_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:34:15.606341+00:00
 -- url     : https://prove2.me/theorems/a07cf043-2beb-59c6-a223-d3c1d94b94c7

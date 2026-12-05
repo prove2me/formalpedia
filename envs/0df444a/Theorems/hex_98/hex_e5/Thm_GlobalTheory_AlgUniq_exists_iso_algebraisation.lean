@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e5.Thm_GlobalTheory_AlgUniq_exists_iso_algebraisation
 -- name    : GlobalTheory.AlgUniq.exists_iso_algebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T22:43:59.925692+00:00
 -- url     : https://prove2.me/theorems/98e598cf-4177-5d69-8bcd-2df80b77d066

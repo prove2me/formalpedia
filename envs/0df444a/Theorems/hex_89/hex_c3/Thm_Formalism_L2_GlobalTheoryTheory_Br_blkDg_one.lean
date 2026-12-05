@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c3.Thm_Formalism_L2_GlobalTheoryTheory_Br_blkDg_one
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.blkDg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:53:41.662533+00:00
 -- url     : https://prove2.me/theorems/89c3e994-a68b-5492-82c1-7e5c3c2d7bbe

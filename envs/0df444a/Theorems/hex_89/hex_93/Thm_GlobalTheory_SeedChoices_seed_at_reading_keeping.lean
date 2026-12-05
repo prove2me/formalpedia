@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_93.Thm_GlobalTheory_SeedChoices_seed_at_reading_keeping
 -- name    : GlobalTheory.SeedChoices.seed_at_reading_keeping
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:51:05.855359+00:00
 -- url     : https://prove2.me/theorems/8993ae09-c540-551e-86b9-1fe4f2e103ce

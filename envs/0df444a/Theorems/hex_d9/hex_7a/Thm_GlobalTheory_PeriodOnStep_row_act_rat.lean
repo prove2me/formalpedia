@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7a.Thm_GlobalTheory_PeriodOnStep_row_act_rat
 -- name    : GlobalTheory.PeriodOnStep.row_act_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:13:56.2577+00:00
 -- url     : https://prove2.me/theorems/d97ab6b1-455a-514e-97c8-8b383d8ba3a7

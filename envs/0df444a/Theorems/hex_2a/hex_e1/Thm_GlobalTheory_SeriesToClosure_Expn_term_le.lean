@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e1.Thm_GlobalTheory_SeriesToClosure_Expn_term_le
 -- name    : GlobalTheory.SeriesToClosure.Expn.term_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:46:37.629684+00:00
 -- url     : https://prove2.me/theorems/2ae187d6-24ff-57cc-8621-99840ad26dee

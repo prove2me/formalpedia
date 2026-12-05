@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_17.Thm_GlobalTheory_DecayCoord_compAt_emb
 -- name    : GlobalTheory.DecayCoord.compAt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:58.193715+00:00
 -- url     : https://prove2.me/theorems/cf17de64-6c28-56e3-b19d-a42cb2b41c35

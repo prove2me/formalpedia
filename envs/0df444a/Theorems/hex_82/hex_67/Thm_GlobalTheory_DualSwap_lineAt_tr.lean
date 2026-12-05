@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_67.Thm_GlobalTheory_DualSwap_lineAt_tr
 -- name    : GlobalTheory.DualSwap.lineAt_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:36:28.807496+00:00
 -- url     : https://prove2.me/theorems/82673046-21a4-5c0a-8da2-6df8a51f16ee

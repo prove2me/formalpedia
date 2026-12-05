@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8f.Thm_GlobalTheory_InertBigCell_glueW_read_at_place
 -- name    : GlobalTheory.InertBigCell.glueW_read_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:57:38.849729+00:00
 -- url     : https://prove2.me/theorems/0c8f66b9-fe30-5df3-ae36-8cddd23f0dfe

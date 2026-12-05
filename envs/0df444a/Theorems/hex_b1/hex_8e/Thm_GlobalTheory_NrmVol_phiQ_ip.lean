@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8e.Thm_GlobalTheory_NrmVol_phiQ_ip
 -- name    : GlobalTheory.NrmVol.phiQ_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:27:50.575194+00:00
 -- url     : https://prove2.me/theorems/b18e202e-9258-5601-8a5a-ca8870e70ece

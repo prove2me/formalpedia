@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8c.Thm_GlobalTheory_T_topologicalKrullDim_fieldBaseChange_le
 -- name    : GlobalTheory.T.topologicalKrullDim_fieldBaseChange_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:08.634737+00:00
 -- url     : https://prove2.me/theorems/f08c1278-1c2b-55bb-afcd-b098489456e4

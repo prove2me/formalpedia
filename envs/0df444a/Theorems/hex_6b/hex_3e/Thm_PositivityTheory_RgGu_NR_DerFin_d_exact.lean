@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3e.Thm_PositivityTheory_RgGu_NR_DerFin_d_exact
 -- name    : PositivityTheory.RgGu.NR.DerFin.d_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:03:35.045521+00:00
 -- url     : https://prove2.me/theorems/6b3e1582-80f8-5f0b-88ae-739d8b397135

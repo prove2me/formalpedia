@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_53.Thm_Formalism_MainNotions_N_Ln17_thmB_at
 -- name    : Formalism.MainNotions.N.Ln17.thmB_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:36:25.380636+00:00
 -- url     : https://prove2.me/theorems/5153231c-85a7-5c5c-8955-b3171b443f90

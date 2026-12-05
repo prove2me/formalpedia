@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8e.Thm_GlobalTheory_Eis_zetaHolValueAt_of_heightBounds
 -- name    : GlobalTheory.Eis.zetaHolValueAt_of_heightBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:15:16.271486+00:00
 -- url     : https://prove2.me/theorems/a68e51f4-d922-58a6-9a35-c89c5a210642

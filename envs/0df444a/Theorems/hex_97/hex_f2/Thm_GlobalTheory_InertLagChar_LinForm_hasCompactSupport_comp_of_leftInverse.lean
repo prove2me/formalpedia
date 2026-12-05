@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f2.Thm_GlobalTheory_InertLagChar_LinForm_hasCompactSupport_comp_of_leftInverse
 -- name    : GlobalTheory.InertLagChar.LinForm.hasCompactSupport_comp_of_leftInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:02:42.941569+00:00
 -- url     : https://prove2.me/theorems/97f22963-b310-56bb-a09e-64de00090e62

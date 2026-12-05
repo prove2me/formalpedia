@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_49.Thm_GlobalTheory_IsoCompl_exists_left_inv
 -- name    : GlobalTheory.IsoCompl.exists_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:16.478411+00:00
 -- url     : https://prove2.me/theorems/f349d811-11ab-590f-9fa1-bde8086e9136

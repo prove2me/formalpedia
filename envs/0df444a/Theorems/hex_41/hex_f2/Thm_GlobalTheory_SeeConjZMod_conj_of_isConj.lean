@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f2.Thm_GlobalTheory_SeeConjZMod_conj_of_isConj
 -- name    : GlobalTheory.SeeConjZMod.conj_of_isConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:00.720041+00:00
 -- url     : https://prove2.me/theorems/41f2a125-c341-5ae1-9226-f21a558d9d6c

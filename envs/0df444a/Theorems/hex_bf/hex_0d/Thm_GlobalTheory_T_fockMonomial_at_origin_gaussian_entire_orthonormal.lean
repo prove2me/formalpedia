@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0d.Thm_GlobalTheory_T_fockMonomial_at_origin_gaussian_entire_orthonormal
 -- name    : GlobalTheory.T.fockMonomial_at_origin_gaussian_entire_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:55:35.153263+00:00
 -- url     : https://prove2.me/theorems/bf0d3606-72ae-53e9-9818-87a18e75dd4a

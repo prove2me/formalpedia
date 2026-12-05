@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8b.Thm_GlobalTheory_InertBigCell_inlD_eq_nab_mul_par
 -- name    : GlobalTheory.InertBigCell.inlD_eq_nab_mul_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:48:38.377472+00:00
 -- url     : https://prove2.me/theorems/e28be9d1-0f28-5e24-8c0b-46c43fc9e6f7

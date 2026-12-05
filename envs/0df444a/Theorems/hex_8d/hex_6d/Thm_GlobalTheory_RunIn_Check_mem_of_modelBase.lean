@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6d.Thm_GlobalTheory_RunIn_Check_mem_of_modelBase
 -- name    : GlobalTheory.RunIn.Check.mem_of_modelBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:40.47714+00:00
 -- url     : https://prove2.me/theorems/8d6d7d22-143d-59be-bd72-d09f159b8560

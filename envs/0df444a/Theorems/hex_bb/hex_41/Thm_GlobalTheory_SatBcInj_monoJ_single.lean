@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_41.Thm_GlobalTheory_SatBcInj_monoJ_single
 -- name    : GlobalTheory.SatBcInj.monoJ_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:49:34.191437+00:00
 -- url     : https://prove2.me/theorems/bb4144eb-b7cb-5be5-8e88-dd815061fddd

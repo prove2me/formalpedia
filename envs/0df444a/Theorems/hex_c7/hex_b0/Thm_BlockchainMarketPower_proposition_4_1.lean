@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b0.Thm_BlockchainMarketPower_proposition_4_1
 -- name    : BlockchainMarketPower.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:27:12.230692+00:00
 -- url     : https://prove2.me/theorems/c7b0a757-37de-4388-af76-c667940adc5a

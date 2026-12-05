@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c1.Thm_GlobalTheory_HolDict_Lowering_tor_conj
 -- name    : GlobalTheory.HolDict.Lowering.tor_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:16:24.651351+00:00
 -- url     : https://prove2.me/theorems/4ac12a98-e273-51b5-b5de-e41adb157894

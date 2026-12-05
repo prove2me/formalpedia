@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1a.Thm_GlobalTheory_CrisSec_T_zero
 -- name    : GlobalTheory.CrisSec.T_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:48:36.663528+00:00
 -- url     : https://prove2.me/theorems/951a7e91-e3b2-5c79-9743-632f71cc5524

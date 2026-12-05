@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bd.Thm_PositivityTheory_Mix_Adapt_glue_dot
 -- name    : PositivityTheory.Mix.Adapt.glue_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:41.602377+00:00
 -- url     : https://prove2.me/theorems/25bd4f40-99dc-5f88-ac9d-75ba6c309c44

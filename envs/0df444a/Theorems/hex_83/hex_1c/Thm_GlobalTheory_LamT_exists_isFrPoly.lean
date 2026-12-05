@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1c.Thm_GlobalTheory_LamT_exists_isFrPoly
 -- name    : GlobalTheory.LamT.exists_isFrPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:45.256644+00:00
 -- url     : https://prove2.me/theorems/831c8845-e7c1-595c-bcde-2e386b8739dd

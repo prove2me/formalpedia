@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_11.Thm_GlobalTheory_NMul_nmul_const
 -- name    : GlobalTheory.NMul.nmul_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:26:49.848957+00:00
 -- url     : https://prove2.me/theorems/e411b90b-f224-59a2-b188-75e6341809a2

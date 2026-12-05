@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_e1.hex_8a.Thm_PositivityTheory_SiegelWeilFormula_Gunr_locC
+-- name    : PositivityTheory.SiegelWeilFormula.Gunr.locC
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-12-04T22:58:21.557996+00:00
+-- url     : https://prove2.me/theorems/e18af787-155c-5da6-9d8a-1d1384043b15
+-- title:
+--   Gunr: loc C
+-- statement:
+--   The Gunr construction uses the loc C property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/UnramifiedWhittaker/CFinal.lean#L22-L23
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/UnramifiedWhittaker/CFinal.lean#L22-L23
+
+import Definitions.hex_b7.hex_46.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_LocCMain
+import Definitions.hex_ea.hex_2c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedFormulaPolynomialGenStatement
+import Definitions.hex_bb.hex_70.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnramifiedLocalFormulaStatement
+import Definitions.hex_88.hex_f7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetIntegralUnramifiedStatement
+import Definitions.hex_7f.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TsumExhaustionUnramifiedStatement
+import Definitions.hex_32.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityPowerFormulaStatement
+import Definitions.hex_54.hex_e8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityBoundUnramifiedStatement
+import Definitions.hex_93.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LevelCharactersUnramifiedStatement
+import Definitions.hex_02.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralHermitianVolumeOneStatement
+import Definitions.hex_16.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LevelJointReductionStatement
+import Definitions.hex_f5.hex_13.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityLevelFormulaStatement
+import Definitions.hex_ea.hex_23.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterLevelFormulaStatement
+import Definitions.hex_40.hex_10.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LevelExhaustionStatement
+import Definitions.hex_40.hex_ff.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClassLevelFormulaStatement
+import Definitions.hex_37.hex_0e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralHermitianInvarianceStatement
+import Definitions.hex_00.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetMeasureFormulaStatement
+import Definitions.hex_e8.hex_76.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_CFinal
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Gunr
+
+theorem PositivityTheory.SiegelWeilFormula.Gunr.locC : LocC := by sorry

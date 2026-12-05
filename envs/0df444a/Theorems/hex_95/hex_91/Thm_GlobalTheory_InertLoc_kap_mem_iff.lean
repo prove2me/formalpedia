@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_91.Thm_GlobalTheory_InertLoc_kap_mem_iff
 -- name    : GlobalTheory.InertLoc.kap_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T14:03:34.666674+00:00
 -- url     : https://prove2.me/theorems/9591373c-cbd5-527e-a467-b50106f3a3c3

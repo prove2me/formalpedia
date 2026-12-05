@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6b.Thm_GlobalTheory_CompanionTheory_PairMult_LeviQ_bracket_levi_cubicBoundaryPart
 -- name    : GlobalTheory.CompanionTheory.PairMult.LeviQ.bracket_levi_cubicBoundaryPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:16:53.937197+00:00
 -- url     : https://prove2.me/theorems/b06be893-b92c-58ce-8437-f507fca9b3fc

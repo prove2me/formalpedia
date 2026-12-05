@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_50.Thm_GlobalTheory_GenFinEtField_finrank_app_eq_residueDegree
 -- name    : GlobalTheory.GenFinEtField.finrank_app_eq_residueDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:51:46.063198+00:00
 -- url     : https://prove2.me/theorems/5150f254-30b2-5fb4-b565-ea4e07088d8b

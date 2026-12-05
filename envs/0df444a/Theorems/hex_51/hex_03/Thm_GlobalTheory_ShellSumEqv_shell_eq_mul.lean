@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_03.Thm_GlobalTheory_ShellSumEqv_shell_eq_mul
 -- name    : GlobalTheory.ShellSumEqv.shell_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:36:57.92787+00:00
 -- url     : https://prove2.me/theorems/5103a5c8-5101-5621-84e7-bbaad14de1a9

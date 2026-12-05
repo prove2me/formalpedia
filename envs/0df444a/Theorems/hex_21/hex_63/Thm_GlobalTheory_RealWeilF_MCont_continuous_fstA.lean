@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_63.Thm_GlobalTheory_RealWeilF_MCont_continuous_fstA
 -- name    : GlobalTheory.RealWeilF.MCont.continuous_fstA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:46.026792+00:00
 -- url     : https://prove2.me/theorems/21633870-3572-5d85-a1e9-b2b22be121fe

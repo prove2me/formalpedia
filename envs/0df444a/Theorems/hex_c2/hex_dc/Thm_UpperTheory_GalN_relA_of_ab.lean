@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_dc.Thm_UpperTheory_GalN_relA_of_ab
 -- name    : UpperTheory.GalN.relA_of_ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:26.808577+00:00
 -- url     : https://prove2.me/theorems/c2dccecc-b41d-529f-a218-6e14b5a2fd69

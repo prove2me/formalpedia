@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4f.Thm_GlobalTheory_FlatForm_gaussP_ne_zero
 -- name    : GlobalTheory.FlatForm.gaussP_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:46:17.987994+00:00
 -- url     : https://prove2.me/theorems/894fbafe-8650-5ce5-bf7c-de500e541f35

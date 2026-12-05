@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7f.Thm_GlobalTheory_EvenOnto_QuotL_quotL_entire_ne_zero
 -- name    : GlobalTheory.EvenOnto.QuotL.quotL_entire_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:25.093621+00:00
 -- url     : https://prove2.me/theorems/bc7f66d0-c405-54b7-83be-c08c4fc59461

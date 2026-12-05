@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8e.Thm_GlobalTheory_CompanionTheory_UnrCM_nontrivial_infinitePlace
 -- name    : GlobalTheory.CompanionTheory.UnrCM.nontrivial_infinitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:40:57.460512+00:00
 -- url     : https://prove2.me/theorems/ee8e2f32-3583-5a04-ba58-7a6a0b90506a

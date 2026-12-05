@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ee.Thm_GlobalTheory_Mem_Col2_PerConj_cev_law
 -- name    : GlobalTheory.Mem.Col2.PerConj.cev_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:15.688677+00:00
 -- url     : https://prove2.me/theorems/3aee6c06-2a12-5bea-8f87-e927bd3f6607

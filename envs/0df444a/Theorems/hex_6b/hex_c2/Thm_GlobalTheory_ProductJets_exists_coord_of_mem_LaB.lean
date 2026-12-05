@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c2.Thm_GlobalTheory_ProductJets_exists_coord_of_mem_LaB
 -- name    : GlobalTheory.ProductJets.exists_coord_of_mem_LaB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:23:57.727284+00:00
 -- url     : https://prove2.me/theorems/6bc2edb2-d40b-5454-9d62-f47169077192

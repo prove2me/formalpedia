@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_12.Thm_GlobalTheory_GaugeEx_SelfDualAE_BR_test
 -- name    : GlobalTheory.GaugeEx.SelfDualAE.BR_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:23.994475+00:00
 -- url     : https://prove2.me/theorems/8f129d68-1b72-5f9b-8c0c-d99cb8c4c150

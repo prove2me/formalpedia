@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f3.Thm_GlobalTheory_TwOrbUnimod_herm_crd
 -- name    : GlobalTheory.TwOrbUnimod.herm_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:23.386266+00:00
 -- url     : https://prove2.me/theorems/e7f340d1-2e21-501b-9e42-c438f19cd7fc

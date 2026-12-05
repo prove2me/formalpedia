@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9f.Thm_GlobalTheory_BCT_CtLevel_blkBR_blk
 -- name    : GlobalTheory.BCT.CtLevel.blkBR_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:33:21.623974+00:00
 -- url     : https://prove2.me/theorems/df9f2836-610c-5704-8538-129b4be53b7b

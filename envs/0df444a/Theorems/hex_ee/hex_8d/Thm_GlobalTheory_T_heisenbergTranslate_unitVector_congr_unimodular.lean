@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8d.Thm_GlobalTheory_T_heisenbergTranslate_unitVector_congr_unimodular
 -- name    : GlobalTheory.T.heisenbergTranslate_unitVector_congr_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:54:45.495433+00:00
 -- url     : https://prove2.me/theorems/ee8dd9c8-d57c-512c-bf1c-51cb63abdfab

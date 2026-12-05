@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_93.Thm_GlobalTheory_CompanionTheory_GE_KrullPts_exists_specialization_over
 -- name    : GlobalTheory.CompanionTheory.GE.KrullPts.exists_specialization_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:12.815426+00:00
 -- url     : https://prove2.me/theorems/ca930ae4-68b1-5926-8643-ef21babb8b6b

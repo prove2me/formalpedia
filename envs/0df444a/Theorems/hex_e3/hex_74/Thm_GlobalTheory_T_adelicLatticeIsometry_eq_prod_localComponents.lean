@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_74.Thm_GlobalTheory_T_adelicLatticeIsometry_eq_prod_localComponents
 -- name    : GlobalTheory.T.adelicLatticeIsometry_eq_prod_localComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:45:27.261588+00:00
 -- url     : https://prove2.me/theorems/e3748968-914e-592c-84e1-4b37e5e491b4

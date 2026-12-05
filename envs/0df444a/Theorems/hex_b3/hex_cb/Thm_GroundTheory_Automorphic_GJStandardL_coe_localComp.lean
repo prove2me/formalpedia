@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cb.Thm_GroundTheory_Automorphic_GJStandardL_coe_localComp
 -- name    : GroundTheory.Automorphic.GJStandardL.coe_localComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:28.233984+00:00
 -- url     : https://prove2.me/theorems/b3cb7897-105d-5b4a-b08c-a058774b960a

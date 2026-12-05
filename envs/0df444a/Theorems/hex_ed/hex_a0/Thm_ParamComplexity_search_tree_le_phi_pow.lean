@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a0.Thm_ParamComplexity_search_tree_le_phi_pow
 -- name    : ParamComplexity.search_tree_le_phi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T22:22:34.617238+00:00
 -- url     : https://prove2.me/theorems/eda0239c-b2cb-5a10-ac64-e7876058fb35

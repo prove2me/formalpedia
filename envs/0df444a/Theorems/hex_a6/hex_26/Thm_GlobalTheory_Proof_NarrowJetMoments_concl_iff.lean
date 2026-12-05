@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_26.Thm_GlobalTheory_Proof_NarrowJetMoments_concl_iff
 -- name    : GlobalTheory.Proof.NarrowJetMoments.concl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:39:39.057598+00:00
 -- url     : https://prove2.me/theorems/a62608f1-8f5d-5113-93b0-b1756ae7bb46

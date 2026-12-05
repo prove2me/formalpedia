@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_57.Thm_GlobalTheory_Twist_exists_transposeGram_coordinate_homeomorph_symplectic_coordsLin_spec
 -- name    : GlobalTheory.Twist.exists_transposeGram_coordinate_homeomorph_symplectic.coordsLin_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:16:58.510863+00:00
 -- url     : https://prove2.me/theorems/4a57daa7-e8ab-520d-acd5-011cca3183ee

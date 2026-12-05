@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_80.Thm_Formalism_L2_SG_Pf_LocalDenominators_localLattice_eq_iff
 -- name    : Formalism.L2.SG.Pf.LocalDenominators.localLattice_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:46.360249+00:00
 -- url     : https://prove2.me/theorems/2a80cbb3-3fcd-5198-9a43-b4c977537174

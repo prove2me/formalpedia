@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1d.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_toQuot_mk
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.toQuot_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:15.662305+00:00
 -- url     : https://prove2.me/theorems/521d5f09-4126-508b-82b5-c12a890a45ea

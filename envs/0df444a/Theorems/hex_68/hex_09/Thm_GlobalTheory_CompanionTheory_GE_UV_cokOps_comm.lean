@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_09.Thm_GlobalTheory_CompanionTheory_GE_UV_cokOps_comm
 -- name    : GlobalTheory.CompanionTheory.GE.UV.cokOps_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:00:53.634056+00:00
 -- url     : https://prove2.me/theorems/6809409a-73c6-531f-9414-274bae7bdc9f

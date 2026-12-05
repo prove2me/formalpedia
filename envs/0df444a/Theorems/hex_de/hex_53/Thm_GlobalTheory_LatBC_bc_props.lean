@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_53.Thm_GlobalTheory_LatBC_bc_props
 -- name    : GlobalTheory.LatBC.bc_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:09:13.523398+00:00
 -- url     : https://prove2.me/theorems/de53e6b9-bb86-5389-b956-2a722b0e9f32

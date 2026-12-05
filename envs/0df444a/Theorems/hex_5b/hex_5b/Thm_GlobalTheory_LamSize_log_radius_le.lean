@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5b.Thm_GlobalTheory_LamSize_log_radius_le
 -- name    : GlobalTheory.LamSize.log_radius_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:25.448484+00:00
 -- url     : https://prove2.me/theorems/5b5bd4ff-81b2-5f8d-9be0-e363f6880c82

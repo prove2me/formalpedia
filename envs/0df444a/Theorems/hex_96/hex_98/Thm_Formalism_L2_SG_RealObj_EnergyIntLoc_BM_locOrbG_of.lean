@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_98.Thm_Formalism_L2_SG_RealObj_EnergyIntLoc_BM_locOrbG_of
 -- name    : Formalism.L2.SG.RealObj.EnergyIntLoc.BM.locOrbG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:19:49.952842+00:00
 -- url     : https://prove2.me/theorems/96986778-83f2-5153-a6b7-7130aecea3df

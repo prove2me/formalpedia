@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c7.Thm_GlobalTheory_KJInf_jetL_comp_scale
 -- name    : GlobalTheory.KJInf.jetL_comp_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:09:55.924054+00:00
 -- url     : https://prove2.me/theorems/79c779e4-aa17-5a6a-966e-342ff4dc2433

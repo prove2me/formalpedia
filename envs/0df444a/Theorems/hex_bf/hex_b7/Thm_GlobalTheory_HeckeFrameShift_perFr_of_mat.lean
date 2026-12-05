@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b7.Thm_GlobalTheory_HeckeFrameShift_perFr_of_mat
 -- name    : GlobalTheory.HeckeFrameShift.perFr_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:09.56268+00:00
 -- url     : https://prove2.me/theorems/bfb7b7b1-3bcf-5c77-8d24-4c94d8b50e82

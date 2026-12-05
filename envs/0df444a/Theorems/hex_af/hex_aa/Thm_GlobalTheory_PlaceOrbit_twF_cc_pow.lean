@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_aa.Thm_GlobalTheory_PlaceOrbit_twF_cc_pow
 -- name    : GlobalTheory.PlaceOrbit.twF_cc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:44:29.678115+00:00
 -- url     : https://prove2.me/theorems/afaafe2f-a35b-534b-8fb4-a4e7a20ff037

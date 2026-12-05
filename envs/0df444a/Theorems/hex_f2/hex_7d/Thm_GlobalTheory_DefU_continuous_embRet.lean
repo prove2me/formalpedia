@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7d.Thm_GlobalTheory_DefU_continuous_embRet
 -- name    : GlobalTheory.DefU.continuous_embRet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:16:00.854556+00:00
 -- url     : https://prove2.me/theorems/f27d5beb-ebb5-5047-8a1a-4531422c2adf

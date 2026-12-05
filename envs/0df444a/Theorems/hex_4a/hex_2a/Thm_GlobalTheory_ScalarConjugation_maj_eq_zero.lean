@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2a.Thm_GlobalTheory_ScalarConjugation_maj_eq_zero
 -- name    : GlobalTheory.ScalarConjugation.maj_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:43.782512+00:00
 -- url     : https://prove2.me/theorems/4a2afbbe-47ca-5ed1-8c29-71ecfa9c98fb

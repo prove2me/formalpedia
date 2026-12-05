@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_36.Thm_GlobalTheory_ThetaDens_sobO_sub_tendsto_zero
 -- name    : GlobalTheory.ThetaDens.sobO_sub_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:42.802405+00:00
 -- url     : https://prove2.me/theorems/0b36c01c-0d6a-5546-82d8-4d024bb91aa1

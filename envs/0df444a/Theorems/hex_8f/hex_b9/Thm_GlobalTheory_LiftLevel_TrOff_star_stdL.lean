@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b9.Thm_GlobalTheory_LiftLevel_TrOff_star_stdL
 -- name    : GlobalTheory.LiftLevel.TrOff.star_stdL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:34:00.727604+00:00
 -- url     : https://prove2.me/theorems/8fb981a5-7b63-5908-9fbf-75268adf0ca5

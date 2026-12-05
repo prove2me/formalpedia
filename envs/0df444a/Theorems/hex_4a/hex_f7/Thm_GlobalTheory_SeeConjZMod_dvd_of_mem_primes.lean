@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f7.Thm_GlobalTheory_SeeConjZMod_dvd_of_mem_primes
 -- name    : GlobalTheory.SeeConjZMod.dvd_of_mem_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:51:30.34489+00:00
 -- url     : https://prove2.me/theorems/4af7e1a0-e52c-5c0b-adfb-4f98b9f03957

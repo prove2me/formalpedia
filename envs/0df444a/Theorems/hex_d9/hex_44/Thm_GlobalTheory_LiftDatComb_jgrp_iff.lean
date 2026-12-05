@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_44.Thm_GlobalTheory_LiftDatComb_jgrp_iff
 -- name    : GlobalTheory.LiftDatComb.jgrp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:00.041493+00:00
 -- url     : https://prove2.me/theorems/d94432c7-37f1-5e8a-99ba-fbdfb731652b

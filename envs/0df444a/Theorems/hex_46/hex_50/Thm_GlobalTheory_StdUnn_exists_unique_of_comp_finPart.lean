@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_50.Thm_GlobalTheory_StdUnn_exists_unique_of_comp_finPart
 -- name    : GlobalTheory.StdUnn.exists_unique_of_comp_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:22:37.581719+00:00
 -- url     : https://prove2.me/theorems/4650f930-44fe-531f-a9ca-b63115faa4b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_db.Thm_GlobalTheory_UnitaryContainsType_exists_intertwining_of_minimal
 -- name    : GlobalTheory.UnitaryContainsType.exists_intertwining_of_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:00.855626+00:00
 -- url     : https://prove2.me/theorems/afdbc8df-371f-54a9-87f4-ca6ceba13518

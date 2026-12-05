@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1f.Thm_GlobalTheory_TwoFacCore_mk_eq_of
 -- name    : GlobalTheory.TwoFacCore.mk_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:42:58.254829+00:00
 -- url     : https://prove2.me/theorems/921fd720-c8e0-576b-9080-9b4ecae4c2e4

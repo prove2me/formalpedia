@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_88.Thm_PositivityTheory_RgHe_SM_decay_low
 -- name    : PositivityTheory.RgHe.SM.decay_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:43:21.380371+00:00
 -- url     : https://prove2.me/theorems/b7889d49-dd9f-538c-b55b-0326e5e45835

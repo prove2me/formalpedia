@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_23.Thm_PositivityTheory_Mix_Adapt_glue_inr
 -- name    : PositivityTheory.Mix.Adapt.glue_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:40.726699+00:00
 -- url     : https://prove2.me/theorems/27232fd1-2967-59bf-aab9-210fff678018

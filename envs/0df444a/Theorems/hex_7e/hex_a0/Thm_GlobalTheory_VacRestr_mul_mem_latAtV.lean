@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a0.Thm_GlobalTheory_VacRestr_mul_mem_latAtV
 -- name    : GlobalTheory.VacRestr.mul_mem_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:59.88821+00:00
 -- url     : https://prove2.me/theorems/7ea034c3-e76b-5b5f-a356-e379c70378d1

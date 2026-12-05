@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_RelationalReciprocity_Dynamics_kkt_monotone
 -- name    : RelationalReciprocity.Dynamics.kkt_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:17:23.842163+00:00
 -- url     : https://prove2.me/theorems/f7150325-09bb-4a43-a183-b76c081260c3

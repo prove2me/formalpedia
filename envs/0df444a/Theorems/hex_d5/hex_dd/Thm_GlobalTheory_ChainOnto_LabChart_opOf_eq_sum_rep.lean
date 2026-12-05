@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_dd.Thm_GlobalTheory_ChainOnto_LabChart_opOf_eq_sum_rep
 -- name    : GlobalTheory.ChainOnto.LabChart.opOf_eq_sum_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:49:32.762595+00:00
 -- url     : https://prove2.me/theorems/d5ddb69e-c737-5abc-87c3-88c7a9f78e86

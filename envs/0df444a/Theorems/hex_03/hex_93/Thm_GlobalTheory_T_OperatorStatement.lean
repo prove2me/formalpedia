@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_93.Thm_GlobalTheory_T_OperatorStatement
 -- name    : GlobalTheory.T.OperatorStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:46:16.768957+00:00
 -- url     : https://prove2.me/theorems/039334e6-63df-5f31-b8bb-4857c986f1c1

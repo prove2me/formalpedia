@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ff.Thm_GlobalTheory_SympChangeBij_hasOpB_mul
 -- name    : GlobalTheory.SympChangeBij.hasOpB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:49.551576+00:00
 -- url     : https://prove2.me/theorems/f8ff6e84-d2c3-5a2f-bea1-0bdbcadc9e8c

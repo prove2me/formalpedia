@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f8.Thm_GlobalTheory_BotPairSmall_CvEig_moves_int_mul
 -- name    : GlobalTheory.BotPairSmall.CvEig.moves_int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:28:26.517509+00:00
 -- url     : https://prove2.me/theorems/26f88963-6f2c-522b-8ef5-9ff7862c85e7

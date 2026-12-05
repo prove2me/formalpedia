@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_af.Thm_GlobalTheory_UAut_isAut_of_char
 -- name    : GlobalTheory.UAut.isAut_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:41:13.339326+00:00
 -- url     : https://prove2.me/theorems/b4afbe31-1b90-577c-ae18-ef8909e25d93

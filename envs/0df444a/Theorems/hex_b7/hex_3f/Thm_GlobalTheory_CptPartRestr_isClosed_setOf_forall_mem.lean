@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3f.Thm_GlobalTheory_CptPartRestr_isClosed_setOf_forall_mem
 -- name    : GlobalTheory.CptPartRestr.isClosed_setOf_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:56.186532+00:00
 -- url     : https://prove2.me/theorems/b73f7ec5-75df-50bb-941c-af5553727023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_CompanionTheory_Exh_iso_pr_of
 -- name    : CompanionTheory.Exh.iso_pr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:50:25.809949+00:00
 -- url     : https://prove2.me/theorems/fad8508c-2522-5f04-b0e7-fb29598fd3a5

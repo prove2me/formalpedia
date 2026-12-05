@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_45.Thm_GlobalTheory_SgnIdent_uj_neg_eq
 -- name    : GlobalTheory.SgnIdent.uj_neg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:30.829768+00:00
 -- url     : https://prove2.me/theorems/9645a573-c39b-5745-ae71-09669214c872

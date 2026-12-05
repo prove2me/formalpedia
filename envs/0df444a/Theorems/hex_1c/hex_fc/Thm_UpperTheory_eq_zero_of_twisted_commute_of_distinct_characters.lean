@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fc.Thm_UpperTheory_eq_zero_of_twisted_commute_of_distinct_characters
 -- name    : UpperTheory.eq_zero_of_twisted_commute_of_distinct_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:47:54.27984+00:00
 -- url     : https://prove2.me/theorems/1cfcce3b-46fc-580c-80b8-f45b90c2bf0a

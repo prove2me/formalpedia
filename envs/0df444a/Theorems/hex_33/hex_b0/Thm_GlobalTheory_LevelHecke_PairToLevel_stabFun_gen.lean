@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b0.Thm_GlobalTheory_LevelHecke_PairToLevel_stabFun_gen
 -- name    : GlobalTheory.LevelHecke.PairToLevel.stabFun_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:45.36535+00:00
 -- url     : https://prove2.me/theorems/33b04353-f351-51ab-adbf-f63c0fce70f4

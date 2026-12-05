@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_81.Thm_GlobalTheory_RowLevIndex_mem_HK_iff
 -- name    : GlobalTheory.RowLevIndex.mem_HK_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:29.73646+00:00
 -- url     : https://prove2.me/theorems/8c81084c-fa0c-5605-8204-f19d6c29bfc4

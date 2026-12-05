@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c9.Thm_GlobalTheory_QLog_hasVal_subst_poly
 -- name    : GlobalTheory.QLog.hasVal_subst_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:46.114486+00:00
 -- url     : https://prove2.me/theorems/9dc9a6c4-c62b-55fb-b2ae-cd4034e849ba

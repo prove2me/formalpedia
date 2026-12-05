@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_08.Thm_GlobalTheory_LevModel_lact_conj_eq_rmul
 -- name    : GlobalTheory.LevModel.lact_conj_eq_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:29:43.681785+00:00
 -- url     : https://prove2.me/theorems/34086069-c107-582a-8a58-0d9e16ade0e0

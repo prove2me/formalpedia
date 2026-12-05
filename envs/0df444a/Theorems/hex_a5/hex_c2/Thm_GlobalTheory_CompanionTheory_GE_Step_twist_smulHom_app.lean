@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c2.Thm_GlobalTheory_CompanionTheory_GE_Step_twist_smulHom_app
 -- name    : GlobalTheory.CompanionTheory.GE.Step.twist_smulHom_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:56:08.939061+00:00
 -- url     : https://prove2.me/theorems/a5c2c8c4-ae3a-5bc7-b80a-436904b67cb2

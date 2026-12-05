@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f0.Thm_GlobalTheory_Mem_PreXModel_exists_preX
 -- name    : GlobalTheory.Mem.PreXModel.exists_preX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:36:05.891591+00:00
 -- url     : https://prove2.me/theorems/08f0b8d9-13ab-5b5e-a7bf-b9334768dd98

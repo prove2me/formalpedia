@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a4.Thm_GlobalTheory_flathFactorisation_of_tensorProduct
 -- name    : GlobalTheory.flathFactorisation_of_tensorProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:27:53.509774+00:00
 -- url     : https://prove2.me/theorems/26a40f78-db51-54c6-bb58-83418747dbfc

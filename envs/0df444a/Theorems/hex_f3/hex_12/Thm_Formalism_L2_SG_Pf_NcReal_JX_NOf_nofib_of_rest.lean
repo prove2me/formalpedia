@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_12.Thm_Formalism_L2_SG_Pf_NcReal_JX_NOf_nofib_of_rest
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.NOf.nofib_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:19.719195+00:00
 -- url     : https://prove2.me/theorems/f3121a03-04ec-5ba8-9ad9-196dce9b14c3

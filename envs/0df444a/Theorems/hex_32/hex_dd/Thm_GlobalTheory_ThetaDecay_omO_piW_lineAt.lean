@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_dd.Thm_GlobalTheory_ThetaDecay_omO_piW_lineAt
 -- name    : GlobalTheory.ThetaDecay.omO_piW_lineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:40:51.767144+00:00
 -- url     : https://prove2.me/theorems/32dd927f-d30e-5ae7-a7b9-5627dbdddfc9

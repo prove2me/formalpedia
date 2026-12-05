@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_17.Thm_P2M_CrystallineSemistableComparison_GlueL__refine_2af351340435
 -- name    : P2M_CrystallineSemistableComparison_GlueL__refine_2af351340435
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:42:32.985369+00:00
 -- url     : https://prove2.me/theorems/be177d94-6c12-5086-a971-2a8622272b87

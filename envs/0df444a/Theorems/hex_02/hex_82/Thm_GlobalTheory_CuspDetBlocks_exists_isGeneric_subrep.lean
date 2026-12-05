@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_82.Thm_GlobalTheory_CuspDetBlocks_exists_isGeneric_subrep
 -- name    : GlobalTheory.CuspDetBlocks.exists_isGeneric_subrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:16:22.245425+00:00
 -- url     : https://prove2.me/theorems/02829c21-5437-505a-aa37-df6f7041181a

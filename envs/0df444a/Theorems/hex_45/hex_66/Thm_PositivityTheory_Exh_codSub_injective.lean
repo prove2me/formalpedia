@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_66.Thm_PositivityTheory_Exh_codSub_injective
 -- name    : PositivityTheory.Exh.codSub_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:49.263567+00:00
 -- url     : https://prove2.me/theorems/4566e1fb-fd8f-5b6b-8355-005e85ad37dc

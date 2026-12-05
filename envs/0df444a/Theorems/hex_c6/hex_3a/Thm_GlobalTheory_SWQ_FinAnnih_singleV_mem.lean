@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3a.Thm_GlobalTheory_SWQ_FinAnnih_singleV_mem
 -- name    : GlobalTheory.SWQ.FinAnnih.singleV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:43.43614+00:00
 -- url     : https://prove2.me/theorems/c63a2d83-a258-595d-a6d9-91f13df02da9

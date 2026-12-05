@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cb.Thm_P2M_GlobalTheory_Mem_SRe_TrPt_kap_mem__d3e9443438ae
 -- name    : P2M_GlobalTheory_Mem_SRe_TrPt_kap_mem__d3e9443438ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:48:47.190035+00:00
 -- url     : https://prove2.me/theorems/abcb563a-5638-5e87-9977-574edbfcbc85

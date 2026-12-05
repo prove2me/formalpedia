@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_13.Thm_GlobalTheory_InertSelfDual_det_ne_zero_of_skew
 -- name    : GlobalTheory.InertSelfDual.det_ne_zero_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:55:03.060794+00:00
 -- url     : https://prove2.me/theorems/da13a35c-00ec-5e11-80af-40eaf7ad28a1

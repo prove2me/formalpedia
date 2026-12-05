@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_23.Thm_GlobalTheory_LatInvDenom_inverseIsometry_fourfoldLattice_denominator_coprime
 -- name    : GlobalTheory.LatInvDenom.inverseIsometry_fourfoldLattice_denominator_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:25:13.153285+00:00
 -- url     : https://prove2.me/theorems/a02319e8-795f-512b-b891-26410e2c51d3

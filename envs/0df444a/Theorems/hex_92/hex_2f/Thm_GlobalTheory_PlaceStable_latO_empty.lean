@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2f.Thm_GlobalTheory_PlaceStable_latO_empty
 -- name    : GlobalTheory.PlaceStable.latO_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:34.298615+00:00
 -- url     : https://prove2.me/theorems/922f0d60-ae1b-5d4c-a975-d6d7b3b3c61d

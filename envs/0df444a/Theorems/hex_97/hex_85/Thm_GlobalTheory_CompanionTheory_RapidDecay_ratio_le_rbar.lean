@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_85.Thm_GlobalTheory_CompanionTheory_RapidDecay_ratio_le_rbar
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.ratio_le_rbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:03:37.52921+00:00
 -- url     : https://prove2.me/theorems/9785fca0-3191-57bd-bb91-37fb0ba00bef

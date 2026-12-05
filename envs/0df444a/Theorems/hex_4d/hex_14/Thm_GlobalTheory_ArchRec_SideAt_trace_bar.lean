@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_GlobalTheory_ArchRec_SideAt_trace_bar
 -- name    : GlobalTheory.ArchRec.SideAt.trace_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:19:29.887396+00:00
 -- url     : https://prove2.me/theorems/4d145342-81ee-5e4d-a466-6caad03210a3

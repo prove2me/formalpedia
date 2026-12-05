@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ac.Thm_GlobalTheory_VolIdent_vol_setIntegral_eq
 -- name    : GlobalTheory.VolIdent.vol_setIntegral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:36:14.321906+00:00
 -- url     : https://prove2.me/theorems/f3ac2174-bf26-5841-911d-4c5544c8e4ba

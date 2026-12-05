@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_35.Thm_GlobalTheory_RowsOrbCard_unconj_conj
 -- name    : GlobalTheory.RowsOrbCard.unconj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:50.209764+00:00
 -- url     : https://prove2.me/theorems/cf351fb2-c4da-5a4a-bf61-c0751b97cd1c

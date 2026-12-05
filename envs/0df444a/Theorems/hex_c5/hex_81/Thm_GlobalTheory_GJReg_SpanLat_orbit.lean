@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_81.Thm_GlobalTheory_GJReg_SpanLat_orbit
 -- name    : GlobalTheory.GJReg.SpanLat.orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:26:52.587857+00:00
 -- url     : https://prove2.me/theorems/c5818519-9c6d-50e0-af88-b9f8affa5999

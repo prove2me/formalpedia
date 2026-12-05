@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d9.Thm_GlobalTheory_ParPairArrows_sign_step
 -- name    : GlobalTheory.ParPairArrows.sign_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:40.016035+00:00
 -- url     : https://prove2.me/theorems/f1d9427b-d609-55dc-aaba-f3d0b0206096

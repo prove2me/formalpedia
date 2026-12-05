@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5f.Thm_PositivityTheory_RgGu_NR_HermB_theta_contra
 -- name    : PositivityTheory.RgGu.NR.HermB.theta_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:34.277197+00:00
 -- url     : https://prove2.me/theorems/615f4d85-9976-5b79-b056-4b70a4c57a82

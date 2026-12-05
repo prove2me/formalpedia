@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_dc.Thm_UpperTheory_GalN_spl_iff
 -- name    : UpperTheory.GalN.spl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:44:39.827843+00:00
 -- url     : https://prove2.me/theorems/d7dc47a9-50c1-5842-87ce-7ee0ef23ccc5

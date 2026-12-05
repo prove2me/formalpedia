@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f4.Thm_GlobalTheory_CompanionTheory_CFin_BdU_levi_unitary
 -- name    : GlobalTheory.CompanionTheory.CFin.BdU.levi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:21:02.484389+00:00
 -- url     : https://prove2.me/theorems/a0f4d4d9-943a-5d20-9950-a007486bd01a

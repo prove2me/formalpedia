@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_22.Thm_GlobalTheory_FunObj_GivenAdm_row_law
 -- name    : GlobalTheory.FunObj.GivenAdm.row_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:17:02.545748+00:00
 -- url     : https://prove2.me/theorems/1a224841-11f4-5351-b14c-922584f82f8d

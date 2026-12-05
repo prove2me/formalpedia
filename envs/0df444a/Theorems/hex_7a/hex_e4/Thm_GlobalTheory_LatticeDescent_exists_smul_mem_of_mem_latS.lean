@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e4.Thm_GlobalTheory_LatticeDescent_exists_smul_mem_of_mem_latS
 -- name    : GlobalTheory.LatticeDescent.exists_smul_mem_of_mem_latS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:38:05.402597+00:00
 -- url     : https://prove2.me/theorems/7ae4e84a-fb95-5c19-af3a-28984303220f

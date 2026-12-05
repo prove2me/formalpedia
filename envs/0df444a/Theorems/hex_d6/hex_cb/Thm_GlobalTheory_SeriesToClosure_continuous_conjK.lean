@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cb.Thm_GlobalTheory_SeriesToClosure_continuous_conjK
 -- name    : GlobalTheory.SeriesToClosure.continuous_conjK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:46:29.584382+00:00
 -- url     : https://prove2.me/theorems/d6cbff35-fe7d-5fa1-b854-5adf34d613d3

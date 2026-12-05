@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5f.Thm_GlobalTheory_CompanionTheory_GE_NonIso_exists_ideal_not_pow_le
 -- name    : GlobalTheory.CompanionTheory.GE.NonIso.exists_ideal_not_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:32.720578+00:00
 -- url     : https://prove2.me/theorems/475fa9bd-e9fe-5996-9df3-8f7ed22ecb5c

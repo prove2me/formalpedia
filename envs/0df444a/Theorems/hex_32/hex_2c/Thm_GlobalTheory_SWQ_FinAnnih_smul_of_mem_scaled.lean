@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_GlobalTheory_SWQ_FinAnnih_smul_of_mem_scaled
 -- name    : GlobalTheory.SWQ.FinAnnih.smul_of_mem_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:59.792191+00:00
 -- url     : https://prove2.me/theorems/322c0e87-a8cb-5641-bc81-57b518074cec

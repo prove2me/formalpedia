@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_08.Thm_GroundTheory_PAdicHodge_WABridge_pow_mul_mem_acrisZero
 -- name    : GroundTheory.PAdicHodge.WABridge.pow_mul_mem_acrisZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:59.539889+00:00
 -- url     : https://prove2.me/theorems/a608b42e-9abc-56d8-9c3a-f459965117be

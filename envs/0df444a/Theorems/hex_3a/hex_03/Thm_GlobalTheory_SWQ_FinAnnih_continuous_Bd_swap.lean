@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_03.Thm_GlobalTheory_SWQ_FinAnnih_continuous_Bd_swap
 -- name    : GlobalTheory.SWQ.FinAnnih.continuous_Bd_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:40.114771+00:00
 -- url     : https://prove2.me/theorems/3a03cdc2-69dc-599b-8683-5bf61a8835fd

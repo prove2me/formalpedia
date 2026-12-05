@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_GlobalTheory_ConjExt_chrEq_pow
 -- name    : GlobalTheory.ConjExt.chrEq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:15:44.907234+00:00
 -- url     : https://prove2.me/theorems/fc3d95af-8b6e-5e34-9535-ca329f0d1de0

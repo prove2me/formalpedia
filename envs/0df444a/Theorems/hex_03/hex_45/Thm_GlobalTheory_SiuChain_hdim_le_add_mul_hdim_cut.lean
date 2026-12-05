@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_45.Thm_GlobalTheory_SiuChain_hdim_le_add_mul_hdim_cut
 -- name    : GlobalTheory.SiuChain.hdim_le_add_mul_hdim_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:25:46.333063+00:00
 -- url     : https://prove2.me/theorems/03454b39-67b1-5133-a702-82db07eae4c3

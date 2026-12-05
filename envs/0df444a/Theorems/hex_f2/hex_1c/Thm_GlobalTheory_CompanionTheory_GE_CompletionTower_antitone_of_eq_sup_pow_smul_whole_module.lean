@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1c.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_antitone_of_eq_sup_pow_smul_whole_module
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.antitone_of_eq_sup_pow_smul_whole_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:10.064007+00:00
 -- url     : https://prove2.me/theorems/f21c5943-c560-545a-ab3a-0c601567f58c

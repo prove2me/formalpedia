@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6b.Thm_GlobalTheory_SemiAbAct_exists_torus_quotient_act
 -- name    : GlobalTheory.SemiAbAct.exists_torus_quotient_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:52:52.189675+00:00
 -- url     : https://prove2.me/theorems/276b8e70-d251-5190-b47a-584251beec40

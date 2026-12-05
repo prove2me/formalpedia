@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e9.Thm_GlobalTheory_LevelCompare_serSpan_serSpan
 -- name    : GlobalTheory.LevelCompare.serSpan_serSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:01:24.103231+00:00
 -- url     : https://prove2.me/theorems/19e97917-d808-57d3-a657-e9fbd428dcc4

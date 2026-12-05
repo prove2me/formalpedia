@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2f.Thm_GlobalTheory_IsoCompl_hO_sub_right
 -- name    : GlobalTheory.IsoCompl.hO_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:47:27.17569+00:00
 -- url     : https://prove2.me/theorems/8c2ff655-ef1e-549e-87ba-0765783a3617

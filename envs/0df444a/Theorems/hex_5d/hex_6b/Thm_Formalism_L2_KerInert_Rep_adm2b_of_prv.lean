@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6b.Thm_Formalism_L2_KerInert_Rep_adm2b_of_prv
 -- name    : Formalism.L2.KerInert.Rep.adm2b_of_prv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:54:34.539584+00:00
 -- url     : https://prove2.me/theorems/5d6b71fc-90db-53c0-871b-f04369e65270

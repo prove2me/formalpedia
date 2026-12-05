@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c2.Thm_CompanionTheory_RgGu_NR_NuP_nontrivial_of_isIrreducible
 -- name    : CompanionTheory.RgGu.NR.NuP.nontrivial_of_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:50:56.174728+00:00
 -- url     : https://prove2.me/theorems/dcc2dfea-2223-5575-a620-fc9759bbe482

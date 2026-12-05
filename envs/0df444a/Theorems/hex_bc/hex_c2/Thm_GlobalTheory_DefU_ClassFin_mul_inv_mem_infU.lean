@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c2.Thm_GlobalTheory_DefU_ClassFin_mul_inv_mem_infU
 -- name    : GlobalTheory.DefU.ClassFin.mul_inv_mem_infU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:48.863127+00:00
 -- url     : https://prove2.me/theorems/bcc206ac-e516-547c-8549-925507f9775d

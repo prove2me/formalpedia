@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6e.Thm_GlobalTheory_CrisSec_T_succ
 -- name    : GlobalTheory.CrisSec.T_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:49:27.646149+00:00
 -- url     : https://prove2.me/theorems/256eefc0-ff85-5725-be87-c915cd1fd111

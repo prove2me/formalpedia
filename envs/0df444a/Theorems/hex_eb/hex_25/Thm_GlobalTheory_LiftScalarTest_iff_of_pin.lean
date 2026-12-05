@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_GlobalTheory_LiftScalarTest_iff_of_pin
 -- name    : GlobalTheory.LiftScalarTest.iff_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:51.572525+00:00
 -- url     : https://prove2.me/theorems/eb258868-e2f2-5ffb-a9be-c6d20110d974

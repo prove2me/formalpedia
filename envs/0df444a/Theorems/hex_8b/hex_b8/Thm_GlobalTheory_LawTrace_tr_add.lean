@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b8.Thm_GlobalTheory_LawTrace_tr_add
 -- name    : GlobalTheory.LawTrace.tr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:39:47.915691+00:00
 -- url     : https://prove2.me/theorems/8bb8b653-2735-574b-9699-a96e1d21994d

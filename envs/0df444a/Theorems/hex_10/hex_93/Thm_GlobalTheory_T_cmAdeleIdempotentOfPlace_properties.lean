@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_93.Thm_GlobalTheory_T_cmAdeleIdempotentOfPlace_properties
 -- name    : GlobalTheory.T.cmAdeleIdempotentOfPlace_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:28:38.033673+00:00
 -- url     : https://prove2.me/theorems/10931220-04b8-5cde-a50c-9771e4879c9e

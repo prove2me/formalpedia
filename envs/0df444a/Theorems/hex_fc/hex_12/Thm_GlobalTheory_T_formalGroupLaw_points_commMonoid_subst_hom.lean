@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_12.Thm_GlobalTheory_T_formalGroupLaw_points_commMonoid_subst_hom
 -- name    : GlobalTheory.T.formalGroupLaw_points_commMonoid_subst_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:10:50.405591+00:00
 -- url     : https://prove2.me/theorems/fc128fc3-01ac-5d47-b140-18ccf13906d0

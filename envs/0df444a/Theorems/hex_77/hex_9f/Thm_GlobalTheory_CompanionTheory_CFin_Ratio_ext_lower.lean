@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9f.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ext_lower
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ext_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:14:41.709629+00:00
 -- url     : https://prove2.me/theorems/779f12bf-8697-533e-84c4-09d210b3baae

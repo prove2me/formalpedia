@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_68.Thm_PositivityTheory_RgGu_SRC_SrPerm_col_class
 -- name    : PositivityTheory.RgGu.SRC.SrPerm.col_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:48:51.334613+00:00
 -- url     : https://prove2.me/theorems/bd68090d-56c5-5e01-ac07-46afdbcef97f

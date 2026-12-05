@@ -80751,8 +80751,8 @@
 {"parent": "LatentRobust.eq_19", "child": "LatentRobust_hStar", "via": ["statement"]}
 {"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_pinv", "via": ["statement"]}
 {"parent": "LatentRobust.pinv_sqrt_opNorm", "child": "LatentRobust_sigmaMin", "via": ["statement"]}
-{"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
-{"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_sgn", "via": ["statement"]}
+{"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_boundaryRisk", "via": ["solution", "statement"]}
+{"parent": "LatentRobust.proposition_2_2", "child": "LatentRobust_sgn", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.rho_ball_subset", "child": "LatentRobust_lpNorm", "via": ["solution", "statement"]}
 {"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_boundaryRisk", "via": ["statement"]}
 {"parent": "LatentRobust.theorem_3_1", "child": "LatentRobust_hStar", "via": ["statement"]}

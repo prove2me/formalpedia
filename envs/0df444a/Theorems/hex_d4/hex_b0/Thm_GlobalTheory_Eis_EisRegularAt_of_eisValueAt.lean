@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b0.Thm_GlobalTheory_Eis_EisRegularAt_of_eisValueAt
 -- name    : GlobalTheory.Eis.EisRegularAt.of_eisValueAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:27:59.904943+00:00
 -- url     : https://prove2.me/theorems/d4b02db3-0afb-541c-a22d-2b858e1f1310

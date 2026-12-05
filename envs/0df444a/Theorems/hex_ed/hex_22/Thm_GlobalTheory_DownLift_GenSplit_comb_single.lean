@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_22.Thm_GlobalTheory_DownLift_GenSplit_comb_single
 -- name    : GlobalTheory.DownLift.GenSplit.comb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:20.665347+00:00
 -- url     : https://prove2.me/theorems/ed22adbd-f26c-537a-b9c2-31e294d0bafe

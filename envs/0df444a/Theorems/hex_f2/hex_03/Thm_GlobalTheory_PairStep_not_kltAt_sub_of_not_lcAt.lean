@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_03.Thm_GlobalTheory_PairStep_not_kltAt_sub_of_not_lcAt
 -- name    : GlobalTheory.PairStep.not_kltAt_sub_of_not_lcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:24:26.813716+00:00
 -- url     : https://prove2.me/theorems/f203348d-0354-509a-9eab-5c718106c48a

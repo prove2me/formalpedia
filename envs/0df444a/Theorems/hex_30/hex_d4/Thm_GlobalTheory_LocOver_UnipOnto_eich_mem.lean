@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d4.Thm_GlobalTheory_LocOver_UnipOnto_eich_mem
 -- name    : GlobalTheory.LocOver.UnipOnto.eich_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:28:02.70845+00:00
 -- url     : https://prove2.me/theorems/30d43fb7-8469-541b-b350-ec217de0c19c

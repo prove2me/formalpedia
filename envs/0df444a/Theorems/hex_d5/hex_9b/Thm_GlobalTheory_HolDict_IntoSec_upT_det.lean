@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9b.Thm_GlobalTheory_HolDict_IntoSec_upT_det
 -- name    : GlobalTheory.HolDict.IntoSec.upT_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:36.611117+00:00
 -- url     : https://prove2.me/theorems/d59b68f9-beae-532b-8fff-b66a87a1b25d

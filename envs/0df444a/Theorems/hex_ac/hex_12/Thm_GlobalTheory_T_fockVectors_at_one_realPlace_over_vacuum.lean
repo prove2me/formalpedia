@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_12.Thm_GlobalTheory_T_fockVectors_at_one_realPlace_over_vacuum
 -- name    : GlobalTheory.T.fockVectors_at_one_realPlace_over_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:57.673879+00:00
 -- url     : https://prove2.me/theorems/ac123133-c8f1-5298-bb57-6a4cc801eb83

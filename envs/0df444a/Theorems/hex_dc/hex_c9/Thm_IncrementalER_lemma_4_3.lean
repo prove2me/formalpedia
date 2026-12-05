@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c9.Thm_IncrementalER_lemma_4_3
 -- name    : IncrementalER.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:05:04.136398+00:00
 -- url     : https://prove2.me/theorems/dcc932f8-20cb-41f2-b9e0-9990c8a0439e

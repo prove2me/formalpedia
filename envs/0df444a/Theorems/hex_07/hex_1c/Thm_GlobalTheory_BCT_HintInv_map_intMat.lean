@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_1c.Thm_GlobalTheory_BCT_HintInv_map_intMat
 -- name    : GlobalTheory.BCT.HintInv.map_intMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:22:28.606721+00:00
 -- url     : https://prove2.me/theorems/071cf4fe-5d2d-56c9-88b7-740c0da9c115

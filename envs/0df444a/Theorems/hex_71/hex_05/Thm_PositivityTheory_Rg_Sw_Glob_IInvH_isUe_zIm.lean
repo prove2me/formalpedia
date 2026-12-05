@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_05.Thm_PositivityTheory_Rg_Sw_Glob_IInvH_isUe_zIm
 -- name    : PositivityTheory.Rg.Sw.Glob.IInvH.isUe_zIm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:03:51.017944+00:00
 -- url     : https://prove2.me/theorems/71056d48-24cf-541e-b42b-120132c49536

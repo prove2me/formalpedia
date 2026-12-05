@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_82.Thm_P2M_GlobalTheory_DownLift_GenInfEquiv_ext_inf__a8bc2e1e43b3
 -- name    : P2M_GlobalTheory_DownLift_GenInfEquiv_ext_inf__a8bc2e1e43b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:28.292413+00:00
 -- url     : https://prove2.me/theorems/3e8229a1-948f-5ed8-9e24-bff5889ed36e

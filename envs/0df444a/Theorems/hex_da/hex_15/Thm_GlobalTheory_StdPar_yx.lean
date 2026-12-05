@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_15.Thm_GlobalTheory_StdPar_yx
 -- name    : GlobalTheory.StdPar.yx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:01:17.83252+00:00
 -- url     : https://prove2.me/theorems/da155848-e50a-5f41-b70b-a8294ff17dec

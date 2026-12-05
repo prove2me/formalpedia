@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0e.Thm_GlobalTheory_IsNef_topSelf_le_of_cls_eq_add
 -- name    : GlobalTheory.IsNef.topSelf_le_of_cls_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:00:44.268962+00:00
 -- url     : https://prove2.me/theorems/ae0e8d41-3682-57e8-8cea-8e3b8bc8b0f7

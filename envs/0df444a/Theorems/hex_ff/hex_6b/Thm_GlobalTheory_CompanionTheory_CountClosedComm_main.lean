@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6b.Thm_GlobalTheory_CompanionTheory_CountClosedComm_main
 -- name    : GlobalTheory.CompanionTheory.CountClosedComm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:01:18.637393+00:00
 -- url     : https://prove2.me/theorems/ff6b8c8d-45c9-52ac-9a3d-0aa4f3d1f235

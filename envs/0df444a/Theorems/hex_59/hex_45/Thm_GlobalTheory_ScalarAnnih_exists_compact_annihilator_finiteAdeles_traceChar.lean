@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_45.Thm_GlobalTheory_ScalarAnnih_exists_compact_annihilator_finiteAdeles_traceChar
 -- name    : GlobalTheory.ScalarAnnih.exists_compact_annihilator_finiteAdeles_traceChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:46:43.925802+00:00
 -- url     : https://prove2.me/theorems/5945f4f6-71bc-51cf-b2be-8d302bcae698

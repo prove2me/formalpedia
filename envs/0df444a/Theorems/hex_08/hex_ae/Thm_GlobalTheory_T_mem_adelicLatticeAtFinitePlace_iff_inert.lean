@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ae.Thm_GlobalTheory_T_mem_adelicLatticeAtFinitePlace_iff_inert
 -- name    : GlobalTheory.T.mem_adelicLatticeAtFinitePlace_iff_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:25:38.643236+00:00
 -- url     : https://prove2.me/theorems/08aec921-2109-50c3-bc45-93fb4529602c

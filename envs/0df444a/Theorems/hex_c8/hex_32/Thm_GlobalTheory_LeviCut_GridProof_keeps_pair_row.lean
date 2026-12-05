@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_32.Thm_GlobalTheory_LeviCut_GridProof_keeps_pair_row
 -- name    : GlobalTheory.LeviCut.GridProof.keeps_pair_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:36:38.229484+00:00
 -- url     : https://prove2.me/theorems/c832358a-7360-595d-8b12-73b49f2465c3

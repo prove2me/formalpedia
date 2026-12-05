@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_GlobalTheory_RowsOrb_ModelIso_fixedFrameOfWord_last_eq_anisotropic
 -- name    : GlobalTheory.RowsOrb.ModelIso.fixedFrameOfWord_last_eq_anisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:34.54632+00:00
 -- url     : https://prove2.me/theorems/9e13779d-88ad-5737-8ed9-4ab867e3ed30

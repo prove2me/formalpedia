@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d1.Thm_GlobalTheory_RadCov_real_domain
 -- name    : GlobalTheory.RadCov.real_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:46:21.584395+00:00
 -- url     : https://prove2.me/theorems/cdd1446c-24bf-53f8-9d93-7d42a64f6148

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_95.Thm_GlobalTheory_Mem_Col2_TC_FvChart_crdN_mem_LdG
 -- name    : GlobalTheory.Mem.Col2.TC.FvChart.crdN_mem_LdG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T07:24:17.985622+00:00
 -- url     : https://prove2.me/theorems/ac957272-f78e-56c2-b241-39e27281491e

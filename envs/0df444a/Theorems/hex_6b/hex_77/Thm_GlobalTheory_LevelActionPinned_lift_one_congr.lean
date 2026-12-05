@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_77.Thm_GlobalTheory_LevelActionPinned_lift_one_congr
 -- name    : GlobalTheory.LevelActionPinned.lift_one_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T19:17:57.153908+00:00
 -- url     : https://prove2.me/theorems/6b777a0a-9521-5ff4-9c8e-540a7378d6d2

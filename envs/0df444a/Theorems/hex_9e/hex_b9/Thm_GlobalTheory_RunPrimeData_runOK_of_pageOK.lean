@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b9.Thm_GlobalTheory_RunPrimeData_runOK_of_pageOK
 -- name    : GlobalTheory.RunPrimeData.runOK_of_pageOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:09.610249+00:00
 -- url     : https://prove2.me/theorems/9eb91763-04b5-5e5e-9ea2-7ae8031aab8e

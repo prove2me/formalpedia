@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1b.Thm_GlobalTheory_QLog_ql_div
 -- name    : GlobalTheory.QLog.ql_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:18.376477+00:00
 -- url     : https://prove2.me/theorems/711bea65-7726-52d6-8b80-4250768fbdd7

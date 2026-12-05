@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d7.Thm_GlobalTheory_ThetaGLSub_SumProper_mem_res
 -- name    : GlobalTheory.ThetaGLSub.SumProper.mem_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:50:05.300618+00:00
 -- url     : https://prove2.me/theorems/6cd7b1d2-a81c-5306-9081-48a2dec72dbc

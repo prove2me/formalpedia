@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0b.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_thetaCFun_fourier_ltr
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.thetaCFun_fourier_ltr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:24.830516+00:00
 -- url     : https://prove2.me/theorems/6e0ba11b-07f8-5d5d-b737-eb29d3357ee0

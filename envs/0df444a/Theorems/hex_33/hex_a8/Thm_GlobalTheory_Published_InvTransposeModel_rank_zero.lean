@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a8.Thm_GlobalTheory_Published_InvTransposeModel_rank_zero
 -- name    : GlobalTheory.Published.InvTransposeModel.rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:11:51.156793+00:00
 -- url     : https://prove2.me/theorems/33a8d6a6-5b06-5934-bdf3-a7a9f3ed8b1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8c.Thm_GlobalTheory_T_doubledVacuumStabilizer_gaussDecomposition_bigCell
 -- name    : GlobalTheory.T.doubledVacuumStabilizer_gaussDecomposition_bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:44:29.155576+00:00
 -- url     : https://prove2.me/theorems/c68c1bc3-1b38-5eb9-9377-25f7888f7389

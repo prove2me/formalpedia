@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ed.Thm_GlobalTheory_KurValue_kurC_value_residue
 -- name    : GlobalTheory.KurValue.kurC_value_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:39:18.880389+00:00
 -- url     : https://prove2.me/theorems/dfed94f3-c305-57de-86f6-e8cafa941e3d

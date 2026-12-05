@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7e.Thm_GlobalTheory_VacMove_isLatVac_trH
 -- name    : GlobalTheory.VacMove.isLatVac_trH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:56:01.750305+00:00
 -- url     : https://prove2.me/theorems/687e83d8-ea57-5a4a-b68a-e8f1e46d2a4f

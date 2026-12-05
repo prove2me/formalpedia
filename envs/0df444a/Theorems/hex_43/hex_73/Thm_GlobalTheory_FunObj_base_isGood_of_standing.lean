@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_73.Thm_GlobalTheory_FunObj_base_isGood_of_standing
 -- name    : GlobalTheory.FunObj.base_isGood_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:37:14.285508+00:00
 -- url     : https://prove2.me/theorems/437359c5-b1ef-5b96-8154-9a810ea3f34b

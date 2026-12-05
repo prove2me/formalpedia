@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4e.Thm_PositivityTheory_Groth_class_product_zero_left
 -- name    : PositivityTheory.Groth.class_product_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:39:33.326243+00:00
 -- url     : https://prove2.me/theorems/004e5b0f-6b39-5910-a5df-78191ea20eb8

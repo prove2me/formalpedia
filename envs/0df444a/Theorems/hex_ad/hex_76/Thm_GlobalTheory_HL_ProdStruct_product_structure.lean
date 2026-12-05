@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_76.Thm_GlobalTheory_HL_ProdStruct_product_structure
 -- name    : GlobalTheory.HL.ProdStruct.product_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:54:31.927067+00:00
 -- url     : https://prove2.me/theorems/ad7684ad-8a89-5b80-a3e8-2fa50d255473

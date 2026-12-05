@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_27.Thm_GlobalTheory_LocHat_locL_eq_iff_idem
 -- name    : GlobalTheory.LocHat.locL_eq_iff_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:17:01.795434+00:00
 -- url     : https://prove2.me/theorems/9a275146-d911-5c5d-9cec-96abf4c6248a

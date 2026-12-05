@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a7.Thm_GlobalTheory_HeckeOffLevel_actL_heckeLin
 -- name    : GlobalTheory.HeckeOffLevel.actL_heckeLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:38:33.247576+00:00
 -- url     : https://prove2.me/theorems/41a7f424-eba7-5903-a069-6bcc3d6c63b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_01.Thm_GlobalTheory_RealWeilF_actOF_iotaVF
 -- name    : GlobalTheory.RealWeilF.actOF_iotaVF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:47.766745+00:00
 -- url     : https://prove2.me/theorems/0d01dd18-d6be-59e4-9770-10a77fcab988

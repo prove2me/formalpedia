@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e7.Thm_RelationalReciprocity_Dynamics_deviation_effort
 -- name    : RelationalReciprocity.Dynamics.deviation_effort
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:17:24.09655+00:00
 -- url     : https://prove2.me/theorems/80e73892-d973-43a4-8ff0-e233e4edccd7

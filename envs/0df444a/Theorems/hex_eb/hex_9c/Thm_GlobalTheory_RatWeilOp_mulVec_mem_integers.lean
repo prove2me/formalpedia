@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9c.Thm_GlobalTheory_RatWeilOp_mulVec_mem_integers
 -- name    : GlobalTheory.RatWeilOp.mulVec_mem_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:52:55.960786+00:00
 -- url     : https://prove2.me/theorems/eb9c61b3-d3fe-5254-b3c2-0ebd616a48e3

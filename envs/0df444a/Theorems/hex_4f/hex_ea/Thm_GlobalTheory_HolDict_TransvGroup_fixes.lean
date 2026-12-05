@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ea.Thm_GlobalTheory_HolDict_TransvGroup_fixes
 -- name    : GlobalTheory.HolDict.TransvGroup.fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:36:59.512427+00:00
 -- url     : https://prove2.me/theorems/4fea6ba4-137a-55ba-9a76-d345427c9ca7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_50.Thm_GlobalTheory_LeviFibre_levi_log_sum_eq_zero
 -- name    : GlobalTheory.LeviFibre.levi_log_sum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:30:00.42048+00:00
 -- url     : https://prove2.me/theorems/ba50b20e-3eeb-5350-ad4d-33d9bd778d02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_88.Thm_GlobalTheory_T_gridConductorIdealCM_isCoprime_halfDifferent
 -- name    : GlobalTheory.T.gridConductorIdealCM_isCoprime_halfDifferent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:33:33.771362+00:00
 -- url     : https://prove2.me/theorems/5f88abb3-1ac4-512c-a1da-69fb57b22d22

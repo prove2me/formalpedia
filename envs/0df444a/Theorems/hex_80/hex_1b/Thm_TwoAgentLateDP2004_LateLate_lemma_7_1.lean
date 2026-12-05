@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1b.Thm_TwoAgentLateDP2004_LateLate_lemma_7_1
 -- name    : TwoAgentLateDP2004.LateLate.lemma_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:48:34.740276+00:00
 -- url     : https://prove2.me/theorems/801bbfa8-ab52-464e-80ca-77d079a5145a

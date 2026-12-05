@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ea.Thm_GlobalTheory_SobolevGrowth_le_of_sums
 -- name    : GlobalTheory.SobolevGrowth.le_of_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:35:43.548426+00:00
 -- url     : https://prove2.me/theorems/4cea76ad-3991-53a0-9e8d-99699129858a

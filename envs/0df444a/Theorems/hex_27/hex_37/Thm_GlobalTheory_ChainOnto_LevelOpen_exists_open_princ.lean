@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_37.Thm_GlobalTheory_ChainOnto_LevelOpen_exists_open_princ
 -- name    : GlobalTheory.ChainOnto.LevelOpen.exists_open_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:11.15812+00:00
 -- url     : https://prove2.me/theorems/27376f28-4b11-5c2b-a83a-0418f685d8e8

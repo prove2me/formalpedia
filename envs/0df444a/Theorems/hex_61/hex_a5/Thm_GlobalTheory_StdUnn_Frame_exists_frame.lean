@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a5.Thm_GlobalTheory_StdUnn_Frame_exists_frame
 -- name    : GlobalTheory.StdUnn.Frame.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:08:39.44622+00:00
 -- url     : https://prove2.me/theorems/61a5927d-3fac-5803-98e7-cc9847cbe2eb

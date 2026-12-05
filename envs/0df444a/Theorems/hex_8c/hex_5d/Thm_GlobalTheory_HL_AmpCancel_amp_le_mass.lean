@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5d.Thm_GlobalTheory_HL_AmpCancel_amp_le_mass
 -- name    : GlobalTheory.HL.AmpCancel.amp_le_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:53:32.903633+00:00
 -- url     : https://prove2.me/theorems/8c5d3249-1fec-5921-a65e-79a9e1c738e6

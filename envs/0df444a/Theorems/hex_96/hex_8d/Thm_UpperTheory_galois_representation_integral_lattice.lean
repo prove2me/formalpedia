@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_8d.Thm_UpperTheory_galois_representation_integral_lattice
 -- name    : UpperTheory.galois_representation_integral_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:47:35.234279+00:00
 -- url     : https://prove2.me/theorems/968d1987-f36f-5d46-afec-4a48a782238a

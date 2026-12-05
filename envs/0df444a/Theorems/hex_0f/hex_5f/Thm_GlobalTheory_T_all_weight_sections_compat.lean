@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5f.Thm_GlobalTheory_T_all_weight_sections_compat
 -- name    : GlobalTheory.T.all_weight_sections_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:13:42.69048+00:00
 -- url     : https://prove2.me/theorems/0f5f40a4-8790-55c3-9a4c-20d82dd3a757

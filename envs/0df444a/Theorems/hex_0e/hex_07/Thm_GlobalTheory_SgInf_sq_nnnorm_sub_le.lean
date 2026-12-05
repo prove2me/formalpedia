@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_07.Thm_GlobalTheory_SgInf_sq_nnnorm_sub_le
 -- name    : GlobalTheory.SgInf.sq_nnnorm_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:41.061059+00:00
 -- url     : https://prove2.me/theorems/0e070ed5-1640-50b4-a57a-2898f6a956cf

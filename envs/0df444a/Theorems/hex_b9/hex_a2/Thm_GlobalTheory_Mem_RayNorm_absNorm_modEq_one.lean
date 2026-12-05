@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a2.Thm_GlobalTheory_Mem_RayNorm_absNorm_modEq_one
 -- name    : GlobalTheory.Mem.RayNorm.absNorm_modEq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:15:04.804001+00:00
 -- url     : https://prove2.me/theorems/b9a21b9f-1b7d-5187-8b70-7cb137d5fa9c

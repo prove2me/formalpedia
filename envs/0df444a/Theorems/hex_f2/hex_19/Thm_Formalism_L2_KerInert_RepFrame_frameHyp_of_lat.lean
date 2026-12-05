@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_19.Thm_Formalism_L2_KerInert_RepFrame_frameHyp_of_lat
 -- name    : Formalism.L2.KerInert.RepFrame.frameHyp_of_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:59:02.645493+00:00
 -- url     : https://prove2.me/theorems/f219f70e-6611-54d8-aed1-75a8ba0a2f82

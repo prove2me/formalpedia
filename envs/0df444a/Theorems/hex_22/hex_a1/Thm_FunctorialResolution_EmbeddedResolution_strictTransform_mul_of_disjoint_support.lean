@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a1.Thm_FunctorialResolution_EmbeddedResolution_strictTransform_mul_of_disjoint_support
 -- name    : FunctorialResolution.EmbeddedResolution.strictTransform_mul_of_disjoint_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:21:35.203075+00:00
 -- url     : https://prove2.me/theorems/22a1ab54-4a22-57bf-a8c7-d9b6d83062ef

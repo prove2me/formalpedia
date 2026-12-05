@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1d.Thm_GlobalTheory_HermTransport_classTie_of_chart
 -- name    : GlobalTheory.HermTransport.classTie_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:53:24.763595+00:00
 -- url     : https://prove2.me/theorems/261d591b-b2d7-5b44-b8a9-96b9b551f0ab

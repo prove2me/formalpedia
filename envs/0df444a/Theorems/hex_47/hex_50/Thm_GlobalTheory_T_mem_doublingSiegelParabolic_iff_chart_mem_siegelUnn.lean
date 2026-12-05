@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_GlobalTheory_T_mem_doublingSiegelParabolic_iff_chart_mem_siegelUnn
 -- name    : GlobalTheory.T.mem_doublingSiegelParabolic_iff_chart_mem_siegelUnn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:43:35.179148+00:00
 -- url     : https://prove2.me/theorems/4750436e-bfdf-5348-a730-9d651376dbe5

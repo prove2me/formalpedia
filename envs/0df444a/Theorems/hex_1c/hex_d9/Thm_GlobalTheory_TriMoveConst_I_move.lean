@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d9.Thm_GlobalTheory_TriMoveConst_I_move
 -- name    : GlobalTheory.TriMoveConst.I_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:23.520962+00:00
 -- url     : https://prove2.me/theorems/1cd9d025-97f5-5931-8548-f103701098c2

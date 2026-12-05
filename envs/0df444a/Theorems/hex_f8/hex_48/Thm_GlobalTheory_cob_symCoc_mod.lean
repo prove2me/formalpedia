@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_48.Thm_GlobalTheory_cob_symCoc_mod
 -- name    : GlobalTheory.cob_symCoc_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:22.099008+00:00
 -- url     : https://prove2.me/theorems/f848deee-85e9-57a2-b70e-0ac5a631f1e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b5.Thm_GlobalTheory_LaStdEntries_YYl_le
 -- name    : GlobalTheory.LaStdEntries.YYl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:50.091698+00:00
 -- url     : https://prove2.me/theorems/c5b5b666-b432-5e51-8ad0-e70f5eed9519

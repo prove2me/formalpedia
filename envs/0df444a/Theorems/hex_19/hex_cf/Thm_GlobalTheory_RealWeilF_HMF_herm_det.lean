@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cf.Thm_GlobalTheory_RealWeilF_HMF_herm_det
 -- name    : GlobalTheory.RealWeilF.HMF_herm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:43:21.477722+00:00
 -- url     : https://prove2.me/theorems/19cf2eb2-534a-50d5-9045-92c961aba8c9

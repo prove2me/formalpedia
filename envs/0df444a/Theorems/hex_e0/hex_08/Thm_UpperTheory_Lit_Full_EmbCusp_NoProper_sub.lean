@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_08.Thm_UpperTheory_Lit_Full_EmbCusp_NoProper_sub
 -- name    : UpperTheory.Lit.Full.EmbCusp.NoProper.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:43.554312+00:00
 -- url     : https://prove2.me/theorems/e008f83f-0153-57aa-a114-1d8eb526d783

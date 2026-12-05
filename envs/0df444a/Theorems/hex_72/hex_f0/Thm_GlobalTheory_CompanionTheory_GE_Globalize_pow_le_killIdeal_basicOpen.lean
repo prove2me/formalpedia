@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f0.Thm_GlobalTheory_CompanionTheory_GE_Globalize_pow_le_killIdeal_basicOpen
 -- name    : GlobalTheory.CompanionTheory.GE.Globalize.pow_le_killIdeal_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:57.306692+00:00
 -- url     : https://prove2.me/theorems/72f012e9-cc65-5de5-8016-ad48049d4f29

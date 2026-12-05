@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7a.Thm_GlobalTheory_RunJoin_exists_cusp_reading_ne_zero
 -- name    : GlobalTheory.RunJoin.exists_cusp_reading_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:46:35.827844+00:00
 -- url     : https://prove2.me/theorems/d17a23d5-05ef-5bd6-b28a-6f7c04781c56

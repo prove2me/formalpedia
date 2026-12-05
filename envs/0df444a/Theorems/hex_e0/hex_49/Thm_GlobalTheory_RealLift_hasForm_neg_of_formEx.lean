@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_49.Thm_GlobalTheory_RealLift_hasForm_neg_of_formEx
 -- name    : GlobalTheory.RealLift.hasForm_neg_of_formEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:47:48.988228+00:00
 -- url     : https://prove2.me/theorems/e049cb44-d342-5e41-9c13-1d5807f724b2

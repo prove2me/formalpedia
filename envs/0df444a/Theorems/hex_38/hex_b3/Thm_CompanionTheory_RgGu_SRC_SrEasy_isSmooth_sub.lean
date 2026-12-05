@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b3.Thm_CompanionTheory_RgGu_SRC_SrEasy_isSmooth_sub
 -- name    : CompanionTheory.RgGu.SRC.SrEasy.isSmooth_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:51:06.715005+00:00
 -- url     : https://prove2.me/theorems/38b36dfd-dafd-5d0a-b2a3-1fa06790f252

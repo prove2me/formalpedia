@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_64.Thm_GlobalTheory_AnnPoly_foldr_annC
 -- name    : GlobalTheory.AnnPoly.foldr_annC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:10:05.263127+00:00
 -- url     : https://prove2.me/theorems/05641539-4185-5e5d-9557-a09588d0f3b2

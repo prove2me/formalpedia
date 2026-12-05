@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9f.Thm_GlobalTheory_LiftTypePrime_ProdComb_eqAt_std
 -- name    : GlobalTheory.LiftTypePrime.ProdComb.eqAt_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:29:04.51313+00:00
 -- url     : https://prove2.me/theorems/a89f6879-6425-5977-8b96-ae1c6e21a061

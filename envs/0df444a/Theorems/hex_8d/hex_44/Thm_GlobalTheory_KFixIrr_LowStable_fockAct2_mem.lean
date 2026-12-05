@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_44.Thm_GlobalTheory_KFixIrr_LowStable_fockAct2_mem
 -- name    : GlobalTheory.KFixIrr.LowStable.fockAct2_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:14:22.780074+00:00
 -- url     : https://prove2.me/theorems/8d445036-57f6-50e1-b754-23b41e381b38

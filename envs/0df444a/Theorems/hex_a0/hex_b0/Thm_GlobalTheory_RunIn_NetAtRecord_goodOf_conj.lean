@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b0.Thm_GlobalTheory_RunIn_NetAtRecord_goodOf_conj
 -- name    : GlobalTheory.RunIn.NetAtRecord.goodOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:46:35.337038+00:00
 -- url     : https://prove2.me/theorems/a0b0e8d2-be6d-5f12-8f24-0e792953f813

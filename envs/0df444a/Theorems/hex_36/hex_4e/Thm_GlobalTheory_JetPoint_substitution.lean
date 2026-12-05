@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4e.Thm_GlobalTheory_JetPoint_substitution
 -- name    : GlobalTheory.JetPoint.substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:10:01.900482+00:00
 -- url     : https://prove2.me/theorems/364e1746-934b-57e3-b062-8a8e6b606183

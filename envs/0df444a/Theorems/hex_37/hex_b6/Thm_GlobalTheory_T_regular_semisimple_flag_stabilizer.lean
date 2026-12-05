@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b6.Thm_GlobalTheory_T_regular_semisimple_flag_stabilizer
 -- name    : GlobalTheory.T.regular_semisimple_flag_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:00:31.790834+00:00
 -- url     : https://prove2.me/theorems/37b65d27-7c64-59cf-8945-f5b722ff7a07

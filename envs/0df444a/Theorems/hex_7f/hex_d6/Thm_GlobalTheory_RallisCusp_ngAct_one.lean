@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_GlobalTheory_RallisCusp_ngAct_one
 -- name    : GlobalTheory.RallisCusp.ngAct_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:45:49.813367+00:00
 -- url     : https://prove2.me/theorems/7fd64301-c6c3-58f6-9227-d1771716d9d4

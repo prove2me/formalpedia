@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9e.Thm_GlobalTheory_HilbertInClosure_isRayField_qb
 -- name    : GlobalTheory.HilbertInClosure.isRayField_qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:33:46.318155+00:00
 -- url     : https://prove2.me/theorems/759e321c-08bf-5767-9323-9d8c9df5b0e9

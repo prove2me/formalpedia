@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ca.Thm_GlobalTheory_VolAt_ClosureLat_exists_pow_smul_matrix
 -- name    : GlobalTheory.VolAt.ClosureLat.exists_pow_smul_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:16:57.917371+00:00
 -- url     : https://prove2.me/theorems/68ca1c52-8f54-5195-81db-b7a750af2bd5

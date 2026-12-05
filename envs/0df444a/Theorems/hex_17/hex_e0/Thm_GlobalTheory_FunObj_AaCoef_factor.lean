@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e0.Thm_GlobalTheory_FunObj_AaCoef_factor
 -- name    : GlobalTheory.FunObj.AaCoef.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:58:06.987504+00:00
 -- url     : https://prove2.me/theorems/17e08ed2-3b56-58b2-94d2-488a311bb311

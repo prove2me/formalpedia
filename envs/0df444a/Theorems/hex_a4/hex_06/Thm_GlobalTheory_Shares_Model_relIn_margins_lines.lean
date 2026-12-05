@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_06.Thm_GlobalTheory_Shares_Model_relIn_margins_lines
 -- name    : GlobalTheory.Shares.Model.relIn_margins_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:26:57.033152+00:00
 -- url     : https://prove2.me/theorems/a4069e7b-8b3a-52ae-bcbb-9729138a611c

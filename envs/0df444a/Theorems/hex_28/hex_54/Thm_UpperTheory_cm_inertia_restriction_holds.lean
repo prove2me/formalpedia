@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_54.Thm_UpperTheory_cm_inertia_restriction_holds
 -- name    : UpperTheory.cm_inertia_restriction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:45:33.12137+00:00
 -- url     : https://prove2.me/theorems/28541db0-ac15-5759-8851-3f37d9a38f95

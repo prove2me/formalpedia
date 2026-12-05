@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_92.Thm_GlobalTheory_LowerHeckeCount_card_filter_eq
 -- name    : GlobalTheory.LowerHeckeCount.card_filter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:14.557895+00:00
 -- url     : https://prove2.me/theorems/be922ad6-94af-5c02-a53a-0fe60bfc3fd9

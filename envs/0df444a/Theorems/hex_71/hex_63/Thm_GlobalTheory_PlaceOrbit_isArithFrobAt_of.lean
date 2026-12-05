@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_63.Thm_GlobalTheory_PlaceOrbit_isArithFrobAt_of
 -- name    : GlobalTheory.PlaceOrbit.isArithFrobAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:45.633343+00:00
 -- url     : https://prove2.me/theorems/71638c4e-670d-5937-be72-fcf4cc003e76

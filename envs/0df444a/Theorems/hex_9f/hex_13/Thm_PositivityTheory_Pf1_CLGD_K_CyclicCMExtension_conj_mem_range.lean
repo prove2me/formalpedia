@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_13.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_conj_mem_range
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.conj_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:02.02626+00:00
 -- url     : https://prove2.me/theorems/9f138180-89b5-5c05-82f3-e3da4ea52823

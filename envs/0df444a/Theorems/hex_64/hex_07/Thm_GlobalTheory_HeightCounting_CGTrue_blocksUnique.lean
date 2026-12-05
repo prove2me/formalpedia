@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_07.Thm_GlobalTheory_HeightCounting_CGTrue_blocksUnique
 -- name    : GlobalTheory.HeightCounting.CGTrue.blocksUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:53:53.074085+00:00
 -- url     : https://prove2.me/theorems/6407588b-4b68-5d08-a08b-7dd50f753587

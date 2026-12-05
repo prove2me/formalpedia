@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_71.Thm_Formalism_L2_GlobalTheoryTheory_Br_injsym_blk
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.injsym_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:56:33.029046+00:00
 -- url     : https://prove2.me/theorems/1e71f84c-6e12-51e4-954c-94e98b7ec4ac

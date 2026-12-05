@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b6.Thm_FunctorialResolution_EmbeddedResolution_exists_mul_pow_containedComponentsIdeal_eq_ideal
 -- name    : FunctorialResolution.EmbeddedResolution.exists_mul_pow_containedComponentsIdeal_eq_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:16:59.103949+00:00
 -- url     : https://prove2.me/theorems/ccb660a6-ceea-5453-bdf4-d8591813b3f9

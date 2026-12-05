@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_28.Thm_GlobalTheory_SWQ_FinAnnih_mul_singleV
 -- name    : GlobalTheory.SWQ.FinAnnih.mul_singleV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:45:41.381061+00:00
 -- url     : https://prove2.me/theorems/8a286765-46ad-549e-8630-4a832403a80d

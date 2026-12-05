@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_36.Thm_UpperTheory_V_WeylC_dOf_fac
 -- name    : UpperTheory.V.WeylC.dOf_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:18:08.268648+00:00
 -- url     : https://prove2.me/theorems/b9363b91-e83c-55fe-8c8b-4be164475698

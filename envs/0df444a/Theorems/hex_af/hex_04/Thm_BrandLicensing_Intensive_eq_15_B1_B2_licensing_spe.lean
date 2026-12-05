@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_04.Thm_BrandLicensing_Intensive_eq_15_B1_B2_licensing_spe
 -- name    : BrandLicensing.Intensive.eq_15_B1_B2_licensing_spe
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:34:10.011363+00:00
 -- url     : https://prove2.me/theorems/af04fa55-776c-4b13-b3df-34f9ed20af70

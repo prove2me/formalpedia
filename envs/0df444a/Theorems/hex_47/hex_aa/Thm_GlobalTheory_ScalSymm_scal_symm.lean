@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_aa.Thm_GlobalTheory_ScalSymm_scal_symm
 -- name    : GlobalTheory.ScalSymm.scal_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:53.651459+00:00
 -- url     : https://prove2.me/theorems/47aa05b1-91f0-578a-b35d-ab815626d980

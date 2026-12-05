@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_45.Thm_GlobalTheory_LawsFieldChange_laws_fieldChange
 -- name    : GlobalTheory.LawsFieldChange.laws_fieldChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:16:58.703754+00:00
 -- url     : https://prove2.me/theorems/ee452e7c-a711-5a0e-ad3b-cece49b2410c

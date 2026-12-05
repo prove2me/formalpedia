@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_31.Thm_GlobalTheory_LabLaws_tieLab_of_labTie
 -- name    : GlobalTheory.LabLaws.tieLab_of_labTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:17:09.170356+00:00
 -- url     : https://prove2.me/theorems/0c31aa9d-6b6b-53be-9797-c23e36e65801

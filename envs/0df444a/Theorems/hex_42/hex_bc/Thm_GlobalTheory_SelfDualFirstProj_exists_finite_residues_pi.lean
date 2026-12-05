@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_bc.Thm_GlobalTheory_SelfDualFirstProj_exists_finite_residues_pi
 -- name    : GlobalTheory.SelfDualFirstProj.exists_finite_residues_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:36.90994+00:00
 -- url     : https://prove2.me/theorems/42bc6080-6446-57a8-9e0e-9a1d68dc1494

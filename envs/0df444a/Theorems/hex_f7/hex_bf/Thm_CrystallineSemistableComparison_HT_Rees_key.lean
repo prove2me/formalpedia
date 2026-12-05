@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bf.Thm_CrystallineSemistableComparison_HT_Rees_key
 -- name    : CrystallineSemistableComparison.HT.Rees.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:48:41.044143+00:00
 -- url     : https://prove2.me/theorems/f7bfcbc6-32ed-5e13-b498-93a034cbd5f4

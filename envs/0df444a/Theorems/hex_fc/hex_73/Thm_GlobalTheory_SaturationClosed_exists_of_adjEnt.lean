@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_73.Thm_GlobalTheory_SaturationClosed_exists_of_adjEnt
 -- name    : GlobalTheory.SaturationClosed.exists_of_adjEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:49:41.284523+00:00
 -- url     : https://prove2.me/theorems/fc73ceb9-80e1-5349-8f12-3903ed7eb683

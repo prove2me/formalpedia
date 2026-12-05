@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e4.Thm_GlobalTheory_LevelActAnyField_stab_of_St
 -- name    : GlobalTheory.LevelActAnyField.stab_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:01.3786+00:00
 -- url     : https://prove2.me/theorems/ebe40922-a2ca-5ad8-8419-9e4939f7c85c

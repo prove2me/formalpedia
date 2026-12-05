@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_39.Thm_GlobalTheory_T_shiftSecondBundleNormPair_norm_ball_generation
 -- name    : GlobalTheory.T.shiftSecondBundleNormPair_norm_ball_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:18:30.257533+00:00
 -- url     : https://prove2.me/theorems/92398738-7dfd-583d-a318-c7c0cf512eb4

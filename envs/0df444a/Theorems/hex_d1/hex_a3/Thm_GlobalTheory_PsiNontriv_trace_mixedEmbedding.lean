@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a3.Thm_GlobalTheory_PsiNontriv_trace_mixedEmbedding
 -- name    : GlobalTheory.PsiNontriv.trace_mixedEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:17:08.000649+00:00
 -- url     : https://prove2.me/theorems/d1a34814-9bb9-550b-b5ba-18aaf1efc198

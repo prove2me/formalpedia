@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d1.Thm_PositivityTheory_Rg_BcB_E1_degCell_of
 -- name    : PositivityTheory.Rg.BcB.E1.degCell_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:50.358176+00:00
 -- url     : https://prove2.me/theorems/2ad1e61a-008b-5fc4-9257-189233d66858

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_07.Thm_PositivityTheory_jumpWindows_averaging_projection_linear
 -- name    : PositivityTheory.jumpWindows.averaging_projection_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:21:38.439148+00:00
 -- url     : https://prove2.me/theorems/b2079e06-dae1-5637-83c2-c1d8b70db093

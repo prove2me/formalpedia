@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a1.Thm_GlobalTheory_RowsOrb_ModelIso_fixedFrameOfWord_isotropicSpan_eq
 -- name    : GlobalTheory.RowsOrb.ModelIso.fixedFrameOfWord_isotropicSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:26.594248+00:00
 -- url     : https://prove2.me/theorems/18a1e2d8-ce8d-5407-a03d-8a5ff5137ae2

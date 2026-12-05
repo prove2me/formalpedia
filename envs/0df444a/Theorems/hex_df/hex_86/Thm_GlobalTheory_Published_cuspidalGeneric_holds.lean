@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_86.Thm_GlobalTheory_Published_cuspidalGeneric_holds
 -- name    : GlobalTheory.Published.cuspidalGeneric_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:02:44.727559+00:00
 -- url     : https://prove2.me/theorems/df86819d-f283-59be-824f-31f292ad08a9

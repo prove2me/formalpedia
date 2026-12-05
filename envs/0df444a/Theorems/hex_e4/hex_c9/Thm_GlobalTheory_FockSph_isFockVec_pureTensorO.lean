@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c9.Thm_GlobalTheory_FockSph_isFockVec_pureTensorO
 -- name    : GlobalTheory.FockSph.isFockVec_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:46:43.211766+00:00
 -- url     : https://prove2.me/theorems/e4c906a3-3dc0-5138-9552-3a8f160ab041

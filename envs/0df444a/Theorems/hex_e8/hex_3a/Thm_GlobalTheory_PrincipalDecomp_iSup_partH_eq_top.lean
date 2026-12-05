@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3a.Thm_GlobalTheory_PrincipalDecomp_iSup_partH_eq_top
 -- name    : GlobalTheory.PrincipalDecomp.iSup_partH_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:44:40.93073+00:00
 -- url     : https://prove2.me/theorems/e83a8c96-fa4d-5ff4-9b25-89c763ea18f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_29.Thm_GlobalTheory_LevelEquivCompare_keeps_iff
 -- name    : GlobalTheory.LevelEquivCompare.keeps_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:24:42.379575+00:00
 -- url     : https://prove2.me/theorems/fb29646d-ca74-576f-bfe3-e9f72bdef4e8

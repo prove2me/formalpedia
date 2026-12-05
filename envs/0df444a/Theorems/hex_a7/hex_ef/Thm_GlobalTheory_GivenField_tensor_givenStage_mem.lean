@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ef.Thm_GlobalTheory_GivenField_tensor_givenStage_mem
 -- name    : GlobalTheory.GivenField.tensor_givenStage_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:22:41.988541+00:00
 -- url     : https://prove2.me/theorems/a7ef6e27-3e62-59ec-b12d-939e85a1f535

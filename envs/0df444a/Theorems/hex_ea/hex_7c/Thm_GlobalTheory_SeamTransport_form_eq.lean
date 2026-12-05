@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7c.Thm_GlobalTheory_SeamTransport_form_eq
 -- name    : GlobalTheory.SeamTransport.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:49:40.202658+00:00
 -- url     : https://prove2.me/theorems/ea7c8f82-7828-54d4-a295-5c14ccc86467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_db.Thm_GlobalTheory_Mem_Col2_MemChart_coset_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.coset_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:49.292966+00:00
 -- url     : https://prove2.me/theorems/cbdbada7-c9ad-5136-b8d5-16356414131b

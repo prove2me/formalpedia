@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fa.Thm_GlobalTheory_T_exists_linearUniformisation_of_complete_dvr
 -- name    : GlobalTheory.T.exists_linearUniformisation_of_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:23:56.433064+00:00
 -- url     : https://prove2.me/theorems/dffacf09-a613-5cd6-b21e-ae1485536696

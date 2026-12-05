@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_7e.Thm_CompanionTheory_RgGu_NR_NuP_dualCl_fst
 -- name    : CompanionTheory.RgGu.NR.NuP.dualCl_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:51:00.372217+00:00
 -- url     : https://prove2.me/theorems/867e74b1-d71f-5947-8e52-cd3d7236c8b4

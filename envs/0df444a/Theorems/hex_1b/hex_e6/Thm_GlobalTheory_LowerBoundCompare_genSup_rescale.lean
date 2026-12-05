@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e6.Thm_GlobalTheory_LowerBoundCompare_genSup_rescale
 -- name    : GlobalTheory.LowerBoundCompare.genSup_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:42:43.744143+00:00
 -- url     : https://prove2.me/theorems/1be6ee6a-9920-504f-8628-e0cdc865fe74

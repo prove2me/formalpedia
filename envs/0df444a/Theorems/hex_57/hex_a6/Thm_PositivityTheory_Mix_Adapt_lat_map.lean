@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a6.Thm_PositivityTheory_Mix_Adapt_lat_map
 -- name    : PositivityTheory.Mix.Adapt.lat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:44.043581+00:00
 -- url     : https://prove2.me/theorems/57a628a2-3930-5482-8afe-7467705591d6

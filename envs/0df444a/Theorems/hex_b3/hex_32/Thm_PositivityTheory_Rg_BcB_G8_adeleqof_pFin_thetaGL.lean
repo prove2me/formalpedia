@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_32.Thm_PositivityTheory_Rg_BcB_G8_adeleqof_pFin_thetaGL
 -- name    : PositivityTheory.Rg.BcB.G8.adeleqof_pFin_thetaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:34:50.006485+00:00
 -- url     : https://prove2.me/theorems/b3329691-44a1-551c-bb57-17ee9f77ff1c

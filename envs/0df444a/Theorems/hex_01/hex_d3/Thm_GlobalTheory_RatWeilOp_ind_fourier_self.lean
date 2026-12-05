@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d3.Thm_GlobalTheory_RatWeilOp_ind_fourier_self
 -- name    : GlobalTheory.RatWeilOp.ind_fourier_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:50:56.382688+00:00
 -- url     : https://prove2.me/theorems/01d3869a-63d1-58f0-912e-4af528883b4d

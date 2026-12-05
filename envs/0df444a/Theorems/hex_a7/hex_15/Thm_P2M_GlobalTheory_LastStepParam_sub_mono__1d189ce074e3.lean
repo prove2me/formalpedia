@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_15.Thm_P2M_GlobalTheory_LastStepParam_sub_mono__1d189ce074e3
 -- name    : P2M_GlobalTheory_LastStepParam_sub_mono__1d189ce074e3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:34:49.370532+00:00
 -- url     : https://prove2.me/theorems/a7155317-bce8-592d-a1d8-3b45efc9eccd

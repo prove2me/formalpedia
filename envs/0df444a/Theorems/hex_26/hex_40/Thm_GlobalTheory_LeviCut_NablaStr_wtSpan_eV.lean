@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_40.Thm_GlobalTheory_LeviCut_NablaStr_wtSpan_eV
 -- name    : GlobalTheory.LeviCut.NablaStr.wtSpan_eV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:11.157401+00:00
 -- url     : https://prove2.me/theorems/2640b12b-a9ae-509b-8c74-c5ced8f06f88

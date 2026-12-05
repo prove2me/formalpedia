@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_72.Thm_P2M_GlobalTheory_Chain_RealIt_TensorGlob_der_span__ccfb58e7542c
 -- name    : P2M_GlobalTheory_Chain_RealIt_TensorGlob_der_span__ccfb58e7542c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:24.131365+00:00
 -- url     : https://prove2.me/theorems/fc72705c-3911-57b3-b0bd-77240b79ebfb

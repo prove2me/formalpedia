@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d2.Thm_GlobalTheory_CompanionTheory_LefPair_lefPairOf
 -- name    : GlobalTheory.CompanionTheory.LefPair.lefPairOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:37:52.091018+00:00
 -- url     : https://prove2.me/theorems/6ed283a1-cd16-5060-9735-fdbd36822a4c

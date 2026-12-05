@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c0.Thm_GlobalTheory_VacRestr_ext_map
 -- name    : GlobalTheory.VacRestr.ext_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:31.365743+00:00
 -- url     : https://prove2.me/theorems/f7c0901f-2241-535f-97ac-f39d58ec6906

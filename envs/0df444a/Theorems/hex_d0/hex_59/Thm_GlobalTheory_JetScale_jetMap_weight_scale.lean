@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_59.Thm_GlobalTheory_JetScale_jetMap_weight_scale
 -- name    : GlobalTheory.JetScale.jetMap_weight_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:59:06.606303+00:00
 -- url     : https://prove2.me/theorems/d0591e20-2743-5500-839c-fdb2282a0463

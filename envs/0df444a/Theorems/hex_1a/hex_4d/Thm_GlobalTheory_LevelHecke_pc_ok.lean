@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4d.Thm_GlobalTheory_LevelHecke_pc_ok
 -- name    : GlobalTheory.LevelHecke.pc_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T10:56:02.966099+00:00
 -- url     : https://prove2.me/theorems/1a4d4806-4050-5727-9bf3-1d212580189a

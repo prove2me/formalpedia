@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b6.Thm_GlobalTheory_CompanionTheory_GE_CompletionTower_span_range_of
 -- name    : GlobalTheory.CompanionTheory.GE.CompletionTower.span_range_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:00:06.765364+00:00
 -- url     : https://prove2.me/theorems/ddb64172-e4c9-5088-afa3-d7548eedb9fa

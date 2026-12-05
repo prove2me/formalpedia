@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2d.Thm_GlobalTheory_SameInner_symm_mem
 -- name    : GlobalTheory.SameInner.symm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:23.477054+00:00
 -- url     : https://prove2.me/theorems/922d17bd-bf7d-5b0a-8332-83ab7a37f1dc

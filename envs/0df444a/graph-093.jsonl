@@ -51452,7 +51452,7 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.SliceBounds.slice_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_M3bNormHolds", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsPrimitiveCl", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EtaleComparisonMapOfFacts", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k1162", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0601", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0601", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.OmRat.heisO_at_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AdelicZakThetaExistsUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.OmRat.heisO_at_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ThetaKernelTestFunctionMapLinearInjectiveEquivarStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ker.OmRat.heisO_at_zero", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
@@ -64674,7 +64674,7 @@
 {"parent": "LateralTheory.EtaleTrace.tateTwistSections_determinedByPoints_of_constant", "child": "Development_EtaleCohomology_TateTwists_StrictHenselianAcyclic", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleTrace.tateTwistSections_determinedByPoints_of_constant", "child": "Development_EtaleCohomology_EtaleTrace_EtaleTateTwistSectionConstantOnPointsOfConnected", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleTrace.tateTwistSections_determinedByPoints_of_constant", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafSectionsGlueOfForgetIsSheaf", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0737", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0737", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.signed_cases_Box323Off02MinS0_Box323Off02MinS1", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s1", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.signed_cases_Box323Off02MinS0_Box323Off02MinS1", "child": "HlawkaSchatten.DiagonalCutoff4.ordered_majorant", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.signed_cases_Box323Off02MinS0_Box323Off02MinS1", "child": "HlawkaSchatten.DiagonalCutoff4.rectangle_w1000_s9", "via": ["solution", "statement"]}
@@ -66958,7 +66958,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.RiemLat.gram_re_posSemidef", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsotropicSublatticeGramDeterminantStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.RiemLat.gram_re_posSemidef", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.RiemLat.gram_re_posSemidef", "child": "GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_PMinkowskiCovolumeBound", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0271", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0271", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.FourPlusTwoResidual.Proof.curveDvrTrace_regular_residue", "child": "HodgeComputerFPT_CurveDvrTrace_TwoOpen", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Fin.PDB.supp_fin", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_PlaceDualB", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Fin.PDB.supp_fin", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_ExistsNatIntFMat", "via": ["solution", "statement"]}
@@ -89215,7 +89215,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3070", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k3893", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k0368", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0251", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0251", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2829", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Small.ReadFinTest.root_sign", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ExistsAlgPtOff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Small.ReadFinTest.root_sign", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ReadsRootsFinZero", "via": ["solution", "statement"]}
@@ -93905,7 +93905,7 @@
 {"parent": "CrystallineSemistableComparison.Pb.LX.inU_map_c", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_LocExactC", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.Multigraph.LabeledMultigraph.deleteLoops_reducedLaplacian", "child": "SquareMaximality_Multigraph_Laplacian", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.Multigraph.LabeledMultigraph.deleteLoops_reducedLaplacian", "child": "SquareMaximality_Multigraph_Basic", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0247", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k0247", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.RepresentationBoundsCohomology.SF.realization_weight_form", "child": "Formalism_WachLatticeTwists_RealClassMaps_RealClassMapProofs_TheoremNFiveRealLift", "via": ["solution", "statement"]}
 {"parent": "Formalism.RepresentationBoundsCohomology.SF.realization_weight_form", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_TopWAF", "via": ["solution", "statement"]}
 {"parent": "Formalism.RepresentationBoundsCohomology.SF.realization_weight_form", "child": "Formalism_WachLatticeTwists_RealDisplaySplitting_RealDisplayProofs_RealizationSecondForm", "via": ["solution", "statement"]}

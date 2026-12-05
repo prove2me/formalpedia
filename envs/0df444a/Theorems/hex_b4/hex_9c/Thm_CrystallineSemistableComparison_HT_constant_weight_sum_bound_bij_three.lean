@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9c.Thm_CrystallineSemistableComparison_HT_constant_weight_sum_bound_bij_three
 -- name    : CrystallineSemistableComparison.HT.constant_weight_sum_bound.bij_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:36:01.537954+00:00
 -- url     : https://prove2.me/theorems/b49c85fe-d1ce-59fa-9d57-53c1f471e57e

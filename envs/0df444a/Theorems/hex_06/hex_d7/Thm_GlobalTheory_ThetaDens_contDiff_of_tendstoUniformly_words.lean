@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d7.Thm_GlobalTheory_ThetaDens_contDiff_of_tendstoUniformly_words
 -- name    : GlobalTheory.ThetaDens.contDiff_of_tendstoUniformly_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:54.440804+00:00
 -- url     : https://prove2.me/theorems/06d7b528-72c5-5fc4-8141-bee724267f63

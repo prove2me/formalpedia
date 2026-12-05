@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d9.Thm_GlobalTheory_LevelSums_pow_eq_one_iff_le
 -- name    : GlobalTheory.LevelSums.pow_eq_one_iff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:36:40.499417+00:00
 -- url     : https://prove2.me/theorems/a1d9cedd-85ce-56fd-9772-c0849bb308b4

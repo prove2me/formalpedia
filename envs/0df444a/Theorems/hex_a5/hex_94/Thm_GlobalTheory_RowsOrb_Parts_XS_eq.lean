@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_94.Thm_GlobalTheory_RowsOrb_Parts_XS_eq
 -- name    : GlobalTheory.RowsOrb.Parts.XS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:43:31.613969+00:00
 -- url     : https://prove2.me/theorems/a594cdf2-3ac3-536e-888b-63797bc33817

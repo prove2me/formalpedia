@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f9.Thm_GlobalTheory_DownLift_SplitIntLift_rdE_finSw
 -- name    : GlobalTheory.DownLift.SplitIntLift.rdE_finSw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:51.778204+00:00
 -- url     : https://prove2.me/theorems/47f91e65-a3a9-5872-86e2-9ef09450c535

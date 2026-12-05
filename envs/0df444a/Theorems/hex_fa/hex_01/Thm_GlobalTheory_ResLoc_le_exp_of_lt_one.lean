@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_01.Thm_GlobalTheory_ResLoc_le_exp_of_lt_one
 -- name    : GlobalTheory.ResLoc.le_exp_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:59.522857+00:00
 -- url     : https://prove2.me/theorems/fa01f926-803a-5f1e-833e-e30c085c75d3

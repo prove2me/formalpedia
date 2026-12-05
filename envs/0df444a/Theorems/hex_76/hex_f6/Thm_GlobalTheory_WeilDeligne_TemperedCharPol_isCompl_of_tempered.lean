@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f6.Thm_GlobalTheory_WeilDeligne_TemperedCharPol_isCompl_of_tempered
 -- name    : GlobalTheory.WeilDeligne.TemperedCharPol.isCompl_of_tempered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:00:21.465488+00:00
 -- url     : https://prove2.me/theorems/76f6e7aa-792c-54ec-96e7-70dfe69a9b43

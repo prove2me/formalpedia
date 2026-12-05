@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_32.Thm_GlobalTheory_SelfDualFinite_integral_trunc
 -- name    : GlobalTheory.SelfDualFinite.integral_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:22.615111+00:00
 -- url     : https://prove2.me/theorems/12324ac5-f817-5ee5-a2a8-92226b5392fb

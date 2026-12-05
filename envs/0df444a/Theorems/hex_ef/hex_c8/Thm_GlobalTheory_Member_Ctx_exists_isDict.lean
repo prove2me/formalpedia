@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c8.Thm_GlobalTheory_Member_Ctx_exists_isDict
 -- name    : GlobalTheory.Member.Ctx.exists_isDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:49:20.201979+00:00
 -- url     : https://prove2.me/theorems/efc8e138-c0d8-5593-bc88-0d3ea2a3c874

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9d.Thm_GlobalTheory_MassTor_cptPart_le
 -- name    : GlobalTheory.MassTor.cptPart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:42.644755+00:00
 -- url     : https://prove2.me/theorems/6e9d4d2c-5990-5ac7-a784-7b19b58680cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_GlobalTheory_LiftPoint_tC_exists
 -- name    : GlobalTheory.LiftPoint.tC_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:15:31.300622+00:00
 -- url     : https://prove2.me/theorems/006bfa06-3e2b-57b9-bf98-1f658fd82995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8f.Thm_CompanionTheory_Exh_embL_pair
 -- name    : CompanionTheory.Exh.embL_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:37:08.948333+00:00
 -- url     : https://prove2.me/theorems/6e8fec89-d0e5-51f5-879f-9b70fd9d289b

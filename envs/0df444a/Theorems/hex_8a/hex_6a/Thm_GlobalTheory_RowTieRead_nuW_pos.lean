@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6a.Thm_GlobalTheory_RowTieRead_nuW_pos
 -- name    : GlobalTheory.RowTieRead.nuW_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:47:16.899996+00:00
 -- url     : https://prove2.me/theorems/8a6a63ea-9cb8-5bdc-a9f1-f3739d0a3dc3

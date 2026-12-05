@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2f.Thm_GlobalTheory_AdTh_weil_twist_base
 -- name    : GlobalTheory.AdTh.weil_twist_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:56:17.744111+00:00
 -- url     : https://prove2.me/theorems/5b2f9377-75e0-53be-9655-a97aa8afd525

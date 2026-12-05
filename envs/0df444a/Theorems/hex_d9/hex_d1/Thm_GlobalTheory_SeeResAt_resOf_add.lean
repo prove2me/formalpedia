@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d1.Thm_GlobalTheory_SeeResAt_resOf_add
 -- name    : GlobalTheory.SeeResAt.resOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:36:04.079772+00:00
 -- url     : https://prove2.me/theorems/d9d11178-f565-572b-8167-56099e6d2fd3

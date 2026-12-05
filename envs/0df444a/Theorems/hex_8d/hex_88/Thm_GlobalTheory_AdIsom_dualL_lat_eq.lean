@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_88.Thm_GlobalTheory_AdIsom_dualL_lat_eq
 -- name    : GlobalTheory.AdIsom.dualL_lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:31:27.958397+00:00
 -- url     : https://prove2.me/theorems/8d880aff-40b1-5bc2-bb22-3f9984c833ef

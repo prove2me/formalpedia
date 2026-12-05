@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f0.Thm_GlobalTheory_T_etaleHomotopyInvariantTwists_of_domains_of_dim_lt
 -- name    : GlobalTheory.T.etaleHomotopyInvariantTwists_of_domains_of_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:04:50.501268+00:00
 -- url     : https://prove2.me/theorems/9cf05d03-a93a-5d74-ad6e-b9f66b6d57a0

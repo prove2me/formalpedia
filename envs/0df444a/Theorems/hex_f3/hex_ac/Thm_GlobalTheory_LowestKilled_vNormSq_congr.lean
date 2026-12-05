@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ac.Thm_GlobalTheory_LowestKilled_vNormSq_congr
 -- name    : GlobalTheory.LowestKilled.vNormSq_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:47:25.27856+00:00
 -- url     : https://prove2.me/theorems/f3ac0183-8f46-5f4d-9d66-d3dc61814846

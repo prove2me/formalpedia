@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_53.Thm_GlobalTheory_T_ideal_power_subobject_sections
 -- name    : GlobalTheory.T.ideal_power_subobject_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:58:53.045208+00:00
 -- url     : https://prove2.me/theorems/2d539f38-19ee-5c25-bb15-f48707681622

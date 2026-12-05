@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_35.Thm_GlobalTheory_KerWt_jet_in_vv_reduction
 -- name    : GlobalTheory.KerWt.jet_in_vv_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:20.464147+00:00
 -- url     : https://prove2.me/theorems/1c353a4d-bc66-5622-a1df-6ef470b246f2

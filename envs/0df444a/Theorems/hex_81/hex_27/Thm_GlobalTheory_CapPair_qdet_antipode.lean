@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_27.Thm_GlobalTheory_CapPair_qdet_antipode
 -- name    : GlobalTheory.CapPair.qdet_antipode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T09:51:09.120624+00:00
 -- url     : https://prove2.me/theorems/81274b2a-2ba3-5097-bd4d-d8ca5d2ac64b

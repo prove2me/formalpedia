@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_33.Thm_GlobalTheory_LevelCommensurable_commensurable
 -- name    : GlobalTheory.LevelCommensurable.commensurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:28.595876+00:00
 -- url     : https://prove2.me/theorems/b733781d-f041-5086-98f5-2d34a8552061

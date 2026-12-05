@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bc.Thm_GlobalTheory_ReducedFactor_nontrivial_of_irr
 -- name    : GlobalTheory.ReducedFactor.nontrivial_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:52:05.3771+00:00
 -- url     : https://prove2.me/theorems/bebcc974-0586-5b7e-8b75-cfc379174268

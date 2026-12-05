@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_19.Thm_GlobalTheory_CompanionTheory_SiegelFrame_ParStab_mul_eq_of_low_zero
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.ParStab.mul_eq_of_low_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:25:36.724825+00:00
 -- url     : https://prove2.me/theorems/ba19ec71-752d-59cb-9822-81dae13ea2a9

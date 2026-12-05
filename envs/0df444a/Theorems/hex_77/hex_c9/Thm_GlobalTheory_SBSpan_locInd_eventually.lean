@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c9.Thm_GlobalTheory_SBSpan_locInd_eventually
 -- name    : GlobalTheory.SBSpan.locInd_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:44:51.024914+00:00
 -- url     : https://prove2.me/theorems/77c90dcf-5a84-5bbd-b611-feb49fbdd9e5

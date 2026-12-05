@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e4.Thm_GlobalTheory_ConjExt_unrAt_pow
 -- name    : GlobalTheory.ConjExt.unrAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:24:54.923288+00:00
 -- url     : https://prove2.me/theorems/b6e4e18a-7bb0-5bda-a82d-645a9770702b

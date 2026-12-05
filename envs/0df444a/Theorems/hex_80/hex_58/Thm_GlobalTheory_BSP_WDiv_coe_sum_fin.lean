@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_58.Thm_GlobalTheory_BSP_WDiv_coe_sum_fin
 -- name    : GlobalTheory.BSP.WDiv.coe_sum_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:59:07.939476+00:00
 -- url     : https://prove2.me/theorems/805828da-8cfd-5238-bdc3-f932c338ff59

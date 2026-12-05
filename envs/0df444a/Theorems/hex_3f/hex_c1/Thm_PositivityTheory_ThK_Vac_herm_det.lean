@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c1.Thm_PositivityTheory_ThK_Vac_herm_det
 -- name    : PositivityTheory.ThK.Vac.herm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:55:27.015741+00:00
 -- url     : https://prove2.me/theorems/3fc1d11a-fc1f-5e5d-b919-f180a778d749

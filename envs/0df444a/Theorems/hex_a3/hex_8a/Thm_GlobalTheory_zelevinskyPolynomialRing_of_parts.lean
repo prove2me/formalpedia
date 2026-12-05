@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8a.Thm_GlobalTheory_zelevinskyPolynomialRing_of_parts
 -- name    : GlobalTheory.zelevinskyPolynomialRing_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:10:42.188928+00:00
 -- url     : https://prove2.me/theorems/a38a6216-3b95-5769-baf6-feda6ed66572

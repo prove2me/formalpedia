@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_81.Thm_GlobalTheory_Mem_Col2_TC_GLev0_loc_inv_ne
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.loc_inv_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:09.691072+00:00
 -- url     : https://prove2.me/theorems/4781a167-96aa-52a0-a90b-e7e06e7d23cb

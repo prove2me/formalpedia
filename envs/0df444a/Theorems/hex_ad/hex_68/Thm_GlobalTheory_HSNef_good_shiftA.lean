@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_68.Thm_GlobalTheory_HSNef_good_shiftA
 -- name    : GlobalTheory.HSNef.good_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:18:56.107504+00:00
 -- url     : https://prove2.me/theorems/ad684b6a-84b4-5026-9043-7d1c7709566d

@@ -17103,32 +17103,32 @@
 {"parent": "FuchsVdGraaf_qShannonDist", "child": "FuchsVdGraaf_outcomeDist", "via": ["statement"]}
 {"parent": "FuchsVdGraaf_qShannonDist", "child": "FuchsVdGraaf_shannonDist", "via": ["statement"]}
 {"parent": "FuchsVdGraaf_shannonDist", "child": "FuchsVdGraaf_entropy", "via": ["statement"]}
-{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_Assumption1", "via": ["statement"]}
-{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_Assumption2", "via": ["statement"]}
-{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_IsDLPOptimal", "via": ["statement"]}
-{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_expectedCost", "via": ["statement"]}
-{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_meanDemand", "via": ["statement"]}
+{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_Assumption2", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_IsDLPOptimal", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_expectedCost", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.cost_bound", "child": "FulfillFlex_meanDemand", "via": ["solution", "statement"]}
 {"parent": "FulfillFlex.dlp_scales_linearly", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
 {"parent": "FulfillFlex.dlp_scales_linearly", "child": "FulfillFlex_dlpValue", "via": ["solution", "statement"]}
-{"parent": "FulfillFlex.lemma_8", "child": "FulfillFlex_Assumption1", "via": ["statement"]}
-{"parent": "FulfillFlex.lemma_8", "child": "FulfillFlex_Assumption2", "via": ["statement"]}
-{"parent": "FulfillFlex.lemma_8", "child": "FulfillFlex_IsDLPOptimal", "via": ["statement"]}
-{"parent": "FulfillFlex.lemma_8_consequence", "child": "FulfillFlex_Assumption1", "via": ["statement"]}
-{"parent": "FulfillFlex.lemma_8_consequence", "child": "FulfillFlex_Assumption2", "via": ["statement"]}
-{"parent": "FulfillFlex.lemma_8_consequence", "child": "FulfillFlex_IsDLPOptimal", "via": ["statement"]}
-{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_Assumption1", "via": ["statement"]}
-{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_IsDLPOptimal", "via": ["statement"]}
-{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_expectedCost", "via": ["statement"]}
-{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_meanDemand", "via": ["statement"]}
-{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_Assumption1", "via": ["statement"]}
-{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_IsDLPOptimal", "via": ["statement"]}
-{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_expectedCost", "via": ["statement"]}
-{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_meanDemand", "via": ["statement"]}
-{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_Assumption1", "via": ["statement"]}
-{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_Assumption2", "via": ["statement"]}
-{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_dlpValue", "via": ["statement"]}
-{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_expectedCost", "via": ["statement"]}
-{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_meanDemand", "via": ["statement"]}
+{"parent": "FulfillFlex.lemma_8", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lemma_8", "child": "FulfillFlex_Assumption2", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lemma_8", "child": "FulfillFlex_IsDLPOptimal", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lemma_8_consequence", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lemma_8_consequence", "child": "FulfillFlex_Assumption2", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lemma_8_consequence", "child": "FulfillFlex_IsDLPOptimal", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_IsDLPOptimal", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_expectedCost", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.local_spillover_fulfillment", "child": "FulfillFlex_meanDemand", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_IsDLPOptimal", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_expectedCost", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.lost_sales_bound", "child": "FulfillFlex_meanDemand", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_Assumption2", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_dlpValue", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_expectedCost", "via": ["solution", "statement"]}
+{"parent": "FulfillFlex.proposition_3", "child": "FulfillFlex_meanDemand", "via": ["solution", "statement"]}
 {"parent": "FulfillFlex_Assumption1", "child": "FulfillFlex_DC", "via": ["statement"]}
 {"parent": "FulfillFlex_Assumption2", "child": "FulfillFlex_DC", "via": ["statement"]}
 {"parent": "FulfillFlex_IsDLPOptimal", "child": "FulfillFlex_dlpValue", "via": ["statement"]}
@@ -17235,10 +17235,10 @@
 {"parent": "FullForesight.Randomized.theorem_2", "child": "ConsistentSubmodular_MainStatements", "via": ["solution"]}
 {"parent": "FullForesight.Randomized.theorem_2", "child": "FullForesight_Randomized_Constants", "via": ["solution", "statement"]}
 {"parent": "FullForesight.Randomized.theorem_2", "child": "FullForesight_Randomized_Model", "via": ["solution", "statement"]}
-{"parent": "FullForesight.main_results", "child": "FullForesight_Deterministic_Model", "via": ["statement"]}
-{"parent": "FullForesight.main_results", "child": "FullForesight_Randomized_Constants", "via": ["statement"]}
-{"parent": "FullForesight.main_results", "child": "FullForesight_Randomized_Coverage", "via": ["statement"]}
-{"parent": "FullForesight.main_results", "child": "FullForesight_Randomized_Model", "via": ["statement"]}
+{"parent": "FullForesight.main_results", "child": "FullForesight_Deterministic_Model", "via": ["solution", "statement"]}
+{"parent": "FullForesight.main_results", "child": "FullForesight_Randomized_Constants", "via": ["solution", "statement"]}
+{"parent": "FullForesight.main_results", "child": "FullForesight_Randomized_Coverage", "via": ["solution", "statement"]}
+{"parent": "FullForesight.main_results", "child": "FullForesight_Randomized_Model", "via": ["solution", "statement"]}
 {"parent": "FullForesight_Deterministic_Model", "child": "FullForesight_Randomized_Model", "via": ["statement"]}
 {"parent": "FullForesight_Randomized_AdditionRobust", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["statement"]}
 {"parent": "FullForesight_Randomized_AdditionRobust", "child": "SubsamplingSM_Offline_IsSubmodular", "via": ["statement"]}

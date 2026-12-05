@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b1.Thm_UpperTheory_fixes_roots_of_unity_of_cyclotomicChar_near_one
 -- name    : UpperTheory.fixes_roots_of_unity_of_cyclotomicChar_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:46.282415+00:00
 -- url     : https://prove2.me/theorems/7bb11bcd-7906-55c8-bfa5-abd2cddc835a

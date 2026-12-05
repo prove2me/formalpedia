@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c9.Thm_GlobalTheory_ThK_Dbl_Frame_map_gram
 -- name    : GlobalTheory.ThK.Dbl.Frame.map_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:02:28.869204+00:00
 -- url     : https://prove2.me/theorems/9fc9d248-a5c1-5119-b45c-07d96914cbb3

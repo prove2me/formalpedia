@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b8.Thm_GlobalTheory_CoordUnfold_integral_fundamentalDomain_eq_iterated
 -- name    : GlobalTheory.CoordUnfold.integral_fundamentalDomain_eq_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:49.286009+00:00
 -- url     : https://prove2.me/theorems/ccb899a7-e532-5f0e-be2c-85adc161ac02

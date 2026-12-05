@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_08.Thm_GlobalTheory_PlaceCompress_exists_half_idem
 -- name    : GlobalTheory.PlaceCompress.exists_half_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:07:44.80291+00:00
 -- url     : https://prove2.me/theorems/4e08e536-2ba8-5c33-82cf-69aaedbe4a88

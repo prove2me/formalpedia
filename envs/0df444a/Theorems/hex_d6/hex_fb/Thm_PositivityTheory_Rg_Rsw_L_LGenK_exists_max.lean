@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fb.Thm_PositivityTheory_Rg_Rsw_L_LGenK_exists_max
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.exists_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:05:41.397671+00:00
 -- url     : https://prove2.me/theorems/d6fbc39d-5d11-5f50-9d00-57aff0480776

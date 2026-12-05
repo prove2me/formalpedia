@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5d.Thm_GlobalTheory_ResLoc_locK_eq_of_tame
 -- name    : GlobalTheory.ResLoc.locK_eq_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:57.754767+00:00
 -- url     : https://prove2.me/theorems/305d9b24-3f61-5f44-b07a-fbdc2334a89a

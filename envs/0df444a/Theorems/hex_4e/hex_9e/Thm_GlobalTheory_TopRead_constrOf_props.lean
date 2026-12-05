@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9e.Thm_GlobalTheory_TopRead_constrOf_props
 -- name    : GlobalTheory.TopRead.constrOf_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:30:21.464062+00:00
 -- url     : https://prove2.me/theorems/4e9eed1b-7a18-5af4-ab12-52015c51eeb7

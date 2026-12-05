@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_53.Thm_GlobalTheory_AlgChart_rv_baseChange
 -- name    : GlobalTheory.AlgChart.rv_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:45:56.837343+00:00
 -- url     : https://prove2.me/theorems/a053e6b5-f2b6-596f-bacd-e4374dbfae65

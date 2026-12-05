@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_42.Thm_GlobalTheory_Mem_Col2_TC_LevJRed_mat_one
 -- name    : GlobalTheory.Mem.Col2.TC.LevJRed.mat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:40:47.485182+00:00
 -- url     : https://prove2.me/theorems/484289d4-f474-59f7-9bbe-82aff62d2ddf

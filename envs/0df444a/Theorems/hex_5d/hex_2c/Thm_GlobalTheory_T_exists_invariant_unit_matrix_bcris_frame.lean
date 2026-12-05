@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2c.Thm_GlobalTheory_T_exists_invariant_unit_matrix_bcris_frame
 -- name    : GlobalTheory.T.exists_invariant_unit_matrix_bcris_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:07.112089+00:00
 -- url     : https://prove2.me/theorems/5d2c382d-2f5e-518b-b364-83ef0b55b166

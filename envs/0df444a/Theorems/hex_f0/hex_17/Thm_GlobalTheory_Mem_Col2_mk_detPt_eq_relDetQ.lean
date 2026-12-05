@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_17.Thm_GlobalTheory_Mem_Col2_mk_detPt_eq_relDetQ
 -- name    : GlobalTheory.Mem.Col2.mk_detPt_eq_relDetQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:50:51.158703+00:00
 -- url     : https://prove2.me/theorems/f017e6a1-4f44-5b68-bbc9-056801ecf809

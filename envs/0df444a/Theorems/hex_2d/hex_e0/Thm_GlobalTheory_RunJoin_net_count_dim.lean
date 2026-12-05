@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e0.Thm_GlobalTheory_RunJoin_net_count_dim
 -- name    : GlobalTheory.RunJoin.net_count_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:45:00.240769+00:00
 -- url     : https://prove2.me/theorems/2de0a5ac-8179-5e52-9e6b-7df43ee51f40

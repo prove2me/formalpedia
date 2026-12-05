@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e0.Thm_GlobalTheory_SameInner_sig_Xa
 -- name    : GlobalTheory.SameInner.sig_Xa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:49:13.224836+00:00
 -- url     : https://prove2.me/theorems/fbe0ee65-6b2d-554a-969a-d32a36e82771

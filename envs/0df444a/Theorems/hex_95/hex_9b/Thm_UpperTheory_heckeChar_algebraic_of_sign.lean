@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9b.Thm_UpperTheory_heckeChar_algebraic_of_sign
 -- name    : UpperTheory.heckeChar_algebraic_of_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:48:25.590209+00:00
 -- url     : https://prove2.me/theorems/959bedfb-bb7e-54d1-b9c2-1e0c38670c72

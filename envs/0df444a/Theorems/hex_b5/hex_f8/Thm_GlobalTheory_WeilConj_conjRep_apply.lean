@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f8.Thm_GlobalTheory_WeilConj_conjRep_apply
 -- name    : GlobalTheory.WeilConj.conjRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:43:47.59296+00:00
 -- url     : https://prove2.me/theorems/b5f866d7-b3e0-5735-a840-44b8d1c86470

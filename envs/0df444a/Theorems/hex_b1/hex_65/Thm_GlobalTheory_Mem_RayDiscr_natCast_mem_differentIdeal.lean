@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_65.Thm_GlobalTheory_Mem_RayDiscr_natCast_mem_differentIdeal
 -- name    : GlobalTheory.Mem.RayDiscr.natCast_mem_differentIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:22:09.890485+00:00
 -- url     : https://prove2.me/theorems/b16500db-b2e5-5c43-9d87-36d70add23c5

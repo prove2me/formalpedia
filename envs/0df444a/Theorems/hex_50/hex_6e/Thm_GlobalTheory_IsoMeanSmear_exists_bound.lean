@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6e.Thm_GlobalTheory_IsoMeanSmear_exists_bound
 -- name    : GlobalTheory.IsoMeanSmear.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:45:54.662337+00:00
 -- url     : https://prove2.me/theorems/506eb509-1c9c-5b26-ac94-f32de5af4d68

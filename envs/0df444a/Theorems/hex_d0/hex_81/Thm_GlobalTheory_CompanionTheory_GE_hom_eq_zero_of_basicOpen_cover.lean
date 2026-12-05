@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_81.Thm_GlobalTheory_CompanionTheory_GE_hom_eq_zero_of_basicOpen_cover
 -- name    : GlobalTheory.CompanionTheory.GE.hom_eq_zero_of_basicOpen_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:00:56.190074+00:00
 -- url     : https://prove2.me/theorems/d081ed23-bc04-5601-82c1-a4c18907849a

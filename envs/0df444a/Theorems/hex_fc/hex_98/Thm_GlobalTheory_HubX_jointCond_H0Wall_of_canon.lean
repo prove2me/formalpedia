@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_98.Thm_GlobalTheory_HubX_jointCond_H0Wall_of_canon
 -- name    : GlobalTheory.HubX.jointCond_H0Wall_of_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:55:28.457677+00:00
 -- url     : https://prove2.me/theorems/fc98d984-ec64-524a-806b-7a742fe915c1

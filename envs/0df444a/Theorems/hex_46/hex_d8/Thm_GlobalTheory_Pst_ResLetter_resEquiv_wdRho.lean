@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d8.Thm_GlobalTheory_Pst_ResLetter_resEquiv_wdRho
 -- name    : GlobalTheory.Pst.ResLetter.resEquiv_wdRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:05:38.225139+00:00
 -- url     : https://prove2.me/theorems/46d829f0-822c-5844-8656-9839b2b1813b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ea.Thm_GlobalTheory_CompanionTheory_StdQuot_whitChar_inv
 -- name    : GlobalTheory.CompanionTheory.StdQuot.whitChar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:50:05.799503+00:00
 -- url     : https://prove2.me/theorems/e2ea1782-6f09-5482-9624-57c132329b47

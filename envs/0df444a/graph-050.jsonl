@@ -69886,8 +69886,8 @@
 {"parent": "TwistedUnipotentTerm_SemiLocalOrbitalVocab", "child": "AdelicDock_LocalEmbedding", "via": ["statement"]}
 {"parent": "TwistedUnipotentTerm_SemiLocalOrbitalVocab", "child": "AutomorphicForm_AdelicTracePushforward", "via": ["statement"]}
 {"parent": "TwistedUnipotentTerm_SemiLocalOrbitalVocab", "child": "NumberField_TateGlobalZeta", "via": ["statement"]}
-{"parent": "TwoAgentLateDP2004.LateLate.lemma_7_1", "child": "TwoAgentLateDP2004_LateLate_Model", "via": ["statement"]}
-{"parent": "TwoAgentLateDP2004.LateLate.lemma_7_2", "child": "TwoAgentLateDP2004_LateLate_Recurrence", "via": ["statement"]}
+{"parent": "TwoAgentLateDP2004.LateLate.lemma_7_1", "child": "TwoAgentLateDP2004_LateLate_Model", "via": ["solution", "statement"]}
+{"parent": "TwoAgentLateDP2004.LateLate.lemma_7_2", "child": "TwoAgentLateDP2004_LateLate_Recurrence", "via": ["solution", "statement"]}
 {"parent": "TwoAgentLateDP2004.LateLate.theorem_7_3", "child": "TwoAgentLateDP2004_LateLate_Program", "via": ["statement"]}
 {"parent": "TwoAgentLateDP2004_LateLate_Model", "child": "MooreLateJobs_NumLate_lateSet", "via": ["statement"]}
 {"parent": "TwoAgentLateDP2004_LateLate_Model", "child": "MooreLateJobs_Shared_completionTime", "via": ["statement"]}
@@ -72003,7 +72003,7 @@
 {"parent": "TwoSidedMatching.Statics.V_antitone", "child": "TwoSidedMatching_Statics_Fluid", "via": ["statement"]}
 {"parent": "TwoSidedMatching.Statics.fraction_served_d", "child": "TwoSidedMatching_Statics_Fluid", "via": ["statement"]}
 {"parent": "TwoSidedMatching.Statics.fraction_served_s", "child": "TwoSidedMatching_Statics_Fluid", "via": ["statement"]}
-{"parent": "TwoSidedMatching.Statics.lemma_S_5", "child": "TwoSidedMatching_Statics_Fluid", "via": ["statement"]}
+{"parent": "TwoSidedMatching.Statics.lemma_S_5", "child": "TwoSidedMatching_Statics_Fluid", "via": ["solution", "statement"]}
 {"parent": "TwoSidedMatching.Statics.proposition_1", "child": "TwoSidedMatching_Statics_Fluid", "via": ["statement"]}
 {"parent": "TwoSidedMatching.Statics.theorem_3", "child": "TwoSidedMatching_Statics_Fluid", "via": ["solution", "statement"]}
 {"parent": "TwoSidedMatching_Guarantee_Market", "child": "AssignmentGame_CoreLP_Game", "via": ["statement"]}

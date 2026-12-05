@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_95.Thm_GlobalTheory_T_even_ordL_conjGramDet_of_unit_gram_adicCompletion
 -- name    : GlobalTheory.T.even_ordL_conjGramDet_of_unit_gram_adicCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:11:38.705737+00:00
 -- url     : https://prove2.me/theorems/0c95c072-2d9c-51b2-a007-497c076071b5

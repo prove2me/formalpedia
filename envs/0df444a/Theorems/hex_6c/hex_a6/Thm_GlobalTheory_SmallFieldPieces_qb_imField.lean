@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a6.Thm_GlobalTheory_SmallFieldPieces_qb_imField
 -- name    : GlobalTheory.SmallFieldPieces.qb_imField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:02.940721+00:00
 -- url     : https://prove2.me/theorems/6ca6f77b-2762-5844-b5ee-95c8abc6ea56

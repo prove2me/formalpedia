@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_09.Thm_GlobalTheory_SeeConjGroup_Bwd_mem_hat
 -- name    : GlobalTheory.SeeConjGroup.Bwd.mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:52:24.815102+00:00
 -- url     : https://prove2.me/theorems/1909306e-e370-5a0e-b5f8-2f2c560bc4c2

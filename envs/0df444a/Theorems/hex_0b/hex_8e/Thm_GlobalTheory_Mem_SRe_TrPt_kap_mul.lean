@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8e.Thm_GlobalTheory_Mem_SRe_TrPt_kap_mul
 -- name    : GlobalTheory.Mem.SRe.TrPt.kap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:12.725905+00:00
 -- url     : https://prove2.me/theorems/0b8ec033-4f72-51c3-b507-e90ffb672dbc
