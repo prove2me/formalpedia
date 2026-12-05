@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_00.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_liBL_apply
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.liBL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:59.028077+00:00
 -- url     : https://prove2.me/theorems/38004fbb-3d1b-5c07-8697-afb5e7bf61ac

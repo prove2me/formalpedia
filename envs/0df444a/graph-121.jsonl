@@ -3296,13 +3296,13 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_LocEuler", "child": "UpperTheory.V.ThmBab.b", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_LocEuler", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisCochains_GLinkQuot", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k0152", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrderOfSignGroupDvdTwo", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_FrobeniusOrbits_RealSubfieldLeCompositum", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntBasis", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsBasis", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_IntRing", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardTrivialFirstComponent", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrderOfSignGroupDvdTwo", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_FrobeniusOrbits_RealSubfieldLeCompositum", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_IntBasis", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsBasis", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_IntRing", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.basisInv_of_unitSubst", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardTrivialFirstComponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pst.EnlargeCoeff.dQ_phiD", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CharpolyWeilDelignePotSemistableEnlargeCoefficie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pst.EnlargeCoeff.dQ_phiD", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CommuteIsNilpotentOfUnipotent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Pst.EnlargeCoeff.dQ_phiD", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FinrankLetterHomComp", "via": ["solution", "statement"]}
@@ -72737,11 +72737,11 @@
 {"parent": "Formalism.L2.SG.Pf.StabIntSh.glob_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_StabilizerIndexVolumes_AtNormRep", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabIntSh.glob_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_StabIntPfSk", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.StabIntSh.glob_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_StabilizerIndexVolumes_StabLoc", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBiFiniteSubspace", "via": ["statement"]}
-{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsLastSide", "via": ["statement"]}
-{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PseudoCoeffShapeSmoothCompactSupport", "via": ["statement"]}
-{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CutoffMulPolyMemCcMat", "via": ["statement"]}
-{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape", "via": ["statement"]}
+{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBiFiniteSubspace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsLastSide", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PseudoCoeffShapeSmoothCompactSupport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CutoffMulPolyMemCcMat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShapeSmoothFinite.stShape", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_ring_action_extension_compatible", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingActExtendsSemiAbelianDvrStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_ring_action_extension_compatible", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_ring_action_extension_compatible", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["solution", "statement"]}

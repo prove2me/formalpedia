@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_eb.Thm_GlobalTheory_LowTypeRestriction_resInj
 -- name    : GlobalTheory.LowTypeRestriction.resInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:01:24.294902+00:00
 -- url     : https://prove2.me/theorems/28ebbcf4-4b76-5d8b-a57f-d902a62e5729

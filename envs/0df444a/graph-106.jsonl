@@ -9576,8 +9576,8 @@
 {"parent": "Formalism.L2.Ker.hwD_rE_mem", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_WeylDim", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.hwD_rE_mem", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_InterlaceDifferenceShiftInvariant", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.hwD_rE_mem", "child": "Formalism_BranchSandwichDivisors_BranchIsometryProofs_Numeric", "via": ["solution", "statement"]}
-{"parent": "P2M_PositivityTheory_SiegelWeilFormula_Ald_PCI_contDiff___966dfe52906f", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_NormIteratedFDerivBLe", "via": ["statement"]}
-{"parent": "P2M_PositivityTheory_SiegelWeilFormula_Ald_PCI_contDiff___966dfe52906f", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_NormAinApplyLe", "via": ["statement"]}
+{"parent": "P2M_PositivityTheory_SiegelWeilFormula_Ald_PCI_contDiff___966dfe52906f", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_NormIteratedFDerivBLe", "via": ["solution", "statement"]}
+{"parent": "P2M_PositivityTheory_SiegelWeilFormula_Ald_PCI_contDiff___966dfe52906f", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_NormAinApplyLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConnOpen.preconnectedSpace_of_line", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConnOpen.preconnectedSpace_of_line", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverMorphismRestrictOfRelAmple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConnOpen.preconnectedSpace_of_line", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}

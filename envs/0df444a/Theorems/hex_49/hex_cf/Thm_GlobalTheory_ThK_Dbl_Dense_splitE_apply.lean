@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cf.Thm_GlobalTheory_ThK_Dbl_Dense_splitE_apply
 -- name    : GlobalTheory.ThK.Dbl.Dense.splitE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:40:38.518145+00:00
 -- url     : https://prove2.me/theorems/49cf4d17-2780-58f9-b328-81a954e6e84b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0e.Thm_GlobalTheory_ShapeSmoothFinite_stShape
 -- name    : GlobalTheory.ShapeSmoothFinite.stShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:27:04.754232+00:00
 -- url     : https://prove2.me/theorems/e50efbe1-81dd-511d-b9fe-43a6d6a9b8fd

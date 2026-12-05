@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0a.Thm_PositivityTheory_SiegelWeilFormula_Gen_whitGenEqOf
 -- name    : PositivityTheory.SiegelWeilFormula.Gen.whitGenEqOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:36:26.807756+00:00
 -- url     : https://prove2.me/theorems/a90a8f3f-2142-5d74-9bc3-a5de086dfa2c

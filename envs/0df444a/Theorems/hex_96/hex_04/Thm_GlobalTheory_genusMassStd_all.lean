@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_04.Thm_GlobalTheory_genusMassStd_all
 -- name    : GlobalTheory.genusMassStd_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T19:12:52.390294+00:00
 -- url     : https://prove2.me/theorems/96041712-90c6-5f82-9787-f7ccf7ca9b99

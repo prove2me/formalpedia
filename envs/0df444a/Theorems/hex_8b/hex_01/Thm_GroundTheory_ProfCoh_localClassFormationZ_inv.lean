@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_01.Thm_GroundTheory_ProfCoh_localClassFormationZ_inv
 -- name    : GroundTheory.ProfCoh.localClassFormationZ_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:54:06.971606+00:00
 -- url     : https://prove2.me/theorems/8b01c355-d9f8-5cbc-bf20-7e7f4b334742

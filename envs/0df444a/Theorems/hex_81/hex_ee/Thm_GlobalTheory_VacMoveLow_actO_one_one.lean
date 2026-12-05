@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ee.Thm_GlobalTheory_VacMoveLow_actO_one_one
 -- name    : GlobalTheory.VacMoveLow.actO_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:21:38.758891+00:00
 -- url     : https://prove2.me/theorems/81eeb1a1-c332-5431-86d2-260c1dd15b54

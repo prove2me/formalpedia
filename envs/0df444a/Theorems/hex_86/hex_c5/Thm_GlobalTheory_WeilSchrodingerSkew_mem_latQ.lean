@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c5.Thm_GlobalTheory_WeilSchrodingerSkew_mem_latQ
 -- name    : GlobalTheory.WeilSchrodingerSkew.mem_latQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:01.898338+00:00
 -- url     : https://prove2.me/theorems/86c594c0-4885-5f4c-b834-afcedcc668f2

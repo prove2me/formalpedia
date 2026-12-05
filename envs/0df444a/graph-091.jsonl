@@ -94724,7 +94724,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0029", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_s06", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1111", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s90", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s90", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_s63", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "GreedyUniformity.card_mul_firstInFinsetOrders_card", "child": "GreedyUniformity_FirstInFinset", "via": ["solution", "statement"]}
 {"parent": "GreedyUniformity.card_mul_firstInFinsetOrders_card", "child": "GreedyUniformity_OrderCount", "via": ["solution", "statement"]}
@@ -98614,7 +98614,7 @@
 {"parent": "BOLDSelect.Balance.argmaxSet_eventually_singleton", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.argmaxSet_eventually_singleton", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1237", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s91", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_s91", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Smith.smith_determinant", "child": "RiemannRedheffer", "via": ["solution", "statement"]}
 {"parent": "Smith.smith_determinant", "child": "SmithDeterminant", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0425", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_50.Thm_GlobalTheory_CompanionTheory_SaGen_compact_supp
 -- name    : GlobalTheory.CompanionTheory.SaGen.compact_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:22:27.421199+00:00
 -- url     : https://prove2.me/theorems/2c502cc1-adc4-57c8-b8ec-a37eb00686c2

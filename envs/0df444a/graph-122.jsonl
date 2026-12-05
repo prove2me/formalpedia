@@ -52861,11 +52861,11 @@
 {"parent": "GlobalTheory.IsNef.of_cls_eq", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_ExistsLinearMapMultilinearMapBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IsNef.of_cls_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LineBundleGlobalSectionsDimCongrPicardClass", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k1136", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NBasisLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Formalism_SharpRestriction_LevelLetterCocycles_UsedLocalConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RingsCyclotomic", "via": ["statement"]}
-{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeDeltaInvariantBasis", "via": ["statement"]}
+{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NBasisLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Formalism_SharpRestriction_LevelLetterCocycles_UsedLocalConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RingsCyclotomic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.NL.InvBasis.sum_inv", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeDeltaInvariantBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DownLift.ReadAdj.frMapAdj_half", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GramMapMulInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DownLift.ReadAdj.frMapAdj_half", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasShape", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DownLift.ReadAdj.frMapAdj_half", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["solution", "statement"]}

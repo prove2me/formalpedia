@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_05.Thm_GlobalTheory_TorusLeft_sum_indic
 -- name    : GlobalTheory.TorusLeft.sum_indic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:42.642873+00:00
 -- url     : https://prove2.me/theorems/9205e49a-c712-5af3-a540-272d22a081de

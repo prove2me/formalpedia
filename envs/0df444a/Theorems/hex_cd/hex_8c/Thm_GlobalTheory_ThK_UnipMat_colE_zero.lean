@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8c.Thm_GlobalTheory_ThK_UnipMat_colE_zero
 -- name    : GlobalTheory.ThK.UnipMat.colE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:34.342995+00:00
 -- url     : https://prove2.me/theorems/cd8c312b-ca74-5190-83fc-0d7e0db8ff11

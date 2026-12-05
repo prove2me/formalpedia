@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3e.Thm_Formalism_L2_SG_Pf_GeneratorChange_comb_smul
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.comb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:01.190325+00:00
 -- url     : https://prove2.me/theorems/103e2c97-70cc-5884-8d57-97f0aa649d2a

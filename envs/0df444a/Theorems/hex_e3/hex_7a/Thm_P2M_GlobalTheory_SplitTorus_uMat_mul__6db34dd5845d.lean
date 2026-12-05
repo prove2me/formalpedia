@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7a.Thm_P2M_GlobalTheory_SplitTorus_uMat_mul__6db34dd5845d
 -- name    : P2M_GlobalTheory_SplitTorus_uMat_mul__6db34dd5845d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:54.564329+00:00
 -- url     : https://prove2.me/theorems/e37affac-c039-5a1f-a312-d0a8702c0349

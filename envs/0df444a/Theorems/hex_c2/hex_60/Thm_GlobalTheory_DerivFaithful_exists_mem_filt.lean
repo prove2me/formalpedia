@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_GlobalTheory_DerivFaithful_exists_mem_filt
 -- name    : GlobalTheory.DerivFaithful.exists_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:01.794343+00:00
 -- url     : https://prove2.me/theorems/c2606438-7dac-5bdd-8083-ddf8d7b12224

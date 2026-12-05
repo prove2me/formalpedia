@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d9.Thm_GlobalTheory_CongOpenSmall_isCompact_integers
 -- name    : GlobalTheory.CongOpenSmall.isCompact_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:45.011435+00:00
 -- url     : https://prove2.me/theorems/c7d95d1a-8097-56b9-a614-5af9b6fbb22d

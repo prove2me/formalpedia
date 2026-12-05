@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_24.Thm_GlobalTheory_DerivFaithful_filt_mono
 -- name    : GlobalTheory.DerivFaithful.filt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:25:49.514857+00:00
 -- url     : https://prove2.me/theorems/3e24719c-426c-5262-9218-d0d25546e380

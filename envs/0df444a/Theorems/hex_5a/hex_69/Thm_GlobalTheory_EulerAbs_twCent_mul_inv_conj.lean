@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_69.Thm_GlobalTheory_EulerAbs_twCent_mul_inv_conj
 -- name    : GlobalTheory.EulerAbs.twCent_mul_inv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:49.717901+00:00
 -- url     : https://prove2.me/theorems/5a69bd76-28d9-56ef-a213-a166eaf83a04

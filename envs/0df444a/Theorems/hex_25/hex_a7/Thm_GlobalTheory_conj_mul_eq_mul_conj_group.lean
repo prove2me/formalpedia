@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a7.Thm_GlobalTheory_conj_mul_eq_mul_conj_group
 -- name    : GlobalTheory.conj_mul_eq_mul_conj_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:06.075434+00:00
 -- url     : https://prove2.me/theorems/25a71c0c-c592-57af-aa61-c13ec263a2cf

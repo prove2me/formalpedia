@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e0.Thm_GlobalTheory_RowIndex_sig_hAf
 -- name    : GlobalTheory.RowIndex.sig_hAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:35.34247+00:00
 -- url     : https://prove2.me/theorems/b1e07e58-0d88-52b6-bb91-29d4a0ee3291

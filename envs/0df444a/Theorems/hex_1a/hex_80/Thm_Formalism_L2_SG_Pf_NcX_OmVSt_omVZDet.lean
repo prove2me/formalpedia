@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_80.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_omVZDet
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.omVZDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:42.648633+00:00
 -- url     : https://prove2.me/theorems/1a80f35a-e0c7-5271-a7ca-8a7bab85fd5d

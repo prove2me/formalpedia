@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0f.Thm_GlobalTheory_CompHS_floorGaps_add_remGaps
 -- name    : GlobalTheory.CompHS.floorGaps_add_remGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:23.510369+00:00
 -- url     : https://prove2.me/theorems/be0f98ad-c295-5c8f-8e24-0324e21a1849

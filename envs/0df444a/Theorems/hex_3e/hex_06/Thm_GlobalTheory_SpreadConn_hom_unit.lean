@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_06.Thm_GlobalTheory_SpreadConn_hom_unit
 -- name    : GlobalTheory.SpreadConn.hom_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:53:00.005127+00:00
 -- url     : https://prove2.me/theorems/3e06c8b3-35ca-518f-b08a-a9bca8606a87

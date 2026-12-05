@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_GlobalTheory_WeilVacChar_mul_mul_inv_cancel
 -- name    : GlobalTheory.WeilVacChar.mul_mul_inv_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:48:12.213696+00:00
 -- url     : https://prove2.me/theorems/d49afee2-35e6-53ae-84f0-9dfa8d00c0a1

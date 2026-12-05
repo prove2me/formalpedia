@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3d.Thm_GlobalTheory_ThetaNeZero_mem_perGrp
 -- name    : GlobalTheory.ThetaNeZero.mem_perGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:33.317006+00:00
 -- url     : https://prove2.me/theorems/083dab58-4575-59ea-a45a-e2d44d4ccb4a

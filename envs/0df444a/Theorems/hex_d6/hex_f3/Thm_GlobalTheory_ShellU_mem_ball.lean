@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f3.Thm_GlobalTheory_ShellU_mem_ball
 -- name    : GlobalTheory.ShellU.mem_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:55:41.08559+00:00
 -- url     : https://prove2.me/theorems/d6f38f0e-7e2f-5676-8158-6c46c9cc97ed

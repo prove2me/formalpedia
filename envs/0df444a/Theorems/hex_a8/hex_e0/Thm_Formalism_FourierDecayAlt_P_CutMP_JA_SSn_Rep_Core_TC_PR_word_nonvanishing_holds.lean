@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e0.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_word_nonvanishing_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:33:39.460174+00:00
 -- url     : https://prove2.me/theorems/a8e0c0f5-6218-5ec1-bb3c-3fe99d7d3c2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_35.Thm_GlobalTheory_TypeSumCtrl_allWords_zero
 -- name    : GlobalTheory.TypeSumCtrl.allWords_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:07.313391+00:00
 -- url     : https://prove2.me/theorems/08352c04-1ed9-5898-907e-ec88c7b80022

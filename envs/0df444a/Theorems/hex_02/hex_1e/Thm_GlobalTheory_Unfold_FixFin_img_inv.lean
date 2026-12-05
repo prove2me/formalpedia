@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1e.Thm_GlobalTheory_Unfold_FixFin_img_inv
 -- name    : GlobalTheory.Unfold.FixFin.img_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:25.670322+00:00
 -- url     : https://prove2.me/theorems/021ec8a6-2814-5c99-973b-a6d02b6958e0

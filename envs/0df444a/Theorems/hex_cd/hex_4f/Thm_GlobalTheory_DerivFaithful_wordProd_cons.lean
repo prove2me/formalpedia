@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4f.Thm_GlobalTheory_DerivFaithful_wordProd_cons
 -- name    : GlobalTheory.DerivFaithful.wordProd_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:03.851919+00:00
 -- url     : https://prove2.me/theorems/cd4fa025-13fa-5df0-af71-065d25517c17

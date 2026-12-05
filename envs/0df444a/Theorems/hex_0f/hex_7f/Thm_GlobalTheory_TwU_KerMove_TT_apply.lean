@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7f.Thm_GlobalTheory_TwU_KerMove_TT_apply
 -- name    : GlobalTheory.TwU.KerMove.TT_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:28.365666+00:00
 -- url     : https://prove2.me/theorems/0f7f2d50-39c4-564a-8dc3-61c263e096d4

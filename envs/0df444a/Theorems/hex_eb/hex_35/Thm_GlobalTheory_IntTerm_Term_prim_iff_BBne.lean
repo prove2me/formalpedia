@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_35.Thm_GlobalTheory_IntTerm_Term_prim_iff_BBne
 -- name    : GlobalTheory.IntTerm.Term.prim_iff_BBne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:37.727646+00:00
 -- url     : https://prove2.me/theorems/eb35079d-b6cf-5f74-838a-46bc849539a5

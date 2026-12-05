@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_56.Thm_GlobalTheory_HeckeConjPart_finPart_incA
 -- name    : GlobalTheory.HeckeConjPart.finPart_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:06:57.412314+00:00
 -- url     : https://prove2.me/theorems/6f56b8f0-3733-53c4-825b-b62b2d507289

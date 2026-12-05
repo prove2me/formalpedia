@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_58.Thm_P2M_GlobalTheory_HL_TermPhase_hf_zero_left__9f98ddc22a3f
 -- name    : P2M_GlobalTheory_HL_TermPhase_hf_zero_left__9f98ddc22a3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:23.158478+00:00
 -- url     : https://prove2.me/theorems/c158073d-fa92-59a5-9064-d9eafc3ba730

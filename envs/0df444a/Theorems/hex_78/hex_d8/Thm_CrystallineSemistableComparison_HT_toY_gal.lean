@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d8.Thm_CrystallineSemistableComparison_HT_toY_gal
 -- name    : CrystallineSemistableComparison.HT.toY_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:21:33.676233+00:00
 -- url     : https://prove2.me/theorems/78d81d8a-ce5c-506d-8d8a-e23a62f83efd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7c.Thm_GlobalTheory_BigDat_maps_apply
 -- name    : GlobalTheory.BigDat.maps_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:48:41.818058+00:00
 -- url     : https://prove2.me/theorems/8c7ce5e2-896b-5fa5-b857-315622286bf7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fd.Thm_GlobalTheory_TwistRepCrys_transport_apply
 -- name    : GlobalTheory.TwistRepCrys.transport_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:33.243394+00:00
 -- url     : https://prove2.me/theorems/5afd10b7-bf01-50ae-b0a0-7aae24c8b888

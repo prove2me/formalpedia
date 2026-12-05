@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_df.Thm_GlobalTheory_CompHS_gap_eq
 -- name    : GlobalTheory.CompHS.gap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:48:07.836181+00:00
 -- url     : https://prove2.me/theorems/03df9424-bfa3-5136-ad13-c991aaa941bf

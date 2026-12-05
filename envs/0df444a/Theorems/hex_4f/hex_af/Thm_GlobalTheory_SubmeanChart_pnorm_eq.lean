@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_af.Thm_GlobalTheory_SubmeanChart_pnorm_eq
 -- name    : GlobalTheory.SubmeanChart.pnorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:19.447374+00:00
 -- url     : https://prove2.me/theorems/4faf123e-297a-5fc5-b58e-6562b7a91300

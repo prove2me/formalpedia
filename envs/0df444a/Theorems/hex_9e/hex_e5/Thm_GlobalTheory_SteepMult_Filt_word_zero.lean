@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e5.Thm_GlobalTheory_SteepMult_Filt_word_zero
 -- name    : GlobalTheory.SteepMult.Filt.word_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:11.463306+00:00
 -- url     : https://prove2.me/theorems/9ee5dd09-0568-5cbe-8243-dc6c68f193d1

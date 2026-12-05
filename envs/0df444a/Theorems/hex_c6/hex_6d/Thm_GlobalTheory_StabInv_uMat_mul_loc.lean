@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_GlobalTheory_StabInv_uMat_mul_loc
 -- name    : GlobalTheory.StabInv.uMat_mul_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:10.06653+00:00
 -- url     : https://prove2.me/theorems/c66d36f7-bf16-533b-96ef-57a05bc37a66

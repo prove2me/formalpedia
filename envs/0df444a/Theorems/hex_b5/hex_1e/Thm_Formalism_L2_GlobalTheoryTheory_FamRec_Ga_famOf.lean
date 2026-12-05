@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1e.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Ga_famOf
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Ga_famOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:23:23.375652+00:00
 -- url     : https://prove2.me/theorems/b51e8aad-030a-4cd6-8f71-e4fc74df511b

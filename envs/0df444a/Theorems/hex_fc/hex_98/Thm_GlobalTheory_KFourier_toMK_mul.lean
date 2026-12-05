@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_98.Thm_GlobalTheory_KFourier_toMK_mul
 -- name    : GlobalTheory.KFourier.toMK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:30.948108+00:00
 -- url     : https://prove2.me/theorems/fc98ff94-2a03-57cf-be2d-622498ea7f9c

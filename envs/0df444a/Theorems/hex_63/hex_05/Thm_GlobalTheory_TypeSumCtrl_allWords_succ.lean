@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_05.Thm_GlobalTheory_TypeSumCtrl_allWords_succ
 -- name    : GlobalTheory.TypeSumCtrl.allWords_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:45.219191+00:00
 -- url     : https://prove2.me/theorems/630527bd-4fc5-5dbb-a2f7-8f5d02c253ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_94.Thm_GlobalTheory_Mem_ColTie_mem_span_single
 -- name    : GlobalTheory.Mem.ColTie.mem_span_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:27:28.799203+00:00
 -- url     : https://prove2.me/theorems/6894fe40-2d51-5adf-857a-9fc0e200a034

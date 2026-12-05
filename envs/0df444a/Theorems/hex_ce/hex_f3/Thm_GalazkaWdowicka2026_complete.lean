@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f3.Thm_GalazkaWdowicka2026_complete
 -- name    : GalazkaWdowicka2026.complete
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T13:08:21.115881+00:00
 -- url     : https://prove2.me/theorems/cef33a8c-ad43-50af-ae65-f38effdfcf5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2c.Thm_GlobalTheory_SphTheta_mem_mixLat_iff
 -- name    : GlobalTheory.SphTheta.mem_mixLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:03:20.299515+00:00
 -- url     : https://prove2.me/theorems/a12caa28-bece-52a9-99b6-9d951c440ab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_04.Thm_GlobalTheory_ThLoc_LatAt_stable
 -- name    : GlobalTheory.ThLoc.LatAt.stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:18.750229+00:00
 -- url     : https://prove2.me/theorems/62041302-c734-594e-aa48-86b5196d886a

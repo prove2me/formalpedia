@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3b.Thm_GlobalTheory_RegSch_Inhab_K_eq_lev
 -- name    : GlobalTheory.RegSch.Inhab.K_eq_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:41.725997+00:00
 -- url     : https://prove2.me/theorems/dd3b7af6-9ef3-56fd-b17c-7182cd238615

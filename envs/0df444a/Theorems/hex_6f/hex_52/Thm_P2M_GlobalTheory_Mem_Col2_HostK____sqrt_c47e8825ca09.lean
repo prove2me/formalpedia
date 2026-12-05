@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_52.Thm_P2M_GlobalTheory_Mem_Col2_HostK____sqrt_c47e8825ca09
 -- name    : P2M_GlobalTheory_Mem_Col2_HostK____sqrt_c47e8825ca09
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:03.939406+00:00
 -- url     : https://prove2.me/theorems/6f52266a-e127-51ae-8c9c-841988729e53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_69.Thm_GlobalTheory_CompanionTheory_TowerAct_val_comp
 -- name    : GlobalTheory.CompanionTheory.TowerAct.val_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:05:42.452659+00:00
 -- url     : https://prove2.me/theorems/a569b9d2-8501-5ede-b762-77ff37ae8b9f

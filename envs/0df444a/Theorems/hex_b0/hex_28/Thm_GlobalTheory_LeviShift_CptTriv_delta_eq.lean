@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_28.Thm_GlobalTheory_LeviShift_CptTriv_delta_eq
 -- name    : GlobalTheory.LeviShift.CptTriv.delta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:53.32579+00:00
 -- url     : https://prove2.me/theorems/b0285948-ea3a-5399-98e1-c171df00411d

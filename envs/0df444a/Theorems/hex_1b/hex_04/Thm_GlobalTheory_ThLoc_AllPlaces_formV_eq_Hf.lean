@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_04.Thm_GlobalTheory_ThLoc_AllPlaces_formV_eq_Hf
 -- name    : GlobalTheory.ThLoc.AllPlaces.formV_eq_Hf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:25.706784+00:00
 -- url     : https://prove2.me/theorems/1b04a36e-bca6-505c-9fc1-16af66773d82

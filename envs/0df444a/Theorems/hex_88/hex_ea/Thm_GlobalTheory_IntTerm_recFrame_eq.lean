@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ea.Thm_GlobalTheory_IntTerm_recFrame_eq
 -- name    : GlobalTheory.IntTerm.recFrame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:15.717476+00:00
 -- url     : https://prove2.me/theorems/88eab56a-3fa6-590c-9c46-3ccabf803040

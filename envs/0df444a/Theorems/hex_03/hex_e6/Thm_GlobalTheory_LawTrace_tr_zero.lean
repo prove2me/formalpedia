@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e6.Thm_GlobalTheory_LawTrace_tr_zero
 -- name    : GlobalTheory.LawTrace.tr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:40:03.201642+00:00
 -- url     : https://prove2.me/theorems/03e675b4-6686-517c-84f1-d97c32b7afd5

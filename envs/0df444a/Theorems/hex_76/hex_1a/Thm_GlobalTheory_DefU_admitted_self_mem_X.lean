@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1a.Thm_GlobalTheory_DefU_admitted_self_mem_X
 -- name    : GlobalTheory.DefU.admitted.self_mem_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:23:27.673389+00:00
 -- url     : https://prove2.me/theorems/761ad0fa-65d1-55d2-aed7-3519abfade16

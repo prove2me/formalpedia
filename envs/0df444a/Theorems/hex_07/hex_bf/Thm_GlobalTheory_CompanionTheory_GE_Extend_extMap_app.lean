@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_bf.Thm_GlobalTheory_CompanionTheory_GE_Extend_extMap_app
 -- name    : GlobalTheory.CompanionTheory.GE.Extend.extMap_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:32.505663+00:00
 -- url     : https://prove2.me/theorems/07bfe1c1-e2e1-51c7-a000-775799917d24

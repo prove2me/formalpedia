@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_cc.Thm_Formalism_L2_KerInert_MMOnb_lamC_phi_K_zero
 -- name    : Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:20:28.893178+00:00
 -- url     : https://prove2.me/theorems/efcc753f-e019-58fc-ad4f-fbef6861eb75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7a.Thm_GroundTheory_Automorphic_GJStandardL_archSchwartz_eq
 -- name    : GroundTheory.Automorphic.GJStandardL.archSchwartz_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:30.505023+00:00
 -- url     : https://prove2.me/theorems/8b7a7149-2d91-5357-9957-c8f5c13fe33f

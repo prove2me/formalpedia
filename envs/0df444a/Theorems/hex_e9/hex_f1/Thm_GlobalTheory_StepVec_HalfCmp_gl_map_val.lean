@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f1.Thm_GlobalTheory_StepVec_HalfCmp_gl_map_val
 -- name    : GlobalTheory.StepVec.HalfCmp.gl_map_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:35.2857+00:00
 -- url     : https://prove2.me/theorems/e9f12c54-9e9e-521a-9a78-9b57d683fc52

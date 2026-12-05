@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a5.Thm_GlobalTheory_ThK_Dbl_TC_boxL_tmul
 -- name    : GlobalTheory.ThK.Dbl.TC.boxL_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:12.613881+00:00
 -- url     : https://prove2.me/theorems/1ea5cc58-cfb6-57ee-ad38-ac1da682782a

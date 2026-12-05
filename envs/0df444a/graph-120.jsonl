@@ -574,19 +574,19 @@
 {"parent": "GlobalTheory.BSP.exists_discMap_of_pow_dvd", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsClosedDiscExtensionOfPowDvd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.exists_discMap_of_pow_dvd", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BSP.exists_discMap_of_pow_dvd", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeIntegral_d879f240b77b1e29", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_BaseCh", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SmulMemLocPOfVal", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TilLatticesOfLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_KerIsTerm", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairBDual", "via": ["statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_BaseCh", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SmulMemLocPOfVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TilLatticesOfLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_KerIsTerm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairBDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
 {"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_PlacesOverConjPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ConjugatePrimeBoundPointKernelOfCoefficientKerne", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MemClosureIff", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LevelChainSharpColumnValuationOfPointKernelLiftL", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_InvTrKEmbGLApply", "via": ["statement"]}
-{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism_LocalToGlobal_Columns_BtExistsSmulLeOfFg", "via": ["statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_PlacesOverConjPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ConjugatePrimeBoundPointKernelOfCoefficientKerne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MemClosureIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LevelChainSharpColumnValuationOfPointKernelLiftL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_InvTrKEmbGLApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr", "child": "Formalism_LocalToGlobal_Columns_BtExistsSmulLeOfFg", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_JSW_MirCinf_SmoothGrowth_htInf_pos__6a3d656ca811", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsArchimedeanModerateGrowthMatrixSmoothingIntegr", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_JSW_MirCinf_SmoothGrowth_htInf_pos__6a3d656ca811", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OnMatInfOfIsUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DiscSpec.ResidualModel.isDiscrete_of_isNormalised", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsDiscreteOfIsNormalised_4239c47e35479b35", "via": ["solution", "statement"]}

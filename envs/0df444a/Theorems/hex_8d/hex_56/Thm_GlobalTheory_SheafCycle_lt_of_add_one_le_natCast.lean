@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_56.Thm_GlobalTheory_SheafCycle_lt_of_add_one_le_natCast
 -- name    : GlobalTheory.SheafCycle.lt_of_add_one_le_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:08.829377+00:00
 -- url     : https://prove2.me/theorems/8d56a71b-3e09-5cb1-9500-f2fcd91f3052

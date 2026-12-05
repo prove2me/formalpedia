@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7b.Thm_GroundTheory_PAdicHodge_ACris_thetaField_toBDeRhamPlus
 -- name    : GroundTheory.PAdicHodge.ACris.thetaField_toBDeRhamPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:37.205726+00:00
 -- url     : https://prove2.me/theorems/da7b12ad-bc30-533e-8d89-933d68084d25

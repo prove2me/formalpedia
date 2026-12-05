@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7d.Thm_GlobalTheory_TrEll_GamAlg_mulAlg_apply
 -- name    : GlobalTheory.TrEll.GamAlg.mulAlg_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:26.016621+00:00
 -- url     : https://prove2.me/theorems/a57d2d56-b331-5c18-b27c-5a1fe1ba2582

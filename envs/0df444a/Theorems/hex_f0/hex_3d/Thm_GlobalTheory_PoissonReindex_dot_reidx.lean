@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3d.Thm_GlobalTheory_PoissonReindex_dot_reidx
 -- name    : GlobalTheory.PoissonReindex.dot_reidx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:25:32.241544+00:00
 -- url     : https://prove2.me/theorems/f03d7cda-a15d-515e-a33a-53a8a64e6ac4

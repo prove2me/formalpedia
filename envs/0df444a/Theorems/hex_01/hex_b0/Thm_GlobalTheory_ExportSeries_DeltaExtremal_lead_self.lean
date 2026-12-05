@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b0.Thm_GlobalTheory_ExportSeries_DeltaExtremal_lead_self
 -- name    : GlobalTheory.ExportSeries.DeltaExtremal.lead_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:44.948166+00:00
 -- url     : https://prove2.me/theorems/01b0bd9c-f598-55b5-9916-840494a8de90

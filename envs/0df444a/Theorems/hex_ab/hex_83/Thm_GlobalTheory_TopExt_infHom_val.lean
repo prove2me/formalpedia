@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_83.Thm_GlobalTheory_TopExt_infHom_val
 -- name    : GlobalTheory.TopExt.infHom_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:37.906315+00:00
 -- url     : https://prove2.me/theorems/ab83556b-70ff-5d88-897d-43ef7cd47456

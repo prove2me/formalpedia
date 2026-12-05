@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_89.Thm_GlobalTheory_CompanionTheory_SiegelArch_projArch_ofInf_embArchPi
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.projArch_ofInf_embArchPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:28.422052+00:00
 -- url     : https://prove2.me/theorems/79897bf4-28dc-5f99-9318-0c63217faf65

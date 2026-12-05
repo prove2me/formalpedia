@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_27.Thm_GlobalTheory_TorCompact_torUnit_ratOf
 -- name    : GlobalTheory.TorCompact.torUnit_ratOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:11.265037+00:00
 -- url     : https://prove2.me/theorems/75273fe3-dd09-51f1-bcbb-8cb23b3899a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_GlobalTheory_Shares_sumParts_single
 -- name    : GlobalTheory.Shares.sumParts_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:54:11.960653+00:00
 -- url     : https://prove2.me/theorems/2a0b3b42-bd98-5550-9674-3112664b3105

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0c.Thm_P2M_GlobalTheory_TwPerSelfDual_hv_apply__2b9c7d74a07b
 -- name    : P2M_GlobalTheory_TwPerSelfDual_hv_apply__2b9c7d74a07b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:52:46.31438+00:00
 -- url     : https://prove2.me/theorems/c00ca672-9874-519f-a8a2-f5180a4ab147

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0a.Thm_GlobalTheory_RallisIP_Model_range_iff
 -- name    : GlobalTheory.RallisIP.Model.range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:24:30.354621+00:00
 -- url     : https://prove2.me/theorems/8f0a5953-1f16-527a-86c4-1fffec016ffa

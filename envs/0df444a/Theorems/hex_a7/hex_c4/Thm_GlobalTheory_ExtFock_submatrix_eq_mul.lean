@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c4.Thm_GlobalTheory_ExtFock_submatrix_eq_mul
 -- name    : GlobalTheory.ExtFock.submatrix_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:06.6847+00:00
 -- url     : https://prove2.me/theorems/a7c4fea0-bb4d-5cb4-b86d-710079d89f13

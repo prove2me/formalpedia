@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_22.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_toMatrix_unipotent
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.toMatrix_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:37:05.423679+00:00
 -- url     : https://prove2.me/theorems/1c224755-ea68-42d6-b844-eebdf29d91d9

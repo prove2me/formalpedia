@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_2d.Thm_GlobalTheory_KFourier_rder_nil
 -- name    : GlobalTheory.KFourier.rder_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:56:30.122274+00:00
 -- url     : https://prove2.me/theorems/ef2dc9f5-0317-5903-a2c1-d7890dfe11e1

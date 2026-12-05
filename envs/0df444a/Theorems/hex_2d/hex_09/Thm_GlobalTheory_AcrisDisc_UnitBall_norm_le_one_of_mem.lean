@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_09.Thm_GlobalTheory_AcrisDisc_UnitBall_norm_le_one_of_mem
 -- name    : GlobalTheory.AcrisDisc.UnitBall.norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:53.336338+00:00
 -- url     : https://prove2.me/theorems/2d090198-abab-50ea-91af-105f9fe7dde3

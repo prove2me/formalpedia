@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_02.Thm_GlobalTheory_CompanionTheory_StrongUnip_finM_apply
 -- name    : GlobalTheory.CompanionTheory.StrongUnip.finM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:23:30.800483+00:00
 -- url     : https://prove2.me/theorems/7a02cedb-3476-57f7-8583-78e27e929dd8

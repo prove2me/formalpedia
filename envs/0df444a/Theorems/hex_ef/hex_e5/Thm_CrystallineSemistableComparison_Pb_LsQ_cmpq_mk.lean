@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e5.Thm_CrystallineSemistableComparison_Pb_LsQ_cmpq_mk
 -- name    : CrystallineSemistableComparison.Pb.LsQ.cmpq_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:19.043566+00:00
 -- url     : https://prove2.me/theorems/efe531a5-8c10-53f2-9c0d-777ea860a8bc

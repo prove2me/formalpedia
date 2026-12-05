@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_61.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_cMap_cInv
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.cMap_cInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:36.129741+00:00
 -- url     : https://prove2.me/theorems/ed61a48e-394f-5900-a78c-a2c8a5be1f42

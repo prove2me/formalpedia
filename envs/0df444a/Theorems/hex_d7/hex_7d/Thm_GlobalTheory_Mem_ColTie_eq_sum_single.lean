@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7d.Thm_GlobalTheory_Mem_ColTie_eq_sum_single
 -- name    : GlobalTheory.Mem.ColTie.eq_sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:27:35.360396+00:00
 -- url     : https://prove2.me/theorems/d77dc17d-128a-5d72-93d7-27e29ea08772

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_bc.Thm_GlobalTheory_CompHS_gap_remGaps
 -- name    : GlobalTheory.CompHS.gap_remGaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:41.493159+00:00
 -- url     : https://prove2.me/theorems/14bcca26-9e00-5f6c-a414-617afcc1ec63

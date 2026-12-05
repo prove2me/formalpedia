@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1e.Thm_GlobalTheory_CompanionTheory_CuspTransfer_Rcusp_toL2cusp
 -- name    : GlobalTheory.CompanionTheory.CuspTransfer.Rcusp_toL2cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:40.284666+00:00
 -- url     : https://prove2.me/theorems/9e1e1b2f-cb20-5aa2-abb7-caa29920878e

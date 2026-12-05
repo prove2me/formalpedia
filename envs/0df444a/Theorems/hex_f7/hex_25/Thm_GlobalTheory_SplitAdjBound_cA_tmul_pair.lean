@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_25.Thm_GlobalTheory_SplitAdjBound_cA_tmul_pair
 -- name    : GlobalTheory.SplitAdjBound.cA_tmul_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:02:31.672587+00:00
 -- url     : https://prove2.me/theorems/f7253001-dc53-5949-bf55-57242e0abc27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c5.Thm_GlobalTheory_RegSch_Inhab_mem_sumLattice
 -- name    : GlobalTheory.RegSch.Inhab.mem_sumLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:13.874975+00:00
 -- url     : https://prove2.me/theorems/f9c5477e-8510-5e77-a99d-4ddf170d1c70

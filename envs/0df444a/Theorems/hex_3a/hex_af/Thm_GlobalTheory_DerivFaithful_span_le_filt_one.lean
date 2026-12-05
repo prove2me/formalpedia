@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_af.Thm_GlobalTheory_DerivFaithful_span_le_filt_one
 -- name    : GlobalTheory.DerivFaithful.span_le_filt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:30.328797+00:00
 -- url     : https://prove2.me/theorems/3aaf15f7-e2a7-54a9-8111-d7f5f9b7da6f

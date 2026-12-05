@@ -75857,10 +75857,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ColumnMinorProductsFockReproducingDualWeyl", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_CBinet", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ColumnMinorProductsFockReproducingDualWeyl", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_StandardWeylLatticesFockDual", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ColumnMinorProductsFockReproducingDualWeyl", "child": "Formalism.L2.Host.jOf_coe", "via": ["statement"]}
-{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ResidueInjectivityChar", "via": ["statement"]}
-{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeterminedByLowTypes", "via": ["statement"]}
-{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResInjOfDetermined", "via": ["statement"]}
-{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplicitySpaceEqZeroOfLowestKTypesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ResidueInjectivityChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeterminedByLowTypes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResInjOfDetermined", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LowTypeRestriction.resInj", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplicitySpaceEqZeroOfLowestKTypesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopInv.inFr_add", "child": "Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_WeightedChainData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopInv.inFr_add", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DatumPeriodicMulLatticeFinal", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_ThetaLifts_Reductions_WeilPairs_WeilPairData_StandardTraceAddCharIsStandardCharOfAdmissibleCM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardTraceAddCharIsStandardCharOfAdmissibleCM", "via": ["statement"]}

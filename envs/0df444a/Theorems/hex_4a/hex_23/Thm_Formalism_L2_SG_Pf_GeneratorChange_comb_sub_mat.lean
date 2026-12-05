@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_23.Thm_Formalism_L2_SG_Pf_GeneratorChange_comb_sub_mat
 -- name    : Formalism.L2.SG.Pf.GeneratorChange.comb_sub_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:00.930421+00:00
 -- url     : https://prove2.me/theorems/4a2308ad-b678-5bce-8dc3-a55ab330c4ea

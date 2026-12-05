@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ce.Thm_GlobalTheory_TraceOrth_pt_id
 -- name    : GlobalTheory.TraceOrth.pt_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:52.303405+00:00
 -- url     : https://prove2.me/theorems/18ce91d8-5a65-56ca-9e66-c95263869181

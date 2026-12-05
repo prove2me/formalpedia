@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fb.Thm_Nonadditivity_CatalogueSubmission_catalogue_physical_rates_and_noise_supports
 -- name    : Nonadditivity.CatalogueSubmission.catalogue_physical_rates_and_noise_supports
--- status  : Open
+-- status  : Proved
 -- author  : @JWang226
 -- created : 2026-12-04T22:54:09.603727+00:00
 -- url     : https://prove2.me/theorems/e6fb4c76-91e2-58da-aaf9-33c10c502a11

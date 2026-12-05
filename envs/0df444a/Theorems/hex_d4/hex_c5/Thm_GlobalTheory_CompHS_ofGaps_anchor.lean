@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c5.Thm_GlobalTheory_CompHS_ofGaps_anchor
 -- name    : GlobalTheory.CompHS.ofGaps_anchor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:47:43.286513+00:00
 -- url     : https://prove2.me/theorems/d4c50b7b-144c-54fc-b79d-d06b1326d245

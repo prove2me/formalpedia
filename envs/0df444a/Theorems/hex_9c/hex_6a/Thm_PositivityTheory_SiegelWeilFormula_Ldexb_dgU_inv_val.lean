@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6a.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_dgU_inv_val
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.dgU_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:25.108518+00:00
 -- url     : https://prove2.me/theorems/9c6a0323-7901-536e-b65c-ec6ad48e1d64

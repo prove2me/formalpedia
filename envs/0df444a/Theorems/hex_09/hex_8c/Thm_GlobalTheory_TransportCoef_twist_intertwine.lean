@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8c.Thm_GlobalTheory_TransportCoef_twist_intertwine
 -- name    : GlobalTheory.TransportCoef.twist_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:59.120987+00:00
 -- url     : https://prove2.me/theorems/098c5bb9-71f4-5c6f-b0c7-186cbdb6fb18

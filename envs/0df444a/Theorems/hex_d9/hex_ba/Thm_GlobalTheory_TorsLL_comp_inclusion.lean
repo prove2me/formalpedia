@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ba.Thm_GlobalTheory_TorsLL_comp_inclusion
 -- name    : GlobalTheory.TorsLL.comp_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:12.729589+00:00
 -- url     : https://prove2.me/theorems/d9ba84e7-7e40-52da-85aa-00e7698ed25a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4e.Thm_Nonadditivity_CatalogueSubmission_catalogue_bell_gap_and_one_shot_code
 -- name    : Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code
--- status  : Open
+-- status  : Proved
 -- author  : @JWang226
 -- created : 2026-12-04T21:07:38.476491+00:00
 -- url     : https://prove2.me/theorems/554e4ea0-7d5b-5c2b-bc76-b9b062b2f12a

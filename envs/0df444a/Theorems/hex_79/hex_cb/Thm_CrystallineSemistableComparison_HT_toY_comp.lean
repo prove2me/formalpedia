@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cb.Thm_CrystallineSemistableComparison_HT_toY_comp
 -- name    : CrystallineSemistableComparison.HT.toY_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:33.22776+00:00
 -- url     : https://prove2.me/theorems/79cbf3ae-7b0b-5881-a4f9-d506f381119c

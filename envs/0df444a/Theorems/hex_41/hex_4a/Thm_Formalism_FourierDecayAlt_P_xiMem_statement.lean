@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4a.Thm_Formalism_FourierDecayAlt_P_xiMem_statement
 -- name    : Formalism.FourierDecayAlt.P.xiMem_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:33:01.839716+00:00
 -- url     : https://prove2.me/theorems/414ac5c5-cf06-571c-af7f-46b5263dd2fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f2.Thm_GlobalTheory_SgGlob_LocModel_isOpen_int
 -- name    : GlobalTheory.SgGlob.LocModel.isOpen_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:53:09.466481+00:00
 -- url     : https://prove2.me/theorems/7bf2aa09-7eb2-5707-80ed-78e8b56d2c34

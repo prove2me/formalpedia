@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e4.Thm_GlobalTheory_StabConjIndex_swap_tmul
 -- name    : GlobalTheory.StabConjIndex.swap_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:18:54.827393+00:00
 -- url     : https://prove2.me/theorems/5ae4b377-42c9-5e33-a7b0-cadba7f3ba66

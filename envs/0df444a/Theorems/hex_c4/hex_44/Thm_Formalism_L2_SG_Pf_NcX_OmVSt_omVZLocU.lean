@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_44.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_omVZLocU
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.omVZLocU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:40.268186+00:00
 -- url     : https://prove2.me/theorems/c4441475-bba2-55eb-8b00-2a2c062ae592

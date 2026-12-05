@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_73.Thm_GlobalTheory_TupExt_oneMapOf_ext
 -- name    : GlobalTheory.TupExt.oneMapOf_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:07.317775+00:00
 -- url     : https://prove2.me/theorems/c873ab51-be7b-530e-b2dc-7d1ae96c48d9

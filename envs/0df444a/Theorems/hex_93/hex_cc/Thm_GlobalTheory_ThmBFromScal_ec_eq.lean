@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cc.Thm_GlobalTheory_ThmBFromScal_ec_eq
 -- name    : GlobalTheory.ThmBFromScal.ec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:44.972567+00:00
 -- url     : https://prove2.me/theorems/93cc0851-0f0d-59b7-a567-898d2330d245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8f.Thm_GlobalTheory_Mem_ColTie_span_single_eq
 -- name    : GlobalTheory.Mem.ColTie.span_single_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:27:35.892109+00:00
 -- url     : https://prove2.me/theorems/7a8f47cd-1401-5ffc-862b-52cd3d9cbcc2

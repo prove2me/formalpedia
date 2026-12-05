@@ -18812,8 +18812,8 @@
 {"parent": "GlobalTheory.T.coinduced_cech_acyclic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoinducedCechAcyclic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.coinduced_cech_acyclic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoinducedCechAcyclicStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.coinduced_cech_acyclic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CubeResApply", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CMMirror.tInv_inv_coe", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierMirabolic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CMMirror.tInv_inv_coe", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinContinuation_DictInf", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CMMirror.tInv_inv_coe", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierMirabolic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CMMirror.tInv_inv_coe", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinContinuation_DictInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairLift.LowAllPf.kernel_add", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowerTowerLiftsVanishOfVanishOnFock", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairLift.LowAllPf.kernel_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContDiffDerivSnoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PairLift.LowAllPf.kernel_add", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FrameExistsSignCompat", "via": ["solution", "statement"]}
@@ -36702,9 +36702,9 @@
 {"parent": "GlobalTheory.HermLB.isometric_pow_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NontrivialIsomClassInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermLB.isometric_pow_zero", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HermLB.isometric_pow_zero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqOfIsometricTrivShift_3fe2b75811f752db", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GlobalOrthonormalBasisFour", "via": ["statement"]}
-{"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsMMOnb", "via": ["statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism_LocalToGlobal_GlobalTheory_GL3_IsometryLinkageTrivialLevel", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_GlobalOrthonormalBasisFour", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism_LocalToGlobal_InertKernelTheory_DefsMMOnb", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.MMOnb.tE_mul_l", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["statement"]}
 {"parent": "GlobalTheory.PlaceOrbit.good_approx", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLocIdOfCompletions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceOrbit.good_approx", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LamV", "via": ["solution", "statement"]}
@@ -59515,10 +59515,10 @@
 {"parent": "GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_eq_tsum_GL", "child": "GroundTheory_AutomorphicForms_GL2_GJGlobalRank", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_eq_tsum_GL", "child": "GroundTheory_AutomorphicForms_GL2_GJGlobalUnfold", "via": ["statement"]}
 {"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "P2M_UpperTheory_Reformulated_B_AdicCompleteRootExistence_exists_root_of_dvd__8130b8fccf10", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolDefs", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolDefs", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "P2M_UpperTheory_Reformulated_B_CyclicSubtraction_apply_eq_of_cycSub_eq_zero__fe379387d69c", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormationAlt", "via": ["statement"]}
-{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolBridge", "via": ["statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormationAlt", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.ProfCoh.localClassFormationZ_inv", "child": "GroundTheory_ProfiniteCohomology_LocalClassFormation_CupSymbolBridge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TwistDisc.isLocCompGL_map", "child": "Formalism.HN.twist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TwistDisc.isLocCompGL_map", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.TwistDisc.isLocCompGL_map", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExpoConjOfIsCsd", "via": ["solution", "statement"]}

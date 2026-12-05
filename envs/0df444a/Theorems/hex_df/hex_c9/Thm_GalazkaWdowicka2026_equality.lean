@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c9.Thm_GalazkaWdowicka2026_equality
 -- name    : GalazkaWdowicka2026.equality
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-04T12:36:38.242057+00:00
 -- url     : https://prove2.me/theorems/dfc9df0b-0da9-5a74-b6f2-95998ab6f8a3

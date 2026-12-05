@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c5.Thm_UpperTheory_FlipInt_Lo_zero
 -- name    : UpperTheory.FlipInt.Lo_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:50:12.001178+00:00
 -- url     : https://prove2.me/theorems/29c5bcee-3e5e-5ecb-bff2-e51ccffe41d4

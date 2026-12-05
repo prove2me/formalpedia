@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_82.Thm_GlobalTheory_FunObj_even_sum_of_even
 -- name    : GlobalTheory.FunObj.even_sum_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:08.532764+00:00
 -- url     : https://prove2.me/theorems/c1828ace-69b3-512a-9185-3992c699bf2b

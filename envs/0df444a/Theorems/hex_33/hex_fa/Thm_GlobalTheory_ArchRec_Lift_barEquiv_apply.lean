@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fa.Thm_GlobalTheory_ArchRec_Lift_barEquiv_apply
 -- name    : GlobalTheory.ArchRec.Lift.barEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:52.839723+00:00
 -- url     : https://prove2.me/theorems/33fafe73-c6d2-5027-a4f4-4f343379bcf7

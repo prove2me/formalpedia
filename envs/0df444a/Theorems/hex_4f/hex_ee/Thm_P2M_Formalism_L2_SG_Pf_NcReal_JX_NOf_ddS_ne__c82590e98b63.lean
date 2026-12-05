@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ee.Thm_P2M_Formalism_L2_SG_Pf_NcReal_JX_NOf_ddS_ne__c82590e98b63
 -- name    : P2M_Formalism_L2_SG_Pf_NcReal_JX_NOf_ddS_ne__c82590e98b63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:09:00.460563+00:00
 -- url     : https://prove2.me/theorems/4fee3290-8aa6-5f31-a648-7a1772ea6fb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d5.Thm_GlobalTheory_CompanionTheory_FineProdCell_subsingleton_irrCl_of_eq_zero
 -- name    : GlobalTheory.CompanionTheory.FineProdCell.subsingleton_irrCl_of_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:58:13.347136+00:00
 -- url     : https://prove2.me/theorems/39d5c7e9-5a19-5e5a-86bb-adf482521058

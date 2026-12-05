@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_98.Thm_GlobalTheory_ToricDistributionObj_toricSumFormula_holds
 -- name    : GlobalTheory.ToricDistributionObj.toricSumFormula_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:30.395222+00:00
 -- url     : https://prove2.me/theorems/3e9857d1-256f-5a89-b21a-90b3ada6ca0c

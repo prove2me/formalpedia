@@ -96773,13 +96773,13 @@
 {"parent": "GlobalTheory.TopExt.frM_iC", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KernelNormConstantSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopExt.frM_iC", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_EmbRelExistsUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopExt.frM_iC", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GridTopVertexFramePointTransportLattice", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_NonDeg", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_AtTRank", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_RamifiedOperatorsNonvacuous", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_ColFormsInst", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_ToHLatLemmas", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_AtTOwedS", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_NonDeg", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_AtTRank", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_RamifiedOperatorsNonvacuous", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_ColFormsInst", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_ToHLatLemmas", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_AtTOwedS", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.roundPk_isLattice", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_WeilReal_QuadAlg_Jm_eq__21075af0eb21", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RaisingLoweringOperators", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_WeilReal_QuadAlg_Jm_eq__21075af0eb21", "child": "Formalism_LocalToGlobal_IndefiniteReal_WeilFull", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_WeilReal_QuadAlg_Jm_eq__21075af0eb21", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PderivComm", "via": ["solution", "statement"]}

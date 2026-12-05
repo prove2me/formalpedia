@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_71.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_dgU_val
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.dgU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:05:20.281287+00:00
 -- url     : https://prove2.me/theorems/3d71296f-4104-551c-94d5-e22fd6519282

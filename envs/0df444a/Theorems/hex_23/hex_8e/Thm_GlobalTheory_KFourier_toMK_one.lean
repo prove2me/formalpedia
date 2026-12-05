@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8e.Thm_GlobalTheory_KFourier_toMK_one
 -- name    : GlobalTheory.KFourier.toMK_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:09.931166+00:00
 -- url     : https://prove2.me/theorems/238eddcf-e5a9-5c05-ba44-1253010b5705

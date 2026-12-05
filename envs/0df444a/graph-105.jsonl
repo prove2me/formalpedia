@@ -86567,10 +86567,10 @@
 {"parent": "GlobalTheory.UnfoldLaw.movedHom_bdd", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_UnfoldingAffineSpaceMemIffIntrinsic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnfoldLaw.movedHom_bdd", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TwistPrimeDatumIntegralSupportAndInvariant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnfoldLaw.movedHom_bdd", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_VectorsLinearMapsBoundedDenominatorsAtPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.genusMassStd_all", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GenusMassStdAll", "via": ["statement"]}
-{"parent": "GlobalTheory.genusMassStd_all", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GenusMassStdOfLandherrHasse", "via": ["statement"]}
-{"parent": "GlobalTheory.genusMassStd_all", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_FamilyMassVolumeIdentityOfClassDecomp", "via": ["statement"]}
-{"parent": "GlobalTheory.genusMassStd_all", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LandherrHasse", "via": ["statement"]}
+{"parent": "GlobalTheory.genusMassStd_all", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GenusMassStdAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.genusMassStd_all", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GenusMassStdOfLandherrHasse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.genusMassStd_all", "child": "Formalism_LocalToGlobal_GlobalTheory_GL5_FamilyMassVolumeIdentityOfClassDecomp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.genusMassStd_all", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_LandherrHasse", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RepsCompare.inv_mulVec_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicUnitaryEqRealMulFiniteSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RepsCompare.inv_mulVec_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsSplitAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RepsCompare.inv_mulVec_mem_iff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_EvalVAlgebraMapMem", "via": ["solution", "statement"]}

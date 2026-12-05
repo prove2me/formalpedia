@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Nonadditivity.CatalogueSubmission.catalogue_bell_gap_and_one_shot_code
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @JWang226
 -- created : 2026-12-04T22:54:20.788817+00:00
 -- url     : https://prove2.me/submissions/30e28c4c-c57d-4d2f-a12e-fd6386b331dd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_99.hex_3a.Thm_Nonadditivity_OneShot_flagged_linear_code_maximal_error
 import Theorems.hex_e6.hex_fb.Thm_Nonadditivity_CatalogueSubmission_catalogue_physical_rates_and_noise_supports

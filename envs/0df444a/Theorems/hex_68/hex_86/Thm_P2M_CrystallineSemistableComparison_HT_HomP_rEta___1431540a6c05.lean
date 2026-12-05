@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_86.Thm_P2M_CrystallineSemistableComparison_HT_HomP_rEta___1431540a6c05
 -- name    : P2M_CrystallineSemistableComparison_HT_HomP_rEta___1431540a6c05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:55.738432+00:00
 -- url     : https://prove2.me/theorems/68865389-fb17-578c-8fc4-9564d98d1494

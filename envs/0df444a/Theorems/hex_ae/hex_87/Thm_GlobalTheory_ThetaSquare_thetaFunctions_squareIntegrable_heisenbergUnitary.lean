@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_87.Thm_GlobalTheory_ThetaSquare_thetaFunctions_squareIntegrable_heisenbergUnitary
 -- name    : GlobalTheory.ThetaSquare.thetaFunctions_squareIntegrable_heisenbergUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:35.979649+00:00
 -- url     : https://prove2.me/theorems/ae876b75-d328-59d2-b47a-e91c55ddcfe2

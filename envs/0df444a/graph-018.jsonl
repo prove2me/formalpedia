@@ -20073,7 +20073,7 @@
 {"parent": "HunterPDE.HeatFourier.heatSolution_tendsto_Lp", "child": "MeasureTheory.eLpNorm_integral_le_lintegral", "via": ["solution"]}
 {"parent": "HunterPDE.HeatFourier.heat_Hs_contraction", "child": "HunterPDE_HeatFourier_FourierTransform", "via": ["solution", "statement"]}
 {"parent": "HunterPDE.HeatFourier.heat_Hs_contraction", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["solution", "statement"]}
-{"parent": "HunterPDE.HeatFourier.heat_L2_Linfty_estimate", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["statement"]}
+{"parent": "HunterPDE.HeatFourier.heat_L2_Linfty_estimate", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["solution", "statement"]}
 {"parent": "HunterPDE.HeatFourier.heat_Lp_smoothing", "child": "HunterPDE.HeatFourier.heatKernel_heat_equation", "via": ["solution"]}
 {"parent": "HunterPDE.HeatFourier.heat_Lp_smoothing", "child": "HunterPDE.HeatFourier.heatSolution_tendsto_Lp", "via": ["solution"]}
 {"parent": "HunterPDE.HeatFourier.heat_Lp_smoothing", "child": "HunterPDE_HeatFourier_HeatKernel", "via": ["statement"]}

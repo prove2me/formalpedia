@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0b.Thm_Formalism_L2_SG_Pf_NcX_OmVSt_omVZGram
 -- name    : Formalism.L2.SG.Pf.NcX.OmVSt.omVZGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:59:13.695788+00:00
 -- url     : https://prove2.me/theorems/730b4700-3c0b-51d8-bc2a-4e3158b22109

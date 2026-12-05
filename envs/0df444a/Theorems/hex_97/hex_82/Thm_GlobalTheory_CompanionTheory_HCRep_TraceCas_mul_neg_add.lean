@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_82.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_mul_neg_add
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.mul_neg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:59.022749+00:00
 -- url     : https://prove2.me/theorems/97820746-d019-5c38-a164-31d86b2df137

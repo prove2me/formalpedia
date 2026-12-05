@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ad.Thm_GlobalTheory_CompanionTheory_CatPrism_cyl_step
 -- name    : GlobalTheory.CompanionTheory.CatPrism.cyl_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:12.491062+00:00
 -- url     : https://prove2.me/theorems/b1adf1e0-ed52-54f0-8a15-12ee02ecd8bb

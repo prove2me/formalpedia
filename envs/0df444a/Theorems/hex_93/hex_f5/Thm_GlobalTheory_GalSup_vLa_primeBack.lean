@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_GalSup_vLa_primeBack
 -- name    : GlobalTheory.GalSup.vLa_primeBack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:18:22.084459+00:00
 -- url     : https://prove2.me/theorems/93f5efb1-b77d-5a2d-898a-0af92f3869d5

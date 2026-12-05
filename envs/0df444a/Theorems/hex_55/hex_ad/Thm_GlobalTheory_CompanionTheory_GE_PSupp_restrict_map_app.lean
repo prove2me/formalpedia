@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ad.Thm_GlobalTheory_CompanionTheory_GE_PSupp_restrict_map_app
 -- name    : GlobalTheory.CompanionTheory.GE.PSupp.restrict_map_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:56.97156+00:00
 -- url     : https://prove2.me/theorems/55ad8fb5-d2c3-5b35-96cc-050478a770a3

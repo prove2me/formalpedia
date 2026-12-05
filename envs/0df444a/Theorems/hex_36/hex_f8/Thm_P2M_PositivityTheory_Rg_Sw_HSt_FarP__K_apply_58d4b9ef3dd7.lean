@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f8.Thm_P2M_PositivityTheory_Rg_Sw_HSt_FarP__K_apply_58d4b9ef3dd7
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_FarP__K_apply_58d4b9ef3dd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:33.492248+00:00
 -- url     : https://prove2.me/theorems/36f85284-5159-507a-be96-f21972799284

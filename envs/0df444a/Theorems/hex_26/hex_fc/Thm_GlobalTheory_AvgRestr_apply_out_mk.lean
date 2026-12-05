@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fc.Thm_GlobalTheory_AvgRestr_apply_out_mk
 -- name    : GlobalTheory.AvgRestr.apply_out_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:56.721031+00:00
 -- url     : https://prove2.me/theorems/26fc61ac-7d14-5a0c-86a3-00ca61da0d31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ea.Thm_GlobalTheory_ZeroPassage_heckePoly_zero
 -- name    : GlobalTheory.ZeroPassage.heckePoly_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:01.675366+00:00
 -- url     : https://prove2.me/theorems/09eab3a5-784b-54f3-9008-60bf444e802b

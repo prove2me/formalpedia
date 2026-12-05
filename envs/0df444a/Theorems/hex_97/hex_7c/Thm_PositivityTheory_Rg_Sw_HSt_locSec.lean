@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7c.Thm_PositivityTheory_Rg_Sw_HSt_locSec
 -- name    : PositivityTheory.Rg.Sw.HSt.locSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:52.943325+00:00
 -- url     : https://prove2.me/theorems/977c4039-b320-5578-a7a1-d36d0f462af8

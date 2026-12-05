@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_94.Thm_GlobalTheory_AcrisDisc_UnitBall_inv_pow_pos
 -- name    : GlobalTheory.AcrisDisc.UnitBall.inv_pow_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:49.289417+00:00
 -- url     : https://prove2.me/theorems/af94a831-2c61-58fc-afd5-4bb022b1d3f0

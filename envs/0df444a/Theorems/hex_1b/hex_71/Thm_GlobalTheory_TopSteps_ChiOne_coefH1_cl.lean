@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_71.Thm_GlobalTheory_TopSteps_ChiOne_coefH1_cl
 -- name    : GlobalTheory.TopSteps.ChiOne.coefH1_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:09.572358+00:00
 -- url     : https://prove2.me/theorems/1b710451-93b1-5a25-81f0-1d988c929bfb

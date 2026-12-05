@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_09.Thm_RoughSurfaceScattering_Gimp_far_mirror_difference_decay
 -- name    : RoughSurfaceScattering.Gimp_far_mirror_difference_decay
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-05T01:42:02.867007+00:00
 -- url     : https://prove2.me/theorems/7809be9c-6447-538c-94e9-619515c98d06

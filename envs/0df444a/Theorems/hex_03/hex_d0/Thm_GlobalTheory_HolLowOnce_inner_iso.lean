@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d0.Thm_GlobalTheory_HolLowOnce_inner_iso
 -- name    : GlobalTheory.HolLowOnce.inner_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:47:10.520471+00:00
 -- url     : https://prove2.me/theorems/03d0597b-260f-5bc4-8b8f-f08f9016e0bd

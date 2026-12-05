@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c7.Thm_GlobalTheory_LagVac_eq_zero_of_symp
 -- name    : GlobalTheory.LagVac.eq_zero_of_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:56.763574+00:00
 -- url     : https://prove2.me/theorems/41c7c032-043c-554c-9de8-7cc883b596ef

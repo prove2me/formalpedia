@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_34.Thm_Formalism_L2_KerInert_MMOnb_tE_mul_l
 -- name    : Formalism.L2.KerInert.MMOnb.tE_mul_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:22:02.01134+00:00
 -- url     : https://prove2.me/theorems/7234c99b-ec65-598d-9156-8517cd2168a6

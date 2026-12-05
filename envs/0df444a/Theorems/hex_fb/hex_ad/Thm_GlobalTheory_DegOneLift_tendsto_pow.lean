@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ad.Thm_GlobalTheory_DegOneLift_tendsto_pow
 -- name    : GlobalTheory.DegOneLift.tendsto_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:41.079108+00:00
 -- url     : https://prove2.me/theorems/fbada3cc-9903-55cd-aeaf-229fa7e7d688

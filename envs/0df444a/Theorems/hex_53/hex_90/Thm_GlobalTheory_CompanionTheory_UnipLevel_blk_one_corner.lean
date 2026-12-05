@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_90.Thm_GlobalTheory_CompanionTheory_UnipLevel_blk_one_corner
 -- name    : GlobalTheory.CompanionTheory.UnipLevel.blk_one_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:39.10245+00:00
 -- url     : https://prove2.me/theorems/53905e8c-26e2-5f99-9d04-200955e54b38

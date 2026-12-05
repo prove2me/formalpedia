@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_29.Thm_P2M_GlobalTheory_ThK_Dbl_sfin__e3ea9f00cab7
 -- name    : P2M_GlobalTheory_ThK_Dbl_sfin__e3ea9f00cab7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:19.850096+00:00
 -- url     : https://prove2.me/theorems/bd297f3e-b207-59ea-8560-e72b6f235f51

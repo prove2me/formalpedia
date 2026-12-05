@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bd.Thm_GlobalTheory_GalIsoBC_flatMap_single
 -- name    : GlobalTheory.GalIsoBC.flatMap_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:17.640916+00:00
 -- url     : https://prove2.me/theorems/3dbd38e3-3489-5576-9b57-bd56731f8e3e

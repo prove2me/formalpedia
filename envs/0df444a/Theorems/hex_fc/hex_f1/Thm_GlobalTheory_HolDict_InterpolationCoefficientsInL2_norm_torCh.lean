@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f1.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_norm_torCh
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.norm_torCh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:26.638031+00:00
 -- url     : https://prove2.me/theorems/fcf14857-c523-5a4f-b6d3-5afeb7ff129f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3d.Thm_GlobalTheory_ThetaMove_SeamMoves_iop_eq
 -- name    : GlobalTheory.ThetaMove.SeamMoves.iop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:29.578209+00:00
 -- url     : https://prove2.me/theorems/f73d05be-b6b8-57a6-afd7-cf76511de330

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_26.Thm_GlobalTheory_SlopeRec_pageOf_Lc
 -- name    : GlobalTheory.SlopeRec.pageOf_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:57:45.857817+00:00
 -- url     : https://prove2.me/theorems/7a2656ae-6acb-56f4-9069-8348617c8003

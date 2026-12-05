@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2b.Thm_P2M_GlobalTheory_GdatIota_mem_gmap__4f50877ec315
 -- name    : P2M_GlobalTheory_GdatIota_mem_gmap__4f50877ec315
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:48.060744+00:00
 -- url     : https://prove2.me/theorems/bd2b1df9-3366-5b8b-947d-51ed73372371

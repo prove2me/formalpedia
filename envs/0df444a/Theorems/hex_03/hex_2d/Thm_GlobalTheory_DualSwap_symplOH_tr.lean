@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_GlobalTheory_DualSwap_symplOH_tr
 -- name    : GlobalTheory.DualSwap.symplOH_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:30:38.821485+00:00
 -- url     : https://prove2.me/theorems/032df719-3759-56a6-b85e-4e481b19bf5c

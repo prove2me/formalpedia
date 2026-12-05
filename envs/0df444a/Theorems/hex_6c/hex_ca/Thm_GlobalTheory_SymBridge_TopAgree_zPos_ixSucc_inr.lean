@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ca.Thm_GlobalTheory_SymBridge_TopAgree_zPos_ixSucc_inr
 -- name    : GlobalTheory.SymBridge.TopAgree.zPos_ixSucc_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:14.353816+00:00
 -- url     : https://prove2.me/theorems/6cca8e9e-8fe3-5d9c-b85a-2648e494b00f

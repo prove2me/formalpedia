@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ff.Thm_GlobalTheory_GrassModel_TopRead_topForm_self
 -- name    : GlobalTheory.GrassModel.TopRead.topForm_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:01.249622+00:00
 -- url     : https://prove2.me/theorems/55ff4e8f-a9a8-5317-8ed7-00d29922afcc

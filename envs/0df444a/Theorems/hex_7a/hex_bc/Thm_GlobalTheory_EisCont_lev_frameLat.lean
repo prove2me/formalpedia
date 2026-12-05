@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bc.Thm_GlobalTheory_EisCont_lev_frameLat
 -- name    : GlobalTheory.EisCont.lev_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:47.05423+00:00
 -- url     : https://prove2.me/theorems/7abc9e6a-bc39-57c0-8f06-320b69bd1947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e2.Thm_GlobalTheory_SymBridge_TopAgree_PhiGS_eq
 -- name    : GlobalTheory.SymBridge.TopAgree.PhiGS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:12.310128+00:00
 -- url     : https://prove2.me/theorems/2de2c904-5b33-5a6a-bcb3-e6168c899262

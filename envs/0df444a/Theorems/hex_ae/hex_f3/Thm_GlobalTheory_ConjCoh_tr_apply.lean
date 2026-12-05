@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f3.Thm_GlobalTheory_ConjCoh_tr_apply
 -- name    : GlobalTheory.ConjCoh.tr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:09.289513+00:00
 -- url     : https://prove2.me/theorems/aef32860-04f4-59c0-8639-46dae6dbcad1

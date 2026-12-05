@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_94.Thm_P2M_GlobalTheory_GeoTie_ReadExt_vV_pow__b8cbfa16f963
 -- name    : P2M_GlobalTheory_GeoTie_ReadExt_vV_pow__b8cbfa16f963
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:28.441642+00:00
 -- url     : https://prove2.me/theorems/629489b3-7ed7-58ac-8cb3-e5b5885c5527

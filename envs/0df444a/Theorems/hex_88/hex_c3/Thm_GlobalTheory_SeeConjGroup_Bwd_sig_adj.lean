@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c3.Thm_GlobalTheory_SeeConjGroup_Bwd_sig_adj
 -- name    : GlobalTheory.SeeConjGroup.Bwd.sig_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:07.33179+00:00
 -- url     : https://prove2.me/theorems/88c3e65b-e154-53be-9827-8925fbb2df78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_58.Thm_GlobalTheory_VacLoc_schr_zero_vec
 -- name    : GlobalTheory.VacLoc.schr_zero_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:43.743991+00:00
 -- url     : https://prove2.me/theorems/bf58cc58-8a35-5b73-bffa-65a9c100a1c1

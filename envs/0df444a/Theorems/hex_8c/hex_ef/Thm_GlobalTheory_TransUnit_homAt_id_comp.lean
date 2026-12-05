@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ef.Thm_GlobalTheory_TransUnit_homAt_id_comp
 -- name    : GlobalTheory.TransUnit.homAt_id_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:56.953516+00:00
 -- url     : https://prove2.me/theorems/8cefee4f-62ea-5503-b823-e0102a0f14d7

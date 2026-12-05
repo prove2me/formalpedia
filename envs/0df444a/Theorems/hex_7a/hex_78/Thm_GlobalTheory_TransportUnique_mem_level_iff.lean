@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_78.Thm_GlobalTheory_TransportUnique_mem_level_iff
 -- name    : GlobalTheory.TransportUnique.mem_level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:44.111822+00:00
 -- url     : https://prove2.me/theorems/7a78b4ab-86cf-5b93-8ec0-84ab749650a6

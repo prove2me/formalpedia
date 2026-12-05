@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c7.Thm_GlobalTheory_AvgRestr_apply_out
 -- name    : GlobalTheory.AvgRestr.apply_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:46:16.042483+00:00
 -- url     : https://prove2.me/theorems/06c75a61-3511-59e0-be6f-5ed38c3d5867

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7e.Thm_GlobalTheory_TwistRatBij_diagH_val
 -- name    : GlobalTheory.TwistRatBij.diagH_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:28.842542+00:00
 -- url     : https://prove2.me/theorems/047e7b00-26c0-5675-a39f-40bfad815751

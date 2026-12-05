@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b4.Thm_GlobalTheory_ThK_Dbl_Dense_tr_apply
 -- name    : GlobalTheory.ThK.Dbl.Dense.tr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:37.87298+00:00
 -- url     : https://prove2.me/theorems/97b4cf6f-24ac-50c5-b1ad-da5a65a5c021

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9b.Thm_P2M_GlobalTheory_HQStepBlocks_submatrix_mul__4263ef393601
 -- name    : P2M_GlobalTheory_HQStepBlocks_submatrix_mul__4263ef393601
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:49.655195+00:00
 -- url     : https://prove2.me/theorems/5f9beb16-d2d8-5a9e-b5f0-ae01414d52b8

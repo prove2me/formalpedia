@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e5.Thm_GlobalTheory_TopExt_finE_val
 -- name    : GlobalTheory.TopExt.finE_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:47.514956+00:00
 -- url     : https://prove2.me/theorems/74e591ea-38bc-5a2c-9aac-97469fc201ee

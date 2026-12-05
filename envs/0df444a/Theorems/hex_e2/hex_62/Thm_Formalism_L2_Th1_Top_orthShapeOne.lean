@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_62.Thm_Formalism_L2_Th1_Top_orthShapeOne
 -- name    : Formalism.L2.Th1.Top.orthShapeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:32:36.537726+00:00
 -- url     : https://prove2.me/theorems/e262d7eb-e707-5d95-97c6-62946ccaccd3

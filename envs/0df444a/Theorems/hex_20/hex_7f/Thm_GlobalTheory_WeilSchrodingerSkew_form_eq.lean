@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7f.Thm_GlobalTheory_WeilSchrodingerSkew_form_eq
 -- name    : GlobalTheory.WeilSchrodingerSkew.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:01.520743+00:00
 -- url     : https://prove2.me/theorems/207f991c-398f-5151-a6d4-7dc2f5d7b010

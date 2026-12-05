@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e7.Thm_GlobalTheory_TrEll_BaseChg_coordE_apply
 -- name    : GlobalTheory.TrEll.BaseChg.coordE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:19.044135+00:00
 -- url     : https://prove2.me/theorems/fee72890-2c3c-54af-8802-ff0f44bf3e60

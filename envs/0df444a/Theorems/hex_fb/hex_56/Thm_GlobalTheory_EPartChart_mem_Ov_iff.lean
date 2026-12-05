@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_56.Thm_GlobalTheory_EPartChart_mem_Ov_iff
 -- name    : GlobalTheory.EPartChart.mem_Ov_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:49.457515+00:00
 -- url     : https://prove2.me/theorems/fb56accc-59f3-5e80-ab36-84891b14506d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fd.Thm_GlobalTheory_SeeConjChar_chiS_rfl
 -- name    : GlobalTheory.SeeConjChar.chiS_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:32.96498+00:00
 -- url     : https://prove2.me/theorems/f5fd9466-2e22-527d-a34d-e9a902f892b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_62.Thm_GlobalTheory_CompanionTheory_RgDescendWall_eL_coe
 -- name    : GlobalTheory.CompanionTheory.RgDescendWall.eL_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:04:35.050267+00:00
 -- url     : https://prove2.me/theorems/8762af64-d5a7-57d4-b25f-1c7e4bfb1e9c

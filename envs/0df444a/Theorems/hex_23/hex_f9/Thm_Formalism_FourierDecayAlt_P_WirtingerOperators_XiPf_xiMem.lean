@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f9.Thm_Formalism_FourierDecayAlt_P_WirtingerOperators_XiPf_xiMem
 -- name    : Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:33:45.243619+00:00
 -- url     : https://prove2.me/theorems/23f9fa0a-9985-5b90-b06c-9a27c91e10c2

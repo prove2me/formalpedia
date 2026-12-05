@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_31.Thm_GlobalTheory_NormVal_Bd_mono
 -- name    : GlobalTheory.NormVal.Bd.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:25:29.665782+00:00
 -- url     : https://prove2.me/theorems/fc31f9f7-e3cf-5512-a7f8-c26f800b736a

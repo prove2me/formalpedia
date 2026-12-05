@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bb.Thm_GlobalTheory_LocLanglands_FieldCompat_psiMap_apply
 -- name    : GlobalTheory.LocLanglands.FieldCompat.psiMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:15:03.315575+00:00
 -- url     : https://prove2.me/theorems/5ebb8862-9504-5462-9128-3f47f0d92c68

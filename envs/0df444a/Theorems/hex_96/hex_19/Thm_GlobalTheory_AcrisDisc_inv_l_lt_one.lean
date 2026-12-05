@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_19.Thm_GlobalTheory_AcrisDisc_inv_l_lt_one
 -- name    : GlobalTheory.AcrisDisc.inv_l_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:45:58.443668+00:00
 -- url     : https://prove2.me/theorems/96191435-b376-5cc6-82ce-9d239b205fbb

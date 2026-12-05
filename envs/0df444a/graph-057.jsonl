@@ -11539,10 +11539,10 @@
 {"parent": "Formalism.L2.SG.Pf.RowForm.ClassFramePositivePartDecomposition.zt_mem", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_BetaUniqueness_Lemmas", "via": ["solution", "statement"]}
 {"parent": "Hlawka320.strongSlice1g35", "child": "HlawkaSchatten_DiagonalConstruction_Localization", "via": ["solution", "statement"]}
 {"parent": "Hlawka320.strongSlice1g35", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.T_mem", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.TwoVariable.regEqualLContinued_eq_integral", "child": "Carlson_TwoVariable_ParameterSymmetry", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.TwoVariable.regEqualLContinued_eq_integral", "child": "Carlson_TwoVariable_LQuadratic", "via": ["solution", "statement"]}
 {"parent": "DirichletTransform.TwoVariable.regEqualLContinued_eq_integral", "child": "Carlson_L_SlitContinuation", "via": ["solution", "statement"]}

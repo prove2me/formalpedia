@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0f.Thm_GlobalTheory_HolDict_InterpolationCoefficientsInL2_norm_prod_exp
 -- name    : GlobalTheory.HolDict.InterpolationCoefficientsInL2.norm_prod_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:41.568438+00:00
 -- url     : https://prove2.me/theorems/790f53dd-8313-5f59-9713-dd58d0ee626a

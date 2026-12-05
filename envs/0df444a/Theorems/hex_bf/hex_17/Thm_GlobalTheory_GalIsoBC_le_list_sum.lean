@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_17.Thm_GlobalTheory_GalIsoBC_le_list_sum
 -- name    : GlobalTheory.GalIsoBC.le_list_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:24:55.728477+00:00
 -- url     : https://prove2.me/theorems/bf17027b-83af-5bf6-9969-9e8642704d27

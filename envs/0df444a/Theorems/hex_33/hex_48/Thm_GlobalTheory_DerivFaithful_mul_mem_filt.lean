@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_48.Thm_GlobalTheory_DerivFaithful_mul_mem_filt
 -- name    : GlobalTheory.DerivFaithful.mul_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:35.708296+00:00
 -- url     : https://prove2.me/theorems/3348308e-ce0c-5188-9638-5a4938b418e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a2.Thm_GlobalTheory_ArchRec_Lift_linEquiv_apply
 -- name    : GlobalTheory.ArchRec.Lift.linEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:11:38.154325+00:00
 -- url     : https://prove2.me/theorems/98a2c015-2927-5da3-ab36-ea35e0a33ed3

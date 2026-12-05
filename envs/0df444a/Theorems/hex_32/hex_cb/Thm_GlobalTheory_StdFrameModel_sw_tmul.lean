@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cb.Thm_GlobalTheory_StdFrameModel_sw_tmul
 -- name    : GlobalTheory.StdFrameModel.sw_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:20:11.479061+00:00
 -- url     : https://prove2.me/theorems/32cbd106-7ad8-5907-b4ff-5effde44351a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b4.Thm_PositivityTheory_ThKEnd_Two_ht_mul
 -- name    : PositivityTheory.ThKEnd.Two.ht_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:04:27.717036+00:00
 -- url     : https://prove2.me/theorems/21b4c507-53e8-542d-bd1b-4a8ff29fe394

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_LevelFormsReal_integral_im_eq_zero
 -- name    : GlobalTheory.LevelFormsReal.integral_im_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:34.839588+00:00
 -- url     : https://prove2.me/theorems/ef1391d0-c8ed-5a46-b96c-7a0075c0ac3d

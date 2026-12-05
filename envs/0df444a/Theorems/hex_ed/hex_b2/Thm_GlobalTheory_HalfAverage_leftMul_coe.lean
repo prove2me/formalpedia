@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b2.Thm_GlobalTheory_HalfAverage_leftMul_coe
 -- name    : GlobalTheory.HalfAverage.leftMul_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:46.753134+00:00
 -- url     : https://prove2.me/theorems/edb21e77-c732-56c0-9089-4b5cc324bbc8

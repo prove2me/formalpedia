@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_81.Thm_GlobalTheory_InertGram_hA_zero_right
 -- name    : GlobalTheory.InertGram.hA_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:16.312242+00:00
 -- url     : https://prove2.me/theorems/af8108e8-08b1-54f8-b317-9b6cbf258242

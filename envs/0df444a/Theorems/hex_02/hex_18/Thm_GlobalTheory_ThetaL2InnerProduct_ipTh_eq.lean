@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_18.Thm_GlobalTheory_ThetaL2InnerProduct_ipTh_eq
 -- name    : GlobalTheory.ThetaL2InnerProduct.ipTh_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:08:43.120203+00:00
 -- url     : https://prove2.me/theorems/02185bea-f77e-5ef8-a0b8-a27487130080

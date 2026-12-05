@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ef.Thm_GlobalTheory_IntTerm_Term_rep_self
 -- name    : GlobalTheory.IntTerm.Term.rep_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:36.874911+00:00
 -- url     : https://prove2.me/theorems/89ef598d-afd3-5a18-8f8d-ba6d3693014c

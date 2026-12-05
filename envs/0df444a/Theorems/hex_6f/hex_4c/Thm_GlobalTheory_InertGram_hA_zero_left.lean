@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4c.Thm_GlobalTheory_InertGram_hA_zero_left
 -- name    : GlobalTheory.InertGram.hA_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:38.160648+00:00
 -- url     : https://prove2.me/theorems/6f4c9ddf-70e2-5337-a13a-7131d521620c

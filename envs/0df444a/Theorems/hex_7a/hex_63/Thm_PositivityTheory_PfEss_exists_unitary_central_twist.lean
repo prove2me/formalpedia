@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_63.Thm_PositivityTheory_PfEss_exists_unitary_central_twist
 -- name    : PositivityTheory.PfEss.exists_unitary_central_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:26.866395+00:00
 -- url     : https://prove2.me/theorems/7a631330-7d9f-577b-b300-e6ca89755cc6

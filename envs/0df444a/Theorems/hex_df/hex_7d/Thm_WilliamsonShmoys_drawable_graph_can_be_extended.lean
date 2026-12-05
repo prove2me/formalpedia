@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7d.Thm_WilliamsonShmoys_drawable_graph_can_be_extended
 -- name    : WilliamsonShmoys.drawable_graph_can_be_extended
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T00:11:35.716152+00:00
 -- url     : https://prove2.me/theorems/df7dfb14-d1bb-4ec9-be14-2c7e4b30e5b4

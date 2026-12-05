@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c1.Thm_P2M_GlobalTheory_LabEq_dualLab_length__b50232c4e493
 -- name    : P2M_GlobalTheory_LabEq_dualLab_length__b50232c4e493
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:15.034669+00:00
 -- url     : https://prove2.me/theorems/f4c14333-3cb6-583a-990f-924fe57d2856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_98.Thm_GlobalTheory_StdFrameCounterexample_latC_coe
 -- name    : GlobalTheory.StdFrameCounterexample.latC_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:04.744342+00:00
 -- url     : https://prove2.me/theorems/08984954-f520-5d9c-9e11-b6295bc46131

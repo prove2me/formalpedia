@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_39.Thm_GlobalTheory_TateDualFil_extRep_tmul
 -- name    : GlobalTheory.TateDualFil.extRep_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:41:05.472345+00:00
 -- url     : https://prove2.me/theorems/733966ba-bd58-52ee-90d7-4c482ed03877

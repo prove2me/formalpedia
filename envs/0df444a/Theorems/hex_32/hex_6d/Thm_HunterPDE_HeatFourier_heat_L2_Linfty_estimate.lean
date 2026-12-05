@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6d.Thm_HunterPDE_HeatFourier_heat_L2_Linfty_estimate
 -- name    : HunterPDE.HeatFourier.heat_L2_Linfty_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T23:59:57.686871+00:00
 -- url     : https://prove2.me/theorems/326da9bf-4af9-4684-aaf8-1b1c6677ed75

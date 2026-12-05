@@ -91396,32 +91396,32 @@
 {"parent": "GlobalTheory.T.bundleIso_local_units_comp_of_pullback_sections", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.bundleIso_local_units_comp_of_pullback_sections", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.bundleIso_local_units_comp_of_pullback_sections", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_BaseIdealIdeal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlacesIdempotentMulAbsorbStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorFieldOrSplitIdempotentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReflectionsGenerateSubgroupStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryProductReflectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalLiftSpecialSupportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsCompactSpecialUnitarySupportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrthogonalBasisBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsotropicPlaneOpenNearStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnisotropicUnitaryGroupCompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SpecialSupportOfLocalLiftStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryQuadraticPairPerturbNearbyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormOneGeneratedOfSplitIdempotentStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlacesIdempotentMulAbsorbStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorFieldOrSplitIdempotentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReflectionsGenerateSubgroupStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryProductReflectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalLiftSpecialSupportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsCompactSpecialUnitarySupportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrthogonalBasisBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsotropicPlaneOpenNearStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnisotropicUnitaryGroupCompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SpecialSupportOfLocalLiftStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryQuadraticPairPerturbNearbyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormOneGeneratedOfSplitIdempotentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Formalism.TwoAdicCyclotomicDecomposition.AdmissibleUnits.inj", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryLiftDetOneAdelicApproxStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryLiftDetOneApproxPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsotropicOfSplitIdempotentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DenseDiagonalTwoPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorInvolutionInvolutiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DenseVectorPairTwoPlacesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsContinuousLocalLiftStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DetOneUnitaryClosedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormOneGeneratedOfFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousSingleV", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SpecialUnitarySupportProductStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryLiftDetOneAdelicApproxStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryLiftDetOneApproxPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsotropicOfSplitIdempotentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DenseDiagonalTwoPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorInvolutionInvolutiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DenseVectorPairTwoPlacesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsContinuousLocalLiftStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DetOneUnitaryClosedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormOneGeneratedOfFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousSingleV", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SaGen.compact_supp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SpecialUnitarySupportProductStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.LeftTypeActionHermitianCurvature.lz_left", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RightTypeAction0", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.LeftTypeActionHermitianCurvature.lz_left", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeActionHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.LeftTypeActionHermitianCurvature.lz_left", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.comp", "via": ["solution", "statement"]}

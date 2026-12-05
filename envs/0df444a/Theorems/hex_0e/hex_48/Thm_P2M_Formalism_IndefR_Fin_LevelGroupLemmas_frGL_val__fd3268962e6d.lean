@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_P2M_Formalism_IndefR_Fin_LevelGroupLemmas_frGL_val__fd3268962e6d
 -- name    : P2M_Formalism_IndefR_Fin_LevelGroupLemmas_frGL_val__fd3268962e6d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:51.729304+00:00
 -- url     : https://prove2.me/theorems/0e483b28-0f61-570f-aced-b3c26c0784cb

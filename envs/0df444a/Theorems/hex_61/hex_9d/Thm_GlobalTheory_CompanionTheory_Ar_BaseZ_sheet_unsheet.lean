@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_sheet_unsheet
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.sheet_unsheet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:09:13.773576+00:00
 -- url     : https://prove2.me/theorems/619df415-196b-5004-bb83-f3a27f1f0233

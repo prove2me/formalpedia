@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c1.Thm_GlobalTheory_Chain_IoLift_Scal_tform_tprod
 -- name    : GlobalTheory.Chain.IoLift.Scal.tform_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:02.966094+00:00
 -- url     : https://prove2.me/theorems/a8c1a153-b102-527a-8b39-acbb7fab1275

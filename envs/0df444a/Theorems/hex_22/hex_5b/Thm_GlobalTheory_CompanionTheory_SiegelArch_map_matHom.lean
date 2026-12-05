@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_5b.Thm_GlobalTheory_CompanionTheory_SiegelArch_map_matHom
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.map_matHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:10:28.393426+00:00
 -- url     : https://prove2.me/theorems/225bfe25-8f75-5a2c-acd9-003bd79e857b

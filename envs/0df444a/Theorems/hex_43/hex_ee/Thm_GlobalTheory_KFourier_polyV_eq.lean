@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ee.Thm_GlobalTheory_KFourier_polyV_eq
 -- name    : GlobalTheory.KFourier.polyV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:56:52.321103+00:00
 -- url     : https://prove2.me/theorems/43eecb83-4643-53e0-a635-2c83f2898b92

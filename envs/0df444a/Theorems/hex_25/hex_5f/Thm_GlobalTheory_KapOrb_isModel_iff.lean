@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5f.Thm_GlobalTheory_KapOrb_isModel_iff
 -- name    : GlobalTheory.KapOrb.isModel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:14:32.875864+00:00
 -- url     : https://prove2.me/theorems/255f9fb3-d63e-5a62-a67b-34fc4a18f30f

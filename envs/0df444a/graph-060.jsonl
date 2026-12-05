@@ -89836,9 +89836,9 @@
 {"parent": "Formalism.MainNotions.G.WittFrameLocaliserOrders.frame_tops_card_pos", "child": "Formalism_SharpRestriction_GrowthBounds_SourceCleaning", "via": ["solution", "statement"]}
 {"parent": "continuous_logReg", "child": "RequestProject_MainMiddle", "via": ["solution", "statement"]}
 {"parent": "continuous_logReg", "child": "RequestProject_MainBase", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Ga_famOf", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Ga_famOf", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Ga_famOf", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Ga_famOf", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.Ga_famOf", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChebotarevDegreeOneValuationSubringsStatement", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModChebOm", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChebotarevDegreeOneValuationSubringsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChebotarevDegreeOneValuationSubrings", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.Sw.HSt.L3.hermit_cd", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_SecondCoordMulInner", "via": ["solution", "statement"]}

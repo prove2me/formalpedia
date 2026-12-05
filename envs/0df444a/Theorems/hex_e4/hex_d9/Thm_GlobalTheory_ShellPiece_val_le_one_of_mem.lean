@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d9.Thm_GlobalTheory_ShellPiece_val_le_one_of_mem
 -- name    : GlobalTheory.ShellPiece.val_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:17.854129+00:00
 -- url     : https://prove2.me/theorems/e4d9d480-a450-5010-900c-f9668a65653c

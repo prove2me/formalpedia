@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ce.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_incGL_val
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.incGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:06:39.300488+00:00
 -- url     : https://prove2.me/theorems/b0ce208b-5ed9-55a4-a4fe-4fae7f851c6b

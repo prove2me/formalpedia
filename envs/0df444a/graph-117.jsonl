@@ -54335,10 +54335,10 @@
 {"parent": "GlobalTheory.MemLoc.phi_xi_unit_tendsto", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsCrisP", "via": ["statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.LocB.ex_congr", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_CuspidalAverages_LeSuccIff", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKEnd.Cusp.LocB.ex_congr", "child": "Development_WeilBound_ThetaLifts_EigenvalueEndgame_CuspidalAverages_ColOpSingle", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ParamCommF", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelPointEntryContDiffOn", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ParamCommF", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelPointEntryContDiffOn", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.xiMem_statement", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Eqv.continuous_symplOH_left", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_SymplOHSmulRight", "via": ["solution", "statement"]}
 {"parent": "Formalism.IndefR.Eqv.continuous_symplOH_left", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_SobSympl", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.JSW.WhitAlg.whit_add_mul", "child": "GroundTheory_AutomorphicForms_MultiplicityOne_Injective", "via": ["solution", "statement"]}
@@ -89217,10 +89217,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLevelCoverUniformisationDictionary", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLevelCoverUniformisationDictionary", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUniformisationDictionaryCharacterLaws", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLevelCoverUniformisationDictionary", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ParamCommF", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelPointEntryContDiffOn", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ParamCommF", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelPointEntryContDiffOn", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.WirtingerOperators.XiPf.xiMem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.SatakeVectors.Core.piTensor_twist", "child": "Formalism.HN.twist", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.SatakeVectors.Core.piTensor_twist", "child": "GlobalTheory.CuspRep.CG.IsCsd.twist", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.SatakeVectors.Core.piTensor_twist", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PSatCoreB", "via": ["solution", "statement"]}

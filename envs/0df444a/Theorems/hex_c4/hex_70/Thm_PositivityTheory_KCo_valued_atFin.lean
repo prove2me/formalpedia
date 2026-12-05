@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_70.Thm_PositivityTheory_KCo_valued_atFin
 -- name    : PositivityTheory.KCo.valued_atFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:11:00.320409+00:00
 -- url     : https://prove2.me/theorems/c47029ff-2967-535a-a595-d8c03ddbf82e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7f.Thm_GlobalTheory_IntTerm_pairM_coMat
 -- name    : GlobalTheory.IntTerm.pairM_coMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:48:20.801524+00:00
 -- url     : https://prove2.me/theorems/1f7faeb8-23d2-518f-b5d0-602f21ac6ad9

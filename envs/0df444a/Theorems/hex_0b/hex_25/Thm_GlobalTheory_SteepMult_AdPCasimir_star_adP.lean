@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_25.Thm_GlobalTheory_SteepMult_AdPCasimir_star_adP
 -- name    : GlobalTheory.SteepMult.AdPCasimir.star_adP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:20:32.269696+00:00
 -- url     : https://prove2.me/theorems/0b2572a3-e2c3-5658-a166-d8a43b48441c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_26.Thm_GlobalTheory_LvT_Built_ValLat_mem_localization_delAtr
 -- name    : GlobalTheory.LvT.Built.ValLat.mem_localization_delAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:43:13.223622+00:00
 -- url     : https://prove2.me/theorems/a5262ea8-b68c-5b25-94d9-baff9fa3fd6c

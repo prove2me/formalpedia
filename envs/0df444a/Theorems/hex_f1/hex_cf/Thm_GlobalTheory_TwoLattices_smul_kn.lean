@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cf.Thm_GlobalTheory_TwoLattices_smul_kn
 -- name    : GlobalTheory.TwoLattices.smul_kn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:41.094317+00:00
 -- url     : https://prove2.me/theorems/f1cff6de-2991-5acf-a6bf-838e09551a67

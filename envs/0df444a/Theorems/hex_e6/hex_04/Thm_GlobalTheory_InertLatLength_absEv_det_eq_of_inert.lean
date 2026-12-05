@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_04.Thm_GlobalTheory_InertLatLength_absEv_det_eq_of_inert
 -- name    : GlobalTheory.InertLatLength.absEv_det_eq_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:01:41.547836+00:00
 -- url     : https://prove2.me/theorems/e604f57c-953c-53f2-970e-cdf1af554645

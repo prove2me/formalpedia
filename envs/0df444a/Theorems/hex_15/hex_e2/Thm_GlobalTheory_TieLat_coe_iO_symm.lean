@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e2.Thm_GlobalTheory_TieLat_coe_iO_symm
 -- name    : GlobalTheory.TieLat.coe_iO_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:06.266302+00:00
 -- url     : https://prove2.me/theorems/15e213c4-743d-5720-b039-10c1f900d43d

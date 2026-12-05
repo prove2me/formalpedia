@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f9.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_lt_of_add_one_le_natCast
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.lt_of_add_one_le_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:46:10.209174+00:00
 -- url     : https://prove2.me/theorems/a1f9b5d4-ecf7-55fa-94a2-b4168e300fb1

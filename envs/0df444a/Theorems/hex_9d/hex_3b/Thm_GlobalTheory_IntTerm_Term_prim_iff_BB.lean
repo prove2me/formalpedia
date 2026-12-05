@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_GlobalTheory_IntTerm_Term_prim_iff_BB
 -- name    : GlobalTheory.IntTerm.Term.prim_iff_BB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:19:37.733099+00:00
 -- url     : https://prove2.me/theorems/9d3b9fb1-a7a0-5a55-9ed4-9b71e92acfb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d0.Thm_GlobalTheory_ThK_UnipDom_RatCentral_mat_unitary
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.mat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:40.200682+00:00
 -- url     : https://prove2.me/theorems/2ad0fa65-4ba6-5bc2-8f97-2500171d6b30

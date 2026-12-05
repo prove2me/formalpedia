@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c3.Thm_GlobalTheory_TwU_moveLev_chi
 -- name    : GlobalTheory.TwU.moveLev_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:12.144636+00:00
 -- url     : https://prove2.me/theorems/cfc31e2a-5184-5f80-9f5f-04651d3cd88e

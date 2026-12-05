@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ea.Thm_GlobalTheory_QuotRegular_reg_apply
 -- name    : GlobalTheory.QuotRegular.reg_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:48.98003+00:00
 -- url     : https://prove2.me/theorems/0bea9071-9161-5b5c-b533-a73f2c4f7874

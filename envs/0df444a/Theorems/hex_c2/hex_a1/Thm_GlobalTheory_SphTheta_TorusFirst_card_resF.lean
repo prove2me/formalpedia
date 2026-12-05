@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a1.Thm_GlobalTheory_SphTheta_TorusFirst_card_resF
 -- name    : GlobalTheory.SphTheta.TorusFirst.card_resF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:40.776696+00:00
 -- url     : https://prove2.me/theorems/c2a1eb25-44a4-5323-b391-1511f050d9e8

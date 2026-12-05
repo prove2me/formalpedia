@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e5.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_seg_card
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.seg_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:47.749968+00:00
 -- url     : https://prove2.me/theorems/0ee5e797-c45f-5be4-b435-d0b9118a47f3

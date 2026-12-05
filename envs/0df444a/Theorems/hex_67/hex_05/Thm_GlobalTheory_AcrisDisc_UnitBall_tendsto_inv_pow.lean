@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_05.Thm_GlobalTheory_AcrisDisc_UnitBall_tendsto_inv_pow
 -- name    : GlobalTheory.AcrisDisc.UnitBall.tendsto_inv_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:07.30716+00:00
 -- url     : https://prove2.me/theorems/6705807a-3b17-55a6-99ed-62048c0288a3

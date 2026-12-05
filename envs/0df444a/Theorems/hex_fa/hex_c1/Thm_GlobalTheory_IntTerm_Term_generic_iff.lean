@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c1.Thm_GlobalTheory_IntTerm_Term_generic_iff
 -- name    : GlobalTheory.IntTerm.Term.generic_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:11:57.70092+00:00
 -- url     : https://prove2.me/theorems/fac15b2d-e540-5d81-8e54-f5e462537189

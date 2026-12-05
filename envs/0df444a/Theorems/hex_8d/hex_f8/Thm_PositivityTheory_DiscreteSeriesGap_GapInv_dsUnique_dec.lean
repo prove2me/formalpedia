@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f8.Thm_PositivityTheory_DiscreteSeriesGap_GapInv_dsUnique_dec
 -- name    : PositivityTheory.DiscreteSeriesGap.GapInv.dsUnique_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:07:40.643967+00:00
 -- url     : https://prove2.me/theorems/8df82534-0421-550b-9d11-b77defcd8f20

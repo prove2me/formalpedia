@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c6.Thm_GlobalTheory_StdIsom_sumEquiv_apply
 -- name    : GlobalTheory.StdIsom.sumEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:18.016657+00:00
 -- url     : https://prove2.me/theorems/89c6a11e-415b-5188-b292-8101d8c9d2d3

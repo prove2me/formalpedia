@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_dc.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_trPair_add_right
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.trPair_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:33.599112+00:00
 -- url     : https://prove2.me/theorems/23dc6fa8-9cdd-5df3-b2c4-986e0794568c

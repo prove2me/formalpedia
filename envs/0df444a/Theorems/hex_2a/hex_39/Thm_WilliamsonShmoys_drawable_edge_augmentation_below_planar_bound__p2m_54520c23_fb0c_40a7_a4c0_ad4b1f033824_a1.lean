@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_39.Thm_WilliamsonShmoys_drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1
 -- name    : WilliamsonShmoys.drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T06:55:46.45272+00:00
 -- url     : https://prove2.me/theorems/2a39e31c-7351-407d-8502-3f65a02c7380

@@ -2837,8 +2837,8 @@
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.condW_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DivMulMemSPOfSub", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.condZ_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CondZIff", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.condZ_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DivMulMemSPOfSub", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_gmap", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CondZIff", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_gmap", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FibreCountingDataBis", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_gmap", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CondZIff", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_gmap", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FibreCountingDataBis", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_smul", "child": "Formalism.L2.SG.Pf.G2.smul_eq_jK", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_smul", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CondZIff", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.crd_smul", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FibreCountingDataBis", "via": ["solution", "statement"]}

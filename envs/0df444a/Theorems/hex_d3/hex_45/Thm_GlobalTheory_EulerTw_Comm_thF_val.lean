@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_45.Thm_GlobalTheory_EulerTw_Comm_thF_val
 -- name    : GlobalTheory.EulerTw.Comm.thF_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:04.844032+00:00
 -- url     : https://prove2.me/theorems/d3457e10-2038-5163-8a17-77e2143744dd

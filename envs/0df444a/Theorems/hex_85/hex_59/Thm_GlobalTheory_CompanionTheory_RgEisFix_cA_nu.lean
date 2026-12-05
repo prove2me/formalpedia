@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_59.Thm_GlobalTheory_CompanionTheory_RgEisFix_cA_nu
 -- name    : GlobalTheory.CompanionTheory.RgEisFix.cA_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:05:05.052103+00:00
 -- url     : https://prove2.me/theorems/855944c6-3d36-55d9-bc13-1620f9c440e1

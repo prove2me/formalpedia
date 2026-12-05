@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fb.Thm_GlobalTheory_StdFrameCong_swapCast_rfl_symm_tmul
 -- name    : GlobalTheory.StdFrameCong.swapCast_rfl_symm_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:30.398255+00:00
 -- url     : https://prove2.me/theorems/7ffb5f21-91d4-57e2-be7f-994a2e0445b6

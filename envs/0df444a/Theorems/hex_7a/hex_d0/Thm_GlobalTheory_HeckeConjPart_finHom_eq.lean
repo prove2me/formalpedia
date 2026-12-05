@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d0.Thm_GlobalTheory_HeckeConjPart_finHom_eq
 -- name    : GlobalTheory.HeckeConjPart.finHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:07:50.345142+00:00
 -- url     : https://prove2.me/theorems/7ad072dd-d607-5a55-a5fb-aa0646a1da6a

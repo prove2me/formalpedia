@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_61.Thm_GlobalTheory_DerivFaithful_wordProd_append
 -- name    : GlobalTheory.DerivFaithful.wordProd_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:59.450374+00:00
 -- url     : https://prove2.me/theorems/2361ab46-df3a-5b31-b36c-35c14fa23eaf

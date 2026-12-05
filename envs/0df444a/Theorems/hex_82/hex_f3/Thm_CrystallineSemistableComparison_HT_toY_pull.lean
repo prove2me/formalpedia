@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f3.Thm_CrystallineSemistableComparison_HT_toY_pull
 -- name    : CrystallineSemistableComparison.HT.toY_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:54.422779+00:00
 -- url     : https://prove2.me/theorems/82f30ec0-a00d-5c70-8da7-6f17b104a41f

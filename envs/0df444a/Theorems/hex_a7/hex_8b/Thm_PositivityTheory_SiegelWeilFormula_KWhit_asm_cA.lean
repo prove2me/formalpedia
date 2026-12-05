@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8b.Thm_PositivityTheory_SiegelWeilFormula_KWhit_asm_cA
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.asm_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:18.187413+00:00
 -- url     : https://prove2.me/theorems/a78b2434-045d-5a99-b9a6-3b6ffd2c0e28

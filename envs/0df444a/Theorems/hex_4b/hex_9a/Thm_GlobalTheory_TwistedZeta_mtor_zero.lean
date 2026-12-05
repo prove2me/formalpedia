@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9a.Thm_GlobalTheory_TwistedZeta_mtor_zero
 -- name    : GlobalTheory.TwistedZeta.mtor_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:30.722696+00:00
 -- url     : https://prove2.me/theorems/4b9a0335-0336-527f-ba10-80aced8459bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_89.Thm_GlobalTheory_DerivFaithful_der_pow_mem
 -- name    : GlobalTheory.DerivFaithful.der_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:01.660276+00:00
 -- url     : https://prove2.me/theorems/b4899b4f-7eda-5ed1-9ae8-5c017c31b9fa

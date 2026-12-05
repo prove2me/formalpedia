@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3f.Thm_GlobalTheory_ExportSeries_restrictHalf_apply
 -- name    : GlobalTheory.ExportSeries.restrictHalf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:51.412992+00:00
 -- url     : https://prove2.me/theorems/3b3fb38b-e469-5225-9617-93c5c48caa49

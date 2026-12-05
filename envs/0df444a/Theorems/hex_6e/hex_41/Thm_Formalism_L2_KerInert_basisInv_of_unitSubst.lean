@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_41.Thm_Formalism_L2_KerInert_basisInv_of_unitSubst
 -- name    : Formalism.L2.KerInert.basisInv_of_unitSubst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:43:24.160625+00:00
 -- url     : https://prove2.me/theorems/6e410b73-8197-5f16-825d-847115991be9

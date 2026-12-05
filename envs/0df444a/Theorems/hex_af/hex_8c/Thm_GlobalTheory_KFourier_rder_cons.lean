@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8c.Thm_GlobalTheory_KFourier_rder_cons
 -- name    : GlobalTheory.KFourier.rder_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:56:46.772151+00:00
 -- url     : https://prove2.me/theorems/af8c2241-1d9a-56b9-9b20-da687c3a0368

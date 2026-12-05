@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_64.Thm_GlobalTheory_SplitDict_piW_apply
 -- name    : GlobalTheory.SplitDict.piW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:13:14.980741+00:00
 -- url     : https://prove2.me/theorems/8064963f-b46d-5593-b686-60729a463bb1

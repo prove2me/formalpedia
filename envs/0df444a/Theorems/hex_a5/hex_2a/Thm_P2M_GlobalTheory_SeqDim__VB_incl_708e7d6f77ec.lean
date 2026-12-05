@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2a.Thm_P2M_GlobalTheory_SeqDim__VB_incl_708e7d6f77ec
 -- name    : P2M_GlobalTheory_SeqDim__VB_incl_708e7d6f77ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:36.70989+00:00
 -- url     : https://prove2.me/theorems/a52aa88d-a684-5e51-9597-27422118a333

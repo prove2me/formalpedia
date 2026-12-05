@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3a.Thm_GlobalTheory_CapFrame_single_mul_single_one
 -- name    : GlobalTheory.CapFrame.single_mul_single_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:11.239503+00:00
 -- url     : https://prove2.me/theorems/b03ac255-7058-540c-8a1d-41c16c5da27e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_13.Thm_Formalism_L2_SG_Pf_fibreCountingData_crd_gmap
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.crd_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:50:34.409533+00:00
 -- url     : https://prove2.me/theorems/0613697e-ef35-5a5a-abfd-aa4a4845f707

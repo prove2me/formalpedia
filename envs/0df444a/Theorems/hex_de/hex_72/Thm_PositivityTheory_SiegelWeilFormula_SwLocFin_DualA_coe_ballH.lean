@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_72.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_coe_ballH
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.coe_ballH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:20.596788+00:00
 -- url     : https://prove2.me/theorems/de72f005-790e-50b6-b7e6-770ae6274b34

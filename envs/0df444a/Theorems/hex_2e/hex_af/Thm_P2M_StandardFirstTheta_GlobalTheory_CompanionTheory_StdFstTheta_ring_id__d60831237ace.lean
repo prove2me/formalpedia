@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_af.Thm_P2M_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_ring_id__d60831237ace
 -- name    : P2M_StandardFirstTheta_GlobalTheory_CompanionTheory_StdFstTheta_ring_id__d60831237ace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:01:42.434864+00:00
 -- url     : https://prove2.me/theorems/2eafcf00-a5a9-5f2f-b075-c1ff8472e816

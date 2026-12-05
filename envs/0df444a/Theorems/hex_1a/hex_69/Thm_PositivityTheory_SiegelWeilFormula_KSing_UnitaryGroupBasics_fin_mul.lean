@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_69.Thm_PositivityTheory_SiegelWeilFormula_KSing_UnitaryGroupBasics_fin_mul
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.UnitaryGroupBasics.fin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:28:51.783779+00:00
 -- url     : https://prove2.me/theorems/1a69a1eb-43e2-5b9b-b527-e6c36882977d

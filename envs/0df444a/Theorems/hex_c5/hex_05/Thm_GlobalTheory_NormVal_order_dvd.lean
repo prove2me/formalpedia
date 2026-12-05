@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_05.Thm_GlobalTheory_NormVal_order_dvd
 -- name    : GlobalTheory.NormVal.order_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:24:29.846531+00:00
 -- url     : https://prove2.me/theorems/c505a7cf-a050-538f-ab67-3ddb47307aeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7e.Thm_GlobalTheory_EulerTw_Comm_pLoc_idem
 -- name    : GlobalTheory.EulerTw.Comm.pLoc_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:05:46.515481+00:00
 -- url     : https://prove2.me/theorems/8e7ee785-4c3e-5b8f-a5fd-2d007c7cab2d

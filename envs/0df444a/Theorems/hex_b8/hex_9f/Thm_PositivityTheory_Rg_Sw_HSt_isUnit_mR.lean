@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_PositivityTheory_Rg_Sw_HSt_isUnit_mR
 -- name    : PositivityTheory.Rg.Sw.HSt.isUnit_mR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:04:13.257486+00:00
 -- url     : https://prove2.me/theorems/b89ffd31-a1c1-5714-8f20-514655adcb41

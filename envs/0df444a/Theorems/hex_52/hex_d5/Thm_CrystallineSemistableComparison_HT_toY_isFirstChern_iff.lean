@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d5.Thm_CrystallineSemistableComparison_HT_toY_isFirstChern_iff
 -- name    : CrystallineSemistableComparison.HT.toY_isFirstChern_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:57.19672+00:00
 -- url     : https://prove2.me/theorems/52d57fd6-1691-5816-a40a-51ae7defeec4

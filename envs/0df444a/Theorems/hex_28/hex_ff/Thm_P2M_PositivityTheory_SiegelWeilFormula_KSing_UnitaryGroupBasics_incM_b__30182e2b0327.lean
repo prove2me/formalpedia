@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ff.Thm_P2M_PositivityTheory_SiegelWeilFormula_KSing_UnitaryGroupBasics_incM_b__30182e2b0327
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KSing_UnitaryGroupBasics_incM_b__30182e2b0327
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:01:28.765106+00:00
 -- url     : https://prove2.me/theorems/28ffe667-ac84-5891-9079-927f589b1139

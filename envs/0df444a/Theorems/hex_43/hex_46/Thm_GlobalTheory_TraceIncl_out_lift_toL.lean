@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_46.Thm_GlobalTheory_TraceIncl_out_lift_toL
 -- name    : GlobalTheory.TraceIncl.out_lift_toL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:34.700073+00:00
 -- url     : https://prove2.me/theorems/43469bdf-5aa6-536c-80a9-15e2f73430e8

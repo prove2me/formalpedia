@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_43.Thm_GlobalTheory_LeviFubini_sM_val
 -- name    : GlobalTheory.LeviFubini.sM_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:01:13.377901+00:00
 -- url     : https://prove2.me/theorems/1543a30c-3289-5e3b-b0d8-9fd22b35714a

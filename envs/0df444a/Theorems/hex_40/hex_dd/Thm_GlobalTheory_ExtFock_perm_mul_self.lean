@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_dd.Thm_GlobalTheory_ExtFock_perm_mul_self
 -- name    : GlobalTheory.ExtFock.perm_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:29.211902+00:00
 -- url     : https://prove2.me/theorems/40dd61ed-ebfc-5093-8827-bdc43e866258

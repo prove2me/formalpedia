@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_75.Thm_GlobalTheory_KFinCuspAvgType_uIso_apply
 -- name    : GlobalTheory.KFinCuspAvgType.uIso_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:24:20.904542+00:00
 -- url     : https://prove2.me/theorems/3575fc48-03fe-540d-974b-09f90975638e

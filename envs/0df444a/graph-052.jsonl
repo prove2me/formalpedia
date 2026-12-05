@@ -96349,7 +96349,7 @@
 {"parent": "WilliamsonShmoys.drawable_edgeFinset_card_le_three_mul_card_sub_six__p2m_16e02065_aa02_4917_a9e7_1c4778a9d41f_a1", "child": "WilliamsonShmoys.drawable_connected_edgeFinset_card_le_three_mul_card_sub_six__p2m_270023aa_f627_4b53_97e3_8e37f4bb2eb9_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_edgeFinset_card_le_three_mul_card_sub_six__p2m_16e02065_aa02_4917_a9e7_1c4778a9d41f_a1", "child": "WilliamsonShmoys.drawable_connected_supergraph__p2m_270023aa_f627_4b53_97e3_8e37f4bb2eb9_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_edgeFinset_card_le_three_mul_card_sub_six__p2m_16e02065_aa02_4917_a9e7_1c4778a9d41f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a2", "child": "WilliamsonShmoys.planar_drawing_edge_augmentation_20261026", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.drawable_edge_count_upper_bound", "child": "WilliamsonShmoys.drawable_connected_edge_count_upper_bound", "via": ["solution"]}
@@ -96390,7 +96390,7 @@
 {"parent": "WilliamsonShmoys.drawable_graph_can_add_edge_below_maximum_v4", "child": "WilliamsonShmoys.drawable_graph_has_maximal_drawable_supergraph_v4", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_graph_can_add_edge_below_maximum_v4", "child": "WilliamsonShmoys.maximal_drawable_graph_edge_bound_v4", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_graph_can_add_edge_below_maximum_v4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.drawable_graph_can_be_extended", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.drawable_graph_can_be_extended", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.drawable_graph_completion_edge_count", "child": "WilliamsonShmoys.drawable_graph_completion_edge_count_of_maximal", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_graph_completion_edge_count", "child": "WilliamsonShmoys.drawable_graph_has_maximal_drawable_supergraph", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.drawable_graph_completion_edge_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f8.Thm_GlobalTheory_PlaneSkewIdeal_formL_apply
 -- name    : GlobalTheory.PlaneSkewIdeal.formL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:17.832596+00:00
 -- url     : https://prove2.me/theorems/2cf8f4b6-9f65-5284-8436-4b6065020545

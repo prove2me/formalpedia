@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d6.Thm_GlobalTheory_WeakHolFamily_pairCLM_apply
 -- name    : GlobalTheory.WeakHolFamily.pairCLM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:54:03.046212+00:00
 -- url     : https://prove2.me/theorems/8ed64d18-6a84-511c-a7c6-474ffbc6f90a

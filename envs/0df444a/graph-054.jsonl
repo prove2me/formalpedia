@@ -26167,18 +26167,18 @@
 {"parent": "Formalism.MainNotions.flipOneThree.Pf.be_sum_left", "child": "Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_RhoLowerBoundOfEdgeCount", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TeichmullerRootsActFaithfullyLaurentStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardLeOfSpan", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TeichmullerRootsActFaithfullyLaurentStatement", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TeichmullerRootsActFaithfullyLaurent", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsStandardSmoothOfRelativeDimensionAwayJacobian", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SecExtendOfNonzeroLocus", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoAppTopOfIsPullbackOfSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_PrecompleteBases_PsbLb", "via": ["statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsStandardSmoothOfRelativeDimensionAwayJacobian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SecExtendOfNonzeroLocus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoAppTopOfIsPullbackOfSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LN.Frames.exists_ampFrames_nontrivial", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_PrecompleteBases_PsbLb", "via": ["solution", "statement"]}
 {"parent": "CollectiveTreeExploration.Async.Optimality.acte_to_traversal", "child": "CollectiveTreeExploration_Async_Exploration", "via": ["solution", "statement"]}
 {"parent": "CollectiveTreeExploration.Async.Optimality.acte_to_traversal", "child": "CollectiveTreeExploration_Async_LB_Traversal", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SelectionLemmas.Pf.path_eq_of_cut", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_LeIffLtColH", "via": ["solution", "statement"]}

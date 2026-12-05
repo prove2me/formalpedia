@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ec.Thm_GlobalTheory_RegSch_Inhab_adjoint_form_p_zero
 -- name    : GlobalTheory.RegSch.Inhab.adjoint_form_p_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:53.017018+00:00
 -- url     : https://prove2.me/theorems/38eca48b-9f57-56c9-843d-54ef0a99b13d

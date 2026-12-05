@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_22.Thm_GlobalTheory_FunObj_even_mul_add_odd
 -- name    : GlobalTheory.FunObj.even_mul_add_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:25:49.236715+00:00
 -- url     : https://prove2.me/theorems/1f227f58-a5b0-524e-a79a-2736754e3b56

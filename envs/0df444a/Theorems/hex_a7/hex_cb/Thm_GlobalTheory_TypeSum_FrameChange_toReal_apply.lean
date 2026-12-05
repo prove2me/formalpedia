@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cb.Thm_GlobalTheory_TypeSum_FrameChange_toReal_apply
 -- name    : GlobalTheory.TypeSum.FrameChange.toReal_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:47.888387+00:00
 -- url     : https://prove2.me/theorems/a7cb92bf-8fe5-533c-8311-1616a613d679

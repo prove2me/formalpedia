@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5a.Thm_GlobalTheory_TraceIncl_KernLaws_ratF_eq
 -- name    : GlobalTheory.TraceIncl.KernLaws.ratF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:18.261199+00:00
 -- url     : https://prove2.me/theorems/865af2dd-232c-5ea4-811b-77cc61019946

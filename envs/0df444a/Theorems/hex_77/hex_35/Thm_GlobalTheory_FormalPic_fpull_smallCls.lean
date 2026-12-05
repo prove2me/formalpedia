@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_35.Thm_GlobalTheory_FormalPic_fpull_smallCls
 -- name    : GlobalTheory.FormalPic.fpull_smallCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:58:33.508331+00:00
 -- url     : https://prove2.me/theorems/7735465f-c640-5332-b248-65dc40fc9866

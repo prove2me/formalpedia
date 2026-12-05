@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ff.Thm_GlobalTheory_TauFrame_toC_apply
 -- name    : GlobalTheory.TauFrame.toC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:23.591755+00:00
 -- url     : https://prove2.me/theorems/8eff24fb-3b55-5139-b876-3b0b94e9042d

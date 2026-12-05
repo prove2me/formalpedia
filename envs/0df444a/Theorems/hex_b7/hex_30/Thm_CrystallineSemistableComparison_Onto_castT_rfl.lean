@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_30.Thm_CrystallineSemistableComparison_Onto_castT_rfl
 -- name    : CrystallineSemistableComparison.Onto.castT_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:51.910353+00:00
 -- url     : https://prove2.me/theorems/b730c54a-1f81-5670-921d-0bfe72234ea0

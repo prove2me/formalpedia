@@ -29894,9 +29894,9 @@
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.continuous_hv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdeleQuotientCompactRepresentatives", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.continuous_hv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinsetFinTwoEqCases", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.continuous_hv", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ActWOneApply", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRTWNe", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ThtAdapted", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRTWNeAlg", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRTWNe", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ThtAdapted", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.word_nonvanishing_holds", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRTWNeAlg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowEx.CarryTr.oddGenerator_condition_of_rank_eq_heq", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeNonvanishing_Imports", "via": ["statement"]}
 {"parent": "GlobalTheory.RowEx.CarryTr.oddGenerator_condition_of_rank_eq_heq", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows", "via": ["statement"]}
 {"parent": "GlobalTheory.RowEx.CarryTr.oddGenerator_condition_of_rank_eq_heq", "child": "Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree", "via": ["statement"]}
@@ -30222,8 +30222,8 @@
 {"parent": "GlobalTheory.GramParity.ordL_spec", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GramParity.ordL_spec", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvenOrdLConjGramDetOfUnitGramAdicCompletion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GramParity.ordL_spec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Gen.whitGenEqOf", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerEqualRank_MulDivCancelOfEq", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Gen.whitGenEqOf", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerEqualRank_WqMain", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Gen.whitGenEqOf", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerEqualRank_MulDivCancelOfEq", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Gen.whitGenEqOf", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerEqualRank_WqMain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_idempotentSum_subset_and_conjugate_flip", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIdempotentSumSubsetAndConjugateFlipStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_idempotentSum_subset_and_conjugate_flip", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIdempotentSumSubsetAndConjugateFlip", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_idempotentSum_subset_and_conjugate_flip", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsFlipDet", "via": ["solution", "statement"]}
@@ -53882,12 +53882,12 @@
 {"parent": "GlobalTheory.UnipotentCongruenceInverse.unip_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagWZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipotentCongruenceInverse.unip_mem", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnipotentCongruenceInverse.unip_mem", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IrreducibleOfValued", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_LengthCommensurableSpanSpanOfDetNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DoublingNormDetInertPlaceLatticeLength", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueIsConjAt", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OrdLEqNegLog", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_GraphHeightLattice", "via": ["statement"]}
+{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IrreducibleOfValued", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_LengthCommensurableSpanSpanOfDetNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DoublingNormDetInertPlaceLatticeLength", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUniqueIsConjAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OrdLEqNegLog", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLatLength.absEv_det_eq_of_inert", "child": "Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_GraphHeightLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.EisDens.fub", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_EmDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.EisDens.fub", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.EisDens.fub", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}

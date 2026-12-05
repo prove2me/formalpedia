@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f0.Thm_P2M_PositivityTheory_SiegelWeilFormula_Ald_PCI_contDiff___966dfe52906f
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Ald_PCI_contDiff___966dfe52906f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:20.030411+00:00
 -- url     : https://prove2.me/theorems/86f00394-42c3-53d5-b0ea-1ec8bffbcd49

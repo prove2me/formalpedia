@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_55.Thm_GlobalTheory_LN_Frames_exists_ampFrames_nontrivial
 -- name    : GlobalTheory.LN.Frames.exists_ampFrames_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:28:20.259427+00:00
 -- url     : https://prove2.me/theorems/21554c9c-630b-563f-bcf0-25230a8ccf15

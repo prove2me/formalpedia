@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_23.Thm_GlobalTheory_SteepMult_TLie_tAct_eq
 -- name    : GlobalTheory.SteepMult.TLie.tAct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:20:20.807023+00:00
 -- url     : https://prove2.me/theorems/cc2330dd-897e-5a8f-a11c-822c3ad95250

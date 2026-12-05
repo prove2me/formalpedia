@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ad.Thm_GlobalTheory_CompanionTheory_SiegelArch_ofInf_mem_infPts
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.ofInf_mem_infPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:10:01.25063+00:00
 -- url     : https://prove2.me/theorems/c9ad453b-7f55-56ec-a5f9-f24d30ca9d1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b6.Thm_GlobalTheory_DerivFaithful_wordProd_mem_filt
 -- name    : GlobalTheory.DerivFaithful.wordProd_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:13.004347+00:00
 -- url     : https://prove2.me/theorems/9db63881-b813-5192-a9a2-aee28773de9f

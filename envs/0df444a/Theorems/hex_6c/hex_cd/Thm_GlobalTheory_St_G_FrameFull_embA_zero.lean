@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cd.Thm_GlobalTheory_St_G_FrameFull_embA_zero
 -- name    : GlobalTheory.St.G.FrameFull.embA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:06.71206+00:00
 -- url     : https://prove2.me/theorems/6ccd9987-96ac-5925-89e6-12d07858824e

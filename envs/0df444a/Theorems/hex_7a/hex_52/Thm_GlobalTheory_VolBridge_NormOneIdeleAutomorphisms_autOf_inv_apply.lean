@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_52.Thm_GlobalTheory_VolBridge_NormOneIdeleAutomorphisms_autOf_inv_apply
 -- name    : GlobalTheory.VolBridge.NormOneIdeleAutomorphisms.autOf_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:49:37.992919+00:00
 -- url     : https://prove2.me/theorems/7a52ca13-0267-596a-b355-72e574c20b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8a.Thm_Formalism_L2_Col_roundPk_isLattice
 -- name    : Formalism.L2.Col.roundPk_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T12:50:41.273089+00:00
 -- url     : https://prove2.me/theorems/fa8ac96d-4ede-5d75-9d7b-f2f823ac8a57
