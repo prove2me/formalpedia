@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_45.Thm_PositivityTheory_SiegelWeilFormula_Aeis_eis_half_plane_w
 -- name    : PositivityTheory.SiegelWeilFormula.Aeis.eis_half_plane_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:55.739569+00:00
 -- url     : https://prove2.me/theorems/7445611e-b068-58c1-882a-af2710d0627c

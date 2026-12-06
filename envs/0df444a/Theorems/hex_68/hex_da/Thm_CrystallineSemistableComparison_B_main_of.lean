@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_da.Thm_CrystallineSemistableComparison_B_main_of
 -- name    : CrystallineSemistableComparison.B.main_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:04.827235+00:00
 -- url     : https://prove2.me/theorems/68da4827-e336-5009-9461-276aa01dfb3c

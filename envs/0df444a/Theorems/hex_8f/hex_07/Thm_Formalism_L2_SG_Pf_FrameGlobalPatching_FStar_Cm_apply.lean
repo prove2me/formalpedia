@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_07.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_Cm_apply
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.Cm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:26.278476+00:00
 -- url     : https://prove2.me/theorems/8f075fe6-f736-53b7-8d9f-8b9253552084

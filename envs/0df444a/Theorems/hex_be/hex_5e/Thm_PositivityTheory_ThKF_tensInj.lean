@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5e.Thm_PositivityTheory_ThKF_tensInj
 -- name    : PositivityTheory.ThKF.tensInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:56:16.59247+00:00
 -- url     : https://prove2.me/theorems/be5eb017-046e-5c93-ae7a-8c0b942c9b47

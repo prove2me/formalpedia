@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_90.Thm_GlobalTheory_NoPiTorsion_finite_points
 -- name    : GlobalTheory.NoPiTorsion.finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:43:45.250629+00:00
 -- url     : https://prove2.me/theorems/07907a2b-4b31-585b-9bec-9aacaa8aeeea

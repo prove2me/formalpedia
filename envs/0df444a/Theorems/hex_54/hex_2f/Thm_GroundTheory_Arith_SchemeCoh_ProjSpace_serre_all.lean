@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2f.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_serre_all
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:48:24.042315+00:00
 -- url     : https://prove2.me/theorems/542f26d7-54a5-5221-bc34-a288c99fa3f2

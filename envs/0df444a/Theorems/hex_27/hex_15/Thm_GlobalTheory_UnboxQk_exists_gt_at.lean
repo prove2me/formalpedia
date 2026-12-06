@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_15.Thm_GlobalTheory_UnboxQk_exists_gt_at
 -- name    : GlobalTheory.UnboxQk.exists_gt_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:25.481364+00:00
 -- url     : https://prove2.me/theorems/27159c08-652f-5b08-8466-de778e80d8d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4b.Thm_GlobalTheory_HeckeConjPart_conj_part
 -- name    : GlobalTheory.HeckeConjPart.conj_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:08:01.525288+00:00
 -- url     : https://prove2.me/theorems/314bb038-05f9-5582-b318-cf267e89c60e

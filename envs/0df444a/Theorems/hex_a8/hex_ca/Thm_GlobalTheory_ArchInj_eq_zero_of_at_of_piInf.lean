@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ca.Thm_GlobalTheory_ArchInj_eq_zero_of_at_of_piInf
 -- name    : GlobalTheory.ArchInj.eq_zero_of_at_of_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:36:19.531486+00:00
 -- url     : https://prove2.me/theorems/a8ca9d12-6b11-5b50-ab8d-d83f25aebcb9

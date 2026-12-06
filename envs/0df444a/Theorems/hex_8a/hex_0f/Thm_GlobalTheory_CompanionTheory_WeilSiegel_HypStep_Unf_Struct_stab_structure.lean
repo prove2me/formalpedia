@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStep_Unf_Struct_stab_structure
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStep.Unf.Struct.stab_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:59:51.275422+00:00
 -- url     : https://prove2.me/theorems/8a0f90bd-a87c-5f04-9185-87627b3d5768

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_53.Thm_UpperTheory_Gal_KunnethLefschetz_Di_Steps_diagEt2
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.Steps.diagEt2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:18:32.636493+00:00
 -- url     : https://prove2.me/theorems/d2538c39-766e-5ac3-808b-cbae46ddc188

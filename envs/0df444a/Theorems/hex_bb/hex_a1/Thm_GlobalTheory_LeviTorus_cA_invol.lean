@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a1.Thm_GlobalTheory_LeviTorus_cA_invol
 -- name    : GlobalTheory.LeviTorus.cA_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:36:54.672982+00:00
 -- url     : https://prove2.me/theorems/bba1d013-73e9-544d-9583-8f0921ae79d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b2.Thm_GlobalTheory_VacInert_fixesVacAt_of_unram
 -- name    : GlobalTheory.VacInert.fixesVacAt_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:04.46841+00:00
 -- url     : https://prove2.me/theorems/22b2d037-c376-5020-8564-c30e7e786c82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a7.Thm_GlobalTheory_CompHS_valR_eq_evalPt
 -- name    : GlobalTheory.CompHS.valR_eq_evalPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:49.483478+00:00
 -- url     : https://prove2.me/theorems/38a76de1-4a5b-59db-ae68-ff3f9a317d81

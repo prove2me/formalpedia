@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_de.Thm_GlobalTheory_GaussNonvanish_val_le_one_iff
 -- name    : GlobalTheory.GaussNonvanish.val_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:48:43.388528+00:00
 -- url     : https://prove2.me/theorems/d6de0de6-066c-5117-bd20-23705e2c52a5

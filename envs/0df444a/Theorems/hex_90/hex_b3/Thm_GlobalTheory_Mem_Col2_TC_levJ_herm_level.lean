@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b3.Thm_GlobalTheory_Mem_Col2_TC_levJ_herm_level
 -- name    : GlobalTheory.Mem.Col2.TC.levJ_herm_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:45:28.323903+00:00
 -- url     : https://prove2.me/theorems/90b359b0-4bc0-5ef4-9827-3700aea14964

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8e.Thm_GlobalTheory_LowerHarm_deg_pderiv_succ
 -- name    : GlobalTheory.LowerHarm.deg_pderiv_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:03:42.586637+00:00
 -- url     : https://prove2.me/theorems/6e8eb0ae-a728-5274-930c-439e1ffff4b1

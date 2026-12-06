@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_00.Thm_GlobalTheory_SplitIdx_half_index
 -- name    : GlobalTheory.SplitIdx.half_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:15:31.935051+00:00
 -- url     : https://prove2.me/theorems/3b003d21-8eab-5118-bbe7-d74f7a430adb

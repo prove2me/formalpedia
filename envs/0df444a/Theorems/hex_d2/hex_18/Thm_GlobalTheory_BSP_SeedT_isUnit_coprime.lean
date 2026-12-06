@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_18.Thm_GlobalTheory_BSP_SeedT_isUnit_coprime
 -- name    : GlobalTheory.BSP.SeedT.isUnit_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:13.683653+00:00
 -- url     : https://prove2.me/theorems/d2188cd2-f98f-571f-8ea1-b5b41046782c

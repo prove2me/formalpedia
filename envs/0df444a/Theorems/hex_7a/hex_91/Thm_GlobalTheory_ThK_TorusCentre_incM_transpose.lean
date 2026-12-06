@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_91.Thm_GlobalTheory_ThK_TorusCentre_incM_transpose
 -- name    : GlobalTheory.ThK.TorusCentre.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:48.190482+00:00
 -- url     : https://prove2.me/theorems/7a9163ea-99ac-5a32-804e-289d06f5dbf2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_25.Thm_GlobalTheory_ThetaDenom_IsMulInt_mono
 -- name    : GlobalTheory.ThetaDenom.IsMulInt.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:32:48.202427+00:00
 -- url     : https://prove2.me/theorems/3525859c-4a2c-5dc7-92bb-421ec30ae80f

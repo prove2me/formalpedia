@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_00.Thm_GlobalTheory_OppConv_zip_opp
 -- name    : GlobalTheory.OppConv.zip_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:08.878303+00:00
 -- url     : https://prove2.me/theorems/0b004e3f-5dc6-58b8-8972-05f85e52c962

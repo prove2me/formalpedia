@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e9.Thm_GlobalTheory_CompanionTheory_GunrJt_jtLev
 -- name    : GlobalTheory.CompanionTheory.GunrJt.jtLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:26:44.277101+00:00
 -- url     : https://prove2.me/theorems/c4e95647-dc1a-5821-abd1-4970f8d3ebd6

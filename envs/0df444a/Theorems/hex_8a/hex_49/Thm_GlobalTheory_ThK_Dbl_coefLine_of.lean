@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_49.Thm_GlobalTheory_ThK_Dbl_coefLine_of
 -- name    : GlobalTheory.ThK.Dbl.coefLine_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:46.123048+00:00
 -- url     : https://prove2.me/theorems/8a491176-f571-514d-a233-495cb49db714

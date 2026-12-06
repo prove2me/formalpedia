@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6b.Thm_GlobalTheory_UnipCT_countable_ratU
 -- name    : GlobalTheory.UnipCT.countable_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:33:30.729658+00:00
 -- url     : https://prove2.me/theorems/276b5bbc-1feb-532a-8538-e27317c6fa94

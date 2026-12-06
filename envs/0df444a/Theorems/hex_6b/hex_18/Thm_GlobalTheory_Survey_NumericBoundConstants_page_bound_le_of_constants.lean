@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_18.Thm_GlobalTheory_Survey_NumericBoundConstants_page_bound_le_of_constants
 -- name    : GlobalTheory.Survey.NumericBoundConstants.page_bound_le_of_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:18.970755+00:00
 -- url     : https://prove2.me/theorems/6b184d9b-a228-5866-9e11-0ae8a5e01f2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2e.Thm_GlobalTheory_SphOpsModel_op_eq_sum
 -- name    : GlobalTheory.SphOpsModel.op_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:06:59.374814+00:00
 -- url     : https://prove2.me/theorems/212eff5f-4da9-5f6a-8dad-9a80f8c64146

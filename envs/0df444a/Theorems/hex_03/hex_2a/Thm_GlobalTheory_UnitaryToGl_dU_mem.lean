@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_GlobalTheory_UnitaryToGl_dU_mem
 -- name    : GlobalTheory.UnitaryToGl.dU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:31.455495+00:00
 -- url     : https://prove2.me/theorems/032a722e-9f5d-5b73-a592-6f94faad24d1

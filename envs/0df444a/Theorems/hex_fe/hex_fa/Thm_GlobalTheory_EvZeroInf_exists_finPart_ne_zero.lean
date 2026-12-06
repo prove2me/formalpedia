@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_fa.Thm_GlobalTheory_EvZeroInf_exists_finPart_ne_zero
 -- name    : GlobalTheory.EvZeroInf.exists_finPart_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:37:51.111606+00:00
 -- url     : https://prove2.me/theorems/fefa05c7-ad21-541f-b1a7-411acedcd3c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e1.Thm_GlobalTheory_FlipRun_pathArgs_snoc
 -- name    : GlobalTheory.FlipRun.pathArgs_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:49:51.580873+00:00
 -- url     : https://prove2.me/theorems/38e17ebc-bd53-5c47-abc4-06a35940f4cf

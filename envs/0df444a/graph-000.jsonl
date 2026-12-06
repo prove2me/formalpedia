@@ -22939,7 +22939,7 @@
 {"parent": "AgriChain.LandAlloc.lemma_2", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.overplanting", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.sym_chain_prices", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
-{"parent": "AgriChain.LandAlloc.theorem_2", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
+{"parent": "AgriChain.LandAlloc.theorem_2", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_4_part_1", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_6", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain_LandAlloc_Model", "child": "CarbonDoubleCount_Planner_PureGame", "via": ["statement"]}

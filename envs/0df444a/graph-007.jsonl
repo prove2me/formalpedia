@@ -61755,8 +61755,8 @@
 {"parent": "FanInSemigroup.lemma_2_4", "child": "FanInSemigroup_IsGroupfree", "via": ["solution", "statement"]}
 {"parent": "FanInSemigroup.lemma_2_4", "child": "FanInSemigroup_IsNoncounting", "via": ["solution", "statement"]}
 {"parent": "FanInSemigroup.lemma_2_4", "child": "FanInSemigroup_wordLanguage", "via": ["solution", "statement"]}
-{"parent": "FanInSemigroup.ppow_stabilizes", "child": "FanInSemigroup_IsGroupfree", "via": ["statement"]}
-{"parent": "FanInSemigroup.ppow_stabilizes", "child": "FanInSemigroup_wordProd", "via": ["statement"]}
+{"parent": "FanInSemigroup.ppow_stabilizes", "child": "FanInSemigroup_IsGroupfree", "via": ["solution", "statement"]}
+{"parent": "FanInSemigroup.ppow_stabilizes", "child": "FanInSemigroup_wordProd", "via": ["solution", "statement"]}
 {"parent": "FanInSemigroup.theorem_2_1", "child": "FanInSemigroup_HasConstDepthPolySize", "via": ["statement"]}
 {"parent": "FanInSemigroup.theorem_2_1", "child": "FanInSemigroup_IsGroupfree", "via": ["statement"]}
 {"parent": "FanInSemigroup.theorem_2_3", "child": "FanInSemigroup_HasConstDepthPolySize", "via": ["statement"]}

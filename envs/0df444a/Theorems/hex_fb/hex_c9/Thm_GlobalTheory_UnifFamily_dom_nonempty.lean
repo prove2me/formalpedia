@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c9.Thm_GlobalTheory_UnifFamily_dom_nonempty
 -- name    : GlobalTheory.UnifFamily.dom_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:38:58.273503+00:00
 -- url     : https://prove2.me/theorems/fbc93072-db94-53cd-908b-8b84b0334769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_04.Thm_GlobalTheory_WeilAdm_pureA_schrInf
 -- name    : GlobalTheory.WeilAdm.pureA_schrInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:23.159355+00:00
 -- url     : https://prove2.me/theorems/6204c5af-a89a-595a-9579-0880b96353e0

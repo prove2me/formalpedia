@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_15.Thm_GlobalTheory_BSP_span_singleton_closed_of_bounded_torsion
 -- name    : GlobalTheory.BSP.span_singleton_closed_of_bounded_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:30.840073+00:00
 -- url     : https://prove2.me/theorems/4e150b1c-7b39-5f11-9c68-38d4a4d63ebd

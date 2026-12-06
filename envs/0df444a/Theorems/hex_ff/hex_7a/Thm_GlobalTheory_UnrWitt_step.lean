@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7a.Thm_GlobalTheory_UnrWitt_step
 -- name    : GlobalTheory.UnrWitt.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:20.901861+00:00
 -- url     : https://prove2.me/theorems/ff7af51f-ad28-5848-a131-a0dd307a888b

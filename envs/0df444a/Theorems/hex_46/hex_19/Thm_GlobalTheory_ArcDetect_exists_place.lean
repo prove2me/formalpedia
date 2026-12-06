@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_19.Thm_GlobalTheory_ArcDetect_exists_place
 -- name    : GlobalTheory.ArcDetect.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:42.580901+00:00
 -- url     : https://prove2.me/theorems/4619f53a-fdd8-5f66-958b-3b624c832a07

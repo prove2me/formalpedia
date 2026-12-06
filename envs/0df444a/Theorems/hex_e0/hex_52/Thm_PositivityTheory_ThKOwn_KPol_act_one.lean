@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_52.Thm_PositivityTheory_ThKOwn_KPol_act_one
 -- name    : PositivityTheory.ThKOwn.KPol.act_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:13:05.887462+00:00
 -- url     : https://prove2.me/theorems/e0524992-aa1e-5e68-b2a2-f135269658d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8e.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_exists_subsingleton_H_twist
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.exists_subsingleton_H_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:48:23.532132+00:00
 -- url     : https://prove2.me/theorems/de8ee7d8-9a5e-5c45-8efa-14a70e18fca6

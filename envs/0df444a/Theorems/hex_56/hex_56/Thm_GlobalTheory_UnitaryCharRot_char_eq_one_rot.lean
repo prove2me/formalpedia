@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_56.Thm_GlobalTheory_UnitaryCharRot_char_eq_one_rot
 -- name    : GlobalTheory.UnitaryCharRot.char_eq_one_rot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:03.809568+00:00
 -- url     : https://prove2.me/theorems/565600e4-32d2-5648-8edd-013c7b25b75f

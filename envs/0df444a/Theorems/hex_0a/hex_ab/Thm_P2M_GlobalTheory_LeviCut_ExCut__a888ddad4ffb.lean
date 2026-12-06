@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ab.Thm_P2M_GlobalTheory_LeviCut_ExCut__a888ddad4ffb
 -- name    : P2M_GlobalTheory_LeviCut_ExCut__a888ddad4ffb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:25.221759+00:00
 -- url     : https://prove2.me/theorems/0aab98c7-ffd8-5cd0-9a8e-4a742ed659e5

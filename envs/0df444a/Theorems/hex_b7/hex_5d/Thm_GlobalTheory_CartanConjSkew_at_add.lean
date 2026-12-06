@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5d.Thm_GlobalTheory_CartanConjSkew_at_add
 -- name    : GlobalTheory.CartanConjSkew.at_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:30.393713+00:00
 -- url     : https://prove2.me/theorems/b75d1b24-113c-5d3c-899c-d15e1f09b2d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_64.Thm_GlobalTheory_LeviTorusExists_sigma_sigma
 -- name    : GlobalTheory.LeviTorusExists.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:38:06.685741+00:00
 -- url     : https://prove2.me/theorems/216431e5-57db-5c9b-83f5-f686939078d7

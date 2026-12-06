@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_18.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_small_term_bound_third
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.small_term_bound_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:07.477546+00:00
 -- url     : https://prove2.me/theorems/fa1869d9-aa21-5321-be8a-77c93f7c36aa

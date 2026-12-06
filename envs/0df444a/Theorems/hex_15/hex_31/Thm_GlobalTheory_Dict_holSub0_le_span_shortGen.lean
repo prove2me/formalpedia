@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_31.Thm_GlobalTheory_Dict_holSub0_le_span_shortGen
 -- name    : GlobalTheory.Dict.holSub0_le_span_shortGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:34:17.118501+00:00
 -- url     : https://prove2.me/theorems/153168f9-f688-56dc-8abe-30180452ee27

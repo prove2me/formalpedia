@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a8.Thm_GlobalTheory_StandInStages_exists_stages_kapDef
 -- name    : GlobalTheory.StandInStages.exists_stages_kapDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:04:33.062046+00:00
 -- url     : https://prove2.me/theorems/1da81fc7-d2e6-5ae2-acaa-5ac99e0ba038

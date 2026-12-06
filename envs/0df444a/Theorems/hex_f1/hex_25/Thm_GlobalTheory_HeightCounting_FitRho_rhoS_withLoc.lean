@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_25.Thm_GlobalTheory_HeightCounting_FitRho_rhoS_withLoc
 -- name    : GlobalTheory.HeightCounting.FitRho.rhoS_withLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:59.784424+00:00
 -- url     : https://prove2.me/theorems/f1256600-854b-574f-8e3f-889a75c8f73f

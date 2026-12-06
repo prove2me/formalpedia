@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b3.Thm_GlobalTheory_level_of_generic_of_indep
 -- name    : GlobalTheory.level_of_generic_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:38:30.910848+00:00
 -- url     : https://prove2.me/theorems/79b3be8c-9444-5ca5-a14e-76a0a8fece5d

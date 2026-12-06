@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8f.Thm_GlobalTheory_CompanionTheory_SatAe_fixed_simple
 -- name    : GlobalTheory.CompanionTheory.SatAe.fixed_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:07:24.79552+00:00
 -- url     : https://prove2.me/theorems/a68ff96a-f81c-5a88-954c-2925030d8902

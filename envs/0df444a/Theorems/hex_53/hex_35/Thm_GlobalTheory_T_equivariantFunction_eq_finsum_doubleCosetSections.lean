@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_35.Thm_GlobalTheory_T_equivariantFunction_eq_finsum_doubleCosetSections
 -- name    : GlobalTheory.T.equivariantFunction_eq_finsum_doubleCosetSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:09:03.070765+00:00
 -- url     : https://prove2.me/theorems/5335946b-4ee3-50c9-ae2b-6ee201b8d7cd

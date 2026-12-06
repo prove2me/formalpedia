@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_95.Thm_GlobalTheory_CompanionTheory_TruncLog_dlog_mul
 -- name    : GlobalTheory.CompanionTheory.TruncLog.dlog_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:12:12.929605+00:00
 -- url     : https://prove2.me/theorems/979578f8-8d45-5b65-9515-64554a7178fe

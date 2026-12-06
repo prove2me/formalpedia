@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6f.Thm_CrystallineSemistableComparison_B_ri_pow
 -- name    : CrystallineSemistableComparison.B.ri_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:26.391964+00:00
 -- url     : https://prove2.me/theorems/e66fbf11-d0b0-52b4-bd6e-3197e3f5525f

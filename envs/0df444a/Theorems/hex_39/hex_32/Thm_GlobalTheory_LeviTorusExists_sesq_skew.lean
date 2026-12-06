@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_32.Thm_GlobalTheory_LeviTorusExists_sesq_skew
 -- name    : GlobalTheory.LeviTorusExists.sesq_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:37:45.332629+00:00
 -- url     : https://prove2.me/theorems/39322237-bcb7-5cb7-9e9d-4f9fa350b57a

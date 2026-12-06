@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6f.Thm_GlobalTheory_T_placeConjugation_properties_cmField
 -- name    : GlobalTheory.T.placeConjugation_properties_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:09.780281+00:00
 -- url     : https://prove2.me/theorems/f56f7515-b83d-55ed-afbe-85f6b3788019

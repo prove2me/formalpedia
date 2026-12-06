@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2b.Thm_GlobalTheory_CompanionTheory_ContLine_step_fixed
 -- name    : GlobalTheory.CompanionTheory.ContLine.step_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:45:43.802272+00:00
 -- url     : https://prove2.me/theorems/732ba428-292d-57e9-8d36-5ac9787d0f51

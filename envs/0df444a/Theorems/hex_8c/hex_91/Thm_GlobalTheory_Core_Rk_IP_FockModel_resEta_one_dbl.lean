@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_91.Thm_GlobalTheory_Core_Rk_IP_FockModel_resEta_one_dbl
 -- name    : GlobalTheory.Core.Rk.IP.FockModel.resEta_one_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:33.027161+00:00
 -- url     : https://prove2.me/theorems/8c91142a-17f8-5dd3-96fa-2977fe0d9b2a

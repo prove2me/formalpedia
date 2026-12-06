@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0d.Thm_GlobalTheory_Unfold_BasePt_term_at_base_point
 -- name    : GlobalTheory.Unfold.BasePt.term_at_base_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:18:07.965044+00:00
 -- url     : https://prove2.me/theorems/fe0d3609-8402-5fe6-b320-cd4dd7bed2c6

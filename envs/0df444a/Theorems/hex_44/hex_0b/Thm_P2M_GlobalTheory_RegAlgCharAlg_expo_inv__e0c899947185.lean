@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0b.Thm_P2M_GlobalTheory_RegAlgCharAlg_expo_inv__e0c899947185
 -- name    : P2M_GlobalTheory_RegAlgCharAlg_expo_inv__e0c899947185
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:07:46.253654+00:00
 -- url     : https://prove2.me/theorems/440b3fe6-5ba1-51c3-936a-d833dea0ee89

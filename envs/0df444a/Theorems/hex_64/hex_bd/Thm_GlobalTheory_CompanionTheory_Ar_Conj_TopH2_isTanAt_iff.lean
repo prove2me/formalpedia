@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_isTanAt_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.isTanAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:12.272263+00:00
 -- url     : https://prove2.me/theorems/64bd1765-827d-5831-aa99-be8437c8eee7

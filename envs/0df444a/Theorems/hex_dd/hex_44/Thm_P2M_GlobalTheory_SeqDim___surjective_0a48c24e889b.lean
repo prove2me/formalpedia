@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_44.Thm_P2M_GlobalTheory_SeqDim___surjective_0a48c24e889b
 -- name    : P2M_GlobalTheory_SeqDim___surjective_0a48c24e889b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:41.237353+00:00
 -- url     : https://prove2.me/theorems/dd443f9c-0554-57c5-92f7-f9b542b4deea

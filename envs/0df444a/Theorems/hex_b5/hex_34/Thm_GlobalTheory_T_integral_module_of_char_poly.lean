@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_34.Thm_GlobalTheory_T_integral_module_of_char_poly
 -- name    : GlobalTheory.T.integral_module_of_char_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:50.39238+00:00
 -- url     : https://prove2.me/theorems/b534b390-43a9-561c-8289-e2b735f3930a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7a.Thm_GlobalTheory_RealWeil_norm_toLp_le_of_lintegral_le
 -- name    : GlobalTheory.RealWeil.norm_toLp_le_of_lintegral_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:10.921151+00:00
 -- url     : https://prove2.me/theorems/b27adcd3-338c-5c18-8f0c-fd6dfd1ff208

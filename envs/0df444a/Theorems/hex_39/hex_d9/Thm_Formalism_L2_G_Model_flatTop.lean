@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d9.Thm_Formalism_L2_G_Model_flatTop
 -- name    : Formalism.L2.G.Model.flatTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:54:01.991458+00:00
 -- url     : https://prove2.me/theorems/39d9d7bb-c505-593a-bf8c-00d934fbfde3

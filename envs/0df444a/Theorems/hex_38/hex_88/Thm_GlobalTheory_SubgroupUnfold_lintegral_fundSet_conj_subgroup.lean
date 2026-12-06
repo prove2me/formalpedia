@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_88.Thm_GlobalTheory_SubgroupUnfold_lintegral_fundSet_conj_subgroup
 -- name    : GlobalTheory.SubgroupUnfold.lintegral_fundSet_conj_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:58:56.709761+00:00
 -- url     : https://prove2.me/theorems/38886a97-1930-5b3c-9cc8-c9a108923e2c

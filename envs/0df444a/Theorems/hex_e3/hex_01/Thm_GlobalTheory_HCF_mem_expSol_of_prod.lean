@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_01.Thm_GlobalTheory_HCF_mem_expSol_of_prod
 -- name    : GlobalTheory.HCF.mem_expSol_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:16:33.570091+00:00
 -- url     : https://prove2.me/theorems/e301ae7b-fce5-5be9-9879-69e1d1a7e328

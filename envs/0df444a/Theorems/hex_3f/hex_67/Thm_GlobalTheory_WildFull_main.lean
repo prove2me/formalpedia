@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_67.Thm_GlobalTheory_WildFull_main
 -- name    : GlobalTheory.WildFull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:11:41.292861+00:00
 -- url     : https://prove2.me/theorems/3f67da47-05bf-56e0-8ec1-c3cb83eca77a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_78.Thm_GlobalTheory_PlaneFrame_conj_conj
 -- name    : GlobalTheory.PlaneFrame.conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:16.531891+00:00
 -- url     : https://prove2.me/theorems/26781f57-8d60-5028-aa87-a0df20da7ebd

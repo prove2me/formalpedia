@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_50.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_isOpen_scaledInt
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.isOpen_scaledInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:17:47.838035+00:00
 -- url     : https://prove2.me/theorems/6650f5fd-ae1f-56a9-9667-e9d190962cc3

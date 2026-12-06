@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ae.Thm_GlobalTheory_AdaptedExists_exists_complement
 -- name    : GlobalTheory.AdaptedExists.exists_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:01:58.760198+00:00
 -- url     : https://prove2.me/theorems/a2ae0c06-0a86-5634-a451-b1b81bc2d7fe

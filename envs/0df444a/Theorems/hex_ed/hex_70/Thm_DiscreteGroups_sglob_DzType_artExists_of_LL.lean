@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_70.Thm_DiscreteGroups_sglob_DzType_artExists_of_LL
 -- name    : DiscreteGroups.sglob.DzType.artExists_of_LL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:45.457324+00:00
 -- url     : https://prove2.me/theorems/ed70bddf-4076-5b0f-8767-2394aa538b34

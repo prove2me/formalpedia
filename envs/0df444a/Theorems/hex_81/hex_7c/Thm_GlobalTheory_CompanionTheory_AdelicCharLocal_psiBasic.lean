@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7c.Thm_GlobalTheory_CompanionTheory_AdelicCharLocal_psiBasic
 -- name    : GlobalTheory.CompanionTheory.AdelicCharLocal.psiBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:28.437477+00:00
 -- url     : https://prove2.me/theorems/817cb001-606a-5309-945c-b66abd05b9e6

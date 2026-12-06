@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f7.Thm_GlobalTheory_NormUnit_coprime_absNorm
 -- name    : GlobalTheory.NormUnit.coprime_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:29.085347+00:00
 -- url     : https://prove2.me/theorems/9ef7668c-3428-5b1b-b382-8accbf6c0726

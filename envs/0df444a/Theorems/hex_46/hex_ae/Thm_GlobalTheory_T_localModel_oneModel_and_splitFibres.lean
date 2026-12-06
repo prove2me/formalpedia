@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ae.Thm_GlobalTheory_T_localModel_oneModel_and_splitFibres
 -- name    : GlobalTheory.T.localModel_oneModel_and_splitFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:47:46.230246+00:00
 -- url     : https://prove2.me/theorems/46ae767a-b292-58c9-a91e-07f635a873bd

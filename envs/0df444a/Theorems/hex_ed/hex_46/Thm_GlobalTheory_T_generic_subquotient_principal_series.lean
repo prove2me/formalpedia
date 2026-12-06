@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_46.Thm_GlobalTheory_T_generic_subquotient_principal_series
 -- name    : GlobalTheory.T.generic_subquotient_principal_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:49:59.009077+00:00
 -- url     : https://prove2.me/theorems/ed4639d9-e2bc-52bb-8584-23153e7e161f

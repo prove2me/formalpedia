@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_78.Thm_GlobalTheory_SqTop_lNe_of_functionalEquation
 -- name    : GlobalTheory.SqTop.lNe_of_functionalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:50.681923+00:00
 -- url     : https://prove2.me/theorems/47783c61-68f2-5d15-b876-5151c9683185

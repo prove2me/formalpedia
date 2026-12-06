@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ad.Thm_GlobalTheory_Dict_thVal_eq_thP
 -- name    : GlobalTheory.Dict.thVal_eq_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T16:48:37.463625+00:00
 -- url     : https://prove2.me/theorems/5dadbf56-a094-5611-9f1a-b37e88541ac6

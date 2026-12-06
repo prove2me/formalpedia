@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a5.Thm_GlobalTheory_ClassSumFieldChange_isThClsD_ddBC_iff
 -- name    : GlobalTheory.ClassSumFieldChange.isThClsD_ddBC_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:27:13.944502+00:00
 -- url     : https://prove2.me/theorems/9aa5a494-1ce9-5717-b279-1df0456b90de

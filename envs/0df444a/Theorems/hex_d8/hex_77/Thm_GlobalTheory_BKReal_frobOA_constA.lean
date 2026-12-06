@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_77.Thm_GlobalTheory_BKReal_frobOA_constA
 -- name    : GlobalTheory.BKReal.frobOA_constA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:16:43.303696+00:00
 -- url     : https://prove2.me/theorems/d8779af9-349d-5a2b-b5b3-0a074550b830

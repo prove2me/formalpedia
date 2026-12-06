@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1d.Thm_GlobalTheory_CentralShift_exists_idemSum
 -- name    : GlobalTheory.CentralShift.exists_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:36:03.628512+00:00
 -- url     : https://prove2.me/theorems/fc1d4d3b-3135-58dd-b056-c7b26bb5cb48

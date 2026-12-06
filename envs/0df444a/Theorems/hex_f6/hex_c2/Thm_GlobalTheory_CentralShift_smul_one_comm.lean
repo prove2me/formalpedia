@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c2.Thm_GlobalTheory_CentralShift_smul_one_comm
 -- name    : GlobalTheory.CentralShift.smul_one_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:00:51.283314+00:00
 -- url     : https://prove2.me/theorems/f6c2a4f0-e12b-5919-8ed7-072d7cc04c99

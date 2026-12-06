@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f7.Thm_GlobalTheory_FullExtend_exists_fullExt
 -- name    : GlobalTheory.FullExtend.exists_fullExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:38:23.868263+00:00
 -- url     : https://prove2.me/theorems/3df77955-79b4-5f1f-b7f2-8e77ed2d3da5

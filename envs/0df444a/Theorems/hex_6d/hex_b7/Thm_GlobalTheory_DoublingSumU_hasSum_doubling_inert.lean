@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b7.Thm_GlobalTheory_DoublingSumU_hasSum_doubling_inert
 -- name    : GlobalTheory.DoublingSumU.hasSum_doubling_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:39:48.115401+00:00
 -- url     : https://prove2.me/theorems/6db76db6-9d40-5010-ba7f-0308212aa5be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_db.Thm_GlobalTheory_AdelicPlaneLevi_lev_y
 -- name    : GlobalTheory.AdelicPlaneLevi.lev_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:15.855729+00:00
 -- url     : https://prove2.me/theorems/c0dbf5d1-8125-5152-a8ef-a44c6964bd76

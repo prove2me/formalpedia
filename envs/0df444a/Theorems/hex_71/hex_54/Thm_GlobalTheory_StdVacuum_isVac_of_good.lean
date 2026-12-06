@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_GlobalTheory_StdVacuum_isVac_of_good
 -- name    : GlobalTheory.StdVacuum.isVac_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:04:29.126573+00:00
 -- url     : https://prove2.me/theorems/715457f1-6433-5afa-86ac-2a6ae21efc86

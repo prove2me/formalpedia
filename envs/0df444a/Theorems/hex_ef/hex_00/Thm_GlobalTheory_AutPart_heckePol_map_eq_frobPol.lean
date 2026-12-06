@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_00.Thm_GlobalTheory_AutPart_heckePol_map_eq_frobPol
 -- name    : GlobalTheory.AutPart.heckePol_map_eq_frobPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:05:17.327387+00:00
 -- url     : https://prove2.me/theorems/ef009b40-868c-56c0-99f5-2c6d775569ad

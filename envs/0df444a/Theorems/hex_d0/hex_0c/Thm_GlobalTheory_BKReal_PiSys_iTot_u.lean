@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_GlobalTheory_BKReal_PiSys_iTot_u
 -- name    : GlobalTheory.BKReal.PiSys.iTot_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:04:45.091799+00:00
 -- url     : https://prove2.me/theorems/d00c4af1-2328-5c4e-8098-dfc7d5007ab5

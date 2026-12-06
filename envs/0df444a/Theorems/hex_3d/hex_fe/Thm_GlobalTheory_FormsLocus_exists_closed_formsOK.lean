@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fe.Thm_GlobalTheory_FormsLocus_exists_closed_formsOK
 -- name    : GlobalTheory.FormsLocus.exists_closed_formsOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:42.647138+00:00
 -- url     : https://prove2.me/theorems/3dfe34b8-10ed-55cf-9023-6348bbde51fb

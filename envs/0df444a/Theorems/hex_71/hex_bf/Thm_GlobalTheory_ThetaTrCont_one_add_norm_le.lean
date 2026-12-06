@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bf.Thm_GlobalTheory_ThetaTrCont_one_add_norm_le
 -- name    : GlobalTheory.ThetaTrCont.one_add_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:08:56.279033+00:00
 -- url     : https://prove2.me/theorems/71bff2c3-1241-510e-b859-24441a8d44de

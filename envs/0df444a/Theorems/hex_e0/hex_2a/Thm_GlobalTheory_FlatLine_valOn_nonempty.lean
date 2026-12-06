@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2a.Thm_GlobalTheory_FlatLine_valOn_nonempty
 -- name    : GlobalTheory.FlatLine.valOn_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:01:30.027858+00:00
 -- url     : https://prove2.me/theorems/e02a7913-8243-5bdc-8e97-d8f2ffc62526

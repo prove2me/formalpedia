@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_29.Thm_GlobalTheory_GoodTransfer_exists_lift
 -- name    : GlobalTheory.GoodTransfer.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:58:16.957988+00:00
 -- url     : https://prove2.me/theorems/c729ea79-ce79-5dd3-9a85-b8c6f5919a10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_81.Thm_GlobalTheory_BigDat_VacFix_vac_fixed
 -- name    : GlobalTheory.BigDat.VacFix.vac_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:55:24.934317+00:00
 -- url     : https://prove2.me/theorems/0481de1b-3c59-5c15-91a7-cdf4d45fe973

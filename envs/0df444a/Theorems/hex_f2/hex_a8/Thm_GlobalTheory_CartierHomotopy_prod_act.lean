@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a8.Thm_GlobalTheory_CartierHomotopy_prod_act
 -- name    : GlobalTheory.CartierHomotopy.prod_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:43.407851+00:00
 -- url     : https://prove2.me/theorems/f2a88027-ee55-5c8c-8719-83548c610552

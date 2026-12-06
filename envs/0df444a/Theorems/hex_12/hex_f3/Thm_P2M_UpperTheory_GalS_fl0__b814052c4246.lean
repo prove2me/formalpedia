@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f3.Thm_P2M_UpperTheory_GalS_fl0__b814052c4246
 -- name    : P2M_UpperTheory_GalS_fl0__b814052c4246
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:57:19.602307+00:00
 -- url     : https://prove2.me/theorems/12f38eb6-6e7d-5dc6-9d41-325c84a31faa

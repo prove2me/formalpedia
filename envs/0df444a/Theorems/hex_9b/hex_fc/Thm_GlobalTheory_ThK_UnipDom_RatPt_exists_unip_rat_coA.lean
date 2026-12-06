@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fc.Thm_GlobalTheory_ThK_UnipDom_RatPt_exists_unip_rat_coA
 -- name    : GlobalTheory.ThK.UnipDom.RatPt.exists_unip_rat_coA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:50.633198+00:00
 -- url     : https://prove2.me/theorems/9bfcba99-93d3-576f-bbc6-8b7fc17b6fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e3.Thm_P2M_GlobalTheory_ThetaQuasiRat_thetaSum_smul__28143983ac2c
 -- name    : P2M_GlobalTheory_ThetaQuasiRat_thetaSum_smul__28143983ac2c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:39:22.982202+00:00
 -- url     : https://prove2.me/theorems/9ce32ef2-1f4b-5f3a-9198-bb92281947bc

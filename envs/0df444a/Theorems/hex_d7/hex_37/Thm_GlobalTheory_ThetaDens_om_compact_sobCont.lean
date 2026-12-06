@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_37.Thm_GlobalTheory_ThetaDens_om_compact_sobCont
 -- name    : GlobalTheory.ThetaDens.om_compact_sobCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:12:55.574567+00:00
 -- url     : https://prove2.me/theorems/d737e96c-8cfc-513e-92d8-f54882990370

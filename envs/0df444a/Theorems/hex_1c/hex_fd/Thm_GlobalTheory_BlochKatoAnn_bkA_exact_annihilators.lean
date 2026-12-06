@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fd.Thm_GlobalTheory_BlochKatoAnn_bkA_exact_annihilators
 -- name    : GlobalTheory.BlochKatoAnn.bkA_exact_annihilators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:38:08.882514+00:00
 -- url     : https://prove2.me/theorems/1cfd8818-b05d-5de2-b3fa-205c0ba7bf14

@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_0e.hex_35.Thm_GlobalTheory_CompanionTheory_NuGalSquare_commute_phi_galBase
+-- name    : GlobalTheory.CompanionTheory.NuGalSquare.commute_phi_galBase
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-05T23:38:51.897595+00:00
+-- url     : https://prove2.me/theorems/0e351704-e751-5d3d-a2a7-99fd7aafac68
+-- title:
+--   Nu Gal Square: commute phi gal Base
+-- statement:
+--   The Nu Gal Square construction uses the commute phi gal Base property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/TeichmullerNuGaloisCompat.lean#L42-L47
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/TeichmullerNuGaloisCompat.lean#L42-L47
+
+import Mathlib
+import Definitions.hex_6f.hex_4c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusFactorisation_PullT
+import Definitions.hex_77.hex_e3.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_CrSEqOne
+import Definitions.hex_3f.hex_d2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TeichmullerNuGaloisCompat
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry TensorProduct GroundTheory.PAdicHodge GlobalTheory.LogCris DividedPowers CrystallineSemistableComparison.PAlg CrystallineSemistableComparison CrystallineSemistableComparison.Pb
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.NuGalSquare
+variable {l : ℕ} [Fact l.Prime] {K : IntermediateField ℚ_[l] (PadicAlgCl l)}
+
+theorem GlobalTheory.CompanionTheory.NuGalSquare.commute_phi_galBase (σ : Gal(PadicAlgCl l/K)) (n : ℕ) : Commute ((base l).phi n) (galBase σ n) := by sorry

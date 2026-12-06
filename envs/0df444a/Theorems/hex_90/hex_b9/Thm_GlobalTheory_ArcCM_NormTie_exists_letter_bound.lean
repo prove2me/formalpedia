@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b9.Thm_GlobalTheory_ArcCM_NormTie_exists_letter_bound
 -- name    : GlobalTheory.ArcCM.NormTie.exists_letter_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:47:35.61208+00:00
 -- url     : https://prove2.me/theorems/90b9760e-5283-5fd3-aea4-5312bc40d60d

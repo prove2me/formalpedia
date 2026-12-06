@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7a.Thm_GlobalTheory_StepVec_omegaG_eq_prod_gLoc
 -- name    : GlobalTheory.StepVec.omegaG_eq_prod_gLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:52.174495+00:00
 -- url     : https://prove2.me/theorems/7d7a4921-b815-5a54-8186-be1eacde7ef4

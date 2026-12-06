@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_05.Thm_GlobalTheory_GeoActCompare_geoLevelAction_iff_geoAct
 -- name    : GlobalTheory.GeoActCompare.geoLevelAction_iff_geoAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:17:20.905488+00:00
 -- url     : https://prove2.me/theorems/c305caf3-40dd-58cf-8bb6-87d6d29a5db9

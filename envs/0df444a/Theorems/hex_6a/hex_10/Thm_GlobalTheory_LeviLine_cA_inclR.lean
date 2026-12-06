@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_10.Thm_GlobalTheory_LeviLine_cA_inclR
 -- name    : GlobalTheory.LeviLine.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:10.757656+00:00
 -- url     : https://prove2.me/theorems/6a10a03f-e7e4-5913-99e2-d557a1cf5f66

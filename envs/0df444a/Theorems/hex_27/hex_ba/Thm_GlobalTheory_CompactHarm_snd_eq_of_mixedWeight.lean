@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ba.Thm_GlobalTheory_CompactHarm_snd_eq_of_mixedWeight
 -- name    : GlobalTheory.CompactHarm.snd_eq_of_mixedWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:13.721582+00:00
 -- url     : https://prove2.me/theorems/27ba8a56-3e30-5ec0-aa9e-467a531e374d

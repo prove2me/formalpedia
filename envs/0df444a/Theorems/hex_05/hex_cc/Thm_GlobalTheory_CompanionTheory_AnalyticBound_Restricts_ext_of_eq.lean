@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cc.Thm_GlobalTheory_CompanionTheory_AnalyticBound_Restricts_ext_of_eq
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.Restricts.ext_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:13.706559+00:00
 -- url     : https://prove2.me/theorems/05cc23a6-5046-5ca7-bf8f-76d308886de5

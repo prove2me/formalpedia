@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2a.Thm_PositivityTheory_ThKF_exists_factorOp
 -- name    : PositivityTheory.ThKF.exists_factorOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:18.449262+00:00
 -- url     : https://prove2.me/theorems/2b2a4388-a2fa-5d35-a6f6-895cd7df3510

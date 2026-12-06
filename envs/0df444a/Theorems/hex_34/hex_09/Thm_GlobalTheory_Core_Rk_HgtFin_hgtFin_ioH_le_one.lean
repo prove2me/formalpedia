@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_09.Thm_GlobalTheory_Core_Rk_HgtFin_hgtFin_ioH_le_one
 -- name    : GlobalTheory.Core.Rk.HgtFin.hgtFin_ioH_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:31:38.746676+00:00
 -- url     : https://prove2.me/theorems/34093c02-ef58-553e-966b-1bec2a6b7c8a

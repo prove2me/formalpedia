@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e8.Thm_UpperTheory_ConvolutionTheory_R2_Fo_proj
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:35.84858+00:00
 -- url     : https://prove2.me/theorems/53e8c5a6-b089-51bf-93ef-7b100b71c162

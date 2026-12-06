@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4f.Thm_Formalism_L2_SG_Pf_CountBase_baseConj_L
 -- name    : Formalism.L2.SG.Pf.CountBase.baseConj_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:19:25.393784+00:00
 -- url     : https://prove2.me/theorems/e54fcc24-b4bd-5d7f-a987-860ff7287ae1

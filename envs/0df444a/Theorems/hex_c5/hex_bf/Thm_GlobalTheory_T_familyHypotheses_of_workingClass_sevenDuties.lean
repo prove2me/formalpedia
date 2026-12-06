@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bf.Thm_GlobalTheory_T_familyHypotheses_of_workingClass_sevenDuties
 -- name    : GlobalTheory.T.familyHypotheses_of_workingClass_sevenDuties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:10:26.17229+00:00
 -- url     : https://prove2.me/theorems/c5bfead1-3bc1-5ac9-a697-a625e90369cf

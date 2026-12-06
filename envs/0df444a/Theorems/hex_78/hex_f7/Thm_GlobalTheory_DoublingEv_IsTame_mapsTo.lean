@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f7.Thm_GlobalTheory_DoublingEv_IsTame_mapsTo
 -- name    : GlobalTheory.DoublingEv.IsTame.mapsTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:34:31.203638+00:00
 -- url     : https://prove2.me/theorems/78f7e2b3-bd9d-5cf5-94c0-afef5e9fd04e

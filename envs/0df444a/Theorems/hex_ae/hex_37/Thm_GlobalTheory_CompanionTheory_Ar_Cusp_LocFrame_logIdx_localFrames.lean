@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_LocFrame_logIdx_localFrames
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.LocFrame.logIdx_localFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:19:00.981631+00:00
 -- url     : https://prove2.me/theorems/ae370f92-3578-588c-961c-53d993dc5115

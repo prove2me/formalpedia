@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_80.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_Tj_mem_mtSub
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.Tj_mem_mtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:25.670559+00:00
 -- url     : https://prove2.me/theorems/c880cf5e-f747-5e66-8aa8-3ef94d53e9ba

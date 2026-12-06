@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f1.Thm_GlobalTheory_SchrFixUniq_exists_pair
 -- name    : GlobalTheory.SchrFixUniq.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:56:19.065204+00:00
 -- url     : https://prove2.me/theorems/5ff11af7-cb25-5b80-974f-a53632ead012

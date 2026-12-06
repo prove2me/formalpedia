@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d8.Thm_GlobalTheory_CompanionTheory_Ar_GR_Top_main
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.Top.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:59:20.727732+00:00
 -- url     : https://prove2.me/theorems/bfd8af3c-9885-501d-91c1-d24a2a8a1946

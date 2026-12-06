@@ -55862,17 +55862,17 @@
 {"parent": "DworczakDACC.claim_1", "child": "DworczakDACC_Stopped", "via": ["solution", "statement"]}
 {"parent": "DworczakDACC.claim_1", "child": "DworczakDACC_run", "via": ["solution", "statement"]}
 {"parent": "DworczakDACC.claim_1", "child": "RuralHospitals_Market", "via": ["solution", "statement"]}
-{"parent": "DworczakDACC.claim_2", "child": "DworczakDACC_Stopped", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_2", "child": "DworczakDACC_run", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_2", "child": "RuralHospitals_Market", "via": ["statement"]}
+{"parent": "DworczakDACC.claim_2", "child": "DworczakDACC_Stopped", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_2", "child": "DworczakDACC_run", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_2", "child": "RuralHospitals_Market", "via": ["solution", "statement"]}
 {"parent": "DworczakDACC.claim_3", "child": "DworczakDACC_IsAdmissible", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_3", "child": "DworczakDACC_Stopped", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_3", "child": "DworczakDACC_run", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_3", "child": "RuralHospitals_Market", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_4", "child": "DworczakDACC_IsAdmissible", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_4", "child": "DworczakDACC_IsOutcome", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_4", "child": "DworczakDACC_run", "via": ["statement"]}
-{"parent": "DworczakDACC.claim_4", "child": "RuralHospitals_Market", "via": ["statement"]}
+{"parent": "DworczakDACC.claim_4", "child": "DworczakDACC_IsAdmissible", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_4", "child": "DworczakDACC_IsOutcome", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_4", "child": "DworczakDACC_run", "via": ["solution", "statement"]}
+{"parent": "DworczakDACC.claim_4", "child": "RuralHospitals_Market", "via": ["solution", "statement"]}
 {"parent": "DworczakDACC.claim_5", "child": "DworczakDACC_IsAdmissible", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_5", "child": "DworczakDACC_agentPotential", "via": ["statement"]}
 {"parent": "DworczakDACC.claim_5", "child": "DworczakDACC_neverAfter", "via": ["statement"]}

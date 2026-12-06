@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b4.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_typed_data
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.typed_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:08.592517+00:00
 -- url     : https://prove2.me/theorems/0bb45232-b77b-5090-a991-f8042d005e85

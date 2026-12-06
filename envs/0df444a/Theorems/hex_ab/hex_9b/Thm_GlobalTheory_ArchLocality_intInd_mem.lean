@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9b.Thm_GlobalTheory_ArchLocality_intInd_mem
 -- name    : GlobalTheory.ArchLocality.intInd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:38:21.081483+00:00
 -- url     : https://prove2.me/theorems/ab9b822d-986d-518d-97fd-10f1a81aa770

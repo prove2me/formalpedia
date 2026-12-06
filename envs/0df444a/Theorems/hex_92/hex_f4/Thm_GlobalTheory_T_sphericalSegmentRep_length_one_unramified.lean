@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f4.Thm_GlobalTheory_T_sphericalSegmentRep_length_one_unramified
 -- name    : GlobalTheory.T.sphericalSegmentRep_length_one_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:21.725656+00:00
 -- url     : https://prove2.me/theorems/92f4e126-f7c2-5518-8fd9-1ad8b5daf6db

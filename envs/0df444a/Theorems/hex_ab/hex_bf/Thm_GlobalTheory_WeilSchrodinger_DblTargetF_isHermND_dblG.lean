@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_GlobalTheory_WeilSchrodinger_DblTargetF_isHermND_dblG
 -- name    : GlobalTheory.WeilSchrodinger.DblTargetF.isHermND_dblG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:36:03.641508+00:00
 -- url     : https://prove2.me/theorems/abbfed73-66f0-517a-8c62-ef074f348e67

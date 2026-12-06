@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_08.Thm_GlobalTheory_TransUnit_ee_gu
 -- name    : GlobalTheory.TransUnit.ee_gu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:13:00.075076+00:00
 -- url     : https://prove2.me/theorems/f90853b0-4834-54b0-913f-df317936c916

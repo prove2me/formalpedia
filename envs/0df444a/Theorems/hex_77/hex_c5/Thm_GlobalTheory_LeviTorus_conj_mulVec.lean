@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c5.Thm_GlobalTheory_LeviTorus_conj_mulVec
 -- name    : GlobalTheory.LeviTorus.conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:53:01.321634+00:00
 -- url     : https://prove2.me/theorems/77c5c1aa-2097-5492-bf13-731def92a615

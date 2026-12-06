@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_88.Thm_GlobalTheory_VacRealForm_vacuum_real_form
 -- name    : GlobalTheory.VacRealForm.vacuum_real_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:59:07.201147+00:00
 -- url     : https://prove2.me/theorems/4088bd53-467f-5afb-9101-7bc4ed60576c

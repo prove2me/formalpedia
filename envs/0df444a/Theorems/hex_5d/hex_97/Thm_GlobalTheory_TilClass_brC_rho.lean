@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_97.Thm_GlobalTheory_TilClass_brC_rho
 -- name    : GlobalTheory.TilClass.brC_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:45.707782+00:00
 -- url     : https://prove2.me/theorems/5d973dc3-8d99-5eeb-bb05-f6e694080906

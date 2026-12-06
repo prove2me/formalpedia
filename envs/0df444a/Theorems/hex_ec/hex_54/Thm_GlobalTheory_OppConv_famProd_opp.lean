@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_54.Thm_GlobalTheory_OppConv_famProd_opp
 -- name    : GlobalTheory.OppConv.famProd_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:49:31.669936+00:00
 -- url     : https://prove2.me/theorems/ec544ee1-f48b-56eb-a508-3f41f27fce05

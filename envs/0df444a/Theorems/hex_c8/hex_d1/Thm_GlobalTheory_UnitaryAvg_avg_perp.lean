@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d1.Thm_GlobalTheory_UnitaryAvg_avg_perp
 -- name    : GlobalTheory.UnitaryAvg.avg_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:50.532001+00:00
 -- url     : https://prove2.me/theorems/c8d1a8e6-ff08-5209-bc4f-ece8da5f43f2

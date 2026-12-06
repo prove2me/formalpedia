@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_32.Thm_GlobalTheory_CsdBack_isCsd_of_paired
 -- name    : GlobalTheory.CsdBack.isCsd_of_paired
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:47:54.045467+00:00
 -- url     : https://prove2.me/theorems/1832fff7-5f13-562a-9496-f029e0a3e139

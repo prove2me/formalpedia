@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_90.Thm_GlobalTheory_TowerResNonzero_exists_res_ne_zero
 -- name    : GlobalTheory.TowerResNonzero.exists_res_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:55.9949+00:00
 -- url     : https://prove2.me/theorems/81901791-4c4e-5b97-91a9-004100671954

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_01.Thm_GlobalTheory_TwFour_symplO_eq_add
 -- name    : GlobalTheory.TwFour.symplO_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:34.150861+00:00
 -- url     : https://prove2.me/theorems/24018c4d-6625-5fe6-8292-093b073594c1

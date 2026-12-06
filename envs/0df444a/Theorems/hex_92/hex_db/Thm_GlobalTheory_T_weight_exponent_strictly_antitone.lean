@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_db.Thm_GlobalTheory_T_weight_exponent_strictly_antitone
 -- name    : GlobalTheory.T.weight_exponent_strictly_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:07:07.836483+00:00
 -- url     : https://prove2.me/theorems/92db351b-6adc-535d-b690-52a786da7ec8

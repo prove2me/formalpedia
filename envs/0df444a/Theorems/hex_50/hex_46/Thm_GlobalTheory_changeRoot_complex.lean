@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_46.Thm_GlobalTheory_changeRoot_complex
 -- name    : GlobalTheory.changeRoot_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:27.906397+00:00
 -- url     : https://prove2.me/theorems/50467e39-b424-55a8-92bd-38a0f11ae46f

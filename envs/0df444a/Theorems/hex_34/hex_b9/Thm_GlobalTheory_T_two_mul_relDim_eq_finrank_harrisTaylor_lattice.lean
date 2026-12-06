@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b9.Thm_GlobalTheory_T_two_mul_relDim_eq_finrank_harrisTaylor_lattice
 -- name    : GlobalTheory.T.two_mul_relDim_eq_finrank_harrisTaylor_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:26.536959+00:00
 -- url     : https://prove2.me/theorems/34b9b0bb-7cbe-5d80-872d-b85148e38888

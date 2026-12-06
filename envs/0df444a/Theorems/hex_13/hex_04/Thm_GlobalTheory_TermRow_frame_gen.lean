@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_04.Thm_GlobalTheory_TermRow_frame_gen
 -- name    : GlobalTheory.TermRow.frame_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:17.701218+00:00
 -- url     : https://prove2.me/theorems/13044719-6adb-5242-8fb9-cd0636ec25e1

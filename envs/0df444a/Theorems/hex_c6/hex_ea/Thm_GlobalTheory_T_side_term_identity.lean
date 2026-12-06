@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ea.Thm_GlobalTheory_T_side_term_identity
 -- name    : GlobalTheory.T.side_term_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:53.576854+00:00
 -- url     : https://prove2.me/theorems/c6eafe59-10d3-52f9-99ed-f36780ea575d

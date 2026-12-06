@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_18.Thm_GlobalTheory_CoverPinCompare_compare
 -- name    : GlobalTheory.CoverPinCompare.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:34:37.499431+00:00
 -- url     : https://prove2.me/theorems/7b18e695-4335-5551-aa1a-7d7dd58e86ad

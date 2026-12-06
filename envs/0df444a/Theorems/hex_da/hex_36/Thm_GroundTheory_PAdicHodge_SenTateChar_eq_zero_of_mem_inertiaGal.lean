@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_36.Thm_GroundTheory_PAdicHodge_SenTateChar_eq_zero_of_mem_inertiaGal
 -- name    : GroundTheory.PAdicHodge.SenTateChar.eq_zero_of_mem_inertiaGal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:56:21.305596+00:00
 -- url     : https://prove2.me/theorems/da36fc50-a22b-540d-b099-ec97076c69b5

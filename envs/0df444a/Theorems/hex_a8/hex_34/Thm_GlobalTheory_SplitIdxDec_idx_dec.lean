@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_34.Thm_GlobalTheory_SplitIdxDec_idx_dec
 -- name    : GlobalTheory.SplitIdxDec.idx_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:36.488184+00:00
 -- url     : https://prove2.me/theorems/a834d856-5cc3-5524-8758-b8c7aaa07096

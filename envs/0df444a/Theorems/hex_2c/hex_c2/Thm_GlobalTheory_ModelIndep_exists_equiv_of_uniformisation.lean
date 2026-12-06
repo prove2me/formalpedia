@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c2.Thm_GlobalTheory_ModelIndep_exists_equiv_of_uniformisation
 -- name    : GlobalTheory.ModelIndep.exists_equiv_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:18.389021+00:00
 -- url     : https://prove2.me/theorems/2cc20cee-07ef-5904-bf49-b7e69c24c311

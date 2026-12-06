@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_88.Thm_GlobalTheory_T_thetaChainStep_centred_block_parameters
 -- name    : GlobalTheory.T.thetaChainStep_centred_block_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:46:08.845196+00:00
 -- url     : https://prove2.me/theorems/ce8829b3-9737-560f-a90c-ba7bec5ca893

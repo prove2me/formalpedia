@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1e.Thm_GlobalTheory_XiIndZero_xiInd_eq_inter
 -- name    : GlobalTheory.XiIndZero.xiInd_eq_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:19.061979+00:00
 -- url     : https://prove2.me/theorems/b71ea471-f121-5eaf-ac25-7e8db4342cad

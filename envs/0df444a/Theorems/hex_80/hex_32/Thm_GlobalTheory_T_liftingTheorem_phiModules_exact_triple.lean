@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_32.Thm_GlobalTheory_T_liftingTheorem_phiModules_exact_triple
 -- name    : GlobalTheory.T.liftingTheorem_phiModules_exact_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:53:24.482487+00:00
 -- url     : https://prove2.me/theorems/8032b4ad-126e-5d8d-955f-0596a181e42c

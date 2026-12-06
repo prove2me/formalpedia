@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_56.Thm_GlobalTheory_T_cmExtensionIdeleConj_ideleMap_maxRealSubfield
 -- name    : GlobalTheory.T.cmExtensionIdeleConj_ideleMap_maxRealSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:53:53.063021+00:00
 -- url     : https://prove2.me/theorems/d5569a16-a43d-58bb-9561-08390f570b20

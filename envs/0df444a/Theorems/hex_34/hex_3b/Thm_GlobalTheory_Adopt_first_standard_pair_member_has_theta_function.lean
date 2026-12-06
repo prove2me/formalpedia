@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3b.Thm_GlobalTheory_Adopt_first_standard_pair_member_has_theta_function
 -- name    : GlobalTheory.Adopt.first_standard_pair_member_has_theta_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:12.529316+00:00
 -- url     : https://prove2.me/theorems/343b91c4-834d-57e2-b5ea-5896f6b4fcdb

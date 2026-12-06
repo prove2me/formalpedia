@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7e.Thm_GlobalTheory_SerVec_evW_scale
 -- name    : GlobalTheory.SerVec.evW_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:07.440659+00:00
 -- url     : https://prove2.me/theorems/d47e95b6-e6aa-52cd-85ea-8772a6df7394

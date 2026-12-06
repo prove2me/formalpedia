@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_42.Thm_GlobalTheory_SeriesTie_ModelGood_evH_tmul
 -- name    : GlobalTheory.SeriesTie.ModelGood.evH_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:55:22.262493+00:00
 -- url     : https://prove2.me/theorems/e442a8ac-329f-5a60-ba09-b5ff0862d328

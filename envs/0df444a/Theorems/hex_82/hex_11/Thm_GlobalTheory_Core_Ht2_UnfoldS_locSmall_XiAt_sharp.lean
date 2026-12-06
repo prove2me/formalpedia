@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_11.Thm_GlobalTheory_Core_Ht2_UnfoldS_locSmall_XiAt_sharp
 -- name    : GlobalTheory.Core.Ht2.UnfoldS.locSmall_XiAt_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:15:46.675561+00:00
 -- url     : https://prove2.me/theorems/8211df94-f6d7-574f-8135-56d4503c41d8

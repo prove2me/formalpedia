@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_df.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_serre_step
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.serre_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:48:25.119033+00:00
 -- url     : https://prove2.me/theorems/22df3f24-4e76-5dbb-8642-1bae1a036e76

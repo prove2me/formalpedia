@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_11.Thm_GlobalTheory_TorsionLiftVal_torsion_lift_unique
 -- name    : GlobalTheory.TorsionLiftVal.torsion_lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:48:33.856601+00:00
 -- url     : https://prove2.me/theorems/5111df21-583e-5f24-ab8e-9f169ed773a0

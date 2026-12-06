@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f6.Thm_GlobalTheory_ZPartEig_points_eig
 -- name    : GlobalTheory.ZPartEig.points_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:53:32.067383+00:00
 -- url     : https://prove2.me/theorems/b2f68c4b-08eb-5ce2-9f03-710070efdb21

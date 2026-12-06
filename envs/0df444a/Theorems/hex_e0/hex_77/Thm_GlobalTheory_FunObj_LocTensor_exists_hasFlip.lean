@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_77.Thm_GlobalTheory_FunObj_LocTensor_exists_hasFlip
 -- name    : GlobalTheory.FunObj.LocTensor.exists_hasFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:00:12.915597+00:00
 -- url     : https://prove2.me/theorems/e077380c-2d86-5c1b-92c5-da1204ad059d

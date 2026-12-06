@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1b.Thm_GlobalTheory_AdTh_PhaseMap_compAt_unitary
 -- name    : GlobalTheory.AdTh.PhaseMap.compAt_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:23:09.837835+00:00
 -- url     : https://prove2.me/theorems/791b3724-045e-57ba-8443-2c71a0090901

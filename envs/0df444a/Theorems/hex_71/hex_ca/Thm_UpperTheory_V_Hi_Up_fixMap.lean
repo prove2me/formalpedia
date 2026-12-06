@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ca.Thm_UpperTheory_V_Hi_Up_fixMap
 -- name    : UpperTheory.V.Hi.Up.fixMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:29.782762+00:00
 -- url     : https://prove2.me/theorems/71ca77a5-0724-502d-88b4-5b2933331257

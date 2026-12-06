@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_87.Thm_PositivityTheory_ThKR_norm_evInf_rId
 -- name    : PositivityTheory.ThKR.norm_evInf_rId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:46:41.435022+00:00
 -- url     : https://prove2.me/theorems/8087124b-cf24-51ff-aaeb-2fc932c7cac8

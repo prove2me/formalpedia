@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_25.Thm_GlobalTheory_AdelicPlaneLevi_cA_cA
 -- name    : GlobalTheory.AdelicPlaneLevi.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:38:50.852499+00:00
 -- url     : https://prove2.me/theorems/9725e3f8-70be-56d1-bda8-7dd29b70b2bb

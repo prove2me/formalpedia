@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_9d.Thm_GlobalTheory_LocLanglands_SatakeLaw_sumList_cons
 -- name    : GlobalTheory.LocLanglands.SatakeLaw.sumList_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:05:33.979837+00:00
 -- url     : https://prove2.me/theorems/bd9d42f6-c222-51ef-9683-390d8b207b5d

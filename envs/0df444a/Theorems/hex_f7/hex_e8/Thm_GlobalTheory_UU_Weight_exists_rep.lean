@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e8.Thm_GlobalTheory_UU_Weight_exists_rep
 -- name    : GlobalTheory.UU.Weight.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T09:04:58.099148+00:00
 -- url     : https://prove2.me/theorems/f7e8139c-1bc1-5244-97d7-c1ed94ca675e

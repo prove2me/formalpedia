@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_95.Thm_GlobalTheory_ConjLiftUnique_exists_const_of_eqv
 -- name    : GlobalTheory.ConjLiftUnique.exists_const_of_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:07:55.801083+00:00
 -- url     : https://prove2.me/theorems/b0950604-00cf-5f53-90d0-25df2847d7d7

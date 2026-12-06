@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bd.Thm_PositivityTheory_AutomorphicGaloisHodgeTate_SaturatedBaseChange_oneFactor
 -- name    : PositivityTheory.AutomorphicGaloisHodgeTate.SaturatedBaseChange.oneFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:54.377376+00:00
 -- url     : https://prove2.me/theorems/24bd2d41-48a7-5b02-839b-aa45a3cd3303

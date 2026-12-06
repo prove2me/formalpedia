@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_48.Thm_DiscreteGroups_sglob_DzType_one_ratio
 -- name    : DiscreteGroups.sglob.DzType.one_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:19:59.780472+00:00
 -- url     : https://prove2.me/theorems/1548f1d4-5ef3-5041-a433-c76034e720eb

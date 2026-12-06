@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_81.Thm_GlobalTheory_ArcCM_RunNum_archimedeanTerm_nonneg
 -- name    : GlobalTheory.ArcCM.RunNum.archimedeanTerm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:32.878657+00:00
 -- url     : https://prove2.me/theorems/c781495c-7fd3-5f71-aa59-c8545020d23a

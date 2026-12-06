@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bf.Thm_UpperTheory_V_AlgRepEndIrreducible_holEq
 -- name    : UpperTheory.V.AlgRepEndIrreducible.holEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:48:03.43824+00:00
 -- url     : https://prove2.me/theorems/92bfc7b7-1626-5fbc-a916-b2deaf1ea587

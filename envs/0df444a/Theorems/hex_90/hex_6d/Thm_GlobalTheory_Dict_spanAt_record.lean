@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6d.Thm_GlobalTheory_Dict_spanAt_record
 -- name    : GlobalTheory.Dict.spanAt_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:51.099209+00:00
 -- url     : https://prove2.me/theorems/906d80f6-002d-5ca8-a7b6-38be2081855b

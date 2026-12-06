@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_aa.Thm_GlobalTheory_PtEx_exists_liesAt
 -- name    : GlobalTheory.PtEx.exists_liesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:16.837485+00:00
 -- url     : https://prove2.me/theorems/3caa5ee6-23bf-5831-a1bd-8954d8733154

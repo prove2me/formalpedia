@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ab.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_Main_act_fin_val
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.Main.act_fin_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:42.253103+00:00
 -- url     : https://prove2.me/theorems/3dab4b33-59cd-5cbc-9ca2-20bc9add55c9

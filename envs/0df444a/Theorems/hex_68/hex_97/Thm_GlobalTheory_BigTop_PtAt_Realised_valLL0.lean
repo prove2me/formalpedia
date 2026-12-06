@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_97.Thm_GlobalTheory_BigTop_PtAt_Realised_valLL0
 -- name    : GlobalTheory.BigTop.PtAt.Realised.valLL0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:58:41.485516+00:00
 -- url     : https://prove2.me/theorems/6897c391-b1e3-5582-8c8e-a7024065172b

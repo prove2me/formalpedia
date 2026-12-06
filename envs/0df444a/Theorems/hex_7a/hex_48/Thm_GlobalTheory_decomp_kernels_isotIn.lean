@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_48.Thm_GlobalTheory_decomp_kernels_isotIn
 -- name    : GlobalTheory.decomp_kernels_isotIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:31.241089+00:00
 -- url     : https://prove2.me/theorems/7a48a340-8b53-56b8-91ac-884128758bd0

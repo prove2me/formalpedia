@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_54.Thm_GlobalTheory_St_sTil_eq_atInf_of_rational
 -- name    : GlobalTheory.St.sTil_eq_atInf_of_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:19:05.970589+00:00
 -- url     : https://prove2.me/theorems/3c543bb2-9442-581a-a10f-a3f522219847

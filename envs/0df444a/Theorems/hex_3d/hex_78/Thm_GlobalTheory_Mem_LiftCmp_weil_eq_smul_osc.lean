@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_78.Thm_GlobalTheory_Mem_LiftCmp_weil_eq_smul_osc
 -- name    : GlobalTheory.Mem.LiftCmp.weil_eq_smul_osc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:48:43.065357+00:00
 -- url     : https://prove2.me/theorems/3d785299-7a9e-5be1-899c-f197224c52d8

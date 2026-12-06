@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_25.Thm_GlobalTheory_LatScaleSum_mem_latPi
 -- name    : GlobalTheory.LatScaleSum.mem_latPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:05:02.258679+00:00
 -- url     : https://prove2.me/theorems/d1257c9b-c77b-52dd-a108-753f131b95dd

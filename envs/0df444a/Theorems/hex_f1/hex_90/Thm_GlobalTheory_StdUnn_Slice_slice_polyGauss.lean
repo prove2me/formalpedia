@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_90.Thm_GlobalTheory_StdUnn_Slice_slice_polyGauss
 -- name    : GlobalTheory.StdUnn.Slice.slice_polyGauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T20:45:17.35131+00:00
 -- url     : https://prove2.me/theorems/f190487f-ab1b-5dc1-b009-e9f1266299f8

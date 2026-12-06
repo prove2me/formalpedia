@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_55.Thm_MulticastPoS_corollary_2_1
 -- name    : MulticastPoS.corollary_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:40:37.01228+00:00
 -- url     : https://prove2.me/theorems/55550c87-b3fa-4634-98b5-dcda769a5991

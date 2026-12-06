@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_52.Thm_GlobalTheory_DblFill_latDbl_fill
 -- name    : GlobalTheory.DblFill.latDbl_fill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:08:01.008326+00:00
 -- url     : https://prove2.me/theorems/ff520dd8-0e6a-58fc-b3ea-119bc1d46d0a

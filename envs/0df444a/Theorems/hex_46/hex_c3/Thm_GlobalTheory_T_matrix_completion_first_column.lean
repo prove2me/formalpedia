@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c3.Thm_GlobalTheory_T_matrix_completion_first_column
 -- name    : GlobalTheory.T.matrix_completion_first_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:49:58.999932+00:00
 -- url     : https://prove2.me/theorems/46c38179-ae2c-5213-97e8-94064beba5c0

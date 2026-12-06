@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fc.Thm_GlobalTheory_CutAtGood_lenUnit_natCast_le
 -- name    : GlobalTheory.CutAtGood.lenUnit_natCast_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:49:39.109025+00:00
 -- url     : https://prove2.me/theorems/a8fce3f2-d8fe-5c26-a4b1-ad6aefddd744

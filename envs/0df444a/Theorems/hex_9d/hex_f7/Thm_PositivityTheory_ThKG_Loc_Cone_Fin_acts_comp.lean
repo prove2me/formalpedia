@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f7.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_acts_comp
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.acts_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:13:01.218625+00:00
 -- url     : https://prove2.me/theorems/9df7e40d-5179-5a89-b222-99dc91d8f2a4

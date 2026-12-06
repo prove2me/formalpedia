@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_73.Thm_GlobalTheory_LeviPlane_fm_inc
 -- name    : GlobalTheory.LeviPlane.fm_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:35:47.411549+00:00
 -- url     : https://prove2.me/theorems/06730c94-b841-592a-8cc0-8a9e6c29aa19

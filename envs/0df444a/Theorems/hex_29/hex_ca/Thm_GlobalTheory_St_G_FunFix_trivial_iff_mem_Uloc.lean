@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ca.Thm_GlobalTheory_St_G_FunFix_trivial_iff_mem_Uloc
 -- name    : GlobalTheory.St.G.FunFix.trivial_iff_mem_Uloc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:16:46.415696+00:00
 -- url     : https://prove2.me/theorems/29cad416-1fea-5a68-9b8c-bf09c16ba20b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_84.Thm_UpperTheory_V_Z_Sym_Sig_normalG
 -- name    : UpperTheory.V.Z.Sym.Sig.normalG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:29.951133+00:00
 -- url     : https://prove2.me/theorems/61840fcb-e415-5a1d-9d44-e5bb5e2a4f25

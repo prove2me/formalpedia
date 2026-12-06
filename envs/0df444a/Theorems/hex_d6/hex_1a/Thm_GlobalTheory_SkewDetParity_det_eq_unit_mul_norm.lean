@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1a.Thm_GlobalTheory_SkewDetParity_det_eq_unit_mul_norm
 -- name    : GlobalTheory.SkewDetParity.det_eq_unit_mul_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:45:53.909653+00:00
 -- url     : https://prove2.me/theorems/d61a488a-5b1f-56a9-800f-e863117e21b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ca.Thm_CompanionTheory_WaveGrid_Ball_exists_tau
 -- name    : CompanionTheory.WaveGrid.Ball.exists_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:38:50.995296+00:00
 -- url     : https://prove2.me/theorems/3bca1ff5-84d1-52d2-b754-834fad00e26e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_21.Thm_GlobalTheory_ChainTw_lPos_of_rapidDecay
 -- name    : GlobalTheory.ChainTw.lPos_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:55:08.714051+00:00
 -- url     : https://prove2.me/theorems/4e218712-7e80-5d60-91b5-a41006d7a4c5

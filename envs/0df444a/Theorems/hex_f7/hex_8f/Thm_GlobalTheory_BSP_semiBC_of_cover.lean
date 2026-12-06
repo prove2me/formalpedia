@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8f.Thm_GlobalTheory_BSP_semiBC_of_cover
 -- name    : GlobalTheory.BSP.semiBC_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:14:06.089751+00:00
 -- url     : https://prove2.me/theorems/f78fee75-422b-592b-ab04-3aa0a71dbee8

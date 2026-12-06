@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_PolyLog_integrable_chartAbsDens_log
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:31:58.942927+00:00
 -- url     : https://prove2.me/theorems/eb2e4198-d466-54c4-96b8-d37ad6078816

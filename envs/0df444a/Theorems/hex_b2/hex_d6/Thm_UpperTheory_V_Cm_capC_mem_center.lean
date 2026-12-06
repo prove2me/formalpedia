@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d6.Thm_UpperTheory_V_Cm_capC_mem_center
 -- name    : UpperTheory.V.Cm.capC_mem_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:56:30.603481+00:00
 -- url     : https://prove2.me/theorems/b2d6ec3d-dfcf-5a45-bc73-fddcd3bd0250

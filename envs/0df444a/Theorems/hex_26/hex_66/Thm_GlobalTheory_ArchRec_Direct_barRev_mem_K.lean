@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_66.Thm_GlobalTheory_ArchRec_Direct_barRev_mem_K
 -- name    : GlobalTheory.ArchRec.Direct.barRev_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:18:19.614058+00:00
 -- url     : https://prove2.me/theorems/2666a346-e8a3-50ef-aa28-c15f43dd5a8a

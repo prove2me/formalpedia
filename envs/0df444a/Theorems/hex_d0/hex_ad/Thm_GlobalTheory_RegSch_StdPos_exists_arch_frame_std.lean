@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ad.Thm_GlobalTheory_RegSch_StdPos_exists_arch_frame_std
 -- name    : GlobalTheory.RegSch.StdPos.exists_arch_frame_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:39.964699+00:00
 -- url     : https://prove2.me/theorems/d0addd80-2f0a-5352-936a-036260de95d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_72.Thm_GlobalTheory_TriangularFrames_IsTriangular_deg_insert
 -- name    : GlobalTheory.TriangularFrames.IsTriangular.deg_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:29.681501+00:00
 -- url     : https://prove2.me/theorems/f072828a-28da-50aa-b5cd-58d78df0bd67

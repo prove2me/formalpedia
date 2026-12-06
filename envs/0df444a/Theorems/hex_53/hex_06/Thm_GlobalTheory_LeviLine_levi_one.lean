@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_06.Thm_GlobalTheory_LeviLine_levi_one
 -- name    : GlobalTheory.LeviLine.levi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:33.002486+00:00
 -- url     : https://prove2.me/theorems/5306f18b-b302-58c1-88c8-79b68db9d9f7

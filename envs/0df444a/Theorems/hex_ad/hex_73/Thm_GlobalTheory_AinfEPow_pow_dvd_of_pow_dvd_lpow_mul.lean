@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_73.Thm_GlobalTheory_AinfEPow_pow_dvd_of_pow_dvd_lpow_mul
 -- name    : GlobalTheory.AinfEPow.pow_dvd_of_pow_dvd_lpow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:26:59.784744+00:00
 -- url     : https://prove2.me/theorems/ad73fe68-ebe1-5439-a526-3a358df91ed0

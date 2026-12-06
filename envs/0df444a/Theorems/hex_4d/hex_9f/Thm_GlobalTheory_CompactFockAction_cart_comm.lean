@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9f.Thm_GlobalTheory_CompactFockAction_cart_comm
 -- name    : GlobalTheory.CompactFockAction.cart_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:47:13.018646+00:00
 -- url     : https://prove2.me/theorems/4d9f30e2-b260-57dd-bf87-7703ab1b03e1

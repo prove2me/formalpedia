@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7a.Thm_GlobalTheory_PrimeData_finiteDimensional_of_model
 -- name    : GlobalTheory.PrimeData.finiteDimensional_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:08.092939+00:00
 -- url     : https://prove2.me/theorems/2b7ab77f-c24b-546b-a650-97619fa81907

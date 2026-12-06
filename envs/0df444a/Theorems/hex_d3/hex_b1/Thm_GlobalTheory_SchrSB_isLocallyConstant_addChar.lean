@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b1.Thm_GlobalTheory_SchrSB_isLocallyConstant_addChar
 -- name    : GlobalTheory.SchrSB.isLocallyConstant_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:59:31.102345+00:00
 -- url     : https://prove2.me/theorems/d3b19043-2e9d-529f-86cf-a662f1f17b02

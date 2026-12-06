@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f3.Thm_GlobalTheory_OrbitU_orbit_cpt_U
 -- name    : GlobalTheory.OrbitU.orbit_cpt_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:41:44.378237+00:00
 -- url     : https://prove2.me/theorems/6bf36be3-3049-5931-870e-78075e6c3e04

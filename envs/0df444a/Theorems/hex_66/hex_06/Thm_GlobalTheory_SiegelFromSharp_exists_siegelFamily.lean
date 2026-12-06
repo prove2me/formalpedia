@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_06.Thm_GlobalTheory_SiegelFromSharp_exists_siegelFamily
 -- name    : GlobalTheory.SiegelFromSharp.exists_siegelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:30:19.959898+00:00
 -- url     : https://prove2.me/theorems/66068961-ff3c-59a6-9e5e-e8cca99c552c

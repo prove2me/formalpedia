@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_54.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_zn_of_eq
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.zn_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:52:31.787966+00:00
 -- url     : https://prove2.me/theorems/1954102e-69bb-521a-8ae7-114c4b0abb84

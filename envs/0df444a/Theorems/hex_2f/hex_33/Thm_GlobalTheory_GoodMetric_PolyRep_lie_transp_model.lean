@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_33.Thm_GlobalTheory_GoodMetric_PolyRep_lie_transp_model
 -- name    : GlobalTheory.GoodMetric.PolyRep.lie_transp_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:46.067494+00:00
 -- url     : https://prove2.me/theorems/2f3346b5-a4e4-537e-87b1-660fd8502ff4

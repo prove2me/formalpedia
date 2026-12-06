@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ee.Thm_GlobalTheory_TorCentTop_torEquiv_cent
 -- name    : GlobalTheory.TorCentTop.torEquiv_cent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:00.753322+00:00
 -- url     : https://prove2.me/theorems/c5ee801d-32b0-50af-a701-edbc60d908b4

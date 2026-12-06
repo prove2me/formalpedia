@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f2.Thm_GlobalTheory_isIntMod_of_monic_dvd_affine
 -- name    : GlobalTheory.isIntMod_of_monic_dvd_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:51:22.414683+00:00
 -- url     : https://prove2.me/theorems/20f25383-7a9f-525f-97c1-fc48c70f6b06

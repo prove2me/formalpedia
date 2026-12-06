@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3e.Thm_GlobalTheory_ThetaSpan_span_translates_mulPull_of_isGenSec
 -- name    : GlobalTheory.ThetaSpan.span_translates_mulPull_of_isGenSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:41:36.030695+00:00
 -- url     : https://prove2.me/theorems/9e3eb6e4-00eb-52ed-acd9-20001cbd403c

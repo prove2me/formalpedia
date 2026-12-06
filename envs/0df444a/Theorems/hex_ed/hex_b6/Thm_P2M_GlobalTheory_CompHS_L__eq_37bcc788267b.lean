@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b6.Thm_P2M_GlobalTheory_CompHS_L__eq_37bcc788267b
 -- name    : P2M_GlobalTheory_CompHS_L__eq_37bcc788267b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:16.61458+00:00
 -- url     : https://prove2.me/theorems/edb6c496-7850-5b1d-b845-97637f60a5c8

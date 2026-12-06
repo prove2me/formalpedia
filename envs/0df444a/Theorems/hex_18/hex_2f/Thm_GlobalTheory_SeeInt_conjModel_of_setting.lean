@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2f.Thm_GlobalTheory_SeeInt_conjModel_of_setting
 -- name    : GlobalTheory.SeeInt.conjModel_of_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:52:46.663675+00:00
 -- url     : https://prove2.me/theorems/182f4727-d7a2-54c3-98ac-724041d3e260

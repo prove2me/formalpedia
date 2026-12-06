@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a0.Thm_GlobalTheory_ArchTransportDir_toM_add
 -- name    : GlobalTheory.ArchTransportDir.toM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:29:21.574411+00:00
 -- url     : https://prove2.me/theorems/e6a09608-d3ab-5f0f-a1f8-daf1edb83b32

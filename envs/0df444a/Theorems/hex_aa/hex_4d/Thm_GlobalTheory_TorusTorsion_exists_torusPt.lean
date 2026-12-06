@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4d.Thm_GlobalTheory_TorusTorsion_exists_torusPt
 -- name    : GlobalTheory.TorusTorsion.exists_torusPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:04:27.625702+00:00
 -- url     : https://prove2.me/theorems/aa4dd5a9-af62-55dd-a648-7329bd22eebf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_28.Thm_GlobalTheory_SphAvg_fixed_comb_eq_opOf
 -- name    : GlobalTheory.SphAvg.fixed_comb_eq_opOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:58:43.982171+00:00
 -- url     : https://prove2.me/theorems/3228d784-abdf-5aed-949c-13103a66969b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_be.Thm_GlobalTheory_BpfUniform_exists_holSub0_of_SS
 -- name    : GlobalTheory.BpfUniform.exists_holSub0_of_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:31:41.049465+00:00
 -- url     : https://prove2.me/theorems/ccbe39f5-a92b-5b33-8791-d30e17247079

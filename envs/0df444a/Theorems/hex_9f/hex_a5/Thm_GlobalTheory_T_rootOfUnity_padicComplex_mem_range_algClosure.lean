@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a5.Thm_GlobalTheory_T_rootOfUnity_padicComplex_mem_range_algClosure
 -- name    : GlobalTheory.T.rootOfUnity_padicComplex_mem_range_algClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:10:03.513889+00:00
 -- url     : https://prove2.me/theorems/9fa5298d-2773-5ae8-9065-f3c516ad7393

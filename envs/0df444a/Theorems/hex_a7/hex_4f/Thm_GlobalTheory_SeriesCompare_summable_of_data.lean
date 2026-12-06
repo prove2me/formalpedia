@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4f.Thm_GlobalTheory_SeriesCompare_summable_of_data
 -- name    : GlobalTheory.SeriesCompare.summable_of_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:07:55.860185+00:00
 -- url     : https://prove2.me/theorems/a74f47b0-61bf-527b-9950-b802af48651f

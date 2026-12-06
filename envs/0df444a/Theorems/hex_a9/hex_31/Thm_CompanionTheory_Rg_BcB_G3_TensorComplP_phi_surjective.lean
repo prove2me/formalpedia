@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_31.Thm_CompanionTheory_Rg_BcB_G3_TensorComplP_phi_surjective
 -- name    : CompanionTheory.Rg.BcB.G3.TensorComplP.phi_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:17:16.928022+00:00
 -- url     : https://prove2.me/theorems/a931b92d-4bc1-5b54-9c05-0790c40a72b0

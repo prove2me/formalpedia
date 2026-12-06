@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bb.Thm_GlobalTheory_CompanionTheory_BcAcris_pull_comm
 -- name    : GlobalTheory.CompanionTheory.BcAcris.pull_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:29:33.542786+00:00
 -- url     : https://prove2.me/theorems/efbb19b1-e2f8-5334-84c9-64acc39e36a7

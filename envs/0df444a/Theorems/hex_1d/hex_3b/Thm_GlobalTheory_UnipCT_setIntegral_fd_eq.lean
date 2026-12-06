@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3b.Thm_GlobalTheory_UnipCT_setIntegral_fd_eq
 -- name    : GlobalTheory.UnipCT.setIntegral_fd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:15.990102+00:00
 -- url     : https://prove2.me/theorems/1d3bac97-3ace-5e88-a2dc-13d1e4e6f774

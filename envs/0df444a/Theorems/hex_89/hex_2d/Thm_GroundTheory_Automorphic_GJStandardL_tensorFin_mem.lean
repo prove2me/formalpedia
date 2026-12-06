@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2d.Thm_GroundTheory_Automorphic_GJStandardL_tensorFin_mem
 -- name    : GroundTheory.Automorphic.GJStandardL.tensorFin_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:23.314845+00:00
 -- url     : https://prove2.me/theorems/892d1081-705e-5474-9861-dc748fa29d2d

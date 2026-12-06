@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_47.Thm_UpperTheory_V_Ws_H5_closedJ
 -- name    : UpperTheory.V.Ws.H5.closedJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:49.126609+00:00
 -- url     : https://prove2.me/theorems/e847a7b2-69cd-5887-93ae-d1ceeb7edbeb

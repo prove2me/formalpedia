@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e1.Thm_GlobalTheory_AinfEPow_ePow_facts
 -- name    : GlobalTheory.AinfEPow.ePow_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:40:01.309345+00:00
 -- url     : https://prove2.me/theorems/4ee14892-736c-5505-a779-d413bbae0dbc

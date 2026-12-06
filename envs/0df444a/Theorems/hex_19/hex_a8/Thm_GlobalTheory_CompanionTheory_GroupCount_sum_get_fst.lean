@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a8.Thm_GlobalTheory_CompanionTheory_GroupCount_sum_get_fst
 -- name    : GlobalTheory.CompanionTheory.GroupCount.sum_get_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:59:24.07059+00:00
 -- url     : https://prove2.me/theorems/19a8f695-1e28-5ebf-9551-be467ed64150

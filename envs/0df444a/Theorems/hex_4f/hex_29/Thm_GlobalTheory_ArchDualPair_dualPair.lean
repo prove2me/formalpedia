@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_29.Thm_GlobalTheory_ArchDualPair_dualPair
 -- name    : GlobalTheory.ArchDualPair.dualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:59:23.619116+00:00
 -- url     : https://prove2.me/theorems/4f29e58f-6c8f-5c68-aac7-13aaa5e1e244

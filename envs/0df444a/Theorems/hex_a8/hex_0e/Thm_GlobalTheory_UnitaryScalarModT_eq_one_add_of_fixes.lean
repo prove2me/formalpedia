@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0e.Thm_GlobalTheory_UnitaryScalarModT_eq_one_add_of_fixes
 -- name    : GlobalTheory.UnitaryScalarModT.eq_one_add_of_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:16.583993+00:00
 -- url     : https://prove2.me/theorems/a80e5c6d-f780-573d-8222-3a93f70a0288

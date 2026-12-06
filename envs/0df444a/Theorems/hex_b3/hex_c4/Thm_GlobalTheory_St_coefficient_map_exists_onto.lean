@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c4.Thm_GlobalTheory_St_coefficient_map_exists_onto
 -- name    : GlobalTheory.St.coefficient_map_exists_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:12.405865+00:00
 -- url     : https://prove2.me/theorems/b3c49ded-1a06-55bd-8ba6-0352b7f861d8

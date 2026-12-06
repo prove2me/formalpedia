@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0f.Thm_GlobalTheory_PrismS_exists_prism
 -- name    : GlobalTheory.PrismS.exists_prism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:23.187659+00:00
 -- url     : https://prove2.me/theorems/7d0f8d47-02c3-5929-9431-cadda32cb02f

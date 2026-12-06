@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a6.Thm_GlobalTheory_StabRing_exists_emb
 -- name    : GlobalTheory.StabRing.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:02.530477+00:00
 -- url     : https://prove2.me/theorems/65a69c47-ac43-5997-98c0-10dee063d84f

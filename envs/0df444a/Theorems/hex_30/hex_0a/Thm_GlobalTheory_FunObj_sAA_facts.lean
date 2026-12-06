@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0a.Thm_GlobalTheory_FunObj_sAA_facts
 -- name    : GlobalTheory.FunObj.sAA_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:25.746325+00:00
 -- url     : https://prove2.me/theorems/300af5a0-a138-58ad-8884-671035859b52

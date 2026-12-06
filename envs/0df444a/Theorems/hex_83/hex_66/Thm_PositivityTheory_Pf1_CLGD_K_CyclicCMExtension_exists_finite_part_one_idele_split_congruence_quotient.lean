@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_66.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_exists_finite_part_one_idele_split_congruence_quotient
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.exists_finite_part_one_idele_split_congruence_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:42:37.041147+00:00
 -- url     : https://prove2.me/theorems/8366a073-0e7f-57b2-a0b6-e73f41cbbc36

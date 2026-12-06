@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_59.Thm_GlobalTheory_BigTop_Fun_Sc_le_scale_b
 -- name    : GlobalTheory.BigTop.Fun.Sc_le_scale_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:02:04.516743+00:00
 -- url     : https://prove2.me/theorems/1459bfd5-e935-5d1c-9ef0-017eac41034c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e4.Thm_GlobalTheory_SplitHomBound_hbound
 -- name    : GlobalTheory.SplitHomBound.hbound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:20.271477+00:00
 -- url     : https://prove2.me/theorems/bae47e9d-85d8-5a46-ab63-d2608c87116d

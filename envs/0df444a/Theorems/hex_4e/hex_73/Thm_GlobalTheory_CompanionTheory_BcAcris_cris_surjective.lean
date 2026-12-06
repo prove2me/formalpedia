@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_73.Thm_GlobalTheory_CompanionTheory_BcAcris_cris_surjective
 -- name    : GlobalTheory.CompanionTheory.BcAcris.cris_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:18:39.047812+00:00
 -- url     : https://prove2.me/theorems/4e731faa-977d-5f7b-b66b-3340130a15eb

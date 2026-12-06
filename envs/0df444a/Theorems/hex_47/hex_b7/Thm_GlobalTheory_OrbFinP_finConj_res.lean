@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b7.Thm_GlobalTheory_OrbFinP_finConj_res
 -- name    : GlobalTheory.OrbFinP.finConj_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:46:46.971262+00:00
 -- url     : https://prove2.me/theorems/47b79a43-05af-5d47-b6c7-b5cfe94c1e91

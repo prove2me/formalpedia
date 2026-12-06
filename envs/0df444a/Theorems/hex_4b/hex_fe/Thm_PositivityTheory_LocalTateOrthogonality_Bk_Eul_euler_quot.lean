@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fe.Thm_PositivityTheory_LocalTateOrthogonality_Bk_Eul_euler_quot
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.Eul.euler_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:05:34.906658+00:00
 -- url     : https://prove2.me/theorems/4bfef318-0855-5883-9b6d-192884824613

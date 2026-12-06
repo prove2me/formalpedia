@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_pt_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.pt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:11.431459+00:00
 -- url     : https://prove2.me/theorems/8d20f0d4-9363-5de2-aab3-7cd762ec0e9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9b.Thm_GroundTheory_Automorphic_GJStandardL_globalZeta_eq_euler
 -- name    : GroundTheory.Automorphic.GJStandardL.globalZeta_eq_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:44.895932+00:00
 -- url     : https://prove2.me/theorems/129bc3f8-96ab-529d-87a6-2335e25f3cfe

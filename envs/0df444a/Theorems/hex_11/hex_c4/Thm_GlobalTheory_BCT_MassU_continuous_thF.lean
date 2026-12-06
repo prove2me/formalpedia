@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c4.Thm_GlobalTheory_BCT_MassU_continuous_thF
 -- name    : GlobalTheory.BCT.MassU.continuous_thF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:37.043555+00:00
 -- url     : https://prove2.me/theorems/11c457af-4d94-5619-a0d4-e49b963ba099

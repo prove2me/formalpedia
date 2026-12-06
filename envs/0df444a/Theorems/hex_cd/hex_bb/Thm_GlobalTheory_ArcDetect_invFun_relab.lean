@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bb.Thm_GlobalTheory_ArcDetect_invFun_relab
 -- name    : GlobalTheory.ArcDetect.invFun_relab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:48.208828+00:00
 -- url     : https://prove2.me/theorems/cdbbbce8-fd66-5381-802c-3f38d45c5187

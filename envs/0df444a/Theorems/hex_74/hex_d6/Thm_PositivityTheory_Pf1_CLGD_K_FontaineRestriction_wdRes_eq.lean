@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d6.Thm_PositivityTheory_Pf1_CLGD_K_FontaineRestriction_wdRes_eq
 -- name    : PositivityTheory.Pf1.CLGD.K.FontaineRestriction.wdRes_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:29.720372+00:00
 -- url     : https://prove2.me/theorems/74d604d8-fedf-5363-979d-cc00abb4dee2

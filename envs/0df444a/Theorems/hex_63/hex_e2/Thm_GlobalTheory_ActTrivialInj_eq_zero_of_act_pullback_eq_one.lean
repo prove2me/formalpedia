@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e2.Thm_GlobalTheory_ActTrivialInj_eq_zero_of_act_pullback_eq_one
 -- name    : GlobalTheory.ActTrivialInj.eq_zero_of_act_pullback_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:17.676379+00:00
 -- url     : https://prove2.me/theorems/63e2b7c3-a2a5-5655-872e-90468e3fff26

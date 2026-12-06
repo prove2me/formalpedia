@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cc.Thm_GlobalTheory_MemberModel_exists_ctx_dict_pkg
 -- name    : GlobalTheory.MemberModel.exists_ctx_dict_pkg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:22:39.702506+00:00
 -- url     : https://prove2.me/theorems/c9ccd3da-4cb5-5913-b1d3-1d728ef83eb2

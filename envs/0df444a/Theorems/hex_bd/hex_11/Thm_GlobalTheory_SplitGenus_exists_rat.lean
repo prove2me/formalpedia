@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_11.Thm_GlobalTheory_SplitGenus_exists_rat
 -- name    : GlobalTheory.SplitGenus.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:46:43.320377+00:00
 -- url     : https://prove2.me/theorems/bd11feed-0a08-5eb6-8c8e-677db0fc9ab7

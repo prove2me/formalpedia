@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_49.Thm_GlobalTheory_CoverPoint_exists_ext_lift_to_cover
 -- name    : GlobalTheory.CoverPoint.exists_ext_lift_to_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:25:50.898417+00:00
 -- url     : https://prove2.me/theorems/a849ef90-6079-52ba-8595-8b0237e110cc

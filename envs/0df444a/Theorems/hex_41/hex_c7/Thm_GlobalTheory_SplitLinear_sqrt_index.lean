@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c7.Thm_GlobalTheory_SplitLinear_sqrt_index
 -- name    : GlobalTheory.SplitLinear.sqrt_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:39:38.052144+00:00
 -- url     : https://prove2.me/theorems/41c71e0a-f3c8-51cf-8e35-69e0a2086e1f

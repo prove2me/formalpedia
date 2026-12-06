@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_03.Thm_GlobalTheory_TameInertia_inertia_pow_fixes_of_commutative
 -- name    : GlobalTheory.TameInertia.inertia_pow_fixes_of_commutative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:18:41.824999+00:00
 -- url     : https://prove2.me/theorems/de0332a9-0072-5f94-95a9-d19637cdb856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a9.Thm_GlobalTheory_TensorDecomp_tensor_decomp
 -- name    : GlobalTheory.TensorDecomp.tensor_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:16:45.272072+00:00
 -- url     : https://prove2.me/theorems/43a991e4-b0ee-560d-a3b9-71449dffef77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_73.Thm_GlobalTheory_T_holomorphicCuspSections_le_span_algebraicCuspForms
 -- name    : GlobalTheory.T.holomorphicCuspSections_le_span_algebraicCuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:26.157728+00:00
 -- url     : https://prove2.me/theorems/6b7339c9-e568-510e-9fbd-6ca1e25a3341

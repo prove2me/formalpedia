@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_59.Thm_GlobalTheory_ThK_IsoSymp_form_swap
 -- name    : GlobalTheory.ThK.IsoSymp.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:09:11.483056+00:00
 -- url     : https://prove2.me/theorems/da59c956-5cef-57fe-b6f0-eefbd0a9db40

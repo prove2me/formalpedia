@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_LamT_step5Arch_cm
 -- name    : GlobalTheory.LamT.step5Arch_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:34.238897+00:00
 -- url     : https://prove2.me/theorems/2a1cf715-72d9-5fea-a76b-7b88b03534f5

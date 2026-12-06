@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_af.Thm_GlobalTheory_RatDarbouxTransfer_finrank_AE
 -- name    : GlobalTheory.RatDarbouxTransfer.finrank_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:06:56.635562+00:00
 -- url     : https://prove2.me/theorems/9aaf98b8-f3c3-5eb4-a633-4e6ec037bb43

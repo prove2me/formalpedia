@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_cc.Thm_GlobalTheory_T_span_eq_ker_theta_of_distinguished_ainf
 -- name    : GlobalTheory.T.span_eq_ker_theta_of_distinguished_ainf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:52.06864+00:00
 -- url     : https://prove2.me/theorems/bacc43ee-6f67-5367-8294-13b26ce01f55

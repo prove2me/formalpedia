@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_cb.Thm_GlobalTheory_BCT_StTwLevel_congSub_le
 -- name    : GlobalTheory.BCT.StTwLevel.congSub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:57:05.115554+00:00
 -- url     : https://prove2.me/theorems/b9cb7760-4170-5a13-84a1-2523c41929c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ea.Thm_GlobalTheory_CongOpen_exists_open_cong
 -- name    : GlobalTheory.CongOpen.exists_open_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:54:10.517699+00:00
 -- url     : https://prove2.me/theorems/7eea7236-b8f3-5852-b3e3-df6aa605b2cf

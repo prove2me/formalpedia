@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2c.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_perp_bound
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.perp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:31.212662+00:00
 -- url     : https://prove2.me/theorems/882c3bca-36a5-5192-a305-f27e8ccdaa27

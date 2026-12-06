@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e1.Thm_GlobalTheory_TensorContraction_map_eq_self
 -- name    : GlobalTheory.TensorContraction.map_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:26.799334+00:00
 -- url     : https://prove2.me/theorems/22e1463c-06d7-5382-9769-fddbb3ba3d7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b1.Thm_GlobalTheory_TorsionLiftVal_sections_restrict_bijective
 -- name    : GlobalTheory.TorsionLiftVal.sections_restrict_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:49:07.417586+00:00
 -- url     : https://prove2.me/theorems/6fb1e79f-3295-5ec1-baa2-45b8a3b9b5b6

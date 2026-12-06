@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5b.Thm_GlobalTheory_FlipRun_OnGrid_last
 -- name    : GlobalTheory.FlipRun.OnGrid.last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:45:51.045261+00:00
 -- url     : https://prove2.me/theorems/165b87aa-bb6a-5aca-8299-a0cd828beee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_64.Thm_GlobalTheory_TwFour_isRealDir_realLine
 -- name    : GlobalTheory.TwFour.isRealDir_realLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:08:55.658158+00:00
 -- url     : https://prove2.me/theorems/29648d88-0ca4-5c69-8cb5-2fb51bb3485d

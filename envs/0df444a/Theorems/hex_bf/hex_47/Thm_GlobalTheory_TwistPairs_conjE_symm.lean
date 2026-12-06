@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_47.Thm_GlobalTheory_TwistPairs_conjE_symm
 -- name    : GlobalTheory.TwistPairs.conjE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:01.117516+00:00
 -- url     : https://prove2.me/theorems/bf47e3b4-cf83-5f40-bd57-7518f8154dcc

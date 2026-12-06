@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2c.Thm_GlobalTheory_ConsEta_conjQuot_nsUnits_eq_one
 -- name    : GlobalTheory.ConsEta.conjQuot_nsUnits_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:29:48.769337+00:00
 -- url     : https://prove2.me/theorems/e12c0738-2ac5-5531-8d43-f65457d3956f

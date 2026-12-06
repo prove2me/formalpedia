@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0b.Thm_GlobalTheory_CompanionTheory_BcAcris_toQ_bijective
 -- name    : GlobalTheory.CompanionTheory.BcAcris.toQ_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:20:07.519283+00:00
 -- url     : https://prove2.me/theorems/c90b7fe8-67c7-5596-a443-129291fd9278

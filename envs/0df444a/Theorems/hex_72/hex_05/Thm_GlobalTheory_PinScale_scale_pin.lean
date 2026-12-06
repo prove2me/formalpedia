@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_05.Thm_GlobalTheory_PinScale_scale_pin
 -- name    : GlobalTheory.PinScale.scale_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:04:41.136023+00:00
 -- url     : https://prove2.me/theorems/7205b1b8-fb82-555d-94d1-e32a1a40dcff

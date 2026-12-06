@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e4.Thm_GlobalTheory_QLog_exists_log_of_lin
 -- name    : GlobalTheory.QLog.exists_log_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:07.254748+00:00
 -- url     : https://prove2.me/theorems/62e49f62-8018-50e4-b04e-f61696855bb5

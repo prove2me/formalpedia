@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2f.Thm_GlobalTheory_Mem_Col2_TC_GLev0_chi_prod
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.chi_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:08:46.005727+00:00
 -- url     : https://prove2.me/theorems/fa2f0124-3393-528e-88ac-25fd1a8b2914

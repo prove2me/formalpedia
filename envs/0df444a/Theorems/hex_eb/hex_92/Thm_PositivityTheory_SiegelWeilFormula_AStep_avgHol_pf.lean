@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_92.Thm_PositivityTheory_SiegelWeilFormula_AStep_avgHol_pf
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.avgHol_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:45:38.422746+00:00
 -- url     : https://prove2.me/theorems/eb92e41f-1d63-5ad8-ab0e-73d7e30314e5

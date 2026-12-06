@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2b.Thm_GlobalTheory_PsCo_PcEF_polyCoefIrrep_hasDerivedAction
 -- name    : GlobalTheory.PsCo.PcEF.polyCoefIrrep_hasDerivedAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:46:48.508874+00:00
 -- url     : https://prove2.me/theorems/002bacc6-f441-51b0-8c2a-4afe6ef5ae0b

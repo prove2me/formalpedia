@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f2.Thm_UpperTheory_Reformulated_B_IsoSeparation_isoSep
 -- name    : UpperTheory.Reformulated.B.IsoSeparation.isoSep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:47:23.006085+00:00
 -- url     : https://prove2.me/theorems/3cf279b4-5c91-52ac-9f6b-46072ec0c7d7

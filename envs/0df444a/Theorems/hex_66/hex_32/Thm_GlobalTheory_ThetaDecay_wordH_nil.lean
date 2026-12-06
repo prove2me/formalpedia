@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_32.Thm_GlobalTheory_ThetaDecay_wordH_nil
 -- name    : GlobalTheory.ThetaDecay.wordH_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:12.075416+00:00
 -- url     : https://prove2.me/theorems/6632dd4b-3360-5cda-8922-0cef09c62403

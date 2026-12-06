@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_86.Thm_GlobalTheory_symLevel_lam_residue_elim
 -- name    : GlobalTheory.symLevel_lam_residue_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:15.215573+00:00
 -- url     : https://prove2.me/theorems/cd862d15-1348-5941-b299-fdae4fb0f29d

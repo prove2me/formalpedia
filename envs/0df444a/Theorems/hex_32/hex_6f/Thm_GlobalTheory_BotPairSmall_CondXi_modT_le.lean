@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6f.Thm_GlobalTheory_BotPairSmall_CondXi_modT_le
 -- name    : GlobalTheory.BotPairSmall.CondXi.modT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:16.553024+00:00
 -- url     : https://prove2.me/theorems/326f867d-1dbf-5f91-baec-0b4e6c50abf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_87.Thm_GlobalTheory_TypeAsm_TailTopGap_tailP_of_gap
 -- name    : GlobalTheory.TypeAsm.TailTopGap.tailP_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:44:55.472359+00:00
 -- url     : https://prove2.me/theorems/4787091c-d402-5706-a395-5066d8ec2334

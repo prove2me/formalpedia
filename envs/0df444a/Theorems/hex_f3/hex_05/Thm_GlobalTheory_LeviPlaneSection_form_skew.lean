@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_05.Thm_GlobalTheory_LeviPlaneSection_form_skew
 -- name    : GlobalTheory.LeviPlaneSection.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:34:56.955925+00:00
 -- url     : https://prove2.me/theorems/f30544cb-b719-5d22-93ef-b29159d99e87

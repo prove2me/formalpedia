@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_77.Thm_GlobalTheory_FlatLine_exists_numberField_point
 -- name    : GlobalTheory.FlatLine.exists_numberField_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:46:13.378081+00:00
 -- url     : https://prove2.me/theorems/f377ca2f-c4b4-594b-9408-ecac9a680c4b

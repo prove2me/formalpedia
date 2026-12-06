@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c9.Thm_P2M_GlobalTheory_TowerSurj_ee__assoc_9516ae793a14
 -- name    : P2M_GlobalTheory_TowerSurj_ee__assoc_9516ae793a14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:57.591902+00:00
 -- url     : https://prove2.me/theorems/0ac9be7e-9ec1-525e-b219-7e87b5e95b30

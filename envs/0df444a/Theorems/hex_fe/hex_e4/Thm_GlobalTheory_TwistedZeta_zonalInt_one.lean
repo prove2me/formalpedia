@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e4.Thm_GlobalTheory_TwistedZeta_zonalInt_one
 -- name    : GlobalTheory.TwistedZeta.zonalInt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:54.207353+00:00
 -- url     : https://prove2.me/theorems/fee4ad3b-cd7a-5f2c-8fa0-7f231d9d050b

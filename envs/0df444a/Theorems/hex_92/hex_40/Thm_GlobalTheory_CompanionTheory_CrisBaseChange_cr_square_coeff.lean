@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_40.Thm_GlobalTheory_CompanionTheory_CrisBaseChange_cr_square_coeff
 -- name    : GlobalTheory.CompanionTheory.CrisBaseChange.cr_square_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:29:34.476128+00:00
 -- url     : https://prove2.me/theorems/9240744d-c0ac-5304-8ca7-841a6a1b2e5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_db.Thm_GlobalTheory_KFourier_rder_eq_mxDerW
 -- name    : GlobalTheory.KFourier.rder_eq_mxDerW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:16:13.610257+00:00
 -- url     : https://prove2.me/theorems/56db17c3-b0c4-5449-a9fe-61edaf99ec42

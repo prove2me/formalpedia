@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_15.Thm_GroundTheory_PAdicHodge_ACris_senTateCharacters
 -- name    : GroundTheory.PAdicHodge.ACris.senTateCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:09:24.370483+00:00
 -- url     : https://prove2.me/theorems/1015fc58-62ab-58ac-a90f-d29a6e7129a5

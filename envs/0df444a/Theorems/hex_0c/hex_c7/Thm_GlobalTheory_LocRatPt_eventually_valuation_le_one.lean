@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c7.Thm_GlobalTheory_LocRatPt_eventually_valuation_le_one
 -- name    : GlobalTheory.LocRatPt.eventually_valuation_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:06:30.542544+00:00
 -- url     : https://prove2.me/theorems/0cc7e54f-6d8c-58c5-961e-713cf44149cf

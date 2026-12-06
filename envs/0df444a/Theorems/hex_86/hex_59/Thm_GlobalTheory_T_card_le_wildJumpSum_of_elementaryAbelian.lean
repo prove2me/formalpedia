@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_59.Thm_GlobalTheory_T_card_le_wildJumpSum_of_elementaryAbelian
 -- name    : GlobalTheory.T.card_le_wildJumpSum_of_elementaryAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:03:32.287255+00:00
 -- url     : https://prove2.me/theorems/86597b16-2145-5495-9fac-54d20533c39a

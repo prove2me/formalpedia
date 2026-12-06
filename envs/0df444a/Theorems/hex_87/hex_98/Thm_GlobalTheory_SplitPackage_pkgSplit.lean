@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_98.Thm_GlobalTheory_SplitPackage_pkgSplit
 -- name    : GlobalTheory.SplitPackage.pkgSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:09:16.210563+00:00
 -- url     : https://prove2.me/theorems/879806c2-f3cc-5f8c-a76a-bf64156d8a7f

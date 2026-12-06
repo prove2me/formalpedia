@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_12.Thm_GlobalTheory_CutAtGood_good_labels
 -- name    : GlobalTheory.CutAtGood.good_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:10.009299+00:00
 -- url     : https://prove2.me/theorems/50120f8f-a295-5c91-95ac-b190a92d669c

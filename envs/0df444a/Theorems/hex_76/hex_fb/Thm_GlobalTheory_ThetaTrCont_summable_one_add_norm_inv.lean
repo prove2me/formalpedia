@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fb.Thm_GlobalTheory_ThetaTrCont_summable_one_add_norm_inv
 -- name    : GlobalTheory.ThetaTrCont.summable_one_add_norm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:37.038475+00:00
 -- url     : https://prove2.me/theorems/76fb6069-f5b2-5212-9b10-0c67daf90e94

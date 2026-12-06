@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_GlobalTheory_HeisLineDiffF_map_trace_tens
 -- name    : GlobalTheory.HeisLineDiffF.map_trace_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:04:44.150689+00:00
 -- url     : https://prove2.me/theorems/08aacd9c-bede-5c52-8e23-e5f17d1790b5

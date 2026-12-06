@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_UpperTheory_Lit_Bur_BurPos_frame_normal
 -- name    : UpperTheory.Lit.Bur.BurPos.frame_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:14.803369+00:00
 -- url     : https://prove2.me/theorems/b934f3d3-6ffd-5ca2-89b5-4ef2e25a236a

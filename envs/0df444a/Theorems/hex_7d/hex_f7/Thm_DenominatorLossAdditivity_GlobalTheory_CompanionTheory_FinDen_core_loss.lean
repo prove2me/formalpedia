@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f7.Thm_DenominatorLossAdditivity_GlobalTheory_CompanionTheory_FinDen_core_loss
 -- name    : DenominatorLossAdditivity.GlobalTheory.CompanionTheory.FinDen.core_loss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:09:58.348601+00:00
 -- url     : https://prove2.me/theorems/7df79a1e-74fc-555d-b1f7-20621b6678ab

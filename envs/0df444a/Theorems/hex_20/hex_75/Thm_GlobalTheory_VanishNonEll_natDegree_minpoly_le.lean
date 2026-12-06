@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_75.Thm_GlobalTheory_VanishNonEll_natDegree_minpoly_le
 -- name    : GlobalTheory.VanishNonEll.natDegree_minpoly_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:11:08.187477+00:00
 -- url     : https://prove2.me/theorems/2075ad9e-2aa2-572a-ba5a-4dcb3230e328

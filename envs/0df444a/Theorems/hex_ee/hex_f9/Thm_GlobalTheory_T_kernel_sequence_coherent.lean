@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f9.Thm_GlobalTheory_T_kernel_sequence_coherent
 -- name    : GlobalTheory.T.kernel_sequence_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:03.604534+00:00
 -- url     : https://prove2.me/theorems/eef9fec9-abea-5301-bdf0-8e8dd79e47b0

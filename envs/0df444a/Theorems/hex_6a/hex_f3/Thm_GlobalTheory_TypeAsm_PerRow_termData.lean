@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f3.Thm_GlobalTheory_TypeAsm_PerRow_termData
 -- name    : GlobalTheory.TypeAsm.PerRow.termData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:09.934764+00:00
 -- url     : https://prove2.me/theorems/6af3ba1b-31dd-5919-a114-899046c501bf

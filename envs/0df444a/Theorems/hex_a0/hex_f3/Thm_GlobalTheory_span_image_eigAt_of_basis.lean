@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f3.Thm_GlobalTheory_span_image_eigAt_of_basis
 -- name    : GlobalTheory.span_image_eigAt_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:49:40.440211+00:00
 -- url     : https://prove2.me/theorems/a0f3fd9f-ef6c-588c-8010-129dd349a34a

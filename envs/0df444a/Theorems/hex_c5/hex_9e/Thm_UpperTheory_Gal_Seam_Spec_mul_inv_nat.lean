@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9e.Thm_UpperTheory_Gal_Seam_Spec_mul_inv_nat
 -- name    : UpperTheory.Gal.Seam.Spec.mul_inv_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:23.128026+00:00
 -- url     : https://prove2.me/theorems/c59ec0d4-a1b5-5bb6-8ceb-65fc24510f26

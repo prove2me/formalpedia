@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4f.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_mem_stdLat
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.mem_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:02.434886+00:00
 -- url     : https://prove2.me/theorems/904fff22-b101-53d7-94af-03a97acdaca3

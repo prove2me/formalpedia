@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_51.Thm_GlobalTheory_LiftScalarL_e_eH
 -- name    : GlobalTheory.LiftScalarL.e_eH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:43.586481+00:00
 -- url     : https://prove2.me/theorems/6451273a-0287-59f9-b4c8-b10cc1547afd

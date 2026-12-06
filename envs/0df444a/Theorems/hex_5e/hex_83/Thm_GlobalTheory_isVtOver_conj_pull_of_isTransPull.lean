@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_83.Thm_GlobalTheory_isVtOver_conj_pull_of_isTransPull
 -- name    : GlobalTheory.isVtOver_conj_pull_of_isTransPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:54.123309+00:00
 -- url     : https://prove2.me/theorems/5e834fd8-b381-5bb2-ab30-5f67dc5cab64

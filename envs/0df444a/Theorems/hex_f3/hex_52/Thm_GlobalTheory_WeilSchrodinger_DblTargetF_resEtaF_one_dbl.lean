@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_52.Thm_GlobalTheory_WeilSchrodinger_DblTargetF_resEtaF_one_dbl
 -- name    : GlobalTheory.WeilSchrodinger.DblTargetF.resEtaF_one_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:11:30.728858+00:00
 -- url     : https://prove2.me/theorems/f352e5ea-4913-56b4-a79e-0402d941ac82

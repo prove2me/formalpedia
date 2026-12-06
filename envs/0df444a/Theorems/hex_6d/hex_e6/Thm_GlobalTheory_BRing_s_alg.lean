@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_e6.Thm_GlobalTheory_BRing_s_alg
 -- name    : GlobalTheory.BRing.s_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:28:19.379472+00:00
 -- url     : https://prove2.me/theorems/6de6283e-9740-5b2b-b263-2a94c581f810

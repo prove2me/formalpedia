@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_61.Thm_GlobalTheory_T_adelicSchwartz_restrict_finitePlace_mem_schwartzBruhat
 -- name    : GlobalTheory.T.adelicSchwartz_restrict_finitePlace_mem_schwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:35:07.369355+00:00
 -- url     : https://prove2.me/theorems/8a610594-a2d2-55b4-97e5-e2f6f6f26b8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c3.Thm_GlobalTheory_OneMapAll_exists_extension
 -- name    : GlobalTheory.OneMapAll.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:22:24.074678+00:00
 -- url     : https://prove2.me/theorems/d7c3ae16-6317-5062-a5d8-8faa9b86e20b

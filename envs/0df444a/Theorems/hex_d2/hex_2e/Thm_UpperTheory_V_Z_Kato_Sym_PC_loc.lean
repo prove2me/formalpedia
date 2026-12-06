@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2e.Thm_UpperTheory_V_Z_Kato_Sym_PC_loc
 -- name    : UpperTheory.V.Z.Kato.Sym.PC.loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:14:08.820788+00:00
 -- url     : https://prove2.me/theorems/d22ea188-9ce4-581d-81ee-e8e8cfc78ae9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d5.Thm_GlobalTheory_HTLat_OmegaRank_finrank_omega_Gt
 -- name    : GlobalTheory.HTLat.OmegaRank.finrank_omega_Gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:16:17.582106+00:00
 -- url     : https://prove2.me/theorems/80d5850a-9410-52ad-b529-b21f7d497591

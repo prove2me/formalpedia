@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_df.Thm_GlobalTheory_SplitIndexSum_indexSum_split
 -- name    : GlobalTheory.SplitIndexSum.indexSum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:15:34.423351+00:00
 -- url     : https://prove2.me/theorems/24df4119-162b-576c-b1b7-972f885bda83

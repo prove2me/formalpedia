@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_81.Thm_CombOpt_MinCostFlow_exists_optimal_iff_no_negative_uncapacitated_dicircuit
 -- name    : CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:03:47.275956+00:00
 -- url     : https://prove2.me/theorems/f481f702-e083-47f2-bb8f-316e49c7dd73

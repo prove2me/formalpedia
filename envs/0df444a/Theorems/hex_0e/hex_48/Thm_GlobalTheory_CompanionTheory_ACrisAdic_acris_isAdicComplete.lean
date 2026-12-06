@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_GlobalTheory_CompanionTheory_ACrisAdic_acris_isAdicComplete
 -- name    : GlobalTheory.CompanionTheory.ACrisAdic.acris_isAdicComplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:03.848485+00:00
 -- url     : https://prove2.me/theorems/0e4809b7-233e-5a14-9104-73740cb23ad7

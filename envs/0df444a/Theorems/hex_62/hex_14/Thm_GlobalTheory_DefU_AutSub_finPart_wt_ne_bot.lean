@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_14.Thm_GlobalTheory_DefU_AutSub_finPart_wt_ne_bot
 -- name    : GlobalTheory.DefU.AutSub.finPart_wt_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:47:44.490498+00:00
 -- url     : https://prove2.me/theorems/62142bf0-18ec-50f6-a8f4-38aad18b655b

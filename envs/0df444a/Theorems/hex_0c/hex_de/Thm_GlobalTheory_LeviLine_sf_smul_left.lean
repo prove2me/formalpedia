@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_de.Thm_GlobalTheory_LeviLine_sf_smul_left
 -- name    : GlobalTheory.LeviLine.sf_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:37:51.596904+00:00
 -- url     : https://prove2.me/theorems/0cde43be-5798-5739-af71-ad66c231db56

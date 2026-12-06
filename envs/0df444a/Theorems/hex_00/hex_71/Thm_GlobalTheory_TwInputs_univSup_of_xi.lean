@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_TwInputs_univSup_of_xi
 -- name    : GlobalTheory.TwInputs.univSup_of_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:10.156171+00:00
 -- url     : https://prove2.me/theorems/0071ed09-7ab3-5356-a7f5-581dc7ee961d

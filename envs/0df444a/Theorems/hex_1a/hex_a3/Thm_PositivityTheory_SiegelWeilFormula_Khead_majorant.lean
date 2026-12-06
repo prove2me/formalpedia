@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a3.Thm_PositivityTheory_SiegelWeilFormula_Khead_majorant
 -- name    : PositivityTheory.SiegelWeilFormula.Khead.majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:01:28.619391+00:00
 -- url     : https://prove2.me/theorems/1aa3af69-2d7d-5efe-adac-9ea7a2e9b02e

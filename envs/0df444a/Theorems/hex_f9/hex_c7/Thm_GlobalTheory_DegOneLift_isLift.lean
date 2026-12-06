@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c7.Thm_GlobalTheory_DegOneLift_isLift
 -- name    : GlobalTheory.DegOneLift.isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:22:47.55438+00:00
 -- url     : https://prove2.me/theorems/f9c7b4b0-7e53-531c-8091-af1ecf6cea01

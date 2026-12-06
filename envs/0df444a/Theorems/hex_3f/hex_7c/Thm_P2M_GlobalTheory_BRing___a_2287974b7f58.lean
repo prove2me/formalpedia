@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7c.Thm_P2M_GlobalTheory_BRing___a_2287974b7f58
 -- name    : P2M_GlobalTheory_BRing___a_2287974b7f58
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:11.950474+00:00
 -- url     : https://prove2.me/theorems/3f7ce718-17a2-5c35-84bd-bc1625dbb91b

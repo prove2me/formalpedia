@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b6.Thm_GlobalTheory_IotaLocA_io_eq_of_graph
 -- name    : GlobalTheory.IotaLocA.io_eq_of_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:55:14.836595+00:00
 -- url     : https://prove2.me/theorems/12b68951-a9c0-56dd-80f3-a4703479f78e

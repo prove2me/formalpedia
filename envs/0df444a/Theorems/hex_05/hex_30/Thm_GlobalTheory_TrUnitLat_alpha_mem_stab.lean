@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_30.Thm_GlobalTheory_TrUnitLat_alpha_mem_stab
 -- name    : GlobalTheory.TrUnitLat.alpha_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:34.258799+00:00
 -- url     : https://prove2.me/theorems/0530cc54-8bbd-5b97-8c20-0b3489dd80df

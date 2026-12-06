@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_88.Thm_GlobalTheory_RealFreq_det_ne_zero_of_sig
 -- name    : GlobalTheory.RealFreq.det_ne_zero_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:52.06989+00:00
 -- url     : https://prove2.me/theorems/818888a4-d3af-5682-86ec-23c729e616a6

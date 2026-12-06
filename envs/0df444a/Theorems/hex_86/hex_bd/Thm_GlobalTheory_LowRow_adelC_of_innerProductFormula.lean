@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bd.Thm_GlobalTheory_LowRow_adelC_of_innerProductFormula
 -- name    : GlobalTheory.LowRow.adelC_of_innerProductFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:47:31.566818+00:00
 -- url     : https://prove2.me/theorems/86bdb12e-1c43-5b7f-b750-67aeff22ad0d

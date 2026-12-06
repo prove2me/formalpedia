@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1e.Thm_GlobalTheory_cusp_le_span_shortGen
 -- name    : GlobalTheory.cusp_le_span_shortGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:49:29.232155+00:00
 -- url     : https://prove2.me/theorems/8c1e8ae6-cd96-5def-8957-234df4401a30

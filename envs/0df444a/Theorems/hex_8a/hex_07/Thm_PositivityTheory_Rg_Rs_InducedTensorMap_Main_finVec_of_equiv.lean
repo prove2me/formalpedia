@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_07.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_Main_finVec_of_equiv
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.Main.finVec_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:42.912182+00:00
 -- url     : https://prove2.me/theorems/8a0707e0-f4b4-587f-8d2a-5b68acb4d0e0

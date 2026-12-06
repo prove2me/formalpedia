@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_32.Thm_GlobalTheory_HeckeBorelChange_hkRelFr_frBor
 -- name    : GlobalTheory.HeckeBorelChange.hkRelFr_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:13:20.718524+00:00
 -- url     : https://prove2.me/theorems/673239e2-3533-50e2-b4db-1fc7da8ebd81

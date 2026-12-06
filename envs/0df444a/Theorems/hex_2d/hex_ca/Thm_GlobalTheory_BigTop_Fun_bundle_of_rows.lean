@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ca.Thm_GlobalTheory_BigTop_Fun_bundle_of_rows
 -- name    : GlobalTheory.BigTop.Fun.bundle_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:40.925488+00:00
 -- url     : https://prove2.me/theorems/2dcac20f-5136-576c-b7de-baf96b8634d4

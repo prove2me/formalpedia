@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d3.Thm_GlobalTheory_ThetaDenom_isMulInt_single
 -- name    : GlobalTheory.ThetaDenom.isMulInt_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:28.263348+00:00
 -- url     : https://prove2.me/theorems/8bd31f56-6d3d-54f1-85d1-7cb81e82236d

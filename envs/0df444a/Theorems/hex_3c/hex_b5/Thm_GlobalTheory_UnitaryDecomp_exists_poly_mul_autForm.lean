@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b5.Thm_GlobalTheory_UnitaryDecomp_exists_poly_mul_autForm
 -- name    : GlobalTheory.UnitaryDecomp.exists_poly_mul_autForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:15:01.895218+00:00
 -- url     : https://prove2.me/theorems/3cb58436-6d83-5b96-adce-a7624f59f3f8

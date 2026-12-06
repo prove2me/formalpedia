@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e3.Thm_GlobalTheory_HeisSchA_finChar_isLocallyConstant
 -- name    : GlobalTheory.HeisSchA.finChar_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:59:11.625545+00:00
 -- url     : https://prove2.me/theorems/3ce3b7f0-806b-52e8-adbf-bd3a64071d44

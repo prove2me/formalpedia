@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8e.Thm_GlobalTheory_HWL_Cmp_nonempty_cmpS
 -- name    : GlobalTheory.HWL.Cmp.nonempty_cmpS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:21:41.337059+00:00
 -- url     : https://prove2.me/theorems/2c8e5092-7dd8-5992-be8e-9f5764074a85

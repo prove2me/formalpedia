@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_73.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_upUni_of_int
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.upUni_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:47:30.598857+00:00
 -- url     : https://prove2.me/theorems/82739430-7472-5384-87be-2cb02c5825d6

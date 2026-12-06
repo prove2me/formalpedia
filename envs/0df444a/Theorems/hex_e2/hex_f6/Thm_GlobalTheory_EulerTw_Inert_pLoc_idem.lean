@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f6.Thm_GlobalTheory_EulerTw_Inert_pLoc_idem
 -- name    : GlobalTheory.EulerTw.Inert.pLoc_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:59:34.963237+00:00
 -- url     : https://prove2.me/theorems/e2f64cb4-24e8-58b5-882f-f414d4a4b787

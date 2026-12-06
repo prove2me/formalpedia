@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cf.Thm_GlobalTheory_DefU_prod_list_apply_multilinear
 -- name    : GlobalTheory.DefU.prod_list_apply_multilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:48:27.981987+00:00
 -- url     : https://prove2.me/theorems/16cfec14-aeb1-573b-9b77-82b9f24a8c03

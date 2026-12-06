@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_da.Thm_GlobalTheory_EigGlue_baseChange_eq_sum
 -- name    : GlobalTheory.EigGlue.baseChange_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:51:26.104895+00:00
 -- url     : https://prove2.me/theorems/26da17e0-1608-5fe0-91de-107c08717884

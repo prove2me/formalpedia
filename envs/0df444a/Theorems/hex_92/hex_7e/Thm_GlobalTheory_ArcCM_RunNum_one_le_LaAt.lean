@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7e.Thm_GlobalTheory_ArcCM_RunNum_one_le_LaAt
 -- name    : GlobalTheory.ArcCM.RunNum.one_le_LaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:58:18.948536+00:00
 -- url     : https://prove2.me/theorems/927e0bf5-e2fa-5767-85a5-a39d77f0ca11

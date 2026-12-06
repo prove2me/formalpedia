@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_UpperTheory_Gal_ClosedPhiFromClosedTrace_JointApprox_lin
 -- name    : UpperTheory.Gal.ClosedPhiFromClosedTrace.JointApprox.lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:46.534106+00:00
 -- url     : https://prove2.me/theorems/1cf12170-6e6e-5208-89e3-2415d7a214aa

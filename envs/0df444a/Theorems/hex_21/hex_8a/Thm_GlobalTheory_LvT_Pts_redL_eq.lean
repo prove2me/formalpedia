@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8a.Thm_GlobalTheory_LvT_Pts_redL_eq
 -- name    : GlobalTheory.LvT.Pts.redL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:56:00.448653+00:00
 -- url     : https://prove2.me/theorems/218a7755-777b-5356-8399-3fd35b26982c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c5.Thm_GlobalTheory_AinfEPow_theta_eq_zero_iff
 -- name    : GlobalTheory.AinfEPow.theta_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:33:35.726407+00:00
 -- url     : https://prove2.me/theorems/6ac57086-6358-5b69-973a-4627b180ead5

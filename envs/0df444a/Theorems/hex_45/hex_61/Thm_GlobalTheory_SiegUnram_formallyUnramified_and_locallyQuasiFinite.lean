@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_61.Thm_GlobalTheory_SiegUnram_formallyUnramified_and_locallyQuasiFinite
 -- name    : GlobalTheory.SiegUnram.formallyUnramified_and_locallyQuasiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:24.811512+00:00
 -- url     : https://prove2.me/theorems/45617695-154f-5c0f-8242-732c90708043

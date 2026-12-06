@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_13.Thm_GlobalTheory_CompHS_Extends_toVanBd_injective
 -- name    : GlobalTheory.CompHS.Extends.toVanBd_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:22.355711+00:00
 -- url     : https://prove2.me/theorems/0613f3dc-edca-5e01-8219-3b08f963d62c

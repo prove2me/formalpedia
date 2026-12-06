@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bf.Thm_GlobalTheory_Dict_holSub0_le_span_cusp
 -- name    : GlobalTheory.Dict.holSub0_le_span_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:11:27.790734+00:00
 -- url     : https://prove2.me/theorems/1abf02c5-87ae-54a2-88a3-3ed7ca27becf

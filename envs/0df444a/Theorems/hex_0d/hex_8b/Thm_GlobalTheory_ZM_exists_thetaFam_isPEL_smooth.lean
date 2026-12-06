@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8b.Thm_GlobalTheory_ZM_exists_thetaFam_isPEL_smooth
 -- name    : GlobalTheory.ZM.exists_thetaFam_isPEL_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:55:15.271282+00:00
 -- url     : https://prove2.me/theorems/0d8b045c-ec66-538a-a1b4-29129fe89eff

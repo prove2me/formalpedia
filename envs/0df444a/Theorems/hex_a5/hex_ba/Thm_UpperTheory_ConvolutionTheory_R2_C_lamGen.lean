@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ba.Thm_UpperTheory_ConvolutionTheory_R2_C_lamGen
 -- name    : UpperTheory.ConvolutionTheory.R2.C.lamGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:55:32.384326+00:00
 -- url     : https://prove2.me/theorems/a5ba380d-1afc-53bd-8832-1c61ab62eb2b

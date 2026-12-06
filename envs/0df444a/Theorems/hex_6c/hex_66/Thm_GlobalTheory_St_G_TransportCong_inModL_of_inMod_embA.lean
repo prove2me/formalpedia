@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_66.Thm_GlobalTheory_St_G_TransportCong_inModL_of_inMod_embA
 -- name    : GlobalTheory.St.G.TransportCong.inModL_of_inMod_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:18:48.839222+00:00
 -- url     : https://prove2.me/theorems/6c669c2d-996f-5384-bbc2-e42ed9ac4f18

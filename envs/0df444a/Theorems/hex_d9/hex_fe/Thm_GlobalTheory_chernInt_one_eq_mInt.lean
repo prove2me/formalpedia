@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fe.Thm_GlobalTheory_chernInt_one_eq_mInt
 -- name    : GlobalTheory.chernInt_one_eq_mInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:53.080229+00:00
 -- url     : https://prove2.me/theorems/d9fecd75-7f84-551d-9c0a-07afe927e5a4

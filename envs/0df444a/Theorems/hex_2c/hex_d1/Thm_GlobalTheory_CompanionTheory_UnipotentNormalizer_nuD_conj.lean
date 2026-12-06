@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d1.Thm_GlobalTheory_CompanionTheory_UnipotentNormalizer_nuD_conj
 -- name    : GlobalTheory.CompanionTheory.UnipotentNormalizer.nuD_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:16:16.271353+00:00
 -- url     : https://prove2.me/theorems/2cd1bec1-23d3-5bb9-bd93-1e6e59395519

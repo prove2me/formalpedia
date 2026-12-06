@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_92.Thm_GlobalTheory_OneMapRef_FrameConst_hostHalfRoot_add_conj_eq_one
 -- name    : GlobalTheory.OneMapRef.FrameConst.hostHalfRoot_add_conj_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:58.557795+00:00
 -- url     : https://prove2.me/theorems/bf928e34-dd86-5d87-a489-969493436f5d

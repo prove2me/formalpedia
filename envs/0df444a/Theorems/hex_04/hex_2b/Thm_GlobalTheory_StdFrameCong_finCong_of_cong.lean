@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2b.Thm_GlobalTheory_StdFrameCong_finCong_of_cong
 -- name    : GlobalTheory.StdFrameCong.finCong_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:13.347476+00:00
 -- url     : https://prove2.me/theorems/042ba318-0e08-5f10-98f0-641d09cc1315

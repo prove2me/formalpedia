@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_18.Thm_GlobalTheory_FockPos_fock_jets_eq_theta
 -- name    : GlobalTheory.FockPos.fock_jets_eq_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:35:21.117858+00:00
 -- url     : https://prove2.me/theorems/22180064-11dd-5010-b434-778c27dd9add

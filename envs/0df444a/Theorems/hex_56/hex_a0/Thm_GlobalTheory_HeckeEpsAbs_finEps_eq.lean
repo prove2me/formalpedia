@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a0.Thm_GlobalTheory_HeckeEpsAbs_finEps_eq
 -- name    : GlobalTheory.HeckeEpsAbs.finEps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:17.409003+00:00
 -- url     : https://prove2.me/theorems/56a00e75-eea1-5c7d-855a-d513b9311f4e

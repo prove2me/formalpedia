@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_db.Thm_GlobalTheory_FourierIsolation_norm_exp_phase
 -- name    : GlobalTheory.FourierIsolation.norm_exp_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:51.400936+00:00
 -- url     : https://prove2.me/theorems/bbdb1f45-9de0-595c-806b-7fec34ea2068

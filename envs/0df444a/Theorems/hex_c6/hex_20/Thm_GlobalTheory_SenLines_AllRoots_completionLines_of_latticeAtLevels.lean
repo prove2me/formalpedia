@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_20.Thm_GlobalTheory_SenLines_AllRoots_completionLines_of_latticeAtLevels
 -- name    : GlobalTheory.SenLines.AllRoots.completionLines_of_latticeAtLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:19:28.433823+00:00
 -- url     : https://prove2.me/theorems/c6203616-ca93-5882-87a0-a27d0d36ea42

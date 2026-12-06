@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_20.Thm_PositivityTheory_Rg_BcB_Loc_sum_fixed_eq_zero
 -- name    : PositivityTheory.Rg.BcB.Loc.sum_fixed_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:47:14.760119+00:00
 -- url     : https://prove2.me/theorems/7320cf42-8da2-5b1d-8c3d-3ff84f68a0ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_13.Thm_GlobalTheory_FullPoint_existsUnique_point
 -- name    : GlobalTheory.FullPoint.existsUnique_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:37:43.957251+00:00
 -- url     : https://prove2.me/theorems/5813351b-2d1f-5ebc-b104-742915a0f3aa

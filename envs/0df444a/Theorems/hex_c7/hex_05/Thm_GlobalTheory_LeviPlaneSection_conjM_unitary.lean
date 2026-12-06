@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_05.Thm_GlobalTheory_LeviPlaneSection_conjM_unitary
 -- name    : GlobalTheory.LeviPlaneSection.conjM_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:05:36.623756+00:00
 -- url     : https://prove2.me/theorems/c70574f7-7ba3-5cce-bf5c-85fe646fe1f5

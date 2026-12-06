@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2a.Thm_GlobalTheory_FixAllGood_unrPl_chrTh
 -- name    : GlobalTheory.FixAllGood.unrPl_chrTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:56.849548+00:00
 -- url     : https://prove2.me/theorems/6c2a381a-707c-5ae4-af9d-f366061f71d3

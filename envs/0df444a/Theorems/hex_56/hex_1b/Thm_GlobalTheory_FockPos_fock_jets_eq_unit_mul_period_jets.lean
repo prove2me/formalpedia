@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1b.Thm_GlobalTheory_FockPos_fock_jets_eq_unit_mul_period_jets
 -- name    : GlobalTheory.FockPos.fock_jets_eq_unit_mul_period_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:03:16.501529+00:00
 -- url     : https://prove2.me/theorems/561b12af-f556-5147-9148-110181a160de

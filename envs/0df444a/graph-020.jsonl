@@ -27461,8 +27461,8 @@
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_5_1", "child": "LowDiameterNashWilliams_Main_Supplement_Tail", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_5_2", "child": "LowDiameterNashWilliams_Main_Supplement_Promises", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_5_2", "child": "LowDiameterNashWilliams_Main_Supplement_Tail", "via": ["statement"]}
-{"parent": "LowDiameterNashWilliams.Main.Supplement.claim_6_1", "child": "LowDiameterNashWilliams_Main_Supplement_SetCover", "via": ["statement"]}
-{"parent": "LowDiameterNashWilliams.Main.Supplement.claim_6_2", "child": "LowDiameterNashWilliams_Main_Supplement_SetCover", "via": ["statement"]}
+{"parent": "LowDiameterNashWilliams.Main.Supplement.claim_6_1", "child": "LowDiameterNashWilliams_Main_Supplement_SetCover", "via": ["solution", "statement"]}
+{"parent": "LowDiameterNashWilliams.Main.Supplement.claim_6_2", "child": "LowDiameterNashWilliams_Main_Supplement_SetCover", "via": ["solution", "statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_6_3", "child": "LowDiameterNashWilliams_Main_Supplement_SetCover", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_7_1", "child": "LowDiameterNashWilliams_Main_Supplement_CoverGraph", "via": ["statement"]}
 {"parent": "LowDiameterNashWilliams.Main.Supplement.claim_7_2", "child": "LowDiameterNashWilliams_Main_Supplement_CoverGraph", "via": ["statement"]}

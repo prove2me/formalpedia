@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for LocalGlobalAboveLAlt.local_global_of_lift
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T00:04:54.704234+00:00
+-- url     : https://prove2.me/submissions/ae88cb4f-056e-4cd1-92bb-54cb0d702be8
+
+import Definitions.hex_f5.hex_75.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_Bridge
+import Definitions.hex_13.hex_28.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistenceOfSubgroupStatement
+import Definitions.hex_de.hex_c6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationsOfExistenceOfSubgroupStatement
+import Definitions.hex_df.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationSymmetryStatement
+import Mathlib
+import Definitions.hex_b5.hex_a9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationOperations
+import Definitions.hex_18.hex_a1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationInequalityAbelianStatement
+import Definitions.hex_f5.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TemperedRestrictionStatement
+import Definitions.hex_40.hex_e9.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_TemperednessTransferOfLift
+import Theorems.hex_44.hex_ec.Thm_LocalGlobalAboveLAlt_relOfMain
+import Theorems.hex_b5.hex_07.Thm_LocalGlobalAboveLAlt_local_global_of_iwahori
+import Theorems.hex_62.hex_11.Thm_PositivityTheory_Pf1_CLGD_Bridge_iwahori_compatibility_of_chains
+import Theorems.hex_5a.hex_45.Thm_PositivityTheory_Pf1_CLGD_K_iwahori_compatibility_of_chains
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LocalGlobalAboveLAlt
+namespace LocalGlobalAboveLAlt
+theorem _root_.solution (H : PositivityTheory.Pf1.CLGD.K.Main) : LocalGlobalSubnormal :=
+  local_global_of_iwahori relOfMain (PositivityTheory.Pf1.CLGD.Bridge.iwahori_compatibility_of_chains H)
+end LocalGlobalAboveLAlt

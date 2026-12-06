@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0f.Thm_GlobalTheory_Mem_R3_StdModel_exists_matEq
 -- name    : GlobalTheory.Mem.R3.StdModel.exists_matEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:06:08.797315+00:00
 -- url     : https://prove2.me/theorems/ba0ff619-67f5-5b21-8ae0-c89021450751

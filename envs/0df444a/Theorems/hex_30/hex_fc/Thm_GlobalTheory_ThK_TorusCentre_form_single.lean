@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fc.Thm_GlobalTheory_ThK_TorusCentre_form_single
 -- name    : GlobalTheory.ThK.TorusCentre.form_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:57.994453+00:00
 -- url     : https://prove2.me/theorems/30fc0fc5-0324-5a9d-93d5-bf25453e209a

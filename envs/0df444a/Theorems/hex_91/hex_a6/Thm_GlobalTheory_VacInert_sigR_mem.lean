@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a6.Thm_GlobalTheory_VacInert_sigR_mem
 -- name    : GlobalTheory.VacInert.sigR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:50.372487+00:00
 -- url     : https://prove2.me/theorems/91a60528-1d19-5869-ba77-6b551874010d

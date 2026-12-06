@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4b.Thm_GlobalTheory_AdelicPlaneLevi_fR_mulVec
 -- name    : GlobalTheory.AdelicPlaneLevi.fR_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:45:49.120131+00:00
 -- url     : https://prove2.me/theorems/a34b5711-55d6-5dd8-af00-132639352322

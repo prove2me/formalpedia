@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f6.Thm_GlobalTheory_T_fockJointHarmonic_vectors_iff_polynomials
 -- name    : GlobalTheory.T.fockJointHarmonic_vectors_iff_polynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:08:48.11861+00:00
 -- url     : https://prove2.me/theorems/73f6b3b9-73ff-583d-bf39-54a5c0c79788

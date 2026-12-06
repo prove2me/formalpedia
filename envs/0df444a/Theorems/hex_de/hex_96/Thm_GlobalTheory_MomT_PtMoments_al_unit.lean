@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_96.Thm_GlobalTheory_MomT_PtMoments_al_unit
 -- name    : GlobalTheory.MomT.PtMoments.al_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:19:40.92979+00:00
 -- url     : https://prove2.me/theorems/de96ed11-cb3c-5bcd-a151-3cad1f2dd50a

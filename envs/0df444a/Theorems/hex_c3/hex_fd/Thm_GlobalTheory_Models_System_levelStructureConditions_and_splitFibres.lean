@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fd.Thm_GlobalTheory_Models_System_levelStructureConditions_and_splitFibres
 -- name    : GlobalTheory.Models.System.levelStructureConditions_and_splitFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T09:44:55.147817+00:00
 -- url     : https://prove2.me/theorems/c3fde571-cf97-5d0d-bc9a-2523ae4d33cd

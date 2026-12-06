@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a7.Thm_Formalism_L2_GlobalTheoryTheory_Br_pc_rat
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.pc_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:08:06.809422+00:00
 -- url     : https://prove2.me/theorems/71a7d3fd-790f-5898-92b1-43d179b38805

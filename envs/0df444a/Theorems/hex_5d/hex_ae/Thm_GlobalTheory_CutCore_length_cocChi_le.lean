@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ae.Thm_GlobalTheory_CutCore_length_cocChi_le
 -- name    : GlobalTheory.CutCore.length_cocChi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:24:34.971381+00:00
 -- url     : https://prove2.me/theorems/5dae90e1-6dd6-5983-9a6b-29035c23a4e5

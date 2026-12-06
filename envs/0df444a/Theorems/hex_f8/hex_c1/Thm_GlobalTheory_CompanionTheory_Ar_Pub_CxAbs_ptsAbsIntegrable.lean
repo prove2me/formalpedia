@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c1.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxAbs_ptsAbsIntegrable
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxAbs.ptsAbsIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:21:02.473805+00:00
 -- url     : https://prove2.me/theorems/f8c133b7-b8da-5259-9c64-3342db5d9595

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_79.Thm_GlobalTheory_WeightRealExt_mem_rationalGL_of_unitaryGroupGram_unitGram
 -- name    : GlobalTheory.WeightRealExt.mem_rationalGL_of_unitaryGroupGram_unitGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:16.227473+00:00
 -- url     : https://prove2.me/theorems/1879f879-106c-51a3-9889-bc56b9286122

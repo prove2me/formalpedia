@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_50.Thm_GlobalTheory_card_eq_of_indep_spans_dR
 -- name    : GlobalTheory.card_eq_of_indep_spans_dR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:50:48.915665+00:00
 -- url     : https://prove2.me/theorems/e4504d1e-9715-52a5-ab4b-444d8654a48a

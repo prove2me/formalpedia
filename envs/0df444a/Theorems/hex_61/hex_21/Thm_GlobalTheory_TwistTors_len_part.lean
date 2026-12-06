@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_21.Thm_GlobalTheory_TwistTors_len_part
 -- name    : GlobalTheory.TwistTors.len_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:36:57.608008+00:00
 -- url     : https://prove2.me/theorems/6121c18b-740c-5ab2-8f9a-3a633176aabc

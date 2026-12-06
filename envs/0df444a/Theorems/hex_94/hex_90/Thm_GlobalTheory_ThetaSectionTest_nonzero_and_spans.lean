@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_90.Thm_GlobalTheory_ThetaSectionTest_nonzero_and_spans
 -- name    : GlobalTheory.ThetaSectionTest.nonzero_and_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:56:28.243712+00:00
 -- url     : https://prove2.me/theorems/94905029-7393-59c9-8353-033e68da25ad

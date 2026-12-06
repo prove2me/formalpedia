@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_19.Thm_GlobalTheory_CompanionTheory_BWGal_gal_wn
 -- name    : GlobalTheory.CompanionTheory.BWGal.gal_wn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:23.906791+00:00
 -- url     : https://prove2.me/theorems/65198435-cf57-5ecb-8628-72ebb13cb631

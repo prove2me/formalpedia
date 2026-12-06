@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_24.Thm_GlobalTheory_GoodMetric_PolyRep_aeval_dual_model
 -- name    : GlobalTheory.GoodMetric.PolyRep.aeval_dual_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:53.079109+00:00
 -- url     : https://prove2.me/theorems/c9249ab3-9c20-52b7-b2a8-a40ff80ee724

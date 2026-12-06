@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6c.Thm_PositivityTheory_ThKG_Loc_Bump_rest_pure
 -- name    : PositivityTheory.ThKG.Loc.Bump.rest_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:48:27.749555+00:00
 -- url     : https://prove2.me/theorems/156c138c-8d08-51ff-8b9e-62f1891ad8af

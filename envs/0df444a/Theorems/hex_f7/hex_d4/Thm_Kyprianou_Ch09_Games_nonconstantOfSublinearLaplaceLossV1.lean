@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d4.Thm_Kyprianou_Ch09_Games_nonconstantOfSublinearLaplaceLossV1
 -- name    : Kyprianou.Ch09.Games.nonconstantOfSublinearLaplaceLossV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:18:49.274647+00:00
 -- url     : https://prove2.me/theorems/f7d47a4a-cc48-545f-988b-65b62ed09dd1

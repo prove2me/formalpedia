@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a8.Thm_GlobalTheory_HeckeValueId_hecke_theta_value_identity
 -- name    : GlobalTheory.HeckeValueId.hecke_theta_value_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:38:20.725486+00:00
 -- url     : https://prove2.me/theorems/24a8f68c-9793-59fa-83ac-3eced744c503

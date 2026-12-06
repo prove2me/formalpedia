@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7c.Thm_Formalism_FourierDecayAlt_P_CutBP_limBd_of_eigStr
 -- name    : Formalism.FourierDecayAlt.P.CutBP.limBd_of_eigStr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:46:32.726671+00:00
 -- url     : https://prove2.me/theorems/db7c2719-9ec6-552b-b6fd-d3d0c6a98a25

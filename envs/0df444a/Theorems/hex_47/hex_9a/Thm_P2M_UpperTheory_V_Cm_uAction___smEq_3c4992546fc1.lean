@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9a.Thm_P2M_UpperTheory_V_Cm_uAction___smEq_3c4992546fc1
 -- name    : P2M_UpperTheory_V_Cm_uAction___smEq_3c4992546fc1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:16:57.656149+00:00
 -- url     : https://prove2.me/theorems/479abfee-0c62-5034-9957-43136869eac6

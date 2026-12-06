@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1a.Thm_GlobalTheory_ThK_Dbl_Prs_cl_ext
 -- name    : GlobalTheory.ThK.Dbl.Prs.cl_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:05.939552+00:00
 -- url     : https://prove2.me/theorems/8f1a6340-2319-5c64-9d3b-82f45fc376cf

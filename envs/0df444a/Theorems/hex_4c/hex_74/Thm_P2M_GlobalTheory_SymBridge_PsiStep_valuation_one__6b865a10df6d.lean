@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_74.Thm_P2M_GlobalTheory_SymBridge_PsiStep_valuation_one__6b865a10df6d
 -- name    : P2M_GlobalTheory_SymBridge_PsiStep_valuation_one__6b865a10df6d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:56:15.064348+00:00
 -- url     : https://prove2.me/theorems/4c745543-3d74-5548-9591-9f6455cceec8

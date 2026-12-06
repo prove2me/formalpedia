@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5a.Thm_GlobalTheory_LeviLine_sf_sub_left
 -- name    : GlobalTheory.LeviLine.sf_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:39:24.452981+00:00
 -- url     : https://prove2.me/theorems/ba5a5129-e867-5ac2-b983-f359a6350b4d

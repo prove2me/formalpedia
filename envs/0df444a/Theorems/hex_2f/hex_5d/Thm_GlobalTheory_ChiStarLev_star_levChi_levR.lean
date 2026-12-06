@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5d.Thm_GlobalTheory_ChiStarLev_star_levChi_levR
 -- name    : GlobalTheory.ChiStarLev.star_levChi_levR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:33:17.648263+00:00
 -- url     : https://prove2.me/theorems/2f5df744-a72a-580e-b43f-2ad227412d2c

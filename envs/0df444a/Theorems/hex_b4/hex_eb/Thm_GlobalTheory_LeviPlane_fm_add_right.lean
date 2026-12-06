@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_eb.Thm_GlobalTheory_LeviPlane_fm_add_right
 -- name    : GlobalTheory.LeviPlane.fm_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:38:30.986483+00:00
 -- url     : https://prove2.me/theorems/b4ebc29f-c4f9-5817-9e08-4996a321165d

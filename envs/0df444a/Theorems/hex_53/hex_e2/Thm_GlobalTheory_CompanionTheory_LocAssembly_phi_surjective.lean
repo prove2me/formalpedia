@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e2.Thm_GlobalTheory_CompanionTheory_LocAssembly_phi_surjective
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.phi_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:40.568678+00:00
 -- url     : https://prove2.me/theorems/53e2c670-e312-5894-9f72-d2b31d25a349

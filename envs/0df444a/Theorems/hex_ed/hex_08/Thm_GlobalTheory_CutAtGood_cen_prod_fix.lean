@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_08.Thm_GlobalTheory_CutAtGood_cen_prod_fix
 -- name    : GlobalTheory.CutAtGood.cen_prod_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:59:47.621505+00:00
 -- url     : https://prove2.me/theorems/ed08aa93-5f73-5570-afd9-1b287fa3d757

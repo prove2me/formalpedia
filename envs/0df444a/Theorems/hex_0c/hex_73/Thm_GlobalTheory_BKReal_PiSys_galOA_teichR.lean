@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_73.Thm_GlobalTheory_BKReal_PiSys_galOA_teichR
 -- name    : GlobalTheory.BKReal.PiSys.galOA_teichR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:05:31.744612+00:00
 -- url     : https://prove2.me/theorems/0c73cd2e-aa97-5cfb-8e3f-900fda289dbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b2.Thm_GlobalTheory_StabHaar_isStab_stabK
 -- name    : GlobalTheory.StabHaar.isStab_stabK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:32:51.370909+00:00
 -- url     : https://prove2.me/theorems/4eb2416e-4761-5dee-803b-95efccd3952a

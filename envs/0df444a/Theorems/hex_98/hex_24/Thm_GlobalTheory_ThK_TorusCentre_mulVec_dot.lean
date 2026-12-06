@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_24.Thm_GlobalTheory_ThK_TorusCentre_mulVec_dot
 -- name    : GlobalTheory.ThK.TorusCentre.mulVec_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:40:56.122512+00:00
 -- url     : https://prove2.me/theorems/982462dc-cb4d-5f72-aaec-3415f5433705

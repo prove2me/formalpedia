@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ac.Thm_GlobalTheory_Decompl_decompletion_matrix
 -- name    : GlobalTheory.Decompl.decompletion_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:51:52.687048+00:00
 -- url     : https://prove2.me/theorems/23acff59-ad10-54c4-baec-081afd325e2a

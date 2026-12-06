@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9b.Thm_GlobalTheory_multiset_eq_of_powerSums_zpow_eq
 -- name    : GlobalTheory.multiset_eq_of_powerSums_zpow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:06.959905+00:00
 -- url     : https://prove2.me/theorems/259b829d-5e74-5941-9d9d-2b90e30fa105

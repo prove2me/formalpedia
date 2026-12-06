@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_22.Thm_GlobalTheory_LeviDesc_OrbFin_charpoly_blk_separable
 -- name    : GlobalTheory.LeviDesc.OrbFin.charpoly_blk_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:45:39.985415+00:00
 -- url     : https://prove2.me/theorems/30221619-f0f9-5d64-aec1-83629eb23550

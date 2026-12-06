@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_66.Thm_GlobalTheory_CobDefect_formalGroupLawCoboundaryOne_mulDefect
 -- name    : GlobalTheory.CobDefect.formalGroupLawCoboundaryOne_mulDefect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:07:00.1522+00:00
 -- url     : https://prove2.me/theorems/3c6672d4-a6ae-5185-a590-b874411ed8da

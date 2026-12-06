@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ac.Thm_UpperTheory_V_Pa_mem_Bl
 -- name    : UpperTheory.V.Pa.mem_Bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:33:29.318756+00:00
 -- url     : https://prove2.me/theorems/44ac7220-35d2-5a1a-bc7a-a92cb7fb2f31

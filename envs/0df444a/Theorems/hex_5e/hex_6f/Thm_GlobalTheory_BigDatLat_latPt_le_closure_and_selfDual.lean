@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6f.Thm_GlobalTheory_BigDatLat_latPt_le_closure_and_selfDual
 -- name    : GlobalTheory.BigDatLat.latPt_le_closure_and_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:54:37.050767+00:00
 -- url     : https://prove2.me/theorems/5e6fffb8-6212-5657-a6ac-7167c7e96305

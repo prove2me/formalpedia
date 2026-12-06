@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5f.Thm_GlobalTheory_DualityMap_main
 -- name    : GlobalTheory.DualityMap.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:47.696846+00:00
 -- url     : https://prove2.me/theorems/a25f9157-4cf4-51b8-a579-0a3d21a2164b

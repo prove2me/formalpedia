@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8c.Thm_Formalism_CohomologicalDescent_LR_real_irreducible
 -- name    : Formalism.CohomologicalDescent.LR.real_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:32:33.120214+00:00
 -- url     : https://prove2.me/theorems/268ca1cf-9ad7-5602-b434-98d0d364e4f5

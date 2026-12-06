@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_45.Thm_GlobalTheory_DoublingEv_partL_apply
 -- name    : GlobalTheory.DoublingEv.partL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:25.303763+00:00
 -- url     : https://prove2.me/theorems/f645d322-536e-5443-900a-a227ed3260a8

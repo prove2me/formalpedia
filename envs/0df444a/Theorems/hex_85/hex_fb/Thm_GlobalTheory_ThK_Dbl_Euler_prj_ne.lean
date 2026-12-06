@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fb.Thm_GlobalTheory_ThK_Dbl_Euler_prj_ne
 -- name    : GlobalTheory.ThK.Dbl.Euler.prj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:44.246468+00:00
 -- url     : https://prove2.me/theorems/85fb2e68-4bc3-579c-99cb-9108e5efffe7

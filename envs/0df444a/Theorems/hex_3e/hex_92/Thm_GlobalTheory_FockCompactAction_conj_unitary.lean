@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_92.Thm_GlobalTheory_FockCompactAction_conj_unitary
 -- name    : GlobalTheory.FockCompactAction.conj_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:39:03.113491+00:00
 -- url     : https://prove2.me/theorems/3e923940-3571-54ea-b1bb-113ef124ed79

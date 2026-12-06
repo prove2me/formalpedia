@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c6.Thm_GlobalTheory_IdemSumFinAdele_exists_finAdele_of_idemSum
 -- name    : GlobalTheory.IdemSumFinAdele.exists_finAdele_of_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:29:16.072339+00:00
 -- url     : https://prove2.me/theorems/e5c62bf2-50b2-508a-9ca3-60d971aa5460

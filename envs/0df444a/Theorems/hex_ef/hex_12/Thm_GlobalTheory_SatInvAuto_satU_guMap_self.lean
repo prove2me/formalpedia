@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_12.Thm_GlobalTheory_SatInvAuto_satU_guMap_self
 -- name    : GlobalTheory.SatInvAuto.satU_guMap_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:05:30.533483+00:00
 -- url     : https://prove2.me/theorems/ef123c2e-8289-5df2-ab71-28b47ee59d22

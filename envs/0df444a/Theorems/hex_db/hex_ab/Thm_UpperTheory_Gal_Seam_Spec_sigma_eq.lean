@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ab.Thm_UpperTheory_Gal_Seam_Spec_sigma_eq
 -- name    : UpperTheory.Gal.Seam.Spec.sigma_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:04.4669+00:00
 -- url     : https://prove2.me/theorems/dbab4006-baa3-5369-aae9-b0ce3214da1f

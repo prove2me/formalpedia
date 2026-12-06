@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_be.Thm_GlobalTheory_TypeSum_CoefLow_unit_bound
 -- name    : GlobalTheory.TypeSum.CoefLow.unit_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:54:27.544174+00:00
 -- url     : https://prove2.me/theorems/16bee7ee-57db-5c7d-a535-e46c101193f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8b.Thm_GlobalTheory_RealLift_PolRangePf_polRange_of
 -- name    : GlobalTheory.RealLift.PolRangePf.polRange_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:47:51.853278+00:00
 -- url     : https://prove2.me/theorems/1f8ba095-a9b2-5246-aa25-37d3b24e446b

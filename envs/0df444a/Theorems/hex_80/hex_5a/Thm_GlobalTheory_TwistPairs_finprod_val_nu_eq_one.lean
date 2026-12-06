@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5a.Thm_GlobalTheory_TwistPairs_finprod_val_nu_eq_one
 -- name    : GlobalTheory.TwistPairs.finprod_val_nu_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:31.226+00:00
 -- url     : https://prove2.me/theorems/805a9ed3-cb38-544a-900a-a09e1a8fac7d

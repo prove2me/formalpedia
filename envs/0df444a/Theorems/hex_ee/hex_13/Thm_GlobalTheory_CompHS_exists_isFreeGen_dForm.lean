@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_13.Thm_GlobalTheory_CompHS_exists_isFreeGen_dForm
 -- name    : GlobalTheory.CompHS.exists_isFreeGen_dForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:28:08.671878+00:00
 -- url     : https://prove2.me/theorems/ee134759-461f-5edc-ab1b-3dba847cb527

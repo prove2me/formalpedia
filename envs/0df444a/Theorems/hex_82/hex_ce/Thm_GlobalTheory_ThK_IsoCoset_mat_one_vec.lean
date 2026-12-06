@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ce.Thm_GlobalTheory_ThK_IsoCoset_mat_one_vec
 -- name    : GlobalTheory.ThK.IsoCoset.mat_one_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:06:16.671878+00:00
 -- url     : https://prove2.me/theorems/82ce280d-5ab0-50ae-b596-3976aa4160a7

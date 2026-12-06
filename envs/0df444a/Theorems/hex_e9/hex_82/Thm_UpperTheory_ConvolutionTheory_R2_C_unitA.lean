@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_82.Thm_UpperTheory_ConvolutionTheory_R2_C_unitA
 -- name    : UpperTheory.ConvolutionTheory.R2.C.unitA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:47.982543+00:00
 -- url     : https://prove2.me/theorems/e98263d2-da13-5095-a376-3e98e0bd458a

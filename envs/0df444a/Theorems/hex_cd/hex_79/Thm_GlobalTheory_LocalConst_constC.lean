@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_79.Thm_GlobalTheory_LocalConst_constC
 -- name    : GlobalTheory.LocalConst.constC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:38.448496+00:00
 -- url     : https://prove2.me/theorems/cd7931d4-d94e-5938-af28-838fcc138c62

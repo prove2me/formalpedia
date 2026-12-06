@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_da.Thm_GlobalTheory_Amb_genSmooth_mp
 -- name    : GlobalTheory.Amb.genSmooth_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:18:10.837493+00:00
 -- url     : https://prove2.me/theorems/ebdaf221-029b-5d97-8b7f-bc62033f2c61

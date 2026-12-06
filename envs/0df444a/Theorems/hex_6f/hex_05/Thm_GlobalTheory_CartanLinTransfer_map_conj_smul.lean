@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_05.Thm_GlobalTheory_CartanLinTransfer_map_conj_smul
 -- name    : GlobalTheory.CartanLinTransfer.map_conj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:31:06.118882+00:00
 -- url     : https://prove2.me/theorems/6f050dfd-acf9-5c12-855b-2bd8749c6817

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6b.Thm_GlobalTheory_ThetaTraceBC_conj_comp_eq_mulT
 -- name    : GlobalTheory.ThetaTraceBC.conj_comp_eq_mulT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:22.578351+00:00
 -- url     : https://prove2.me/theorems/0f6b91a1-db90-58b2-843e-53ec1b2e654b

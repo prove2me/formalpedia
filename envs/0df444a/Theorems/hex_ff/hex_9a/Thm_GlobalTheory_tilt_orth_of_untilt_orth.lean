@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9a.Thm_GlobalTheory_tilt_orth_of_untilt_orth
 -- name    : GlobalTheory.tilt_orth_of_untilt_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:36.186648+00:00
 -- url     : https://prove2.me/theorems/ff9add0e-de0a-5d6f-8eeb-abee532fc998

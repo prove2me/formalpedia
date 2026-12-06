@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a8.Thm_GlobalTheory_SeriesTie_exists_evW_eq_phiC
 -- name    : GlobalTheory.SeriesTie.exists_evW_eq_phiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:10.992173+00:00
 -- url     : https://prove2.me/theorems/32a8b69b-8510-5d29-adb7-49fec24629cf

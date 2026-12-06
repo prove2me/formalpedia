@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b1.Thm_GlobalTheory_HoweLocal_norm_map_tensor
 -- name    : GlobalTheory.HoweLocal.norm_map_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:50:22.959877+00:00
 -- url     : https://prove2.me/theorems/6fb17aa1-4034-5836-85d0-7adad5d6ef5c

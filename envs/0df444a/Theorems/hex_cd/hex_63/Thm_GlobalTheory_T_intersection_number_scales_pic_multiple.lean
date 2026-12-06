@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_63.Thm_GlobalTheory_T_intersection_number_scales_pic_multiple
 -- name    : GlobalTheory.T.intersection_number_scales_pic_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:17.170007+00:00
 -- url     : https://prove2.me/theorems/cd637b3b-1c6f-5029-a95f-ac4b81ea52f1

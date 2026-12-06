@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bc.Thm_PositivityTheory_Pf1_CLGD_K_CMCompositionLift_isLift_comp
 -- name    : PositivityTheory.Pf1.CLGD.K.CMCompositionLift.isLift_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:15.965618+00:00
 -- url     : https://prove2.me/theorems/64bcb4ec-3cc5-585d-8dbc-db75988ecc4a

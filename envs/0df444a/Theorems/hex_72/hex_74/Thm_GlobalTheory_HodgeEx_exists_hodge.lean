@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_74.Thm_GlobalTheory_HodgeEx_exists_hodge
 -- name    : GlobalTheory.HodgeEx.exists_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:15:38.831742+00:00
 -- url     : https://prove2.me/theorems/7274919a-ae66-535b-a181-8f3d3f95cd36

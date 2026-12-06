@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8c.Thm_GlobalTheory_MongeAmperePoly_mInt_add_zsmul_poly
 -- name    : GlobalTheory.MongeAmperePoly.mInt_add_zsmul_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:02:44.156486+00:00
 -- url     : https://prove2.me/theorems/088cfda9-37dd-5415-a693-ecebd8908d06

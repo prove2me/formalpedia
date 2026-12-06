@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ce.Thm_GlobalTheory_HkFam_Swap_isAdmissibleSplitHeckePrime_conj
 -- name    : GlobalTheory.HkFam.Swap.isAdmissibleSplitHeckePrime_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:02:35.945767+00:00
 -- url     : https://prove2.me/theorems/c1cea4c2-308f-5808-aaa2-506129e9c382

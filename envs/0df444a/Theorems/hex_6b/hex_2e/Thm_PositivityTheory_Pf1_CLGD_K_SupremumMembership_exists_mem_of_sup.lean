@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2e.Thm_PositivityTheory_Pf1_CLGD_K_SupremumMembership_exists_mem_of_sup
 -- name    : PositivityTheory.Pf1.CLGD.K.SupremumMembership.exists_mem_of_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:59.60491+00:00
 -- url     : https://prove2.me/theorems/6b2e338b-3756-524c-ac62-6abdfbbdff37

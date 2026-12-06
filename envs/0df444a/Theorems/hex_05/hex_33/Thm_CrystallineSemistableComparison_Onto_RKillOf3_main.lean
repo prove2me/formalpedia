@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_33.Thm_CrystallineSemistableComparison_Onto_RKillOf3_main
 -- name    : CrystallineSemistableComparison.Onto.RKillOf3.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:50:24.44566+00:00
 -- url     : https://prove2.me/theorems/0533bace-c89b-55bf-a009-f5c25f3b3faf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_20.Thm_GlobalTheory_BKLim_WApprox_exists_congr_pow_E
 -- name    : GlobalTheory.BKLim.WApprox.exists_congr_pow_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:58:37.277338+00:00
 -- url     : https://prove2.me/theorems/1120ecf7-f227-58cf-8ca7-a106678f2886

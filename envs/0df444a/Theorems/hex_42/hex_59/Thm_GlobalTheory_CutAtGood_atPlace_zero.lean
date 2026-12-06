@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_59.Thm_GlobalTheory_CutAtGood_atPlace_zero
 -- name    : GlobalTheory.CutAtGood.atPlace_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:44:25.477756+00:00
 -- url     : https://prove2.me/theorems/4259071b-d82a-54bc-be2a-ce69afe96120

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5a.Thm_PositivityTheory_ThKR_continuous_matHom_val
 -- name    : PositivityTheory.ThKR.continuous_matHom_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:41:17.539222+00:00
 -- url     : https://prove2.me/theorems/8c5a7f08-b5d0-5a3a-bc2c-da2c4771feac

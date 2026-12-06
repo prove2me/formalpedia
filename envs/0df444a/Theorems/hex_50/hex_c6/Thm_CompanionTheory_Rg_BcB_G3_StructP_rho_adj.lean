@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c6.Thm_CompanionTheory_Rg_BcB_G3_StructP_rho_adj
 -- name    : CompanionTheory.Rg.BcB.G3.StructP.rho_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:18:03.555694+00:00
 -- url     : https://prove2.me/theorems/50c60754-491b-5b5d-a098-18fc9ebd116d

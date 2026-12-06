@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_98.Thm_GlobalTheory_DefU_LocAdm_exists_admissible_comp
 -- name    : GlobalTheory.DefU.LocAdm.exists_admissible_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:07:06.193791+00:00
 -- url     : https://prove2.me/theorems/7598cda0-0bed-5508-b55f-1a9589bd4893

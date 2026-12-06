@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_18.Thm_GlobalTheory_RootSumWeights_finitely_many_marked_classes_term_degree_one
 -- name    : GlobalTheory.RootSumWeights.finitely_many_marked_classes_term_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:48:29.148178+00:00
 -- url     : https://prove2.me/theorems/41184abb-6595-5167-bd31-32596867f6c3

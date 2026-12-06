@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3f.Thm_GlobalTheory_HkFam_hasQuot_descend
 -- name    : GlobalTheory.HkFam.hasQuot_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:53:15.288329+00:00
 -- url     : https://prove2.me/theorems/aa3fe62d-79d4-5ae8-8252-bd2842ccc858

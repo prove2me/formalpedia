@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ca.Thm_GlobalTheory_SubmeanChart_submean_chart
 -- name    : GlobalTheory.SubmeanChart.submean_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:21:20.918726+00:00
 -- url     : https://prove2.me/theorems/a5ca89c3-6d10-5b44-bae5-8e51f088d036

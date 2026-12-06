@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f4.Thm_GlobalTheory_HTLat_Point_omega_free_finite_bijective
 -- name    : GlobalTheory.HTLat.Point.omega_free_finite_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:54:06.421685+00:00
 -- url     : https://prove2.me/theorems/2ff48894-5596-581c-b957-58e091d7d52a

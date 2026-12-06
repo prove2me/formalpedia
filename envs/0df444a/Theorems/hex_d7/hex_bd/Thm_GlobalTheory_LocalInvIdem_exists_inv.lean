@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bd.Thm_GlobalTheory_LocalInvIdem_exists_inv
 -- name    : GlobalTheory.LocalInvIdem.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:39:04.101014+00:00
 -- url     : https://prove2.me/theorems/d7bdd5c8-a787-53df-ae71-56f8d6434270

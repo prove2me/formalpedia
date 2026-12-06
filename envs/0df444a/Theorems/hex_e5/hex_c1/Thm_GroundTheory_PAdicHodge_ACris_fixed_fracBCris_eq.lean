@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c1.Thm_GroundTheory_PAdicHodge_ACris_fixed_fracBCris_eq
 -- name    : GroundTheory.PAdicHodge.ACris.fixed_fracBCris_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:00:25.446885+00:00
 -- url     : https://prove2.me/theorems/e5c196b7-cfa8-596a-8a65-c182fa6fa426

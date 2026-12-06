@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_21.Thm_PositivityTheory_ThKG_Loc_Cone_Vf_eps_mul
 -- name    : PositivityTheory.ThKG.Loc.Cone.Vf.eps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:56:54.700472+00:00
 -- url     : https://prove2.me/theorems/6f213d24-53d9-5071-a988-04c79e37102c

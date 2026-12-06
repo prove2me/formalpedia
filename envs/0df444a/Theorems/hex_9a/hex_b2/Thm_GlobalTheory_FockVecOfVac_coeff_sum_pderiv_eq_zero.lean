@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b2.Thm_GlobalTheory_FockVecOfVac_coeff_sum_pderiv_eq_zero
 -- name    : GlobalTheory.FockVecOfVac.coeff_sum_pderiv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:48:12.281874+00:00
 -- url     : https://prove2.me/theorems/9ab287f8-2639-56c2-a94a-be512274d475

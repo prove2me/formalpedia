@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_06.Thm_GlobalTheory_integral_geometric_shells
 -- name    : GlobalTheory.integral_geometric_shells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:16.957237+00:00
 -- url     : https://prove2.me/theorems/5d06df71-d236-50da-b997-6bcd6e53f99a

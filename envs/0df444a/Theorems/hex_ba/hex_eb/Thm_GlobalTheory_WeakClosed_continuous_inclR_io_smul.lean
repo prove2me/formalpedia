@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_eb.Thm_GlobalTheory_WeakClosed_continuous_inclR_io_smul
 -- name    : GlobalTheory.WeakClosed.continuous_inclR_io_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:12:14.046269+00:00
 -- url     : https://prove2.me/theorems/baebf084-18f1-5175-8cd9-865f3fffbfc2

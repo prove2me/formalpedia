@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ec.Thm_GlobalTheory_T_definiteUnitary_realApprox_and_finite_infinite_split
 -- name    : GlobalTheory.T.definiteUnitary_realApprox_and_finite_infinite_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:14:05.816634+00:00
 -- url     : https://prove2.me/theorems/dfecf90c-cfbf-525b-9c9e-d52b98691d92

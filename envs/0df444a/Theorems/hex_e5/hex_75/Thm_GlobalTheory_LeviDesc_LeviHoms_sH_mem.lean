@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_75.Thm_GlobalTheory_LeviDesc_LeviHoms_sH_mem
 -- name    : GlobalTheory.LeviDesc.LeviHoms.sH_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:19:37.184933+00:00
 -- url     : https://prove2.me/theorems/e5755ad1-eecf-5647-8516-d653c2d67754

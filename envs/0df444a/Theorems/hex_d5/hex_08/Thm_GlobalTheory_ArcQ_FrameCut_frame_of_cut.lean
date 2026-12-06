@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_08.Thm_GlobalTheory_ArcQ_FrameCut_frame_of_cut
 -- name    : GlobalTheory.ArcQ.FrameCut.frame_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:54:31.012426+00:00
 -- url     : https://prove2.me/theorems/d5086686-391a-5689-9064-eff43567b463

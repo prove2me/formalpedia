@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1e.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_large_bound_of_constraints
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.large_bound_of_constraints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:11.353658+00:00
 -- url     : https://prove2.me/theorems/931e275e-bb41-5795-814e-ff1e8ffec4cf

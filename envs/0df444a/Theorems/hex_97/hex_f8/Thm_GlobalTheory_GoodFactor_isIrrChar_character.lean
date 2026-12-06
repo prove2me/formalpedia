@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f8.Thm_GlobalTheory_GoodFactor_isIrrChar_character
 -- name    : GlobalTheory.GoodFactor.isIrrChar_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:35.818332+00:00
 -- url     : https://prove2.me/theorems/97f88ee5-01dc-523e-aa09-c16c41a927b5

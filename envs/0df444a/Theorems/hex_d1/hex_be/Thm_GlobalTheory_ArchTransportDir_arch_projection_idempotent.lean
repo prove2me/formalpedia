@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_be.Thm_GlobalTheory_ArchTransportDir_arch_projection_idempotent
 -- name    : GlobalTheory.ArchTransportDir.arch_projection_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:22.872579+00:00
 -- url     : https://prove2.me/theorems/d1be8b9e-44e3-57f0-baa5-1334d406f9ca

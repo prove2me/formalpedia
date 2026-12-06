@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c4.Thm_DiscreteGroups_sglob_DzType_pow_prod_eq
 -- name    : DiscreteGroups.sglob.DzType.pow_prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:10.092665+00:00
 -- url     : https://prove2.me/theorems/a7c4ca7e-4270-540a-ace3-817c936a992f

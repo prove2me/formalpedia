@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_82.Thm_GlobalTheory_VacInert_det_supp
 -- name    : GlobalTheory.VacInert.det_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:22.973428+00:00
 -- url     : https://prove2.me/theorems/41829cba-a595-5491-87b5-8ad2ef4c7327

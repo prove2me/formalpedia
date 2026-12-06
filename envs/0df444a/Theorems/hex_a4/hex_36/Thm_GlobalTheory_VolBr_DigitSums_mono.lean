@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_36.Thm_GlobalTheory_VolBr_DigitSums_mono
 -- name    : GlobalTheory.VolBr.DigitSums.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:52.812108+00:00
 -- url     : https://prove2.me/theorems/a436f875-d2a2-5ed0-99b3-a27b0c065990

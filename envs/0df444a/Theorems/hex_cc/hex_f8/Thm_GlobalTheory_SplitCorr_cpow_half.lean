@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f8.Thm_GlobalTheory_SplitCorr_cpow_half
 -- name    : GlobalTheory.SplitCorr.cpow_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:38.785762+00:00
 -- url     : https://prove2.me/theorems/ccf85670-6d5d-58aa-82f7-8c8e22a902ec

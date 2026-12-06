@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_46.Thm_GlobalTheory_ThetaDvr_Scale_exists_scale
 -- name    : GlobalTheory.ThetaDvr.Scale.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:50.785998+00:00
 -- url     : https://prove2.me/theorems/4f4638e8-3977-5b0f-8ef5-1f60f2489d97

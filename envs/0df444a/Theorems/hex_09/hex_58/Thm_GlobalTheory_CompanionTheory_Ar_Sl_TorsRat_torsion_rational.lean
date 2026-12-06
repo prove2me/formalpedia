@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_58.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TorsRat_torsion_rational
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TorsRat.torsion_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:09.386148+00:00
 -- url     : https://prove2.me/theorems/09587da1-a990-5325-b068-ec178fa2ce05

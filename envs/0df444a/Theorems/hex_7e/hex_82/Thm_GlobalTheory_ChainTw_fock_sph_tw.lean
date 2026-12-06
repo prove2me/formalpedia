@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_82.Thm_GlobalTheory_ChainTw_fock_sph_tw
 -- name    : GlobalTheory.ChainTw.fock_sph_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:07.54431+00:00
 -- url     : https://prove2.me/theorems/7e82d040-4920-56bd-900f-714a9924b913

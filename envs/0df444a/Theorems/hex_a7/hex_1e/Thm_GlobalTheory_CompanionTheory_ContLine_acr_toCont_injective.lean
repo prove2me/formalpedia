@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1e.Thm_GlobalTheory_CompanionTheory_ContLine_acr_toCont_injective
 -- name    : GlobalTheory.CompanionTheory.ContLine.acr_toCont_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:47:18.849571+00:00
 -- url     : https://prove2.me/theorems/a71e04fd-53b6-5d5f-9943-5c975bdab16f

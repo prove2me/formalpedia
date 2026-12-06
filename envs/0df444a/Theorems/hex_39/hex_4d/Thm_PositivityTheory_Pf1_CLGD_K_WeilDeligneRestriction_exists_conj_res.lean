@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4d.Thm_PositivityTheory_Pf1_CLGD_K_WeilDeligneRestriction_exists_conj_res
 -- name    : PositivityTheory.Pf1.CLGD.K.WeilDeligneRestriction.exists_conj_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:29.554797+00:00
 -- url     : https://prove2.me/theorems/394d9042-a000-513b-90fc-1f4ac6c9c7e8

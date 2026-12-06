@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e7.Thm_PositivityTheory_Pf1_CLGD_K_WeilDeligneRestriction_isWDOf_res
 -- name    : PositivityTheory.Pf1.CLGD.K.WeilDeligneRestriction.isWDOf_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:17:11.53658+00:00
 -- url     : https://prove2.me/theorems/54e73bad-51f4-506b-bb8a-d255af41039f

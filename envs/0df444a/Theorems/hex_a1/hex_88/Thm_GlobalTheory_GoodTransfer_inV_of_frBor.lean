@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_88.Thm_GlobalTheory_GoodTransfer_inV_of_frBor
 -- name    : GlobalTheory.GoodTransfer.inV_of_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:57:17.779477+00:00
 -- url     : https://prove2.me/theorems/a18893b1-2cfa-5b32-901e-dd8766cd5bff

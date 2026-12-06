@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8f.Thm_GlobalTheory_T_primePow_dvd_tiltUniformizer_pow_acris_eventually
 -- name    : GlobalTheory.T.primePow_dvd_tiltUniformizer_pow_acris_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:54:06.466177+00:00
 -- url     : https://prove2.me/theorems/608ff263-a035-5902-91ce-bfad6a5f798b

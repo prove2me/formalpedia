@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_Giv_pullbackInputs_of_hypotheses
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.pullbackInputs_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:38:24.662592+00:00
 -- url     : https://prove2.me/theorems/c060dcab-38c0-5ea6-a5de-ac507154215c

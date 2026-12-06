@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bd.Thm_GlobalTheory_ZH_GoodOut_isIntegrallyClosed_overring
 -- name    : GlobalTheory.ZH.GoodOut.isIntegrallyClosed_overring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:51:40.305083+00:00
 -- url     : https://prove2.me/theorems/6bbda0bc-e3f6-5a94-97a0-74b81759fb67

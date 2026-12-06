@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_83.Thm_GlobalTheory_GoodFactor_exists_simple
 -- name    : GlobalTheory.GoodFactor.exists_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:49:45.007672+00:00
 -- url     : https://prove2.me/theorems/ee83e9a2-edf3-5f3b-a675-aa7acf394aa9

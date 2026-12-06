@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_86.Thm_PositivityTheory_SiegelWeilFormula_KSing_fourierStep
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.fourierStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:49.153338+00:00
 -- url     : https://prove2.me/theorems/7c8631e1-7432-5cf5-86d5-d095d80c48c4

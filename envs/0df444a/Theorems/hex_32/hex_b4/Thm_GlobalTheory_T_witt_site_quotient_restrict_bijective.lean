@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b4.Thm_GlobalTheory_T_witt_site_quotient_restrict_bijective
 -- name    : GlobalTheory.T.witt_site_quotient_restrict_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:38.593213+00:00
 -- url     : https://prove2.me/theorems/32b4e95a-57e6-5211-999d-58848e5fc0a7

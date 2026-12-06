@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8f.Thm_GlobalTheory_BSP_BK_norm_toDisc_E_mul
 -- name    : GlobalTheory.BSP.BK.norm_toDisc_E_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:24:27.634685+00:00
 -- url     : https://prove2.me/theorems/238fcc10-9a2f-5b14-ad19-ce441070d6f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7c.Thm_GlobalTheory_QuadRecip_exists_signs_iff_even
 -- name    : GlobalTheory.QuadRecip.exists_signs_iff_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T17:48:51.329769+00:00
 -- url     : https://prove2.me/theorems/af7c3485-15b7-5751-82e2-ab6fcde2de2d

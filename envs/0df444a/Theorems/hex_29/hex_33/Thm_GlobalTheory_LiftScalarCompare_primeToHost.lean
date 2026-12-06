@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_33.Thm_GlobalTheory_LiftScalarCompare_primeToHost
 -- name    : GlobalTheory.LiftScalarCompare.primeToHost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:04:27.647506+00:00
 -- url     : https://prove2.me/theorems/29333319-787e-5537-9d08-d5de70d861c5

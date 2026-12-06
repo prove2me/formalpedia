@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7b.Thm_P2M_GlobalTheory_CompanionTheory_TwistOrbit_finite_of_subset_mul__e3a8018b2e13
 -- name    : P2M_GlobalTheory_CompanionTheory_TwistOrbit_finite_of_subset_mul__e3a8018b2e13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:45:03.425566+00:00
 -- url     : https://prove2.me/theorems/4c7b2386-38e7-5d2f-9a52-69261dec4783

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8c.Thm_GlobalTheory_CentralShift_finSw_cA_int
 -- name    : GlobalTheory.CentralShift.finSw_cA_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:59:44.943037+00:00
 -- url     : https://prove2.me/theorems/5f8c668a-4f58-5641-a5c1-8ff400b00b27

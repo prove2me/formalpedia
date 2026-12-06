@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2a.Thm_GroundTheory_PAdicHodge_ACris_image_iotaPlus_fixedPoints
 -- name    : GroundTheory.PAdicHodge.ACris.image_iotaPlus_fixedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:51:08.212369+00:00
 -- url     : https://prove2.me/theorems/c92a1bc6-e5a0-5e6a-88f4-fdbe22d19fa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ce.Thm_UpperTheory_Gal_LocD_gLFacts
 -- name    : UpperTheory.Gal.LocD.gLFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:48.427508+00:00
 -- url     : https://prove2.me/theorems/0fce2c4b-df4f-5910-a770-a407ea15dbcd

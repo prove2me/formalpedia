@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_02.Thm_GlobalTheory_FlatLine_idem_mul_idem_of_ne
 -- name    : GlobalTheory.FlatLine.idem_mul_idem_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:55:55.923357+00:00
 -- url     : https://prove2.me/theorems/da02219c-f6a5-54a4-832f-0ceb96450a8b

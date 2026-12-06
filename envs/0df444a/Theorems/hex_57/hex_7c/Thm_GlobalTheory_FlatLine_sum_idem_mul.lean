@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7c.Thm_GlobalTheory_FlatLine_sum_idem_mul
 -- name    : GlobalTheory.FlatLine.sum_idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:58:15.352707+00:00
 -- url     : https://prove2.me/theorems/577ccb8d-0b55-5252-94a0-4fe69640aead

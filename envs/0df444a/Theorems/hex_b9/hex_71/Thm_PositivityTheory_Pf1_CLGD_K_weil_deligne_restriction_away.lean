@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_71.Thm_PositivityTheory_Pf1_CLGD_K_weil_deligne_restriction_away
 -- name    : PositivityTheory.Pf1.CLGD.K.weil_deligne_restriction_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:14:30.457746+00:00
 -- url     : https://prove2.me/theorems/b971016a-3997-5abd-826e-6aaf14d1a05b

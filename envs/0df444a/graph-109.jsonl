@@ -2066,31 +2066,31 @@
 {"parent": "Formalism.L2.SG.Pf.ScalarFramePf.mem_perp_span", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_TermLoc", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.ScalarFramePf.mem_perp_span", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_ScalarFramePfA", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k4137", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIsFib", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusTorsionPointsCorrespondValues", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TxCosetCriterionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesOfExpansionLawsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_CMModuli_ThetaTowerRecognition", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGeometricValuesIsoOfIdentificationDvrStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIsFib", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusTorsionPointsCorrespondValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TxCosetCriterionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesOfExpansionLawsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_CMModuli_ThetaTowerRecognition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGeometricValuesIsoOfIdentificationDvrStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsoPolarisedAbelianSchemesDvrOfFieldExtensStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsNumOf", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralGauge", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_RelationsAreFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaConstantTermRepresentativeDependenceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsNumDHomDegenerationValuesFieldExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueDescentAutomorphismInvariantMorphismStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPullbackDegenerationOfValuesIsoDvrStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationTorsionMapsCompatibleInLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PolarisedIsoCommutesFieldAutomorphismOfTorsionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationValuesIntOfAdmissibleBase", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegra", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationDataTorsionStructureAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsSemiAbelianOfUniformisationOverDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["statement"]}
-{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SummableEvTOfQMap", "via": ["statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsoPolarisedAbelianSchemesDvrOfFieldExtensStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsNumOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralGauge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_RelationsAreFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaConstantTermRepresentativeDependenceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsNumDHomDegenerationValuesFieldExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueDescentAutomorphismInvariantMorphismStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPullbackDegenerationOfValuesIsoDvrStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationTorsionMapsCompatibleInLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PolarisedIsoCommutesFieldAutomorphismOfTorsionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationValuesIntOfAdmissibleBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationDataTorsionStructureAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsSemiAbelianOfUniformisationOverDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeriesCompare.exists_integral", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SummableEvTOfQMap", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ScalGLCommute", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ScalGLCommute", "child": "Reformulated.AutPerF.Bcris.logTeich_one", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ScalGLCommute", "child": "Reformulated.AutPerF.Bst.toBdR_algebraMap_padic", "via": ["statement"]}
@@ -47331,13 +47331,13 @@
 {"parent": "GlobalTheory.Ex.CoordSeries.value_at_torsion", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.CoordSeries.value_at_torsion", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_HasSumOfAdicSumUnitBallExtensionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.CoordSeries.value_at_torsion", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsUniqueThetaConst", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramFibreMeasureLocalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeScalingHermitianMeasureStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalHHermScal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaMeasureIndependentChoicesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeInvariance", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeBetweenNonemptySpheresStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaMeasureSimilitudeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GramFibreMeasureLocalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeScalingHermitianMeasureStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalHHermScal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaMeasureIndependentChoicesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeInvariance", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeBetweenNonemptySpheresStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.MassSimil.simil", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaMeasureSimilitudeStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.JCx2.pd_gN_le_of_sq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_WCellMemOmPlus", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.JCx2.pd_gN_le_of_sq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BXiAsm", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.JCx2.pd_gN_le_of_sq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SumDualVectorEqZeta", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_20.Thm_GlobalTheory_TwInputs_Move_RealMove_Sb
 -- name    : GlobalTheory.TwInputs.Move.RealMove.Sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:59.43469+00:00
 -- url     : https://prove2.me/theorems/8e204b2b-d4cc-5506-b9ba-4f697d617e62

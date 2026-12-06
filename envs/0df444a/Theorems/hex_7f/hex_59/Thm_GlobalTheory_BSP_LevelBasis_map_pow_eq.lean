@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_59.Thm_GlobalTheory_BSP_LevelBasis_map_pow_eq
 -- name    : GlobalTheory.BSP.LevelBasis.map_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:39.947364+00:00
 -- url     : https://prove2.me/theorems/7f59152d-b1dd-5611-9538-600967f26252

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0c.Thm_GlobalTheory_StdFrameExist_mem_Umax_iff
 -- name    : GlobalTheory.StdFrameExist.mem_Umax_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:47:24.816105+00:00
 -- url     : https://prove2.me/theorems/e50c4aca-0057-5c3e-b702-f59410711b68

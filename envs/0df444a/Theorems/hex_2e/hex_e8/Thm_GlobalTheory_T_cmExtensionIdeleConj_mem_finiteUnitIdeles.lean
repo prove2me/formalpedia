@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e8.Thm_GlobalTheory_T_cmExtensionIdeleConj_mem_finiteUnitIdeles
 -- name    : GlobalTheory.T.cmExtensionIdeleConj_mem_finiteUnitIdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:07.914343+00:00
 -- url     : https://prove2.me/theorems/2ee84ca7-6fb6-562f-bf9a-146631c7003d

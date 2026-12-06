@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fc.Thm_GlobalTheory_St_G_ColLevel_level_link
 -- name    : GlobalTheory.St.G.ColLevel.level_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:16:30.841415+00:00
 -- url     : https://prove2.me/theorems/d1fc20e6-b3f4-599e-8c24-8b8a68357168

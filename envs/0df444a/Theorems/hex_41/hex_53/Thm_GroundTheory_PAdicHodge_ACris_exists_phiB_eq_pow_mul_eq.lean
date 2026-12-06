@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_53.Thm_GroundTheory_PAdicHodge_ACris_exists_phiB_eq_pow_mul_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phiB_eq_pow_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:13:59.085259+00:00
 -- url     : https://prove2.me/theorems/4153aa42-26ab-5e30-a4a4-524aeb93203e

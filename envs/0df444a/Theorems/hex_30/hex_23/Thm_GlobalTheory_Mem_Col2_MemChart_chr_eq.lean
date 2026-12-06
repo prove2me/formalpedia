@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_23.Thm_GlobalTheory_Mem_Col2_MemChart_chr_eq
 -- name    : GlobalTheory.Mem.Col2.MemChart.chr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:46:47.711637+00:00
 -- url     : https://prove2.me/theorems/302300df-b3c2-5280-9481-22bdf4aa26a7

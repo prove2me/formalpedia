@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ca.Thm_GlobalTheory_PsiUnrSelfDual_latAtV_selfDual
 -- name    : GlobalTheory.PsiUnrSelfDual.latAtV_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:55.787701+00:00
 -- url     : https://prove2.me/theorems/7aca7270-aeff-5b49-a004-4a759a17db2d

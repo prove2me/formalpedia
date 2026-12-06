@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_11.Thm_GlobalTheory_TameTwistEps_locK_pow_eq_one
 -- name    : GlobalTheory.TameTwistEps.locK_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:54:55.550486+00:00
 -- url     : https://prove2.me/theorems/e911b125-348e-5e9e-bc1f-9376b0d40c0d

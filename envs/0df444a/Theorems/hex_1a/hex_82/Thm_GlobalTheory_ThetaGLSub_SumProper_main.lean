@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_82.Thm_GlobalTheory_ThetaGLSub_SumProper_main
 -- name    : GlobalTheory.ThetaGLSub.SumProper.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:49:27.517266+00:00
 -- url     : https://prove2.me/theorems/1a8278e2-c205-5d38-afde-0a77500e80f3

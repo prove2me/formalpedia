@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6f.Thm_GlobalTheory_MatchRigid_rigid
 -- name    : GlobalTheory.MatchRigid.rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T07:45:50.775411+00:00
 -- url     : https://prove2.me/theorems/f66ff6a0-e9a4-5fa8-bd7f-5447fd8425ee

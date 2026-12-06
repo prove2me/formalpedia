@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c4.Thm_GlobalTheory_HkIntegral_allRat_up
 -- name    : GlobalTheory.HkIntegral.allRat_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:04:08.764546+00:00
 -- url     : https://prove2.me/theorems/dfc436ff-15ac-579e-be28-ae5dd3dc5211

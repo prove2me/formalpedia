@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a5.Thm_GlobalTheory_Mem_Col2_TC_StepZero_redEq_rfl
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.redEq_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:56.516902+00:00
 -- url     : https://prove2.me/theorems/7ea59791-e6bb-50bf-a6f8-92dd1bf8df9e

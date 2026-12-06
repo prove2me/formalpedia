@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4b.Thm_UpperTheory_Gal_Gen_ratFin_pf
 -- name    : UpperTheory.Gal.Gen.ratFin_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:49.430919+00:00
 -- url     : https://prove2.me/theorems/334b05d3-e37e-58bd-9188-0daaaf2ff012

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5b.Thm_GlobalTheory_HatNF_MirrorLift_lift_regular
 -- name    : GlobalTheory.HatNF.MirrorLift.lift_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:11:07.442957+00:00
 -- url     : https://prove2.me/theorems/c15bba4f-482c-5ed2-8a99-f8f830447688

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fd.Thm_GlobalTheory_ThetaQuasiRat_schr_schr
 -- name    : GlobalTheory.ThetaQuasiRat.schr_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:32.805966+00:00
 -- url     : https://prove2.me/theorems/98fda558-fb61-5641-9e94-243f8a864cbb

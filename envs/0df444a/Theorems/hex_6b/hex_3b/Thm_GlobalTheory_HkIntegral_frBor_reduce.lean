@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3b.Thm_GlobalTheory_HkIntegral_frBor_reduce
 -- name    : GlobalTheory.HkIntegral.frBor_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:06.622146+00:00
 -- url     : https://prove2.me/theorems/6b3b0a50-3d19-5e0e-91ca-f405511f174b

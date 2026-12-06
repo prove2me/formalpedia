@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e1.Thm_GlobalTheory_ThetaTrCont_pureA_eq
 -- name    : GlobalTheory.ThetaTrCont.pureA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:52.190071+00:00
 -- url     : https://prove2.me/theorems/b9e11fed-2c08-594b-911d-abfb5cf4801f

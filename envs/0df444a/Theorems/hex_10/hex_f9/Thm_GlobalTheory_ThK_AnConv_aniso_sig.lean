@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f9.Thm_GlobalTheory_ThK_AnConv_aniso_sig
 -- name    : GlobalTheory.ThK.AnConv.aniso_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:09:14.984145+00:00
 -- url     : https://prove2.me/theorems/10f9985f-02bc-58bd-8545-1b399b4f6415

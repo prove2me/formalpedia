@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1d.Thm_GlobalTheory_HTLat_Point_wRec_le_latTSub
 -- name    : GlobalTheory.HTLat.Point.wRec_le_latTSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:48:16.997678+00:00
 -- url     : https://prove2.me/theorems/481dc1c8-ad7e-5099-abbd-b8302de78f5e

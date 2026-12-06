@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2d.Thm_GlobalTheory_TwistChoice_twists_good
 -- name    : GlobalTheory.TwistChoice.twists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:19:11.081835+00:00
 -- url     : https://prove2.me/theorems/b92d89c9-db70-5a18-92aa-c4cec12fb643

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0d.Thm_GlobalTheory_OriginBox_aaTerm_datum_origin
 -- name    : GlobalTheory.OriginBox.aaTerm_datum_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:53:35.983029+00:00
 -- url     : https://prove2.me/theorems/290dccaa-2354-561b-ab11-35b3c7e0b504

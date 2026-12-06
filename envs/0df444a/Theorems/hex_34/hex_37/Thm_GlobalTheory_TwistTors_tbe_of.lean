@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_GlobalTheory_TwistTors_tbe_of
 -- name    : GlobalTheory.TwistTors.tbe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:09:22.563736+00:00
 -- url     : https://prove2.me/theorems/34371938-f90c-59f3-95a6-cd105ef6c047

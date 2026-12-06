@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1c.Thm_GlobalTheory_ThetaStalk_exists_eq_dilate
 -- name    : GlobalTheory.ThetaStalk.exists_eq_dilate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:34.90281+00:00
 -- url     : https://prove2.me/theorems/841ca58e-fcd5-5d63-af2b-a7abb709337b

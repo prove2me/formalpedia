@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a2.Thm_GlobalTheory_CMHeckeEta_exists_congr_subgroup
 -- name    : GlobalTheory.CMHeckeEta.exists_congr_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:19:15.162909+00:00
 -- url     : https://prove2.me/theorems/26a2c28c-6a6c-5ba6-b4fd-b57a017400d6

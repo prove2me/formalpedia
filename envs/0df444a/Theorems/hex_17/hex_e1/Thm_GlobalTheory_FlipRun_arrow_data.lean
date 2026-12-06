@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e1.Thm_GlobalTheory_FlipRun_arrow_data
 -- name    : GlobalTheory.FlipRun.arrow_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:59:51.460519+00:00
 -- url     : https://prove2.me/theorems/17e1caec-a70a-5545-a1dd-cbc1d795001f

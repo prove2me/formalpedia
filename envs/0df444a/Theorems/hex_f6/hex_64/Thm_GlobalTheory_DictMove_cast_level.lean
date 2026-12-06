@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_64.Thm_GlobalTheory_DictMove_cast_level
 -- name    : GlobalTheory.DictMove.cast_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:26.08633+00:00
 -- url     : https://prove2.me/theorems/f664eea8-e793-50fe-9992-b4476c98d678

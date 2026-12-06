@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_db.Thm_GlobalTheory_SplitDetChr_det_mem_intLoc
 -- name    : GlobalTheory.SplitDetChr.det_mem_intLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:45:43.478558+00:00
 -- url     : https://prove2.me/theorems/96db21ff-ba20-5909-8a3a-362d95aab155

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0c.Thm_GlobalTheory_HoweLocal_liftUF_val
 -- name    : GlobalTheory.HoweLocal.liftUF_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:49:26.287493+00:00
 -- url     : https://prove2.me/theorems/ac0c6068-120e-5d40-94ef-535abb773431

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8f.Thm_GlobalTheory_TorusTheta_infScale_mul_snd
 -- name    : GlobalTheory.TorusTheta.infScale_mul_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:57:03.48842+00:00
 -- url     : https://prove2.me/theorems/7a8f83dd-ef89-5120-b7fb-4111b0e63af4

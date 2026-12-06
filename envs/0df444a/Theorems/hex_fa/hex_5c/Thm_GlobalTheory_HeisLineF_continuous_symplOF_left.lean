@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5c.Thm_GlobalTheory_HeisLineF_continuous_symplOF_left
 -- name    : GlobalTheory.HeisLineF.continuous_symplOF_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:02:29.99869+00:00
 -- url     : https://prove2.me/theorems/fa5c69de-75e1-58d2-9c67-903235c48eaa

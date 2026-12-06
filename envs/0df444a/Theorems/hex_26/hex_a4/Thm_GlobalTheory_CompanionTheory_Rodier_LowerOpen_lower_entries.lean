@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a4.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_lower_entries
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.lower_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:58:33.515982+00:00
 -- url     : https://prove2.me/theorems/26a4a3fc-e25a-5a18-95a7-7b2ef56155b5

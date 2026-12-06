@@ -64310,10 +64310,10 @@
 {"parent": "GlobalTheory.TripleDescent.isPullback_tensor", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPrimitiveNormalisation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TripleDescent.isPullback_tensor", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LineBundleTrivialIsoDescendFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TripleDescent.isPullback_tensor", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoinConvBdd", "via": ["statement"]}
-{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_FreeBallIffOfDimXEqZero", "via": ["statement"]}
+{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoinConvBdd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_FreeBallIffOfDimXEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
-{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPf", "via": ["statement"]}
+{"parent": "GlobalTheory.PoinSumBound.poin_conv_bdd", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcShift.flow_mem_of_im", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcShift.flow_mem_of_im", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_PrimAn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcShift.flow_mem_of_im", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_HolArcEqFlowOrbit", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_94.Thm_GlobalTheory_CompactFockAction_exists_root_at
 -- name    : GlobalTheory.CompactFockAction.exists_root_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:00.595169+00:00
 -- url     : https://prove2.me/theorems/3e947086-7b1e-529d-a8d6-3fb1baf586ea

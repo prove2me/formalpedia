@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a0.Thm_GlobalTheory_ThetaParseval_mem_ratVec_iff
 -- name    : GlobalTheory.ThetaParseval.mem_ratVec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:38:56.571258+00:00
 -- url     : https://prove2.me/theorems/44a0d2ed-4523-5764-b919-223b536681dd

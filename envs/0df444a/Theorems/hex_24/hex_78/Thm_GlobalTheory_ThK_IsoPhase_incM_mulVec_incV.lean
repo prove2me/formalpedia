@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_78.Thm_GlobalTheory_ThK_IsoPhase_incM_mulVec_incV
 -- name    : GlobalTheory.ThK.IsoPhase.incM_mulVec_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:46:43.100409+00:00
 -- url     : https://prove2.me/theorems/247887a7-08e5-5ae6-9aac-d6d6feb864ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d0.Thm_GlobalTheory_tauBimult_of_psiRel
 -- name    : GlobalTheory.tauBimult_of_psiRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:59.782808+00:00
 -- url     : https://prove2.me/theorems/a2d048be-1a67-5103-9cc3-e14f48712225

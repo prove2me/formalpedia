@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_63.Thm_Kyprianou_Ch09_B1_sourceRussianContinuationV1
 -- name    : Kyprianou.Ch09.B1.sourceRussianContinuationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T23:23:13.507574+00:00
 -- url     : https://prove2.me/theorems/e5638b70-c82c-5f75-9555-8ec809c4f423

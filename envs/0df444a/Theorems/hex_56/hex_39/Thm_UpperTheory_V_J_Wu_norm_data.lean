@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_39.Thm_UpperTheory_V_J_Wu_norm_data
 -- name    : UpperTheory.V.J.Wu.norm_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:38.310311+00:00
 -- url     : https://prove2.me/theorems/56391eec-243c-56bd-a5cf-55205280c7eb

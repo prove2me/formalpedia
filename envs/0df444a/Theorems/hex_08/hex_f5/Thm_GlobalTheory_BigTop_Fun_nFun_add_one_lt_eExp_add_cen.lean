@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f5.Thm_GlobalTheory_BigTop_Fun_nFun_add_one_lt_eExp_add_cen
 -- name    : GlobalTheory.BigTop.Fun.nFun_add_one_lt_eExp_add_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:02:08.381481+00:00
 -- url     : https://prove2.me/theorems/08f5a5c2-09be-55d6-848a-64340735a75e

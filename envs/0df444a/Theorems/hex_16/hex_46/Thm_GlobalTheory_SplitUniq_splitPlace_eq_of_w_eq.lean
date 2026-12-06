@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_46.Thm_GlobalTheory_SplitUniq_splitPlace_eq_of_w_eq
 -- name    : GlobalTheory.SplitUniq.splitPlace_eq_of_w_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:07:27.865937+00:00
 -- url     : https://prove2.me/theorems/16467387-35a5-5dea-b811-b4b5a1252d1a

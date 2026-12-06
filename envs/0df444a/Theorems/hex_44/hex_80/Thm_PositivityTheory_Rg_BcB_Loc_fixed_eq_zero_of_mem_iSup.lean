@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_80.Thm_PositivityTheory_Rg_BcB_Loc_fixed_eq_zero_of_mem_iSup
 -- name    : PositivityTheory.Rg.BcB.Loc.fixed_eq_zero_of_mem_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:54.994892+00:00
 -- url     : https://prove2.me/theorems/44801aa2-55d1-5f9a-8aaa-f1fe99ce19d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_84.Thm_GlobalTheory_WittIso_form_smul_left
 -- name    : GlobalTheory.WittIso.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:11:57.850843+00:00
 -- url     : https://prove2.me/theorems/5d843ef5-add3-5b97-9c35-a26904f2391c

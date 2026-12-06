@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a8.Thm_GlobalTheory_ArcDetect_iSup_sub_iInf_le
 -- name    : GlobalTheory.ArcDetect.iSup_sub_iInf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:22.780891+00:00
 -- url     : https://prove2.me/theorems/27a8f894-ed38-50f5-b874-c6c609d217ae

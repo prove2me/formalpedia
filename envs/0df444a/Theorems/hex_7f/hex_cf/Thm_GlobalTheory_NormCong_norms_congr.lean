@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cf.Thm_GlobalTheory_NormCong_norms_congr
 -- name    : GlobalTheory.NormCong.norms_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:35.63548+00:00
 -- url     : https://prove2.me/theorems/7fcfe5d5-acee-5882-82a7-d7b79c620e97

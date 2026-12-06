@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a7.Thm_GlobalTheory_CompModel_comp_read_on_model
 -- name    : GlobalTheory.CompModel.comp_read_on_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:22:53.604951+00:00
 -- url     : https://prove2.me/theorems/18a73eb4-6d91-51bc-a8f0-2eed5f4f848a

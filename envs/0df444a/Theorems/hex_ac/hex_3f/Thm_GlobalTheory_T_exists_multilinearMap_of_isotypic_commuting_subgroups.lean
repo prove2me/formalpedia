@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3f.Thm_GlobalTheory_T_exists_multilinearMap_of_isotypic_commuting_subgroups
 -- name    : GlobalTheory.T.exists_multilinearMap_of_isotypic_commuting_subgroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:46:15.285851+00:00
 -- url     : https://prove2.me/theorems/ac3f9bfe-0c44-5575-b4f4-1abf896c2ebd

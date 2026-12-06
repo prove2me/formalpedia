@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_84.Thm_GlobalTheory_SepCusp_mem_SS_of_sep_at
 -- name    : GlobalTheory.SepCusp.mem_SS_of_sep_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:46.271821+00:00
 -- url     : https://prove2.me/theorems/ad84ee0c-2645-55d9-a8e0-b13daf60cce3

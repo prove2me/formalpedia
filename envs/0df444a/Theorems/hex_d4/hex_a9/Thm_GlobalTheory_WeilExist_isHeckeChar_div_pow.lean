@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a9.Thm_GlobalTheory_WeilExist_isHeckeChar_div_pow
 -- name    : GlobalTheory.WeilExist.isHeckeChar_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:51:04.944262+00:00
 -- url     : https://prove2.me/theorems/d4a9cf0f-2d8f-57f3-af72-9daadcf85233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_58.Thm_GlobalTheory_Mem_SProv_exists_sStage_true
 -- name    : GlobalTheory.Mem.SProv.exists_sStage_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:47.838797+00:00
 -- url     : https://prove2.me/theorems/6458eab2-bb2c-5e7a-a312-093ad0194c97

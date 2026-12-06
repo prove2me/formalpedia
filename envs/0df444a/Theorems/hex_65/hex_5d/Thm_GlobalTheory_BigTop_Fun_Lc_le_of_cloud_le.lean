@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5d.Thm_GlobalTheory_BigTop_Fun_Lc_le_of_cloud_le
 -- name    : GlobalTheory.BigTop.Fun.Lc_le_of_cloud_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:00.335496+00:00
 -- url     : https://prove2.me/theorems/655db310-cd15-54c3-b243-8f980fc8308e

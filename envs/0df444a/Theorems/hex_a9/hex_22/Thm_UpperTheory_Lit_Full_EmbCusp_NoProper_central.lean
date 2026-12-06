@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_22.Thm_UpperTheory_Lit_Full_EmbCusp_NoProper_central
 -- name    : UpperTheory.Lit.Full.EmbCusp.NoProper.central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:59.794926+00:00
 -- url     : https://prove2.me/theorems/a9220329-de08-54bf-ac37-2614f2937942

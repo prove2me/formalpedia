@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_af.Thm_GlobalTheory_LocalInvEta_noLocalInv_cusp
 -- name    : GlobalTheory.LocalInvEta.noLocalInv_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:46.405488+00:00
 -- url     : https://prove2.me/theorems/12afa6d3-9453-5180-b06c-f866acdecb08

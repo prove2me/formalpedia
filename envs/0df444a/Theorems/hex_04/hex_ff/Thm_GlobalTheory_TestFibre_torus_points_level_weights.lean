@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ff.Thm_GlobalTheory_TestFibre_torus_points_level_weights
 -- name    : GlobalTheory.TestFibre.torus_points_level_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:11:08.707306+00:00
 -- url     : https://prove2.me/theorems/04ff86f4-c458-5e89-b676-c18b4787a3fc

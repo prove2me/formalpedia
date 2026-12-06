@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_14.Thm_GlobalTheory_RowMovedLat_moved_pair_stab
 -- name    : GlobalTheory.RowMovedLat.moved_pair_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:52:39.32926+00:00
 -- url     : https://prove2.me/theorems/1f14a07b-dd65-5d3a-8e1a-5d688183c570

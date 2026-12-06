@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_77.Thm_GlobalTheory_StepLaw_tameOn_step
 -- name    : GlobalTheory.StepLaw.tameOn_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:20:43.43215+00:00
 -- url     : https://prove2.me/theorems/1077aced-436a-5b4f-9aa2-9b4f3b055c45

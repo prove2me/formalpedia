@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_15.Thm_UpperTheory_V_Cm_adjoin_genC
 -- name    : UpperTheory.V.Cm.adjoin_genC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:54:45.036943+00:00
 -- url     : https://prove2.me/theorems/c51593dd-94e7-5e22-a8d8-4d3d3c5a97cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5b.Thm_GlobalTheory_FullRankOnto_eventually_Y0_mul
 -- name    : GlobalTheory.FullRankOnto.eventually_Y0_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:58:21.905585+00:00
 -- url     : https://prove2.me/theorems/8f5b622c-d154-58a1-9bd7-458d523e5d5e

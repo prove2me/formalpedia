@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_10.Thm_GlobalTheory_RealLocOp_isLocOp_coord
 -- name    : GlobalTheory.RealLocOp.isLocOp_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:02:06.94748+00:00
 -- url     : https://prove2.me/theorems/8010034c-0d72-5e44-9f78-5bee70311c64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_23.Thm_GlobalTheory_CompanionTheory_ContLine_step_surj
 -- name    : GlobalTheory.CompanionTheory.ContLine.step_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:45:32.74747+00:00
 -- url     : https://prove2.me/theorems/dd23a9e8-daa5-5328-944e-63320c4b885e

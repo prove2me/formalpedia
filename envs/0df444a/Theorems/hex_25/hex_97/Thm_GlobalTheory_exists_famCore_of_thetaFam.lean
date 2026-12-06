@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_97.Thm_GlobalTheory_exists_famCore_of_thetaFam
 -- name    : GlobalTheory.exists_famCore_of_thetaFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:38:10.570656+00:00
 -- url     : https://prove2.me/theorems/25975590-447d-5220-93b6-3d67b0dece09

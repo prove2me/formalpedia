@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_db.Thm_CompanionTheory_WaveGrid_Ball_family_through_discreteSeries
 -- name    : CompanionTheory.WaveGrid.Ball.family_through_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:36:48.705729+00:00
 -- url     : https://prove2.me/theorems/5adb75b2-775e-5202-9dc1-18b2f47c432b

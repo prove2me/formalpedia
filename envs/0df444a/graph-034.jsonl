@@ -69050,11 +69050,11 @@
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsLoc", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_LatticeClassesFiniteRefinement", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsLoc", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LSLocA", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsLoc", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_SigRTmulOne", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_HermASingleLeft", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_RationalPointsDense", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LSBase", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LSSkeleton", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfDeep", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_HermASingleLeft", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_RationalPointsDense", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LSBase", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LSSkeleton", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.lsOne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_UJClassMassOfDeep", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.mass_eq_of_reps", "child": "Formalism_PeriodIntegrals_UJClassMass", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.mass_eq_of_reps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_Reduce", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.mass_eq_of_reps", "child": "Formalism_ThetaLiftIndependence_ThetaOrbitSums_LatLiftIndep", "via": ["solution", "statement"]}

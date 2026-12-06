@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_de.Thm_GlobalTheory_BigTop_Fun_PolBound_rpow_mono
 -- name    : GlobalTheory.BigTop.Fun.PolBound.rpow_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:51.271277+00:00
 -- url     : https://prove2.me/theorems/00de8bf7-77d4-574d-847b-756cc7eec1dd

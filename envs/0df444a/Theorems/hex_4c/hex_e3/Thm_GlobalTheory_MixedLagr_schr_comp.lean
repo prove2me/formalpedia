@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e3.Thm_GlobalTheory_MixedLagr_schr_comp
 -- name    : GlobalTheory.MixedLagr.schr_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:37:13.20749+00:00
 -- url     : https://prove2.me/theorems/4ce37689-7b64-5386-b732-3ee285f07828

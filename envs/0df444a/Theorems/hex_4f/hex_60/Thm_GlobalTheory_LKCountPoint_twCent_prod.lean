@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_60.Thm_GlobalTheory_LKCountPoint_twCent_prod
 -- name    : GlobalTheory.LKCountPoint.twCent_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:50:54.469611+00:00
 -- url     : https://prove2.me/theorems/4f601706-7ec2-5f2b-8398-0492a71da77d

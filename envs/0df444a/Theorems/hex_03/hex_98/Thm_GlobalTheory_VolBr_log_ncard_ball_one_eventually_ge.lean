@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_98.Thm_GlobalTheory_VolBr_log_ncard_ball_one_eventually_ge
 -- name    : GlobalTheory.VolBr.log_ncard_ball_one_eventually_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:35.726298+00:00
 -- url     : https://prove2.me/theorems/03985c64-8263-5532-8038-57ebeb150a64

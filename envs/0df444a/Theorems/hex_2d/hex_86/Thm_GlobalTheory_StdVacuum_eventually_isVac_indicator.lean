@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_86.Thm_GlobalTheory_StdVacuum_eventually_isVac_indicator
 -- name    : GlobalTheory.StdVacuum.eventually_isVac_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:48:04.344569+00:00
 -- url     : https://prove2.me/theorems/2d865968-5a8a-5d50-9ffe-92cd0fec9129

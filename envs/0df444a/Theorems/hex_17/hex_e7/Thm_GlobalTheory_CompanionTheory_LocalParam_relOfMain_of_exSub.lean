@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e7.Thm_GlobalTheory_CompanionTheory_LocalParam_relOfMain_of_exSub
 -- name    : GlobalTheory.CompanionTheory.LocalParam.relOfMain_of_exSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:12:40.923756+00:00
 -- url     : https://prove2.me/theorems/17e7773e-bc41-54fe-b8de-ff9ee4f0e775

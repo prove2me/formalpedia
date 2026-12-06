@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cd.Thm_GlobalTheory_ThetaTransport_descends_ker
 -- name    : GlobalTheory.ThetaTransport.descends_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:12.066229+00:00
 -- url     : https://prove2.me/theorems/b3cd6a58-e304-515a-92e6-fb09fd82bf1a

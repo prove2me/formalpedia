@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c5.Thm_GlobalTheory_TriangularFrames_IsTriangular_mem_sub_iff
 -- name    : GlobalTheory.TriangularFrames.IsTriangular.mem_sub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:13:04.272438+00:00
 -- url     : https://prove2.me/theorems/35c5f857-8028-5ee1-893c-225d170c476c

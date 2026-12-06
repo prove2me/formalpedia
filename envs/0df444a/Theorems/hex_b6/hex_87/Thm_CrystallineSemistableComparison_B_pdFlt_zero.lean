@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_87.Thm_CrystallineSemistableComparison_B_pdFlt_zero
 -- name    : CrystallineSemistableComparison.B.pdFlt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:12.700128+00:00
 -- url     : https://prove2.me/theorems/b68740cf-3cc4-5335-a2c5-d3fe10e26166

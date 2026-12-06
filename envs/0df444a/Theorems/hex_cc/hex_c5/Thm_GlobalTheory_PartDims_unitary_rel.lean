@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c5.Thm_GlobalTheory_PartDims_unitary_rel
 -- name    : GlobalTheory.PartDims.unitary_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:29:06.279478+00:00
 -- url     : https://prove2.me/theorems/ccc56673-995c-544f-98b3-b14180986520

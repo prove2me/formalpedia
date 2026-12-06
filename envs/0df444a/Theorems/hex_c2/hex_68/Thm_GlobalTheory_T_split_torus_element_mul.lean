@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_68.Thm_GlobalTheory_T_split_torus_element_mul
 -- name    : GlobalTheory.T.split_torus_element_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:41.917633+00:00
 -- url     : https://prove2.me/theorems/c2680e28-806a-5191-a8d1-5dd4d97457f1

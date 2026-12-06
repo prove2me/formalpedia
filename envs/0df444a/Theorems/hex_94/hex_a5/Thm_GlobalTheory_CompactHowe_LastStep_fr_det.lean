@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a5.Thm_GlobalTheory_CompactHowe_LastStep_fr_det
 -- name    : GlobalTheory.CompactHowe.LastStep.fr_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:39:42.528157+00:00
 -- url     : https://prove2.me/theorems/94a56d3e-9cfa-5e76-8baa-6d8a7e5c281f

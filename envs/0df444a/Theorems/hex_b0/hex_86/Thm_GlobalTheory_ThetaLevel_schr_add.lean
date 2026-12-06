@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_86.Thm_GlobalTheory_ThetaLevel_schr_add
 -- name    : GlobalTheory.ThetaLevel.schr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:37:02.876939+00:00
 -- url     : https://prove2.me/theorems/b08676be-5c3f-5d3e-87a7-c0eea362d885

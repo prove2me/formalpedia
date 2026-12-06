@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_10.Thm_UpperTheory_centerU_action_mem_adjoin_capOp
 -- name    : UpperTheory.centerU_action_mem_adjoin_capOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:07:02.229396+00:00
 -- url     : https://prove2.me/theorems/f710a027-7dcc-534a-8175-b78de1fbeb4f

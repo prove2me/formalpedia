@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_10.Thm_GlobalTheory_RowDictR_rowDict_exists
 -- name    : GlobalTheory.RowDictR.rowDict_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:30:52.380269+00:00
 -- url     : https://prove2.me/theorems/c610f8bc-d5c9-54ae-a94e-141f02ae70cc

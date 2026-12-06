@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_dc.Thm_GlobalTheory_T_decoratedLattice_diagonalBasePoint_mul
 -- name    : GlobalTheory.T.decoratedLattice_diagonalBasePoint_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:18:30.929438+00:00
 -- url     : https://prove2.me/theorems/19dc1992-36bc-52d1-bc82-75aeb361b8e1

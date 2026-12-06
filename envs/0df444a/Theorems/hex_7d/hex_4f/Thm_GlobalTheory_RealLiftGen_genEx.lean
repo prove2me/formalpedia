@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4f.Thm_GlobalTheory_RealLiftGen_genEx
 -- name    : GlobalTheory.RealLiftGen.genEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:49:01.042476+00:00
 -- url     : https://prove2.me/theorems/7d4f3861-ff8c-532e-a543-d1fb361a2738

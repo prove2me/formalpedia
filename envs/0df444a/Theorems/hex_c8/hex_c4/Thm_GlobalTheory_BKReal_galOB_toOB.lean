@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c4.Thm_GlobalTheory_BKReal_galOB_toOB
 -- name    : GlobalTheory.BKReal.galOB_toOB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:33:55.977893+00:00
 -- url     : https://prove2.me/theorems/c8c42bc4-9fa1-58d2-a1c3-5c47ac7376db

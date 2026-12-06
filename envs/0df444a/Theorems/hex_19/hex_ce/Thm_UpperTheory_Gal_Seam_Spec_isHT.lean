@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ce.Thm_UpperTheory_Gal_Seam_Spec_isHT
 -- name    : UpperTheory.Gal.Seam.Spec.isHT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:54.173591+00:00
 -- url     : https://prove2.me/theorems/19cedee1-9f97-596b-a418-4ec0a4437186

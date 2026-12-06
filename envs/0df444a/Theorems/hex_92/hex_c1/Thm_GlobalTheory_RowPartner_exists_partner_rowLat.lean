@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c1.Thm_GlobalTheory_RowPartner_exists_partner_rowLat
 -- name    : GlobalTheory.RowPartner.exists_partner_rowLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:57.148273+00:00
 -- url     : https://prove2.me/theorems/92c1d7f4-08b0-5a19-bcb1-bca72e8d6a0c

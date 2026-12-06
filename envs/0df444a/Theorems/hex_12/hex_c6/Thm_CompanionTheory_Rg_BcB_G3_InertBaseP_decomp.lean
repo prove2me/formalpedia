@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c6.Thm_CompanionTheory_Rg_BcB_G3_InertBaseP_decomp
 -- name    : CompanionTheory.Rg.BcB.G3.InertBaseP.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:17:31.093477+00:00
 -- url     : https://prove2.me/theorems/12c6f95a-fd14-5a93-81d4-a9465a8db846

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ba.Thm_GlobalTheory_CompactFockAction_unfr_mem
 -- name    : GlobalTheory.CompactFockAction.unfr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:47:00.761913+00:00
 -- url     : https://prove2.me/theorems/5fba7b6e-849b-5f6a-898c-1449793f9148

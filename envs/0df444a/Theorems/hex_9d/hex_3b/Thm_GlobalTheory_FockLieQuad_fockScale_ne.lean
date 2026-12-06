@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_GlobalTheory_FockLieQuad_fockScale_ne
 -- name    : GlobalTheory.FockLieQuad.fockScale_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:55:56.236475+00:00
 -- url     : https://prove2.me/theorems/9d3bd723-0c23-5e57-bd27-28d224af9fc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_14.Thm_PositivityTheory_RgBcC_Bridge_natDegree_comp_sub_le
 -- name    : PositivityTheory.RgBcC.Bridge.natDegree_comp_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:50.10395+00:00
 -- url     : https://prove2.me/theorems/4414a43c-2d64-5008-b142-7e8f96c5f19d

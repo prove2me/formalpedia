@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f6.Thm_PositivityTheory_Rg_Rs_SliceClasses_E_ct_eq
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.E_ct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:19.192694+00:00
 -- url     : https://prove2.me/theorems/62f60891-3589-51b9-88b7-44082cd5a51d

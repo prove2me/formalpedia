@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_34.Thm_GlobalTheory_TransUnit_unitSeriesValueTwoPoints_smallPoints
 -- name    : GlobalTheory.TransUnit.unitSeriesValueTwoPoints_smallPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:16.580229+00:00
 -- url     : https://prove2.me/theorems/cb346a7e-cadb-5be0-a066-fa3311f06399

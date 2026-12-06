@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_85.Thm_GlobalTheory_LowSpan_span_translates_eq_top
 -- name    : GlobalTheory.LowSpan.span_translates_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:25:22.371708+00:00
 -- url     : https://prove2.me/theorems/34851acd-210f-5efd-aee3-ddcb53b7084b

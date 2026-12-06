@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_GlobalTheory_ConjUnit_ideleConj_mem_unitIdl
 -- name    : GlobalTheory.ConjUnit.ideleConj_mem_unitIdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:29:28.818705+00:00
 -- url     : https://prove2.me/theorems/3543a249-3ce9-5f28-b803-88250fcea52a

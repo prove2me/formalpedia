@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8b.Thm_GlobalTheory_TorusPart_Char_pull_bijective
 -- name    : GlobalTheory.TorusPart.Char.pull_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:15.511047+00:00
 -- url     : https://prove2.me/theorems/898b4d28-fd88-55c3-9cfc-60a5c8343146

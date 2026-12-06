@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_47.Thm_GlobalTheory_InertOkH_heckeOperators_rows_lifts_rational_adjointClosed
 -- name    : GlobalTheory.InertOkH.heckeOperators_rows_lifts_rational_adjointClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:28:56.192178+00:00
 -- url     : https://prove2.me/theorems/aa4719b4-9b8b-5352-9906-f609ef543e7b

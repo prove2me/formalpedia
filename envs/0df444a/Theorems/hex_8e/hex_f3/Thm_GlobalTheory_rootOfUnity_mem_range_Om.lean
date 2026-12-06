@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f3.Thm_GlobalTheory_rootOfUnity_mem_range_Om
 -- name    : GlobalTheory.rootOfUnity_mem_range_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:51:46.746612+00:00
 -- url     : https://prove2.me/theorems/8ef3364b-47a0-590e-89bf-b732324d16da

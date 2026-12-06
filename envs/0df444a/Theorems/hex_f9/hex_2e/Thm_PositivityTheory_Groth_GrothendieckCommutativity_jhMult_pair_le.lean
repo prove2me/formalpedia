@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2e.Thm_PositivityTheory_Groth_GrothendieckCommutativity_jhMult_pair_le
 -- name    : PositivityTheory.Groth.GrothendieckCommutativity.jhMult_pair_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:12:13.033557+00:00
 -- url     : https://prove2.me/theorems/f92e3924-e39e-5087-acd8-1caec1d861fe

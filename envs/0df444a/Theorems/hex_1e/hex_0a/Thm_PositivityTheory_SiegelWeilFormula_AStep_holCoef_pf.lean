@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0a.Thm_PositivityTheory_SiegelWeilFormula_AStep_holCoef_pf
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.holCoef_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:48:20.272946+00:00
 -- url     : https://prove2.me/theorems/1e0a5ed3-d272-5b19-a5bb-9b71ed37449b

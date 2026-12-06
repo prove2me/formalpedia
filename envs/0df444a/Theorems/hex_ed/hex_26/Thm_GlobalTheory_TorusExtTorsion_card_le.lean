@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_26.Thm_GlobalTheory_TorusExtTorsion_card_le
 -- name    : GlobalTheory.TorusExtTorsion.card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:27.459487+00:00
 -- url     : https://prove2.me/theorems/ed26da44-6eb3-548a-b479-8f9aafcaf6cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_42.Thm_GlobalTheory_SplitTorus_split_torus_circle
 -- name    : GlobalTheory.SplitTorus.split_torus_circle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:16:09.085405+00:00
 -- url     : https://prove2.me/theorems/67420fc6-c39b-5f25-8b24-e7e1d58bbeb1

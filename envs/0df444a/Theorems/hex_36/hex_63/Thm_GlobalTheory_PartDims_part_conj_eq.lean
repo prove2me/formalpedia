@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_63.Thm_GlobalTheory_PartDims_part_conj_eq
 -- name    : GlobalTheory.PartDims.part_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:28:43.569278+00:00
 -- url     : https://prove2.me/theorems/36638fe4-57e0-51b7-bb64-c2d666c29192

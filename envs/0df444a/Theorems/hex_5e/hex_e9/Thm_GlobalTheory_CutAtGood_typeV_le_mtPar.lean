@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e9.Thm_GlobalTheory_CutAtGood_typeV_le_mtPar
 -- name    : GlobalTheory.CutAtGood.typeV_le_mtPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:14.81669+00:00
 -- url     : https://prove2.me/theorems/5ee927d0-db64-5f7a-98ca-88c3a013d778

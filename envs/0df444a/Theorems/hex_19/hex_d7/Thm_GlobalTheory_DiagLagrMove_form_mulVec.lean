@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d7.Thm_GlobalTheory_DiagLagrMove_form_mulVec
 -- name    : GlobalTheory.DiagLagrMove.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:37:54.691039+00:00
 -- url     : https://prove2.me/theorems/19d7e440-48f2-5a2b-92a3-9550ca4c0734

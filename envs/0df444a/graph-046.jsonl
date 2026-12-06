@@ -58319,7 +58319,7 @@
 {"parent": "SearchNeutrality.ShortTerm.lemma_A1_statement", "child": "SearchNeutrality_ShortTerm_Model", "via": ["statement"]}
 {"parent": "SearchNeutrality.ShortTerm.ns_fixed_equilibrium", "child": "SearchNeutrality_ShortTerm_ClosedForms", "via": ["statement"]}
 {"parent": "SearchNeutrality.ShortTerm.ns_fixed_equilibrium", "child": "SearchNeutrality_ShortTerm_Model", "via": ["statement"]}
-{"parent": "SearchNeutrality.ShortTerm.ns_price_order", "child": "SearchNeutrality_ShortTerm_Model", "via": ["statement"]}
+{"parent": "SearchNeutrality.ShortTerm.ns_price_order", "child": "SearchNeutrality_ShortTerm_Model", "via": ["solution", "statement"]}
 {"parent": "SearchNeutrality.ShortTerm.ns_uniqueness", "child": "SearchNeutrality_ShortTerm_Model", "via": ["statement"]}
 {"parent": "SearchNeutrality.ShortTerm.proposition_1", "child": "SearchNeutrality_ShortTerm_ClosedForms", "via": ["statement"]}
 {"parent": "SearchNeutrality.ShortTerm.proposition_1", "child": "SearchNeutrality_ShortTerm_Model", "via": ["statement"]}

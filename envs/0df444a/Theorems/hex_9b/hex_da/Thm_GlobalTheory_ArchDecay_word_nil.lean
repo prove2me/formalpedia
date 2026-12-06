@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_da.Thm_GlobalTheory_ArchDecay_word_nil
 -- name    : GlobalTheory.ArchDecay.word_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:26.955344+00:00
 -- url     : https://prove2.me/theorems/9bda84b5-7f97-5488-af8d-a89c77000f4d

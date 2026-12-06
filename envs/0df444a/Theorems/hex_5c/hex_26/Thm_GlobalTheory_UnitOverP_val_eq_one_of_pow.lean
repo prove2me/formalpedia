@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_26.Thm_GlobalTheory_UnitOverP_val_eq_one_of_pow
 -- name    : GlobalTheory.UnitOverP.val_eq_one_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:51.565674+00:00
 -- url     : https://prove2.me/theorems/5c26b2d8-8d97-560b-ad7e-5c885870773c

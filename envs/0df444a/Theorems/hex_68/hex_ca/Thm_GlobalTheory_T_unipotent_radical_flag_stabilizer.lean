@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ca.Thm_GlobalTheory_T_unipotent_radical_flag_stabilizer
 -- name    : GlobalTheory.T.unipotent_radical_flag_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:14:41.387433+00:00
 -- url     : https://prove2.me/theorems/68ca56de-0707-5370-bcea-a7b8920c5722

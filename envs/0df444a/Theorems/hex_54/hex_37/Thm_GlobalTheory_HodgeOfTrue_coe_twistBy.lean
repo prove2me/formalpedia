@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_37.Thm_GlobalTheory_HodgeOfTrue_coe_twistBy
 -- name    : GlobalTheory.HodgeOfTrue.coe_twistBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:43:45.739956+00:00
 -- url     : https://prove2.me/theorems/5437219d-8f07-5231-88c8-82bfa554736c

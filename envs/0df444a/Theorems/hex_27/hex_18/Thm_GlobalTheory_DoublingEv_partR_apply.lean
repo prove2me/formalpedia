@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_18.Thm_GlobalTheory_DoublingEv_partR_apply
 -- name    : GlobalTheory.DoublingEv.partR_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:36:03.990318+00:00
 -- url     : https://prove2.me/theorems/2718b26f-f1ec-55eb-b678-8609b7a4fa9a

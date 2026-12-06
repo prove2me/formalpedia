@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_64.Thm_GlobalTheory_TorFin_embArch_mem_unipRad_of_nilRad
 -- name    : GlobalTheory.TorFin.embArch_mem_unipRad_of_nilRad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:18:42.515629+00:00
 -- url     : https://prove2.me/theorems/cd645e54-e536-584b-84e6-eeeda1c1cec3

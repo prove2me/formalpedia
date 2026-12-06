@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d8.Thm_GlobalTheory_LatFill_gen_mem_fillSet
 -- name    : GlobalTheory.LatFill.gen_mem_fillSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:48:06.931088+00:00
 -- url     : https://prove2.me/theorems/a7d847f7-dfb1-5d1e-bd49-c3fb10a214ea

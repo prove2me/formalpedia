@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e4.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_PoiInt_continuous_integrable_of_isSchwartzBruhat_cfba1251d824
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_PoiInt_continuous_integrable_of_isSchwartzBruhat_cfba1251d824
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:31:29.273899+00:00
 -- url     : https://prove2.me/theorems/f8e47746-ccda-5d15-8946-f771bf6391b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_10.Thm_GlobalTheory_SmallFieldPieces_exists_pieces
 -- name    : GlobalTheory.SmallFieldPieces.exists_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:00:43.728362+00:00
 -- url     : https://prove2.me/theorems/48109498-e40f-535c-987b-d6714b567e3c

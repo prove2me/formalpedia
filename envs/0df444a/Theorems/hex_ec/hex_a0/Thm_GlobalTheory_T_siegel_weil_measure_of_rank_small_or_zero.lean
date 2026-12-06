@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a0.Thm_GlobalTheory_T_siegel_weil_measure_of_rank_small_or_zero
 -- name    : GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:28:06.157905+00:00
 -- url     : https://prove2.me/theorems/eca078a0-d54b-5e2e-b907-66d2adc0a981

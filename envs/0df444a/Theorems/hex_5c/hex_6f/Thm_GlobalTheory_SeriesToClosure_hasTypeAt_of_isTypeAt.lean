@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6f.Thm_GlobalTheory_SeriesToClosure_hasTypeAt_of_isTypeAt
 -- name    : GlobalTheory.SeriesToClosure.hasTypeAt_of_isTypeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:45:28.115858+00:00
 -- url     : https://prove2.me/theorems/5c6f1551-afa9-5581-9419-38b9275c5888

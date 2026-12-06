@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bf.Thm_GlobalTheory_CompHS_homN_eq_homFac
 -- name    : GlobalTheory.CompHS.homN_eq_homFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:42.094567+00:00
 -- url     : https://prove2.me/theorems/3dbf7b8c-0d5e-524e-9e18-b2a4d3ca1dfd

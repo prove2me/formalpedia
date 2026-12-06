@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_07.Thm_GlobalTheory_CompanionTheory_ConcCount_count_core
 -- name    : GlobalTheory.CompanionTheory.ConcCount.count_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:16:05.783554+00:00
 -- url     : https://prove2.me/theorems/86070413-8d55-5a84-90f6-4dbfe1eb2dca

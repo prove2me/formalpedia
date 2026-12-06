@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7e.Thm_GlobalTheory_CompanionTheory_FlatRes_resF_bij
 -- name    : GlobalTheory.CompanionTheory.FlatRes.resF_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:24.818519+00:00
 -- url     : https://prove2.me/theorems/4f7e8d07-e7ca-554f-802a-755180c9015f

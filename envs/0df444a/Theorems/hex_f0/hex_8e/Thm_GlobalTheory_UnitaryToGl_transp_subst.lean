@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8e.Thm_GlobalTheory_UnitaryToGl_transp_subst
 -- name    : GlobalTheory.UnitaryToGl.transp_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:11:03.631675+00:00
 -- url     : https://prove2.me/theorems/f08ec3bb-f44f-523d-8247-1111de2651e7

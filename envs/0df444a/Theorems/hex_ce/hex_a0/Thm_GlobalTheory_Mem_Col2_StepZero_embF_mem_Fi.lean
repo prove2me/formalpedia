@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a0.Thm_GlobalTheory_Mem_Col2_StepZero_embF_mem_Fi
 -- name    : GlobalTheory.Mem.Col2.StepZero.embF_mem_Fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:04:38.471503+00:00
 -- url     : https://prove2.me/theorems/cea06d74-352c-5c9e-8e62-542096d8ad10

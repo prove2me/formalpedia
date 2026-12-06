@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_46.Thm_GlobalTheory_TwistPull_real_C
 -- name    : GlobalTheory.TwistPull.real_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:55.681416+00:00
 -- url     : https://prove2.me/theorems/0246b2d1-ebf9-510e-8c03-26850e30a1d5

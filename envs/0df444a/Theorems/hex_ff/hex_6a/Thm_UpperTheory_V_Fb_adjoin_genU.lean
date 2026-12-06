@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6a.Thm_UpperTheory_V_Fb_adjoin_genU
 -- name    : UpperTheory.V.Fb.adjoin_genU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:46.849573+00:00
 -- url     : https://prove2.me/theorems/ff6a63c3-99cf-5063-b117-b720d4ccfae3

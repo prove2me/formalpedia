@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_95.Thm_GlobalTheory_FinVac_unram_cut
 -- name    : GlobalTheory.FinVac.unram_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:17:00.01691+00:00
 -- url     : https://prove2.me/theorems/0f95dda8-996e-5cec-bead-539e4b90c704

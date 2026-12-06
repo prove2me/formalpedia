@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_38.Thm_GlobalTheory_DefU_LocAdm_exists_compact_open
 -- name    : GlobalTheory.DefU.LocAdm.exists_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:06:55.411286+00:00
 -- url     : https://prove2.me/theorems/853842c1-03fc-5b90-b60e-f2cc48aa377e

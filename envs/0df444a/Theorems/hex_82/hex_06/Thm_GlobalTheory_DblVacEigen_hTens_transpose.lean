@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_06.Thm_GlobalTheory_DblVacEigen_hTens_transpose
 -- name    : GlobalTheory.DblVacEigen.hTens_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:45:08.994074+00:00
 -- url     : https://prove2.me/theorems/8206ebd5-a50e-5ecf-af2e-f3ed1db660d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_06.Thm_CrystallineSemistableComparison_B_local_of
 -- name    : CrystallineSemistableComparison.B.local_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:44.247597+00:00
 -- url     : https://prove2.me/theorems/fc067262-0cab-5951-b2ac-7bee0383031d

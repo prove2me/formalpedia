@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c4.Thm_GlobalTheory_BCT_SuppFin_suppFin
 -- name    : GlobalTheory.BCT.SuppFin.suppFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:22:31.195483+00:00
 -- url     : https://prove2.me/theorems/56c4acd5-fc89-5a71-8cf3-edc020b5ca7b

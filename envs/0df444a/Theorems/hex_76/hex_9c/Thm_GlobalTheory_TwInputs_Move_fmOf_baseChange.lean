@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9c.Thm_GlobalTheory_TwInputs_Move_fmOf_baseChange
 -- name    : GlobalTheory.TwInputs.Move.fmOf_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:11:37.412117+00:00
 -- url     : https://prove2.me/theorems/769c4047-4c0e-51bd-8e76-8076ad4ac601

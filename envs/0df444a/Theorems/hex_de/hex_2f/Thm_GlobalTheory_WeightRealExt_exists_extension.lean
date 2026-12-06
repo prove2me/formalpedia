@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2f.Thm_GlobalTheory_WeightRealExt_exists_extension
 -- name    : GlobalTheory.WeightRealExt.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:52.540524+00:00
 -- url     : https://prove2.me/theorems/de2f914e-8b07-5719-9a17-e5241d38fdcf

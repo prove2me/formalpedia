@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_25.Thm_GlobalTheory_Up_OrbitInterpolation_lintegral_lt_top
 -- name    : GlobalTheory.Up.OrbitInterpolation.lintegral_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:11:10.978791+00:00
 -- url     : https://prove2.me/theorems/432547e0-9e8e-51e3-8eb9-304f84025041

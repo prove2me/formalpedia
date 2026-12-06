@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ea.Thm_GlobalTheory_Unfold_InnerDict_gdat_eq_iff
 -- name    : GlobalTheory.Unfold.InnerDict.gdat_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:48.40713+00:00
 -- url     : https://prove2.me/theorems/79eadaaa-6963-51b9-abd2-cbd63fef7799

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bc.Thm_UpperTheory_V_Cm_infEmb_cptEq
 -- name    : UpperTheory.V.Cm.infEmb_cptEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:37:22.171602+00:00
 -- url     : https://prove2.me/theorems/e0bc14d7-4314-5e5f-9138-d4cb2016dd1c

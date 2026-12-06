@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6a.Thm_GlobalTheory_T_operator_sequence_sum_epi
 -- name    : GlobalTheory.T.operator_sequence_sum_epi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:10.45448+00:00
 -- url     : https://prove2.me/theorems/746a55a4-1015-5093-a478-f6fc6adb3523

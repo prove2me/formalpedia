@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e0.Thm_PositivityTheory_SiegelWeilFormula_KFock_measAF_eq
 -- name    : PositivityTheory.SiegelWeilFormula.KFock.measAF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:56.361082+00:00
 -- url     : https://prove2.me/theorems/b9e050df-f504-5d95-a24d-109969479126

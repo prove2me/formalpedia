@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c6.Thm_GlobalTheory_CompanionTheory_UnitaryContraction_ordL_zpow
 -- name    : GlobalTheory.CompanionTheory.UnitaryContraction.ordL_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:49:09.623455+00:00
 -- url     : https://prove2.me/theorems/93c61117-4093-505e-961e-67c769fae3a3

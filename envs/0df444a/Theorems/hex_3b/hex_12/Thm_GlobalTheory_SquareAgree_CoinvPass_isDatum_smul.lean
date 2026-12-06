@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_12.Thm_GlobalTheory_SquareAgree_CoinvPass_isDatum_smul
 -- name    : GlobalTheory.SquareAgree.CoinvPass.isDatum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:26.654339+00:00
 -- url     : https://prove2.me/theorems/3b128081-9255-587c-abd1-9af25047f4da

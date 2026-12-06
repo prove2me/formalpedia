@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_16.Thm_GlobalTheory_T_hasDerivAt_heisenbergMatrixCoeff_realLine_skew
 -- name    : GlobalTheory.T.hasDerivAt_heisenbergMatrixCoeff_realLine_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:46:16.145536+00:00
 -- url     : https://prove2.me/theorems/ff16fcc8-e3b4-51f8-9bdf-a9eb6a1b7ee7

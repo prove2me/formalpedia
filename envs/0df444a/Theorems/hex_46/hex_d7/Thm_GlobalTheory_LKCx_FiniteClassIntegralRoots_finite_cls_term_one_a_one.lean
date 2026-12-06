@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d7.Thm_GlobalTheory_LKCx_FiniteClassIntegralRoots_finite_cls_term_one_a_one
 -- name    : GlobalTheory.LKCx.FiniteClassIntegralRoots.finite_cls_term_one_a_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:14:00.141864+00:00
 -- url     : https://prove2.me/theorems/46d73bc5-0c32-5b49-ad00-a8dbeb7c5024

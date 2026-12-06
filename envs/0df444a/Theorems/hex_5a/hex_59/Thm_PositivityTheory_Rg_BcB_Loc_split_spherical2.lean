@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_59.Thm_PositivityTheory_Rg_BcB_Loc_split_spherical2
 -- name    : PositivityTheory.Rg.BcB.Loc.split_spherical2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:47:41.005493+00:00
 -- url     : https://prove2.me/theorems/5a59dbf8-e6c2-5d5c-9bf1-2471e036bb8f

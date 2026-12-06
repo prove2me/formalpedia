@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_06.Thm_GlobalTheory_CuspType_mem_ker_map_mk_iff
 -- name    : GlobalTheory.CuspType.mem_ker_map_mk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:58:26.193909+00:00
 -- url     : https://prove2.me/theorems/1106d8fd-07f5-57fd-ab9f-ec2cce2e523e

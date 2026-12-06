@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_12.Thm_GlobalTheory_PrIsoScale_pSum_indep
 -- name    : GlobalTheory.PrIsoScale.pSum_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:06:37.31237+00:00
 -- url     : https://prove2.me/theorems/e01260ae-9016-5ce6-b0ff-11e62679a554

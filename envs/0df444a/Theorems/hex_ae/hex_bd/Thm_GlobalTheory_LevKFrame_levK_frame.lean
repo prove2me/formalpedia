@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_bd.Thm_GlobalTheory_LevKFrame_levK_frame
 -- name    : GlobalTheory.LevKFrame.levK_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:26:26.310485+00:00
 -- url     : https://prove2.me/theorems/aebd7176-8acf-5297-8123-e42d7f3efa49

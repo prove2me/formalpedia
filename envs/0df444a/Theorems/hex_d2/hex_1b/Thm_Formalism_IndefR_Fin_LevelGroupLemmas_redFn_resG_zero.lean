@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_redFn_resG_zero
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.redFn_resG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:56:42.305573+00:00
 -- url     : https://prove2.me/theorems/d21b8920-1d87-5f25-82b8-78292265beef

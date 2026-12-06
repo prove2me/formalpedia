@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_72.Thm_GlobalTheory_T_weilDatum_fixes_vacuum_nonSplitPlace_unramified
 -- name    : GlobalTheory.T.weilDatum_fixes_vacuum_nonSplitPlace_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:48:05.55852+00:00
 -- url     : https://prove2.me/theorems/fa72dcc4-adb7-5af7-a917-3665bd8d98b2

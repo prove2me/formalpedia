@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_48.Thm_GlobalTheory_sum_exponent_log_le_of_cut
 -- name    : GlobalTheory.sum_exponent_log_le_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:50.661038+00:00
 -- url     : https://prove2.me/theorems/e248508a-a2d3-5254-bc6b-47c383fe51a5

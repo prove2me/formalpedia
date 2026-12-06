@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a5.Thm_GlobalTheory_SplitConj_mult_of_gen
 -- name    : GlobalTheory.SplitConj.mult_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:25.067414+00:00
 -- url     : https://prove2.me/theorems/aea5e36d-6468-5a6b-9a89-d3ca9530ffef

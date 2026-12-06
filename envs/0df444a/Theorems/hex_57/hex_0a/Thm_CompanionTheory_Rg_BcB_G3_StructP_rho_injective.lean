@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0a.Thm_CompanionTheory_Rg_BcB_G3_StructP_rho_injective
 -- name    : CompanionTheory.Rg.BcB.G3.StructP.rho_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:17:01.868478+00:00
 -- url     : https://prove2.me/theorems/570a33ea-005b-5ba4-8935-87ddb61f0e0e

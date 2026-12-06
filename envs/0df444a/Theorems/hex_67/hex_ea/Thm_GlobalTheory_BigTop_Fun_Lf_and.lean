@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ea.Thm_GlobalTheory_BigTop_Fun_Lf_and
 -- name    : GlobalTheory.BigTop.Fun.Lf.and
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:35:30.865473+00:00
 -- url     : https://prove2.me/theorems/67ea338b-7e9a-5487-b6c6-6d33005f4541

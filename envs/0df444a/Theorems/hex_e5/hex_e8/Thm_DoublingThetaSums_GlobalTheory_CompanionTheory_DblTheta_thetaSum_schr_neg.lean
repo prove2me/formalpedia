@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e8.Thm_DoublingThetaSums_GlobalTheory_CompanionTheory_DblTheta_thetaSum_schr_neg
 -- name    : DoublingThetaSums.GlobalTheory.CompanionTheory.DblTheta.thetaSum_schr_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:28.050528+00:00
 -- url     : https://prove2.me/theorems/e5e8055a-60ef-5f62-9f86-5dd437327689

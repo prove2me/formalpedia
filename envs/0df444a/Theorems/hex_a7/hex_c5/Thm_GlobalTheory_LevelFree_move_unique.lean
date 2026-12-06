@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c5.Thm_GlobalTheory_LevelFree_move_unique
 -- name    : GlobalTheory.LevelFree.move_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:32:18.304608+00:00
 -- url     : https://prove2.me/theorems/a7c5ac51-603c-59c4-b938-9cf459c6b1bc

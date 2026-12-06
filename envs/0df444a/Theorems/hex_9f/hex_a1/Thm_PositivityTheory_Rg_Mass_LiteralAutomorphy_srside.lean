@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a1.Thm_PositivityTheory_Rg_Mass_LiteralAutomorphy_srside
 -- name    : PositivityTheory.Rg.Mass.LiteralAutomorphy.srside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:57.911577+00:00
 -- url     : https://prove2.me/theorems/9fa1ff52-7a42-55de-bbf3-c8797de4f2ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_35.Thm_GlobalTheory_FundFrames_isFundamentalDomain_satFrames
 -- name    : GlobalTheory.FundFrames.isFundamentalDomain_satFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:56:23.239703+00:00
 -- url     : https://prove2.me/theorems/05357b0a-4164-529e-a3f4-4a53e68495c9

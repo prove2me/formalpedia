@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d3.Thm_GlobalTheory_LKCount_OrbKProd_oTerm_inv
 -- name    : GlobalTheory.LKCount.OrbKProd.oTerm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:46:39.010701+00:00
 -- url     : https://prove2.me/theorems/77d307f1-d782-52b0-9978-905f5c697d20

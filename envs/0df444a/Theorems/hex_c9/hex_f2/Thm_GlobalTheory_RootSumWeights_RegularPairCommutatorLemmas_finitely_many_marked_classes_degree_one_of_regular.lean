@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f2.Thm_GlobalTheory_RootSumWeights_RegularPairCommutatorLemmas_finitely_many_marked_classes_degree_one_of_regular
 -- name    : GlobalTheory.RootSumWeights.RegularPairCommutatorLemmas.finitely_many_marked_classes_degree_one_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:48:24.896793+00:00
 -- url     : https://prove2.me/theorems/c9f2b56d-1450-5405-830a-db1ca53709c6

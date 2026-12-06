@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c3.Thm_GlobalTheory_T_cuspFormReading_equivariant_good_embedding
 -- name    : GlobalTheory.T.cuspFormReading_equivariant_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:07:36.361695+00:00
 -- url     : https://prove2.me/theorems/42c3bd6e-e673-5423-8124-12005f6f42d8

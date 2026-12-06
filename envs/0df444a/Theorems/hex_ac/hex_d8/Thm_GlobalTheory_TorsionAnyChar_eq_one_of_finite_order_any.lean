@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d8.Thm_GlobalTheory_TorsionAnyChar_eq_one_of_finite_order_any
 -- name    : GlobalTheory.TorsionAnyChar.eq_one_of_finite_order_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:10.431883+00:00
 -- url     : https://prove2.me/theorems/acd8db5f-d0aa-5d3d-aa04-682541bf125b

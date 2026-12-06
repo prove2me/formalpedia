@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_78.Thm_GlobalTheory_RaisedAmple_amp_of_raises
 -- name    : GlobalTheory.RaisedAmple.amp_of_raises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:06.335771+00:00
 -- url     : https://prove2.me/theorems/af781777-f823-5b69-9e9f-95b844ac01d5

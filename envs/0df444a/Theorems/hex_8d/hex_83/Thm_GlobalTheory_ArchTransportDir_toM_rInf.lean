@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_83.Thm_GlobalTheory_ArchTransportDir_toM_rInf
 -- name    : GlobalTheory.ArchTransportDir.toM_rInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:28:26.418694+00:00
 -- url     : https://prove2.me/theorems/8d83b54d-b0f1-5889-bbb0-484dfb1375fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_16.Thm_GlobalTheory_BigTop_Fun_FieldProbe_pow_le_finrank
 -- name    : GlobalTheory.BigTop.Fun.FieldProbe.pow_le_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:54.63984+00:00
 -- url     : https://prove2.me/theorems/72169fe4-70dc-55d2-935a-af6948c9ddee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_df.Thm_GlobalTheory_Mem_Lift_lift_conv_cont_growth_deriv
 -- name    : GlobalTheory.Mem.Lift.lift_conv_cont_growth_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:46:52.045671+00:00
 -- url     : https://prove2.me/theorems/0bdf7d31-380b-5f8c-9e74-e8579146a8e9

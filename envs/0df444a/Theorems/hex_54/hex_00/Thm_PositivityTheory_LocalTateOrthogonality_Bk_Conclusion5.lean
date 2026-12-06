@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_00.Thm_PositivityTheory_LocalTateOrthogonality_Bk_Conclusion5
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.Conclusion5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:04:13.266835+00:00
 -- url     : https://prove2.me/theorems/5400770a-e91d-507f-bfc5-0b900d37139c

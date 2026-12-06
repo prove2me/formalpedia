@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0d.Thm_GlobalTheory_GoodTypeNoChi_goodNoChi
 -- name    : GlobalTheory.GoodTypeNoChi.goodNoChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:50:49.931092+00:00
 -- url     : https://prove2.me/theorems/230d1359-eca4-5909-8059-cf93376a6a3c

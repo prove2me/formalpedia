@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fb.Thm_CrystallineSemistableComparison_B_transfer
 -- name    : CrystallineSemistableComparison.B.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:27:10.037489+00:00
 -- url     : https://prove2.me/theorems/00fbc932-bbc2-5cd3-a4a0-11eb0d63e760

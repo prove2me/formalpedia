@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f5.Thm_GlobalTheory_TwistCharRat_symplOH_add_right
 -- name    : GlobalTheory.TwistCharRat.symplOH_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:09:43.442148+00:00
 -- url     : https://prove2.me/theorems/65f53577-8900-50ee-8653-1882a0600b92

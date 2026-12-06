@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_35.Thm_CompanionTheory_WaveGrid_Ball_exists_coef_family
 -- name    : CompanionTheory.WaveGrid.Ball.exists_coef_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:43:12.289359+00:00
 -- url     : https://prove2.me/theorems/03350f5d-a603-5dba-8236-9027aec0619c

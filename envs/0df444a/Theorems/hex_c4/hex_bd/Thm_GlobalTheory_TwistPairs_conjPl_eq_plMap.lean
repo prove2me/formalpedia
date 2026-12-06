@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bd.Thm_GlobalTheory_TwistPairs_conjPl_eq_plMap
 -- name    : GlobalTheory.TwistPairs.conjPl_eq_plMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:52.795132+00:00
 -- url     : https://prove2.me/theorems/c4bd1dcc-e1b7-5d3a-9e78-e8115303b563

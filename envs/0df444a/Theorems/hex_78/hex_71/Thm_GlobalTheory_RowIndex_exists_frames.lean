@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_71.Thm_GlobalTheory_RowIndex_exists_frames
 -- name    : GlobalTheory.RowIndex.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:46.793632+00:00
 -- url     : https://prove2.me/theorems/78710f52-9abd-5598-b159-090abd555341

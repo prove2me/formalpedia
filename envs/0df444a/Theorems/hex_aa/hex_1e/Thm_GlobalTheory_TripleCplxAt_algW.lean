@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1e.Thm_GlobalTheory_TripleCplxAt_algW
 -- name    : GlobalTheory.TripleCplxAt.algW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:09:55.006327+00:00
 -- url     : https://prove2.me/theorems/aa1ec2a6-18d7-5b4f-b0da-9dde56f55c16

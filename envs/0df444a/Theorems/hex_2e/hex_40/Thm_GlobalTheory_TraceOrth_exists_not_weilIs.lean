@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_40.Thm_GlobalTheory_TraceOrth_exists_not_weilIs
 -- name    : GlobalTheory.TraceOrth.exists_not_weilIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:23.697391+00:00
 -- url     : https://prove2.me/theorems/2e40ee9a-9aa4-5a51-bff6-98875e099f40

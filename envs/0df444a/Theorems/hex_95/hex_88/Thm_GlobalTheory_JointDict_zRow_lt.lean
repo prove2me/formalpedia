@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_88.Thm_GlobalTheory_JointDict_zRow_lt
 -- name    : GlobalTheory.JointDict.zRow_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:52:16.302598+00:00
 -- url     : https://prove2.me/theorems/9588b807-7f3d-579e-a544-1aa72fe53405

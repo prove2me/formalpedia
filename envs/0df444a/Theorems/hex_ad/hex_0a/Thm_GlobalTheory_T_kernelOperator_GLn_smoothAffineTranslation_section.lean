@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0a.Thm_GlobalTheory_T_kernelOperator_GLn_smoothAffineTranslation_section
 -- name    : GlobalTheory.T.kernelOperator_GLn_smoothAffineTranslation_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:49.548938+00:00
 -- url     : https://prove2.me/theorems/ad0a862b-8749-5676-be47-e31b23778c24

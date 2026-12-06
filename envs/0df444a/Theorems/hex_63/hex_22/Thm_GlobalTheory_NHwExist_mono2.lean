@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_22.Thm_GlobalTheory_NHwExist_mono2
 -- name    : GlobalTheory.NHwExist.mono2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:32.24799+00:00
 -- url     : https://prove2.me/theorems/6322dacc-3c51-53e0-a4e3-acf0035dcd29

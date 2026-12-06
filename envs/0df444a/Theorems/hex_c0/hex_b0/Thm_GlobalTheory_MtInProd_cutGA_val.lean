@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b0.Thm_GlobalTheory_MtInProd_cutGA_val
 -- name    : GlobalTheory.MtInProd.cutGA_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:57:19.80736+00:00
 -- url     : https://prove2.me/theorems/c0b0b606-bbb9-5e49-879e-42bb6e4a51bf

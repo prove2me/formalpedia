@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f8.Thm_GlobalTheory_T_hecke_element_keeps_one_sub_idempotent_part_lattice
 -- name    : GlobalTheory.T.hecke_element_keeps_one_sub_idempotent_part_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:10:53.970849+00:00
 -- url     : https://prove2.me/theorems/26f840fa-7d67-5134-b653-96011a5ae2ee

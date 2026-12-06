@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_43.Thm_GlobalTheory_ThK_TorusCentre_form_swap
 -- name    : GlobalTheory.ThK.TorusCentre.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:35:39.15082+00:00
 -- url     : https://prove2.me/theorems/e8434572-5375-5ff7-88f4-424c65a3a39c

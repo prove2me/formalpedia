@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7f.Thm_PositivityTheory_Pf1_CLGD_K_cm_descent_avoiding_field
 -- name    : PositivityTheory.Pf1.CLGD.K.cm_descent_avoiding_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:15.737671+00:00
 -- url     : https://prove2.me/theorems/5a7fbb30-f366-51f7-8f0f-c687e82cbcd2

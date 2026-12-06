@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_CompanionTheory_LimBd_Main_eigStr_of_steps
 -- name    : CompanionTheory.LimBd.Main.eigStr_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:05:38.688296+00:00
 -- url     : https://prove2.me/theorems/bb668b0d-3ac5-5f13-b458-68e04edcceee

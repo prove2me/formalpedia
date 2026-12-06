@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_48.Thm_GlobalTheory_TateChiQ_tate_chiQ
 -- name    : GlobalTheory.TateChiQ.tate_chiQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:39:46.470285+00:00
 -- url     : https://prove2.me/theorems/3b4815fb-d8c2-577a-af85-2cfc1e670660

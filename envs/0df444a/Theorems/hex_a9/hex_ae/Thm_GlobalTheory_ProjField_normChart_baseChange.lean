@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ae.Thm_GlobalTheory_ProjField_normChart_baseChange
 -- name    : GlobalTheory.ProjField.normChart_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:03:35.215629+00:00
 -- url     : https://prove2.me/theorems/a9ae8c49-330f-5c8d-aced-05bc9a670865

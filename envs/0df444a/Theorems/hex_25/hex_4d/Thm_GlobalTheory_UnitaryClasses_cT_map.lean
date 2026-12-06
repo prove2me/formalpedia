@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4d.Thm_GlobalTheory_UnitaryClasses_cT_map
 -- name    : GlobalTheory.UnitaryClasses.cT_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:47:18.681537+00:00
 -- url     : https://prove2.me/theorems/254d6191-6da8-501c-9029-0de77023b3f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_56.Thm_GlobalTheory_HeisLineF_symplOF_add_right
 -- name    : GlobalTheory.HeisLineF.symplOF_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:39:57.762112+00:00
 -- url     : https://prove2.me/theorems/ce56635a-6cb4-5233-ada9-94a7d0557aba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_20.Thm_GlobalTheory_BSP_TopBasis_exists_sum
 -- name    : GlobalTheory.BSP.TopBasis.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:16.06047+00:00
 -- url     : https://prove2.me/theorems/23204643-f1a0-561a-b413-64fe95063c6a

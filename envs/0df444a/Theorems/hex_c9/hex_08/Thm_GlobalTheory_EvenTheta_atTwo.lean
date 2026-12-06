@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_08.Thm_GlobalTheory_EvenTheta_atTwo
 -- name    : GlobalTheory.EvenTheta.atTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:54:00.675878+00:00
 -- url     : https://prove2.me/theorems/c90856b1-8981-5801-a9e3-110781365d3b

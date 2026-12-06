@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b6.Thm_GlobalTheory_RowDictR_entry_split
 -- name    : GlobalTheory.RowDictR.entry_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:30:50.327576+00:00
 -- url     : https://prove2.me/theorems/6eb63b5a-c798-5c74-9b92-90756d9b3741

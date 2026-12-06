@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4b.Thm_GlobalTheory_AbVarRed_torsionUnramified_pow_of_tateUnramified
 -- name    : GlobalTheory.AbVarRed.torsionUnramified_pow_of_tateUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:00.993805+00:00
 -- url     : https://prove2.me/theorems/4f4b989e-9b36-5142-88ca-2bca7bfc6703

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c8.Thm_PositivityTheory_ThKEst_levelStructure_exists_lattice
 -- name    : PositivityTheory.ThKEst.levelStructure.exists_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:01:44.476033+00:00
 -- url     : https://prove2.me/theorems/6ac89831-cb70-59f2-bba3-6454ee1e6dfd

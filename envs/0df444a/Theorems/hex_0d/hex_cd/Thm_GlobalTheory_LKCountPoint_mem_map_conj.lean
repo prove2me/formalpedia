@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cd.Thm_GlobalTheory_LKCountPoint_mem_map_conj
 -- name    : GlobalTheory.LKCountPoint.mem_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:43:19.527204+00:00
 -- url     : https://prove2.me/theorems/0dcd5941-825e-56bb-b79b-a643065d6a64

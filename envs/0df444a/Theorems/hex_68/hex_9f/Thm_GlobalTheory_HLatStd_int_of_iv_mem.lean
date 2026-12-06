@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9f.Thm_GlobalTheory_HLatStd_int_of_iv_mem
 -- name    : GlobalTheory.HLatStd.int_of_iv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:17:44.204483+00:00
 -- url     : https://prove2.me/theorems/689f97f9-2c09-568d-9114-d6711b3547fb

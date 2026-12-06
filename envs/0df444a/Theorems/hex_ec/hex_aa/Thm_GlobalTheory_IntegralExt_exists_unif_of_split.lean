@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_aa.Thm_GlobalTheory_IntegralExt_exists_unif_of_split
 -- name    : GlobalTheory.IntegralExt.exists_unif_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:48:07.651724+00:00
 -- url     : https://prove2.me/theorems/ecaa6f91-40c1-53e0-8034-a8cbf688dfb5

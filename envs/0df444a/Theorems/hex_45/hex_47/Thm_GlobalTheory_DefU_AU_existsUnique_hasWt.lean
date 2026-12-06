@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_47.Thm_GlobalTheory_DefU_AU_existsUnique_hasWt
 -- name    : GlobalTheory.DefU.AU.existsUnique_hasWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:45:31.712799+00:00
 -- url     : https://prove2.me/theorems/454790ee-f196-5817-adcb-face513bbd3e

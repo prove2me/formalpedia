@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_23.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_natCast_residueField
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.natCast_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:13.9437+00:00
 -- url     : https://prove2.me/theorems/2623c84e-71db-5122-8b25-0bea1692b6e1

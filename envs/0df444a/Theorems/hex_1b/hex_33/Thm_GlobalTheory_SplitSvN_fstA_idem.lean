@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_33.Thm_GlobalTheory_SplitSvN_fstA_idem
 -- name    : GlobalTheory.SplitSvN.fstA_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:05.733655+00:00
 -- url     : https://prove2.me/theorems/1b3344c7-73f6-58af-a083-85454eb18c55

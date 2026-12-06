@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cf.Thm_GlobalTheory_UnipHaar_sigma_invol
 -- name    : GlobalTheory.UnipHaar.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:57:06.034877+00:00
 -- url     : https://prove2.me/theorems/0ecfcbdd-694f-5a98-9d22-b4198ead9b2c

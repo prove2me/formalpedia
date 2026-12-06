@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_61.Thm_GlobalTheory_exists_tate_lev_eq_of_card_torsion
 -- name    : GlobalTheory.exists_tate_lev_eq_of_card_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:19.371935+00:00
 -- url     : https://prove2.me/theorems/39615329-1963-5279-97b7-c8c011d150d2

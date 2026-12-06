@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_43.Thm_Formalism_L2_SG_Pf_ZsVolLat_mem_of_mul
 -- name    : Formalism.L2.SG.Pf.ZsVolLat.mem_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:29:10.639019+00:00
 -- url     : https://prove2.me/theorems/34435e0b-4056-5aab-a48f-41cc6868a9f6

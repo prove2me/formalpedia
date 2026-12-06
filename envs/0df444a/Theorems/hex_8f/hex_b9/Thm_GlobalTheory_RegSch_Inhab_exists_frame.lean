@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b9.Thm_GlobalTheory_RegSch_Inhab_exists_frame
 -- name    : GlobalTheory.RegSch.Inhab.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:18.483969+00:00
 -- url     : https://prove2.me/theorems/8fb923eb-20f6-597a-bb2c-427472649f9b

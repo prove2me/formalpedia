@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e1.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_mul_uFi
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.mul_uFi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:46.297186+00:00
 -- url     : https://prove2.me/theorems/99e19622-b760-5e63-b8ba-f928f63f4955

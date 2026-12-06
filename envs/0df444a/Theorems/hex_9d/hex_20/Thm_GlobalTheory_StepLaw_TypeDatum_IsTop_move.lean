@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_20.Thm_GlobalTheory_StepLaw_TypeDatum_IsTop_move
 -- name    : GlobalTheory.StepLaw.TypeDatum.IsTop.move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:57:36.843038+00:00
 -- url     : https://prove2.me/theorems/9d20d170-783d-5cf6-a3b9-8af91ba73145

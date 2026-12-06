@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_87.Thm_GlobalTheory_RealHeight_heightConv_real
 -- name    : GlobalTheory.RealHeight.heightConv_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:21:03.194882+00:00
 -- url     : https://prove2.me/theorems/8887a723-f584-52b4-b457-74176bf554f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_be.Thm_GlobalTheory_T_exists_primitiveRoot_in_rayClassField_natModulus
 -- name    : GlobalTheory.T.exists_primitiveRoot_in_rayClassField_natModulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:08:42.474108+00:00
 -- url     : https://prove2.me/theorems/aabe38ea-9ab7-5848-aa24-43a8a62a78ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_37.Thm_GlobalTheory_LvT_Pts_extF_of_mem
 -- name    : GlobalTheory.LvT.Pts.extF_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:59:18.713306+00:00
 -- url     : https://prove2.me/theorems/50379f61-2b1f-5a48-aacb-3562f97db871

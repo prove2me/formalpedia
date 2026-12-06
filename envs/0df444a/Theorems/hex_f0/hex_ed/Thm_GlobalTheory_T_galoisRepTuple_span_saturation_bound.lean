@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ed.Thm_GlobalTheory_T_galoisRepTuple_span_saturation_bound
 -- name    : GlobalTheory.T.galoisRepTuple_span_saturation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:54:36.045466+00:00
 -- url     : https://prove2.me/theorems/f0ed2350-77de-53ff-9867-f09ff9c2ff24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_78.Thm_GlobalTheory_ThK_Dbl_Dense_lintegral_eq
 -- name    : GlobalTheory.ThK.Dbl.Dense.lintegral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:00.533074+00:00
 -- url     : https://prove2.me/theorems/be789221-d585-5e47-bb40-e1b8ac0ac253

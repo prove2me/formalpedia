@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_14.Thm_Formalism_L2_SG_Pf_ZsVolShape_mem_stZSet_iff
 -- name    : Formalism.L2.SG.Pf.ZsVolShape.mem_stZSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:07:18.879342+00:00
 -- url     : https://prove2.me/theorems/1b14abcb-5eb7-5884-bbcf-094a5a6a5bfd

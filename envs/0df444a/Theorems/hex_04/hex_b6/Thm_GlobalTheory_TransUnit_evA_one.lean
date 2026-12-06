@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b6.Thm_GlobalTheory_TransUnit_evA_one
 -- name    : GlobalTheory.TransUnit.evA_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:48.036177+00:00
 -- url     : https://prove2.me/theorems/04b6044e-9764-5bf2-94c3-fc186fab9091

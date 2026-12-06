@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b0.Thm_GlobalTheory_StabCosetDomain_incV_inj
 -- name    : GlobalTheory.StabCosetDomain.incV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:30.259489+00:00
 -- url     : https://prove2.me/theorems/abb0e68c-8afa-5ab7-b13a-2636152c955d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9a.Thm_GlobalTheory_Survey_NumericBoundConstants_pageSupp_iff
 -- name    : GlobalTheory.Survey.NumericBoundConstants.pageSupp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:19:37.677486+00:00
 -- url     : https://prove2.me/theorems/db9a255e-a56d-54c2-92a0-f5db2bf1a285

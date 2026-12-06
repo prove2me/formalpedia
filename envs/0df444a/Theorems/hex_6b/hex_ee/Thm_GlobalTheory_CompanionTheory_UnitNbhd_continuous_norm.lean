@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ee.Thm_GlobalTheory_CompanionTheory_UnitNbhd_continuous_norm
 -- name    : GlobalTheory.CompanionTheory.UnitNbhd.continuous_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:27:20.104733+00:00
 -- url     : https://prove2.me/theorems/6bee6204-18b3-5a73-bb2f-90811125edae

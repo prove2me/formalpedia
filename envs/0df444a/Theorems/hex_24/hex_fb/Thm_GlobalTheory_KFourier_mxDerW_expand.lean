@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fb.Thm_GlobalTheory_KFourier_mxDerW_expand
 -- name    : GlobalTheory.KFourier.mxDerW_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:15:50.05375+00:00
 -- url     : https://prove2.me/theorems/24fb67f7-625b-582a-ab14-35f87a780bff

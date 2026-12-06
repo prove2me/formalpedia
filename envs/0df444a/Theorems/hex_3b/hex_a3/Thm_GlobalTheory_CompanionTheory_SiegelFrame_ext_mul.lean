@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a3.Thm_GlobalTheory_CompanionTheory_SiegelFrame_ext_mul
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.ext_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:29:41.756938+00:00
 -- url     : https://prove2.me/theorems/3ba301d5-2d6f-5ff7-9f98-d29f652a0fb3

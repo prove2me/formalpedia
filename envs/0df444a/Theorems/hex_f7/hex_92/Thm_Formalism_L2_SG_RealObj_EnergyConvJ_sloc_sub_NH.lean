@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_92.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_sloc_sub_NH
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.sloc_sub_NH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:42.298219+00:00
 -- url     : https://prove2.me/theorems/f792310b-4801-5297-abc6-9993a39866e7

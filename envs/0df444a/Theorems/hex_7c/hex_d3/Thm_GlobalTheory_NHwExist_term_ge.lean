@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d3.Thm_GlobalTheory_NHwExist_term_ge
 -- name    : GlobalTheory.NHwExist.term_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:54.492911+00:00
 -- url     : https://prove2.me/theorems/7cd35e9c-3165-549b-854b-b15e4e5a32e1

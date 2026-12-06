@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ba.Thm_UpperTheory_V_Z_Keep_crOnTri
 -- name    : UpperTheory.V.Z.Keep.crOnTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:16.63834+00:00
 -- url     : https://prove2.me/theorems/f8ba0412-5ad9-589d-ad2b-abcdbf676ab4

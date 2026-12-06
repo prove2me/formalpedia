@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_da.Thm_GlobalTheory_LevelCompare_mid_iff
 -- name    : GlobalTheory.LevelCompare.mid_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:45:30.120303+00:00
 -- url     : https://prove2.me/theorems/dedad183-905a-5988-b31a-5aa12536db67

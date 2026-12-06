@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f9.Thm_GlobalTheory_NearCount_near_count
 -- name    : GlobalTheory.NearCount.near_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:55:45.735291+00:00
 -- url     : https://prove2.me/theorems/c1f966e0-ddb1-5058-91b4-28c6f34e33ac

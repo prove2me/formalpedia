@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_03.Thm_GlobalTheory_BKReal_toOCr_tmul
 -- name    : GlobalTheory.BKReal.toOCr_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:21.783594+00:00
 -- url     : https://prove2.me/theorems/5d03e806-06c6-535c-a18c-a21b80a18ac5

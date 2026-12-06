@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a7.Thm_GlobalTheory_MixedModel_LinRealised_mul
 -- name    : GlobalTheory.MixedModel.LinRealised.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:34:35.1215+00:00
 -- url     : https://prove2.me/theorems/89a73fd2-4c3a-55ef-ae88-cec346fb4fcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a9.Thm_GlobalTheory_CompanionTheory_CuspCell_exists_equiv_of_jhMult_cell_ne_zero
 -- name    : GlobalTheory.CompanionTheory.CuspCell.exists_equiv_of_jhMult_cell_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:57:59.088838+00:00
 -- url     : https://prove2.me/theorems/f6a968f9-92ad-5f6e-a9e3-bdcb74a41bb3

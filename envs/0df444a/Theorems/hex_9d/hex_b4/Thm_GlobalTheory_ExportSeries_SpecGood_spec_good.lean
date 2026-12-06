@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b4.Thm_GlobalTheory_ExportSeries_SpecGood_spec_good
 -- name    : GlobalTheory.ExportSeries.SpecGood.spec_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:16.5734+00:00
 -- url     : https://prove2.me/theorems/9db426dd-5e79-5198-b132-1f0e68a80fa3

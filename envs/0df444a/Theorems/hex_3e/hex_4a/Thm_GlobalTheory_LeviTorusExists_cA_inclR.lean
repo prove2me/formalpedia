@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4a.Thm_GlobalTheory_LeviTorusExists_cA_inclR
 -- name    : GlobalTheory.LeviTorusExists.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:35:03.473538+00:00
 -- url     : https://prove2.me/theorems/3e4a04f4-c9b1-55f0-9b39-f1e19686cd55

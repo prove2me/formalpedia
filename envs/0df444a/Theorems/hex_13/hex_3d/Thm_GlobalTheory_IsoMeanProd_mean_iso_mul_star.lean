@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3d.Thm_GlobalTheory_IsoMeanProd_mean_iso_mul_star
 -- name    : GlobalTheory.IsoMeanProd.mean_iso_mul_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:57:58.037115+00:00
 -- url     : https://prove2.me/theorems/133d68ca-37b0-5e1e-af69-690c417baf2f

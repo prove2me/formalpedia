@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_ConjSplit_exists_conj_lattice_map
 -- name    : GlobalTheory.ConjSplit.exists_conj_lattice_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T18:24:54.371836+00:00
 -- url     : https://prove2.me/theorems/a184de8d-1b7e-520f-833d-6b6d39471cbe

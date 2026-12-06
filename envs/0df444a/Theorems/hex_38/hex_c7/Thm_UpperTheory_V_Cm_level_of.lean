@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c7.Thm_UpperTheory_V_Cm_level_of
 -- name    : UpperTheory.V.Cm.level_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:50.239527+00:00
 -- url     : https://prove2.me/theorems/38c734b0-f6fc-5d9d-80d2-1c6315a3ce23

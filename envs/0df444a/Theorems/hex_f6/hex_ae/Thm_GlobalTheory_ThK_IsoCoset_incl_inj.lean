@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ae.Thm_GlobalTheory_ThK_IsoCoset_incl_inj
 -- name    : GlobalTheory.ThK.IsoCoset.incl_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:09:14.155574+00:00
 -- url     : https://prove2.me/theorems/f6ae166e-03c0-5069-b114-7cc7f92dc09e

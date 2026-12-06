@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ef.Thm_GlobalTheory_CellMinorLine_amp_eq
 -- name    : GlobalTheory.CellMinorLine.amp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:46:39.747849+00:00
 -- url     : https://prove2.me/theorems/05efadb7-65fc-55d2-b641-0f1d3c65ab4e

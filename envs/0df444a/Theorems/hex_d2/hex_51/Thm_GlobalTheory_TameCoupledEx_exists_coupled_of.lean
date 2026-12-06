@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_51.Thm_GlobalTheory_TameCoupledEx_exists_coupled_of
 -- name    : GlobalTheory.TameCoupledEx.exists_coupled_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:57.889145+00:00
 -- url     : https://prove2.me/theorems/d25100af-b602-56c9-90a7-2cf0b94b1ca3

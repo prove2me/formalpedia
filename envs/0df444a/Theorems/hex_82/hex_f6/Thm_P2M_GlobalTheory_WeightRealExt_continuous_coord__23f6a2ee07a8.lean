@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f6.Thm_P2M_GlobalTheory_WeightRealExt_continuous_coord__23f6a2ee07a8
 -- name    : P2M_GlobalTheory_WeightRealExt_continuous_coord__23f6a2ee07a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:40.667582+00:00
 -- url     : https://prove2.me/theorems/82f64749-13d5-5602-a61d-6be9390b671d

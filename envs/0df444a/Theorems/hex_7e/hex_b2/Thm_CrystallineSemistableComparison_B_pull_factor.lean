@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b2.Thm_CrystallineSemistableComparison_B_pull_factor
 -- name    : CrystallineSemistableComparison.B.pull_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:26:54.118711+00:00
 -- url     : https://prove2.me/theorems/7eb2b864-85d4-5b90-92fa-cb29fde28b7c

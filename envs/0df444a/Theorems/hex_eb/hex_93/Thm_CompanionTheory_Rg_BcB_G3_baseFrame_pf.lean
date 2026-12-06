@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_93.Thm_CompanionTheory_Rg_BcB_G3_baseFrame_pf
 -- name    : CompanionTheory.Rg.BcB.G3.baseFrame_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:05:07.258997+00:00
 -- url     : https://prove2.me/theorems/eb93c468-95b3-5897-9d97-e35e2e6783a2

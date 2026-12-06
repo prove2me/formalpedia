@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3b.Thm_GlobalTheory_NormUnit_isUnit_natCast_of_coprime
 -- name    : GlobalTheory.NormUnit.isUnit_natCast_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:45.684183+00:00
 -- url     : https://prove2.me/theorems/f93b4764-dddf-5080-973b-461262da5416

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_09.Thm_P2M_GlobalTheory_CompanionTheory_TwistOrbit_nrmL_twConj__34ff7ffc2475
 -- name    : P2M_GlobalTheory_CompanionTheory_TwistOrbit_nrmL_twConj__34ff7ffc2475
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:59.912213+00:00
 -- url     : https://prove2.me/theorems/9909c01d-1bb0-5773-bd71-98990156bb0c

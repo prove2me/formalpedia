@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f5.Thm_GlobalTheory_SkewToHerm_exists_sigma_ne
 -- name    : GlobalTheory.SkewToHerm.exists_sigma_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:37:47.747934+00:00
 -- url     : https://prove2.me/theorems/c5f5262c-0ee7-5293-8445-9cf04fa59d03

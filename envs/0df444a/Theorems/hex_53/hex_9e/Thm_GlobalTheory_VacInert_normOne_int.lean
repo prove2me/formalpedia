@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9e.Thm_GlobalTheory_VacInert_normOne_int
 -- name    : GlobalTheory.VacInert.normOne_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:04.877283+00:00
 -- url     : https://prove2.me/theorems/539efd89-6f7a-527e-ba63-d797fef9c8e2

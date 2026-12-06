@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d0.Thm_GlobalTheory_ZH_RatModel_exists_isHom_of_map_O
 -- name    : GlobalTheory.ZH.RatModel.exists_isHom_of_map_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:53:44.029413+00:00
 -- url     : https://prove2.me/theorems/fdd08a68-4902-5af3-926d-94dd6d00d92c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6d.Thm_GlobalTheory_BpfUniform_exists_complex_zero
 -- name    : GlobalTheory.BpfUniform.exists_complex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:51.704943+00:00
 -- url     : https://prove2.me/theorems/966d30e5-2feb-5759-b71c-875472cd2db1

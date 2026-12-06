@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bb.Thm_GlobalTheory_ChainCol_lsp_heq
 -- name    : GlobalTheory.ChainCol.lsp_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:49.309557+00:00
 -- url     : https://prove2.me/theorems/16bb2e8e-f0c5-52fb-afd5-8b55b0241b19

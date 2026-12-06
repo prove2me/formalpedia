@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_dd.Thm_GlobalTheory_BackForm_wordC_value
 -- name    : GlobalTheory.BackForm.wordC_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:19.07449+00:00
 -- url     : https://prove2.me/theorems/b3ddbf0c-246f-5c31-baf1-8dd6d66c1597

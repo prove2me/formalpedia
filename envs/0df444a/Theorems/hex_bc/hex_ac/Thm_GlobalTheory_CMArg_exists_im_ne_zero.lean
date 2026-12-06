@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ac.Thm_GlobalTheory_CMArg_exists_im_ne_zero
 -- name    : GlobalTheory.CMArg.exists_im_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:10.062754+00:00
 -- url     : https://prove2.me/theorems/bcac784f-03c9-5494-b8f4-7ea5f03786c1

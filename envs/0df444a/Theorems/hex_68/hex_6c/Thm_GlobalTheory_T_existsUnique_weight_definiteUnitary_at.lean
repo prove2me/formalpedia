@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6c.Thm_GlobalTheory_T_existsUnique_weight_definiteUnitary_at
 -- name    : GlobalTheory.T.existsUnique_weight_definiteUnitary_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:21:57.453438+00:00
 -- url     : https://prove2.me/theorems/686c9d86-9958-503d-a526-971daa111132

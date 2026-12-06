@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_35.Thm_GlobalTheory_CompanionTheory_CrisBase_pullM_bW
 -- name    : GlobalTheory.CompanionTheory.CrisBase.pullM_bW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:29:45.164188+00:00
 -- url     : https://prove2.me/theorems/1d351f51-4d76-5966-bad6-ddb2565e4e87

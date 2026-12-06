@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_51.Thm_PositivityTheory_ThKR_unitaryA_matHom
 -- name    : PositivityTheory.ThKR.unitaryA_matHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:38:26.388708+00:00
 -- url     : https://prove2.me/theorems/475109fe-0f4d-5d44-acc5-04472b3d29e3

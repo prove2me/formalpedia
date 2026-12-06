@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_02.Thm_GlobalTheory_SeriesTie_ExportTie_delUTie
 -- name    : GlobalTheory.SeriesTie.ExportTie.delUTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:48:30.203475+00:00
 -- url     : https://prove2.me/theorems/6402f948-53a9-53bf-bc5b-fa05ce203876

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f9.Thm_GlobalTheory_UpperModel_upper
 -- name    : GlobalTheory.UpperModel.upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:47:07.671495+00:00
 -- url     : https://prove2.me/theorems/06f9a256-ec49-572e-9f2f-db13d7a9bd58

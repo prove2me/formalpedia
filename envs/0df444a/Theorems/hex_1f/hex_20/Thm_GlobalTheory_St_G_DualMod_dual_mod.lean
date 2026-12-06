@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_20.Thm_GlobalTheory_St_G_DualMod_dual_mod
 -- name    : GlobalTheory.St.G.DualMod.dual_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:17:07.884603+00:00
 -- url     : https://prove2.me/theorems/1f20b193-d91d-5968-994b-8f4b1905a0b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_82.Thm_GlobalTheory_BigTop_Fun_natCast_mem_under
 -- name    : GlobalTheory.BigTop.Fun.natCast_mem_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:03:54.392418+00:00
 -- url     : https://prove2.me/theorems/b4822212-cb0f-511c-9a78-de169c386ca3

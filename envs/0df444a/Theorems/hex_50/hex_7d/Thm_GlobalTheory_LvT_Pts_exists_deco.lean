@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7d.Thm_GlobalTheory_LvT_Pts_exists_deco
 -- name    : GlobalTheory.LvT.Pts.exists_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:45:55.810979+00:00
 -- url     : https://prove2.me/theorems/507dbfb9-23c4-5711-83f1-4a176deb2f3d

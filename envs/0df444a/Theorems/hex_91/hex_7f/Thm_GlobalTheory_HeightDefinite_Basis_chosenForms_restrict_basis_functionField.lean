@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7f.Thm_GlobalTheory_HeightDefinite_Basis_chosenForms_restrict_basis_functionField
 -- name    : GlobalTheory.HeightDefinite.Basis.chosenForms_restrict_basis_functionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:26:39.399664+00:00
 -- url     : https://prove2.me/theorems/917fb4ec-b918-5170-a345-c22efd4120d1

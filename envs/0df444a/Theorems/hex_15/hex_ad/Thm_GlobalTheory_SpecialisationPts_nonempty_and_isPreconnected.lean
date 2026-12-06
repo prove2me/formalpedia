@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ad.Thm_GlobalTheory_SpecialisationPts_nonempty_and_isPreconnected
 -- name    : GlobalTheory.SpecialisationPts.nonempty_and_isPreconnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:59:33.638315+00:00
 -- url     : https://prove2.me/theorems/15adc92b-b80e-5b80-920a-d99f5bdee4ee

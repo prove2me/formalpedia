@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_GlobalTheory_IdeleDecay_size_nonneg
 -- name    : GlobalTheory.IdeleDecay.size_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:37:47.719741+00:00
 -- url     : https://prove2.me/theorems/6d96ac8d-2881-5266-84b0-aaea2b83b19c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_36.Thm_GlobalTheory_BigDat_mixCo_spec
 -- name    : GlobalTheory.BigDat.mixCo_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:58.717129+00:00
 -- url     : https://prove2.me/theorems/d836315b-a54e-5971-b709-92842ef220fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_54.Thm_GlobalTheory_SplitGen_gen_split
 -- name    : GlobalTheory.SplitGen.gen_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:00:46.167912+00:00
 -- url     : https://prove2.me/theorems/81540ae0-f293-59e1-9bf1-b84abf42e4d5

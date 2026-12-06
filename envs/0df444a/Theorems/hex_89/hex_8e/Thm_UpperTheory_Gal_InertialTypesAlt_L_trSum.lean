@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8e.Thm_UpperTheory_Gal_InertialTypesAlt_L_trSum
 -- name    : UpperTheory.Gal.InertialTypesAlt.L.trSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:22:22.771772+00:00
 -- url     : https://prove2.me/theorems/898e7e47-ef45-57f4-8acb-3e7b5e741c4d

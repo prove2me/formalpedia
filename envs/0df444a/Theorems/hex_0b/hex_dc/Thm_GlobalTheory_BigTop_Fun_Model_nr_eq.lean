@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_dc.Thm_GlobalTheory_BigTop_Fun_Model_nr_eq
 -- name    : GlobalTheory.BigTop.Fun.Model.nr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:58:44.657991+00:00
 -- url     : https://prove2.me/theorems/0bdc9dbb-b556-5826-bd87-d5c934df76aa

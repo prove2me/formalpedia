@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5a.Thm_GlobalTheory_LagVac_schr_mem_SB
 -- name    : GlobalTheory.LagVac.schr_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:34:30.563679+00:00
 -- url     : https://prove2.me/theorems/6d5ac8fb-c8b5-5d91-a444-afd6297e0727

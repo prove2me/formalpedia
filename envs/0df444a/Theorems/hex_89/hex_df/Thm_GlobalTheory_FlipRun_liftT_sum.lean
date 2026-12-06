@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_df.Thm_GlobalTheory_FlipRun_liftT_sum
 -- name    : GlobalTheory.FlipRun.liftT_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:06.702488+00:00
 -- url     : https://prove2.me/theorems/89dfe109-d585-5caa-967c-9488e81eb26c

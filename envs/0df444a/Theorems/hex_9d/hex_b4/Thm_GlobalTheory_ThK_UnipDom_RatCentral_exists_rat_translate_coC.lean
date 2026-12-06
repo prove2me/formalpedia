@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b4.Thm_GlobalTheory_ThK_UnipDom_RatCentral_exists_rat_translate_coC
 -- name    : GlobalTheory.ThK.UnipDom.RatCentral.exists_rat_translate_coC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:25:10.287226+00:00
 -- url     : https://prove2.me/theorems/9db4f4f8-d7bb-5705-a5d2-bdaadeb0c4d0

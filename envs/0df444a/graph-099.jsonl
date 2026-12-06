@@ -2738,20 +2738,20 @@
 {"parent": "P2M_Formalism_L2_SG_Pf_IdBlocks2_HW_jm_allPos__3cbf24085a59", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_DistinctWordsDistinctParameters", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_SG_Pf_IdBlocks2_HW_jm_allPos__3cbf24085a59", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_Vanish", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_SG_Pf_IdBlocks2_HW_jm_allPos__3cbf24085a59", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_IdBlocks", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensity", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["statement"]}
-{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.integrable_chartAbsDensity", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Auxfi.map_iso_inj", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_CechDesc", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Auxfi.map_iso_inj", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_MemBoundariesZeroIff", "via": ["solution", "statement"]}
 {"parent": "CrystallineSemistableComparison.Auxfi.map_iso_inj", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_CechAugRow", "via": ["solution", "statement"]}
@@ -50465,26 +50465,26 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GrpFamOfDenseFibres", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GrpFamOfDenseFibres", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GrpFamOfDenseFibres", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GenRelNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsIsoPullCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOneOfPosDefForm", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_EqOfDominantGeometricPointsOfUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsCommonField", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_WeilIsGrpPullbackIff", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsInvariantNatLengthLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsEqNsmulOfForallAddChar", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOfBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsoEqOfMapsAlongSection", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoNormalizationPullbackOfToIntegralClosure", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GenRelNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsIsoPullCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOneOfPosDefForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_EqOfDominantGeometricPointsOfUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsCommonField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_WeilIsGrpPullbackIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsInvariantNatLengthLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsEqNsmulOfForallAddChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOfBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsoEqOfMapsAlongSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoNormalizationPullbackOfToIntegralClosure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["statement"]}
-{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsProjectiveRep", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MatchRigid.rigid", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0875", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Transl.exp_alg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.Transl.exp_alg", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExpFLinear", "via": ["solution", "statement"]}
@@ -54494,11 +54494,11 @@
 {"parent": "GlobalTheory.CoverGlue.kTriv_of_cover", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoverGlue.kTriv_of_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k2880", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsPlaceChartOfSplitIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinPartIdemMulMemIff", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentPrimeProjectionCorrespondence", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIntOv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RestrictedTensorBasePointNormSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsPlaceChartOfSplitIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinPartIdemMulMemIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitIdemDict.idem_dictionary", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitIdempotentPrimeProjectionCorrespondence", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_BasicNotions_Examples__exampleIdeal_principal_factor_a0bca26cdcef", "child": "Formalism.BasicNotions.hypOdd_of_hostHyp", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_BasicNotions_Examples__exampleIdeal_principal_factor_a0bca26cdcef", "child": "Formalism_TameInertiaTowers_TowerFieldFoundations", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_BasicNotions_Examples__exampleIdeal_principal_factor_a0bca26cdcef", "child": "Formalism_LocalRingCardinality_DataSpaces", "via": ["solution", "statement"]}
@@ -54904,20 +54904,20 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_ChartChoice_full_29f76caffd2d", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSecDegreeGe", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChartChoice_full_29f76caffd2d", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFibreAverage", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_ChartChoice_full_29f76caffd2d", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StPosPartLocal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFourierJacobiExpansionOverFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExpFLinear", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ClassSubStructure", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsConj", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_CardTorsionOverZero", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_LineBundleSectionsTorusTorsionWeightSpaces", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_DimEqAddFinrankOfKernel", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusTorsionToAbelianTorsionThetaActionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_FourierJacobiExpansionOverFieldInjectiveStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFourierJacobiExpansionOverFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExpFLinear", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ClassSubStructure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_CardTorsionOverZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_LineBundleSectionsTorusTorsionWeightSpaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_DimEqAddFinrankOfKernel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TorusTorsionToAbelianTorsionThetaActionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_FourierJacobiExpansionOverFieldInjectiveStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UU.Weight.exists_rep", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_EqOneOfPowEqOneOfLocalHom", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_EqOneOfPowEqOneOfLocalHom", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsInKNeOne", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_EqOneOfPowEqOneOfLocalHom", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton", "via": ["statement"]}
@@ -57886,23 +57886,23 @@
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.absN", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.absN", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.absN", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "P2M_GroundTheory_Heights__Heights_LogIntegrableProof_lintegral_lt_top_9a2bece62d68", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensity", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensity", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1053", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.LevGap.vecAt_same", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LevGapLat", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Gaps.LevGap.vecAt_same", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_LevGapFacts", "via": ["solution", "statement"]}
@@ -62426,22 +62426,22 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarishChandraSeriesLabelExistsUniqueGLn", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarishChandraProductListIsCharacterAndPermInvariStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarishChandraSeriesLabelExistsUniqueGLn", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ArithmeticCylinders", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarishChandraSeriesLabelExistsUniqueGLn", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspidalCharacterLabelUniqueGLnStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensity", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__PoincareLelong_e61d89ea90cf58ae", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFib", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_SegreChartProjObjects", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxPosDens", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Metrics__SheetDensityEqSetSheetDensity_cb85824e9bfdd8ba", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetSumMeasurable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_CxSimple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MemChartComponents", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.integrable_chartAbsDens_log", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IntegrableChartAbsDensity", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleCrit.exists_map", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsSecPullNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleCrit.exists_map", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsInKNeOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleCrit.exists_map", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_RelAmpleIffVeryAmpleBy", "via": ["solution", "statement"]}

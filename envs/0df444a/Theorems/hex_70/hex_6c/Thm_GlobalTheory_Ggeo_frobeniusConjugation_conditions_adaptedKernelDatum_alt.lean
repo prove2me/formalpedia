@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6c.Thm_GlobalTheory_Ggeo_frobeniusConjugation_conditions_adaptedKernelDatum_alt
 -- name    : GlobalTheory.Ggeo.frobeniusConjugation_conditions_adaptedKernelDatum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:59:45.727371+00:00
 -- url     : https://prove2.me/theorems/706cc2b8-9362-51a6-a1bb-4b1a8c420585

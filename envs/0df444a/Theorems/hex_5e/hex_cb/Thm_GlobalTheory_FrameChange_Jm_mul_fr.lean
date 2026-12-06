@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cb.Thm_GlobalTheory_FrameChange_Jm_mul_fr
 -- name    : GlobalTheory.FrameChange.Jm_mul_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:36.547181+00:00
 -- url     : https://prove2.me/theorems/5ecb887a-0f38-57d4-b527-2e35962d9896

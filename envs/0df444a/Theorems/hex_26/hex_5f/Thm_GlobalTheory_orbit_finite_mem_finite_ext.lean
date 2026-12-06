@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5f.Thm_GlobalTheory_orbit_finite_mem_finite_ext
 -- name    : GlobalTheory.orbit_finite_mem_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:24.406638+00:00
 -- url     : https://prove2.me/theorems/265f5b17-6a54-5087-ba25-a0132302e5b6

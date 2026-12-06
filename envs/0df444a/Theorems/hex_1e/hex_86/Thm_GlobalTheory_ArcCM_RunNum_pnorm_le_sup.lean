@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_86.Thm_GlobalTheory_ArcCM_RunNum_pnorm_le_sup
 -- name    : GlobalTheory.ArcCM.RunNum.pnorm_le_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:46.910483+00:00
 -- url     : https://prove2.me/theorems/1e86941f-f8b3-5de2-9263-a22938a17786

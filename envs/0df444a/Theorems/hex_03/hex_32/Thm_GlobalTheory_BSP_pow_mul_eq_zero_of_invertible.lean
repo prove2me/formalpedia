@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_32.Thm_GlobalTheory_BSP_pow_mul_eq_zero_of_invertible
 -- name    : GlobalTheory.BSP.pow_mul_eq_zero_of_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:10.534483+00:00
 -- url     : https://prove2.me/theorems/03328a47-694d-5da0-9cf8-bfd75fd208f2

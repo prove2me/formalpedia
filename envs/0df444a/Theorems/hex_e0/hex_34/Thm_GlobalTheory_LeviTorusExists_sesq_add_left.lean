@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_34.Thm_GlobalTheory_LeviTorusExists_sesq_add_left
 -- name    : GlobalTheory.LeviTorusExists.sesq_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:34.989368+00:00
 -- url     : https://prove2.me/theorems/e03469ef-4efe-5c3b-90d8-094054331148

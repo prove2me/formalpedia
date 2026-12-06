@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f3.Thm_GlobalTheory_UpTie_finrank_domSpan_le
 -- name    : GlobalTheory.UpTie.finrank_domSpan_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:23.383197+00:00
 -- url     : https://prove2.me/theorems/83f30558-9597-52b1-afbf-ba3beb04640c

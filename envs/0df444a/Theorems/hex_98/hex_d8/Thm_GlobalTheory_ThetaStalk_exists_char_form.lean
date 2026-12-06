@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_ThetaStalk_exists_char_form
 -- name    : GlobalTheory.ThetaStalk.exists_char_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:53.486523+00:00
 -- url     : https://prove2.me/theorems/98d859e8-8327-509c-b01f-c1d244bad4d1

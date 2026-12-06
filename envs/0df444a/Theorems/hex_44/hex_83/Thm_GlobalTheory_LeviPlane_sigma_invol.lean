@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_83.Thm_GlobalTheory_LeviPlane_sigma_invol
 -- name    : GlobalTheory.LeviPlane.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:38:10.354654+00:00
 -- url     : https://prove2.me/theorems/4483ad63-37b8-52ba-80c5-6ab83b631550

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_31.Thm_GlobalTheory_BSP_exists_eq_of_mem_pow_succ_pair
 -- name    : GlobalTheory.BSP.exists_eq_of_mem_pow_succ_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:16.914358+00:00
 -- url     : https://prove2.me/theorems/f83142a5-4711-5d78-9179-c088e98c8fe6

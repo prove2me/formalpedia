@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a5.Thm_GlobalTheory_JointDict_yRow_ge
 -- name    : GlobalTheory.JointDict.yRow_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:52:30.384687+00:00
 -- url     : https://prove2.me/theorems/eea5ed37-f648-552f-80e0-4cba527b8abc

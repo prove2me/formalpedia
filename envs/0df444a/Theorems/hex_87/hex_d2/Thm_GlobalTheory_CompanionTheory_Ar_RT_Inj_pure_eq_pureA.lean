@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_pure_eq_pureA
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.pure_eq_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:57:43.386761+00:00
 -- url     : https://prove2.me/theorems/87d2b862-4573-558f-8b2a-6018bbd3279c

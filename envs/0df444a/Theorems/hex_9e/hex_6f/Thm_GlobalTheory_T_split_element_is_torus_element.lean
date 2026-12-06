@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6f.Thm_GlobalTheory_T_split_element_is_torus_element
 -- name    : GlobalTheory.T.split_element_is_torus_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:15.15731+00:00
 -- url     : https://prove2.me/theorems/9e6f62cc-2ba4-5064-88df-dd2581cd5835

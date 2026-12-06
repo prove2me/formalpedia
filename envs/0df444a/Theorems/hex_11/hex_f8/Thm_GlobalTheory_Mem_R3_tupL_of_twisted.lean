@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f8.Thm_GlobalTheory_Mem_R3_tupL_of_twisted
 -- name    : GlobalTheory.Mem.R3.tupL_of_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:23.502807+00:00
 -- url     : https://prove2.me/theorems/11f8c214-7c59-5635-8c1f-5b1deb396a6f

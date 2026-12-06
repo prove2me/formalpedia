@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f6.Thm_GlobalTheory_ThetaPer_thetaD_aDp_pow_ne_zero
 -- name    : GlobalTheory.ThetaPer.thetaD_aDp_pow_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:28.253874+00:00
 -- url     : https://prove2.me/theorems/62f647bd-317b-512a-bc0a-48a3a4e27a60

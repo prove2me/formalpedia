@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ca.Thm_GlobalTheory_T_pluckerMinors_sections_inverseDetFlagBundle
 -- name    : GlobalTheory.T.pluckerMinors_sections_inverseDetFlagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:29.605172+00:00
 -- url     : https://prove2.me/theorems/56ca01f7-5575-5195-9c3e-d5feaac1cffe

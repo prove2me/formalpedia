@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_80.Thm_GlobalTheory_TransSum_exists_sum_inv
 -- name    : GlobalTheory.TransSum.exists_sum_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:29.054992+00:00
 -- url     : https://prove2.me/theorems/ed802d0c-cf0e-52fe-9f8a-d469ef5ddb16

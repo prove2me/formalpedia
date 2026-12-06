@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4f.Thm_GlobalTheory_HeisDerivCM_symplOHF_add_left
 -- name    : GlobalTheory.HeisDerivCM.symplOHF_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:16.32576+00:00
 -- url     : https://prove2.me/theorems/324f6c80-9c7c-59eb-a04c-87349796a4f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d5.Thm_GlobalTheory_OppConv_vecAll_opp
 -- name    : GlobalTheory.OppConv.vecAll_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:46.412479+00:00
 -- url     : https://prove2.me/theorems/31d5b67b-9bfa-5a5f-b711-b54a81ea1a55

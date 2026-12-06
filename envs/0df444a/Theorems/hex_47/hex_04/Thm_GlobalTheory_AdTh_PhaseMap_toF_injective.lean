@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_AdTh_PhaseMap_toF_injective
 -- name    : GlobalTheory.AdTh.PhaseMap.toF_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:13.648562+00:00
 -- url     : https://prove2.me/theorems/47042fc6-29f4-5255-8c9d-945f077cec92

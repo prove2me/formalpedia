@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b2.Thm_GlobalTheory_TrEll_RealClasses_exists_matrix
 -- name    : GlobalTheory.TrEll.RealClasses.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:05.172845+00:00
 -- url     : https://prove2.me/theorems/f1b2b50a-d441-5951-883c-f5d608460cd4

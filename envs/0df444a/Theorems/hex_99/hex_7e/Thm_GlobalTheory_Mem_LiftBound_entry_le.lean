@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7e.Thm_GlobalTheory_Mem_LiftBound_entry_le
 -- name    : GlobalTheory.Mem.LiftBound.entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:41.684746+00:00
 -- url     : https://prove2.me/theorems/997e1df3-ec7c-5509-a683-2e4f6f73fb5f

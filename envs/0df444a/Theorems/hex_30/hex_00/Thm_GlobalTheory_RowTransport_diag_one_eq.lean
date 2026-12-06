@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_00.Thm_GlobalTheory_RowTransport_diag_one_eq
 -- name    : GlobalTheory.RowTransport.diag_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:19.820023+00:00
 -- url     : https://prove2.me/theorems/300065ba-155f-5896-8600-60bf64d14016

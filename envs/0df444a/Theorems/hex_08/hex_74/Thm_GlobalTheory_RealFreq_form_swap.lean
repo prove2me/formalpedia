@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_74.Thm_GlobalTheory_RealFreq_form_swap
 -- name    : GlobalTheory.RealFreq.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:46.966502+00:00
 -- url     : https://prove2.me/theorems/087478c5-69b5-5723-8438-5bea6e01e22e

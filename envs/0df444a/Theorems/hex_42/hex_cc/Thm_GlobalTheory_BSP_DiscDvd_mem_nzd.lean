@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cc.Thm_GlobalTheory_BSP_DiscDvd_mem_nzd
 -- name    : GlobalTheory.BSP.DiscDvd.mem_nzd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:07.801559+00:00
 -- url     : https://prove2.me/theorems/42cc4e6e-52fe-5d82-8181-1203dce78390

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_GlobalTheory_TorFinKill_isLeftInv_adjoin
 -- name    : GlobalTheory.TorFinKill.isLeftInv_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:45.631927+00:00
 -- url     : https://prove2.me/theorems/24d819d6-ccb0-5491-91e0-9625cfc80f34

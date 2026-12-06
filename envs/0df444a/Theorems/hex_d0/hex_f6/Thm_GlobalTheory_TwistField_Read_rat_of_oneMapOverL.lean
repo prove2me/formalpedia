@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f6.Thm_GlobalTheory_TwistField_Read_rat_of_oneMapOverL
 -- name    : GlobalTheory.TwistField.Read.rat_of_oneMapOverL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:43:08.508479+00:00
 -- url     : https://prove2.me/theorems/d0f620c5-f831-53e9-9723-7ebd8f6678ad

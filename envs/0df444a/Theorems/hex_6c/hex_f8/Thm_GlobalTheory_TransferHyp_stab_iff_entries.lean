@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f8.Thm_GlobalTheory_TransferHyp_stab_iff_entries
 -- name    : GlobalTheory.TransferHyp.stab_iff_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:20.519763+00:00
 -- url     : https://prove2.me/theorems/6cf8b285-b4a3-5b20-aea4-e076b74ee63d

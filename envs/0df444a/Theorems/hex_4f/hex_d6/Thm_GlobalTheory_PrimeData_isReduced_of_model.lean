@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d6.Thm_GlobalTheory_PrimeData_isReduced_of_model
 -- name    : GlobalTheory.PrimeData.isReduced_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:42.891562+00:00
 -- url     : https://prove2.me/theorems/4fd6083b-2167-5bc4-a3b9-ebfc3f49836c

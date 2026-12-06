@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_64.Thm_GlobalTheory_HodgeOfTrue_exists_halfChar
 -- name    : GlobalTheory.HodgeOfTrue.exists_halfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:07:00.617634+00:00
 -- url     : https://prove2.me/theorems/ed64f03e-6ab4-59b9-bd79-3259e0805e95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e3.Thm_GlobalTheory_LogDR_formsToLam_dForm
 -- name    : GlobalTheory.LogDR.formsToLam_dForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:07:15.278482+00:00
 -- url     : https://prove2.me/theorems/b9e32312-f168-5c2b-87dc-02c2df7934b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_60.Thm_GlobalTheory_Whittaker_IsGeneric_of_injective
 -- name    : GlobalTheory.Whittaker.IsGeneric.of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:00.885421+00:00
 -- url     : https://prove2.me/theorems/146091e5-9468-580c-afcc-169a23330f2f

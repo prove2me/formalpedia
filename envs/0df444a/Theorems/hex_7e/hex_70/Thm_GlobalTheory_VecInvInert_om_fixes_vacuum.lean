@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_70.Thm_GlobalTheory_VecInvInert_om_fixes_vacuum
 -- name    : GlobalTheory.VecInvInert.om_fixes_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:47:39.67049+00:00
 -- url     : https://prove2.me/theorems/7e7063dd-567b-5bf1-9762-650d313f144e

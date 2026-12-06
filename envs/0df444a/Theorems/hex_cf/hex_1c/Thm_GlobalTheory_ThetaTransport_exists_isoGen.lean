@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1c.Thm_GlobalTheory_ThetaTransport_exists_isoGen
 -- name    : GlobalTheory.ThetaTransport.exists_isoGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:25.43638+00:00
 -- url     : https://prove2.me/theorems/cf1cc57c-0542-5cb6-9936-5fe52ce7561a

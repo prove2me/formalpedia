@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1a.Thm_GlobalTheory_SmVec_inner_l2_gard
 -- name    : GlobalTheory.SmVec.inner_l2_gard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:42.995074+00:00
 -- url     : https://prove2.me/theorems/a71a77a4-9fc9-577c-879f-55761745982f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5f.Thm_GlobalTheory_BKReal_sep_OCr
 -- name    : GlobalTheory.BKReal.sep_OCr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:00.847322+00:00
 -- url     : https://prove2.me/theorems/c75fa0c0-ac28-53b2-a02f-51aa8cf6d7d4

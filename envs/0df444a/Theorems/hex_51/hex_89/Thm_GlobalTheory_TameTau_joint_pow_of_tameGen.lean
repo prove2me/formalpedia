@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_GlobalTheory_TameTau_joint_pow_of_tameGen
 -- name    : GlobalTheory.TameTau.joint_pow_of_tameGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:53.898203+00:00
 -- url     : https://prove2.me/theorems/51892270-d812-5282-9f7d-52675ab481df

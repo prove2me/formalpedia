@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_76.Thm_GlobalTheory_CentralShift_scalar_of_center
 -- name    : GlobalTheory.CentralShift.scalar_of_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:12.001589+00:00
 -- url     : https://prove2.me/theorems/4e76a2b9-7c05-5f13-83f5-e11dcca2d466

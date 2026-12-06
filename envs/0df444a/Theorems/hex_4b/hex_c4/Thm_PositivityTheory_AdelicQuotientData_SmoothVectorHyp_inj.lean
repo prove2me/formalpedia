@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c4.Thm_PositivityTheory_AdelicQuotientData_SmoothVectorHyp_inj
 -- name    : PositivityTheory.AdelicQuotientData.SmoothVectorHyp.inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:56:39.99686+00:00
 -- url     : https://prove2.me/theorems/4bc4dd07-7801-5c35-a2c4-015b5c2750b6

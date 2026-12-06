@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1e.Thm_GlobalTheory_Dict_VSetup_exists_setup
 -- name    : GlobalTheory.Dict.VSetup.exists_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:13:23.354502+00:00
 -- url     : https://prove2.me/theorems/ed1e757a-a21a-5b8d-9081-ba6e202b3834

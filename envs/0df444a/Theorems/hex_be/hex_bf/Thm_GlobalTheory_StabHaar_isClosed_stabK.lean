@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bf.Thm_GlobalTheory_StabHaar_isClosed_stabK
 -- name    : GlobalTheory.StabHaar.isClosed_stabK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:34:06.262479+00:00
 -- url     : https://prove2.me/theorems/bebf7e89-7055-5ca1-8d0b-0f7c38349eac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_24.Thm_GlobalTheory_BaseVacuum_thetaVectorUpToUnits_thZero_of_even
 -- name    : GlobalTheory.BaseVacuum.thetaVectorUpToUnits_thZero_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:40:29.45222+00:00
 -- url     : https://prove2.me/theorems/bc244a8e-515d-552a-8d59-90a8e402d318

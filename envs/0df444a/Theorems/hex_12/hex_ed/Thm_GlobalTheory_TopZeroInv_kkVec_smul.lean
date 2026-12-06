@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ed.Thm_GlobalTheory_TopZeroInv_kkVec_smul
 -- name    : GlobalTheory.TopZeroInv.kkVec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:10:04.332227+00:00
 -- url     : https://prove2.me/theorems/12edcb0b-9b62-5f13-87b7-3bdb6d8707f6

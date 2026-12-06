@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3b.Thm_GlobalTheory_TypeSum_coefBound_of_casselmanWallach
 -- name    : GlobalTheory.TypeSum.coefBound_of_casselmanWallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:06.535138+00:00
 -- url     : https://prove2.me/theorems/bf3b964e-a6a3-5b0a-8207-44c651186eed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_35.Thm_GlobalTheory_RowPar_parAt_eq
 -- name    : GlobalTheory.RowPar.parAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:14:34.176026+00:00
 -- url     : https://prove2.me/theorems/e2359e15-b859-5352-855f-72e856426aa3

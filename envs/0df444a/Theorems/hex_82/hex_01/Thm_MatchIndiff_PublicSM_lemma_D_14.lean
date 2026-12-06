@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_01.Thm_MatchIndiff_PublicSM_lemma_D_14
 -- name    : MatchIndiff.PublicSM.lemma_D_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:25:42.756308+00:00
 -- url     : https://prove2.me/theorems/82012672-6769-48d9-8186-23d58c75b724

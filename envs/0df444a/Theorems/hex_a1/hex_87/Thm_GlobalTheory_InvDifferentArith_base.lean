@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_87.Thm_GlobalTheory_InvDifferentArith_base
 -- name    : GlobalTheory.InvDifferentArith.base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:57:11.104996+00:00
 -- url     : https://prove2.me/theorems/a1876445-5e6d-5cae-9a7e-6b0f5d2d4b73

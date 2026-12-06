@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_91.Thm_GlobalTheory_Mem_Col2_MemChart_kStd_spec
 -- name    : GlobalTheory.Mem.Col2.MemChart.kStd_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:54:53.921839+00:00
 -- url     : https://prove2.me/theorems/0691ff82-837e-5818-a5a7-59baa3af008f

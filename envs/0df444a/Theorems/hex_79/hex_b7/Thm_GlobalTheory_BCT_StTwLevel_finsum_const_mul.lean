@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b7.Thm_GlobalTheory_BCT_StTwLevel_finsum_const_mul
 -- name    : GlobalTheory.BCT.StTwLevel.finsum_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:48:04.419248+00:00
 -- url     : https://prove2.me/theorems/79b7f45a-a3f7-5628-a77d-c1da923fd5e3

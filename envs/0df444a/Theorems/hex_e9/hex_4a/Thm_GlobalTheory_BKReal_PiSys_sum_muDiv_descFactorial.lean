@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4a.Thm_GlobalTheory_BKReal_PiSys_sum_muDiv_descFactorial
 -- name    : GlobalTheory.BKReal.PiSys.sum_muDiv_descFactorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:27:05.083698+00:00
 -- url     : https://prove2.me/theorems/e94ad028-2653-5f74-a259-ab9eb3274947

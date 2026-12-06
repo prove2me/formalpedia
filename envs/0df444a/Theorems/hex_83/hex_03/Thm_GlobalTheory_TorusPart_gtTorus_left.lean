@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_03.Thm_GlobalTheory_TorusPart_gtTorus_left
 -- name    : GlobalTheory.TorusPart.gtTorus_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:55:55.101105+00:00
 -- url     : https://prove2.me/theorems/8303ff5c-8ffe-5a35-b0fd-018491aa9dce

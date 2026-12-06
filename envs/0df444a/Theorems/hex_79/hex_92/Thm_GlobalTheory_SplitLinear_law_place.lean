@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_92.Thm_GlobalTheory_SplitLinear_law_place
 -- name    : GlobalTheory.SplitLinear.law_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:18:19.888252+00:00
 -- url     : https://prove2.me/theorems/7992d051-e0ae-57ec-a98b-dd94c71eaff1

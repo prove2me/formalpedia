@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_94.Thm_GlobalTheory_CentralShift_exists_int_res
 -- name    : GlobalTheory.CentralShift.exists_int_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:04.057485+00:00
 -- url     : https://prove2.me/theorems/3b94c007-e29a-5657-8edb-4fb4616af88b

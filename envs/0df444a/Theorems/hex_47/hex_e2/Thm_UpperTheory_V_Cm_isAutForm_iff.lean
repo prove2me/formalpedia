@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e2.Thm_UpperTheory_V_Cm_isAutForm_iff
 -- name    : UpperTheory.V.Cm.isAutForm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:28.843251+00:00
 -- url     : https://prove2.me/theorems/47e254d5-6c6f-55b2-bcc0-a6e25f689f94

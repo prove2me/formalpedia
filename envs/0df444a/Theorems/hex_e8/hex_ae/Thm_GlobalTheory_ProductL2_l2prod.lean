@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ae.Thm_GlobalTheory_ProductL2_l2prod
 -- name    : GlobalTheory.ProductL2.l2prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:56:31.61492+00:00
 -- url     : https://prove2.me/theorems/e8aeb5d3-dd21-59bf-80b2-db8916e2932d

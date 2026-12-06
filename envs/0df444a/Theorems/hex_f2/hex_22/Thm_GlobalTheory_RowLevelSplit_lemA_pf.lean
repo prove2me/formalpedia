@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_22.Thm_GlobalTheory_RowLevelSplit_lemA_pf
 -- name    : GlobalTheory.RowLevelSplit.lemA_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:06.130649+00:00
 -- url     : https://prove2.me/theorems/f2227187-012c-5eb2-ae50-6566c2b12308

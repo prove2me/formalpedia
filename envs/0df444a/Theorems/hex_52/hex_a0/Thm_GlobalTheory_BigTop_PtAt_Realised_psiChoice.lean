@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_GlobalTheory_BigTop_PtAt_Realised_psiChoice
 -- name    : GlobalTheory.BigTop.PtAt.Realised.psiChoice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:57:54.66278+00:00
 -- url     : https://prove2.me/theorems/52a0d11c-9934-5f6b-8a3e-7f49021b1fd8

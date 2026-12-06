@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_22.Thm_CrystallineSemistableComparison_B_P_cont_line
 -- name    : CrystallineSemistableComparison.B.P.cont_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:17:24.699138+00:00
 -- url     : https://prove2.me/theorems/1422ee89-5a2b-5687-a74f-898e56ea455f

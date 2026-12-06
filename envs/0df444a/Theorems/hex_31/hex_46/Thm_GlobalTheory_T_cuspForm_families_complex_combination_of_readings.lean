@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_46.Thm_GlobalTheory_T_cuspForm_families_complex_combination_of_readings
 -- name    : GlobalTheory.T.cuspForm_families_complex_combination_of_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:26:33.535909+00:00
 -- url     : https://prove2.me/theorems/3146fbd4-31d6-5fc7-919c-de49ce2d7a2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d9.Thm_GlobalTheory_ArcCM_abelian_letter_integral
 -- name    : GlobalTheory.ArcCM.abelian_letter_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:47:29.652249+00:00
 -- url     : https://prove2.me/theorems/8ed95460-b186-5617-8c27-2792c83ce4a6

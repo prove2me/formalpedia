@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4f.Thm_GlobalTheory_Mem_SJ_PairMain_pair_step
 -- name    : GlobalTheory.Mem.SJ.PairMain.pair_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:45:28.815331+00:00
 -- url     : https://prove2.me/theorems/2e4f5d57-7e26-53b0-8e65-15fd1004a504

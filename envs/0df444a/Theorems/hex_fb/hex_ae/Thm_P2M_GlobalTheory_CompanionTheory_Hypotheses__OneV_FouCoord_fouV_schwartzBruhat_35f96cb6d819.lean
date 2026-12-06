@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ae.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_fouV_schwartzBruhat_35f96cb6d819
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_FouCoord_fouV_schwartzBruhat_35f96cb6d819
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:19:31.941665+00:00
 -- url     : https://prove2.me/theorems/fbaed8ee-b567-5dd4-bddf-179749321359

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_16.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_centre_spMap
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.centre_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:18.652474+00:00
 -- url     : https://prove2.me/theorems/7e16057d-1c86-543e-9165-86be16818ac5

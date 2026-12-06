@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_12.Thm_GlobalTheory_BpfUniform_pow_mem_holSub0
 -- name    : GlobalTheory.BpfUniform.pow_mem_holSub0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:05.516428+00:00
 -- url     : https://prove2.me/theorems/05120613-d63c-5792-a340-05cdcfd5c24e

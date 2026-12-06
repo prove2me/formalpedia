@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_75.Thm_GlobalTheory_ThKCtFin_ctLevi_apply
 -- name    : GlobalTheory.ThKCtFin.ctLevi_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:44:04.650872+00:00
 -- url     : https://prove2.me/theorems/fa75febd-ff95-5f20-bd2f-5c9dc8a0617e

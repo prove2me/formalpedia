@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_38.Thm_GlobalTheory_TorFinKill_isLeftInv_rho_skew
 -- name    : GlobalTheory.TorFinKill.isLeftInv_rho_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:44.929091+00:00
 -- url     : https://prove2.me/theorems/8038aae5-1303-5f64-9fc4-e8dfb401ae96

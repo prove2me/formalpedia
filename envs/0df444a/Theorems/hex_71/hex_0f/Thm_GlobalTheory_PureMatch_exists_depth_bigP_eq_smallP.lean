@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0f.Thm_GlobalTheory_PureMatch_exists_depth_bigP_eq_smallP
 -- name    : GlobalTheory.PureMatch.exists_depth_bigP_eq_smallP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:00:11.735587+00:00
 -- url     : https://prove2.me/theorems/710fe4a0-7fdb-59aa-b55b-26d3c58140e4

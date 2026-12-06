@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ae.Thm_GlobalTheory_BCT_KapMul_kap_mul
 -- name    : GlobalTheory.BCT.KapMul.kap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:02:54.370255+00:00
 -- url     : https://prove2.me/theorems/9bae9542-ba4f-5016-9f32-abcdafd1737c

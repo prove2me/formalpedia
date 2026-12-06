@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_94.Thm_GlobalTheory_VacRealForm_vacuum_real_law
 -- name    : GlobalTheory.VacRealForm.vacuum_real_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:58:20.422236+00:00
 -- url     : https://prove2.me/theorems/1394b83e-9649-5e88-b774-f28445422d1c

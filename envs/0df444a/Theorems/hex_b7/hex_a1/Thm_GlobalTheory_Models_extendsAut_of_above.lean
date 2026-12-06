@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a1.Thm_GlobalTheory_Models_extendsAut_of_above
 -- name    : GlobalTheory.Models.extendsAut_of_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T20:18:08.807025+00:00
 -- url     : https://prove2.me/theorems/b7a10e04-768f-5290-a974-cc550610640d

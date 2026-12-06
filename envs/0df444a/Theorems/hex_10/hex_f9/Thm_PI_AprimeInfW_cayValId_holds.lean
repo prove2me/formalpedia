@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f9.Thm_PI_AprimeInfW_cayValId_holds
 -- name    : PI.AprimeInfW.cayValId_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:00:43.565564+00:00
 -- url     : https://prove2.me/theorems/10f9420f-e54a-5d59-8ae5-d0677e0ea1d5

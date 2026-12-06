@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_31.Thm_GroundTheory_PAdicHodge_ACris_exists_phiPlus_eq_pow_theta_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phiPlus_eq_pow_theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:58:59.596341+00:00
 -- url     : https://prove2.me/theorems/d7314505-2af1-57e5-93e2-3778bc9c9795

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_23.Thm_GlobalTheory_ThetaNeZero_exists_root
 -- name    : GlobalTheory.ThetaNeZero.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:14.81122+00:00
 -- url     : https://prove2.me/theorems/fb238c96-61c5-54aa-a028-bf59ecf09070

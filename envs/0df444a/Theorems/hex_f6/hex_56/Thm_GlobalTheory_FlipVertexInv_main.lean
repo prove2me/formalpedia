@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_56.Thm_GlobalTheory_FlipVertexInv_main
 -- name    : GlobalTheory.FlipVertexInv.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:57:26.111824+00:00
 -- url     : https://prove2.me/theorems/f656eecf-4a7c-5c3b-bb2b-02882ba41a58

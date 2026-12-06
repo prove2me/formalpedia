@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e9.Thm_GlobalTheory_TwU_wHom_ext
 -- name    : GlobalTheory.TwU.wHom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:04.124341+00:00
 -- url     : https://prove2.me/theorems/61e9b6bd-2694-5efd-af70-e7c642dfdb5f

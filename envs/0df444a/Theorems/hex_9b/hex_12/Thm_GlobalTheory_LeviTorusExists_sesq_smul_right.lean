@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_12.Thm_GlobalTheory_LeviTorusExists_sesq_smul_right
 -- name    : GlobalTheory.LeviTorusExists.sesq_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:52:53.029327+00:00
 -- url     : https://prove2.me/theorems/9b12a7cf-b781-5c9b-9957-2ca65c984225

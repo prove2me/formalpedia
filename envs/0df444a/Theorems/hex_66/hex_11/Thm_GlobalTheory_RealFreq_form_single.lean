@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_11.Thm_GlobalTheory_RealFreq_form_single
 -- name    : GlobalTheory.RealFreq.form_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:43.681592+00:00
 -- url     : https://prove2.me/theorems/6611adb0-c8ec-5ce9-9f91-bac76f29cbfd

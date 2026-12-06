@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c4.Thm_GlobalTheory_TopVec_tv_cutF
 -- name    : GlobalTheory.TopVec.tv_cutF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:28.328482+00:00
 -- url     : https://prove2.me/theorems/b1c43a4e-cdb3-570b-a8d9-434002d780a0

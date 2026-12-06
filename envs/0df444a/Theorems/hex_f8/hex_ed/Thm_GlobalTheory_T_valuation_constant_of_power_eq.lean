@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ed.Thm_GlobalTheory_T_valuation_constant_of_power_eq
 -- name    : GlobalTheory.T.valuation_constant_of_power_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:10:49.335796+00:00
 -- url     : https://prove2.me/theorems/f8ed1cf7-e1a0-53fe-910d-a4467e245eb8

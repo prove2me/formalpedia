@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_36.Thm_UpperTheory_GalS_rep_conj
 -- name    : UpperTheory.GalS.rep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:02.398827+00:00
 -- url     : https://prove2.me/theorems/ba364497-c582-5502-8d82-b5b1c2598164

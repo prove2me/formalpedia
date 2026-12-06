@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_db.Thm_GlobalTheory_GoodMetric_ChernSpan_coeff_charpolyRev_mem_trSpan
 -- name    : GlobalTheory.GoodMetric.ChernSpan.coeff_charpolyRev_mem_trSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:14:46.17307+00:00
 -- url     : https://prove2.me/theorems/47dbe7b5-1df4-5807-a97e-fc825bb41698

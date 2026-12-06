@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d1.Thm_GlobalTheory_CompanionTheory_AnalyticBound_exists_coords
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:29.917456+00:00
 -- url     : https://prove2.me/theorems/80d172f2-6afc-5d4c-9108-a105b5253854

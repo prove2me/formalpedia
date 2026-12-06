@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_26.Thm_GlobalTheory_UAut_TorusLevi_exists_diagonal
 -- name    : GlobalTheory.UAut.TorusLevi.exists_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:05:51.781972+00:00
 -- url     : https://prove2.me/theorems/a426acad-50a0-5c4a-9768-448abe8b1bef

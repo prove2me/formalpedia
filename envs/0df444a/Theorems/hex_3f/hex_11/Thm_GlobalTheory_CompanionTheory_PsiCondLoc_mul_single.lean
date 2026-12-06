@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_11.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_mul_single
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.mul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:58:54.643244+00:00
 -- url     : https://prove2.me/theorems/3f11657b-0e61-560a-b1e4-4f9925d7512f

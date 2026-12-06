@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_87.Thm_UpperTheory_V_Cm_uC_genC
 -- name    : UpperTheory.V.Cm.uC_genC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:24.902256+00:00
 -- url     : https://prove2.me/theorems/e187f953-4ecb-5ab6-8cf4-7563fab20d6d

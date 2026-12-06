@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d3.Thm_GlobalTheory_TensRep_atTau_spec
 -- name    : GlobalTheory.TensRep.atTau_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:41:52.413382+00:00
 -- url     : https://prove2.me/theorems/aed3faef-9684-5828-8f05-e6a604305422

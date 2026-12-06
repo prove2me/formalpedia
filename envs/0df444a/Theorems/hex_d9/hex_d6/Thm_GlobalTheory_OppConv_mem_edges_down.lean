@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d6.Thm_GlobalTheory_OppConv_mem_edges_down
 -- name    : GlobalTheory.OppConv.mem_edges_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:07:07.745486+00:00
 -- url     : https://prove2.me/theorems/d9d69447-35a4-5be8-9f11-9d22b5725084

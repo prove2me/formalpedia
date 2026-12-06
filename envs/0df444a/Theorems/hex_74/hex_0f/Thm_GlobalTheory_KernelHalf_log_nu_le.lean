@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0f.Thm_GlobalTheory_KernelHalf_log_nu_le
 -- name    : GlobalTheory.KernelHalf.log_nu_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:16:56.518367+00:00
 -- url     : https://prove2.me/theorems/740f5cb6-52d4-5195-8ce4-27abeda5b62c

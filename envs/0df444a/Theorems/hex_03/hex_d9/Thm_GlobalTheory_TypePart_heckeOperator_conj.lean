@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_GlobalTheory_TypePart_heckeOperator_conj
 -- name    : GlobalTheory.TypePart.heckeOperator_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:29.76648+00:00
 -- url     : https://prove2.me/theorems/03d9c641-a89a-5f6b-87b1-fb0ab8e559c3

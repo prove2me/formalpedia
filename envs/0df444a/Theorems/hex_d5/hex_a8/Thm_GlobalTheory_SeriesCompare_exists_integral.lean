@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a8.Thm_GlobalTheory_SeriesCompare_exists_integral
 -- name    : GlobalTheory.SeriesCompare.exists_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:02:53.296899+00:00
 -- url     : https://prove2.me/theorems/d5a80bf6-6263-5c8e-b800-0546c93c9578

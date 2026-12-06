@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5a.Thm_GlobalTheory_RegSch_EmbLevel_conj_bc_mem_iff
 -- name    : GlobalTheory.RegSch.EmbLevel.conj_bc_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:47:34.585019+00:00
 -- url     : https://prove2.me/theorems/e25ad9ce-e61d-57d4-97ae-a815395562ef

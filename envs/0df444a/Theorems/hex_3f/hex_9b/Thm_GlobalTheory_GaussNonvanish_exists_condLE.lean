@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9b.Thm_GlobalTheory_GaussNonvanish_exists_condLE
 -- name    : GlobalTheory.GaussNonvanish.exists_condLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:49.258657+00:00
 -- url     : https://prove2.me/theorems/3f9b8ec6-2b2f-5752-b623-0bf3f8d4a32e

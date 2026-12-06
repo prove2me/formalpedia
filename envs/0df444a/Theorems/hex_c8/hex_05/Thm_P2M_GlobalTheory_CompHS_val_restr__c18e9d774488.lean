@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_05.Thm_P2M_GlobalTheory_CompHS_val_restr__c18e9d774488
 -- name    : P2M_GlobalTheory_CompHS_val_restr__c18e9d774488
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:57:06.030905+00:00
 -- url     : https://prove2.me/theorems/c805ea18-3046-5ba2-a855-e587a71a0457

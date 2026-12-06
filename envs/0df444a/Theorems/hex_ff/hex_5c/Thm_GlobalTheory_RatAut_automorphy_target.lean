@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5c.Thm_GlobalTheory_RatAut_automorphy_target
 -- name    : GlobalTheory.RatAut.automorphy_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:44:05.274937+00:00
 -- url     : https://prove2.me/theorems/ff5cd797-bc24-5815-b388-d58ad034f00c

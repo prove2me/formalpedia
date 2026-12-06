@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_eb.Thm_GlobalTheory_FockJetBound_one_le_eNorm
 -- name    : GlobalTheory.FockJetBound.one_le_eNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:00:09.550484+00:00
 -- url     : https://prove2.me/theorems/22eb7b2a-7332-5e82-bcbd-be1637027cf3

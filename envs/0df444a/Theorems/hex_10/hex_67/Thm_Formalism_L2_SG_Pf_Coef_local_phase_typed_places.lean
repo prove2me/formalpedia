@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_67.Thm_Formalism_L2_SG_Pf_Coef_local_phase_typed_places
 -- name    : Formalism.L2.SG.Pf.Coef.local_phase_typed_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:16:47.151487+00:00
 -- url     : https://prove2.me/theorems/10679e34-e433-5033-b9d9-f53260311d74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_47.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_cyclic_cm_extension_prescribed_weil
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.cyclic_cm_extension_prescribed_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:16:17.548774+00:00
 -- url     : https://prove2.me/theorems/7c471ed5-9f06-5b79-8f46-6dae1dbb2ab4

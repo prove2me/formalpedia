@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_42.Thm_PositivityTheory_RgBcC_Bridge_natDegree_capQ
 -- name    : PositivityTheory.RgBcC.Bridge.natDegree_capQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:04.489486+00:00
 -- url     : https://prove2.me/theorems/0542bd3f-0c1d-5918-b577-b05307e7e172

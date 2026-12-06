@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f8.Thm_GlobalTheory_BigTop_Fun_PolBound_pol_core
 -- name    : GlobalTheory.BigTop.Fun.PolBound.pol_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:41.729748+00:00
 -- url     : https://prove2.me/theorems/3df88f23-c1db-57c9-90f3-a6225200dcd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b6.Thm_GlobalTheory_SigmaAdd_sigma_add_param
 -- name    : GlobalTheory.SigmaAdd.sigma_add_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:57:22.727181+00:00
 -- url     : https://prove2.me/theorems/93b643ec-5829-53b6-af03-3cf5689f8689

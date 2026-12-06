@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_45.Thm_GlobalTheory_StabHaar_exists_haar_of_isCompact
 -- name    : GlobalTheory.StabHaar.exists_haar_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:32.099454+00:00
 -- url     : https://prove2.me/theorems/43450079-dd4f-5c28-aac3-a71feefaf9a8

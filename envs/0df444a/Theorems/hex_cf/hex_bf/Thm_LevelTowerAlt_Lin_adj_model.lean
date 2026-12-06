@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bf.Thm_LevelTowerAlt_Lin_adj_model
 -- name    : LevelTowerAlt.Lin.adj_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:12.822607+00:00
 -- url     : https://prove2.me/theorems/cfbfd618-bde9-5e46-8980-4045a0ef4fee

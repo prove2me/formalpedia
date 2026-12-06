@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a5.Thm_GlobalTheory_BSP_delta_pow_succ_mem_pow
 -- name    : GlobalTheory.BSP.delta_pow_succ_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:28:31.39008+00:00
 -- url     : https://prove2.me/theorems/7ba51bb7-af22-514f-86c9-95c8b553e252

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_80.Thm_GlobalTheory_CompanionTheory_PosDefNorm_exists_irreducible_factor
 -- name    : GlobalTheory.CompanionTheory.PosDefNorm.exists_irreducible_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:30:15.179296+00:00
 -- url     : https://prove2.me/theorems/ac808d1b-5d60-5117-9e70-02f44fa8deb6

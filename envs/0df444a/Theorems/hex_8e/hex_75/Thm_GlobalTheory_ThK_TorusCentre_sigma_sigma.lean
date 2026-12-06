@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_75.Thm_GlobalTheory_ThK_TorusCentre_sigma_sigma
 -- name    : GlobalTheory.ThK.TorusCentre.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:37:03.486589+00:00
 -- url     : https://prove2.me/theorems/8e75ce92-221d-544b-b51d-4c7df40e10d9

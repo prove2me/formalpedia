@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8b.Thm_PositivityTheory_ThKOwn_KPol_aOf_add
 -- name    : PositivityTheory.ThKOwn.KPol.aOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:14:00.207409+00:00
 -- url     : https://prove2.me/theorems/4e8b1bbf-3697-51d3-8817-b684fa4f4e10

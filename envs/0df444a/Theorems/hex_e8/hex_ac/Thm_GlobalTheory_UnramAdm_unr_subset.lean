@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ac.Thm_GlobalTheory_UnramAdm_unr_subset
 -- name    : GlobalTheory.UnramAdm.unr_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:19.622487+00:00
 -- url     : https://prove2.me/theorems/e8ac3c74-8107-5b4e-80a6-b19bcd375e5d

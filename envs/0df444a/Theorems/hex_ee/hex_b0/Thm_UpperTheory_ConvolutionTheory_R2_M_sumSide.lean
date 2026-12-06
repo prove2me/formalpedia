@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b0.Thm_UpperTheory_ConvolutionTheory_R2_M_sumSide
 -- name    : UpperTheory.ConvolutionTheory.R2.M.sumSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:52.940489+00:00
 -- url     : https://prove2.me/theorems/eeb0eb0d-b91a-5559-a40c-4954b1e5f5ff

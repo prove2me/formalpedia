@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d8.Thm_GlobalTheory_CompanionTheory_BcAcris_toQ_pull_bijective
 -- name    : GlobalTheory.CompanionTheory.BcAcris.toQ_pull_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:20:22.528484+00:00
 -- url     : https://prove2.me/theorems/0bd89a1e-717a-533a-a6d8-7a59d84e36f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e4.Thm_GlobalTheory_RunLat_spanAt_of_shortG
 -- name    : GlobalTheory.RunLat.spanAt_of_shortG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:09:27.511563+00:00
 -- url     : https://prove2.me/theorems/1de429ca-76f5-5397-868d-36cf08f9c0f0

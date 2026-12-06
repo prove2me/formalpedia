@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b4.Thm_GlobalTheory_ArchDeriv_adeleOfMixedSpaceComponent_mul
 -- name    : GlobalTheory.ArchDeriv.adeleOfMixedSpaceComponent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:20.355811+00:00
 -- url     : https://prove2.me/theorems/6eb4b680-1fe9-541c-a1b2-1a7b91552f1c

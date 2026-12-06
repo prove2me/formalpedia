@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5f.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_ef_exists
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.ef_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:49:25.304658+00:00
 -- url     : https://prove2.me/theorems/fc5f0a3c-f976-58f7-ba65-745be823a691

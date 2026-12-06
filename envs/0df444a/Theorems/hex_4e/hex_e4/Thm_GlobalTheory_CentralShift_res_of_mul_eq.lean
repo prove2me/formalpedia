@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e4.Thm_GlobalTheory_CentralShift_res_of_mul_eq
 -- name    : GlobalTheory.CentralShift.res_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:39.439571+00:00
 -- url     : https://prove2.me/theorems/4ee4bc1e-cc8d-55a3-b5e1-6c458bfa857f

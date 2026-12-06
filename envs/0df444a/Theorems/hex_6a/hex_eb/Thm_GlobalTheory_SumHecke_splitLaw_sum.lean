@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_eb.Thm_GlobalTheory_SumHecke_splitLaw_sum
 -- name    : GlobalTheory.SumHecke.splitLaw_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:25.020962+00:00
 -- url     : https://prove2.me/theorems/6aeb2498-944c-5e38-af60-029012cdecdf

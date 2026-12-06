@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e5.Thm_PositivityTheory_KRealA_side_quot
 -- name    : PositivityTheory.KRealA.side_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:39:18.231519+00:00
 -- url     : https://prove2.me/theorems/fee5ed2f-c77c-53d3-befb-4867109c52c1

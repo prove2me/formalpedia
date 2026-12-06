@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_56.Thm_GlobalTheory_Hk3_LabDet_part_eq_of_labels
 -- name    : GlobalTheory.Hk3.LabDet.part_eq_of_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:45:33.568141+00:00
 -- url     : https://prove2.me/theorems/4a56faa2-0e2f-5c96-adc5-29b56df2959e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_13.Thm_GlobalTheory_CompanionTheory_LevelU_isLevel_cong
 -- name    : GlobalTheory.CompanionTheory.LevelU.isLevel_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:13.199125+00:00
 -- url     : https://prove2.me/theorems/13137d70-27ff-58ed-a790-f70c58fcf859

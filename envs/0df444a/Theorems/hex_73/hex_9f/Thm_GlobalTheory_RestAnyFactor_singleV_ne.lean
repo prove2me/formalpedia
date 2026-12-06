@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9f.Thm_GlobalTheory_RestAnyFactor_singleV_ne
 -- name    : GlobalTheory.RestAnyFactor.singleV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:00.181293+00:00
 -- url     : https://prove2.me/theorems/739fdd4e-2681-5f61-a5b3-e5a710f12ed2

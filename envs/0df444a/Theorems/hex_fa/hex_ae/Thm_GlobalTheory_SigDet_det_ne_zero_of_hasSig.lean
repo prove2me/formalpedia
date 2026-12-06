@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ae.Thm_GlobalTheory_SigDet_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.SigDet.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:07.949481+00:00
 -- url     : https://prove2.me/theorems/faae5523-840a-59de-8b59-6a6f36a239b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1c.Thm_CompanionTheory_ThKR_PFr_inv_coef
 -- name    : CompanionTheory.ThKR.PFr.inv_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:17:52.676004+00:00
 -- url     : https://prove2.me/theorems/9c1c7b35-f4c5-5cc9-ba34-b64eb07ae70c

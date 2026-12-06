@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6f.Thm_GlobalTheory_EvenOnto_ontoAll_of
 -- name    : GlobalTheory.EvenOnto.ontoAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:15:15.773475+00:00
 -- url     : https://prove2.me/theorems/676feff6-e89f-586f-bd3a-f13f32498437

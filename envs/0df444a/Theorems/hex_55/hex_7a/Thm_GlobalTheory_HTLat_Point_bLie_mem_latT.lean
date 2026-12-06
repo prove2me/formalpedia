@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7a.Thm_GlobalTheory_HTLat_Point_bLie_mem_latT
 -- name    : GlobalTheory.HTLat.Point.bLie_mem_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:19:25.099143+00:00
 -- url     : https://prove2.me/theorems/557a80aa-ef8a-5fa4-9c44-558afbf817cc

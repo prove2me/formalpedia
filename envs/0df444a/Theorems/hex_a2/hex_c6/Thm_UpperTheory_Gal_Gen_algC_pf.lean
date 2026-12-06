@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c6.Thm_UpperTheory_Gal_Gen_algC_pf
 -- name    : UpperTheory.Gal.Gen.algC_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:19:59.858721+00:00
 -- url     : https://prove2.me/theorems/a2c65a92-ae24-5f9f-9293-f2c68f23d3b3

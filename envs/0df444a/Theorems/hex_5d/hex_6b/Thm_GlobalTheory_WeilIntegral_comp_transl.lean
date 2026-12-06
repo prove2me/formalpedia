@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6b.Thm_GlobalTheory_WeilIntegral_comp_transl
 -- name    : GlobalTheory.WeilIntegral.comp_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:15:42.618187+00:00
 -- url     : https://prove2.me/theorems/5d6b1722-c2e7-5dd7-b864-eb28a8d7fc46

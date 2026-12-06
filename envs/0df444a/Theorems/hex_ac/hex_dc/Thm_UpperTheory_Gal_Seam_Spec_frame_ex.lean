@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_dc.Thm_UpperTheory_Gal_Seam_Spec_frame_ex
 -- name    : UpperTheory.Gal.Seam.Spec.frame_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:31.013592+00:00
 -- url     : https://prove2.me/theorems/acdc0093-110a-58c1-a733-489d5b124f36

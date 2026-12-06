@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_14.Thm_GlobalTheory_ChainTheta_chTh_ok_of_hyp
 -- name    : GlobalTheory.ChainTheta.chTh_ok_of_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:56:09.166943+00:00
 -- url     : https://prove2.me/theorems/791409e6-1028-5597-92d1-faa12cb391a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ab.Thm_GlobalTheory_IotaNorm_iota_norm_of_eq
 -- name    : GlobalTheory.IotaNorm.iota_norm_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:06:16.030818+00:00
 -- url     : https://prove2.me/theorems/3eabe911-e780-5fc7-b402-1e5da06b2f39

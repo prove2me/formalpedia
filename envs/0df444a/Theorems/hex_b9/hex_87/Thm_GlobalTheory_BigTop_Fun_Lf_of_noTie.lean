@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_87.Thm_GlobalTheory_BigTop_Fun_Lf_of_noTie
 -- name    : GlobalTheory.BigTop.Fun.Lf.of_noTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:00:16.496489+00:00
 -- url     : https://prove2.me/theorems/b987d400-e2df-54e3-bd6c-295d42507990

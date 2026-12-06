@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f7.Thm_GlobalTheory_DoublingEv_conjMap_apply
 -- name    : GlobalTheory.DoublingEv.conjMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:13.604209+00:00
 -- url     : https://prove2.me/theorems/f3f761d7-04bf-50e0-86af-37b0d1494a70

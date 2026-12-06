@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_27.Thm_GlobalTheory_FamCont_card_sdiff_of_mem_parP
 -- name    : GlobalTheory.FamCont.card_sdiff_of_mem_parP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:15:52.708749+00:00
 -- url     : https://prove2.me/theorems/66273410-f764-5091-bed9-a08cd0d6c056

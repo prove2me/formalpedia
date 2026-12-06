@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8d.Thm_GlobalTheory_Shares_rdOnto_rec
 -- name    : GlobalTheory.Shares.rdOnto_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:49:18.463104+00:00
 -- url     : https://prove2.me/theorems/898dcdab-de32-54a1-afd4-45e7e240c5aa

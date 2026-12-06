@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4c.Thm_UpperTheory_Gal_Seam_Spec_hm_inj
 -- name    : UpperTheory.Gal.Seam.Spec.hm_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:14.917329+00:00
 -- url     : https://prove2.me/theorems/a54c5600-b774-511b-a0cc-08c6f389d48f

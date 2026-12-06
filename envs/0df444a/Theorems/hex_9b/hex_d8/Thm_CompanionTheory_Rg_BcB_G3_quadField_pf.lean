@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d8.Thm_CompanionTheory_Rg_BcB_G3_quadField_pf
 -- name    : CompanionTheory.Rg.BcB.G3.quadField_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:06:26.846597+00:00
 -- url     : https://prove2.me/theorems/9bd85186-85db-56d3-b5aa-a097ce35fe9b

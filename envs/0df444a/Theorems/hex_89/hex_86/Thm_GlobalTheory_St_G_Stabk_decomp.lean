@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_86.Thm_GlobalTheory_St_G_Stabk_decomp
 -- name    : GlobalTheory.St.G.Stabk.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:59.615764+00:00
 -- url     : https://prove2.me/theorems/898672cb-bc2d-54ad-9747-82938cd2bb67

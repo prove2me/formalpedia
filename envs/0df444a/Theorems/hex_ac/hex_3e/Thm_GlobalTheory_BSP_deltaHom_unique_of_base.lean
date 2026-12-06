@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3e.Thm_GlobalTheory_BSP_deltaHom_unique_of_base
 -- name    : GlobalTheory.BSP.deltaHom_unique_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:26:57.244041+00:00
 -- url     : https://prove2.me/theorems/ac3e6353-0bba-56a6-8f6c-0347758ec7ff

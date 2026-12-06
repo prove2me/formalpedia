@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e2.Thm_GlobalTheory_AdelicCoord_smul_vec_inf
 -- name    : GlobalTheory.AdelicCoord.smul_vec_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:55:34.109467+00:00
 -- url     : https://prove2.me/theorems/a4e2c171-a3eb-5d02-af9f-acacc8d61ba6

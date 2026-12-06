@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_be.Thm_GlobalTheory_ThKEvAdm_comp_mem_adm
 -- name    : GlobalTheory.ThKEvAdm.comp_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:48:50.430288+00:00
 -- url     : https://prove2.me/theorems/b0be7bd0-c9a6-5070-8f9e-83548f6a0160

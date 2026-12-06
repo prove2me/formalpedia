@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_26.Thm_LeblSCV_Hartogs_zero_set_not_compact
 -- name    : LeblSCV.Hartogs.zero_set_not_compact
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T09:20:31.817983+00:00
 -- url     : https://prove2.me/theorems/7026b029-1c8d-4356-867d-57477895d2a3

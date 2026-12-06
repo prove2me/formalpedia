@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_Formalism_L2_FormalSeriesBounds_FirstUnitSeriesIntegrality_first_partial_unit_eq_exp
 -- name    : Formalism.L2.FormalSeriesBounds.FirstUnitSeriesIntegrality.first_partial_unit_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:13:25.699405+00:00
 -- url     : https://prove2.me/theorems/5ed6622b-b606-5684-95df-3a17a8b9a82b

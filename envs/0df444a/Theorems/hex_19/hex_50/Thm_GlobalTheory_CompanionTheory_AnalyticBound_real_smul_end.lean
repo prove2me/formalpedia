@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_50.Thm_GlobalTheory_CompanionTheory_AnalyticBound_real_smul_end
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.real_smul_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:29:46.25851+00:00
 -- url     : https://prove2.me/theorems/1950e8be-d2f5-5183-bfe4-027b5a865b4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e3.Thm_Formalism_L2_SG_Pf_CountAt_smul_def
 -- name    : Formalism.L2.SG.Pf.CountAt.smul_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:59:07.710249+00:00
 -- url     : https://prove2.me/theorems/1ae39061-36f6-5d8c-b64a-e18cc8079f52

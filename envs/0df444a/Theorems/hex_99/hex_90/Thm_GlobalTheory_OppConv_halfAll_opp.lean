@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_90.Thm_GlobalTheory_OppConv_halfAll_opp
 -- name    : GlobalTheory.OppConv.halfAll_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:04.384858+00:00
 -- url     : https://prove2.me/theorems/9990d757-d0c8-5542-9c5f-4193f9a47d29

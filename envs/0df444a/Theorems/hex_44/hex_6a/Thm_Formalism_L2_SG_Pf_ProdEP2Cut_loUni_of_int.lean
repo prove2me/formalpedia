@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6a.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_loUni_of_int
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.loUni_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:47:34.818762+00:00
 -- url     : https://prove2.me/theorems/446affc7-83c9-51ba-8719-cf93247396b7

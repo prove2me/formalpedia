@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ef.Thm_GlobalTheory_Core_Rk_ParamInert_paramBoundOn_nonsplit
 -- name    : GlobalTheory.Core.Rk.ParamInert.paramBoundOn_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:27:04.218575+00:00
 -- url     : https://prove2.me/theorems/e1ef6534-fcc7-5239-86b0-51c0ae9f08d2

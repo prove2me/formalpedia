@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cd.Thm_GlobalTheory_T_gramMatrix_smooth_isUnit_in_holomorphicChart
 -- name    : GlobalTheory.T.gramMatrix_smooth_isUnit_in_holomorphicChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:54:02.319273+00:00
 -- url     : https://prove2.me/theorems/6dcd5343-0e24-51e5-bad7-6c7c0beb7e49

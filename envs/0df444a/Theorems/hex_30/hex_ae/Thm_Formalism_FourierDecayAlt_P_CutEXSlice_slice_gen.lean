@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ae.Thm_Formalism_FourierDecayAlt_P_CutEXSlice_slice_gen
 -- name    : Formalism.FourierDecayAlt.P.CutEXSlice.slice_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:19:47.982632+00:00
 -- url     : https://prove2.me/theorems/30ae87a0-32de-5fb3-b131-50601ea0558d

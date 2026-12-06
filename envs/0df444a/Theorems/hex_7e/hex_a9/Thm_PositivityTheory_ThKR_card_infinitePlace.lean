@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a9.Thm_PositivityTheory_ThKR_card_infinitePlace
 -- name    : PositivityTheory.ThKR.card_infinitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:41.249988+00:00
 -- url     : https://prove2.me/theorems/7ea9b587-c1cc-527e-b3da-b8bd969acbbc

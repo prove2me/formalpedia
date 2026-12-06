@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_3c.Thm_GlobalTheory_BKReal_galOW_mul
 -- name    : GlobalTheory.BKReal.galOW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:05:41.019181+00:00
 -- url     : https://prove2.me/theorems/793c073c-909e-5f65-b9ea-41b6dab3194c

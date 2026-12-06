@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_04.Thm_GlobalTheory_TorFinKill_isSkew_real_smul
 -- name    : GlobalTheory.TorFinKill.isSkew_real_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:57.460806+00:00
 -- url     : https://prove2.me/theorems/cf044860-719c-59c2-a51a-3bf0fa2955ac

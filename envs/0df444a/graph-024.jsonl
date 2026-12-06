@@ -72798,8 +72798,8 @@
 {"parent": "MulticalibrationGGM_Reduction_Supplement_Forecaster", "child": "MulticalibrationGGM_Reduction_Model", "via": ["statement"]}
 {"parent": "MulticalibrationGGM_Reduction_Supplement_PhiRegret", "child": "MulticalibrationGGM_Reduction_Model", "via": ["statement"]}
 {"parent": "MulticalibrationGGM_Reduction_Supplement_PhiRegret", "child": "MulticalibrationGGM_Reduction_Supplement_Forecaster", "via": ["statement"]}
-{"parent": "MulticastPoS.corollary_2_1", "child": "MulticastPoS_IsGlobalMin", "via": ["statement"]}
-{"parent": "MulticastPoS.corollary_2_1", "child": "MulticastPoS_game", "via": ["statement"]}
+{"parent": "MulticastPoS.corollary_2_1", "child": "MulticastPoS_IsGlobalMin", "via": ["solution", "statement"]}
+{"parent": "MulticastPoS.corollary_2_1", "child": "MulticastPoS_game", "via": ["solution", "statement"]}
 {"parent": "MulticastPoS.corollary_5_5", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
 {"parent": "MulticastPoS.corollary_5_5", "child": "MulticastPoS_tailCount", "via": ["statement"]}
 {"parent": "MulticastPoS.corollary_5_5", "child": "NoSignalPA_uniformExp", "via": ["statement"]}

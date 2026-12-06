@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ff.Thm_GlobalTheory_HoweLocal_liftU_val
 -- name    : GlobalTheory.HoweLocal.liftU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:50:41.152388+00:00
 -- url     : https://prove2.me/theorems/7effbc69-b715-52b1-8f0b-743fbf91ff18

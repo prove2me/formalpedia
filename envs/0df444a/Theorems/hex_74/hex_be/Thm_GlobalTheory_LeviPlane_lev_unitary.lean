@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_be.Thm_GlobalTheory_LeviPlane_lev_unitary
 -- name    : GlobalTheory.LeviPlane.lev_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:00.168515+00:00
 -- url     : https://prove2.me/theorems/74beb953-9d6b-5532-848b-7b1ecf8263fc

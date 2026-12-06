@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d3.Thm_GlobalTheory_RowsNonzero_exists_row
 -- name    : GlobalTheory.RowsNonzero.exists_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:42:17.733233+00:00
 -- url     : https://prove2.me/theorems/dfd3dd1e-5b0d-5d57-a693-f50d6422e6b6

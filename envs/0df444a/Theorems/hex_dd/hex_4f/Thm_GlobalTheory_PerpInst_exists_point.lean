@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4f.Thm_GlobalTheory_PerpInst_exists_point
 -- name    : GlobalTheory.PerpInst.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:50.998626+00:00
 -- url     : https://prove2.me/theorems/dd4f86c9-883b-5868-92d4-fc79c9ab569c

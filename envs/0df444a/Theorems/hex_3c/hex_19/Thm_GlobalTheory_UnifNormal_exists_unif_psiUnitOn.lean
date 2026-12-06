@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_19.Thm_GlobalTheory_UnifNormal_exists_unif_psiUnitOn
 -- name    : GlobalTheory.UnifNormal.exists_unif_psiUnitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:12:44.071369+00:00
 -- url     : https://prove2.me/theorems/3c199cf6-7e32-528c-83a1-63768fc0691a

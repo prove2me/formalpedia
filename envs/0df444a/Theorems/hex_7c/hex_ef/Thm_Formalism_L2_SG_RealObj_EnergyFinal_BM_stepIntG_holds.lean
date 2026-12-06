@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ef.Thm_Formalism_L2_SG_RealObj_EnergyFinal_BM_stepIntG_holds
 -- name    : Formalism.L2.SG.RealObj.EnergyFinal.BM.stepIntG_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:29:48.69951+00:00
 -- url     : https://prove2.me/theorems/7cef2182-b0f2-5edd-a7b8-1aeaaaa613c5

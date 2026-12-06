@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0a.Thm_GlobalTheory_TwRing_read_of_isGal
 -- name    : GlobalTheory.TwRing.read_of_isGal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:15.570849+00:00
 -- url     : https://prove2.me/theorems/4d0a7e64-8ffc-5878-9730-b6eccea9e81e

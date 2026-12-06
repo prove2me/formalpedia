@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cb.Thm_MatchIndiff_PublicSM_lemma_D_15
 -- name    : MatchIndiff.PublicSM.lemma_D_15
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:25:41.253859+00:00
 -- url     : https://prove2.me/theorems/56cba4e7-99cc-4b33-98f7-11807b27e294

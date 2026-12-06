@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_53.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_isIrreducible_of_occurs_8b963ab5f943
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_isIrreducible_of_occurs_8b963ab5f943
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:46.660772+00:00
 -- url     : https://prove2.me/theorems/4253087e-a24d-5fb2-b43f-b66295ffbda9

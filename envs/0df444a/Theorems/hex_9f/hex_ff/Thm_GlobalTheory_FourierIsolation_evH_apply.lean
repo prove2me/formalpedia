@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ff.Thm_GlobalTheory_FourierIsolation_evH_apply
 -- name    : GlobalTheory.FourierIsolation.evH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:49.459476+00:00
 -- url     : https://prove2.me/theorems/9fff2044-d31c-5c2f-907d-2f3c325d8f8d

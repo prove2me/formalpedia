@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b5.Thm_GlobalTheory_ArchDecay_word_cons
 -- name    : GlobalTheory.ArchDecay.word_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:16.373341+00:00
 -- url     : https://prove2.me/theorems/c4b53931-faff-5310-ad7f-5d2d30f5a33d

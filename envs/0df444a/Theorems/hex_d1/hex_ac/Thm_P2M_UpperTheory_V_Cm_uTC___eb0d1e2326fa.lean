@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ac.Thm_P2M_UpperTheory_V_Cm_uTC___eb0d1e2326fa
 -- name    : P2M_UpperTheory_V_Cm_uTC___eb0d1e2326fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:43.935179+00:00
 -- url     : https://prove2.me/theorems/d1ac5e68-952a-59e4-92b5-11d03eef8021

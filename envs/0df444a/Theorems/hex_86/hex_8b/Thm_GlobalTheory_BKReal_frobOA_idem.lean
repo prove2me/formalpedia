@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8b.Thm_GlobalTheory_BKReal_frobOA_idem
 -- name    : GlobalTheory.BKReal.frobOA_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:20.141612+00:00
 -- url     : https://prove2.me/theorems/868bf3ca-4178-5e89-af6a-ff47edb0d21d

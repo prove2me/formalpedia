@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b9.Thm_LowDiameterNashWilliams_Main_Supplement_claim_6_1
 -- name    : LowDiameterNashWilliams.Main.Supplement.claim_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T10:39:46.42517+00:00
 -- url     : https://prove2.me/theorems/45b91af9-de74-4baf-8906-82012a2c001e

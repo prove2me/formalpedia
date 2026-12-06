@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b7.Thm_P2M_GlobalTheory_TowerSurj_ei__assoc_981d1a08d3e7
 -- name    : P2M_GlobalTheory_TowerSurj_ei__assoc_981d1a08d3e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:02.430795+00:00
 -- url     : https://prove2.me/theorems/81b7eaf7-d300-5d99-bfc5-14122db0ff0f

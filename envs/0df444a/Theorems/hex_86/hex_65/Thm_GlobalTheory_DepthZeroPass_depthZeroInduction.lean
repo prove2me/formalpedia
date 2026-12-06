@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_65.Thm_GlobalTheory_DepthZeroPass_depthZeroInduction
 -- name    : GlobalTheory.DepthZeroPass.depthZeroInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:47.748379+00:00
 -- url     : https://prove2.me/theorems/8665a8d1-6a4a-5878-a9cc-8a85b20adb39

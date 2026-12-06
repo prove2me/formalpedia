@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_13.Thm_GlobalTheory_UnboxQk_exists_comp
 -- name    : GlobalTheory.UnboxQk.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:13.609619+00:00
 -- url     : https://prove2.me/theorems/bc13e8c5-74ad-561e-89b5-160bf6ecbd4e

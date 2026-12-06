@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b2.Thm_GroundTheory_PAdicHodge_ACris_thetaField_iota_periodT
 -- name    : GroundTheory.PAdicHodge.ACris.thetaField_iota_periodT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:33:22.547242+00:00
 -- url     : https://prove2.me/theorems/18b25857-ebb8-595e-b471-102ef7ae940f

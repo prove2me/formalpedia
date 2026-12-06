@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_70.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_omega_part_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omega_part_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:03:12.158839+00:00
 -- url     : https://prove2.me/theorems/c4704d06-2012-5483-8645-61fd773ae19f

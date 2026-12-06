@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_90.Thm_GlobalTheory_BigTop_Fun_RamSum_isPrimePow_absNorm
 -- name    : GlobalTheory.BigTop.Fun.RamSum.isPrimePow_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:49:37.145947+00:00
 -- url     : https://prove2.me/theorems/3c90e627-c780-5a65-9804-f60ec0ff2a42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_94.Thm_GlobalTheory_CompanionTheory_RelSym_relSymm
 -- name    : GlobalTheory.CompanionTheory.RelSym.relSymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:02:04.541311+00:00
 -- url     : https://prove2.me/theorems/779483c1-e1f4-5305-8b80-72e2b7961e32

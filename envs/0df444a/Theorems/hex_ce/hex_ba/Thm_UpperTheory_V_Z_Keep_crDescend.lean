@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ba.Thm_UpperTheory_V_Z_Keep_crDescend
 -- name    : UpperTheory.V.Z.Keep.crDescend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:34.292596+00:00
 -- url     : https://prove2.me/theorems/cebaa3b8-1170-55b7-80f5-a2e078e2de2c

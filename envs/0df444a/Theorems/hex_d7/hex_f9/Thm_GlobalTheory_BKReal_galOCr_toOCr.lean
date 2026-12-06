@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f9.Thm_GlobalTheory_BKReal_galOCr_toOCr
 -- name    : GlobalTheory.BKReal.galOCr_toOCr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:20.350286+00:00
 -- url     : https://prove2.me/theorems/d7f9b5c4-be7e-5b83-9f57-74f644f5554a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e6.Thm_PositivityTheory_RL_Frame_frame_conj
 -- name    : PositivityTheory.RL.Frame.frame_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:57:29.65016+00:00
 -- url     : https://prove2.me/theorems/3ce615a5-4bc5-51c2-acf0-3a215e325a87

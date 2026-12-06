@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_82.Thm_GlobalTheory_ThK_Dbl_polZero_of
 -- name    : GlobalTheory.ThK.Dbl.polZero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:43:55.569408+00:00
 -- url     : https://prove2.me/theorems/1a822320-6a07-5445-b343-f63faeb68915

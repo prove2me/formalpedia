@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c8.Thm_GlobalTheory_Mass_TotalMass_space_mass
 -- name    : GlobalTheory.Mass.TotalMass.space_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:10:25.236124+00:00
 -- url     : https://prove2.me/theorems/f8c8cb96-c1cd-5514-b9b5-d91d8546ce60

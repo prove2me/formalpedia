@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a5.Thm_PI_AprimeInfW_placeChartV_of
 -- name    : PI.AprimeInfW.placeChartV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:34:10.299593+00:00
 -- url     : https://prove2.me/theorems/7ca52ba8-cdcb-5d39-a048-9ee796d0a53a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_bb.Thm_GlobalTheory_AdTh_PhaseMap_toF_X
 -- name    : GlobalTheory.AdTh.PhaseMap.toF_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:23:16.487629+00:00
 -- url     : https://prove2.me/theorems/29bb9cb8-17bc-5eb7-b2de-701578d9e320

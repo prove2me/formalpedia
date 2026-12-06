@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3b.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_pinB_of
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.pinB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:05:50.004177+00:00
 -- url     : https://prove2.me/theorems/8e3bc123-b4f7-5445-9e42-80f22985b7e4

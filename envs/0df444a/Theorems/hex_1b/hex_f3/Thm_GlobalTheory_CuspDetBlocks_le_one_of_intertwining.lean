@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f3.Thm_GlobalTheory_CuspDetBlocks_le_one_of_intertwining
 -- name    : GlobalTheory.CuspDetBlocks.le_one_of_intertwining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:25:50.306118+00:00
 -- url     : https://prove2.me/theorems/1bf30a32-6cdb-58e5-8d2c-44e3984791dd

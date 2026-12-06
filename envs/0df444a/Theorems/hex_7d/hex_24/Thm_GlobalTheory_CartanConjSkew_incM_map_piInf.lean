@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_24.Thm_GlobalTheory_CartanConjSkew_incM_map_piInf
 -- name    : GlobalTheory.CartanConjSkew.incM_map_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:44.808101+00:00
 -- url     : https://prove2.me/theorems/7d2471d3-9e2f-52df-9012-ac691cc61781

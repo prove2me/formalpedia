@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_02.Thm_P2M_GlobalTheory_SeqDim_mem_ker___c9e975ed0888
 -- name    : P2M_GlobalTheory_SeqDim_mem_ker___c9e975ed0888
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:40.443325+00:00
 -- url     : https://prove2.me/theorems/6b025add-53fe-506a-85f0-6ce389fd3ab6

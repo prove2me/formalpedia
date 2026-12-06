@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8d.Thm_GlobalTheory_LatScaleSum_summable_inv_one_add_pow
 -- name    : GlobalTheory.LatScaleSum.summable_inv_one_add_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:03:22.322875+00:00
 -- url     : https://prove2.me/theorems/248d9b0e-fa4a-5f4b-ab04-aec1a137257d

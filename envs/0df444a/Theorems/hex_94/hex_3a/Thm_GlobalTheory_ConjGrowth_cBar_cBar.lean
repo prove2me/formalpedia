@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3a.Thm_GlobalTheory_ConjGrowth_cBar_cBar
 -- name    : GlobalTheory.ConjGrowth.cBar_cBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:26:33.848941+00:00
 -- url     : https://prove2.me/theorems/943a1bd2-bb81-52fc-ad3b-0795e0a2bda4

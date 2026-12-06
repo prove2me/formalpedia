@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4c.Thm_GlobalTheory_BSP_ainf_dvd_of_disc_dvd
 -- name    : GlobalTheory.BSP.ainf_dvd_of_disc_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:45:23.621393+00:00
 -- url     : https://prove2.me/theorems/5a4c0f64-9062-523a-b5dd-07a5e270f039

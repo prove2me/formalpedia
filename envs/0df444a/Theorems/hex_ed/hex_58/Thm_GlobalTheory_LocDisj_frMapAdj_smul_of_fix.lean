@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_58.Thm_GlobalTheory_LocDisj_frMapAdj_smul_of_fix
 -- name    : GlobalTheory.LocDisj.frMapAdj_smul_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:47:06.582873+00:00
 -- url     : https://prove2.me/theorems/ed58f9d6-4b02-5384-903e-fe183e965052

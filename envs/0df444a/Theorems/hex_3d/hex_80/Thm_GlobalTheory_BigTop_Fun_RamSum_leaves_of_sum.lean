@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_80.Thm_GlobalTheory_BigTop_Fun_RamSum_leaves_of_sum
 -- name    : GlobalTheory.BigTop.Fun.RamSum.leaves_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:04:24.347204+00:00
 -- url     : https://prove2.me/theorems/3d8044e9-4b21-5c76-85c1-cf95f35833ac

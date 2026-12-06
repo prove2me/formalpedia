@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fb.Thm_GlobalTheory_T_galois_factor_tilt_log_bdRPlus
 -- name    : GlobalTheory.T.galois_factor_tilt_log_bdRPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:25.297238+00:00
 -- url     : https://prove2.me/theorems/6efb8a3a-0b78-51fe-a01c-f61213fb8e0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ed.Thm_GlobalTheory_SgGlob_ModFam_KtopLoc_ptMod_last_one
 -- name    : GlobalTheory.SgGlob.ModFam.KtopLoc_ptMod_last_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:52:20.886554+00:00
 -- url     : https://prove2.me/theorems/baed05c2-752e-5662-94a8-cf27de6e6801

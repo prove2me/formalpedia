@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_92.Thm_DworczakDACC_claim_4
 -- name    : DworczakDACC.claim_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:56:07.575618+00:00
 -- url     : https://prove2.me/theorems/cd92f6fb-f2da-41f9-8419-858d0a3cd78f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_16.Thm_GlobalTheory_FullExtend_main
 -- name    : GlobalTheory.FullExtend.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T13:38:44.450057+00:00
 -- url     : https://prove2.me/theorems/0a16a9f8-d11c-51fc-949f-9e1a339f6766

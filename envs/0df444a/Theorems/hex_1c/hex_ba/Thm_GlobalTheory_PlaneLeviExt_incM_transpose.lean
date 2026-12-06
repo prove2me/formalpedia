@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ba.Thm_GlobalTheory_PlaneLeviExt_incM_transpose
 -- name    : GlobalTheory.PlaneLeviExt.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:02.181881+00:00
 -- url     : https://prove2.me/theorems/1cba74ad-1c81-5b41-9cf4-f2184dec14c8

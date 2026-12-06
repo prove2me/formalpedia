@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1b.Thm_GlobalTheory_T_split_torus_element_unique
 -- name    : GlobalTheory.T.split_torus_element_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:58.437884+00:00
 -- url     : https://prove2.me/theorems/4b1bed14-2e23-5ba4-805f-727052f049f1

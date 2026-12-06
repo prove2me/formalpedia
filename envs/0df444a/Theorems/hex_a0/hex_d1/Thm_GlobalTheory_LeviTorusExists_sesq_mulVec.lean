@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d1.Thm_GlobalTheory_LeviTorusExists_sesq_mulVec
 -- name    : GlobalTheory.LeviTorusExists.sesq_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:52:36.8506+00:00
 -- url     : https://prove2.me/theorems/a0d110e7-785e-576f-8025-4de141c9c7fa

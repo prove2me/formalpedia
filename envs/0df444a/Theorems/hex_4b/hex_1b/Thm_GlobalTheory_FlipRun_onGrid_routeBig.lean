@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1b.Thm_GlobalTheory_FlipRun_onGrid_routeBig
 -- name    : GlobalTheory.FlipRun.onGrid_routeBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:49:42.32739+00:00
 -- url     : https://prove2.me/theorems/4b1ba42c-f4ff-535f-8aa1-06d231168bb2

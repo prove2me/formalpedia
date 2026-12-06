@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_64.Thm_GlobalTheory_TwBridge_TopHat_hat_coset_eq_ftY
 -- name    : GlobalTheory.TwBridge.TopHat.hat_coset_eq_ftY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:05.220485+00:00
 -- url     : https://prove2.me/theorems/23647960-8b49-5fd5-a002-66d83dd1c1d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_18.Thm_GlobalTheory_Mem_SymFrameRed_symVec_red
 -- name    : GlobalTheory.Mem.SymFrameRed.symVec_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:52.662532+00:00
 -- url     : https://prove2.me/theorems/8418f0b7-af2d-54c9-9f4d-6a7b5bc3da24

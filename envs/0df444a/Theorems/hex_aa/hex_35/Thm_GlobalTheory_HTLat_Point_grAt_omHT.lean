@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_35.Thm_GlobalTheory_HTLat_Point_grAt_omHT
 -- name    : GlobalTheory.HTLat.Point.grAt_omHT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:33.227397+00:00
 -- url     : https://prove2.me/theorems/aa35f6c9-91af-51e3-9d3d-a2c2fba83eb2

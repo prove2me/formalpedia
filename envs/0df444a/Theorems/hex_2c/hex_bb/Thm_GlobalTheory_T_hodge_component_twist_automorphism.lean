@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bb.Thm_GlobalTheory_T_hodge_component_twist_automorphism
 -- name    : GlobalTheory.T.hodge_component_twist_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:20:47.51456+00:00
 -- url     : https://prove2.me/theorems/2cbb6a0e-7a4e-59b1-84b8-e1aabcfeb8ad

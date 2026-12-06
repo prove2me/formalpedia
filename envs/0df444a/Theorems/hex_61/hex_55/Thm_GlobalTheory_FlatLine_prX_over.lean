@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_55.Thm_GlobalTheory_FlatLine_prX_over
 -- name    : GlobalTheory.FlatLine.prX_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:46:10.212971+00:00
 -- url     : https://prove2.me/theorems/61556c3c-dd58-5727-9d5a-2456301c2bb1

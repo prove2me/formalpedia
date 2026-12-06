@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_aa.Thm_GlobalTheory_GalCut_mem_of_induces
 -- name    : GlobalTheory.GalCut.mem_of_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:48:04.002171+00:00
 -- url     : https://prove2.me/theorems/a7aa4717-7787-520c-a233-3dc621b4f7c4

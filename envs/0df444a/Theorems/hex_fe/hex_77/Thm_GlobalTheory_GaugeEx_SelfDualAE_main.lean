@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_77.Thm_GlobalTheory_GaugeEx_SelfDualAE_main
 -- name    : GlobalTheory.GaugeEx.SelfDualAE.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:43:41.634056+00:00
 -- url     : https://prove2.me/theorems/fe77f186-e4bf-59a8-80e0-c5a0e108c100

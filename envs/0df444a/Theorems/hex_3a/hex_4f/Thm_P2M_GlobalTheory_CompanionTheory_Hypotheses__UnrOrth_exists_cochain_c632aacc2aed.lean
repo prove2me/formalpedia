@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_exists_cochain_c632aacc2aed
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_exists_cochain_c632aacc2aed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:57:00.890433+00:00
 -- url     : https://prove2.me/theorems/3a4f07bf-6052-5ed7-b9fd-28ccc524a9e6

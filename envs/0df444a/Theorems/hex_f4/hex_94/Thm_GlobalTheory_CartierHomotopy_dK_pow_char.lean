@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_94.Thm_GlobalTheory_CartierHomotopy_dK_pow_char
 -- name    : GlobalTheory.CartierHomotopy.dK_pow_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:01.743748+00:00
 -- url     : https://prove2.me/theorems/f4942b8c-9069-5ae3-aa35-0530732cd223

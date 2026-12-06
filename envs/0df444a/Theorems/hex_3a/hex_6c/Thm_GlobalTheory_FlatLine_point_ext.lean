@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6c.Thm_GlobalTheory_FlatLine_point_ext
 -- name    : GlobalTheory.FlatLine.point_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:46:38.032953+00:00
 -- url     : https://prove2.me/theorems/3a6c1fa8-091a-5af3-a318-b767fbaf98d0

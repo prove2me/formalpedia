@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_00.Thm_GlobalTheory_LatSandwich_exists_nat_mul_isIntegral
 -- name    : GlobalTheory.LatSandwich.exists_nat_mul_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:01.996571+00:00
 -- url     : https://prove2.me/theorems/3c00c226-148a-56d9-84eb-f28f8ce93904

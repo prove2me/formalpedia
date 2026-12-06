@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8d.Thm_GlobalTheory_Core_Rk_IP_hasIwasawa_Khat
 -- name    : GlobalTheory.Core.Rk.IP.hasIwasawa_Khat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:55:03.337016+00:00
 -- url     : https://prove2.me/theorems/b28d14ef-ef5f-5121-88f1-27ffc1c20bf6

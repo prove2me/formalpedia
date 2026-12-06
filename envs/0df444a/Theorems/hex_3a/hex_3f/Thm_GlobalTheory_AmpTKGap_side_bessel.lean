@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3f.Thm_GlobalTheory_AmpTKGap_side_bessel
 -- name    : GlobalTheory.AmpTKGap.side_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:12:54.476092+00:00
 -- url     : https://prove2.me/theorems/3a3f86f4-a5e6-55fb-a2a1-3f5c9ba57751

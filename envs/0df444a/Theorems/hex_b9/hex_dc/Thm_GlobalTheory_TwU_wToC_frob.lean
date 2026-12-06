@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_dc.Thm_GlobalTheory_TwU_wToC_frob
 -- name    : GlobalTheory.TwU.wToC_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:19.710382+00:00
 -- url     : https://prove2.me/theorems/b9dcad82-ee1e-5a8d-9436-5fa9a97b2ce8

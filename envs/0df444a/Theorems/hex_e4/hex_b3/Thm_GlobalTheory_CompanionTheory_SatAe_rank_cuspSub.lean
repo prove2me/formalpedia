@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b3.Thm_GlobalTheory_CompanionTheory_SatAe_rank_cuspSub
 -- name    : GlobalTheory.CompanionTheory.SatAe.rank_cuspSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:24:15.038488+00:00
 -- url     : https://prove2.me/theorems/e4b38c72-dbc9-5d77-af41-d3f740a1750b

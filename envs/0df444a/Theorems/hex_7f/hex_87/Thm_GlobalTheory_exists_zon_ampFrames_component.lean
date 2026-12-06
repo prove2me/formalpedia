@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_87.Thm_GlobalTheory_exists_zon_ampFrames_component
 -- name    : GlobalTheory.exists_zon_ampFrames_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:42:50.226487+00:00
 -- url     : https://prove2.me/theorems/7f872c54-ea78-5831-89d2-b4dc4bb93b6e

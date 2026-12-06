@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_34.Thm_GlobalTheory_SkewDetParity_parity_at
 -- name    : GlobalTheory.SkewDetParity.parity_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:48:24.480577+00:00
 -- url     : https://prove2.me/theorems/a1348f88-a428-5863-b330-2c2e60e88b30

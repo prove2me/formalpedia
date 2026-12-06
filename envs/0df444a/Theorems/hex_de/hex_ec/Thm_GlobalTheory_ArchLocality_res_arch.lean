@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ec.Thm_GlobalTheory_ArchLocality_res_arch
 -- name    : GlobalTheory.ArchLocality.res_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:10.84622+00:00
 -- url     : https://prove2.me/theorems/deec1380-218c-57d2-bd9b-f91b9b456c47

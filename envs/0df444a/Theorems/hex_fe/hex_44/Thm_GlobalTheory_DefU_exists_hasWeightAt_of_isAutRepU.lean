@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_44.Thm_GlobalTheory_DefU_exists_hasWeightAt_of_isAutRepU
 -- name    : GlobalTheory.DefU.exists_hasWeightAt_of_isAutRepU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:07:28.970471+00:00
 -- url     : https://prove2.me/theorems/fe4417c4-3970-5455-86fe-721e0854760e

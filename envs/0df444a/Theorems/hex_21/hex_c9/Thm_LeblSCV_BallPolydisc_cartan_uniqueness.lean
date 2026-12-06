@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c9.Thm_LeblSCV_BallPolydisc_cartan_uniqueness
 -- name    : LeblSCV.BallPolydisc.cartan_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:22:20.158987+00:00
 -- url     : https://prove2.me/theorems/21c904d7-4d7d-45ed-8846-0c3de2df84c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8e.Thm_GlobalTheory_BoxAct_tens_boxFun
 -- name    : GlobalTheory.BoxAct.tens_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:59.090588+00:00
 -- url     : https://prove2.me/theorems/a68eac65-1a80-5fac-8940-8e5659bd3263

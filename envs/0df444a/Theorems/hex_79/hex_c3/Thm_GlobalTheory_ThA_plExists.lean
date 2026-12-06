@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c3.Thm_GlobalTheory_ThA_plExists
 -- name    : GlobalTheory.ThA.plExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:14.284414+00:00
 -- url     : https://prove2.me/theorems/79c3e2e9-b38c-57e5-a4ab-bf7b7c366af0

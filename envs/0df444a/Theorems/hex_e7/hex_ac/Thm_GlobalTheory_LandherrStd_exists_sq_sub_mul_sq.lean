@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ac.Thm_GlobalTheory_LandherrStd_exists_sq_sub_mul_sq
 -- name    : GlobalTheory.LandherrStd.exists_sq_sub_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:55.88628+00:00
 -- url     : https://prove2.me/theorems/e7acd8ae-134f-5834-9e9e-f2ff09048ecb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_fd.Thm_GlobalTheory_ConjSplitChars_conj_chars_res
 -- name    : GlobalTheory.ConjSplitChars.conj_chars_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:54:45.475023+00:00
 -- url     : https://prove2.me/theorems/8ffd1d11-529d-510e-a3fb-33e49d185017

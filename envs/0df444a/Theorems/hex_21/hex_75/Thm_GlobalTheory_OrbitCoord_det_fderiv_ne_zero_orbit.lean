@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_75.Thm_GlobalTheory_OrbitCoord_det_fderiv_ne_zero_orbit
 -- name    : GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:15:55.058882+00:00
 -- url     : https://prove2.me/theorems/2175c9e7-46fe-50e8-b1ff-44ecfb06fe84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a6.Thm_LevelTowerAlt_inf_norm
 -- name    : LevelTowerAlt.inf_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:27:42.080545+00:00
 -- url     : https://prove2.me/theorems/8aa679ee-e513-5223-a8ed-95ef122682e2

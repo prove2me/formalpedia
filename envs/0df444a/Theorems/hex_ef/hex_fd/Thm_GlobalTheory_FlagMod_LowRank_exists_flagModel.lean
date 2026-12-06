@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fd.Thm_GlobalTheory_FlagMod_LowRank_exists_flagModel
 -- name    : GlobalTheory.FlagMod.LowRank.exists_flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:10:33.518499+00:00
 -- url     : https://prove2.me/theorems/effd19dc-683e-5e27-b0ca-c1dd7f8a6917

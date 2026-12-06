@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_52.Thm_GlobalTheory_Core_Rk_IP_Model_exists_real
 -- name    : GlobalTheory.Core.Rk.IP.Model.exists_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:25:14.887771+00:00
 -- url     : https://prove2.me/theorems/2a52d5c1-7e50-5c9b-941c-70049767f4e4

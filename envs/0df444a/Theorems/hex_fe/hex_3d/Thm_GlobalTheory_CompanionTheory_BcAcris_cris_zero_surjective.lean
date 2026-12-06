@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3d.Thm_GlobalTheory_CompanionTheory_BcAcris_cris_zero_surjective
 -- name    : GlobalTheory.CompanionTheory.BcAcris.cris_zero_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:08:35.996518+00:00
 -- url     : https://prove2.me/theorems/fe3d3799-278c-5946-b96d-e19c47b7648d

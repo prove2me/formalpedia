@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6e.Thm_GlobalTheory_VacInert_tmul_trace
 -- name    : GlobalTheory.VacInert.tmul_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:05.017366+00:00
 -- url     : https://prove2.me/theorems/826e5fc8-c4b8-527c-850b-1e349fd922cf

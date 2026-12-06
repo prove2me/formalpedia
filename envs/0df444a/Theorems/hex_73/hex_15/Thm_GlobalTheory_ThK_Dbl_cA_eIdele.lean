@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_15.Thm_GlobalTheory_ThK_Dbl_cA_eIdele
 -- name    : GlobalTheory.ThK.Dbl.cA_eIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:04.898879+00:00
 -- url     : https://prove2.me/theorems/73157845-b8c8-5855-8eb8-5bd428272a29

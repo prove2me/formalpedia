@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b3.Thm_GlobalTheory_EtaInfSign_extensionEmbedding_completionMap
 -- name    : GlobalTheory.EtaInfSign.extensionEmbedding_completionMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:07:10.036431+00:00
 -- url     : https://prove2.me/theorems/4eb387f6-eb1c-5f2f-b9fc-aa5ee5cae537

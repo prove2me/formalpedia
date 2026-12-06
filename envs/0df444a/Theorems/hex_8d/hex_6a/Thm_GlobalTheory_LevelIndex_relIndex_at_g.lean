@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6a.Thm_GlobalTheory_LevelIndex_relIndex_at_g
 -- name    : GlobalTheory.LevelIndex.relIndex_at_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:39.693244+00:00
 -- url     : https://prove2.me/theorems/8d6ad1a5-3f63-5ed5-b703-cf61193fc531

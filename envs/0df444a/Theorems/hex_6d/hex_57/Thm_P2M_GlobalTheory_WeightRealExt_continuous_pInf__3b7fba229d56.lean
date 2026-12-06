@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_57.Thm_P2M_GlobalTheory_WeightRealExt_continuous_pInf__3b7fba229d56
 -- name    : P2M_GlobalTheory_WeightRealExt_continuous_pInf__3b7fba229d56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:16.336572+00:00
 -- url     : https://prove2.me/theorems/6d57412e-950a-55bc-a599-ff910c8efcae

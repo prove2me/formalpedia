@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c9.Thm_GlobalTheory_T_integrable_chartAbsDensity
 -- name    : GlobalTheory.T.integrable_chartAbsDensity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T09:34:07.459362+00:00
 -- url     : https://prove2.me/theorems/89c95aa3-be60-5ff6-a29f-f89613adf5d5

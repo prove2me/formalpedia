@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b8.Thm_GlobalTheory_ThK_Dbl_Vf2_comp_cA
 -- name    : GlobalTheory.ThK.Dbl.Vf2.comp_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:10:18.258571+00:00
 -- url     : https://prove2.me/theorems/ceb8099d-b87b-5491-b49d-260e1a6d508a

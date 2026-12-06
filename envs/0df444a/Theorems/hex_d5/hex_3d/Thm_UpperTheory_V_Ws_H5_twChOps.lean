@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3d.Thm_UpperTheory_V_Ws_H5_twChOps
 -- name    : UpperTheory.V.Ws.H5.twChOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:11:49.86167+00:00
 -- url     : https://prove2.me/theorems/d53ddc84-4f62-523f-910d-ae9f16bdd885

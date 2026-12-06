@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ee.Thm_GlobalTheory_AdelicLocalPoint_mat_atV
 -- name    : GlobalTheory.AdelicLocalPoint.mat_atV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:59:25.100953+00:00
 -- url     : https://prove2.me/theorems/53ee6188-c440-53ca-86b5-4345b89876cf

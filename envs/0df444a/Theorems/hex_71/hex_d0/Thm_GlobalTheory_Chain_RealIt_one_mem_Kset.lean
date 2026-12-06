@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d0.Thm_GlobalTheory_Chain_RealIt_one_mem_Kset
 -- name    : GlobalTheory.Chain.RealIt.one_mem_Kset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:27:33.144594+00:00
 -- url     : https://prove2.me/theorems/71d0549d-2781-5c18-b99a-64e7a08777bc

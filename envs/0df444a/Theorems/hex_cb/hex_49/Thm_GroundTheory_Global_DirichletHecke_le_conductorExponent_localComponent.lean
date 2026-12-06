@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_49.Thm_GroundTheory_Global_DirichletHecke_le_conductorExponent_localComponent
 -- name    : GroundTheory.Global.DirichletHecke.le_conductorExponent_localComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:58.049369+00:00
 -- url     : https://prove2.me/theorems/cb4950b2-1621-51ca-b234-60a55c150d69

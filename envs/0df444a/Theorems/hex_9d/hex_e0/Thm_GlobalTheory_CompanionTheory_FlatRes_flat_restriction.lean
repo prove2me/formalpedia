@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e0.Thm_GlobalTheory_CompanionTheory_FlatRes_flat_restriction
 -- name    : GlobalTheory.CompanionTheory.FlatRes.flat_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:59:40.372495+00:00
 -- url     : https://prove2.me/theorems/9de04989-afea-51ed-a0be-0511d2caa5aa

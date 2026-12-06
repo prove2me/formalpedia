@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c8.Thm_CrystallineSemistableComparison_B_exists_dp
 -- name    : CrystallineSemistableComparison.B.exists_dp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:58.990272+00:00
 -- url     : https://prove2.me/theorems/1ac8c286-e2c2-5e50-a0b1-efddbb1b744b

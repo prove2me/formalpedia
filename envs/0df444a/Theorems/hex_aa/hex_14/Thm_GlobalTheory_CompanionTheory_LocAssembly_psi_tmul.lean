@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_14.Thm_GlobalTheory_CompanionTheory_LocAssembly_psi_tmul
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.psi_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:08:00.129815+00:00
 -- url     : https://prove2.me/theorems/aa14f867-e08a-5889-9d3d-2f2f69729ce0

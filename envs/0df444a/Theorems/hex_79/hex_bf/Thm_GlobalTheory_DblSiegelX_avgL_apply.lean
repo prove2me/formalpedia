@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bf.Thm_GlobalTheory_DblSiegelX_avgL_apply
 -- name    : GlobalTheory.DblSiegelX.avgL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:49:00.575498+00:00
 -- url     : https://prove2.me/theorems/79bf1bb1-38e3-50cf-a38a-b6b549a28917

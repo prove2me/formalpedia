@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_aa.Thm_GlobalTheory_MassNorm_psi_pow
 -- name    : GlobalTheory.MassNorm.psi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:47:03.620467+00:00
 -- url     : https://prove2.me/theorems/5daae9ad-60b9-5729-ab7b-b67672e2676a

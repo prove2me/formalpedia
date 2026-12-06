@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_72.Thm_GlobalTheory_HerrFull_fontaine_decompletion
 -- name    : GlobalTheory.HerrFull.fontaine_decompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:38:07.873651+00:00
 -- url     : https://prove2.me/theorems/a372faa2-2c07-58c1-8eb3-18f0937c0042

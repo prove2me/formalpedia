@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0a.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LevelModel_exists_levelLaws_at_lift_6c38869d389b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:53:48.693414+00:00
 -- url     : https://prove2.me/theorems/890a7c1f-9940-574c-b78c-2989c455dfe6

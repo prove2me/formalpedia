@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bc.Thm_GlobalTheory_T_twisted_graded_generation_global_sections
 -- name    : GlobalTheory.T.twisted_graded_generation_global_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:29.491483+00:00
 -- url     : https://prove2.me/theorems/53bc0189-0bc1-5b48-a61d-481cf3c4f9e1

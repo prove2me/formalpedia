@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9d.Thm_GlobalTheory_WeilSchrodinger_DblTarget_coDbl_rat
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.coDbl_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:59:02.858439+00:00
 -- url     : https://prove2.me/theorems/899d1746-967a-57a2-9a54-3058adc6a875

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_92.Thm_GlobalTheory_qdet_frame_coeff_mem_invAlg
 -- name    : GlobalTheory.qdet_frame_coeff_mem_invAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:23.351784+00:00
 -- url     : https://prove2.me/theorems/cd92264d-c00b-5454-94ef-e24b01f11cd7

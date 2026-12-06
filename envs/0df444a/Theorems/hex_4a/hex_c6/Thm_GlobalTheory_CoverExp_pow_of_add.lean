@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c6.Thm_GlobalTheory_CoverExp_pow_of_add
 -- name    : GlobalTheory.CoverExp.pow_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:25.805753+00:00
 -- url     : https://prove2.me/theorems/4ac6d596-1d61-5416-85d2-fa1fadd57e56

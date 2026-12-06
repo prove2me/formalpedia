@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2d.Thm_GlobalTheory_T_prodFormula_sqrt_normalizedAbsValues_CMField
 -- name    : GlobalTheory.T.prodFormula_sqrt_normalizedAbsValues_CMField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:07:27.220781+00:00
 -- url     : https://prove2.me/theorems/1a2da444-85e8-5d16-ac1e-6b5ec3cb5333

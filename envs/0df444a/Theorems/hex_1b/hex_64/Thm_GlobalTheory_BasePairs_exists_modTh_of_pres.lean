@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_64.Thm_GlobalTheory_BasePairs_exists_modTh_of_pres
 -- name    : GlobalTheory.BasePairs.exists_modTh_of_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:10:04.04432+00:00
 -- url     : https://prove2.me/theorems/1b64aa3c-55f5-52ad-9e63-a1edbd3c3fe2

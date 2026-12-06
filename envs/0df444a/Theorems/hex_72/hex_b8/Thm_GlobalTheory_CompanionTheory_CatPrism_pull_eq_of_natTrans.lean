@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b8.Thm_GlobalTheory_CompanionTheory_CatPrism_pull_eq_of_natTrans
 -- name    : GlobalTheory.CompanionTheory.CatPrism.pull_eq_of_natTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:21.903141+00:00
 -- url     : https://prove2.me/theorems/72b8c86d-c890-55b6-a935-facb8cc74c39

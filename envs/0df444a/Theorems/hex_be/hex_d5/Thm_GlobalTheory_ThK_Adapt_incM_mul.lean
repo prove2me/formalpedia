@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d5.Thm_GlobalTheory_ThK_Adapt_incM_mul
 -- name    : GlobalTheory.ThK.Adapt.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:35:04.565661+00:00
 -- url     : https://prove2.me/theorems/bed59683-9b0d-59e9-9bf5-71ac846ddf17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ef.Thm_GlobalTheory_T_exists_splitLattice_datum_every_signature
 -- name    : GlobalTheory.T.exists_splitLattice_datum_every_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:48:09.196543+00:00
 -- url     : https://prove2.me/theorems/75efe835-db20-5e15-aff6-f5d969fd5f50

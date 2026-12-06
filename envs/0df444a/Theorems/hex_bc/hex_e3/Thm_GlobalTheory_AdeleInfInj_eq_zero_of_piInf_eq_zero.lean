@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_AdeleInfInj_eq_zero_of_piInf_eq_zero
 -- name    : GlobalTheory.AdeleInfInj.eq_zero_of_piInf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:59:23.556744+00:00
 -- url     : https://prove2.me/theorems/bce391b4-3bf5-5d7f-80b4-404610278704

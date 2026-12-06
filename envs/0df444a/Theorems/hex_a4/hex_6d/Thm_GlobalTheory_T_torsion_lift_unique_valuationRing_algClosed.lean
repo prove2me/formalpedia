@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6d.Thm_GlobalTheory_T_torsion_lift_unique_valuationRing_algClosed
 -- name    : GlobalTheory.T.torsion_lift_unique_valuationRing_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:23.305593+00:00
 -- url     : https://prove2.me/theorems/a46d1caf-cfac-5fdd-887c-dc948d3a8f92

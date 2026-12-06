@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bc.Thm_GroundTheory_PAdicHodge_ACris_exists_iotaB_sub_sum_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_iotaB_sub_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:09:14.383738+00:00
 -- url     : https://prove2.me/theorems/8ebcc317-ca6e-5e05-8130-3fad5613eec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_HerrFull_herr_a_and_natural
 -- name    : GlobalTheory.HerrFull.herr_a_and_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:30:57.611467+00:00
 -- url     : https://prove2.me/theorems/47049e09-ee60-523b-89c8-d8131496cbac

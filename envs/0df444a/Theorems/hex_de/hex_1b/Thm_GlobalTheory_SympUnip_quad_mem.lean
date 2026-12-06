@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1b.Thm_GlobalTheory_SympUnip_quad_mem
 -- name    : GlobalTheory.SympUnip.quad_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:32.435064+00:00
 -- url     : https://prove2.me/theorems/de1b72e6-b7ae-5b7f-860c-5b714d8726b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5e.Thm_GlobalTheory_ArcDetect_detect_of_tie
 -- name    : GlobalTheory.ArcDetect.detect_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:34.022293+00:00
 -- url     : https://prove2.me/theorems/b05eb4d5-648f-5e81-8ffe-822e43eb6e72

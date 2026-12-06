@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ec.Thm_GlobalTheory_OneMapAll_pins_merge
 -- name    : GlobalTheory.OneMapAll.pins_merge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:04.711036+00:00
 -- url     : https://prove2.me/theorems/5decf4f8-2460-55d7-8088-dd6abf78de14

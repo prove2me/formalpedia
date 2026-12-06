@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_BSP_exists_ringHom_comp_of_isCompl
 -- name    : GlobalTheory.BSP.exists_ringHom_comp_of_isCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:22.051916+00:00
 -- url     : https://prove2.me/theorems/e71d0ebd-aae1-59e7-ae7a-de8ec3084335

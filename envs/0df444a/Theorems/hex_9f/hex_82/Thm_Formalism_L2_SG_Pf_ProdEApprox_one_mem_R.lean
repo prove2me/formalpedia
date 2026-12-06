@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_82.Thm_Formalism_L2_SG_Pf_ProdEApprox_one_mem_R
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.one_mem_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:56.241574+00:00
 -- url     : https://prove2.me/theorems/9f82a519-3805-5dc4-b1ae-34a162566050

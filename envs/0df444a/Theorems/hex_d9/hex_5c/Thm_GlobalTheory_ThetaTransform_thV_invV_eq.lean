@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5c.Thm_GlobalTheory_ThetaTransform_thV_invV_eq
 -- name    : GlobalTheory.ThetaTransform.thV_invV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:08:11.314387+00:00
 -- url     : https://prove2.me/theorems/d95ce662-1dbc-56d1-9a24-93d5cc781b51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e0.Thm_P2M_GlobalTheory_BSP_DiscDvd____pos_lt_0652a1a42be2
 -- name    : P2M_GlobalTheory_BSP_DiscDvd____pos_lt_0652a1a42be2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:55:11.338055+00:00
 -- url     : https://prove2.me/theorems/0ee0a1ae-d95b-5cbd-86a5-fb76cb920759

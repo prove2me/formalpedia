@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_df.Thm_GlobalTheory_goodModel_coords_rat_symplectic
 -- name    : GlobalTheory.goodModel_coords_rat_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:48.97349+00:00
 -- url     : https://prove2.me/theorems/e8dff3bd-51bb-57e8-b45c-96e9488004af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_48.Thm_GlobalTheory_CompanionTheory_BaseChangeFrob_phiM_bW
 -- name    : GlobalTheory.CompanionTheory.BaseChangeFrob.phiM_bW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:22.768107+00:00
 -- url     : https://prove2.me/theorems/5c48c794-abc3-536c-9405-18877644b881

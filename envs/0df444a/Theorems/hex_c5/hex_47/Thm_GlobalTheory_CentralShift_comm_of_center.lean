@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_47.Thm_GlobalTheory_CentralShift_comm_of_center
 -- name    : GlobalTheory.CentralShift.comm_of_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:20.672548+00:00
 -- url     : https://prove2.me/theorems/c5471a33-190a-5dbf-beb6-1341350923ed

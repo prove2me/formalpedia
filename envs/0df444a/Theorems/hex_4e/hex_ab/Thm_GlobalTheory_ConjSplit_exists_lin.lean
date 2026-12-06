@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ab.Thm_GlobalTheory_ConjSplit_exists_lin
 -- name    : GlobalTheory.ConjSplit.exists_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T18:23:58.656154+00:00
 -- url     : https://prove2.me/theorems/4eabbd3a-dcca-52e0-a94b-c388dd834635

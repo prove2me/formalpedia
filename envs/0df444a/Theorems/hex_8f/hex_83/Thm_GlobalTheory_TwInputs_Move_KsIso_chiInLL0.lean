@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_83.Thm_GlobalTheory_TwInputs_Move_KsIso_chiInLL0
 -- name    : GlobalTheory.TwInputs.Move.KsIso.chiInLL0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:03.728997+00:00
 -- url     : https://prove2.me/theorems/8f83920d-42bb-5494-b614-cd4582089c5f

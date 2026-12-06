@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f1.Thm_GlobalTheory_InertAll_inertAllO_of_eta
 -- name    : GlobalTheory.InertAll.inertAllO_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:16:25.35586+00:00
 -- url     : https://prove2.me/theorems/54f150d9-e65a-5b0e-b02b-dddadb8008af

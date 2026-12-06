@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_73.Thm_GlobalTheory_CTInv_ct_mul_left_unip
 -- name    : GlobalTheory.CTInv.ct_mul_left_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:01:13.404499+00:00
 -- url     : https://prove2.me/theorems/3c739fa1-96dd-54b2-98b3-b4dbb01df578

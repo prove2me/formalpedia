@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9a.Thm_GlobalTheory_BKReal_galOW_inclO
 -- name    : GlobalTheory.BKReal.galOW_inclO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:26.242422+00:00
 -- url     : https://prove2.me/theorems/c79ae1c2-77ec-5ed2-8593-e9fb886f3401

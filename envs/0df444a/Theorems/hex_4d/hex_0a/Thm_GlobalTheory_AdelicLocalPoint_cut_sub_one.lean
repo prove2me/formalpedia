@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0a.Thm_GlobalTheory_AdelicLocalPoint_cut_sub_one
 -- name    : GlobalTheory.AdelicLocalPoint.cut_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:48:22.707653+00:00
 -- url     : https://prove2.me/theorems/4d0a7bc7-1027-56da-965b-5d8c237d0d92

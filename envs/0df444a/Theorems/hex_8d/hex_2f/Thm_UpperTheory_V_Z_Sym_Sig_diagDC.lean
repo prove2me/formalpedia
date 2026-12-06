@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2f.Thm_UpperTheory_V_Z_Sym_Sig_diagDC
 -- name    : UpperTheory.V.Z.Sym.Sig.diagDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:58:02.711871+00:00
 -- url     : https://prove2.me/theorems/8d2fddaa-2373-5d03-bd1a-4dc8f1f55b4a

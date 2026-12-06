@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_43.Thm_GlobalTheory_SlopeRec_thetaExp_kap_kapTop
 -- name    : GlobalTheory.SlopeRec.thetaExp_kap_kapTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:57:27.960774+00:00
 -- url     : https://prove2.me/theorems/f843e820-fe29-58a6-a0d3-fa7052375bd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_37.Thm_GlobalTheory_T_reduced_special_fibre_global_field
 -- name    : GlobalTheory.T.reduced_special_fibre_global_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:26.393678+00:00
 -- url     : https://prove2.me/theorems/f4373b90-e8ab-5a35-92e2-5eda8b8bcdf5

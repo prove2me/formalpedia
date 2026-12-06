@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_05.Thm_GlobalTheory_BotPairSmall_CondXi_conj_smul_le_of_isConjPl
 -- name    : GlobalTheory.BotPairSmall.CondXi.conj_smul_le_of_isConjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:16.619033+00:00
 -- url     : https://prove2.me/theorems/0105a59f-2662-5565-a264-37379ea28f22

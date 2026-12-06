@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_16.Thm_GlobalTheory_BigNZ_I_zero_of_finPart
 -- name    : GlobalTheory.BigNZ.I_zero_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:43.141611+00:00
 -- url     : https://prove2.me/theorems/931606d0-9912-50ac-8c8c-1ad1d3ffd387

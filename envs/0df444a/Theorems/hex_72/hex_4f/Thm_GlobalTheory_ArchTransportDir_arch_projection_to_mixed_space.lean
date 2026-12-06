@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4f.Thm_GlobalTheory_ArchTransportDir_arch_projection_to_mixed_space
 -- name    : GlobalTheory.ArchTransportDir.arch_projection_to_mixed_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:29:04.588648+00:00
 -- url     : https://prove2.me/theorems/724fecf6-a4b8-5b77-9d91-ad21cb8b0286

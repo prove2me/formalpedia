@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cf.Thm_GlobalTheory_CompanionTheory_ContLine_fixed_const
 -- name    : GlobalTheory.CompanionTheory.ContLine.fixed_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:45:50.185808+00:00
 -- url     : https://prove2.me/theorems/93cf5d13-52f9-5aa2-9e82-567689129010

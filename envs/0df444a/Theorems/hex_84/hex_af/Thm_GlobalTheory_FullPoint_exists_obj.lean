@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_af.Thm_GlobalTheory_FullPoint_exists_obj
 -- name    : GlobalTheory.FullPoint.exists_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:37:44.932814+00:00
 -- url     : https://prove2.me/theorems/84af8b51-8c07-5f61-ace1-ddb7751a353c

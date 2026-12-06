@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ce.Thm_GlobalTheory_FlipVertexInv_flips_isAdmissible
 -- name    : GlobalTheory.FlipVertexInv.flips_isAdmissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:44:29.990936+00:00
 -- url     : https://prove2.me/theorems/97cef404-0fe9-5f4b-b610-ae82a2a78361

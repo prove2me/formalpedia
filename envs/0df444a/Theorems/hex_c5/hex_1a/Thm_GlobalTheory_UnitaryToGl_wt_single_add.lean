@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1a.Thm_GlobalTheory_UnitaryToGl_wt_single_add
 -- name    : GlobalTheory.UnitaryToGl.wt_single_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:15.567601+00:00
 -- url     : https://prove2.me/theorems/c51ac597-a383-5b90-9bf4-6aefe7a8b8d3

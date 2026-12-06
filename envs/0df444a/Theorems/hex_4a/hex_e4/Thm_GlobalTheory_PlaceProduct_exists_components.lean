@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e4.Thm_GlobalTheory_PlaceProduct_exists_components
 -- name    : GlobalTheory.PlaceProduct.exists_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:46:25.564949+00:00
 -- url     : https://prove2.me/theorems/4ae43877-f4ea-5d3e-9cc1-a784b558124d

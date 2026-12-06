@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cd.Thm_GlobalTheory_BCT_ClSumParam_clSum_eq_finsum_param
 -- name    : GlobalTheory.BCT.ClSumParam.clSum_eq_finsum_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:46:30.432188+00:00
 -- url     : https://prove2.me/theorems/7dcdb669-b581-56de-ba81-ea83e98c85d1

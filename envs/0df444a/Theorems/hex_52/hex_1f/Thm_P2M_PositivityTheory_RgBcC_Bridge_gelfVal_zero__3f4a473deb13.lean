@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1f.Thm_P2M_PositivityTheory_RgBcC_Bridge_gelfVal_zero__3f4a473deb13
 -- name    : P2M_PositivityTheory_RgBcC_Bridge_gelfVal_zero__3f4a473deb13
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:42.653499+00:00
 -- url     : https://prove2.me/theorems/521ff1ae-ef48-57ec-86f5-e235fdeb1c6d

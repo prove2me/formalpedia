@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3b.Thm_GlobalTheory_BesselPeriodNonzero_exists_kFin_period_ne_zero
 -- name    : GlobalTheory.BesselPeriodNonzero.exists_kFin_period_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:24:07.243672+00:00
 -- url     : https://prove2.me/theorems/6b3b0779-be68-590c-a4fb-a9857d0693e3

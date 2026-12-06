@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7f.Thm_GlobalTheory_HeisLineF_line_zero
 -- name    : GlobalTheory.HeisLineF.line_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:02:19.888547+00:00
 -- url     : https://prove2.me/theorems/797f6a70-111f-5b49-b61a-07577327bee7

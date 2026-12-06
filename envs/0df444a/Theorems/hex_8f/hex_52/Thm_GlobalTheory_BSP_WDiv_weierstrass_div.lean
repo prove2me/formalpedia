@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_52.Thm_GlobalTheory_BSP_WDiv_weierstrass_div
 -- name    : GlobalTheory.BSP.WDiv.weierstrass_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T21:00:04.075208+00:00
 -- url     : https://prove2.me/theorems/8f5262c0-3f10-5458-a60f-e0f4abf47245

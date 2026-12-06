@@ -78666,7 +78666,7 @@
 {"parent": "Kyprianou.Ch09.stageC_result_9_6", "child": "Kyprianou_Ch09_SourceAppell", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_7", "child": "Kyprianou_Ch09_SourceAppell", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_8", "child": "Kyprianou_Ch09_AppellSource", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch09.stageC_result_9_9", "child": "Kyprianou_Ch09_SourceAppell", "via": ["statement"]}
+{"parent": "Kyprianou.Ch09.stageC_result_9_9", "child": "Kyprianou_Ch09_SourceAppell", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_1", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_1_i", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}
 {"parent": "Kyprianou.Ch10.Draft.exercise_10_1_ii", "child": "Kyprianou_Ch10_DraftSourceBundle", "via": ["statement"]}

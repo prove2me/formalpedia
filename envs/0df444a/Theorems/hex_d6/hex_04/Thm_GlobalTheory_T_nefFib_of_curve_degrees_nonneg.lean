@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_04.Thm_GlobalTheory_T_nefFib_of_curve_degrees_nonneg
 -- name    : GlobalTheory.T.nefFib_of_curve_degrees_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:09:51.690364+00:00
 -- url     : https://prove2.me/theorems/d604033c-8158-51b2-8d90-1427843b6666

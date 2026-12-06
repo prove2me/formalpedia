@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cd.Thm_GlobalTheory_BadPlace_datP_ne_zero_unpack
 -- name    : GlobalTheory.BadPlace.datP_ne_zero_unpack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:07.660118+00:00
 -- url     : https://prove2.me/theorems/43cd0b02-1ed7-5ee1-89e2-09c803eb86af

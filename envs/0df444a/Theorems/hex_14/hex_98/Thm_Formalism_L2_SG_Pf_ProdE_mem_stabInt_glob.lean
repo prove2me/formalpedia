@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_98.Thm_Formalism_L2_SG_Pf_ProdE_mem_stabInt_glob
 -- name    : Formalism.L2.SG.Pf.ProdE.mem_stabInt_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:19:05.16765+00:00
 -- url     : https://prove2.me/theorems/14985a66-2994-506f-ab5b-c349f1442e66

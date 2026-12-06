@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_16.Thm_GlobalTheory_CentralShift_map_center
 -- name    : GlobalTheory.CentralShift.map_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:00:09.434487+00:00
 -- url     : https://prove2.me/theorems/2d1601ad-7bba-5831-8558-404d75c5ddf4

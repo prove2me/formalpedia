@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f5.Thm_GlobalTheory_SchrIrred_schr_irreducible
 -- name    : GlobalTheory.SchrIrred.schr_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:48:09.893409+00:00
 -- url     : https://prove2.me/theorems/0ff5d06a-bb3f-5826-83a4-5636e19feed6

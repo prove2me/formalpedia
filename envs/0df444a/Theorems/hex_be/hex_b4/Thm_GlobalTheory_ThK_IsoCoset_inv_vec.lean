@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b4.Thm_GlobalTheory_ThK_IsoCoset_inv_vec
 -- name    : GlobalTheory.ThK.IsoCoset.inv_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:09:24.097395+00:00
 -- url     : https://prove2.me/theorems/beb43c43-fa17-5f00-9e53-e294a54a8988

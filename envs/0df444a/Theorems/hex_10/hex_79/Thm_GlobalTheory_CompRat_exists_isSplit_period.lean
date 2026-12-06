@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_79.Thm_GlobalTheory_CompRat_exists_isSplit_period
 -- name    : GlobalTheory.CompRat.exists_isSplit_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:58:30.287936+00:00
 -- url     : https://prove2.me/theorems/10796c4a-7843-5966-90a7-9d7fa31cab9c

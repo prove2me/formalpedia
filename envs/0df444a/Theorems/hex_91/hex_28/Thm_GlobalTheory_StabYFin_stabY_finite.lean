@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_28.Thm_GlobalTheory_StabYFin_stabY_finite
 -- name    : GlobalTheory.StabYFin.stabY_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:31.550795+00:00
 -- url     : https://prove2.me/theorems/91282577-3015-5bb0-ad26-2c62740de397

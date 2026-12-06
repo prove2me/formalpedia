@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_47.Thm_GlobalTheory_DefPt_ReadsPt_exists_chg
 -- name    : GlobalTheory.DefPt.ReadsPt.exists_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:03:00.377969+00:00
 -- url     : https://prove2.me/theorems/21472f65-5b73-5966-aa8e-4e2c8b8ed164

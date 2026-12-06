@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ce.Thm_UpperTheory_ConvolutionTheory_R2_M_measurable_wt
 -- name    : UpperTheory.ConvolutionTheory.R2.M.measurable_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:56:03.564068+00:00
 -- url     : https://prove2.me/theorems/3bce1578-6821-5df7-b89b-87756b630363

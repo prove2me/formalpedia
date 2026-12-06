@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e5.Thm_UpperTheory_GalS_heckeQ
 -- name    : UpperTheory.GalS.heckeQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:57:11.705004+00:00
 -- url     : https://prove2.me/theorems/93e50de8-3154-52cc-8664-dcea8720dc9b

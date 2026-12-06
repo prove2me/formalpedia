@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ae.Thm_GlobalTheory_cxPts_var_compact_manifold
 -- name    : GlobalTheory.cxPts_var_compact_manifold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:21.509487+00:00
 -- url     : https://prove2.me/theorems/e9ae0f15-a0e4-5716-b66f-7b52ad6dee4b

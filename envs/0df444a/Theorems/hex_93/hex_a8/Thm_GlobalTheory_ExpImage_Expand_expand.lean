@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a8.Thm_GlobalTheory_ExpImage_Expand_expand
 -- name    : GlobalTheory.ExpImage.Expand.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:36:58.739693+00:00
 -- url     : https://prove2.me/theorems/93a8c241-f66f-56ae-a96d-013c25529f0c

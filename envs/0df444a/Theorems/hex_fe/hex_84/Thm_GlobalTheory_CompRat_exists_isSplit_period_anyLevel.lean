@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_84.Thm_GlobalTheory_CompRat_exists_isSplit_period_anyLevel
 -- name    : GlobalTheory.CompRat.exists_isSplit_period_anyLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:06:53.444604+00:00
 -- url     : https://prove2.me/theorems/fe8481d6-4ff5-58c2-b8a6-1d055fa50e1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_89.Thm_GlobalTheory_T_linearIndependent_changedRationalFrames_of_unitriangular
 -- name    : GlobalTheory.T.linearIndependent_changedRationalFrames_of_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:23.972575+00:00
 -- url     : https://prove2.me/theorems/ba896a13-bf58-5953-adb4-18daf1a9081b

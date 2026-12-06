@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ef.Thm_GlobalTheory_HTLat_OmegaRank_exists_lieEquiv
 -- name    : GlobalTheory.HTLat.OmegaRank.exists_lieEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:55:43.004606+00:00
 -- url     : https://prove2.me/theorems/07efdfcf-a28e-5046-b95e-9604f8d2d466

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4d.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_step
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:14.381283+00:00
 -- url     : https://prove2.me/theorems/124d8b79-b34b-5918-afc6-6d69cdfc7b55

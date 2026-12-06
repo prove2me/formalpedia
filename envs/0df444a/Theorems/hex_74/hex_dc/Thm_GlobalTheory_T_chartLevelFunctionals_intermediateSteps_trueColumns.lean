@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_dc.Thm_GlobalTheory_T_chartLevelFunctionals_intermediateSteps_trueColumns
 -- name    : GlobalTheory.T.chartLevelFunctionals_intermediateSteps_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:04:15.571241+00:00
 -- url     : https://prove2.me/theorems/74dce477-a73d-529f-90c7-1adda0ae81e7

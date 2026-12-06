@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7f.Thm_GlobalTheory_TateRel_lev_sum
 -- name    : GlobalTheory.TateRel.lev_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:44.516848+00:00
 -- url     : https://prove2.me/theorems/397f7837-a038-5508-93dc-e80bd9733171

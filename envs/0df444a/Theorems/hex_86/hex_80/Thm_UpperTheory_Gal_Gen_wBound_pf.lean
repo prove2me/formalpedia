@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_80.Thm_UpperTheory_Gal_Gen_wBound_pf
 -- name    : UpperTheory.Gal.Gen.wBound_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:58.893621+00:00
 -- url     : https://prove2.me/theorems/86803def-1dee-53f9-8169-1c9a020e92ec

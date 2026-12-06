@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_cb.Thm_GlobalTheory_Proof_FiniteInertiaImage_finite_image_galTate
 -- name    : GlobalTheory.Proof.FiniteInertiaImage.finite_image_galTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:57:45.218796+00:00
 -- url     : https://prove2.me/theorems/44cb11c5-c1ca-563d-845d-291c0c569ac4

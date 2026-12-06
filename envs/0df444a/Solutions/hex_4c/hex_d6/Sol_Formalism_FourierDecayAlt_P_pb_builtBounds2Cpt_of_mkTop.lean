@@ -1,0 +1,65 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.pb_builtBounds2Cpt_of_mkTop
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-06T00:16:40.187381+00:00
+-- url     : https://prove2.me/submissions/272273b1-4612-46af-8e74-3119909069a4
+
+import Definitions.hex_dc.hex_9f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BuiltBoundsCompactOfHeadTop
+import Definitions.hex_2d.hex_ef.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PbHeadTopOfMkTop
+import Definitions.hex_78.hex_96.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PbBuiltBounds2CptOfMkTop
+import Theorems.hex_04.hex_de.Thm_Formalism_FourierDecayAlt_P_CutEX_exceptional_assumption_holds
+import Theorems.hex_15.hex_ad.Thm_Formalism_FourierDecayAlt_P_CutEX_exhPic_of_leaves
+import Theorems.hex_f5.hex_2e.Thm_Formalism_FourierDecayAlt_P_built_bounds_compact_of_head_top
+import Theorems.hex_e7.hex_07.Thm_Formalism_FourierDecayAlt_P_compact_truncation_construction
+import Theorems.hex_29.hex_7c.Thm_Formalism_FourierDecayAlt_P_determinant_exceptional_holds
+import Theorems.hex_c7.hex_29.Thm_Formalism_FourierDecayAlt_P_frame_parameter_regularity
+import Theorems.hex_96.hex_13.Thm_Formalism_FourierDecayAlt_P_head_family_exhaustion
+import Theorems.hex_bd.hex_ab.Thm_Formalism_FourierDecayAlt_P_head_picture
+import Theorems.hex_60.hex_03.Thm_Formalism_FourierDecayAlt_P_level_zero_picture_of_slice
+import Theorems.hex_bd.hex_fc.Thm_Formalism_FourierDecayAlt_P_pb_headTop_of
+import Theorems.hex_c2.hex_62.Thm_Formalism_FourierDecayAlt_P_pb_radWordSliceOfHeadPic
+import Theorems.hex_8b.hex_df.Thm_Formalism_FourierDecayAlt_P_pullback_equivalence
+import Theorems.hex_f4.hex_75.Thm_Formalism_FourierDecayAlt_P_pullback_right_action
+import Theorems.hex_a2.hex_39.Thm_Formalism_FourierDecayAlt_P_pullback_smooth
+import Theorems.hex_75.hex_10.Thm_Formalism_FourierDecayAlt_P_pullback_support
+import Theorems.hex_29.hex_f5.Thm_Formalism_FourierDecayAlt_P_radial_extension_exceptional
+import Theorems.hex_f0.hex_b2.Thm_Formalism_FourierDecayAlt_P_radial_of_function_exceptional
+import Theorems.hex_21.hex_90.Thm_Formalism_FourierDecayAlt_P_radial_slice_top
+import Theorems.hex_cf.hex_fc.Thm_Formalism_FourierDecayAlt_P_residue_top_exceptional_level
+import Theorems.hex_87.hex_e4.Thm_Formalism_FourierDecayAlt_P_slice_top_exhaustion
+import Theorems.hex_6c.hex_8d.Thm_Formalism_FourierDecayAlt_P_top_point_existence
+import Theorems.hex_44.hex_f7.Thm_Formalism_FourierDecayAlt_P_top_unipotent_integral
+import Theorems.hex_b8.hex_26.Thm_Formalism_FourierDecayAlt_P_unipotent_weight_top
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+
+section
+namespace Formalism.FourierDecayAlt.P
+theorem pb_exhPic_of_mkTop (hMk : CutEX.MkTop) : PBI.ExhPic :=
+  CutEX.exhPic_of_leaves CutEX.exceptional_assumption_holds unipotent_weight_top slice_top_exhaustion pullback_smooth
+    pullback_right_action pullback_support pullback_equivalence hMk compact_truncation_construction top_point_existence
+    determinant_exceptional_holds head_family_exhaustion radial_slice_top radial_of_function_exceptional radial_extension_exceptional
+    residue_top_exceptional_level frame_parameter_regularity (pb_radWordSliceOfHeadPic head_picture) level_zero_picture_of_slice
+end Formalism.FourierDecayAlt.P
+end
+section
+namespace Formalism.FourierDecayAlt.P
+theorem pb_headTop_of_mkTop (hMk : CutEX.MkTop) : KB.HeadTop :=
+  pb_headTop_of top_unipotent_integral (pb_exhPic_of_mkTop hMk)
+end Formalism.FourierDecayAlt.P
+end
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+theorem solution (hM : CutEX.MkTop) : Formalism.FourierDecayAlt.KB.BuiltBounds2Cpt := by
+  exact built_bounds_compact_of_head_top (pb_headTop_of_mkTop hM)

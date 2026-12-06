@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_85.Thm_GlobalTheory_LiftScalarL_g_mem_core
 -- name    : GlobalTheory.LiftScalarL.g_mem_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:44:26.387842+00:00
 -- url     : https://prove2.me/theorems/3e858cfe-713f-53dd-8819-177e1756696b

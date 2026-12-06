@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_73.Thm_CrystallineSemistableComparison_HT_constant_weight_sum_bound_exu
 -- name    : CrystallineSemistableComparison.HT.constant_weight_sum_bound.exu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:36:16.764845+00:00
 -- url     : https://prove2.me/theorems/ad73528d-bfb5-513d-8e2f-c9f98eb6f467

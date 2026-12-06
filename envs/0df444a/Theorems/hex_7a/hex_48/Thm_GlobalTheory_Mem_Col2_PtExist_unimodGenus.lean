@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_48.Thm_GlobalTheory_Mem_Col2_PtExist_unimodGenus
 -- name    : GlobalTheory.Mem.Col2.PtExist.unimodGenus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:49:24.699852+00:00
 -- url     : https://prove2.me/theorems/7a48bafd-103e-579e-923f-3599273ad6bc

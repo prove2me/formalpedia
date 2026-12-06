@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_50.Thm_GlobalTheory_LoopC_RowGlue_main
 -- name    : GlobalTheory.LoopC.RowGlue.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:17:01.488564+00:00
 -- url     : https://prove2.me/theorems/2f506c4a-4e82-5c01-bc58-cabaa92d287b

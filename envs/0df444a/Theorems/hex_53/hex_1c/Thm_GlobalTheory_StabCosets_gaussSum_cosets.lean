@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1c.Thm_GlobalTheory_StabCosets_gaussSum_cosets
 -- name    : GlobalTheory.StabCosets.gaussSum_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:19:39.890385+00:00
 -- url     : https://prove2.me/theorems/531cbd62-9615-557f-b8c3-9ad01be36951

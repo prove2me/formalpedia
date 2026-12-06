@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a8.Thm_GlobalTheory_TypeSum_FrameChange_word_map
 -- name    : GlobalTheory.TypeSum.FrameChange.word_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:51.834772+00:00
 -- url     : https://prove2.me/theorems/4ba8c400-5550-5e65-ac18-b8ce93221bfd

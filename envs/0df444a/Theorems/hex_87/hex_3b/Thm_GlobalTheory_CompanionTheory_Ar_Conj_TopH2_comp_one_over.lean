@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3b.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_comp_one_over
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.comp_one_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:59:03.329011+00:00
 -- url     : https://prove2.me/theorems/873b774b-b926-58e3-8bc4-9473f7425ddf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_51.Thm_GlobalTheory_ArcCM_RunNum_conj_rt_ne
 -- name    : GlobalTheory.ArcCM.RunNum.conj_rt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:04.456679+00:00
 -- url     : https://prove2.me/theorems/a5515874-5c59-5ab8-aaf5-ac34f4523857

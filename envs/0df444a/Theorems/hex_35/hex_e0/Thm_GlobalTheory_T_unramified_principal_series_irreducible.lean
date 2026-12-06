@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e0.Thm_GlobalTheory_T_unramified_principal_series_irreducible
 -- name    : GlobalTheory.T.unramified_principal_series_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:59:36.063493+00:00
 -- url     : https://prove2.me/theorems/35e0c9bb-0cfe-56e7-9feb-ca5c7d84d775

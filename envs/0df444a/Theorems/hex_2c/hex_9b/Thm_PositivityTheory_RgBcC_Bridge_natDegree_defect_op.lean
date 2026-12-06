@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9b.Thm_PositivityTheory_RgBcC_Bridge_natDegree_defect_op
 -- name    : PositivityTheory.RgBcC.Bridge.natDegree_defect_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:38.417646+00:00
 -- url     : https://prove2.me/theorems/2c9b0a59-d08e-5725-9f1c-c2838b650f73

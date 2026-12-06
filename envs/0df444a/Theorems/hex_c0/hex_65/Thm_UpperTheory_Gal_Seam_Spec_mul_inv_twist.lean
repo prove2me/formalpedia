@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_65.Thm_UpperTheory_Gal_Seam_Spec_mul_inv_twist
 -- name    : UpperTheory.Gal.Seam.Spec.mul_inv_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:18.702691+00:00
 -- url     : https://prove2.me/theorems/c065bbe0-a7d4-5129-99a4-1db1e96bb6d4

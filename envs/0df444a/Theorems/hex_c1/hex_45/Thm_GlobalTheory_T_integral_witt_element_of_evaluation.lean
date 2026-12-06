@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_45.Thm_GlobalTheory_T_integral_witt_element_of_evaluation
 -- name    : GlobalTheory.T.integral_witt_element_of_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:10:36.72337+00:00
 -- url     : https://prove2.me/theorems/c145d803-dd9f-5472-8d84-816a48e3c011

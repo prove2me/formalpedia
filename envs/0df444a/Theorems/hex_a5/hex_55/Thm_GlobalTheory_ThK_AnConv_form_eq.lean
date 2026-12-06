@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_55.Thm_GlobalTheory_ThK_AnConv_form_eq
 -- name    : GlobalTheory.ThK.AnConv.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:56:52.832565+00:00
 -- url     : https://prove2.me/theorems/a5552a99-f6c5-5dfb-b40d-2da66f31ebbd

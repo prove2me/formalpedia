@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f6.Thm_P2M_GlobalTheory_CompanionTheory_EpsteinMain_Hd_continuous_pairAt____53c5bc44fd2d
 -- name    : P2M_GlobalTheory_CompanionTheory_EpsteinMain_Hd_continuous_pairAt____53c5bc44fd2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:41:20.402142+00:00
 -- url     : https://prove2.me/theorems/77f6076d-ea05-5caf-91cf-5d588a121352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_95.Thm_GlobalTheory_DblBox_psi_neg
 -- name    : GlobalTheory.DblBox.psi_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:59:23.693021+00:00
 -- url     : https://prove2.me/theorems/4d95650b-dd0c-5157-b1eb-349273cf3e57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bf.Thm_GlobalTheory_SphTheta_mixed_torus_value
 -- name    : GlobalTheory.SphTheta.mixed_torus_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:04:06.188852+00:00
 -- url     : https://prove2.me/theorems/bdbf07eb-e4f1-5034-8a2a-96293ef3aa49

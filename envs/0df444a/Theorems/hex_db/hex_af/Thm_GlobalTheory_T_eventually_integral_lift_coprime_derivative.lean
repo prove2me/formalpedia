@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_af.Thm_GlobalTheory_T_eventually_integral_lift_coprime_derivative
 -- name    : GlobalTheory.T.eventually_integral_lift_coprime_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:46:48.182824+00:00
 -- url     : https://prove2.me/theorems/dbaf586d-37b5-51ff-acfa-397399cc3cfb

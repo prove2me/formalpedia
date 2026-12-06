@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_eb.Thm_GlobalTheory_FockCompactAction_det_conj
 -- name    : GlobalTheory.FockCompactAction.det_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:58.288136+00:00
 -- url     : https://prove2.me/theorems/d1eb8d15-5ff6-5c1a-b7db-f6d84bd42193

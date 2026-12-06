@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c6.Thm_GlobalTheory_ExportPin_Model_theta_cast
 -- name    : GlobalTheory.ExportPin.Model.theta_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:50:17.968273+00:00
 -- url     : https://prove2.me/theorems/29c6c3ea-eaa8-5416-a49f-c73d2b392159

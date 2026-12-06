@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_26.Thm_GlobalTheory_FockCompactAction_isCartanInv_one
 -- name    : GlobalTheory.FockCompactAction.isCartanInv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:56.462526+00:00
 -- url     : https://prove2.me/theorems/ef2650aa-d4f2-59c7-98ab-90fe487eadd3

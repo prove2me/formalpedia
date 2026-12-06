@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bc.Thm_GlobalTheory_ThetaLevel_symp_eq_symplO
 -- name    : GlobalTheory.ThetaLevel.symp_eq_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:26.244332+00:00
 -- url     : https://prove2.me/theorems/b6bcea21-e8e9-5ac2-a478-1efd1c559187

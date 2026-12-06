@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_14.Thm_GlobalTheory_Mem_Col2_DiaChart_dilTied
 -- name    : GlobalTheory.Mem.Col2.DiaChart.dilTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:35:58.908482+00:00
 -- url     : https://prove2.me/theorems/69141a2e-b738-5caf-802e-f7b2a8ca7abe

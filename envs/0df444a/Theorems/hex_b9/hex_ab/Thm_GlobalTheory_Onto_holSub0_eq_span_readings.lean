@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ab.Thm_GlobalTheory_Onto_holSub0_eq_span_readings
 -- name    : GlobalTheory.Onto.holSub0_eq_span_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:47:16.695006+00:00
 -- url     : https://prove2.me/theorems/b9abd584-f46c-5a4d-92b0-99baaac3ecbe

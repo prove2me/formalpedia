@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a2.Thm_GlobalTheory_UnitOverP_exists_gen
 -- name    : GlobalTheory.UnitOverP.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:55.178163+00:00
 -- url     : https://prove2.me/theorems/efa229ec-7540-54ce-84b7-12f30266c3b7

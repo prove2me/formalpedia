@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5d.Thm_GroundTheory_PAdicHodge_ACris_mem_unramifiedClosure_of_iotaPlus_eq
 -- name    : GroundTheory.PAdicHodge.ACris.mem_unramifiedClosure_of_iotaPlus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:52:18.015648+00:00
 -- url     : https://prove2.me/theorems/455d12c4-95a9-55d9-9de3-29bf3bdf5396

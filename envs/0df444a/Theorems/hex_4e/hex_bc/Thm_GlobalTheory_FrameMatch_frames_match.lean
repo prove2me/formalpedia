@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bc.Thm_GlobalTheory_FrameMatch_frames_match
 -- name    : GlobalTheory.FrameMatch.frames_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:07:22.612452+00:00
 -- url     : https://prove2.me/theorems/4ebc5703-cae6-5d0c-a7ec-4945e88e2fb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1d.Thm_GlobalTheory_RopCusp_ropG_mem_L2cusp
 -- name    : GlobalTheory.RopCusp.ropG_mem_L2cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:17:00.77792+00:00
 -- url     : https://prove2.me/theorems/be1d305f-44c1-5021-81cf-b1baf5d78dd0

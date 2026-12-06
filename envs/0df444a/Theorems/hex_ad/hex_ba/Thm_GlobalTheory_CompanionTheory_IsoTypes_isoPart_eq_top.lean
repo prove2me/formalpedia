@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ba.Thm_GlobalTheory_CompanionTheory_IsoTypes_isoPart_eq_top
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.isoPart_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:30:20.396975+00:00
 -- url     : https://prove2.me/theorems/adba8562-3aed-598b-bc34-0201fd457676

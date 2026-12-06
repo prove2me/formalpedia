@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c3.Thm_PositivityTheory_SiegelWeilFormula_KSing_fc_avg
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.fc_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:15:59.161216+00:00
 -- url     : https://prove2.me/theorems/4fc301ec-b581-5619-9000-2e081b81aee4

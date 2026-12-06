@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8d.Thm_GlobalTheory_GoodMetric_PolyRep_lie_detModel
 -- name    : GlobalTheory.GoodMetric.PolyRep.lie_detModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:25.794896+00:00
 -- url     : https://prove2.me/theorems/098d038b-fc51-52b7-8b98-abfe2e505e99

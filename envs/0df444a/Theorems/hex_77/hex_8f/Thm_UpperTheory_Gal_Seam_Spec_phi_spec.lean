@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8f.Thm_UpperTheory_Gal_Seam_Spec_phi_spec
 -- name    : UpperTheory.Gal.Seam.Spec.phi_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:46:26.461866+00:00
 -- url     : https://prove2.me/theorems/778ff7f9-6872-5bd5-a3d2-a43666c89246

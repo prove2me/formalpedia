@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_da.Thm_GlobalTheory_TraceConjCofinite_main
 -- name    : GlobalTheory.TraceConjCofinite.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:42.697691+00:00
 -- url     : https://prove2.me/theorems/d0dae660-e5d1-5bbb-99a7-efb159b7c1df

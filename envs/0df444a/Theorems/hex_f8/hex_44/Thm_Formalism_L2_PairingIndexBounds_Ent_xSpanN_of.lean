@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_44.Thm_Formalism_L2_PairingIndexBounds_Ent_xSpanN_of
 -- name    : Formalism.L2.PairingIndexBounds.Ent.xSpanN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:37:16.793903+00:00
 -- url     : https://prove2.me/theorems/f844ff53-1bab-528b-a3ff-abc7475392e9

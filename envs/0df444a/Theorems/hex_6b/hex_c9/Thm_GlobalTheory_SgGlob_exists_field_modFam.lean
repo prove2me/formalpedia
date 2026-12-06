@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c9.Thm_GlobalTheory_SgGlob_exists_field_modFam
 -- name    : GlobalTheory.SgGlob.exists_field_modFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:19:34.104884+00:00
 -- url     : https://prove2.me/theorems/6bc91e3a-9916-54a8-82dc-38436a5a40a1

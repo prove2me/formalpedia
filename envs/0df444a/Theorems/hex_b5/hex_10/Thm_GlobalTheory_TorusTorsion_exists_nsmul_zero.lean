@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_10.Thm_GlobalTheory_TorusTorsion_exists_nsmul_zero
 -- name    : GlobalTheory.TorusTorsion.exists_nsmul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:00:04.009145+00:00
 -- url     : https://prove2.me/theorems/b5101ee4-d421-5ba8-b771-61b3e386c2ac

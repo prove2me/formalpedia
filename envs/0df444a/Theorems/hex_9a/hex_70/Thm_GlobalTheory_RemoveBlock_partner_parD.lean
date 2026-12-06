@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_70.Thm_GlobalTheory_RemoveBlock_partner_parD
 -- name    : GlobalTheory.RemoveBlock.partner_parD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:24:31.703772+00:00
 -- url     : https://prove2.me/theorems/9a70f3c6-10c3-5cc8-850e-ac672aa0a6fd

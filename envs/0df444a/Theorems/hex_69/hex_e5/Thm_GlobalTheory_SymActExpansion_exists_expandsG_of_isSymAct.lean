@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e5.Thm_GlobalTheory_SymActExpansion_exists_expandsG_of_isSymAct
 -- name    : GlobalTheory.SymActExpansion.exists_expandsG_of_isSymAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:39.715741+00:00
 -- url     : https://prove2.me/theorems/69e524fc-c684-5eeb-ae8d-204b188eecdb

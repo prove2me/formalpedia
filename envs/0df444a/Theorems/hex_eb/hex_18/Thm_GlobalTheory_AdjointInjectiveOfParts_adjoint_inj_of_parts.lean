@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_18.Thm_GlobalTheory_AdjointInjectiveOfParts_adjoint_inj_of_parts
 -- name    : GlobalTheory.AdjointInjectiveOfParts.adjoint_inj_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:46:07.0932+00:00
 -- url     : https://prove2.me/theorems/eb187b1c-7ace-5757-9d17-78dcce6bd936

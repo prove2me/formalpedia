@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_77.Thm_GlobalTheory_HodgeOfTrue_conj_of_frob
 -- name    : GlobalTheory.HodgeOfTrue.conj_of_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:05:23.168315+00:00
 -- url     : https://prove2.me/theorems/537787fb-a0c0-5c9d-b479-a909c87f2e74

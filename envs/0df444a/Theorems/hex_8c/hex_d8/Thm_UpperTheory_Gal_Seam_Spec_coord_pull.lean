@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d8.Thm_UpperTheory_Gal_Seam_Spec_coord_pull
 -- name    : UpperTheory.Gal.Seam.Spec.coord_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:14.602639+00:00
 -- url     : https://prove2.me/theorems/8cd8bf4b-0589-5ebc-a7eb-5aee0a347e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_96.Thm_GroundTheory_Global_IdeleClassLimit_abstractSymbol_mk_finiteEmbedding
 -- name    : GroundTheory.Global.IdeleClassLimit.abstractSymbol_mk_finiteEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:05:38.192001+00:00
 -- url     : https://prove2.me/theorems/8c9692db-5e59-5166-8104-9f25efb8e768

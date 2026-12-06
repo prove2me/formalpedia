@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3e.Thm_GlobalTheory_Amb_lbIso_pull_tw
 -- name    : GlobalTheory.Amb.lbIso_pull_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:29.038108+00:00
 -- url     : https://prove2.me/theorems/ae3e2e06-9d19-5ef8-a3e7-f60e5a72086c

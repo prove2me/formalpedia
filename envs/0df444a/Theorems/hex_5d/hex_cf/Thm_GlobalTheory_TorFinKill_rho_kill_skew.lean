@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cf.Thm_GlobalTheory_TorFinKill_rho_kill_skew
 -- name    : GlobalTheory.TorFinKill.rho_kill_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:43.861294+00:00
 -- url     : https://prove2.me/theorems/5dcf9bbb-cff8-52f1-bec7-a61155c046c6

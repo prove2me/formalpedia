@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c1.Thm_GlobalTheory_HWL_charRep_crys_jump_one
 -- name    : GlobalTheory.HWL.charRep_crys_jump_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:00:16.043193+00:00
 -- url     : https://prove2.me/theorems/21c1e8aa-f5a8-5676-8380-31a90d3a4de7

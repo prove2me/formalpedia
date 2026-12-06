@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a5.Thm_GlobalTheory_ArcQ_arcDatum_arcLieBasis
 -- name    : GlobalTheory.ArcQ.arcDatum_arcLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:48:35.634104+00:00
 -- url     : https://prove2.me/theorems/26a5cda1-9a77-5377-97e6-b6abc790a8a1

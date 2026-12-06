@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b0.Thm_PositivityTheory_SiegelWeilFormula_Kdil_abs_tw
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.abs_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:03.238316+00:00
 -- url     : https://prove2.me/theorems/08b06164-df04-544a-9c19-9a4e9534aa07

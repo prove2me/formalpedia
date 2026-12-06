@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_12.Thm_GlobalTheory_TwFour_isoPart_map_eq_zero
 -- name    : GlobalTheory.TwFour.isoPart_map_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:08:04.590868+00:00
 -- url     : https://prove2.me/theorems/a5125d96-eb8e-51a9-9fae-76faf8d13e2b

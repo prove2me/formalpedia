@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_02.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_psi_measure_preserving
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.psi_measure_preserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T11:34:16.156643+00:00
 -- url     : https://prove2.me/theorems/f402f61a-aa3f-54ec-a6cf-70241de700f6

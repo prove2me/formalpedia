@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_da.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDZ_commute_pair_48c940c16240
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDZ_commute_pair_48c940c16240
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:55:24.94502+00:00
 -- url     : https://prove2.me/theorems/59da661e-5840-59f0-8a7d-100ef01baac5

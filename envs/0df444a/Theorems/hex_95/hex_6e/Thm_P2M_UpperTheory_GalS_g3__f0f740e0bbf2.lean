@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6e.Thm_P2M_UpperTheory_GalS_g3__f0f740e0bbf2
 -- name    : P2M_UpperTheory_GalS_g3__f0f740e0bbf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:45:45.723704+00:00
 -- url     : https://prove2.me/theorems/956e260a-dc55-520d-8b67-30aecaefa87e

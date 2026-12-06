@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_84.Thm_UpperTheory_ConvolutionTheory_R2_Fo_fkBasic
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.fkBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:46:06.863907+00:00
 -- url     : https://prove2.me/theorems/54843b28-2b04-57a6-b48e-259a14259150

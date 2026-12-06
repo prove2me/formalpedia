@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5e.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_patchC_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.patchC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:47:14.51802+00:00
 -- url     : https://prove2.me/theorems/d55e6c86-22c1-5b28-85a7-0377bb30d8f4

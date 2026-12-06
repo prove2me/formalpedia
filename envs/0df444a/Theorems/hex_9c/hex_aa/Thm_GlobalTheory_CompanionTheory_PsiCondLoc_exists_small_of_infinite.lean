@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_aa.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_exists_small_of_infinite
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.exists_small_of_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:25:08.257466+00:00
 -- url     : https://prove2.me/theorems/9caaa773-0094-5fd0-9837-10e0833f83a5

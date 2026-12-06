@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_97.Thm_CompanionTheory_RgGu_SRC_SrMult_cl_injective
 -- name    : CompanionTheory.RgGu.SRC.SrMult.cl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:38.124701+00:00
 -- url     : https://prove2.me/theorems/c49792c5-9214-5a3d-8e9e-079eb80c9621

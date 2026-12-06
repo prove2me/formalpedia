@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_04.Thm_GlobalTheory_PlaneLevi_form_add_right
 -- name    : GlobalTheory.PlaneLevi.form_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:25.4143+00:00
 -- url     : https://prove2.me/theorems/de0487a5-222a-506e-88e3-ec65baaad75c

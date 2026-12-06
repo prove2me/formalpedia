@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_04.Thm_GlobalTheory_RealDirCoord_eps_mul_snd
 -- name    : GlobalTheory.RealDirCoord.eps_mul_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:08:11.813869+00:00
 -- url     : https://prove2.me/theorems/1a04780d-5c8c-514b-88f4-2c598005242e

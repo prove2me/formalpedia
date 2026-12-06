@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_71.Thm_GlobalTheory_CompactHowe_LastStep_Jm_allPos
 -- name    : GlobalTheory.CompactHowe.LastStep.Jm_allPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:51.836428+00:00
 -- url     : https://prove2.me/theorems/1771b06c-0c63-5259-a112-b7a843692aa0

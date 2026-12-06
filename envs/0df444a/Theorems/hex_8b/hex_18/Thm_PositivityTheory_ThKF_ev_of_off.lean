@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_18.Thm_PositivityTheory_ThKF_ev_of_off
 -- name    : PositivityTheory.ThKF.ev_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:39:10.159514+00:00
 -- url     : https://prove2.me/theorems/8b185b6b-6836-5c6b-96fc-26019cbf034b

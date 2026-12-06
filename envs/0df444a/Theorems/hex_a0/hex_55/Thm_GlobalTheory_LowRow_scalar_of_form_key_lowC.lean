@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_55.Thm_GlobalTheory_LowRow_scalar_of_form_key_lowC
 -- name    : GlobalTheory.LowRow.scalar_of_form_key_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:21.213147+00:00
 -- url     : https://prove2.me/theorems/a0550a8d-b07b-5a86-832f-29fc8e53258a

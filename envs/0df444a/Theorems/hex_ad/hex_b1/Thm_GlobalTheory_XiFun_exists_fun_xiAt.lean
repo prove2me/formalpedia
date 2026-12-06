@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b1.Thm_GlobalTheory_XiFun_exists_fun_xiAt
 -- name    : GlobalTheory.XiFun.exists_fun_xiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T05:42:32.249723+00:00
 -- url     : https://prove2.me/theorems/adb1d823-0b5e-53ed-9a00-8251a80bb4c5

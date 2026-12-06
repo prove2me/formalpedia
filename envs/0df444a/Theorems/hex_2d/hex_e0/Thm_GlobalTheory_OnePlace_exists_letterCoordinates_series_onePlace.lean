@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e0.Thm_GlobalTheory_OnePlace_exists_letterCoordinates_series_onePlace
 -- name    : GlobalTheory.OnePlace.exists_letterCoordinates_series_onePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:47:20.711385+00:00
 -- url     : https://prove2.me/theorems/2de0825a-c0a9-5c0c-9286-f24d7f0d9015

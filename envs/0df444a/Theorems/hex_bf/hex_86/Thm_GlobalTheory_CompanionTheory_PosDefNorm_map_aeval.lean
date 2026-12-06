@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_86.Thm_GlobalTheory_CompanionTheory_PosDefNorm_map_aeval
 -- name    : GlobalTheory.CompanionTheory.PosDefNorm.map_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:30:16.869795+00:00
 -- url     : https://prove2.me/theorems/bf8642bb-5e4a-59d6-8ef9-a877c38c39da

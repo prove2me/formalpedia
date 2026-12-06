@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_26.Thm_GlobalTheory_T_witt_site_restrict_bijective
 -- name    : GlobalTheory.T.witt_site_restrict_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:51:17.831304+00:00
 -- url     : https://prove2.me/theorems/6026c5e6-8aae-5a0e-8524-51820897780e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ee.Thm_GlobalTheory_RawLiftTrans_cont
 -- name    : GlobalTheory.RawLiftTrans.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:08:37.803896+00:00
 -- url     : https://prove2.me/theorems/4fee4f60-6b58-58d8-8aa4-32314cf6631d

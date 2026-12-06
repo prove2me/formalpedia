@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2b.Thm_GlobalTheory_Cong_SphOpsProof_sphOps
 -- name    : GlobalTheory.Cong.SphOpsProof.sphOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:20:12.588316+00:00
 -- url     : https://prove2.me/theorems/142b625d-8efc-5160-8bd4-c0857614dee9

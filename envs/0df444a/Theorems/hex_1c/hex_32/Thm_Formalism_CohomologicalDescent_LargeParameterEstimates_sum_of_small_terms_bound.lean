@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_32.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_sum_of_small_terms_bound
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.sum_of_small_terms_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:09.746662+00:00
 -- url     : https://prove2.me/theorems/1c3228f2-a405-53d2-b5dc-eb7cdb96329c

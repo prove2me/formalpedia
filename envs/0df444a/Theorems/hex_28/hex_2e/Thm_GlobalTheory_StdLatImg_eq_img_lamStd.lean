@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2e.Thm_GlobalTheory_StdLatImg_eq_img_lamStd
 -- name    : GlobalTheory.StdLatImg.eq_img_lamStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:29:03.360218+00:00
 -- url     : https://prove2.me/theorems/282ec602-464c-5cf3-b428-f441c51cb38a

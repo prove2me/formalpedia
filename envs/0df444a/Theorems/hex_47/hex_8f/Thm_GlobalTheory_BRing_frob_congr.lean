@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8f.Thm_GlobalTheory_BRing_frob_congr
 -- name    : GlobalTheory.BRing.frob_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:12.044134+00:00
 -- url     : https://prove2.me/theorems/478f751d-ea49-5513-8f08-84d04bf69e8b

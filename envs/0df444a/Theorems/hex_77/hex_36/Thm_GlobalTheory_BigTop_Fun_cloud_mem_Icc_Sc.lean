@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_36.Thm_GlobalTheory_BigTop_Fun_cloud_mem_Icc_Sc
 -- name    : GlobalTheory.BigTop.Fun.cloud_mem_Icc_Sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:04:43.152644+00:00
 -- url     : https://prove2.me/theorems/77362f13-6271-5a04-9388-d0133e83c451

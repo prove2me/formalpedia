@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_44.Thm_GlobalTheory_SymChain_RowShift_phi_add_row
 -- name    : GlobalTheory.SymChain.RowShift.phi_add_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:23:42.481935+00:00
 -- url     : https://prove2.me/theorems/c8443702-b034-52de-a2a5-cc1c9d3cd5b4

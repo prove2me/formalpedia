@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_65.Thm_GlobalTheory_Mem_Col2_TC_StepZero_cl_of_deco
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.cl_of_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:45.691728+00:00
 -- url     : https://prove2.me/theorems/76655044-2eae-5ab6-8775-8c3081b3dc6b

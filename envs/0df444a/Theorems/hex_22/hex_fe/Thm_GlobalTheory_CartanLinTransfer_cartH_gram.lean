@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fe.Thm_GlobalTheory_CartanLinTransfer_cartH_gram
 -- name    : GlobalTheory.CartanLinTransfer.cartH_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:03.203484+00:00
 -- url     : https://prove2.me/theorems/22fe6abe-cde2-5655-97f8-69204d79ea61

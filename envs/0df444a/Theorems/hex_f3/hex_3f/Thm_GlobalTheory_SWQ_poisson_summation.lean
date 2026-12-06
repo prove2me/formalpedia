@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3f.Thm_GlobalTheory_SWQ_poisson_summation
 -- name    : GlobalTheory.SWQ.poisson_summation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:52:36.724117+00:00
 -- url     : https://prove2.me/theorems/f33f87da-0dc2-5861-94ba-b768abd550e9

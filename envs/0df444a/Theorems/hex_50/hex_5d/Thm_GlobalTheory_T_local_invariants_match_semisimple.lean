@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5d.Thm_GlobalTheory_T_local_invariants_match_semisimple
 -- name    : GlobalTheory.T.local_invariants_match_semisimple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:19.798298+00:00
 -- url     : https://prove2.me/theorems/505d15e5-066b-5bb5-9944-0ecb00a54492

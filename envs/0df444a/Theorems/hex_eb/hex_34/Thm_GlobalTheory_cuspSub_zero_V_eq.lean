@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_34.Thm_GlobalTheory_cuspSub_zero_V_eq
 -- name    : GlobalTheory.cuspSub_zero_V_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:28.348484+00:00
 -- url     : https://prove2.me/theorems/eb34977d-5f0a-5b27-9c62-512d50b1d0d5

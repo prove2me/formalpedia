@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e6.Thm_GlobalTheory_ArchLocality_comm_fin
 -- name    : GlobalTheory.ArchLocality.comm_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:49:15.660863+00:00
 -- url     : https://prove2.me/theorems/fee66b06-b6fa-5f95-b4c8-aa1b5ee93d14

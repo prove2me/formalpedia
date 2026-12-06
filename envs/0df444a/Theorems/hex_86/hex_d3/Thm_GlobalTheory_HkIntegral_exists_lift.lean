@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d3.Thm_GlobalTheory_HkIntegral_exists_lift
 -- name    : GlobalTheory.HkIntegral.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:08:50.994541+00:00
 -- url     : https://prove2.me/theorems/86d33053-cf96-5bff-84b7-6248b0fbd804

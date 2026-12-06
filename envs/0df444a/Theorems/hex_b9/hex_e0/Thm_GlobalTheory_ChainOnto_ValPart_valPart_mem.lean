@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e0.Thm_GlobalTheory_ChainOnto_ValPart_valPart_mem
 -- name    : GlobalTheory.ChainOnto.ValPart.valPart_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:57:17.440276+00:00
 -- url     : https://prove2.me/theorems/b9e0c954-7aca-5fa7-be84-607948135f44

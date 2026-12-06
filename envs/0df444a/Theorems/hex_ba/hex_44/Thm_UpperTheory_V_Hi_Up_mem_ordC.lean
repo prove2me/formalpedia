@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_44.Thm_UpperTheory_V_Hi_Up_mem_ordC
 -- name    : UpperTheory.V.Hi.Up.mem_ordC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:47.669144+00:00
 -- url     : https://prove2.me/theorems/ba442818-73b3-5068-a622-daa5bc8dd453

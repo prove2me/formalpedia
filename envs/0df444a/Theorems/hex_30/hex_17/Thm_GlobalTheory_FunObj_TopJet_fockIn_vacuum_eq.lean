@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_17.Thm_GlobalTheory_FunObj_TopJet_fockIn_vacuum_eq
 -- name    : GlobalTheory.FunObj.TopJet.fockIn_vacuum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:35:06.939135+00:00
 -- url     : https://prove2.me/theorems/301728ae-34f6-5741-963c-b6ddddd7dfd7

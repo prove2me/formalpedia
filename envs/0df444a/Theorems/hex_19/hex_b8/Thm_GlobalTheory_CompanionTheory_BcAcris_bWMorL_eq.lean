@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b8.Thm_GlobalTheory_CompanionTheory_BcAcris_bWMorL_eq
 -- name    : GlobalTheory.CompanionTheory.BcAcris.bWMorL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:19:26.874072+00:00
 -- url     : https://prove2.me/theorems/19b85351-15d0-53ca-901f-bdf80d42b8ef

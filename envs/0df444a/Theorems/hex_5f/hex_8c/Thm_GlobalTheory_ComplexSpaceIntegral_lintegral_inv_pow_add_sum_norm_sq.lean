@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8c.Thm_GlobalTheory_ComplexSpaceIntegral_lintegral_inv_pow_add_sum_norm_sq
 -- name    : GlobalTheory.ComplexSpaceIntegral.lintegral_inv_pow_add_sum_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:15:35.005658+00:00
 -- url     : https://prove2.me/theorems/5f8c5598-dfe4-5908-a037-a7ddc9ac7265

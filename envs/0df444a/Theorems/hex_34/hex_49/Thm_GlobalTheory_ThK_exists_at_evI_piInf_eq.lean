@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_49.Thm_GlobalTheory_ThK_exists_at_evI_piInf_eq
 -- name    : GlobalTheory.ThK.exists_at_evI_piInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:43:52.960536+00:00
 -- url     : https://prove2.me/theorems/3449579a-b5a0-549f-9d48-84ea1ecb9e24

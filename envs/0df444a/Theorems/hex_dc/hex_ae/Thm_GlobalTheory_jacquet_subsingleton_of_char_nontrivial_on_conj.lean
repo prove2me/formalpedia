@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_GlobalTheory_jacquet_subsingleton_of_char_nontrivial_on_conj
 -- name    : GlobalTheory.jacquet_subsingleton_of_char_nontrivial_on_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:25.363311+00:00
 -- url     : https://prove2.me/theorems/dcaecb3a-22c1-5b7d-987b-ea2e268a0fdd

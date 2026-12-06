@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_69.Thm_CrystallineSemistableComparison_B_P_local_ni
 -- name    : CrystallineSemistableComparison.B.P.local_ni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:38.035991+00:00
 -- url     : https://prove2.me/theorems/8a69c914-1eb2-5e6b-8583-0d373ce51749

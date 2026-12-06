@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_66.Thm_GlobalTheory_UGraph_sphericalDoublingSection_graph_diagonal_cartan
 -- name    : GlobalTheory.UGraph.sphericalDoublingSection_graph_diagonal_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:54:23.178965+00:00
 -- url     : https://prove2.me/theorems/0e66e1c9-65de-5168-8c7c-f7378be229fb

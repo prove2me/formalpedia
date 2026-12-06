@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_47.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_coef_away
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.coef_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:57:14.540484+00:00
 -- url     : https://prove2.me/theorems/474700a1-08e0-55ab-9533-6bd77d5d3d0c

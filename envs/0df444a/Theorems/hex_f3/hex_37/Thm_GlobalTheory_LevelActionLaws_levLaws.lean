@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_37.Thm_GlobalTheory_LevelActionLaws_levLaws
 -- name    : GlobalTheory.LevelActionLaws.levLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:03:59.522152+00:00
 -- url     : https://prove2.me/theorems/f337d783-0ffd-52e9-9b92-449744f514d4

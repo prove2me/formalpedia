@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_2e.Thm_GlobalTheory_LeviPlane_lev_Y
 -- name    : GlobalTheory.LeviPlane.lev_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:41:44.460136+00:00
 -- url     : https://prove2.me/theorems/522ee685-51ea-58c7-9ca2-b1b664118f6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_36.Thm_GlobalTheory_DefU_exists_locComp_split
 -- name    : GlobalTheory.DefU.exists_locComp_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:55:58.366781+00:00
 -- url     : https://prove2.me/theorems/9536f3a4-93e1-52b5-8038-b7212f7fef1b

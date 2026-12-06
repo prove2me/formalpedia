@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2a.Thm_GlobalTheory_OneMapRef_ClassScalar_class_lattice_scalar
 -- name    : GlobalTheory.OneMapRef.ClassScalar.class_lattice_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:06.244133+00:00
 -- url     : https://prove2.me/theorems/9c2a1362-6c36-5cff-a4bc-59729752faa8

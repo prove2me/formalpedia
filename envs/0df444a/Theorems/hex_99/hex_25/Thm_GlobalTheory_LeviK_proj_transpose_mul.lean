@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_25.Thm_GlobalTheory_LeviK_proj_transpose_mul
 -- name    : GlobalTheory.LeviK.proj_transpose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:04:55.517884+00:00
 -- url     : https://prove2.me/theorems/9925a39f-50f5-5265-80bd-7d99a87dc11e

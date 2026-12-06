@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_55.Thm_GlobalTheory_ThetaLineSmoothF_symplOHF_add_right
 -- name    : GlobalTheory.ThetaLineSmoothF.symplOHF_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:31.817751+00:00
 -- url     : https://prove2.me/theorems/f5556ea4-f988-5746-b27f-a430623d329d

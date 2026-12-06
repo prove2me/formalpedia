@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_33.Thm_GlobalTheory_DblSchr_dblGram_xi
 -- name    : GlobalTheory.DblSchr.dblGram_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:45:13.785624+00:00
 -- url     : https://prove2.me/theorems/d233397c-ca76-5b24-a348-92fd6fae11fb

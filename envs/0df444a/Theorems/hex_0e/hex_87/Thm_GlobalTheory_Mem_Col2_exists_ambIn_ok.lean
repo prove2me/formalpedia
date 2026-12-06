@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_87.Thm_GlobalTheory_Mem_Col2_exists_ambIn_ok
 -- name    : GlobalTheory.Mem.Col2.exists_ambIn_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:44:53.62633+00:00
 -- url     : https://prove2.me/theorems/0e875c6d-72f3-56ea-a77f-764d5f12cd3f

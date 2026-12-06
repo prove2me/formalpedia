@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d4.Thm_GlobalTheory_SplitSvN_schA_facts
 -- name    : GlobalTheory.SplitSvN.schA_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:35:09.667048+00:00
 -- url     : https://prove2.me/theorems/cdd4c29f-c027-594f-a865-f23d59ec903e

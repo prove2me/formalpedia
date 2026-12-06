@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8e.Thm_GlobalTheory_Mem_LiftFin_Compat_comp
 -- name    : GlobalTheory.Mem.LiftFin.Compat.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:04.631341+00:00
 -- url     : https://prove2.me/theorems/458e2624-41ee-52f4-8e70-f2e48cdaf9b9

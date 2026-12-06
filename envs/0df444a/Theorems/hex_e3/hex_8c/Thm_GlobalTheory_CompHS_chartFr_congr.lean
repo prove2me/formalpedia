@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_GlobalTheory_CompHS_chartFr_congr
 -- name    : GlobalTheory.CompHS.chartFr_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:43:23.062951+00:00
 -- url     : https://prove2.me/theorems/e38cb04d-eab1-5b59-94a3-7224449cc970

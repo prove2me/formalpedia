@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_12.Thm_GlobalTheory_TrEll_realTorus_split
 -- name    : GlobalTheory.TrEll.realTorus_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:33.408018+00:00
 -- url     : https://prove2.me/theorems/481291a4-ac0e-513f-82c4-4c67768e60d4

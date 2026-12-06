@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6e.Thm_GlobalTheory_VolMaxK_emb_surj
 -- name    : GlobalTheory.VolMaxK.emb_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:01.736212+00:00
 -- url     : https://prove2.me/theorems/966eece5-63d6-57dd-bc0d-5c12dd95ff10

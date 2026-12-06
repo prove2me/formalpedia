@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f5.Thm_GlobalTheory_ThK_Dbl_Dense_exists_isGauss
 -- name    : GlobalTheory.ThK.Dbl.Dense.exists_isGauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:41:36.798459+00:00
 -- url     : https://prove2.me/theorems/4ef51af3-9342-53de-89f0-1aff9c2b0134

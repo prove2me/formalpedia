@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ce.Thm_GlobalTheory_GoodDepth_leafGood_run
 -- name    : GlobalTheory.GoodDepth.leafGood_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:51:40.925282+00:00
 -- url     : https://prove2.me/theorems/b6ce0b92-07b1-5306-902d-e6ebc7c7e9a3

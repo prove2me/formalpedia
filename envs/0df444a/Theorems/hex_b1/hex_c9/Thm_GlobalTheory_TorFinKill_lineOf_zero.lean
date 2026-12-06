@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c9.Thm_GlobalTheory_TorFinKill_lineOf_zero
 -- name    : GlobalTheory.TorFinKill.lineOf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:40.398586+00:00
 -- url     : https://prove2.me/theorems/b1c90a4e-35e6-549c-b1a6-ca95ee34a912

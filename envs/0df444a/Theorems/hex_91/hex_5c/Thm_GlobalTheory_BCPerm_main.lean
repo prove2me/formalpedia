@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_5c.Thm_GlobalTheory_BCPerm_main
 -- name    : GlobalTheory.BCPerm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:35:02.916022+00:00
 -- url     : https://prove2.me/theorems/915c1aeb-a696-514b-b81a-cb5f8d0472e8

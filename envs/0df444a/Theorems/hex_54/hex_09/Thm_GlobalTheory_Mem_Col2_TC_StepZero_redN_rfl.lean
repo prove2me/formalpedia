@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_09.Thm_GlobalTheory_Mem_Col2_TC_StepZero_redN_rfl
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.redN_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:19.376243+00:00
 -- url     : https://prove2.me/theorems/54090c0f-4ea3-5c82-8ca0-22867e598e6b

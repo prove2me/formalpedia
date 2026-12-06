@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fa.Thm_PositivityTheory_ThKOwn_KPol_tens_rOf
 -- name    : PositivityTheory.ThKOwn.KPol.tens_rOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:22.946482+00:00
 -- url     : https://prove2.me/theorems/b7fa704c-248e-5b63-a53a-e03236f64fe2

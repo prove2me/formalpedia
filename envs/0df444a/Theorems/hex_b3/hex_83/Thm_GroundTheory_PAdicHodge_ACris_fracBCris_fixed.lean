@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_83.Thm_GroundTheory_PAdicHodge_ACris_fracBCris_fixed
 -- name    : GroundTheory.PAdicHodge.ACris.fracBCris_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:00:25.265858+00:00
 -- url     : https://prove2.me/theorems/b38372c5-854b-5097-abe6-89cdb4e0651e

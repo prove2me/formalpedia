@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_LvT_Built_ValLat_coord_ok
 -- name    : GlobalTheory.LvT.Built.ValLat.coord_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:06:35.246503+00:00
 -- url     : https://prove2.me/theorems/69d4e1fd-5851-524f-8498-c21bdd2ce65d

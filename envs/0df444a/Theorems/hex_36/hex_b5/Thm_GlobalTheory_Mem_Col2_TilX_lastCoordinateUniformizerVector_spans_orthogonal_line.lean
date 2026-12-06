@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b5.Thm_GlobalTheory_Mem_Col2_TilX_lastCoordinateUniformizerVector_spans_orthogonal_line
 -- name    : GlobalTheory.Mem.Col2.TilX.lastCoordinateUniformizerVector_spans_orthogonal_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:02:48.001616+00:00
 -- url     : https://prove2.me/theorems/36b55644-4b72-5f06-8b61-fec2e4363284

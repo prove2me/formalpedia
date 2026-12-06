@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_aa.Thm_GlobalTheory_T_jacquetModuleCoinvariants_subsingleton_of_char_conj
 -- name    : GlobalTheory.T.jacquetModuleCoinvariants_subsingleton_of_char_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:46:14.77423+00:00
 -- url     : https://prove2.me/theorems/3daa3999-1fe4-5100-b60f-dd6ddbed6f84

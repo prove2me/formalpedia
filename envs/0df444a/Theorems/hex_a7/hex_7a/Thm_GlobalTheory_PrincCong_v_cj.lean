@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7a.Thm_GlobalTheory_PrincCong_v_cj
 -- name    : GlobalTheory.PrincCong.v_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:47:30.693526+00:00
 -- url     : https://prove2.me/theorems/a77a6fbc-ca71-5f68-98c4-7c57ad2c0d38

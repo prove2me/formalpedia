@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3a.Thm_GlobalTheory_SeriesTie_Faithful_mem_range_of_smul
 -- name    : GlobalTheory.SeriesTie.Faithful.mem_range_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:25.528208+00:00
 -- url     : https://prove2.me/theorems/d03a6b55-fd33-52b5-a197-905cf70bff2c

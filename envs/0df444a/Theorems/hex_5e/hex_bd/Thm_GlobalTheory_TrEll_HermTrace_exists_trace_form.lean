@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bd.Thm_GlobalTheory_TrEll_HermTrace_exists_trace_form
 -- name    : GlobalTheory.TrEll.HermTrace.exists_trace_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:32.597999+00:00
 -- url     : https://prove2.me/theorems/5ebda235-2c16-5977-95a9-ceba002d641a

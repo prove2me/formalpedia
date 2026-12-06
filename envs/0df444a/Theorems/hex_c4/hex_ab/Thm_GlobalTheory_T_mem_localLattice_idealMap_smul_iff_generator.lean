@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ab.Thm_GlobalTheory_T_mem_localLattice_idealMap_smul_iff_generator
 -- name    : GlobalTheory.T.mem_localLattice_idealMap_smul_iff_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:24.862755+00:00
 -- url     : https://prove2.me/theorems/c4abfe33-fd25-562f-8357-6dc88d2dcc2d

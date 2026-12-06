@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d5.Thm_GlobalTheory_VacLaw_law_of_local
 -- name    : GlobalTheory.VacLaw.law_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:33.518741+00:00
 -- url     : https://prove2.me/theorems/72d5ed27-83e2-5996-868c-dd6bb44f9744

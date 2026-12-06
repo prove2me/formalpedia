@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_52.Thm_P2M_GlobalTheory_CentreCusp_lintegral_lt_top__8e1f51b073cb
 -- name    : P2M_GlobalTheory_CentreCusp_lintegral_lt_top__8e1f51b073cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:53.300203+00:00
 -- url     : https://prove2.me/theorems/5652adbc-ca6e-5042-aa07-964be23646bc

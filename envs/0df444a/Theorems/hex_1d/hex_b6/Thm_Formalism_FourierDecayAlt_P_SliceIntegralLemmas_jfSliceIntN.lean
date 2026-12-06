@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b6.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_jfSliceIntN
 -- name    : Formalism.FourierDecayAlt.P.SliceIntegralLemmas.jfSliceIntN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:07:24.334275+00:00
 -- url     : https://prove2.me/theorems/1db605e3-8f4c-5227-9a8d-185e4372e9b1

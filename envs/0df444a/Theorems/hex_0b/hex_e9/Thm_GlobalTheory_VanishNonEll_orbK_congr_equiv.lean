@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e9.Thm_GlobalTheory_VanishNonEll_orbK_congr_equiv
 -- name    : GlobalTheory.VanishNonEll.orbK_congr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:11:16.017566+00:00
 -- url     : https://prove2.me/theorems/0be93ce9-2134-5f86-ba22-9dd33686eb3c

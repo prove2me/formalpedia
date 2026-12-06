@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b1.Thm_GlobalTheory_BigTop_Fun_exists_fieldHas
 -- name    : GlobalTheory.BigTop.Fun.exists_fieldHas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:20:22.960251+00:00
 -- url     : https://prove2.me/theorems/f5b1de86-c5d2-5859-bdd7-eae7d7a6c074

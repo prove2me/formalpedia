@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1a.Thm_PositivityTheory_LocalTateOrthogonality_Bk_euler_le
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.euler_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:03:41.05173+00:00
 -- url     : https://prove2.me/theorems/401a9989-0029-532e-9f45-82705b553cf5

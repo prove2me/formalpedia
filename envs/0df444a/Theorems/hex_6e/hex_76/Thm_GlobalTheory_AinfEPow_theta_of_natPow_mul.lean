@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_76.Thm_GlobalTheory_AinfEPow_theta_of_natPow_mul
 -- name    : GlobalTheory.AinfEPow.theta_of_natPow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:26:52.664487+00:00
 -- url     : https://prove2.me/theorems/6e763667-fd44-5d78-b26d-0ee474cd89d0

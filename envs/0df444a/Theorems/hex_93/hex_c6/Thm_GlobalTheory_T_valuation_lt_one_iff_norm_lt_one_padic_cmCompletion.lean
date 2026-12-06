@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c6.Thm_GlobalTheory_T_valuation_lt_one_iff_norm_lt_one_padic_cmCompletion
 -- name    : GlobalTheory.T.valuation_lt_one_iff_norm_lt_one_padic_cmCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:11.179512+00:00
 -- url     : https://prove2.me/theorems/93c670b4-401c-5a72-8422-4cd9fc1c0134

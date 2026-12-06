@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a3.Thm_UpperTheory_V_Fb_cuspForms_le_Sm
 -- name    : UpperTheory.V.Fb.cuspForms_le_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:01.132751+00:00
 -- url     : https://prove2.me/theorems/79a34b49-90c6-5a41-8a80-374e94dded43

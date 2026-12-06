@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_96.Thm_GlobalTheory_FullRankOnto_rank_zeroth_component_eq
 -- name    : GlobalTheory.FullRankOnto.rank_zeroth_component_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:57:45.884496+00:00
 -- url     : https://prove2.me/theorems/da9660c1-eec6-514f-84db-b97bbbdd47eb

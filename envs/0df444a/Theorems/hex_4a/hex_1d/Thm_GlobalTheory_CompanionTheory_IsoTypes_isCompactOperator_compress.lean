@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_1d.Thm_GlobalTheory_CompanionTheory_IsoTypes_isCompactOperator_compress
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.isCompactOperator_compress
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:29:47.178851+00:00
 -- url     : https://prove2.me/theorems/4a1d3415-a854-52f4-8e08-7feb464b66dd

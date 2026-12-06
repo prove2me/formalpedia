@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c0.Thm_GlobalTheory_LeviElem_det_ne_of_sig
 -- name    : GlobalTheory.LeviElem.det_ne_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:44.247646+00:00
 -- url     : https://prove2.me/theorems/c4c0bbf3-2cc8-55f9-88a0-eee30fa5ba2a

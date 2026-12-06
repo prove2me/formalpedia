@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_56.Thm_GlobalTheory_T_acris_frobenius_matrix_eq_zero_of_dvd
 -- name    : GlobalTheory.T.acris_frobenius_matrix_eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:07:41.498368+00:00
 -- url     : https://prove2.me/theorems/46562162-5681-590d-ad37-4aad398b7ca9

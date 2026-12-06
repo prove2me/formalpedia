@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8b.Thm_GlobalTheory_PsiInfLinear_continuous_ringEquiv_mixedSpace_symm
 -- name    : GlobalTheory.PsiInfLinear.continuous_ringEquiv_mixedSpace_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:08:05.135383+00:00
 -- url     : https://prove2.me/theorems/0c8b5d70-f756-5384-afd3-80cac1e33014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b5.Thm_GlobalTheory_T_integer_mem_lattice_sub_bound
 -- name    : GlobalTheory.T.integer_mem_lattice_sub_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:38:01.739115+00:00
 -- url     : https://prove2.me/theorems/f0b54758-d37f-5ca9-a638-394d6e2af4ba

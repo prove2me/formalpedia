@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_81.Thm_GlobalTheory_CompanionTheory_MuGal_mu_gal
 -- name    : GlobalTheory.CompanionTheory.MuGal.mu_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:48:21.721707+00:00
 -- url     : https://prove2.me/theorems/3e811d18-9473-530d-b464-390baf58f321

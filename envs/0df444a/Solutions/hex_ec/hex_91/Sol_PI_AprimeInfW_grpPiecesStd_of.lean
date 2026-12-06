@@ -1,0 +1,74 @@
+-- Prove2me | solution 1 for PI.AprimeInfW.grpPiecesStd_of
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-06T00:17:03.357652+00:00
+-- url     : https://prove2.me/submissions/1e9a4391-f5e3-4c0f-b30e-1e32eb3b024d
+
+import Mathlib
+import Definitions.hex_77.hex_95.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_GoodChartExOfStd
+import Definitions.hex_2d.hex_a3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ArchimedeanOrbitMeasures_GrpParts
+import Theorems.hex_64.hex_2f.Thm_MassDataMassesW_continuous_toInf
+import Theorems.hex_a6.hex_d8.Thm_PI_AprimeInfW_continuous_expU
+import Theorems.hex_ff.hex_f5.Thm_PI_AprimeInfW_continuous_kap0_of_lieCompl
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.AprimeInfW
+open MeasureTheory Topology Filter Metric Matrix Formalism.BasicNotions Formalism.L2.SG.HidaSetting Formalism.L2.SG.RealObj Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+  Formalism.L2.SG.Sub Formalism.L2.SG.TypedSets Formalism.L2.SG.Pf.NcReal
+open scoped TensorProduct
+theorem solution (h0 : BlockEx) (hS : ChiStab) (hD : GrpDens) (hH : GrpHaarH) (hI : GrpInj) :
+    GrpPiecesStd := by
+  intro D X u' ψ hT μinf νinf fibInf hP hb c S ι _ L hc hL
+  obtain ⟨η, hη, L₁, hB⟩ := h0 X S
+  have ctx : StdCtx X u' hb c S L L₁ := ⟨⟨ψ, hT, μinf, νinf, fibInf, hP⟩, hc, hL, hB⟩
+  have hst := hS X u' hb c S L L₁ ctx
+  obtain ⟨r1, hr1, d, hdc, hd0, hdens⟩ := hD X u' hb c S L L₁ ctx
+  obtain ⟨ν, r2, e, hL', hSF, h0', hf, hr2, hec, he0, hvol, hνd⟩ := hH X u' hb c S L L₁ ctx hst
+  obtain ⟨r3, hr3, hinj, hχi⟩ := hI X u' hb c S L L₁ ctx
+  have hr : 0 < min r1 (min r2 r3) := lt_min hr1 (lt_min hr2 hr3)
+  have h1 : min r1 (min r2 r3) ≤ r1 := min_le_left _ _
+  have h2 : min r1 (min r2 r3) ≤ r2 := (min_le_right _ _).trans (min_le_left _ _)
+  have h3 : min r1 (min r2 r3) ≤ r3 := (min_le_right _ _).trans (min_le_right _ _)
+  have hχc : Continuous (fun y => (⟨chiOf X hb c L₁ y, hst y⟩ :
+      MulAction.stabilizer (HA (Ainf X.B.I.F) X.B.I.cm.sig X.B.I.J) (Y0 X u'))) := by
+    apply Continuous.subtype_mk
+    have hLc : Continuous L₁ := L₁.continuous_of_finiteDimensional
+    exact (MassDataMassesW.continuous_toInf X hb).comp ((continuous_const.mul (continuous_pi fun v =>
+      continuous_expU _ (fun y => L₁ y v) ((continuous_apply v).comp hLc) (fun y => (hB.1 y v).1))).mul
+        continuous_const)
+  have hgpos : 0 < Formalism.MainNotions.S.AutInst.gaugeU X.B.I := Finset.prod_pos fun v _ => (hP.2.2.2.1 v).2
+  have hdet1 : (ContinuousLinearMap.id ℝ (EuclideanSpace ℝ ι × EuclideanSpace ℝ η)).det = 1 := by
+    simp [ContinuousLinearMap.det]
+  refine ⟨η, hη, fun y => ⟨chiOf X hb c L₁ y, hst y⟩, min r1 (min r2 r3),
+    fun p => kap0 X hb c L p.1 * chiOf X hb c L₁ p.2, ball 0 (min r1 (min r2 r3)), d, id,
+    fun _ => ContinuousLinearMap.id ℝ _, e, ν, hL', hSF, h0', hf, hr,
+    (continuous_kap0_of_lieCompl X hb c S L hL).continuousOn, hχc.continuousOn, ?_, ?_, ?_, ?_, Set.injOn_id _, ?_, ?_, ?_,
+    continuousAt_id, ?_, hdc, hec, he0, ?_, ?_⟩
+  · intro a ha b hb' hab
+    exact hχi (ball_subset_ball h3 ha) (ball_subset_ball h3 hb') (congrArg Subtype.val hab)
+  · intro a ha b hb' hm
+    exact hinj a (ball_subset_ball h3 ha) b (ball_subset_ball h3 hb') hm
+  · intro A hA hAm
+    exact hdens A (hA.trans (ball_subset_ball h1)) hAm
+  · intro p _
+    exact hasFDerivWithinAt_id p _
+  · rw [Set.image_id]
+  · intro p _
+    rfl
+  · intro s hs hsr
+    exact hνd s hs (hsr.trans h2)
+  · simp only [hdet1]
+    exact continuousAt_const
+  · simp only [hdet1, abs_one, one_mul, id]
+    rw [hd0]
+    exact hgpos
+  · simp only [hdet1, abs_one, one_mul, id]
+    rw [hd0, gVal, ← hvol]
+    ring

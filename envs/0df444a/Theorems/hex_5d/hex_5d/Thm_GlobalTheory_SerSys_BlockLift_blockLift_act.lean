@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5d.Thm_GlobalTheory_SerSys_BlockLift_blockLift_act
 -- name    : GlobalTheory.SerSys.BlockLift.blockLift_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:55.408487+00:00
 -- url     : https://prove2.me/theorems/5d5de3b3-47aa-58c9-82be-6a05043014bf

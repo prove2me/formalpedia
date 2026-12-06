@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_61.Thm_GlobalTheory_BCT_LocCompU_isClosed_UL
 -- name    : GlobalTheory.BCT.LocCompU.isClosed_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:56:16.911487+00:00
 -- url     : https://prove2.me/theorems/c5615240-e050-5a2a-a770-401532d45ba3

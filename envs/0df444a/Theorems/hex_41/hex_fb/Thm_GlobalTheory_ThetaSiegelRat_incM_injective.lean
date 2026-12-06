@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fb.Thm_GlobalTheory_ThetaSiegelRat_incM_injective
 -- name    : GlobalTheory.ThetaSiegelRat.incM_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:17:13.148834+00:00
 -- url     : https://prove2.me/theorems/41fbeff8-c5e9-54cf-a5fb-fdbe8e86b0fb

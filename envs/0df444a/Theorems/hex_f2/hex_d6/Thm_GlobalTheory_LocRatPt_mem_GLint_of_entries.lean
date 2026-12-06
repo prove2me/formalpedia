@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d6.Thm_GlobalTheory_LocRatPt_mem_GLint_of_entries
 -- name    : GlobalTheory.LocRatPt.mem_GLint_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:04:14.771178+00:00
 -- url     : https://prove2.me/theorems/f2d6ffc5-528f-5782-b335-bd7a32d2e1b2

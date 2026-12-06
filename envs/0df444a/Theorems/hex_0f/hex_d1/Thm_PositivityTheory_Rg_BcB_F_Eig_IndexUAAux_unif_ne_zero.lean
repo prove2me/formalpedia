@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d1.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_unif_ne_zero
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.unif_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:20.536909+00:00
 -- url     : https://prove2.me/theorems/0fd16bc6-cf9e-5547-b2a6-59394ced680e

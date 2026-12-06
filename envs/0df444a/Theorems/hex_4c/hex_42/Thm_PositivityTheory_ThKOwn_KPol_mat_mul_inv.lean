@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_42.Thm_PositivityTheory_ThKOwn_KPol_mat_mul_inv
 -- name    : PositivityTheory.ThKOwn.KPol.mat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:13:13.454829+00:00
 -- url     : https://prove2.me/theorems/4c427931-6dfe-5ff7-af40-8db513c38920

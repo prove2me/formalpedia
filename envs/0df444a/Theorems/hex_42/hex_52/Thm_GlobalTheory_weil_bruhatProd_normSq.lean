@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_52.Thm_GlobalTheory_weil_bruhatProd_normSq
 -- name    : GlobalTheory.weil_bruhatProd_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:51:19.824727+00:00
 -- url     : https://prove2.me/theorems/4252f2b7-9d71-5804-8421-7906b8f50145

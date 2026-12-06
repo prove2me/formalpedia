@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d2.Thm_GlobalTheory_T_breuilKisinEnvelopes_adicTopologicalBasis
 -- name    : GlobalTheory.T.breuilKisinEnvelopes_adicTopologicalBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:46:19.078902+00:00
 -- url     : https://prove2.me/theorems/67d2674d-0d9d-5c3f-9228-51ffa63fdd1e

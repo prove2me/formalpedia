@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_87.Thm_GlobalTheory_HSNef_Le_trans
 -- name    : GlobalTheory.HSNef.Le.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:48:29.476232+00:00
 -- url     : https://prove2.me/theorems/2f874d33-a849-503e-a004-02eab6acd907

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_86.Thm_GlobalTheory_TwRing_ok_laws
 -- name    : GlobalTheory.TwRing.ok_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:22.125358+00:00
 -- url     : https://prove2.me/theorems/ef864990-268f-55a3-9d58-45ea89bb178c

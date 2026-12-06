@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cd.Thm_GlobalTheory_CompanionTheory_PosDefNorm_aeval_units_conj
 -- name    : GlobalTheory.CompanionTheory.PosDefNorm.aeval_units_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:29:55.926518+00:00
 -- url     : https://prove2.me/theorems/eccdc0c9-5639-5a13-80f9-88bed0196379

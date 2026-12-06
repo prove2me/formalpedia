@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_71.Thm_GlobalTheory_HeisLineF_inv_herm
 -- name    : GlobalTheory.HeisLineF.inv_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:45:25.347944+00:00
 -- url     : https://prove2.me/theorems/b8713e9e-73df-5c11-aabc-461568e986a1

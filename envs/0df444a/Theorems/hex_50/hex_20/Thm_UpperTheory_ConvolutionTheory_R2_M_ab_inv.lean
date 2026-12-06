@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_20.Thm_UpperTheory_ConvolutionTheory_R2_M_ab_inv
 -- name    : UpperTheory.ConvolutionTheory.R2.M.ab_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:52.974876+00:00
 -- url     : https://prove2.me/theorems/50207faf-4442-5b01-b821-3eb38b0bc491

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7f.Thm_PositivityTheory_ThKF_cartanMove_of
 -- name    : PositivityTheory.ThKF.cartanMove_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:41:52.776997+00:00
 -- url     : https://prove2.me/theorems/537f8ea9-8b0f-5f4f-998c-6a4041c7566e

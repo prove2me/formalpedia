@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_35.Thm_GlobalTheory_RunDepth_leafDepthLevel_run
 -- name    : GlobalTheory.RunDepth.leafDepthLevel_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:45:42.495034+00:00
 -- url     : https://prove2.me/theorems/d0357cd4-f4b3-5f57-8696-0e8971adfe11

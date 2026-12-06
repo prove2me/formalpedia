@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9b.Thm_GlobalTheory_BSP_DiscDvd_lift
 -- name    : GlobalTheory.BSP.DiscDvd.lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:06.222488+00:00
 -- url     : https://prove2.me/theorems/959b6f38-b127-50e7-806e-1e46e6de1aa6

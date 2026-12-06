@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_74.Thm_GlobalTheory_ThK_Dbl_Box_Gs_gau
 -- name    : GlobalTheory.ThK.Dbl.Box.Gs.gau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:14:12.129058+00:00
 -- url     : https://prove2.me/theorems/34742aea-661b-58ab-a0ba-04fccf88f8af

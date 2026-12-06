@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_GlobalTheory_SerSys_SuppTame_supportCompat
 -- name    : GlobalTheory.SerSys.SuppTame.supportCompat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:27.271491+00:00
 -- url     : https://prove2.me/theorems/153ac516-9dd2-559b-93d0-0be4324071f1

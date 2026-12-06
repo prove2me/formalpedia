@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_51.Thm_Formalism_CohomologicalDescent_LPR_real_form_generation
 -- name    : Formalism.CohomologicalDescent.LPR.real_form_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:19.372244+00:00
 -- url     : https://prove2.me/theorems/62510325-fcd7-5168-9868-2b813c3992bb

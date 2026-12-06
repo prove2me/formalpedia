@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_af.Thm_RootFieldNumerics_RF_valuePhi
 -- name    : RootFieldNumerics.RF.valuePhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:39.348349+00:00
 -- url     : https://prove2.me/theorems/75af9d69-d142-53e8-81e7-a039e8a4c17c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_GlobalTheory_TypePart_star_eq_of_adj
 -- name    : GlobalTheory.TypePart.star_eq_of_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:31.096541+00:00
 -- url     : https://prove2.me/theorems/dae1abef-faf5-5f75-a42c-98612175b765

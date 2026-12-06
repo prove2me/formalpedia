@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_70.Thm_GlobalTheory_CuspConv_isCuspFun_convR_lift
 -- name    : GlobalTheory.CuspConv.isCuspFun_convR_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:54:43.493515+00:00
 -- url     : https://prove2.me/theorems/6a701c00-33e2-5e61-9983-c6c3fe67a7a2

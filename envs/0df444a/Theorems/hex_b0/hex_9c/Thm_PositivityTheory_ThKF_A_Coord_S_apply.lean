@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9c.Thm_PositivityTheory_ThKF_A_Coord_S_apply
 -- name    : PositivityTheory.ThKF.A.Coord.S_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:13:55.610351+00:00
 -- url     : https://prove2.me/theorems/b09cd007-c20f-5871-9c94-9efab0722fdf

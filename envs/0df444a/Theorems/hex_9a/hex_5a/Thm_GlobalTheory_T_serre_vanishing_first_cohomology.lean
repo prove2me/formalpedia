@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5a.Thm_GlobalTheory_T_serre_vanishing_first_cohomology
 -- name    : GlobalTheory.T.serre_vanishing_first_cohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:40.606684+00:00
 -- url     : https://prove2.me/theorems/9a5ac5f5-4c0b-5b80-bd6f-4682ea162611

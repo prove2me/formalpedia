@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_48.Thm_GlobalTheory_TwInputs_Move_RealMove_kKsOf_spec
 -- name    : GlobalTheory.TwInputs.Move.RealMove.kKsOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:55.145439+00:00
 -- url     : https://prove2.me/theorems/4148105d-c758-5d04-aad6-509382cfdff8

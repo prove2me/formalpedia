@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7c.Thm_UpperTheory_V_UnitaryThreeInertia_matIrr_open
 -- name    : UpperTheory.V.UnitaryThreeInertia.matIrr_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:44:10.22647+00:00
 -- url     : https://prove2.me/theorems/0e7c4039-4225-5bc8-b199-5888987d4ae7

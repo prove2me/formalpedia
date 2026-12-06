@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_28.Thm_GlobalTheory_ThK_TorusCentre_map_mulVec_fun
 -- name    : GlobalTheory.ThK.TorusCentre.map_mulVec_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:58.550578+00:00
 -- url     : https://prove2.me/theorems/1a286267-fdb0-5976-8bd9-d13fbf8bece7

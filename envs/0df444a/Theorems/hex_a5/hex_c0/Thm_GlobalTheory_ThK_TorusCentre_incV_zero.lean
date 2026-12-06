@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c0.Thm_GlobalTheory_ThK_TorusCentre_incV_zero
 -- name    : GlobalTheory.ThK.TorusCentre.incV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:06:46.886509+00:00
 -- url     : https://prove2.me/theorems/a5c02d02-d7a8-50dc-8411-5975488350e5

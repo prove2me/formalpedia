@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_db.Thm_GlobalTheory_CompanionTheory_CatPrism_pull_eq_target
 -- name    : GlobalTheory.CompanionTheory.CatPrism.pull_eq_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:59:27.638864+00:00
 -- url     : https://prove2.me/theorems/4edbcf16-5e71-55f6-85f9-84d8296a7856

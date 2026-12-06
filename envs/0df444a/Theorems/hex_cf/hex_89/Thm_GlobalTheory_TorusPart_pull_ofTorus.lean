@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_89.Thm_GlobalTheory_TorusPart_pull_ofTorus
 -- name    : GlobalTheory.TorusPart.pull_ofTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:44:32.850486+00:00
 -- url     : https://prove2.me/theorems/cf89329c-82f9-5591-8b03-8fc7aa3d0c5b

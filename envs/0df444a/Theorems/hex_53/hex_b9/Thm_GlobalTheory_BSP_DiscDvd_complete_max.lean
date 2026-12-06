@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b9.Thm_GlobalTheory_BSP_DiscDvd_complete_max
 -- name    : GlobalTheory.BSP.DiscDvd.complete_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:27:05.344148+00:00
 -- url     : https://prove2.me/theorems/53b98ec9-a3fd-5a09-a4da-a444e5d79f0a

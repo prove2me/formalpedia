@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b7.Thm_GlobalTheory_SnFamCoset_scalar_of_same_coset
 -- name    : GlobalTheory.SnFamCoset.scalar_of_same_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:59:03.05275+00:00
 -- url     : https://prove2.me/theorems/52b7e2a6-b7a8-5f23-a281-c4ed445f95fd

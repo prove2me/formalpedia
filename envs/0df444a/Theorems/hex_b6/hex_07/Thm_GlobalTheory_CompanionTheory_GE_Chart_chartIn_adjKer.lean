@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_07.Thm_GlobalTheory_CompanionTheory_GE_Chart_chartIn_adjKer
 -- name    : GlobalTheory.CompanionTheory.GE.Chart.chartIn_adjKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:22:12.616324+00:00
 -- url     : https://prove2.me/theorems/b607d8d0-6149-5a5c-8e89-9ea6b7bcc9cb

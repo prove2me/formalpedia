@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cd.Thm_GlobalTheory_HkFam_Swap_isReduced_Hk
 -- name    : GlobalTheory.HkFam.Swap.isReduced_Hk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:50.027488+00:00
 -- url     : https://prove2.me/theorems/fccdb1ab-f8ed-5271-80e7-03a29f51d4f6

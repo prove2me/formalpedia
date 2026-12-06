@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a1.Thm_GlobalTheory_CompFinIdemSum_compFin_add_cA_eq_one
 -- name    : GlobalTheory.CompFinIdemSum.compFin_add_cA_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T15:20:28.367962+00:00
 -- url     : https://prove2.me/theorems/87a1b955-6fce-5b5c-bb33-78c66fe8e4e1

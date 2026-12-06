@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_74.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_mem_unipU_iff
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.mem_unipU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:49:04.517559+00:00
 -- url     : https://prove2.me/theorems/86747b6f-065d-53bf-8167-e79df53b0b16

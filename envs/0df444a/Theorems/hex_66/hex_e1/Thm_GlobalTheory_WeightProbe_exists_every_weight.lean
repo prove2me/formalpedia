@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e1.Thm_GlobalTheory_WeightProbe_exists_every_weight
 -- name    : GlobalTheory.WeightProbe.exists_every_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:08:06.229589+00:00
 -- url     : https://prove2.me/theorems/66e149d1-7814-5f28-8d24-9ec067addd1e

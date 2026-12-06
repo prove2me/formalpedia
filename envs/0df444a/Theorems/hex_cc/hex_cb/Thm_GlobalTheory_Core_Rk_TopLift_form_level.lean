@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_cb.Thm_GlobalTheory_Core_Rk_TopLift_form_level
 -- name    : GlobalTheory.Core.Rk.TopLift.form_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:08:23.047478+00:00
 -- url     : https://prove2.me/theorems/cccb7517-0bbb-5b2e-ad8f-271acddf93fd

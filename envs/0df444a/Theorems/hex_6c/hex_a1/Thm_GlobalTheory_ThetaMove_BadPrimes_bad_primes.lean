@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a1.Thm_GlobalTheory_ThetaMove_BadPrimes_bad_primes
 -- name    : GlobalTheory.ThetaMove.BadPrimes.bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T13:34:04.902152+00:00
 -- url     : https://prove2.me/theorems/6ca13a92-9458-5f2a-87c7-d3b0ebbd26e6

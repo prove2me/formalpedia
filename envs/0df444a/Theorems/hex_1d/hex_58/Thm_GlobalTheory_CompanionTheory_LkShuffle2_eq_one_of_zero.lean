@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_58.Thm_GlobalTheory_CompanionTheory_LkShuffle2_eq_one_of_zero
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.eq_one_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:00:16.437847+00:00
 -- url     : https://prove2.me/theorems/1d587327-c19d-58f4-bcfe-ffe439739f43

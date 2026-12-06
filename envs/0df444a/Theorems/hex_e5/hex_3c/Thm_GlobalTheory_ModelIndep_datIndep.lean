@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3c.Thm_GlobalTheory_ModelIndep_datIndep
 -- name    : GlobalTheory.ModelIndep.datIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:24.895613+00:00
 -- url     : https://prove2.me/theorems/e53c2802-0c89-5d55-a407-422ada633313

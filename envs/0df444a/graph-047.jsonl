@@ -70019,7 +70019,7 @@
 {"parent": "SwitchingStable.Universal.lemma_16", "child": "SwitchingStable_Universal_Local", "via": ["statement"]}
 {"parent": "SwitchingStable.Universal.lemma_17", "child": "SwitchingStable_Universal_Local", "via": ["statement"]}
 {"parent": "SwitchingStable.Universal.lemma_18", "child": "SwitchingStable_Universal_Transport", "via": ["statement"]}
-{"parent": "SwitchingStable.Universal.lemma_2", "child": "SwitchingStable_Universal_Transport", "via": ["statement"]}
+{"parent": "SwitchingStable.Universal.lemma_2", "child": "SwitchingStable_Universal_Transport", "via": ["solution", "statement"]}
 {"parent": "SwitchingStable.Universal.lemma_3", "child": "SwitchingStable_Universal_Transport", "via": ["statement"]}
 {"parent": "SwitchingStable.Universal.lemma_4", "child": "SwitchingStable_Universal_Transport", "via": ["statement"]}
 {"parent": "SwitchingStable.Universal.lemma_5", "child": "SwitchingStable_Universal_Transport", "via": ["statement"]}

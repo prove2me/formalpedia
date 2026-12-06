@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bf.Thm_GlobalTheory_CompHS_homFac_pos
 -- name    : GlobalTheory.CompHS.homFac_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:32.343421+00:00
 -- url     : https://prove2.me/theorems/52bf22ce-d24d-549f-9021-e8b56e5b0123

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_AlphaForm_alphaForm_at_point
 -- name    : GlobalTheory.AlphaForm.alphaForm_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:18:38.213629+00:00
 -- url     : https://prove2.me/theorems/590cb0ba-3b36-5763-bc5c-e17d93fa3cb8

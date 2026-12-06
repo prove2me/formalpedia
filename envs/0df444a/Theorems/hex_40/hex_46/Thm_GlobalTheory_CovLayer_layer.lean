@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_46.Thm_GlobalTheory_CovLayer_layer
 -- name    : GlobalTheory.CovLayer.layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:37.314477+00:00
 -- url     : https://prove2.me/theorems/4046d850-1494-5ea8-9f92-dae319f879c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a4.Thm_GlobalTheory_T_trace_estimate_scaledProductSpanLattice
 -- name    : GlobalTheory.T.trace_estimate_scaledProductSpanLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:19:23.097438+00:00
 -- url     : https://prove2.me/theorems/31a40c3b-0647-59b4-98f4-5d053ef470b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_78.Thm_GlobalTheory_AdelicPlaneLevi_sigma_invol
 -- name    : GlobalTheory.AdelicPlaneLevi.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:47:28.712842+00:00
 -- url     : https://prove2.me/theorems/1f78438c-74ca-5bd3-845b-df9655ea5bb3

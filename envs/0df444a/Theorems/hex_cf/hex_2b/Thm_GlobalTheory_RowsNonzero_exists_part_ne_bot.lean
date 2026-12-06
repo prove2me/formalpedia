@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2b.Thm_GlobalTheory_RowsNonzero_exists_part_ne_bot
 -- name    : GlobalTheory.RowsNonzero.exists_part_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:42:38.437641+00:00
 -- url     : https://prove2.me/theorems/cf2b468d-622f-592e-963f-579caedf692a

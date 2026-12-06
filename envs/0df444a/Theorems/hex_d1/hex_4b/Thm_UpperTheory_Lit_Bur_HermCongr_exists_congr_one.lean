@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4b.Thm_UpperTheory_Lit_Bur_HermCongr_exists_congr_one
 -- name    : UpperTheory.Lit.Bur.HermCongr.exists_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:02.452483+00:00
 -- url     : https://prove2.me/theorems/d14bf513-1296-533d-a017-fea652cb4f28

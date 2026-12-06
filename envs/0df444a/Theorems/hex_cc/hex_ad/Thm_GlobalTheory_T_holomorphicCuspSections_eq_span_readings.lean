@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ad.Thm_GlobalTheory_T_holomorphicCuspSections_eq_span_readings
 -- name    : GlobalTheory.T.holomorphicCuspSections_eq_span_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:35:53.242324+00:00
 -- url     : https://prove2.me/theorems/ccad8fc6-8a69-5f14-8bf2-b68f9a765bfa

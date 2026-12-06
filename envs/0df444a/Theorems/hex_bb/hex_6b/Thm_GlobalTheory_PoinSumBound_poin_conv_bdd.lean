@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6b.Thm_GlobalTheory_PoinSumBound_poin_conv_bdd
 -- name    : GlobalTheory.PoinSumBound.poin_conv_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:02:22.969925+00:00
 -- url     : https://prove2.me/theorems/bb6b9de3-e932-5443-81e5-c2b31e57e94c

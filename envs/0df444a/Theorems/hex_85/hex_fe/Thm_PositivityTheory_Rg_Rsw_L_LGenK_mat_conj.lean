@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fe.Thm_PositivityTheory_Rg_Rsw_L_LGenK_mat_conj
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.mat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:09:17.247544+00:00
 -- url     : https://prove2.me/theorems/85fe2375-2b2d-5820-adad-db2e4ec4ee94

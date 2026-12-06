@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_25.Thm_GlobalTheory_ChiGrid_WeilOver_exists_weil_over_of_clauses
 -- name    : GlobalTheory.ChiGrid.WeilOver.exists_weil_over_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:45:19.815639+00:00
 -- url     : https://prove2.me/theorems/8f258251-50f8-5a76-b625-8d59f0d8f9e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_dc.Thm_GlobalTheory_HeisDerivCM_symplOHF_add_right
 -- name    : GlobalTheory.HeisDerivCM.symplOHF_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:34:10.406863+00:00
 -- url     : https://prove2.me/theorems/72dc996f-2516-5928-ae04-79c211d1207c

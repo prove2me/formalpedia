@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c1.Thm_GlobalTheory_NHwExist_mono1
 -- name    : GlobalTheory.NHwExist.mono1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:34.288357+00:00
 -- url     : https://prove2.me/theorems/02c19d97-7ce0-537a-823d-31f05cb3734a

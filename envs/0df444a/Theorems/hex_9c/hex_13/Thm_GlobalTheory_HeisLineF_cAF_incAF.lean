@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_13.Thm_GlobalTheory_HeisLineF_cAF_incAF
 -- name    : GlobalTheory.HeisLineF.cAF_incAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:40:29.837896+00:00
 -- url     : https://prove2.me/theorems/9c132456-b64d-56c9-971f-e5b41b1a25f4

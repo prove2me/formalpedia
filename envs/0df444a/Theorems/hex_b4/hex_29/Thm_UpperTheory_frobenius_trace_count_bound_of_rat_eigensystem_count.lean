@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_29.Thm_UpperTheory_frobenius_trace_count_bound_of_rat_eigensystem_count
 -- name    : UpperTheory.frobenius_trace_count_bound_of_rat_eigensystem_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:03.300722+00:00
 -- url     : https://prove2.me/theorems/b42917a9-c473-5279-aafd-92997766c299

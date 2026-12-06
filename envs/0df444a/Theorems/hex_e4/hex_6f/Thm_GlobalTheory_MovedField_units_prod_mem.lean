@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6f.Thm_GlobalTheory_MovedField_units_prod_mem
 -- name    : GlobalTheory.MovedField.units_prod_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:48:57.885076+00:00
 -- url     : https://prove2.me/theorems/e46fb8a1-f4cd-5a46-97fd-bf80740b2582

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_59.Thm_GlobalTheory_UU_SuppRel_supp_rel
 -- name    : GlobalTheory.UU.SuppRel.supp_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:47:17.724171+00:00
 -- url     : https://prove2.me/theorems/39597a95-fb35-537d-8388-160da98165df

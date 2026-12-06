@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_00.Thm_GlobalTheory_IotaLocA_place_A
 -- name    : GlobalTheory.IotaLocA.place_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:57:30.550692+00:00
 -- url     : https://prove2.me/theorems/db00411c-fcf7-5be9-bfab-71e0bcde57c7

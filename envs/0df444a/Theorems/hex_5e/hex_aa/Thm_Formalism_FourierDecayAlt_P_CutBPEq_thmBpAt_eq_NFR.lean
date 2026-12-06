@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_aa.Thm_Formalism_FourierDecayAlt_P_CutBPEq_thmBpAt_eq_NFR
 -- name    : Formalism.FourierDecayAlt.P.CutBPEq.thmBpAt_eq_NFR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:09:35.246734+00:00
 -- url     : https://prove2.me/theorems/5eaadde5-3506-5f0f-ad0b-8f934fdc2379

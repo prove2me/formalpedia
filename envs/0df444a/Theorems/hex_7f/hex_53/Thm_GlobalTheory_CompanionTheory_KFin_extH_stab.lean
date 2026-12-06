@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_53.Thm_GlobalTheory_CompanionTheory_KFin_extH_stab
 -- name    : GlobalTheory.CompanionTheory.KFin.extH_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:16:29.156707+00:00
 -- url     : https://prove2.me/theorems/7f5393c3-cc49-576f-8e74-dc399ea1bff8

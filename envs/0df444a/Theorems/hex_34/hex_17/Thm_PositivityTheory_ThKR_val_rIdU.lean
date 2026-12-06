@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_17.Thm_PositivityTheory_ThKR_val_rIdU
 -- name    : PositivityTheory.ThKR.val_rIdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:37.152255+00:00
 -- url     : https://prove2.me/theorems/3417538a-8721-5e70-b189-5d582f5a0cd8

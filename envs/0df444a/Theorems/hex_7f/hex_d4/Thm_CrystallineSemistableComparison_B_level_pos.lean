@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d4.Thm_CrystallineSemistableComparison_B_level_pos
 -- name    : CrystallineSemistableComparison.B.level_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:10.888611+00:00
 -- url     : https://prove2.me/theorems/7fd4b0e1-d316-5675-9889-8161e73a470f

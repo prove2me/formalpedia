@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9b.Thm_PositivityTheory_Rg_Sw_HSt_fib
 -- name    : PositivityTheory.Rg.Sw.HSt.fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:58:42.627108+00:00
 -- url     : https://prove2.me/theorems/859bd10c-2397-5c80-8d2b-4853a7de278f

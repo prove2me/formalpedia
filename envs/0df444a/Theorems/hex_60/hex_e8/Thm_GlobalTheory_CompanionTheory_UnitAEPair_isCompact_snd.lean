@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e8.Thm_GlobalTheory_CompanionTheory_UnitAEPair_isCompact_snd
 -- name    : GlobalTheory.CompanionTheory.UnitAEPair.isCompact_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:27:16.022537+00:00
 -- url     : https://prove2.me/theorems/60e8b2d0-75d0-5f69-adb6-806defa3a04e

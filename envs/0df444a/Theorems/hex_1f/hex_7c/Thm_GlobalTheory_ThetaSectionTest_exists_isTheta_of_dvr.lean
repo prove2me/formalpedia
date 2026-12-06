@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7c.Thm_GlobalTheory_ThetaSectionTest_exists_isTheta_of_dvr
 -- name    : GlobalTheory.ThetaSectionTest.exists_isTheta_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T09:56:51.083973+00:00
 -- url     : https://prove2.me/theorems/1f7cdc98-d9d2-5fe0-a22d-d00fcbab1a98

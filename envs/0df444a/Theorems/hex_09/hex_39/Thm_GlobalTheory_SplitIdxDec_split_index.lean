@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_39.Thm_GlobalTheory_SplitIdxDec_split_index
 -- name    : GlobalTheory.SplitIdxDec.split_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:15:39.219322+00:00
 -- url     : https://prove2.me/theorems/0939541e-f6c5-514d-a126-18bb6402f6e3

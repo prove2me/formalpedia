@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3e.Thm_GlobalTheory_PrimIn_iC_principal_injective
 -- name    : GlobalTheory.PrimIn.iC_principal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:26:41.554185+00:00
 -- url     : https://prove2.me/theorems/363ea0ba-2895-5341-8176-c4601efbe224

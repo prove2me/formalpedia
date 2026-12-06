@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a8.Thm_GlobalTheory_FunObj_gridChoice_nonempty_of
 -- name    : GlobalTheory.FunObj.gridChoice_nonempty_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:03:27.929581+00:00
 -- url     : https://prove2.me/theorems/02a89631-8d88-5892-aaa2-46cc8343333b

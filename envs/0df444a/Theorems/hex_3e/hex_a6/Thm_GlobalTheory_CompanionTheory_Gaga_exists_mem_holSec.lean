@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a6.Thm_GlobalTheory_CompanionTheory_Gaga_exists_mem_holSec
 -- name    : GlobalTheory.CompanionTheory.Gaga.exists_mem_holSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:13:56.969663+00:00
 -- url     : https://prove2.me/theorems/3ea668a8-841e-5c8a-b129-f29eda334578

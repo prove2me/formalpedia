@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_80.Thm_GlobalTheory_QuotGlue_overlap
 -- name    : GlobalTheory.QuotGlue.overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:44:33.403518+00:00
 -- url     : https://prove2.me/theorems/1d80979f-a88d-592a-98c2-c8ea548a62fb

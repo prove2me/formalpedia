@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b6.Thm_Formalism_L2_FormalSeriesBounds_noLin_self
 -- name    : Formalism.L2.FormalSeriesBounds.noLin_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:09:37.553132+00:00
 -- url     : https://prove2.me/theorems/c3b6c0c9-ceb3-58fd-82bb-45cd7e148709

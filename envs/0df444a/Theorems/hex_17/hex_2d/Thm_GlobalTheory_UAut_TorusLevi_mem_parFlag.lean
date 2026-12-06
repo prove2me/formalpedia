@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2d.Thm_GlobalTheory_UAut_TorusLevi_mem_parFlag
 -- name    : GlobalTheory.UAut.TorusLevi.mem_parFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:05:53.279857+00:00
 -- url     : https://prove2.me/theorems/172d1b58-3eba-5f28-bf61-06cfa33cd98c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f1.Thm_GlobalTheory_VecInv_Vac_place_cases
 -- name    : GlobalTheory.VecInv.Vac.place_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:16:25.806496+00:00
 -- url     : https://prove2.me/theorems/2cf13b3d-713b-5521-b89d-0ebbc3ba85e6

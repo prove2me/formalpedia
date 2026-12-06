@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ea.Thm_GlobalTheory_SpecialFibreExt_exists_specialFibre
 -- name    : GlobalTheory.SpecialFibreExt.exists_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:21:14.88748+00:00
 -- url     : https://prove2.me/theorems/b7eaf946-0459-5a2b-9e03-1d8e6bdecf0c

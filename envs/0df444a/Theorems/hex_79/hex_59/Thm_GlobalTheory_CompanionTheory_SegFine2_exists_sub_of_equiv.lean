@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_59.Thm_GlobalTheory_CompanionTheory_SegFine2_exists_sub_of_equiv
 -- name    : GlobalTheory.CompanionTheory.SegFine2.exists_sub_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:32.93709+00:00
 -- url     : https://prove2.me/theorems/7959adeb-df40-57e5-9701-d86f0e73a346

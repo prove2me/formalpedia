@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_18.Thm_GlobalTheory_SchrLocConst_schr_isLocallyConstant
 -- name    : GlobalTheory.SchrLocConst.schr_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:59:03.629212+00:00
 -- url     : https://prove2.me/theorems/5a18c7c1-bf81-538f-9d7c-27835bd9034e

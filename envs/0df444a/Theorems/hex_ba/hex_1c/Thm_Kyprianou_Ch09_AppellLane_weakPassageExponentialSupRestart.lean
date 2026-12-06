@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_1c.Thm_Kyprianou_Ch09_AppellLane_weakPassageExponentialSupRestart
 -- name    : Kyprianou.Ch09.AppellLane.weakPassageExponentialSupRestart
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:18:58.441598+00:00
 -- url     : https://prove2.me/theorems/ba1c633d-35be-5093-82b2-69d746354fbe

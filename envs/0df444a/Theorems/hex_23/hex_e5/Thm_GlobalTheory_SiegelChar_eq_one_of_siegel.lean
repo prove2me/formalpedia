@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e5.Thm_GlobalTheory_SiegelChar_eq_one_of_siegel
 -- name    : GlobalTheory.SiegelChar.eq_one_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:25:03.436368+00:00
 -- url     : https://prove2.me/theorems/23e5da81-eb8a-5e2f-b0f7-8db498c59bfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c5.Thm_GlobalTheory_GJInt_intdet
 -- name    : GlobalTheory.GJInt.intdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:54:39.9079+00:00
 -- url     : https://prove2.me/theorems/afc56713-d6ba-5055-a215-4d883f3028fd

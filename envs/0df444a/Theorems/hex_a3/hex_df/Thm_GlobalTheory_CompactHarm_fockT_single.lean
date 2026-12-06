@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_df.Thm_GlobalTheory_CompactHarm_fockT_single
 -- name    : GlobalTheory.CompactHarm.fockT_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:46:43.651407+00:00
 -- url     : https://prove2.me/theorems/a3df9b29-4582-5e1b-aeed-6bd09c89384d

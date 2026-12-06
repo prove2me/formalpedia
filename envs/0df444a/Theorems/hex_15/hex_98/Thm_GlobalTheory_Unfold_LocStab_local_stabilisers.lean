@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_98.Thm_GlobalTheory_Unfold_LocStab_local_stabilisers
 -- name    : GlobalTheory.Unfold.LocStab.local_stabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:56:02.085782+00:00
 -- url     : https://prove2.me/theorems/1598f15a-5fa3-5ff2-b2cd-3aa52712c9d7

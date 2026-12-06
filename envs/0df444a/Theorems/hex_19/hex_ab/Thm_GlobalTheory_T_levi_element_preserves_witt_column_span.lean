@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ab.Thm_GlobalTheory_T_levi_element_preserves_witt_column_span
 -- name    : GlobalTheory.T.levi_element_preserves_witt_column_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:02.779487+00:00
 -- url     : https://prove2.me/theorems/19abdf86-2202-5057-8ddf-08873eb6e385

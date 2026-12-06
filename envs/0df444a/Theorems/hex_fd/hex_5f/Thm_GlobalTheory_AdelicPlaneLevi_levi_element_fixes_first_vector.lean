@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5f.Thm_GlobalTheory_AdelicPlaneLevi_levi_element_fixes_first_vector
 -- name    : GlobalTheory.AdelicPlaneLevi.levi_element_fixes_first_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:41.10921+00:00
 -- url     : https://prove2.me/theorems/fd5f8d91-422e-5a38-9ac8-f357789798c4

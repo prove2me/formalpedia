@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fa.Thm_GlobalTheory_UnipLine_span_E
 -- name    : GlobalTheory.UnipLine.span_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:50.223335+00:00
 -- url     : https://prove2.me/theorems/82faf268-cf0b-5d6d-8449-6f8bc2b48b6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_46.Thm_GlobalTheory_TwInputs_Move_RealMove_phs
 -- name    : GlobalTheory.TwInputs.Move.RealMove.phs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:35:46.244797+00:00
 -- url     : https://prove2.me/theorems/1a4609b9-566d-5a53-b060-cd9bc771ec2f

@@ -1,0 +1,36 @@
+-- Prove2me | solution 2 for UpperTheory.Gal.KunnethLefschetz.etFin_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-05T23:40:09.300896+00:00
+-- url     : https://prove2.me/submissions/4d443630-dac5-4a7f-82e9-83e1232301ce
+
+import Definitions.hex_b1.hex_c3.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PProjBC
+import Definitions.hex_49.hex_90.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PSumCl
+import Definitions.hex_b7.hex_fd.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PSumBC
+import Definitions.hex_80.hex_1c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PGeomPb
+import Definitions.hex_9d.hex_c9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PSumHl
+import Definitions.hex_da.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PiBCHolds
+import Definitions.hex_32.hex_da.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PDualSum
+import Definitions.hex_85.hex_a0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PullbackComp
+import Definitions.hex_1d.hex_b6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PIntFun
+import Definitions.hex_66.hex_13.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_PCupEx
+import Definitions.hex_90.hex_a9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_PRingL
+import Definitions.hex_ea.hex_b2.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_HodgeTateSurjectivePositiveDim
+import Definitions.hex_fd.hex_bb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_ProjectiveBaseChange_AdicTopHolds
+import Theorems.hex_ba.hex_14.Thm_UpperTheory_Gal_KunnethLefschetz_etSide_sm
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CrystallineSemistableComparison
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.KunnethLefschetz
+namespace UpperTheory.Gal.KunnethLefschetz
+theorem _root_.solution (hI : In) (hQ : QDual) (hS : InSum) (hC : ModelComponents) (hG : GeometricGenericComponents) : CrystallineSemistableComparison.Onto.EtFin :=
+  fun l _ K _ M hM n => (etSide_sm hI hQ hS hC hG l K).fin M hM n
+end UpperTheory.Gal.KunnethLefschetz

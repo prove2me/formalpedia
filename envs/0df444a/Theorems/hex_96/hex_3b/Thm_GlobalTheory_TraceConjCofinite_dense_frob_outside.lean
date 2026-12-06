@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3b.Thm_GlobalTheory_TraceConjCofinite_dense_frob_outside
 -- name    : GlobalTheory.TraceConjCofinite.dense_frob_outside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:34.808082+00:00
 -- url     : https://prove2.me/theorems/963be963-a484-5feb-86da-93cfd5673cf9

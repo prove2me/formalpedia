@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_da.Thm_GlobalTheory_T_siegelWeilFree_of_congruent_matrix
 -- name    : GlobalTheory.T.siegelWeilFree_of_congruent_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:04:07.548167+00:00
 -- url     : https://prove2.me/theorems/22dad117-1f8d-552c-8c70-6cd28ed31a38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_89.Thm_GlobalTheory_DivAbsBig_exists_idele_absE_gt_one
 -- name    : GlobalTheory.DivAbsBig.exists_idele_absE_gt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:58:57.719472+00:00
 -- url     : https://prove2.me/theorems/1289f63a-6e78-5c5e-8ae5-2e64a2e7752a

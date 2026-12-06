@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fc.Thm_GlobalTheory_exists_reducedSpecialFibre_of_not_mem_basicOpen
 -- name    : GlobalTheory.exists_reducedSpecialFibre_of_not_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:59.87509+00:00
 -- url     : https://prove2.me/theorems/14fc7e4f-a43d-51aa-9e54-725194e314b4

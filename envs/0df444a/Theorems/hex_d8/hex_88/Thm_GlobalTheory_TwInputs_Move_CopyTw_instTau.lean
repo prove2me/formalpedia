@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_88.Thm_GlobalTheory_TwInputs_Move_CopyTw_instTau
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.instTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:07.965598+00:00
 -- url     : https://prove2.me/theorems/d888355d-79f2-5417-9b08-208ea916892a

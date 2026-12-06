@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f9.Thm_GlobalTheory_Eis_SimplePoleModel_resEta_one_two_mul
 -- name    : GlobalTheory.Eis.SimplePoleModel.resEta_one_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:15.675396+00:00
 -- url     : https://prove2.me/theorems/97f95d8a-ef55-5bee-b09e-d0a5d265877f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f7.Thm_GlobalTheory_BackForm_exists_map_abs
 -- name    : GlobalTheory.BackForm.exists_map_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:19:05.148628+00:00
 -- url     : https://prove2.me/theorems/0bf73791-c880-50eb-94f3-3820ef721b6f

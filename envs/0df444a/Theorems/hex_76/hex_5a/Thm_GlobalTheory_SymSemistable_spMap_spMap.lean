@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5a.Thm_GlobalTheory_SymSemistable_spMap_spMap
 -- name    : GlobalTheory.SymSemistable.spMap_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:45:02.079525+00:00
 -- url     : https://prove2.me/theorems/765ac056-f0a3-5b1b-b532-a9a480d568b2

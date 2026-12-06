@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8b.Thm_PositivityTheory_Pf1_CLGD_K_CMCompositionLift_resW_comp
 -- name    : PositivityTheory.Pf1.CLGD.K.CMCompositionLift.resW_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:41.793303+00:00
 -- url     : https://prove2.me/theorems/f18bf531-3be4-5ed4-bcb1-a3689a488796

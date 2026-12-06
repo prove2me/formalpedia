@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_42.Thm_GlobalTheory_Mem_Col2_LevFun_exists_equiv_level
 -- name    : GlobalTheory.Mem.Col2.LevFun.exists_equiv_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:40:23.400917+00:00
 -- url     : https://prove2.me/theorems/484230a2-c55f-5d56-91c3-547c6bb7e1a9

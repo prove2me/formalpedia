@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_92.Thm_GlobalTheory_ThK_EvNeZero_pure_ne_zero
 -- name    : GlobalTheory.ThK.EvNeZero.pure_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:35:40.404601+00:00
 -- url     : https://prove2.me/theorems/41927a6a-9386-5504-a6ed-1ac8e7d5b0fb

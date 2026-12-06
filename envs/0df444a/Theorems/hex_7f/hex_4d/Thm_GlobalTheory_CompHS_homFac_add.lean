@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4d.Thm_GlobalTheory_CompHS_homFac_add
 -- name    : GlobalTheory.CompHS.homFac_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:45.165917+00:00
 -- url     : https://prove2.me/theorems/7f4d332f-d4eb-5290-a3ba-b60e444e2066

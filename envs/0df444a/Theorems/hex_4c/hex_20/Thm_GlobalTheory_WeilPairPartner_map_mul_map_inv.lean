@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_20.Thm_GlobalTheory_WeilPairPartner_map_mul_map_inv
 -- name    : GlobalTheory.WeilPairPartner.map_mul_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:55:57.188104+00:00
 -- url     : https://prove2.me/theorems/4c2058eb-5f3e-5431-9133-f74439950edb

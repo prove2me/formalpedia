@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f3.Thm_GlobalTheory_RealFockAction_hasInfExp_mul_of_isOpen_ker
 -- name    : GlobalTheory.RealFockAction.hasInfExp_mul_of_isOpen_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:21:36.69903+00:00
 -- url     : https://prove2.me/theorems/27f3a58c-f182-55a3-a6c2-e86bcf5df186

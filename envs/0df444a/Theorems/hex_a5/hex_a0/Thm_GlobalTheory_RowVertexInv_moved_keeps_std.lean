@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a0.Thm_GlobalTheory_RowVertexInv_moved_keeps_std
 -- name    : GlobalTheory.RowVertexInv.moved_keeps_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:36:59.44638+00:00
 -- url     : https://prove2.me/theorems/a5a052a7-3eee-5131-970b-0332855112bb

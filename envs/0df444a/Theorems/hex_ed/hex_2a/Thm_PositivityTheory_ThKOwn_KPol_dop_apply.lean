@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2a.Thm_PositivityTheory_ThKOwn_KPol_dop_apply
 -- name    : PositivityTheory.ThKOwn.KPol.dop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:46:16.427856+00:00
 -- url     : https://prove2.me/theorems/ed2a7309-f1da-5c10-93c1-1ed297b1d45f

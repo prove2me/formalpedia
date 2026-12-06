@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_25.Thm_GlobalTheory_ZH_basis_origin_values_regular_and_unit
 -- name    : GlobalTheory.ZH.basis_origin_values_regular_and_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:21.025538+00:00
 -- url     : https://prove2.me/theorems/cd254bd0-8026-5bb3-a845-d546ee3d0675

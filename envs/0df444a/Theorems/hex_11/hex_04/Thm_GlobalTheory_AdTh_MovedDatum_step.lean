@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_04.Thm_GlobalTheory_AdTh_MovedDatum_step
 -- name    : GlobalTheory.AdTh.MovedDatum.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:56:01.085622+00:00
 -- url     : https://prove2.me/theorems/11041fc9-4c5e-546d-976b-f9fa30cd7bab

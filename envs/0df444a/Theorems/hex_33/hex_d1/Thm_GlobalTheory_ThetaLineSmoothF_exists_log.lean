@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d1.Thm_GlobalTheory_ThetaLineSmoothF_exists_log
 -- name    : GlobalTheory.ThetaLineSmoothF.exists_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:33.922849+00:00
 -- url     : https://prove2.me/theorems/33d13edc-214d-5ce1-a8ca-372ef0b9f730

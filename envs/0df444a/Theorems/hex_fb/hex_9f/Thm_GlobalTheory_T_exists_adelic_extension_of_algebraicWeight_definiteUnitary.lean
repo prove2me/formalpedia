@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_9f.Thm_GlobalTheory_T_exists_adelic_extension_of_algebraicWeight_definiteUnitary
 -- name    : GlobalTheory.T.exists_adelic_extension_of_algebraicWeight_definiteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:09:37.156224+00:00
 -- url     : https://prove2.me/theorems/fb9f83be-67cd-54e7-b75b-661a86242aa5

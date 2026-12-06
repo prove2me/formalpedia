@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_be.Thm_GlobalTheory_Shares_LeadDeep_main
 -- name    : GlobalTheory.Shares.LeadDeep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:28:57.404785+00:00
 -- url     : https://prove2.me/theorems/6dbead93-cbfa-590b-95d1-427f2455eec7

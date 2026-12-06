@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_59.Thm_GlobalTheory_HTLat_KerPerp_mem_W_iff
 -- name    : GlobalTheory.HTLat.KerPerp.mem_W_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:08:08.300319+00:00
 -- url     : https://prove2.me/theorems/f2599047-039c-55ca-b3cc-74daaa784b9a

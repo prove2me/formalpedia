@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_62.Thm_PositivityTheory_ThKG_Loc_Cone_acts_comp
 -- name    : PositivityTheory.ThKG.Loc.Cone.acts_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:13:03.510429+00:00
 -- url     : https://prove2.me/theorems/ae62eba3-c093-53b0-9f41-9ba60075aa91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ec.Thm_P2M_GlobalTheory_T_exists_pow_inclR_smul_mem__14da31bc1dc6
 -- name    : P2M_GlobalTheory_T_exists_pow_inclR_smul_mem__14da31bc1dc6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:53:33.683655+00:00
 -- url     : https://prove2.me/theorems/45ec391e-1608-54e6-aaf4-a0dd136611de

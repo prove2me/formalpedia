@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c6.Thm_GlobalTheory_BRing_dvd_of_eq_zero
 -- name    : GlobalTheory.BRing.dvd_of_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:32.957947+00:00
 -- url     : https://prove2.me/theorems/9bc6cd4d-258f-5f9a-b06b-546cf71eed95

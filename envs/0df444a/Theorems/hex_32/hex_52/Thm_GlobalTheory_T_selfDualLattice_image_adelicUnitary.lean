@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_52.Thm_GlobalTheory_T_selfDualLattice_image_adelicUnitary
 -- name    : GlobalTheory.T.selfDualLattice_image_adelicUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:49.347488+00:00
 -- url     : https://prove2.me/theorems/3252d9dd-d70c-56a4-8281-e21c07ff7311

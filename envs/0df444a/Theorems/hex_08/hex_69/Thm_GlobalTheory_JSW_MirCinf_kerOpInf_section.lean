@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_69.Thm_GlobalTheory_JSW_MirCinf_kerOpInf_section
 -- name    : GlobalTheory.JSW.MirCinf.kerOpInf_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:56:35.280198+00:00
 -- url     : https://prove2.me/theorems/0869061d-6505-5d75-a16d-ab9395957423

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_75.Thm_CompanionTheory_Rg_BcB_G3_StructP_rho_span
 -- name    : CompanionTheory.Rg.BcB.G3.StructP.rho_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:17:14.394416+00:00
 -- url     : https://prove2.me/theorems/2075475e-60ff-5869-aedf-f4b30b047d75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b9.Thm_GlobalTheory_HeisLineF_symplOF_add_left
 -- name    : GlobalTheory.HeisLineF.symplOF_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:38:29.085021+00:00
 -- url     : https://prove2.me/theorems/d7b9f758-3a12-57ec-bbc2-2d79dbcf97de

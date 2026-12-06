@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2d.Thm_Gp91_CompanionTheory_FamilyDerivativeExpansion_BeL_isBeL_of_normalised_on_orbitSpan
 -- name    : Gp91.CompanionTheory.FamilyDerivativeExpansion.BeL.isBeL_of_normalised_on_orbitSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:28:27.108841+00:00
 -- url     : https://prove2.me/theorems/882d997d-bc32-58f2-abb5-8a0321d3dcac

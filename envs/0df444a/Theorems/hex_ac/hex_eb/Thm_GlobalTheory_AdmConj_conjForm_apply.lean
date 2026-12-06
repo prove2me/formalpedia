@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_eb.Thm_GlobalTheory_AdmConj_conjForm_apply
 -- name    : GlobalTheory.AdmConj.conjForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:40.855261+00:00
 -- url     : https://prove2.me/theorems/aceb8054-f120-5316-b932-2bc388198bac

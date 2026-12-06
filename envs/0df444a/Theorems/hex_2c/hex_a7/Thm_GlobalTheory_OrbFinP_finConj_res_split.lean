@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a7.Thm_GlobalTheory_OrbFinP_finConj_res_split
 -- name    : GlobalTheory.OrbFinP.finConj_res_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:47:07.98148+00:00
 -- url     : https://prove2.me/theorems/2ca7d33f-b5a8-5668-8431-d6c4199209bc

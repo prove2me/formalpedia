@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ad.Thm_GlobalTheory_UnitBallBox_lin_pull
 -- name    : GlobalTheory.UnitBallBox.lin_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:28.456029+00:00
 -- url     : https://prove2.me/theorems/aaadf2d9-0fa1-5e0f-8b1e-b2e77b228027

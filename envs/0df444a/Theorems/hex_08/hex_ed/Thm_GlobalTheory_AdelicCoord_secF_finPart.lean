@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ed.Thm_GlobalTheory_AdelicCoord_secF_finPart
 -- name    : GlobalTheory.AdelicCoord.secF_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:58:09.274373+00:00
 -- url     : https://prove2.me/theorems/08ed2df3-04aa-5943-a5f8-9b68e285f795

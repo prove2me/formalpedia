@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_90.Thm_GlobalTheory_isBigO_of_vanS
 -- name    : GlobalTheory.isBigO_of_vanS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:32.119485+00:00
 -- url     : https://prove2.me/theorems/d790e9c9-3acf-5488-97d3-78f44323644e

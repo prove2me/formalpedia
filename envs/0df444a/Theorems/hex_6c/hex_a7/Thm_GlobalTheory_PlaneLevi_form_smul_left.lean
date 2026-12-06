@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a7.Thm_GlobalTheory_PlaneLevi_form_smul_left
 -- name    : GlobalTheory.PlaneLevi.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:34:33.610865+00:00
 -- url     : https://prove2.me/theorems/6ca71c66-0164-5250-a5f4-d6b1724f326c

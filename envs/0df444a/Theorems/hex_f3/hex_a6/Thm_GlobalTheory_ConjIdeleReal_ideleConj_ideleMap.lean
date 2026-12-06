@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a6.Thm_GlobalTheory_ConjIdeleReal_ideleConj_ideleMap
 -- name    : GlobalTheory.ConjIdeleReal.ideleConj_ideleMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:25:02.56969+00:00
 -- url     : https://prove2.me/theorems/f3a6e8e3-96dc-5bb0-983a-97609c33c257

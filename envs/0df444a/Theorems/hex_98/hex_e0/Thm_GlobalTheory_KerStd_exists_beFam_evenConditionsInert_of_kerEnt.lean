@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e0.Thm_GlobalTheory_KerStd_exists_beFam_evenConditionsInert_of_kerEnt
 -- name    : GlobalTheory.KerStd.exists_beFam_evenConditionsInert_of_kerEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:37:27.906926+00:00
 -- url     : https://prove2.me/theorems/98e0debc-b34a-537a-a1d0-8f0512f87466

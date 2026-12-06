@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_33.Thm_GlobalTheory_NHwExist_ht_add
 -- name    : GlobalTheory.NHwExist.ht_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:22.658359+00:00
 -- url     : https://prove2.me/theorems/fa33f78d-3573-5206-9bef-3bc4f7ce4d08

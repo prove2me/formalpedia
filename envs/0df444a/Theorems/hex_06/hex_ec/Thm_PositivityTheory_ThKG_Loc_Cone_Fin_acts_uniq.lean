@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ec.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_acts_uniq
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.acts_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:12:57.149947+00:00
 -- url     : https://prove2.me/theorems/06ec04e6-1a8c-5976-b3d0-eefe3f018e37

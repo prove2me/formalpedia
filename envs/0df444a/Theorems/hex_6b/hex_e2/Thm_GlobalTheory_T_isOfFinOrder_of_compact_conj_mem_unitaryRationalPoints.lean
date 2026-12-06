@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e2.Thm_GlobalTheory_T_isOfFinOrder_of_compact_conj_mem_unitaryRationalPoints
 -- name    : GlobalTheory.T.isOfFinOrder_of_compact_conj_mem_unitaryRationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:09:11.847932+00:00
 -- url     : https://prove2.me/theorems/6be22b35-8a37-5892-8fa9-914c53d6cc1d

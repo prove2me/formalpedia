@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_34.Thm_GlobalTheory_HkFam_desc_cocycle
 -- name    : GlobalTheory.HkFam.desc_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:33.977564+00:00
 -- url     : https://prove2.me/theorems/32342faf-1e3b-50e1-94c6-8f74044e69cc

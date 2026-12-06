@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_80.Thm_GlobalTheory_TorusExp_modulus_exp_eq
 -- name    : GlobalTheory.TorusExp.modulus_exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:05.862559+00:00
 -- url     : https://prove2.me/theorems/a580314b-43f4-5084-a337-a699ded29aa4

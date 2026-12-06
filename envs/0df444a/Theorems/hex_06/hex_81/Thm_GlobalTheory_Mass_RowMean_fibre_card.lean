@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_81.Thm_GlobalTheory_Mass_RowMean_fibre_card
 -- name    : GlobalTheory.Mass.RowMean.fibre_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:06:35.398948+00:00
 -- url     : https://prove2.me/theorems/0681151c-2664-5286-acb1-a5e74ae90934

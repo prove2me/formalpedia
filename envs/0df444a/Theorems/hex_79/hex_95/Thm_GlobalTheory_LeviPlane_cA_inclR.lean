@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_95.Thm_GlobalTheory_LeviPlane_cA_inclR
 -- name    : GlobalTheory.LeviPlane.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:35:56.197703+00:00
 -- url     : https://prove2.me/theorems/7995ec1d-e1d0-5531-abd6-c491d8f6e3cc

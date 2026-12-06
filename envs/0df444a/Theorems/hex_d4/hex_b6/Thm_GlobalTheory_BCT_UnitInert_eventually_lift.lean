@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b6.Thm_GlobalTheory_BCT_UnitInert_eventually_lift
 -- name    : GlobalTheory.BCT.UnitInert.eventually_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:18:21.89578+00:00
 -- url     : https://prove2.me/theorems/d4b666e7-9cd6-5879-971d-fe37e3b1fa47

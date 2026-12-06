@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6c.Thm_UpperTheory_V_Cm_hasModerateGrowth_of
 -- name    : UpperTheory.V.Cm.hasModerateGrowth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:12:18.849902+00:00
 -- url     : https://prove2.me/theorems/0a6c415c-a052-535c-bf6d-b5d2db0f08c7

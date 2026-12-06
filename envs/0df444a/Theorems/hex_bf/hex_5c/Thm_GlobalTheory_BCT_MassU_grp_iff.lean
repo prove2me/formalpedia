@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5c.Thm_GlobalTheory_BCT_MassU_grp_iff
 -- name    : GlobalTheory.BCT.MassU.grp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:49.00398+00:00
 -- url     : https://prove2.me/theorems/bf5cd38d-fbee-52b1-8b96-296f11bfef03

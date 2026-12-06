@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d0.Thm_GlobalTheory_T_norm_baseRingToClosedDisc_J_pow_small
 -- name    : GlobalTheory.T.norm_baseRingToClosedDisc_J_pow_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:04.348012+00:00
 -- url     : https://prove2.me/theorems/95d03c34-fb92-5fa9-aa52-44eaec25b01a

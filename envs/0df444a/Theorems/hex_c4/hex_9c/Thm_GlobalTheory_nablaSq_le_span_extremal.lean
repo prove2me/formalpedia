@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9c.Thm_GlobalTheory_nablaSq_le_span_extremal
 -- name    : GlobalTheory.nablaSq_le_span_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:37.201259+00:00
 -- url     : https://prove2.me/theorems/c49cb977-b29f-5a43-8035-a933a7b22266

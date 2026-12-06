@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_05.Thm_GlobalTheory_TraceConjugationCover_le_trBound
 -- name    : GlobalTheory.TraceConjugationCover.le_trBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:27.843695+00:00
 -- url     : https://prove2.me/theorems/2205fcff-30e3-5723-a319-0a8f76eff921

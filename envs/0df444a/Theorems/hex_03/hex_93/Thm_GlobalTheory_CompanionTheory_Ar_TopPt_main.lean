@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_TopPt_main
 -- name    : GlobalTheory.CompanionTheory.Ar.TopPt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:12:07.0633+00:00
 -- url     : https://prove2.me/theorems/0393c752-c18f-5615-9313-651486c7ff92

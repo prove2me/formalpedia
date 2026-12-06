@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_82.Thm_GlobalTheory_ThetaSchurF_schur
 -- name    : GlobalTheory.ThetaSchurF.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:47.012337+00:00
 -- url     : https://prove2.me/theorems/2282c272-c41f-5925-be9b-b1941a18597f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_50.Thm_GlobalTheory_ExpImage_integral_cocycle_of_gen
 -- name    : GlobalTheory.ExpImage.integral_cocycle_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:18:57.444653+00:00
 -- url     : https://prove2.me/theorems/81502cb8-b5c1-5b3c-88d0-8229f497ae6b

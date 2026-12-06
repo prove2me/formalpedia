@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_GlobalTheory_ArcQ_integral_of_isArcFr
 -- name    : GlobalTheory.ArcQ.integral_of_isArcFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T11:06:03.627717+00:00
 -- url     : https://prove2.me/theorems/16ad6bc2-936d-540b-84a3-c8d234865c38

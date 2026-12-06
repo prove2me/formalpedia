@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_eb.Thm_GlobalTheory_SuppStage_inSupport_of_factor
 -- name    : GlobalTheory.SuppStage.inSupport_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:21:17.996355+00:00
 -- url     : https://prove2.me/theorems/33eb901e-0c81-5664-802b-43a675f8f3c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_53.Thm_GlobalTheory_CrisSec_phiSection
 -- name    : GlobalTheory.CrisSec.phiSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:49:34.884481+00:00
 -- url     : https://prove2.me/theorems/cf53c1aa-c75a-5e06-9fc6-e75402c09403

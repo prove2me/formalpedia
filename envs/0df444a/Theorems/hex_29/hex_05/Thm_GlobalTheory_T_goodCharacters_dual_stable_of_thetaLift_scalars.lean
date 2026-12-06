@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_05.Thm_GlobalTheory_T_goodCharacters_dual_stable_of_thetaLift_scalars
 -- name    : GlobalTheory.T.goodCharacters_dual_stable_of_thetaLift_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:15:11.722499+00:00
 -- url     : https://prove2.me/theorems/2905dca5-e5c8-51e5-94d4-21b9636cf2df

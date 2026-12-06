@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_57.Thm_GlobalTheory_StdFrameCong_exists_cong_finCong
 -- name    : GlobalTheory.StdFrameCong.exists_cong_finCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:17:20.794281+00:00
 -- url     : https://prove2.me/theorems/d957b53b-8bc3-58e1-9119-28df7b96545e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_70.Thm_GlobalTheory_MixedForm_proj_apply
 -- name    : GlobalTheory.MixedForm.proj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:37:33.998934+00:00
 -- url     : https://prove2.me/theorems/38706d86-b2d1-5010-96b5-e623d262e0f4

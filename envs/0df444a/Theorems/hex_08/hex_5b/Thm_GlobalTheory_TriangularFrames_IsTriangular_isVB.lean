@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5b.Thm_GlobalTheory_TriangularFrames_IsTriangular_isVB
 -- name    : GlobalTheory.TriangularFrames.IsTriangular.isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:04.558423+00:00
 -- url     : https://prove2.me/theorems/085b4771-5d4d-537d-84d7-f4dabb0d4cad

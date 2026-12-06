@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_89.Thm_GlobalTheory_T_complexPoints_smoothProjVariety_compact_manifold
 -- name    : GlobalTheory.T.complexPoints_smoothProjVariety_compact_manifold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:58:27.847565+00:00
 -- url     : https://prove2.me/theorems/1689e1c4-b895-519a-be6b-577dc204013f

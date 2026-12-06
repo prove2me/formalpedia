@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a4.Thm_GlobalTheory_T_unitary_cuspidal_satake_parameter_star_eq_inv
 -- name    : GlobalTheory.T.unitary_cuspidal_satake_parameter_star_eq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:51:03.251724+00:00
 -- url     : https://prove2.me/theorems/7fa4cc9f-1e43-500b-b61c-a91b9ebd93c1

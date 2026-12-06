@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_27.Thm_Formalism_MainNotions_TestSideCounting_restCloudB_of_three
 -- name    : Formalism.MainNotions.TestSideCounting.restCloudB_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:48:36.053541+00:00
 -- url     : https://prove2.me/theorems/7d27097a-f74b-57b6-8c0d-50ba524b4c76

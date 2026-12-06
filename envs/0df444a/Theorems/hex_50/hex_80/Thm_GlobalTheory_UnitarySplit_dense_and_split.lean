@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_80.Thm_GlobalTheory_UnitarySplit_dense_and_split
 -- name    : GlobalTheory.UnitarySplit.dense_and_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:44:38.128503+00:00
 -- url     : https://prove2.me/theorems/5080fcc7-26d7-5996-898b-4a7d1edd8e3f

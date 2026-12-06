@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_07.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_SumD_sum_delta_le
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.SumD.sum_delta_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:14:04.679825+00:00
 -- url     : https://prove2.me/theorems/13076e46-f9ae-59a3-888b-4406cab25dea

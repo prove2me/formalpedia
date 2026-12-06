@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6b.Thm_GlobalTheory_BSP_saturated_module_free
 -- name    : GlobalTheory.BSP.saturated_module_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:56:50.246434+00:00
 -- url     : https://prove2.me/theorems/436b1a96-426a-57f7-96f6-6693b0dde271

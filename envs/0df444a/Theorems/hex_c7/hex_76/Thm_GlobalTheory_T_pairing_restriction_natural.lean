@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_76.Thm_GlobalTheory_T_pairing_restriction_natural
 -- name    : GlobalTheory.T.pairing_restriction_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:48:06.18086+00:00
 -- url     : https://prove2.me/theorems/c776c7d6-a1df-59f8-8872-9a832607119c

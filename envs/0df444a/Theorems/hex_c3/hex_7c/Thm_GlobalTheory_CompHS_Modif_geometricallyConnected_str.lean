@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7c.Thm_GlobalTheory_CompHS_Modif_geometricallyConnected_str
 -- name    : GlobalTheory.CompHS.Modif.geometricallyConnected_str
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:41:22.802492+00:00
 -- url     : https://prove2.me/theorems/c37c3c78-9f03-54a4-96a7-7d29f322889b

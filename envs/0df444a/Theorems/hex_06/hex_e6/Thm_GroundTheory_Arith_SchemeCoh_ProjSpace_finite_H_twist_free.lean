@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e6.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_finite_H_twist_free
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:30:23.410968+00:00
 -- url     : https://prove2.me/theorems/06e6681f-a391-5bb0-9a4e-306527091086

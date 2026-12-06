@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5e.Thm_GlobalTheory_VanishNonEll_not_irreducible_map
 -- name    : GlobalTheory.VanishNonEll.not_irreducible_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:50.613105+00:00
 -- url     : https://prove2.me/theorems/d35e13ea-df47-554a-a176-7e9481a1a769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c6.Thm_GlobalTheory_CompanionTheory_BaseChangeFrob_wn_frob
 -- name    : GlobalTheory.CompanionTheory.BaseChangeFrob.wn_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:53.208571+00:00
 -- url     : https://prove2.me/theorems/edc61667-0ad7-5586-978f-6514db91c1ad

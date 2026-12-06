@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_84.Thm_GlobalTheory_VolMaxK_volume_maxK
 -- name    : GlobalTheory.VolMaxK.volume_maxK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:47.989981+00:00
 -- url     : https://prove2.me/theorems/6e847fcd-2d16-5cfd-a37f-b0ed262445fd

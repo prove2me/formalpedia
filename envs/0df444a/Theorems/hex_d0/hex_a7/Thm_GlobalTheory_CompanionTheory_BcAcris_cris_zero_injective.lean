@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a7.Thm_GlobalTheory_CompanionTheory_BcAcris_cris_zero_injective
 -- name    : GlobalTheory.CompanionTheory.BcAcris.cris_zero_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:19:29.559387+00:00
 -- url     : https://prove2.me/theorems/d0a77ee8-3f6d-5fb7-8999-6d34421fa85f

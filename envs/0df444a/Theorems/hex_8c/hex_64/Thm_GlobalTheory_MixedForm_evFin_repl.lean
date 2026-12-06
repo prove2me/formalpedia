@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_64.Thm_GlobalTheory_MixedForm_evFin_repl
 -- name    : GlobalTheory.MixedForm.evFin_repl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:05:53.211962+00:00
 -- url     : https://prove2.me/theorems/8c642612-c91b-5ac3-8b5d-078c5484b9b9

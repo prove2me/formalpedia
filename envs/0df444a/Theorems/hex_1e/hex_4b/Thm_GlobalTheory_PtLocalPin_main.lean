@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4b.Thm_GlobalTheory_PtLocalPin_main
 -- name    : GlobalTheory.PtLocalPin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:06:40.280033+00:00
 -- url     : https://prove2.me/theorems/1e4b3d97-2ba0-5d86-99a9-befcc4c5da32

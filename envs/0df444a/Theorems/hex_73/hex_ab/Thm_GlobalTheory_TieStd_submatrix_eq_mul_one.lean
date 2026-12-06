@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ab.Thm_GlobalTheory_TieStd_submatrix_eq_mul_one
 -- name    : GlobalTheory.TieStd.submatrix_eq_mul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:05.694754+00:00
 -- url     : https://prove2.me/theorems/73ab0623-a3c3-5e1f-a2d3-43288fe0e280

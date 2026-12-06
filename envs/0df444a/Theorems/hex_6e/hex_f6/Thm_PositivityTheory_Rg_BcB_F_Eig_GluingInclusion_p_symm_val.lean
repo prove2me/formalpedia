@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f6.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_p_symm_val
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.p_symm_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:10:37.383218+00:00
 -- url     : https://prove2.me/theorems/6ef642d6-63cd-5c71-85f7-e0a8e1e5d2ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_53.Thm_GlobalTheory_IndLine_LeviK_sigma_sigma
 -- name    : GlobalTheory.IndLine.LeviK.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:04:16.969491+00:00
 -- url     : https://prove2.me/theorems/0b53f293-ff46-5f74-868a-2109294ff64d

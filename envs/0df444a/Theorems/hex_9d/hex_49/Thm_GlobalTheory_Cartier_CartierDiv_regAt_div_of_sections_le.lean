@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_49.Thm_GlobalTheory_Cartier_CartierDiv_regAt_div_of_sections_le
 -- name    : GlobalTheory.Cartier.CartierDiv.regAt_div_of_sections_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:37.424856+00:00
 -- url     : https://prove2.me/theorems/9d494e3a-10bf-5da9-9850-a727586770eb

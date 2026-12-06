@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0f.Thm_GlobalTheory_ArInt_topSelf_pull_nonneg
 -- name    : GlobalTheory.ArInt.topSelf_pull_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:19:43.487609+00:00
 -- url     : https://prove2.me/theorems/a80f136b-ac4f-501b-9af5-b73256c360a0

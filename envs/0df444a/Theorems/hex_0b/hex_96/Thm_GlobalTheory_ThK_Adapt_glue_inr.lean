@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_96.Thm_GlobalTheory_ThK_Adapt_glue_inr
 -- name    : GlobalTheory.ThK.Adapt.glue_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:09.62678+00:00
 -- url     : https://prove2.me/theorems/0b96284e-01dc-55bc-bd62-8d77f59f0329

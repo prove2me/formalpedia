@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c9.Thm_GlobalTheory_ArchRec_PairOfTens_mem_hwSub
 -- name    : GlobalTheory.ArchRec.PairOfTens.mem_hwSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:04:21.952621+00:00
 -- url     : https://prove2.me/theorems/76c96359-8e5c-4b21-94c9-77c137d4bd93

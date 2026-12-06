@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ee.Thm_GlobalTheory_T_shortThetaSeries_span_cuspForms_weight
 -- name    : GlobalTheory.T.shortThetaSeries_span_cuspForms_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:46:55.595478+00:00
 -- url     : https://prove2.me/theorems/19ee7260-0934-5e20-bbc8-82f717ba8faa

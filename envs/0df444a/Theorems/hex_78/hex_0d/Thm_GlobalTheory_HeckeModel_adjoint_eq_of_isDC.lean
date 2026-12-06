@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0d.Thm_GlobalTheory_HeckeModel_adjoint_eq_of_isDC
 -- name    : GlobalTheory.HeckeModel.adjoint_eq_of_isDC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:49:30.524941+00:00
 -- url     : https://prove2.me/theorems/780d03ad-e139-53fd-b637-bba8a30ca023

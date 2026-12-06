@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ed.Thm_GlobalTheory_Published_serreHolomorphicSections_holds
 -- name    : GlobalTheory.Published.serreHolomorphicSections_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:45:58.587089+00:00
 -- url     : https://prove2.me/theorems/e8ed4ec5-f74a-5ee1-9343-1aaf4f98b614

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a4.Thm_GlobalTheory_CompanionTheory_CasFamily_star_eW
 -- name    : GlobalTheory.CompanionTheory.CasFamily.star_eW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:24.496668+00:00
 -- url     : https://prove2.me/theorems/1fa4fa63-6bec-52b9-8ba4-3d24a72bfd14

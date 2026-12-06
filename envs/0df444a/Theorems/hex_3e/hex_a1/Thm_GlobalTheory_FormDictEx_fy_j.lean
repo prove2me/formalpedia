@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a1.Thm_GlobalTheory_FormDictEx_fy_j
 -- name    : GlobalTheory.FormDictEx.fy_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:03:37.250537+00:00
 -- url     : https://prove2.me/theorems/3ea1036d-8cdc-5c32-bb9c-d08ee0865c79

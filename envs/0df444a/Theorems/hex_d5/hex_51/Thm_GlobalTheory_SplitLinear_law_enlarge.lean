@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_51.Thm_GlobalTheory_SplitLinear_law_enlarge
 -- name    : GlobalTheory.SplitLinear.law_enlarge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:30.888783+00:00
 -- url     : https://prove2.me/theorems/d5517ad7-625f-5d0c-b5be-e4be77c45e5d

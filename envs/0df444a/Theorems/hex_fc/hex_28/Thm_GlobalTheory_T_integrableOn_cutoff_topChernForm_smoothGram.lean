@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_28.Thm_GlobalTheory_T_integrableOn_cutoff_topChernForm_smoothGram
 -- name    : GlobalTheory.T.integrableOn_cutoff_topChernForm_smoothGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:10:05.142622+00:00
 -- url     : https://prove2.me/theorems/fc28cd6b-2309-5460-85e6-3a0038b716b3

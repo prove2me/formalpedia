@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_89.Thm_GlobalTheory_DownLift_ProdShape_hasShape_adjDat
 -- name    : GlobalTheory.DownLift.ProdShape.hasShape_adjDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:23.207859+00:00
 -- url     : https://prove2.me/theorems/52898e70-bc52-5594-9b1f-91b0900f89a9

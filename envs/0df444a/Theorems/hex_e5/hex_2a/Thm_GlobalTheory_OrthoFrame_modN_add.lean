@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2a.Thm_GlobalTheory_OrthoFrame_modN_add
 -- name    : GlobalTheory.OrthoFrame.modN_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:23.643617+00:00
 -- url     : https://prove2.me/theorems/e52aa41b-4dc9-5bba-9c60-600e9924d9f8

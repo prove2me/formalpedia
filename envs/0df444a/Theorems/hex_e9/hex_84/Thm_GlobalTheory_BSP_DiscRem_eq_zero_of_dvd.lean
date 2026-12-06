@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_84.Thm_GlobalTheory_BSP_DiscRem_eq_zero_of_dvd
 -- name    : GlobalTheory.BSP.DiscRem.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:58:55.74966+00:00
 -- url     : https://prove2.me/theorems/e9842550-7bd4-5d56-9465-de79b0f237e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_92.Thm_GlobalTheory_ExtFock_ext_values
 -- name    : GlobalTheory.ExtFock.ext_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:47:34.240046+00:00
 -- url     : https://prove2.me/theorems/469280f9-bea7-508b-91ea-4277c35c36ca

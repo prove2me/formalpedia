@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bf.Thm_GlobalTheory_HeisLineF_cAF_cAF
 -- name    : GlobalTheory.HeisLineF.cAF_cAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:34:04.50434+00:00
 -- url     : https://prove2.me/theorems/e4bf17ba-76a3-57ab-8eef-bc60f5e0a3aa

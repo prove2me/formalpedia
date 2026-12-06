@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7c.Thm_GlobalTheory_SymLevelDatum_locSmall_phiGS
 -- name    : GlobalTheory.SymLevelDatum.locSmall_phiGS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:14:25.703031+00:00
 -- url     : https://prove2.me/theorems/c37c397e-b54f-51ef-9615-41ed510928bb

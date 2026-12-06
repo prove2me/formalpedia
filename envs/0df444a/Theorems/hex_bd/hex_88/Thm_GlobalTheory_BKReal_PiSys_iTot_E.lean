@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_88.Thm_GlobalTheory_BKReal_PiSys_iTot_E
 -- name    : GlobalTheory.BKReal.PiSys.iTot_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:53:51.996658+00:00
 -- url     : https://prove2.me/theorems/bd884b7a-e9c3-56cb-8878-403b5ecb6f56

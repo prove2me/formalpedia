@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d2.Thm_GlobalTheory_HeisTransport_actsD_heisLine_transport
 -- name    : GlobalTheory.HeisTransport.actsD_heisLine_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:50:29.541209+00:00
 -- url     : https://prove2.me/theorems/88d230e4-a2b0-5725-9fb3-e0ad9ff2bc05

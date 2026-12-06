@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_21.Thm_GlobalTheory_CompanionTheory_BcAcris_adic_ker_of
 -- name    : GlobalTheory.CompanionTheory.BcAcris.adic_ker_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:19:37.498062+00:00
 -- url     : https://prove2.me/theorems/b621c18e-a9e5-524e-891d-206f71c4eb0e

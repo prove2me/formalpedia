@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8a.Thm_GlobalTheory_AinfEPow_pow_dvd_of_ev_pow_dvd
 -- name    : GlobalTheory.AinfEPow.pow_dvd_of_ev_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:26:33.291507+00:00
 -- url     : https://prove2.me/theorems/c68a46d0-629c-5e32-8965-5c675bb0d9e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ca.Thm_GlobalTheory_UnitaryToGl_wt_zero
 -- name    : GlobalTheory.UnitaryToGl.wt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:13.878189+00:00
 -- url     : https://prove2.me/theorems/c9ca4e11-ea7b-5c5a-993e-b98469069402

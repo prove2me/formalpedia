@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_99.Thm_GlobalTheory_BSP_LSq_l_mul_cInt
 -- name    : GlobalTheory.BSP.LSq.l_mul_cInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:57:03.523805+00:00
 -- url     : https://prove2.me/theorems/c299920f-1853-5846-b61e-88516bf0d6d9

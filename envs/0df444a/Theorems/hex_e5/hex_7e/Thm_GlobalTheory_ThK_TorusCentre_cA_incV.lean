@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7e.Thm_GlobalTheory_ThK_TorusCentre_cA_incV
 -- name    : GlobalTheory.ThK.TorusCentre.cA_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:05.94731+00:00
 -- url     : https://prove2.me/theorems/e57ec601-c386-529f-bdb9-3e0cd9bfc711

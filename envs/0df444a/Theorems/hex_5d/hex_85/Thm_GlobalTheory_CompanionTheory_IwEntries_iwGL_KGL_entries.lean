@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_85.Thm_GlobalTheory_CompanionTheory_IwEntries_iwGL_KGL_entries
 -- name    : GlobalTheory.CompanionTheory.IwEntries.iwGL_KGL_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:54:59.154352+00:00
 -- url     : https://prove2.me/theorems/5d8551bf-4775-5c6e-ba92-4ebcdf49bd64

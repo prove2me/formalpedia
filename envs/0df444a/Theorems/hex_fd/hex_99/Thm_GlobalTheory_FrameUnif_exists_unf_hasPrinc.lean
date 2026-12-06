@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_99.Thm_GlobalTheory_FrameUnif_exists_unf_hasPrinc
 -- name    : GlobalTheory.FrameUnif.exists_unf_hasPrinc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:06:42.402797+00:00
 -- url     : https://prove2.me/theorems/fd99a341-3a6c-5529-b7a5-7f9d65791e4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_54.Thm_GlobalTheory_EisCont_Smooth_matSmooth_of_mem
 -- name    : GlobalTheory.EisCont.Smooth.matSmooth_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:24.250936+00:00
 -- url     : https://prove2.me/theorems/c7545450-cbd3-55b5-8dd3-c87c9d93602a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_72.Thm_GlobalTheory_CartanConjSkew_at_mul_left
 -- name    : GlobalTheory.CartanConjSkew.at_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:32.714492+00:00
 -- url     : https://prove2.me/theorems/07726937-e5b7-57d2-8526-66bbe772f5af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f4.Thm_GlobalTheory_StdFrameCong_sub_one_mulVec_mem
 -- name    : GlobalTheory.StdFrameCong.sub_one_mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:20:38.982723+00:00
 -- url     : https://prove2.me/theorems/a8f4f8fa-3cf5-5ba0-bd4a-a41148d83b7a

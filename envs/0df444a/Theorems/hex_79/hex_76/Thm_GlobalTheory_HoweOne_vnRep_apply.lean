@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_76.Thm_GlobalTheory_HoweOne_vnRep_apply
 -- name    : GlobalTheory.HoweOne.vnRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:50:48.428504+00:00
 -- url     : https://prove2.me/theorems/7976883d-5336-5c4a-9049-0353c6bd2aca

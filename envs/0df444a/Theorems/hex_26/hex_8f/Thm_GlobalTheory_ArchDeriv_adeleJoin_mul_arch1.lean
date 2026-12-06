@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8f.Thm_GlobalTheory_ArchDeriv_adeleJoin_mul_arch1
 -- name    : GlobalTheory.ArchDeriv.adeleJoin_mul_arch1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:46.95216+00:00
 -- url     : https://prove2.me/theorems/268fbff3-ac43-5a03-9e6f-891986619941

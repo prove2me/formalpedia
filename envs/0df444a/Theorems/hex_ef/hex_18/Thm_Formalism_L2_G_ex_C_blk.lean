@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_18.Thm_Formalism_L2_G_ex_C_blk
 -- name    : Formalism.L2.G.ex_C_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:13:15.159213+00:00
 -- url     : https://prove2.me/theorems/ef1824e5-78e3-591e-9b40-934137bc7813

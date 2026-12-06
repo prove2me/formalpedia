@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3e.Thm_GlobalTheory_T_thetaChangeOfRepRootOfUnity_of_chartIndependence
 -- name    : GlobalTheory.T.thetaChangeOfRepRootOfUnity_of_chartIndependence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:05:31.300649+00:00
 -- url     : https://prove2.me/theorems/9e3e8583-9387-5ab1-ba57-e8619241f63b

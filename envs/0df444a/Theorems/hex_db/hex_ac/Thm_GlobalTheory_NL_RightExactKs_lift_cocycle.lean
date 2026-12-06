@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ac.Thm_GlobalTheory_NL_RightExactKs_lift_cocycle
 -- name    : GlobalTheory.NL.RightExactKs.lift_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:34:50.697191+00:00
 -- url     : https://prove2.me/theorems/dbacd412-0c97-5bd3-a105-8e79e0d820ad

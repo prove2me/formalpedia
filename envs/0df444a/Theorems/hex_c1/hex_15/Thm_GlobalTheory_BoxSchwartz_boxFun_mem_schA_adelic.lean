@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_15.Thm_GlobalTheory_BoxSchwartz_boxFun_mem_schA_adelic
 -- name    : GlobalTheory.BoxSchwartz.boxFun_mem_schA_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:33.531838+00:00
 -- url     : https://prove2.me/theorems/c11569a4-5932-567f-a737-ba442db8f145

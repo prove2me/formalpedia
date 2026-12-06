@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8b.Thm_GlobalTheory_SeriesCompare_thetaSeries_iff
 -- name    : GlobalTheory.SeriesCompare.thetaSeries_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:50:48.245569+00:00
 -- url     : https://prove2.me/theorems/f48b39c6-16a0-5645-af1b-09187083126b

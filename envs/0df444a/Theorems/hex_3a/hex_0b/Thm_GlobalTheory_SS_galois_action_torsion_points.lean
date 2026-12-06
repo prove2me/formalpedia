@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0b.Thm_GlobalTheory_SS_galois_action_torsion_points
 -- name    : GlobalTheory.SS.galois_action_torsion_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:32.473136+00:00
 -- url     : https://prove2.me/theorems/3a0b5436-1a29-52ce-b483-241a680d8b2a

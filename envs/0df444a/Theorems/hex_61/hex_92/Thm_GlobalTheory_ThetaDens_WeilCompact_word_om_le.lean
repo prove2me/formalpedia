@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_92.Thm_GlobalTheory_ThetaDens_WeilCompact_word_om_le
 -- name    : GlobalTheory.ThetaDens.WeilCompact.word_om_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:13:14.317644+00:00
 -- url     : https://prove2.me/theorems/6192e939-e84a-51b4-ae81-009b5e08d64d

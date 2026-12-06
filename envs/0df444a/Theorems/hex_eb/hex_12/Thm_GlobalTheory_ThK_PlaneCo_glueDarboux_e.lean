@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_12.Thm_GlobalTheory_ThK_PlaneCo_glueDarboux_e
 -- name    : GlobalTheory.ThK.PlaneCo.glueDarboux_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:51.013433+00:00
 -- url     : https://prove2.me/theorems/eb12d8bd-adb6-5cd2-8a74-c123fc4887fb

@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_e2.hex_9f.Thm_UpperTheory_Gal_ClosedPhiFromClosedTrace_coverJ_holds
+-- name    : UpperTheory.Gal.ClosedPhiFromClosedTrace.coverJ_holds
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-05T23:42:49.553935+00:00
+-- url     : https://prove2.me/theorems/e29f85d2-1dac-582c-a997-dd7d2caa9897
+-- title:
+--   Closed Phi From Closed Trace: cover J holds
+-- statement:
+--   The Closed Phi From Closed Trace construction uses the cover J holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ClosedPhiFunctoriality/CoverJ.lean#L23-L124
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ClosedPhiFunctoriality/CoverJ.lean#L23-L124
+
+import Mathlib
+import Definitions.hex_8b.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ClosedPhiFunctoriality_IntBasisAlt
+import Definitions.hex_5f.hex_84.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TrivIsCr
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_4b.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TwistStep
+import Definitions.hex_c5.hex_ea.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AcrisTorsionFreeComplete
+import Definitions.hex_92.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0
+import Definitions.hex_23.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPadicIntSpanImageLatticeRegularStatement
+import Definitions.hex_0c.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsStableSpanningFinsetMatricesStatement
+import Definitions.hex_27.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SmallTracesDvdSpanImageStatement
+import Definitions.hex_8b.hex_83.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFiniteExtensionEntriesOfCompactRepStatement
+import Definitions.hex_03.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TupMemLatT
+import Definitions.hex_ee.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLatticeLayerCoverBasisModPowStatement
+import Definitions.hex_9f.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivariantTransitionMatrixCoverStatement
+import Definitions.hex_08.hex_bb.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ClosedPhiFunctoriality_CoverJ
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N TensorProduct PowerSeries GlobalTheory.Prism GlobalTheory.BKReal GlobalTheory.Per GlobalTheory.BSP GlobalTheory.MemLoc GlobalTheory.Pst GlobalTheory.BKLim GlobalTheory.Cong Matrix GlobalTheory.TraceConjugationCover
+open scoped Formalism.Per NNReal
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.ClosedPhiFromClosedTrace
+
+theorem UpperTheory.Gal.ClosedPhiFromClosedTrace.coverJ_holds : CoverJ := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_77.Thm_GlobalTheory_FlipRun_OnGrid_init
 -- name    : GlobalTheory.FlipRun.OnGrid.init
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:44:03.432082+00:00
 -- url     : https://prove2.me/theorems/2c7749ae-4b4b-5f68-9888-b03115d79716

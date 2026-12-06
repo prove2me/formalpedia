@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_75.Thm_GlobalTheory_OneMapRef_FrameConst_thR_smul
 -- name    : GlobalTheory.OneMapRef.FrameConst.thR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:19.551342+00:00
 -- url     : https://prove2.me/theorems/e5757f4f-7e1e-514f-acc1-575ff94ad307

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cd.Thm_GlobalTheory_CompanionTheory_DiagAvg_ct_eq_diag
 -- name    : GlobalTheory.CompanionTheory.DiagAvg.ct_eq_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:18:26.661486+00:00
 -- url     : https://prove2.me/theorems/f9cda0eb-0fa8-5843-8d06-630524aa52a9

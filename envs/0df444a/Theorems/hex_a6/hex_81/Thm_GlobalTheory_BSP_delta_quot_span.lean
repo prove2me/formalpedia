@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_81.Thm_GlobalTheory_BSP_delta_quot_span
 -- name    : GlobalTheory.BSP.delta_quot_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:27:01.511089+00:00
 -- url     : https://prove2.me/theorems/a681fd7f-2af7-5f80-90d7-3409d1914254

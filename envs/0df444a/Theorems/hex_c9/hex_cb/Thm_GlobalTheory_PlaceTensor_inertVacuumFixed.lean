@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_GlobalTheory_PlaceTensor_inertVacuumFixed
 -- name    : GlobalTheory.PlaceTensor.inertVacuumFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:49:05.310472+00:00
 -- url     : https://prove2.me/theorems/c9cb6551-d445-5c4c-8540-2fa43606928a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8b.Thm_Formalism_L2_FormalSeriesBounds_FunEq_coeff_U_eq
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.coeff_U_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:13:58.353049+00:00
 -- url     : https://prove2.me/theorems/918b1359-0b18-59ba-a3c7-6a16ab502215

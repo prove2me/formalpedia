@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_af.Thm_GlobalTheory_BSP_W2_isUnit_of_fst_gh
 -- name    : GlobalTheory.BSP.W2.isUnit_of_fst_gh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:26:44.578515+00:00
 -- url     : https://prove2.me/theorems/69af7ac0-e0fc-5b2e-812b-3b6e48f04c4f

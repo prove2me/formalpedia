@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f7.Thm_GlobalTheory_BigTop_Fun_RamSum_le_PPF
 -- name    : GlobalTheory.BigTop.Fun.RamSum.le_PPF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:51.628435+00:00
 -- url     : https://prove2.me/theorems/9af7d2a2-ada9-52b8-b873-7c9786db577a

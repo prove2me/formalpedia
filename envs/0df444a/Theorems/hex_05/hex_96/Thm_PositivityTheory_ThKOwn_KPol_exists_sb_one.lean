@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_96.Thm_PositivityTheory_ThKOwn_KPol_exists_sb_one
 -- name    : PositivityTheory.ThKOwn.KPol.exists_sb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:34.017099+00:00
 -- url     : https://prove2.me/theorems/0596103c-2db5-5553-aa9d-47b4a217fdd6

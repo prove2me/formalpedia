@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d5.Thm_GlobalTheory_CompanionTheory_Shuffle2_eq_one_of_zero
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.eq_one_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:00:09.307735+00:00
 -- url     : https://prove2.me/theorems/7ed57d7b-f108-515f-a191-00ccec5d251c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d3.Thm_GlobalTheory_T_unitaryFiniteAdeleIdentification_nonempty_presentations
 -- name    : GlobalTheory.T.unitaryFiniteAdeleIdentification_nonempty_presentations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:19:45.015481+00:00
 -- url     : https://prove2.me/theorems/04d3644f-34b3-5dfc-b212-56f234084b8f

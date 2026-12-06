@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_40.Thm_PositivityTheory_HtPt_Ge_TwDer_rel_exists_open
 -- name    : PositivityTheory.HtPt.Ge.TwDer.rel_exists_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:04:06.719785+00:00
 -- url     : https://prove2.me/theorems/0740c0d9-3d05-52cc-afb5-ac1248694051

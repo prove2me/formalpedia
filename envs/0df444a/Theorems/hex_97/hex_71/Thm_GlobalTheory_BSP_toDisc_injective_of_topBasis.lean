@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_71.Thm_GlobalTheory_BSP_toDisc_injective_of_topBasis
 -- name    : GlobalTheory.BSP.toDisc_injective_of_topBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:53:09.997237+00:00
 -- url     : https://prove2.me/theorems/977185ed-2130-5ee6-ad38-40a3c52ea7ba

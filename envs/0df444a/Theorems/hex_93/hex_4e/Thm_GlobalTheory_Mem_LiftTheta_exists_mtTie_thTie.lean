@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4e.Thm_GlobalTheory_Mem_LiftTheta_exists_mtTie_thTie
 -- name    : GlobalTheory.Mem.LiftTheta.exists_mtTie_thTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:18:34.156467+00:00
 -- url     : https://prove2.me/theorems/934e78eb-c6f2-5a6e-896c-74065193e7c9

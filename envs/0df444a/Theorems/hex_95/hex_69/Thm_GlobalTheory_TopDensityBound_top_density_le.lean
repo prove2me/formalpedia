@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_69.Thm_GlobalTheory_TopDensityBound_top_density_le
 -- name    : GlobalTheory.TopDensityBound.top_density_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:04.319676+00:00
 -- url     : https://prove2.me/theorems/9569bf19-6082-59b5-a44a-597724c249e6

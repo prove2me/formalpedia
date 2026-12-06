@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_64.Thm_GlobalTheory_ThK_IsoSymp_sigma_sigma
 -- name    : GlobalTheory.ThK.IsoSymp.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:46:00.336485+00:00
 -- url     : https://prove2.me/theorems/bd640833-b7eb-560a-bcec-2535897b28a2

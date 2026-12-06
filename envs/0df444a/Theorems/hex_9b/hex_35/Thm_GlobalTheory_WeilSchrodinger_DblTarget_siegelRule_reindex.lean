@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_35.Thm_GlobalTheory_WeilSchrodinger_DblTarget_siegelRule_reindex
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.siegelRule_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:06:08.408858+00:00
 -- url     : https://prove2.me/theorems/9b35c59e-44aa-5db0-896f-e29a2ff63777

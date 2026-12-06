@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_db.Thm_GlobalTheory_LamT_isMetricAt_conj
 -- name    : GlobalTheory.LamT.isMetricAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:48.807044+00:00
 -- url     : https://prove2.me/theorems/29dbc7d9-953e-5d1f-8358-a095fa3b4f2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_46.Thm_GlobalTheory_SpreadConn_geometricallyConnected_of_generic
 -- name    : GlobalTheory.SpreadConn.geometricallyConnected_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:49.116248+00:00
 -- url     : https://prove2.me/theorems/39462c9c-2f02-5f7a-b587-4a4a0c6ee358

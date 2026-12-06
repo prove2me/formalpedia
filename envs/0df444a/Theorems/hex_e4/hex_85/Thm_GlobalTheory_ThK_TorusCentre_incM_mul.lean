@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_85.Thm_GlobalTheory_ThK_TorusCentre_incM_mul
 -- name    : GlobalTheory.ThK.TorusCentre.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:42:14.238497+00:00
 -- url     : https://prove2.me/theorems/e4855abe-0bfd-5df8-8a1d-31388f63d8c4

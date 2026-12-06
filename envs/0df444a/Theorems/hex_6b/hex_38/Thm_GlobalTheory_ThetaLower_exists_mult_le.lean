@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_38.Thm_GlobalTheory_ThetaLower_exists_mult_le
 -- name    : GlobalTheory.ThetaLower.exists_mult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:57.011167+00:00
 -- url     : https://prove2.me/theorems/6b383efa-b916-53ec-8d25-21d876da775b

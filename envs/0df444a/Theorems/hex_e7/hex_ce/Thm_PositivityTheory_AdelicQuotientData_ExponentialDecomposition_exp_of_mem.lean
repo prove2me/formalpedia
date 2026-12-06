@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ce.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_exp_of_mem
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.exp_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:21:56.594893+00:00
 -- url     : https://prove2.me/theorems/e7ce261d-969b-5d22-89d9-75212bea02b8

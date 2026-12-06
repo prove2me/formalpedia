@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_91.Thm_PI_AprimeInfW_grpPiecesStd_of
 -- name    : PI.AprimeInfW.grpPiecesStd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:05:27.854066+00:00
 -- url     : https://prove2.me/theorems/ec91eab6-5bd3-5144-842b-b442294b4db1

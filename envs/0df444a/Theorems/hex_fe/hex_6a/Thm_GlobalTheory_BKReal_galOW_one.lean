@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6a.Thm_GlobalTheory_BKReal_galOW_one
 -- name    : GlobalTheory.BKReal.galOW_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:17:11.168346+00:00
 -- url     : https://prove2.me/theorems/fe6a7e5a-cb3b-5035-8130-a1cc009edf62

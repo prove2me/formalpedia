@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_30.Thm_GlobalTheory_CutAtGood_onMt_coe
 -- name    : GlobalTheory.CutAtGood.onMt_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:49:57.770473+00:00
 -- url     : https://prove2.me/theorems/2330d85e-6a40-5451-950f-1f694857cbce

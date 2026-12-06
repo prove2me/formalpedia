@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c3.Thm_GlobalTheory_T_exists_fixed_complexPoint_of_fixed_fieldPoint
 -- name    : GlobalTheory.T.exists_fixed_complexPoint_of_fixed_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:09:17.170249+00:00
 -- url     : https://prove2.me/theorems/31c38d32-946d-5e27-b0ec-c9c8f89d9522

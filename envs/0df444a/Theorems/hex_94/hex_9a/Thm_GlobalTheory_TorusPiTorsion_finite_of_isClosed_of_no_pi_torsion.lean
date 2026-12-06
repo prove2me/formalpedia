@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9a.Thm_GlobalTheory_TorusPiTorsion_finite_of_isClosed_of_no_pi_torsion
 -- name    : GlobalTheory.TorusPiTorsion.finite_of_isClosed_of_no_pi_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:47.539486+00:00
 -- url     : https://prove2.me/theorems/949a1667-923a-5ed1-82c4-a188611d8116

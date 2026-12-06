@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_46.Thm_CompanionTheory_Rg_BcB_G3_ClsEqP_adj_span
 -- name    : CompanionTheory.Rg.BcB.G3.ClsEqP.adj_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:17.806724+00:00
 -- url     : https://prove2.me/theorems/9346350e-f3d1-5ee8-872e-af8fe4d1bad9

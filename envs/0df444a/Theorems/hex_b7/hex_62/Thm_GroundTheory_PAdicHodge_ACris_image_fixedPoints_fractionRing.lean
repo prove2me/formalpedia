@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_62.Thm_GroundTheory_PAdicHodge_ACris_image_fixedPoints_fractionRing
 -- name    : GroundTheory.PAdicHodge.ACris.image_fixedPoints_fractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:16:33.313697+00:00
 -- url     : https://prove2.me/theorems/b7626c22-20ab-5285-ace9-86cc7588e5c7

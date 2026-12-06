@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_76.Thm_GlobalTheory_LowTypeMassGap_lev_zero_of_wt_gap
 -- name    : GlobalTheory.LowTypeMassGap.lev_zero_of_wt_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:19.593607+00:00
 -- url     : https://prove2.me/theorems/a776521e-7114-52e3-9af6-412834b67cb7

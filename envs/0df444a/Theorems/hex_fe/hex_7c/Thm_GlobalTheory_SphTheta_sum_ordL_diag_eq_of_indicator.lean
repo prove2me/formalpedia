@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7c.Thm_GlobalTheory_SphTheta_sum_ordL_diag_eq_of_indicator
 -- name    : GlobalTheory.SphTheta.sum_ordL_diag_eq_of_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:21.889477+00:00
 -- url     : https://prove2.me/theorems/fe7cd3ec-bb3d-564a-8233-216e025949d8

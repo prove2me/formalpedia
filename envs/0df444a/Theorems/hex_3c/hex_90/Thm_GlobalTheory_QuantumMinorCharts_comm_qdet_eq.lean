@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_90.Thm_GlobalTheory_QuantumMinorCharts_comm_qdet_eq
 -- name    : GlobalTheory.QuantumMinorCharts.comm_qdet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:14.894336+00:00
 -- url     : https://prove2.me/theorems/3c908ff7-68f3-5320-ab17-6a2fe270b9dc

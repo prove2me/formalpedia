@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_89.Thm_GlobalTheory_SymBridge_PsiStep_locChar_one_ne
 -- name    : GlobalTheory.SymBridge.PsiStep.locChar_one_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:20:52.266487+00:00
 -- url     : https://prove2.me/theorems/d58972ef-c314-510c-9634-4fccf8787aab

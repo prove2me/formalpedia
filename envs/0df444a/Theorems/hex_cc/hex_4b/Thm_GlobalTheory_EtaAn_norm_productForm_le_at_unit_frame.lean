@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4b.Thm_GlobalTheory_EtaAn_norm_productForm_le_at_unit_frame
 -- name    : GlobalTheory.EtaAn.norm_productForm_le_at_unit_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:44:18.609313+00:00
 -- url     : https://prove2.me/theorems/cc4be422-a73a-5cbc-9b22-f6b2abb226ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_58.Thm_GlobalTheory_T_chernIntegral_one_eq_mongeAmpereIntegral
 -- name    : GlobalTheory.T.chernIntegral_one_eq_mongeAmpereIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:56:44.901677+00:00
 -- url     : https://prove2.me/theorems/eb58ec33-e1aa-556d-a4ca-e930099d8b43

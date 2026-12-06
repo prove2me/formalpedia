@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_de.Thm_GlobalTheory_T_inertia_pow_fixes_of_commutative_alt
 -- name    : GlobalTheory.T.inertia_pow_fixes_of_commutative_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:36.765861+00:00
 -- url     : https://prove2.me/theorems/dcde4c85-7725-5c24-8b72-9fcb96a96cce

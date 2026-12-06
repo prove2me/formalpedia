@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fd.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_continuous_entireForm_inv
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.continuous_entireForm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:23:52.77348+00:00
 -- url     : https://prove2.me/theorems/07fd642e-51f0-51e9-bcbd-69a48c010c35

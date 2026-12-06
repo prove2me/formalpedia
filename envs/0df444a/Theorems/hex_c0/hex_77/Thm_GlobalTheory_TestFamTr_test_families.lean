@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_77.Thm_GlobalTheory_TestFamTr_test_families
 -- name    : GlobalTheory.TestFamTr.test_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:03:45.206567+00:00
 -- url     : https://prove2.me/theorems/c0778c42-901d-520f-885c-1f7dc66b162a

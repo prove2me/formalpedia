@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c1.Thm_GlobalTheory_ModuNorm_distribHaarChar_eq_addEquivAddHaarChar
 -- name    : GlobalTheory.ModuNorm.distribHaarChar_eq_addEquivAddHaarChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:02.334143+00:00
 -- url     : https://prove2.me/theorems/36c1c64d-5a02-5cc9-8925-c0db81ed8772

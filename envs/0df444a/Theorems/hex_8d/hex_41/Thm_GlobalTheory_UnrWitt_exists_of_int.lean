@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_41.Thm_GlobalTheory_UnrWitt_exists_of_int
 -- name    : GlobalTheory.UnrWitt.exists_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:56.911463+00:00
 -- url     : https://prove2.me/theorems/8d417da6-455c-50e7-b8fb-416d22617909

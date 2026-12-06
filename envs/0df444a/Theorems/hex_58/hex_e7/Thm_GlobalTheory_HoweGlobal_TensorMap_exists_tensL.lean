@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e7.Thm_GlobalTheory_HoweGlobal_TensorMap_exists_tensL
 -- name    : GlobalTheory.HoweGlobal.TensorMap.exists_tensL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:15:05.723189+00:00
 -- url     : https://prove2.me/theorems/58e75841-ccf3-5832-85cf-7bdbd9609dc7

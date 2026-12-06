@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5b.Thm_GlobalTheory_TorusLeft_omTwo_torusLeft
 -- name    : GlobalTheory.TorusLeft.omTwo_torusLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:42:43.674028+00:00
 -- url     : https://prove2.me/theorems/835b5ae3-1a97-54e8-a3e2-87fccd2bd446

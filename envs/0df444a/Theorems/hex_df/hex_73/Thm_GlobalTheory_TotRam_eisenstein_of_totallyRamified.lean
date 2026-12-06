@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_73.Thm_GlobalTheory_TotRam_eisenstein_of_totallyRamified
 -- name    : GlobalTheory.TotRam.eisenstein_of_totallyRamified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:10.645571+00:00
 -- url     : https://prove2.me/theorems/df73cc01-4c71-5a8a-bab8-0da2e77fd20b

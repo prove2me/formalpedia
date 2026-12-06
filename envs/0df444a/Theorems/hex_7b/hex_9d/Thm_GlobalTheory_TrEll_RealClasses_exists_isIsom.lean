@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9d.Thm_GlobalTheory_TrEll_RealClasses_exists_isIsom
 -- name    : GlobalTheory.TrEll.RealClasses.exists_isIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:52.399292+00:00
 -- url     : https://prove2.me/theorems/7b9dd5ae-c46a-596e-9e4b-31e07d8dfe95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e7.Thm_GlobalTheory_CompanionTheory_AnalyticBound_mem_span_basis
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.mem_span_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:19.562037+00:00
 -- url     : https://prove2.me/theorems/f7e76476-0e13-564f-9480-b00574eb6ded

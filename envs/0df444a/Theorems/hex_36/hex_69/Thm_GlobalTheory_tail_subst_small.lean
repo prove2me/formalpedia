@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_69.Thm_GlobalTheory_tail_subst_small
 -- name    : GlobalTheory.tail_subst_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:02.67287+00:00
 -- url     : https://prove2.me/theorems/36691ea1-baa0-59ca-b597-be7385abe848

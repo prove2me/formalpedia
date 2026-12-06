@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_80.Thm_GlobalTheory_WeilSmallAct_eq_fin_add_infOne_mul
 -- name    : GlobalTheory.WeilSmallAct.eq_fin_add_infOne_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:47.92639+00:00
 -- url     : https://prove2.me/theorems/0480a4d5-d33a-52d7-ba6a-036942fb69a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2d.Thm_P2M_UpperTheory_GalS_strN__d375815d5baa
 -- name    : P2M_UpperTheory_GalS_strN__d375815d5baa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:12:27.346007+00:00
 -- url     : https://prove2.me/theorems/292d8c88-cd88-5752-badf-2bff7bb17827

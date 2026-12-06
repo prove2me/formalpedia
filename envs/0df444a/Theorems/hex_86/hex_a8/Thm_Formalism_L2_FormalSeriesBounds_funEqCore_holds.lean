@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a8.Thm_Formalism_L2_FormalSeriesBounds_funEqCore_holds
 -- name    : Formalism.L2.FormalSeriesBounds.funEqCore_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:30:25.925396+00:00
 -- url     : https://prove2.me/theorems/86a8a22b-14a8-54f2-8c1d-4c8cae42f7a9

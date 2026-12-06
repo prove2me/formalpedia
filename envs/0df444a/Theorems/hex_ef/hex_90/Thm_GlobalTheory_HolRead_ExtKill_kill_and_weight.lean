@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_90.Thm_GlobalTheory_HolRead_ExtKill_kill_and_weight
 -- name    : GlobalTheory.HolRead.ExtKill.kill_and_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:03:59.929087+00:00
 -- url     : https://prove2.me/theorems/ef90999c-aff9-5a7b-a64e-0b851dc765ac

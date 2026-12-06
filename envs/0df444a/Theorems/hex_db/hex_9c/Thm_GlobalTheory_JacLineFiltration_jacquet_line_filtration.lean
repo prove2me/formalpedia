@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9c.Thm_GlobalTheory_JacLineFiltration_jacquet_line_filtration
 -- name    : GlobalTheory.JacLineFiltration.jacquet_line_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:11:36.119729+00:00
 -- url     : https://prove2.me/theorems/db9c2e2a-ae9f-5736-8965-860f5f4846bd

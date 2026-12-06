@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_eb.Thm_GlobalTheory_T_witt_level_morphism_cover_compat
 -- name    : GlobalTheory.T.witt_level_morphism_cover_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:58.43868+00:00
 -- url     : https://prove2.me/theorems/35eb2921-2b4a-538e-9b22-ecdadfd391e2

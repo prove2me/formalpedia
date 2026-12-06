@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b7.Thm_GlobalTheory_TorsionHeight_mu_two_tors
 -- name    : GlobalTheory.TorsionHeight.mu_two_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:15.460753+00:00
 -- url     : https://prove2.me/theorems/4ab77d10-58fd-5259-afa4-49d44467c689

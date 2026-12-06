@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_77.Thm_GlobalTheory_BCT_MassU_mem_twCent
 -- name    : GlobalTheory.BCT.MassU.mem_twCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:22.191204+00:00
 -- url     : https://prove2.me/theorems/16771226-7385-5635-b2ae-7a3a2f8c998b

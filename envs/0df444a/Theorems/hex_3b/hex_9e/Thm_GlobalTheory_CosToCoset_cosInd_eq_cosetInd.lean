@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9e.Thm_GlobalTheory_CosToCoset_cosInd_eq_cosetInd
 -- name    : GlobalTheory.CosToCoset.cosInd_eq_cosetInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:54.864518+00:00
 -- url     : https://prove2.me/theorems/3b9e009b-55ad-5ec2-9453-cacc7d2f014d

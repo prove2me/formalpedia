@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d4.Thm_GlobalTheory_ZH_RealDimOne_exists_level_numberField
 -- name    : GlobalTheory.ZH.RealDimOne.exists_level_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:00.335146+00:00
 -- url     : https://prove2.me/theorems/14d40620-167b-5d50-919c-8a20c4baeb86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d2.Thm_GlobalTheory_DefU_exists_hasWeightAt
 -- name    : GlobalTheory.DefU.exists_hasWeightAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:45:49.903226+00:00
 -- url     : https://prove2.me/theorems/08d2d344-ccd0-5089-b1e8-1bcd10fadc31

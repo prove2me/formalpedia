@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ca.Thm_UpperTheory_crystalline_frobenius_algebraic_elements
 -- name    : UpperTheory.crystalline_frobenius_algebraic_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T21:02:38.873664+00:00
 -- url     : https://prove2.me/theorems/b2ca014d-0639-5d64-93cd-ab0ea5da915a

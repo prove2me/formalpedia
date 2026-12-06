@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_28.Thm_GlobalTheory_HTLat_Model_mem_latTSub_iff
 -- name    : GlobalTheory.HTLat.Model.mem_latTSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:13:54.313771+00:00
 -- url     : https://prove2.me/theorems/d828d4fc-1ca6-5fa3-aefa-ab13a218684a

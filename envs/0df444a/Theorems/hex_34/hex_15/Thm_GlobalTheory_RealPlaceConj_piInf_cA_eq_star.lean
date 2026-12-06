@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_15.Thm_GlobalTheory_RealPlaceConj_piInf_cA_eq_star
 -- name    : GlobalTheory.RealPlaceConj.piInf_cA_eq_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:43:29.675453+00:00
 -- url     : https://prove2.me/theorems/34154317-98d9-5789-b72e-413540773dd7

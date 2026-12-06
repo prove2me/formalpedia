@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4b.Thm_GlobalTheory_VacLoc_om_vacuum_eq_vacScal_smul
 -- name    : GlobalTheory.VacLoc.om_vacuum_eq_vacScal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:31.654482+00:00
 -- url     : https://prove2.me/theorems/0b4bb8dd-b7aa-57e9-9b61-150cd6d1322b

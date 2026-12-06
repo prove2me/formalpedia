@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_54.Thm_UpperTheory_ConvolutionTheory_R_sumSat_unit
 -- name    : UpperTheory.ConvolutionTheory.R.sumSat_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:13:06.385344+00:00
 -- url     : https://prove2.me/theorems/16544108-89b3-5684-b9f0-27e034c06dd0

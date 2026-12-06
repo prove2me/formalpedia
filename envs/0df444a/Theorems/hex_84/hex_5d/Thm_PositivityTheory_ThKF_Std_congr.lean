@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5d.Thm_PositivityTheory_ThKF_Std_congr
 -- name    : PositivityTheory.ThKF.Std.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:33:42.35254+00:00
 -- url     : https://prove2.me/theorems/845d031d-9880-56e5-9604-0cee3f03321e

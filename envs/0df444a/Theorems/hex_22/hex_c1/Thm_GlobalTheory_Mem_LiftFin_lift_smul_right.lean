@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c1.Thm_GlobalTheory_Mem_LiftFin_lift_smul_right
 -- name    : GlobalTheory.Mem.LiftFin.lift_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:06:15.526095+00:00
 -- url     : https://prove2.me/theorems/22c1e174-bd2f-5bba-bf0b-f3a107ac12e1

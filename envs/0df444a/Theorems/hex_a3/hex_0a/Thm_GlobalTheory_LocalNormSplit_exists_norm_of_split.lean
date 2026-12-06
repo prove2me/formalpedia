@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0a.Thm_GlobalTheory_LocalNormSplit_exists_norm_of_split
 -- name    : GlobalTheory.LocalNormSplit.exists_norm_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:47:25.774657+00:00
 -- url     : https://prove2.me/theorems/a30aa9ff-7f13-56e6-86cf-4ac4f7b02ea8

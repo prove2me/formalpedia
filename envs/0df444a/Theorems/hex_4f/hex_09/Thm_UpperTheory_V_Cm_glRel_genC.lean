@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_09.Thm_UpperTheory_V_Cm_glRel_genC
 -- name    : UpperTheory.V.Cm.glRel_genC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:57:26.19016+00:00
 -- url     : https://prove2.me/theorems/4f098c9c-a992-5777-bae2-25f7b86dbb86

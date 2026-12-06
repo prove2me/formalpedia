@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a3.Thm_GlobalTheory_UT_WeilAbelianPart_weilQkIs_iff_weilIs_abelianPart
 -- name    : GlobalTheory.UT.WeilAbelianPart.weilQkIs_iff_weilIs_abelianPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:18.915893+00:00
 -- url     : https://prove2.me/theorems/e3a35bc2-5522-569b-9d59-633809d07308

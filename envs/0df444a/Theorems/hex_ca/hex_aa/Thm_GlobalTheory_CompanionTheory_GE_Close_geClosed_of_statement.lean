@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_aa.Thm_GlobalTheory_CompanionTheory_GE_Close_geClosed_of_statement
 -- name    : GlobalTheory.CompanionTheory.GE.Close.geClosed_of_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T22:58:46.784774+00:00
 -- url     : https://prove2.me/theorems/caaac2f7-9474-5efe-8f67-55c74ce5c4ff

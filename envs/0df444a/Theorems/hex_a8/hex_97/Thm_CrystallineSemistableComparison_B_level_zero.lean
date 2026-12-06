@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_97.Thm_CrystallineSemistableComparison_B_level_zero
 -- name    : CrystallineSemistableComparison.B.level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:14.252515+00:00
 -- url     : https://prove2.me/theorems/a897d6d3-7905-5e18-9d3a-79529c70389b

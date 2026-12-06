@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f5.Thm_GlobalTheory_WeilAdm_eq_sum_pureA_coset_indicator
 -- name    : GlobalTheory.WeilAdm.eq_sum_pureA_coset_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:16.241714+00:00
 -- url     : https://prove2.me/theorems/40f5f4d2-f94a-51ad-82f8-2a5370066b6a

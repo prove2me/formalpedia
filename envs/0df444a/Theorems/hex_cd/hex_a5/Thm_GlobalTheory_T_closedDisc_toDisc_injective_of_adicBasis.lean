@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a5.Thm_GlobalTheory_T_closedDisc_toDisc_injective_of_adicBasis
 -- name    : GlobalTheory.T.closedDisc_toDisc_injective_of_adicBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:34:03.618332+00:00
 -- url     : https://prove2.me/theorems/cda5f597-1bec-5497-bde5-fc2ea933daa6

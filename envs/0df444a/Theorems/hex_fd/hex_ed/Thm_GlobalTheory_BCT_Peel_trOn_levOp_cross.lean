@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ed.Thm_GlobalTheory_BCT_Peel_trOn_levOp_cross
 -- name    : GlobalTheory.BCT.Peel.trOn_levOp_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:42:38.482488+00:00
 -- url     : https://prove2.me/theorems/fded65d7-d8e6-5950-91b7-488bf47c974e

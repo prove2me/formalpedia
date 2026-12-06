@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_GlobalTheory_AbVarRedCut_exists_finiteDimensional_galTate_eq_one
 -- name    : GlobalTheory.AbVarRedCut.exists_finiteDimensional_galTate_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:49.539283+00:00
 -- url     : https://prove2.me/theorems/04a430b4-35df-5938-9b14-a8ea1c8639f1

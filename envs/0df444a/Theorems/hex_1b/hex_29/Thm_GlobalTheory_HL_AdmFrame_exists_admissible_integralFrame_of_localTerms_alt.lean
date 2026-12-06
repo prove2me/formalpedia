@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_29.Thm_GlobalTheory_HL_AdmFrame_exists_admissible_integralFrame_of_localTerms_alt
 -- name    : GlobalTheory.HL.AdmFrame.exists_admissible_integralFrame_of_localTerms_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:09:45.45283+00:00
 -- url     : https://prove2.me/theorems/1b29f922-4248-5224-894e-26bf86ff1e64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_db.Thm_GlobalTheory_T_subgroupAverage_linear_translate_const
 -- name    : GlobalTheory.T.subgroupAverage_linear_translate_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:40.409595+00:00
 -- url     : https://prove2.me/theorems/b6db5767-1f6f-5073-a42e-f5fce655e7de

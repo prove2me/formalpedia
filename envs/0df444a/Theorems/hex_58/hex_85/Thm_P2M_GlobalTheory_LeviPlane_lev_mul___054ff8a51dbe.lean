@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_85.Thm_P2M_GlobalTheory_LeviPlane_lev_mul___054ff8a51dbe
 -- name    : P2M_GlobalTheory_LeviPlane_lev_mul___054ff8a51dbe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:41:58.179783+00:00
 -- url     : https://prove2.me/theorems/5885e01e-fc48-5ba7-9dc3-6a5e92d0e9b0

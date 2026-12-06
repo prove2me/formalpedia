@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_94.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_double_length_bound_lt_width
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.double_length_bound_lt_width
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:17:07.846688+00:00
 -- url     : https://prove2.me/theorems/7994f76a-e962-5a48-a3f8-315b81931a64

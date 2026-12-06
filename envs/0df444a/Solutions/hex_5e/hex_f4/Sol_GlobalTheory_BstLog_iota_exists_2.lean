@@ -1,0 +1,57 @@
+-- Prove2me | solution 2 for GlobalTheory.BstLog.iota_exists
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-05T23:42:15.462395+00:00
+-- url     : https://prove2.me/submissions/0e37de2c-47ac-4217-8546-3a641ebcdf84
+
+import Mathlib
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_4b.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TwistStep
+import Definitions.hex_6e.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsLogTiltKummerCoboundaryBdRStatement
+import Definitions.hex_12.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivariantLogSemistableToDeRham
+import Theorems.hex_e0.hex_0a.Thm_GlobalTheory_IsPolynomialFunction_comp
+import Theorems.hex_94.hex_9f.Thm_GlobalTheory_Pst_actSt_C
+import Theorems.hex_85.hex_d2.Thm_GlobalTheory_Pst_actSt_X
+import Theorems.hex_aa.hex_57.Thm_GlobalTheory_T_exists_log_tilt_kummerCoboundary_BdR
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.Pst.actSt_C
+attribute [local simp] GlobalTheory.Pst.actSt_X
+
+
+
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N GlobalTheory.Pst GlobalTheory.PMon TensorProduct Module
+open scoped Formalism.Per
+noncomputable section
+open GlobalTheory GlobalTheory.BstLog
+namespace GlobalTheory.BstLog
+theorem _root_.solution : ∀ (l : ℕ) [Fact l.Prime] (P : LocPrime l) (AI : LocAinf l P) (T : LocTied l P AI),
+    ∃ ι : Bst P →ₐ[ℚ_[l]] P.R.BdR, (∀ b, ι (Polynomial.C b) = P.ιB b) ∧
+      (∀ (g : GQ l) (x : Bst P), ι (actSt P g x) = P.actQdR g (ι x)) := by
+  intro l _ P AI T
+  obtain ⟨u, hu⟩ := GlobalTheory.T.exists_log_tilt_kummerCoboundary_BdR l P AI T
+  have hcomm : ∀ (g : GQ l) (z : P.R.B), P.ιB (P.actQ g z) = P.actQdR g (P.ιB z) := by
+    intro g z
+    have := (P.PD (botExt l)).ι_comm ⟨g, mem_GK_botExt g⟩ z
+    rwa [P.PD_ι, P.PD_actB, P.PD_ι, P.PD_actdR] at this
+  let ι : Bst P →ₐ[ℚ_[l]] P.R.BdR := Polynomial.eval₂AlgHom P.ιB u (fun _ => Commute.all _ _)
+  refine ⟨ι, fun b => Polynomial.eval₂_C _ _, fun g x => ?_⟩
+  have h : ι.comp (actSt P g) = ((P.actQdR g : P.R.BdR ≃ₐ[ℚ_[l]] P.R.BdR) : P.R.BdR →ₐ[ℚ_[l]] P.R.BdR).comp ι := by
+    apply Polynomial.algHom_ext'
+    · ext b
+      show Polynomial.eval₂ (P.ιB : P.R.B →+* P.R.BdR) u (actSt P g (Polynomial.C b)) =
+        P.actQdR g (Polynomial.eval₂ (P.ιB : P.R.B →+* P.R.BdR) u (Polynomial.C b))
+      rw [actSt_C, Polynomial.eval₂_C, Polynomial.eval₂_C]
+      exact hcomm g b
+    · show Polynomial.eval₂ (P.ιB : P.R.B →+* P.R.BdR) u (actSt P g Polynomial.X) =
+        P.actQdR g (Polynomial.eval₂ (P.ιB : P.R.B →+* P.R.BdR) u Polynomial.X)
+      rw [actSt_X, Polynomial.eval₂_add, Polynomial.eval₂_X, Polynomial.eval₂_C, hu]
+      rfl
+  exact congrArg (fun F : Bst P →ₐ[ℚ_[l]] P.R.BdR => F x) h
+end GlobalTheory.BstLog

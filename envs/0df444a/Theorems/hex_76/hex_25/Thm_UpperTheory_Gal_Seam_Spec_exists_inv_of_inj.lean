@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_UpperTheory_Gal_Seam_Spec_exists_inv_of_inj
 -- name    : UpperTheory.Gal.Seam.Spec.exists_inv_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:39.556861+00:00
 -- url     : https://prove2.me/theorems/7625dd1e-6df7-5835-bd0c-6742849d8ef8

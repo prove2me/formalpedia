@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d8.Thm_OtterAMM_TwoSided_fact_9
 -- name    : OtterAMM.TwoSided.fact_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:48:02.918483+00:00
 -- url     : https://prove2.me/theorems/b3d88ff8-3b4d-4793-9932-fde3a85347d9

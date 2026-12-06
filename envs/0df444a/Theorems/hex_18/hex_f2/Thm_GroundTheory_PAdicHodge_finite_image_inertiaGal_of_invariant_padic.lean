@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f2.Thm_GroundTheory_PAdicHodge_finite_image_inertiaGal_of_invariant_padic
 -- name    : GroundTheory.PAdicHodge.finite_image_inertiaGal_of_invariant_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:56:25.345482+00:00
 -- url     : https://prove2.me/theorems/18f24969-75d3-5368-b9f1-c585139fc599

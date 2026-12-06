@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_66.Thm_PositivityTheory_ThKG_Loc_Iwa_exists_selfDual
 -- name    : PositivityTheory.ThKG.Loc.Iwa.exists_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:21.885521+00:00
 -- url     : https://prove2.me/theorems/9c6699c2-9dca-53c0-8431-94838c8b91e8

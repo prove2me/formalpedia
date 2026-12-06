@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dd.Thm_GlobalTheory_PlaneLevi_form_smul_right
 -- name    : GlobalTheory.PlaneLevi.form_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:36:58.797782+00:00
 -- url     : https://prove2.me/theorems/58dd6e60-3e07-5e79-8c86-04f50acebc7a

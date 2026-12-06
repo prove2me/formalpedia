@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7e.Thm_GlobalTheory_SplitConj_liftV_mul
 -- name    : GlobalTheory.SplitConj.liftV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:05.989968+00:00
 -- url     : https://prove2.me/theorems/7a7e2fea-4a01-52db-bbbf-8d543c5da020

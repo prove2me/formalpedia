@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_88.Thm_GlobalTheory_GKPort_Closure_admissibleClosure_gKSubmodule
 -- name    : GlobalTheory.GKPort.Closure.admissibleClosure_gKSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:32:15.248879+00:00
 -- url     : https://prove2.me/theorems/268825ac-7a0a-598c-805f-0811bbc29c1b

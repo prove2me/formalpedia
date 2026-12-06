@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a5.Thm_GlobalTheory_RegAlgCharAlg_isAlgPos_of_polarizedPair
 -- name    : GlobalTheory.RegAlgCharAlg.isAlgPos_of_polarizedPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:09:04.078604+00:00
 -- url     : https://prove2.me/theorems/51a540d8-1dc6-54a1-827e-67c4e83198f2

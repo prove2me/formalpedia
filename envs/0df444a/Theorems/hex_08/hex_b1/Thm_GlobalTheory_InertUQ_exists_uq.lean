@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b1.Thm_GlobalTheory_InertUQ_exists_uq
 -- name    : GlobalTheory.InertUQ.exists_uq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:09:44.691456+00:00
 -- url     : https://prove2.me/theorems/08b1afca-9e1e-51b4-ac1a-5fe0f21b3deb

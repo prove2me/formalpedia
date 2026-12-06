@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_93.Thm_GlobalTheory_Unfold_GenLoc_generic_iff_local
 -- name    : GlobalTheory.Unfold.GenLoc.generic_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:56:51.489903+00:00
 -- url     : https://prove2.me/theorems/0f93b03b-9acd-52b4-b675-75128f3ac93c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_06.Thm_GlobalTheory_LatFull_baseFrame_one_eq
 -- name    : GlobalTheory.LatFull.baseFrame_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:42:52.018708+00:00
 -- url     : https://prove2.me/theorems/65069c6b-660f-5f61-92b3-26f7589aa44e

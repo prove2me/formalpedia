@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_24.Thm_GlobalTheory_GoodTransfer_snd_eq
 -- name    : GlobalTheory.GoodTransfer.snd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:09:52.923566+00:00
 -- url     : https://prove2.me/theorems/77240260-58f9-5f4c-b8c9-6c84ce49931a

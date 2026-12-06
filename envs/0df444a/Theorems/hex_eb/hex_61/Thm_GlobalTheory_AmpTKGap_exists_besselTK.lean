@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_61.Thm_GlobalTheory_AmpTKGap_exists_besselTK
 -- name    : GlobalTheory.AmpTKGap.exists_besselTK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:11:23.883375+00:00
 -- url     : https://prove2.me/theorems/eb6190cf-cb26-5cb0-a363-743c3aac74ce

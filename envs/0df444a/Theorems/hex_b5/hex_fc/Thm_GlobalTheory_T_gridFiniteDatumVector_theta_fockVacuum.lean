@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fc.Thm_GlobalTheory_T_gridFiniteDatumVector_theta_fockVacuum
 -- name    : GlobalTheory.T.gridFiniteDatumVector_theta_fockVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:45.228479+00:00
 -- url     : https://prove2.me/theorems/b5fc68bf-b150-5de6-944c-a3da4b99616f

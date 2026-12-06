@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ae.Thm_GlobalTheory_ModuLR_chi_lr
 -- name    : GlobalTheory.ModuLR.chi_lr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:54:51.334971+00:00
 -- url     : https://prove2.me/theorems/8baed2f8-6fc2-5c85-ac8b-3a8befaa4eeb

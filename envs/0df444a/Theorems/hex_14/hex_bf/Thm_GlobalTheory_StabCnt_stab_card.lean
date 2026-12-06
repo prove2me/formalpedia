@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_bf.Thm_GlobalTheory_StabCnt_stab_card
 -- name    : GlobalTheory.StabCnt.stab_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:19:18.466139+00:00
 -- url     : https://prove2.me/theorems/14bf5369-ca28-5c6d-b04b-a3a31bfb569c

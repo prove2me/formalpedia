@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8c.Thm_GlobalTheory_T_isCompact_closure_zpowers_iff_bounded_entries
 -- name    : GlobalTheory.T.isCompact_closure_zpowers_iff_bounded_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:09:16.032712+00:00
 -- url     : https://prove2.me/theorems/448c79d5-373e-559a-b924-93c676d9fcea

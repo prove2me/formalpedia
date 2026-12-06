@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ea.Thm_GlobalTheory_T_rightDerivative_smoothCuspidal_same_level
 -- name    : GlobalTheory.T.rightDerivative_smoothCuspidal_same_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:50:35.190238+00:00
 -- url     : https://prove2.me/theorems/b2ea0e50-55c8-52bf-be79-b670996f573a

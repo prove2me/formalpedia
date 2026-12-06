@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cf.Thm_GlobalTheory_KapOrb_CptInt_isClosed_UL
 -- name    : GlobalTheory.KapOrb.CptInt.isClosed_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:55:27.342927+00:00
 -- url     : https://prove2.me/theorems/16cfd360-204f-5060-a67f-4a948227d362

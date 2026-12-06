@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f9.Thm_GlobalTheory_PatResidue_pattern_iff_places
 -- name    : GlobalTheory.PatResidue.pattern_iff_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:22:47.343908+00:00
 -- url     : https://prove2.me/theorems/f0f985ea-2dfa-502a-9755-754da63a10ca

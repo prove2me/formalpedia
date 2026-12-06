@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e2.Thm_GlobalTheory_TorusPart_IsSpec_unique
 -- name    : GlobalTheory.TorusPart.IsSpec.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:37:52.723594+00:00
 -- url     : https://prove2.me/theorems/3be24916-9702-573d-9b9a-0f6070547d6c

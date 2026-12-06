@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_4f.Thm_GlobalTheory_CompanionTheory_SiegelArch_good
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:09:51.112614+00:00
 -- url     : https://prove2.me/theorems/014fef32-b2b5-57b0-a17e-d5a337909f85

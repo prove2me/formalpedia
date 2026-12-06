@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1d.Thm_GlobalTheory_VanishNonEll_map_twCent_id
 -- name    : GlobalTheory.VanishNonEll.map_twCent_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:32.983814+00:00
 -- url     : https://prove2.me/theorems/121d3ca5-a26a-5d95-b680-b9c2fbca8181

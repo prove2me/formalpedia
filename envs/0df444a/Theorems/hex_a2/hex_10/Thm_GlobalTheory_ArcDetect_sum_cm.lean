@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_10.Thm_GlobalTheory_ArcDetect_sum_cm
 -- name    : GlobalTheory.ArcDetect.sum_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:58:26.747476+00:00
 -- url     : https://prove2.me/theorems/a210cace-6c2c-5304-93a3-45bc74367d34

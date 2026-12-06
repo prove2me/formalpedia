@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_80.Thm_GlobalTheory_CrisCoord_toMatrix_lat
 -- name    : GlobalTheory.CrisCoord.toMatrix_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:51:07.857371+00:00
 -- url     : https://prove2.me/theorems/1580baed-88f3-542f-99dd-b09e3ecc71bc

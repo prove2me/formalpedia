@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f0.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_setIntegral_uu
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.setIntegral_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:44.635223+00:00
 -- url     : https://prove2.me/theorems/b4f07e46-fbbb-5d9a-8436-8e2a0f92ab1b

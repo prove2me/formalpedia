@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e3.Thm_GlobalTheory_CompanionTheory_UnitNbhd_compFin_eSF
 -- name    : GlobalTheory.CompanionTheory.UnitNbhd.compFin_eSF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:26:57.61957+00:00
 -- url     : https://prove2.me/theorems/a9e32110-4fd7-514e-ab32-a34f15775e89

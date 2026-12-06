@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a0.Thm_GlobalTheory_exists_pow_prime_root_of_card_torsion
 -- name    : GlobalTheory.exists_pow_prime_root_of_card_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:23.650006+00:00
 -- url     : https://prove2.me/theorems/c1a01bc4-8496-5d7c-9b0c-69d48caa3a84

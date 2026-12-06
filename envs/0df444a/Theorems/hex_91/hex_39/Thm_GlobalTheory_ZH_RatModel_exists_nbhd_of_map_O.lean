@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_39.Thm_GlobalTheory_ZH_RatModel_exists_nbhd_of_map_O
 -- name    : GlobalTheory.ZH.RatModel.exists_nbhd_of_map_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:15:03.444938+00:00
 -- url     : https://prove2.me/theorems/91398135-53a6-5336-ae23-88ade39759f4

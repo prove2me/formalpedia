@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ec.Thm_GlobalTheory_T_ample_twist_sections_generate_subsheaf
 -- name    : GlobalTheory.T.ample_twist_sections_generate_subsheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:29.909291+00:00
 -- url     : https://prove2.me/theorems/1eec4985-dbfa-52b1-9cdc-611cbb56fb37

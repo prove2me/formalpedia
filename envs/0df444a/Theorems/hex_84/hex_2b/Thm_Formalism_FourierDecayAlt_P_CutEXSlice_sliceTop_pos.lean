@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2b.Thm_Formalism_FourierDecayAlt_P_CutEXSlice_sliceTop_pos
 -- name    : Formalism.FourierDecayAlt.P.CutEXSlice.sliceTop_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:18.578629+00:00
 -- url     : https://prove2.me/theorems/842bf441-4ddf-5bb7-80a5-e9b9a969cdb9

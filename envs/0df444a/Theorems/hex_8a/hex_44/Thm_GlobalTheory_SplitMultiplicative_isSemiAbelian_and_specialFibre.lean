@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_44.Thm_GlobalTheory_SplitMultiplicative_isSemiAbelian_and_specialFibre
 -- name    : GlobalTheory.SplitMultiplicative.isSemiAbelian_and_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:06:19.121487+00:00
 -- url     : https://prove2.me/theorems/8a44f7a8-b965-598d-87ea-b80736dfac5b

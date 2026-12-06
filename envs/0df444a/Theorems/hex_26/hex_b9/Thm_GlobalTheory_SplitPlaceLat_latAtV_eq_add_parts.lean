@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b9.Thm_GlobalTheory_SplitPlaceLat_latAtV_eq_add_parts
 -- name    : GlobalTheory.SplitPlaceLat.latAtV_eq_add_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:21:21.988759+00:00
 -- url     : https://prove2.me/theorems/26b9c76c-3709-5720-9e32-15d01ad2fea6

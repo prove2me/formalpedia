@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c1.Thm_GlobalTheory_LeviLine_ext_form
 -- name    : GlobalTheory.LeviLine.ext_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:50:17.820977+00:00
 -- url     : https://prove2.me/theorems/96c1375a-0595-550d-952b-651852d2deba

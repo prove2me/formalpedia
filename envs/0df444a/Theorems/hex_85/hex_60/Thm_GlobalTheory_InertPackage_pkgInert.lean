@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_60.Thm_GlobalTheory_InertPackage_pkgInert
 -- name    : GlobalTheory.InertPackage.pkgInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:08:25.298675+00:00
 -- url     : https://prove2.me/theorems/8560840a-34f9-57dc-84c7-5431481defc8

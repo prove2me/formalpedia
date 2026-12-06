@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_02.Thm_GlobalTheory_DiagLagrMove_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.DiagLagrMove.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:00:02.68724+00:00
 -- url     : https://prove2.me/theorems/1c02823f-e903-5ce2-972b-b0aef2c13a37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a2.Thm_Kyprianou_Ch09_Games_strictExpJensenV1
 -- name    : Kyprianou.Ch09.Games.strictExpJensenV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:18:48.586702+00:00
 -- url     : https://prove2.me/theorems/9ca2663c-00f9-521d-a3d8-3156f211530c

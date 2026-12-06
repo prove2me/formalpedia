@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5f.Thm_GlobalTheory_T_doubled_space_maximal_level_lattice
 -- name    : GlobalTheory.T.doubled_space_maximal_level_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:08:53.468326+00:00
 -- url     : https://prove2.me/theorems/f35f359a-c7b0-5b5d-a847-83a4030f7703

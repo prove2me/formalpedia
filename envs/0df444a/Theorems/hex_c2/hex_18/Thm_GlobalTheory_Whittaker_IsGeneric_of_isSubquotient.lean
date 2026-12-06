@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_18.Thm_GlobalTheory_Whittaker_IsGeneric_of_isSubquotient
 -- name    : GlobalTheory.Whittaker.IsGeneric.of_isSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:10.591503+00:00
 -- url     : https://prove2.me/theorems/c2184d69-ce43-5962-8677-9045653e14b0

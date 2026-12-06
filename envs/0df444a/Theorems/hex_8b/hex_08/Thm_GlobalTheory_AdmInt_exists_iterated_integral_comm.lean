@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_08.Thm_GlobalTheory_AdmInt_exists_iterated_integral_comm
 -- name    : GlobalTheory.AdmInt.exists_iterated_integral_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:15.404105+00:00
 -- url     : https://prove2.me/theorems/8b08567a-87f2-5662-a80a-f372a300a4c8

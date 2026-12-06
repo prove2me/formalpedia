@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0d.Thm_GlobalTheory_BigTop_Fun_Model_s_eq
 -- name    : GlobalTheory.BigTop.Fun.Model.s_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:32:04.843225+00:00
 -- url     : https://prove2.me/theorems/ef0d8ac8-acff-5998-8c7b-2b217e93d775

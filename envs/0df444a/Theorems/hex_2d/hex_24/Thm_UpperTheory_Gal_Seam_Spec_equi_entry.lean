@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_24.Thm_UpperTheory_Gal_Seam_Spec_equi_entry
 -- name    : UpperTheory.Gal.Seam.Spec.equi_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:39.536586+00:00
 -- url     : https://prove2.me/theorems/2d24d2fa-6997-5753-b789-7653af3099e7

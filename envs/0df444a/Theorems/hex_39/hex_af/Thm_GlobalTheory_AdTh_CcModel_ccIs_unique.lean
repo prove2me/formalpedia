@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_af.Thm_GlobalTheory_AdTh_CcModel_ccIs_unique
 -- name    : GlobalTheory.AdTh.CcModel.ccIs_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:15:23.233137+00:00
 -- url     : https://prove2.me/theorems/39af7b47-cf91-50b6-822e-ccb929def3a2

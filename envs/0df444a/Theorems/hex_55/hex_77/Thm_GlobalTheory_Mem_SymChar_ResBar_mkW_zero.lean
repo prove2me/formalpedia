@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_77.Thm_GlobalTheory_Mem_SymChar_ResBar_mkW_zero
 -- name    : GlobalTheory.Mem.SymChar.ResBar.mkW_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:08:34.049365+00:00
 -- url     : https://prove2.me/theorems/557711a5-a4bd-5227-9114-a6056d083d75

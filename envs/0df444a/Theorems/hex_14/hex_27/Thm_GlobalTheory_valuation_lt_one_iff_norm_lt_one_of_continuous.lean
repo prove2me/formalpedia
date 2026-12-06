@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_27.Thm_GlobalTheory_valuation_lt_one_iff_norm_lt_one_of_continuous
 -- name    : GlobalTheory.valuation_lt_one_iff_norm_lt_one_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:40.361883+00:00
 -- url     : https://prove2.me/theorems/1427d104-7c1a-56bf-9cfa-73c4642961e6

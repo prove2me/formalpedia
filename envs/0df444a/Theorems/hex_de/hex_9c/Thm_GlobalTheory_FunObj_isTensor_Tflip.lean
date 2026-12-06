@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9c.Thm_GlobalTheory_FunObj_isTensor_Tflip
 -- name    : GlobalTheory.FunObj.isTensor_Tflip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:19:08.581386+00:00
 -- url     : https://prove2.me/theorems/de9ca92e-b5d5-59e0-8905-e193b1241e2e

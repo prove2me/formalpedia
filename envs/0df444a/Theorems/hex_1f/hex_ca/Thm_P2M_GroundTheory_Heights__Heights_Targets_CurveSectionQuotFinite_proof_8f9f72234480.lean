@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotFinite_proof_8f9f72234480
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveSectionQuotFinite_proof_8f9f72234480
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T09:48:51.478151+00:00
 -- url     : https://prove2.me/theorems/1fcaee75-bb36-5c2f-a233-a95ae7db0620

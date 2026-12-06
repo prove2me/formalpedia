@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_57.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_maximal_index_size_bound
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.maximal_index_size_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:15:43.308949+00:00
 -- url     : https://prove2.me/theorems/f1571ff6-79e7-520b-85a2-18c6688debc9

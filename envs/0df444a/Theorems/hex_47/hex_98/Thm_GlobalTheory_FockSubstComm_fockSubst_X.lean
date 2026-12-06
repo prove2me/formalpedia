@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_98.Thm_GlobalTheory_FockSubstComm_fockSubst_X
 -- name    : GlobalTheory.FockSubstComm.fockSubst_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:30.137372+00:00
 -- url     : https://prove2.me/theorems/47985b40-11a5-5d9f-8139-64b9e9d2a5e2

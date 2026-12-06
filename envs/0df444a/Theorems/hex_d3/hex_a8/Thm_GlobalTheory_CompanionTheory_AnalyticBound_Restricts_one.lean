@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a8.Thm_GlobalTheory_CompanionTheory_AnalyticBound_Restricts_one
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.Restricts.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:56.280665+00:00
 -- url     : https://prove2.me/theorems/d3a89a91-4a5d-583c-91fc-980ef217a80f

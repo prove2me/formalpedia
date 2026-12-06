@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9e.Thm_GlobalTheory_ChF_exists_htd_characters_base
 -- name    : GlobalTheory.ChF.exists_htd_characters_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:44:07.26357+00:00
 -- url     : https://prove2.me/theorems/e89ebbe3-b3b3-5538-8b2f-e84b02ec1e67

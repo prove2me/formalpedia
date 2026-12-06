@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ff.Thm_GlobalTheory_LvT_Pts_pair_dn_ne
 -- name    : GlobalTheory.LvT.Pts.pair_dn_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:45:43.410282+00:00
 -- url     : https://prove2.me/theorems/abffa7f0-d2eb-5a80-b765-8d0998f9d7bf

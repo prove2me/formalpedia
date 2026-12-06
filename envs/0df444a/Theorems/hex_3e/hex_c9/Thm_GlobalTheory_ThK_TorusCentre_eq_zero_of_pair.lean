@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c9.Thm_GlobalTheory_ThK_TorusCentre_eq_zero_of_pair
 -- name    : GlobalTheory.ThK.TorusCentre.eq_zero_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:34.405976+00:00
 -- url     : https://prove2.me/theorems/3ec92599-1e34-52bc-b25a-b9a9db889a02

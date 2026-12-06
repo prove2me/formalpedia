@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_53.Thm_GlobalTheory_NL_GamQ_gam_Q_pow
 -- name    : GlobalTheory.NL.GamQ.gam_Q_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:51:15.032507+00:00
 -- url     : https://prove2.me/theorems/c353f378-dc45-5dab-8cf0-0fa6e2347da4

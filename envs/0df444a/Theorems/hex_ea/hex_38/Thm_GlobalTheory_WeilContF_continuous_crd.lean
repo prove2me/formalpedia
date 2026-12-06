@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_38.Thm_GlobalTheory_WeilContF_continuous_crd
 -- name    : GlobalTheory.WeilContF.continuous_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:39:53.650146+00:00
 -- url     : https://prove2.me/theorems/ea381992-21f5-5bad-b712-d634344847fd

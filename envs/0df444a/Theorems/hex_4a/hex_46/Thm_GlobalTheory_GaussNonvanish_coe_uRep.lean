@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_46.Thm_GlobalTheory_GaussNonvanish_coe_uRep
 -- name    : GlobalTheory.GaussNonvanish.coe_uRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:34:38.520856+00:00
 -- url     : https://prove2.me/theorems/4a468ae3-a83e-5582-8f87-e39ee3a9b551

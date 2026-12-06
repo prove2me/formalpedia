@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cb.Thm_GlobalTheory_SymBridge_psiAgree_of_atType
 -- name    : GlobalTheory.SymBridge.psiAgree_of_atType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:16:03.426006+00:00
 -- url     : https://prove2.me/theorems/67cb9d32-0817-5f28-9863-ec65169ea281

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b0.Thm_GlobalTheory_CompanionTheory_ContLine_shift_surj
 -- name    : GlobalTheory.CompanionTheory.ContLine.shift_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:46:00.859015+00:00
 -- url     : https://prove2.me/theorems/68b0d303-1387-5f3f-bfc3-69496a2a798d

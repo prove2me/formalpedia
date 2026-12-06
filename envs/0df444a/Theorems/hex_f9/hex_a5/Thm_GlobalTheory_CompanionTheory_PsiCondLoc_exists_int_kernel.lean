@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a5.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_exists_int_kernel
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.exists_int_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:57:09.344476+00:00
 -- url     : https://prove2.me/theorems/f9a531a8-03f3-5b11-a1aa-475aca2fcbfa

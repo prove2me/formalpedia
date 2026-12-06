@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_GlobalTheory_EtaAn_exists_etaRule_cusp_ne_zero_bounds
 -- name    : GlobalTheory.EtaAn.exists_etaRule_cusp_ne_zero_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:16:06.946653+00:00
 -- url     : https://prove2.me/theorems/12d4f213-06d0-56d8-b2d4-d536b71c7be2

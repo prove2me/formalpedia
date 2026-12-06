@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_GlobalTheory_OrbReindex_twOrb_eq_orbSum
 -- name    : GlobalTheory.OrbReindex.twOrb_eq_orbSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:43.942669+00:00
 -- url     : https://prove2.me/theorems/19cc441b-e9d4-5889-97bb-6fa439faa25e

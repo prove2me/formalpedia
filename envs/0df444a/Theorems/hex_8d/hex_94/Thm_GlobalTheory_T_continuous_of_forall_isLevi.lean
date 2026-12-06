@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_94.Thm_GlobalTheory_T_continuous_of_forall_isLevi
 -- name    : GlobalTheory.T.continuous_of_forall_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:08:08.258192+00:00
 -- url     : https://prove2.me/theorems/8d94ee8e-5e71-579a-8d76-07a5de47d7ba

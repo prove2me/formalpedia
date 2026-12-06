@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a2.Thm_GlobalTheory_WittIso_form_symm
 -- name    : GlobalTheory.WittIso.form_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:09.217788+00:00
 -- url     : https://prove2.me/theorems/bea20af3-ad79-52f1-ae08-efc3d4dbf080

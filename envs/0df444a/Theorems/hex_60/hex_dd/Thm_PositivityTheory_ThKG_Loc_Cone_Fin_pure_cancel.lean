@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_dd.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_pure_cancel
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.pure_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:13:45.227858+00:00
 -- url     : https://prove2.me/theorems/60ddb8f5-24bd-5657-a0a3-e6cc2530cd84

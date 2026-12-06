@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a6.Thm_GlobalTheory_VecInv_Vac_stab_vacuum
 -- name    : GlobalTheory.VecInv.Vac.stab_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:10.998164+00:00
 -- url     : https://prove2.me/theorems/34a646f5-43a4-5306-9df9-9159abce72fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b2.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_fib_sum
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.fib_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:16.388818+00:00
 -- url     : https://prove2.me/theorems/a3b2a83f-2772-5083-bc75-6927a4d0f36b

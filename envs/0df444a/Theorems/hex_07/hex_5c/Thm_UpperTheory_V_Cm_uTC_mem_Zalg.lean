@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5c.Thm_UpperTheory_V_Cm_uTC_mem_Zalg
 -- name    : UpperTheory.V.Cm.uTC_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:13.964519+00:00
 -- url     : https://prove2.me/theorems/075cdea8-353d-59c6-a5e0-35c46cd047e7

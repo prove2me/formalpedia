@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7b.Thm_OtterAMM_TwoSided_section_6_1
 -- name    : OtterAMM.TwoSided.section_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:47:49.238662+00:00
 -- url     : https://prove2.me/theorems/117b241f-fe6f-45e4-84b1-9a0665fa4e5b

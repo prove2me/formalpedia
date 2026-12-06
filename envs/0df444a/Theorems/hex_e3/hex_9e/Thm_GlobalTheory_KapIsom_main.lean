@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9e.Thm_GlobalTheory_KapIsom_main
 -- name    : GlobalTheory.KapIsom.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:27:17.280816+00:00
 -- url     : https://prove2.me/theorems/e39ec1c2-7693-581b-bf73-8c07694b4a35

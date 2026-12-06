@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_54.Thm_UpperTheory_V_Cm_cuspForms_le_Sm
 -- name    : UpperTheory.V.Cm.cuspForms_le_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:12:13.793139+00:00
 -- url     : https://prove2.me/theorems/3054b450-2841-514c-a65c-e6f360c518a0

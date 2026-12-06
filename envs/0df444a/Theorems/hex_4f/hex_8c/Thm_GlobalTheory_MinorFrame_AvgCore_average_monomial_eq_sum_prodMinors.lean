@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8c.Thm_GlobalTheory_MinorFrame_AvgCore_average_monomial_eq_sum_prodMinors
 -- name    : GlobalTheory.MinorFrame.AvgCore.average_monomial_eq_sum_prodMinors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T04:21:10.093878+00:00
 -- url     : https://prove2.me/theorems/4f8cb92b-dfe6-5943-a16c-a22e602a872e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_66.Thm_GlobalTheory_DeltaGal_continuous_comp_of_isOpen_ker
 -- name    : GlobalTheory.DeltaGal.continuous_comp_of_isOpen_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:01:32.327545+00:00
 -- url     : https://prove2.me/theorems/6c6620e7-b369-5320-b9c7-a491d18f19d7

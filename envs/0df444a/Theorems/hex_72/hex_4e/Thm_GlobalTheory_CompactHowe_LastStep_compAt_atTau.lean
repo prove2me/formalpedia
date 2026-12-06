@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4e.Thm_GlobalTheory_CompactHowe_LastStep_compAt_atTau
 -- name    : GlobalTheory.CompactHowe.LastStep.compAt_atTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:49:26.361847+00:00
 -- url     : https://prove2.me/theorems/724e472e-d2fd-5f37-a545-da6915af73b6

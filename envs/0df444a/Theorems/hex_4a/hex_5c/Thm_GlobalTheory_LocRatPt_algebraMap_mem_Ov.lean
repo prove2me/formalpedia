@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5c.Thm_GlobalTheory_LocRatPt_algebraMap_mem_Ov
 -- name    : GlobalTheory.LocRatPt.algebraMap_mem_Ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:05:58.155478+00:00
 -- url     : https://prove2.me/theorems/4a5cedf0-448e-5996-bf80-7af454a08bb4

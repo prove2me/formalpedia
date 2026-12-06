@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_28.Thm_GlobalTheory_TwistField_Read_ratAt_of_oneMap
 -- name    : GlobalTheory.TwistField.Read.ratAt_of_oneMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:53.51075+00:00
 -- url     : https://prove2.me/theorems/e028285b-d97a-5ae8-8ea6-ab76788e8577

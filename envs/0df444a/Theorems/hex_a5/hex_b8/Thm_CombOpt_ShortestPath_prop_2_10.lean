@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b8.Thm_CombOpt_ShortestPath_prop_2_10
 -- name    : CombOpt.ShortestPath.prop_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:06:00.215318+00:00
 -- url     : https://prove2.me/theorems/a5b829c2-ef38-4211-83d1-51c951f07b24

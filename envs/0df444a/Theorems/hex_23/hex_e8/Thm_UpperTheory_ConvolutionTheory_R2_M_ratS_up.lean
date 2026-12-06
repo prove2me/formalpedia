@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e8.Thm_UpperTheory_ConvolutionTheory_R2_M_ratS_up
 -- name    : UpperTheory.ConvolutionTheory.R2.M.ratS_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:54:39.618788+00:00
 -- url     : https://prove2.me/theorems/23e81e6e-479b-5674-baa9-8593c7dbca32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b2.Thm_UpperTheory_V_Pr_ordPt_of_isPt
 -- name    : UpperTheory.V.Pr.ordPt_of_isPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:52.137482+00:00
 -- url     : https://prove2.me/theorems/1eb21b27-6746-5deb-8a68-cb489f695560

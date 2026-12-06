@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b2.Thm_GlobalTheory_FullRankCoinv_sb_right_invariant
 -- name    : GlobalTheory.FullRankCoinv.sb_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:32.257244+00:00
 -- url     : https://prove2.me/theorems/4db295d4-01d1-5a97-9ab3-fd899d9cd2af

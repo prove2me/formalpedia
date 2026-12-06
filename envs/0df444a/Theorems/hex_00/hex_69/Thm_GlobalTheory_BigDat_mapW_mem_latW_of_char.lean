@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_69.Thm_GlobalTheory_BigDat_mapW_mem_latW_of_char
 -- name    : GlobalTheory.BigDat.mapW_mem_latW_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:14:59.150868+00:00
 -- url     : https://prove2.me/theorems/006957d3-103f-5394-b262-8beee124021a

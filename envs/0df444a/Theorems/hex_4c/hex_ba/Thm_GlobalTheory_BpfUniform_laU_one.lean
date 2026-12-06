@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ba.Thm_GlobalTheory_BpfUniform_laU_one
 -- name    : GlobalTheory.BpfUniform.laU_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:47.356173+00:00
 -- url     : https://prove2.me/theorems/4cbae4bb-69e3-504f-8df2-0d356c93136d

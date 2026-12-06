@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4a.Thm_GlobalTheory_TraceConjugationCover_latT_basis
 -- name    : GlobalTheory.TraceConjugationCover.latT_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:11:12.723653+00:00
 -- url     : https://prove2.me/theorems/bb4adabd-7038-52cd-bbb3-5684e45f268c

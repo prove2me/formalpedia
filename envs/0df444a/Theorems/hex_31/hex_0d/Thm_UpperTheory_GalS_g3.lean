@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0d.Thm_UpperTheory_GalS_g3
 -- name    : UpperTheory.GalS.g3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:52.516535+00:00
 -- url     : https://prove2.me/theorems/310de8a8-242b-5851-a723-eae49e68de96

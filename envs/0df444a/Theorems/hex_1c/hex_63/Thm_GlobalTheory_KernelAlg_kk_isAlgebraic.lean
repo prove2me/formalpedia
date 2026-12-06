@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_63.Thm_GlobalTheory_KernelAlg_kk_isAlgebraic
 -- name    : GlobalTheory.KernelAlg.kk_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:34:49.492179+00:00
 -- url     : https://prove2.me/theorems/1c63426e-f285-5092-8b47-cc3fffd83f8f

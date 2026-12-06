@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_17.Thm_GlobalTheory_TopRead_top_read
 -- name    : GlobalTheory.TopRead.top_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:29:59.008647+00:00
 -- url     : https://prove2.me/theorems/3f1703e5-2ed3-5dcb-9d3e-e35c6e2fd5ec

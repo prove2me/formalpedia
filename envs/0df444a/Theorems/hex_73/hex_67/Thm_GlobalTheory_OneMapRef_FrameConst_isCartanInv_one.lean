@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_67.Thm_GlobalTheory_OneMapRef_FrameConst_isCartanInv_one
 -- name    : GlobalTheory.OneMapRef.FrameConst.isCartanInv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:41:45.49282+00:00
 -- url     : https://prove2.me/theorems/73674079-93e5-528c-93fe-937b975593aa

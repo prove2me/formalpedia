@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ca.Thm_P2M_GlobalTheory_LogDR__Multi_coord_ne_zero_853a72c2a0c9
 -- name    : P2M_GlobalTheory_LogDR__Multi_coord_ne_zero_853a72c2a0c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:14:45.725249+00:00
 -- url     : https://prove2.me/theorems/fbcafc66-4c70-572d-8604-9386e37a8d98

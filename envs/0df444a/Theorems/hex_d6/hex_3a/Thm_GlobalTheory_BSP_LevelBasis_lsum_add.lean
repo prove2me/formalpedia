@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3a.Thm_GlobalTheory_BSP_LevelBasis_lsum_add
 -- name    : GlobalTheory.BSP.LevelBasis.lsum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:26:52.059321+00:00
 -- url     : https://prove2.me/theorems/d63a398f-dea1-5e64-ab73-6cda27cabe09

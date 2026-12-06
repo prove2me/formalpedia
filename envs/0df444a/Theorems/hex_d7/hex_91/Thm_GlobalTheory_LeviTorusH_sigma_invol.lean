@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_91.Thm_GlobalTheory_LeviTorusH_sigma_invol
 -- name    : GlobalTheory.LeviTorusH.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:55.948056+00:00
 -- url     : https://prove2.me/theorems/d791d3a0-1641-5026-8f68-aa90015ab263

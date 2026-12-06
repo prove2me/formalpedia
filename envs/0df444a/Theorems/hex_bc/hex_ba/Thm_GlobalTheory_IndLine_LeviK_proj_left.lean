@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ba.Thm_GlobalTheory_IndLine_LeviK_proj_left
 -- name    : GlobalTheory.IndLine.LeviK.proj_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:04:19.218229+00:00
 -- url     : https://prove2.me/theorems/bcba29d5-c33f-5cfa-8eff-6a640396d69b

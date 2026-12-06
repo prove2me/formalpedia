@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e1.Thm_Formalism_CohomologicalDescent_LPR_pieri_real_form
 -- name    : Formalism.CohomologicalDescent.LPR.pieri_real_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:50:02.541476+00:00
 -- url     : https://prove2.me/theorems/47e181e8-96ee-58a4-a7ef-210988c8d9c3

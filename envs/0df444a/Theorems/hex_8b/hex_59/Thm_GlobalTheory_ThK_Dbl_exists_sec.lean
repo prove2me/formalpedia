@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_59.Thm_GlobalTheory_ThK_Dbl_exists_sec
 -- name    : GlobalTheory.ThK.Dbl.exists_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:06.250191+00:00
 -- url     : https://prove2.me/theorems/8b59a395-beb3-5bbf-8223-aeb6cb50b47f

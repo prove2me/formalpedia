@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c3.Thm_GlobalTheory_Mem_R3_LiftBrg_StdGroups_psiQ_injective
 -- name    : GlobalTheory.Mem.R3.LiftBrg.StdGroups.psiQ_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:36.335513+00:00
 -- url     : https://prove2.me/theorems/2dc35545-4eee-5b41-af26-e7de40c5e04c

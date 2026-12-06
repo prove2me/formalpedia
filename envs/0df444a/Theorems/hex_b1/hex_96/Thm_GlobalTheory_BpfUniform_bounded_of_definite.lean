@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_96.Thm_GlobalTheory_BpfUniform_bounded_of_definite
 -- name    : GlobalTheory.BpfUniform.bounded_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:23.001643+00:00
 -- url     : https://prove2.me/theorems/b196260a-ebad-52e4-a53d-028733a31fde

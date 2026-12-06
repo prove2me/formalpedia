@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_eb.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_pure_at
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.pure_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:57:42.250642+00:00
 -- url     : https://prove2.me/theorems/8deb4177-cc24-5ce1-ac75-c9d2ffcb707b

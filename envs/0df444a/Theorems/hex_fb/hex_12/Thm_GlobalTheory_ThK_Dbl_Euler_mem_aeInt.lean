@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_12.Thm_GlobalTheory_ThK_Dbl_Euler_mem_aeInt
 -- name    : GlobalTheory.ThK.Dbl.Euler.mem_aeInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:41:30.298858+00:00
 -- url     : https://prove2.me/theorems/fb12909b-abe3-50c6-a75b-ef4df8604dcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c2.Thm_GlobalTheory_RowDictR_entry_inert
 -- name    : GlobalTheory.RowDictR.entry_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:30:33.962762+00:00
 -- url     : https://prove2.me/theorems/1fc267e2-2720-54f3-98be-7acf7e473571

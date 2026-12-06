@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for GlobalTheory.JSW.mem_dSub_of_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T00:00:38.220077+00:00
+-- url     : https://prove2.me/submissions/594bcdbc-0d89-4199-a58c-66b8c37e98a7
+
+import Mathlib
+import Definitions.hex_c9.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumLieCoord
+import Definitions.hex_e8.hex_08.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemSmoothOfChartDerivativesAtIdentityStatement
+import Definitions.hex_f3.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsBoundedContinuousCuspidalAutomorphicZeroAddSmuStatement
+import Definitions.hex_9b.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_KernelOperatorIntegrableContinuousSmoothStatement
+import Definitions.hex_8c.hex_61.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsCuspidalArchimedeanKernelConvolutionOperatorStatement
+import Definitions.hex_90.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RapidlyDecreasingKernelMulAdjointConjCoefficientStatement
+import Definitions.hex_e3.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegralFderivRealLieChartEqSumKernelOperatorsStatement
+import Definitions.hex_d2.hex_57.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasFDerivAtRealLieChartKernelOperatorAtOneStatement
+import Definitions.hex_b4.hex_45.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspFormRapidKernelSmoothSpanSmoothCuspidalBound
+import Theorems.hex_dd.hex_14.Thm_GlobalTheory_JSW_mem_mspanR_of_mem
+import Theorems.hex_62.hex_b5.Thm_GlobalTheory_JSW_mem_dSub
+import Theorems.hex_1b.hex_96.Thm_GlobalTheory_JSW_isBCC_of_mem
+import Theorems.hex_07.hex_0b.Thm_GlobalTheory_JSW_word_mem
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField MeasureTheory Matrix GlobalTheory.CuspRep GlobalTheory.JSW
+open GlobalTheory GlobalTheory.JSW
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E] {a : ℕ}
+namespace GlobalTheory.JSW
+theorem _root_.solution (hB : GlobalTheory.Published.CuspFormsBoundedGL) {π : CuspSub E a} (hπ : π.IsUnitary) {φ : Sm E a}
+    (h : φ ∈ π.V) : φ ∈ dSub π :=
+  mem_dSub.2 fun l => ⟨mem_mspanR_of_mem (word_mem π l h), isBCC_of_mem hB hπ (word_mem π l h)⟩
+end GlobalTheory.JSW

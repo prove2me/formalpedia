@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_81.Thm_CompanionTheory_Rg_BcB_G3_ClsNormP_delta_theta
 -- name    : CompanionTheory.Rg.BcB.G3.ClsNormP.delta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:17:31.332233+00:00
 -- url     : https://prove2.me/theorems/49815c41-0473-5b92-b10a-1c1174a49ea8

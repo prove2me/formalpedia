@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_41.Thm_GlobalTheory_LvT_Pts_eq_of_ker
 -- name    : GlobalTheory.LvT.Pts.eq_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:45:36.910591+00:00
 -- url     : https://prove2.me/theorems/474144d0-e33f-5c42-96de-dd0c425952c1

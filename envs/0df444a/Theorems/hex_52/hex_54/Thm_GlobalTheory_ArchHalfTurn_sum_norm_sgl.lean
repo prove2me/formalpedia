@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_54.Thm_GlobalTheory_ArchHalfTurn_sum_norm_sgl
 -- name    : GlobalTheory.ArchHalfTurn.sum_norm_sgl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:19:54.084881+00:00
 -- url     : https://prove2.me/theorems/52545183-d706-535b-8b5b-73a1e8301fdc

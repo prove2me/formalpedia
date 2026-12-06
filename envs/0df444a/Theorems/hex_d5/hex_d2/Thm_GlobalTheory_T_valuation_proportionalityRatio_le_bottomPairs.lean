@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d2.Thm_GlobalTheory_T_valuation_proportionalityRatio_le_bottomPairs
 -- name    : GlobalTheory.T.valuation_proportionalityRatio_le_bottomPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:48:10.893391+00:00
 -- url     : https://prove2.me/theorems/d5d269d5-c439-5fd7-a514-68edc4de4988

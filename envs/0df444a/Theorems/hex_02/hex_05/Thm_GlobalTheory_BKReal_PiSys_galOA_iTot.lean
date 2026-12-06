@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_05.Thm_GlobalTheory_BKReal_PiSys_galOA_iTot
 -- name    : GlobalTheory.BKReal.PiSys.galOA_iTot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:54.455781+00:00
 -- url     : https://prove2.me/theorems/02057079-8227-566e-97d5-e58a478570e3

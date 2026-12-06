@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d7.Thm_GlobalTheory_FlatLine_exists_finite_point
 -- name    : GlobalTheory.FlatLine.exists_finite_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:48:50.095437+00:00
 -- url     : https://prove2.me/theorems/afd749f9-397f-59c3-8277-7f79aff1811b

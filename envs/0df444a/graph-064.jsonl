@@ -83827,10 +83827,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeOperatorAlternatingSeriesIdentityStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeOperatorAlternatingSeriesIdentity", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveAll.cutSec_cpt", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveAll.cutSec_cpt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WaveSolutionExistence", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_GradedWeylDivisibility_FinalC", "via": ["statement"]}
-{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_SubDRenameHvE", "via": ["statement"]}
-{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_TransposedFrameImageBlockwiseHolds", "via": ["statement"]}
+{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_GradedWeylDivisibility_FinalC", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_SubDRenameHvE", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.PairingIndexBounds.Ent.xSpanN_of", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_TransposedFrameImageBlockwiseHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TameInertiaGen.isCyclic_range", "child": "Formalism_SharpRestriction_LevelLetterCocycles_BlochKatoPhases", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TameInertiaGen.isCyclic_range", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsTameGenAtOfValuationSubring", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Parabolic.patCoord_image_inf_map_conj", "child": "GroundTheory_LocalFields_LocalFourierHaar", "via": ["solution", "statement"]}

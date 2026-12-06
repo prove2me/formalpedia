@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_swap_equiv_of_irreducible_d75062bf1628
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_swap_equiv_of_irreducible_d75062bf1628
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:42:24.992293+00:00
 -- url     : https://prove2.me/theorems/d2783792-eb62-542c-a2c1-b543c655ee7a

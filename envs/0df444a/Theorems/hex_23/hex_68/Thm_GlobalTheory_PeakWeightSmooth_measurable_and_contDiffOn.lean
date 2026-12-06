@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_68.Thm_GlobalTheory_PeakWeightSmooth_measurable_and_contDiffOn
 -- name    : GlobalTheory.PeakWeightSmooth.measurable_and_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:58.143595+00:00
 -- url     : https://prove2.me/theorems/2368c404-90b8-5170-8872-94fd5e273630

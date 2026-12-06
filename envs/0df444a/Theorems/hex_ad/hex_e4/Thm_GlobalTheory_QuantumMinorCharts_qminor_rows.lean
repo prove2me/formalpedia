@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e4.Thm_GlobalTheory_QuantumMinorCharts_qminor_rows
 -- name    : GlobalTheory.QuantumMinorCharts.qminor_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:46:56.735929+00:00
 -- url     : https://prove2.me/theorems/ade45834-e295-50e2-bcda-e7e2cc79efc2

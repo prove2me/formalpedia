@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_55.Thm_GlobalTheory_T_stratifiedPhiModule_equivariant_matrix_commute
 -- name    : GlobalTheory.T.stratifiedPhiModule_equivariant_matrix_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:45.562063+00:00
 -- url     : https://prove2.me/theorems/4f550f8b-0608-5aa5-8d4a-77d098f2ee77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_dc.Thm_GroundTheory_PAdicHodge_ACris_exists_phiB_eq_iotaB_sub_mem
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phiB_eq_iotaB_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:13:56.346488+00:00
 -- url     : https://prove2.me/theorems/d2dc9879-9fac-50f4-9547-91954ecab945

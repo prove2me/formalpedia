@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0c.Thm_GlobalTheory_DblSchr_ddr_rat
 -- name    : GlobalTheory.DblSchr.ddr_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:00:34.61959+00:00
 -- url     : https://prove2.me/theorems/b90c8df9-46a3-531b-8a87-0c939d685160

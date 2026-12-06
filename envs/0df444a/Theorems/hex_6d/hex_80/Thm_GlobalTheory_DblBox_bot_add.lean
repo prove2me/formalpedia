@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_80.Thm_GlobalTheory_DblBox_bot_add
 -- name    : GlobalTheory.DblBox.bot_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:19.375951+00:00
 -- url     : https://prove2.me/theorems/6d80bb2b-35d6-52fa-8a02-098a2573cbb9

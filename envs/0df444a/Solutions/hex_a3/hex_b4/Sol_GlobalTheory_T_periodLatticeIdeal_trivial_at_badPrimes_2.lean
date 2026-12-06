@@ -1,0 +1,29 @@
+-- Prove2me | solution 2 for GlobalTheory.T.periodLatticeIdeal_trivial_at_badPrimes
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T01:00:39.066296+00:00
+-- url     : https://prove2.me/submissions/17a539fa-c582-4735-a19a-aa840c607b15
+
+import Mathlib
+import Definitions.hex_d2.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SharpUnitAtBadPrimes
+import Definitions.hex_55.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ColHeightSharpWith
+import Definitions.hex_f6.hex_83.Def_Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds
+import Definitions.hex_8b.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SharpUnitAtBadPrimesStatement
+import Theorems.hex_c8.hex_a5.Thm_GlobalTheory_Core_Ht2_AAUnitS_aaUnit_bad_sharp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.DIV Formalism.L2.Col Formalism.L2.Ker GlobalTheory.IndefiniteRowSideFullHecke.PlaceLogThetaBounds GlobalTheory.ColNorms GlobalTheory.CoreHt GlobalTheory.Core.Ht2
+open scoped ComplexOrder
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : ∀ (CY : ℝ) (D : D7) (N : NumDatum) (X : Fields) (s : Seam D X) (Pr : Primes X) (W : Wts X Pr.Word N.R) (Ch : Chars X Pr N.R.m) (G : ChGlob X N.R.m) (sel : HeightOneSpectrum (𝓞 X.F) → HeightOneSpectrum (𝓞 X.E)) (Sg : Set ℕ) (mu : Tup X.F X.E X.K Sg) (cst : LocCst X (rowSG Pr sel mu)) (I : ChIdx X Pr N.R (QE sel (mu : Chr X.F X.E X.K))) (dl : ℂ) (χ : TaylorLogMetric.IdE D → ℂ) (cD : D.what₂.Tau → ℂ) (pl : RPl N.R ≃ X.Tau) (u : Pr.Word) (δ : Code N), HypS CY N s W Ch G sel mu cst I dl χ cD pl u δ → ∀ B : Base D D.host.ccK dl, (ambOf s B χ cD).AAUnit (Sall sel mu u) := by
+  first | exact @GlobalTheory.Core.Ht2.AAUnitS.aaUnit_bad_sharp | exact GlobalTheory.Core.Ht2.AAUnitS.aaUnit_bad_sharp | (intros; apply GlobalTheory.Core.Ht2.AAUnitS.aaUnit_bad_sharp <;> assumption)
+end _root_.GlobalTheory.T

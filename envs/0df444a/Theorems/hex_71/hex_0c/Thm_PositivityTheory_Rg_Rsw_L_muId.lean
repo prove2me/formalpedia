@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0c.Thm_PositivityTheory_Rg_Rsw_L_muId
 -- name    : PositivityTheory.Rg.Rsw.L.muId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:13:58.072127+00:00
 -- url     : https://prove2.me/theorems/710c147e-5765-54f0-bd65-73b216f4d504

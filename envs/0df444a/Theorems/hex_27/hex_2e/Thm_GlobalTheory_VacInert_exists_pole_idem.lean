@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2e.Thm_GlobalTheory_VacInert_exists_pole_idem
 -- name    : GlobalTheory.VacInert.exists_pole_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:33.806953+00:00
 -- url     : https://prove2.me/theorems/272e4883-1c50-5223-b2c2-580cfcf9c031

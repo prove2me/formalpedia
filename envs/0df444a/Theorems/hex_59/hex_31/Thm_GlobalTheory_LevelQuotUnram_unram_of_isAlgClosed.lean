@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_31.Thm_GlobalTheory_LevelQuotUnram_unram_of_isAlgClosed
 -- name    : GlobalTheory.LevelQuotUnram.unram_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:30:14.932393+00:00
 -- url     : https://prove2.me/theorems/59314800-3035-59cd-b81e-fd06ea0ce11c

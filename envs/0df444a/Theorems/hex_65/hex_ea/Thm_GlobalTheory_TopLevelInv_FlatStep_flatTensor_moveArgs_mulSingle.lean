@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ea.Thm_GlobalTheory_TopLevelInv_FlatStep_flatTensor_moveArgs_mulSingle
 -- name    : GlobalTheory.TopLevelInv.FlatStep.flatTensor_moveArgs_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:07:15.655178+00:00
 -- url     : https://prove2.me/theorems/65eae16a-cb96-5671-9a40-bbff448454e1

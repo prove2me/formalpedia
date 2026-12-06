@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_12.Thm_GlobalTheory_BSP_SeedT_norm_coprime_mul
 -- name    : GlobalTheory.BSP.SeedT.norm_coprime_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:16.219807+00:00
 -- url     : https://prove2.me/theorems/5c1224aa-6ea4-5a93-9bed-616e8f443bd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_27.Thm_AgriChain_LandAlloc_theorem_2
 -- name    : AgriChain.LandAlloc.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:56.952021+00:00
 -- url     : https://prove2.me/theorems/d627db8f-0666-45be-aa96-7b61bb541d06

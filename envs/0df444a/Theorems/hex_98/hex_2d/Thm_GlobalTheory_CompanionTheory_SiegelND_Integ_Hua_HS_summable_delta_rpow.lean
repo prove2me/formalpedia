@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2d.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_HS_summable_delta_rpow
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.HS.summable_delta_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:29.32695+00:00
 -- url     : https://prove2.me/theorems/982d17ef-4a71-5263-976c-0c6492f43d87

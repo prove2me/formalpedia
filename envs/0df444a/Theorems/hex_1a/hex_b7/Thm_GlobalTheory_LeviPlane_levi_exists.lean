@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b7.Thm_GlobalTheory_LeviPlane_levi_exists
 -- name    : GlobalTheory.LeviPlane.levi_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:05:12.117732+00:00
 -- url     : https://prove2.me/theorems/1ab7281f-2f7b-5bf3-9fa8-cb300ee00030

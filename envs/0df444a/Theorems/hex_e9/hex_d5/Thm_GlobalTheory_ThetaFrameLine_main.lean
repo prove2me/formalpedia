@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d5.Thm_GlobalTheory_ThetaFrameLine_main
 -- name    : GlobalTheory.ThetaFrameLine.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:07:21.573335+00:00
 -- url     : https://prove2.me/theorems/e9d54f28-5d4f-5452-8916-88f9d1193288

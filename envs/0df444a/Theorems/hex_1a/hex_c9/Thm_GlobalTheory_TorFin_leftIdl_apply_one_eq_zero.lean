@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c9.Thm_GlobalTheory_TorFin_leftIdl_apply_one_eq_zero
 -- name    : GlobalTheory.TorFin.leftIdl_apply_one_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:12.556525+00:00
 -- url     : https://prove2.me/theorems/1ac90970-c23f-58bf-9612-51156e8d3fb1

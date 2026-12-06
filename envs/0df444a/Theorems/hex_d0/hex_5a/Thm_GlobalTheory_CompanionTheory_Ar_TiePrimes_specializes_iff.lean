@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5a.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_specializes_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.specializes_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T10:16:14.314194+00:00
 -- url     : https://prove2.me/theorems/d05a7eb6-0f67-4f9c-8421-e042a8003396

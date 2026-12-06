@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7d.Thm_GlobalTheory_Mem_Col2_StepZero_law0
 -- name    : GlobalTheory.Mem.Col2.StepZero.law0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:07:32.484978+00:00
 -- url     : https://prove2.me/theorems/667d2809-395c-5559-8bde-6c9eeee8a180

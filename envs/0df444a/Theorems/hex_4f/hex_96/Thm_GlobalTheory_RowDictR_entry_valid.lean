@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_96.Thm_GlobalTheory_RowDictR_entry_valid
 -- name    : GlobalTheory.RowDictR.entry_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:30:28.255156+00:00
 -- url     : https://prove2.me/theorems/4f96871f-08e2-5c1e-9938-c60d652873e4

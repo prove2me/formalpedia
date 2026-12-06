@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_71.Thm_GlobalTheory_T_exists_isOpen_subgroup_adicUnits_no_rootsOfUnity
 -- name    : GlobalTheory.T.exists_isOpen_subgroup_adicUnits_no_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:55:21.500029+00:00
 -- url     : https://prove2.me/theorems/3471769c-8d08-5477-b62e-ffcb6926ee10

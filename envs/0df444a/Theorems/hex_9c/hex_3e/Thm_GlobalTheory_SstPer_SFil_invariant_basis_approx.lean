@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3e.Thm_GlobalTheory_SstPer_SFil_invariant_basis_approx
 -- name    : GlobalTheory.SstPer.SFil.invariant_basis_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:18:03.897929+00:00
 -- url     : https://prove2.me/theorems/9c3e356d-c150-5858-89b3-37d82c4fdc2f

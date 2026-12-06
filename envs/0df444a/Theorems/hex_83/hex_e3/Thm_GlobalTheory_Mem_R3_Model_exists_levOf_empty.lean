@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e3.Thm_GlobalTheory_Mem_R3_Model_exists_levOf_empty
 -- name    : GlobalTheory.Mem.R3.Model.exists_levOf_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:17:36.7629+00:00
 -- url     : https://prove2.me/theorems/83e3cdf7-5666-5485-9153-a7e71c4fa66d

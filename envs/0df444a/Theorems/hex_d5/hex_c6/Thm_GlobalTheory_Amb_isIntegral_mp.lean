@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c6.Thm_GlobalTheory_Amb_isIntegral_mp
 -- name    : GlobalTheory.Amb.isIntegral_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:55:23.481557+00:00
 -- url     : https://prove2.me/theorems/d5c65109-962e-5ee6-8295-0175421f6cac

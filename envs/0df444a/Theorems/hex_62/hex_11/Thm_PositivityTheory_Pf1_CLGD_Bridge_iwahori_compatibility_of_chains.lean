@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_11.Thm_PositivityTheory_Pf1_CLGD_Bridge_iwahori_compatibility_of_chains
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.iwahori_compatibility_of_chains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:13:57.468601+00:00
 -- url     : https://prove2.me/theorems/62116f01-c240-555d-bbf9-5942a20463e7

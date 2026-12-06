@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_79.Thm_GlobalTheory_GdatIota_gdat_iff
 -- name    : GlobalTheory.GdatIota.gdat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:07:28.332759+00:00
 -- url     : https://prove2.me/theorems/da793ced-fd95-5aac-97e9-9a3b7b85c593

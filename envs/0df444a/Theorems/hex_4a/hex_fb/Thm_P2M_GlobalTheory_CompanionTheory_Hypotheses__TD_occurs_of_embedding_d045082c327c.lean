@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fb.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_occurs_of_embedding_d045082c327c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_occurs_of_embedding_d045082c327c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:53:10.933788+00:00
 -- url     : https://prove2.me/theorems/4afba5fa-6887-5ae3-b5f7-3ad4e29a9933

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_65.Thm_GlobalTheory_ConjLiftUnique_exists_unit_eigen
 -- name    : GlobalTheory.ConjLiftUnique.exists_unit_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:26:02.919606+00:00
 -- url     : https://prove2.me/theorems/fa652a5f-1f9e-5fd4-8f9d-cd3219c44514

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6c.Thm_GlobalTheory_T_cuspForms_vanishing_off_frames_le_span_shortTheta
 -- name    : GlobalTheory.T.cuspForms_vanishing_off_frames_le_span_shortTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:58:45.112247+00:00
 -- url     : https://prove2.me/theorems/266c5757-9c4c-54a8-84e2-22df7db0fdda

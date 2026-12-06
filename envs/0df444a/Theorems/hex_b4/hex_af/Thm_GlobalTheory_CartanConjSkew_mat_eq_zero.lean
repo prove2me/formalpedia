@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_af.Thm_GlobalTheory_CartanConjSkew_mat_eq_zero
 -- name    : GlobalTheory.CartanConjSkew.mat_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:06.09037+00:00
 -- url     : https://prove2.me/theorems/b4afa565-7d69-56a4-8871-da1b1d25a9ba

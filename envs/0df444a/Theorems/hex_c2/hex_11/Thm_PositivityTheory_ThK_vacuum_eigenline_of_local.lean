@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_11.Thm_PositivityTheory_ThK_vacuum_eigenline_of_local
 -- name    : PositivityTheory.ThK.vacuum_eigenline_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:47:05.233585+00:00
 -- url     : https://prove2.me/theorems/c2113f98-ccdf-52ae-85cf-a06176318360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_11.Thm_GlobalTheory_Core_Rk_TopOnto_real_induction
 -- name    : GlobalTheory.Core.Rk.TopOnto.real_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:04.18248+00:00
 -- url     : https://prove2.me/theorems/4311351b-d58d-566d-97cd-32e3a5c9e53f

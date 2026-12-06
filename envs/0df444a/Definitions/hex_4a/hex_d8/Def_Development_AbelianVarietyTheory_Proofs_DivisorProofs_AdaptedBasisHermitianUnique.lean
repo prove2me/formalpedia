@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_4a.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedBasisHermitianUnique
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedBasisHermitianUnique
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T01:13:38.415133+00:00
+-- url     : https://prove2.me/theorems/4ad8d60a-3740-5431-9e4d-c392d3ccd2f2
+-- title:
+--   Adapted Basis Hermitian Unique
+-- statement:
+--   Definitions and structural lemmas for Adapted Basis Hermitian Unique, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdaptedBasisHermitianUnique.lean
+
+import Mathlib
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_1b.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatAtVAtStable
+import Definitions.hex_53.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousAtPlace
+import Definitions.hex_43.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces
+import Definitions.hex_13.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompactOpenLatticeImageStatement
+import Definitions.hex_61.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalLatticeImageOpenStatement
+import Definitions.hex_36.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeInvariantVectorLocalSupportStatement
+import Definitions.hex_ed.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacuumVectorIffLatticeEigenStatement
+import Definitions.hex_41.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacuumEigenvalueIndependentOfThetaStatement
+import Definitions.hex_39.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeElementDecompositionAlongPlaneStatement
+import Definitions.hex_8c.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeCoordinateInjectionAdaptedStatement
+import Definitions.hex_1c.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeCoordinateInjectionDarbouxStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+open scoped GlobalTheory.VacAny
+noncomputable section
+namespace GlobalTheory.VacResX
+end GlobalTheory.VacResX
+
+

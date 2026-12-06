@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_38.Thm_GlobalTheory_SmoothMultilinear_smooth_map
 -- name    : GlobalTheory.SmoothMultilinear.smooth_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:58:32.891329+00:00
 -- url     : https://prove2.me/theorems/5438b795-a1ce-5482-8ac7-735b96d95d41

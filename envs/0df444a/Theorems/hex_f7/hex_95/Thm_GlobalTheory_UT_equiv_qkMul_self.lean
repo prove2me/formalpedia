@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_95.Thm_GlobalTheory_UT_equiv_qkMul_self
 -- name    : GlobalTheory.UT.equiv_qkMul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:49.466857+00:00
 -- url     : https://prove2.me/theorems/f795c824-04f0-5274-af6a-08b4468de17f

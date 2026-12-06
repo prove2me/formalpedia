@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_65.Thm_GlobalTheory_ObjDescent_nonempty_objMap_id
 -- name    : GlobalTheory.ObjDescent.nonempty_objMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:03:50.280244+00:00
 -- url     : https://prove2.me/theorems/1e650fc4-738b-59d2-88b1-083a171b0c2b

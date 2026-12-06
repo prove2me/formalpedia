@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_GlobalTheory_CompHS_goodPt_conj
 -- name    : GlobalTheory.CompHS.goodPt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:09.501172+00:00
 -- url     : https://prove2.me/theorems/0e614477-f8ad-5ed3-badf-7914704023f1

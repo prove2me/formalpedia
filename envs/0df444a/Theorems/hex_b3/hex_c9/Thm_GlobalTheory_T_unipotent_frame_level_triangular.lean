@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c9.Thm_GlobalTheory_T_unipotent_frame_level_triangular
 -- name    : GlobalTheory.T.unipotent_frame_level_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:10:35.914791+00:00
 -- url     : https://prove2.me/theorems/b3c9088a-f1ca-5dcb-9d90-70a168dfd216

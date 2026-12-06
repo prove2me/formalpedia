@@ -19994,14 +19994,14 @@
 {"parent": "MatchIndiff.PublicSM.lemma_6_2", "child": "MatchIndiff_PublicSM_Trace", "via": ["statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_6_3", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_6_3", "child": "MatchIndiff_PublicSM_Trace", "via": ["statement"]}
-{"parent": "MatchIndiff.PublicSM.lemma_D_14", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
-{"parent": "MatchIndiff.PublicSM.lemma_D_15", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
+{"parent": "MatchIndiff.PublicSM.lemma_D_14", "child": "MatchIndiff_PublicSM_Model", "via": ["solution", "statement"]}
+{"parent": "MatchIndiff.PublicSM.lemma_D_15", "child": "MatchIndiff_PublicSM_Model", "via": ["solution", "statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_D_16", "child": "MatchIndiff_PublicSM_Forest", "via": ["statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_D_16", "child": "MatchIndiff_PublicSM_Protocol", "via": ["statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_D_17", "child": "MatchIndiff_PublicSM_Model", "via": ["solution", "statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_D_17", "child": "MatchIndiff_PublicSM_Tape", "via": ["solution", "statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_D_19", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
-{"parent": "MatchIndiff.PublicSM.lemma_D_3", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
+{"parent": "MatchIndiff.PublicSM.lemma_D_3", "child": "MatchIndiff_PublicSM_Model", "via": ["solution", "statement"]}
 {"parent": "MatchIndiff.PublicSM.lemma_D_9", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
 {"parent": "MatchIndiff.PublicSM.theorem_6_2", "child": "MatchIndiff_PublicSM_Model", "via": ["statement"]}
 {"parent": "MatchIndiff.PublicSM.theorem_6_2", "child": "MatchIndiff_PublicSM_Protocol", "via": ["statement"]}

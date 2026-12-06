@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_05.Thm_P2M_GlobalTheory_ThetaDerivQuasi_symplOHF_add_right__877fd9ca6df3
 -- name    : P2M_GlobalTheory_ThetaDerivQuasi_symplOHF_add_right__877fd9ca6df3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:13:23.194545+00:00
 -- url     : https://prove2.me/theorems/33059387-67c3-5a17-a560-bb85cd390215

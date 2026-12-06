@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f7.Thm_GlobalTheory_ConeDeg_isIntegral_of_polynomialGrowth_abstract_fractionField
 -- name    : GlobalTheory.ConeDeg.isIntegral_of_polynomialGrowth_abstract_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:25:02.570055+00:00
 -- url     : https://prove2.me/theorems/def7aca5-9408-588f-8488-a8fdb2c7e1df

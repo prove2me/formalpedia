@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d2.Thm_P2M_ChowFormHeightComparison__CF_glue_3320f19fe381
 -- name    : P2M_ChowFormHeightComparison__CF_glue_3320f19fe381
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:13:42.559467+00:00
 -- url     : https://prove2.me/theorems/93d2bec1-867f-5f0f-81ae-ec0cc194f826

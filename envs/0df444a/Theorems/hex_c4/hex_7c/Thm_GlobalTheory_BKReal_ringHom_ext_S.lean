@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7c.Thm_GlobalTheory_BKReal_ringHom_ext_S
 -- name    : GlobalTheory.BKReal.ringHom_ext_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:49.714288+00:00
 -- url     : https://prove2.me/theorems/c47c233f-bd9c-59c7-bfa2-ed12e0b2defe

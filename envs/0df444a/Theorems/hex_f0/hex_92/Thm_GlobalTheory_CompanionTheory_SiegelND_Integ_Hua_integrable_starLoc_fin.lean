@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_92.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Hua_integrable_starLoc_fin
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Hua.integrable_starLoc_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:06:24.251143+00:00
 -- url     : https://prove2.me/theorems/f0920666-194c-5dcd-96f1-01e69a42e047

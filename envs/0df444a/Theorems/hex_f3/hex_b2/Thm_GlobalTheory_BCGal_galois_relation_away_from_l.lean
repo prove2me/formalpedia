@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b2.Thm_GlobalTheory_BCGal_galois_relation_away_from_l
 -- name    : GlobalTheory.BCGal.galois_relation_away_from_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:38.605037+00:00
 -- url     : https://prove2.me/theorems/f3b2a3c2-9f2c-5e48-b1d9-6ee65796f567

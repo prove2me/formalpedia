@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f6.Thm_GlobalTheory_EisCont_Smooth_isSm_of_mem
 -- name    : GlobalTheory.EisCont.Smooth.isSm_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:46:31.684475+00:00
 -- url     : https://prove2.me/theorems/7ff68e3f-8c7d-52a6-ba00-424096cb1525

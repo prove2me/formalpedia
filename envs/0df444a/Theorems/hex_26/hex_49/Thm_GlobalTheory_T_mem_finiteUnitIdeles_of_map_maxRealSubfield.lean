@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_49.Thm_GlobalTheory_T_mem_finiteUnitIdeles_of_map_maxRealSubfield
 -- name    : GlobalTheory.T.mem_finiteUnitIdeles_of_map_maxRealSubfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:55:28.277487+00:00
 -- url     : https://prove2.me/theorems/26490610-5d2b-573e-9ead-675ddef642af

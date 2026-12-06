@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6f.Thm_GlobalTheory_Mem_Top_V4_Model_exists_muIsW_proper
 -- name    : GlobalTheory.Mem.Top.V4.Model.exists_muIsW_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:17:22.719572+00:00
 -- url     : https://prove2.me/theorems/096ff691-756e-55fe-a29d-ca271e06f63e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9c.Thm_GlobalTheory_HL_TermOrbit_local_orbit
 -- name    : GlobalTheory.HL.TermOrbit.local_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:02:12.819805+00:00
 -- url     : https://prove2.me/theorems/8c9c7855-29a6-5dce-9f9b-a3c736a4c477

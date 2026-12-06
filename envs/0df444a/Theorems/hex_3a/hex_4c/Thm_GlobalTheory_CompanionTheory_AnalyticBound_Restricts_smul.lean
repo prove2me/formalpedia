@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4c.Thm_GlobalTheory_CompanionTheory_AnalyticBound_Restricts_smul
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.Restricts.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:36:07.563414+00:00
 -- url     : https://prove2.me/theorems/3a4cde92-b032-56ad-9cba-11b201724c6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5b.Thm_GlobalTheory_GaussMod_gaussSumAt_normSq
 -- name    : GlobalTheory.GaussMod.gaussSumAt_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:05:29.245769+00:00
 -- url     : https://prove2.me/theorems/125b1181-36ef-570a-bb92-13f95b7a7ee7

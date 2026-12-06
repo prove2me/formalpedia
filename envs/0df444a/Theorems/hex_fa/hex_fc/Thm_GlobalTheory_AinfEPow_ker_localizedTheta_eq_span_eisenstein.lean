@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fc.Thm_GlobalTheory_AinfEPow_ker_localizedTheta_eq_span_eisenstein
 -- name    : GlobalTheory.AinfEPow.ker_localizedTheta_eq_span_eisenstein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:27:01.195179+00:00
 -- url     : https://prove2.me/theorems/fafcd31f-6d21-5414-9946-175165fda9d7

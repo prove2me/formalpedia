@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_11.Thm_GlobalTheory_HL_GCoordEx_exists_gen
 -- name    : GlobalTheory.HL.GCoordEx.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:03:35.963655+00:00
 -- url     : https://prove2.me/theorems/9a11cd5b-fb26-56b2-b947-e15a739210c7

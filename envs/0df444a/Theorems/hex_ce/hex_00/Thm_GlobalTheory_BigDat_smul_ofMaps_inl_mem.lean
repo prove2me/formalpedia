@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_00.Thm_GlobalTheory_BigDat_smul_ofMaps_inl_mem
 -- name    : GlobalTheory.BigDat.smul_ofMaps_inl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:53.350479+00:00
 -- url     : https://prove2.me/theorems/ce00078b-6317-5c6c-9049-b95357abc827

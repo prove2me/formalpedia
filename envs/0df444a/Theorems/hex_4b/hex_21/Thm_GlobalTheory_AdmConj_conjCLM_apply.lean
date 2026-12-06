@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_21.Thm_GlobalTheory_AdmConj_conjCLM_apply
 -- name    : GlobalTheory.AdmConj.conjCLM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:27:33.390643+00:00
 -- url     : https://prove2.me/theorems/4b2199fb-7ad0-53d2-82f8-6d4e80872490

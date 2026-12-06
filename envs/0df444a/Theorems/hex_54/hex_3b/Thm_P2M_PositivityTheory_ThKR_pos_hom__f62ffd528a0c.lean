@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3b.Thm_P2M_PositivityTheory_ThKR_pos_hom__f62ffd528a0c
 -- name    : P2M_PositivityTheory_ThKR_pos_hom__f62ffd528a0c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:28.118729+00:00
 -- url     : https://prove2.me/theorems/543ba03c-3666-5a0d-be8d-ce9c05f35ffc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b4.Thm_GlobalTheory_AutQuot_clsW_eq_iff
 -- name    : GlobalTheory.AutQuot.clsW_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:58:04.669364+00:00
 -- url     : https://prove2.me/theorems/ebb4c0d7-9c60-53fb-83f3-379d4ad6c8ad

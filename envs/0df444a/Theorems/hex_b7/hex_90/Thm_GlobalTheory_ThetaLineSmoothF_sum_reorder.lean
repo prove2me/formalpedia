@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_90.Thm_GlobalTheory_ThetaLineSmoothF_sum_reorder
 -- name    : GlobalTheory.ThetaLineSmoothF.sum_reorder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:40.031092+00:00
 -- url     : https://prove2.me/theorems/b7904347-18ec-5872-9e62-5dd784658579

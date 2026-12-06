@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_30.Thm_GlobalTheory_StabCosetDomain_inclR_inj
 -- name    : GlobalTheory.StabCosetDomain.inclR_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:54:43.923554+00:00
 -- url     : https://prove2.me/theorems/7a30a663-ce3f-5d88-9471-9b9898e01ff6

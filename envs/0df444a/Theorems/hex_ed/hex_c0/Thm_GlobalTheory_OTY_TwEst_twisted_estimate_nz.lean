@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c0.Thm_GlobalTheory_OTY_TwEst_twisted_estimate_nz
 -- name    : GlobalTheory.OTY.TwEst.twisted_estimate_nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:20:33.448635+00:00
 -- url     : https://prove2.me/theorems/edc01ac7-c6a3-5bfb-865c-93c5773224d2

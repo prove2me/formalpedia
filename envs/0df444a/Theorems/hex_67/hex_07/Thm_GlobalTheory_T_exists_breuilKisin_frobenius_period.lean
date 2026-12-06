@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_07.Thm_GlobalTheory_T_exists_breuilKisin_frobenius_period
 -- name    : GlobalTheory.T.exists_breuilKisin_frobenius_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:46:37.132706+00:00
 -- url     : https://prove2.me/theorems/67077090-5ca8-5ca3-acdd-f6eccf885e15

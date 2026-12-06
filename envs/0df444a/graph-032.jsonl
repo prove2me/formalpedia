@@ -75554,8 +75554,8 @@
 {"parent": "OmniThreshold_missedSalesCost", "child": "OmniThreshold_onlineDemand", "via": ["statement"]}
 {"parent": "OnDemandCoord.claim_1", "child": "OnDemandCoord_Coordinates", "via": ["statement"]}
 {"parent": "OnDemandCoord.claim_2", "child": "OnDemandCoord_Coordinates", "via": ["statement"]}
-{"parent": "OnDemandCoord.claim_3", "child": "Disjunctive_Polymatroids_Basic", "via": ["statement"]}
-{"parent": "OnDemandCoord.claim_3", "child": "OnDemandCoord_Coordinates", "via": ["statement"]}
+{"parent": "OnDemandCoord.claim_3", "child": "Disjunctive_Polymatroids_Basic", "via": ["solution", "statement"]}
+{"parent": "OnDemandCoord.claim_3", "child": "OnDemandCoord_Coordinates", "via": ["solution", "statement"]}
 {"parent": "OnDemandCoord.eq_13", "child": "OnDemandCoord_Coordinates", "via": ["solution", "statement"]}
 {"parent": "OnDemandCoord.eq_15", "child": "OnDemandCoord.eq_13", "via": ["solution"]}
 {"parent": "OnDemandCoord.eq_15", "child": "OnDemandCoord_Coordinates", "via": ["solution", "statement"]}
@@ -85228,22 +85228,22 @@
 {"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Curve", "via": ["solution", "statement"]}
 {"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Model", "via": ["solution", "statement"]}
 {"parent": "OtterAMM.TwoSided.fact_26", "child": "OtterAMM_TwoSided_Properties", "via": ["solution", "statement"]}
-{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_VCG", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_VCG", "via": ["statement"]}
+{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Curve", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Model", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_Otter", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_8", "child": "OtterAMM_TwoSided_VCG", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_Curve", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_Model", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_Otter", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.fact_9", "child": "OtterAMM_TwoSided_VCG", "via": ["solution", "statement"]}
 {"parent": "OtterAMM.TwoSided.lemma_17", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.lemma_17", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.lemma_17", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.lemma_17", "child": "OtterAMM_TwoSided_VCG", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}
-{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_VCG", "via": ["statement"]}
+{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_Curve", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_Model", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_Otter", "via": ["solution", "statement"]}
+{"parent": "OtterAMM.TwoSided.section_6_1", "child": "OtterAMM_TwoSided_VCG", "via": ["solution", "statement"]}
 {"parent": "OtterAMM.TwoSided.section_6_2", "child": "OtterAMM_TwoSided_Curve", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.section_6_2", "child": "OtterAMM_TwoSided_Model", "via": ["statement"]}
 {"parent": "OtterAMM.TwoSided.section_6_2", "child": "OtterAMM_TwoSided_Otter", "via": ["statement"]}

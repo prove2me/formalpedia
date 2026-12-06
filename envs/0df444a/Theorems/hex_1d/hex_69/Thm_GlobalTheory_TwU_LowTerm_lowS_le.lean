@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_69.Thm_GlobalTheory_TwU_LowTerm_lowS_le
 -- name    : GlobalTheory.TwU.LowTerm.lowS_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:46.43539+00:00
 -- url     : https://prove2.me/theorems/1d697256-75f3-5579-91ba-83a9006e7408

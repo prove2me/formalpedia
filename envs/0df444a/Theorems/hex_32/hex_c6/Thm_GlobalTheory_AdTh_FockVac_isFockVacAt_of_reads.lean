@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c6.Thm_GlobalTheory_AdTh_FockVac_isFockVacAt_of_reads
 -- name    : GlobalTheory.AdTh.FockVac.isFockVacAt_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:50:23.0279+00:00
 -- url     : https://prove2.me/theorems/32c60cba-caa6-58cd-b3a6-da40df479616

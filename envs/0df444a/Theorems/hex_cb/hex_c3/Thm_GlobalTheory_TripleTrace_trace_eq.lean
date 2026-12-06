@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c3.Thm_GlobalTheory_TripleTrace_trace_eq
 -- name    : GlobalTheory.TripleTrace.trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:08.246486+00:00
 -- url     : https://prove2.me/theorems/cbc3a4de-be21-558e-8d73-8b5ba669fa4b

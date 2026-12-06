@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_99.Thm_CompanionTheory_WaveGrid_LimSh_eigStr_fpmSh
 -- name    : CompanionTheory.WaveGrid.LimSh.eigStr_fpmSh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:32:34.170915+00:00
 -- url     : https://prove2.me/theorems/53996bbe-996d-5465-8765-29ae6487be91

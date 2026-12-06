@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3a.Thm_GlobalTheory_T_darbouxModelAlgebraicVectors_le_adelicSchwartz
 -- name    : GlobalTheory.T.darbouxModelAlgebraicVectors_le_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:42.94549+00:00
 -- url     : https://prove2.me/theorems/043adca6-fa4c-5c60-9146-12b41d749d28

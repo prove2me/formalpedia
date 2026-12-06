@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0a.Thm_GlobalTheory_ConeDeg_not_lt_of_isChowFormInt
 -- name    : GlobalTheory.ConeDeg.not_lt_of_isChowFormInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:24:21.109774+00:00
 -- url     : https://prove2.me/theorems/c70af0aa-b8cd-53dd-a3e8-f2268733d9d2

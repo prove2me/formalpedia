@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d5.Thm_GlobalTheory_QuadSigns_exists_signs
 -- name    : GlobalTheory.QuadSigns.exists_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:22.174582+00:00
 -- url     : https://prove2.me/theorems/dbd55a25-ca09-5348-ab91-34bdeb2b0f1b

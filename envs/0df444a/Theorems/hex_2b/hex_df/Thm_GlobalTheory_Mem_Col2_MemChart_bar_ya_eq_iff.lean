@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_df.Thm_GlobalTheory_Mem_Col2_MemChart_bar_ya_eq_iff
 -- name    : GlobalTheory.Mem.Col2.MemChart.bar_ya_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:54:41.1896+00:00
 -- url     : https://prove2.me/theorems/2bdfdc52-c405-5541-8228-bbb5922bb950

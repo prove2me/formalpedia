@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_91.Thm_GlobalTheory_PatResidue_entry_iff
 -- name    : GlobalTheory.PatResidue.entry_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:22:30.229482+00:00
 -- url     : https://prove2.me/theorems/2991f970-b6b9-5f77-9b6b-c226c59bcd44

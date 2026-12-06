@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_94.Thm_GlobalTheory_lintegral_sq_comp_linearEquiv_mixed
 -- name    : GlobalTheory.lintegral_sq_comp_linearEquiv_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:44.675373+00:00
 -- url     : https://prove2.me/theorems/63949c46-f0c0-5014-addd-f3d97f946889

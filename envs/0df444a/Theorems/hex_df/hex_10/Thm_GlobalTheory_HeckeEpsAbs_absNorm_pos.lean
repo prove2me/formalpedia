@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_10.Thm_GlobalTheory_HeckeEpsAbs_absNorm_pos
 -- name    : GlobalTheory.HeckeEpsAbs.absNorm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:59.6826+00:00
 -- url     : https://prove2.me/theorems/df102783-d652-5bc7-b110-343ce53e80bb

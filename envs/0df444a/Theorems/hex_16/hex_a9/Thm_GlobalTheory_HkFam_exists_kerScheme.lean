@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a9.Thm_GlobalTheory_HkFam_exists_kerScheme
 -- name    : GlobalTheory.HkFam.exists_kerScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:29.140107+00:00
 -- url     : https://prove2.me/theorems/16a90c41-fff2-5852-b8e5-42657787daf8

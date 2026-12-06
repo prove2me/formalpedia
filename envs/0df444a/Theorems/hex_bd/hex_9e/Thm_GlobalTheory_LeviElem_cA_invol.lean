@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_9e.Thm_GlobalTheory_LeviElem_cA_invol
 -- name    : GlobalTheory.LeviElem.cA_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:39:34.054243+00:00
 -- url     : https://prove2.me/theorems/bd9e4efa-4e94-52ac-b3e9-c89a737783dd

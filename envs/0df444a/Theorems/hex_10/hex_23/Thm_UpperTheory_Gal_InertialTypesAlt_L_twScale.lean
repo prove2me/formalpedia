@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_23.Thm_UpperTheory_Gal_InertialTypesAlt_L_twScale
 -- name    : UpperTheory.Gal.InertialTypesAlt.L.twScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:53.451337+00:00
 -- url     : https://prove2.me/theorems/102341ed-d9f0-5a27-9409-f583109880db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a2.Thm_GlobalTheory_SobLoc_local_sobolev
 -- name    : GlobalTheory.SobLoc.local_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:49.751044+00:00
 -- url     : https://prove2.me/theorems/58a23ab4-3161-52cd-9600-773ae2461343

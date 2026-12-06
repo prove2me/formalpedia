@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fa.Thm_PositivityTheory_SiegelWeilFormula_KLI_k_poly
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.k_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:01:17.047481+00:00
 -- url     : https://prove2.me/theorems/73fa6df5-32ad-599a-91a1-6ca4da065db9

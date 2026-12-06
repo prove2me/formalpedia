@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d8.Thm_GlobalTheory_chrX_conj_inv
 -- name    : GlobalTheory.chrX_conj_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:58.366962+00:00
 -- url     : https://prove2.me/theorems/68d81c96-66d9-5eb4-9bff-8305379d7043

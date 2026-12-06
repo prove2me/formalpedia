@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6b.Thm_GlobalTheory_VecInv_Vac_finPart_detAt
 -- name    : GlobalTheory.VecInv.Vac.finPart_detAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:16:13.004483+00:00
 -- url     : https://prove2.me/theorems/026bce32-bbe0-5f4c-88f1-ab40df5fa19f

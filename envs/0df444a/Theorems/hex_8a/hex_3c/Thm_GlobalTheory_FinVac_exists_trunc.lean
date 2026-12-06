@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3c.Thm_GlobalTheory_FinVac_exists_trunc
 -- name    : GlobalTheory.FinVac.exists_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:16:44.903053+00:00
 -- url     : https://prove2.me/theorems/8a3c0e50-0f9f-5c15-8cf7-37c04e359854

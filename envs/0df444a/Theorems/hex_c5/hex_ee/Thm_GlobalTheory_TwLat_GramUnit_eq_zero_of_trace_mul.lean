@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ee.Thm_GlobalTheory_TwLat_GramUnit_eq_zero_of_trace_mul
 -- name    : GlobalTheory.TwLat.GramUnit.eq_zero_of_trace_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:46.977775+00:00
 -- url     : https://prove2.me/theorems/c5ee79b3-5008-5ca3-b947-794197cb18c2

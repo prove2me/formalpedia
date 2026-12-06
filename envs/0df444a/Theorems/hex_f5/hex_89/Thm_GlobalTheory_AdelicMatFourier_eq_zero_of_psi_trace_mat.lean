@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_89.Thm_GlobalTheory_AdelicMatFourier_eq_zero_of_psi_trace_mat
 -- name    : GlobalTheory.AdelicMatFourier.eq_zero_of_psi_trace_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:18:21.872971+00:00
 -- url     : https://prove2.me/theorems/f589452d-de40-5018-a49a-409ace0d55da

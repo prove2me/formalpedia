@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a3.Thm_GlobalTheory_PerQ_Co_PtInt_exists_mem_SP_of_coP_mem
 -- name    : GlobalTheory.PerQ.Co.PtInt.exists_mem_SP_of_coP_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:03:32.092475+00:00
 -- url     : https://prove2.me/theorems/c1a3faab-a77e-53c9-8d66-59d63ba730e8

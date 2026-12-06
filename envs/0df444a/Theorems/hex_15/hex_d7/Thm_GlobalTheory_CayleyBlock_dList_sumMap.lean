@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d7.Thm_GlobalTheory_CayleyBlock_dList_sumMap
 -- name    : GlobalTheory.CayleyBlock.dList_sumMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:16:55.376682+00:00
 -- url     : https://prove2.me/theorems/15d732b4-4d27-5f3c-bb73-157da0c73940

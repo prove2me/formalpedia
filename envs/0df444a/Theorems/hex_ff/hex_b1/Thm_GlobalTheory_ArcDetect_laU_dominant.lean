@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b1.Thm_GlobalTheory_ArcDetect_laU_dominant
 -- name    : GlobalTheory.ArcDetect.laU_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:23.858064+00:00
 -- url     : https://prove2.me/theorems/ffb1cc8e-301c-5711-9e5c-11a97f238477

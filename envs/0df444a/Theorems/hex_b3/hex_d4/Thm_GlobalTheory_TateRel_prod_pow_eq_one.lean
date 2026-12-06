@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d4.Thm_GlobalTheory_TateRel_prod_pow_eq_one
 -- name    : GlobalTheory.TateRel.prod_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:23.863568+00:00
 -- url     : https://prove2.me/theorems/b3d4d772-b2eb-5fb4-b6d7-22a67cae2260

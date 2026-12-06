@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_19.Thm_GlobalTheory_Reg_exists_frameShift_of_valued_points
 -- name    : GlobalTheory.Reg.exists_frameShift_of_valued_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:18:17.927124+00:00
 -- url     : https://prove2.me/theorems/e019c8bf-0c67-5b92-a272-1f1ede6e5b5d

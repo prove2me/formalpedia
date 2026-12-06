@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f8.Thm_GlobalTheory_LKRes_ResSplit_kq_split
 -- name    : GlobalTheory.LKRes.ResSplit.kq_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:05.810412+00:00
 -- url     : https://prove2.me/theorems/c4f872b2-e7fd-5138-94bd-a71226d39b60

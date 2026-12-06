@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f6.Thm_GlobalTheory_MtInProd_cutMat_one_left
 -- name    : GlobalTheory.MtInProd.cutMat_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:52.051844+00:00
 -- url     : https://prove2.me/theorems/9af6700d-ddc0-5e47-9ebe-8920a9fffb2f

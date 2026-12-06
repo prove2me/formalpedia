@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a0.Thm_GlobalTheory_CartanLinTransfer_phi_incM
 -- name    : GlobalTheory.CartanLinTransfer.phi_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:31:32.908023+00:00
 -- url     : https://prove2.me/theorems/74a02f4c-0600-5baa-a41b-d69604a535ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e5.Thm_GlobalTheory_CompanionTheory_FormalAlg_tower_sections
 -- name    : GlobalTheory.CompanionTheory.FormalAlg.tower_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:45:13.553485+00:00
 -- url     : https://prove2.me/theorems/82e5f092-0913-5e3b-9eb7-867a7b30b052

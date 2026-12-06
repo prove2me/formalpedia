@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f2.Thm_GlobalTheory_TypeAsm_pairsPar
 -- name    : GlobalTheory.TypeAsm.pairsPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:58.867398+00:00
 -- url     : https://prove2.me/theorems/eef27314-f0a6-5d62-81b5-3aa3dab2c11d

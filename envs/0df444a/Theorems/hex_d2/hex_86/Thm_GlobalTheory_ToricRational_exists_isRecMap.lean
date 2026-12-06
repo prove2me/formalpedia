@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_86.Thm_GlobalTheory_ToricRational_exists_isRecMap
 -- name    : GlobalTheory.ToricRational.exists_isRecMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:46:12.678136+00:00
 -- url     : https://prove2.me/theorems/d2867f29-2c41-5dc6-9125-39c66df06109

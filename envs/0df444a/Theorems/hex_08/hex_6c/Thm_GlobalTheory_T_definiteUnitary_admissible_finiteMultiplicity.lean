@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6c.Thm_GlobalTheory_T_definiteUnitary_admissible_finiteMultiplicity
 -- name    : GlobalTheory.T.definiteUnitary_admissible_finiteMultiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:08:25.2044+00:00
 -- url     : https://prove2.me/theorems/086c3043-e48a-53ee-bec0-5239c9efb220

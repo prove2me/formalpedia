@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bc.Thm_GlobalTheory_galois_transitive_on_roots_of_prime
 -- name    : GlobalTheory.galois_transitive_on_roots_of_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:11:33.193352+00:00
 -- url     : https://prove2.me/theorems/03bcda2f-3758-52d0-8393-0f05ce9d3625

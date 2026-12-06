@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e0.Thm_GlobalTheory_AdelicPlaneLevi_fR_skew
 -- name    : GlobalTheory.AdelicPlaneLevi.fR_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:45:50.250781+00:00
 -- url     : https://prove2.me/theorems/69e0a8cc-4d40-531d-bf66-fa6481f00fc6

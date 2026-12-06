@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fb.Thm_GlobalTheory_Mem_SingleQ_vol_Jset
 -- name    : GlobalTheory.Mem.SingleQ.vol_Jset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:59.546498+00:00
 -- url     : https://prove2.me/theorems/d8fb9bbe-665a-5bed-b94f-d9c0a88455e5

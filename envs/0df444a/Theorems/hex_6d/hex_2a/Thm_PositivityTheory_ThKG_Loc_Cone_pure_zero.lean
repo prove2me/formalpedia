@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2a.Thm_PositivityTheory_ThKG_Loc_Cone_pure_zero
 -- name    : PositivityTheory.ThKG.Loc.Cone.pure_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:42.67748+00:00
 -- url     : https://prove2.me/theorems/6d2ab2e1-b7a3-5507-a778-c38368f8f6fc

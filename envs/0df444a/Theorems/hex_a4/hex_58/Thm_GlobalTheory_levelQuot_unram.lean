@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_58.Thm_GlobalTheory_levelQuot_unram
 -- name    : GlobalTheory.levelQuot_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:38:28.499842+00:00
 -- url     : https://prove2.me/theorems/a4589c1c-5084-5c61-8c56-ea454a1e9df1

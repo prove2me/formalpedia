@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_22.Thm_GlobalTheory_ThetaSep_trA_apply
 -- name    : GlobalTheory.ThetaSep.trA_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:44.939754+00:00
 -- url     : https://prove2.me/theorems/0e22b1c3-bb70-511f-b922-8e6ce53dbc25

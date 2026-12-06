@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Pair_cubWeil_quot
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Pair.cubWeil_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:49:14.975524+00:00
 -- url     : https://prove2.me/theorems/3b02831d-22d9-577b-98e5-ec6bb1aa6553

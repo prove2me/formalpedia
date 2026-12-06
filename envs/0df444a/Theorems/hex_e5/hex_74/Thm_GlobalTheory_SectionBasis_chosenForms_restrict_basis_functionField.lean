@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_74.Thm_GlobalTheory_SectionBasis_chosenForms_restrict_basis_functionField
 -- name    : GlobalTheory.SectionBasis.chosenForms_restrict_basis_functionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:51:40.78209+00:00
 -- url     : https://prove2.me/theorems/e5741d4f-6ace-5fca-ac6c-b044e7e056f2

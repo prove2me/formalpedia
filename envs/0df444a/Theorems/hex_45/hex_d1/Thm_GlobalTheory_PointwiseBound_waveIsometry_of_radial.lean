@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d1.Thm_GlobalTheory_PointwiseBound_waveIsometry_of_radial
 -- name    : GlobalTheory.PointwiseBound.waveIsometry_of_radial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:45:46.924486+00:00
 -- url     : https://prove2.me/theorems/45d1e37a-9e8b-54a9-8eb3-60028289dbc6

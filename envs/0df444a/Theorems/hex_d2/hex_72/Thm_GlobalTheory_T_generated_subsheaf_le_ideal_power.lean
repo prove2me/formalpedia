@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_72.Thm_GlobalTheory_T_generated_subsheaf_le_ideal_power
 -- name    : GlobalTheory.T.generated_subsheaf_le_ideal_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:33.079422+00:00
 -- url     : https://prove2.me/theorems/d2729841-d91e-5e60-8f50-48c60126b220

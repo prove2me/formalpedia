@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_GlobalTheory_WeilAdm_slice_schr
 -- name    : GlobalTheory.WeilAdm.slice_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:16:11.606487+00:00
 -- url     : https://prove2.me/theorems/8b2ee50e-9ca1-55f9-8d86-c3189e177e08

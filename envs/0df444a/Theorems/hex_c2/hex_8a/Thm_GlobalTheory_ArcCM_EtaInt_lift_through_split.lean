@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8a.Thm_GlobalTheory_ArcCM_EtaInt_lift_through_split
 -- name    : GlobalTheory.ArcCM.EtaInt.lift_through_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:47:31.669403+00:00
 -- url     : https://prove2.me/theorems/c28a41da-75ea-5d82-91dc-1b2953b7ad56

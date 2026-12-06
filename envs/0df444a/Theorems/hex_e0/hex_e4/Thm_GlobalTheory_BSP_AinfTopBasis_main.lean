@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e4.Thm_GlobalTheory_BSP_AinfTopBasis_main
 -- name    : GlobalTheory.BSP.AinfTopBasis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:52:28.313022+00:00
 -- url     : https://prove2.me/theorems/e0e4a609-80bb-5887-a199-7d2839c5fc00

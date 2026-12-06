@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_de.Thm_GlobalTheory_TwInputs_Move_CopyTw_embLL0_eq
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.embLL0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:36:16.432705+00:00
 -- url     : https://prove2.me/theorems/44de4467-ccef-5c12-be5d-fee4db501d6d

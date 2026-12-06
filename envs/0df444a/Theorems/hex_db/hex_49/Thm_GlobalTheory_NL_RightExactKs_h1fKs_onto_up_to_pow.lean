@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_49.Thm_GlobalTheory_NL_RightExactKs_h1fKs_onto_up_to_pow
 -- name    : GlobalTheory.NL.RightExactKs.h1fKs_onto_up_to_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:35:30.14963+00:00
 -- url     : https://prove2.me/theorems/db497169-c2ae-50a4-90af-d71b7e722d19

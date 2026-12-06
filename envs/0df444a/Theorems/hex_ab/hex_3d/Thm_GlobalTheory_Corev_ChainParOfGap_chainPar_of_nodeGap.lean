@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3d.Thm_GlobalTheory_Corev_ChainParOfGap_chainPar_of_nodeGap
 -- name    : GlobalTheory.Corev.ChainParOfGap.chainPar_of_nodeGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:09:37.36116+00:00
 -- url     : https://prove2.me/theorems/ab3d1aac-c2ab-5929-97db-26c5a39018e8

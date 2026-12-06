@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1c.Thm_UpperTheory_Gal_TP_Loc_satInvT
 -- name    : UpperTheory.Gal.TP.Loc.satInvT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:51.780487+00:00
 -- url     : https://prove2.me/theorems/4e1c6589-c45a-5ffa-ad8d-27b644b30ab0

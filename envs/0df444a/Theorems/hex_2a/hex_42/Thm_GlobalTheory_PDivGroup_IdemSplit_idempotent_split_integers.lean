@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_GlobalTheory_PDivGroup_IdemSplit_idempotent_split_integers
 -- name    : GlobalTheory.PDivGroup.IdemSplit.idempotent_split_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:46:17.047475+00:00
 -- url     : https://prove2.me/theorems/2a42654c-faa0-598a-b47e-fd3b92a952e4

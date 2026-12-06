@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_GlobalTheory_CompanionTheory_Ar_RT_SplitPl_nonempty_algHom_of_congr
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.SplitPl.nonempty_algHom_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:21:08.670832+00:00
 -- url     : https://prove2.me/theorems/e777af2c-1d78-5241-b972-a302077ba106

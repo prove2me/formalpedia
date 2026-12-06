@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d4.Thm_GlobalTheory_WittLift_gh_map
 -- name    : GlobalTheory.WittLift.gh_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:09.404741+00:00
 -- url     : https://prove2.me/theorems/41d42ca1-4215-5086-be7a-825dae80aec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_72.Thm_GroundTheory_PAdicHodge_ACris_unramifiedClosure_le
 -- name    : GroundTheory.PAdicHodge.ACris.unramifiedClosure_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:51:07.585592+00:00
 -- url     : https://prove2.me/theorems/ec72d7c0-6efa-5255-81f9-23043ba2ed7c

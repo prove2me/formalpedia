@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2a.Thm_PositivityTheory_RgBcC_Bridge_coeff_comp_sub
 -- name    : PositivityTheory.RgBcC.Bridge.coeff_comp_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:12:18.683137+00:00
 -- url     : https://prove2.me/theorems/712ae51f-49e3-5165-9415-77ee043c1081

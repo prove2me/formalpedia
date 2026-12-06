@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3b.Thm_GlobalTheory_ThK_Dbl_shift_ne
 -- name    : GlobalTheory.ThK.Dbl.shift_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:12.107569+00:00
 -- url     : https://prove2.me/theorems/da3bf73c-5e03-59f2-8f48-5cfa1580a134

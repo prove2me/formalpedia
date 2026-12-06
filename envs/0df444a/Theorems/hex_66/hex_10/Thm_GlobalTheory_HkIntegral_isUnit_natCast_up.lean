@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_10.Thm_GlobalTheory_HkIntegral_isUnit_natCast_up
 -- name    : GlobalTheory.HkIntegral.isUnit_natCast_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:08:26.151302+00:00
 -- url     : https://prove2.me/theorems/6610ab60-48b5-5209-bb92-4869ee762349

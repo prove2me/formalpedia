@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_20.Thm_GlobalTheory_AdelicCoord_smul_vec_fin
 -- name    : GlobalTheory.AdelicCoord.smul_vec_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:55:50.583323+00:00
 -- url     : https://prove2.me/theorems/dc200ec5-3cc6-5c95-a16b-6a2bf4914371

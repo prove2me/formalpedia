@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0e.Thm_GlobalTheory_ThLoc_LocStd_locNorm_reix
 -- name    : GlobalTheory.ThLoc.LocStd.locNorm_reix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:50.320665+00:00
 -- url     : https://prove2.me/theorems/2d0ee130-6035-5807-9323-7e7c8d3afdcd

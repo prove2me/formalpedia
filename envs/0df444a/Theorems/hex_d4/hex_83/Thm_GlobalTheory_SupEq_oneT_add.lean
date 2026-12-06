@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_83.Thm_GlobalTheory_SupEq_oneT_add
 -- name    : GlobalTheory.SupEq.oneT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:06:19.360489+00:00
 -- url     : https://prove2.me/theorems/d483d572-42ef-5162-af48-0e4d77f7edea

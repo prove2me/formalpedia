@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f8.Thm_UpperTheory_V_Pa_phiDec
 -- name    : UpperTheory.V.Pa.phiDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:24.165506+00:00
 -- url     : https://prove2.me/theorems/9ff8b769-9047-5ed6-9481-f903f15276c0

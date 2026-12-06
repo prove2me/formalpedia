@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3e.Thm_GlobalTheory_psiEven_of_psiRel
 -- name    : GlobalTheory.psiEven_of_psiRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:38:19.224472+00:00
 -- url     : https://prove2.me/theorems/9f3ecc33-74e4-5793-83b8-d6c7395e043b

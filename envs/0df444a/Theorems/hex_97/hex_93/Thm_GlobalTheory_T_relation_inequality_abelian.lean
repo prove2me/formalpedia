@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_93.Thm_GlobalTheory_T_relation_inequality_abelian
 -- name    : GlobalTheory.T.relation_inequality_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:20:12.492502+00:00
 -- url     : https://prove2.me/theorems/97936125-a1f0-5845-a182-46771c1fc79e

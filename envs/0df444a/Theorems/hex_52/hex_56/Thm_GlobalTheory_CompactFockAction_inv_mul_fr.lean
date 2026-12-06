@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_56.Thm_GlobalTheory_CompactFockAction_inv_mul_fr
 -- name    : GlobalTheory.CompactFockAction.inv_mul_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:49:10.151673+00:00
 -- url     : https://prove2.me/theorems/5256ec47-152e-5b47-b35d-914f5e7cda93

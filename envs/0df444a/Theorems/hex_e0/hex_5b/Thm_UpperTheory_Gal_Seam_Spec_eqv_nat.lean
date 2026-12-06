@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5b.Thm_UpperTheory_Gal_Seam_Spec_eqv_nat
 -- name    : UpperTheory.Gal.Seam.Spec.eqv_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:00.535569+00:00
 -- url     : https://prove2.me/theorems/e05b7f7b-4aaf-5ab2-8a75-bc1b304d5439

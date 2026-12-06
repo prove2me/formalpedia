@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e2.Thm_GlobalTheory_T_span_sections_all_affines_of_cover
 -- name    : GlobalTheory.T.span_sections_all_affines_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:39.506987+00:00
 -- url     : https://prove2.me/theorems/fbe2b9e6-cf49-5ef7-a10d-08f70d2ca71e

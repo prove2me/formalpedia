@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fb.Thm_GlobalTheory_AinfEPow_evE_ne_zero
 -- name    : GlobalTheory.AinfEPow.evE_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:33:19.310601+00:00
 -- url     : https://prove2.me/theorems/12fb234e-3a71-5b89-b1a9-d28fa6e89ffd

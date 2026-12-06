@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_dc.Thm_GlobalTheory_LatSandwich_mem_stdLat_iff
 -- name    : GlobalTheory.LatSandwich.mem_stdLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:05:37.545666+00:00
 -- url     : https://prove2.me/theorems/f6dcdf6a-a49c-5f6b-9d0d-e9d01f9eb4ce

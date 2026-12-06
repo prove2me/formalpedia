@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f0.Thm_GlobalTheory_WeilExist_resEta_div_pow
 -- name    : GlobalTheory.WeilExist.resEta_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:51:24.398488+00:00
 -- url     : https://prove2.me/theorems/56f08884-6fd6-56c3-bf39-741f51482177

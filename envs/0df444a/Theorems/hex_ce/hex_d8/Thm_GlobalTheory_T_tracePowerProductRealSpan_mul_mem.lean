@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d8.Thm_GlobalTheory_T_tracePowerProductRealSpan_mul_mem
 -- name    : GlobalTheory.T.tracePowerProductRealSpan_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:28.470347+00:00
 -- url     : https://prove2.me/theorems/ced8e4c2-e7df-55c4-88a4-422a535fba45

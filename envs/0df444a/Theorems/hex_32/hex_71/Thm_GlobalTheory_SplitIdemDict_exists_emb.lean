@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_71.Thm_GlobalTheory_SplitIdemDict_exists_emb
 -- name    : GlobalTheory.SplitIdemDict.exists_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T10:16:05.897188+00:00
 -- url     : https://prove2.me/theorems/3271a306-11e6-5dd4-81b2-35b094628069

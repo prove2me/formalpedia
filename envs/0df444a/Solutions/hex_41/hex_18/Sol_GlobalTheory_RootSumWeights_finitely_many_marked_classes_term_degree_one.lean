@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for GlobalTheory.RootSumWeights.finitely_many_marked_classes_term_degree_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T00:01:40.318601+00:00
+-- url     : https://prove2.me/submissions/da39dc9c-a689-4e43-a270-ea8514f4ebc6
+
+import Mathlib
+import Definitions.hex_3a.hex_49.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_FinitelyManyMarkedClassesTermDegreeOne
+import Definitions.hex_64.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteMarkedPairClassesDegreeOneTermNeZeroStatement
+import Definitions.hex_49.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NatDegreeMinpolyLeBaseChange
+import Definitions.hex_f7.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitelyManyMarkedClassesTermDegreeOne
+import Theorems.hex_c9.hex_f2.Thm_GlobalTheory_RootSumWeights_RegularPairCommutatorLemmas_finitely_many_marked_classes_degree_one_of_regular
+import Theorems.hex_80.hex_5c.Thm_GlobalTheory_T_finite_markedPairClasses_degreeOne_term_ne_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix NumberField GlobalTheory.LKTrip GlobalTheory.LKRes GlobalTheory.LKMid GlobalTheory.LKCount GlobalTheory.LKCx
+open scoped TensorProduct Classical
+namespace GlobalTheory.RootSumWeights
+theorem _root_.solution : GlobalTheory.RootSumWeights.FinitelyManyMarkedClassesTermDegreeOne := GlobalTheory.RootSumWeights.RegularPairCommutatorLemmas.finitely_many_marked_classes_degree_one_of_regular GlobalTheory.T.finite_markedPairClasses_degreeOne_term_ne_zero
+end GlobalTheory.RootSumWeights

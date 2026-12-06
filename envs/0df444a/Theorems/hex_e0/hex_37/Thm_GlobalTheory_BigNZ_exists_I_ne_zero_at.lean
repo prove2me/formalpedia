@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_37.Thm_GlobalTheory_BigNZ_exists_I_ne_zero_at
 -- name    : GlobalTheory.BigNZ.exists_I_ne_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:05:40.923615+00:00
 -- url     : https://prove2.me/theorems/e037ff52-5807-5e4d-9673-8030b622488c

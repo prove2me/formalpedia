@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_73.Thm_Formalism_MainNotions_TestSideCounting_cloudBStep_of_rho
 -- name    : Formalism.MainNotions.TestSideCounting.cloudBStep_of_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:36:39.031172+00:00
 -- url     : https://prove2.me/theorems/0473e0bd-2603-5c0a-aba6-bf86f3976623

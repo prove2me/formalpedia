@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a5.Thm_GlobalTheory_WeilAdm_HaarSplit_continuous_splitE_symm
 -- name    : GlobalTheory.WeilAdm.HaarSplit.continuous_splitE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:36:03.943338+00:00
 -- url     : https://prove2.me/theorems/e8a57c77-daeb-5d0e-8154-bfce40980331

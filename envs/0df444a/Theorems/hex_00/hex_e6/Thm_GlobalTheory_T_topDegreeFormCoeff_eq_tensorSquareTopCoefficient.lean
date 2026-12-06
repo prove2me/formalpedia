@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e6.Thm_GlobalTheory_T_topDegreeFormCoeff_eq_tensorSquareTopCoefficient
 -- name    : GlobalTheory.T.topDegreeFormCoeff_eq_tensorSquareTopCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:10:34.692429+00:00
 -- url     : https://prove2.me/theorems/00e65b74-84a4-573b-9e90-317ccd2c0f25

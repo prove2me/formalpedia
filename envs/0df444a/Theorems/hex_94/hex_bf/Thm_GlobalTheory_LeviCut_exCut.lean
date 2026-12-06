@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bf.Thm_GlobalTheory_LeviCut_exCut
 -- name    : GlobalTheory.LeviCut.exCut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:30:33.28363+00:00
 -- url     : https://prove2.me/theorems/94bf73f7-b8e9-5213-8dd9-bb86014a8cfb

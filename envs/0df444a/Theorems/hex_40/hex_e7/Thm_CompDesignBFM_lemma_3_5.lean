@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e7.Thm_CompDesignBFM_lemma_3_5
 -- name    : CompDesignBFM.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T06:33:12.927437+00:00
 -- url     : https://prove2.me/theorems/40e734f8-30d2-47c9-b2b6-447788eb771d

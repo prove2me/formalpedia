@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c3.Thm_GlobalTheory_CartierHomotopy_extD_extD
 -- name    : GlobalTheory.CartierHomotopy.extD_extD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:07.561702+00:00
 -- url     : https://prove2.me/theorems/23c351c1-f26f-5a2f-8af2-cb8aaeff342a

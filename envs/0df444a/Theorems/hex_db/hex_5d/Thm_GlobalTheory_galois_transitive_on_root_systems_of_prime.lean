@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5d.Thm_GlobalTheory_galois_transitive_on_root_systems_of_prime
 -- name    : GlobalTheory.galois_transitive_on_root_systems_of_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:14:40.514649+00:00
 -- url     : https://prove2.me/theorems/db5d7ee5-9329-5775-8f15-ad74c61747a3

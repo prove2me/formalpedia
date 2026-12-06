@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d8.Thm_GlobalTheory_TwistEquiRat_res_heisO_rat_equi
 -- name    : GlobalTheory.TwistEquiRat.res_heisO_rat_equi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:48:49.933248+00:00
 -- url     : https://prove2.me/theorems/17d84e51-f0aa-51c4-bad8-32051f2a7ac1

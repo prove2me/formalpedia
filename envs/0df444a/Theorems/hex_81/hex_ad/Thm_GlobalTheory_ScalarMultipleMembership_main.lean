@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ad.Thm_GlobalTheory_ScalarMultipleMembership_main
 -- name    : GlobalTheory.ScalarMultipleMembership.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:08:35.606732+00:00
 -- url     : https://prove2.me/theorems/81ada97b-040b-5c9f-a281-dee9f5982b52

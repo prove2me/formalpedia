@@ -8242,10 +8242,10 @@
 {"parent": "LL_PintzG1201.leaf_zero_to_right", "child": "LL_PintzG1201_gP", "via": ["solution", "statement"]}
 {"parent": "LL_PintzG1201.leaf_zero_to_right", "child": "LL_PintzG1201_GR", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2000", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureAddBlockAnisotropic", "via": ["statement"]}
-{"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
+{"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureAddBlockAnisotropic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureAddBlockAnisotropicStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureAddBlockAnisotropicStatement", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.Boundary.map_restrictToUnmarked_copy", "child": "SquareMaximality_Boundary_SeriesCharging", "via": ["solution", "statement"]}
 {"parent": "SquareMaximality.Boundary.map_restrictToUnmarked_copy", "child": "SquareMaximality_Boundary_TraceWalks", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3613", "child": "GoldbachSieve", "via": ["statement"]}
@@ -20898,16 +20898,16 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_EtaleCharts_FlatSectionExtension_GMatComp", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_KunnethLefschetz_EtaleCharts_FlatSectionExtension_SigmaDisj", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k2630", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k3125", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicFiniteVolumeIntegralBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxesCompactExhaustStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsRealFlowAdelicUnitsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FundamentalDomainTransportCongruentFormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_UnitaryGroupFiniteVolume", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CountingRationalVectorsBoxBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_IsotropicVectorSplitsHyperbolicPlaneStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_HyperbolicFiniteVolumeIntegralBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxesCompactExhaustStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsRealFlowAdelicUnitsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FundamentalDomainTransportCongruentFormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_UnitaryGroupFiniteVolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CountingRationalVectorsBoxBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.mean_isotropic_box", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_IsotropicVectorSplitsHyperbolicPlaneStatement", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw256.chainTail_dd", "child": "AesGcmDebianAll_Spec", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw256.chainTail_dd", "child": "Arm64_ISA_Semantics", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw256.chainTail_dd", "child": "KdwD000", "via": ["solution", "statement"]}
@@ -57498,18 +57498,18 @@
 {"parent": "GlobalTheory.EtC.RowVanish.dcl_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SimplicialCochainClassesBasicProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.RowVanish.dcl_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CohomologyComplexOfSheafCocycleClassProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.RowVanish.dcl_sub", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LaurentVarUnit", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompletionIsLocalRing", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramFiberMeasuresContinuityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductMeasureZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteAdelesLocalRingTotallyReal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureAddBlockAnisotropic", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CompletionIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_GramFiberMeasuresContinuityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductMeasureZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_InfiniteAdelesLocalRingTotallyReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureAddBlockAnisotropic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_BlockOneDetHermitianGram", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CoordinateHaarMeasure", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsGramFiberMeasuresStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureRankOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductLocalDensitiesConvergesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_BlockOneDetHermitianGram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CoordinateHaarMeasure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsGramFiberMeasuresStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureRankOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_EulerProductLocalDensitiesConvergesStatement", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.moser_aestronglyMeasurable_matMulE", "child": "DeGiorgi_MoserIteration_CutoffPrep_Basics", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.moser_aestronglyMeasurable_matMulE", "child": "DeGiorgi_MoserIteration_Sequences", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k4025", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -88392,9 +88392,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k3468", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Besicovitch.Example.hausdorffMeasure_graphMap_image_Ico_le", "child": "Besicovitch_Example_Plane", "via": ["solution", "statement"]}
 {"parent": "Besicovitch.Example.hausdorffMeasure_graphMap_image_Ico_le", "child": "Besicovitch_Example_Cover", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["statement"]}
-{"parent": "GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureOfRankSmallOrZero", "via": ["statement"]}
-{"parent": "GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureOfRankSmallOrZeroStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureOfRankSmallOrZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.siegel_weil_measure_of_rank_small_or_zero", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelWeilMeasureOfRankSmallOrZeroStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Pend.normalizing_constant_ne_zero", "child": "Formalism_LocalToGlobal_GroupLattices_PendingLemmas_DelEquiv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Pend.normalizing_constant_ne_zero", "child": "Formalism_LocalToGlobal_GroupLattices_PendingLemmas_SuccMulSuccSubOneDivSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Pub.CxPosLocal.exists_local_set", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRedF", "via": ["solution", "statement"]}
@@ -89979,20 +89979,20 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.ChartEx.htChartExists", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeTateFunctionalEndomorphismStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.BT.ChartEx.htChartExists", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HodgeTateLatticeBaseChangePairingStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k4142", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsAnalyticDataUnitFrameFramedPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_QuadraticCoefficientForms", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_FlatMemLatIffStdLat", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FramedPointGeneratorIsThetaLevelOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsStabForm", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsLetterRowWeightDictionaryStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UniformisationComponentLatticesMarkingsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsAnalyticDataUnitFrameFramedPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_QuadraticCoefficientForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_FlatMemLatIffStdLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_FramedPointGeneratorIsThetaLevelOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsStabForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsBaseClassLevelAdapted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsLetterRowWeightDictionaryStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_AnalyticFibreUnitFrameUniformisationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UniformisationComponentLatticesMarkingsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_TensorLatticeVacuaExistUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ProdLevelOneThetaEqVacuumThetaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_IsotropicCoefficientSplitting", "via": ["statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_TensorLatticeVacuaExistUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ProdLevelOneThetaEqVacuumThetaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Dict.VSetup.exists_setup", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_IsotropicCoefficientSplitting", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_ProfCoh_LeibnizPairing_coconeLeft_homology_eq_homology__d52173c07f7c", "child": "GroundTheory_ProfiniteCohomology_CompactSupportCohomology_CompactCupEqCompactCupRight", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_ProfCoh_LeibnizPairing_coconeLeft_homology_eq_homology__d52173c07f7c", "child": "GroundTheory_ProfiniteCohomology_RestrictedRamification_BaseCupCone", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k0715", "child": "GoldbachSieve", "via": ["solution", "statement"]}

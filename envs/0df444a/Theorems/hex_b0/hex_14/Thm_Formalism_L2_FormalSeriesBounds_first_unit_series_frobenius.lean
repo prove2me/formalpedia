@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_14.Thm_Formalism_L2_FormalSeriesBounds_first_unit_series_frobenius
 -- name    : Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:46:10.642976+00:00
 -- url     : https://prove2.me/theorems/b0148f65-ffcf-5af4-9f87-6ffe01d59d32

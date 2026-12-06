@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_87.Thm_GlobalTheory_UGraph_sphSec_io_diag
 -- name    : GlobalTheory.UGraph.sphSec_io_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:10.094014+00:00
 -- url     : https://prove2.me/theorems/e387a543-f67a-5f65-b201-200a952ee515

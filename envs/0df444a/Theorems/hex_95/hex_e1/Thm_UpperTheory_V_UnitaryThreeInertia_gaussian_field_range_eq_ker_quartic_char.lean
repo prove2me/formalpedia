@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e1.Thm_UpperTheory_V_UnitaryThreeInertia_gaussian_field_range_eq_ker_quartic_char
 -- name    : UpperTheory.V.UnitaryThreeInertia.gaussian_field_range_eq_ker_quartic_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:42:18.425999+00:00
 -- url     : https://prove2.me/theorems/95e1949a-f7a3-5f44-a7fe-1f72ac4f15eb

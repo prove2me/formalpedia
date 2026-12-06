@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3c.Thm_GlobalTheory_UnrWitt_exists_pow_mul_eq_theta
 -- name    : GlobalTheory.UnrWitt.exists_pow_mul_eq_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:47:49.532046+00:00
 -- url     : https://prove2.me/theorems/d03cf010-8f27-53f3-a3b6-efd6887b0576

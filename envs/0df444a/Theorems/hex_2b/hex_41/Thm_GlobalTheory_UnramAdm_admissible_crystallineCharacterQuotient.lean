@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_41.Thm_GlobalTheory_UnramAdm_admissible_crystallineCharacterQuotient
 -- name    : GlobalTheory.UnramAdm.admissible_crystallineCharacterQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:50:35.530939+00:00
 -- url     : https://prove2.me/theorems/2b41b26b-8e0e-56c6-8425-785336b37170

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_62.Thm_GlobalTheory_Poinc_Tors_FrameTors_frame_tors
 -- name    : GlobalTheory.Poinc.Tors.FrameTors.frame_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:39:27.066659+00:00
 -- url     : https://prove2.me/theorems/3962236c-7f9a-509b-b1fa-3fa7e5a24254

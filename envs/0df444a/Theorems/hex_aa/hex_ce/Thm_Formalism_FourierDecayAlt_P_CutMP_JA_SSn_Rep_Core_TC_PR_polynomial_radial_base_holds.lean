@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ce.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_polynomial_radial_base_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.polynomial_radial_base_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:56:41.107025+00:00
 -- url     : https://prove2.me/theorems/aace6ff4-86af-5da5-bdfc-59275c844761

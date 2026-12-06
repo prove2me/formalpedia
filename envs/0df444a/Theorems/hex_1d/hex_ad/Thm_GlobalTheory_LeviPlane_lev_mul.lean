@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ad.Thm_GlobalTheory_LeviPlane_lev_mul
 -- name    : GlobalTheory.LeviPlane.lev_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:22.747103+00:00
 -- url     : https://prove2.me/theorems/1dadb7fb-a896-5ffe-9bf5-6dfb2e5fa06a

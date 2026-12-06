@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f9.Thm_GlobalTheory_ReadingConjEquiv_reading_equiv_of_not_good
 -- name    : GlobalTheory.ReadingConjEquiv.reading_equiv_of_not_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:25:11.481311+00:00
 -- url     : https://prove2.me/theorems/73f9ece9-fa07-5dab-9b16-c95a3a2064c8

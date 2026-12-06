@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_55.Thm_GlobalTheory_ArchLocality_evI_fin
 -- name    : GlobalTheory.ArchLocality.evI_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:36:00.422409+00:00
 -- url     : https://prove2.me/theorems/4f55ea69-3cca-5a89-83f9-6f315ee56b7d

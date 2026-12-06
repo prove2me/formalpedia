@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_63.Thm_GlobalTheory_TorFin_RightRep_lineOf_add
 -- name    : GlobalTheory.TorFin.RightRep.lineOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:53.762037+00:00
 -- url     : https://prove2.me/theorems/0763d91e-46b2-56cf-bcd4-423d55643890

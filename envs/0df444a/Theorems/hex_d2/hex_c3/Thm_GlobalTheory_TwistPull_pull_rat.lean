@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c3.Thm_GlobalTheory_TwistPull_pull_rat
 -- name    : GlobalTheory.TwistPull.pull_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:23.656083+00:00
 -- url     : https://prove2.me/theorems/d2c31976-9e76-5f07-965f-32a90187cab3

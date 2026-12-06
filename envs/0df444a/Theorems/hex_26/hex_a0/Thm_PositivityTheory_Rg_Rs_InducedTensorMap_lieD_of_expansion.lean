@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a0.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_lieD_of_expansion
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.lieD_of_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:16.899965+00:00
 -- url     : https://prove2.me/theorems/26a0383f-5679-5951-a6e8-e5017815eb1c

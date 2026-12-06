@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a6.Thm_GlobalTheory_OneMapRef_exists_scalar_of_marked
 -- name    : GlobalTheory.OneMapRef.exists_scalar_of_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:47:27.675061+00:00
 -- url     : https://prove2.me/theorems/53a652ba-c8f0-52a8-830b-5addd8a14d27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_aa.Thm_GlobalTheory_LocalData_Towers_exists_towerAt
 -- name    : GlobalTheory.LocalData.Towers.exists_towerAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:00:40.120864+00:00
 -- url     : https://prove2.me/theorems/daaa437b-4f89-53e9-b45d-df1ead08079a

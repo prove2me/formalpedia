@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d8.Thm_GlobalTheory_SplitEigen_exists_eigen_of_mem_iSup
 -- name    : GlobalTheory.SplitEigen.exists_eigen_of_mem_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:05:48.85657+00:00
 -- url     : https://prove2.me/theorems/68d8a8f0-8173-52e9-bc05-8c5fb9f37559

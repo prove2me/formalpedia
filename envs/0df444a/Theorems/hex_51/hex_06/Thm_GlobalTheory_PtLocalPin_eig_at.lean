@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_06.Thm_GlobalTheory_PtLocalPin_eig_at
 -- name    : GlobalTheory.PtLocalPin.eig_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:02:41.297568+00:00
 -- url     : https://prove2.me/theorems/51063cad-6b22-5c67-a285-5e7841112b16

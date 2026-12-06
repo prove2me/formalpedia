@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_44.Thm_GlobalTheory_UnrTraceDual_traceDual_ringOfIntegers_iff_of_unramified
 -- name    : GlobalTheory.UnrTraceDual.traceDual_ringOfIntegers_iff_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:33.452734+00:00
 -- url     : https://prove2.me/theorems/f044cd5a-5e9a-5878-9bac-a857b4e3cfa9

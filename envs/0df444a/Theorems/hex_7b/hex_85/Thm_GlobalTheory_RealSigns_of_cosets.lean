@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_GlobalTheory_RealSigns_of_cosets
 -- name    : GlobalTheory.RealSigns.of_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:10:02.489576+00:00
 -- url     : https://prove2.me/theorems/7b857261-17b0-5966-bd71-7634e5a72040

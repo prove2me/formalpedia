@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d9.Thm_ReciprocityTheory_ChartRestriction_G_H1_tateTransport_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.tateTransport_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T14:15:39.471615+00:00
 -- url     : https://prove2.me/theorems/7bd9174d-1615-4817-9cec-4c861cb2f251

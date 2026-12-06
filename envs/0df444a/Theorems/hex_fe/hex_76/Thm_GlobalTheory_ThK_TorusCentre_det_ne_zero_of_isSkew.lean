@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_76.Thm_GlobalTheory_ThK_TorusCentre_det_ne_zero_of_isSkew
 -- name    : GlobalTheory.ThK.TorusCentre.det_ne_zero_of_isSkew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:43:54.948296+00:00
 -- url     : https://prove2.me/theorems/fe769b99-9f5c-5e06-80e2-311b39c4449e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_94.Thm_GlobalTheory_BSP_AdicComplExists_mem_map_pow_iff
 -- name    : GlobalTheory.BSP.AdicComplExists.mem_map_pow_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:27:25.803385+00:00
 -- url     : https://prove2.me/theorems/8b944be7-d000-58fb-9251-64284160ae60

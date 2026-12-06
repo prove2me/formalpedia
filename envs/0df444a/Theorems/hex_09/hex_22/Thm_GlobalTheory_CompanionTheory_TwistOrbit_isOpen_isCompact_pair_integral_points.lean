@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_22.Thm_GlobalTheory_CompanionTheory_TwistOrbit_isOpen_isCompact_pair_integral_points
 -- name    : GlobalTheory.CompanionTheory.TwistOrbit.isOpen_isCompact_pair_integral_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:44:24.915708+00:00
 -- url     : https://prove2.me/theorems/09227117-c3ab-51ff-8fd0-039d43244706

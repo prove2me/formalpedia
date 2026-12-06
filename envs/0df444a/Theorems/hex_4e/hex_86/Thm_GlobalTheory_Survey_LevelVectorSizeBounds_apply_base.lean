@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_86.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_apply_base
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.apply_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:19:32.072706+00:00
 -- url     : https://prove2.me/theorems/4e86efc1-318b-571c-9759-5e0a936219c7

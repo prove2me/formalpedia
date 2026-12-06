@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_81.Thm_PositivityTheory_ThK_PT_coinvEmbeds_of
 -- name    : PositivityTheory.ThK.PT.coinvEmbeds_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:14.147177+00:00
 -- url     : https://prove2.me/theorems/b4816b67-ce90-59a1-a655-d083d19be4ba

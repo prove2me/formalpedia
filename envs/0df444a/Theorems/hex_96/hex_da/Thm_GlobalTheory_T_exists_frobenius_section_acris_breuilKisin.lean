@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_da.Thm_GlobalTheory_T_exists_frobenius_section_acris_breuilKisin
 -- name    : GlobalTheory.T.exists_frobenius_section_acris_breuilKisin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:15:06.044675+00:00
 -- url     : https://prove2.me/theorems/96da56b0-0e14-5414-a8f1-aa4853ab97ef

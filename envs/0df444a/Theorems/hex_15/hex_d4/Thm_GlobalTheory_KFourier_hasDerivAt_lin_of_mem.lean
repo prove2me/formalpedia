@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d4.Thm_GlobalTheory_KFourier_hasDerivAt_lin_of_mem
 -- name    : GlobalTheory.KFourier.hasDerivAt_lin_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:46.309566+00:00
 -- url     : https://prove2.me/theorems/15d4843d-4679-5f9d-a3e0-e514ec754995

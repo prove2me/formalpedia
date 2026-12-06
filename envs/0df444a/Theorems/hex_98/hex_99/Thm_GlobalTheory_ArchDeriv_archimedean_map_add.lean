@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_99.Thm_GlobalTheory_ArchDeriv_archimedean_map_add
 -- name    : GlobalTheory.ArchDeriv.archimedean_map_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:01.667098+00:00
 -- url     : https://prove2.me/theorems/9899cf92-ee20-5b36-896b-a908719ebd0f

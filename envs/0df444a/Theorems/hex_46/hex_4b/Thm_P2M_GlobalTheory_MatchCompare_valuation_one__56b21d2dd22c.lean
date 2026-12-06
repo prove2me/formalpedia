@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4b.Thm_P2M_GlobalTheory_MatchCompare_valuation_one__56b21d2dd22c
 -- name    : P2M_GlobalTheory_MatchCompare_valuation_one__56b21d2dd22c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:21:14.419638+00:00
 -- url     : https://prove2.me/theorems/464ba278-261c-5c86-b876-aadaaf37e67f

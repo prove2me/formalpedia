@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d9.Thm_GlobalTheory_StepLaw_TypeDatum_omegaG_law
 -- name    : GlobalTheory.StepLaw.TypeDatum.omegaG_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:20:37.744014+00:00
 -- url     : https://prove2.me/theorems/9bd991ca-0611-5f6a-9138-6a0d041e6367

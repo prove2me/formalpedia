@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a5.Thm_GlobalTheory_WeilAdm_RealModel_pt_ext
 -- name    : GlobalTheory.WeilAdm.RealModel.pt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:57.061069+00:00
 -- url     : https://prove2.me/theorems/0ea55516-8ae9-5851-99da-d615d3b2e937

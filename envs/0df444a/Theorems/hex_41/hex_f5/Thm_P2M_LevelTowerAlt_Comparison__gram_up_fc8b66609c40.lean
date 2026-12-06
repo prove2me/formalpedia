@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f5.Thm_P2M_LevelTowerAlt_Comparison__gram_up_fc8b66609c40
 -- name    : P2M_LevelTowerAlt_Comparison__gram_up_fc8b66609c40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:02:22.515047+00:00
 -- url     : https://prove2.me/theorems/41f571f3-13ec-51f8-acb2-35825f257c15

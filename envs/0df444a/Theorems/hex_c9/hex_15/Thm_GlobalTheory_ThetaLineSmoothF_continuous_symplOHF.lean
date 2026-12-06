@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_15.Thm_GlobalTheory_ThetaLineSmoothF_continuous_symplOHF
 -- name    : GlobalTheory.ThetaLineSmoothF.continuous_symplOHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:38:33.004202+00:00
 -- url     : https://prove2.me/theorems/c9159d95-45cf-5bf2-8652-4fbdb1a7f1da

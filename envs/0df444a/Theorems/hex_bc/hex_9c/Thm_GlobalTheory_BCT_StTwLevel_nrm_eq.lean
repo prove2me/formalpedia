@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9c.Thm_GlobalTheory_BCT_StTwLevel_nrm_eq
 -- name    : GlobalTheory.BCT.StTwLevel.nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:43.345167+00:00
 -- url     : https://prove2.me/theorems/bc9cd3b4-1bbf-54b3-aafc-c3b1e3988362

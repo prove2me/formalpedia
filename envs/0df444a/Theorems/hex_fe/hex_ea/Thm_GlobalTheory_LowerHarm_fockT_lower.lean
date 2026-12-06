@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ea.Thm_GlobalTheory_LowerHarm_fockT_lower
 -- name    : GlobalTheory.LowerHarm.fockT_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:20.843939+00:00
 -- url     : https://prove2.me/theorems/feea1d1d-cd61-514a-8fec-3efc527ddde9

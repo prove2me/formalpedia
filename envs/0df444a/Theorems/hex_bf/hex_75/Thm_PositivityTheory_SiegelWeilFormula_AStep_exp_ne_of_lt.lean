@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_75.Thm_PositivityTheory_SiegelWeilFormula_AStep_exp_ne_of_lt
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.exp_ne_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:56.617971+00:00
 -- url     : https://prove2.me/theorems/bf757ce3-fa45-5d1f-a517-e8b2301c75ea

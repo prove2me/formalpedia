@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6f.Thm_GlobalTheory_FockCompactAction_pureTensorO_smul
 -- name    : GlobalTheory.FockCompactAction.pureTensorO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:34:06.110778+00:00
 -- url     : https://prove2.me/theorems/f26fe22c-7544-596f-9081-cc41cf0306f8

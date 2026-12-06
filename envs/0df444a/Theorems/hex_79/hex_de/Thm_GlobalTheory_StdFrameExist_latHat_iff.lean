@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_de.Thm_GlobalTheory_StdFrameExist_latHat_iff
 -- name    : GlobalTheory.StdFrameExist.latHat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:47:18.4034+00:00
 -- url     : https://prove2.me/theorems/79de0a4b-eb27-5cfd-9c78-b0510f1b90e8

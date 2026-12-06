@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8e.Thm_GlobalTheory_ThetaNeZero_mem_smul_iff
 -- name    : GlobalTheory.ThetaNeZero.mem_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:57.637534+00:00
 -- url     : https://prove2.me/theorems/098ebf38-4a20-583a-906f-bc368eaf67fc

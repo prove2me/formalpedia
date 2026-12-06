@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f5.Thm_GlobalTheory_LevPullEquiv_pull_actLev
 -- name    : GlobalTheory.LevPullEquiv.pull_actLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:29:15.082836+00:00
 -- url     : https://prove2.me/theorems/04f5dc43-5c40-5231-a29d-e22d11053e64

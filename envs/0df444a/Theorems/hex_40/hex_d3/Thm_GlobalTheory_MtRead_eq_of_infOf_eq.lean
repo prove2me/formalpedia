@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d3.Thm_GlobalTheory_MtRead_eq_of_infOf_eq
 -- name    : GlobalTheory.MtRead.eq_of_infOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:57.450583+00:00
 -- url     : https://prove2.me/theorems/40d313a1-5cde-5b14-a153-4e7e59bed871

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9e.Thm_GlobalTheory_FrameTransport_frConj_apply
 -- name    : GlobalTheory.FrameTransport.frConj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:51:08.288294+00:00
 -- url     : https://prove2.me/theorems/9b9ef95c-60a9-54be-8dd0-226dcfb51f7c

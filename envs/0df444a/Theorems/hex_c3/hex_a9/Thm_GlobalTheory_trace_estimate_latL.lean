@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a9.Thm_GlobalTheory_trace_estimate_latL
 -- name    : GlobalTheory.trace_estimate_latL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:50:22.819841+00:00
 -- url     : https://prove2.me/theorems/c3a9775f-26e6-5c52-9505-c4dcc3bd92a2

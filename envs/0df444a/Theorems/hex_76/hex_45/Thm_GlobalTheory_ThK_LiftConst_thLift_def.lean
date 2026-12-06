@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_45.Thm_GlobalTheory_ThK_LiftConst_thLift_def
 -- name    : GlobalTheory.ThK.LiftConst.thLift_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:38:08.717623+00:00
 -- url     : https://prove2.me/theorems/7645bcf6-27d3-5427-ba9f-6bd37c2b07d8

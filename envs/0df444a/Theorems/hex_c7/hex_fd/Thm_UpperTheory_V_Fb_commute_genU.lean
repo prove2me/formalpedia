@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fd.Thm_UpperTheory_V_Fb_commute_genU
 -- name    : UpperTheory.V.Fb.commute_genU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:15:49.863061+00:00
 -- url     : https://prove2.me/theorems/c7fddefe-10cb-58c4-9160-9f82729922da

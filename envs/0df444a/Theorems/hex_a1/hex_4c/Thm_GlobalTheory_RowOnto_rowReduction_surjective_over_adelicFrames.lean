@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4c.Thm_GlobalTheory_RowOnto_rowReduction_surjective_over_adelicFrames
 -- name    : GlobalTheory.RowOnto.rowReduction_surjective_over_adelicFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:04:10.263304+00:00
 -- url     : https://prove2.me/theorems/a14c3f87-6a92-5bb6-a666-255b6efa835a

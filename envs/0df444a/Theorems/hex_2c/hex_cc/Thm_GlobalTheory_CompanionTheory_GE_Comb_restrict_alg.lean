@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_cc.Thm_GlobalTheory_CompanionTheory_GE_Comb_restrict_alg
 -- name    : GlobalTheory.CompanionTheory.GE.Comb.restrict_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:03:44.088011+00:00
 -- url     : https://prove2.me/theorems/2ccc561e-cd30-5df2-bc59-5ed4c51aae18

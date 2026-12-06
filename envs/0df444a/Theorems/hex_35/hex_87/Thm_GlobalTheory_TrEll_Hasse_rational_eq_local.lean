@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_87.Thm_GlobalTheory_TrEll_Hasse_rational_eq_local
 -- name    : GlobalTheory.TrEll.Hasse.rational_eq_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:23.104506+00:00
 -- url     : https://prove2.me/theorems/3587be44-d656-5b3e-866a-5113294e9f8e

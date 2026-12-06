@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_89.Thm_GlobalTheory_T_isAdelicGlueVector_of_selfDual_primitive
 -- name    : GlobalTheory.T.isAdelicGlueVector_of_selfDual_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:11:23.234924+00:00
 -- url     : https://prove2.me/theorems/5a8964ed-23f0-53b6-87b6-04d1780d3997

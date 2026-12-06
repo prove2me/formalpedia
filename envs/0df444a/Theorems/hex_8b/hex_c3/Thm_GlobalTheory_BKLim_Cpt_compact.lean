@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c3.Thm_GlobalTheory_BKLim_Cpt_compact
 -- name    : GlobalTheory.BKLim.Cpt.compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:13:27.963933+00:00
 -- url     : https://prove2.me/theorems/8bc3ddb9-f785-5334-9aaa-097fbaf1a886

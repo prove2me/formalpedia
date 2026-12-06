@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fd.Thm_GlobalTheory_ArchDeriv_mul_arch1
 -- name    : GlobalTheory.ArchDeriv.mul_arch1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:16.177098+00:00
 -- url     : https://prove2.me/theorems/00fdefdc-3fbf-5b09-b4d1-240d35f9965f

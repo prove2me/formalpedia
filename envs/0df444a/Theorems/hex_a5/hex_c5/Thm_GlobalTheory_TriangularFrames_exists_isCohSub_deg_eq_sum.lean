@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c5.Thm_GlobalTheory_TriangularFrames_exists_isCohSub_deg_eq_sum
 -- name    : GlobalTheory.TriangularFrames.exists_isCohSub_deg_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:47.76377+00:00
 -- url     : https://prove2.me/theorems/a5c55ec1-f5a5-5792-86df-6f3257166c4f

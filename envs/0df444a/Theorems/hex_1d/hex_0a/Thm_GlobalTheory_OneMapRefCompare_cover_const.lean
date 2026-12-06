@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0a.Thm_GlobalTheory_OneMapRefCompare_cover_const
 -- name    : GlobalTheory.OneMapRefCompare.cover_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:55:47.816713+00:00
 -- url     : https://prove2.me/theorems/1d0ae099-d6ff-53bb-8aac-6ff4b84699e3

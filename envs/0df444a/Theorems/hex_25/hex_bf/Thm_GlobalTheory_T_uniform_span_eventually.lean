@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bf.Thm_GlobalTheory_T_uniform_span_eventually
 -- name    : GlobalTheory.T.uniform_span_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:21.713645+00:00
 -- url     : https://prove2.me/theorems/25bff8aa-94a5-59ca-93c9-30741f54ed4a

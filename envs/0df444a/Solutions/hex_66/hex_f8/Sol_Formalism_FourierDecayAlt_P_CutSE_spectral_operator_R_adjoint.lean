@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutSE.spectral_operator_R_adjoint
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T00:37:57.228303+00:00
+-- url     : https://prove2.me/submissions/8a20bf8f-8f56-4bd7-914e-8bae33b0152b
+
+import Definitions.hex_9c.hex_75.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSETopR
+import Definitions.hex_6a.hex_6b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSOpRGrpFinal
+import Definitions.hex_e6.hex_bc.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSOpX
+import Definitions.hex_61.hex_4f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSRhR
+import Definitions.hex_ff.hex_29.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSERDSRhvR
+import Definitions.hex_d3.hex_99.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SpectralCompositionZero
+import Definitions.hex_69.hex_20.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutSETopFinal
+import Theorems.hex_1b.hex_fa.Thm_Formalism_FourierDecayAlt_P_CutSE_rDSOpRv_of_parts
+import Theorems.hex_be.hex_0b.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_adjoint_rho_action
+import Theorems.hex_82.hex_8b.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_adjoint_right_group
+import Theorems.hex_dd.hex_a6.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_composition_zero
+import Theorems.hex_d1.hex_5d.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_operator_X
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutSE
+namespace Formalism.FourierDecayAlt.P.CutSE
+theorem _root_.solution : RDSOpRv := rDSOpRv_of_parts spectral_adjoint_right_group spectral_operator_X spectral_adjoint_rho_action spectral_composition_zero
+end Formalism.FourierDecayAlt.P.CutSE

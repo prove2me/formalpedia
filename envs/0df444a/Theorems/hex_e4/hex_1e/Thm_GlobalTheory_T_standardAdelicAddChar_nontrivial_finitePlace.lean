@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1e.Thm_GlobalTheory_T_standardAdelicAddChar_nontrivial_finitePlace
 -- name    : GlobalTheory.T.standardAdelicAddChar_nontrivial_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:50.646879+00:00
 -- url     : https://prove2.me/theorems/e41e07fe-6d01-5539-b0bf-428f4246fe2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3d.Thm_LeblSCV_BallPolydisc_linear_of_biholomorphic_circular
 -- name    : LeblSCV.BallPolydisc.linear_of_biholomorphic_circular
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:22:59.623491+00:00
 -- url     : https://prove2.me/theorems/773dd775-d7cb-4cda-875a-a64207ba2867

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e9.Thm_GlobalTheory_ThetaTrCont_finV_alg
 -- name    : GlobalTheory.ThetaTrCont.finV_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:28.198642+00:00
 -- url     : https://prove2.me/theorems/c2e9deaa-d959-5a22-ab1f-2b1d30d0c00a

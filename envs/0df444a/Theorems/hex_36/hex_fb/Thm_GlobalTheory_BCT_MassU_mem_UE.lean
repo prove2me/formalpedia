@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fb.Thm_GlobalTheory_BCT_MassU_mem_UE
 -- name    : GlobalTheory.BCT.MassU.mem_UE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:23.099976+00:00
 -- url     : https://prove2.me/theorems/36fbe64c-fbe8-5d6f-ae5b-7076e5d43a1d

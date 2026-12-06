@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2d.Thm_PositivityTheory_SiegelWeilFormula_Gunr_quadAt_of
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.quadAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:47.92349+00:00
 -- url     : https://prove2.me/theorems/562d0b08-6b9b-5426-aca3-0c0335733216

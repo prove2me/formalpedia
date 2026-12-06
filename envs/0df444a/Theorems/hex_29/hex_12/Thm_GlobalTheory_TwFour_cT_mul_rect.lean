@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_12.Thm_GlobalTheory_TwFour_cT_mul_rect
 -- name    : GlobalTheory.TwFour.cT_mul_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:08:12.252809+00:00
 -- url     : https://prove2.me/theorems/2912eace-6cd1-530c-bc58-db9ad9933fe6

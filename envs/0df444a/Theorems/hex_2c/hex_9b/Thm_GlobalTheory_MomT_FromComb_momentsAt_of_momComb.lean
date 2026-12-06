@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9b.Thm_GlobalTheory_MomT_FromComb_momentsAt_of_momComb
 -- name    : GlobalTheory.MomT.FromComb.momentsAt_of_momComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:34:33.51048+00:00
 -- url     : https://prove2.me/theorems/2c9ba2ad-6d68-51cf-b297-560e2a0473bc

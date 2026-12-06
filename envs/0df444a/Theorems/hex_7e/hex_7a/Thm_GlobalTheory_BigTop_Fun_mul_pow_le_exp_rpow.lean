@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7a.Thm_GlobalTheory_BigTop_Fun_mul_pow_le_exp_rpow
 -- name    : GlobalTheory.BigTop.Fun.mul_pow_le_exp_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:55.654412+00:00
 -- url     : https://prove2.me/theorems/7e7ada64-98eb-5b8e-90b8-ce07753e6928

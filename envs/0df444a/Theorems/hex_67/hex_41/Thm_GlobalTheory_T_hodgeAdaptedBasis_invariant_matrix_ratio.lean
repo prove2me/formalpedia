@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_41.Thm_GlobalTheory_T_hodgeAdaptedBasis_invariant_matrix_ratio
 -- name    : GlobalTheory.T.hodgeAdaptedBasis_invariant_matrix_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:10:23.803286+00:00
 -- url     : https://prove2.me/theorems/67417ee2-d05c-5455-a41a-db3e85bb07bf

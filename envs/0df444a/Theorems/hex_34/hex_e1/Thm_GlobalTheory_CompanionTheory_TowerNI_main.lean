@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e1.Thm_GlobalTheory_CompanionTheory_TowerNI_main
 -- name    : GlobalTheory.CompanionTheory.TowerNI.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:43:54.644743+00:00
 -- url     : https://prove2.me/theorems/34e109c2-b5a6-5528-b937-9667c26d4aa6

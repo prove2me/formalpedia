@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a4.Thm_GlobalTheory_HTLat_Point_isAlt_pairV
 -- name    : GlobalTheory.HTLat.Point.isAlt_pairV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:28.841858+00:00
 -- url     : https://prove2.me/theorems/83a43dae-07d8-5e59-92c0-59d44163b895

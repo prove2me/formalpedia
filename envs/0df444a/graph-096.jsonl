@@ -49416,8 +49416,8 @@
 {"parent": "UpperTheory.Et.E3.main", "child": "Development_EtaleCohomology_EtaleSheaves_FiltrationLevelInjectivity", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Et.E3.main", "child": "Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_SimplicialChainsDegreeZeroInjective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4035", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.omLink_of_tied", "child": "Formalism_SharpRestriction_GlobalSchurBounds_Joints", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.omLink_of_tied", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesOm", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.omLink_of_tied", "child": "Formalism_SharpRestriction_GlobalSchurBounds_Joints", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.omLink_of_tied", "child": "Formalism_LocalToGlobal_GlobalTheory_LinkTiesOm", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.FourPlusTwoResidual.Proof.gysinBindP3_mat_closed", "child": "HodgeComputerFPT_GysinBindP3_Matrix", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4849", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3059", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -56839,15 +56839,15 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Model_GlueBundles_of_open_36f9ceedbc95", "child": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_PDominatingDVR", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Model_GlueBundles_of_open_36f9ceedbc95", "child": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_PInvOpenInsideRat", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Model_GlueBundles_of_open_36f9ceedbc95", "child": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_NonemptyPullbackIsoIff", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondPolynomialClauses", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_StatementJCT", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentCoordinatesMeasurePreserving", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RealInputsBuiltClosedForm", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelZeroEstimateProduct", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConcreteBoundOfRecursion", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BlockEstimatesSumForm", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ComponentFamilySettingOfSetting", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondPolynomialClauses", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_StatementJCT", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentCoordinatesMeasurePreserving", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RealInputsBuiltClosedForm", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelZeroEstimateProduct", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConcreteBoundOfRecursion", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BlockEstimatesSumForm", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.real_inputs_built_closed_form", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ComponentFamilySettingOfSetting", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.Hten_le_V", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_NablaLTwEqMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.Hten_le_V", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.Hten_le_V", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_LPBase", "via": ["solution", "statement"]}

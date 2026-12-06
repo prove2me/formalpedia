@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_67.Thm_GlobalTheory_DualSwap_automorphy_source
 -- name    : GlobalTheory.DualSwap.automorphy_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:36:18.826109+00:00
 -- url     : https://prove2.me/theorems/ee67fa9d-01b9-5322-9a11-0eb02d06b545

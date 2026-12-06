@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_77.Thm_GlobalTheory_oneVarCount_onto_independentZeros
 -- name    : GlobalTheory.oneVarCount_onto_independentZeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:52:59.951352+00:00
 -- url     : https://prove2.me/theorems/2477fd63-b8b6-5171-a0ee-49f4455624ef

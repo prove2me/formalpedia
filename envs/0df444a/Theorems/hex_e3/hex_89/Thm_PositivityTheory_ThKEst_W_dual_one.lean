@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_89.Thm_PositivityTheory_ThKEst_W_dual_one
 -- name    : PositivityTheory.ThKEst.W.dual_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:21:09.70282+00:00
 -- url     : https://prove2.me/theorems/e389888f-5f73-59f8-bb47-dd444ff1abd7

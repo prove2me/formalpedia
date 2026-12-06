@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e6.Thm_GlobalTheory_QuotRegular_exists_isReg
 -- name    : GlobalTheory.QuotRegular.exists_isReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:12:50.021367+00:00
 -- url     : https://prove2.me/theorems/7de61ff9-729e-508b-b1ac-3d4785778ab2

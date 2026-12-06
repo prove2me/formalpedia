@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_fst_comp_dualMap
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.fst_comp_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:31:15.773324+00:00
 -- url     : https://prove2.me/theorems/41c05325-abd6-56b5-bb98-fb2e50e681ce

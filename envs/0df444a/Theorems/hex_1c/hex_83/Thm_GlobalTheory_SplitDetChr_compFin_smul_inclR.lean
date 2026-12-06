@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_83.Thm_GlobalTheory_SplitDetChr_compFin_smul_inclR
 -- name    : GlobalTheory.SplitDetChr.compFin_smul_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:18.388599+00:00
 -- url     : https://prove2.me/theorems/1c834623-c734-5aa4-a54c-5049e7f2a29c

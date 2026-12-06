@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_bc.Thm_GlobalTheory_WeightRealExt_mul_of_dense
 -- name    : GlobalTheory.WeightRealExt.mul_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:48.449643+00:00
 -- url     : https://prove2.me/theorems/62bc8f7e-44d8-5564-8ab5-74b7b1c6f0e8

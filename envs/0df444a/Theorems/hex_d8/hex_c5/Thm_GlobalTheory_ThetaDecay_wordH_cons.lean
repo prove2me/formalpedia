@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c5.Thm_GlobalTheory_ThetaDecay_wordH_cons
 -- name    : GlobalTheory.ThetaDecay.wordH_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:37:44.778939+00:00
 -- url     : https://prove2.me/theorems/d8c5ee00-426e-5a43-ad8d-6c2f9309ee2c

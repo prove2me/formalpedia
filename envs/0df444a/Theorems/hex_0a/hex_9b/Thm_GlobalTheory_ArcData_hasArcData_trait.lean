@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9b.Thm_GlobalTheory_ArcData_hasArcData_trait
 -- name    : GlobalTheory.ArcData.hasArcData_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:20:17.652482+00:00
 -- url     : https://prove2.me/theorems/0a9b5a6b-47f0-5e6f-af16-f4bab52677fb

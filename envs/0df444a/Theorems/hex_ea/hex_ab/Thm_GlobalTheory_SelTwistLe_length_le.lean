@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ab.Thm_GlobalTheory_SelTwistLe_length_le
 -- name    : GlobalTheory.SelTwistLe.length_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:51:35.329529+00:00
 -- url     : https://prove2.me/theorems/eaab4f35-22df-5773-b9e4-c31df12da90c

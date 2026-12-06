@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_24.Thm_GlobalTheory_TwistPull_finite_range
 -- name    : GlobalTheory.TwistPull.finite_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:43:53.83172+00:00
 -- url     : https://prove2.me/theorems/9624ba59-2a95-5079-b0df-20ab9e5cd1a5

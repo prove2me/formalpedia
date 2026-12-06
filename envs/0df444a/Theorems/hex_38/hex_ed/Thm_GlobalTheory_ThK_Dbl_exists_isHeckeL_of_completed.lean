@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ed.Thm_GlobalTheory_ThK_Dbl_exists_isHeckeL_of_completed
 -- name    : GlobalTheory.ThK.Dbl.exists_isHeckeL_of_completed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:33.612491+00:00
 -- url     : https://prove2.me/theorems/38ed0c34-fdd4-5507-a5c8-74e44cf66cc4

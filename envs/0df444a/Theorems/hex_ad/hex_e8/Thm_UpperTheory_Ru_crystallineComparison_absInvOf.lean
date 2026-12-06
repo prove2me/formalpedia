@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e8.Thm_UpperTheory_Ru_crystallineComparison_absInvOf
 -- name    : UpperTheory.Ru.crystallineComparison.absInvOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:48:24.801832+00:00
 -- url     : https://prove2.me/theorems/ade87eec-78a8-5587-9ab3-4160bf9a164d

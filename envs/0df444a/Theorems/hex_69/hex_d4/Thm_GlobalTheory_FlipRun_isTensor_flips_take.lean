@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_FlipRun_isTensor_flips_take
 -- name    : GlobalTheory.FlipRun.isTensor_flips_take
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:07:22.10651+00:00
 -- url     : https://prove2.me/theorems/69d48208-ff7d-5eea-92dd-a818503d91c6

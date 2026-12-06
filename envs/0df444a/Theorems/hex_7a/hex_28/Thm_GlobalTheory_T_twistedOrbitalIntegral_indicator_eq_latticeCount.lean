@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_28.Thm_GlobalTheory_T_twistedOrbitalIntegral_indicator_eq_latticeCount
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_indicator_eq_latticeCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:30.147639+00:00
 -- url     : https://prove2.me/theorems/7a28d203-4eb6-5f79-be63-f9cd6b7cac49

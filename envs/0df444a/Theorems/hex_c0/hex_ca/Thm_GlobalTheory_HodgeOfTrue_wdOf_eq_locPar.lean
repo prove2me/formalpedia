@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ca.Thm_GlobalTheory_HodgeOfTrue_wdOf_eq_locPar
 -- name    : GlobalTheory.HodgeOfTrue.wdOf_eq_locPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:49:17.043609+00:00
 -- url     : https://prove2.me/theorems/c0ca1af8-5f1b-5585-84f1-02995307c5a2

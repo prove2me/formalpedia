@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_49.Thm_GlobalTheory_BCT_MassU_tau_tau
 -- name    : GlobalTheory.BCT.MassU.tau_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:54.927036+00:00
 -- url     : https://prove2.me/theorems/0749c75c-7342-53df-9210-4bac541e873c

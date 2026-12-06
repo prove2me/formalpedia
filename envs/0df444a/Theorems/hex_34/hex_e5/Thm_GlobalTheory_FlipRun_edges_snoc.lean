@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e5.Thm_GlobalTheory_FlipRun_edges_snoc
 -- name    : GlobalTheory.FlipRun.edges_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:44:56.030828+00:00
 -- url     : https://prove2.me/theorems/34e518ec-59ae-5c81-a642-318d42fc5780

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_db.Thm_UpperTheory_V_Ws_H5_lamSmul
 -- name    : UpperTheory.V.Ws.H5.lamSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:57:20.829989+00:00
 -- url     : https://prove2.me/theorems/c1dbf9d3-dc47-5b87-9381-41afe185a386

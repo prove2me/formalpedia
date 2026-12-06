@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_76.Thm_GlobalTheory_CompRat_exists_sec_mul_adelic_fun
 -- name    : GlobalTheory.CompRat.exists_sec_mul_adelic_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:19:42.230385+00:00
 -- url     : https://prove2.me/theorems/29767b51-fe3a-551e-ad7f-0610aa513f73

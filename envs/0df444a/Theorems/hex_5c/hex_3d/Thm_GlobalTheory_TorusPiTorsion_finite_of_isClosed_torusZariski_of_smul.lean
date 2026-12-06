@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3d.Thm_GlobalTheory_TorusPiTorsion_finite_of_isClosed_torusZariski_of_smul
 -- name    : GlobalTheory.TorusPiTorsion.finite_of_isClosed_torusZariski_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:44.724169+00:00
 -- url     : https://prove2.me/theorems/5c3da2e4-f581-50d7-9976-6bbfbcb1fe25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1a.Thm_GroundTheory_Arith_SchemeCoh_exists_transMap_eq_zero
 -- name    : GroundTheory.Arith.SchemeCoh.exists_transMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:20.308259+00:00
 -- url     : https://prove2.me/theorems/081a73a2-e7ae-510c-abc3-b2082f0b96aa

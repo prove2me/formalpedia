@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_17.Thm_GlobalTheory_BCT_twTr_conj_equiv
 -- name    : GlobalTheory.BCT.twTr_conj_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:18.606955+00:00
 -- url     : https://prove2.me/theorems/c1178526-0ba0-557a-9b4d-d6d1ec60be47

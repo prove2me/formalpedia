@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_91.Thm_GlobalTheory_T_adelicIwasawa_doubledGroup_selfDualLattice
 -- name    : GlobalTheory.T.adelicIwasawa_doubledGroup_selfDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:34:42.103145+00:00
 -- url     : https://prove2.me/theorems/d1912e51-32fc-5c90-bdf9-e0e31f107ab7

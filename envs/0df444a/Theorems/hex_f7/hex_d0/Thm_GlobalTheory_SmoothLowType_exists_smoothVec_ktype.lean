@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d0.Thm_GlobalTheory_SmoothLowType_exists_smoothVec_ktype
 -- name    : GlobalTheory.SmoothLowType.exists_smoothVec_ktype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:57:43.531429+00:00
 -- url     : https://prove2.me/theorems/f7d03686-a5b8-5f02-9132-21f19c119e9c

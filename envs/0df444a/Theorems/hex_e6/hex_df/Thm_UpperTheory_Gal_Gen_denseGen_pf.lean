@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_df.Thm_UpperTheory_Gal_Gen_denseGen_pf
 -- name    : UpperTheory.Gal.Gen.denseGen_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:14.135997+00:00
 -- url     : https://prove2.me/theorems/e6df0d70-54fc-5b34-bc1b-5b7e44ef0e62

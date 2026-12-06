@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_41.Thm_GlobalTheory_HL_ToC_changed_duals
 -- name    : GlobalTheory.HL.ToC.changed_duals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:08:08.814141+00:00
 -- url     : https://prove2.me/theorems/a441fdd2-b0ac-5707-b5e1-d2f836c9218d

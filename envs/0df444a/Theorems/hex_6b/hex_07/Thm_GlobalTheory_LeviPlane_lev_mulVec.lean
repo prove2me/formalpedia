@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_07.Thm_GlobalTheory_LeviPlane_lev_mulVec
 -- name    : GlobalTheory.LeviPlane.lev_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:09.138702+00:00
 -- url     : https://prove2.me/theorems/6b074c7c-be12-55ba-a5da-d46bc24e587f

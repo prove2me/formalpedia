@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f6.Thm_GlobalTheory_TermRow_admissibleFrame_congruent_mod_unitriangular
 -- name    : GlobalTheory.TermRow.admissibleFrame_congruent_mod_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:06.78908+00:00
 -- url     : https://prove2.me/theorems/adf6b945-b2e8-57a8-9025-2d7b3e7d40a2

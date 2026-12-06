@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_24.Thm_GlobalTheory_LeviPlane_fm_smul_right
 -- name    : GlobalTheory.LeviPlane.fm_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:38:35.398646+00:00
 -- url     : https://prove2.me/theorems/a5245741-aafc-5b93-900d-027777c3c2fa

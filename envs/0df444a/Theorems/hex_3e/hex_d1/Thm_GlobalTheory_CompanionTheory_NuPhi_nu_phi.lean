@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d1.Thm_GlobalTheory_CompanionTheory_NuPhi_nu_phi
 -- name    : GlobalTheory.CompanionTheory.NuPhi.nu_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:48:32.785481+00:00
 -- url     : https://prove2.me/theorems/3ed128c7-f1e1-5d5f-a3d3-45e15948072f

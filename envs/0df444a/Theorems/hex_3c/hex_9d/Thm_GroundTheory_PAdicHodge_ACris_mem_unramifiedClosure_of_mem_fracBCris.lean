@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9d.Thm_GroundTheory_PAdicHodge_ACris_mem_unramifiedClosure_of_mem_fracBCris
 -- name    : GroundTheory.PAdicHodge.ACris.mem_unramifiedClosure_of_mem_fracBCris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:00:38.082375+00:00
 -- url     : https://prove2.me/theorems/3c9d153b-8c68-588a-9f14-1e5e1ba5ac1e

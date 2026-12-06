@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxAbs_integrable_absFibreSum_of_isCxVar
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxAbs.integrable_absFibreSum_of_isCxVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:21:27.761651+00:00
 -- url     : https://prove2.me/theorems/4e41ae7d-d924-5fa6-871c-0ffc0ff102fa

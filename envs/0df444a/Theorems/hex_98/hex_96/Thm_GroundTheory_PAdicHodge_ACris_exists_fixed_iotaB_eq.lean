@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_96.Thm_GroundTheory_PAdicHodge_ACris_exists_fixed_iotaB_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_fixed_iotaB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:09:43.367549+00:00
 -- url     : https://prove2.me/theorems/9896e72c-8673-5115-b2e4-d5b4d7979c6a

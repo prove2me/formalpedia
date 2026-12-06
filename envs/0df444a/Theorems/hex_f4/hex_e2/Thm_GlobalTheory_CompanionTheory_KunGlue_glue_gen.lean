@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e2.Thm_GlobalTheory_CompanionTheory_KunGlue_glue_gen
 -- name    : GlobalTheory.CompanionTheory.KunGlue.glue_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T18:52:26.649707+00:00
 -- url     : https://prove2.me/theorems/f4e269f0-28cf-563c-a97c-cb4bf24342ef

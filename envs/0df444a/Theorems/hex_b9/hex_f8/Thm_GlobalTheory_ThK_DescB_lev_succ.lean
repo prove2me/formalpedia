@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f8.Thm_GlobalTheory_ThK_DescB_lev_succ
 -- name    : GlobalTheory.ThK.DescB.lev_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:37:03.55321+00:00
 -- url     : https://prove2.me/theorems/b9f877f3-f2e7-54c6-8da4-98b5b96edd0a

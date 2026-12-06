@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d5.Thm_GlobalTheory_VB_bddAbove_subDegs_of_isVB
 -- name    : GlobalTheory.VB.bddAbove_subDegs_of_isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:52:52.859527+00:00
 -- url     : https://prove2.me/theorems/e8d54071-974e-5079-86c5-491e6def338b

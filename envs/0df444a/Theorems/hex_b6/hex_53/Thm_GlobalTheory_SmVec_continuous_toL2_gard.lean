@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_53.Thm_GlobalTheory_SmVec_continuous_toL2_gard
 -- name    : GlobalTheory.SmVec.continuous_toL2_gard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:04:27.07756+00:00
 -- url     : https://prove2.me/theorems/b6532edb-b8b7-577a-b17a-8e3425ef0ba9

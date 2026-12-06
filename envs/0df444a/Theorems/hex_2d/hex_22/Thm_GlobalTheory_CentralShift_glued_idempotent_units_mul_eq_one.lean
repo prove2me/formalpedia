@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_22.Thm_GlobalTheory_CentralShift_glued_idempotent_units_mul_eq_one
 -- name    : GlobalTheory.CentralShift.glued_idempotent_units_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:54.270235+00:00
 -- url     : https://prove2.me/theorems/2d22d554-c215-5fa2-bc27-be9028628367

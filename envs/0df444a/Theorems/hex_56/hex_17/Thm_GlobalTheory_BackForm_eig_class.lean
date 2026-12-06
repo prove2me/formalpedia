@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_17.Thm_GlobalTheory_BackForm_eig_class
 -- name    : GlobalTheory.BackForm.eig_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:07.976486+00:00
 -- url     : https://prove2.me/theorems/56175e05-75d8-5b9a-a793-819c7446e989

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b7.Thm_GlobalTheory_SeeResAt_resT_argT
 -- name    : GlobalTheory.SeeResAt.resT_argT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:36:58.089205+00:00
 -- url     : https://prove2.me/theorems/f1b7b3f2-49a4-5d5a-8a48-dcbcbab8ffb0

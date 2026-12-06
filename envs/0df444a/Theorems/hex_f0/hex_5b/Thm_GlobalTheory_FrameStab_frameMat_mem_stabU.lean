@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5b.Thm_GlobalTheory_FrameStab_frameMat_mem_stabU
 -- name    : GlobalTheory.FrameStab.frameMat_mem_stabU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:16:53.895683+00:00
 -- url     : https://prove2.me/theorems/f05b2059-93a6-5f15-a096-54eb946fba04

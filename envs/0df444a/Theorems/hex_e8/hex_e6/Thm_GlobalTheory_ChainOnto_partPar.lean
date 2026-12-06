@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e6.Thm_GlobalTheory_ChainOnto_partPar
 -- name    : GlobalTheory.ChainOnto.partPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:56:08.174102+00:00
 -- url     : https://prove2.me/theorems/e8e65a62-253e-5a30-8593-4bbae006ffa9

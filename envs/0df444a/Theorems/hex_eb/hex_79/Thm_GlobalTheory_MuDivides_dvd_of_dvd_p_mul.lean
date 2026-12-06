@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_79.Thm_GlobalTheory_MuDivides_dvd_of_dvd_p_mul
 -- name    : GlobalTheory.MuDivides.dvd_of_dvd_p_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:07:57.491716+00:00
 -- url     : https://prove2.me/theorems/eb79a9e4-f7c1-5205-8f5a-73600dcc450e

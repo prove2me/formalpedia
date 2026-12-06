@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_16.Thm_GlobalTheory_CartanConjSkew_cartan_conj
 -- name    : GlobalTheory.CartanConjSkew.cartan_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:05.621704+00:00
 -- url     : https://prove2.me/theorems/d2162414-2462-533b-9c8f-417f2ddcef01

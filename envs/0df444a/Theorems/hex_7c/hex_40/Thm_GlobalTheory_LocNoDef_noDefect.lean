@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_40.Thm_GlobalTheory_LocNoDef_noDefect
 -- name    : GlobalTheory.LocNoDef.noDefect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:17:09.882514+00:00
 -- url     : https://prove2.me/theorems/7c40a67d-ce44-5b8a-9d9e-300670974f0e

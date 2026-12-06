@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d9.Thm_GlobalTheory_CompanionTheory_CrisBaseChange_bW_red
 -- name    : GlobalTheory.CompanionTheory.CrisBaseChange.bW_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:48:19.480527+00:00
 -- url     : https://prove2.me/theorems/44d9d5d9-b21f-5846-a6d0-6d0f048d8784

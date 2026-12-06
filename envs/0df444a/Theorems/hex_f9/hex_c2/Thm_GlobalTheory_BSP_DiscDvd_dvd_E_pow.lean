@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c2.Thm_GlobalTheory_BSP_DiscDvd_dvd_E_pow
 -- name    : GlobalTheory.BSP.DiscDvd.dvd_E_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:26:53.683428+00:00
 -- url     : https://prove2.me/theorems/f9c2bb72-c408-5a6a-bd27-cc77c2d0fdd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5f.Thm_GlobalTheory_HolDict_BackHol_holForm_adel
 -- name    : GlobalTheory.HolDict.BackHol.holForm_adel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:37:32.681884+00:00
 -- url     : https://prove2.me/theorems/dd5f7d21-dee8-5945-9da3-7ed05194a7a4

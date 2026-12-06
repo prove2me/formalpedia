@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_70.Thm_GlobalTheory_CompanionTheory_LkShuffle2_injective_of_comp
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.injective_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:00:13.108257+00:00
 -- url     : https://prove2.me/theorems/4c700dfc-819a-55a0-a06a-e4e27b2d7c8e

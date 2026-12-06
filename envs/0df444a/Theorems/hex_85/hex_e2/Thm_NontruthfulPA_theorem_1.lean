@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e2.Thm_NontruthfulPA_theorem_1
 -- name    : NontruthfulPA.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:17:27.349876+00:00
 -- url     : https://prove2.me/theorems/85e2e8c5-64b8-4703-91f8-e0d70a455fbd

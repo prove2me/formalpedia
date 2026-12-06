@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_50.Thm_GlobalTheory_TeichmullerPowerUnit_exists_pow_mul_u_eq_aB
 -- name    : GlobalTheory.TeichmullerPowerUnit.exists_pow_mul_u_eq_aB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:23.341751+00:00
 -- url     : https://prove2.me/theorems/be50ae98-02e5-57fd-8956-335a38f862c5

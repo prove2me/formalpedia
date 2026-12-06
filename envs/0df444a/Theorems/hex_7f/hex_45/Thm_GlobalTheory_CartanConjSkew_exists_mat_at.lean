@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_45.Thm_GlobalTheory_CartanConjSkew_exists_mat_at
 -- name    : GlobalTheory.CartanConjSkew.exists_mat_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:53.475924+00:00
 -- url     : https://prove2.me/theorems/7f45426b-41d8-5c09-bd70-d330868f9e85

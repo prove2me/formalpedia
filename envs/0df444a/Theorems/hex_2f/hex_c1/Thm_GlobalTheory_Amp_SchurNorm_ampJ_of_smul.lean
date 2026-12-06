@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c1.Thm_GlobalTheory_Amp_SchurNorm_ampJ_of_smul
 -- name    : GlobalTheory.Amp.SchurNorm.ampJ_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:50.300063+00:00
 -- url     : https://prove2.me/theorems/2fc13f0b-6d62-54e1-b4bc-ef18f2fbfe0f

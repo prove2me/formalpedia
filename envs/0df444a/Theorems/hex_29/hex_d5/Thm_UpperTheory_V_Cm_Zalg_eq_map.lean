@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d5.Thm_UpperTheory_V_Cm_Zalg_eq_map
 -- name    : UpperTheory.V.Cm.Zalg_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:55:52.991725+00:00
 -- url     : https://prove2.me/theorems/29d574b8-ee8f-5c70-bc1b-4aed0ef50c8a

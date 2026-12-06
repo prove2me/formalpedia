@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_89.Thm_GlobalTheory_Amb_isSeparated_pr_zero
 -- name    : GlobalTheory.Amb.isSeparated_pr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:09.866027+00:00
 -- url     : https://prove2.me/theorems/8689a893-4aa7-5454-9c24-00bf145bf793

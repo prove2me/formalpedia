@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f1.Thm_GlobalTheory_CompanionTheory_RgEisSo_bInf
 -- name    : GlobalTheory.CompanionTheory.RgEisSo.bInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:53:37.74183+00:00
 -- url     : https://prove2.me/theorems/a3f1dd71-04b3-51d7-b0b1-de672b360737

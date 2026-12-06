@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_67.Thm_GlobalTheory_HodgeOfTrue_isPolarized_twist
 -- name    : GlobalTheory.HodgeOfTrue.isPolarized_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:42:27.729599+00:00
 -- url     : https://prove2.me/theorems/66679181-1098-547a-a906-f398b4a29d81

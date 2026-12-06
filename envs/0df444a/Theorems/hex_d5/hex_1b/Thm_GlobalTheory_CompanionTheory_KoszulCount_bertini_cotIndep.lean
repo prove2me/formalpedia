@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1b.Thm_GlobalTheory_CompanionTheory_KoszulCount_bertini_cotIndep
 -- name    : GlobalTheory.CompanionTheory.KoszulCount.bertini_cotIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:46:00.904159+00:00
 -- url     : https://prove2.me/theorems/d51b400c-6ee2-5d2f-95af-f7413ff1475d

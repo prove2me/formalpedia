@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fa.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_DualA_vol_mul_vol_perp
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.DualA.vol_mul_vol_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:22:51.626415+00:00
 -- url     : https://prove2.me/theorems/2bfaf028-dc24-5c1d-9785-fc4d9e3e263b

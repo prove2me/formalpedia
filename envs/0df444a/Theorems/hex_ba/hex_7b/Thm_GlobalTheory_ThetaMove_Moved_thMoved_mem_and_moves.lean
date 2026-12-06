@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_7b.Thm_GlobalTheory_ThetaMove_Moved_thMoved_mem_and_moves
 -- name    : GlobalTheory.ThetaMove.Moved.thMoved_mem_and_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:16.283016+00:00
 -- url     : https://prove2.me/theorems/ba7baf86-9ab0-53ab-9260-f0d8a23ad7aa

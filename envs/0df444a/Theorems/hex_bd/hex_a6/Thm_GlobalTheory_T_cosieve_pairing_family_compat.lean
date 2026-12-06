@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a6.Thm_GlobalTheory_T_cosieve_pairing_family_compat
 -- name    : GlobalTheory.T.cosieve_pairing_family_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:07:31.496669+00:00
 -- url     : https://prove2.me/theorems/bda678c3-a386-5197-91fe-a11629ebf944

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_de.Thm_GlobalTheory_ChainOnto_fock_vacFin_off
 -- name    : GlobalTheory.ChainOnto.fock_vacFin_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:18:56.159971+00:00
 -- url     : https://prove2.me/theorems/fedece35-50a4-55a8-95f7-2f3a5597ea4b

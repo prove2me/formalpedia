@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_69.Thm_GlobalTheory_FockMonoForm_form_eq
 -- name    : GlobalTheory.FockMonoForm.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:50:07.965278+00:00
 -- url     : https://prove2.me/theorems/93696a4c-9663-5330-aac7-40277eb60b9e

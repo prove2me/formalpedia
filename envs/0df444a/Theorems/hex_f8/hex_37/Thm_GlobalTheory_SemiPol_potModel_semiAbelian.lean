@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_37.Thm_GlobalTheory_SemiPol_potModel_semiAbelian
 -- name    : GlobalTheory.SemiPol.potModel_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:08.707486+00:00
 -- url     : https://prove2.me/theorems/f837da5b-e12e-54ee-8b14-07a79c8d5b90

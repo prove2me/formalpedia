@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b7.Thm_CompanionTheory_Rg_BcB_G3_FactorFieldP_emb_sig
 -- name    : CompanionTheory.Rg.BcB.G3.FactorFieldP.emb_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:05:48.299928+00:00
 -- url     : https://prove2.me/theorems/e1b79562-6fdf-54d1-9c2f-727bef479145

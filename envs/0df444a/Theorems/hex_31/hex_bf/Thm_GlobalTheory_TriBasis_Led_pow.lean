@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_TriBasis_Led_pow
 -- name    : GlobalTheory.TriBasis.Led.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:08:08.919615+00:00
 -- url     : https://prove2.me/theorems/31bf1eda-97e1-5e7c-b242-66611f7b9830

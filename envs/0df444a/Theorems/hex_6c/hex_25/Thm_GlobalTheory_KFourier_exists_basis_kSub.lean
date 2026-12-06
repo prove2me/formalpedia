@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_25.Thm_GlobalTheory_KFourier_exists_basis_kSub
 -- name    : GlobalTheory.KFourier.exists_basis_kSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:17:11.035942+00:00
 -- url     : https://prove2.me/theorems/6c254aa0-048e-5195-8915-35b00147c43f

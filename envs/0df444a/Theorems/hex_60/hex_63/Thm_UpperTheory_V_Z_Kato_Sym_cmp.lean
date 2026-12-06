@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_63.Thm_UpperTheory_V_Z_Kato_Sym_cmp
 -- name    : UpperTheory.V.Z.Kato.Sym.cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:13:27.930511+00:00
 -- url     : https://prove2.me/theorems/60636e06-0d3e-5179-a501-04ada0c461a5

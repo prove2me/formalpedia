@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_42.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_psFunU_apply
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.psFunU_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:18.259161+00:00
 -- url     : https://prove2.me/theorems/8542217d-782c-5dd1-b6c9-669d59261ad9

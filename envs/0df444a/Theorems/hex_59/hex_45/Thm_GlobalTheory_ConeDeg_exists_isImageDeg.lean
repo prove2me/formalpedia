@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_45.Thm_GlobalTheory_ConeDeg_exists_isImageDeg
 -- name    : GlobalTheory.ConeDeg.exists_isImageDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:24:40.172361+00:00
 -- url     : https://prove2.me/theorems/59452bd8-88cf-51a2-9769-7787c8b62896

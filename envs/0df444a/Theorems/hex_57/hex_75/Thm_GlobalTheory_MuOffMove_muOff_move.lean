@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_75.Thm_GlobalTheory_MuOffMove_muOff_move
 -- name    : GlobalTheory.MuOffMove.muOff_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:34:20.647129+00:00
 -- url     : https://prove2.me/theorems/5775b9e6-4e2f-5725-b85a-c5ff31038de9

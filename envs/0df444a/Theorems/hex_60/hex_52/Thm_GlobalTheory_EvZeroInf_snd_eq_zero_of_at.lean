@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_52.Thm_GlobalTheory_EvZeroInf_snd_eq_zero_of_at
 -- name    : GlobalTheory.EvZeroInf.snd_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:00:52.850606+00:00
 -- url     : https://prove2.me/theorems/6052b1e7-a3b9-5607-848c-9d1b6f4751e7

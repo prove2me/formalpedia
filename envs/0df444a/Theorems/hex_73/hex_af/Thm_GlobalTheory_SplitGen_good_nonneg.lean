@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_af.Thm_GlobalTheory_SplitGen_good_nonneg
 -- name    : GlobalTheory.SplitGen.good_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:14:57.645472+00:00
 -- url     : https://prove2.me/theorems/73afc0e0-698b-5566-90a4-e815ccab6449

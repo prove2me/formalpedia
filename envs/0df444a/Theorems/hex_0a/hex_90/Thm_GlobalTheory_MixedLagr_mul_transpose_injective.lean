@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_90.Thm_GlobalTheory_MixedLagr_mul_transpose_injective
 -- name    : GlobalTheory.MixedLagr.mul_transpose_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:55:14.547166+00:00
 -- url     : https://prove2.me/theorems/0a90b067-f1a6-593c-9a84-e8440eb66e6b

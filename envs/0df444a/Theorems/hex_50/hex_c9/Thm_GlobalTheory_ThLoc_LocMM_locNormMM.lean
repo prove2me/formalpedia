@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c9.Thm_GlobalTheory_ThLoc_LocMM_locNormMM
 -- name    : GlobalTheory.ThLoc.LocMM.locNormMM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:33.515158+00:00
 -- url     : https://prove2.me/theorems/50c9e025-79f8-59d3-8e57-24ce1f7b38d7

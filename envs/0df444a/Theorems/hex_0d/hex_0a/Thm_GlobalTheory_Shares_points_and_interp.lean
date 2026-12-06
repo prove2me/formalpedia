@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0a.Thm_GlobalTheory_Shares_points_and_interp
 -- name    : GlobalTheory.Shares.points_and_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:28:31.564611+00:00
 -- url     : https://prove2.me/theorems/0d0a3492-905b-54b0-80dd-89e1a2094941

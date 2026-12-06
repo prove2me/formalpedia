@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_38.Thm_GlobalTheory_TorsionHeight_height_one
 -- name    : GlobalTheory.TorsionHeight.height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:48.183876+00:00
 -- url     : https://prove2.me/theorems/543819f2-c4aa-51c0-a723-3d588bb61785

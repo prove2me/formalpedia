@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_65.Thm_GlobalTheory_CompactHowe_LastStep_update_mem
 -- name    : GlobalTheory.CompactHowe.LastStep.update_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:59:37.121806+00:00
 -- url     : https://prove2.me/theorems/e1657e52-00dd-597b-a972-e12a51c4ac3d

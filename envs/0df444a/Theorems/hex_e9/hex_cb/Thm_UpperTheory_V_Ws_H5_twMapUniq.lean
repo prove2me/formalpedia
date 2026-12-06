@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cb.Thm_UpperTheory_V_Ws_H5_twMapUniq
 -- name    : UpperTheory.V.Ws.H5.twMapUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:57:21.838769+00:00
 -- url     : https://prove2.me/theorems/e9cb64ff-a475-5a09-baa9-7e703475a2b5

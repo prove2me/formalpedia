@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_GlobalTheory_T_integrable_emptyWordDensity_decayingCoefficients
 -- name    : GlobalTheory.T.integrable_emptyWordDensity_decayingCoefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:10:22.837835+00:00
 -- url     : https://prove2.me/theorems/bc652fd6-ae65-515c-9df1-4a87cacd7dc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_db.Thm_GlobalTheory_StabConjIndex_map_stabLoc
 -- name    : GlobalTheory.StabConjIndex.map_stabLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:16:48.799298+00:00
 -- url     : https://prove2.me/theorems/33db3fed-a365-5306-9133-18332e598b15

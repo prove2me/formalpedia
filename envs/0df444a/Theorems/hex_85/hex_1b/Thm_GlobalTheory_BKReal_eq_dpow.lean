@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1b.Thm_GlobalTheory_BKReal_eq_dpow
 -- name    : GlobalTheory.BKReal.eq_dpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:11.508399+00:00
 -- url     : https://prove2.me/theorems/851b0c93-e070-55b1-adfe-1f9388dd7dcd

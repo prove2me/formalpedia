@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_df.Thm_GlobalTheory_WittLift_mk_yh_coeff
 -- name    : GlobalTheory.WittLift.mk_yh_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:34.595013+00:00
 -- url     : https://prove2.me/theorems/77df6adb-72ba-5856-bac8-02bbbd8dcf25

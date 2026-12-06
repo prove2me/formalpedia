@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_76.Thm_GlobalTheory_HkIntegral_exists_intFr_up
 -- name    : GlobalTheory.HkIntegral.exists_intFr_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:02:37.392693+00:00
 -- url     : https://prove2.me/theorems/487642c9-2f9a-540b-9e50-ce580c4b75f8

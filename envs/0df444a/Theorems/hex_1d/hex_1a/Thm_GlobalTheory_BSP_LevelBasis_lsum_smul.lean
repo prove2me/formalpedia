@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1a.Thm_GlobalTheory_BSP_LevelBasis_lsum_smul
 -- name    : GlobalTheory.BSP.LevelBasis.lsum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:27.146711+00:00
 -- url     : https://prove2.me/theorems/1d1a6754-ed41-5def-b9c1-eb2710172f5e

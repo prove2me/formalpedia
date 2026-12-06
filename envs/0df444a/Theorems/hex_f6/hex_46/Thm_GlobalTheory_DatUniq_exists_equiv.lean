@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_46.Thm_GlobalTheory_DatUniq_exists_equiv
 -- name    : GlobalTheory.DatUniq.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:28:22.07999+00:00
 -- url     : https://prove2.me/theorems/f646aff5-9199-5f73-afda-4908674c1a40

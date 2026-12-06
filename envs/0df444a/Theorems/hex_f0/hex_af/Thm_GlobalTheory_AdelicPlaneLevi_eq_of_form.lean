@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_af.Thm_GlobalTheory_AdelicPlaneLevi_eq_of_form
 -- name    : GlobalTheory.AdelicPlaneLevi.eq_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:58:23.373608+00:00
 -- url     : https://prove2.me/theorems/f0af317e-3572-590f-8653-ff44d9bd04ca

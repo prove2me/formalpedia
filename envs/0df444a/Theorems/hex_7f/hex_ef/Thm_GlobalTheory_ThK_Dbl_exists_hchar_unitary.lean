@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ef.Thm_GlobalTheory_ThK_Dbl_exists_hchar_unitary
 -- name    : GlobalTheory.ThK.Dbl.exists_hchar_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:47.751638+00:00
 -- url     : https://prove2.me/theorems/7fef0a41-3701-575c-8d21-fffa2f4f1e3e

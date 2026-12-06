@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_19.Thm_GlobalTheory_Hk3_OpsRows_opOf_rt
 -- name    : GlobalTheory.Hk3.OpsRows.opOf_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:56:18.887253+00:00
 -- url     : https://prove2.me/theorems/cb190b52-f290-5de9-ba97-5a5f25e50803

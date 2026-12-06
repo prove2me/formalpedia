@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6a.Thm_GlobalTheory_ArchTransportDir_continuous_toMixed
 -- name    : GlobalTheory.ArchTransportDir.continuous_toMixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:17.076481+00:00
 -- url     : https://prove2.me/theorems/976a6928-5012-54d3-8efc-b021dd993587

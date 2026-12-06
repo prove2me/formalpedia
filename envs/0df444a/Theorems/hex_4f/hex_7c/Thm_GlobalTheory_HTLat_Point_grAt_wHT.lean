@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7c.Thm_GlobalTheory_HTLat_Point_grAt_wHT
 -- name    : GlobalTheory.HTLat.Point.grAt_wHT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:37.274226+00:00
 -- url     : https://prove2.me/theorems/4f7c328b-8de2-5dbd-b1c9-8c5107da2a4b

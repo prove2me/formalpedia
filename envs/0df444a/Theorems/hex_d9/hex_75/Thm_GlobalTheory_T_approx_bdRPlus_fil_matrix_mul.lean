@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_75.Thm_GlobalTheory_T_approx_bdRPlus_fil_matrix_mul
 -- name    : GlobalTheory.T.approx_bdRPlus_fil_matrix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:05.659285+00:00
 -- url     : https://prove2.me/theorems/d9754790-3393-5831-9766-75b64c6d6e21

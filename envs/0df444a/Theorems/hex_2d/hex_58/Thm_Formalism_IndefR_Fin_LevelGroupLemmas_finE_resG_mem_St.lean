@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_58.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_finE_resG_mem_St
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.finE_resG_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T10:21:48.933054+00:00
 -- url     : https://prove2.me/theorems/2d58d862-58a2-5f15-82c6-d77fbb580169

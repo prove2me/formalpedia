@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cf.Thm_GlobalTheory_ArcData_hasArcData_of_traitData
 -- name    : GlobalTheory.ArcData.hasArcData_of_traitData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:20:51.137596+00:00
 -- url     : https://prove2.me/theorems/73cf4d22-d52a-5af7-921f-cd9c93e8572c

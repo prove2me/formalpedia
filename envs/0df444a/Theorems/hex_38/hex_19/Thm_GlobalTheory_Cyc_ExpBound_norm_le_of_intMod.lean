@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_19.Thm_GlobalTheory_Cyc_ExpBound_norm_le_of_intMod
 -- name    : GlobalTheory.Cyc.ExpBound.norm_le_of_intMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:30:27.919922+00:00
 -- url     : https://prove2.me/theorems/38193b27-9a11-5842-b800-d588ca0ade13

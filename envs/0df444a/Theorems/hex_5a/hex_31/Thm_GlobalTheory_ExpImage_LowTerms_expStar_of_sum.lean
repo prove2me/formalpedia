@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_31.Thm_GlobalTheory_ExpImage_LowTerms_expStar_of_sum
 -- name    : GlobalTheory.ExpImage.LowTerms.expStar_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:55:48.718099+00:00
 -- url     : https://prove2.me/theorems/5a318fd5-bdc5-572d-b149-b48087be31ca

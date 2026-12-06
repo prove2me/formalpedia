@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fc.Thm_GlobalTheory_WeilAdm_finIdem_mul
 -- name    : GlobalTheory.WeilAdm.finIdem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:25.022252+00:00
 -- url     : https://prove2.me/theorems/3efc12b3-8b12-565c-9db7-44f3ced2bae5

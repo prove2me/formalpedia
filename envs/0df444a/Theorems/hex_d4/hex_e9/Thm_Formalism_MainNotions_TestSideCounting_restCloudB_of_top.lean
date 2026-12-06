@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e9.Thm_Formalism_MainNotions_TestSideCounting_restCloudB_of_top
 -- name    : Formalism.MainNotions.TestSideCounting.restCloudB_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:48:52.570639+00:00
 -- url     : https://prove2.me/theorems/d4e95244-ac88-5d0b-9685-d4556c94fa92

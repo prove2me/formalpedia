@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_fd.Thm_GlobalTheory_RatCount_ncard_rat_mem_translate_le
 -- name    : GlobalTheory.RatCount.ncard_rat_mem_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:04:45.114201+00:00
 -- url     : https://prove2.me/theorems/7afdd0cc-1b96-5726-987e-a86c18fc06a5

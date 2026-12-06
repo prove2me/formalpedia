@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_GlobalTheory_LeviDesc_OrbFin_exists_compact_krylov
 -- name    : GlobalTheory.LeviDesc.OrbFin.exists_compact_krylov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:47:35.616221+00:00
 -- url     : https://prove2.me/theorems/90b4db1c-7f85-517e-8629-b951a6192587

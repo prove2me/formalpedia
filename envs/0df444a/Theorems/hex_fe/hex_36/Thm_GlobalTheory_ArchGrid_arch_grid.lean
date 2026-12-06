@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_36.Thm_GlobalTheory_ArchGrid_arch_grid
 -- name    : GlobalTheory.ArchGrid.arch_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:01:04.225128+00:00
 -- url     : https://prove2.me/theorems/fe36b29d-d68c-5a81-8998-4e1c8a18175a

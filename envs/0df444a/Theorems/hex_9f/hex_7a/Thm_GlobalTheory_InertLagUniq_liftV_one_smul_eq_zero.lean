@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7a.Thm_GlobalTheory_InertLagUniq_liftV_one_smul_eq_zero
 -- name    : GlobalTheory.InertLagUniq.liftV_one_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:47:07.482452+00:00
 -- url     : https://prove2.me/theorems/9f7abc8c-fd01-547a-812e-a9611b05fb6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d1.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_theta_add
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.theta_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:56:11.397757+00:00
 -- url     : https://prove2.me/theorems/95d1aa4f-b00d-509f-b042-42a636b5483e

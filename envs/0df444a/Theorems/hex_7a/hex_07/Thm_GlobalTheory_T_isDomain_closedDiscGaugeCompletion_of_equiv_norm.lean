@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_07.Thm_GlobalTheory_T_isDomain_closedDiscGaugeCompletion_of_equiv_norm
 -- name    : GlobalTheory.T.isDomain_closedDiscGaugeCompletion_of_equiv_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:10:09.494923+00:00
 -- url     : https://prove2.me/theorems/7a07fb57-d0cd-5226-a7f1-988ef4dc3bcf

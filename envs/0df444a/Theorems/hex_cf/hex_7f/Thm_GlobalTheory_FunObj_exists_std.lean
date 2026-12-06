@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7f.Thm_GlobalTheory_FunObj_exists_std
 -- name    : GlobalTheory.FunObj.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:04.534752+00:00
 -- url     : https://prove2.me/theorems/cf7fde02-b68b-5bad-9610-e9eef7c2abf7

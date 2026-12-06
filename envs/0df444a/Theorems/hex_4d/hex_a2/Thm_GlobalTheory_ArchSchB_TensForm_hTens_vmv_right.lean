@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a2.Thm_GlobalTheory_ArchSchB_TensForm_hTens_vmv_right
 -- name    : GlobalTheory.ArchSchB.TensForm.hTens_vmv_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:39:01.630302+00:00
 -- url     : https://prove2.me/theorems/4da2ee33-2622-5fb5-810a-0f64a0a3e101

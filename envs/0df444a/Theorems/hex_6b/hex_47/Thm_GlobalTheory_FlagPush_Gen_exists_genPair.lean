@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_47.Thm_GlobalTheory_FlagPush_Gen_exists_genPair
 -- name    : GlobalTheory.FlagPush.Gen.exists_genPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:15:52.249715+00:00
 -- url     : https://prove2.me/theorems/6b47e13e-a6f3-5f94-8465-61e7fbf257e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7e.Thm_GlobalTheory_DefU_LocAdm_isClosed_of_retract
 -- name    : GlobalTheory.DefU.LocAdm.isClosed_of_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:07:50.043209+00:00
 -- url     : https://prove2.me/theorems/0a7e4c7e-9511-530b-8953-97c48c602682

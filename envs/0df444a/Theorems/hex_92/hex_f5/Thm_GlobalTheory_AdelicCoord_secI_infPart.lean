@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f5.Thm_GlobalTheory_AdelicCoord_secI_infPart
 -- name    : GlobalTheory.AdelicCoord.secI_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:58:43.193411+00:00
 -- url     : https://prove2.me/theorems/92f5ea56-27b7-54af-9245-455910fb96d1

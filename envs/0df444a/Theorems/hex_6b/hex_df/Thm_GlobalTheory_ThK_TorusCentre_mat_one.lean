@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_df.Thm_GlobalTheory_ThK_TorusCentre_mat_one
 -- name    : GlobalTheory.ThK.TorusCentre.mat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:09.384531+00:00
 -- url     : https://prove2.me/theorems/6bdf6816-8c79-5ced-9779-b818dde334b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3b.Thm_GlobalTheory_T_leviDecomposition_gradedIsotropicFlag
 -- name    : GlobalTheory.T.leviDecomposition_gradedIsotropicFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:46:58.037683+00:00
 -- url     : https://prove2.me/theorems/523bc551-9b6f-552b-b60c-cb963f2bd2bb

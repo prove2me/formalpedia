@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c6.Thm_GlobalTheory_Cyc_InvKilled_invariants_killed
 -- name    : GlobalTheory.Cyc.InvKilled.invariants_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:34:07.574413+00:00
 -- url     : https://prove2.me/theorems/7bc61da7-1d27-5b74-b066-cb8c176146f7

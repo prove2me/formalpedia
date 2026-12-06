@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8c.Thm_GlobalTheory_ThK_Dbl_Vf2_fr_iff
 -- name    : GlobalTheory.ThK.Dbl.Vf2.fr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:25.118222+00:00
 -- url     : https://prove2.me/theorems/0b8cb2f9-57cb-5481-85b5-f8dc4e168304

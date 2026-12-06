@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7f.Thm_GlobalTheory_TwU_exists_isFrob_wToC
 -- name    : GlobalTheory.TwU.exists_isFrob_wToC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:03.719254+00:00
 -- url     : https://prove2.me/theorems/637f8ee2-1486-5fb3-939c-a470cdbb542d

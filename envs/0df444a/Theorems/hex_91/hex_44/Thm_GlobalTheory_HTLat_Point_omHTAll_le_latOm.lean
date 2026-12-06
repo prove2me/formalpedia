@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_44.Thm_GlobalTheory_HTLat_Point_omHTAll_le_latOm
 -- name    : GlobalTheory.HTLat.Point.omHTAll_le_latOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:26.625693+00:00
 -- url     : https://prove2.me/theorems/91449ad6-5502-51a7-b624-1eb49f442fc4

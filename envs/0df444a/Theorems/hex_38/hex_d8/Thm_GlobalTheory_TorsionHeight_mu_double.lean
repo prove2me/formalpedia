@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d8.Thm_GlobalTheory_TorsionHeight_mu_double
 -- name    : GlobalTheory.TorsionHeight.mu_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:47:07.345595+00:00
 -- url     : https://prove2.me/theorems/38d8e908-8510-5f33-8aad-5c5f806f9b9e

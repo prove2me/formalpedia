@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_50.Thm_GlobalTheory_BRing_gen
 -- name    : GlobalTheory.BRing.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:37:53.28855+00:00
 -- url     : https://prove2.me/theorems/fc50d573-9618-57b8-a382-c7929dc85401

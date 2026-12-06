@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_57.Thm_PositivityTheory_Pf1_CLGD_K_cm_composition_lift_holds
 -- name    : PositivityTheory.Pf1.CLGD.K.cm_composition_lift_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:46.592484+00:00
 -- url     : https://prove2.me/theorems/3957a60a-570c-559d-ba59-e5211377bbbb

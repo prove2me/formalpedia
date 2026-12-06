@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d0.Thm_GlobalTheory_BKReal_PiSys_iSl_of_mem
 -- name    : GlobalTheory.BKReal.PiSys.iSl_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:37:56.958504+00:00
 -- url     : https://prove2.me/theorems/6cd01a41-41ca-547b-a33c-d9f4e5ba0673

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fb.Thm_GlobalTheory_RowTransport_rho_X
 -- name    : GlobalTheory.RowTransport.rho_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:46:50.163597+00:00
 -- url     : https://prove2.me/theorems/c8fb59f1-fa52-5988-8473-74738cb72c06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_73.Thm_GlobalTheory_T_polynomialMatrixFamilyRep_lie_tensorProduct
 -- name    : GlobalTheory.T.polynomialMatrixFamilyRep_lie_tensorProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:07:21.852243+00:00
 -- url     : https://prove2.me/theorems/a373d15b-37b4-52bc-9b19-ae8f628d8464

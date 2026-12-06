@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7f.Thm_GlobalTheory_InertRhoLaw_darboux_rho_rho
 -- name    : GlobalTheory.InertRhoLaw.darboux_rho_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:52:28.25339+00:00
 -- url     : https://prove2.me/theorems/797f2548-adab-5224-9def-adbdcb460372

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c2.Thm_GlobalTheory_Mem_Df_RowsEx_span_image_eq_top
 -- name    : GlobalTheory.Mem.Df.RowsEx.span_image_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:46:26.968566+00:00
 -- url     : https://prove2.me/theorems/6ec21dd4-052f-571f-9529-a631b1c07766

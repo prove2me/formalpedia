@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_88.Thm_UpperTheory_Gal_Gen_count_pf
 -- name    : UpperTheory.Gal.Gen.count_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:46.483421+00:00
 -- url     : https://prove2.me/theorems/0d88ca11-9609-5e66-9955-1bd48a5be9f2

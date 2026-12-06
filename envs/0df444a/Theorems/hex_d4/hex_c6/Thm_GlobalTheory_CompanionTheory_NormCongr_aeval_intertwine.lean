@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c6.Thm_GlobalTheory_CompanionTheory_NormCongr_aeval_intertwine
 -- name    : GlobalTheory.CompanionTheory.NormCongr.aeval_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:30:03.200229+00:00
 -- url     : https://prove2.me/theorems/d4c6a48c-1f93-549e-a162-14ad6c7b716b

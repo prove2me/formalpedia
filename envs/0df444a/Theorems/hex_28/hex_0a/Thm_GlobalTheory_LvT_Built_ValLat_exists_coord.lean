@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0a.Thm_GlobalTheory_LvT_Built_ValLat_exists_coord
 -- name    : GlobalTheory.LvT.Built.ValLat.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:58.298048+00:00
 -- url     : https://prove2.me/theorems/280a4c0a-a0ad-597d-85c7-35573c3ced29

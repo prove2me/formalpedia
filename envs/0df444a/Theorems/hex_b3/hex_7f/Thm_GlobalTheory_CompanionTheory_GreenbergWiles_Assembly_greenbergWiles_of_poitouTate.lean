@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7f.Thm_GlobalTheory_CompanionTheory_GreenbergWiles_Assembly_greenbergWiles_of_poitouTate
 -- name    : GlobalTheory.CompanionTheory.GreenbergWiles.Assembly.greenbergWiles_of_poitouTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:44:50.578604+00:00
 -- url     : https://prove2.me/theorems/b37faa89-16fc-577b-bf9b-e35ef2096a41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fa.Thm_GlobalTheory_SeriesTie_RatUniv_ratBase
 -- name    : GlobalTheory.SeriesTie.RatUniv.ratBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:55.499757+00:00
 -- url     : https://prove2.me/theorems/2ffa97f7-226b-5a4e-8022-27d0fe776757

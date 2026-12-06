@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8a.Thm_GlobalTheory_exists_etale_hasQuot_of_lists
 -- name    : GlobalTheory.exists_etale_hasQuot_of_lists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:47.055193+00:00
 -- url     : https://prove2.me/theorems/708a9334-f4b7-5f04-a8b7-f455c59238a4

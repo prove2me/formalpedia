@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_ThetaLineDeriv_comp_mem_schA
 -- name    : GlobalTheory.ThetaLineDeriv.comp_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:20:32.448167+00:00
 -- url     : https://prove2.me/theorems/e13da824-59bf-5c8c-b392-d8dcb2bf8ce1

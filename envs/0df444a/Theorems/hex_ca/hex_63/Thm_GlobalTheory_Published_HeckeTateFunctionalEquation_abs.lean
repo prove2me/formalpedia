@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_63.Thm_GlobalTheory_Published_HeckeTateFunctionalEquation_abs
 -- name    : GlobalTheory.Published.HeckeTateFunctionalEquation.abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:34:32.179028+00:00
 -- url     : https://prove2.me/theorems/ca63e461-5509-5e96-ba36-58fdb53dffc7

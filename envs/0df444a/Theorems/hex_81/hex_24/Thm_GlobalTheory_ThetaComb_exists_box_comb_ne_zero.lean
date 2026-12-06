@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_24.Thm_GlobalTheory_ThetaComb_exists_box_comb_ne_zero
 -- name    : GlobalTheory.ThetaComb.exists_box_comb_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:22.454146+00:00
 -- url     : https://prove2.me/theorems/8124ded2-27ca-54fc-baba-16959def34ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_00.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_cT_mul
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.cT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:00:48.358131+00:00
 -- url     : https://prove2.me/theorems/a800957a-dd17-58a6-9d60-1f8ac6047224

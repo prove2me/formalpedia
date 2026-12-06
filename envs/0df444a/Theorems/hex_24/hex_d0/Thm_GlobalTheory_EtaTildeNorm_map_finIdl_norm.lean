@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d0.Thm_GlobalTheory_EtaTildeNorm_map_finIdl_norm
 -- name    : GlobalTheory.EtaTildeNorm.map_finIdl_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T18:55:29.317461+00:00
 -- url     : https://prove2.me/theorems/24d0599a-d797-5f8a-9221-a4829efe2967

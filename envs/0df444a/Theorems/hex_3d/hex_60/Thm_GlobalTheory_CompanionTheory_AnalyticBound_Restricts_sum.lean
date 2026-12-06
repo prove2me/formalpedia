@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_60.Thm_GlobalTheory_CompanionTheory_AnalyticBound_Restricts_sum
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.Restricts.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:37:52.488681+00:00
 -- url     : https://prove2.me/theorems/3d602133-7dab-5708-b701-7c706889fe24

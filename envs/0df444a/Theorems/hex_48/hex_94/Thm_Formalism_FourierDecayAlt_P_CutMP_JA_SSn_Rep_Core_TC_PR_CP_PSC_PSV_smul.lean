@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_94.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_PSC_PSV_smul
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.PSC.PSV.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:17.128708+00:00
 -- url     : https://prove2.me/theorems/489433d7-c2b5-589d-bec4-621105103616

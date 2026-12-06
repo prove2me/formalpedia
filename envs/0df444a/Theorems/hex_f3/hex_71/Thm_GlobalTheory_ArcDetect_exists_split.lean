@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_71.Thm_GlobalTheory_ArcDetect_exists_split
 -- name    : GlobalTheory.ArcDetect.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:29:11.626655+00:00
 -- url     : https://prove2.me/theorems/f371edab-a215-5a96-b10d-86678fc31f80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8d.Thm_GlobalTheory_SeeConjIdem_resS_idem_conj
 -- name    : GlobalTheory.SeeConjIdem.resS_idem_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:21.987455+00:00
 -- url     : https://prove2.me/theorems/cf8d41c6-5ff1-5d72-b5a6-0026578bee11

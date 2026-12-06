@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_03.Thm_GlobalTheory_CompanionTheory_LocAssembly_locJ_algebraMap
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.locJ_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:26:23.872376+00:00
 -- url     : https://prove2.me/theorems/1703c1ff-22c2-5940-aae1-4bd330b4a25c

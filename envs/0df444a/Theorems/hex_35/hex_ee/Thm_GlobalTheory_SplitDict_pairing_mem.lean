@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ee.Thm_GlobalTheory_SplitDict_pairing_mem
 -- name    : GlobalTheory.SplitDict.pairing_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:14:00.995374+00:00
 -- url     : https://prove2.me/theorems/35ee58de-a60b-502b-8868-0bdde8c88d6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8a.Thm_GlobalTheory_InertVac_om_fixes_latVac
 -- name    : GlobalTheory.InertVac.om_fixes_latVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:42.783577+00:00
 -- url     : https://prove2.me/theorems/458a6ebf-138c-5d29-8c30-c32314f1832c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_73.Thm_PositivityTheory_HtPt_Ppic_kTriv_transl
 -- name    : PositivityTheory.HtPt.Ppic.kTriv_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:59:50.758541+00:00
 -- url     : https://prove2.me/theorems/0e73245e-7675-594b-8a0f-cba352162800

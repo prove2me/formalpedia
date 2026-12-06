@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_22.Thm_GlobalTheory_MtInProd_idemF_apply
 -- name    : GlobalTheory.MtInProd.idemF_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:14.032488+00:00
 -- url     : https://prove2.me/theorems/97229650-2da0-5cb0-a0db-341f2b5ec0c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a2.Thm_GlobalTheory_KSplit_mapB_mem_indSp
 -- name    : GlobalTheory.KSplit.mapB_mem_indSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:05:45.853127+00:00
 -- url     : https://prove2.me/theorems/73a2a605-4eeb-5355-aa82-dbfde987c39d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_22.Thm_GlobalTheory_BRing_prim
 -- name    : GlobalTheory.BRing.prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:08.113267+00:00
 -- url     : https://prove2.me/theorems/e422ad88-3e86-5cdd-81ae-30478f78d647

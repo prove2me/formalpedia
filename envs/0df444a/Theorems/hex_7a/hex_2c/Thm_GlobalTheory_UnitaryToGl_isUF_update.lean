@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2c.Thm_GlobalTheory_UnitaryToGl_isUF_update
 -- name    : GlobalTheory.UnitaryToGl.isUF_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:34.167733+00:00
 -- url     : https://prove2.me/theorems/7a2cb6dd-51a3-531e-a32f-935b13ae0fb7

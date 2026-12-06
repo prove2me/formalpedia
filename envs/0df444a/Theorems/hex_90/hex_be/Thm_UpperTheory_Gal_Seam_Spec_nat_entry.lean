@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_be.Thm_UpperTheory_Gal_Seam_Spec_nat_entry
 -- name    : UpperTheory.Gal.Seam.Spec.nat_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:57.759696+00:00
 -- url     : https://prove2.me/theorems/90beff98-3726-5442-80cc-02d1c760ff84

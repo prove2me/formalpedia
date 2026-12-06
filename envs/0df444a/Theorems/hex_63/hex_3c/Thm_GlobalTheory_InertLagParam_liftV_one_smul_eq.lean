@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3c.Thm_GlobalTheory_InertLagParam_liftV_one_smul_eq
 -- name    : GlobalTheory.InertLagParam.liftV_one_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:12.113425+00:00
 -- url     : https://prove2.me/theorems/633cbecb-e965-5764-b38e-96179e3dcfd8

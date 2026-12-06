@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bc.Thm_GlobalTheory_BSP_TopBasis_eq_zero_of_forall_mem
 -- name    : GlobalTheory.BSP.TopBasis.eq_zero_of_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:48.491361+00:00
 -- url     : https://prove2.me/theorems/2ebc120e-08d8-5b34-82e1-2acb023262d5

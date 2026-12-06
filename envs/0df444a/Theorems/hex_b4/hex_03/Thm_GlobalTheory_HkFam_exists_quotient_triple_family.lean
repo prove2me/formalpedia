@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_03.Thm_GlobalTheory_HkFam_exists_quotient_triple_family
 -- name    : GlobalTheory.HkFam.exists_quotient_triple_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:52:54.77474+00:00
 -- url     : https://prove2.me/theorems/b403d36c-55ef-5eca-bbfe-a4e49822fdf1

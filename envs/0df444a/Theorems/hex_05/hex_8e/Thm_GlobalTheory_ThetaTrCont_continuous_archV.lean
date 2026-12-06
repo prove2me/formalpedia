@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8e.Thm_GlobalTheory_ThetaTrCont_continuous_archV
 -- name    : GlobalTheory.ThetaTrCont.continuous_archV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:56:43.40401+00:00
 -- url     : https://prove2.me/theorems/058ecfb8-11c5-545f-a492-cc30144f5b0f

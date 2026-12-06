@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d3.Thm_GlobalTheory_WeakApproxGL_exists_rat_det_pos
 -- name    : GlobalTheory.WeakApproxGL.exists_rat_det_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:20.643175+00:00
 -- url     : https://prove2.me/theorems/e9d3ec36-0328-5ecb-8161-bcded8516603

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2d.Thm_GlobalTheory_BSP_DiscDvd_dvd_E
 -- name    : GlobalTheory.BSP.DiscDvd.dvd_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:27:25.089527+00:00
 -- url     : https://prove2.me/theorems/582d1aed-0933-55cf-8706-54f09625dfa1

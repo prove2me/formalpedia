@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2e.Thm_GlobalTheory_SemiPosEtale_semiPos_of_pull_etale
 -- name    : GlobalTheory.SemiPosEtale.semiPos_of_pull_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:04:42.593065+00:00
 -- url     : https://prove2.me/theorems/002ee54b-5932-52c8-9014-7687e9e775bc

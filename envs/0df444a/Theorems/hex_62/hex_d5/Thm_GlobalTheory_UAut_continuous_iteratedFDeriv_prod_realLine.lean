@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d5.Thm_GlobalTheory_UAut_continuous_iteratedFDeriv_prod_realLine
 -- name    : GlobalTheory.UAut.continuous_iteratedFDeriv_prod_realLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:49.095821+00:00
 -- url     : https://prove2.me/theorems/62d57f17-9a9d-5140-865a-aa3e960cbb56

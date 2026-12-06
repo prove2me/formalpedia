@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8d.Thm_GlobalTheory_SeeInt_exists_conj_intertwiner
 -- name    : GlobalTheory.SeeInt.exists_conj_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:14:30.798074+00:00
 -- url     : https://prove2.me/theorems/598d7859-9550-5ec5-b76c-9000cc3a0872

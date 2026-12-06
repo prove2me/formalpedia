@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c5.Thm_GlobalTheory_ArchTransportDir_arch_projection_real_smul
 -- name    : GlobalTheory.ArchTransportDir.arch_projection_real_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:28:58.130649+00:00
 -- url     : https://prove2.me/theorems/bcc556b1-18c4-5ed3-b1b3-160123821a2c

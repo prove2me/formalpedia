@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4c.Thm_GlobalTheory_TensRep_hom_tens
 -- name    : GlobalTheory.TensRep.hom_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:41:31.321067+00:00
 -- url     : https://prove2.me/theorems/824c2f04-67bf-5b02-94b2-d0a1a0284391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f1.Thm_GlobalTheory_DepthSum_depth_sum_record
 -- name    : GlobalTheory.DepthSum.depth_sum_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:59:40.546285+00:00
 -- url     : https://prove2.me/theorems/09f10b8a-a7aa-5c79-a479-2bccbd143c0f

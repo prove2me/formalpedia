@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f4.Thm_SearchNeutrality_ShortTerm_ns_price_order
 -- name    : SearchNeutrality.ShortTerm.ns_price_order
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:38:32.858769+00:00
 -- url     : https://prove2.me/theorems/8af4f74d-3f49-4b8e-ad02-8a97ff54ddc3

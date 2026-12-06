@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d4.Thm_GlobalTheory_SupConstSize_supConst_size
 -- name    : GlobalTheory.SupConstSize.supConst_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:21:19.5834+00:00
 -- url     : https://prove2.me/theorems/fbd45d9e-e02c-53bb-901c-17280a5ee260

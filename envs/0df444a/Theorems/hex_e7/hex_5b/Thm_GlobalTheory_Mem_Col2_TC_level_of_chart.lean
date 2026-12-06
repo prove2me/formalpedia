@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5b.Thm_GlobalTheory_Mem_Col2_TC_level_of_chart
 -- name    : GlobalTheory.Mem.Col2.TC.level_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:14.509629+00:00
 -- url     : https://prove2.me/theorems/e75b75c3-f5a1-5f84-8065-498665a9e346

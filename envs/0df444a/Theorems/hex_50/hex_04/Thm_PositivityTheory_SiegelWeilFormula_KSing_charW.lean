@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_04.Thm_PositivityTheory_SiegelWeilFormula_KSing_charW
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.charW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:00:33.735585+00:00
 -- url     : https://prove2.me/theorems/500476f7-60ca-57c4-ba9d-d80b3d4ca0b6

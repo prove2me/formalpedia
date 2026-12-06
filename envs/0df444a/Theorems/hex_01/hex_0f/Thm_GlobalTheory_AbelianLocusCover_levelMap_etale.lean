@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0f.Thm_GlobalTheory_AbelianLocusCover_levelMap_etale
 -- name    : GlobalTheory.AbelianLocusCover.levelMap_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:10:41.890157+00:00
 -- url     : https://prove2.me/theorems/010fa5ed-491d-517f-8197-f5fb494a47bf

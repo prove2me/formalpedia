@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5e.Thm_GlobalTheory_HolDict_exists_equiv_of_holFn
 -- name    : GlobalTheory.HolDict.exists_equiv_of_holFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:14:52.216335+00:00
 -- url     : https://prove2.me/theorems/415e2404-81a4-5770-890f-0c7028f7f058

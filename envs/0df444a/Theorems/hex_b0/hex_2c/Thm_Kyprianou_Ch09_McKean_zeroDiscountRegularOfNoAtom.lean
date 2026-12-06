@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_2c.Thm_Kyprianou_Ch09_McKean_zeroDiscountRegularOfNoAtom
 -- name    : Kyprianou.Ch09.McKean.zeroDiscountRegularOfNoAtom
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T23:23:04.769005+00:00
 -- url     : https://prove2.me/theorems/b02c2cd1-3ba9-5d38-8379-83fb114ff1bf

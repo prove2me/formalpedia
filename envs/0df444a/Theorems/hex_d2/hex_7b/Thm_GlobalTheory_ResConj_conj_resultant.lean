@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7b.Thm_GlobalTheory_ResConj_conj_resultant
 -- name    : GlobalTheory.ResConj.conj_resultant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:57.951327+00:00
 -- url     : https://prove2.me/theorems/d27b60a2-7c85-5b92-91ff-d3e126becdbf

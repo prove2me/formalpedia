@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_43.Thm_GlobalTheory_TopNorm_classSums_topNorm
 -- name    : GlobalTheory.TopNorm.classSums_topNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:12:41.766879+00:00
 -- url     : https://prove2.me/theorems/c343e79f-3489-564e-92b9-5485f2eda329

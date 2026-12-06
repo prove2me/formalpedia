@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_56.Thm_GlobalTheory_DownLift_SplitIntLift_lift_of_integral
 -- name    : GlobalTheory.DownLift.SplitIntLift.lift_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:01:53.607559+00:00
 -- url     : https://prove2.me/theorems/d9565798-7eb0-5ed4-aced-4c3dc528a0f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_53.Thm_GlobalTheory_hasQuot_of_openCover
 -- name    : GlobalTheory.hasQuot_of_openCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:02:43.553724+00:00
 -- url     : https://prove2.me/theorems/89534a3c-43cb-5f2e-9b88-68efda40d78f

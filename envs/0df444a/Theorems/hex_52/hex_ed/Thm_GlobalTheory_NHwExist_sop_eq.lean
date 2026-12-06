@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ed.Thm_GlobalTheory_NHwExist_sop_eq
 -- name    : GlobalTheory.NHwExist.sop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:47.881994+00:00
 -- url     : https://prove2.me/theorems/52ed92e7-27b5-55b3-86d3-c49e99f0792a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4c.Thm_GlobalTheory_SplitDetValue_det_modulus_chi
 -- name    : GlobalTheory.SplitDetValue.det_modulus_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:12:59.819862+00:00
 -- url     : https://prove2.me/theorems/ce4c4b87-a3ff-539e-8031-52d0dce6bb17

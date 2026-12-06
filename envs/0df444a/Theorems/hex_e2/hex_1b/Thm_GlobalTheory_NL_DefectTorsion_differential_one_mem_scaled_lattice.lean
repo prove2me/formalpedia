@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1b.Thm_GlobalTheory_NL_DefectTorsion_differential_one_mem_scaled_lattice
 -- name    : GlobalTheory.NL.DefectTorsion.differential_one_mem_scaled_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:11.956376+00:00
 -- url     : https://prove2.me/theorems/e21be3b8-5c5c-514b-9947-f603567e02a3

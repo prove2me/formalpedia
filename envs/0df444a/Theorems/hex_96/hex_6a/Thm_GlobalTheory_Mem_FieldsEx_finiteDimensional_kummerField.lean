@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6a.Thm_GlobalTheory_Mem_FieldsEx_finiteDimensional_kummerField
 -- name    : GlobalTheory.Mem.FieldsEx.finiteDimensional_kummerField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:02:16.733085+00:00
 -- url     : https://prove2.me/theorems/966a5b7d-c03d-5c5f-b6e5-c90ed66c0a37

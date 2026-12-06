@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cf.Thm_GlobalTheory_LeviUnique_form_smul_left
 -- name    : GlobalTheory.LeviUnique.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:02.393816+00:00
 -- url     : https://prove2.me/theorems/97cfcdb6-6e10-578c-b387-106f1f198d55

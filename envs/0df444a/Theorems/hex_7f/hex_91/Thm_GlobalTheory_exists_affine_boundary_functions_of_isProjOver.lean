@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_91.Thm_GlobalTheory_exists_affine_boundary_functions_of_isProjOver
 -- name    : GlobalTheory.exists_affine_boundary_functions_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:55.961269+00:00
 -- url     : https://prove2.me/theorems/7f91f66b-4761-5ae7-ba4e-b3e87b36502f

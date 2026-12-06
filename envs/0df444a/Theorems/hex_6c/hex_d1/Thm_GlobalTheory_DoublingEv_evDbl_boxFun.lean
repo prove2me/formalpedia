@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d1.Thm_GlobalTheory_DoublingEv_evDbl_boxFun
 -- name    : GlobalTheory.DoublingEv.evDbl_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:48:18.545341+00:00
 -- url     : https://prove2.me/theorems/6cd1c459-a50f-5204-b204-fff2cb20458e

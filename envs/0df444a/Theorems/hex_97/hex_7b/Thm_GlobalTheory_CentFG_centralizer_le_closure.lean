@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7b.Thm_GlobalTheory_CentFG_centralizer_le_closure
 -- name    : GlobalTheory.CentFG.centralizer_le_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:14:52.289945+00:00
 -- url     : https://prove2.me/theorems/977b03f0-6bb0-5de4-a3b0-95ccc1928d71

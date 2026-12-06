@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_38.Thm_GlobalTheory_AlgWtF_tenRepF_isIrreducible
 -- name    : GlobalTheory.AlgWtF.tenRepF_isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:15:45.948107+00:00
 -- url     : https://prove2.me/theorems/ae3878ad-e125-5543-815e-5f253520bdcb

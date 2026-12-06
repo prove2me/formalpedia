@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_70.Thm_GlobalTheory_St_G_frame_local_basis_unitriangular
 -- name    : GlobalTheory.St.G.frame_local_basis_unitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:18:28.941517+00:00
 -- url     : https://prove2.me/theorems/4170a088-a843-52a4-92ad-a4cd24f40a9a

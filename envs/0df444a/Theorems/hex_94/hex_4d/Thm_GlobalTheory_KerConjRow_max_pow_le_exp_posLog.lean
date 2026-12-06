@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_GlobalTheory_KerConjRow_max_pow_le_exp_posLog
 -- name    : GlobalTheory.KerConjRow.max_pow_le_exp_posLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:06:10.936492+00:00
 -- url     : https://prove2.me/theorems/944d0423-f63f-52d8-acce-ff63c54e6e7f

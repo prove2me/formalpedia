@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d6.Thm_GlobalTheory_smooth_conj_commutes_act
 -- name    : GlobalTheory.smooth_conj_commutes_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:51:01.201865+00:00
 -- url     : https://prove2.me/theorems/8bd65b2c-957f-5fca-8839-2bcbf5a56223

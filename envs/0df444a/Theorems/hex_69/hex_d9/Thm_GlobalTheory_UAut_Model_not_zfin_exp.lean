@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d9.Thm_GlobalTheory_UAut_Model_not_zfin_exp
 -- name    : GlobalTheory.UAut.Model.not_zfin_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:08:35.398322+00:00
 -- url     : https://prove2.me/theorems/69d9e42b-c33f-5cba-8b3a-e30afdf52cf0

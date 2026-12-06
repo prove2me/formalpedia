@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ac.Thm_UpperTheory_V_Cm_center_UC
 -- name    : UpperTheory.V.Cm.center_UC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:57:25.713215+00:00
 -- url     : https://prove2.me/theorems/b8ac9b58-66b3-5f39-b87e-a5f97bb12147

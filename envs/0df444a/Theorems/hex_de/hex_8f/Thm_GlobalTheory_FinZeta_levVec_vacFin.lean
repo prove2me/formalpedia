@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8f.Thm_GlobalTheory_FinZeta_levVec_vacFin
 -- name    : GlobalTheory.FinZeta.levVec_vacFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:59:58.256235+00:00
 -- url     : https://prove2.me/theorems/de8f258b-9fe2-58d1-b4c7-d173ff92ca2b

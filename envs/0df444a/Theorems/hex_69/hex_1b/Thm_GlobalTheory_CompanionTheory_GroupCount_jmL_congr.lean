@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1b.Thm_GlobalTheory_CompanionTheory_GroupCount_jmL_congr
 -- name    : GlobalTheory.CompanionTheory.GroupCount.jmL_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:32.064207+00:00
 -- url     : https://prove2.me/theorems/691bda07-3823-5b71-9313-9274c4baf43f

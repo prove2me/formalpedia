@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_35.Thm_GlobalTheory_TwBridgeInhab_locChar_q
 -- name    : GlobalTheory.TwBridgeInhab.locChar_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:42.155462+00:00
 -- url     : https://prove2.me/theorems/de351d7d-893d-5bd0-aa04-99876ecd0b0a

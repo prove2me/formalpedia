@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9f.Thm_GlobalTheory_IndNonzero_exists_equivariant
 -- name    : GlobalTheory.IndNonzero.exists_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:09:59.794621+00:00
 -- url     : https://prove2.me/theorems/619f39ee-dd8e-5e1a-b55d-def8b8c5986d

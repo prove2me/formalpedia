@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b9.Thm_PositivityTheory_Pf1_CLGD_Bridge_charPol_res
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.charPol_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:12:18.393549+00:00
 -- url     : https://prove2.me/theorems/34b92eda-893e-519b-8d78-e2b18c41fb40

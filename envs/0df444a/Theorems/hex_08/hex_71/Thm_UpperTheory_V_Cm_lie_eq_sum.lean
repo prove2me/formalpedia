@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_71.Thm_UpperTheory_V_Cm_lie_eq_sum
 -- name    : UpperTheory.V.Cm.lie_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:35.198889+00:00
 -- url     : https://prove2.me/theorems/0871285a-1fdb-5bd2-8279-1c2257ffe93d

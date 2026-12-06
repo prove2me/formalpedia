@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5b.Thm_GlobalTheory_CartanLinTransfer_phi_smul_realAd
 -- name    : GlobalTheory.CartanLinTransfer.phi_smul_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:29.466417+00:00
 -- url     : https://prove2.me/theorems/ed5b0409-a2b9-53e2-90a1-6d80bf751516

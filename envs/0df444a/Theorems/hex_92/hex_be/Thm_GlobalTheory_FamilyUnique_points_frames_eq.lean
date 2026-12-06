@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_be.Thm_GlobalTheory_FamilyUnique_points_frames_eq
 -- name    : GlobalTheory.FamilyUnique.points_frames_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:11:40.41231+00:00
 -- url     : https://prove2.me/theorems/92beb8e9-8c40-55a9-b83f-28ffde2b8b89

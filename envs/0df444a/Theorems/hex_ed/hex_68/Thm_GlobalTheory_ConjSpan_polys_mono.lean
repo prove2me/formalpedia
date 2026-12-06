@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_68.Thm_GlobalTheory_ConjSpan_polys_mono
 -- name    : GlobalTheory.ConjSpan.polys_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:59:16.814745+00:00
 -- url     : https://prove2.me/theorems/ed68fa7c-cdfa-5012-bdcd-45e5e3c21013

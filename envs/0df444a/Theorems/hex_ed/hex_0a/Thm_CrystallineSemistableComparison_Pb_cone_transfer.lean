@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0a.Thm_CrystallineSemistableComparison_Pb_cone_transfer
 -- name    : CrystallineSemistableComparison.Pb.cone_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:46:14.910612+00:00
 -- url     : https://prove2.me/theorems/ed0a2b7e-3444-5afa-8577-d024007bbb5b

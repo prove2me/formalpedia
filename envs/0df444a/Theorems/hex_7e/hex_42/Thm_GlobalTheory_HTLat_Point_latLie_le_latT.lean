@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_42.Thm_GlobalTheory_HTLat_Point_latLie_le_latT
 -- name    : GlobalTheory.HTLat.Point.latLie_le_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:18.236658+00:00
 -- url     : https://prove2.me/theorems/7e42a63d-1e78-5961-bb4c-c5382aa6970d

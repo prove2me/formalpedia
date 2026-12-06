@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_11.Thm_GlobalTheory_eventually_le_of_poly_asymptotics
 -- name    : GlobalTheory.eventually_le_of_poly_asymptotics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:11.931292+00:00
 -- url     : https://prove2.me/theorems/501170d4-c87c-51c7-94e5-339b2db6af4d

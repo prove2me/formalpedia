@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_Formalism_L2_G_Model_flatHH
 -- name    : Formalism.L2.G.Model.flatHH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:51:28.506142+00:00
 -- url     : https://prove2.me/theorems/ed694d19-e98b-506e-b90f-fa78d1ddaa74

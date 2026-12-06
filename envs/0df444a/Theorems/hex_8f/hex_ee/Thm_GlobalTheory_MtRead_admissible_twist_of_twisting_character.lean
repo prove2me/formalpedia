@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ee.Thm_GlobalTheory_MtRead_admissible_twist_of_twisting_character
 -- name    : GlobalTheory.MtRead.admissible_twist_of_twisting_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:05:41.389701+00:00
 -- url     : https://prove2.me/theorems/8feef7c6-002d-56ec-8d85-119ecbc172be

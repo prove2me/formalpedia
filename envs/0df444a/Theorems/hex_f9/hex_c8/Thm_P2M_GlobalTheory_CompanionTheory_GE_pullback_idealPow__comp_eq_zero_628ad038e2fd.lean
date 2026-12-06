@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c8.Thm_P2M_GlobalTheory_CompanionTheory_GE_pullback_idealPow__comp_eq_zero_628ad038e2fd
 -- name    : P2M_GlobalTheory_CompanionTheory_GE_pullback_idealPow__comp_eq_zero_628ad038e2fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:14:58.734076+00:00
 -- url     : https://prove2.me/theorems/f9c856c9-c3e1-5f29-95a5-097500186598

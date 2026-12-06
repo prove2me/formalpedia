@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1a.Thm_PositivityTheory_HtPt_Ppic_transl
 -- name    : PositivityTheory.HtPt.Ppic.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:59:34.366549+00:00
 -- url     : https://prove2.me/theorems/d41ad27d-d9e0-5c79-a9e2-327d66b4946d

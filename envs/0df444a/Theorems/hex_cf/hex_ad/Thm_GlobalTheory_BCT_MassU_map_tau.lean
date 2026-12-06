@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ad.Thm_GlobalTheory_BCT_MassU_map_tau
 -- name    : GlobalTheory.BCT.MassU.map_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:02.203798+00:00
 -- url     : https://prove2.me/theorems/cfad7e85-dfb4-59ad-9152-2a59e0b8424e

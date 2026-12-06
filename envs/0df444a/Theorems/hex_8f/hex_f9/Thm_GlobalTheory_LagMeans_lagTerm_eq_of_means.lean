@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f9.Thm_GlobalTheory_LagMeans_lagTerm_eq_of_means
 -- name    : GlobalTheory.LagMeans.lagTerm_eq_of_means
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:01.367984+00:00
 -- url     : https://prove2.me/theorems/8ff96ab6-feee-5b6d-9e21-07da439ff9cf

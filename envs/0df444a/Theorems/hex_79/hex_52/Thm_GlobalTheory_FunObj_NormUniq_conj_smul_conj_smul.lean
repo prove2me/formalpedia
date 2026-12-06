@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_52.Thm_GlobalTheory_FunObj_NormUniq_conj_smul_conj_smul
 -- name    : GlobalTheory.FunObj.NormUniq.conj_smul_conj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:46.757337+00:00
 -- url     : https://prove2.me/theorems/79529fdf-5022-5c25-8a33-1142149ba9e0

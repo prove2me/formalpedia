@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b5.Thm_GlobalTheory_BigDat_mapV_mem_latV_of_char
 -- name    : GlobalTheory.BigDat.mapV_mem_latV_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:17:00.003416+00:00
 -- url     : https://prove2.me/theorems/7ab53968-d771-595f-8879-de4466c1561c

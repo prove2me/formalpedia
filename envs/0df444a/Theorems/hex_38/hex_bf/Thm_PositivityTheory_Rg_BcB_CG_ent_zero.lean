@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_bf.Thm_PositivityTheory_Rg_BcB_CG_ent_zero
 -- name    : PositivityTheory.Rg.BcB.CG.ent_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:40:38.269909+00:00
 -- url     : https://prove2.me/theorems/38bf8833-2707-53c9-9f5a-9999734f191d

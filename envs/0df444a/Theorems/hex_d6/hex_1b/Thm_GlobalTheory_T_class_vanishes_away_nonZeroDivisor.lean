@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1b.Thm_GlobalTheory_T_class_vanishes_away_nonZeroDivisor
 -- name    : GlobalTheory.T.class_vanishes_away_nonZeroDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:11:57.428391+00:00
 -- url     : https://prove2.me/theorems/d61b9642-cf0f-5775-afd3-0a793bfb633f

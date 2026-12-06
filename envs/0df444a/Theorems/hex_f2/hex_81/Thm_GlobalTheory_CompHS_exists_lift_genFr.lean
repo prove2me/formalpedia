@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_81.Thm_GlobalTheory_CompHS_exists_lift_genFr
 -- name    : GlobalTheory.CompHS.exists_lift_genFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:02.114874+00:00
 -- url     : https://prove2.me/theorems/f2815e1a-f765-5979-9665-292531d3ec85

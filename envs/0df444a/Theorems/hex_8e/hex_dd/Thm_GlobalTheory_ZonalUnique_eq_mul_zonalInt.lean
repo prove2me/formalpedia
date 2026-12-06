@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_dd.Thm_GlobalTheory_ZonalUnique_eq_mul_zonalInt
 -- name    : GlobalTheory.ZonalUnique.eq_mul_zonalInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:36.068976+00:00
 -- url     : https://prove2.me/theorems/8edd8f64-fe00-5f01-927a-3af0c0a0807e

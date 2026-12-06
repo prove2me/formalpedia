@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_83.Thm_GlobalTheory_PsType_clear_upper_right
 -- name    : GlobalTheory.PsType.clear_upper_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:27.761887+00:00
 -- url     : https://prove2.me/theorems/bf83e076-e0dd-5116-b796-0b946759ea48

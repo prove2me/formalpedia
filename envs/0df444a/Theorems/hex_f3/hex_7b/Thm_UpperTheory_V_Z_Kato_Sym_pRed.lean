@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7b.Thm_UpperTheory_V_Z_Kato_Sym_pRed
 -- name    : UpperTheory.V.Z.Kato.Sym.pRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:46:38.371572+00:00
 -- url     : https://prove2.me/theorems/f37b1064-d421-59bd-97ff-142d698d15e2

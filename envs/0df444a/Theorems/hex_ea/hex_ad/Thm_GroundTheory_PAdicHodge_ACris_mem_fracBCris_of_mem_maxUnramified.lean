@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ad.Thm_GroundTheory_PAdicHodge_ACris_mem_fracBCris_of_mem_maxUnramified
 -- name    : GroundTheory.PAdicHodge.ACris.mem_fracBCris_of_mem_maxUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:00:28.41614+00:00
 -- url     : https://prove2.me/theorems/eaad9a40-c90f-5d7f-ad19-837cd92026ff

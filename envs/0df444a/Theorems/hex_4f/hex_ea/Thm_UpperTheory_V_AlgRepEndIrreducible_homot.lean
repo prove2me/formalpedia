@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ea.Thm_UpperTheory_V_AlgRepEndIrreducible_homot
 -- name    : UpperTheory.V.AlgRepEndIrreducible.homot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:57:59.159495+00:00
 -- url     : https://prove2.me/theorems/4feada07-694a-5a9e-b9ca-a9291fc0974c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c9.Thm_GlobalTheory_ThKLin_I_linear
 -- name    : GlobalTheory.ThKLin.I_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:08.3542+00:00
 -- url     : https://prove2.me/theorems/42c9b83f-9bd7-5ccf-acbd-940caf18144b

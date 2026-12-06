@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_df.Thm_Formalism_L2_FormalSeriesBounds_noLinSelf_of
 -- name    : Formalism.L2.FormalSeriesBounds.noLinSelf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:39:02.499138+00:00
 -- url     : https://prove2.me/theorems/23df2d9e-dc64-50d8-be65-787c82fdfb14

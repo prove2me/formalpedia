@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_Top_TowerOverReals_tower_I1_of_reference_linked
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.TowerOverReals.tower_I1_of_reference_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T09:59:46.175136+00:00
 -- url     : https://prove2.me/theorems/d46751aa-61ce-5439-83ab-cb7044a3ed81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_87.Thm_GlobalTheory_LamT_cusp_bound_allEmb
 -- name    : GlobalTheory.LamT.cusp_bound_allEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:21:57.216889+00:00
 -- url     : https://prove2.me/theorems/05874922-6977-53b2-9aa0-8c107dae956c

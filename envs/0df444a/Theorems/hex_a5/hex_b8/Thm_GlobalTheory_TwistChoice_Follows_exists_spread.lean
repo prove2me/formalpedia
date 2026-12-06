@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b8.Thm_GlobalTheory_TwistChoice_Follows_exists_spread
 -- name    : GlobalTheory.TwistChoice.Follows.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:43.344661+00:00
 -- url     : https://prove2.me/theorems/a5b804ae-c91d-560f-be72-4bd26ff1723e

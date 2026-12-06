@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_24.Thm_UpperTheory_V_AlgRepEndIrreducible_holMul
 -- name    : UpperTheory.V.AlgRepEndIrreducible.holMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:07:11.642225+00:00
 -- url     : https://prove2.me/theorems/c424c438-25ab-5af7-a8de-0b4f3781ddc4

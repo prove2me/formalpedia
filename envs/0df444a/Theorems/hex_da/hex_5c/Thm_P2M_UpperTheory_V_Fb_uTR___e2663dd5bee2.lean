@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5c.Thm_P2M_UpperTheory_V_Fb_uTR___e2663dd5bee2
 -- name    : P2M_UpperTheory_V_Fb_uTR___e2663dd5bee2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:57:11.496263+00:00
 -- url     : https://prove2.me/theorems/da5cf677-bb0d-5278-8cf3-8f8453fd1685

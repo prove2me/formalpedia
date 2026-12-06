@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fd.Thm_GlobalTheory_LeviDesc_LeviHoms_uH_mem_iff
 -- name    : GlobalTheory.LeviDesc.LeviHoms.uH_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:19:17.157872+00:00
 -- url     : https://prove2.me/theorems/7ffd4ee5-9d58-5bab-94eb-0e3269ed8554

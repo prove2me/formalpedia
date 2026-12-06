@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_66.Thm_GlobalTheory_ConsEta_finEval_ideleMap_localIdele
 -- name    : GlobalTheory.ConsEta.finEval_ideleMap_localIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:06:33.826062+00:00
 -- url     : https://prove2.me/theorems/8f666365-71da-5507-a199-12f80d768032

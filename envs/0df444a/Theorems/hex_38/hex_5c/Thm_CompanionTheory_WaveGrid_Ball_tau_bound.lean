@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5c.Thm_CompanionTheory_WaveGrid_Ball_tau_bound
 -- name    : CompanionTheory.WaveGrid.Ball.tau_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:38:42.351617+00:00
 -- url     : https://prove2.me/theorems/385c9ea7-0f32-5c5f-aaa9-09d4f4842fbb

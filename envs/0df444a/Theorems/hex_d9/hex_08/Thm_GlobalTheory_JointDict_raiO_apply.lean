@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_08.Thm_GlobalTheory_JointDict_raiO_apply
 -- name    : GlobalTheory.JointDict.raiO_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:52:20.170662+00:00
 -- url     : https://prove2.me/theorems/d908a979-51f0-5b80-a752-044f9a903f22

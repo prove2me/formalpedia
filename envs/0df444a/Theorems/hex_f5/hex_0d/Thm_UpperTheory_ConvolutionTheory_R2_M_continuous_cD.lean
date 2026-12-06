@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0d.Thm_UpperTheory_ConvolutionTheory_R2_M_continuous_cD
 -- name    : UpperTheory.ConvolutionTheory.R2.M.continuous_cD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:49.368987+00:00
 -- url     : https://prove2.me/theorems/f50d4420-a775-5c3c-b928-b2df2c4fefe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_40.Thm_GlobalTheory_TwFour_norm_coef_le
 -- name    : GlobalTheory.TwFour.norm_coef_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:35.011965+00:00
 -- url     : https://prove2.me/theorems/004064be-5957-5a0e-961f-09646f81955f

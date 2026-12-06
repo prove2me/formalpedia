@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_GlobalTheory_StepVec_locDatum_eq_viaRed
 -- name    : GlobalTheory.StepVec.locDatum_eq_viaRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:21:51.320477+00:00
 -- url     : https://prove2.me/theorems/90b43896-1abe-5242-87e5-a48904c82801

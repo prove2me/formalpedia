@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bb.Thm_GlobalTheory_ZM_OpenFamily_nonempty_wFam
 -- name    : GlobalTheory.ZM.OpenFamily.nonempty_wFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:53:43.020251+00:00
 -- url     : https://prove2.me/theorems/e3bb92e6-9cf5-54ce-8331-7fb426708042

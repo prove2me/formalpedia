@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ca.Thm_GlobalTheory_ThK_Adapt_bijective_of_symp
 -- name    : GlobalTheory.ThK.Adapt.bijective_of_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:18.763547+00:00
 -- url     : https://prove2.me/theorems/3fca865b-80e1-5f5b-98a4-f931b33d32b4

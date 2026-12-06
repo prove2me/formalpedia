@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_92.Thm_GlobalTheory_DoublingEv_IsTame_comp
 -- name    : GlobalTheory.DoublingEv.IsTame.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:44.807863+00:00
 -- url     : https://prove2.me/theorems/a8925381-37d8-5071-afd5-5cbdc87369f4

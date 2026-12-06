@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_55.Thm_GlobalTheory_PullPow_isoPow_isGen
 -- name    : GlobalTheory.PullPow.isoPow_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:18.798508+00:00
 -- url     : https://prove2.me/theorems/b55532a9-12f0-5229-bf6b-21a6b5766b19

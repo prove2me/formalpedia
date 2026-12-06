@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7d.Thm_GlobalTheory_Diag_PG_lemmaPG_record
 -- name    : GlobalTheory.Diag.PG.lemmaPG_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:46.792992+00:00
 -- url     : https://prove2.me/theorems/dd7d5277-c9d3-5083-b6a9-2313f39b9a88

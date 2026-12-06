@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_df.Thm_GlobalTheory_DefU_Wt_isIrreducible_rep
 -- name    : GlobalTheory.DefU.Wt.isIrreducible_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:46:31.879838+00:00
 -- url     : https://prove2.me/theorems/c1dfe7ee-9a5f-5174-810f-fd7ae9f41a36

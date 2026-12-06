@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_30.Thm_GlobalTheory_LeviLine_ext_mulVec_single
 -- name    : GlobalTheory.LeviLine.ext_mulVec_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:37:41.53824+00:00
 -- url     : https://prove2.me/theorems/3b3009db-e2cc-5d60-854d-bc3c13d08e36

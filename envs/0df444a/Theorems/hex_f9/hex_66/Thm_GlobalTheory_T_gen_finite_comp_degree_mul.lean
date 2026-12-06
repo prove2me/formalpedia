@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_GlobalTheory_T_gen_finite_comp_degree_mul
 -- name    : GlobalTheory.T.gen_finite_comp_degree_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:14.597955+00:00
 -- url     : https://prove2.me/theorems/f966fb20-c86f-52e0-8efc-91fa923eb5b2

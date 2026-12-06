@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d3.Thm_GlobalTheory_FlagMod_LowRank_exists_flagModel_dvr
 -- name    : GlobalTheory.FlagMod.LowRank.exists_flagModel_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:34:50.820744+00:00
 -- url     : https://prove2.me/theorems/0cd39fd2-c1b8-5c89-a677-f3a2e385a50f

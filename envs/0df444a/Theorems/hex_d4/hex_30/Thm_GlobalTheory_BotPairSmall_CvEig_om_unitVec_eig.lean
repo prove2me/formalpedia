@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_30.Thm_GlobalTheory_BotPairSmall_CvEig_om_unitVec_eig
 -- name    : GlobalTheory.BotPairSmall.CvEig.om_unitVec_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:28:59.576463+00:00
 -- url     : https://prove2.me/theorems/d43022b2-c670-5106-8279-25a4a39c1bb8

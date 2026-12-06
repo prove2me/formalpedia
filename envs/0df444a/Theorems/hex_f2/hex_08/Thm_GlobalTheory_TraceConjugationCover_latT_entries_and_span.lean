@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_08.Thm_GlobalTheory_TraceConjugationCover_latT_entries_and_span
 -- name    : GlobalTheory.TraceConjugationCover.latT_entries_and_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:50.018654+00:00
 -- url     : https://prove2.me/theorems/f2087b50-794a-5242-a917-e428d8f894a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_dc.Thm_GlobalTheory_LvT_Pts_dual_redL
 -- name    : GlobalTheory.LvT.Pts.dual_redL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:04:41.206752+00:00
 -- url     : https://prove2.me/theorems/15dc0514-c954-51d7-9c8d-7795b01cf3fc

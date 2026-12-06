@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_16.Thm_GlobalTheory_UnipCT_topFacts
 -- name    : GlobalTheory.UnipCT.topFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:23.330702+00:00
 -- url     : https://prove2.me/theorems/3016250c-ebe6-56ea-8396-42f485327d05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_da.Thm_UpperTheory_Lit_Full_EmbCusp_exists_jac_quot
 -- name    : UpperTheory.Lit.Full.EmbCusp.exists_jac_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:43:08.99249+00:00
 -- url     : https://prove2.me/theorems/b2dad68b-b1a8-59a1-b798-975c1aabfc66

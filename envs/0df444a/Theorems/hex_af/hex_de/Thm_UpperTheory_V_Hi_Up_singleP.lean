@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_de.Thm_UpperTheory_V_Hi_Up_singleP
 -- name    : UpperTheory.V.Hi.Up.singleP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:47:54.896005+00:00
 -- url     : https://prove2.me/theorems/afdea6b6-8f63-5805-93db-92dde5e75660

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_25.Thm_GlobalTheory_TwTraceForm_exists_trace_form
 -- name    : GlobalTheory.TwTraceForm.exists_trace_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:44.146263+00:00
 -- url     : https://prove2.me/theorems/b82513fa-5037-5ac1-bde6-a024f3415348

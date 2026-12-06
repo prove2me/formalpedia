@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_60.Thm_GlobalTheory_T_parabolic_element_block_form
 -- name    : GlobalTheory.T.parabolic_element_block_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:17.326738+00:00
 -- url     : https://prove2.me/theorems/39604309-9688-59ab-98d3-f056bff9f651

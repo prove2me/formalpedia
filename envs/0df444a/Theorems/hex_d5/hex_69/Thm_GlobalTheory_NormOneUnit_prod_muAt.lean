@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_69.Thm_GlobalTheory_NormOneUnit_prod_muAt
 -- name    : GlobalTheory.NormOneUnit.prod_muAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:15:42.380742+00:00
 -- url     : https://prove2.me/theorems/d56992f5-a3e6-5e3f-af95-3a4aa469f876

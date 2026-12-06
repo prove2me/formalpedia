@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f9.Thm_GlobalTheory_AdelicPlaceDecomp_mul_transpose_eq
 -- name    : GlobalTheory.AdelicPlaceDecomp.mul_transpose_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:31:09.53071+00:00
 -- url     : https://prove2.me/theorems/91f90481-cebf-584d-8524-afaca30504e5

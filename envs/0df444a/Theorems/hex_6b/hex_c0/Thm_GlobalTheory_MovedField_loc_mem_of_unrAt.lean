@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c0.Thm_GlobalTheory_MovedField_loc_mem_of_unrAt
 -- name    : GlobalTheory.MovedField.loc_mem_of_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:06:41.683685+00:00
 -- url     : https://prove2.me/theorems/6bc05ec8-dfbd-5f6c-9f2f-9bfef8b6cedb

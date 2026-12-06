@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_86.Thm_GlobalTheory_CompHS_diagChar_add
 -- name    : GlobalTheory.CompHS.diagChar_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:55.693269+00:00
 -- url     : https://prove2.me/theorems/5586a177-c980-5d90-bfeb-6f309a4ee5af

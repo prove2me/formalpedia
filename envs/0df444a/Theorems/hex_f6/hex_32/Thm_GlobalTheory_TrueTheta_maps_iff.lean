@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_32.Thm_GlobalTheory_TrueTheta_maps_iff
 -- name    : GlobalTheory.TrueTheta.maps_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:47.521197+00:00
 -- url     : https://prove2.me/theorems/f632b843-77d8-5517-8aed-ae8e2a79c35b

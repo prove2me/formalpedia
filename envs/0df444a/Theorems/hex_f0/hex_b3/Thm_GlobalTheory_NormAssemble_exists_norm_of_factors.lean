@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b3.Thm_GlobalTheory_NormAssemble_exists_norm_of_factors
 -- name    : GlobalTheory.NormAssemble.exists_norm_of_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:48:00.430289+00:00
 -- url     : https://prove2.me/theorems/f0b3c026-b3aa-5e95-af64-838c562a2a61

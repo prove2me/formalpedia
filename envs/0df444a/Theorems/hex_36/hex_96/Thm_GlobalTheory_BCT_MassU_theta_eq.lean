@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_96.Thm_GlobalTheory_BCT_MassU_theta_eq
 -- name    : GlobalTheory.BCT.MassU.theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:58:07.947588+00:00
 -- url     : https://prove2.me/theorems/3696002b-d089-5a0b-ac09-2eb72bd29f0a

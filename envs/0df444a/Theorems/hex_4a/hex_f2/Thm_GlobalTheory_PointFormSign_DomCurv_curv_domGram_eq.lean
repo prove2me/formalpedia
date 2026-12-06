@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f2.Thm_GlobalTheory_PointFormSign_DomCurv_curv_domGram_eq
 -- name    : GlobalTheory.PointFormSign.DomCurv.curv_domGram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:04:08.34948+00:00
 -- url     : https://prove2.me/theorems/4af2433f-f4ad-5b50-a236-9e536df3c398

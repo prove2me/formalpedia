@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bc.Thm_GlobalTheory_VolBr_exists_finite_controlling_points
 -- name    : GlobalTheory.VolBr.exists_finite_controlling_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:41:38.450019+00:00
 -- url     : https://prove2.me/theorems/89bc6b16-4027-5928-985b-59b174479606

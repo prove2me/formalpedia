@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a7.Thm_GlobalTheory_RatAut_of_oi_apply_zero
 -- name    : GlobalTheory.RatAut.of_oi_apply_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:10.511314+00:00
 -- url     : https://prove2.me/theorems/d4a77468-5c9e-55a8-85f9-198a25c53b89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bc.Thm_GlobalTheory_CompanionTheory_InvDoubleCoset_wJ_mem_GU
 -- name    : GlobalTheory.CompanionTheory.InvDoubleCoset.wJ_mem_GU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:17.813316+00:00
 -- url     : https://prove2.me/theorems/9fbcc9f8-0751-51c8-bf24-3de539646789

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c4.Thm_GlobalTheory_Eis_SimplePoleModel_poleLE_succ
 -- name    : GlobalTheory.Eis.SimplePoleModel.poleLE_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:01:33.234648+00:00
 -- url     : https://prove2.me/theorems/18c41ae1-7841-5d75-972e-54ed20a42680

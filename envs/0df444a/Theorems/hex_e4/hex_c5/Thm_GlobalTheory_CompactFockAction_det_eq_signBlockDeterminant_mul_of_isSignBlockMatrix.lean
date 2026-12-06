@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c5.Thm_GlobalTheory_CompactFockAction_det_eq_signBlockDeterminant_mul_of_isSignBlockMatrix
 -- name    : GlobalTheory.CompactFockAction.det_eq_signBlockDeterminant_mul_of_isSignBlockMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:49:00.431208+00:00
 -- url     : https://prove2.me/theorems/e4c53d5a-e857-5ca7-9c35-140a4ee84d1b

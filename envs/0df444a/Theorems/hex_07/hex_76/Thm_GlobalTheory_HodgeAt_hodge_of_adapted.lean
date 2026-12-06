@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_76.Thm_GlobalTheory_HodgeAt_hodge_of_adapted
 -- name    : GlobalTheory.HodgeAt.hodge_of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:00:01.420637+00:00
 -- url     : https://prove2.me/theorems/07769c27-8338-57d4-9b94-1e9af057e810

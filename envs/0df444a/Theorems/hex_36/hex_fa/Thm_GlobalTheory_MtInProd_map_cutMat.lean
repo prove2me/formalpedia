@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fa.Thm_GlobalTheory_MtInProd_map_cutMat
 -- name    : GlobalTheory.MtInProd.map_cutMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:08:03.511576+00:00
 -- url     : https://prove2.me/theorems/36fa9b0d-812a-50ba-b9e8-71048ba29734

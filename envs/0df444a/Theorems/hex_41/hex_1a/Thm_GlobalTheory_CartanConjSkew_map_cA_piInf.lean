@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1a.Thm_GlobalTheory_CartanConjSkew_map_cA_piInf
 -- name    : GlobalTheory.CartanConjSkew.map_cA_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:31:42.265057+00:00
 -- url     : https://prove2.me/theorems/411af4aa-4bb0-500a-b5cd-a29207bb7f66

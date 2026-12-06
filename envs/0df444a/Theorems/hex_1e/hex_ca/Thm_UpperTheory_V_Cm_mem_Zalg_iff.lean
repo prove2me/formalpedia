@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ca.Thm_UpperTheory_V_Cm_mem_Zalg_iff
 -- name    : UpperTheory.V.Cm.mem_Zalg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:01.088964+00:00
 -- url     : https://prove2.me/theorems/1eca45d6-57bb-5bc0-bcfb-28abd5cd9d3c

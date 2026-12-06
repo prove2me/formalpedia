@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_89.Thm_GlobalTheory_OrdLoc_crPts_IY
 -- name    : GlobalTheory.OrdLoc.crPts_IY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:03:42.841588+00:00
 -- url     : https://prove2.me/theorems/2e892935-9de3-5dc5-be64-dd893b605244

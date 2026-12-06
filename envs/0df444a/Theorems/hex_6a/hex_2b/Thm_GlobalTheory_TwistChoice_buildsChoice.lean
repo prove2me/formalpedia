@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2b.Thm_GlobalTheory_TwistChoice_buildsChoice
 -- name    : GlobalTheory.TwistChoice.buildsChoice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:24.545946+00:00
 -- url     : https://prove2.me/theorems/6a2bf79c-eff3-570d-95bd-c0dbf53c7577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2b.Thm_GlobalTheory_KerConjRow_size_bound
 -- name    : GlobalTheory.KerConjRow.size_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:06:49.70857+00:00
 -- url     : https://prove2.me/theorems/e72bd1ac-c136-5d40-a4b1-944e1e7e42b4

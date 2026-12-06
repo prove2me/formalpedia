@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1d.Thm_GlobalTheory_T_star_finiteAddChar_div_nat_eq_exp_trace
 -- name    : GlobalTheory.T.star_finiteAddChar_div_nat_eq_exp_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:29.353211+00:00
 -- url     : https://prove2.me/theorems/a71d9041-6327-5200-b413-6ef5de1164de

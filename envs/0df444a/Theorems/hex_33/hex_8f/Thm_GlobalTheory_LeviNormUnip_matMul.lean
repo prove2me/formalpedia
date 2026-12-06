@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8f.Thm_GlobalTheory_LeviNormUnip_matMul
 -- name    : GlobalTheory.LeviNormUnip.matMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:50:44.87503+00:00
 -- url     : https://prove2.me/theorems/338f1acf-eb8e-5eda-8f20-fefe4be40818

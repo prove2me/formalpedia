@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3b.Thm_GlobalTheory_ThK_SquareIntegrability_toGAd_mat
 -- name    : GlobalTheory.ThK.SquareIntegrability.toGAd_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:38:05.676909+00:00
 -- url     : https://prove2.me/theorems/1c3bf4ee-578b-53d4-8834-f94caf4a9a83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0e.Thm_GlobalTheory_LieVB_isIso_quotToIm_of_split
 -- name    : GlobalTheory.LieVB.isIso_quotToIm_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:05:04.828484+00:00
 -- url     : https://prove2.me/theorems/310e21fc-91a9-5f69-b7b5-24b44e8627f7

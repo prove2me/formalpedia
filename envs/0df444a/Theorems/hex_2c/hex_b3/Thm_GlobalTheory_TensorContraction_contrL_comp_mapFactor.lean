@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b3.Thm_GlobalTheory_TensorContraction_contrL_comp_mapFactor
 -- name    : GlobalTheory.TensorContraction.contrL_comp_mapFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:20.765479+00:00
 -- url     : https://prove2.me/theorems/2cb322cc-dbe2-5232-bce4-1e35be3c022f

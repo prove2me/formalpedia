@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_09.Thm_GlobalTheory_TupleCover_exists_fun
 -- name    : GlobalTheory.TupleCover.exists_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:42:01.46849+00:00
 -- url     : https://prove2.me/theorems/580927b9-17a1-5ed4-9d38-2cdeaaa08c13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_76.Thm_GlobalTheory_TwistFibre_exists_sec_twist_mem_nonzeroLocus
 -- name    : GlobalTheory.TwistFibre.exists_sec_twist_mem_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:52.095992+00:00
 -- url     : https://prove2.me/theorems/f87640e8-588c-5797-b95f-e90bb63a9bbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_GlobalTheory_ThK_Dbl_realInv_of
 -- name    : GlobalTheory.ThK.Dbl.realInv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:30:58.144241+00:00
 -- url     : https://prove2.me/theorems/2ef8cac8-ab62-57e0-8ee2-66cc7cbd6e85

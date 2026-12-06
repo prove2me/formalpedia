@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a0.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_Rank_mem_span_indicator
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.Rank.mem_span_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:44.823392+00:00
 -- url     : https://prove2.me/theorems/eba013bc-b8d3-5057-82cc-ae8f9c69b380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1a.Thm_GlobalTheory_HeckeEx_exists_isHeckeFam_carries
 -- name    : GlobalTheory.HeckeEx.exists_isHeckeFam_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:31:13.738227+00:00
 -- url     : https://prove2.me/theorems/5b1a02e9-036f-5caf-8658-3fcdecb99f4e

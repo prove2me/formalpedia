@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6c.Thm_GlobalTheory_CharSquare_chSt_rawSelf
 -- name    : GlobalTheory.CharSquare.chSt_rawSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:57:10.975618+00:00
 -- url     : https://prove2.me/theorems/bf6c5e8c-8113-5e42-b7a1-a69a8cae86ae

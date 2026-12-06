@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ce.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdN_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.bwdN_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:55:38.208512+00:00
 -- url     : https://prove2.me/theorems/90ced370-6df5-5dad-ad67-9090b9a95e4d

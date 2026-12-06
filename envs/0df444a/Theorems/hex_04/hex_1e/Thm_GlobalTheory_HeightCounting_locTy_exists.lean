@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1e.Thm_GlobalTheory_HeightCounting_locTy_exists
 -- name    : GlobalTheory.HeightCounting.locTy_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:47.634128+00:00
 -- url     : https://prove2.me/theorems/041e13fa-358e-5421-b831-2ffff2c78d45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ac.Thm_GlobalTheory_CoverOverField_exists_fun_of_val
 -- name    : GlobalTheory.CoverOverField.exists_fun_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:45:04.822533+00:00
 -- url     : https://prove2.me/theorems/f5ac1efe-8c88-50dd-b5a8-cc0593953b9f

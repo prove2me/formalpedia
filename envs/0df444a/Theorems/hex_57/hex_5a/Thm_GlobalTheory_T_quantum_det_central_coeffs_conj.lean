@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5a.Thm_GlobalTheory_T_quantum_det_central_coeffs_conj
 -- name    : GlobalTheory.T.quantum_det_central_coeffs_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:03.920488+00:00
 -- url     : https://prove2.me/theorems/575a6958-5248-589f-8ad8-b4d54565ebfa

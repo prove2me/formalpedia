@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a6.Thm_GlobalTheory_HeckeLiftN_tN_eq_of_conj
 -- name    : GlobalTheory.HeckeLiftN.tN_eq_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:12:01.512595+00:00
 -- url     : https://prove2.me/theorems/56a6ec99-ac7d-5fbd-bba4-911e08420a24

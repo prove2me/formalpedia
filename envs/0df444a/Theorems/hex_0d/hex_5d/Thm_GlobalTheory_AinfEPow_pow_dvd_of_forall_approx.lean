@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5d.Thm_GlobalTheory_AinfEPow_pow_dvd_of_forall_approx
 -- name    : GlobalTheory.AinfEPow.pow_dvd_of_forall_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:26:54.661629+00:00
 -- url     : https://prove2.me/theorems/0d5debb1-f657-583f-84e5-b509e5ca5043

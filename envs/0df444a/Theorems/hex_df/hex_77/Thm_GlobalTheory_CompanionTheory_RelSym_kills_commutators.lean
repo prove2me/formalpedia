@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_77.Thm_GlobalTheory_CompanionTheory_RelSym_kills_commutators
 -- name    : GlobalTheory.CompanionTheory.RelSym.kills_commutators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:02:45.747105+00:00
 -- url     : https://prove2.me/theorems/df77a50e-dde9-5736-bf7a-f15548ab0284

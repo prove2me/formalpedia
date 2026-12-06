@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_50.Thm_GlobalTheory_CompanionTheory_Ar_OntoDef_mem_vanOut_iff_le
 -- name    : GlobalTheory.CompanionTheory.Ar.OntoDef.mem_vanOut_iff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:19:00.967485+00:00
 -- url     : https://prove2.me/theorems/da50b2fe-53ba-5737-9afb-7d1190f6a309

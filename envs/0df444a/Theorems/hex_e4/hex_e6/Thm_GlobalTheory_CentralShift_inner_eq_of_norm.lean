@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e6.Thm_GlobalTheory_CentralShift_inner_eq_of_norm
 -- name    : GlobalTheory.CentralShift.inner_eq_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:20.728778+00:00
 -- url     : https://prove2.me/theorems/e4e619e2-9095-5e3d-aeed-4c8b1679cc74

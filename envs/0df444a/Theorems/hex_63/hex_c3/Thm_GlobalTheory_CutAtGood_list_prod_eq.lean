@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c3.Thm_GlobalTheory_CutAtGood_list_prod_eq
 -- name    : GlobalTheory.CutAtGood.list_prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:49:18.130872+00:00
 -- url     : https://prove2.me/theorems/63c33735-9f86-5407-9f6a-fa5ade974537

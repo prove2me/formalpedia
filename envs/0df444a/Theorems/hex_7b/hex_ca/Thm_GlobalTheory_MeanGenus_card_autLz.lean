@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ca.Thm_GlobalTheory_MeanGenus_card_autLz
 -- name    : GlobalTheory.MeanGenus.card_autLz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:09:58.958469+00:00
 -- url     : https://prove2.me/theorems/7bca04de-934d-5ada-a50c-1cf9bb8fdda8

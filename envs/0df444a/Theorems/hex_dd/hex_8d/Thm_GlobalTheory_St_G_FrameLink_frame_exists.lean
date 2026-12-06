@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8d.Thm_GlobalTheory_St_G_FrameLink_frame_exists
 -- name    : GlobalTheory.St.G.FrameLink.frame_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:18:42.099192+00:00
 -- url     : https://prove2.me/theorems/dd8daee5-7d59-5040-a858-145e211c3d3a

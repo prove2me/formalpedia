@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_78.Thm_PositivityTheory_SiegelWeilFormula_KWhit_dictAsmX
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.dictAsmX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:59:52.367116+00:00
 -- url     : https://prove2.me/theorems/9b78ccad-dde2-594f-9c68-2987576b007f

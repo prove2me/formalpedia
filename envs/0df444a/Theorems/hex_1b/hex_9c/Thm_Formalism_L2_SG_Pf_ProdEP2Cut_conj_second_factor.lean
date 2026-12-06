@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9c.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_conj_second_factor
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.conj_second_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:29:04.059577+00:00
 -- url     : https://prove2.me/theorems/1b9cd5b4-b303-56b8-b812-4dceac66100e

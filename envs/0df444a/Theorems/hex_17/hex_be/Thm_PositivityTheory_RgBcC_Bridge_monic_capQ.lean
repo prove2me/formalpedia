@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_be.Thm_PositivityTheory_RgBcC_Bridge_monic_capQ
 -- name    : PositivityTheory.RgBcC.Bridge.monic_capQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:55.39039+00:00
 -- url     : https://prove2.me/theorems/17be220e-0a68-557b-9747-1a724cf38fe7

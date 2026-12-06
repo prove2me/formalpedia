@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ae.Thm_GlobalTheory_Hk3_howe_on_span
 -- name    : GlobalTheory.Hk3.howe_on_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:07:21.636753+00:00
 -- url     : https://prove2.me/theorems/2bae103f-7291-5fbf-af18-3f2467ce4643

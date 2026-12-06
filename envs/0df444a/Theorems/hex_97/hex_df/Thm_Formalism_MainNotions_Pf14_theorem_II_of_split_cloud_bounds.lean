@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_df.Thm_Formalism_MainNotions_Pf14_theorem_II_of_split_cloud_bounds
 -- name    : Formalism.MainNotions.Pf14.theorem_II_of_split_cloud_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:43:24.520225+00:00
 -- url     : https://prove2.me/theorems/97dfdeba-d7c7-5baa-b779-feceaac70a02

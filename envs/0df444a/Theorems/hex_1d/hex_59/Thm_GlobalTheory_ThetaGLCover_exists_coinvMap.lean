@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_59.Thm_GlobalTheory_ThetaGLCover_exists_coinvMap
 -- name    : GlobalTheory.ThetaGLCover.exists_coinvMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T17:11:25.786772+00:00
 -- url     : https://prove2.me/theorems/1d59856f-bdbe-5fd5-88a9-399c40a64aa5

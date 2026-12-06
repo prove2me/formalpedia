@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e7.Thm_GlobalTheory_SphTheta_exists_mixLat_form
 -- name    : GlobalTheory.SphTheta.exists_mixLat_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:02:48.163108+00:00
 -- url     : https://prove2.me/theorems/55e7cb0c-6a9b-5453-911d-b958dd9bb9e9

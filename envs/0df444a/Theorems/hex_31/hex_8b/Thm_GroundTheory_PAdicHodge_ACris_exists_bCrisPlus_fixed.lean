@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8b.Thm_GroundTheory_PAdicHodge_ACris_exists_bCrisPlus_fixed
 -- name    : GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:52:18.048769+00:00
 -- url     : https://prove2.me/theorems/318b4695-25d5-5d59-aeb8-21c4754a3be7

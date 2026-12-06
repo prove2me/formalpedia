@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_18.Thm_GlobalTheory_ThK_Dbl_Frame_inD_mem
 -- name    : GlobalTheory.ThK.Dbl.Frame.inD_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:37:54.322798+00:00
 -- url     : https://prove2.me/theorems/49184561-7e63-5061-bd82-b534755da6a0

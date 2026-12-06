@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c7.Thm_GlobalTheory_BCGal_liftSetupOverExtendedData_classSum_eq
 -- name    : GlobalTheory.BCGal.liftSetupOverExtendedData_classSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:57:07.979116+00:00
 -- url     : https://prove2.me/theorems/b2c7b160-25c0-594e-8912-21c7b4b16fea

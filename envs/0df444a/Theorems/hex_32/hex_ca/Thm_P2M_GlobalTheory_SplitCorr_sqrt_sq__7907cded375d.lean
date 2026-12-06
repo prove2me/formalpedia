@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ca.Thm_P2M_GlobalTheory_SplitCorr_sqrt_sq__7907cded375d
 -- name    : P2M_GlobalTheory_SplitCorr_sqrt_sq__7907cded375d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:56:12.454007+00:00
 -- url     : https://prove2.me/theorems/32ca6c74-66aa-52e7-bf57-f9a2a28cb271

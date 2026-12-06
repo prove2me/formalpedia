@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_57.Thm_P2M_GlobalTheory_LKCx_FiniteClassIntegralRoots_integral_of_term_ne_zero__16e24076f3d7
 -- name    : P2M_GlobalTheory_LKCx_FiniteClassIntegralRoots_integral_of_term_ne_zero__16e24076f3d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:55.98785+00:00
 -- url     : https://prove2.me/theorems/6a5748f2-5fbb-5e19-b214-ed2d4d4115b1

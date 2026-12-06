@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_54.Thm_GlobalTheory_T_heckeChar_realSubfield_algebraic_of_comp_norm_integral
 -- name    : GlobalTheory.T.heckeChar_realSubfield_algebraic_of_comp_norm_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:10:49.800483+00:00
 -- url     : https://prove2.me/theorems/d8543dfc-4712-5bd8-9e06-c18dc7e1d72e

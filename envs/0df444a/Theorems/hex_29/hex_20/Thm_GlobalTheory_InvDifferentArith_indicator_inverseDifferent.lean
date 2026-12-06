@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_20.Thm_GlobalTheory_InvDifferentArith_indicator_inverseDifferent
 -- name    : GlobalTheory.InvDifferentArith.indicator_inverseDifferent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:01.237174+00:00
 -- url     : https://prove2.me/theorems/292065c1-1997-5477-8644-4206960d9076

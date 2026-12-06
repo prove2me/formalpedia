@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_01.Thm_GlobalTheory_TermCoset_sset_of_sinf
 -- name    : GlobalTheory.TermCoset.sset_of_sinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:30.080628+00:00
 -- url     : https://prove2.me/theorems/2501326a-b938-533e-b023-e35e8314e382

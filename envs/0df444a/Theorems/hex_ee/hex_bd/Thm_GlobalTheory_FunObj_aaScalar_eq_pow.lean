@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bd.Thm_GlobalTheory_FunObj_aaScalar_eq_pow
 -- name    : GlobalTheory.FunObj.aaScalar_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:26:07.495304+00:00
 -- url     : https://prove2.me/theorems/eebdf2c2-9d1b-56ea-be6f-04f539d9c30d

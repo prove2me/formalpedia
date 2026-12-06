@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_28.Thm_GlobalTheory_RowPar_exists_rowWD_rowTrue
 -- name    : GlobalTheory.RowPar.exists_rowWD_rowTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:10.995972+00:00
 -- url     : https://prove2.me/theorems/ed28a344-a6e2-541d-9ae6-a6a4ecb69015

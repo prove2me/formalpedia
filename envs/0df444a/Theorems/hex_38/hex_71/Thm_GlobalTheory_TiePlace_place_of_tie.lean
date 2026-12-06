@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_71.Thm_GlobalTheory_TiePlace_place_of_tie
 -- name    : GlobalTheory.TiePlace.place_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:17:44.947153+00:00
 -- url     : https://prove2.me/theorems/3871502b-3ab8-5db4-be85-35ccb9a82a34

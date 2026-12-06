@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_90.Thm_Formalism_MainNotions_Pf14_theta_exists
 -- name    : Formalism.MainNotions.Pf14.theta_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:29:08.41128+00:00
 -- url     : https://prove2.me/theorems/5f904c42-9752-516e-b208-19bd3f47269c

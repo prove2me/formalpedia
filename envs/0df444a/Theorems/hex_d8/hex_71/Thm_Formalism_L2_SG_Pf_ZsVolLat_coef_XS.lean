@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_71.Thm_Formalism_L2_SG_Pf_ZsVolLat_coef_XS
 -- name    : Formalism.L2.SG.Pf.ZsVolLat.coef_XS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:17.413477+00:00
 -- url     : https://prove2.me/theorems/d8714693-003c-5d14-8b30-50d7054b41ef

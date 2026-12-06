@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_22.Thm_GlobalTheory_BCGal_awayRepN_congr
 -- name    : GlobalTheory.BCGal.awayRepN_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:35.64262+00:00
 -- url     : https://prove2.me/theorems/7e22a180-530d-5634-8ddb-e17250f81d45

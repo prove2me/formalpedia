@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_fc.Thm_GlobalTheory_Dict_holSub0_le_span_short_rec
 -- name    : GlobalTheory.Dict.holSub0_le_span_short_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:45:11.62399+00:00
 -- url     : https://prove2.me/theorems/48fcccfb-7532-58cd-b506-2d8b55d48460

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9b.Thm_GlobalTheory_CompanionTheory_NuRed_nu_red
 -- name    : GlobalTheory.CompanionTheory.NuRed.nu_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:48:15.39755+00:00
 -- url     : https://prove2.me/theorems/8c9b0b1a-18b5-59b2-89bc-c50815db5845

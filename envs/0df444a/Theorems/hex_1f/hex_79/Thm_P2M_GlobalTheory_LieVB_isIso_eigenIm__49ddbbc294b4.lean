@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_79.Thm_P2M_GlobalTheory_LieVB_isIso_eigenIm__49ddbbc294b4
 -- name    : P2M_GlobalTheory_LieVB_isIso_eigenIm__49ddbbc294b4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:08:24.021949+00:00
 -- url     : https://prove2.me/theorems/1f792a0f-f770-5678-a4ff-c5377bb778eb

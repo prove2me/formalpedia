@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_22.Thm_GlobalTheory_T_eventually_integralPointsIndicator_isVacuum
 -- name    : GlobalTheory.T.eventually_integralPointsIndicator_isVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:08:40.003413+00:00
 -- url     : https://prove2.me/theorems/1222efc1-255c-5f2a-a4eb-1fc776d25fc2

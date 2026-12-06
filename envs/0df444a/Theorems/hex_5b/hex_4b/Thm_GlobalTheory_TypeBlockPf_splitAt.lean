@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4b.Thm_GlobalTheory_TypeBlockPf_splitAt
 -- name    : GlobalTheory.TypeBlockPf.splitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:44:23.193089+00:00
 -- url     : https://prove2.me/theorems/5b4b5897-0d07-52af-9d5e-be0e5284b25a

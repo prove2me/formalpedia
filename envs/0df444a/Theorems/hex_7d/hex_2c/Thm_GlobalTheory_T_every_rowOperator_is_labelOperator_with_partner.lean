@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2c.Thm_GlobalTheory_T_every_rowOperator_is_labelOperator_with_partner
 -- name    : GlobalTheory.T.every_rowOperator_is_labelOperator_with_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:46:47.809767+00:00
 -- url     : https://prove2.me/theorems/7d2c81da-59aa-5b7e-89d1-6918e4480d16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_90.Thm_GlobalTheory_HWL_IoLayer_main
 -- name    : GlobalTheory.HWL.IoLayer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:52:56.883468+00:00
 -- url     : https://prove2.me/theorems/6f90fafb-2765-5fd5-9047-b43f699da8de

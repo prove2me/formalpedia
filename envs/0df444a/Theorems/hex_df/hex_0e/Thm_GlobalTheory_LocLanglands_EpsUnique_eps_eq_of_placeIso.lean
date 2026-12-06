@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0e.Thm_GlobalTheory_LocLanglands_EpsUnique_eps_eq_of_placeIso
 -- name    : GlobalTheory.LocLanglands.EpsUnique.eps_eq_of_placeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:18:03.179822+00:00
 -- url     : https://prove2.me/theorems/df0e9a38-90f3-5fd6-a0dc-35edfed82ce4

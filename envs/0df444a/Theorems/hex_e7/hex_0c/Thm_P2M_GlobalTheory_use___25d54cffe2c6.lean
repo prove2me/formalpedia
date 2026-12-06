@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0c.Thm_P2M_GlobalTheory_use___25d54cffe2c6
 -- name    : P2M_GlobalTheory_use___25d54cffe2c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:52:03.908583+00:00
 -- url     : https://prove2.me/theorems/e70c7bf6-48b6-520d-8901-07bbb417c3cd

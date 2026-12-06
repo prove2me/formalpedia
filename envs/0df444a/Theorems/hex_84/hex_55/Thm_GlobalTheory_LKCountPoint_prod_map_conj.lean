@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_55.Thm_GlobalTheory_LKCountPoint_prod_map_conj
 -- name    : GlobalTheory.LKCountPoint.prod_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:50:50.484754+00:00
 -- url     : https://prove2.me/theorems/8455ca90-3a25-535e-8cdd-ff301db1b9de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_51.Thm_GlobalTheory_ThetaBound_Ext_existsUnique_mul_of_isoMaps
 -- name    : GlobalTheory.ThetaBound.Ext.existsUnique_mul_of_isoMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:51.855489+00:00
 -- url     : https://prove2.me/theorems/43514261-cab1-51a7-92ed-cdd5b13e4bbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_01.Thm_GlobalTheory_ConvSmooth_contDiff_convR_lift_oneP
 -- name    : GlobalTheory.ConvSmooth.contDiff_convR_lift_oneP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:06:15.781884+00:00
 -- url     : https://prove2.me/theorems/30012a58-8275-5fd8-a5b3-5cebcb543228

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_59.Thm_GlobalTheory_T_archimedean_selfdual_measure_pi
 -- name    : GlobalTheory.T.archimedean_selfdual_measure_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:51:36.906954+00:00
 -- url     : https://prove2.me/theorems/2859f610-d97c-5e92-be48-340ed152c6a4

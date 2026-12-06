@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_05.Thm_GlobalTheory_Core_Rk_IP_Model_exists_isParamFun_one
 -- name    : GlobalTheory.Core.Rk.IP.Model.exists_isParamFun_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:25:46.799619+00:00
 -- url     : https://prove2.me/theorems/7e05f1b7-0b01-5e6a-87c9-9891d285b066

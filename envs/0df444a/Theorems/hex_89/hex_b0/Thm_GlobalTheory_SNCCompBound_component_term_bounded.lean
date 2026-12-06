@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b0.Thm_GlobalTheory_SNCCompBound_component_term_bounded
 -- name    : GlobalTheory.SNCCompBound.component_term_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:05:22.001204+00:00
 -- url     : https://prove2.me/theorems/89b02a00-dbff-5133-8093-b94d3aaeef40

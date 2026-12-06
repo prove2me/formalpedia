@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_28.Thm_GlobalTheory_DeepCoeff_exists_coeff_unramified
 -- name    : GlobalTheory.DeepCoeff.exists_coeff_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:41:29.310183+00:00
 -- url     : https://prove2.me/theorems/9c28175e-7703-506a-8263-0085ac37d9e1

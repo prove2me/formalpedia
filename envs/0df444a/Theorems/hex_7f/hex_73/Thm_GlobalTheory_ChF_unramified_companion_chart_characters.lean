@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_73.Thm_GlobalTheory_ChF_unramified_companion_chart_characters
 -- name    : GlobalTheory.ChF.unramified_companion_chart_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:25:46.413726+00:00
 -- url     : https://prove2.me/theorems/7f731a93-b2c6-5750-9332-0207caa1ca8a

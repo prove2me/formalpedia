@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b9.Thm_UpperTheory_V_Cm_commute_genC
 -- name    : UpperTheory.V.Cm.commute_genC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:58:18.999018+00:00
 -- url     : https://prove2.me/theorems/bbb93079-8018-5584-b54c-3a262bb7a00a

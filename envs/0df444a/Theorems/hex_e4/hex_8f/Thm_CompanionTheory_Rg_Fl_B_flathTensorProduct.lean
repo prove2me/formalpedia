@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8f.Thm_CompanionTheory_Rg_Fl_B_flathTensorProduct
 -- name    : CompanionTheory.Rg.Fl.B.flathTensorProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:26:02.810934+00:00
 -- url     : https://prove2.me/theorems/e48f0185-4e29-55ab-923a-ebfc9e23f3b6

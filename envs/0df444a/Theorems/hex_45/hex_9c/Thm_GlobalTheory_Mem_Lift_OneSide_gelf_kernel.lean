@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9c.Thm_GlobalTheory_Mem_Lift_OneSide_gelf_kernel
 -- name    : GlobalTheory.Mem.Lift.OneSide.gelf_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:02:45.789633+00:00
 -- url     : https://prove2.me/theorems/459cbdc0-ec34-59e9-ab83-8d8e68b52585

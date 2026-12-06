@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ba.Thm_GlobalTheory_BSP_Res_exists_teich
 -- name    : GlobalTheory.BSP.Res.exists_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:53.022299+00:00
 -- url     : https://prove2.me/theorems/faba1985-cfbb-5290-98d5-1947191bf676

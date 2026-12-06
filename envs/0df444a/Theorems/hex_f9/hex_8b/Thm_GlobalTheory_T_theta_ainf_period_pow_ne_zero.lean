@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8b.Thm_GlobalTheory_T_theta_ainf_period_pow_ne_zero
 -- name    : GlobalTheory.T.theta_ainf_period_pow_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:45:27.534858+00:00
 -- url     : https://prove2.me/theorems/f98b7599-9cb1-58a8-a3b8-73f69eb469c6

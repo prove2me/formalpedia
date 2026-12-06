@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e2.Thm_GlobalTheory_GdatIota_gdat_iff_iotaCompat
 -- name    : GlobalTheory.GdatIota.gdat_iff_iotaCompat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:07:15.700269+00:00
 -- url     : https://prove2.me/theorems/26e21387-4bcb-5b4e-b61d-c00ec7d572fe

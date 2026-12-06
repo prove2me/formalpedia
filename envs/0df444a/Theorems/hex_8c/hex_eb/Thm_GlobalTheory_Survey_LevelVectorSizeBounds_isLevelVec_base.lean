@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_eb.Thm_GlobalTheory_Survey_LevelVectorSizeBounds_isLevelVec_base
 -- name    : GlobalTheory.Survey.LevelVectorSizeBounds.isLevelVec_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:21:03.956653+00:00
 -- url     : https://prove2.me/theorems/8cebbef5-8496-57b2-8b44-62db95d94df3

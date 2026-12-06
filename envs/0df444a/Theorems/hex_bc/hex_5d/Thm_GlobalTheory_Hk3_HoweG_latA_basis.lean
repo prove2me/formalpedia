@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5d.Thm_GlobalTheory_Hk3_HoweG_latA_basis
 -- name    : GlobalTheory.Hk3.HoweG.latA_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:29:45.47092+00:00
 -- url     : https://prove2.me/theorems/bc5d1ef8-5b77-5e1d-99d9-a74454a0e192

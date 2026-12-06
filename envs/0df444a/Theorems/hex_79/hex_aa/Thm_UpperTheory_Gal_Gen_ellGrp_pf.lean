@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_aa.Thm_UpperTheory_Gal_Gen_ellGrp_pf
 -- name    : UpperTheory.Gal.Gen.ellGrp_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:20:25.506706+00:00
 -- url     : https://prove2.me/theorems/79aa9031-3f6b-5538-8c9c-3b17a1c22e52

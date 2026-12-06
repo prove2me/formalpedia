@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_21.Thm_CompanionTheory_WaveGrid_Ball_sup_norm
 -- name    : CompanionTheory.WaveGrid.Ball.sup_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:35:13.581477+00:00
 -- url     : https://prove2.me/theorems/1b21a957-a9a3-5276-b337-b4d5ff9dde4f

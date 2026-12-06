@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7b.Thm_GlobalTheory_TieStd_exists_coeff_of_mem_colSpan
 -- name    : GlobalTheory.TieStd.exists_coeff_of_mem_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:20.470455+00:00
 -- url     : https://prove2.me/theorems/ff7b1de1-ad53-5f50-b7d3-530be3192fe0

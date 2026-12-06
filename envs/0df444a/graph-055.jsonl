@@ -7544,12 +7544,12 @@
 {"parent": "GlobalTheory.TorsionForm.FrameContr.defect_wedge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameMapContraction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.FrameContr.defect_wedge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DbarAddVectorScalar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.FrameContr.defect_wedge", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtMapComp", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_SerrePAux", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_SheafH", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_SerreP", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_ModulesAbExact", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_GlobalGen", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_SerrePAux", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_SheafH", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_SerreP", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_ModulesAbExact", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.serre_all", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_GlobalGen", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.NormalFormRelations.Wi_W_pow", "child": "Formalism_HermitianCurvature_StatementTL", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.NormalFormRelations.Wi_W_pow", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RuleGD", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.NormalFormRelations.Wi_W_pow", "child": "CompanionTheory_AutomorphicTheory_JacobiDiagonalBounds_TieAlg", "via": ["solution", "statement"]}
@@ -77793,12 +77793,12 @@
 {"parent": "P2M_Formalism_MainNotions_UnusedSlot80_Relay2_InN_i_smul_a2c92e7149f4", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SaturationPullbackOfRingCondition", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_UnusedSlot80_Relay2_InN_i_smul_a2c92e7149f4", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FrobeniusPowUniformizerFactorisation", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_UnusedSlot80_Relay2_InN_i_smul_a2c92e7149f4", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RelayGeneralCaseOfAdmissible", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_SerrePAux", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_SheafH", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_CechFunctor", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_ModulesAbExact", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_GlobalGen", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_SerrePAux", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_SheafH", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_CechFunctor", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_ModulesAbExact", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twist_free", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_GlobalGen", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.fock_add_left", "child": "Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_FtFockZeroLeft", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.fock_add_left", "child": "Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_FTDefs", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.fock_add_left", "child": "Formalism_SharpRestriction_GrowthBounds_RootWeights_ExponentFactorialAddSingleOne", "via": ["solution", "statement"]}

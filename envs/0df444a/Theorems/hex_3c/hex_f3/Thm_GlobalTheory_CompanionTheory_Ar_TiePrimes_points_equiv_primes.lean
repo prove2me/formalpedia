@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_points_equiv_primes
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.points_equiv_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:52:33.403443+00:00
 -- url     : https://prove2.me/theorems/3cf32467-4a91-568d-888b-9f18442c3244

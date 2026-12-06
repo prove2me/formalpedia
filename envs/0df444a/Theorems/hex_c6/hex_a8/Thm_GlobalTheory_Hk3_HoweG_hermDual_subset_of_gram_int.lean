@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a8.Thm_GlobalTheory_Hk3_HoweG_hermDual_subset_of_gram_int
 -- name    : GlobalTheory.Hk3.HoweG.hermDual_subset_of_gram_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:31:07.443176+00:00
 -- url     : https://prove2.me/theorems/c6a8a213-6f74-56b9-a91c-4f84fc8968ad

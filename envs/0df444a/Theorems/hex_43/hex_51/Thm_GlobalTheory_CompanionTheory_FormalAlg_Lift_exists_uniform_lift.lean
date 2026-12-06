@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_51.Thm_GlobalTheory_CompanionTheory_FormalAlg_Lift_exists_uniform_lift
 -- name    : GlobalTheory.CompanionTheory.FormalAlg.Lift.exists_uniform_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:58:48.639239+00:00
 -- url     : https://prove2.me/theorems/435117de-9844-565e-bb74-5632ec9ee637

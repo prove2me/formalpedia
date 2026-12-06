@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_92.Thm_CrystallineSemistableComparison_B_global_of
 -- name    : CrystallineSemistableComparison.B.global_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:20.777623+00:00
 -- url     : https://prove2.me/theorems/d392e99b-ec3c-5e6f-9a67-5d82c155bcc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8b.Thm_GlobalTheory_LiftDiag_lift_diag
 -- name    : GlobalTheory.LiftDiag.lift_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T21:02:16.590478+00:00
 -- url     : https://prove2.me/theorems/3d8b7681-5af9-54a0-979c-56d516eaf4de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_90.Thm_GlobalTheory_T_isotropicFlagStabilizer_not_lower_weight
 -- name    : GlobalTheory.T.isotropicFlagStabilizer_not_lower_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:16:15.550176+00:00
 -- url     : https://prove2.me/theorems/db909e48-e2b1-5cc5-a288-e1418de85405

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_69.Thm_GlobalTheory_T_unramified_finite_integral
 -- name    : GlobalTheory.T.unramified_finite_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:57:00.292168+00:00
 -- url     : https://prove2.me/theorems/bb692207-31ca-5dbe-8eca-467823914035

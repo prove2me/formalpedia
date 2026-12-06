@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6a.Thm_GlobalTheory_ThetaDeriv_decay_majorant
 -- name    : GlobalTheory.ThetaDeriv.decay_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:05.181656+00:00
 -- url     : https://prove2.me/theorems/1b6a832f-11e1-5b0b-82ee-0b3d95e0d8b9

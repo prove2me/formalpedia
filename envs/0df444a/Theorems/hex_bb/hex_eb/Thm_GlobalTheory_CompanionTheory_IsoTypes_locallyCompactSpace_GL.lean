@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_eb.Thm_GlobalTheory_CompanionTheory_IsoTypes_locallyCompactSpace_GL
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.locallyCompactSpace_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:32:17.13346+00:00
 -- url     : https://prove2.me/theorems/bbebea71-41d5-5515-8e51-cae63c1bba55

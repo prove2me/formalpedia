@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6b.Thm_GlobalTheory_T_noThetaMap_models_of_noPairing_covers
 -- name    : GlobalTheory.T.noThetaMap_models_of_noPairing_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:19:40.505996+00:00
 -- url     : https://prove2.me/theorems/c06b21cf-8610-5675-89bb-03a188a036f1

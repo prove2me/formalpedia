@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bb.Thm_UpperTheory_ConvolutionTheory_R2_C_splitA
 -- name    : UpperTheory.ConvolutionTheory.R2.C.splitA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:40.879203+00:00
 -- url     : https://prove2.me/theorems/f6bba705-1108-5256-bdaa-a8a9a9f75e25

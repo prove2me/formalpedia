@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f9.Thm_P2M_GlobalTheory_HeckeLifts__hecke_theta_lift_twisted_model_iff_untwisted_293dfa259b2e
 -- name    : P2M_GlobalTheory_HeckeLifts__hecke_theta_lift_twisted_model_iff_untwisted_293dfa259b2e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:37.217485+00:00
 -- url     : https://prove2.me/theorems/c5f9feae-6467-527e-ab04-a12534a9a0ac

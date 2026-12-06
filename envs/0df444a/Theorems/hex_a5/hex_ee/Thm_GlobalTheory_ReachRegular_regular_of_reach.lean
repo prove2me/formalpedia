@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ee.Thm_GlobalTheory_ReachRegular_regular_of_reach
 -- name    : GlobalTheory.ReachRegular.regular_of_reach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:57.982479+00:00
 -- url     : https://prove2.me/theorems/a5ee9e6c-fa19-5bcf-b194-a1cf55c2b5bb

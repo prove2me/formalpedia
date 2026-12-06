@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_60.Thm_PositivityTheory_Rg_BcB_G8_Fin_unitae_nrm
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.unitae_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:09:21.718569+00:00
 -- url     : https://prove2.me/theorems/1160e3a9-0bc6-50e8-8f73-4a04fa311351

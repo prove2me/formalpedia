@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_13.Thm_GlobalTheory_EisCont_LevelConj_exists_conj_of_local
 -- name    : GlobalTheory.EisCont.LevelConj.exists_conj_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:14:11.255523+00:00
 -- url     : https://prove2.me/theorems/7413569a-1fa4-572f-93d3-5568a8fc4717

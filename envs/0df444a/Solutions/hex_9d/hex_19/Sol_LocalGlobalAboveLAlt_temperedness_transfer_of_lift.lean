@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for LocalGlobalAboveLAlt.temperedness_transfer_of_lift
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T00:04:55.404994+00:00
+-- url     : https://prove2.me/submissions/f28336cb-ad0e-42be-bc47-f724429e52ae
+
+import Definitions.hex_f5.hex_75.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_Bridge
+import Definitions.hex_13.hex_28.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistenceOfSubgroupStatement
+import Definitions.hex_de.hex_c6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationsOfExistenceOfSubgroupStatement
+import Definitions.hex_df.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationSymmetryStatement
+import Mathlib
+import Definitions.hex_b5.hex_a9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationOperations
+import Definitions.hex_18.hex_a1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RelationInequalityAbelianStatement
+import Definitions.hex_f5.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TemperedRestrictionStatement
+import Definitions.hex_40.hex_e9.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_LocalGlobalCompatibility_TemperedLocalGlobal_TemperednessTransferOfLift
+import Theorems.hex_fe.hex_94.Thm_LocalGlobalAboveLAlt_exSub
+import Theorems.hex_b4.hex_f0.Thm_LocalGlobalAboveLAlt_tempRes
+import Theorems.hex_a2.hex_7b.Thm_GlobalTheory_CompanionTheory_ExSubLeaf_exSub
+import Theorems.hex_86.hex_74.Thm_GlobalTheory_CompanionTheory_TempRes_tempRes
+import Theorems.hex_b8.hex_0c.Thm_PositivityTheory_Pf1_CLGD_Bridge_temperedness_of_restriction
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LocalGlobalAboveLAlt
+namespace LocalGlobalAboveLAlt
+theorem _root_.solution (H : PositivityTheory.Pf1.CLGD.K.Main) : TemperednessTransfer :=
+  PositivityTheory.Pf1.CLGD.Bridge.temperedness_of_restriction H exSub tempRes
+end LocalGlobalAboveLAlt

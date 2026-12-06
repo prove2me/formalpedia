@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_de.Thm_GlobalTheory_ThetaMove_SeamMoves_moves_ambOf
 -- name    : GlobalTheory.ThetaMove.SeamMoves.moves_ambOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:45:45.923249+00:00
 -- url     : https://prove2.me/theorems/aadebf27-2e25-55e8-bdab-eccbe13923dc

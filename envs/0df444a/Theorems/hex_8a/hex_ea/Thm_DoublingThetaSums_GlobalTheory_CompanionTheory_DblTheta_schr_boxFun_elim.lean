@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ea.Thm_DoublingThetaSums_GlobalTheory_CompanionTheory_DblTheta_schr_boxFun_elim
 -- name    : DoublingThetaSums.GlobalTheory.CompanionTheory.DblTheta.schr_boxFun_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:02.401573+00:00
 -- url     : https://prove2.me/theorems/8aea5db0-3db8-5296-a9b1-4d00d814eaf7

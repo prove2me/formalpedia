@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_68.Thm_GlobalTheory_exists_objMap_of_isIsog_of_kerSet
 -- name    : GlobalTheory.exists_objMap_of_isIsog_of_kerSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:59.409425+00:00
 -- url     : https://prove2.me/theorems/f668b1c5-74bd-50ca-a571-92023c3395b9

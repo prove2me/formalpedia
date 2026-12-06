@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_91.Thm_GlobalTheory_LeviPlaneSection_gram_apply
 -- name    : GlobalTheory.LeviPlaneSection.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:17.326056+00:00
 -- url     : https://prove2.me/theorems/80911ba9-d6ea-5ba4-a5d5-b2a0f10f5117

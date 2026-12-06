@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_58.Thm_GlobalTheory_BSP_polyDelta_supported_linear_mod
 -- name    : GlobalTheory.BSP.polyDelta_supported_linear_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:27.976668+00:00
 -- url     : https://prove2.me/theorems/3858da72-ea52-5288-885c-b2965c6713e2

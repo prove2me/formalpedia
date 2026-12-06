@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5f.Thm_GlobalTheory_T_exists_admissible_localComponent_definiteUnitary
 -- name    : GlobalTheory.T.exists_admissible_localComponent_definiteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:58:20.749483+00:00
 -- url     : https://prove2.me/theorems/9b5fe51c-c029-50b1-a833-51e09b8ece72

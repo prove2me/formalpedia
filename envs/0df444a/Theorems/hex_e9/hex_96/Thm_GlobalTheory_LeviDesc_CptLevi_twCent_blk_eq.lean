@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_96.Thm_GlobalTheory_LeviDesc_CptLevi_twCent_blk_eq
 -- name    : GlobalTheory.LeviDesc.CptLevi.twCent_blk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:02:38.071614+00:00
 -- url     : https://prove2.me/theorems/e99681ff-14ea-500b-aa54-22e298862811

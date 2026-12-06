@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f4.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_occurs_of_prod__59d0b69d0fed
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TD_occurs_of_prod__59d0b69d0fed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:52:52.691172+00:00
 -- url     : https://prove2.me/theorems/8ef4eba3-9d7e-5e3d-8954-043c4a90be2d

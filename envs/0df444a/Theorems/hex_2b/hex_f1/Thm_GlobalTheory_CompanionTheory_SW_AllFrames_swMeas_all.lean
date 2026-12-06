@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f1.Thm_GlobalTheory_CompanionTheory_SW_AllFrames_swMeas_all
 -- name    : GlobalTheory.CompanionTheory.SW.AllFrames.swMeas_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:25:35.593156+00:00
 -- url     : https://prove2.me/theorems/2bf10c87-9a9f-5a81-b9b5-c4c74f51eccd

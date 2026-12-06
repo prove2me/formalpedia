@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d2.Thm_GlobalTheory_ThetaQuasiRat_thetaSum_schr_rat
 -- name    : GlobalTheory.ThetaQuasiRat.thetaSum_schr_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:36:34.574668+00:00
 -- url     : https://prove2.me/theorems/c1d202ad-520a-5b24-b730-9ce3156fd612

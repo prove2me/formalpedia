@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_12.Thm_GlobalTheory_CobDefect_main
 -- name    : GlobalTheory.CobDefect.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:45:49.455237+00:00
 -- url     : https://prove2.me/theorems/9d125916-554e-5fdc-bbc0-c02a3bb00e54

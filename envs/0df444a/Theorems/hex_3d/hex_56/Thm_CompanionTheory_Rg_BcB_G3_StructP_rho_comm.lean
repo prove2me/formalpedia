@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_56.Thm_CompanionTheory_Rg_BcB_G3_StructP_rho_comm
 -- name    : CompanionTheory.Rg.BcB.G3.StructP.rho_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:17:05.901486+00:00
 -- url     : https://prove2.me/theorems/3d568a24-2cae-5868-9b8e-18d0d4fc5ed1

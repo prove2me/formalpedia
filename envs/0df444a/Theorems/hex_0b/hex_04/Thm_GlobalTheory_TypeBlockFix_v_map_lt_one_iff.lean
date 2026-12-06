@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_04.Thm_GlobalTheory_TypeBlockFix_v_map_lt_one_iff
 -- name    : GlobalTheory.TypeBlockFix.v_map_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:00:24.947065+00:00
 -- url     : https://prove2.me/theorems/0b04bd6c-41c9-5c1f-977e-52fd390990ed

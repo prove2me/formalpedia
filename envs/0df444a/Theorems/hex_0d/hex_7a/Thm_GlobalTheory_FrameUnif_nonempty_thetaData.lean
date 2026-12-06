@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_GlobalTheory_FrameUnif_nonempty_thetaData
 -- name    : GlobalTheory.FrameUnif.nonempty_thetaData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T20:48:06.162318+00:00
 -- url     : https://prove2.me/theorems/0d7a003d-3eda-45d0-abd9-3f5cc1d39c1a

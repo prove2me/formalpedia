@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_37.Thm_GlobalTheory_LeviDesc_exists_parabolic_mul_maximalCompact
 -- name    : GlobalTheory.LeviDesc.exists_parabolic_mul_maximalCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:02:03.798389+00:00
 -- url     : https://prove2.me/theorems/fb37e555-c002-5633-a1e9-30717df3478f

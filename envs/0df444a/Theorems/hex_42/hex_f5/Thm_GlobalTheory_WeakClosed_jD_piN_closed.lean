@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f5.Thm_GlobalTheory_WeakClosed_jD_piN_closed
 -- name    : GlobalTheory.WeakClosed.jD_piN_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:54:49.665031+00:00
 -- url     : https://prove2.me/theorems/42f5231b-b1c7-59dd-9885-4929d1b71784

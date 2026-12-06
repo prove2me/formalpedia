@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_76.Thm_RSVProductQLTC_ProductExpansion_claim_3_5
 -- name    : RSVProductQLTC.ProductExpansion.claim_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:37:48.381033+00:00
 -- url     : https://prove2.me/theorems/3b76f163-534b-4ae0-9e26-6a5209def21d

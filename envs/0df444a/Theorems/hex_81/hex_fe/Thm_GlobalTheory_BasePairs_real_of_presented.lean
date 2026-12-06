@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fe.Thm_GlobalTheory_BasePairs_real_of_presented
 -- name    : GlobalTheory.BasePairs.real_of_presented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:10:13.247555+00:00
 -- url     : https://prove2.me/theorems/81fe47e4-daa9-5bd3-b5cc-6c611a70acd3

@@ -29338,9 +29338,9 @@
 {"parent": "LP.farkas", "child": "ConvexCone.isClosed_finite_cone", "via": ["solution"]}
 {"parent": "LP.strong_duality_matrix", "child": "ConvexCone.isClosed_finite_cone", "via": ["solution"]}
 {"parent": "LP.strong_duality_matrix", "child": "LP.farkas", "via": ["solution"]}
-{"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_IsArrivalPath", "via": ["statement"]}
-{"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_accepted", "via": ["statement"]}
-{"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
+{"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_IsArrivalPath", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_accepted", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.accepted_lpPolicy", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_Admissible", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.lemma_2", "child": "LPAllocRM_IsScaledFamily", "via": ["solution", "statement"]}
@@ -29359,18 +29359,18 @@
 {"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_revenue", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.normalized_revenue_bounded", "child": "LPAllocRM_value", "via": ["solution", "statement"]}
-{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_Admissible", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_IsLPOptimal", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_IsScaledFamily", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_revenue", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_value", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_Admissible", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_IsLPOptimal", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_IsScaledFamily", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_lpPolicy", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_revenue", "via": ["statement"]}
-{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_value", "via": ["statement"]}
+{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_Admissible", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_IsScaledFamily", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_revenue", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_1", "child": "LPAllocRM_value", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_Admissible", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_IsScaledFamily", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_lpPolicy", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_revenue", "via": ["solution", "statement"]}
+{"parent": "LPAllocRM.proposition_2", "child": "LPAllocRM_value", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM.scaled_lp_optimal", "child": "LPAllocRM_IsLPOptimal", "via": ["solution", "statement"]}
 {"parent": "LPAllocRM_Admissible", "child": "LPAllocRM_accepted", "via": ["statement"]}
 {"parent": "LPAllocRM_IsLPOptimal", "child": "LPAllocRM_LPFeasible", "via": ["statement"]}
@@ -97197,8 +97197,8 @@
 {"parent": "LeastSquaresTD_Absorbing_Estimator", "child": "LeastSquaresTD_Absorbing_Chain", "via": ["statement"]}
 {"parent": "LeastSquaresTD_Ergodic_LSTD", "child": "LeastSquaresTD_Ergodic_Chain", "via": ["statement"]}
 {"parent": "LeblSCV.BallPolydisc.jacobian_ne_zero_of_injOn", "child": "LeblSCV_BallPolydisc_IsBiholomorphicMap", "via": ["statement"]}
-{"parent": "LeblSCV.BallPolydisc.linear_of_biholomorphic_circular", "child": "LeblSCV_BallPolydisc_IsBiholomorphicMap", "via": ["statement"]}
-{"parent": "LeblSCV.BallPolydisc.linear_of_biholomorphic_circular", "child": "LeblSCV_BallPolydisc_IsCircularDomain", "via": ["statement"]}
+{"parent": "LeblSCV.BallPolydisc.linear_of_biholomorphic_circular", "child": "LeblSCV_BallPolydisc_IsBiholomorphicMap", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.BallPolydisc.linear_of_biholomorphic_circular", "child": "LeblSCV_BallPolydisc_IsCircularDomain", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.BallPolydisc.no_proper_holomorphic_map_from_product", "child": "LeblSCV_BallPolydisc_ContainsNoAnalyticDiscs", "via": ["statement"]}
 {"parent": "LeblSCV.BallPolydisc.no_proper_holomorphic_map_from_product", "child": "LeblSCV_BallPolydisc_IsProperMapOn", "via": ["statement"]}
 {"parent": "LeblSCV.BallPolydisc.proper_iff_cluster_points_in_frontier", "child": "LeblSCV_BallPolydisc_IsProperMapOn", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_96.Thm_GlobalTheory_T_exists_strip_clearing_upperRight_principalSeriesCongruence
 -- name    : GlobalTheory.T.exists_strip_clearing_upperRight_principalSeriesCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:08:27.246316+00:00
 -- url     : https://prove2.me/theorems/4396b906-4d0d-5146-bbe8-e319c9867ec6

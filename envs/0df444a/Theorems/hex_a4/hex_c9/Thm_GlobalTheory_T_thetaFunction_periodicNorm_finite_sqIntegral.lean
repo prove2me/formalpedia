@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c9.Thm_GlobalTheory_T_thetaFunction_periodicNorm_finite_sqIntegral
 -- name    : GlobalTheory.T.thetaFunction_periodicNorm_finite_sqIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:01.093078+00:00
 -- url     : https://prove2.me/theorems/a4c90f10-e73d-5251-8ab5-8cdf856cab4e

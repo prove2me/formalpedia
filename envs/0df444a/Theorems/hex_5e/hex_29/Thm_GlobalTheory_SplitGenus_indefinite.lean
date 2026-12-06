@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_29.Thm_GlobalTheory_SplitGenus_indefinite
 -- name    : GlobalTheory.SplitGenus.indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:09:21.508165+00:00
 -- url     : https://prove2.me/theorems/5e2992e0-963e-50d2-adff-4a559dcccd09

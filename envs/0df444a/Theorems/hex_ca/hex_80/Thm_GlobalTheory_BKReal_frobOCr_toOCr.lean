@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_80.Thm_GlobalTheory_BKReal_frobOCr_toOCr
 -- name    : GlobalTheory.BKReal.frobOCr_toOCr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:30.391245+00:00
 -- url     : https://prove2.me/theorems/ca804a74-1bd3-529b-94db-dab60aa4dba3

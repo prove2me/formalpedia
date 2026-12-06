@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e8.Thm_FunctorialResolution_EmbeddedResolution_smooth_affineSpaceIndexedByToSpec_finSumFin
 -- name    : FunctorialResolution.EmbeddedResolution.smooth_affineSpaceIndexedByToSpec_finSumFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:25:51.279485+00:00
 -- url     : https://prove2.me/theorems/7be8d7f0-8715-5423-9616-ee1b41392e4d

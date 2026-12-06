@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_89.Thm_GlobalTheory_T_quadraticHeckeCharCM_eq_ideleInfiniteSign_finiteTrivial
 -- name    : GlobalTheory.T.quadraticHeckeCharCM_eq_ideleInfiniteSign_finiteTrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:54:50.65196+00:00
 -- url     : https://prove2.me/theorems/6a8967f3-687b-521a-9ac0-714ee8fcddd2

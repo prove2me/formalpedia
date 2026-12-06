@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_02.Thm_Formalism_L2_GlobalTheoryTheory_Br_class_injective_of_self_dual
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.class_injective_of_self_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:05:05.024564+00:00
 -- url     : https://prove2.me/theorems/4a022647-22b0-5736-ab7e-39db18b506f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_72.Thm_GlobalTheory_HodgeOfTrue_locPar_ofChar_unr
 -- name    : GlobalTheory.HodgeOfTrue.locPar_ofChar_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:43:57.356551+00:00
 -- url     : https://prove2.me/theorems/8b720fed-f911-5ab9-ad62-2069ea1de971

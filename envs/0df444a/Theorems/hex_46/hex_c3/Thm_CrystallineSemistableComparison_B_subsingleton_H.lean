@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c3.Thm_CrystallineSemistableComparison_B_subsingleton_H
 -- name    : CrystallineSemistableComparison.B.subsingleton_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:45:29.689959+00:00
 -- url     : https://prove2.me/theorems/46c3d673-1149-51f2-8245-15b78b6a6c9b

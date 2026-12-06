@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f0.Thm_GlobalTheory_T_exists_reference_geometry_same_generic
 -- name    : GlobalTheory.T.exists_reference_geometry_same_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:08:59.274897+00:00
 -- url     : https://prove2.me/theorems/e2f0c1f9-55bc-5300-9b92-d114d237b502

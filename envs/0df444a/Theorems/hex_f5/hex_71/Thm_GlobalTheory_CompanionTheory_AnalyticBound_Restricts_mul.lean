@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_71.Thm_GlobalTheory_CompanionTheory_AnalyticBound_Restricts_mul
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.Restricts.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:42.829591+00:00
 -- url     : https://prove2.me/theorems/f5712937-1703-5e45-90f1-c34ca98c9b4d

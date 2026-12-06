@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f6.Thm_GlobalTheory_ConjJetComb_jet_of_cjF
 -- name    : GlobalTheory.ConjJetComb.jet_of_cjF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:28:19.406438+00:00
 -- url     : https://prove2.me/theorems/c6f63764-bd99-5a01-a411-2e0f687c2fc0

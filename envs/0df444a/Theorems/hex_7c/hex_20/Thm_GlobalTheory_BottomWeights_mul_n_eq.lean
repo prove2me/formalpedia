@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_20.Thm_GlobalTheory_BottomWeights_mul_n_eq
 -- name    : GlobalTheory.BottomWeights.mul_n_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:50.650286+00:00
 -- url     : https://prove2.me/theorems/7c20f6b0-b327-5e23-a24a-1f1f6475909b

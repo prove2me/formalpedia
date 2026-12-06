@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f6.Thm_UpperTheory_Lit_Bur_BesselContra_isContIrred_contra_conj
 -- name    : UpperTheory.Lit.Bur.BesselContra.isContIrred_contra_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:16:32.554661+00:00
 -- url     : https://prove2.me/theorems/a3f68fef-a1e1-5aad-9d42-09420551fe48

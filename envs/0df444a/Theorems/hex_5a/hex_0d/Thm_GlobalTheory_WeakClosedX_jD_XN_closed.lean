@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0d.Thm_GlobalTheory_WeakClosedX_jD_XN_closed
 -- name    : GlobalTheory.WeakClosedX.jD_XN_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:25.114335+00:00
 -- url     : https://prove2.me/theorems/5a0dba4a-970d-5af4-8822-a3d6c5c00010

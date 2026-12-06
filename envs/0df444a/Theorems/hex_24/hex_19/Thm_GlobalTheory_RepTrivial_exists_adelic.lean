@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_19.Thm_GlobalTheory_RepTrivial_exists_adelic
 -- name    : GlobalTheory.RepTrivial.exists_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:38.794198+00:00
 -- url     : https://prove2.me/theorems/2419e775-035b-5039-b5d5-d09c4652488d

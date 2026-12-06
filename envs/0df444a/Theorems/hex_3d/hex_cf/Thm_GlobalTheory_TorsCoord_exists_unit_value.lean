@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cf.Thm_GlobalTheory_TorsCoord_exists_unit_value
 -- name    : GlobalTheory.TorsCoord.exists_unit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:41:03.526286+00:00
 -- url     : https://prove2.me/theorems/3dcf77cd-8cac-5ef0-b3f5-4a42d00d1a70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_50.Thm_GlobalTheory_LvT_Built_UK_eq_of_pair
 -- name    : GlobalTheory.LvT.Built.UK.eq_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:07:09.325686+00:00
 -- url     : https://prove2.me/theorems/f950086e-88f8-5e98-90a9-e0bd6acca47f

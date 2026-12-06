@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1b.Thm_GlobalTheory_BRing_a_natCast
 -- name    : GlobalTheory.BRing.a_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:11.872491+00:00
 -- url     : https://prove2.me/theorems/2c1b2188-83f0-5a53-9c38-46f4569e8be4

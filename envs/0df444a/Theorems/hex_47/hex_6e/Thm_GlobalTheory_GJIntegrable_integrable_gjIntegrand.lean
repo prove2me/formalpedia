@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_GJIntegrable_integrable_gjIntegrand
 -- name    : GlobalTheory.GJIntegrable.integrable_gjIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:17:32.25885+00:00
 -- url     : https://prove2.me/theorems/476e505b-c244-5de7-a2b3-a0fd1fbbec18

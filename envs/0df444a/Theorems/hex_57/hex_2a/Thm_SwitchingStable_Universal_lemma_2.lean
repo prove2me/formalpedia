@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2a.Thm_SwitchingStable_Universal_lemma_2
 -- name    : SwitchingStable.Universal.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:57:18.969736+00:00
 -- url     : https://prove2.me/theorems/572a62db-f2bc-4c74-8508-2f44b42d87e4

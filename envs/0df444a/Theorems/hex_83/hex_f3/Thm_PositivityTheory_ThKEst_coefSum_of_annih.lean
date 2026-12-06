@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f3.Thm_PositivityTheory_ThKEst_coefSum_of_annih
 -- name    : PositivityTheory.ThKEst.coefSum_of_annih
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:54:31.28903+00:00
 -- url     : https://prove2.me/theorems/83f3dc8a-b607-537b-94da-66d0b5c58fa4

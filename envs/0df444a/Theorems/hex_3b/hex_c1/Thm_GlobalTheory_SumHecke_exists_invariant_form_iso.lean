@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c1.Thm_GlobalTheory_SumHecke_exists_invariant_form_iso
 -- name    : GlobalTheory.SumHecke.exists_invariant_form_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:17.737465+00:00
 -- url     : https://prove2.me/theorems/3bc1991c-b5e6-50c3-bb56-e6c8fa8a135b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f9.Thm_GlobalTheory_CutAtGood_cen_prod_ne
 -- name    : GlobalTheory.CutAtGood.cen_prod_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:48:22.095502+00:00
 -- url     : https://prove2.me/theorems/98f9b5b3-426b-5046-90ad-fb1169b381fc

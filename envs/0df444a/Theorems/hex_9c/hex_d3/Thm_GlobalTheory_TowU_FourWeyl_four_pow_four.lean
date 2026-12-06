@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d3.Thm_GlobalTheory_TowU_FourWeyl_four_pow_four
 -- name    : GlobalTheory.TowU.FourWeyl.four_pow_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:16:26.516495+00:00
 -- url     : https://prove2.me/theorems/9cd3ccc2-ee84-58a6-af48-14285c9ef59f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6c.Thm_GlobalTheory_SerSys_Bridge_serLoc_of_ties
 -- name    : GlobalTheory.SerSys.Bridge.serLoc_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:20.067326+00:00
 -- url     : https://prove2.me/theorems/0d6cf0c0-c459-599c-84ed-89980bab977f

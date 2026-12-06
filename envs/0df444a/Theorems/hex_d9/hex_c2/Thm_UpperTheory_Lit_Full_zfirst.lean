@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c2.Thm_UpperTheory_Lit_Full_zfirst
 -- name    : UpperTheory.Lit.Full.zfirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T21:08:07.316619+00:00
 -- url     : https://prove2.me/theorems/d9c2014b-0803-53ba-ae5d-800731ba4703

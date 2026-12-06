@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b4.Thm_GlobalTheory_RowOnto_rowRed_onto
 -- name    : GlobalTheory.RowOnto.rowRed_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:43:16.560241+00:00
 -- url     : https://prove2.me/theorems/afb4cbc6-e17b-5bf4-9ca2-355ad548b136

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6b.Thm_GlobalTheory_EulerTw_Transport_twCent_mem
 -- name    : GlobalTheory.EulerTw.Transport.twCent_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:01:57.862494+00:00
 -- url     : https://prove2.me/theorems/186b1340-71ba-5e94-a539-6f23b48a32e0

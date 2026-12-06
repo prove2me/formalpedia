@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0e.Thm_GlobalTheory_LvT_Pts_dn_ok
 -- name    : GlobalTheory.LvT.Pts.dn_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:45:43.247851+00:00
 -- url     : https://prove2.me/theorems/9f0ee8d1-8e10-5be8-a2e6-99d62e2b894d

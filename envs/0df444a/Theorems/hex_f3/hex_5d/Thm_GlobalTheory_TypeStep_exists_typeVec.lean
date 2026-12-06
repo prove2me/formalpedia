@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5d.Thm_GlobalTheory_TypeStep_exists_typeVec
 -- name    : GlobalTheory.TypeStep.exists_typeVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:45.84584+00:00
 -- url     : https://prove2.me/theorems/f35db384-e312-58e7-9997-bc08c2375966

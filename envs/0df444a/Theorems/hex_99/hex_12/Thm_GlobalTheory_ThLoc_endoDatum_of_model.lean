@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_12.Thm_GlobalTheory_ThLoc_endoDatum_of_model
 -- name    : GlobalTheory.ThLoc.endoDatum_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:50:39.631755+00:00
 -- url     : https://prove2.me/theorems/99120eb1-5d01-551f-a67c-2030feccf6fc

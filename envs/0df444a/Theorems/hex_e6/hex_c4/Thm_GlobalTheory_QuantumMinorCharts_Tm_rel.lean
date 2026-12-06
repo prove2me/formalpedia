@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c4.Thm_GlobalTheory_QuantumMinorCharts_Tm_rel
 -- name    : GlobalTheory.QuantumMinorCharts.Tm_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:47:58.334293+00:00
 -- url     : https://prove2.me/theorems/e6c42874-efe6-56cc-8e9a-13f2b8754cc7

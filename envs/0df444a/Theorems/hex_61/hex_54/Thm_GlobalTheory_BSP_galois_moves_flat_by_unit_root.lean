@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_54.Thm_GlobalTheory_BSP_galois_moves_flat_by_unit_root
 -- name    : GlobalTheory.BSP.galois_moves_flat_by_unit_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:25.267282+00:00
 -- url     : https://prove2.me/theorems/6154319f-dfbb-5e73-abfe-f1717bec0aad

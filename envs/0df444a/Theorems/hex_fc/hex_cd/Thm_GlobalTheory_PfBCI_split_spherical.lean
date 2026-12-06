@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cd.Thm_GlobalTheory_PfBCI_split_spherical
 -- name    : GlobalTheory.PfBCI.split_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:45:55.853369+00:00
 -- url     : https://prove2.me/theorems/fccd35de-7070-59fe-aa14-a534875bbee8

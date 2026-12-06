@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ae.Thm_GlobalTheory_QLog_exists_frob_matrix
 -- name    : GlobalTheory.QLog.exists_frob_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:00:09.48487+00:00
 -- url     : https://prove2.me/theorems/37aea424-93bf-53f0-a140-fccf0bfa589f

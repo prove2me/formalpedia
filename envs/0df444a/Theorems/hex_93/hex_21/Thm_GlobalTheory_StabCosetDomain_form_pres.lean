@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_21.Thm_GlobalTheory_StabCosetDomain_form_pres
 -- name    : GlobalTheory.StabCosetDomain.form_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:48.508957+00:00
 -- url     : https://prove2.me/theorems/9321a57c-1c89-5d48-9a6b-8090f35ec8c6

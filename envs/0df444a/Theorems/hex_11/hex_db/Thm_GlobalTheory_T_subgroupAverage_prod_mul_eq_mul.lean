@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_db.Thm_GlobalTheory_T_subgroupAverage_prod_mul_eq_mul
 -- name    : GlobalTheory.T.subgroupAverage_prod_mul_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:10:01.399517+00:00
 -- url     : https://prove2.me/theorems/11db4a37-7b23-5040-92c4-02c97a5b86b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_41.Thm_GlobalTheory_FrameUnif_exists_unf_of_space
 -- name    : GlobalTheory.FrameUnif.exists_unf_of_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:44:52.28259+00:00
 -- url     : https://prove2.me/theorems/ff41a0d6-78c1-550d-89a3-f8ef844b7f4b

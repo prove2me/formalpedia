@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_71.Thm_GlobalTheory_SkewToHerm_sigma_invol
 -- name    : GlobalTheory.SkewToHerm.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:12.63358+00:00
 -- url     : https://prove2.me/theorems/33715b5e-2977-5a4f-a630-32b8fa6721fd

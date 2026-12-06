@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_01.Thm_GlobalTheory_Hk3_howe_all_vacua
 -- name    : GlobalTheory.Hk3.howe_all_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:47:56.532961+00:00
 -- url     : https://prove2.me/theorems/de0179a1-3515-58dd-a4a3-d6a7d82a0aa8

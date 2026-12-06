@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_56.Thm_GlobalTheory_CompHS_asIdeal_spMap_closedPoint
 -- name    : GlobalTheory.CompHS.asIdeal_spMap_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:29:22.579903+00:00
 -- url     : https://prove2.me/theorems/9656d7ea-82cc-52c2-8d00-67915042537e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2c.Thm_GlobalTheory_FunObj_wtOK_of_defPair
 -- name    : GlobalTheory.FunObj.wtOK_of_defPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:58:26.600225+00:00
 -- url     : https://prove2.me/theorems/362cc80d-90f6-5b03-bfaf-f05272677c5e

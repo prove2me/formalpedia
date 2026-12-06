@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_30.Thm_GlobalTheory_CartanLinTransfer_map_conj_transpose
 -- name    : GlobalTheory.CartanLinTransfer.map_conj_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:06.438722+00:00
 -- url     : https://prove2.me/theorems/9530291b-518a-5d8c-8bc1-f381c4351e4f

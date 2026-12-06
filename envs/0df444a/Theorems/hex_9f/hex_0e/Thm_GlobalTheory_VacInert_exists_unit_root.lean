@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0e.Thm_GlobalTheory_VacInert_exists_unit_root
 -- name    : GlobalTheory.VacInert.exists_unit_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:47:39.670515+00:00
 -- url     : https://prove2.me/theorems/9f0ecb12-4a87-53a7-bd0b-4e4268d6aeef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e4.Thm_GlobalTheory_SplitSvN_evFin_idem
 -- name    : GlobalTheory.SplitSvN.evFin_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:41:59.459371+00:00
 -- url     : https://prove2.me/theorems/11e41684-c130-589f-8ea3-5020d8509e16

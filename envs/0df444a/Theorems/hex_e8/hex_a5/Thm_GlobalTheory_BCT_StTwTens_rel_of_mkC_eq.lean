@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a5.Thm_GlobalTheory_BCT_StTwTens_rel_of_mkC_eq
 -- name    : GlobalTheory.BCT.StTwTens.rel_of_mkC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:21:11.880166+00:00
 -- url     : https://prove2.me/theorems/e8a5aab6-db14-5a6f-bca3-eec5660818e3

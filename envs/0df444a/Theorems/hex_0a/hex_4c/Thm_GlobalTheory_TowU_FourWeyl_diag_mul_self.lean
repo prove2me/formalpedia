@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4c.Thm_GlobalTheory_TowU_FourWeyl_diag_mul_self
 -- name    : GlobalTheory.TowU.FourWeyl.diag_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:16:10.198514+00:00
 -- url     : https://prove2.me/theorems/0a4ce6da-804d-5146-a760-461adfbff25c

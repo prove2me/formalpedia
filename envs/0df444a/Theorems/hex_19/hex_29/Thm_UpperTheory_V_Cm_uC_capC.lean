@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_29.Thm_UpperTheory_V_Cm_uC_capC
 -- name    : UpperTheory.V.Cm.uC_capC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:57:18.264162+00:00
 -- url     : https://prove2.me/theorems/1929fce5-e8fb-565d-8a8f-7e316be78135

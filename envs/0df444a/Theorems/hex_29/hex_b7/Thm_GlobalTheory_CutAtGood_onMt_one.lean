@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b7.Thm_GlobalTheory_CutAtGood_onMt_one
 -- name    : GlobalTheory.CutAtGood.onMt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:19.959643+00:00
 -- url     : https://prove2.me/theorems/29b75068-1e01-5639-b634-fa7801e1e885

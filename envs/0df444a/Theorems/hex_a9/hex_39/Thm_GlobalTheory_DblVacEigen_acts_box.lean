@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_39.Thm_GlobalTheory_DblVacEigen_acts_box
 -- name    : GlobalTheory.DblVacEigen.acts_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:39:45.204428+00:00
 -- url     : https://prove2.me/theorems/a9392d02-b09b-5a1e-b8ed-d2b1b1318499

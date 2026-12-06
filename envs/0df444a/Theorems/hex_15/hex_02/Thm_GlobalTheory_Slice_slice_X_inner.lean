@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_02.Thm_GlobalTheory_Slice_slice_X_inner
 -- name    : GlobalTheory.Slice.slice_X_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:55:12.49324+00:00
 -- url     : https://prove2.me/theorems/150215e2-ab3b-5845-ba6c-3bde8d44c222

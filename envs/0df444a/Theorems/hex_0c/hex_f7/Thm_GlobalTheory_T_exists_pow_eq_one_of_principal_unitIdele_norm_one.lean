@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f7.Thm_GlobalTheory_T_exists_pow_eq_one_of_principal_unitIdele_norm_one
 -- name    : GlobalTheory.T.exists_pow_eq_one_of_principal_unitIdele_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:54:59.006766+00:00
 -- url     : https://prove2.me/theorems/0cf70993-c586-5404-bb45-09b739be58b8

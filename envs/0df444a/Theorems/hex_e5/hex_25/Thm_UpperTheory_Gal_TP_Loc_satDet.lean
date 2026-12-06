@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_25.Thm_UpperTheory_Gal_TP_Loc_satDet
 -- name    : UpperTheory.Gal.TP.Loc.satDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:42.565067+00:00
 -- url     : https://prove2.me/theorems/e5255103-d64c-5528-a4c1-74031a325833

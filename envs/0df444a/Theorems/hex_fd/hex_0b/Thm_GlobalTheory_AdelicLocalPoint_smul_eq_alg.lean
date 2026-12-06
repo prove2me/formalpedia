@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0b.Thm_GlobalTheory_AdelicLocalPoint_smul_eq_alg
 -- name    : GlobalTheory.AdelicLocalPoint.smul_eq_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:59:37.085142+00:00
 -- url     : https://prove2.me/theorems/fd0bc8f4-6371-50e2-a58e-9d0b12d97558

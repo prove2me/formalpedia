@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f1.Thm_GlobalTheory_LevelCompare_upToLevel_iff
 -- name    : GlobalTheory.LevelCompare.upToLevel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:22.089584+00:00
 -- url     : https://prove2.me/theorems/e1f1c259-6ff5-5714-af86-33df2f43fc71

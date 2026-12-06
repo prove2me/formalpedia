@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c3.Thm_GlobalTheory_UniDepthZero_level_trivial
 -- name    : GlobalTheory.UniDepthZero.level_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:55.441024+00:00
 -- url     : https://prove2.me/theorems/05c3a0bb-1683-580e-9918-e76d238a814d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fe.Thm_GlobalTheory_WittIso_form_smul_right
 -- name    : GlobalTheory.WittIso.form_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:36.808224+00:00
 -- url     : https://prove2.me/theorems/41fe2858-2703-58b2-a36f-5a4d877ef437

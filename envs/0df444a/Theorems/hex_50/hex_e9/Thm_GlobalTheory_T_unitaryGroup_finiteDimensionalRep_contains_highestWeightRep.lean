@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e9.Thm_GlobalTheory_T_unitaryGroup_finiteDimensionalRep_contains_highestWeightRep
 -- name    : GlobalTheory.T.unitaryGroup_finiteDimensionalRep_contains_highestWeightRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:10:14.109489+00:00
 -- url     : https://prove2.me/theorems/50e95d17-870b-5494-92ec-133e2bb2e3af

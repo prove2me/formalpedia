@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ad.Thm_GlobalTheory_HTLat_exists_point_of_unif
 -- name    : GlobalTheory.HTLat.exists_point_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:07:40.296538+00:00
 -- url     : https://prove2.me/theorems/91adc253-7375-5622-8fdc-a7478f6796d1

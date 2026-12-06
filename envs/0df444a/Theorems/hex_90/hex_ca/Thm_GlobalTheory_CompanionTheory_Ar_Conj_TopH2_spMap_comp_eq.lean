@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ca.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_spMap_comp_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:00:41.158713+00:00
 -- url     : https://prove2.me/theorems/90caf66f-1bd9-50ae-9a62-574d03342413

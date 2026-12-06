@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f4.Thm_GlobalTheory_BigTop_Fun_exists_log_le_two_rpow
 -- name    : GlobalTheory.BigTop.Fun.exists_log_le_two_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:19.81648+00:00
 -- url     : https://prove2.me/theorems/93f445d4-9744-5acf-bf39-15f2cf04e1fe

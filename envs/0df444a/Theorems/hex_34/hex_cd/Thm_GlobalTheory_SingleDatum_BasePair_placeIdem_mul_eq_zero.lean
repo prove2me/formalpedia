@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_cd.Thm_GlobalTheory_SingleDatum_BasePair_placeIdem_mul_eq_zero
 -- name    : GlobalTheory.SingleDatum.BasePair.placeIdem_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:55:57.167747+00:00
 -- url     : https://prove2.me/theorems/34cd510e-a90b-56ff-a251-e9ba5c894a1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d1.Thm_GlobalTheory_ChoiceAdm_not_lev_self
 -- name    : GlobalTheory.ChoiceAdm.not_lev_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:13.227483+00:00
 -- url     : https://prove2.me/theorems/21d18154-3e0a-59fb-914b-5d81503ebc46

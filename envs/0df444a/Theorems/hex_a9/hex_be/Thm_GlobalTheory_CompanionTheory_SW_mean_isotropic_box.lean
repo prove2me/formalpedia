@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_be.Thm_GlobalTheory_CompanionTheory_SW_mean_isotropic_box
 -- name    : GlobalTheory.CompanionTheory.SW.mean_isotropic_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T14:43:46.136765+00:00
 -- url     : https://prove2.me/theorems/a9be403d-9ae5-554a-b746-f6f6cf9126f0

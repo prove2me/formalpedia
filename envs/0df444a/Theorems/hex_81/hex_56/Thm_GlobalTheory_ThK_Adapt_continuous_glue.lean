@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_56.Thm_GlobalTheory_ThK_Adapt_continuous_glue
 -- name    : GlobalTheory.ThK.Adapt.continuous_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:58.665483+00:00
 -- url     : https://prove2.me/theorems/8156c88a-d7bd-5980-a77d-e33671347199

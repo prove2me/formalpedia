@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c3.Thm_GlobalTheory_LatScaleSum_evI_algebraMap
 -- name    : GlobalTheory.LatScaleSum.evI_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:03:49.794233+00:00
 -- url     : https://prove2.me/theorems/29c32fd7-561a-5d0a-9970-5f8db16f3238

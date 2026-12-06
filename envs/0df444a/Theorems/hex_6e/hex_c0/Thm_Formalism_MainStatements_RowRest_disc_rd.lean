@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c0.Thm_Formalism_MainStatements_RowRest_disc_rd
 -- name    : Formalism.MainStatements.RowRest.disc_rd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:15:23.705743+00:00
 -- url     : https://prove2.me/theorems/6ec0c7c6-146b-538b-8c27-20659511afad

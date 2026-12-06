@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_da.Thm_GlobalTheory_WeilIntegral_Local_exists_lift
 -- name    : GlobalTheory.WeilIntegral.Local.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:14:28.296593+00:00
 -- url     : https://prove2.me/theorems/80da50c1-d7dc-5bda-8eab-ff11552fe82f

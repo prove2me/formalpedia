@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e5.Thm_GlobalTheory_ThetaTrCont_archV_add
 -- name    : GlobalTheory.ThetaTrCont.archV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:26.49439+00:00
 -- url     : https://prove2.me/theorems/e9e51e88-88de-59c4-8ba0-70758b38ecc3

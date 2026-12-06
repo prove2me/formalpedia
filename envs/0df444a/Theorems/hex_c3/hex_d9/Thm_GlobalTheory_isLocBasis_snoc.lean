@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d9.Thm_GlobalTheory_isLocBasis_snoc
 -- name    : GlobalTheory.isLocBasis_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:52:57.480596+00:00
 -- url     : https://prove2.me/theorems/c3d90c38-925a-534a-9786-c2be7e17a535

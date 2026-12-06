@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_36.Thm_GlobalTheory_UnrPer_exists_solution
 -- name    : GlobalTheory.UnrPer.exists_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:03.566736+00:00
 -- url     : https://prove2.me/theorems/ff36bac5-962a-5513-b5f7-d871ac6b6811

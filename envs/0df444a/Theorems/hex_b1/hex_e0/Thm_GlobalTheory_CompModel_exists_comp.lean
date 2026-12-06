@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e0.Thm_GlobalTheory_CompModel_exists_comp
 -- name    : GlobalTheory.CompModel.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:19:10.510741+00:00
 -- url     : https://prove2.me/theorems/b1e0a415-d6ae-5948-9208-8a8c0e1c2336

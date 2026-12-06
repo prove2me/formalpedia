@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_30.Thm_Formalism_FourierDecayAlt_P_LeftFubiniLemmas_left_fubini_reduced_form
 -- name    : Formalism.FourierDecayAlt.P.LeftFubiniLemmas.left_fubini_reduced_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:51:00.750251+00:00
 -- url     : https://prove2.me/theorems/8530330d-51a4-5071-987d-c9848ff1da4c

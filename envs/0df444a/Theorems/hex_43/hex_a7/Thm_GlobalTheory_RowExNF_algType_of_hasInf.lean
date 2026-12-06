@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a7.Thm_GlobalTheory_RowExNF_algType_of_hasInf
 -- name    : GlobalTheory.RowExNF.algType_of_hasInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:50:15.687285+00:00
 -- url     : https://prove2.me/theorems/43a7d163-59cd-5ffe-b6f2-2c4e867c4364

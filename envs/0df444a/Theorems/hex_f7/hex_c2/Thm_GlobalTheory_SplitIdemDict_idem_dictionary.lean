@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c2.Thm_GlobalTheory_SplitIdemDict_idem_dictionary
 -- name    : GlobalTheory.SplitIdemDict.idem_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T08:23:21.942146+00:00
 -- url     : https://prove2.me/theorems/f7c2ebbd-ce5f-58d1-ae96-eecee91b6bf0

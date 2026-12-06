@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e9.Thm_P2M_Formalism_BasicNotions_Examples__NZ_fin_idx_60d0ebb3d839
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_fin_idx_60d0ebb3d839
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:17:17.741577+00:00
 -- url     : https://prove2.me/theorems/8ae907b2-47c1-5868-be6f-e2ff4d841c81

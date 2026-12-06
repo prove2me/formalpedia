@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4d.Thm_GlobalTheory_DiagLagrMove_form_swap
 -- name    : GlobalTheory.DiagLagrMove.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:38:25.2498+00:00
 -- url     : https://prove2.me/theorems/744d9ff8-dc26-5eb1-b708-a0ae18367254

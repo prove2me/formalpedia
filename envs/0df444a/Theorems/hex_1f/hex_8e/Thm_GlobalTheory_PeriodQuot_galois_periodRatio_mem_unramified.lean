@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8e.Thm_GlobalTheory_PeriodQuot_galois_periodRatio_mem_unramified
 -- name    : GlobalTheory.PeriodQuot.galois_periodRatio_mem_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:32:35.598722+00:00
 -- url     : https://prove2.me/theorems/1f8ec524-9455-5083-8943-ab8b359be0e6

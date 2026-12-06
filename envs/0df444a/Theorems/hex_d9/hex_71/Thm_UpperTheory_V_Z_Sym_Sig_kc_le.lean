@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_71.Thm_UpperTheory_V_Z_Sym_Sig_kc_le
 -- name    : UpperTheory.V.Z.Sym.Sig.kc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:47:20.870184+00:00
 -- url     : https://prove2.me/theorems/d97164cf-d16a-5bf3-848c-89eede1cef6d

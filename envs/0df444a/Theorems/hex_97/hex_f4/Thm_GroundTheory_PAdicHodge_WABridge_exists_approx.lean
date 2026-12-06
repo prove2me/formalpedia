@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f4.Thm_GroundTheory_PAdicHodge_WABridge_exists_approx
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T19:15:53.331675+00:00
 -- url     : https://prove2.me/theorems/97f41500-b182-5913-812b-2eaf63ebf949

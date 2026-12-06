@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3b.Thm_GlobalTheory_St_G_Proj_T_pc_sub_mem
 -- name    : GlobalTheory.St.G.Proj.T_pc_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:17:26.56209+00:00
 -- url     : https://prove2.me/theorems/8e3b842a-53ec-5396-b3ba-2990b871b0c0

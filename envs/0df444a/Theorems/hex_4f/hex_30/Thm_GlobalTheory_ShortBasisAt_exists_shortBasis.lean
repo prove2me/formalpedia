@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_30.Thm_GlobalTheory_ShortBasisAt_exists_shortBasis
 -- name    : GlobalTheory.ShortBasisAt.exists_shortBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:59.217861+00:00
 -- url     : https://prove2.me/theorems/4f301164-54bc-5080-9d73-312176ae4be1

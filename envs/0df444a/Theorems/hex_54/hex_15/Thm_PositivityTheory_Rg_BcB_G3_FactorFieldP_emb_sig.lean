@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_15.Thm_PositivityTheory_Rg_BcB_G3_FactorFieldP_emb_sig
 -- name    : PositivityTheory.Rg.BcB.G3.FactorFieldP.emb_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:15:10.494755+00:00
 -- url     : https://prove2.me/theorems/54153e8c-8826-527f-b58f-76294af8dcf2

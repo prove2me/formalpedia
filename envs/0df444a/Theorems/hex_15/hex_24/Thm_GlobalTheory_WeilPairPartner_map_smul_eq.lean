@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_24.Thm_GlobalTheory_WeilPairPartner_map_smul_eq
 -- name    : GlobalTheory.WeilPairPartner.map_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:15.126287+00:00
 -- url     : https://prove2.me/theorems/15244255-6ff1-5b52-a370-3952e73c68f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cb.Thm_GlobalTheory_IotaNorm_iotaX_norm
 -- name    : GlobalTheory.IotaNorm.iotaX_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:06:03.088489+00:00
 -- url     : https://prove2.me/theorems/91cb1df2-3088-57f4-b35e-c6c891eb0a30

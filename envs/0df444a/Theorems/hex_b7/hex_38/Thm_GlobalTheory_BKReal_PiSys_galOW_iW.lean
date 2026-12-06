@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_38.Thm_GlobalTheory_BKReal_PiSys_galOW_iW
 -- name    : GlobalTheory.BKReal.PiSys.galOW_iW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:04:45.100388+00:00
 -- url     : https://prove2.me/theorems/b7384ef2-96fe-5942-9b44-fd72adda9b51

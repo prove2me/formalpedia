@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_dd.Thm_GlobalTheory_WDAboveProof_main
 -- name    : GlobalTheory.WDAboveProof.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:34:39.10101+00:00
 -- url     : https://prove2.me/theorems/dcdd51ff-753c-52c4-9975-6ec771124dcc

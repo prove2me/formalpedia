@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e4.Thm_LPAllocRM_proposition_1
 -- name    : LPAllocRM.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:09:30.948324+00:00
 -- url     : https://prove2.me/theorems/f3e4b74f-88a2-42f3-989f-b450834cee8b

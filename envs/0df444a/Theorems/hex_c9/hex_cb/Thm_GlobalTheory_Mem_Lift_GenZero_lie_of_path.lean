@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_GlobalTheory_Mem_Lift_GenZero_lie_of_path
 -- name    : GlobalTheory.Mem.Lift.GenZero.lie_of_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:10:10.780482+00:00
 -- url     : https://prove2.me/theorems/c9cbb252-9b91-5284-88a3-76609d118aa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_66.Thm_GlobalTheory_DatumMove_exists_move_const
 -- name    : GlobalTheory.DatumMove.exists_move_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:23.686374+00:00
 -- url     : https://prove2.me/theorems/db663bbe-37b9-518b-8844-4b84981ff4dc

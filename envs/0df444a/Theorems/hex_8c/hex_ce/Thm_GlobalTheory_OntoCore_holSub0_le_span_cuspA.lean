@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ce.Thm_GlobalTheory_OntoCore_holSub0_le_span_cuspA
 -- name    : GlobalTheory.OntoCore.holSub0_le_span_cuspA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T00:34:28.264963+00:00
 -- url     : https://prove2.me/theorems/8ccec6c7-d9f4-5119-94fe-face9232bbb0

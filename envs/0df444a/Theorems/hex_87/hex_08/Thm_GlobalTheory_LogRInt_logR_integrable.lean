@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_08.Thm_GlobalTheory_LogRInt_logR_integrable
 -- name    : GlobalTheory.LogRInt.logR_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:02:00.09738+00:00
 -- url     : https://prove2.me/theorems/87080d0c-9261-530f-91d7-88e4b8f665f4

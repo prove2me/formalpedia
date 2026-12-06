@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ee.Thm_PositivityTheory_Pf1_CLGD_K_SplitPlaceExtension_mem_range_resW_iff
 -- name    : PositivityTheory.Pf1.CLGD.K.SplitPlaceExtension.mem_range_resW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:02.590265+00:00
 -- url     : https://prove2.me/theorems/9cee6bbd-bd03-5301-95a7-65077beabf12

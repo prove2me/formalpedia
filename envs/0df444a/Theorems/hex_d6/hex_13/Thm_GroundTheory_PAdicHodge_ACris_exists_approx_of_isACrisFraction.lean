@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_13.Thm_GroundTheory_PAdicHodge_ACris_exists_approx_of_isACrisFraction
 -- name    : GroundTheory.PAdicHodge.ACris.exists_approx_of_isACrisFraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:47:00.862979+00:00
 -- url     : https://prove2.me/theorems/d613e217-373b-5078-a898-b9f076996832

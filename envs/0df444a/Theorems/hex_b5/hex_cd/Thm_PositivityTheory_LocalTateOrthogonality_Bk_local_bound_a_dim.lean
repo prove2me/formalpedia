@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cd.Thm_PositivityTheory_LocalTateOrthogonality_Bk_local_bound_a_dim
 -- name    : PositivityTheory.LocalTateOrthogonality.Bk.local_bound_a_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:04:03.973683+00:00
 -- url     : https://prove2.me/theorems/b5cde444-1012-5429-bcbc-4036b9313d85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3c.Thm_GlobalTheory_EvAdm_mem_scaledInt
 -- name    : GlobalTheory.EvAdm.mem_scaledInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:37:48.071431+00:00
 -- url     : https://prove2.me/theorems/f03ce00e-dbd6-5ec7-be1e-3cc6d6c8efcc

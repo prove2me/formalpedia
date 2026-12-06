@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_74.Thm_GlobalTheory_AdTh_nonSplit_fixes_latVac
 -- name    : GlobalTheory.AdTh.nonSplit_fixes_latVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:18:46.010609+00:00
 -- url     : https://prove2.me/theorems/9b747c18-4b08-585d-adc5-b50940ba00ef

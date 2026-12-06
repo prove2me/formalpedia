@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ec.Thm_GlobalTheory_StepVecLaw_unit_product_rescale_disjoint_finsets
 -- name    : GlobalTheory.StepVecLaw.unit_product_rescale_disjoint_finsets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:54:57.71624+00:00
 -- url     : https://prove2.me/theorems/d1ec9ba2-e312-550b-a915-c92210d480b1

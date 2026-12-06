@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e8.Thm_GlobalTheory_LocBound_continuous_nrmL
 -- name    : GlobalTheory.LocBound.continuous_nrmL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:47:45.785477+00:00
 -- url     : https://prove2.me/theorems/e9e851fe-c6b7-563c-a066-4add45a0a182

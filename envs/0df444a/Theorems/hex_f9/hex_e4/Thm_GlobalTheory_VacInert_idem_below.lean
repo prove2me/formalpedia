@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e4.Thm_GlobalTheory_VacInert_idem_below
 -- name    : GlobalTheory.VacInert.idem_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:56.844528+00:00
 -- url     : https://prove2.me/theorems/f9e4c2cf-8a87-5615-aaae-3ebb2a0c9e2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_GlobalTheory_CompHS_exists_resol_projSpace
 -- name    : GlobalTheory.CompHS.exists_resol_projSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:37.884197+00:00
 -- url     : https://prove2.me/theorems/861669af-4047-54fb-a501-7b3d7ab3a78f

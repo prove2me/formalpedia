@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2e.Thm_GlobalTheory_LKCountPoint_relIndex_prod
 -- name    : GlobalTheory.LKCountPoint.relIndex_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:03:37.910374+00:00
 -- url     : https://prove2.me/theorems/ea2e52db-1137-5d97-80b6-147738ff1b79

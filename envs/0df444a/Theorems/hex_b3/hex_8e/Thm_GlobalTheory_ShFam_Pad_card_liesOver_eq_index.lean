@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8e.Thm_GlobalTheory_ShFam_Pad_card_liesOver_eq_index
 -- name    : GlobalTheory.ShFam.Pad.card_liesOver_eq_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T05:38:10.378483+00:00
 -- url     : https://prove2.me/theorems/b38e3626-28bc-5e8c-8c35-b81b3d9f21cd

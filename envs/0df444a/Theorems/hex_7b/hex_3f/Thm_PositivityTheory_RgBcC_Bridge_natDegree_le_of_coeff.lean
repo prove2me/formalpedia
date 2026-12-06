@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3f.Thm_PositivityTheory_RgBcC_Bridge_natDegree_le_of_coeff
 -- name    : PositivityTheory.RgBcC.Bridge.natDegree_le_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:58.752478+00:00
 -- url     : https://prove2.me/theorems/7b3f98e8-d1b8-5406-99a0-6be225187e9e

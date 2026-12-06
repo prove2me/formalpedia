@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_35.Thm_UpperTheory_ConvolutionTheory_R2_Fo_coordMk
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.coordMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:44:20.140215+00:00
 -- url     : https://prove2.me/theorems/7735f2f7-47a1-54f3-b3eb-4f9c772dafc3

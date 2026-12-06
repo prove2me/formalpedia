@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_67.Thm_Formalism_L2_G_Model_gen_equiv
 -- name    : Formalism.L2.G.Model.gen_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:07:22.635922+00:00
 -- url     : https://prove2.me/theorems/2a676833-b1e1-511e-8d4f-8f05cb4dc0d4

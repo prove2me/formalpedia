@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_af.Thm_GlobalTheory_BSP_LevelBasis_IsApprox_mono
 -- name    : GlobalTheory.BSP.LevelBasis.IsApprox.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:12.242117+00:00
 -- url     : https://prove2.me/theorems/a6afdc6e-2bf4-584a-bd98-4c62d4ca43f1

@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_28.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralCongruenceLevelEqCount
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralCongruenceLevelEqCount
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-06T01:14:37.808689+00:00
+-- url     : https://prove2.me/theorems/286b1ca0-e9e7-5138-a360-b56038e974ad
+-- title:
+--   Twisted Orbital Integral Congruence Level Eq Count
+-- statement:
+--   Definitions and structural lemmas for Twisted Orbital Integral Congruence Level Eq Count, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TwistedOrbitalIntegralCongruenceLevelEqCount.lean
+
+import Mathlib
+import Definitions.hex_40.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusOfSpec
+import Definitions.hex_ec.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralSummandGoodPlaceIndicator
+import Definitions.hex_b8.hex_72.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbitalIntegralEqWeightedLatticeOrbitCountStatement
+import Definitions.hex_ab.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelIndexCentralizerStabilizerEqLatticeStabilizerStatement
+import Definitions.hex_d5.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackOfTranslatedStandardLatticeMulIntegralGLStatement
+import Definitions.hex_5c.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackLatticeEqIffSameIntegralGLCosetStatement
+import Definitions.hex_74.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIntegralHermitianCompletionStatement
+import Definitions.hex_4c.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryCommutingEqMulNormOneTorusStatement
+import Definitions.hex_7f.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackLatticeMulEqMulLeftImageStatement
+import Definitions.hex_65.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitaryCommutingOfMemNormOneTorusStatement
+import Definitions.hex_9f.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackLatticeSelfDualOfUnitaryStatement
+import Definitions.hex_e4.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackLatticeStableIffPrincipalCongruenceStatement
+import Definitions.hex_4c.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMemPrincipalCongruenceSubgroupIffStatement
+import Definitions.hex_10.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCompactPartCentralizerIffTorusIntegralUnitsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField GlobalTheory.UnitaryBC IsDedekindDomain Matrix Polynomial GlobalTheory.CuspRep Formalism.UG GlobalTheory.BCT GlobalTheory.KapLat GlobalTheory.KapOrb
+open scoped Classical
+namespace GlobalTheory.KapOrb
+end GlobalTheory.KapOrb
+
+

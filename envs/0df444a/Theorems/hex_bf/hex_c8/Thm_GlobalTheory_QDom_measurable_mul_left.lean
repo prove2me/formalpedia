@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c8.Thm_GlobalTheory_QDom_measurable_mul_left
 -- name    : GlobalTheory.QDom.measurable_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:17.31449+00:00
 -- url     : https://prove2.me/theorems/bfc87f33-f7df-5335-b72a-401cfa6c8337

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0b.Thm_Formalism_MainNotions_TestSideCounting_restCloudB_of_pair
 -- name    : Formalism.MainNotions.TestSideCounting.restCloudB_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:52:35.604083+00:00
 -- url     : https://prove2.me/theorems/7d0b0df2-ee3d-5c52-b40a-c1210db14240

@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_46.hex_5e.Thm_GlobalTheory_Mem_Col2_KerRat_sum_row
+-- name    : GlobalTheory.Mem.Col2.KerRat.sum_row
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-06T01:44:55.40874+00:00
+-- url     : https://prove2.me/theorems/465ec044-36e7-5965-8cb9-03614e977ed6
+-- title:
+--   Ker Rat: sum row
+-- statement:
+--   The Ker Rat construction uses the sum row property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/KernelAtPointPenultimateStepFirstCoupledKernel.lean#L188-L204
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/KernelAtPointPenultimateStepFirstCoupledKernel.lean#L188-L204
+
+import Mathlib
+import Definitions.hex_eb.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLowerEmbF
+import Definitions.hex_ab.hex_34.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_KerIsTerm
+import Definitions.hex_86.hex_4f.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RightTranslationActionApply
+import Definitions.hex_5a.hex_27.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_SumFibreEqSumOrbits
+import Definitions.hex_0f.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EmbFColZeroMemMram
+import Definitions.hex_30.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_TilLatticesOfLevel
+import Definitions.hex_76.hex_d3.Def_Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThDistC
+import Definitions.hex_2f.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KernelAtPointPenultimateStepFirstCoupledKernel
+import Theorems.hex_55.hex_bd.Thm_UpperTheory_MUQ_mu
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.Col2 GlobalTheory.Mem.Col2.KerRat
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.Col Formalism.L2.DIV Formalism.L2.Forms Formalism.L2.Ker GlobalTheory.Mem.Col2 GlobalTheory.TopStep GlobalTheory.GO
+open GlobalTheory.LvT.Built (kAt)
+variable {X : Fields} {Pr : Primes X} {R : Ranks} (W : Wts X Pr.Word R) (Ch : Chars X Pr R.m)
+  {sel : HeightOneSpectrum (𝓞 X.F) → HeightOneSpectrum (𝓞 X.E)} {S : Set ℕ}
+  {mu : Tup X.F X.E X.K S} {cst : LocCst X (rowSG Pr sel mu)} {L : ChIdx X Pr R (QE sel (mu : Chr X.F X.E X.K))}
+  (A : Amb X) {G : ChGlob X R.m} {m2 : ℕ} (u : Pr.Word)
+variable (Tp : TopLev X Pr R (QE sel (mu : Chr X.F X.E X.K)))
+variable {u Tp} (r : Reps sel mu cst L u Tp)
+
+theorem GlobalTheory.Mem.Col2.KerRat.sum_row {M : Type} [AddCommGroup M] [Module X.K M] (P : LevFam X.E X.K R.r Pr.vGs)
+    (hd : Disjoint Pr.vGs (QE sel (mu : Chr X.F X.E X.K))) (hM : (mtildeGSD W Ch sel mu P).Ok)
+    {i : Fintype (GStep.Cl (stepX Ch sel mu P))} (f : RowPt Pr R sel mu → M)
+    (hf : ∀ (g : (mtildeGSD W Ch sel mu P).G) (d : (mtildeGSD W Ch sel mu P).D), f (g • d) = f d) :
+    ∑ c, ((Nat.card (GStep.Stab (stepX Ch sel mu P) c) : ℕ) : X.K)⁻¹ • f (toRow sel mu (GStep.rep (stepX Ch sel mu P) c).1.1) =
+      (mtildeGSD W Ch sel mu P).csOf hM (GSD.outSec _) f := by sorry

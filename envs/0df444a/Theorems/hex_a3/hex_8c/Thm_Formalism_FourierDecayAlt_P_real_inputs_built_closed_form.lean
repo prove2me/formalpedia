@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8c.Thm_Formalism_FourierDecayAlt_P_real_inputs_built_closed_form
 -- name    : Formalism.FourierDecayAlt.P.real_inputs_built_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:30.787432+00:00
 -- url     : https://prove2.me/theorems/a38c718b-370e-58bd-8850-f9154ed4ddec

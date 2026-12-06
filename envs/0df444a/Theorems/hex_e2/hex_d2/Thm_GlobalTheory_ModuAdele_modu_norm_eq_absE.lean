@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d2.Thm_GlobalTheory_ModuAdele_modu_norm_eq_absE
 -- name    : GlobalTheory.ModuAdele.modu_norm_eq_absE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:34:41.194801+00:00
 -- url     : https://prove2.me/theorems/e2d20ae7-9d8e-5468-a318-2c90c5d55e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c9.Thm_Formalism_CohomologicalDescent_LargeParameterEstimates_tail_bound_holds
 -- name    : Formalism.CohomologicalDescent.LargeParameterEstimates.tail_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:16:42.637512+00:00
 -- url     : https://prove2.me/theorems/4ac9b4d1-3e20-564b-a774-51b13556d168

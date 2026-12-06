@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ed.Thm_Formalism_MainNotions_Pf14_restCloudY_of
 -- name    : Formalism.MainNotions.Pf14.restCloudY_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:48:00.514754+00:00
 -- url     : https://prove2.me/theorems/0fed4bec-2dc2-4a85-86d2-eb1dcc71848a

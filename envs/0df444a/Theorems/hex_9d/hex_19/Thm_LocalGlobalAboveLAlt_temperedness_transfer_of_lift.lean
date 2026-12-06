@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_19.Thm_LocalGlobalAboveLAlt_temperedness_transfer_of_lift
 -- name    : LocalGlobalAboveLAlt.temperedness_transfer_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:16.850599+00:00
 -- url     : https://prove2.me/theorems/9d1972ca-2891-554d-a133-e3590c14e111

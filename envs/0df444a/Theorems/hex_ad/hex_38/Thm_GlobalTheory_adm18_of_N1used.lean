@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_38.Thm_GlobalTheory_adm18_of_N1used
 -- name    : GlobalTheory.adm18_of_N1used
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:39.152118+00:00
 -- url     : https://prove2.me/theorems/ad38b6ef-bab6-5ab2-9653-0e382f0f8343

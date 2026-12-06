@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fe.Thm_PositivityTheory_ThKF_exists_section
 -- name    : PositivityTheory.ThKF.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:22.314995+00:00
 -- url     : https://prove2.me/theorems/f0fea43e-52e7-5107-bd9f-7e29556b76ff

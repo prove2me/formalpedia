@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bb.Thm_GlobalTheory_WittIso_form_add_right
 -- name    : GlobalTheory.WittIso.form_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:22.68009+00:00
 -- url     : https://prove2.me/theorems/ecbb4f82-66f4-592e-91e2-1e5769e61e9f

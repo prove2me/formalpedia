@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ef.Thm_GlobalTheory_SkewGramDet_det_ne_zero
 -- name    : GlobalTheory.SkewGramDet.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:55:07.027482+00:00
 -- url     : https://prove2.me/theorems/4aef2956-7d8e-579f-976f-9aba6bdf116b

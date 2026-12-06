@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_04.Thm_GlobalTheory_ThK_Dbl_isCMType_emb
 -- name    : GlobalTheory.ThK.Dbl.isCMType_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:40.434127+00:00
 -- url     : https://prove2.me/theorems/9404709c-f9b6-5135-8146-f0789d988222

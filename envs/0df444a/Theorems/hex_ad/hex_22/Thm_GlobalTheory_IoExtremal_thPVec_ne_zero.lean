@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_GlobalTheory_IoExtremal_thPVec_ne_zero
 -- name    : GlobalTheory.IoExtremal.thPVec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:12:20.872482+00:00
 -- url     : https://prove2.me/theorems/ad22960a-c5ad-5d17-bbee-7cfd45e68b5f

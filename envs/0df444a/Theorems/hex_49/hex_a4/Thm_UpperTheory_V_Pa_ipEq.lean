@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a4.Thm_UpperTheory_V_Pa_ipEq
 -- name    : UpperTheory.V.Pa.ipEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:49.542483+00:00
 -- url     : https://prove2.me/theorems/49a44fcd-99df-5bd7-a95e-3ec277bc4c0f

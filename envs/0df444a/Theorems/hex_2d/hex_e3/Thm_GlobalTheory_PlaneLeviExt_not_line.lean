@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e3.Thm_GlobalTheory_PlaneLeviExt_not_line
 -- name    : GlobalTheory.PlaneLeviExt.not_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:05:07.945124+00:00
 -- url     : https://prove2.me/theorems/2de30f96-1d48-5e0a-b9b4-839c4a0a0cfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9c.Thm_GlobalTheory_DownLift_Params_exists_param_definite
 -- name    : GlobalTheory.DownLift.Params.exists_param_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:43:09.937658+00:00
 -- url     : https://prove2.me/theorems/c89c41b6-c5d9-5c58-ad82-9effa4c999d9

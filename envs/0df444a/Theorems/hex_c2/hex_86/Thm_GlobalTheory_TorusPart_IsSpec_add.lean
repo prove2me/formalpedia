@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_86.Thm_GlobalTheory_TorusPart_IsSpec_add
 -- name    : GlobalTheory.TorusPart.IsSpec.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:36:32.744852+00:00
 -- url     : https://prove2.me/theorems/c286e93e-9284-5e43-8e61-f9724807aa0d

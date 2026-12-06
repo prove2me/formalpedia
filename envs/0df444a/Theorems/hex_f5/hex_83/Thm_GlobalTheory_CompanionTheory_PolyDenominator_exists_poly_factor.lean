@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_83.Thm_GlobalTheory_CompanionTheory_PolyDenominator_exists_poly_factor
 -- name    : GlobalTheory.CompanionTheory.PolyDenominator.exists_poly_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:40.450335+00:00
 -- url     : https://prove2.me/theorems/f5833614-de13-58b4-8c3c-edd4d8008a92

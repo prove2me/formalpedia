@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_8d.Thm_GlobalTheory_BCT_MassU_conjFin_conjFin
 -- name    : GlobalTheory.BCT.MassU.conjFin_conjFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:09.534963+00:00
 -- url     : https://prove2.me/theorems/6b8d9bb3-20cc-5222-8c7c-08d4c8aca7d0

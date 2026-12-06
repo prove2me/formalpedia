@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_ArcCM_NormTie_lengths_eq_norms
 -- name    : GlobalTheory.ArcCM.NormTie.lengths_eq_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:24:45.279174+00:00
 -- url     : https://prove2.me/theorems/b66a6a69-b3b4-5f0b-9fde-cb78335ca72f

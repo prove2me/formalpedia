@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e5.Thm_GroundTheory_PAdicHodge_ACris_exists_phiPlus_eq_pow_iotaPlus_sub_mem
 -- name    : GroundTheory.PAdicHodge.ACris.exists_phiPlus_eq_pow_iotaPlus_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:58:53.006189+00:00
 -- url     : https://prove2.me/theorems/01e509d1-a5c9-5fd6-9b83-985c146714e4

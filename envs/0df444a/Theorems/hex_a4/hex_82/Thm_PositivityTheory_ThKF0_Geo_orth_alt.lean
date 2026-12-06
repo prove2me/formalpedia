@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_PositivityTheory_ThKF0_Geo_orth_alt
 -- name    : PositivityTheory.ThKF0.Geo.orth_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:16:13.245694+00:00
 -- url     : https://prove2.me/theorems/a4824bc8-d634-56ba-9072-378030f75d1f

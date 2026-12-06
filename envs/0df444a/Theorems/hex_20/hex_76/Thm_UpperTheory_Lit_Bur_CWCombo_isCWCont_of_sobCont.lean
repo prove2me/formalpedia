@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_76.Thm_UpperTheory_Lit_Bur_CWCombo_isCWCont_of_sobCont
 -- name    : UpperTheory.Lit.Bur.CWCombo.isCWCont_of_sobCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:19:49.773767+00:00
 -- url     : https://prove2.me/theorems/2076a981-1aa3-5605-9946-a30d408ea035

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_74.Thm_GlobalTheory_BCT_thL_continuous_involutive
 -- name    : GlobalTheory.BCT.thL_continuous_involutive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:47:10.705932+00:00
 -- url     : https://prove2.me/theorems/8f740d8b-b17f-541e-b189-53dabee644f3

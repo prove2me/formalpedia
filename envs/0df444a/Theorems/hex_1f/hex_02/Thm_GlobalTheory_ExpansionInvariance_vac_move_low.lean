@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_02.Thm_GlobalTheory_ExpansionInvariance_vac_move_low
 -- name    : GlobalTheory.ExpansionInvariance.vac_move_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:21:35.419858+00:00
 -- url     : https://prove2.me/theorems/1f02f923-e4ca-5af9-9dfa-c18414022317

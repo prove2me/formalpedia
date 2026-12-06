@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_exists_point
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:17:40.84287+00:00
 -- url     : https://prove2.me/theorems/94937422-81a6-48bc-964f-c29b220c3665

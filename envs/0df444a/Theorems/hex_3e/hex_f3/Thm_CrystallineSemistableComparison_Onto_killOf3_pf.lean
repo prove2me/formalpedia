@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f3.Thm_CrystallineSemistableComparison_Onto_killOf3_pf
 -- name    : CrystallineSemistableComparison.Onto.killOf3_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:59:37.089605+00:00
 -- url     : https://prove2.me/theorems/3ef3ae7f-9d85-5403-a9fb-b0243ff44030

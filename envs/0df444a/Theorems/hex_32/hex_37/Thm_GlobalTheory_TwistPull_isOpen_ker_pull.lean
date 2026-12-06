@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_37.Thm_GlobalTheory_TwistPull_isOpen_ker_pull
 -- name    : GlobalTheory.TwistPull.isOpen_ker_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:09:27.079461+00:00
 -- url     : https://prove2.me/theorems/323713f7-9698-5a3f-9488-6440ee1cdb05

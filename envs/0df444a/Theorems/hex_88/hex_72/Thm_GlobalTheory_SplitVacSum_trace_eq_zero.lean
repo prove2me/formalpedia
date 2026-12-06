@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_72.Thm_GlobalTheory_SplitVacSum_trace_eq_zero
 -- name    : GlobalTheory.SplitVacSum.trace_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:20:17.41661+00:00
 -- url     : https://prove2.me/theorems/8872905a-f0f0-57db-b140-fdef7392cc26

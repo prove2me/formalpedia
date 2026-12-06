@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_24.Thm_GlobalTheory_HL_WCoordTerms_terms_orbits_heights_amps
 -- name    : GlobalTheory.HL.WCoordTerms.terms_orbits_heights_amps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:08:10.441509+00:00
 -- url     : https://prove2.me/theorems/e524966b-b8bd-5aea-b8ea-2d008100b37b

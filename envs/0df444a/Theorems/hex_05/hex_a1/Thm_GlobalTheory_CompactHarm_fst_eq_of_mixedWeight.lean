@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a1.Thm_GlobalTheory_CompactHarm_fst_eq_of_mixedWeight
 -- name    : GlobalTheory.CompactHarm.fst_eq_of_mixedWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:59.554634+00:00
 -- url     : https://prove2.me/theorems/05a1c00b-e23b-5a68-b462-31d7cef10543

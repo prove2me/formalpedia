@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9a.Thm_GlobalTheory_FamCont_iteratedDeriv_pow_mul
 -- name    : GlobalTheory.FamCont.iteratedDeriv_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:16:33.844769+00:00
 -- url     : https://prove2.me/theorems/879afe9d-7e90-5765-81ff-0c9cb5e9b724

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_isMapOf_cancel
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.isMapOf_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:08.210663+00:00
 -- url     : https://prove2.me/theorems/dffccfa5-0dfa-5be2-af34-de2b0eb1e1d8

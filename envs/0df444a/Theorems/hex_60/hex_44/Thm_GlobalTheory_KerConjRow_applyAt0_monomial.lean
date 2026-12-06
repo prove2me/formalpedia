@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_44.Thm_GlobalTheory_KerConjRow_applyAt0_monomial
 -- name    : GlobalTheory.KerConjRow.applyAt0_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:05:41.501487+00:00
 -- url     : https://prove2.me/theorems/6044e01e-a000-57b6-bec0-51a30568a445

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c3.Thm_GlobalTheory_NormUnitInert_normUnitK_of_frobOut
 -- name    : GlobalTheory.NormUnitInert.normUnitK_of_frobOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:20:37.08126+00:00
 -- url     : https://prove2.me/theorems/04c384dd-bfa1-5b76-b73a-38d8b902a596

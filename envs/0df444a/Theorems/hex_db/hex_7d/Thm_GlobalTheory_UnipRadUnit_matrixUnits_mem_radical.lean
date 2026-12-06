@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7d.Thm_GlobalTheory_UnipRadUnit_matrixUnits_mem_radical
 -- name    : GlobalTheory.UnipRadUnit.matrixUnits_mem_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:55:20.653674+00:00
 -- url     : https://prove2.me/theorems/db7da47e-9069-534a-ac7f-869b6a042f6d

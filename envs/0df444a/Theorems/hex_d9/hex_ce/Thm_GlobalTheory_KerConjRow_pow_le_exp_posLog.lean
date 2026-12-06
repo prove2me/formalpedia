@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ce.Thm_GlobalTheory_KerConjRow_pow_le_exp_posLog
 -- name    : GlobalTheory.KerConjRow.pow_le_exp_posLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:04.462483+00:00
 -- url     : https://prove2.me/theorems/d9ce8341-0bf1-5166-9cb1-ec3da4565268

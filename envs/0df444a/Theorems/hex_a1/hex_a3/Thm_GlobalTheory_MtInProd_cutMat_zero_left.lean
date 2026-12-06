@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a3.Thm_GlobalTheory_MtInProd_cutMat_zero_left
 -- name    : GlobalTheory.MtInProd.cutMat_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:47.841346+00:00
 -- url     : https://prove2.me/theorems/a1a3a3cc-081b-55d5-81d0-fcf0a41f6066

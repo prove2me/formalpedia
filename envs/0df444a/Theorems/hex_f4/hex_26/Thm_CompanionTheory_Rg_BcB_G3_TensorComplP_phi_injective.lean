@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_26.Thm_CompanionTheory_Rg_BcB_G3_TensorComplP_phi_injective
 -- name    : CompanionTheory.Rg.BcB.G3.TensorComplP.phi_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:17:32.714431+00:00
 -- url     : https://prove2.me/theorems/f426beb2-d887-5650-85d1-de56d64e6fb7

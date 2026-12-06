@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b5.Thm_PositivityTheory_Rg_Rs_SliceClasses_lev_aT_right
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.lev_aT_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:47:25.876287+00:00
 -- url     : https://prove2.me/theorems/a3b5e0d4-e13b-558d-805b-101917f58743

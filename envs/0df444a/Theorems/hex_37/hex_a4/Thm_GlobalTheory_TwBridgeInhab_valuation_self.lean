@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a4.Thm_GlobalTheory_TwBridgeInhab_valuation_self
 -- name    : GlobalTheory.TwBridgeInhab.valuation_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:03.396592+00:00
 -- url     : https://prove2.me/theorems/37a4f95e-b1b8-5372-bf48-cb0253ba925f

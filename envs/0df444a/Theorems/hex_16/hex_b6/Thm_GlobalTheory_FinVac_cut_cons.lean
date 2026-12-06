@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b6.Thm_GlobalTheory_FinVac_cut_cons
 -- name    : GlobalTheory.FinVac.cut_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:16:08.035662+00:00
 -- url     : https://prove2.me/theorems/16b665b7-de73-52ec-b960-875804fd35fb

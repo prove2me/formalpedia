@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4f.Thm_GlobalTheory_ChainCol_datY_heq
 -- name    : GlobalTheory.ChainCol.datY_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:16.174481+00:00
 -- url     : https://prove2.me/theorems/c94fd8f0-222d-5891-8b03-b01be7fe0735

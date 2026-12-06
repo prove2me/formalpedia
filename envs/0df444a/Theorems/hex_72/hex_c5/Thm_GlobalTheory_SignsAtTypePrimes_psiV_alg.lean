@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c5.Thm_GlobalTheory_SignsAtTypePrimes_psiV_alg
 -- name    : GlobalTheory.SignsAtTypePrimes.psiV_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:34:26.323394+00:00
 -- url     : https://prove2.me/theorems/72c5b67c-07ac-5f47-94b5-90ac4157a5bc

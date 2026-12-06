@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e9.Thm_GlobalTheory_DownLift_SplitCoef_exists_levChart
 -- name    : GlobalTheory.DownLift.SplitCoef.exists_levChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:43:28.512574+00:00
 -- url     : https://prove2.me/theorems/b9e96bba-659f-55c4-916c-7efa6019abe3

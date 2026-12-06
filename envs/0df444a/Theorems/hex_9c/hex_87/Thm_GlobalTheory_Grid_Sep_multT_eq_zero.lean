@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_87.Thm_GlobalTheory_Grid_Sep_multT_eq_zero
 -- name    : GlobalTheory.Grid.Sep.multT_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:55.789646+00:00
 -- url     : https://prove2.me/theorems/9c874eef-3198-59f8-98b0-590ab8e54bf8

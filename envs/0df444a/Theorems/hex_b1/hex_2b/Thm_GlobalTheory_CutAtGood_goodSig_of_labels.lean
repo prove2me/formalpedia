@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2b.Thm_GlobalTheory_CutAtGood_goodSig_of_labels
 -- name    : GlobalTheory.CutAtGood.goodSig_of_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:00.607075+00:00
 -- url     : https://prove2.me/theorems/b12bb6b7-c673-5224-b318-13b5c6b230f1

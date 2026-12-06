@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_82.Thm_GlobalTheory_LvT_Built_UK_Corr_eq_iff
 -- name    : GlobalTheory.LvT.Built.UK.Corr.eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:19.147734+00:00
 -- url     : https://prove2.me/theorems/fa82fe6e-c7bd-5587-b0fb-88feeb002b5a

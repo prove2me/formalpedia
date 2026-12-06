@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ac.Thm_GlobalTheory_LevelHecke_loc_lk_eq_loc_cls
 -- name    : GlobalTheory.LevelHecke.loc_lk_eq_loc_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:11:36.916984+00:00
 -- url     : https://prove2.me/theorems/e9ac9233-1fdf-52f2-968a-a630b3792f3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b1.Thm_P2M_GlobalTheory_BRing___a_3778c0a842dd
 -- name    : P2M_GlobalTheory_BRing___a_3778c0a842dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:56:46.668558+00:00
 -- url     : https://prove2.me/theorems/13b11fbb-68df-5f12-ba27-640582bb38a0

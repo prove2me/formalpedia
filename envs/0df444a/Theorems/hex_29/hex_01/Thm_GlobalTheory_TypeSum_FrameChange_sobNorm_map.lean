@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_01.Thm_GlobalTheory_TypeSum_FrameChange_sobNorm_map
 -- name    : GlobalTheory.TypeSum.FrameChange.sobNorm_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:55.984674+00:00
 -- url     : https://prove2.me/theorems/29012a97-9493-51bd-8ca3-bf3d1db0d046

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d8.Thm_GlobalTheory_ToricRational_isUnitOver_up
 -- name    : GlobalTheory.ToricRational.isUnitOver_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:05.674243+00:00
 -- url     : https://prove2.me/theorems/bcd84f52-2f93-59e8-9408-6ea646ca99be

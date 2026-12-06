@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0f.Thm_GlobalTheory_RootExch_PosLinear_posLin
 -- name    : GlobalTheory.RootExch.PosLinear.posLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:21:17.842134+00:00
 -- url     : https://prove2.me/theorems/db0f6713-fe5e-56a4-94d5-03d5b368b70e

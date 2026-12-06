@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_75.Thm_GlobalTheory_TwFour_heisO_comm
 -- name    : GlobalTheory.TwFour.heisO_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:43:57.900433+00:00
 -- url     : https://prove2.me/theorems/007572c6-4ffb-5574-ae7e-20331c9c8e27

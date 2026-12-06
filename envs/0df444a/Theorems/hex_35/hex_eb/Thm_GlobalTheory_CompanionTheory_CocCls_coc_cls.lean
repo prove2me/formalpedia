@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_eb.Thm_GlobalTheory_CompanionTheory_CocCls_coc_cls
 -- name    : GlobalTheory.CompanionTheory.CocCls.coc_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:31:01.048655+00:00
 -- url     : https://prove2.me/theorems/35ebf892-82e4-5f19-bb87-bd61e84fd9e4

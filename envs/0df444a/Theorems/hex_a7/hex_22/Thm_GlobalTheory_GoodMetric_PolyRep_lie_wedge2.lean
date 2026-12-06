@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_22.Thm_GlobalTheory_GoodMetric_PolyRep_lie_wedge2
 -- name    : GlobalTheory.GoodMetric.PolyRep.lie_wedge2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:49.148208+00:00
 -- url     : https://prove2.me/theorems/a722d974-c789-5894-890f-0a6fb28bd8d9

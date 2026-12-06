@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b0.Thm_GlobalTheory_LvT_Pts_ok_of_agree
 -- name    : GlobalTheory.LvT.Pts.ok_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:46:11.930314+00:00
 -- url     : https://prove2.me/theorems/18b02e9d-84ca-52fd-8f67-b7f87d2a6c62

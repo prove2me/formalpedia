@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_cf.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_exists_inv
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:16:59.725478+00:00
 -- url     : https://prove2.me/theorems/bfcf3c7d-046f-5ab6-a264-21a6484766ec

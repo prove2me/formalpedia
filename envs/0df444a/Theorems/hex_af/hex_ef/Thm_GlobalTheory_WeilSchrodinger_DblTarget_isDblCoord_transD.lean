@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ef.Thm_GlobalTheory_WeilSchrodinger_DblTarget_isDblCoord_transD
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.isDblCoord_transD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:07:07.111098+00:00
 -- url     : https://prove2.me/theorems/afef6da9-9fac-5d17-a10c-997003cfd65d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_90.Thm_GlobalTheory_SemiPosBir_posOn_iff_pull
 -- name    : GlobalTheory.SemiPosBir.posOn_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:52:23.057849+00:00
 -- url     : https://prove2.me/theorems/8990bcd8-7b1d-56a1-aa38-86d2f5a4606c

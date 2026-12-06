@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e1.Thm_GlobalTheory_EulerTw_IntRead_thAt_apply
 -- name    : GlobalTheory.EulerTw.IntRead.thAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:49:18.665604+00:00
 -- url     : https://prove2.me/theorems/aee14c0f-8e23-5cc1-aeaf-62be64ef8e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ef.Thm_UpperTheory_V_UnitaryThreeInertia_levelAway_of_pt
 -- name    : UpperTheory.V.UnitaryThreeInertia.levelAway_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:57.701318+00:00
 -- url     : https://prove2.me/theorems/9bef146c-e46c-57e3-ab71-c78723bc6bcc

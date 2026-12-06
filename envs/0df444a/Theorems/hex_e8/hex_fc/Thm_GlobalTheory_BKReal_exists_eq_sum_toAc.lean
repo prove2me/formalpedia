@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fc.Thm_GlobalTheory_BKReal_exists_eq_sum_toAc
 -- name    : GlobalTheory.BKReal.exists_eq_sum_toAc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:54:25.354087+00:00
 -- url     : https://prove2.me/theorems/e8fc35fc-6b0a-5ad9-a086-83a4cbf101b7

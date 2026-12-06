@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d4.Thm_Formalism_L2_GlobalTheoryTheory_Br_classMapInjective_of_finrank_lt
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.classMapInjective_of_finrank_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:31:54.147584+00:00
 -- url     : https://prove2.me/theorems/fed4ffd6-dc73-5764-b295-bae2817bcf73

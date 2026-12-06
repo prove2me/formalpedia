@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_87.Thm_GlobalTheory_SplitLinear_om_model_of_base
 -- name    : GlobalTheory.SplitLinear.om_model_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T15:16:25.739761+00:00
 -- url     : https://prove2.me/theorems/fd87ade7-2bac-5bd1-8aa3-ad259d0c63fd

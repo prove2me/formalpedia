@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_40.Thm_GlobalTheory_T_isAlgebraicHeckeChar_of_regularAlgebraic_polarizedPair
 -- name    : GlobalTheory.T.isAlgebraicHeckeChar_of_regularAlgebraic_polarizedPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:54:34.752489+00:00
 -- url     : https://prove2.me/theorems/4b403904-bda5-522f-8ede-d6f43179d791

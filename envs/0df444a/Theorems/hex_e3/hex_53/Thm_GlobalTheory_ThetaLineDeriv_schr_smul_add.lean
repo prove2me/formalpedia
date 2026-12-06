@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_53.Thm_GlobalTheory_ThetaLineDeriv_schr_smul_add
 -- name    : GlobalTheory.ThetaLineDeriv.schr_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:20:23.780205+00:00
 -- url     : https://prove2.me/theorems/e353a34a-f4cb-5d78-9d07-ae72904f6685

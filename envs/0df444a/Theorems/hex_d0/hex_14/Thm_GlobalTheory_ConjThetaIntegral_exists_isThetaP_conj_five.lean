@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_14.Thm_GlobalTheory_ConjThetaIntegral_exists_isThetaP_conj_five
 -- name    : GlobalTheory.ConjThetaIntegral.exists_isThetaP_conj_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:30:08.963484+00:00
 -- url     : https://prove2.me/theorems/d0144b20-39b1-55ba-b803-6226af12aa19

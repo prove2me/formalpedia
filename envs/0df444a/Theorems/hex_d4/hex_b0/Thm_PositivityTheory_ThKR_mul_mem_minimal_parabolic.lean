@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b0.Thm_PositivityTheory_ThKR_mul_mem_minimal_parabolic
 -- name    : PositivityTheory.ThKR.mul_mem_minimal_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:48.711103+00:00
 -- url     : https://prove2.me/theorems/d4b0645f-f85d-52e7-91d0-ad22a731536b

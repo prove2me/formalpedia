@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_26.Thm_GlobalTheory_TateChiQ_twist_fin
 -- name    : GlobalTheory.TateChiQ.twist_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:40:12.288571+00:00
 -- url     : https://prove2.me/theorems/e5265b41-cb24-5c4d-81c4-5c3d1efc429d

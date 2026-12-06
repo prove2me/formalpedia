@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_00.Thm_GlobalTheory_GoodFactor_sum_single
 -- name    : GlobalTheory.GoodFactor.sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:41.929027+00:00
 -- url     : https://prove2.me/theorems/52001875-f657-5da0-8ee9-fb5691f5f7d9

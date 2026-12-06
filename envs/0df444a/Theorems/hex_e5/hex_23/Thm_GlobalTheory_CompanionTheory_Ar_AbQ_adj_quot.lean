@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_23.Thm_GlobalTheory_CompanionTheory_Ar_AbQ_adj_quot
 -- name    : GlobalTheory.CompanionTheory.Ar.AbQ.adj_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:32:39.510903+00:00
 -- url     : https://prove2.me/theorems/e5235908-df26-5738-ada9-e18dc6e19acb

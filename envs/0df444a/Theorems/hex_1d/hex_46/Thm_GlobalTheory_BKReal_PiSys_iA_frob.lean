@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_46.Thm_GlobalTheory_BKReal_PiSys_iA_frob
 -- name    : GlobalTheory.BKReal.PiSys.iA_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:04:44.303141+00:00
 -- url     : https://prove2.me/theorems/1d460024-f772-5dbf-bc30-9c8ee3da7763

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_17.Thm_GlobalTheory_InertHeckeEigen_heckeVec_eq_satU_of_fixed
 -- name    : GlobalTheory.InertHeckeEigen.heckeVec_eq_satU_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:58:21.689614+00:00
 -- url     : https://prove2.me/theorems/db1763d1-280f-5bba-9d32-9eece0505078

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_47.Thm_GlobalTheory_RawLiftTrans_rinv
 -- name    : GlobalTheory.RawLiftTrans.rinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:37.505128+00:00
 -- url     : https://prove2.me/theorems/0947f323-d5e2-5c6e-b889-e118745f1281

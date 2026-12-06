@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e5.Thm_GlobalTheory_ChainOnto_WittTwo_wittIndex_lt_and_two_split
 -- name    : GlobalTheory.ChainOnto.WittTwo.wittIndex_lt_and_two_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:03:10.331832+00:00
 -- url     : https://prove2.me/theorems/d2e528d0-04c2-5698-b392-b2693323914c

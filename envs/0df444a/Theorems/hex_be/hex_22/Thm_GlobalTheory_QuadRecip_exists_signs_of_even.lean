@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_22.Thm_GlobalTheory_QuadRecip_exists_signs_of_even
 -- name    : GlobalTheory.QuadRecip.exists_signs_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T17:49:22.213455+00:00
 -- url     : https://prove2.me/theorems/be220bb3-1d08-5747-b2a7-2e651864b5f4

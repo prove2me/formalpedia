@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3e.Thm_GlobalTheory_CompanionTheory_RatCentComm_twCent_ratF_comm
 -- name    : GlobalTheory.CompanionTheory.RatCentComm.twCent_ratF_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:26:49.656882+00:00
 -- url     : https://prove2.me/theorems/8f3e9cb7-38ae-5925-a355-7a43fa06a62e

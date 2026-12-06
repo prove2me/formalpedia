@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_78.Thm_GlobalTheory_FlatLine_ptF_eq
 -- name    : GlobalTheory.FlatLine.ptF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:41:16.073824+00:00
 -- url     : https://prove2.me/theorems/317864e8-e703-5e4a-b7ba-1c4326f6ed7d

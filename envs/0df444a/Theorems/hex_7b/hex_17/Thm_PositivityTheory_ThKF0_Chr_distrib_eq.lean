@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_17.Thm_PositivityTheory_ThKF0_Chr_distrib_eq
 -- name    : PositivityTheory.ThKF0.Chr.distrib_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:16:12.739921+00:00
 -- url     : https://prove2.me/theorems/7b17c876-f19e-5e67-8c74-fc46e2d7ad7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a2.Thm_GlobalTheory_FunObj_LocTensor_local_tensors
 -- name    : GlobalTheory.FunObj.LocTensor.local_tensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:01:55.616132+00:00
 -- url     : https://prove2.me/theorems/7ba2f5e0-dd08-506f-9e6b-8685ce296e6f

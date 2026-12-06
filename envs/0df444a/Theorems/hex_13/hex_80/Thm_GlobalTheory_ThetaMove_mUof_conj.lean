@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_80.Thm_GlobalTheory_ThetaMove_mUof_conj
 -- name    : GlobalTheory.ThetaMove.mUof_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:35.000473+00:00
 -- url     : https://prove2.me/theorems/1380f043-d66a-5dfa-9da1-6fc7c0d718fa

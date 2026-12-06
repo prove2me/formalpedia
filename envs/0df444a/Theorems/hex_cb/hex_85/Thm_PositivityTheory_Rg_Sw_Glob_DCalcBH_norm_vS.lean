@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_85.Thm_PositivityTheory_Rg_Sw_Glob_DCalcBH_norm_vS
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcBH.norm_vS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:57:28.668484+00:00
 -- url     : https://prove2.me/theorems/cb857935-16c6-57ef-9233-df0525bcc114

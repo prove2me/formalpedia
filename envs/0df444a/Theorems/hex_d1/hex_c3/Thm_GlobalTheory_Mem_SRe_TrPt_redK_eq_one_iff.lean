@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c3.Thm_GlobalTheory_Mem_SRe_TrPt_redK_eq_one_iff
 -- name    : GlobalTheory.Mem.SRe.TrPt.redK_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:12.04546+00:00
 -- url     : https://prove2.me/theorems/d1c32de8-f38a-5ec7-9bbc-afeee6d6983f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c3.Thm_GlobalTheory_LeviNormUnip_matOne
 -- name    : GlobalTheory.LeviNormUnip.matOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:05:02.914657+00:00
 -- url     : https://prove2.me/theorems/79c38123-1600-5baf-92bc-4e09a43e2f2f

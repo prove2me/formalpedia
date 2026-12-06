@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_27.Thm_GlobalTheory_Mem_Col2_InEx_exists_colIn
 -- name    : GlobalTheory.Mem.Col2.InEx.exists_colIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:56:19.207632+00:00
 -- url     : https://prove2.me/theorems/55273634-0898-5fb5-9242-7d7466240698

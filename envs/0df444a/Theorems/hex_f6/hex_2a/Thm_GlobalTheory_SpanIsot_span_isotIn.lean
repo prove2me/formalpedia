@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2a.Thm_GlobalTheory_SpanIsot_span_isotIn
 -- name    : GlobalTheory.SpanIsot.span_isotIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:58:16.462354+00:00
 -- url     : https://prove2.me/theorems/f62a4c98-d7f8-55ca-8198-b97596afb81c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_24.Thm_GlobalTheory_BRing_frob_xi
 -- name    : GlobalTheory.BRing.frob_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:08.201809+00:00
 -- url     : https://prove2.me/theorems/d524483f-b798-5a60-a4bd-33cb6fc7f975

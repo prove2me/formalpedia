@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_44.Thm_GlobalTheory_LatClassFin_classes_fin
 -- name    : GlobalTheory.LatClassFin.classes_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:37:30.46102+00:00
 -- url     : https://prove2.me/theorems/bc44e44e-0ea3-5e71-a5f1-93350b166a62

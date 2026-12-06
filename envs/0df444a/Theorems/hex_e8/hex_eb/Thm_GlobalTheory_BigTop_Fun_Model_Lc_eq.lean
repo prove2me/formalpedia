@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_eb.Thm_GlobalTheory_BigTop_Fun_Model_Lc_eq
 -- name    : GlobalTheory.BigTop.Fun.Model.Lc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:01:32.657493+00:00
 -- url     : https://prove2.me/theorems/e8eb5185-c9c2-5a7d-b13d-892eb5a2cbf8

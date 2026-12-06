@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_73.Thm_GlobalTheory_LevelCompare_coeffForm_iff_latticeAtLevels
 -- name    : GlobalTheory.LevelCompare.coeffForm_iff_latticeAtLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:31:25.269653+00:00
 -- url     : https://prove2.me/theorems/6c738b1e-8881-5d59-abe6-ff469f2ca7ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_93.Thm_GlobalTheory_T_thetaCorrespondence_models_of_covers_realPlace
 -- name    : GlobalTheory.T.thetaCorrespondence_models_of_covers_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:07:10.288754+00:00
 -- url     : https://prove2.me/theorems/1693257a-bdc7-54f2-b212-3cd703f1059e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e0.Thm_GlobalTheory_HoweR_exists_unitOn_diag_bounded
 -- name    : GlobalTheory.HoweR.exists_unitOn_diag_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:45:55.637587+00:00
 -- url     : https://prove2.me/theorems/02e09ef2-261e-5896-9b89-a3c5addab430

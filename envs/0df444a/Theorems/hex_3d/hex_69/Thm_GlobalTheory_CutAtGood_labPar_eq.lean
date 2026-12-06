@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_69.Thm_GlobalTheory_CutAtGood_labPar_eq
 -- name    : GlobalTheory.CutAtGood.labPar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:11.966579+00:00
 -- url     : https://prove2.me/theorems/3d699c90-a73d-56ca-9e6a-d51b209d5e1c

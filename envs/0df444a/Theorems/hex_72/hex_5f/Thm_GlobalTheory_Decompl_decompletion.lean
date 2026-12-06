@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5f.Thm_GlobalTheory_Decompl_decompletion
 -- name    : GlobalTheory.Decompl.decompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:21:03.622913+00:00
 -- url     : https://prove2.me/theorems/725fbdbb-01bc-5e61-8a44-8e36cf9ebb90

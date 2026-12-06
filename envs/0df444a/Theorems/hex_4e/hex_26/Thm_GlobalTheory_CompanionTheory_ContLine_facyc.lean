@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_26.Thm_GlobalTheory_CompanionTheory_ContLine_facyc
 -- name    : GlobalTheory.CompanionTheory.ContLine.facyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:45:43.892295+00:00
 -- url     : https://prove2.me/theorems/4e26f2a8-cadb-573d-9d01-8628e8fe1a60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d1.Thm_GlobalTheory_WeakClosed_exists_pow_inclR_smul_mem
 -- name    : GlobalTheory.WeakClosed.exists_pow_inclR_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:00:47.2031+00:00
 -- url     : https://prove2.me/theorems/53d1556c-dbf3-5fa9-902c-ff9c71d3a097

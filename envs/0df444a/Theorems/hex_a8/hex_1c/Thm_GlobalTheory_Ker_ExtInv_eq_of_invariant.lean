@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1c.Thm_GlobalTheory_Ker_ExtInv_eq_of_invariant
 -- name    : GlobalTheory.Ker.ExtInv.eq_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:20:57.065344+00:00
 -- url     : https://prove2.me/theorems/a81ce517-4143-5b0b-b126-97125599eb6b

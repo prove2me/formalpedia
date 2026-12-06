@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_eb.Thm_GlobalTheory_TorusPart_Cochar_eq_pull_iff
 -- name    : GlobalTheory.TorusPart.Cochar.eq_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:10:53.353513+00:00
 -- url     : https://prove2.me/theorems/70eb7f8a-00f3-5f18-973f-46c71e704be5

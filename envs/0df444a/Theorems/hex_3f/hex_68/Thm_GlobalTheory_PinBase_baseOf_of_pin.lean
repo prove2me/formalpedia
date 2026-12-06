@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_68.Thm_GlobalTheory_PinBase_baseOf_of_pin
 -- name    : GlobalTheory.PinBase.baseOf_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:50.640074+00:00
 -- url     : https://prove2.me/theorems/3f682e7d-567e-5dd7-ba2a-2bda0c89b136

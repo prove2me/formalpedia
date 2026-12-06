@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_90.Thm_GlobalTheory_closed_steps_equal_words
 -- name    : GlobalTheory.closed_steps_equal_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:51:34.709167+00:00
 -- url     : https://prove2.me/theorems/f590dd1b-786c-502d-96f6-a13d79d26435

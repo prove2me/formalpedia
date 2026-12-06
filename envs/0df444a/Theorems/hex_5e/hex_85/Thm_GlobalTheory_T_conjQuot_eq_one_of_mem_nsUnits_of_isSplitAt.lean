@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_85.Thm_GlobalTheory_T_conjQuot_eq_one_of_mem_nsUnits_of_isSplitAt
 -- name    : GlobalTheory.T.conjQuot_eq_one_of_mem_nsUnits_of_isSplitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:07:18.445032+00:00
 -- url     : https://prove2.me/theorems/5e859edf-efaf-5fc2-99ef-0a115f525a63

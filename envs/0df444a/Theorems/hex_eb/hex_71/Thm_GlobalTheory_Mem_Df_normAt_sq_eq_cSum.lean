@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_71.Thm_GlobalTheory_Mem_Df_normAt_sq_eq_cSum
 -- name    : GlobalTheory.Mem.Df.normAt_sq_eq_cSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:01:32.30765+00:00
 -- url     : https://prove2.me/theorems/eb71ccef-a549-5717-851e-9b8f282cfd7a

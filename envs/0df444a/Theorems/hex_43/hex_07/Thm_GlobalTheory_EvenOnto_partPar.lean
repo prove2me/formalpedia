@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_07.Thm_GlobalTheory_EvenOnto_partPar
 -- name    : GlobalTheory.EvenOnto.partPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:16:38.689585+00:00
 -- url     : https://prove2.me/theorems/4307177e-fd91-50aa-ab71-415d37784a63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ac.Thm_GlobalTheory_isLaw_map_nmul
 -- name    : GlobalTheory.isLaw_map_nmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:17.403072+00:00
 -- url     : https://prove2.me/theorems/13ac7e18-7150-5d06-ae57-c221fae44c74

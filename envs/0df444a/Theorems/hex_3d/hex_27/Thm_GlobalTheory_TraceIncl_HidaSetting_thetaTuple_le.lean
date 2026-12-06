@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_27.Thm_GlobalTheory_TraceIncl_HidaSetting_thetaTuple_le
 -- name    : GlobalTheory.TraceIncl.HidaSetting.thetaTuple_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:58.242847+00:00
 -- url     : https://prove2.me/theorems/3d273673-b4d9-5be6-ac2c-3fef5d3f1ac0

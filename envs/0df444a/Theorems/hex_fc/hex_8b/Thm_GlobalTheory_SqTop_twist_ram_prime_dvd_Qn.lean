@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8b.Thm_GlobalTheory_SqTop_twist_ram_prime_dvd_Qn
 -- name    : GlobalTheory.SqTop.twist_ram_prime_dvd_Qn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:05:26.459357+00:00
 -- url     : https://prove2.me/theorems/fc8bdde3-9539-5c64-a584-c92fdd0db2c0

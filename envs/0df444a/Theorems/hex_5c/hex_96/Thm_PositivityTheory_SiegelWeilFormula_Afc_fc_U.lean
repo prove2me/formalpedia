@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_96.Thm_PositivityTheory_SiegelWeilFormula_Afc_fc_U
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.fc_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:58:59.934452+00:00
 -- url     : https://prove2.me/theorems/5c96d93a-18c7-581a-a568-f5415b926d8a

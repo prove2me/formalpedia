@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_90.Thm_GlobalTheory_CompanionTheory_CasFamily_span_famZ
 -- name    : GlobalTheory.CompanionTheory.CasFamily.span_famZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:16:13.046585+00:00
 -- url     : https://prove2.me/theorems/df902611-803a-5d49-9a5e-91093ac58d0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_20.Thm_GlobalTheory_RefForm_vandermonde_mul_compMat
 -- name    : GlobalTheory.RefForm.vandermonde_mul_compMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:07:41.718747+00:00
 -- url     : https://prove2.me/theorems/5320a4f9-063f-520f-89ec-397eead88845

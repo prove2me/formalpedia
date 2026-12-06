@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_83.Thm_GlobalTheory_AdSpan_TorWt_torAt_fvec
 -- name    : GlobalTheory.AdSpan.TorWt.torAt_fvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:11:11.6125+00:00
 -- url     : https://prove2.me/theorems/b8830c19-eeea-5164-81d4-af9500edae5e

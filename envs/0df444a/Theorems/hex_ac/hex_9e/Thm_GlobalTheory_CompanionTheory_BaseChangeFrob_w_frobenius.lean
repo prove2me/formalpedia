@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9e.Thm_GlobalTheory_CompanionTheory_BaseChangeFrob_w_frobenius
 -- name    : GlobalTheory.CompanionTheory.BaseChangeFrob.w_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:59:07.601063+00:00
 -- url     : https://prove2.me/theorems/ac9e9df5-eeaa-5c22-9afc-51be74543196

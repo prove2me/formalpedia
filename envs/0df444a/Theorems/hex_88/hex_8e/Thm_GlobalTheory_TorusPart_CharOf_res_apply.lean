@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8e.Thm_GlobalTheory_TorusPart_CharOf_res_apply
 -- name    : GlobalTheory.TorusPart.CharOf.res_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:35:25.259498+00:00
 -- url     : https://prove2.me/theorems/888e7fb8-2434-5137-99c6-42ce977eb9b0

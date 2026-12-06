@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_14.Thm_GlobalTheory_CentralShift_blockTri_of_scalar
 -- name    : GlobalTheory.CentralShift.blockTri_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:00:13.306577+00:00
 -- url     : https://prove2.me/theorems/f1141272-5c95-59c8-b473-b7fe05699a70

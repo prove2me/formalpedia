@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5b.Thm_GlobalTheory_TorsionAnyChar_sumF_any
 -- name    : GlobalTheory.TorsionAnyChar.sumF_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:42:50.77197+00:00
 -- url     : https://prove2.me/theorems/865bccc3-fbd1-5279-a0aa-1b3bc3c9dd84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_cc.Thm_PositivityTheory_Pf1_CLGD_K_WeilDeligneRestriction_continuous_resIne
 -- name    : PositivityTheory.Pf1.CLGD.K.WeilDeligneRestriction.continuous_resIne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:57.517826+00:00
 -- url     : https://prove2.me/theorems/a3ccfd54-31e3-51c5-9010-d3af390fcf29

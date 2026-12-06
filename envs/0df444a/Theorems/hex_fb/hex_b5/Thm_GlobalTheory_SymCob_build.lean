@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b5.Thm_GlobalTheory_SymCob_build
 -- name    : GlobalTheory.SymCob.build
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:20.25099+00:00
 -- url     : https://prove2.me/theorems/fbb5ca0b-4e9f-5a0c-add3-28170ec6ebe7

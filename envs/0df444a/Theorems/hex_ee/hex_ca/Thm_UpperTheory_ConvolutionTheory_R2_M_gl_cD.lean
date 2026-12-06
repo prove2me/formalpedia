@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ca.Thm_UpperTheory_ConvolutionTheory_R2_M_gl_cD
 -- name    : UpperTheory.ConvolutionTheory.R2.M.gl_cD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:55:04.109202+00:00
 -- url     : https://prove2.me/theorems/eeca900f-891f-5e95-a531-90513eb18caf

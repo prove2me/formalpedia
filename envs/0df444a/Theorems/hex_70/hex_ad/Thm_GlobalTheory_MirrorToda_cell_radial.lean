@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ad.Thm_GlobalTheory_MirrorToda_cell_radial
 -- name    : GlobalTheory.MirrorToda.cell_radial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T04:17:36.601815+00:00
 -- url     : https://prove2.me/theorems/70ad25bc-02e6-5a8c-9b68-49471b7ebeac

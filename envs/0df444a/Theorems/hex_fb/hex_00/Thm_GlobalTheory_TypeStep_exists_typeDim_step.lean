@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_00.Thm_GlobalTheory_TypeStep_exists_typeDim_step
 -- name    : GlobalTheory.TypeStep.exists_typeDim_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:27.652517+00:00
 -- url     : https://prove2.me/theorems/fb00eb6c-b8e6-5f85-a546-8e033e0769d3

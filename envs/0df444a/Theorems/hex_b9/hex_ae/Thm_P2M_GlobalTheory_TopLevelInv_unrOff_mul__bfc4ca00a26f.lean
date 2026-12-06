@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ae.Thm_P2M_GlobalTheory_TopLevelInv_unrOff_mul__bfc4ca00a26f
 -- name    : P2M_GlobalTheory_TopLevelInv_unrOff_mul__bfc4ca00a26f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:20.525395+00:00
 -- url     : https://prove2.me/theorems/b9ae2fb2-e5de-5898-ac36-29517a928f57

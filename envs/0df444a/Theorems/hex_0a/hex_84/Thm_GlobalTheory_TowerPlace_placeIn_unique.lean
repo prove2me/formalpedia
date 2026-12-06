@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_84.Thm_GlobalTheory_TowerPlace_placeIn_unique
 -- name    : GlobalTheory.TowerPlace.placeIn_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:17.508356+00:00
 -- url     : https://prove2.me/theorems/0a84bf31-3050-5ec9-9b7f-dca0355006d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2e.Thm_GlobalTheory_SympUnip_eventually_integral
 -- name    : GlobalTheory.SympUnip.eventually_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:35.00385+00:00
 -- url     : https://prove2.me/theorems/352e6d80-5de2-55fc-9a21-8ff4d12b7f53

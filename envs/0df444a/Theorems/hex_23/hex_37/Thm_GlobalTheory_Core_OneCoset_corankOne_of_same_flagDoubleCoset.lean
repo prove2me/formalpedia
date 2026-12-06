@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_37.Thm_GlobalTheory_Core_OneCoset_corankOne_of_same_flagDoubleCoset
 -- name    : GlobalTheory.Core.OneCoset.corankOne_of_same_flagDoubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:23:51.36173+00:00
 -- url     : https://prove2.me/theorems/2337a44e-ad59-5860-8ebc-4e115b2b9289

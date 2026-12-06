@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_19.Thm_GlobalTheory_Vert_VertDiv_cls_pull
 -- name    : GlobalTheory.Vert.VertDiv.cls_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:28:26.69877+00:00
 -- url     : https://prove2.me/theorems/ad193a5f-690e-5ba2-8b10-4e27fcd9d75f

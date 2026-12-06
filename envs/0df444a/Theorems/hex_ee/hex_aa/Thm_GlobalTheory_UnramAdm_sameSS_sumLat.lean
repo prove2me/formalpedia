@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_aa.Thm_GlobalTheory_UnramAdm_sameSS_sumLat
 -- name    : GlobalTheory.UnramAdm.sameSS_sumLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:48:15.274203+00:00
 -- url     : https://prove2.me/theorems/eeaa8e4d-8dd9-5077-a502-cb073abe435d

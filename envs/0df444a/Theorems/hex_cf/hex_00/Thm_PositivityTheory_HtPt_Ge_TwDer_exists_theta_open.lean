@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_00.Thm_PositivityTheory_HtPt_Ge_TwDer_exists_theta_open
 -- name    : PositivityTheory.HtPt.Ge.TwDer.exists_theta_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:57:00.090847+00:00
 -- url     : https://prove2.me/theorems/cf007f73-2913-55ce-a35b-852cedce8d46

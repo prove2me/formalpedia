@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_29.Thm_GlobalTheory_SecLift_inner_eq_integral
 -- name    : GlobalTheory.SecLift.inner_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:19:36.923394+00:00
 -- url     : https://prove2.me/theorems/5c295cd3-86df-5bb3-b5bc-bb69d9ac96c4

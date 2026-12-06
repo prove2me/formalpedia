@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_22.Thm_PositivityTheory_Rg_Rsw_L_LMajor_domBound
 -- name    : PositivityTheory.Rg.Rsw.L.LMajor.domBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:26.063988+00:00
 -- url     : https://prove2.me/theorems/62226994-373c-56fb-992f-da1e3831b74d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e3.Thm_GlobalTheory_Chain_RealIt_exists_locIt
 -- name    : GlobalTheory.Chain.RealIt.exists_locIt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:37:21.749914+00:00
 -- url     : https://prove2.me/theorems/d6e359fe-2dc1-5a90-ab0c-d0b26a17a1f3

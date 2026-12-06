@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8d.Thm_GlobalTheory_GoodNoChiTr_conv_mirC_eC
 -- name    : GlobalTheory.GoodNoChiTr.conv_mirC_eC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:12:29.323358+00:00
 -- url     : https://prove2.me/theorems/008d15ba-9e8b-5edd-8a1b-80c219ffd9ca

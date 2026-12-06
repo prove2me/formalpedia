@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6b.Thm_PositivityTheory_ThKEnd_Comp_PR_polRange_of
 -- name    : PositivityTheory.ThKEnd.Comp.PR.polRange_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:55:26.331356+00:00
 -- url     : https://prove2.me/theorems/ac6b970b-5ee1-57d5-979b-5f0b110db48b

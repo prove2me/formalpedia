@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_72.Thm_GlobalTheory_LeviUnique_form_swap
 -- name    : GlobalTheory.LeviUnique.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:44:13.064667+00:00
 -- url     : https://prove2.me/theorems/d672f3e8-8061-55f8-955d-6d4ecec16974

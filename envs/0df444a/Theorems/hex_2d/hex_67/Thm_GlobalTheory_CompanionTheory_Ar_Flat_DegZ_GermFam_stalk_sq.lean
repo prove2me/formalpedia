@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_stalk_sq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.stalk_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:01:18.765977+00:00
 -- url     : https://prove2.me/theorems/2d6738d4-2966-53c6-b767-c5a4a1e73106

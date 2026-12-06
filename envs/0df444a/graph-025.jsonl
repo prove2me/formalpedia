@@ -10748,14 +10748,14 @@
 {"parent": "NontruthfulPA.envy_free_imp_equilibrium", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.gsp_image_le", "child": "NontruthfulPA_GSPImage", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.gsp_image_le", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
-{"parent": "NontruthfulPA.lemma_1", "child": "NontruthfulPA_Model", "via": ["statement"]}
+{"parent": "NontruthfulPA.lemma_1", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.lemma_2", "child": "NontruthfulPA_GSPImage", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.lemma_2", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.local_downward_imp_24", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.local_envy_free_imp_25", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
-{"parent": "NontruthfulPA.pessimal_profile", "child": "NontruthfulPA_Model", "via": ["statement"]}
-{"parent": "NontruthfulPA.pessimal_profile", "child": "NontruthfulPA_PessimalProfile", "via": ["statement"]}
-{"parent": "NontruthfulPA.theorem_1", "child": "NontruthfulPA_Model", "via": ["statement"]}
+{"parent": "NontruthfulPA.pessimal_profile", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
+{"parent": "NontruthfulPA.pessimal_profile", "child": "NontruthfulPA_PessimalProfile", "via": ["solution", "statement"]}
+{"parent": "NontruthfulPA.theorem_1", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA.vcg_equilibrium_iff", "child": "NontruthfulPA_Model", "via": ["solution", "statement"]}
 {"parent": "NontruthfulPA_GSPImage", "child": "NontruthfulPA_Model", "via": ["statement"]}
 {"parent": "NontruthfulPA_PessimalProfile", "child": "NontruthfulPA_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c2.Thm_GlobalTheory_T_periodRingCore_crystalline_deRham_invariants
 -- name    : GlobalTheory.T.periodRingCore_crystalline_deRham_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:13.976789+00:00
 -- url     : https://prove2.me/theorems/56c28187-a820-5d7c-abf5-27729ac95310

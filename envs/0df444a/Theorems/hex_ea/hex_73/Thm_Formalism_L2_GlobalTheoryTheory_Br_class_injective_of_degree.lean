@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_73.Thm_Formalism_L2_GlobalTheoryTheory_Br_class_injective_of_degree
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.class_injective_of_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:31:05.704484+00:00
 -- url     : https://prove2.me/theorems/ea73237e-cc93-51a1-86c6-de9270ca67e0

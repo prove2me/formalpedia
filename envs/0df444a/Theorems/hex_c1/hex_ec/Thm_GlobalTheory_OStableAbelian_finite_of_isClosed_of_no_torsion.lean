@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ec.Thm_GlobalTheory_OStableAbelian_finite_of_isClosed_of_no_torsion
 -- name    : GlobalTheory.OStableAbelian.finite_of_isClosed_of_no_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:54:44.755326+00:00
 -- url     : https://prove2.me/theorems/c1ec0a62-5a08-533c-a9ca-ef46bf8fe852

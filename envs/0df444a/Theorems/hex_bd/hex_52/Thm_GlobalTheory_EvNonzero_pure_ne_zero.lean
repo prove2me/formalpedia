@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_52.Thm_GlobalTheory_EvNonzero_pure_ne_zero
 -- name    : GlobalTheory.EvNonzero.pure_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:04.034593+00:00
 -- url     : https://prove2.me/theorems/bd52881e-24c4-5931-829c-a881eaf81274

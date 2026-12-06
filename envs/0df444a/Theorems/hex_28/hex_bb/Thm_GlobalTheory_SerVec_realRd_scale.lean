@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bb.Thm_GlobalTheory_SerVec_realRd_scale
 -- name    : GlobalTheory.SerVec.realRd_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:49.183019+00:00
 -- url     : https://prove2.me/theorems/28bb08aa-4ce7-5e55-9290-d7dcac59d59c

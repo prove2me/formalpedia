@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_be.Thm_GlobalTheory_SplitBC_split_baseChange
 -- name    : GlobalTheory.SplitBC.split_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:07:22.539588+00:00
 -- url     : https://prove2.me/theorems/cfbe5eac-375a-58a1-886c-3432684c6bf9

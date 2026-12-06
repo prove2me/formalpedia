@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5e.Thm_GlobalTheory_Mem_CyclotomicFieldContainment_oTied_of_ksExact
 -- name    : GlobalTheory.Mem.CyclotomicFieldContainment.oTied_of_ksExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:04:31.092676+00:00
 -- url     : https://prove2.me/theorems/175ebd5d-751c-5e2d-ba0a-8bd3a583c5ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_da.Thm_GroundTheory_PAdicHodge_ACris_exists_thetaField_iota_eq
 -- name    : GroundTheory.PAdicHodge.ACris.exists_thetaField_iota_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:55:16.747429+00:00
 -- url     : https://prove2.me/theorems/c3dad273-d79d-5b12-975c-3e813f221f5b

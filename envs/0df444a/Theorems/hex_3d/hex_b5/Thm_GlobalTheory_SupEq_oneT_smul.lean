@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b5.Thm_GlobalTheory_SupEq_oneT_smul
 -- name    : GlobalTheory.SupEq.oneT_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:20.349574+00:00
 -- url     : https://prove2.me/theorems/3db5813d-bddc-5e45-bc38-e3d06b5a773b

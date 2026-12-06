@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_17.Thm_GlobalTheory_EntryBridge_entry_agree
 -- name    : GlobalTheory.EntryBridge.entry_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:53:08.022722+00:00
 -- url     : https://prove2.me/theorems/2317616b-47f1-51ae-87c1-ae90605efefc

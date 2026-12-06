@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5b.Thm_GlobalTheory_CompHS_goodPt_map
 -- name    : GlobalTheory.CompHS.goodPt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:30.060306+00:00
 -- url     : https://prove2.me/theorems/8d5b282f-d5c2-5e9a-87e5-88c148e6b0ab

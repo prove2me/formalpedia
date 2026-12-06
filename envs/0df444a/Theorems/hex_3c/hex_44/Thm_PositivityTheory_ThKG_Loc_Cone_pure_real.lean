@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_44.Thm_PositivityTheory_ThKG_Loc_Cone_pure_real
 -- name    : PositivityTheory.ThKG.Loc.Cone.pure_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:59.118508+00:00
 -- url     : https://prove2.me/theorems/3c44caf5-aa50-5183-9cab-5cf7746b5ea7

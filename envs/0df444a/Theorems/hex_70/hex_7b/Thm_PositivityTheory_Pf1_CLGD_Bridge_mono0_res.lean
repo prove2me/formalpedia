@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7b.Thm_PositivityTheory_Pf1_CLGD_Bridge_mono0_res
 -- name    : PositivityTheory.Pf1.CLGD.Bridge.mono0_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:14:30.586166+00:00
 -- url     : https://prove2.me/theorems/707b6247-fa67-5860-b564-4c682ab3195f

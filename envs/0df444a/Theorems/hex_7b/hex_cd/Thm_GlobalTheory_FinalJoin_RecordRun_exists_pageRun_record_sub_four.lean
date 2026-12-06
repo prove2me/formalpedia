@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cd.Thm_GlobalTheory_FinalJoin_RecordRun_exists_pageRun_record_sub_four
 -- name    : GlobalTheory.FinalJoin.RecordRun.exists_pageRun_record_sub_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:04:33.39722+00:00
 -- url     : https://prove2.me/theorems/7bcd6bdf-b82b-5474-8c92-09a6c799d56c

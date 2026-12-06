@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_08.Thm_PositivityTheory_Pf1_CLGD_K_fontaine_weil_deligne_restriction
 -- name    : PositivityTheory.Pf1.CLGD.K.fontaine_weil_deligne_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:19.838695+00:00
 -- url     : https://prove2.me/theorems/0e08f8c6-322e-56f9-a736-06ef10f86033

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ab.Thm_GlobalTheory_WeilContF_continuous_cAF
 -- name    : GlobalTheory.WeilContF.continuous_cAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:11:59.753679+00:00
 -- url     : https://prove2.me/theorems/90ab1e83-a0e3-5b58-99d8-b195cfa578a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_88.Thm_GlobalTheory_BotFormula_toAfE_sgA
 -- name    : GlobalTheory.BotFormula.toAfE_sgA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:55:08.312487+00:00
 -- url     : https://prove2.me/theorems/5688d5a1-57e7-50c1-aee0-5ca026b58c00

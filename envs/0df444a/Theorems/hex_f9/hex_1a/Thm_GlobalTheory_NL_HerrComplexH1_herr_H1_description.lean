@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1a.Thm_GlobalTheory_NL_HerrComplexH1_herr_H1_description
 -- name    : GlobalTheory.NL.HerrComplexH1.herr_H1_description
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:16:53.169506+00:00
 -- url     : https://prove2.me/theorems/f91a6659-d643-5f53-bb72-a8084140e258

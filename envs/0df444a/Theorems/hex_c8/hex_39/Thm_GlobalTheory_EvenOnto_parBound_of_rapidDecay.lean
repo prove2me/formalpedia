@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_39.Thm_GlobalTheory_EvenOnto_parBound_of_rapidDecay
 -- name    : GlobalTheory.EvenOnto.parBound_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:16:35.067608+00:00
 -- url     : https://prove2.me/theorems/c839895f-a733-546d-81b6-c81c28043233

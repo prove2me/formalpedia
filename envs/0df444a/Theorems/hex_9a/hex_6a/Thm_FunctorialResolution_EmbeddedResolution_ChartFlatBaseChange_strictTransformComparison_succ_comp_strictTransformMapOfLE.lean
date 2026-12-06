@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6a.Thm_FunctorialResolution_EmbeddedResolution_ChartFlatBaseChange_strictTransformComparison_succ_comp_strictTransformMapOfLE
 -- name    : FunctorialResolution.EmbeddedResolution.ChartFlatBaseChange.strictTransformComparison_succ_comp_strictTransformMapOfLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:04:27.310489+00:00
 -- url     : https://prove2.me/theorems/9a6aff10-aa1c-5141-a57f-abab8a89cceb

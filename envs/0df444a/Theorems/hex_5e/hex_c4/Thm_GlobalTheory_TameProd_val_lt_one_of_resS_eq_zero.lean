@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c4.Thm_GlobalTheory_TameProd_val_lt_one_of_resS_eq_zero
 -- name    : GlobalTheory.TameProd.val_lt_one_of_resS_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:59.907222+00:00
 -- url     : https://prove2.me/theorems/5ec44863-09ae-5af1-a946-c2baaab03141

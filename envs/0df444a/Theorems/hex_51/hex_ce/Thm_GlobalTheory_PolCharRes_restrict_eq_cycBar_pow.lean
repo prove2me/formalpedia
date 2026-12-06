@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ce.Thm_GlobalTheory_PolCharRes_restrict_eq_cycBar_pow
 -- name    : GlobalTheory.PolCharRes.restrict_eq_cycBar_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:44:07.608413+00:00
 -- url     : https://prove2.me/theorems/51ceb51b-8523-50f2-aaa8-1bd5c7f0cfa3

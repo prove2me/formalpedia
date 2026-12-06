@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5d.Thm_Formalism_L2_SG_Pf_TupFinal_repAtTup_of_stab
 -- name    : Formalism.L2.SG.Pf.TupFinal.repAtTup_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:32:54.708562+00:00
 -- url     : https://prove2.me/theorems/8b5de5d6-47d4-5112-b7d9-09c2aeaf61c5

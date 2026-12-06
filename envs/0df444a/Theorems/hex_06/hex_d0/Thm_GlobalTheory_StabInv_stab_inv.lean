@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d0.Thm_GlobalTheory_StabInv_stab_inv
 -- name    : GlobalTheory.StabInv.stab_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:24:09.553785+00:00
 -- url     : https://prove2.me/theorems/06d07a7a-7b34-5c36-a0dc-ddd325705e92

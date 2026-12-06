@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1e.Thm_GlobalTheory_LvT_Pts_inv_smul_mem_of_redL
 -- name    : GlobalTheory.LvT.Pts.inv_smul_mem_of_redL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:05:37.521137+00:00
 -- url     : https://prove2.me/theorems/f81ee4f1-4bc7-5f6d-82df-8cd0be655e30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_65.Thm_GlobalTheory_TensorIrr_eq_bot_or_eq_top
 -- name    : GlobalTheory.TensorIrr.eq_bot_or_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:48:42.410615+00:00
 -- url     : https://prove2.me/theorems/c865c47a-7fc3-529d-9da9-50f465e508f3

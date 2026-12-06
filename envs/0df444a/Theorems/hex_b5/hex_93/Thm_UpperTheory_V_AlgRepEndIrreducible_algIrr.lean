@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_93.Thm_UpperTheory_V_AlgRepEndIrreducible_algIrr
 -- name    : UpperTheory.V.AlgRepEndIrreducible.algIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:51.553825+00:00
 -- url     : https://prove2.me/theorems/b593eb0a-8441-5c62-82e4-b4e30f624b82

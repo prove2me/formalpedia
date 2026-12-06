@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e3.Thm_GlobalTheory_CompanionTheory_DualSm_invA_infGL
 -- name    : GlobalTheory.CompanionTheory.DualSm.invA_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:22:59.402893+00:00
 -- url     : https://prove2.me/theorems/bbe39395-4fc8-5f14-a856-297da482a5a0

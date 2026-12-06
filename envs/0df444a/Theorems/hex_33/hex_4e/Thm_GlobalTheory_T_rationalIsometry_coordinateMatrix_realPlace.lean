@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4e.Thm_GlobalTheory_T_rationalIsometry_coordinateMatrix_realPlace
 -- name    : GlobalTheory.T.rationalIsometry_coordinateMatrix_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:11:22.613909+00:00
 -- url     : https://prove2.me/theorems/334e68ef-f34d-545a-94cd-df2acf98e64f

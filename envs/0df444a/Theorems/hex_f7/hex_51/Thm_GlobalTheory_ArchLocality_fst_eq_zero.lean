@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_51.Thm_GlobalTheory_ArchLocality_fst_eq_zero
 -- name    : GlobalTheory.ArchLocality.fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:32:10.264279+00:00
 -- url     : https://prove2.me/theorems/f7511578-91f7-5818-95b3-b7d0aee188ea

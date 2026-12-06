@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ef.Thm_GlobalTheory_HTensSplitPair_piW_cA_eq
 -- name    : GlobalTheory.HTensSplitPair.piW_cA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:29.022616+00:00
 -- url     : https://prove2.me/theorems/8defbbf2-2432-541e-a18d-6adc99ddb9e9

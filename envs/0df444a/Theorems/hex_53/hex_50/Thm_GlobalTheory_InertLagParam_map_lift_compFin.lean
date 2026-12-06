@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_50.Thm_GlobalTheory_InertLagParam_map_lift_compFin
 -- name    : GlobalTheory.InertLagParam.map_lift_compFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:49:04.23761+00:00
 -- url     : https://prove2.me/theorems/5350be39-f1e5-5e78-af51-88c7245a645f

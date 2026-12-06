@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9a.Thm_GlobalTheory_InvDifferentArith_orth
 -- name    : GlobalTheory.InvDifferentArith.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:06:28.854205+00:00
 -- url     : https://prove2.me/theorems/7d9a0a8e-0cff-5a63-955b-74cd9029c75e

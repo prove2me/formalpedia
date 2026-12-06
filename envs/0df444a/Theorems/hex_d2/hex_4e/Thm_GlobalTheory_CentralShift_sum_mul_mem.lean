@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4e.Thm_GlobalTheory_CentralShift_sum_mul_mem
 -- name    : GlobalTheory.CentralShift.sum_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:18.80597+00:00
 -- url     : https://prove2.me/theorems/d24e9d78-88d2-5d1d-af92-16d3f248815a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_dd.Thm_GlobalTheory_ZH_ClassWeight_exists_torus_point
 -- name    : GlobalTheory.ZH.ClassWeight.exists_torus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:51:48.002101+00:00
 -- url     : https://prove2.me/theorems/0bdd0ec7-5abe-5ac8-a916-7e3036737b40

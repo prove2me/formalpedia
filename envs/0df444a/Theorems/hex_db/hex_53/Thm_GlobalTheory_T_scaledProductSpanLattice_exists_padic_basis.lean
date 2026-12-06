@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_53.Thm_GlobalTheory_T_scaledProductSpanLattice_exists_padic_basis
 -- name    : GlobalTheory.T.scaledProductSpanLattice_exists_padic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:10:09.906815+00:00
 -- url     : https://prove2.me/theorems/db532093-facf-5b99-a42a-e2460c775ca8

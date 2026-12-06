@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c7.Thm_GlobalTheory_SqTop_lNe_square
 -- name    : GlobalTheory.SqTop.lNe_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:28:24.01289+00:00
 -- url     : https://prove2.me/theorems/bdc7ba0c-7d8a-5f16-8fe7-cbbf418fcbae

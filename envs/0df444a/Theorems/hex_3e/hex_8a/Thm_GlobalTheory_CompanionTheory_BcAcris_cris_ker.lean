@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8a.Thm_GlobalTheory_CompanionTheory_BcAcris_cris_ker
 -- name    : GlobalTheory.CompanionTheory.BcAcris.cris_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:19:14.702714+00:00
 -- url     : https://prove2.me/theorems/3e8ae069-2d16-59bb-bbc4-8f159f5608da

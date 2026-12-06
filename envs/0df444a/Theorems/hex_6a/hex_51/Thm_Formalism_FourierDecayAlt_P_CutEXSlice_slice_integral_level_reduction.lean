@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_51.Thm_Formalism_FourierDecayAlt_P_CutEXSlice_slice_integral_level_reduction
 -- name    : Formalism.FourierDecayAlt.P.CutEXSlice.slice_integral_level_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:18:52.664562+00:00
 -- url     : https://prove2.me/theorems/6a514259-1f3e-5950-91cc-6d5fc773b741

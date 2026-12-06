@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5e.Thm_GlobalTheory_Vert_Model_exists_isEff_add_nsmul_div
 -- name    : GlobalTheory.Vert.Model.exists_isEff_add_nsmul_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:38.713704+00:00
 -- url     : https://prove2.me/theorems/875e2144-1fd7-570d-a037-46e95ba37bbf

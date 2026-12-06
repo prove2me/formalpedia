@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fa.Thm_GlobalTheory_CartanConjSkew_at_mul_right
 -- name    : GlobalTheory.CartanConjSkew.at_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:31:14.423717+00:00
 -- url     : https://prove2.me/theorems/d9fa3abe-fa25-5aae-b999-9fd2c3dff1e6

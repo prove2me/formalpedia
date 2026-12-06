@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_91.Thm_GlobalTheory_MtIn_LevAll_exists_levOf_all
 -- name    : GlobalTheory.MtIn.LevAll.exists_levOf_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:22:23.197834+00:00
 -- url     : https://prove2.me/theorems/5591bbed-386f-50b5-a501-44f7bdca3967

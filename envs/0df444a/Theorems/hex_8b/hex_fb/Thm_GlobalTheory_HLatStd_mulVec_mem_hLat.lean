@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_fb.Thm_GlobalTheory_HLatStd_mulVec_mem_hLat
 -- name    : GlobalTheory.HLatStd.mulVec_mem_hLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:15:59.368554+00:00
 -- url     : https://prove2.me/theorems/8bfbd22d-8f1e-57ae-a2a5-47f4dbe6b1dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_39.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_omega_representative_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.omega_representative_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:43:03.881936+00:00
 -- url     : https://prove2.me/theorems/9b3967c8-db1e-56fa-bc35-cd11b3671d02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e7.Thm_GlobalTheory_UniDepthZero_main
 -- name    : GlobalTheory.UniDepthZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T12:07:12.610669+00:00
 -- url     : https://prove2.me/theorems/50e78b49-28c9-566b-864e-980575ae9bc8

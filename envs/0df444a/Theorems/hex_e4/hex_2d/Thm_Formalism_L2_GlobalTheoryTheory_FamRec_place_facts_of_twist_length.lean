@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2d.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_place_facts_of_twist_length
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.place_facts_of_twist_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:14:15.694374+00:00
 -- url     : https://prove2.me/theorems/e42db4f4-6bc7-5823-9de3-4c4fb4d2f464

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_06.Thm_GlobalTheory_FockRealMove_om_fin_fockVac
 -- name    : GlobalTheory.FockRealMove.om_fin_fockVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:09.44881+00:00
 -- url     : https://prove2.me/theorems/4d06d7e2-a2b7-515a-a7e7-0a6ad8a4a3cf

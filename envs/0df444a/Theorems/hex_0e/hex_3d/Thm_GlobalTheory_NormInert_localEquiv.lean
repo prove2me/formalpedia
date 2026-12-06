@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3d.Thm_GlobalTheory_NormInert_localEquiv
 -- name    : GlobalTheory.NormInert.localEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:46:54.32291+00:00
 -- url     : https://prove2.me/theorems/0e3d38d1-2218-5029-8c6e-f89d57b2857b

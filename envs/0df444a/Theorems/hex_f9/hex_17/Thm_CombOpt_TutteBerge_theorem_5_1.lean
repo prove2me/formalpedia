@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_17.Thm_CombOpt_TutteBerge_theorem_5_1
 -- name    : CombOpt.TutteBerge.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:08:29.94098+00:00
 -- url     : https://prove2.me/theorems/f917734e-3904-4d8e-9a66-59a8571d9a1d

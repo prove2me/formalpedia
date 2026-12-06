@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_dc.Thm_GlobalTheory_FlatLine_sum_idem
 -- name    : GlobalTheory.FlatLine.sum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:55:50.032466+00:00
 -- url     : https://prove2.me/theorems/02dc3f16-581f-5aaf-865c-049ce5676b49

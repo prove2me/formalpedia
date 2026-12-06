@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d5.Thm_GlobalTheory_NormHasseFixed_aeval_inv_map_eq
 -- name    : GlobalTheory.NormHasseFixed.aeval_inv_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:46:30.705766+00:00
 -- url     : https://prove2.me/theorems/e6d552ca-2caa-5bd2-8d5f-ef0d36b7812e

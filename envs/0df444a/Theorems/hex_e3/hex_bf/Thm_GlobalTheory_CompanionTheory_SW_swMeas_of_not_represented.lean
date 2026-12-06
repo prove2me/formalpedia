@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bf.Thm_GlobalTheory_CompanionTheory_SW_swMeas_of_not_represented
 -- name    : GlobalTheory.CompanionTheory.SW.swMeas_of_not_represented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:11:11.758298+00:00
 -- url     : https://prove2.me/theorems/e3bf3d11-e0b7-5e54-a3bd-8d0d5552deff

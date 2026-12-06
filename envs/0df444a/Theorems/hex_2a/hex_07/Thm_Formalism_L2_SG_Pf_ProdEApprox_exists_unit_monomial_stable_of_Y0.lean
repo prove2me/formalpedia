@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_07.Thm_Formalism_L2_SG_Pf_ProdEApprox_exists_unit_monomial_stable_of_Y0
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.exists_unit_monomial_stable_of_Y0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:19:43.791454+00:00
 -- url     : https://prove2.me/theorems/2a07d81e-d0d2-5ae1-9463-8a2c667f6378

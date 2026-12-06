@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_35.Thm_GlobalTheory_StabTame_iterate_eq_id_of_fixes_fibre
 -- name    : GlobalTheory.StabTame.iterate_eq_id_of_fixes_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:30:29.592157+00:00
 -- url     : https://prove2.me/theorems/83355ae5-ab1a-5bea-9150-53b2ade04436

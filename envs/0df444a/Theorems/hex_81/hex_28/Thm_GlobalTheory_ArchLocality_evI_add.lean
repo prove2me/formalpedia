@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_28.Thm_GlobalTheory_ArchLocality_evI_add
 -- name    : GlobalTheory.ArchLocality.evI_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:42:45.074063+00:00
 -- url     : https://prove2.me/theorems/8128ceb9-01d0-51e5-83ca-2ef0409179de

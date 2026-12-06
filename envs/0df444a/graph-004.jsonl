@@ -4047,8 +4047,8 @@
 {"parent": "CoCoNet.lemma_4", "child": "CoCoNet_Hfair", "via": ["statement"]}
 {"parent": "CoCoNet.lemma_4", "child": "CoCoNet_IsAdmissible", "via": ["statement"]}
 {"parent": "CoCoNet.lemma_4", "child": "CoCoNet_restrictTo", "via": ["statement"]}
-{"parent": "CoCoNet.lemma_5", "child": "CoCoNet_IsAdmissible", "via": ["statement"]}
-{"parent": "CoCoNet.lemma_5", "child": "CoCoNet_Lmat", "via": ["statement"]}
+{"parent": "CoCoNet.lemma_5", "child": "CoCoNet_IsAdmissible", "via": ["solution", "statement"]}
+{"parent": "CoCoNet.lemma_5", "child": "CoCoNet_Lmat", "via": ["solution", "statement"]}
 {"parent": "CoCoNet.proposition_3", "child": "CoCoNet_IsAdmissible", "via": ["statement"]}
 {"parent": "CoCoNet.proposition_3", "child": "CoCoNet_IsEquilibrium", "via": ["statement"]}
 {"parent": "CoCoNet.proposition_3", "child": "CoCoNet_Phi", "via": ["statement"]}
@@ -16550,20 +16550,20 @@
 {"parent": "CombOpt.MatchingPolytope.corollary_6_19", "child": "CombOpt_MatchingPolytope_IsValid", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.corollary_6_19", "child": "CombOpt_MatchingPolytope_inducedFace", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.corollary_6_19", "child": "CombOpt_MatchingPolytope_systemSol", "via": ["solution", "statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_IsLoopless", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_IsMatching", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_cut", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_gamma", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_matchingPolytope", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_system67", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsFace", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsFacet", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsProperFace", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsSupportingHyperplane", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsValid", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_charVec", "via": ["statement"]}
-{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_inducedFace", "via": ["statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_IsLoopless", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_IsMatching", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_cut", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_gamma", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_matchingPolytope", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_Graph_system67", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsFace", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsFacet", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsProperFace", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsSupportingHyperplane", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_IsValid", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_charVec", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatchingPolytope.eq_6_9", "child": "CombOpt_MatchingPolytope_inducedFace", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.proposition_6_16", "child": "CombOpt_MatchingPolytope_AffinelyIndependent", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.proposition_6_16", "child": "CombOpt_MatchingPolytope_IsFace", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.proposition_6_16", "child": "CombOpt_MatchingPolytope_IsFacet", "via": ["solution", "statement"]}
@@ -16607,12 +16607,12 @@
 {"parent": "CombOpt.MatchingPolytope.theorem_6_3", "child": "CombOpt_MatchingPolytope_Graph_system63", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.theorem_6_3", "child": "CombOpt_MatchingPolytope_charVec", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatchingPolytope.theorem_6_3", "child": "OAI.MatchingEntropy.LooplessGraph.constraint_subset_polytope_aux", "via": ["solution"]}
-{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_IsChordless", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_IsDipath", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_Matroid", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_auxArc", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_innerElems", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_rank", "via": ["statement"]}
+{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_IsChordless", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_IsDipath", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_Matroid", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_auxArc", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_innerElems", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersection.augmenting_path", "child": "CombOpt_MatroidIntersection_rank", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersection.circuit_unique", "child": "CombOpt_MatroidIntersection_Matroid", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersection.circuit_unique", "child": "EdmondsPartition_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersection.contraction", "child": "CombOpt_MatroidIntersection_Matroid", "via": ["solution", "statement"]}
@@ -16648,12 +16648,12 @@
 {"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_20", "child": "CombOpt_MatroidIntersectionPolytope_intersectionLP", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_20", "child": "CombOpt_MatroidIntersectionPolytope_rank", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_20", "child": "CombOpt_TJoin_charVec", "via": ["solution", "statement"]}
-{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_FinMatroid", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_IsTDI", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_polyhedron", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_rank", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_system87Matrix", "via": ["statement"]}
-{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_system87Rhs", "via": ["statement"]}
+{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_FinMatroid", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_IsTDI", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_polyhedron", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_rank", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_system87Matrix", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_23", "child": "CombOpt_MatroidIntersectionPolytope_system87Rhs", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_4", "child": "CombOpt_MatroidIntersectionPolytope_FinMatroid", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_4", "child": "CombOpt_MatroidIntersectionPolytope_IsGreedyOutput", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MatroidIntersectionPolytope.theorem_8_4", "child": "CombOpt_MatroidIntersectionPolytope_matroidLP", "via": ["solution", "statement"]}
@@ -16683,9 +16683,9 @@
 {"parent": "CombOpt.MinCostFlow.exists_integral_dual", "child": "CombOpt_MinCostFlow_Digraph_SatisfiesOptimalityConditions", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCostFlow.exists_integral_optimal_flow", "child": "CombOpt_MinCostFlow_Digraph_IsOptimalFlow", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCostFlow.exists_integral_optimal_flow", "child": "CombOpt_MinCostFlow_IsIntegralExt", "via": ["solution", "statement"]}
-{"parent": "CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit", "child": "CombOpt_MinCostFlow_Digraph_Circuit_IsDicircuit", "via": ["statement"]}
-{"parent": "CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit", "child": "CombOpt_MinCostFlow_Digraph_Circuit_cost", "via": ["statement"]}
-{"parent": "CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit", "child": "CombOpt_MinCostFlow_Digraph_IsOptimalFlow", "via": ["statement"]}
+{"parent": "CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit", "child": "CombOpt_MinCostFlow_Digraph_Circuit_IsDicircuit", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit", "child": "CombOpt_MinCostFlow_Digraph_Circuit_cost", "via": ["solution", "statement"]}
+{"parent": "CombOpt.MinCostFlow.exists_optimal_iff_no_negative_uncapacitated_dicircuit", "child": "CombOpt_MinCostFlow_Digraph_IsOptimalFlow", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCostFlow.feasible_flow_iff_cut_condition", "child": "CombOpt_MinCostFlow_Digraph_delta", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCostFlow.feasible_flow_iff_cut_condition", "child": "CombOpt_MinCostFlow_Digraph_netInflow", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCostFlow.feasible_flow_iff_cut_condition", "child": "CombOpt_MinCostFlow_IsIntegralExt", "via": ["solution", "statement"]}
@@ -16713,20 +16713,20 @@
 {"parent": "CombOpt.MinCut.theorem_3_36_nonadjacent", "child": "CombOpt_MinCut_CapGraph_delta", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCut.theorem_3_36_nonadjacent", "child": "CombOpt_MinCut_CapGraph_minCutValue", "via": ["solution", "statement"]}
 {"parent": "CombOpt.MinCut.theorem_3_36_nonadjacent", "child": "CombOpt_MinCut_CapGraph_uSum", "via": ["solution", "statement"]}
-{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_FordReachable", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_HasNegativeDicircuit", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_IsSimpleDipath", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_PredDefinesDipath", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_pathCost", "via": ["statement"]}
+{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_FordReachable", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_HasNegativeDicircuit", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_IsSimpleDipath", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_Digraph_PredDefinesDipath", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.prop_2_10", "child": "CombOpt_ShortestPath_pathCost", "via": ["solution", "statement"]}
 {"parent": "CombOpt.ShortestPath.prop_2_9", "child": "CombOpt_ShortestPath_Digraph_IsDipath", "via": ["solution", "statement"]}
 {"parent": "CombOpt.ShortestPath.prop_2_9", "child": "CombOpt_ShortestPath_Digraph_IsFeasiblePotential", "via": ["solution", "statement"]}
 {"parent": "CombOpt.ShortestPath.prop_2_9", "child": "CombOpt_ShortestPath_pathCost", "via": ["solution", "statement"]}
-{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_FordReachable", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_HasNegativeDicircuit", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_IsFeasiblePotential", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_IsLeastCostDipath", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_PredDefinesDipath", "via": ["statement"]}
-{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_pathCost", "via": ["statement"]}
+{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_FordReachable", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_HasNegativeDicircuit", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_IsFeasiblePotential", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_IsLeastCostDipath", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_Digraph_PredDefinesDipath", "via": ["solution", "statement"]}
+{"parent": "CombOpt.ShortestPath.theorem_2_11", "child": "CombOpt_ShortestPath_pathCost", "via": ["solution", "statement"]}
 {"parent": "CombOpt.ShortestPath.theorem_2_12", "child": "CombOpt_ShortestPath_Digraph_HasNegativeDicircuit", "via": ["solution", "statement"]}
 {"parent": "CombOpt.ShortestPath.theorem_2_12", "child": "CombOpt_ShortestPath_Digraph_SatisfiesPotentialIneq", "via": ["solution", "statement"]}
 {"parent": "CombOpt.ShortestPath.theorem_2_14", "child": "CombOpt_ShortestPath_Digraph_IsFeasiblePotential", "via": ["solution", "statement"]}
@@ -16815,13 +16815,13 @@
 {"parent": "CombOpt.TutteBerge.exposed_add_two_mul_card", "child": "CombOpt_TutteBerge_Multigraph_Covers", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.exposed_add_two_mul_card", "child": "CombOpt_TutteBerge_Multigraph_IsMatching", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.exposed_add_two_mul_card", "child": "CombOpt_TutteBerge_Multigraph_exposedNodes", "via": ["solution", "statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_IsInessential", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path_IsTight", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path_edgeSet", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path_nodeSet", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_shrink", "via": ["statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_IsInessential", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path_IsTight", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path_edgeSet", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_Path_nodeSet", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.lemma_5_5", "child": "CombOpt_TutteBerge_Multigraph_shrink", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.proposition_5_4", "child": "CombOpt_TutteBerge_Multigraph", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.proposition_5_4", "child": "CombOpt_TutteBerge_Multigraph_IsMatching", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.proposition_5_4", "child": "CombOpt_TutteBerge_Multigraph_Path", "via": ["solution", "statement"]}
@@ -16831,11 +16831,11 @@
 {"parent": "CombOpt.TutteBerge.proposition_5_4", "child": "CombOpt_TutteBerge_Multigraph_edgesWithin", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.proposition_5_4", "child": "CombOpt_TutteBerge_Multigraph_exposedNodes", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.proposition_5_4", "child": "CombOpt_TutteBerge_Multigraph_shrink", "via": ["solution", "statement"]}
-{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_IsMatching", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_IsMaximumMatching", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_Path", "via": ["statement"]}
-{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_Path_IsAugmenting", "via": ["statement"]}
+{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_IsMatching", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_IsMaximumMatching", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_Path", "via": ["solution", "statement"]}
+{"parent": "CombOpt.TutteBerge.theorem_5_1", "child": "CombOpt_TutteBerge_Multigraph_Path_IsAugmenting", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.theorem_5_3", "child": "CombOpt_TutteBerge_Multigraph", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.theorem_5_3", "child": "CombOpt_TutteBerge_Multigraph_IsPerfectMatching", "via": ["solution", "statement"]}
 {"parent": "CombOpt.TutteBerge.theorem_5_3", "child": "CombOpt_TutteBerge_Multigraph_deleteNodes", "via": ["solution", "statement"]}
@@ -19828,7 +19828,7 @@
 {"parent": "CompDesignBFM.lemma_3_1", "child": "CompDesignBFM_IsSubmodularSF", "via": ["solution", "statement"]}
 {"parent": "CompDesignBFM.lemma_3_2", "child": "CompDesignBFM_IsSelfBounding", "via": ["solution", "statement"]}
 {"parent": "CompDesignBFM.lemma_3_2", "child": "CompDesignBFM_mcPay", "via": ["solution", "statement"]}
-{"parent": "CompDesignBFM.lemma_3_5", "child": "CompDesignBFM_smoothed", "via": ["statement"]}
+{"parent": "CompDesignBFM.lemma_3_5", "child": "CompDesignBFM_smoothed", "via": ["solution", "statement"]}
 {"parent": "CompDesignBFM.lemma_4_1", "child": "CompDesignBFM_Amc", "via": ["statement"]}
 {"parent": "CompDesignBFM.lemma_4_1", "child": "CompDesignBFM_IsGood", "via": ["statement"]}
 {"parent": "CompDesignBFM.lemma_4_1", "child": "CompDesignBFM_IsNonbossy", "via": ["statement"]}
@@ -35192,7 +35192,7 @@
 {"parent": "ConstrainedTrading.lemma_3_1_integral_maximizer", "child": "ConstrainedTrading_linearValuation", "via": ["statement"]}
 {"parent": "ConstrainedTrading.lemma_3_1_integral_maximizer", "child": "ConstrainedTrading_polymatroid", "via": ["statement"]}
 {"parent": "ConstrainedTrading.lemma_3_1_integral_maximizer", "child": "SteinitzExchange_Duality_SetFunction", "via": ["statement"]}
-{"parent": "ConstrainedTrading.mnatConcave_sum_disjoint", "child": "ConstrainedTrading_MNatConcave", "via": ["statement"]}
+{"parent": "ConstrainedTrading.mnatConcave_sum_disjoint", "child": "ConstrainedTrading_MNatConcave", "via": ["solution", "statement"]}
 {"parent": "ConstrainedTrading.polymatroid_face_mnat_integral", "child": "ConstrainedTrading_MNatConvexSet", "via": ["statement"]}
 {"parent": "ConstrainedTrading.polymatroid_face_mnat_integral", "child": "ConstrainedTrading_polymatroid", "via": ["statement"]}
 {"parent": "ConstrainedTrading.polymatroid_face_mnat_integral", "child": "DiscreteConvex_MConvexSetsB_IntEmbed", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_97.Thm_GlobalTheory_StabCosetDomain_eq_of_mulVec
 -- name    : GlobalTheory.StabCosetDomain.eq_of_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:54:38.791063+00:00
 -- url     : https://prove2.me/theorems/ad975a4a-0f6d-557a-ae80-db1ee8aa79c7

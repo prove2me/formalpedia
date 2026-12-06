@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_92.Thm_GlobalTheory_LatSplit_tmul_smul_gen_mem
 -- name    : GlobalTheory.LatSplit.tmul_smul_gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:47:09.092025+00:00
 -- url     : https://prove2.me/theorems/b8924626-4b9f-59b2-88dc-198c97998ec7

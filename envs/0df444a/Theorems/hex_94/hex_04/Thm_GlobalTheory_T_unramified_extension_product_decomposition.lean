@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_04.Thm_GlobalTheory_T_unramified_extension_product_decomposition
 -- name    : GlobalTheory.T.unramified_extension_product_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:46:57.109725+00:00
 -- url     : https://prove2.me/theorems/94045216-8a4e-5468-a1d1-663a55959845

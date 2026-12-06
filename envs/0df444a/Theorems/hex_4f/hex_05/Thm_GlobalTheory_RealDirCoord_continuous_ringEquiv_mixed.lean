@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_05.Thm_GlobalTheory_RealDirCoord_continuous_ringEquiv_mixed
 -- name    : GlobalTheory.RealDirCoord.continuous_ringEquiv_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:06:29.422048+00:00
 -- url     : https://prove2.me/theorems/4f056e45-9ba1-544c-9f12-2e86735f16bf

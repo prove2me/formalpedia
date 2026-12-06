@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_71.Thm_GlobalTheory_CartanConjSkew_at_map_cA
 -- name    : GlobalTheory.CartanConjSkew.at_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:55.832906+00:00
 -- url     : https://prove2.me/theorems/ef7175dd-a910-5c3c-8d71-c6bd59a8d328

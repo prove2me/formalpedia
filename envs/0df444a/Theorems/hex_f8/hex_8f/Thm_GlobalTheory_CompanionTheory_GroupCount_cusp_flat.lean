@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8f.Thm_GlobalTheory_CompanionTheory_GroupCount_cusp_flat
 -- name    : GlobalTheory.CompanionTheory.GroupCount.cusp_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:59:53.499363+00:00
 -- url     : https://prove2.me/theorems/f88fa72a-f32e-5699-8a7d-aa00f943c352

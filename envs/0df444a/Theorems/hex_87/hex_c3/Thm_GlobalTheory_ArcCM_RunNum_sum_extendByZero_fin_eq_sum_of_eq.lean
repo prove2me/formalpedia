@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c3.Thm_GlobalTheory_ArcCM_RunNum_sum_extendByZero_fin_eq_sum_of_eq
 -- name    : GlobalTheory.ArcCM.RunNum.sum_extendByZero_fin_eq_sum_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:14.267737+00:00
 -- url     : https://prove2.me/theorems/87c305c4-18d0-5953-8f58-3672fa8b60fd

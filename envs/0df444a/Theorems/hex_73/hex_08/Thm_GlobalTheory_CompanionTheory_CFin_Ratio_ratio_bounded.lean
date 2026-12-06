@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_08.Thm_GlobalTheory_CompanionTheory_CFin_Ratio_ratio_bounded
 -- name    : GlobalTheory.CompanionTheory.CFin.Ratio.ratio_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:13:58.488479+00:00
 -- url     : https://prove2.me/theorems/730834f6-0e0b-512e-81b7-8015a688d1df

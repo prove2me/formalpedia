@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_58.Thm_Formalism_L2_GlobalTheoryTheory_omLink_of_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.omLink_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:29:50.700908+00:00
 -- url     : https://prove2.me/theorems/6258128b-12a6-5492-a763-9f58184e9a99

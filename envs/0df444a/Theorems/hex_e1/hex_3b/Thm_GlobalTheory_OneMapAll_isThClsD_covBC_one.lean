@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3b.Thm_GlobalTheory_OneMapAll_isThClsD_covBC_one
 -- name    : GlobalTheory.OneMapAll.isThClsD_covBC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:45.637492+00:00
 -- url     : https://prove2.me/theorems/e13b59b9-0d97-5f0f-b08b-945b697d3e7f

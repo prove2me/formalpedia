@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_23.Thm_GlobalTheory_ratio_descends
 -- name    : GlobalTheory.ratio_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:39.071086+00:00
 -- url     : https://prove2.me/theorems/4c2388e7-95e8-5b3f-bfef-2c41ace5ed51

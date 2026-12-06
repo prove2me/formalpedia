@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f6.Thm_GlobalTheory_RowTransport_sum_diag
 -- name    : GlobalTheory.RowTransport.sum_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:19.592476+00:00
 -- url     : https://prove2.me/theorems/d2f645bc-727f-5c40-83a7-87ce24aade93

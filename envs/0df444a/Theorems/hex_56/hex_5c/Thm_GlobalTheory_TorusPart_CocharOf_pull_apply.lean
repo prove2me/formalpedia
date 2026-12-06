@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5c.Thm_GlobalTheory_TorusPart_CocharOf_pull_apply
 -- name    : GlobalTheory.TorusPart.CocharOf.pull_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:40:15.528011+00:00
 -- url     : https://prove2.me/theorems/565c3c48-a8f5-59f6-a92d-8cc465e5c016

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9b.Thm_GlobalTheory_ChernPoly_chernInt_tens_pow_poly
 -- name    : GlobalTheory.ChernPoly.chernInt_tens_pow_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:21.25229+00:00
 -- url     : https://prove2.me/theorems/719be1af-948c-530f-9e4d-453d138019b1

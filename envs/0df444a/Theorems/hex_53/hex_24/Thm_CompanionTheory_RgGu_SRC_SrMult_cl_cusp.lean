@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_24.Thm_CompanionTheory_RgGu_SRC_SrMult_cl_cusp
 -- name    : CompanionTheory.RgGu.SRC.SrMult.cl_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:13:12.335322+00:00
 -- url     : https://prove2.me/theorems/532482c9-1206-5503-bb6e-b4f8d1fc2897

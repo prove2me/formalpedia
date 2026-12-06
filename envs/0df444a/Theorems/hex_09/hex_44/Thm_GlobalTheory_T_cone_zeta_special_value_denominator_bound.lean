@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_44.Thm_GlobalTheory_T_cone_zeta_special_value_denominator_bound
 -- name    : GlobalTheory.T.cone_zeta_special_value_denominator_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:38.678652+00:00
 -- url     : https://prove2.me/theorems/0944f3f3-b286-5cec-96a6-34627a8041f9

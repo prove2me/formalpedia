@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_58.Thm_GlobalTheory_RunIn_Check_exists_gamAt
 -- name    : GlobalTheory.RunIn.Check.exists_gamAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:43.096738+00:00
 -- url     : https://prove2.me/theorems/79583eb5-8333-5184-a10f-dc3c337f8f17

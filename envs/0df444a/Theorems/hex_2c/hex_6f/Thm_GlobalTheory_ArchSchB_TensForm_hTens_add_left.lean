@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6f.Thm_GlobalTheory_ArchSchB_TensForm_hTens_add_left
 -- name    : GlobalTheory.ArchSchB.TensForm.hTens_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:40.168694+00:00
 -- url     : https://prove2.me/theorems/2c6f20b9-8bef-5c45-8cdc-601bdad856a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ac.Thm_GlobalTheory_FunObj_SqNum_hchar_finIdl_eq_one_of_zeroAt
 -- name    : GlobalTheory.FunObj.SqNum.hchar_finIdl_eq_one_of_zeroAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:56:13.844033+00:00
 -- url     : https://prove2.me/theorems/c2acdfc0-c17c-56b0-8a1e-525887dfa603

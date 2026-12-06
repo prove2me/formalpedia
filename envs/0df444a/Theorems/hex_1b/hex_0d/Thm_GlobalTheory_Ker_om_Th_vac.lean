@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0d.Thm_GlobalTheory_Ker_om_Th_vac
 -- name    : GlobalTheory.Ker.om_Th_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:29:14.138154+00:00
 -- url     : https://prove2.me/theorems/1b0dff66-f7cb-5c8e-9f95-9a82564b6ab2

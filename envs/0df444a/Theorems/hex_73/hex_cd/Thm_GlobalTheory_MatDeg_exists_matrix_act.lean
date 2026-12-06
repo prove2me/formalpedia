@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cd.Thm_GlobalTheory_MatDeg_exists_matrix_act
 -- name    : GlobalTheory.MatDeg.exists_matrix_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:02:58.187497+00:00
 -- url     : https://prove2.me/theorems/73cdb06f-1beb-56d9-8e41-8ca11034c2ff

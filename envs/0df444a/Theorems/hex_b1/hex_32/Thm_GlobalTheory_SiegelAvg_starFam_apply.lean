@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_32.Thm_GlobalTheory_SiegelAvg_starFam_apply
 -- name    : GlobalTheory.SiegelAvg.starFam_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:45:47.086036+00:00
 -- url     : https://prove2.me/theorems/b132df4f-db17-5a4e-bcee-420acd85ac6b

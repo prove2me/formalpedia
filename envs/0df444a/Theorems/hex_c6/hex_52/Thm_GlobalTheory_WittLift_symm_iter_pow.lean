@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_52.Thm_GlobalTheory_WittLift_symm_iter_pow
 -- name    : GlobalTheory.WittLift.symm_iter_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:06.536872+00:00
 -- url     : https://prove2.me/theorems/c6525c90-bf41-5db1-a2af-eb4f2ddd93e3

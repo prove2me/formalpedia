@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_be.Thm_GlobalTheory_HkLoc_hasQuot_of_linearisation
 -- name    : GlobalTheory.HkLoc.hasQuot_of_linearisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:24:30.337143+00:00
 -- url     : https://prove2.me/theorems/5cbe750b-8da4-5c2c-a345-ee6edae80b8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d6.Thm_Formalism_FourierDecayAlt_P_pb_builtBounds2Cpt_of_mkTop
 -- name    : Formalism.FourierDecayAlt.P.pb_builtBounds2Cpt_of_mkTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:08:08.346662+00:00
 -- url     : https://prove2.me/theorems/4cd64e18-f649-5d91-8fdc-1929b8b3904f

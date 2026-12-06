@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_77.Thm_GlobalTheory_TwInputs_Move_sign_at_base_place_eq_embedding
 -- name    : GlobalTheory.TwInputs.Move.sign_at_base_place_eq_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:47:26.478488+00:00
 -- url     : https://prove2.me/theorems/807766b8-2f21-5b75-9366-16af3f0f491b

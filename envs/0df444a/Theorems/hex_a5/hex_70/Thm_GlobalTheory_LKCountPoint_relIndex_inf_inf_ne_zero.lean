@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_70.Thm_GlobalTheory_LKCountPoint_relIndex_inf_inf_ne_zero
 -- name    : GlobalTheory.LKCountPoint.relIndex_inf_inf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:05:02.941482+00:00
 -- url     : https://prove2.me/theorems/a5704db0-4848-5aee-aca1-36fd2e992ba4

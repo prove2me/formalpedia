@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7b.Thm_GlobalTheory_T_typePlaces_over_norm_and_cover_with_conjugates
 -- name    : GlobalTheory.T.typePlaces_over_norm_and_cover_with_conjugates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:17.61148+00:00
 -- url     : https://prove2.me/theorems/697b0efe-96a7-51ef-b3ae-9bc2ca6ff5a5

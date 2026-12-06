@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_36.Thm_GlobalTheory_UnipEv_unip_le_stabP
 -- name    : GlobalTheory.UnipEv.unip_le_stabP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:20.014287+00:00
 -- url     : https://prove2.me/theorems/ec36e1f1-12fe-507b-a1a3-e178976dece1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_89.Thm_GlobalTheory_T_exists_splitPlace_adelicMatrix_given_components
 -- name    : GlobalTheory.T.exists_splitPlace_adelicMatrix_given_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:34:53.046064+00:00
 -- url     : https://prove2.me/theorems/6d898dc6-61c0-5935-bbb1-767276757788

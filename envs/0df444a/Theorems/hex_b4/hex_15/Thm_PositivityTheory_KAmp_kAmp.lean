@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_15.Thm_PositivityTheory_KAmp_kAmp
 -- name    : PositivityTheory.KAmp.kAmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T13:01:47.663539+00:00
 -- url     : https://prove2.me/theorems/b415b589-f289-5ddf-b662-0d11977bcae3

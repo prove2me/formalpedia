@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4b.Thm_PositivityTheory_Rg_Sw_Glob_VacB_inK_kth
 -- name    : PositivityTheory.Rg.Sw.Glob.VacB.inK_kth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:16.194555+00:00
 -- url     : https://prove2.me/theorems/094bf68b-e679-5077-a8d6-66293cb96e41

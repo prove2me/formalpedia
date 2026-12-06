@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_23.Thm_GlobalTheory_GeneratorFrame_thFrame_of_spanning
 -- name    : GlobalTheory.GeneratorFrame.thFrame_of_spanning
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:00:59.950199+00:00
 -- url     : https://prove2.me/theorems/fe234203-3a43-5cec-ac27-daf8ade08b01

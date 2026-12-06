@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_58.Thm_GlobalTheory_CompanionTheory_SegFine2_perm_two
 -- name    : GlobalTheory.CompanionTheory.SegFine2.perm_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:42:44.401583+00:00
 -- url     : https://prove2.me/theorems/04588fdc-82c5-5246-b91e-ccca69080937

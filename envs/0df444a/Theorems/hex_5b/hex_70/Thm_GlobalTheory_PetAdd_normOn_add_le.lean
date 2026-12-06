@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_70.Thm_GlobalTheory_PetAdd_normOn_add_le
 -- name    : GlobalTheory.PetAdd.normOn_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:04:06.462228+00:00
 -- url     : https://prove2.me/theorems/5b70f728-1d0b-5fce-b60d-b5e1d6f075de

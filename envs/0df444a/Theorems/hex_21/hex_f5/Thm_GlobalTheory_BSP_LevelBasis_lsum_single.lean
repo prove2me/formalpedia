@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f5.Thm_GlobalTheory_BSP_LevelBasis_lsum_single
 -- name    : GlobalTheory.BSP.LevelBasis.lsum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:26:51.167123+00:00
 -- url     : https://prove2.me/theorems/21f500a7-74d6-536b-80a9-532a241b8c3f

@@ -2859,20 +2859,20 @@
 {"parent": "GlobalTheory.Amp.AbsConv.abs_core", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_TwoFlagsGramNumberMulTopMinorNormLeTwoPowStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Amp.AbsConv.abs_core", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegrableAndNormAmplitudeLeOfPairingsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Amp.AbsConv.abs_core", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselZhatInvAndRegularIffStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliLevelQuotientByFiniteGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RangeSubsetOfGeom", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MapToUniversalObjectUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleSurjectiveLevelMap", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LevelOfSplitAndLevelCoeffExist", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSubgroupOfFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteDimensionalField", "via": ["statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliLevelQuotientByFiniteGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RangeSubsetOfGeom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MapToUniversalObjectUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleSurjectiveLevelMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LevelOfSplitAndLevelCoeffExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSubgroupOfFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_twist_of_fibre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteDimensionalField", "via": ["solution", "statement"]}
 {"parent": "RecoveryStorage3SUM.Certified.phi_expand", "child": "RecoveryStorage3SUM_Certified", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.one_le_list_prod_max_inv_rpow", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_ParabolicSumAdmissibleOfParabolic", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.one_le_list_prod_max_inv_rpow", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SettingConstruction", "via": ["solution", "statement"]}
@@ -49969,10 +49969,10 @@
 {"parent": "GlobalTheory.SepReal.UnitaryMatrixFamily.coef_continuous", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_OneMemNbh", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.UnitaryMatrixFamily.coef_continuous", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DiscreteBranchingUpq_57e5786fed140bc2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.UnitaryMatrixFamily.coef_continuous", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoefficientProjection", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_RestCloudXOfY", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_RestCloudXOfY", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism.MainNotions.G.LatticeSystems.la_tw_det", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_SourcePrimitiveIntegrality", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LetterWtAnti", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_SharpRestriction_GrowthBounds_ScaleEdges_SourcePrimitiveIntegrality", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pf14.restCloudY_of", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LetterWtAnti", "via": ["solution", "statement"]}
 {"parent": "CCT_SPC_U21", "child": "CCT_SPB_U0", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.VanishingOnXAndXPlus.family_mass_of_source", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_GlobalAssemblyOfStatements", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.VanishingOnXAndXPlus.family_mass_of_source", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_GluingLemmasAndTheorems", "via": ["solution", "statement"]}
@@ -52580,21 +52580,21 @@
 {"parent": "LateralTheory.EtaleFoundations.twpair_tens_univ_of", "child": "Development_EtaleCohomology_TateTwists_TwpairTensUnivPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.twpair_tens_univ_of", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.twpair_tens_univ_of", "child": "Development_EtaleCohomology_TateTwists_EtaleTensorTripleProductLeibnizOfSeparated", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjRigidClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjPull", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsMulEquivOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCompletionPointClosedPointMemOfSmooth", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ProdSurjectiveGeometricPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsLiftOfNil", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelQuotientUnramifiedDualNumberPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_EigLatBasis", "via": ["statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjRigidClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsMulEquivOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCompletionPointClosedPointMemOfSmooth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ProdSurjectiveGeometricPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsLiftOfNil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelQuotientUnramifiedDualNumberPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.levelQuot_unram", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_EigLatBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.subquotient_of_non_nilpotent_variant", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_SubOfEig", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.subquotient_of_non_nilpotent_variant", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SubquotientOfNonNilpotentVariantStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.subquotient_of_non_nilpotent_variant", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SubquotientOfNonNilpotentVariant", "via": ["solution", "statement"]}
@@ -55293,21 +55293,21 @@
 {"parent": "GlobalTheory.IdemProj.eventually_left_inv", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RightRegularRepUnitaryStronglyContinuousStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemProj.eventually_left_inv", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegralInvOfSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemProj.eventually_left_inv", "child": "Development_AbelianVarietyTheory_Statements_CuspFrameWeights_DiscreteSpectrumKFiniteDecomposition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniquePoint", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PushEquivSymmLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionPointsFieldExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjIsAbelianSchemeDimRigidifiedSym", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LieMultIffFinrank", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPrimitiveNormalisation", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_RelAmpleOfLocallyOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_VtUniq", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqOneOfSurjectiveAppTopOfSection", "via": ["statement"]}
-{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliRepOfBase", "via": ["statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniquePoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PushEquivSymmLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TorsionPointsFieldExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjIsAbelianSchemeDimRigidifiedSym", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LieMultIffFinrank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPrimitiveNormalisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_RelAmpleOfLocallyOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_VtUniq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqOneOfSurjectiveAppTopOfSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FullPoint.exists_obj", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliRepOfBase", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.SplitPrimeNormLemmas.wExists_of_loc", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_WuDecay", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.SplitPrimeNormLemmas.wExists_of_loc", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_CayleySignature", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.SplitPrimeNormLemmas.wExists_of_loc", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ConcreteSettingExists", "via": ["solution", "statement"]}
@@ -59754,9 +59754,9 @@
 {"parent": "ProbabilityTheory.infiniteAlt_mono_u0027__u0027__p2m_c368bd56df4f", "child": "BrownianMotion_StochasticIntegral_Quasimartingale_MaximalInequality_F004", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.finite_of_bounded_image_closure_finset", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteOfBoundedImageInFinitelyGeneratedSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.finite_of_bounded_image_closure_finset", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_MinpolyIrreducibleNatDegreeOfRankOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius", "child": "Formalism_LocalToGlobal_CharacterGerms_MaximalOfValuationGeOne", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius", "child": "Formalism_LocalToGlobal_CharacterGerms_PderivDoubleMultiplicationJacobian", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius", "child": "Formalism_LocalToGlobal_CharacterGerms_GermEvalOneStandardPointSelf", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius", "child": "Formalism_LocalToGlobal_CharacterGerms_MaximalOfValuationGeOne", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius", "child": "Formalism_LocalToGlobal_CharacterGerms_PderivDoubleMultiplicationJacobian", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.first_unit_series_frobenius", "child": "Formalism_LocalToGlobal_CharacterGerms_GermEvalOneStandardPointSelf", "via": ["solution", "statement"]}
 {"parent": "N4Code.strict_better_col1_col6_to_col3", "child": "N4Code_Nbig", "via": ["solution", "statement"]}
 {"parent": "N4Code.strict_better_col1_col6_to_col3", "child": "N4Code_ClassI", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveK.Sym.integrable_inner", "child": "GlobalTheory.CompanionTheory.RCalc.Rd_smul", "via": ["solution", "statement"]}
@@ -61173,11 +61173,11 @@
 {"parent": "GlobalTheory.IndefiniteRowSideFullHecke.JacobiThetaHalfCharacteristic.thetaChar_eq_tsum", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_LatticeIntegralCoordinates", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.HwConjInf.mult_of_dens", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightConjugacy_ChangeOfDens", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.HwConjInf.mult_of_dens", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightConjugacy_VmulCommEvPt", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_NaturalLeray", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_Ordered", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_NaturalLeray", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_Ordered", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_H_twistingSheaf", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PDVN.onBound_eq", "child": "Formalism_SharpRestriction_Divisibility_LiftErrorLocal", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PDVN.onBound_eq", "child": "Formalism_LocalRingCardinality_DataParamsT", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PDVN.onBound_eq", "child": "Formalism_SharpRestriction_Divisibility_FamilyThetaDenominatorValues", "via": ["solution", "statement"]}

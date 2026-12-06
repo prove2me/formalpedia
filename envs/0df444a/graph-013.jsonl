@@ -7747,25 +7747,25 @@
 {"parent": "GlobalTheory.FrameUnif.letter_column_dictionary", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Landherr__ExistsNormTensor_9eff20d6b37353d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameUnif.letter_column_dictionary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameUnif.letter_column_dictionary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainPointBound", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_NormConst", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ContinuousRmulPair", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaFrameFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CmTypeLetterFrameColumnDictionaryStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramePeriodsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_HostGeneratorPowFourTraceNormModEight", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NonemptyThetaDataFlagDomainModels", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RelabelEmbeddingsGoodBijectiveConjCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_TypeFnPeriodExistModuliNonempty", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Statements_HyperbolicHypotheses_HypothesesInhabitedHyperbolic", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AllTest", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RdOrbIntOfLatZ", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Landherr__ExistsNormTensor_9eff20d6b37353d0", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_NormConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ContinuousRmulPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaFrameFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CmTypeLetterFrameColumnDictionaryStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramePeriodsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_HostGeneratorPowFourTraceNormModEight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NonemptyThetaDataFlagDomainModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RelabelEmbeddingsGoodBijectiveConjCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_TypeFnPeriodExistModuliNonempty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Development_AbelianVarietyTheory_Statements_HyperbolicHypotheses_HypothesesInhabitedHyperbolic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AllTest", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RdOrbIntOfLatZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Landherr__ExistsNormTensor_9eff20d6b37353d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainPointBound", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameUnif.nonempty_thetaData", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainPointBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameUnif.princ_finiteIndex", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_NormConst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameUnif.princ_finiteIndex", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameUnif.princ_finiteIndex", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CongruenceFiniteIndex", "via": ["solution", "statement"]}

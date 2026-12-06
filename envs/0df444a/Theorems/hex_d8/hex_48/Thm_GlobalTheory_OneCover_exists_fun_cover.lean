@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_48.Thm_GlobalTheory_OneCover_exists_fun_cover
 -- name    : GlobalTheory.OneCover.exists_fun_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:48:26.861653+00:00
 -- url     : https://prove2.me/theorems/d8489e6e-bdda-5f19-b47c-d4591073b523

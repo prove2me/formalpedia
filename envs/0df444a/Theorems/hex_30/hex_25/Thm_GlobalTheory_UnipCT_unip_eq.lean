@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_25.Thm_GlobalTheory_UnipCT_unip_eq
 -- name    : GlobalTheory.UnipCT.unip_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:34:41.253393+00:00
 -- url     : https://prove2.me/theorems/30253865-05ef-50d6-82db-b7436e1ec842

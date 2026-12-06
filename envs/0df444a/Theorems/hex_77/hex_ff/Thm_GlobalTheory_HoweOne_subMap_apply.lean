@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ff.Thm_GlobalTheory_HoweOne_subMap_apply
 -- name    : GlobalTheory.HoweOne.subMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:50:24.386154+00:00
 -- url     : https://prove2.me/theorems/77ff6a75-edb3-5da6-9919-987c45495d1f

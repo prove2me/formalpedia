@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cb.Thm_GlobalTheory_LeviLine_sigma_invol
 -- name    : GlobalTheory.LeviLine.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:01.824476+00:00
 -- url     : https://prove2.me/theorems/5ccbc53a-cc86-5ec8-a3e6-ec03c457cb09

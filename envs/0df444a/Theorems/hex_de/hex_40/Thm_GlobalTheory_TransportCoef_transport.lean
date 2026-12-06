@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_40.Thm_GlobalTheory_TransportCoef_transport
 -- name    : GlobalTheory.TransportCoef.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:06.51539+00:00
 -- url     : https://prove2.me/theorems/de406fd4-d080-5dba-80f2-2a338d95fd1e

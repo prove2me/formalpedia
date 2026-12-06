@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b3.Thm_GlobalTheory_TwChiGal_firstTwistCharacter_eq_ladic_heckeCharacter
 -- name    : GlobalTheory.TwChiGal.firstTwistCharacter_eq_ladic_heckeCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:56:30.185721+00:00
 -- url     : https://prove2.me/theorems/19b34cf6-e635-5a00-a241-4883313f4824

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0d.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_dualMap_comp_epsMul
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.dualMap_comp_epsMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:31:27.874325+00:00
 -- url     : https://prove2.me/theorems/370dfde1-d4c5-5c37-bd74-a0f2fe2b0ef1

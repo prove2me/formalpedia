@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b4.Thm_GlobalTheory_SplitInterDet_nnnorm_det_inter
 -- name    : GlobalTheory.SplitInterDet.nnnorm_det_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:15:20.844053+00:00
 -- url     : https://prove2.me/theorems/37b40287-e660-5309-9e51-bf116dbcef54

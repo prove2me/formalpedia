@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5d.Thm_GlobalTheory_BCT_MassU_ratF_injective
 -- name    : GlobalTheory.BCT.MassU.ratF_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:10.066231+00:00
 -- url     : https://prove2.me/theorems/5b5d04aa-023c-56ba-9531-261c83fb9f2f

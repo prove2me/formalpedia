@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9f.Thm_GlobalTheory_WeilProduct_exists_weilDatum_etaTilde
 -- name    : GlobalTheory.WeilProduct.exists_weilDatum_etaTilde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:49:15.917221+00:00
 -- url     : https://prove2.me/theorems/7d9ffae0-3140-5658-87fc-82105747cc9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_20.Thm_PositivityTheory_Rg_Sw_Glob_VacC_dg_const
 -- name    : PositivityTheory.Rg.Sw.Glob.VacC.dg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:13:23.300669+00:00
 -- url     : https://prove2.me/theorems/65206e90-ab55-53bb-960d-0e1b2c75696a

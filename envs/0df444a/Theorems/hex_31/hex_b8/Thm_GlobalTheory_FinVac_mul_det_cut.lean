@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b8.Thm_GlobalTheory_FinVac_mul_det_cut
 -- name    : GlobalTheory.FinVac.mul_det_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:18:24.695594+00:00
 -- url     : https://prove2.me/theorems/31b80194-5987-549d-b91e-47237635785b

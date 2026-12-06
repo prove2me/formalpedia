@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f6.Thm_GlobalTheory_Ex_ExtModel_exists_mdl_ext
 -- name    : GlobalTheory.Ex.ExtModel.exists_mdl_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:05:22.867371+00:00
 -- url     : https://prove2.me/theorems/eef61e91-497f-5a92-9146-8932c767b8ce

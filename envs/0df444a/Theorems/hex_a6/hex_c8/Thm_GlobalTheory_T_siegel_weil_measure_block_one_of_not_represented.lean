@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c8.Thm_GlobalTheory_T_siegel_weil_measure_block_one_of_not_represented
 -- name    : GlobalTheory.T.siegel_weil_measure_block_one_of_not_represented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:16:09.493079+00:00
 -- url     : https://prove2.me/theorems/a6c8ee8e-5eab-519e-8e70-04bcb80bd5a7

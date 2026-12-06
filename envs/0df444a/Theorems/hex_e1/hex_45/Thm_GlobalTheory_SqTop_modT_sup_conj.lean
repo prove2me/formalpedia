@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_45.Thm_GlobalTheory_SqTop_modT_sup_conj
 -- name    : GlobalTheory.SqTop.modT_sup_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:54:57.08782+00:00
 -- url     : https://prove2.me/theorems/e145a2d5-0d59-584f-9b73-c9c70cb24a3e

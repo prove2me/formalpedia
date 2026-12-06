@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5f.Thm_GlobalTheory_nonempty_objMap_of_finite_etale_cover
 -- name    : GlobalTheory.nonempty_objMap_of_finite_etale_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:38:19.254205+00:00
 -- url     : https://prove2.me/theorems/bf5f1474-9ffd-54e9-bac2-d96bc365e3ae

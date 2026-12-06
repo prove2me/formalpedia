@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b1.Thm_GlobalTheory_HkIntegral_frBor_map
 -- name    : GlobalTheory.HkIntegral.frBor_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:52:35.113687+00:00
 -- url     : https://prove2.me/theorems/59b19863-f205-5e1e-be41-b4a1b54af7c3

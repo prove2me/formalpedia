@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_74.Thm_GlobalTheory_T_real_tower_I1
 -- name    : GlobalTheory.T.real_tower_I1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T10:26:42.87167+00:00
 -- url     : https://prove2.me/theorems/6f7436ec-726e-5edf-a02e-c158c454646a

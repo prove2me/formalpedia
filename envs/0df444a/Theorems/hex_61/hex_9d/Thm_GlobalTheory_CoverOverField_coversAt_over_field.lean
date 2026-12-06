@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9d.Thm_GlobalTheory_CoverOverField_coversAt_over_field
 -- name    : GlobalTheory.CoverOverField.coversAt_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:44:42.495572+00:00
 -- url     : https://prove2.me/theorems/619d3945-2afa-5cdc-9248-0ca5d6309913

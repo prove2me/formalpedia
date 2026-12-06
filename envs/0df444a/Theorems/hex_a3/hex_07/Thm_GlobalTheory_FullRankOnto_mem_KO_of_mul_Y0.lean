@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_07.Thm_GlobalTheory_FullRankOnto_mem_KO_of_mul_Y0
 -- name    : GlobalTheory.FullRankOnto.mem_KO_of_mul_Y0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:17:07.648629+00:00
 -- url     : https://prove2.me/theorems/a307db4c-6925-59d9-9527-cf482ccb4be1

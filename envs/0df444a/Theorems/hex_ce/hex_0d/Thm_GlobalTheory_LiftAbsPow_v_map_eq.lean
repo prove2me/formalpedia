@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0d.Thm_GlobalTheory_LiftAbsPow_v_map_eq
 -- name    : GlobalTheory.LiftAbsPow.v_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:08:09.51632+00:00
 -- url     : https://prove2.me/theorems/ce0dd218-2c84-50bd-ae91-08b4c11e88e0

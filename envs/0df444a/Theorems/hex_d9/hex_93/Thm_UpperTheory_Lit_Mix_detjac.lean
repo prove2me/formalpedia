@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_93.Thm_UpperTheory_Lit_Mix_detjac
 -- name    : UpperTheory.Lit.Mix.detjac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:29.176274+00:00
 -- url     : https://prove2.me/theorems/d993c6f4-305f-58a8-b118-99aa7b334906

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_29.Thm_GlobalTheory_HL_GCoordEx_exists_global_coords
 -- name    : GlobalTheory.HL.GCoordEx.exists_global_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:03:48.691297+00:00
 -- url     : https://prove2.me/theorems/32295c35-b7fd-56a0-beb2-76849cd6f8bd

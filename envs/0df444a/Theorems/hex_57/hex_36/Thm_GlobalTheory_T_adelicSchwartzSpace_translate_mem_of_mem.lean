@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_36.Thm_GlobalTheory_T_adelicSchwartzSpace_translate_mem_of_mem
 -- name    : GlobalTheory.T.adelicSchwartzSpace_translate_mem_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:37:44.734128+00:00
 -- url     : https://prove2.me/theorems/57365fad-a67c-5f94-a581-139709cc26ba

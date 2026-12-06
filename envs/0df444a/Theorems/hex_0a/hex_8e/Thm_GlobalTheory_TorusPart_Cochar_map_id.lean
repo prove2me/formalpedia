@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8e.Thm_GlobalTheory_TorusPart_Cochar_map_id
 -- name    : GlobalTheory.TorusPart.Cochar.map_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:36:02.866517+00:00
 -- url     : https://prove2.me/theorems/0a8ed66c-dce6-5377-990d-35c804d71cdb

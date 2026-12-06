@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e0.Thm_DiscreteGroups_sglob_DzType_resIso_holds
 -- name    : DiscreteGroups.sglob.DzType.resIso_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:36.39548+00:00
 -- url     : https://prove2.me/theorems/56e0d972-40a0-5a3e-9149-45818f48d0ad

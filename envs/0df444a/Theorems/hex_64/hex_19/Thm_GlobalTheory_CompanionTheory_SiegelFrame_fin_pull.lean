@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_19.Thm_GlobalTheory_CompanionTheory_SiegelFrame_fin_pull
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.fin_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:30:21.000756+00:00
 -- url     : https://prove2.me/theorems/6419c7f3-9d20-51ac-b81d-e0ef5515e484

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f0.Thm_GlobalTheory_SymBridge_PsiStep_omPhi_one_one
 -- name    : GlobalTheory.SymBridge.PsiStep.omPhi_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:57:18.61963+00:00
 -- url     : https://prove2.me/theorems/82f0b81b-b96f-5b43-9463-dab52dbb2c4b

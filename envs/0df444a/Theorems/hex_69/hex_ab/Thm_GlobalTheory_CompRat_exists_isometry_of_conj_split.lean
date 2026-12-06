@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ab.Thm_GlobalTheory_CompRat_exists_isometry_of_conj_split
 -- name    : GlobalTheory.CompRat.exists_isometry_of_conj_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T19:11:02.246054+00:00
 -- url     : https://prove2.me/theorems/69abfbb7-a662-534f-8017-5adfb5858d88

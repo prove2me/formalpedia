@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_60.Thm_GlobalTheory_KFourier_CasimirMove_casimir_pow_bound
 -- name    : GlobalTheory.KFourier.CasimirMove.casimir_pow_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:02:28.691595+00:00
 -- url     : https://prove2.me/theorems/47609f92-2ae4-5356-8b24-5f33a0b67937

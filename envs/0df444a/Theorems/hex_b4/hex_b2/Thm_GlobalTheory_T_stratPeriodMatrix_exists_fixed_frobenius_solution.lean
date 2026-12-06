@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b2.Thm_GlobalTheory_T_stratPeriodMatrix_exists_fixed_frobenius_solution
 -- name    : GlobalTheory.T.stratPeriodMatrix_exists_fixed_frobenius_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:52.720809+00:00
 -- url     : https://prove2.me/theorems/b4b2fdf6-08ff-559b-9511-672bea373dcf

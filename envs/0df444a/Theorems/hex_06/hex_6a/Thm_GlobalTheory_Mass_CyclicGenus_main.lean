@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6a.Thm_GlobalTheory_Mass_CyclicGenus_main
 -- name    : GlobalTheory.Mass.CyclicGenus.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T18:21:47.203418+00:00
 -- url     : https://prove2.me/theorems/066ac11d-422a-54a3-98ff-4042f85d7283

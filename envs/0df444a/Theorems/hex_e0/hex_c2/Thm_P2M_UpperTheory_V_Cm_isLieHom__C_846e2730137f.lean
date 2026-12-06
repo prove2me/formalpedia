@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c2.Thm_P2M_UpperTheory_V_Cm_isLieHom__C_846e2730137f
 -- name    : P2M_UpperTheory_V_Cm_isLieHom__C_846e2730137f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:09.876261+00:00
 -- url     : https://prove2.me/theorems/e0c2d2fa-2b10-5622-ab33-905b8db1d1da

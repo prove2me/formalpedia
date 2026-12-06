@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_02.Thm_GlobalTheory_CocLift_cocycle_lift
 -- name    : GlobalTheory.CocLift.cocycle_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:09:51.875687+00:00
 -- url     : https://prove2.me/theorems/3602ddd9-065e-55bc-9602-3d3b2154408c

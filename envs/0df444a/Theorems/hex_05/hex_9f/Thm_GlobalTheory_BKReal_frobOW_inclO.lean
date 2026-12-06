@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9f.Thm_GlobalTheory_BKReal_frobOW_inclO
 -- name    : GlobalTheory.BKReal.frobOW_inclO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:54:14.569255+00:00
 -- url     : https://prove2.me/theorems/059f03c9-9634-522e-a555-c20134c67310

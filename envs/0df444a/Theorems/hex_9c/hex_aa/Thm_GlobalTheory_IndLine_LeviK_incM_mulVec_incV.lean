@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_aa.Thm_GlobalTheory_IndLine_LeviK_incM_mulVec_incV
 -- name    : GlobalTheory.IndLine.LeviK.incM_mulVec_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:51:58.993199+00:00
 -- url     : https://prove2.me/theorems/9caa60f1-fbc4-5352-afc8-ce52911becb8

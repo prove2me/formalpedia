@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_aa.Thm_GlobalTheory_CompHS_nonempty_cartier_of_locally_principal
 -- name    : GlobalTheory.CompHS.nonempty_cartier_of_locally_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:22.566564+00:00
 -- url     : https://prove2.me/theorems/04aa3c15-a7ed-569d-8140-017e404d66ca

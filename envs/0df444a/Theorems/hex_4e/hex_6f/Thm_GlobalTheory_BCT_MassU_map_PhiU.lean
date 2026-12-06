@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6f.Thm_GlobalTheory_BCT_MassU_map_PhiU
 -- name    : GlobalTheory.BCT.MassU.map_PhiU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:07.019169+00:00
 -- url     : https://prove2.me/theorems/4e6f6df7-f24c-5733-a276-e46bd7a43e19

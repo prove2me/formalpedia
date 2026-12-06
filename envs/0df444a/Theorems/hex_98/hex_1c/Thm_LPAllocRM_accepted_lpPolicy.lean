@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_LPAllocRM_accepted_lpPolicy
 -- name    : LPAllocRM.accepted_lpPolicy
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:07:16.341819+00:00
 -- url     : https://prove2.me/theorems/981c1ccf-97b0-48f5-84f8-7a2e2bc4096e

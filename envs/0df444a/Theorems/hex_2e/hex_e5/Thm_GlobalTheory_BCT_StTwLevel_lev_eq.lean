@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e5.Thm_GlobalTheory_BCT_StTwLevel_lev_eq
 -- name    : GlobalTheory.BCT.StTwLevel.lev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:24.796726+00:00
 -- url     : https://prove2.me/theorems/2ee5873a-fea3-5773-8935-5cfe20bb43e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d9.Thm_GlobalTheory_LeviTorusExists_vecMulVec_mulVec_eq
 -- name    : GlobalTheory.LeviTorusExists.vecMulVec_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:05:13.030093+00:00
 -- url     : https://prove2.me/theorems/70d9ff8e-aca0-579c-8dc9-39f0bbfee88b

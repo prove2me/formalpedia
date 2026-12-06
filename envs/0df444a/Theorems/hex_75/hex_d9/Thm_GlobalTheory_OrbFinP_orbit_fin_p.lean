@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d9.Thm_GlobalTheory_OrbFinP_orbit_fin_p
 -- name    : GlobalTheory.OrbFinP.orbit_fin_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:48:05.354788+00:00
 -- url     : https://prove2.me/theorems/75d9f210-f533-59f6-a31b-b51bca7e5d82

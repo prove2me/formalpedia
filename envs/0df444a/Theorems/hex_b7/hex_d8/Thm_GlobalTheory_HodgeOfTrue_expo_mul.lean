@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d8.Thm_GlobalTheory_HodgeOfTrue_expo_mul
 -- name    : GlobalTheory.HodgeOfTrue.expo_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:48:18.342506+00:00
 -- url     : https://prove2.me/theorems/b7d82648-839f-5956-94d8-62cd8c2e7204

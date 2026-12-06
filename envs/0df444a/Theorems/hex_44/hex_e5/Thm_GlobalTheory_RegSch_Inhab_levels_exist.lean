@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e5.Thm_GlobalTheory_RegSch_Inhab_levels_exist
 -- name    : GlobalTheory.RegSch.Inhab.levels_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:20:37.75284+00:00
 -- url     : https://prove2.me/theorems/44e5bc1b-b83f-560a-b3cb-36d7b16f7940

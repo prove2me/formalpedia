@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5d.Thm_GlobalTheory_T_exists_localComponent_conj_splitPlace
 -- name    : GlobalTheory.T.exists_localComponent_conj_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:09:16.165625+00:00
 -- url     : https://prove2.me/theorems/955d2896-798e-5140-b990-b3e359d141d0

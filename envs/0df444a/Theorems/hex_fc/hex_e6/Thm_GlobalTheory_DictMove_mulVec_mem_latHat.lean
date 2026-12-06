@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e6.Thm_GlobalTheory_DictMove_mulVec_mem_latHat
 -- name    : GlobalTheory.DictMove.mulVec_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:40:20.772192+00:00
 -- url     : https://prove2.me/theorems/fce64fd0-90ff-5fd9-a173-29ae55883c94

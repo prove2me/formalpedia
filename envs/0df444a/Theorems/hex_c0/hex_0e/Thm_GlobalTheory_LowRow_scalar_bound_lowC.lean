@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0e.Thm_GlobalTheory_LowRow_scalar_bound_lowC
 -- name    : GlobalTheory.LowRow.scalar_bound_lowC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:17:13.721748+00:00
 -- url     : https://prove2.me/theorems/c00e2b8c-7bf4-5935-92d9-bf118d75cb06

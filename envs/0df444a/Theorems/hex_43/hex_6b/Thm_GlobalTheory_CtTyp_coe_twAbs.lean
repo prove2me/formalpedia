@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6b.Thm_GlobalTheory_CtTyp_coe_twAbs
 -- name    : GlobalTheory.CtTyp.coe_twAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:35:07.958622+00:00
 -- url     : https://prove2.me/theorems/436bfdb2-650b-5839-9f3a-7cc76d509d26

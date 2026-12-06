@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fa.Thm_GlobalTheory_SplitGenus_exists_projector
 -- name    : GlobalTheory.SplitGenus.exists_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:09:10.456988+00:00
 -- url     : https://prove2.me/theorems/c5fa16ce-8687-5d49-ba67-252bf4faf2fc

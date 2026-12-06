@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7c.Thm_GlobalTheory_St_G_gmatch_local
 -- name    : GlobalTheory.St.G.gmatch_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:19:08.354631+00:00
 -- url     : https://prove2.me/theorems/da7cf200-9abf-561d-ad0b-2ee0a957d1a3

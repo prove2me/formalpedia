@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cc.Thm_GlobalTheory_CompanionTheory_IwLevels_KGL_eq_KO
 -- name    : GlobalTheory.CompanionTheory.IwLevels.KGL_eq_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:54:53.54747+00:00
 -- url     : https://prove2.me/theorems/24ccad9f-5e63-582d-b649-fc5e7688efb7

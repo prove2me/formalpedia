@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_de.Thm_GlobalTheory_SquareAgree_CoinvPass_isDatum_zero
 -- name    : GlobalTheory.SquareAgree.CoinvPass.isDatum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:58:32.592857+00:00
 -- url     : https://prove2.me/theorems/a0de5c3f-046e-536e-930d-2ae0089247c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_93.Thm_GlobalTheory_GoodTransfer_inV_of_overLa
 -- name    : GlobalTheory.GoodTransfer.inV_of_overLa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:57:35.809484+00:00
 -- url     : https://prove2.me/theorems/06930373-c5ec-5d03-9a15-cc15f3f3fe59

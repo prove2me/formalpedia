@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4f.Thm_GlobalTheory_CartanLines_det_ne_zero_of_cartan
 -- name    : GlobalTheory.CartanLines.det_ne_zero_of_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:31.621531+00:00
 -- url     : https://prove2.me/theorems/7e4fc125-5f00-5006-a522-cb34cf6901e1

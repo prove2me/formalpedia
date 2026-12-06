@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5e.Thm_Gp91_GlobalTheory_SupTau_tau_bound
 -- name    : Gp91.GlobalTheory.SupTau.tau_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:37:17.879757+00:00
 -- url     : https://prove2.me/theorems/f75eceaf-4243-5255-b5fe-37c5866616d6

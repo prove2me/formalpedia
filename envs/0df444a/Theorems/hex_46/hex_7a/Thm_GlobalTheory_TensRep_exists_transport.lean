@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7a.Thm_GlobalTheory_TensRep_exists_transport
 -- name    : GlobalTheory.TensRep.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:42:18.500492+00:00
 -- url     : https://prove2.me/theorems/467a745c-0b7a-55e9-a495-0d3939c5960c

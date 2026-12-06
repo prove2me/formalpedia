@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3c.Thm_GlobalTheory_Core_Rk_TopOnto_rep_mem_sm
 -- name    : GlobalTheory.Core.Rk.TopOnto.rep_mem_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:48:49.91926+00:00
 -- url     : https://prove2.me/theorems/af3c97f3-40f8-55d8-a66f-dd1ce6e54fd7

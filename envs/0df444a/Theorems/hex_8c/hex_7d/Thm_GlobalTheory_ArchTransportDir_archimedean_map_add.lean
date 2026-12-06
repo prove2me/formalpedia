@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7d.Thm_GlobalTheory_ArchTransportDir_archimedean_map_add
 -- name    : GlobalTheory.ArchTransportDir.archimedean_map_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:15.2879+00:00
 -- url     : https://prove2.me/theorems/8c7d2f6e-16ea-50ee-8741-a8a543791ef2

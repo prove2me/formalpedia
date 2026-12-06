@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_11.Thm_GlobalTheory_TwFour_summable_norm_of_lattice
 -- name    : GlobalTheory.TwFour.summable_norm_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:09:32.045533+00:00
 -- url     : https://prove2.me/theorems/411177cf-0c9c-56de-ac5c-b05be696cf64

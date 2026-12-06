@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_70.Thm_GlobalTheory_changeRoot_of_chartIndep
 -- name    : GlobalTheory.changeRoot_of_chartIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:26.468568+00:00
 -- url     : https://prove2.me/theorems/61706992-a05b-5103-90a7-56bb59de28ea

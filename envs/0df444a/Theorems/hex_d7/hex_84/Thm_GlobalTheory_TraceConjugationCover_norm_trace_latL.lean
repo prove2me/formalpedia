@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_84.Thm_GlobalTheory_TraceConjugationCover_norm_trace_latL
 -- name    : GlobalTheory.TraceConjugationCover.norm_trace_latL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:52:00.748924+00:00
 -- url     : https://prove2.me/theorems/d784160e-f8dc-5892-866a-8a66424825bc

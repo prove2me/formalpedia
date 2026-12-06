@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_PositivityTheory_ThKF_tens_eq
 -- name    : PositivityTheory.ThKF.tens_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:13:06.569879+00:00
 -- url     : https://prove2.me/theorems/dc31d3e4-19e3-5f82-80f8-40d25a70a29e

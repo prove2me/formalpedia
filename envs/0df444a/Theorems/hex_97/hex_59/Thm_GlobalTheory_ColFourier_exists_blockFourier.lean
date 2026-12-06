@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_59.Thm_GlobalTheory_ColFourier_exists_blockFourier
 -- name    : GlobalTheory.ColFourier.exists_blockFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:26.722754+00:00
 -- url     : https://prove2.me/theorems/975984e7-fe4d-5173-9334-2d05cd9c4b0f

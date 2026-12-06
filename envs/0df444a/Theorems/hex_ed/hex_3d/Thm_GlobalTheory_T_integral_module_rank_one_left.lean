@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3d.Thm_GlobalTheory_T_integral_module_rank_one_left
 -- name    : GlobalTheory.T.integral_module_rank_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:15:59.755766+00:00
 -- url     : https://prove2.me/theorems/ed3d40a9-63f8-5184-aa53-754eeb757e5d

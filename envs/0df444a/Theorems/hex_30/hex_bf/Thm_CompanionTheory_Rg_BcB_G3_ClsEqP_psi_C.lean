@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bf.Thm_CompanionTheory_Rg_BcB_G3_ClsEqP_psi_C
 -- name    : CompanionTheory.Rg.BcB.G3.ClsEqP.psi_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:38:45.3264+00:00
 -- url     : https://prove2.me/theorems/30bfaec8-7291-514a-9cba-d343b11538ea

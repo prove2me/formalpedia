@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_41.Thm_GlobalTheory_ThetaBound_Ext_baseChangeHom_top_bijective
 -- name    : GlobalTheory.ThetaBound.Ext.baseChangeHom_top_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:52.591977+00:00
 -- url     : https://prove2.me/theorems/6b41b49c-3ce0-56f3-9285-b77bda88db95

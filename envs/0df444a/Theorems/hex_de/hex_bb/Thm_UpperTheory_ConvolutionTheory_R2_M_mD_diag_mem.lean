@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bb.Thm_UpperTheory_ConvolutionTheory_R2_M_mD_diag_mem
 -- name    : UpperTheory.ConvolutionTheory.R2.M.mD_diag_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:44.844197+00:00
 -- url     : https://prove2.me/theorems/debb52f3-1424-50c7-8b07-ebbf5e8991b7

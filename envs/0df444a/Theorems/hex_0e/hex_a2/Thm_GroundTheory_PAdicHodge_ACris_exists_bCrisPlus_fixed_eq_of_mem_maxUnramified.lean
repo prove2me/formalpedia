@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a2.Thm_GroundTheory_PAdicHodge_ACris_exists_bCrisPlus_fixed_eq_of_mem_maxUnramified
 -- name    : GroundTheory.PAdicHodge.ACris.exists_bCrisPlus_fixed_eq_of_mem_maxUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:33:17.596737+00:00
 -- url     : https://prove2.me/theorems/0ea28943-4cc8-5fc9-8275-219a14d99ab4

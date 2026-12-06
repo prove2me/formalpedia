@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_93.Thm_GlobalTheory_WeightRealExt_mul_of_rat
 -- name    : GlobalTheory.WeightRealExt.mul_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:24.801493+00:00
 -- url     : https://prove2.me/theorems/9b9337f9-183c-594c-8528-fab6262ed442

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c3.Thm_GlobalTheory_ThK_Dbl_at_localIdele
 -- name    : GlobalTheory.ThK.Dbl.at_localIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:40.782855+00:00
 -- url     : https://prove2.me/theorems/4dc3e1fd-dba2-5b93-b1f0-99d2b88204e5

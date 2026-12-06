@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2c.Thm_GlobalTheory_CompanionTheory_SW_MassSimil_simil
 -- name    : GlobalTheory.CompanionTheory.SW.MassSimil.simil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:46.688484+00:00
 -- url     : https://prove2.me/theorems/e72c0369-17e6-5e0a-a12f-611b8961e348

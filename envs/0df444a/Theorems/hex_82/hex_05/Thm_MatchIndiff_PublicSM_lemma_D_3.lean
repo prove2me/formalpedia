@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_05.Thm_MatchIndiff_PublicSM_lemma_D_3
 -- name    : MatchIndiff.PublicSM.lemma_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:25:58.344651+00:00
 -- url     : https://prove2.me/theorems/8205f7b9-4116-4ae1-ad7f-5239697aa211

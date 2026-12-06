@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7c.Thm_GlobalTheory_FockDensity_dense_vec
 -- name    : GlobalTheory.FockDensity.dense_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:00:28.886371+00:00
 -- url     : https://prove2.me/theorems/387c3695-af1a-5c6a-b1b2-b7662f8a4dcd

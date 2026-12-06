@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_47.Thm_GlobalTheory_SandwichRigid_det_ne_zero_of_mul
 -- name    : GlobalTheory.SandwichRigid.det_ne_zero_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:17.39821+00:00
 -- url     : https://prove2.me/theorems/3e47cd10-bf49-5975-9ad4-365641d0cf80

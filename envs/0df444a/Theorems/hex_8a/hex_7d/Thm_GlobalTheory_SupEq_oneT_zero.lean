@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7d.Thm_GlobalTheory_SupEq_oneT_zero
 -- name    : GlobalTheory.SupEq.oneT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:24.466799+00:00
 -- url     : https://prove2.me/theorems/8a7d5d2b-60a4-5fbf-aea2-95b4ed14ab57

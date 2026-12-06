@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_16.Thm_UpperTheory_GalS_goodR_congr
 -- name    : UpperTheory.GalS.goodR_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:46:38.125486+00:00
 -- url     : https://prove2.me/theorems/b11659e0-2a0a-5ab3-8bf4-66439151645c

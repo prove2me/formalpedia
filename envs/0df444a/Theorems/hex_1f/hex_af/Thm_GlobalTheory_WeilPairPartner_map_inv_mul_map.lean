@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_af.Thm_GlobalTheory_WeilPairPartner_map_inv_mul_map
 -- name    : GlobalTheory.WeilPairPartner.map_inv_mul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:22.009103+00:00
 -- url     : https://prove2.me/theorems/1faf8435-852a-50a9-b324-e2351af6ad92

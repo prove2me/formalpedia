@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_35.Thm_GroundTheory_PAdicHodge_ACris_iota_teichmuller_rootOfUnity
 -- name    : GroundTheory.PAdicHodge.ACris.iota_teichmuller_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:52:28.697716+00:00
 -- url     : https://prove2.me/theorems/c835e45a-d1b8-564f-bc65-5fe236a7dc31

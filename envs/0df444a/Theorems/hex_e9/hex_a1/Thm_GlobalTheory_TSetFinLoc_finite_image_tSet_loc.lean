@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a1.Thm_GlobalTheory_TSetFinLoc_finite_image_tSet_loc
 -- name    : GlobalTheory.TSetFinLoc.finite_image_tSet_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:39:21.95571+00:00
 -- url     : https://prove2.me/theorems/e9a1f454-1a2d-5902-b976-686bd8c1e62b

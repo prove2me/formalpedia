@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2a.Thm_GlobalTheory_FrechetOpenMapping_image_mem_nhds
 -- name    : GlobalTheory.FrechetOpenMapping.image_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:47:29.533708+00:00
 -- url     : https://prove2.me/theorems/082aa4f8-d43a-5e49-9df5-92fcb5f69b33

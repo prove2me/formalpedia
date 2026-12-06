@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_59.Thm_GlobalTheory_BSP_invertible_eq_zero_of_smul_eq_zero
 -- name    : GlobalTheory.BSP.invertible_eq_zero_of_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:56.409134+00:00
 -- url     : https://prove2.me/theorems/6a593ced-959d-5d5d-b975-22a5d952812e

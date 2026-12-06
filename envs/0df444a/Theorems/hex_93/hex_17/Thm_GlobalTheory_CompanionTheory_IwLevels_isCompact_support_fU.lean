@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_17.Thm_GlobalTheory_CompanionTheory_IwLevels_isCompact_support_fU
 -- name    : GlobalTheory.CompanionTheory.IwLevels.isCompact_support_fU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:58:27.178755+00:00
 -- url     : https://prove2.me/theorems/9317b07d-a3d0-5ba6-b817-a300c4a6eb0b

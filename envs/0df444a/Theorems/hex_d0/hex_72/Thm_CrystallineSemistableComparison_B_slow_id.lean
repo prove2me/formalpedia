@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_CrystallineSemistableComparison_B_slow_id
 -- name    : CrystallineSemistableComparison.B.slow_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:42:36.37174+00:00
 -- url     : https://prove2.me/theorems/d07281f0-9cd7-5fbf-9d5c-7050efd0eacb

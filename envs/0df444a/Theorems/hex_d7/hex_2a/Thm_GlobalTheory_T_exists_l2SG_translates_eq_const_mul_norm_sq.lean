@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2a.Thm_GlobalTheory_T_exists_l2SG_translates_eq_const_mul_norm_sq
 -- name    : GlobalTheory.T.exists_l2SG_translates_eq_const_mul_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:03:23.216487+00:00
 -- url     : https://prove2.me/theorems/d72ac695-3144-5a8e-b20b-555b06b08c82

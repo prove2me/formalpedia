@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_17.Thm_GlobalTheory_PlaceStable_heis_stable
 -- name    : GlobalTheory.PlaceStable.heis_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T21:01:26.684949+00:00
 -- url     : https://prove2.me/theorems/9917c634-89d4-5781-a994-abb9ff85498f

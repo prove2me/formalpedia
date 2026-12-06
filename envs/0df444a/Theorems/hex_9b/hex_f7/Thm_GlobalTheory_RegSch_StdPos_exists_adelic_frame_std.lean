@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f7.Thm_GlobalTheory_RegSch_StdPos_exists_adelic_frame_std
 -- name    : GlobalTheory.RegSch.StdPos.exists_adelic_frame_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:14:58.389479+00:00
 -- url     : https://prove2.me/theorems/9bf77855-437c-5e4b-bff4-9215be2e4a2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e8.Thm_GlobalTheory_Amp_SchurNorm_hsNormSq_smul
 -- name    : GlobalTheory.Amp.SchurNorm.hsNormSq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:29:07.266228+00:00
 -- url     : https://prove2.me/theorems/e0e81996-17d9-5d01-a0f8-626bbe098e21

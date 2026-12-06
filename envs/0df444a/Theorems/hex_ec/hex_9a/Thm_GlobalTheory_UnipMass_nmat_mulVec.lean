@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9a.Thm_GlobalTheory_UnipMass_nmat_mulVec
 -- name    : GlobalTheory.UnipMass.nmat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:36:53.071978+00:00
 -- url     : https://prove2.me/theorems/ec9a3ae0-607a-5304-b5be-530674a1985e

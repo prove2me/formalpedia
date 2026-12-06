@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CPoint_IntFrameSpan_span_eq_eigSub
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CPoint.IntFrameSpan.span_eq_eigSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:52:51.816141+00:00
 -- url     : https://prove2.me/theorems/b3f0e0ff-b77c-51ed-8d9a-21dbccb7c25e

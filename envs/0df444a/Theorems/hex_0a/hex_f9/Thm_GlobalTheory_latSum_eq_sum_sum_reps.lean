@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f9.Thm_GlobalTheory_latSum_eq_sum_sum_reps
 -- name    : GlobalTheory.latSum_eq_sum_sum_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:45:57.219197+00:00
 -- url     : https://prove2.me/theorems/0af93756-d498-5018-9e07-03ef91d9a179

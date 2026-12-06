@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ee.Thm_PositivityTheory_ThKF_A_exists_sb_one
 -- name    : PositivityTheory.ThKF.A.exists_sb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:38.182086+00:00
 -- url     : https://prove2.me/theorems/d3ee6cb8-9565-54cb-85b9-aee746ddd2b8

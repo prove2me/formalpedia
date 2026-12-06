@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4b.Thm_GlobalTheory_Core_Rk_Dich_offOpen
 -- name    : GlobalTheory.Core.Rk.Dich.offOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:05:43.744383+00:00
 -- url     : https://prove2.me/theorems/ad4be040-f149-5c4c-b93d-bbc040a30806

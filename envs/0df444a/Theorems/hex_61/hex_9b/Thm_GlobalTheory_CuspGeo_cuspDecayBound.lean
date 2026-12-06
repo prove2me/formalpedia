@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9b.Thm_GlobalTheory_CuspGeo_cuspDecayBound
 -- name    : GlobalTheory.CuspGeo.cuspDecayBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T18:47:25.718564+00:00
 -- url     : https://prove2.me/theorems/619b2c16-6bdc-5841-9c42-9ded1d79f860

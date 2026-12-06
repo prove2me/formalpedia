@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_86.Thm_GlobalTheory_ColRowsTop_ipAt_nonneg_of_datFramed
 -- name    : GlobalTheory.ColRowsTop.ipAt_nonneg_of_datFramed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:01:03.269063+00:00
 -- url     : https://prove2.me/theorems/a586dbbf-6cdc-5eed-8c9b-12a22fe23ad8

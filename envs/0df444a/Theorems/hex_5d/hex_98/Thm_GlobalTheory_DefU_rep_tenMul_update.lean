@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_98.Thm_GlobalTheory_DefU_rep_tenMul_update
 -- name    : GlobalTheory.DefU.rep_tenMul_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:22:58.938492+00:00
 -- url     : https://prove2.me/theorems/5d98e11e-df0f-5ea1-ad2a-0ace092b8b94

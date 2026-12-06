@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_30.Thm_GlobalTheory_BCT_OrbProd_twOrb_prod
 -- name    : GlobalTheory.BCT.OrbProd.twOrb_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:47:06.622487+00:00
 -- url     : https://prove2.me/theorems/46306f96-5f66-5d51-bf9e-cd0acf654d55

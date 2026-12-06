@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e1.Thm_GlobalTheory_BSP_family_congr_basis_mod_nilpotent
 -- name    : GlobalTheory.BSP.family_congr_basis_mod_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:24.271619+00:00
 -- url     : https://prove2.me/theorems/aee12b6f-9b53-5076-9c99-f31eec63f777

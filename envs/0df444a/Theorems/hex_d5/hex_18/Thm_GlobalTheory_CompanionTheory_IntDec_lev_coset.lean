@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_18.Thm_GlobalTheory_CompanionTheory_IntDec_lev_coset
 -- name    : GlobalTheory.CompanionTheory.IntDec.lev_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:22:53.703198+00:00
 -- url     : https://prove2.me/theorems/d51815ca-9dcf-56c1-a84f-f76a8123f3b1

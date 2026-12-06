@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_36.Thm_GlobalTheory_RatCoord_hat_smul
 -- name    : GlobalTheory.RatCoord.hat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:09.460009+00:00
 -- url     : https://prove2.me/theorems/4336c257-3965-59b2-b44d-e60f2e4c54ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ea.Thm_GlobalTheory_SerSys_LabDepth_exists_ker_red
 -- name    : GlobalTheory.SerSys.LabDepth.exists_ker_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:04:19.290352+00:00
 -- url     : https://prove2.me/theorems/11eac21a-24b5-555f-80b9-45ed31b1e7f8

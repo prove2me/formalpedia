@@ -23052,8 +23052,8 @@
 {"parent": "ParetoIneff.footnote_10", "child": "ParetoIneff_Mech_IsComponents", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.footnote_10", "child": "ParetoIneff_Mech_IsEq", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.footnote_10", "child": "ParetoIneff_SingleTaskMech_IsEq", "via": ["solution", "statement"]}
-{"parent": "ParetoIneff.lemma_2", "child": "ParetoIneff_Mech_Q", "via": ["statement"]}
-{"parent": "ParetoIneff.lemma_2", "child": "ParetoIneff_SP", "via": ["statement"]}
+{"parent": "ParetoIneff.lemma_2", "child": "ParetoIneff_Mech_Q", "via": ["solution", "statement"]}
+{"parent": "ParetoIneff.lemma_2", "child": "ParetoIneff_SP", "via": ["solution", "statement"]}
 {"parent": "ParetoIneff.lemma_3", "child": "ParetoIneff_Mech_Q", "via": ["statement"]}
 {"parent": "ParetoIneff.lemma_3", "child": "ParetoIneff_SP", "via": ["statement"]}
 {"parent": "ParetoIneff.no_dummy_allocation", "child": "ParetoIneff_IsCanonical", "via": ["statement"]}
@@ -65260,7 +65260,7 @@
 {"parent": "PostTradeFees.Welfare.appendix_A3", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
 {"parent": "PostTradeFees.Welfare.corollary_3", "child": "PostTradeFees_Welfare_Model", "via": ["solution", "statement"]}
 {"parent": "PostTradeFees.Welfare.equation_1", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
-{"parent": "PostTradeFees.Welfare.equation_5", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
+{"parent": "PostTradeFees.Welfare.equation_5", "child": "PostTradeFees_Welfare_Model", "via": ["solution", "statement"]}
 {"parent": "PostTradeFees.Welfare.equation_7", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
 {"parent": "PostTradeFees.Welfare.equation_8", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}
 {"parent": "PostTradeFees.Welfare.proposition_1", "child": "PostTradeFees_Welfare_Model", "via": ["statement"]}

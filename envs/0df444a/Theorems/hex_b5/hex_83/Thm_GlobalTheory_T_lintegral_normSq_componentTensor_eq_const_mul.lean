@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_83.Thm_GlobalTheory_T_lintegral_normSq_componentTensor_eq_const_mul
 -- name    : GlobalTheory.T.lintegral_normSq_componentTensor_eq_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:10:03.616215+00:00
 -- url     : https://prove2.me/theorems/b583fba9-556a-51a9-88c0-61b572b65de3

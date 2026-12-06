@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b8.Thm_GlobalTheory_HeisDerivCM_map_symplOHF_eq_zero
 -- name    : GlobalTheory.HeisDerivCM.map_symplOHF_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:50:41.523403+00:00
 -- url     : https://prove2.me/theorems/92b8d8a4-74e8-594f-932d-1ab9beb862ab

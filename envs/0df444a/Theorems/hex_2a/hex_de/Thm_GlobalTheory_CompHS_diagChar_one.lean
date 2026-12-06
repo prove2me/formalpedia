@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_de.Thm_GlobalTheory_CompHS_diagChar_one
 -- name    : GlobalTheory.CompHS.diagChar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:28:45.720274+00:00
 -- url     : https://prove2.me/theorems/2ade425d-00c6-5b4c-8bbc-9205c0d546a5

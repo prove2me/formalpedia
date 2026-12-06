@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_87.Thm_GlobalTheory_BKReal_galOW_frobOW
 -- name    : GlobalTheory.BKReal.galOW_frobOW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:05:52.272491+00:00
 -- url     : https://prove2.me/theorems/29877d38-5b20-5110-9c99-ac288e2da578

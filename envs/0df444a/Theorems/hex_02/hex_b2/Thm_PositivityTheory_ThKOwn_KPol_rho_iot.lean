@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b2.Thm_PositivityTheory_ThKOwn_KPol_rho_iot
 -- name    : PositivityTheory.ThKOwn.KPol.rho_iot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:17.917539+00:00
 -- url     : https://prove2.me/theorems/02b23c4f-6e71-50a4-be73-e493ec7bf988

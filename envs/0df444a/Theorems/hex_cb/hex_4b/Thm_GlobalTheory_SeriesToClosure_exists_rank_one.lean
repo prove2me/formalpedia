@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4b.Thm_GlobalTheory_SeriesToClosure_exists_rank_one
 -- name    : GlobalTheory.SeriesToClosure.exists_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:45:29.1347+00:00
 -- url     : https://prove2.me/theorems/cb4b96af-87ea-5690-bcdc-b6c5a91cc473

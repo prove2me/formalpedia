@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b0.Thm_GlobalTheory_DblVacEigen_hTens_dbl
 -- name    : GlobalTheory.DblVacEigen.hTens_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:38:56.838437+00:00
 -- url     : https://prove2.me/theorems/0cb035ef-5362-5418-ac98-3150ab7c305b

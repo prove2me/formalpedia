@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_88.Thm_PositivityTheory_SiegelWeilFormula_KWhit_linRedC
 -- name    : PositivityTheory.SiegelWeilFormula.KWhit.linRedC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:50:22.048144+00:00
 -- url     : https://prove2.me/theorems/4f88638f-fc6a-5239-84ee-e9dcbf31c7fd

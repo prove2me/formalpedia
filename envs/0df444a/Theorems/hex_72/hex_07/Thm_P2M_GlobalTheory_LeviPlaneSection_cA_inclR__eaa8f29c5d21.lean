@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_07.Thm_P2M_GlobalTheory_LeviPlaneSection_cA_inclR__eaa8f29c5d21
 -- name    : P2M_GlobalTheory_LeviPlaneSection_cA_inclR__eaa8f29c5d21
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:20.769202+00:00
 -- url     : https://prove2.me/theorems/72076437-aeff-5734-aa44-b74a699b1692

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_7b.Thm_GlobalTheory_HWL_Assembly_exists_wach
 -- name    : GlobalTheory.HWL.Assembly.exists_wach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:46:57.371259+00:00
 -- url     : https://prove2.me/theorems/e67ba95c-2d62-54d0-9445-afd7c3e69e32

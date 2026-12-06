@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_68.Thm_UpperTheory_Gal_Seam_Spec_htSpecGood_of
 -- name    : UpperTheory.Gal.Seam.Spec.htSpecGood_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:09.598564+00:00
 -- url     : https://prove2.me/theorems/7d682ca6-42ae-5069-bc75-7ea35feaa79d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ff.Thm_GlobalTheory_ModuAdele_distribHaarChar_adeleRing
 -- name    : GlobalTheory.ModuAdele.distribHaarChar_adeleRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:35:55.611304+00:00
 -- url     : https://prove2.me/theorems/4dffcfa3-2b8d-59c1-8a35-9f352721b856

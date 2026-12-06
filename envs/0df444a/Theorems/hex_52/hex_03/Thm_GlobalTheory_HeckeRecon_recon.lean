@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_03.Thm_GlobalTheory_HeckeRecon_recon
 -- name    : GlobalTheory.HeckeRecon.recon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:30:31.851787+00:00
 -- url     : https://prove2.me/theorems/5203ac2f-e718-5579-afeb-7913eea39b56

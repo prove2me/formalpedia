@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_de.Thm_GlobalTheory_TorFin_RightRep_derL_apply
 -- name    : GlobalTheory.TorFin.RightRep.derL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:22.92688+00:00
 -- url     : https://prove2.me/theorems/4cde1295-010d-5d59-ab1b-00f901230c32

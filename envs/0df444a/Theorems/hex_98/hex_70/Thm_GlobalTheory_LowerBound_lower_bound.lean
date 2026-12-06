@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_70.Thm_GlobalTheory_LowerBound_lower_bound
 -- name    : GlobalTheory.LowerBound.lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:48:20.83098+00:00
 -- url     : https://prove2.me/theorems/9870a6f8-4b32-5bd3-a207-e4397b8305a9

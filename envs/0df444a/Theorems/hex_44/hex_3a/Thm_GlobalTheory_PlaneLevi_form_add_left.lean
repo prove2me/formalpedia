@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3a.Thm_GlobalTheory_PlaneLevi_form_add_left
 -- name    : GlobalTheory.PlaneLevi.form_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:07.944284+00:00
 -- url     : https://prove2.me/theorems/443a9a0d-645f-5c12-83f9-026e516898ff

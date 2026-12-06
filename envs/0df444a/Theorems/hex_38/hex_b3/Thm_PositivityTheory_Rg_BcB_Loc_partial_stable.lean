@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b3.Thm_PositivityTheory_Rg_BcB_Loc_partial_stable
 -- name    : PositivityTheory.Rg.BcB.Loc.partial_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:34.899721+00:00
 -- url     : https://prove2.me/theorems/38b32103-ce9e-53ed-85d1-ff9bc77061be

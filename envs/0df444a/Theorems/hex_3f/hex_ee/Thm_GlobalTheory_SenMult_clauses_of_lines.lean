@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ee.Thm_GlobalTheory_SenMult_clauses_of_lines
 -- name    : GlobalTheory.SenMult.clauses_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:51:52.66482+00:00
 -- url     : https://prove2.me/theorems/3feee679-3515-5dcf-b755-287d25e5a668

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bf.Thm_GlobalTheory_TorFin_RightRep_hasDerivAt_derL
 -- name    : GlobalTheory.TorFin.RightRep.hasDerivAt_derL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:29.970633+00:00
 -- url     : https://prove2.me/theorems/d8bf7dc2-4ff4-5f6c-867b-be96db4ff2cf

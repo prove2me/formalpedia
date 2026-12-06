@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c5.Thm_GlobalTheory_isOfFinOrder_of_conj_mem_ratU
 -- name    : GlobalTheory.isOfFinOrder_of_conj_mem_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:59.822616+00:00
 -- url     : https://prove2.me/theorems/04c5f96a-280a-5c9b-8d64-072f911f421b

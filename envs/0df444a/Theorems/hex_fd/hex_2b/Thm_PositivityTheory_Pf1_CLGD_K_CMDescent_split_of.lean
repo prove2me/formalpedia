@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_2b.Thm_PositivityTheory_Pf1_CLGD_K_CMDescent_split_of
 -- name    : PositivityTheory.Pf1.CLGD.K.CMDescent.split_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:12:54.157281+00:00
 -- url     : https://prove2.me/theorems/fd2bbbe8-c8e8-5213-8d4d-1cfa48e7d4cb

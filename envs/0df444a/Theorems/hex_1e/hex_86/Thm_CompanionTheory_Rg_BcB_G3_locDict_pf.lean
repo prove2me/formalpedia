@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_86.Thm_CompanionTheory_Rg_BcB_G3_locDict_pf
 -- name    : CompanionTheory.Rg.BcB.G3.locDict_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:05.366803+00:00
 -- url     : https://prove2.me/theorems/1e865af1-c074-54fd-9574-aa88de519d10

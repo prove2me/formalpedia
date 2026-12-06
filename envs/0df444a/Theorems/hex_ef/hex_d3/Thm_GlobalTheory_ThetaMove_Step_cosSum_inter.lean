@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d3.Thm_GlobalTheory_ThetaMove_Step_cosSum_inter
 -- name    : GlobalTheory.ThetaMove.Step.cosSum_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:31.201619+00:00
 -- url     : https://prove2.me/theorems/efd3d4f0-61b5-5ba6-942c-f05c3f3cd232

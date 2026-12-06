@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ea.Thm_PositivityTheory_Pf1_CLGD_K_LKW_not_real_complex
 -- name    : PositivityTheory.Pf1.CLGD.K.LKW.not_real_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:55:52.138823+00:00
 -- url     : https://prove2.me/theorems/acea370c-1466-57c3-9ff5-42c38c5b224f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_70.Thm_GlobalTheory_T_ainf_adicTopologicalBasis_over_breuilKisin
 -- name    : GlobalTheory.T.ainf_adicTopologicalBasis_over_breuilKisin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:32:04.182842+00:00
 -- url     : https://prove2.me/theorems/d770b7b3-0378-552c-83e2-4b1d1f222ffa

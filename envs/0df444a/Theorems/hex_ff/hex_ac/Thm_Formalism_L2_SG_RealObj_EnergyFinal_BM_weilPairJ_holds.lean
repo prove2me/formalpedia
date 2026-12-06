@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ac.Thm_Formalism_L2_SG_RealObj_EnergyFinal_BM_weilPairJ_holds
 -- name    : Formalism.L2.SG.RealObj.EnergyFinal.BM.weilPairJ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:44.201482+00:00
 -- url     : https://prove2.me/theorems/ffac23e8-1725-5ad0-8818-1b2199c4f16a

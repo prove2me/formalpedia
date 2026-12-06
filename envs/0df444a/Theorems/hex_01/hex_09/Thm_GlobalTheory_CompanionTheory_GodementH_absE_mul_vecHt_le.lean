@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_09.Thm_GlobalTheory_CompanionTheory_GodementH_absE_mul_vecHt_le
 -- name    : GlobalTheory.CompanionTheory.GodementH.absE_mul_vecHt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:24:00.693578+00:00
 -- url     : https://prove2.me/theorems/010910a4-4607-5f1d-8fea-5d38f60a319a

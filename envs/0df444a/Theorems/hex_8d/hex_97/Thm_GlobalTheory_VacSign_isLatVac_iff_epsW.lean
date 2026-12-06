@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_97.Thm_GlobalTheory_VacSign_isLatVac_iff_epsW
 -- name    : GlobalTheory.VacSign.isLatVac_iff_epsW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:57:46.672913+00:00
 -- url     : https://prove2.me/theorems/8d9737a7-35c5-5a23-ab60-821da9bbe5cb

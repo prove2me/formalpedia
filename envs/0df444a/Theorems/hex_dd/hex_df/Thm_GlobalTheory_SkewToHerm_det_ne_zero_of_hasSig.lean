@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_df.Thm_GlobalTheory_SkewToHerm_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.SkewToHerm.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:54:38.006204+00:00
 -- url     : https://prove2.me/theorems/dddf9aec-2721-5fcb-9ac6-b6f3d0862ac6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_71.Thm_GlobalTheory_CompanionTheory_ContLine_exists_line
 -- name    : GlobalTheory.CompanionTheory.ContLine.exists_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:45:50.236799+00:00
 -- url     : https://prove2.me/theorems/e971803d-a29f-56e8-8103-e6c9b77f1c0e

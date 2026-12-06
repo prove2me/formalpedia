@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_dualMap_comp_algebraMap
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.dualMap_comp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:00:57.879293+00:00
 -- url     : https://prove2.me/theorems/9226f5a7-f910-5960-ba48-efb42e0b0d27

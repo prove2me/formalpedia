@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_39.Thm_GlobalTheory_BKReal_PiSys_iTot_frob
 -- name    : GlobalTheory.BKReal.PiSys.iTot_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:53:56.943992+00:00
 -- url     : https://prove2.me/theorems/9839dfd0-5df4-532f-902e-7ba8418657f2

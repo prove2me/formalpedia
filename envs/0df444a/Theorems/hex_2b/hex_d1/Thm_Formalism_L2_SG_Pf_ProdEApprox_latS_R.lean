@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d1.Thm_Formalism_L2_SG_Pf_ProdEApprox_latS_R
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.latS_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:53.258396+00:00
 -- url     : https://prove2.me/theorems/2bd11147-5b2a-57bc-bfbd-78508e98a4d6

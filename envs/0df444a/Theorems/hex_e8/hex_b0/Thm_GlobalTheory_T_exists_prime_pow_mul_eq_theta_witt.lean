@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b0.Thm_GlobalTheory_T_exists_prime_pow_mul_eq_theta_witt
 -- name    : GlobalTheory.T.exists_prime_pow_mul_eq_theta_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:07:59.71081+00:00
 -- url     : https://prove2.me/theorems/e8b059f4-b8a4-57b7-96a8-c9f95c3e6681

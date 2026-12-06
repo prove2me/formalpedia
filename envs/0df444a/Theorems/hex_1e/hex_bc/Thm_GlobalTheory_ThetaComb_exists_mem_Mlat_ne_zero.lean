@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bc.Thm_GlobalTheory_ThetaComb_exists_mem_Mlat_ne_zero
 -- name    : GlobalTheory.ThetaComb.exists_mem_Mlat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:27.710532+00:00
 -- url     : https://prove2.me/theorems/1ebcf975-ad9f-5da1-96a3-b944a3dcdb64

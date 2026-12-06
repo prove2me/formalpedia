@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8f.Thm_GlobalTheory_WeakApproxGL_denseRange_inf
 -- name    : GlobalTheory.WeakApproxGL.denseRange_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:39.261277+00:00
 -- url     : https://prove2.me/theorems/978f34cb-dc5d-5c2c-a798-2e69a7902327

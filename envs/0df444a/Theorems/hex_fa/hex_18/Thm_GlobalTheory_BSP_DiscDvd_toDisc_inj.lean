@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_18.Thm_GlobalTheory_BSP_DiscDvd_toDisc_inj
 -- name    : GlobalTheory.BSP.DiscDvd.toDisc_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:57:13.498513+00:00
 -- url     : https://prove2.me/theorems/fa1861f9-de08-5899-ace9-93f6c574bce9

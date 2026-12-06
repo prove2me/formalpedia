@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ce.Thm_GlobalTheory_SymLevelDatum_lamGvS_congr
 -- name    : GlobalTheory.SymLevelDatum.lamGvS_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:25:45.130947+00:00
 -- url     : https://prove2.me/theorems/f9ce1ddf-d3d0-5054-ab9e-5af5e4a64263

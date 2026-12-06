@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_62.Thm_GlobalTheory_TriangularFrames_IsTriangular_exists_hom
 -- name    : GlobalTheory.TriangularFrames.IsTriangular.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:30.906128+00:00
 -- url     : https://prove2.me/theorems/af62c8da-0eda-5073-bea8-87088198d10a

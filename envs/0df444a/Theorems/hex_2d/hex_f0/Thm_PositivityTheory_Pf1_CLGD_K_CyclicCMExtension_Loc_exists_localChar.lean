@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f0.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_Loc_exists_localChar
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.Loc.exists_localChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:16:51.59848+00:00
 -- url     : https://prove2.me/theorems/2df0c7d7-d8e1-5597-9326-6d4db5b1bf22

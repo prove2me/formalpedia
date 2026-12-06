@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7d.Thm_GlobalTheory_RealDirCoord_eps_smul_gen
 -- name    : GlobalTheory.RealDirCoord.eps_smul_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:07:15.67113+00:00
 -- url     : https://prove2.me/theorems/0e7d4e50-a6db-5d08-ab47-ac51e7310e84

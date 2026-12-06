@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_12.Thm_GlobalTheory_AnyLevel_splitLat_of_one_one
 -- name    : GlobalTheory.AnyLevel.splitLat_of_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:49:21.027592+00:00
 -- url     : https://prove2.me/theorems/4f124669-2616-5c65-9009-4dd6e6017dc3

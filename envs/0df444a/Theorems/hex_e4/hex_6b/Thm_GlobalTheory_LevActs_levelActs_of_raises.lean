@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6b.Thm_GlobalTheory_LevActs_levelActs_of_raises
 -- name    : GlobalTheory.LevActs.levelActs_of_raises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:29:10.174413+00:00
 -- url     : https://prove2.me/theorems/e46b68e1-1ab6-5963-963a-f0e76410e80b

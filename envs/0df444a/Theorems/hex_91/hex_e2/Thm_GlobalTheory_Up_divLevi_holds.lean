@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e2.Thm_GlobalTheory_Up_divLevi_holds
 -- name    : GlobalTheory.Up.divLevi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:41:40.629493+00:00
 -- url     : https://prove2.me/theorems/91e207e5-9769-5765-a020-50505b203dc6

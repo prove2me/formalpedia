@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6a.Thm_GlobalTheory_DegCmp_exists_chart_read_at_frames
 -- name    : GlobalTheory.DegCmp.exists_chart_read_at_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:46:11.297247+00:00
 -- url     : https://prove2.me/theorems/456ad3bf-c0ed-528e-a6b4-550017d2425d

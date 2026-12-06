@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_PolyLog_lintegral_lt_top
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.PolyLog.lintegral_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T09:13:40.054918+00:00
 -- url     : https://prove2.me/theorems/c93a1e64-62a4-5286-adba-61ab06b45360

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_77.Thm_GlobalTheory_frame_action_mulEquiv
 -- name    : GlobalTheory.frame_action_mulEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:45:22.671466+00:00
 -- url     : https://prove2.me/theorems/267700e5-6766-5b7a-9d0e-6bd70e65900e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f2.Thm_GlobalTheory_DblEval_conjLin_apply
 -- name    : GlobalTheory.DblEval.conjLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:33:14.636484+00:00
 -- url     : https://prove2.me/theorems/5cf28a88-aeaf-50d2-baef-52234c179b96

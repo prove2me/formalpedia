@@ -1,0 +1,68 @@
+-- Prove2me | solution 1 for GlobalTheory.FlatDegreeCompare.IsUnder.surjective
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-05T23:55:41.91124+00:00
+-- url     : https://prove2.me/submissions/d313c460-5aa4-4d72-b42e-ac60d0269716
+
+import Mathlib
+import Definitions.hex_67.hex_b6.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_EigenvectorLieDegree
+import Definitions.hex_49.hex_37.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_AdelicDegreeTameRamification
+import Definitions.hex_51.hex_78.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VecMulMapEqZero
+import Definitions.hex_8a.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmFieldAbelianTameIff
+import Definitions.hex_b4.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuadraticSubfieldRootDiscriminant
+import Definitions.hex_19.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_NormalFormsEqOfKeyDataIsoComplex
+import Definitions.hex_10.hex_10.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_IsRigTransport
+import Definitions.hex_31.hex_87.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsUniqueIdeleOfLinearEquivQuotientLocal
+import Definitions.hex_42.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_PushInvertibleIffOfIsReduced
+import Definitions.hex_f5.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliSchemePolarizedAbelianLevel
+import Definitions.hex_96.hex_94.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCRing
+import Definitions.hex_c7.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_FieldSizeMonotone
+import Definitions.hex_46.hex_14.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsLevelGoodAtAllPrimesAndIdx
+import Definitions.hex_0d.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LevelOfSplitAndLevelCoeffExist
+import Definitions.hex_f5.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelExistsAfterBaseChange
+import Definitions.hex_f6.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodReductionModelEverywhereStatement
+import Definitions.hex_b1.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverOfIsIso
+import Definitions.hex_9e.hex_94.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RamificationWeightedLogNormSumStatement
+import Definitions.hex_84.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EmbeddingSumDegreeFormulaStatement
+import Definitions.hex_62.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdealCountUnderExtensionStatement
+import Definitions.hex_6f.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenbasisBaseChangeStatement
+import Definitions.hex_c4.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenbasisSignatureExistsStatement
+import Definitions.hex_ac.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanNormSquareExists
+import Definitions.hex_b2.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanNormSquareBaseChangeStatement
+import Definitions.hex_55.hex_95.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonarchimedeanNormBaseChangeStatement
+import Definitions.hex_db.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatDegreeStatementOfDegreeTheorem
+import Theorems.hex_bd.hex_06.Thm_GlobalTheory_AbLaw_SecBC_Rep_sum
+import Theorems.hex_a4.hex_df.Thm_GlobalTheory_IsGradedMap_sum
+import Theorems.hex_58.hex_0f.Thm_GlobalTheory_IsSymplecticFamily_sum
+import Theorems.hex_d8.hex_1a.Thm_GlobalTheory_ModelSum_HasModel_sum
+import Theorems.hex_c1.hex_5c.Thm_GlobalTheory_ThetaModelGroup_RegAt_sum
+import Theorems.hex_94.hex_49.Thm_GlobalTheory_ZH_FrameNorm_Reg_sum
+import Theorems.hex_46.hex_40.Thm_GlobalTheory_ZH_PowSec_Reg_sum
+import Theorems.hex_21.hex_bd.Thm_GlobalTheory_ZH_SecValue_ValM_sum
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField IsDedekindDomain
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory.IndefiniteRowSideFullHecke GlobalTheory.CM Matrix
+open GlobalTheory GlobalTheory.FlatDegreeCompare
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : Host E}
+variable {k k' : Type} [Field k] [NumberField k] [Field k'] [NumberField k'] {i : k →+* k'}
+variable {π : HeightOneSpectrum (𝓞 k') → HeightOneSpectrum (𝓞 k)} {ε : HeightOneSpectrum (𝓞 k') → ℕ}
+namespace GlobalTheory.FlatDegreeCompare
+namespace IsUnder
+theorem _root_.solution (h : IsUnder i π ε) : Function.Surjective π := fun 𝔭 =>
+  let ⟨_, hs, ⟨𝔓, h𝔓⟩, _⟩ := h.sum 𝔭
+  ⟨𝔓, (hs 𝔓).1 h𝔓⟩
+end IsUnder
+end GlobalTheory.FlatDegreeCompare

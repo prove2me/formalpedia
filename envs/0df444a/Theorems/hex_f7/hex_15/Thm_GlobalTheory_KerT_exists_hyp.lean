@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_GlobalTheory_KerT_exists_hyp
 -- name    : GlobalTheory.KerT.exists_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:53:27.534254+00:00
 -- url     : https://prove2.me/theorems/f715ac6b-0da8-5718-8df2-27313636634e

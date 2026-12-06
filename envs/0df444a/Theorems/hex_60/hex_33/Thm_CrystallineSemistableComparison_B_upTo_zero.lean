@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_33.Thm_CrystallineSemistableComparison_B_upTo_zero
 -- name    : CrystallineSemistableComparison.B.upTo_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:27:01.673692+00:00
 -- url     : https://prove2.me/theorems/60334d2c-7516-59c4-b563-3fb2602d5a22

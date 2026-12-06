@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_08.Thm_GlobalTheory_PlaceIsometry_ipO_translates
 -- name    : GlobalTheory.PlaceIsometry.ipO_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:49:58.441462+00:00
 -- url     : https://prove2.me/theorems/6b0833da-51cf-57c3-8e5d-b368a7b7a97e

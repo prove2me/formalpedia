@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_96.Thm_PositivityTheory_ThKEst_level_of
 -- name    : PositivityTheory.ThKEst.level_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:13:37.252489+00:00
 -- url     : https://prove2.me/theorems/929682f4-c598-5e34-b8a8-8bca8dadc717

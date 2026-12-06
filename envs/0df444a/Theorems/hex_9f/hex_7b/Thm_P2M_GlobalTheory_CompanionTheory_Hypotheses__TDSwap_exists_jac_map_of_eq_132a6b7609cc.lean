@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7b.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_jac_map_of_eq_132a6b7609cc
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__TDSwap_exists_jac_map_of_eq_132a6b7609cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:43:09.663491+00:00
 -- url     : https://prove2.me/theorems/9f7b2930-6438-566f-ba21-a635d2189019

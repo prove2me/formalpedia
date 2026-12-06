@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ab.Thm_GlobalTheory_BCT_LocCompU_exists_equiv
 -- name    : GlobalTheory.BCT.LocCompU.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:57:46.380486+00:00
 -- url     : https://prove2.me/theorems/1fabdee4-e643-597a-b7ab-6b663fde108c

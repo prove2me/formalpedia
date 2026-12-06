@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_21.Thm_GlobalTheory_uEquiv_of_intertwiner_ne_zero
 -- name    : GlobalTheory.uEquiv_of_intertwiner_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:51:40.300507+00:00
 -- url     : https://prove2.me/theorems/28217a9f-b9ce-5109-8d25-5bef4f9c7869

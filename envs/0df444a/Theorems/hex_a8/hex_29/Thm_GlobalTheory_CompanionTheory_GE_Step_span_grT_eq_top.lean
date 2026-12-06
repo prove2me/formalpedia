@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_29.Thm_GlobalTheory_CompanionTheory_GE_Step_span_grT_eq_top
 -- name    : GlobalTheory.CompanionTheory.GE.Step.span_grT_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:05:14.740961+00:00
 -- url     : https://prove2.me/theorems/a8296b98-853f-5b45-9604-bad389af45f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_66.Thm_GlobalTheory_T_closedDisc_coefficients_topologicallyFree
 -- name    : GlobalTheory.T.closedDisc_coefficients_topologicallyFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:10:41.808628+00:00
 -- url     : https://prove2.me/theorems/126676fe-ac5e-563b-bea9-057df926db36

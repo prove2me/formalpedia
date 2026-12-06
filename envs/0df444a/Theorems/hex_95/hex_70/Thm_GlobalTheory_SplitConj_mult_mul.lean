@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_70.Thm_GlobalTheory_SplitConj_mult_mul
 -- name    : GlobalTheory.SplitConj.mult_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:14.525839+00:00
 -- url     : https://prove2.me/theorems/957092b0-6e15-5497-b9e8-2532373004bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_12.Thm_GlobalTheory_TwInputs_Move_CopyTw_embLL_comp
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.embLL_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:11:39.864428+00:00
 -- url     : https://prove2.me/theorems/981220a3-f4bc-5ac4-9968-c45412ae943b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2d.Thm_PositivityTheory_ThKF_A_Coord_norm_eq
 -- name    : PositivityTheory.ThKF.A.Coord.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:13:20.523703+00:00
 -- url     : https://prove2.me/theorems/c32d378a-ce51-5f2f-8d32-08cc1eb38da6

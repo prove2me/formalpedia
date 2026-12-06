@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_RawLiftTrans_linv
 -- name    : GlobalTheory.RawLiftTrans.linv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:04:05.792984+00:00
 -- url     : https://prove2.me/theorems/9809b2bc-9994-5b95-9dc6-323ec77bea2a

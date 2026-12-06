@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ed.Thm_GlobalTheory_ClsVal_ValuesTest_exists_cover
 -- name    : GlobalTheory.ClsVal.ValuesTest.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:54:30.622426+00:00
 -- url     : https://prove2.me/theorems/45ed0f49-57e0-526e-9dc0-839db6e9c869

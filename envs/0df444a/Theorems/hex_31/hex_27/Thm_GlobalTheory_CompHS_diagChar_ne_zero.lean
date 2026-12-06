@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_27.Thm_GlobalTheory_CompHS_diagChar_ne_zero
 -- name    : GlobalTheory.CompHS.diagChar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:33.387479+00:00
 -- url     : https://prove2.me/theorems/31272773-c426-5ddd-be64-8c4030cd7e41

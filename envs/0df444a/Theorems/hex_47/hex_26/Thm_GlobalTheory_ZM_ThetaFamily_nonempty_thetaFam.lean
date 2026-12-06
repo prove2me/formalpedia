@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_26.Thm_GlobalTheory_ZM_ThetaFamily_nonempty_thetaFam
 -- name    : GlobalTheory.ZM.ThetaFamily.nonempty_thetaFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:54:25.815253+00:00
 -- url     : https://prove2.me/theorems/472606b1-0ecd-5c00-b1bd-da26c04f1da3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_17.Thm_GroundTheory_PAdicHodge_ACris_IsACrisFraction_mem_unramifiedClosure
 -- name    : GroundTheory.PAdicHodge.ACris.IsACrisFraction.mem_unramifiedClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:47:01.53877+00:00
 -- url     : https://prove2.me/theorems/1b17ce2e-5dbe-5558-9591-72b14a35ec6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_39.Thm_GlobalTheory_AdTh_PhaseMap_toF_C
 -- name    : GlobalTheory.AdTh.PhaseMap.toF_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:18.832727+00:00
 -- url     : https://prove2.me/theorems/2e39f169-e950-5ef3-b38a-267295116f74

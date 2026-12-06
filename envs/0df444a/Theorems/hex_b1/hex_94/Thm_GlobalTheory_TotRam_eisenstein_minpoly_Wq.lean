@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_94.Thm_GlobalTheory_TotRam_eisenstein_minpoly_Wq
 -- name    : GlobalTheory.TotRam.eisenstein_minpoly_Wq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:46:31.358078+00:00
 -- url     : https://prove2.me/theorems/b1947556-5fed-5b28-b7b3-3008c2be83a7

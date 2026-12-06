@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e3.Thm_PositivityTheory_Rg_Sw_Glob_VacB_inG_mM
 -- name    : PositivityTheory.Rg.Sw.Glob.VacB.inG_mM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:16:23.256109+00:00
 -- url     : https://prove2.me/theorems/88e3d4e0-cf92-5b54-883b-b598d4d45fe7

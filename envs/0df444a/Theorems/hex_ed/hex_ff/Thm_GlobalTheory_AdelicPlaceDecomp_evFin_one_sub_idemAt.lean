@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ff.Thm_GlobalTheory_AdelicPlaceDecomp_evFin_one_sub_idemAt
 -- name    : GlobalTheory.AdelicPlaceDecomp.evFin_one_sub_idemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:49.028262+00:00
 -- url     : https://prove2.me/theorems/edff8830-1d05-5587-b499-7a02ea133ae9

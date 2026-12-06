@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ad.Thm_GlobalTheory_T_weilOperator_lattice_stabiliser_fixes_vacuum_nonsplit
 -- name    : GlobalTheory.T.weilOperator_lattice_stabiliser_fixes_vacuum_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:31.225215+00:00
 -- url     : https://prove2.me/theorems/90ad3c84-cb3b-5d0e-a365-a3b1293e92ad

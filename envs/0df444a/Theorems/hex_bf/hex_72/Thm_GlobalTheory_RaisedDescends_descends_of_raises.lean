@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_72.Thm_GlobalTheory_RaisedDescends_descends_of_raises
 -- name    : GlobalTheory.RaisedDescends.descends_of_raises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:11.614151+00:00
 -- url     : https://prove2.me/theorems/bf72333d-564b-51dd-99c8-4890ee6a5ff7

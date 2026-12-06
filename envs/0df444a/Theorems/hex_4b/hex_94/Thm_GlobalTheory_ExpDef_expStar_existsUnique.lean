@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_94.Thm_GlobalTheory_ExpDef_expStar_existsUnique
 -- name    : GlobalTheory.ExpDef.expStar_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:30:36.567356+00:00
 -- url     : https://prove2.me/theorems/4b94a278-7ba4-53ee-8c14-51c58437f57e

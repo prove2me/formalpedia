@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_65.Thm_CrystallineSemistableComparison_B_P_desc
 -- name    : CrystallineSemistableComparison.B.P.desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:08.785825+00:00
 -- url     : https://prove2.me/theorems/6565b21b-cbf0-54e0-a111-a08ea50d9433

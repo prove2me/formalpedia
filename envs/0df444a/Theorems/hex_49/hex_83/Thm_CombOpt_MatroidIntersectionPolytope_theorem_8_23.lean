@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_83.Thm_CombOpt_MatroidIntersectionPolytope_theorem_8_23
 -- name    : CombOpt.MatroidIntersectionPolytope.theorem_8_23
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:42:50.997214+00:00
 -- url     : https://prove2.me/theorems/49832320-f5dd-400a-9c17-87bb816b0764

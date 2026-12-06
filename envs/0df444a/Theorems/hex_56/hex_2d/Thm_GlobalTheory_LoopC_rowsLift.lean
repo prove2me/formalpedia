@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2d.Thm_GlobalTheory_LoopC_rowsLift
 -- name    : GlobalTheory.LoopC.rowsLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:46:45.448443+00:00
 -- url     : https://prove2.me/theorems/562d5ab6-1db9-5461-928d-f794e376cd2e

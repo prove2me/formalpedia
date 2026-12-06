@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d3.Thm_GlobalTheory_CompanionTheory_PosDefNorm_exists_factor
 -- name    : GlobalTheory.CompanionTheory.PosDefNorm.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:30:04.994351+00:00
 -- url     : https://prove2.me/theorems/f5d37263-c0e1-50c1-ac07-7b348c8b995e

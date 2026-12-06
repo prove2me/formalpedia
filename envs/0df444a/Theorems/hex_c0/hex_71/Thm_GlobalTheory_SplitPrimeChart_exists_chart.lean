@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_71.Thm_GlobalTheory_SplitPrimeChart_exists_chart
 -- name    : GlobalTheory.SplitPrimeChart.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:41.563262+00:00
 -- url     : https://prove2.me/theorems/c071b7ba-5d8d-58cf-a890-ec0dfb29ae64

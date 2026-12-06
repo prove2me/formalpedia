@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_77.Thm_GlobalTheory_LeviLine_sf_skew
 -- name    : GlobalTheory.LeviLine.sf_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:38:00.413613+00:00
 -- url     : https://prove2.me/theorems/1877ba54-d9fa-567c-9b23-b80075968fc7

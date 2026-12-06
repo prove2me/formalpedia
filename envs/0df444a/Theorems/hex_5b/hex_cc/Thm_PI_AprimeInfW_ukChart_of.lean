@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_PI_AprimeInfW_ukChart_of
 -- name    : PI.AprimeInfW.ukChart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:04:04.086909+00:00
 -- url     : https://prove2.me/theorems/5bccda2a-471d-5960-8615-3dcc740abb3a

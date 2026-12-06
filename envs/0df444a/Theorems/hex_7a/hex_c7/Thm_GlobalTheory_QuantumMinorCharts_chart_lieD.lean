@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c7.Thm_GlobalTheory_QuantumMinorCharts_chart_lieD
 -- name    : GlobalTheory.QuantumMinorCharts.chart_lieD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:34.013019+00:00
 -- url     : https://prove2.me/theorems/7ac753ea-80c2-50bd-a905-aa8e39f6b35c

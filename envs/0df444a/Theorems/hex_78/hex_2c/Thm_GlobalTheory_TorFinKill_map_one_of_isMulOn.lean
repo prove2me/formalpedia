@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2c.Thm_GlobalTheory_TorFinKill_map_one_of_isMulOn
 -- name    : GlobalTheory.TorFinKill.map_one_of_isMulOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:17.419989+00:00
 -- url     : https://prove2.me/theorems/782cdf7f-eacf-5074-999f-82cdb8be8ab9

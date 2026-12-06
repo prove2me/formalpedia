@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3b.Thm_GlobalTheory_AmpLift_amp_lift
 -- name    : GlobalTheory.AmpLift.amp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:15:21.354566+00:00
 -- url     : https://prove2.me/theorems/da3b8d91-fb29-5e14-9bd5-c20e42b166fb

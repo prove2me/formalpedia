@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_44.Thm_GlobalTheory_TwistCoefUnfold_pcoef
 -- name    : GlobalTheory.TwistCoefUnfold.pcoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:11:58.973551+00:00
 -- url     : https://prove2.me/theorems/b3449632-0790-50d9-827f-1d6136929282

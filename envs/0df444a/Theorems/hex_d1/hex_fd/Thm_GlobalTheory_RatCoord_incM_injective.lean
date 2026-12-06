@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_GlobalTheory_RatCoord_incM_injective
 -- name    : GlobalTheory.RatCoord.incM_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:00.464306+00:00
 -- url     : https://prove2.me/theorems/d1fd157c-e4d6-57ee-830e-1b08894b0402

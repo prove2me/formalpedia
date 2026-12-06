@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_44.Thm_GlobalTheory_T_exists_algebraicWeight_of_automorphic_definiteUnitary
 -- name    : GlobalTheory.T.exists_algebraicWeight_of_automorphic_definiteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:04.524816+00:00
 -- url     : https://prove2.me/theorems/864459ad-4ef9-5a91-9a27-0c29acbdff29

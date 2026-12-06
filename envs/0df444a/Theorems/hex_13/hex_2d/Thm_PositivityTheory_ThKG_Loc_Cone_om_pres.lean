@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2d.Thm_PositivityTheory_ThKG_Loc_Cone_om_pres
 -- name    : PositivityTheory.ThKG.Loc.Cone.om_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:13:32.882075+00:00
 -- url     : https://prove2.me/theorems/132dee46-e425-57a7-bba5-5a302b0468d8

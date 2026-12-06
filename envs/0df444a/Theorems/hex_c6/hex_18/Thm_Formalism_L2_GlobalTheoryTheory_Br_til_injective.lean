@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_18.Thm_Formalism_L2_GlobalTheoryTheory_Br_til_injective
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.til_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:26:39.084543+00:00
 -- url     : https://prove2.me/theorems/c618f1ea-25b3-5477-8ca1-0d96ff306155

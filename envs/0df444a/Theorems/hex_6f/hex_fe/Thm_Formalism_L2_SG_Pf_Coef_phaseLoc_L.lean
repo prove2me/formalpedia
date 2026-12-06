@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fe.Thm_Formalism_L2_SG_Pf_Coef_phaseLoc_L
 -- name    : Formalism.L2.SG.Pf.Coef.phaseLoc_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:59:22.640922+00:00
 -- url     : https://prove2.me/theorems/6ffea0ab-1655-5c81-ba2d-3e396eec085b

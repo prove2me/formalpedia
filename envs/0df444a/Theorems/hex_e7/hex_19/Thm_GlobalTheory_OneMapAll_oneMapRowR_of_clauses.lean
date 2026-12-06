@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_19.Thm_GlobalTheory_OneMapAll_oneMapRowR_of_clauses
 -- name    : GlobalTheory.OneMapAll.oneMapRowR_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:26.193303+00:00
 -- url     : https://prove2.me/theorems/e7191d96-1d82-50b7-bad4-6a5725b55244

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7d.Thm_GlobalTheory_LeviPlane_fm_yx
 -- name    : GlobalTheory.LeviPlane.fm_yx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:44:06.318243+00:00
 -- url     : https://prove2.me/theorems/a17d7660-20bc-5e18-80fc-80b5c16d90b5

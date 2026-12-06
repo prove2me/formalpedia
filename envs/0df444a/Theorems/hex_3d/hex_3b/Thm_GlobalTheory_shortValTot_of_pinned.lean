@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3b.Thm_GlobalTheory_shortValTot_of_pinned
 -- name    : GlobalTheory.shortValTot_of_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T11:28:22.728379+00:00
 -- url     : https://prove2.me/theorems/3d3ba719-9d9a-5cd3-9768-687517dfc173

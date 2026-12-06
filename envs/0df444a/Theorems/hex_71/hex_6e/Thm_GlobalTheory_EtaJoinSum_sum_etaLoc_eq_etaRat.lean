@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6e.Thm_GlobalTheory_EtaJoinSum_sum_etaLoc_eq_etaRat
 -- name    : GlobalTheory.EtaJoinSum.sum_etaLoc_eq_etaRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:16:30.546118+00:00
 -- url     : https://prove2.me/theorems/716e27f5-7733-5c5f-9c85-666c45d6f81e

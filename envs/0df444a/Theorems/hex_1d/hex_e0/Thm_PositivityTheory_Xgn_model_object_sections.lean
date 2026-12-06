@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e0.Thm_PositivityTheory_Xgn_model_object_sections
 -- name    : PositivityTheory.Xgn.model_object_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:28:01.435559+00:00
 -- url     : https://prove2.me/theorems/1de037ca-2f32-5c6a-ab0d-42eb5a4f981c

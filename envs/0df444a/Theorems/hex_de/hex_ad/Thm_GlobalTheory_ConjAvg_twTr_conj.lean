@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ad.Thm_GlobalTheory_ConjAvg_twTr_conj
 -- name    : GlobalTheory.ConjAvg.twTr_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:12:13.294484+00:00
 -- url     : https://prove2.me/theorems/dead26ac-9386-566f-b6a6-230e58564e90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fe.Thm_GlobalTheory_AnVal_thValAt_eq_polyDeriv_fock
 -- name    : GlobalTheory.AnVal.thValAt_eq_polyDeriv_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:54:42.103031+00:00
 -- url     : https://prove2.me/theorems/35fecf95-daee-5524-aa14-40c7dcf62543

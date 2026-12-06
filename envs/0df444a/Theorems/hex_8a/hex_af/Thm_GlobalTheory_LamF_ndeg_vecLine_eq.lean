@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_af.Thm_GlobalTheory_LamF_ndeg_vecLine_eq
 -- name    : GlobalTheory.LamF.ndeg_vecLine_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:27:42.620755+00:00
 -- url     : https://prove2.me/theorems/8aaf9105-622a-59b9-b4e0-78f01fd9ab4f

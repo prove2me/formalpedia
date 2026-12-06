@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_22.Thm_GlobalTheory_BackForm_word_map
 -- name    : GlobalTheory.BackForm.word_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:18:13.020544+00:00
 -- url     : https://prove2.me/theorems/fb22fd51-90be-5ea8-a138-849086e07657

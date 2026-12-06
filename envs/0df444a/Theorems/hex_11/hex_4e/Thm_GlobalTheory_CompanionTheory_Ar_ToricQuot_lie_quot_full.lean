@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_4e.Thm_GlobalTheory_CompanionTheory_Ar_ToricQuot_lie_quot_full
 -- name    : GlobalTheory.CompanionTheory.Ar.ToricQuot.lie_quot_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:01:43.459369+00:00
 -- url     : https://prove2.me/theorems/114ede01-cd0d-5a0c-8e06-6ad8f84fb9a6

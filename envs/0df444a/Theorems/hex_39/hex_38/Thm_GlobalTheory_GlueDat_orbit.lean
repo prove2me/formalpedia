@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_38.Thm_GlobalTheory_GlueDat_orbit
 -- name    : GlobalTheory.GlueDat.orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:44.393934+00:00
 -- url     : https://prove2.me/theorems/39386098-c5be-51f0-8feb-9ba2fccd8fc5

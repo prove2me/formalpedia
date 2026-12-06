@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c2.Thm_GlobalTheory_FlagZ_Plane_selfInter_line
 -- name    : GlobalTheory.FlagZ.Plane.selfInter_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:12:13.195508+00:00
 -- url     : https://prove2.me/theorems/40c267eb-5693-52a9-b4d3-5cb9b253ce8f

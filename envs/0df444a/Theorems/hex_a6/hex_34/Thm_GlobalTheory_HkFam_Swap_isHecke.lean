@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_34.Thm_GlobalTheory_HkFam_Swap_isHecke
 -- name    : GlobalTheory.HkFam.Swap.isHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:02:22.156476+00:00
 -- url     : https://prove2.me/theorems/a6345239-e44b-547b-953e-34bf39b5a98c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_84.Thm_GlobalTheory_Mem_Fld_TorsionSize_sz_discField
 -- name    : GlobalTheory.Mem.Fld.TorsionSize.sz_discField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:18:36.804902+00:00
 -- url     : https://prove2.me/theorems/4484610a-a437-5ba2-936f-80859ef91810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e2.Thm_CompanionTheory_ThKR_absE_rIdU
 -- name    : CompanionTheory.ThKR.absE_rIdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:18:02.476191+00:00
 -- url     : https://prove2.me/theorems/c8e24d49-7b29-5d4b-9a8b-2655086c139b

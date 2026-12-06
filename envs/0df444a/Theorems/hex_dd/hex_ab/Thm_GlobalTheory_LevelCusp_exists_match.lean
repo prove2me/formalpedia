@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ab.Thm_GlobalTheory_LevelCusp_exists_match
 -- name    : GlobalTheory.LevelCusp.exists_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:19:24.096575+00:00
 -- url     : https://prove2.me/theorems/ddab93b6-2677-58b6-a187-f5cf2cd37a0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2e.Thm_GroundTheory_Automorphic_GJStandardL_matrixTensor_mem
 -- name    : GroundTheory.Automorphic.GJStandardL.matrixTensor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T22:48:19.942693+00:00
 -- url     : https://prove2.me/theorems/062eaaf9-0649-539e-a53b-3f91b1ca2ffb

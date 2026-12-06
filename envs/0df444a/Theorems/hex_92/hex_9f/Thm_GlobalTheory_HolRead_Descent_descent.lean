@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9f.Thm_GlobalTheory_HolRead_Descent_descent
 -- name    : GlobalTheory.HolRead.Descent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:51:44.209816+00:00
 -- url     : https://prove2.me/theorems/929f614d-e595-5351-99c1-cfe8407cba7b

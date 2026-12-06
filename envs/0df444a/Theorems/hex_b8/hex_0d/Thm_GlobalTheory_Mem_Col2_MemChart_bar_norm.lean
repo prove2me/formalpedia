@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0d.Thm_GlobalTheory_Mem_Col2_MemChart_bar_norm
 -- name    : GlobalTheory.Mem.Col2.MemChart.bar_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:32:38.684558+00:00
 -- url     : https://prove2.me/theorems/b80d83bb-107c-5950-a852-0934ae649c53

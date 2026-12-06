@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fa.Thm_GlobalTheory_CompanionTheory_Shuffle2_injective_of_comp
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.injective_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:59:25.921795+00:00
 -- url     : https://prove2.me/theorems/e6fa0afd-256a-5655-a19c-90d78b8803a8

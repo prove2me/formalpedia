@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_27.Thm_GlobalTheory_T_small_section_height_lower_bound
 -- name    : GlobalTheory.T.small_section_height_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:19.298228+00:00
 -- url     : https://prove2.me/theorems/17279617-98f7-5f16-a6c0-cdfed9736ec2

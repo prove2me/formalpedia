@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a8.Thm_PositivityTheory_ThKCT_splitInv2_of
 -- name    : PositivityTheory.ThKCT.splitInv2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:50:09.631851+00:00
 -- url     : https://prove2.me/theorems/59a80fc8-994e-59ac-8366-814760c8f59c

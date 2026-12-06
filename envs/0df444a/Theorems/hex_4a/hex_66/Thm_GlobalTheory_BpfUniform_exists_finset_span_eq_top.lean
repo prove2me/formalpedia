@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_66.Thm_GlobalTheory_BpfUniform_exists_finset_span_eq_top
 -- name    : GlobalTheory.BpfUniform.exists_finset_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:31:37.023415+00:00
 -- url     : https://prove2.me/theorems/4a66c41b-ad5f-56c5-acdd-6d09bb2b56a9

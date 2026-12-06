@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e9.Thm_GlobalTheory_TorFin_exists_rightDer_rep
 -- name    : GlobalTheory.TorFin.exists_rightDer_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:11.941174+00:00
 -- url     : https://prove2.me/theorems/3fe9d680-2fa2-5145-9839-f471066a3394

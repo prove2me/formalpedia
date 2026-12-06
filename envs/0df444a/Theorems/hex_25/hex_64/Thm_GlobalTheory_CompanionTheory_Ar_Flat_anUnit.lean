@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_64.Thm_GlobalTheory_CompanionTheory_Ar_Flat_anUnit
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.anUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:46:06.634488+00:00
 -- url     : https://prove2.me/theorems/25644d2e-2ac9-5f0e-9919-bba307d1e73a

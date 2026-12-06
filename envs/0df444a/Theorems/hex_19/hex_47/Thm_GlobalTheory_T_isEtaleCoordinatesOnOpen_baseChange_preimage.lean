@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_47.Thm_GlobalTheory_T_isEtaleCoordinatesOnOpen_baseChange_preimage
 -- name    : GlobalTheory.T.isEtaleCoordinatesOnOpen_baseChange_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:10:27.223586+00:00
 -- url     : https://prove2.me/theorems/194721b0-a2b8-57c4-9f0f-13ae86f36e83

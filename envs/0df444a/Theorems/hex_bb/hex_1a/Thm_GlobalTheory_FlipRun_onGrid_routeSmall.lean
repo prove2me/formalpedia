@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1a.Thm_GlobalTheory_FlipRun_onGrid_routeSmall
 -- name    : GlobalTheory.FlipRun.onGrid_routeSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:53.649692+00:00
 -- url     : https://prove2.me/theorems/bb1ae5c1-50e8-5a83-9f8d-49ebd9213743

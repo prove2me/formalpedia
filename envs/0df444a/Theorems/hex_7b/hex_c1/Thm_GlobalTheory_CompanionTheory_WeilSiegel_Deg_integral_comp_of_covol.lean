@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c1.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Deg_integral_comp_of_covol
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Deg.integral_comp_of_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:08:04.164353+00:00
 -- url     : https://prove2.me/theorems/7bc10c89-b99a-5471-8f6c-4a4c09f67fd0

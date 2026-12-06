@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_60.Thm_GlobalTheory_CompactHowe_LastStep_totalDegree_polAct
 -- name    : GlobalTheory.CompactHowe.LastStep.totalDegree_polAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:46:35.66078+00:00
 -- url     : https://prove2.me/theorems/1f6097fd-52bb-5051-ae67-eada73b3d6c7

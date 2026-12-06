@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f5.Thm_GlobalTheory_TwU_LowF_lowAt_F
 -- name    : GlobalTheory.TwU.LowF.lowAt_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:14.255861+00:00
 -- url     : https://prove2.me/theorems/85f5454e-a506-5b35-9ab5-daebb459631c

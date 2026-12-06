@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_35.Thm_GlobalTheory_SplitCorr_not_mem_badPl
 -- name    : GlobalTheory.SplitCorr.not_mem_badPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:08:52.818165+00:00
 -- url     : https://prove2.me/theorems/ea3545a1-4ee6-5f94-866c-128fcfec700a

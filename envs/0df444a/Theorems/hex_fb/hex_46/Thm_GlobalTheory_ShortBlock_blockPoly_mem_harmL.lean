@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_46.Thm_GlobalTheory_ShortBlock_blockPoly_mem_harmL
 -- name    : GlobalTheory.ShortBlock.blockPoly_mem_harmL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:49.103832+00:00
 -- url     : https://prove2.me/theorems/fb4681ef-7f5f-5170-9297-ae8638b7a18f

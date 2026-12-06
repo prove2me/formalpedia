@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_41.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_tdiag_val
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.tdiag_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:13.850282+00:00
 -- url     : https://prove2.me/theorems/c541dec4-23dc-5c7f-a20a-dff0acd3891c

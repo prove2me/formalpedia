@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_18.Thm_GlobalTheory_FullRankOnto_Y0_mul_blkGL
 -- name    : GlobalTheory.FullRankOnto.Y0_mul_blkGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:16:11.870512+00:00
 -- url     : https://prove2.me/theorems/9018bf57-fa02-5456-8a8e-75af3854adf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_52.Thm_GroundTheory_Global_IdeleClassLimit_exists_abstractSymbol_eq_localSymbol
 -- name    : GroundTheory.Global.IdeleClassLimit.exists_abstractSymbol_eq_localSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:22.941143+00:00
 -- url     : https://prove2.me/theorems/d7520432-cda2-5916-ad43-8583037f09c9

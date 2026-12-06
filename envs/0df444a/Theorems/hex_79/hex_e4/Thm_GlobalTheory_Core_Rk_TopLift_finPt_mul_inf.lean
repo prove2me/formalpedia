@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e4.Thm_GlobalTheory_Core_Rk_TopLift_finPt_mul_inf
 -- name    : GlobalTheory.Core.Rk.TopLift.finPt_mul_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:59:13.722661+00:00
 -- url     : https://prove2.me/theorems/79e4dd3f-396b-5942-9cbb-1f3a059695f5

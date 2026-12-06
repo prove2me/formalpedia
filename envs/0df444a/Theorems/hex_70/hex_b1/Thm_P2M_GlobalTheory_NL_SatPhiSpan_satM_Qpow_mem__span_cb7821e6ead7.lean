@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b1.Thm_P2M_GlobalTheory_NL_SatPhiSpan_satM_Qpow_mem__span_cb7821e6ead7
 -- name    : P2M_GlobalTheory_NL_SatPhiSpan_satM_Qpow_mem__span_cb7821e6ead7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T09:43:09.77936+00:00
 -- url     : https://prove2.me/theorems/70b191ae-9fee-5807-b85c-cc9025eac0d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4a.Thm_GlobalTheory_Mem_JTop_core
 -- name    : GlobalTheory.Mem.JTop.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:46:21.829704+00:00
 -- url     : https://prove2.me/theorems/fc4aa88d-7068-5e07-8c3a-dddc25141210

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0f.Thm_GlobalTheory_T_exists_arithFrobenius_embedding_perm_cmConj
 -- name    : GlobalTheory.T.exists_arithFrobenius_embedding_perm_cmConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:53:31.360289+00:00
 -- url     : https://prove2.me/theorems/970fb055-c681-5f61-83a3-485ed5af5b28

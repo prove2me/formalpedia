@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_GlobalTheory_DownLift_Params_paramsEx
 -- name    : GlobalTheory.DownLift.Params.paramsEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:15.38231+00:00
 -- url     : https://prove2.me/theorems/945d2474-12b2-5beb-a8f1-bba519f102e0

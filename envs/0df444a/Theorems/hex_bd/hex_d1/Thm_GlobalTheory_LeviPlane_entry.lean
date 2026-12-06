@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d1.Thm_GlobalTheory_LeviPlane_entry
 -- name    : GlobalTheory.LeviPlane.entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:03:38.066922+00:00
 -- url     : https://prove2.me/theorems/bdd1f4f4-5ea0-54f2-ba11-fdc6e2a68fb0

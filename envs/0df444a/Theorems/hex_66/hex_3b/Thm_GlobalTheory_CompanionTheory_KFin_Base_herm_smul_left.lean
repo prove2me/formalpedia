@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3b.Thm_GlobalTheory_CompanionTheory_KFin_Base_herm_smul_left
 -- name    : GlobalTheory.CompanionTheory.KFin.Base.herm_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:59:56.526106+00:00
 -- url     : https://prove2.me/theorems/663b1f62-08fa-5886-aa74-6075f85fcfb4

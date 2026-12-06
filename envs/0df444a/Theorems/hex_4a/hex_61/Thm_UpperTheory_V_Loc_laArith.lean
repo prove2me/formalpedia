@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_61.Thm_UpperTheory_V_Loc_laArith
 -- name    : UpperTheory.V.Loc.laArith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:43:13.498231+00:00
 -- url     : https://prove2.me/theorems/4a612826-dcc8-58b3-8ee6-6c65af7f6607

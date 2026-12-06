@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_9d.Thm_GlobalTheory_ArchHalfTurn_mul_sgl
 -- name    : GlobalTheory.ArchHalfTurn.mul_sgl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:20:06.58108+00:00
 -- url     : https://prove2.me/theorems/1f9d88d3-5c5d-5d84-90e5-a94152ae8600

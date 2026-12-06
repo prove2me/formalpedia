@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_GlobalTheory_MomT_ChiUnit_chi_det_unit
 -- name    : GlobalTheory.MomT.ChiUnit.chi_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T19:16:42.630839+00:00
 -- url     : https://prove2.me/theorems/3d9393ec-f2de-5939-9150-2ad2c36497de

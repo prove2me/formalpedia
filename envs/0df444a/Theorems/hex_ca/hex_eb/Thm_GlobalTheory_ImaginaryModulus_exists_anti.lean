@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_eb.Thm_GlobalTheory_ImaginaryModulus_exists_anti
 -- name    : GlobalTheory.ImaginaryModulus.exists_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:03:34.559796+00:00
 -- url     : https://prove2.me/theorems/caebe3a1-2a11-5410-a1f4-2f84ecd7491e

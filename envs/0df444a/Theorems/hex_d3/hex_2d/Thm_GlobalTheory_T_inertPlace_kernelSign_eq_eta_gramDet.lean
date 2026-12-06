@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2d.Thm_GlobalTheory_T_inertPlace_kernelSign_eq_eta_gramDet
 -- name    : GlobalTheory.T.inertPlace_kernelSign_eq_eta_gramDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:42.050493+00:00
 -- url     : https://prove2.me/theorems/d32d52a2-2b92-5665-8ef3-33f33e8dfd8f

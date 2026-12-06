@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c6.Thm_GlobalTheory_CurveSemiAbelianConjecture_degData_of_curveData
 -- name    : GlobalTheory.CurveSemiAbelianConjecture.degData_of_curveData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:21:06.452155+00:00
 -- url     : https://prove2.me/theorems/61c6c0c3-647e-58db-9948-ec8f9d281cd1

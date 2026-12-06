@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_48.Thm_GlobalTheory_HeisLineDiffF_exists_log
 -- name    : GlobalTheory.HeisLineDiffF.exists_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:38:06.071497+00:00
 -- url     : https://prove2.me/theorems/f5484fed-5753-5682-9fb9-3132e31bdedd

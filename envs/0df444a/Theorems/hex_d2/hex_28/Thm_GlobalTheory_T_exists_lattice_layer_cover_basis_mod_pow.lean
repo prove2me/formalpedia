@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_28.Thm_GlobalTheory_T_exists_lattice_layer_cover_basis_mod_pow
 -- name    : GlobalTheory.T.exists_lattice_layer_cover_basis_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:04:48.879694+00:00
 -- url     : https://prove2.me/theorems/d2284ab3-1f90-57d2-a983-8497340c8887

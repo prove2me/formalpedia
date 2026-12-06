@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_35.Thm_GlobalTheory_AutQuot_rep_iso
 -- name    : GlobalTheory.AutQuot.rep_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:56:01.428484+00:00
 -- url     : https://prove2.me/theorems/d135a7a0-89ba-5dc6-af77-88d428c07a38

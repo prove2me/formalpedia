@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c8.Thm_CoCoNet_lemma_5
 -- name    : CoCoNet.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:26:47.337709+00:00
 -- url     : https://prove2.me/theorems/65c818e5-6243-4a62-a5d7-61a1c931f0b4

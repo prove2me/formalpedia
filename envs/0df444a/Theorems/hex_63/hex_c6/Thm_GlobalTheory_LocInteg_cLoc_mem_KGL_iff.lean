@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c6.Thm_GlobalTheory_LocInteg_cLoc_mem_KGL_iff
 -- name    : GlobalTheory.LocInteg.cLoc_mem_KGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:45:30.861414+00:00
 -- url     : https://prove2.me/theorems/63c695a8-d8dc-5e4a-afde-5008c7ad2d57

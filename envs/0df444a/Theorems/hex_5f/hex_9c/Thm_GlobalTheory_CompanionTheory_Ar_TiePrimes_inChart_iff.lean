@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_TiePrimes_inChart_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.TiePrimes.inChart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T09:36:38.592726+00:00
 -- url     : https://prove2.me/theorems/5f9c711a-4e40-42fa-a488-efab4d47f231

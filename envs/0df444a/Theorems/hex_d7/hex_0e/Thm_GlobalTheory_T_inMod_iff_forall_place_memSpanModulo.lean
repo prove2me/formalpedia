@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0e.Thm_GlobalTheory_T_inMod_iff_forall_place_memSpanModulo
 -- name    : GlobalTheory.T.inMod_iff_forall_place_memSpanModulo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:36.220167+00:00
 -- url     : https://prove2.me/theorems/d70ebe42-13be-55f8-b98e-570627b63ec9

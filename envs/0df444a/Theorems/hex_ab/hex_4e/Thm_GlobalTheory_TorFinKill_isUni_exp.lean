@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4e.Thm_GlobalTheory_TorFinKill_isUni_exp
 -- name    : GlobalTheory.TorFinKill.isUni_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T17:50:57.775273+00:00
 -- url     : https://prove2.me/theorems/ab4ebd6e-434f-5f51-a440-c867e60c7bee

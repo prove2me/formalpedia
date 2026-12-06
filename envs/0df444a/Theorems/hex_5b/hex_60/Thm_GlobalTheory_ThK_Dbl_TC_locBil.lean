@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_60.Thm_GlobalTheory_ThK_Dbl_TC_locBil
 -- name    : GlobalTheory.ThK.Dbl.TC.locBil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:18:08.048489+00:00
 -- url     : https://prove2.me/theorems/5b607bfe-1198-58b9-affe-b2fc9094bafb

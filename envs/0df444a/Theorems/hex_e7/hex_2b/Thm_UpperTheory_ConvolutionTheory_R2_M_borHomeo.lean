@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2b.Thm_UpperTheory_ConvolutionTheory_R2_M_borHomeo
 -- name    : UpperTheory.ConvolutionTheory.R2.M.borHomeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:47:39.687326+00:00
 -- url     : https://prove2.me/theorems/e72b7227-5e1f-53ca-9c39-2946d9d406ce

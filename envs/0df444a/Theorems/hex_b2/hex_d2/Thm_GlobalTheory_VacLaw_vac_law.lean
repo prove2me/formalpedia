@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d2.Thm_GlobalTheory_VacLaw_vac_law
 -- name    : GlobalTheory.VacLaw.vac_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:34.346474+00:00
 -- url     : https://prove2.me/theorems/b2d294f8-5b9f-5f58-8c58-705ffe8d07b7

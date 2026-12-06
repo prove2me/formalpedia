@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_85.Thm_P2M_GlobalTheory_ThK_Dbl_Box_exists_real_structure__57ac87f9f63c
 -- name    : P2M_GlobalTheory_ThK_Dbl_Box_exists_real_structure__57ac87f9f63c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:51.38109+00:00
 -- url     : https://prove2.me/theorems/988580ab-1fe4-528d-a6ac-6cffdb53ef14

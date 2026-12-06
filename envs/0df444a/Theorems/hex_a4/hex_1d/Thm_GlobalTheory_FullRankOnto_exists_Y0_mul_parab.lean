@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1d.Thm_GlobalTheory_FullRankOnto_exists_Y0_mul_parab
 -- name    : GlobalTheory.FullRankOnto.exists_Y0_mul_parab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:08.523796+00:00
 -- url     : https://prove2.me/theorems/a41deef3-8d47-567e-9a5a-0d0cdc666e4d

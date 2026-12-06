@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ec.Thm_GlobalTheory_T_exists_kFiniteIsometry_discreteSeriesModel_detCover
 -- name    : GlobalTheory.T.exists_kFiniteIsometry_discreteSeriesModel_detCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:09:05.358056+00:00
 -- url     : https://prove2.me/theorems/5fec310e-7e5a-584e-821f-094fcbcf75bd

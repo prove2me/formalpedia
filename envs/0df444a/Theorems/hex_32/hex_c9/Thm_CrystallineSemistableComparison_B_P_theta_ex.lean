@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c9.Thm_CrystallineSemistableComparison_B_P_theta_ex
 -- name    : CrystallineSemistableComparison.B.P.theta_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:18:11.039538+00:00
 -- url     : https://prove2.me/theorems/32c99987-91dc-5937-8f64-bd2b1c250d19

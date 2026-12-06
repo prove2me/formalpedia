@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_60.Thm_GlobalTheory_RepsInj_reps_inj
 -- name    : GlobalTheory.RepsInj.reps_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:15:38.444282+00:00
 -- url     : https://prove2.me/theorems/17608991-ec0f-5e4b-95e9-14ad46c5fe1b

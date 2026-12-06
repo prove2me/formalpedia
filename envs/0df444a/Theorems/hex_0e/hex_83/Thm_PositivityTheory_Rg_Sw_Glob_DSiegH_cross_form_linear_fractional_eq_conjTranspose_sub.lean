@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_83.Thm_PositivityTheory_Rg_Sw_Glob_DSiegH_cross_form_linear_fractional_eq_conjTranspose_sub
 -- name    : PositivityTheory.Rg.Sw.Glob.DSiegH.cross_form_linear_fractional_eq_conjTranspose_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:13:13.148187+00:00
 -- url     : https://prove2.me/theorems/0e830b4f-e4d9-5d18-91ef-9d19316bf809

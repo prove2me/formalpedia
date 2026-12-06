@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d0.Thm_GlobalTheory_FlipRun_arrows_comp_eq
 -- name    : GlobalTheory.FlipRun.arrows_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:00:17.685134+00:00
 -- url     : https://prove2.me/theorems/a7d0a861-8652-573d-95bb-a994819dc6bd

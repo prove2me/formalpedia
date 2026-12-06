@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fb.Thm_GlobalTheory_CompanionTheory_LkShuffle2_exists_index
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:58:56.325618+00:00
 -- url     : https://prove2.me/theorems/81fb2748-865a-5fde-bb7f-590e0ac6618f

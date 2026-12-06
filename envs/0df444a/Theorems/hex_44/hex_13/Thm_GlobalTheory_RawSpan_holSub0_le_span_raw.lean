@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_13.Thm_GlobalTheory_RawSpan_holSub0_le_span_raw
 -- name    : GlobalTheory.RawSpan.holSub0_le_span_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T07:08:00.885693+00:00
 -- url     : https://prove2.me/theorems/44131d11-792c-5b2f-a34a-316c3fd9d1ac

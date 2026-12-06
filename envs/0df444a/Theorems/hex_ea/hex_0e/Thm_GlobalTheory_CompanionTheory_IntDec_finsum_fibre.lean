@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0e.Thm_GlobalTheory_CompanionTheory_IntDec_finsum_fibre
 -- name    : GlobalTheory.CompanionTheory.IntDec.finsum_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:22:16.803708+00:00
 -- url     : https://prove2.me/theorems/ea0eb78d-6b22-5190-9c7e-7abcd0382cc5

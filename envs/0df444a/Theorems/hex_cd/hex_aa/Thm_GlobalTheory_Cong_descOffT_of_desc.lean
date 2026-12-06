@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_aa.Thm_GlobalTheory_Cong_descOffT_of_desc
 -- name    : GlobalTheory.Cong.descOffT_of_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:50:07.938746+00:00
 -- url     : https://prove2.me/theorems/cdaaa14a-f116-58d3-ab50-db2fce834fba

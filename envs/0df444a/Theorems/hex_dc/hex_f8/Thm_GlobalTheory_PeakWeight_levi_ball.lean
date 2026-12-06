@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f8.Thm_GlobalTheory_PeakWeight_levi_ball
 -- name    : GlobalTheory.PeakWeight.levi_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:29:15.242573+00:00
 -- url     : https://prove2.me/theorems/dcf8874c-cb2e-5740-ab8f-85b2548ce0ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_49.Thm_GlobalTheory_BigTop_Fun_design_lines_of_ranks
 -- name    : GlobalTheory.BigTop.Fun.design_lines_of_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:03:51.615704+00:00
 -- url     : https://prove2.me/theorems/92495aae-4b96-529f-84a8-135a0e60c910

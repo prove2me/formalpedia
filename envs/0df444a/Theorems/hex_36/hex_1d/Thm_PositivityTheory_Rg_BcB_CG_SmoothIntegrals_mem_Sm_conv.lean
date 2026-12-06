@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1d.Thm_PositivityTheory_Rg_BcB_CG_SmoothIntegrals_mem_Sm_conv
 -- name    : PositivityTheory.Rg.BcB.CG.SmoothIntegrals.mem_Sm_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:00:19.845573+00:00
 -- url     : https://prove2.me/theorems/361d8b61-d5f2-5d19-a375-23a6f004b065

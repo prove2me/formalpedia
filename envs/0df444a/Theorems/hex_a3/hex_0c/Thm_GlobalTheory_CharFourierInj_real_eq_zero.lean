@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0c.Thm_GlobalTheory_CharFourierInj_real_eq_zero
 -- name    : GlobalTheory.CharFourierInj.real_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:55:57.203889+00:00
 -- url     : https://prove2.me/theorems/a30cd826-22c9-5521-828c-b52d974a6b8e

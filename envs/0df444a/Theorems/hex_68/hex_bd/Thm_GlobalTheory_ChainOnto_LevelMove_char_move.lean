@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bd.Thm_GlobalTheory_ChainOnto_LevelMove_char_move
 -- name    : GlobalTheory.ChainOnto.LevelMove.char_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:37:09.819634+00:00
 -- url     : https://prove2.me/theorems/68bdbe88-252f-5728-a2e9-0c23c10fc876

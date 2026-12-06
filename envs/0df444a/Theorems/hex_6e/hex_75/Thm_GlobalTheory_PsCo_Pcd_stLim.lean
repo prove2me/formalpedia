@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_75.Thm_GlobalTheory_PsCo_Pcd_stLim
 -- name    : GlobalTheory.PsCo.Pcd.stLim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:41:34.495782+00:00
 -- url     : https://prove2.me/theorems/6e755ff8-d804-5816-adf8-948906f1ea42

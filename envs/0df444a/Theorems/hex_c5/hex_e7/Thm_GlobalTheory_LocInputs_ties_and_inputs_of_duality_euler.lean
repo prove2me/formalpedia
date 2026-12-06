@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e7.Thm_GlobalTheory_LocInputs_ties_and_inputs_of_duality_euler
 -- name    : GlobalTheory.LocInputs.ties_and_inputs_of_duality_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:18:01.366143+00:00
 -- url     : https://prove2.me/theorems/c5e74b00-69a2-5edb-a1c5-3a865a1e36ec

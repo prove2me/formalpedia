@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bc.Thm_GlobalTheory_LeviNormUnip_conj_mem_unipSet
 -- name    : GlobalTheory.LeviNormUnip.conj_mem_unipSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:04:44.917125+00:00
 -- url     : https://prove2.me/theorems/4ebc87bd-55b1-59fd-a5b8-4aea77c8f0af

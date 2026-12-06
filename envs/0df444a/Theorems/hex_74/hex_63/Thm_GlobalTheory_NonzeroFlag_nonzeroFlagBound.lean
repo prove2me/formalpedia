@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_63.Thm_GlobalTheory_NonzeroFlag_nonzeroFlagBound
 -- name    : GlobalTheory.NonzeroFlag.nonzeroFlagBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:10.759484+00:00
 -- url     : https://prove2.me/theorems/74633fb4-4246-543d-b38f-bbbfb1028789

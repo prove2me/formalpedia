@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b5.Thm_Formalism_CohomologicalDescent_LR_resInj
 -- name    : Formalism.CohomologicalDescent.LR.resInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:47:15.911192+00:00
 -- url     : https://prove2.me/theorems/f0b5eac4-416c-5b6d-94a6-490c6d3e081f

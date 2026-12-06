@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_80.Thm_GlobalTheory_ThetaBound_Ext_exists_eigenbasis_pullback
 -- name    : GlobalTheory.ThetaBound.Ext.exists_eigenbasis_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:58.311796+00:00
 -- url     : https://prove2.me/theorems/3e80a2a5-8aa3-54c1-9987-8703b57645ac

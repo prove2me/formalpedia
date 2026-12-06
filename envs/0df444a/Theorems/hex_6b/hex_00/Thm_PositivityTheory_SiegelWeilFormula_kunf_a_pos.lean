@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_00.Thm_PositivityTheory_SiegelWeilFormula_kunf_a_pos
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.a_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:42:56.781576+00:00
 -- url     : https://prove2.me/theorems/6b0047c2-8637-5a1c-8e04-b71842191d72

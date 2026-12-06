@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0b.Thm_Formalism_L2_FormalSeriesBounds_PairPointEvaluation_linear_part_unit_frobenius
 -- name    : Formalism.L2.FormalSeriesBounds.PairPointEvaluation.linear_part_unit_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:14:32.039506+00:00
 -- url     : https://prove2.me/theorems/a60b406d-047f-5e96-a1d0-be1dd7331f6f

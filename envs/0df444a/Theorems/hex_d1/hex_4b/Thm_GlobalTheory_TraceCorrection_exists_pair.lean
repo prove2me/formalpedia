@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4b.Thm_GlobalTheory_TraceCorrection_exists_pair
 -- name    : GlobalTheory.TraceCorrection.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T13:34:33.857527+00:00
 -- url     : https://prove2.me/theorems/d14b75f4-4fd4-5d06-9442-f43a860257a0

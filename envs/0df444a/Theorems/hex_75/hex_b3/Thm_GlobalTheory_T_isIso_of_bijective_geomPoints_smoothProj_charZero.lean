@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b3.Thm_GlobalTheory_T_isIso_of_bijective_geomPoints_smoothProj_charZero
 -- name    : GlobalTheory.T.isIso_of_bijective_geomPoints_smoothProj_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:10:37.636807+00:00
 -- url     : https://prove2.me/theorems/75b3bc09-bf6e-5347-83ec-a767444693b9

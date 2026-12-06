@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_76.Thm_GlobalTheory_NL_DefectTorsion_defect_of_lift
 -- name    : GlobalTheory.NL.DefectTorsion.defect_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:04.357432+00:00
 -- url     : https://prove2.me/theorems/f4762e14-0894-5cae-bba3-990bc3056004

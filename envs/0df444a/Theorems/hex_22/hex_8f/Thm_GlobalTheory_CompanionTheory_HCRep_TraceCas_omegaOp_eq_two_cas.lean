@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8f.Thm_GlobalTheory_CompanionTheory_HCRep_TraceCas_omegaOp_eq_two_cas
 -- name    : GlobalTheory.CompanionTheory.HCRep.TraceCas.omegaOp_eq_two_cas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:25.945434+00:00
 -- url     : https://prove2.me/theorems/228f1f0d-ecaa-5be1-8036-bb94b7a04937

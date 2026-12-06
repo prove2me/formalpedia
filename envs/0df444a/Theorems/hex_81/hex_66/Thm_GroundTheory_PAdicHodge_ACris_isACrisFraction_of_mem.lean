@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_66.Thm_GroundTheory_PAdicHodge_ACris_isACrisFraction_of_mem
 -- name    : GroundTheory.PAdicHodge.ACris.isACrisFraction_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:47:00.096154+00:00
 -- url     : https://prove2.me/theorems/81669689-4968-519e-9fb7-38e8f5c0b1aa

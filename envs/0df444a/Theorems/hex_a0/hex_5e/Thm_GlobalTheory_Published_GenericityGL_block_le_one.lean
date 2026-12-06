@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5e.Thm_GlobalTheory_Published_GenericityGL_block_le_one
 -- name    : GlobalTheory.Published.GenericityGL.block_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T09:58:11.265484+00:00
 -- url     : https://prove2.me/theorems/a05ea62c-3f98-5c3a-ad41-3e2dd77c53af

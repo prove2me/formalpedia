@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8a.Thm_GlobalTheory_T_galoisRepTuple_relation_mem_pow_span
 -- name    : GlobalTheory.T.galoisRepTuple_relation_mem_pow_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:55:08.004839+00:00
 -- url     : https://prove2.me/theorems/208ae9e1-748c-5836-89af-809ec19485f5

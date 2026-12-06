@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_78.Thm_GlobalTheory_PoissonReindex_poisson_any
 -- name    : GlobalTheory.PoissonReindex.poisson_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:26:11.996244+00:00
 -- url     : https://prove2.me/theorems/3c78fb9f-e47d-56f6-b7b4-6acac181bc6f

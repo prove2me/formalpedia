@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_6c.Thm_GlobalTheory_SplitKernel_exists_completion
 -- name    : GlobalTheory.SplitKernel.exists_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:15:57.378126+00:00
 -- url     : https://prove2.me/theorems/cd6c1455-fc75-576c-ad86-69ac29551a24

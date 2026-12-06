@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dc.Thm_GlobalTheory_PlaneLeviExt_incM_frame
 -- name    : GlobalTheory.PlaneLeviExt.incM_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:36:12.453377+00:00
 -- url     : https://prove2.me/theorems/dedc55a6-b921-510a-a6d2-015c27953fe9

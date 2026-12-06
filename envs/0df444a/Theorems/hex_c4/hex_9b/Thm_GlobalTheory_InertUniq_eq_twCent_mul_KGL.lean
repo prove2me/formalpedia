@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9b.Thm_GlobalTheory_InertUniq_eq_twCent_mul_KGL
 -- name    : GlobalTheory.InertUniq.eq_twCent_mul_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:31:13.682881+00:00
 -- url     : https://prove2.me/theorems/c49bc0fa-f2a0-51d2-870b-73f05e34f3a7

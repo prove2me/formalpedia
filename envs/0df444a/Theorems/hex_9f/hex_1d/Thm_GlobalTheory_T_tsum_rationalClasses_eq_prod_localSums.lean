@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1d.Thm_GlobalTheory_T_tsum_rationalClasses_eq_prod_localSums
 -- name    : GlobalTheory.T.tsum_rationalClasses_eq_prod_localSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:14.106489+00:00
 -- url     : https://prove2.me/theorems/9f1d5046-26e4-51d4-bacc-13b301ae57cc

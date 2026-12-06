@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7f.Thm_GlobalTheory_T_exists_weilDatum_of_splittingCharacters
 -- name    : GlobalTheory.T.exists_weilDatum_of_splittingCharacters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:47:02.151842+00:00
 -- url     : https://prove2.me/theorems/117f17ab-e141-594d-bf48-17b0c1a847f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_12.Thm_GlobalTheory_WeilPairPartner_conj_inv_transpose
 -- name    : GlobalTheory.WeilPairPartner.conj_inv_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:32.181378+00:00
 -- url     : https://prove2.me/theorems/531265d1-21b5-567d-838f-471dc9a2e2aa

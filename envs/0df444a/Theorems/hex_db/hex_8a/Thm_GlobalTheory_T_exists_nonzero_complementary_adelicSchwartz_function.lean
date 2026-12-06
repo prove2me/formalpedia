@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8a.Thm_GlobalTheory_T_exists_nonzero_complementary_adelicSchwartz_function
 -- name    : GlobalTheory.T.exists_nonzero_complementary_adelicSchwartz_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:56:49.537675+00:00
 -- url     : https://prove2.me/theorems/db8a7c91-4ac2-5c15-833a-be3188a4ad83

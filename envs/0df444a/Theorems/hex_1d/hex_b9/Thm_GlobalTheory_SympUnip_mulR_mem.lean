@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b9.Thm_GlobalTheory_SympUnip_mulR_mem
 -- name    : GlobalTheory.SympUnip.mulR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:11.470478+00:00
 -- url     : https://prove2.me/theorems/1db95664-4303-5869-a76e-7c65c361f34a

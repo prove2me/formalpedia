@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_49.Thm_GlobalTheory_LvT_BuiltChain_ptInt_of_isBuilt
 -- name    : GlobalTheory.LvT.BuiltChain.ptInt_of_isBuilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T04:16:54.851481+00:00
 -- url     : https://prove2.me/theorems/3249d591-06bb-56c5-ab5d-c1e17cabaea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_45.Thm_GlobalTheory_Core_Rk_TopLift_finPt_of_hasMat
 -- name    : GlobalTheory.Core.Rk.TopLift.finPt_of_hasMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:58:22.151919+00:00
 -- url     : https://prove2.me/theorems/b0451e3a-95a7-55f4-b6c3-2ce20dd117da

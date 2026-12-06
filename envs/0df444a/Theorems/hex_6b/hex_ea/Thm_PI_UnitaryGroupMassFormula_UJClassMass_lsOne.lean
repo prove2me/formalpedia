@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ea.Thm_PI_UnitaryGroupMassFormula_UJClassMass_lsOne
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.lsOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T15:50:37.482879+00:00
 -- url     : https://prove2.me/theorems/6beab943-9445-4893-956e-a44a35dbdd35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e2.Thm_GlobalTheory_TwFour_omO_rat
 -- name    : GlobalTheory.TwFour.omO_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:09:45.864616+00:00
 -- url     : https://prove2.me/theorems/72e2ddc2-19ec-5f88-a467-b40abb201ccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_18.Thm_Formalism_FourierDecayAlt_P_CutBP_thmBpAt_of_leaves_limBd
 -- name    : Formalism.FourierDecayAlt.P.CutBP.thmBpAt_of_leaves_limBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:01:21.817914+00:00
 -- url     : https://prove2.me/theorems/09189ab0-80ea-55b9-8b97-b80ea9a0bd3d

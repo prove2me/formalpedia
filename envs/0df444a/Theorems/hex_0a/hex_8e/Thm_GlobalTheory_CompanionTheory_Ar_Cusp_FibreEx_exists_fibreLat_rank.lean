@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8e.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_FibreEx_exists_fibreLat_rank
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.FibreEx.exists_fibreLat_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:45:17.779505+00:00
 -- url     : https://prove2.me/theorems/0a8e1173-c822-546b-b48c-c64e95f47a37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f7.Thm_GlobalTheory_VacLat_isVacAt_of_isLatVac
 -- name    : GlobalTheory.VacLat.isVacAt_of_isLatVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:52:21.36725+00:00
 -- url     : https://prove2.me/theorems/b0f7c262-e720-5c0b-bc6a-11886a2947f7

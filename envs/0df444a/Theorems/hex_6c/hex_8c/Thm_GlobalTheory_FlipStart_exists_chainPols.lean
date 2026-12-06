@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8c.Thm_GlobalTheory_FlipStart_exists_chainPols
 -- name    : GlobalTheory.FlipStart.exists_chainPols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:07:48.88065+00:00
 -- url     : https://prove2.me/theorems/6c8cb897-d3ff-5042-a7d8-de9f47d68b14

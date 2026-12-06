@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_88.Thm_GlobalTheory_ArchRec_PairOfTens_ctr_map
 -- name    : GlobalTheory.ArchRec.PairOfTens.ctr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:13.367601+00:00
 -- url     : https://prove2.me/theorems/6d886666-67cd-562e-8b35-d72ba588940d

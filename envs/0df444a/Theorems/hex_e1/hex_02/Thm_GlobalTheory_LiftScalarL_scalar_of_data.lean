@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_02.Thm_GlobalTheory_LiftScalarL_scalar_of_data
 -- name    : GlobalTheory.LiftScalarL.scalar_of_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:45:30.740646+00:00
 -- url     : https://prove2.me/theorems/e102a73a-38bd-5ba6-a0c5-1885c388cfec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_da.Thm_GlobalTheory_StabUnfold_lintegral_tsum_cosets_eq_covol
 -- name    : GlobalTheory.StabUnfold.lintegral_tsum_cosets_eq_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:19:59.047691+00:00
 -- url     : https://prove2.me/theorems/dfdaad3e-0a3f-5760-929d-67bbeb2e17ba

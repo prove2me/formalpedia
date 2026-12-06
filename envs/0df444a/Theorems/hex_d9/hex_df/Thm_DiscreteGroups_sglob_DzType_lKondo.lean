@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_df.Thm_DiscreteGroups_sglob_DzType_lKondo
 -- name    : DiscreteGroups.sglob.DzType.lKondo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:10:14.922374+00:00
 -- url     : https://prove2.me/theorems/d9df0ce7-7274-5d1e-afb1-1950b780928f

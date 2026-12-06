@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c1.Thm_GlobalTheory_HTLat_Point_exists_smul_mem_latTQuot
 -- name    : GlobalTheory.HTLat.Point.exists_smul_mem_latTQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:46:54.811029+00:00
 -- url     : https://prove2.me/theorems/c4c11117-833d-5bfc-9077-9838af5a683c

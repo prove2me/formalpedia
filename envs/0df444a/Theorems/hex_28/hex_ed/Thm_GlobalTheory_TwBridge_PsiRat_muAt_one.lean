@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ed.Thm_GlobalTheory_TwBridge_PsiRat_muAt_one
 -- name    : GlobalTheory.TwBridge.PsiRat.muAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:31.708869+00:00
 -- url     : https://prove2.me/theorems/28ed8fcd-5529-57b2-bba9-58acaa02034f

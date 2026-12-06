@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_79.Thm_GlobalTheory_BKLim_acris_frob_eq_zero
 -- name    : GlobalTheory.BKLim.acris_frob_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:14:17.771827+00:00
 -- url     : https://prove2.me/theorems/02791b2f-6a85-54f3-a9a0-465b936927ee

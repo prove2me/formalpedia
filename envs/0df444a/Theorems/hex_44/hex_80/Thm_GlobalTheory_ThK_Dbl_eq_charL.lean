@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_80.Thm_GlobalTheory_ThK_Dbl_eq_charL
 -- name    : GlobalTheory.ThK.Dbl.eq_charL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:55.69401+00:00
 -- url     : https://prove2.me/theorems/4480174e-8413-514e-80cf-25c5765a7db2

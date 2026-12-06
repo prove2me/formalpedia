@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4f.Thm_GlobalTheory_SphTrans_sphOp_iff
 -- name    : GlobalTheory.SphTrans.sphOp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:02:06.760483+00:00
 -- url     : https://prove2.me/theorems/584ff537-6eb3-5d2a-a00e-ada4b2ea6d47

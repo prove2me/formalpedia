@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_23.Thm_GlobalTheory_OneMapRef_FrameConst_fmt_real
 -- name    : GlobalTheory.OneMapRef.FrameConst.fmt_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:18.036478+00:00
 -- url     : https://prove2.me/theorems/b723778c-6ed9-5437-8e91-d7c090a6d899

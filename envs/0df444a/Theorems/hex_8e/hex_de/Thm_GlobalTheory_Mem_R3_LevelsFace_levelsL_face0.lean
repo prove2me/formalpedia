@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_de.Thm_GlobalTheory_Mem_R3_LevelsFace_levelsL_face0
 -- name    : GlobalTheory.Mem.R3.LevelsFace.levelsL_face0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:49:47.237484+00:00
 -- url     : https://prove2.me/theorems/8ede88d7-f6a0-57c8-b6e7-ab6e20c8cabe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b4.Thm_GlobalTheory_BigTop_Fun_PolBound_posLog_le_of_log_le
 -- name    : GlobalTheory.BigTop.Fun.PolBound.posLog_le_of_log_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:32:10.809217+00:00
 -- url     : https://prove2.me/theorems/2eb4c591-66e2-501a-81ec-53adc053a2f7

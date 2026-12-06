@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bd.Thm_UpperTheory_ConvolutionTheory_Tf_expGen
 -- name    : UpperTheory.ConvolutionTheory.Tf.expGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:12:28.922646+00:00
 -- url     : https://prove2.me/theorems/51bd6c61-e4db-512f-bc4c-b25fe22003ad

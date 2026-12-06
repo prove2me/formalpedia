@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f1.Thm_GlobalTheory_KAvgDeriv_rder_avgK_one
 -- name    : GlobalTheory.KAvgDeriv.rder_avgK_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:55:59.585941+00:00
 -- url     : https://prove2.me/theorems/14f1fa07-cfab-52a8-93d9-c7396155fa82

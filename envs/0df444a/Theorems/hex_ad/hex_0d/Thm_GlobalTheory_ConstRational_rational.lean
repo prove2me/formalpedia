@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0d.Thm_GlobalTheory_ConstRational_rational
 -- name    : GlobalTheory.ConstRational.rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T22:44:42.207262+00:00
 -- url     : https://prove2.me/theorems/ad0d4879-d573-5422-8019-eb6e3019e241

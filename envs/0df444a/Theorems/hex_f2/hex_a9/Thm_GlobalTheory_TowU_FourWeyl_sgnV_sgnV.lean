@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a9.Thm_GlobalTheory_TowU_FourWeyl_sgnV_sgnV
 -- name    : GlobalTheory.TowU.FourWeyl.sgnV_sgnV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:58:45.049653+00:00
 -- url     : https://prove2.me/theorems/f2a9a2fc-6322-5c21-93cb-1609226e93c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_43.Thm_GlobalTheory_TwistPull_exists_chrEq_pull
 -- name    : GlobalTheory.TwistPull.exists_chrEq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:01.307147+00:00
 -- url     : https://prove2.me/theorems/d143d961-3123-5e94-a728-377b0e7d1836

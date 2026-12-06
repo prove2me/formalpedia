@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6e.Thm_GlobalTheory_PSer_series_residues
 -- name    : GlobalTheory.PSer.series_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:22:11.128242+00:00
 -- url     : https://prove2.me/theorems/366e7d0f-4aff-582c-a8f7-ceeec7572340

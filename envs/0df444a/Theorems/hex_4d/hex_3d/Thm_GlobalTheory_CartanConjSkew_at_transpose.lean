@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_3d.Thm_GlobalTheory_CartanConjSkew_at_transpose
 -- name    : GlobalTheory.CartanConjSkew.at_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:30:42.66994+00:00
 -- url     : https://prove2.me/theorems/4d3d81d3-465d-52b2-838e-54142d40ddb8

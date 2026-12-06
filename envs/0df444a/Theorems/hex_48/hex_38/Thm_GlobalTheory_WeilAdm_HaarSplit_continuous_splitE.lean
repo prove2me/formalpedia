@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_38.Thm_GlobalTheory_WeilAdm_HaarSplit_continuous_splitE
 -- name    : GlobalTheory.WeilAdm.HaarSplit.continuous_splitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:39:45.835397+00:00
 -- url     : https://prove2.me/theorems/48382dc9-fe3f-5eff-84ce-6402391689cc

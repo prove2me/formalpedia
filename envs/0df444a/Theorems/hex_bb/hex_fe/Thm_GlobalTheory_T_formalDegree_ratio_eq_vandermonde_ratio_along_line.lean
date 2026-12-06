@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fe.Thm_GlobalTheory_T_formalDegree_ratio_eq_vandermonde_ratio_along_line
 -- name    : GlobalTheory.T.formalDegree_ratio_eq_vandermonde_ratio_along_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:58.895837+00:00
 -- url     : https://prove2.me/theorems/bbfe47bc-d783-532f-82c3-8c950c371356

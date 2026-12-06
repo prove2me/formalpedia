@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_17.Thm_GlobalTheory_GeoTie_ratForms_top
 -- name    : GlobalTheory.GeoTie.ratForms_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:27.789007+00:00
 -- url     : https://prove2.me/theorems/5e174a26-a53f-5a35-ad92-503f316bfabe

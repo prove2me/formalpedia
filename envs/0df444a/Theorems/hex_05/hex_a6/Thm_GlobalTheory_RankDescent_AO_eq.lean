@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a6.Thm_GlobalTheory_RankDescent_AO_eq
 -- name    : GlobalTheory.RankDescent.AO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:07:14.709647+00:00
 -- url     : https://prove2.me/theorems/05a68062-9e17-5096-bd08-ddbf8095f234

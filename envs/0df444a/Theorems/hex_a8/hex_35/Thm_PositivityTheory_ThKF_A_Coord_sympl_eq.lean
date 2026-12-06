@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_35.Thm_PositivityTheory_ThKF_A_Coord_sympl_eq
 -- name    : PositivityTheory.ThKF.A.Coord.sympl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:13:29.456582+00:00
 -- url     : https://prove2.me/theorems/a835e5fa-3283-53a6-92e0-f5a982fb709a

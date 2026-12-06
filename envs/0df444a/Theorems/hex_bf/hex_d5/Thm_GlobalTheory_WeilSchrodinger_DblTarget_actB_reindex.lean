@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d5.Thm_GlobalTheory_WeilSchrodinger_DblTarget_actB_reindex
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.actB_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:15:25.268371+00:00
 -- url     : https://prove2.me/theorems/bfd5c5fd-c659-5a8a-8d54-f7d84f556422

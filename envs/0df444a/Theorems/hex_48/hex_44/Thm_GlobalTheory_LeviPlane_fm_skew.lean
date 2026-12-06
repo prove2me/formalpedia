@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_44.Thm_GlobalTheory_LeviPlane_fm_skew
 -- name    : GlobalTheory.LeviPlane.fm_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:38:14.916143+00:00
 -- url     : https://prove2.me/theorems/4844d216-9536-566d-a850-b791d86e3d08

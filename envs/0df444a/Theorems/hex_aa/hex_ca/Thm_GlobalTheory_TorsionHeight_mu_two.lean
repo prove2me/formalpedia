@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ca.Thm_GlobalTheory_TorsionHeight_mu_two
 -- name    : GlobalTheory.TorsionHeight.mu_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:44:06.14304+00:00
 -- url     : https://prove2.me/theorems/aaca95c9-f7e8-503d-a6ec-34f7b64934b0

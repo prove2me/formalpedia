@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_31.Thm_UpperTheory_V_Hi_JEx_red_eq
 -- name    : UpperTheory.V.Hi.JEx.red_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:16:01.76851+00:00
 -- url     : https://prove2.me/theorems/04310892-1a9c-5362-bccc-bb6f6c79514f

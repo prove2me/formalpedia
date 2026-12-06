@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6f.Thm_UpperTheory_GalS_ind_unique
 -- name    : UpperTheory.GalS.ind_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:56:58.133807+00:00
 -- url     : https://prove2.me/theorems/7b6f6fd9-0b42-5062-a4ae-861cc5e0b7e5

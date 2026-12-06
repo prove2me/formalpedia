@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_52.Thm_GlobalTheory_T_regular_orbit_conj_compact_mod_centralizer_unitary
 -- name    : GlobalTheory.T.regular_orbit_conj_compact_mod_centralizer_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:49:04.84619+00:00
 -- url     : https://prove2.me/theorems/9052f93f-5465-5707-b63b-ef75576e7db8

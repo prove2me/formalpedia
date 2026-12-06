@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_40.Thm_P2M_GlobalTheory_HeckeLifts__sysL_cj_1601da1a2eaf
 -- name    : P2M_GlobalTheory_HeckeLifts__sysL_cj_1601da1a2eaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:10.536116+00:00
 -- url     : https://prove2.me/theorems/d9407d52-b767-5dad-a9dd-393baf38287a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b3.Thm_GlobalTheory_TypeSum_TraceBound_trace_bound
 -- name    : GlobalTheory.TypeSum.TraceBound.trace_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:32:10.750666+00:00
 -- url     : https://prove2.me/theorems/3fb33d64-7210-583c-8f8f-57b0751261aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_29.Thm_GlobalTheory_CompanionTheory_Gunr_locMat
 -- name    : GlobalTheory.CompanionTheory.Gunr.locMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:22:25.357517+00:00
 -- url     : https://prove2.me/theorems/3929d2af-786d-5758-8438-19c89ca147fd

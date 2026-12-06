@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_74.Thm_UpperTheory_V_Fb_multiCentre
 -- name    : UpperTheory.V.Fb.multiCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:02:07.80777+00:00
 -- url     : https://prove2.me/theorems/c2740bad-a15e-5efd-bdb3-c8ceda4dd077

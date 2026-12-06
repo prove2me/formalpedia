@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_87.Thm_GlobalTheory_BCT_MassU_Phi_transpose
 -- name    : GlobalTheory.BCT.MassU.Phi_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:34.873257+00:00
 -- url     : https://prove2.me/theorems/9d878a76-089a-533e-8920-77fbb2100e95

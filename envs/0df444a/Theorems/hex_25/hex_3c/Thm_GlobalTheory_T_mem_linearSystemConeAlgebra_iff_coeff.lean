@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3c.Thm_GlobalTheory_T_mem_linearSystemConeAlgebra_iff_coeff
 -- name    : GlobalTheory.T.mem_linearSystemConeAlgebra_iff_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:07:49.259852+00:00
 -- url     : https://prove2.me/theorems/253cf7cc-010f-5384-8fd6-c48693de5bc8

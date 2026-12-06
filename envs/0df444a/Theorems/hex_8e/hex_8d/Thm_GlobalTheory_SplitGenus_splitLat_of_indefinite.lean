@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8d.Thm_GlobalTheory_SplitGenus_splitLat_of_indefinite
 -- name    : GlobalTheory.SplitGenus.splitLat_of_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:46:33.076126+00:00
 -- url     : https://prove2.me/theorems/8e8de8c4-9919-53e6-ac5a-50579e9bfe19

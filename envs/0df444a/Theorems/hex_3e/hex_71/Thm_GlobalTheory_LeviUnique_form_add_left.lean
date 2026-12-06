@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_71.Thm_GlobalTheory_LeviUnique_form_add_left
 -- name    : GlobalTheory.LeviUnique.form_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:08.813885+00:00
 -- url     : https://prove2.me/theorems/3e71ec0d-7f85-5adf-9383-af9922152510

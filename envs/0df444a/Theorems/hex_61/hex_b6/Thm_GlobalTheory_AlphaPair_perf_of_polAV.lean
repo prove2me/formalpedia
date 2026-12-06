@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b6.Thm_GlobalTheory_AlphaPair_perf_of_polAV
 -- name    : GlobalTheory.AlphaPair.perf_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:25:08.667693+00:00
 -- url     : https://prove2.me/theorems/61b6ec95-797d-5d23-81a1-56b0f5c48a28

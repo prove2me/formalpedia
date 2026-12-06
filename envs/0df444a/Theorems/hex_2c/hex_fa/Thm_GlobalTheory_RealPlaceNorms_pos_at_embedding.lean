@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fa.Thm_GlobalTheory_RealPlaceNorms_pos_at_embedding
 -- name    : GlobalTheory.RealPlaceNorms.pos_at_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:07.991629+00:00
 -- url     : https://prove2.me/theorems/2cfa10a4-36ef-5623-9255-400ed941e995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a7.Thm_P2M_GlobalTheory_LeviLine_vecMulVec_mulVec__1f451fb5b48d
 -- name    : P2M_GlobalTheory_LeviLine_vecMulVec_mulVec__1f451fb5b48d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:17.45832+00:00
 -- url     : https://prove2.me/theorems/c3a77b40-88a9-561c-a921-12a8edab8a51

@@ -13601,12 +13601,12 @@
 {"parent": "GlobalTheory.OrbitAvg.stab_le_add", "child": "GlobalTheory.OrbitAvg.mem_stab", "via": ["solution"]}
 {"parent": "GlobalTheory.OrbitAvg.stab_le_smul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAveragingProjection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbitAvg.stab_le_smul", "child": "GlobalTheory.OrbitAvg.mem_stab", "via": ["solution"]}
-{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_DetFderivNeZeroOrbit", "via": ["statement"]}
-{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["statement"]}
-{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["statement"]}
-{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["statement"]}
-{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_DetFderivNeZeroOrbit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LUStatementPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OrbitCoord.det_fderiv_ne_zero_orbit", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbitCoord.exists_swap", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_DetFderivNeZeroOrbit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbitCoord.exists_swap", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrbitCoord.exists_swap", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}

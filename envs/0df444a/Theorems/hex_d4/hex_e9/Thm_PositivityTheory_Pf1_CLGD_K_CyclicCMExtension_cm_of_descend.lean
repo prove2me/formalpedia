@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e9.Thm_PositivityTheory_Pf1_CLGD_K_CyclicCMExtension_cm_of_descend
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicCMExtension.cm_of_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:41:40.580303+00:00
 -- url     : https://prove2.me/theorems/d4e90568-9f59-5954-b68e-4fb3ad2a83c7

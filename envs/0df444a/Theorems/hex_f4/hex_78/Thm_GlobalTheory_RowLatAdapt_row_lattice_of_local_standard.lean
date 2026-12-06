@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_78.Thm_GlobalTheory_RowLatAdapt_row_lattice_of_local_standard
 -- name    : GlobalTheory.RowLatAdapt.row_lattice_of_local_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:20:11.573034+00:00
 -- url     : https://prove2.me/theorems/f478a368-c1ab-5d86-98d6-e41b72a38a3f

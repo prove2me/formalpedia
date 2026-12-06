@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e3.Thm_GlobalTheory_FrameChange_sign_eq_of_ne_zero
 -- name    : GlobalTheory.FrameChange.sign_eq_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:30.274275+00:00
 -- url     : https://prove2.me/theorems/49e349e8-75dd-50e7-80c6-759e14f690e0

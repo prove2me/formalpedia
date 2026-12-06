@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_01.Thm_Formalism_L2_SG_RealObj_EnergyConvJ_fin_of_weil
 -- name    : Formalism.L2.SG.RealObj.EnergyConvJ.fin_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:31.004487+00:00
 -- url     : https://prove2.me/theorems/d101c025-b208-5a98-a07f-17c5e93327cf

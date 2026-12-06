@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cd.Thm_GlobalTheory_TransferHyp_finMat_mul
 -- name    : GlobalTheory.TransferHyp.finMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:20.337552+00:00
 -- url     : https://prove2.me/theorems/6dcdc68f-cba8-51c3-acfa-e60c7ae5631a

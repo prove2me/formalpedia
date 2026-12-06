@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d8.Thm_GlobalTheory_CompanionTheory_PsiCondLoc_inf_trivial_of_small
 -- name    : GlobalTheory.CompanionTheory.PsiCondLoc.inf_trivial_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:26:59.655922+00:00
 -- url     : https://prove2.me/theorems/8fd890cf-e1e4-5da6-bfd7-3f6504b437c9

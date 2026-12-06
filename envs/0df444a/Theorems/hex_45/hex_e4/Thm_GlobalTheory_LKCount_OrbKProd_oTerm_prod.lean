@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e4.Thm_GlobalTheory_LKCount_OrbKProd_oTerm_prod
 -- name    : GlobalTheory.LKCount.OrbKProd.oTerm_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:46:12.609251+00:00
 -- url     : https://prove2.me/theorems/45e4e2b4-144e-5980-9989-b87a26eaeea5

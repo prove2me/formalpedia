@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b4.Thm_GlobalTheory_HilbertSamuel_Data_baseChange_mul_short
 -- name    : GlobalTheory.HilbertSamuel.Data.baseChange_mul_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:43:01.003791+00:00
 -- url     : https://prove2.me/theorems/0bb410b2-e12f-5418-b4e0-3b0fbfe5199d

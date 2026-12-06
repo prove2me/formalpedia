@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0f.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables_key_convergence_weak
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables_key_convergence_weak
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T23:11:31.4769+00:00
 -- url     : https://prove2.me/theorems/4c0fb4d0-553f-53ad-9701-057dce358c16

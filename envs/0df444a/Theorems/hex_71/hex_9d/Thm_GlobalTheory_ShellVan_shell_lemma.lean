@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9d.Thm_GlobalTheory_ShellVan_shell_lemma
 -- name    : GlobalTheory.ShellVan.shell_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:54:01.328901+00:00
 -- url     : https://prove2.me/theorems/719d3793-8fb9-5709-9f12-408b1f09751f

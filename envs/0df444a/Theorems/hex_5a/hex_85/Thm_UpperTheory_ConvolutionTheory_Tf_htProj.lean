@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_85.Thm_UpperTheory_ConvolutionTheory_Tf_htProj
 -- name    : UpperTheory.ConvolutionTheory.Tf.htProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:24.735488+00:00
 -- url     : https://prove2.me/theorems/5a851c4f-98aa-52ad-97f0-96f86f83aefa

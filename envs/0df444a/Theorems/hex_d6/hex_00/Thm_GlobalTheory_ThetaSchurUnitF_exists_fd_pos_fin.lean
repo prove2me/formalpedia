@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_00.Thm_GlobalTheory_ThetaSchurUnitF_exists_fd_pos_fin
 -- name    : GlobalTheory.ThetaSchurUnitF.exists_fd_pos_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:55:56.146426+00:00
 -- url     : https://prove2.me/theorems/d6005c96-bbca-5f4d-acc5-ae4b08db06fb

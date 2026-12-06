@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_06.Thm_PositivityTheory_Rg_Sw_HSt_Conv_holInt
 -- name    : PositivityTheory.Rg.Sw.HSt.Conv.holInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:16.558272+00:00
 -- url     : https://prove2.me/theorems/7b065299-a248-5686-86d5-6cf15dc11568

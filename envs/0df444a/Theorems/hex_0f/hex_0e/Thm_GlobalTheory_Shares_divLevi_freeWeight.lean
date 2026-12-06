@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0e.Thm_GlobalTheory_Shares_divLevi_freeWeight
 -- name    : GlobalTheory.Shares.divLevi_freeWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:53:18.557362+00:00
 -- url     : https://prove2.me/theorems/0f0e7db6-81b2-54ff-985b-cd0cc124d22c

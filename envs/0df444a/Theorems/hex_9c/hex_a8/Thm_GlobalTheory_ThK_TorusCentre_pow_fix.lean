@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a8.Thm_GlobalTheory_ThK_TorusCentre_pow_fix
 -- name    : GlobalTheory.ThK.TorusCentre.pow_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:17.390458+00:00
 -- url     : https://prove2.me/theorems/9ca80cb4-6ec0-5d5f-9e57-6b3256e73e46

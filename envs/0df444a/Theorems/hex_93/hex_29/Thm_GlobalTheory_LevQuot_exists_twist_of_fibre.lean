@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_29.Thm_GlobalTheory_LevQuot_exists_twist_of_fibre
 -- name    : GlobalTheory.LevQuot.exists_twist_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:29:28.347574+00:00
 -- url     : https://prove2.me/theorems/9329b231-6a06-51c9-85b0-d4663f0b5457

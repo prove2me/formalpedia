@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b1.Thm_GlobalTheory_Mem_WeilTwist_weilTwEq
 -- name    : GlobalTheory.Mem.WeilTwist.weilTwEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:49:28.055483+00:00
 -- url     : https://prove2.me/theorems/15b1b27d-2bac-5a6e-9ec7-b69cc2c0672c

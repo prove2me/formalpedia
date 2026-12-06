@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8a.Thm_GlobalTheory_T_holomorphicCuspForms_frames_le_span_shortThetaReadings
 -- name    : GlobalTheory.T.holomorphicCuspForms_frames_le_span_shortThetaReadings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:37:59.773487+00:00
 -- url     : https://prove2.me/theorems/7a8a1666-1d0a-5be4-92b2-ecf5b5ddd8d3

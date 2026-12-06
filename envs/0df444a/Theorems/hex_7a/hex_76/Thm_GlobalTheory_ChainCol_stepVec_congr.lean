@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_76.Thm_GlobalTheory_ChainCol_stepVec_congr
 -- name    : GlobalTheory.ChainCol.stepVec_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:53.169002+00:00
 -- url     : https://prove2.me/theorems/7a760b38-3a27-5b51-a0db-15ab98973e7e

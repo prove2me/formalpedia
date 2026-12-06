@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_83.Thm_GlobalTheory_ShFam_Pad_card_liesOver
 -- name    : GlobalTheory.ShFam.Pad.card_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T23:52:34.563608+00:00
 -- url     : https://prove2.me/theorems/468300e4-3361-59a8-ad3d-48c69d0bc083

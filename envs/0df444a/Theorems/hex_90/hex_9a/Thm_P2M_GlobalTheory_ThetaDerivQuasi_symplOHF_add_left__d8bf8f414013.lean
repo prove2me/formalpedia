@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9a.Thm_P2M_GlobalTheory_ThetaDerivQuasi_symplOHF_add_left__d8bf8f414013
 -- name    : P2M_GlobalTheory_ThetaDerivQuasi_symplOHF_add_left__d8bf8f414013
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:13:20.603836+00:00
 -- url     : https://prove2.me/theorems/909a04c2-8a5d-5495-a4e3-c0bc366fac20

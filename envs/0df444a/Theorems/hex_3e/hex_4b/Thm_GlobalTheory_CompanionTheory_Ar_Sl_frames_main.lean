@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4b.Thm_GlobalTheory_CompanionTheory_Ar_Sl_frames_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.frames_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:29:42.613183+00:00
 -- url     : https://prove2.me/theorems/3e4bc66c-fb4e-53fc-8cac-dc8aa9884b4c

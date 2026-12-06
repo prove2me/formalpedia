@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_16.Thm_GlobalTheory_LiftScalarCompare_cx_apply
 -- name    : GlobalTheory.LiftScalarCompare.cx_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:04:49.091786+00:00
 -- url     : https://prove2.me/theorems/c4167480-425f-5b51-bea6-845664850ab7

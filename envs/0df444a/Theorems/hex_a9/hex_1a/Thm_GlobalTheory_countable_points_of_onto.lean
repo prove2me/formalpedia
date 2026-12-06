@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1a.Thm_GlobalTheory_countable_points_of_onto
 -- name    : GlobalTheory.countable_points_of_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:37:49.392003+00:00
 -- url     : https://prove2.me/theorems/a91afc9b-c7f7-4d86-b254-eef050f04d85

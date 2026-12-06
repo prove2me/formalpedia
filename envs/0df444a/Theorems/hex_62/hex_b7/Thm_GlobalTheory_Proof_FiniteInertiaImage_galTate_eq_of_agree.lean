@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b7.Thm_GlobalTheory_Proof_FiniteInertiaImage_galTate_eq_of_agree
 -- name    : GlobalTheory.Proof.FiniteInertiaImage.galTate_eq_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T13:00:37.918357+00:00
 -- url     : https://prove2.me/theorems/62b7db92-4109-5b46-a759-6ccb17c70fa2

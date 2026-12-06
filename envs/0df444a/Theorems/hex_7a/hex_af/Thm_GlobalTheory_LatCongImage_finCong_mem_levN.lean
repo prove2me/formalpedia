@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_af.Thm_GlobalTheory_LatCongImage_finCong_mem_levN
 -- name    : GlobalTheory.LatCongImage.finCong_mem_levN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T00:04:14.724729+00:00
 -- url     : https://prove2.me/theorems/7aaf4257-8b28-5830-b2a4-d0104a4bfb08

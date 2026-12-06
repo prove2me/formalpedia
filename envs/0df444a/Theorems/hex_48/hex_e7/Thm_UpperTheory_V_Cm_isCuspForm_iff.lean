@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e7.Thm_UpperTheory_V_Cm_isCuspForm_iff
 -- name    : UpperTheory.V.Cm.isCuspForm_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:42:40.077838+00:00
 -- url     : https://prove2.me/theorems/48e7fbb6-2979-540f-aef3-e68edeed5286

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ff.Thm_GlobalTheory_MtRed_kEqv_mk
 -- name    : GlobalTheory.MtRed.kEqv_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:48:52.192171+00:00
 -- url     : https://prove2.me/theorems/80ffd05f-178e-5921-b527-ef875442c452

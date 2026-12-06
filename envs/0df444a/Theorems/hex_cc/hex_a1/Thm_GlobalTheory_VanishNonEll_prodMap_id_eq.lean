@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a1.Thm_GlobalTheory_VanishNonEll_prodMap_id_eq
 -- name    : GlobalTheory.VanishNonEll.prodMap_id_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:11:13.541407+00:00
 -- url     : https://prove2.me/theorems/cca1b3f6-6d0b-589f-91bc-e2aa91e455b8

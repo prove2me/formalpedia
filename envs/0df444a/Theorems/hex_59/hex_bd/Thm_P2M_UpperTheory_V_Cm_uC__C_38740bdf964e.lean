@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bd.Thm_P2M_UpperTheory_V_Cm_uC__C_38740bdf964e
 -- name    : P2M_UpperTheory_V_Cm_uC__C_38740bdf964e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:54:30.340494+00:00
 -- url     : https://prove2.me/theorems/59bdc605-2550-51ab-a136-ae574283cbda

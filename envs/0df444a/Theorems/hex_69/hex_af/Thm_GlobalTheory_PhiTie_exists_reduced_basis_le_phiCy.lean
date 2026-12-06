@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_af.Thm_GlobalTheory_PhiTie_exists_reduced_basis_le_phiCy
 -- name    : GlobalTheory.PhiTie.exists_reduced_basis_le_phiCy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:48:05.732574+00:00
 -- url     : https://prove2.me/theorems/69af68ed-5af3-5aa8-9ae5-89688fcc5491

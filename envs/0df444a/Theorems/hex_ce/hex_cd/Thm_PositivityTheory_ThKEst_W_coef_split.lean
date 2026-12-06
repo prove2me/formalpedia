@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cd.Thm_PositivityTheory_ThKEst_W_coef_split
 -- name    : PositivityTheory.ThKEst.W.coef_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:23.492506+00:00
 -- url     : https://prove2.me/theorems/cecd344e-c0a5-5e19-8fc5-34aea1c2a00b

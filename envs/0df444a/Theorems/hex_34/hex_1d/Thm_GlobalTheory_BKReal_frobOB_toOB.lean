@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1d.Thm_GlobalTheory_BKReal_frobOB_toOB
 -- name    : GlobalTheory.BKReal.frobOB_toOB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:47.850724+00:00
 -- url     : https://prove2.me/theorems/341d8583-fc26-5eae-b28f-65f19b3abc26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a3.Thm_GlobalTheory_OneMapAll_exists_extension_of_clauses
 -- name    : GlobalTheory.OneMapAll.exists_extension_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:11.248052+00:00
 -- url     : https://prove2.me/theorems/69a3fc98-250b-5016-b2da-49b3e75f2be0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fa.Thm_GlobalTheory_Core_Rk_TopOnto_multT_rel
 -- name    : GlobalTheory.Core.Rk.TopOnto.multT_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:47:36.050776+00:00
 -- url     : https://prove2.me/theorems/9afaa430-9948-5907-91d0-1f65251340f5

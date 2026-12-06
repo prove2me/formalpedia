@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2d.Thm_GlobalTheory_CompanionTheory_TowerAcr_tower_acr
 -- name    : GlobalTheory.CompanionTheory.TowerAcr.tower_acr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:18:45.267281+00:00
 -- url     : https://prove2.me/theorems/432d8f48-5e24-5a8e-b3b0-4a2b56b50822

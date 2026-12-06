@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d1.Thm_GlobalTheory_CompactCharDual_exists_dotProduct_eq
 -- name    : GlobalTheory.CompactCharDual.exists_dotProduct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:16:58.35974+00:00
 -- url     : https://prove2.me/theorems/84d1b37b-c35c-5c0c-ac16-76bea23d26a7

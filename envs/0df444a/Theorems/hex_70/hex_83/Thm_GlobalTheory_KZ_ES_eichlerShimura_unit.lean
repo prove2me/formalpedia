@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_83.Thm_GlobalTheory_KZ_ES_eichlerShimura_unit
 -- name    : GlobalTheory.KZ.ES.eichlerShimura_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:45:12.425176+00:00
 -- url     : https://prove2.me/theorems/7083ed3d-9c3f-58a6-a8df-f2e6b713c223

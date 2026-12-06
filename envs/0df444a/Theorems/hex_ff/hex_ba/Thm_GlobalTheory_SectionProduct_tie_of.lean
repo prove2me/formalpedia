@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ba.Thm_GlobalTheory_SectionProduct_tie_of
 -- name    : GlobalTheory.SectionProduct.tie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:50:57.0827+00:00
 -- url     : https://prove2.me/theorems/ffba4d0b-b96c-5c7d-96ed-0442370e9f35

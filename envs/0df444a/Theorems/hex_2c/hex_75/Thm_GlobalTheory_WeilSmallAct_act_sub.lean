@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_75.Thm_GlobalTheory_WeilSmallAct_act_sub
 -- name    : GlobalTheory.WeilSmallAct.act_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:09:48.327097+00:00
 -- url     : https://prove2.me/theorems/2c7573c5-e533-5447-8542-6d4fabef55c6

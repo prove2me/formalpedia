@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_13.Thm_GlobalTheory_CompanionTheory_UnitAEPair_isCompact_fst
 -- name    : GlobalTheory.CompanionTheory.UnitAEPair.isCompact_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:26:57.154956+00:00
 -- url     : https://prove2.me/theorems/e613d30c-4457-5cb1-a4b9-15445a4df5b8

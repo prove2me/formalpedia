@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5d.Thm_GlobalTheory_FlagMeas_Bound_flagMeasureBound
 -- name    : GlobalTheory.FlagMeas.Bound.flagMeasureBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T09:58:52.694814+00:00
 -- url     : https://prove2.me/theorems/135d224a-9e41-5b09-bf31-c788be9fc0a4

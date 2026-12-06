@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ea.Thm_GlobalTheory_ThetaLineDeriv_continuous_ofMixed
 -- name    : GlobalTheory.ThetaLineDeriv.continuous_ofMixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:20:12.047891+00:00
 -- url     : https://prove2.me/theorems/30eaa5eb-a74f-5eb9-a41f-09747f73e7df

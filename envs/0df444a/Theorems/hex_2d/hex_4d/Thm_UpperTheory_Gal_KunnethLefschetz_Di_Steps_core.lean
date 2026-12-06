@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4d.Thm_UpperTheory_Gal_KunnethLefschetz_Di_Steps_core
 -- name    : UpperTheory.Gal.KunnethLefschetz.Di.Steps.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:17:05.645746+00:00
 -- url     : https://prove2.me/theorems/2d4df368-feb6-54f6-ac70-aa352cdb03eb

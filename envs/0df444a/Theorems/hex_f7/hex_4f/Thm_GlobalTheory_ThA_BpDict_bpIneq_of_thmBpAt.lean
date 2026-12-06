@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4f.Thm_GlobalTheory_ThA_BpDict_bpIneq_of_thmBpAt
 -- name    : GlobalTheory.ThA.BpDict.bpIneq_of_thmBpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:44:09.407417+00:00
 -- url     : https://prove2.me/theorems/f74f8353-f6cd-52cf-b163-a6517b27fa40

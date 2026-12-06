@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e4.Thm_Formalism_FourierDecayAlt_P_slice_top_exhaustion
 -- name    : Formalism.FourierDecayAlt.P.slice_top_exhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:18:45.94683+00:00
 -- url     : https://prove2.me/theorems/87e4045a-c7db-54e9-a8f7-33bc98ff59b5

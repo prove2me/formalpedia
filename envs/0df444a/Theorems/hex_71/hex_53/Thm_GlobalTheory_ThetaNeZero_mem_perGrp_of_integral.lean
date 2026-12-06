@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_53.Thm_GlobalTheory_ThetaNeZero_mem_perGrp_of_integral
 -- name    : GlobalTheory.ThetaNeZero.mem_perGrp_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:49.941393+00:00
 -- url     : https://prove2.me/theorems/7153c294-3d2e-555e-a1c5-056542ed7ff7

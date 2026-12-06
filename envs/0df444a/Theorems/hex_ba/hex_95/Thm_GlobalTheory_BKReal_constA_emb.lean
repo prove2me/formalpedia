@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_95.Thm_GlobalTheory_BKReal_constA_emb
 -- name    : GlobalTheory.BKReal.constA_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:56:14.870945+00:00
 -- url     : https://prove2.me/theorems/ba95613d-ac77-50e1-95f5-570a747e3132

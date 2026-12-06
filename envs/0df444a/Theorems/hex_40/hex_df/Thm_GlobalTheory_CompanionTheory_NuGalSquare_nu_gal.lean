@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_df.Thm_GlobalTheory_CompanionTheory_NuGalSquare_nu_gal
 -- name    : GlobalTheory.CompanionTheory.NuGalSquare.nu_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:46:30.032313+00:00
 -- url     : https://prove2.me/theorems/40df5433-f637-5d8c-aada-8179f76a4394

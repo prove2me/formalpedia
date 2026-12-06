@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2f.Thm_GlobalTheory_CouplingCosetsS_ncard_ybSet_le
 -- name    : GlobalTheory.CouplingCosetsS.ncard_ybSet_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:52.371298+00:00
 -- url     : https://prove2.me/theorems/9c2f8923-afe2-5cd3-86eb-b9a4ce65f413

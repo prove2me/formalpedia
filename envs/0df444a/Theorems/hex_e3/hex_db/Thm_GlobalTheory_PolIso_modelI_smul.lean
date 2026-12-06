@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_db.Thm_GlobalTheory_PolIso_modelI_smul
 -- name    : GlobalTheory.PolIso.modelI_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:07:19.64357+00:00
 -- url     : https://prove2.me/theorems/e3db56d0-67a0-574d-814a-4709997926e9

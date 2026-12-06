@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_93.Thm_GlobalTheory_AdTh_RealCompact_realM_tauE
 -- name    : GlobalTheory.AdTh.RealCompact.realM_tauE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:16.828659+00:00
 -- url     : https://prove2.me/theorems/a7933810-3f4d-5e71-bc8d-c6e5db874e55

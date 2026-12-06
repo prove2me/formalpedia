@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9c.Thm_GlobalTheory_JointDict_kop_apply
 -- name    : GlobalTheory.JointDict.kop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:52:16.687308+00:00
 -- url     : https://prove2.me/theorems/239c27fc-910c-57aa-abfc-e6974aa19777

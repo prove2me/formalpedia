@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_aa.Thm_GlobalTheory_T_cuspForms_le_span_shortThetaSeries
 -- name    : GlobalTheory.T.cuspForms_le_span_shortThetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:25:47.436933+00:00
 -- url     : https://prove2.me/theorems/c2aa8a76-584f-55e9-88f5-4161b12edfff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_22.Thm_GlobalTheory_CharMinor_colength_bound
 -- name    : GlobalTheory.CharMinor.colength_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:13:29.961502+00:00
 -- url     : https://prove2.me/theorems/2f2255af-1076-5893-aa0a-053998657d7c

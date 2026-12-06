@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a4.Thm_GlobalTheory_SheafCycle_length_stalk_pushforward_generic
 -- name    : GlobalTheory.SheafCycle.length_stalk_pushforward_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:03:16.488493+00:00
 -- url     : https://prove2.me/theorems/60a469d3-96a7-5ac8-99ff-f2f4d11b186c

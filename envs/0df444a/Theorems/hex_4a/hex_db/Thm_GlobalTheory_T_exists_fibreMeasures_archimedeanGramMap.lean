@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_db.Thm_GlobalTheory_T_exists_fibreMeasures_archimedeanGramMap
 -- name    : GlobalTheory.T.exists_fibreMeasures_archimedeanGramMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:57:08.130712+00:00
 -- url     : https://prove2.me/theorems/4adb696a-f8d7-5f8b-a1d1-06584aa41a48

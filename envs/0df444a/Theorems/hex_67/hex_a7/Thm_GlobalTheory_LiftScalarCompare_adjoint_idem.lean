@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a7.Thm_GlobalTheory_LiftScalarCompare_adjoint_idem
 -- name    : GlobalTheory.LiftScalarCompare.adjoint_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:52:15.570887+00:00
 -- url     : https://prove2.me/theorems/67a75db7-d06a-575a-885b-f2b529b50ca6

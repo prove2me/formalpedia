@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_52.Thm_GlobalTheory_SWQ_Model_exists_fin
 -- name    : GlobalTheory.SWQ.Model.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:46:12.470593+00:00
 -- url     : https://prove2.me/theorems/21526e79-2ec6-5da4-81e3-89f6f1206ef0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c3.Thm_UpperTheory_Lit_Nos_integralSec
 -- name    : UpperTheory.Lit.Nos.integralSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:54.996204+00:00
 -- url     : https://prove2.me/theorems/8ac36ea1-ab89-52f1-b480-b3665a39de96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_70.Thm_GlobalTheory_TrEll_RealClasses_exists_conj_diag
 -- name    : GlobalTheory.TrEll.RealClasses.exists_conj_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:50.488501+00:00
 -- url     : https://prove2.me/theorems/9e700b4c-0b29-5bfa-9359-4b352c73bbc2

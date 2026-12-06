@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5a.Thm_GlobalTheory_CompanionTheory_SmInd_fixed_smInd_ne_bot_of_fixed
 -- name    : GlobalTheory.CompanionTheory.SmInd.fixed_smInd_ne_bot_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:54:13.646343+00:00
 -- url     : https://prove2.me/theorems/075a53f4-670a-596e-b365-74580e143f39

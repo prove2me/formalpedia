@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_MixedHW_mixed_hw_harm
 -- name    : GlobalTheory.MixedHW.mixed_hw_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:24.95464+00:00
 -- url     : https://prove2.me/theorems/3285907b-fc20-513a-ae2c-8be1d9ce694b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_48.Thm_GlobalTheory_CompanionTheory_BaseChangeFrob_cr_square_gen
 -- name    : GlobalTheory.CompanionTheory.BaseChangeFrob.cr_square_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:29:55.535232+00:00
 -- url     : https://prove2.me/theorems/62488ce2-2314-5182-a903-e4022a57a1ee

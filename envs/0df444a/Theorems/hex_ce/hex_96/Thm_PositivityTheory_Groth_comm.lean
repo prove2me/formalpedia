@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_96.Thm_PositivityTheory_Groth_comm
 -- name    : PositivityTheory.Groth.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:10:34.056821+00:00
 -- url     : https://prove2.me/theorems/ce96fa8b-9cbc-5e4d-9f8b-3be9fb3fe907

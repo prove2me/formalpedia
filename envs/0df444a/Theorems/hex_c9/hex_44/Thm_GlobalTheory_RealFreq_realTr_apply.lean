@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_44.Thm_GlobalTheory_RealFreq_realTr_apply
 -- name    : GlobalTheory.RealFreq.realTr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:59.424353+00:00
 -- url     : https://prove2.me/theorems/c944dfcd-dd5e-5101-af87-8f04ba383631

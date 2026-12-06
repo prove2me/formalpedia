@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6c.Thm_GlobalTheory_FlatLine_framesOn_nonempty
 -- name    : GlobalTheory.FlatLine.framesOn_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:01:58.015869+00:00
 -- url     : https://prove2.me/theorems/1c6cf67f-3ada-5ea8-b34e-3f1fafe2f0e2

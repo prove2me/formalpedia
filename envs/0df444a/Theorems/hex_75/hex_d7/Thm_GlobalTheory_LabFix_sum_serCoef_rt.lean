@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d7.Thm_GlobalTheory_LabFix_sum_serCoef_rt
 -- name    : GlobalTheory.LabFix.sum_serCoef_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:22:18.959682+00:00
 -- url     : https://prove2.me/theorems/75d76542-c9be-580e-be9a-dce58c363769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_54.Thm_PositivityTheory_Pf1_CLGD_K_FontaineRestriction_exists_resBridge
 -- name    : PositivityTheory.Pf1.CLGD.K.FontaineRestriction.exists_resBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:22.754533+00:00
 -- url     : https://prove2.me/theorems/69548b5b-6544-5a80-8317-46edc944d0c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_7d.Thm_LocalGlobalAboveLAlt_local_global_of_lift
 -- name    : LocalGlobalAboveLAlt.local_global_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:16.486238+00:00
 -- url     : https://prove2.me/theorems/607d8e33-69a7-5b2e-a505-ddb82420bb55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_22.Thm_GlobalTheory_AdTh_VacLine_vac_reads
 -- name    : GlobalTheory.AdTh.VacLine.vac_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:47:09.578707+00:00
 -- url     : https://prove2.me/theorems/c3224971-d318-5420-b2d5-05e20ab5ac74

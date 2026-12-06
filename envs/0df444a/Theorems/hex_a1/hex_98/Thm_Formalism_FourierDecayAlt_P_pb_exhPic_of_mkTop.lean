@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_98.Thm_Formalism_FourierDecayAlt_P_pb_exhPic_of_mkTop
 -- name    : Formalism.FourierDecayAlt.P.pb_exhPic_of_mkTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:19:03.670317+00:00
 -- url     : https://prove2.me/theorems/a198c745-bca9-56b3-bd63-b9e82b52ba83

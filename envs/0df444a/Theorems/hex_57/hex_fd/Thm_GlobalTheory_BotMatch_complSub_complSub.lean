@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fd.Thm_GlobalTheory_BotMatch_complSub_complSub
 -- name    : GlobalTheory.BotMatch.complSub_complSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:19:03.739655+00:00
 -- url     : https://prove2.me/theorems/57fdd4e2-5f54-5a37-8465-34555b316b51

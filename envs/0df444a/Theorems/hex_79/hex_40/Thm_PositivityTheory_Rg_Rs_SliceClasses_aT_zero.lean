@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_40.Thm_PositivityTheory_Rg_Rs_SliceClasses_aT_zero
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.aT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:45:59.47032+00:00
 -- url     : https://prove2.me/theorems/7940a3e9-d846-56c5-861e-07b0076adabb

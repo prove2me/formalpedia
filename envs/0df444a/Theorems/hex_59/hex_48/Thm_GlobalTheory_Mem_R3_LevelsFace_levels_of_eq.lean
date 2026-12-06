@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_48.Thm_GlobalTheory_Mem_R3_LevelsFace_levels_of_eq
 -- name    : GlobalTheory.Mem.R3.LevelsFace.levels_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:50:21.796621+00:00
 -- url     : https://prove2.me/theorems/5948c498-f4ab-58ca-8204-bb95c31211e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_52.Thm_GlobalTheory_RefPins_exists_unf_one
 -- name    : GlobalTheory.RefPins.exists_unf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:11:42.578729+00:00
 -- url     : https://prove2.me/theorems/99525284-13dd-5e37-aef3-cc1901043e07

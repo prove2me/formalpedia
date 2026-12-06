@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_FrameRebase_tied_generic_fibre
 -- name    : GlobalTheory.CompanionTheory.Ar.FrameRebase.tied_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:17:42.438182+00:00
 -- url     : https://prove2.me/theorems/2ec7d53b-c197-5f73-a49b-5b53f9a82ea4

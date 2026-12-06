@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b3.Thm_PositivityTheory_SiegelWeilFormula_KSing_lamSing_of
 -- name    : PositivityTheory.SiegelWeilFormula.KSing.lamSing_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:33.824323+00:00
 -- url     : https://prove2.me/theorems/dbb3066d-26bb-57a7-8aae-80ff88a87560

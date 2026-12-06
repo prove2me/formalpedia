@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fa.Thm_GlobalTheory_AinfEPow_dvd_of_dvd_natPow_mul
 -- name    : GlobalTheory.AinfEPow.dvd_of_dvd_natPow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:57:06.088899+00:00
 -- url     : https://prove2.me/theorems/2bfa7eed-1099-5d87-bc4c-9da15576d15a

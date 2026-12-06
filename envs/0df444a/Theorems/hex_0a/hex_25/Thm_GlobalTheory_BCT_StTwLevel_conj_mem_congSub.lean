@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_25.Thm_GlobalTheory_BCT_StTwLevel_conj_mem_congSub
 -- name    : GlobalTheory.BCT.StTwLevel.conj_mem_congSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:48.221492+00:00
 -- url     : https://prove2.me/theorems/0a25f441-c1a3-5d83-a890-0dfe3febd183

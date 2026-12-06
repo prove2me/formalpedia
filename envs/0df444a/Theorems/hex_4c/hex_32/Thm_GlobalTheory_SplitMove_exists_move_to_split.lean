@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_32.Thm_GlobalTheory_SplitMove_exists_move_to_split
 -- name    : GlobalTheory.SplitMove.exists_move_to_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:28.856309+00:00
 -- url     : https://prove2.me/theorems/4c3201fd-a72e-5a5b-b6f8-e2c329e6a063

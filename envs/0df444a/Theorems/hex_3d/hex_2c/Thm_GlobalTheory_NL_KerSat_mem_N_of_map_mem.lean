@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_2c.Thm_GlobalTheory_NL_KerSat_mem_N_of_map_mem
 -- name    : GlobalTheory.NL.KerSat.mem_N_of_map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:09:44.320435+00:00
 -- url     : https://prove2.me/theorems/3d2ce44a-b958-506b-a62d-f857b728c526

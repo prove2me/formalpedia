@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b4.Thm_GlobalTheory_SiegelAvg_avgForm_apply
 -- name    : GlobalTheory.SiegelAvg.avgForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:46:55.316294+00:00
 -- url     : https://prove2.me/theorems/04b41fdf-ba39-5614-881d-4fc5ea14129d

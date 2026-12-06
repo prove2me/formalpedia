@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_87.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_Rank_countable_compactOpen
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.Rank.countable_compactOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:31.600484+00:00
 -- url     : https://prove2.me/theorems/a287a8ad-5ca4-55b1-af60-537058fcc473

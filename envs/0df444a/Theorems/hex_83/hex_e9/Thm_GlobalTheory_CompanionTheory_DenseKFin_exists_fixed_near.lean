@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e9.Thm_GlobalTheory_CompanionTheory_DenseKFin_exists_fixed_near
 -- name    : GlobalTheory.CompanionTheory.DenseKFin.exists_fixed_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:19:15.426248+00:00
 -- url     : https://prove2.me/theorems/83e9e129-ef0e-5bd6-be15-1e040cd0f438

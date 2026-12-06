@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a1.Thm_GlobalTheory_LeviElem_form_gram
 -- name    : GlobalTheory.LeviElem.form_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:43:04.46973+00:00
 -- url     : https://prove2.me/theorems/29a11579-3cdb-5e70-9f40-24da2617c163

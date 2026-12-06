@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ee.Thm_GlobalTheory_T_finite_automorphism_orbit_mem_finite_extension_padic
 -- name    : GlobalTheory.T.finite_automorphism_orbit_mem_finite_extension_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:08:59.765827+00:00
 -- url     : https://prove2.me/theorems/0eeeacac-184b-56af-a0ae-9456a98f9db1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7a.Thm_GlobalTheory_QDom_isFundamentalDomain_inf
 -- name    : GlobalTheory.QDom.isFundamentalDomain_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:36.21575+00:00
 -- url     : https://prove2.me/theorems/547a0029-ac1c-5a7a-86f9-40884892f000

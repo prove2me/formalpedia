@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_45.Thm_GlobalTheory_LevOrbit_fibre_torsor
 -- name    : GlobalTheory.LevOrbit.fibre_torsor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:37:42.492495+00:00
 -- url     : https://prove2.me/theorems/f9451d50-6990-52d6-8e46-db8be89a0458

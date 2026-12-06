@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_58.Thm_GlobalTheory_SeriesTie_mem_range_of_small
 -- name    : GlobalTheory.SeriesTie.mem_range_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:54:58.274762+00:00
 -- url     : https://prove2.me/theorems/915819cf-c969-50e6-9843-f184878ffc17

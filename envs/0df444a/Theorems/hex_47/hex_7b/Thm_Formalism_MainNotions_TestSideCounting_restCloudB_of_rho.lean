@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7b.Thm_Formalism_MainNotions_TestSideCounting_restCloudB_of_rho
 -- name    : Formalism.MainNotions.TestSideCounting.restCloudB_of_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T14:36:32.380976+00:00
 -- url     : https://prove2.me/theorems/477b8237-88aa-5b63-97ad-13a0f3269bd0

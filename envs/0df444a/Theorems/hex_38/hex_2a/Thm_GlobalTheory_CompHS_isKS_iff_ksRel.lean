@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2a.Thm_GlobalTheory_CompHS_isKS_iff_ksRel
 -- name    : GlobalTheory.CompHS.isKS_iff_ksRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:37.650217+00:00
 -- url     : https://prove2.me/theorems/382adafc-07d9-598a-8bb1-710f1229946c

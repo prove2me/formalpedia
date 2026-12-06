@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c1.Thm_GlobalTheory_LKCountPoint_stab_eq
 -- name    : GlobalTheory.LKCountPoint.stab_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:51:05.79448+00:00
 -- url     : https://prove2.me/theorems/5dc1dc20-bdba-5d18-b63c-026e35d2733a

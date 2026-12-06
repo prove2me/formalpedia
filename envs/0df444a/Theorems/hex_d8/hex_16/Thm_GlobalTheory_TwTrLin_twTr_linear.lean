@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_16.Thm_GlobalTheory_TwTrLin_twTr_linear
 -- name    : GlobalTheory.TwTrLin.twTr_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:13.127652+00:00
 -- url     : https://prove2.me/theorems/d8168108-987e-586c-b2f0-347a91a6bdea

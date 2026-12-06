@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ed.Thm_GlobalTheory_ThK_TorusCentre_incM_mulVec
 -- name    : GlobalTheory.ThK.TorusCentre.incM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:38:10.127654+00:00
 -- url     : https://prove2.me/theorems/34ed7b86-346e-5d0c-b2c9-cb943c72de2f

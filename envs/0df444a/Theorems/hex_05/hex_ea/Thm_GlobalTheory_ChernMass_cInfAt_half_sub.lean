@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ea.Thm_GlobalTheory_ChernMass_cInfAt_half_sub
 -- name    : GlobalTheory.ChernMass.cInfAt_half_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:17:51.194354+00:00
 -- url     : https://prove2.me/theorems/05ea0972-3dbb-536d-a40f-1565a3736d95

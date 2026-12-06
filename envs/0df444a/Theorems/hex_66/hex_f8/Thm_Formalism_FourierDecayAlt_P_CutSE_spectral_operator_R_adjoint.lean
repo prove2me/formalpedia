@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f8.Thm_Formalism_FourierDecayAlt_P_CutSE_spectral_operator_R_adjoint
 -- name    : Formalism.FourierDecayAlt.P.CutSE.spectral_operator_R_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:28:00.339639+00:00
 -- url     : https://prove2.me/theorems/66f8aee3-6a15-50b4-9291-f94fb8dd16d1

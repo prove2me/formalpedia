@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_08.Thm_GlobalTheory_ArchLocality_evI_mul
 -- name    : GlobalTheory.ArchLocality.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:42:47.428004+00:00
 -- url     : https://prove2.me/theorems/5a08d5d9-9905-55ec-9986-188a1a19eff2

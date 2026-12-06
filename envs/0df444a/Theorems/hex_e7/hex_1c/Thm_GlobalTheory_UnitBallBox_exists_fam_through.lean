@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1c.Thm_GlobalTheory_UnitBallBox_exists_fam_through
 -- name    : GlobalTheory.UnitBallBox.exists_fam_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:47:50.884479+00:00
 -- url     : https://prove2.me/theorems/e71cdbe7-a444-59ca-8311-27beba5eb359

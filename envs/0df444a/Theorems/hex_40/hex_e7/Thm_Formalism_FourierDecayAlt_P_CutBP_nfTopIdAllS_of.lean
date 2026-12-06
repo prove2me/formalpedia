@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e7.Thm_Formalism_FourierDecayAlt_P_CutBP_nfTopIdAllS_of
 -- name    : Formalism.FourierDecayAlt.P.CutBP.nfTopIdAllS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:57:31.84661+00:00
 -- url     : https://prove2.me/theorems/40e76d1d-b9fe-5a8c-b397-e84b64eca974

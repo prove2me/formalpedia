@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8c.Thm_GlobalTheory_Vert_VertDiv_cls_ofEff
 -- name    : GlobalTheory.Vert.VertDiv.cls_ofEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:28:05.339653+00:00
 -- url     : https://prove2.me/theorems/618c646b-7993-5282-8520-b8f59eafa676

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_49.Thm_GlobalTheory_LeviUnique_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.LeviUnique.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:52:37.055333+00:00
 -- url     : https://prove2.me/theorems/e949003c-4e9c-5861-97b0-b607046d3715

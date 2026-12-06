@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8a.Thm_GlobalTheory_AinfEPow_theta_eq_zero_of_forall
 -- name    : GlobalTheory.AinfEPow.theta_eq_zero_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:06.18973+00:00
 -- url     : https://prove2.me/theorems/f68a4f7c-3d91-542e-a56d-8ab0a8c9e7bf
