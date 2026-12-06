@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f8.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_ordL_sign_mul
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.ordL_sign_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:27.141859+00:00
 -- url     : https://prove2.me/theorems/31f8f387-2a00-58cb-bf75-283cfa4382fe

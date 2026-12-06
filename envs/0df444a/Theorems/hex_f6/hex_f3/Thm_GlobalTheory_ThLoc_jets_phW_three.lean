@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f3.Thm_GlobalTheory_ThLoc_jets_phW_three
 -- name    : GlobalTheory.ThLoc.jets_phW_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:49:47.086485+00:00
 -- url     : https://prove2.me/theorems/f6f31767-86bb-5f4f-846b-6592fcdfd9c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ec.Thm_GlobalTheory_PlaneProj_incM_vmv
 -- name    : GlobalTheory.PlaneProj.incM_vmv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:21.359288+00:00
 -- url     : https://prove2.me/theorems/32ec2ec5-ac53-5a54-a033-55ee902e789d

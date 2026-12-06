@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bd.Thm_GlobalTheory_DblEvalLaw_proj_mem_adm
 -- name    : GlobalTheory.DblEvalLaw.proj_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:47.320011+00:00
 -- url     : https://prove2.me/theorems/1ebd9a5a-5ce7-5998-87ab-2beb8d121210

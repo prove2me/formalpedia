@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d2.Thm_PositivityTheory_Rg_Sw_HSt_conj
 -- name    : PositivityTheory.Rg.Sw.HSt.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:58.62305+00:00
 -- url     : https://prove2.me/theorems/10d2079a-9838-5d9b-8f22-4090cd6a88ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3f.Thm_GlobalTheory_PlaneProj_incV_zero
 -- name    : GlobalTheory.PlaneProj.incV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:12.805713+00:00
 -- url     : https://prove2.me/theorems/233f9f06-4d19-56d0-8ae9-1efc028ea685

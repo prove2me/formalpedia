@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f4.Thm_GlobalTheory_FieldSize_RayExistCurveAny_curveOver_of_rayField_any
 -- name    : GlobalTheory.FieldSize.RayExistCurveAny.curveOver_of_rayField_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:28:39.044369+00:00
 -- url     : https://prove2.me/theorems/def4ead6-91e2-5f38-ab1d-cfbef2b96988

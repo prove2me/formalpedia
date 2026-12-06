@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_97.Thm_DirKECC1549_Main_Supplement_lemma_8
 -- name    : DirKECC1549.Main.Supplement.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:20:01.795286+00:00
 -- url     : https://prove2.me/theorems/19970a44-304c-488f-8516-4d4ff5cb3dc4

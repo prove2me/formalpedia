@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3e.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Phase_integrable_mul_phase
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Phase.integrable_mul_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:48:20.668193+00:00
 -- url     : https://prove2.me/theorems/243e93b3-6956-5722-bbf5-212cc2ee1337

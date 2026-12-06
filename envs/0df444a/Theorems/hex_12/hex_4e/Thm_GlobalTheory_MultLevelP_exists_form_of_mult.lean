@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4e.Thm_GlobalTheory_MultLevelP_exists_form_of_mult
 -- name    : GlobalTheory.MultLevelP.exists_form_of_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:48:25.05604+00:00
 -- url     : https://prove2.me/theorems/124ea1bb-6cc4-5a7e-8701-dd9cf472722c

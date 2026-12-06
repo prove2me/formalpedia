@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e0.Thm_PositivityTheory_HtPt_Gi_tw_res
 -- name    : PositivityTheory.HtPt.Gi.tw_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:01:25.241754+00:00
 -- url     : https://prove2.me/theorems/b9e07d3c-ce6a-5199-b838-a678b0c777e0

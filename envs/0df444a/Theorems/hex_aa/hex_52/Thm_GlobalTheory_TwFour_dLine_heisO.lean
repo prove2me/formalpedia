@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_52.Thm_GlobalTheory_TwFour_dLine_heisO
 -- name    : GlobalTheory.TwFour.dLine_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:08:22.172576+00:00
 -- url     : https://prove2.me/theorems/aa522960-acd3-56f5-b97a-e931a62cfb8a

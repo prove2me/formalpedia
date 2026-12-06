@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_66.Thm_GlobalTheory_coh_subsingleton_of_disjoint_cover
 -- name    : GlobalTheory.coh_subsingleton_of_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:58.404733+00:00
 -- url     : https://prove2.me/theorems/9a66044b-377c-5d97-a2bc-f96ef297ed51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_80.Thm_PositivityTheory_RL_Up_fock_eq
 -- name    : PositivityTheory.RL.Up.fock_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:58:16.737756+00:00
 -- url     : https://prove2.me/theorems/48800cfa-1254-51ea-8fb9-e944bf8cdc83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_77.Thm_GlobalTheory_KFourier_inK_sum_real
 -- name    : GlobalTheory.KFourier.inK_sum_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:19:53.010229+00:00
 -- url     : https://prove2.me/theorems/c5774d35-489d-52cd-b07e-59d57c2ba091

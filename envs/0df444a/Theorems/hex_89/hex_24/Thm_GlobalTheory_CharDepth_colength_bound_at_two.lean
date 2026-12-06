@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_24.Thm_GlobalTheory_CharDepth_colength_bound_at_two
 -- name    : GlobalTheory.CharDepth.colength_bound_at_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:47:04.964148+00:00
 -- url     : https://prove2.me/theorems/8924aac8-8c7c-561d-b645-92341570b30e

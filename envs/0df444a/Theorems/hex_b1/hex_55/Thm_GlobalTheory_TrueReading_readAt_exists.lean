@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_55.Thm_GlobalTheory_TrueReading_readAt_exists
 -- name    : GlobalTheory.TrueReading.readAt_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:59.465487+00:00
 -- url     : https://prove2.me/theorems/b155b2a7-c7a7-585e-9a7a-0ca5c13562c0

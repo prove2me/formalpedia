@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ae.Thm_GlobalTheory_UniChange_sum_castLE
 -- name    : GlobalTheory.UniChange.sum_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:38.477679+00:00
 -- url     : https://prove2.me/theorems/80ae8a2c-1cd3-5785-96db-26da473f48c6

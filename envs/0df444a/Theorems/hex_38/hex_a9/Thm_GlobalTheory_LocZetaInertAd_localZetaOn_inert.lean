@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a9.Thm_GlobalTheory_LocZetaInertAd_localZetaOn_inert
 -- name    : GlobalTheory.LocZetaInertAd.localZetaOn_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:59:03.757358+00:00
 -- url     : https://prove2.me/theorems/38a9e4f9-0e7c-5e22-b1b8-397638890ac6

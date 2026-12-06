@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e5.Thm_PositivityTheory_Member_ZakTransform_ev_dot
 -- name    : PositivityTheory.Member.ZakTransform.ev_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:46:23.208483+00:00
 -- url     : https://prove2.me/theorems/41e57d39-1527-4d0b-98e0-37f589ad1d32

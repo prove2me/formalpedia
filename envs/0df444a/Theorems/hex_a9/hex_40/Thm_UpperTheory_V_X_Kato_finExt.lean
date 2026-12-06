@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_40.Thm_UpperTheory_V_X_Kato_finExt
 -- name    : UpperTheory.V.X.Kato.finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:06.205228+00:00
 -- url     : https://prove2.me/theorems/a940498f-faf7-54b5-82f3-50a52eb424a5

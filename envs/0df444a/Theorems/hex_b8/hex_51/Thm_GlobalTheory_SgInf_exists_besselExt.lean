@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_51.Thm_GlobalTheory_SgInf_exists_besselExt
 -- name    : GlobalTheory.SgInf.exists_besselExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:53:22.485293+00:00
 -- url     : https://prove2.me/theorems/b851ced3-3538-5b5d-8a09-fa3835f85ea7

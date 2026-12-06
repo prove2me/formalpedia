@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_56.Thm_GlobalTheory_PlaneProj_cA_incV
 -- name    : GlobalTheory.PlaneProj.cA_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:46:24.193763+00:00
 -- url     : https://prove2.me/theorems/5a567080-deb0-58ed-b99e-7806e3567cac

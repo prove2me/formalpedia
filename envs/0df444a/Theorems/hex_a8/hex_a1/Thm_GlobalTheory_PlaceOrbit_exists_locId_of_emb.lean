@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a1.Thm_GlobalTheory_PlaceOrbit_exists_locId_of_emb
 -- name    : GlobalTheory.PlaceOrbit.exists_locId_of_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:44:33.846228+00:00
 -- url     : https://prove2.me/theorems/a8a1a567-48c1-5b21-97d2-2361248a4dff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a1.Thm_PositivityTheory_SiegelWeilFormula_kunf_ht_eq
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.ht_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:05.152524+00:00
 -- url     : https://prove2.me/theorems/59a10fd5-2b9a-5487-94e2-e473f3b5fa61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e7.Thm_GroundTheory_PAdicHodge_WABridge_exists_bCrisPlus_approx_single
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_bCrisPlus_approx_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:48:17.359605+00:00
 -- url     : https://prove2.me/theorems/b8e740d6-ed61-59fe-bfdb-d259b3de86e7

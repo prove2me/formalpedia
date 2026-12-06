@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e7.Thm_GlobalTheory_FrameConst_exists_genReads_of_unitAt
 -- name    : GlobalTheory.FrameConst.exists_genReads_of_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:07:22.57877+00:00
 -- url     : https://prove2.me/theorems/47e7bbcb-242a-5326-b562-e9745aedf1c6

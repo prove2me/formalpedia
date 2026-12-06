@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_87.Thm_GlobalTheory_ZH_EvRoot_exists_root_stalk_pull
 -- name    : GlobalTheory.ZH.EvRoot.exists_root_stalk_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:11.391633+00:00
 -- url     : https://prove2.me/theorems/a7877ea5-c0f8-5011-b7c1-ec3700bb8bc0

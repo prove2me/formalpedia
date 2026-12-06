@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1c.Thm_GlobalTheory_ThLoc_thetaZJetsThree
 -- name    : GlobalTheory.ThLoc.thetaZJetsThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:42:50.593562+00:00
 -- url     : https://prove2.me/theorems/b61c5fc5-6e80-59e3-b17c-c84960731e54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ed.Thm_GlobalTheory_RunIn_log_sup_theta_generator_le
 -- name    : GlobalTheory.RunIn.log_sup_theta_generator_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:46:15.980608+00:00
 -- url     : https://prove2.me/theorems/87ed611d-34e3-542d-96f2-dab51ba0fb7f

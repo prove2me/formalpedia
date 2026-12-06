@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_63.Thm_PositivityTheory_Member_ZakTransform_schr_mem_SB
 -- name    : PositivityTheory.Member.ZakTransform.schr_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:01.149683+00:00
 -- url     : https://prove2.me/theorems/aa634938-a0d4-5dba-bb10-4a03b6f9bb3e

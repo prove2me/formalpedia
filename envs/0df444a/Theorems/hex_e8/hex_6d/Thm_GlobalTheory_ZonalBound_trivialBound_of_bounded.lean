@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_GlobalTheory_ZonalBound_trivialBound_of_bounded
 -- name    : GlobalTheory.ZonalBound.trivialBound_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:22.42974+00:00
 -- url     : https://prove2.me/theorems/e86df8c8-af80-5ad5-9a24-36be16d387c8

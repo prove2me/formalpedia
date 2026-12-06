@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_84.Thm_LeblSCV_Dolbeault_dbar_solution_disc
 -- name    : LeblSCV.Dolbeault.dbar_solution_disc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T20:18:31.133757+00:00
 -- url     : https://prove2.me/theorems/7f8480d1-0b4c-4b7c-b61f-4a2cf74c930c

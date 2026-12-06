@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_19.Thm_PositivityTheory_ThKEst_Sieg_siegel_subgroup
 -- name    : PositivityTheory.ThKEst.Sieg.siegel_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:01:50.495287+00:00
 -- url     : https://prove2.me/theorems/0c19e965-ceb4-5472-9372-9d5ed5fdd6a5

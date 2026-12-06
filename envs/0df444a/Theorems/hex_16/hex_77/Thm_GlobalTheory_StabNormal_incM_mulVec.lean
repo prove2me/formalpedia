@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_77.Thm_GlobalTheory_StabNormal_incM_mulVec
 -- name    : GlobalTheory.StabNormal.incM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:14.163648+00:00
 -- url     : https://prove2.me/theorems/1677345d-1a45-55d4-94a9-39eb30eaa823

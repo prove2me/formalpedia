@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_98.Thm_GlobalTheory_BRing_eps_ne
 -- name    : GlobalTheory.BRing.eps_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:03.758558+00:00
 -- url     : https://prove2.me/theorems/22982392-9f33-5035-a937-ebfb3e31cd46

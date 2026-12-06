@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bb.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_loc_fix
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.loc_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:30:19.053499+00:00
 -- url     : https://prove2.me/theorems/e2bbdccb-e35b-5ad6-a824-8864b0de530f

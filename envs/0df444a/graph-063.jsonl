@@ -55924,8 +55924,8 @@
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutBesselEigen", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_InvariantOperatorUnderJacquet", "via": ["statement"]}
 {"parent": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutBesselEigen", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutMP2", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValLatG", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValBwG", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValLatG", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValBwG", "via": ["solution", "statement"]}
 {"parent": "OpenProblems.QEDE011.claim", "child": "QED_E011", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegersOfCmFieldConjStructureStatement", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegersOfCmFieldConjStructure", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegersOfCmFieldConjStructureStatement", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IsDiffOf", "via": ["statement"]}
@@ -59288,27 +59288,27 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IntegralTorsionPointDescendsToModel", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FrameUnit", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IntegralTorsionPointDescendsToModel", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IntegralTorsionPointDescendsToModel", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaPtSupportMeetsEveryCosetStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsHomogenisation", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_HomogeneousCoordsOfIsValueAtFrameStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_LbIsoPullOfHomPreservingCoordinatesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsClosedImmersionOfSpanLinePowerSectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PullChartIsLB", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_VanishingIdealConePrimeHomogeneous", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_DegreeFormsDimensionAbelianConeLe", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Statements_TorsionEndomorphisms_EndDeterminedOnTorsion", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsIsoOfEqualCoordinateConesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_HilbEqFinrankQuotPiece", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_EqOfValHomEq", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_LevelBasisEqOfSameThetaPtStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsVVGenOfIsThetaFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsLevelThetaPtOfPolarisedIsoStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaPointDeterminesPolarisedLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsIntegralOfIsAbelianSchemeField", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaFamilyOriginGermOfMultiplicationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_MemVanishingIdealOfFormVanishingTorsionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsIndepSections", "via": ["statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaPtSupportMeetsEveryCosetStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsHomogenisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_HomogeneousCoordsOfIsValueAtFrameStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_LbIsoPullOfHomPreservingCoordinatesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsClosedImmersionOfSpanLinePowerSectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PullChartIsLB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_VanishingIdealConePrimeHomogeneous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_DegreeFormsDimensionAbelianConeLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Statements_TorsionEndomorphisms_EndDeterminedOnTorsion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsIsoOfEqualCoordinateConesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_HilbEqFinrankQuotPiece", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_EqOfValHomEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_LevelBasisEqOfSameThetaPtStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsVVGenOfIsThetaFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ExistsLevelThetaPtOfPolarisedIsoStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaPointDeterminesPolarisedLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsIntegralOfIsAbelianSchemeField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_ThetaFamilyOriginGermOfMultiplicationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_MemVanishingIdealOfFormVanishingTorsionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.thetaPt_determines", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsIndepSections", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.rs_dual_le_lam", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_CoordLInjective", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.rs_dual_le_lam", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_LatticeFlagExists", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.CntFormula.RowsMassW.rs_dual_le_lam", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_LatticeUnimodular", "via": ["solution", "statement"]}

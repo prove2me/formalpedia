@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9a.Thm_GlobalTheory_PlaneFrame_form_skew
 -- name    : GlobalTheory.PlaneFrame.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:10.841684+00:00
 -- url     : https://prove2.me/theorems/959a5583-5ee4-5e38-b704-52305ef07cd4

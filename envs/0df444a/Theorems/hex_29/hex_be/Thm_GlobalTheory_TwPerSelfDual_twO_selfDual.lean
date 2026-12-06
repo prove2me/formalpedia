@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_be.Thm_GlobalTheory_TwPerSelfDual_twO_selfDual
 -- name    : GlobalTheory.TwPerSelfDual.twO_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:44:29.52037+00:00
 -- url     : https://prove2.me/theorems/29be9bef-9e2d-5047-bb0f-f407a37dae7a

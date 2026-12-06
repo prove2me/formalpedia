@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d7.Thm_GlobalTheory_FrameEquiv_GenMove_values_of_move
 -- name    : GlobalTheory.FrameEquiv.GenMove.values_of_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:55:26.923011+00:00
 -- url     : https://prove2.me/theorems/f6d7c8f5-274b-5478-8b7e-66da67e12566

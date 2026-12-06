@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b7.Thm_GlobalTheory_BCT_ThBasic_charpoly_nrmL
 -- name    : GlobalTheory.BCT.ThBasic.charpoly_nrmL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:55:24.008438+00:00
 -- url     : https://prove2.me/theorems/5ab7fc5f-337a-5880-a8ea-3f1bdc4d9124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_47.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_twConj_equivalence
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.twConj_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:35.080156+00:00
 -- url     : https://prove2.me/theorems/53478661-83cc-5ce2-adad-e4523badae43

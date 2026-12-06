@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a1.Thm_GlobalTheory_Hk3_CorrInert_sphCorr_of_inert
 -- name    : GlobalTheory.Hk3.CorrInert.sphCorr_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:16:45.108504+00:00
 -- url     : https://prove2.me/theorems/6ca189c3-db17-513a-8b1c-9ba87444a334

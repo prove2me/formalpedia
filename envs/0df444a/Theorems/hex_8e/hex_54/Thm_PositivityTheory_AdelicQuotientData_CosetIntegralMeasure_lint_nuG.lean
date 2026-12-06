@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_8e.hex_54.Thm_PositivityTheory_AdelicQuotientData_CosetIntegralMeasure_lint_nuG
+-- name    : PositivityTheory.AdelicQuotientData.CosetIntegralMeasure.lint_nuG
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-06T02:35:06.904594+00:00
+-- url     : https://prove2.me/theorems/8e546cf6-0381-55c5-b7fc-b65d33ac5b77
+-- title:
+--   Coset Integral Measure: lint nu G
+-- statement:
+--   The Coset Integral Measure construction uses the lint nu G property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/CosetIntegralMeasure.lean#L21-L25
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/CosetIntegralMeasure.lean#L21-L25
+
+import Definitions.hex_d7.hex_2f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_ColumnConjugationMeasure
+import Definitions.hex_d1.hex_1f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CosetIntegralMeasure
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open GlobalTheory.CuspGeneric GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.DiscSpec PositivityTheory.jumpWindows PositivityTheory.RgJS
+open GroundTheory.Automorphic GroundTheory.Automorphic.FourierWhittaker GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.Spherical
+open scoped ENNReal ComplexConjugate
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open PositivityTheory PositivityTheory.AdelicQuotientData
+open PositivityTheory.AdelicQuotientData.CosetIntegralMeasure
+variable {E : Type} [Field E] [NumberField E] {k : ℕ}
+
+theorem PositivityTheory.AdelicQuotientData.CosetIntegralMeasure.lint_nuG (Γ : Set (GL (Fin k) E)) (d : ℕ) (F : GA E k → ℝ≥0∞) (hF : Measurable F) :
+    ∫⁻ h, F h ∂nuG Γ d = ∑' γ : Γ, ∫⁻ h, F (ratGL E k γ * h) ∂nuD E k d := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fa.Thm_Formalism_L2_SG_Pf_NcReal_JX_coordCovol_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.coordCovol_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:17:51.986219+00:00
 -- url     : https://prove2.me/theorems/fbfa3318-a318-519c-af18-96d436261720

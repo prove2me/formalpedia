@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_fc.Thm_GlobalTheory_CompanionTheory_DiagCoset_diagT_mem_iwGL
 -- name    : GlobalTheory.CompanionTheory.DiagCoset.diagT_mem_iwGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:33.367604+00:00
 -- url     : https://prove2.me/theorems/bffcbb4e-f9fd-5e4e-ba58-3015bfc65b0d

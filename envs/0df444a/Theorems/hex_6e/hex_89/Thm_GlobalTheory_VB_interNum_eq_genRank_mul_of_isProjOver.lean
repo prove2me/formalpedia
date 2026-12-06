@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_89.Thm_GlobalTheory_VB_interNum_eq_genRank_mul_of_isProjOver
 -- name    : GlobalTheory.VB.interNum_eq_genRank_mul_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:12:07.976798+00:00
 -- url     : https://prove2.me/theorems/6e890e27-bd7a-5ab2-a871-d79a54e28ea5

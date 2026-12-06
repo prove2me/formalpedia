@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_94.Thm_GlobalTheory_CompanionTheory_BZNuPair_WhitSub_exists_irr_sub
 -- name    : GlobalTheory.CompanionTheory.BZNuPair.WhitSub.exists_irr_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:35:43.875504+00:00
 -- url     : https://prove2.me/theorems/a794ebd9-d6e6-5423-a0d4-92caaa61c640

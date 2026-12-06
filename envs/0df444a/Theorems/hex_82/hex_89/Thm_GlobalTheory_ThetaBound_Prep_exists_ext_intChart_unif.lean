@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_89.Thm_GlobalTheory_ThetaBound_Prep_exists_ext_intChart_unif
 -- name    : GlobalTheory.ThetaBound.Prep.exists_ext_intChart_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:22.656201+00:00
 -- url     : https://prove2.me/theorems/828941e0-0f0e-5a58-a462-f26d9d997a2b

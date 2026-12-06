@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e1.Thm_GlobalTheory_SplitStabFrame_finE_mem_St_of_split
 -- name    : GlobalTheory.SplitStabFrame.finE_mem_St_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:13:28.521188+00:00
 -- url     : https://prove2.me/theorems/a4e10c52-d632-5555-ba5f-e1e802db5f6f

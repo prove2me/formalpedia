@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0a.Thm_GlobalTheory_ThK_EvAt0_PolD_linL_apply
 -- name    : GlobalTheory.ThK.EvAt0.PolD.linL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:30.834586+00:00
 -- url     : https://prove2.me/theorems/3a0ab670-e3d5-501d-9ed9-a429c28add33

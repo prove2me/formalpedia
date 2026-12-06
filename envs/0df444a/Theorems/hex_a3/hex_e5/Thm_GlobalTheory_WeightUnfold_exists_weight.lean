@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e5.Thm_GlobalTheory_WeightUnfold_exists_weight
 -- name    : GlobalTheory.WeightUnfold.exists_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:03.683478+00:00
 -- url     : https://prove2.me/theorems/a3e589a2-15b7-5da8-9686-e0cec44aa0b9

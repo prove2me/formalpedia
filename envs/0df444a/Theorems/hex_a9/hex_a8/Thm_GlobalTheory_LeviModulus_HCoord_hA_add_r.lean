@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a8.Thm_GlobalTheory_LeviModulus_HCoord_hA_add_r
 -- name    : GlobalTheory.LeviModulus.HCoord.hA_add_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:28.109607+00:00
 -- url     : https://prove2.me/theorems/a9a8c481-fb6f-5fbc-81ae-fcbce23e2bd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c6.Thm_GlobalTheory_LiftOther_main
 -- name    : GlobalTheory.LiftOther.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:48:14.234241+00:00
 -- url     : https://prove2.me/theorems/9fc67bbc-fdfa-5bd0-9282-18e186ac4299

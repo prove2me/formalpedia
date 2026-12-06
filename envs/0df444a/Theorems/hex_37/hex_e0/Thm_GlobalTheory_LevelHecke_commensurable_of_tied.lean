@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e0.Thm_GlobalTheory_LevelHecke_commensurable_of_tied
 -- name    : GlobalTheory.LevelHecke.commensurable_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:29:31.345727+00:00
 -- url     : https://prove2.me/theorems/37e025f8-71fe-5e29-9a64-c19aff6074a2

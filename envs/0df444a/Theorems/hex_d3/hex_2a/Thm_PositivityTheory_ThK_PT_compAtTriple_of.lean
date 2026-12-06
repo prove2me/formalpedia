@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2a.Thm_PositivityTheory_ThK_PT_compAtTriple_of
 -- name    : PositivityTheory.ThK.PT.compAtTriple_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:26:43.269741+00:00
 -- url     : https://prove2.me/theorems/d32a285e-04d4-5189-a0f4-d13bf1422c4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7d.Thm_GlobalTheory_ShortLaws_lawsSh_of_pinned
 -- name    : GlobalTheory.ShortLaws.lawsSh_of_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:54:43.864275+00:00
 -- url     : https://prove2.me/theorems/577ddee5-781e-5ee1-851c-b44148fa1821

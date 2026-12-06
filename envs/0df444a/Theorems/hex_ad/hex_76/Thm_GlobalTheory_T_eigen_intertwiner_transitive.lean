@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_76.Thm_GlobalTheory_T_eigen_intertwiner_transitive
 -- name    : GlobalTheory.T.eigen_intertwiner_transitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:44.90068+00:00
 -- url     : https://prove2.me/theorems/ad7637cd-f2bf-580d-b39b-26669c55db8e

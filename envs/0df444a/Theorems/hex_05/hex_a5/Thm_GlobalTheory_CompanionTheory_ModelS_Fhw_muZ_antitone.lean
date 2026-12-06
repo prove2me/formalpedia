@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_05.hex_a5.Thm_GlobalTheory_CompanionTheory_ModelS_Fhw_muZ_antitone
+-- name    : GlobalTheory.CompanionTheory.ModelS.Fhw.muZ_antitone
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-06T03:02:33.531372+00:00
+-- url     : https://prove2.me/theorems/05a59d72-936f-5d8c-b02a-3a47ae9660e0
+-- title:
+--   Fhw: mu Z antitone
+-- statement:
+--   The Fhw construction uses the mu Z antitone property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/InducedFunctionKHighestWeight.lean#L20-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/InducedFunctionKHighestWeight.lean#L20-L34
+
+import Mathlib
+import Definitions.hex_12.hex_74.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrderedCechToCatCochainsOneApplyValueAtSubset
+import Definitions.hex_a5.hex_d6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EuOfDifferentiableAt
+import Definitions.hex_4b.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InducedFunctionAtOne
+import Definitions.hex_02.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InducedFunctionKHighestWeight
+import Theorems.hex_28.hex_ba.Thm_Formalism_FrobeniusOrbits_Final_f1
+import Theorems.hex_24.hex_76.Thm_Formalism_MainNotions_WeightFamilies_PacketAlongFamilyInClass_lam
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix Finset MeasureTheory
+open scoped ContDiff ComplexConjugate InnerProductSpace
+open PositivityTheory.RgBcC PositivityTheory.RgBcC.Real PositivityTheory.RgBcC.RealD
+open PositivityTheory.RgTw (Mat)
+open GlobalTheory.CompanionTheory.GLK (e1 e2 f1)
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.ModelS GlobalTheory.CompanionTheory.ModelS.Fhw
+variable {n : ℕ}
+
+theorem GlobalTheory.CompanionTheory.ModelS.Fhw.muZ_antitone {lam : Fin n → ℤ} (hl : Antitone lam) {lev : Fin n → ℕ} (h : IsLev lam lev) :
+    Antitone (muZ lam lev) := by sorry

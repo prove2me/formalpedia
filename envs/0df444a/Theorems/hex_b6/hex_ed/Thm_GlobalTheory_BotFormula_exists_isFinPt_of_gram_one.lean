@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ed.Thm_GlobalTheory_BotFormula_exists_isFinPt_of_gram_one
 -- name    : GlobalTheory.BotFormula.exists_isFinPt_of_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:59:29.458236+00:00
 -- url     : https://prove2.me/theorems/b6edb11d-fb65-5538-a2c3-dbde6c98096f

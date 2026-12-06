@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_68.Thm_PositivityTheory_ThKG_Loc_mat_mul
 -- name    : PositivityTheory.ThKG.Loc.mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:14.459993+00:00
 -- url     : https://prove2.me/theorems/ff6856f7-db34-5d76-b9e8-f5e2a8813c47

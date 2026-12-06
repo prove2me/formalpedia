@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_GlobalTheory_T_weil_finitePoint_preserves_fockVacuum
 -- name    : GlobalTheory.T.weil_finitePoint_preserves_fockVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:25.64126+00:00
 -- url     : https://prove2.me/theorems/ba47af98-fef9-5694-80aa-ae4d45d7db4e

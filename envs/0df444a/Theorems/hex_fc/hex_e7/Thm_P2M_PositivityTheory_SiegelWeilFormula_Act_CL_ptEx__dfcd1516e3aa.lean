@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e7.Thm_P2M_PositivityTheory_SiegelWeilFormula_Act_CL_ptEx__dfcd1516e3aa
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Act_CL_ptEx__dfcd1516e3aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:25.902793+00:00
 -- url     : https://prove2.me/theorems/fce7c423-0590-558c-9206-6e8e1a51bc7b

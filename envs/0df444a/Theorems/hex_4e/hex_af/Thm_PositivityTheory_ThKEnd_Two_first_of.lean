@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_af.Thm_PositivityTheory_ThKEnd_Two_first_of
 -- name    : PositivityTheory.ThKEnd.Two.first_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:19.624075+00:00
 -- url     : https://prove2.me/theorems/4eaf696e-ad23-56a4-a148-0af0fcb2b347

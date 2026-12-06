@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c8.Thm_PositivityTheory_Rg_Sw_Glob_decompAway
 -- name    : PositivityTheory.Rg.Sw.Glob.decompAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:58:20.913161+00:00
 -- url     : https://prove2.me/theorems/7ac866cc-a19e-5bab-97a9-6b703f54aeec

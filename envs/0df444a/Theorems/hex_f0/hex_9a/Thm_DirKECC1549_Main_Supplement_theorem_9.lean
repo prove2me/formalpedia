@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9a.Thm_DirKECC1549_Main_Supplement_theorem_9
 -- name    : DirKECC1549.Main.Supplement.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:21:26.347057+00:00
 -- url     : https://prove2.me/theorems/f09a4d63-e99b-42dd-b22f-a079b1dccc03

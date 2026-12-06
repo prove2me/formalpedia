@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8c.Thm_P2M_GlobalTheory_QLog_Chart_subst___eq_inL_mul_inR_b2546049cf41
 -- name    : P2M_GlobalTheory_QLog_Chart_subst___eq_inL_mul_inR_b2546049cf41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:09.857882+00:00
 -- url     : https://prove2.me/theorems/b68c5a95-d2e9-5b15-a8fa-1e4377ffbb95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2b.Thm_GlobalTheory_HerrExtClass_herr_extension_class_formula
 -- name    : GlobalTheory.HerrExtClass.herr_extension_class_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:37:57.181481+00:00
 -- url     : https://prove2.me/theorems/f62bb0ac-a9ca-59e9-ad31-87c1273911d9

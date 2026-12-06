@@ -9721,20 +9721,20 @@
 {"parent": "PositivityTheory.RgBcC.RealD.Intw.listMap", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgBcC.RealD.Intw.listMap", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_FirstSubSecondLeviFamily", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgBcC.RealD.Intw.listMap", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_LeviCommutantWordReduction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliLevelQuotientByFiniteGroup", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RangeSubsetOfGeom", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MapToUniversalObjectUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleSurjectiveLevelMap", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LevelOfSplitAndLevelCoeffExist", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSubgroupOfFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteDimensionalField", "via": ["statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliLevelQuotientByFiniteGroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GtBaseChangeSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RangeSubsetOfGeom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_MapToUniversalObjectUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Splits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleSurjectiveLevelMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RigidSys", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LevelOfSplitAndLevelCoeffExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSubgroupOfFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LevQuot.exists_level_quotient", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FiniteDimensionalField", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.FrameBoundFromBesselTorus.delta_iff", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_DMiMulVecApply", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.FrameBoundFromBesselTorus.delta_iff", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_ContinuousCjIT", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Pj.supE_add_le", "child": "Formalism_LocalToGlobal_ProjectiveLattices_VAddIntNonneg", "via": ["solution", "statement"]}

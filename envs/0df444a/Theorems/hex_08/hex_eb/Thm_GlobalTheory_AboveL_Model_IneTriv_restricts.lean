@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_eb.Thm_GlobalTheory_AboveL_Model_IneTriv_restricts
 -- name    : GlobalTheory.AboveL.Model.IneTriv.restricts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:43.609463+00:00
 -- url     : https://prove2.me/theorems/08ebe785-a090-5a1e-a4a2-c77a26430e9d

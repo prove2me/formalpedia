@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_Top_TestRest_finite_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:47:40.731462+00:00
 -- url     : https://prove2.me/theorems/c67e817e-df5b-5e33-86a6-7d720837cb32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dc.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_cos_bij_pf
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.cos_bij_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:05:38.553489+00:00
 -- url     : https://prove2.me/theorems/a7dcc665-0c9c-51ae-bb7d-17037ec54d14

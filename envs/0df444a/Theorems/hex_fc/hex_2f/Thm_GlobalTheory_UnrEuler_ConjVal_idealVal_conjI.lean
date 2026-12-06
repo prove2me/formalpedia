@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2f.Thm_GlobalTheory_UnrEuler_ConjVal_idealVal_conjI
 -- name    : GlobalTheory.UnrEuler.ConjVal.idealVal_conjI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:05.375296+00:00
 -- url     : https://prove2.me/theorems/fc2f25b1-3bbd-55a4-8f50-999d058ab07e

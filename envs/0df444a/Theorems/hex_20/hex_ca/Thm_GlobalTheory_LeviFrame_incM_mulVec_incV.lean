@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ca.Thm_GlobalTheory_LeviFrame_incM_mulVec_incV
 -- name    : GlobalTheory.LeviFrame.incM_mulVec_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:01.812611+00:00
 -- url     : https://prove2.me/theorems/20ca3713-c41b-56dd-a402-e31aed3dbcef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2e.Thm_GlobalTheory_Hk3_StepX_stepX_hk
 -- name    : GlobalTheory.Hk3.StepX.stepX_hk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:43:11.076317+00:00
 -- url     : https://prove2.me/theorems/6c2e35de-5cca-574e-beee-f426401a5dbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9c.Thm_GlobalTheory_CompHS_FunDer_le_preimage_of_unique
 -- name    : GlobalTheory.CompHS.FunDer.le_preimage_of_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:08.544579+00:00
 -- url     : https://prove2.me/theorems/389caadb-1a60-5cd7-91a0-c8442ce992fc

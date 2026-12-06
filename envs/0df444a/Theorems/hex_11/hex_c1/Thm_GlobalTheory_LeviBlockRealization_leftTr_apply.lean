@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c1.Thm_GlobalTheory_LeviBlockRealization_leftTr_apply
 -- name    : GlobalTheory.LeviBlockRealization.leftTr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:42.602148+00:00
 -- url     : https://prove2.me/theorems/11c12cb6-1e9a-5546-9399-eb55c5b30d98

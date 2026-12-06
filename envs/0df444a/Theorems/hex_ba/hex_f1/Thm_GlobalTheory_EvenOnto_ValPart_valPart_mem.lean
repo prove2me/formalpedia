@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f1.Thm_GlobalTheory_EvenOnto_ValPart_valPart_mem
 -- name    : GlobalTheory.EvenOnto.ValPart.valPart_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:16:18.180048+00:00
 -- url     : https://prove2.me/theorems/baf1e227-2855-5782-a26b-20d8211ce31b

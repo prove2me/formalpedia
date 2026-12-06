@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5c.Thm_PositivityTheory_SiegelWeilFormula_KLI_even_im_hermitian_sub
 -- name    : PositivityTheory.SiegelWeilFormula.KLI.even_im_hermitian_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:06:41.400228+00:00
 -- url     : https://prove2.me/theorems/295c081a-120c-52ec-82d3-68ac5c466461

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6d.Thm_PositivityTheory_ThKF_A_phB_e
 -- name    : PositivityTheory.ThKF.A.phB_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:36:06.60408+00:00
 -- url     : https://prove2.me/theorems/306d0215-17ec-5a25-b9e8-1d38ff585dfd

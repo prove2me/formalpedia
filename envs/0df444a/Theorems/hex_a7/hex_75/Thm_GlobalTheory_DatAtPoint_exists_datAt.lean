@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_75.Thm_GlobalTheory_DatAtPoint_exists_datAt
 -- name    : GlobalTheory.DatAtPoint.exists_datAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:34:22.355026+00:00
 -- url     : https://prove2.me/theorems/a775db32-d8c0-5f89-94d6-fb6da293dc49

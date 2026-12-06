@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9c.Thm_GlobalTheory_exp_two_pi_I_div_mul_eq_stdAddChar_mul
 -- name    : GlobalTheory.exp_two_pi_I_div_mul_eq_stdAddChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:15:48.059623+00:00
 -- url     : https://prove2.me/theorems/ad9ccf99-6c7d-57b0-aa4c-c14e1de8894b

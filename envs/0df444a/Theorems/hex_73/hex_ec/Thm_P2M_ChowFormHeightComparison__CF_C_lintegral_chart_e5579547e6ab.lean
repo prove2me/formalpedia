@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ec.Thm_P2M_ChowFormHeightComparison__CF_C_lintegral_chart_e5579547e6ab
 -- name    : P2M_ChowFormHeightComparison__CF_C_lintegral_chart_e5579547e6ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:05:45.076245+00:00
 -- url     : https://prove2.me/theorems/73eceb00-f196-5267-a8f5-c516eb6539cf

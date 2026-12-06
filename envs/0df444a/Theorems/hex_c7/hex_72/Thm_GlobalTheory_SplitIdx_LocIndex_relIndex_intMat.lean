@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_72.Thm_GlobalTheory_SplitIdx_LocIndex_relIndex_intMat
 -- name    : GlobalTheory.SplitIdx.LocIndex.relIndex_intMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:24:53.209154+00:00
 -- url     : https://prove2.me/theorems/c772c371-9336-51f6-acbf-e90b9f70f4c0

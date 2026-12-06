@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0b.Thm_WeakCosmicCensorship_gauss_ambient_side_eq_zero
 -- name    : WeakCosmicCensorship.gauss_ambient_side_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:50.359114+00:00
 -- url     : https://prove2.me/theorems/a00b7642-827b-5b7a-bbb7-c53d6571a875

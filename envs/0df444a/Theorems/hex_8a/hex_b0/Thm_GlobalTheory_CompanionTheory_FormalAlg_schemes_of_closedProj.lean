@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b0.Thm_GlobalTheory_CompanionTheory_FormalAlg_schemes_of_closedProj
 -- name    : GlobalTheory.CompanionTheory.FormalAlg.schemes_of_closedProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:34:46.521574+00:00
 -- url     : https://prove2.me/theorems/8ab0d5e2-a0bf-574b-ad1f-efd91f2254af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4f.Thm_GlobalTheory_FinalJoin_laws_short_of_deltaOK
 -- name    : GlobalTheory.FinalJoin.laws_short_of_deltaOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:44:59.184032+00:00
 -- url     : https://prove2.me/theorems/474f92c5-ff8f-5122-bf25-e5cb06526b0e

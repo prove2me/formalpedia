@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7e.Thm_P2M_GlobalTheory_HeckeLifts__untw_of_hH_ba9448070661
 -- name    : P2M_GlobalTheory_HeckeLifts__untw_of_hH_ba9448070661
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:07.025201+00:00
 -- url     : https://prove2.me/theorems/ab7eafd4-cf7f-5ac5-8d00-04a6a7c79370

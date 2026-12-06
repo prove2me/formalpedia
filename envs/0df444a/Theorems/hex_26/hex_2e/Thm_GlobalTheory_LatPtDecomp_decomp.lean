@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2e.Thm_GlobalTheory_LatPtDecomp_decomp
 -- name    : GlobalTheory.LatPtDecomp.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:00:23.902315+00:00
 -- url     : https://prove2.me/theorems/262ea70d-035d-54e8-8668-af601558c954

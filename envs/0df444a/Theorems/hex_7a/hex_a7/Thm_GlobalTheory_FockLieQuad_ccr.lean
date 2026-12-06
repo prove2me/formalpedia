@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a7.Thm_GlobalTheory_FockLieQuad_ccr
 -- name    : GlobalTheory.FockLieQuad.ccr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:58:26.04945+00:00
 -- url     : https://prove2.me/theorems/7aa74baf-0137-59da-968a-267123ecf845

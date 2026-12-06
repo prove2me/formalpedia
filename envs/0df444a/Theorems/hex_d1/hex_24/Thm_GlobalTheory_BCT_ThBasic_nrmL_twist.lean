@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_24.Thm_GlobalTheory_BCT_ThBasic_nrmL_twist
 -- name    : GlobalTheory.BCT.ThBasic.nrmL_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:54:26.494788+00:00
 -- url     : https://prove2.me/theorems/d12477b3-7b40-5f38-b3e6-ada7d88c0076

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fb.Thm_GlobalTheory_LocFinU_locFin
 -- name    : GlobalTheory.LocFinU.locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:59:44.174774+00:00
 -- url     : https://prove2.me/theorems/38fb815a-3272-507d-a278-2211168423d7

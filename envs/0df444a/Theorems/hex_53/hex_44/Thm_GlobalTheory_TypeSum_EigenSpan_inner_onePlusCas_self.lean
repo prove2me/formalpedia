@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_44.Thm_GlobalTheory_TypeSum_EigenSpan_inner_onePlusCas_self
 -- name    : GlobalTheory.TypeSum.EigenSpan.inner_onePlusCas_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:08.183869+00:00
 -- url     : https://prove2.me/theorems/5344d324-74fc-567e-a9ee-16f81b95c03c

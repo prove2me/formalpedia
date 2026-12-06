@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a1.Thm_GlobalTheory_BesselSchur_bessel_schur
 -- name    : GlobalTheory.BesselSchur.bessel_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:58:02.78236+00:00
 -- url     : https://prove2.me/theorems/93a15d7e-a0a3-5695-a587-dc79d5f90e5c

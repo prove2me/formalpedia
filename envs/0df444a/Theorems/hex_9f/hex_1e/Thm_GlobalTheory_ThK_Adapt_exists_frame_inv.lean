@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1e.Thm_GlobalTheory_ThK_Adapt_exists_frame_inv
 -- name    : GlobalTheory.ThK.Adapt.exists_frame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:20.343024+00:00
 -- url     : https://prove2.me/theorems/9f1ebe9e-7104-5748-bee1-1f3f17b47953

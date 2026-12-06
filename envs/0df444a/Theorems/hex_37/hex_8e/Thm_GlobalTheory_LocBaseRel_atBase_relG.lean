@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8e.Thm_GlobalTheory_LocBaseRel_atBase_relG
 -- name    : GlobalTheory.LocBaseRel.atBase_relG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:41:04.267854+00:00
 -- url     : https://prove2.me/theorems/378e1a3b-e862-53c1-bad2-f22d7949c0d8

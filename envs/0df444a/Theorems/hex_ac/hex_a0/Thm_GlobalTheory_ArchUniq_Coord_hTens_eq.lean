@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a0.Thm_GlobalTheory_ArchUniq_Coord_hTens_eq
 -- name    : GlobalTheory.ArchUniq.Coord.hTens_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:33.623873+00:00
 -- url     : https://prove2.me/theorems/aca06e0f-980f-5ee5-82dd-98cc2f86c7db

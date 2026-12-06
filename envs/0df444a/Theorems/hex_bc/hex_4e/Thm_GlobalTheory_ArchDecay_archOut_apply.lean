@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4e.Thm_GlobalTheory_ArchDecay_archOut_apply
 -- name    : GlobalTheory.ArchDecay.archOut_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:11.954273+00:00
 -- url     : https://prove2.me/theorems/bc4e560f-e270-57ae-b532-fd5d97b67c08

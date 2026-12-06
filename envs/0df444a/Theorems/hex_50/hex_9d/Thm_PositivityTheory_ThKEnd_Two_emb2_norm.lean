@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9d.Thm_PositivityTheory_ThKEnd_Two_emb2_norm
 -- name    : PositivityTheory.ThKEnd.Two.emb2_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:15:00.517783+00:00
 -- url     : https://prove2.me/theorems/509d2220-a94e-5b7b-97cd-75e6436c371e

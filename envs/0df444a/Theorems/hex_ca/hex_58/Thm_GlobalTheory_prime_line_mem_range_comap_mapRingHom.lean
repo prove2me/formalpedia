@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_58.Thm_GlobalTheory_prime_line_mem_range_comap_mapRingHom
 -- name    : GlobalTheory.prime_line_mem_range_comap_mapRingHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:17.514482+00:00
 -- url     : https://prove2.me/theorems/ca58487b-9d4c-532c-bf8a-63e3e8bf7128

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_00.Thm_GlobalTheory_ThK_TorusCentre_form_yx
 -- name    : GlobalTheory.ThK.TorusCentre.form_yx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:07:03.202274+00:00
 -- url     : https://prove2.me/theorems/22006f37-6936-58bb-9ca7-50a27ade3423

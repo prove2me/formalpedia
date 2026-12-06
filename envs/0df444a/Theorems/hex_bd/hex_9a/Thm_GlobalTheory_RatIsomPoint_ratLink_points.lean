@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_9a.Thm_GlobalTheory_RatIsomPoint_ratLink_points
 -- name    : GlobalTheory.RatIsomPoint.ratLink_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T18:23:59.924157+00:00
 -- url     : https://prove2.me/theorems/bd9aeb30-4164-590c-bda4-34d724bf55f8

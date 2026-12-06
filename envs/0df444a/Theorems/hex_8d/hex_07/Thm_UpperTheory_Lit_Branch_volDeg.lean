@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_07.Thm_UpperTheory_Lit_Branch_volDeg
 -- name    : UpperTheory.Lit.Branch.volDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:39:38.924475+00:00
 -- url     : https://prove2.me/theorems/8d07c8ff-595b-5ace-8357-c54f3fdc012c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e7.Thm_GlobalTheory_exists_kHighest_real_of_finiteDimensional
 -- name    : GlobalTheory.exists_kHighest_real_of_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:17.284231+00:00
 -- url     : https://prove2.me/theorems/77e71035-b95b-5e42-80ec-a0e0ba1e47fd

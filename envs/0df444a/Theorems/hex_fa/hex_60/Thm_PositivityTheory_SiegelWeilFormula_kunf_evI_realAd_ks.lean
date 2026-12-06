@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_60.Thm_PositivityTheory_SiegelWeilFormula_kunf_evI_realAd_ks
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.evI_realAd_ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:44.252351+00:00
 -- url     : https://prove2.me/theorems/fa60aef2-4e27-5caa-b255-f9e0dd738190

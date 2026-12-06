@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_06.Thm_GlobalTheory_Up_DivCorePf_divCore_of
 -- name    : GlobalTheory.Up.DivCorePf.divCore_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:14.923579+00:00
 -- url     : https://prove2.me/theorems/80068779-913e-551c-88e7-dcd8910f299f

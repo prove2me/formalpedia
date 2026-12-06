@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2e.Thm_GlobalTheory_UnfoldSum_sumAgree
 -- name    : GlobalTheory.UnfoldSum.sumAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:48:55.962482+00:00
 -- url     : https://prove2.me/theorems/ea2e96ad-56fd-5688-96b2-77b6c72e4e92

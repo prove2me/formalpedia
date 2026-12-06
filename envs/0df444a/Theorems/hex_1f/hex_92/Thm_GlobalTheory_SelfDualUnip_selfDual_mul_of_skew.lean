@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_92.Thm_GlobalTheory_SelfDualUnip_selfDual_mul_of_skew
 -- name    : GlobalTheory.SelfDualUnip.selfDual_mul_of_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:14.999214+00:00
 -- url     : https://prove2.me/theorems/1f92dbf9-1c02-53f1-926e-5adbc4f86487

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a1.Thm_GlobalTheory_Mem_Col2_InEx_lg_colIn
 -- name    : GlobalTheory.Mem.Col2.InEx.lg_colIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:55:25.723029+00:00
 -- url     : https://prove2.me/theorems/99a1ac9a-55dd-51cf-8e6e-d529c8b6045b

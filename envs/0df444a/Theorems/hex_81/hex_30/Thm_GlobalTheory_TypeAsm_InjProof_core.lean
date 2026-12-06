@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_30.Thm_GlobalTheory_TypeAsm_InjProof_core
 -- name    : GlobalTheory.TypeAsm.InjProof.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:31.618294+00:00
 -- url     : https://prove2.me/theorems/8130ad68-206e-5e47-8e44-67a588ea8dbe

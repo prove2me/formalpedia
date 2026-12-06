@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b5.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables_key_convergence_laplace_lim
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables_key_convergence_laplace_lim
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T23:11:25.958983+00:00
 -- url     : https://prove2.me/theorems/8bb5e314-96b5-5fa5-a8e9-e637f90762ae

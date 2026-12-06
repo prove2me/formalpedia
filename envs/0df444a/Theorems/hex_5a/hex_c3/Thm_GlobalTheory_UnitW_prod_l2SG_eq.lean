@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c3.Thm_GlobalTheory_UnitW_prod_l2SG_eq
 -- name    : GlobalTheory.UnitW.prod_l2SG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:43.680624+00:00
 -- url     : https://prove2.me/theorems/5ac34e67-3a54-52a4-a403-33a9b0295bb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_85.Thm_GlobalTheory_UnfoldRat_integral_unfold
 -- name    : GlobalTheory.UnfoldRat.integral_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:30.195856+00:00
 -- url     : https://prove2.me/theorems/fd851122-9c96-50e3-9955-eba3b8ca9db4

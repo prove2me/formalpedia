@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_32.Thm_GlobalTheory_VB_eq_zero_of_forall_hom_app_eq_zero
 -- name    : GlobalTheory.VB.eq_zero_of_forall_hom_app_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:29.202032+00:00
 -- url     : https://prove2.me/theorems/02325f44-ead8-5ae7-ab5c-58f8c09caefa

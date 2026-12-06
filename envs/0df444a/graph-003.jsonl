@@ -53744,7 +53744,7 @@
 {"parent": "CharonChurn.Main.lemma_19", "child": "CharonChurn_Main_Execution", "via": ["statement"]}
 {"parent": "CharonChurn.Main.lemma_20", "child": "CharonChurn_Main_Execution", "via": ["statement"]}
 {"parent": "CharonChurn.Main.lemma_21", "child": "CharonChurn_Main_Execution", "via": ["statement"]}
-{"parent": "CharonChurn.Main.lemma_6", "child": "CharonChurn_Main_Connectivity", "via": ["statement"]}
+{"parent": "CharonChurn.Main.lemma_6", "child": "CharonChurn_Main_Connectivity", "via": ["solution", "statement"]}
 {"parent": "CharonChurn.Main.lemma_7", "child": "CharonChurn_Main_Connectivity", "via": ["solution", "statement"]}
 {"parent": "CharonChurn.Main.lemma_8", "child": "CharonChurn_Main_Network", "via": ["solution", "statement"]}
 {"parent": "CharonChurn.Main.lemma_9", "child": "CharonChurn_Main_Network", "via": ["statement"]}

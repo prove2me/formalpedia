@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b4.Thm_GlobalTheory_exists_perm_rows_leading_minors_ne_zero_of_det_ne_zero
 -- name    : GlobalTheory.exists_perm_rows_leading_minors_ne_zero_of_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:07.21374+00:00
 -- url     : https://prove2.me/theorems/f6b4d232-e37a-5467-9320-a63d85fe1896

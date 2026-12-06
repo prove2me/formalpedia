@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_05.Thm_Formalism_L2_GlobalTheoryTheory_Br_stabiliser_bijective_of_fixed
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stabiliser_bijective_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:58:18.932009+00:00
 -- url     : https://prove2.me/theorems/af05caab-8067-525a-a01d-b3c0f55a65e7

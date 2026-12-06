@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f1.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_coef_QL
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.coef_QL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:54:10.127613+00:00
 -- url     : https://prove2.me/theorems/10f1a052-78b2-51df-bff0-d25ee0be35f3

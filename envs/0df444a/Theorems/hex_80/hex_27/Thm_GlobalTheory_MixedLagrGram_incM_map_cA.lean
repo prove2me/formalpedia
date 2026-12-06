@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_27.Thm_GlobalTheory_MixedLagrGram_incM_map_cA
 -- name    : GlobalTheory.MixedLagrGram.incM_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:58.514389+00:00
 -- url     : https://prove2.me/theorems/802772f2-9027-57bc-a018-dfa50f62fe0c

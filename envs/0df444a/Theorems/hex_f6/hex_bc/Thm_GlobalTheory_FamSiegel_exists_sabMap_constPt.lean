@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bc.Thm_GlobalTheory_FamSiegel_exists_sabMap_constPt
 -- name    : GlobalTheory.FamSiegel.exists_sabMap_constPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:07:38.981939+00:00
 -- url     : https://prove2.me/theorems/f6bcb0d2-96a7-56a3-b84d-465d24de66fe

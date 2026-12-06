@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c9.Thm_GlobalTheory_ThetaBound_Ext_integral_of_frMap
 -- name    : GlobalTheory.ThetaBound.Ext.integral_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:40:26.797314+00:00
 -- url     : https://prove2.me/theorems/3cc9c3ec-90dc-59ae-a028-33e4fe461467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_98.Thm_GlobalTheory_LvT_Pts_redL_add
 -- name    : GlobalTheory.LvT.Pts.redL_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:53:28.580719+00:00
 -- url     : https://prove2.me/theorems/56982ec6-33a6-59fa-9045-23bc69e90e4e

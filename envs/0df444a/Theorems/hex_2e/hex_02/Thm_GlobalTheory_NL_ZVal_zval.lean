@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_02.Thm_GlobalTheory_NL_ZVal_zval
 -- name    : GlobalTheory.NL.ZVal.zval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:43:15.277124+00:00
 -- url     : https://prove2.me/theorems/2e02d578-1cb7-5cf5-823c-72a4ea4ac059

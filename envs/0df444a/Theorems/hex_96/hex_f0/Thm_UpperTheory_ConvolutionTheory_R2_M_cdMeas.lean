@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f0.Thm_UpperTheory_ConvolutionTheory_R2_M_cdMeas
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cdMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:44:26.562628+00:00
 -- url     : https://prove2.me/theorems/96f08fdf-c530-5f9e-9244-e3f0feee1bf8

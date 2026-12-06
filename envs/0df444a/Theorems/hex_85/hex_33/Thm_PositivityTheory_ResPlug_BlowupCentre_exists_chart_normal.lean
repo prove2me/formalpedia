@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_33.Thm_PositivityTheory_ResPlug_BlowupCentre_exists_chart_normal
 -- name    : PositivityTheory.ResPlug.BlowupCentre.exists_chart_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:59:47.254012+00:00
 -- url     : https://prove2.me/theorems/85330caa-d17f-5c85-879c-a0f642b3ae04

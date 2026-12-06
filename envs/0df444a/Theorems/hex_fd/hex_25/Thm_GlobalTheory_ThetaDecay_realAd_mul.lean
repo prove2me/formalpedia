@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_25.Thm_GlobalTheory_ThetaDecay_realAd_mul
 -- name    : GlobalTheory.ThetaDecay.realAd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:38:32.66261+00:00
 -- url     : https://prove2.me/theorems/fd25808e-6881-5a9c-ad92-3ec1f44b5a56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8f.Thm_GlobalTheory_Dict_ThetaPt_theta_bound_ortho
 -- name    : GlobalTheory.Dict.ThetaPt.theta_bound_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:12:31.937273+00:00
 -- url     : https://prove2.me/theorems/7b8fee64-1fd2-5199-a626-bd8dfe2627ac

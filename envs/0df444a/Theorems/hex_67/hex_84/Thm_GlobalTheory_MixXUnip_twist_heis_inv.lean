@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_84.Thm_GlobalTheory_MixXUnip_twist_heis_inv
 -- name    : GlobalTheory.MixXUnip.twist_heis_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:06:46.843662+00:00
 -- url     : https://prove2.me/theorems/67845729-1d9d-554f-bb20-8cc159b6ab1f

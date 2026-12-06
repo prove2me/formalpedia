@@ -1,0 +1,29 @@
+-- Prove2me | solution 2 for PositivityTheory.SiegelWeilFormula.SwLocFin.locFinX
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T04:11:17.770738+00:00
+-- url     : https://prove2.me/submissions/5aac58b9-7e7b-49ed-8dc3-3c603520cc9e
+
+import Definitions.hex_05.hex_23.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_LocFin2OfX
+import Definitions.hex_b4.hex_28.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_SetIntegralCharEqZero
+import Definitions.hex_6a.hex_ad.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_ExistsLatticeNormGePow
+import Definitions.hex_8a.hex_b5.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_PsiVTrPairAddLeft
+import Definitions.hex_2d.hex_42.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_LocFin2
+import Theorems.hex_e9.hex_5c.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_convP
+import Theorems.hex_09.hex_e1.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_dualP
+import Theorems.hex_9c.hex_b0.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_locFinX_of
+import Theorems.hex_ad.hex_75.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_shellP
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.SwLocFin
+namespace PositivityTheory.SiegelWeilFormula.SwLocFin
+theorem _root_.solution : PositivityTheory.SiegelWeilFormula.Gen.LocFinX := locFinX_of shellP convP dualP
+end PositivityTheory.SiegelWeilFormula.SwLocFin

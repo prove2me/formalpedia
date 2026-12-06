@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_11.Thm_GlobalTheory_UAut_NoLower_parFlag_no_lower
 -- name    : GlobalTheory.UAut.NoLower.parFlag_no_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:00:32.934349+00:00
 -- url     : https://prove2.me/theorems/7611f3af-67c6-5bf1-bdf2-67e103d6491e

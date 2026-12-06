@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2e.Thm_GlobalTheory_ChF_colength_bound_split_place_chart
 -- name    : GlobalTheory.ChF.colength_bound_split_place_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:40:52.708675+00:00
 -- url     : https://prove2.me/theorems/ac2e8dda-65e4-574b-8d63-e88a28080fac

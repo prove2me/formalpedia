@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6d.Thm_GlobalTheory_UnipCocptForm_form_add
 -- name    : GlobalTheory.UnipCocptForm.form_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:57.459553+00:00
 -- url     : https://prove2.me/theorems/c86d543e-d4c2-5716-9fff-8010cdf32ab5

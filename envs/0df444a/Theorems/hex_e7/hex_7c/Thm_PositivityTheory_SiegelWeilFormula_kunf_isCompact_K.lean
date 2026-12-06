@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7c.Thm_PositivityTheory_SiegelWeilFormula_kunf_isCompact_K
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.isCompact_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:12:05.861507+00:00
 -- url     : https://prove2.me/theorems/e77cd127-7149-50df-957e-3b7ec8091e96

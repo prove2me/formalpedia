@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cd.Thm_GlobalTheory_ArchLocality_snd_eq_zero_of_at
 -- name    : GlobalTheory.ArchLocality.snd_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:34:07.77784+00:00
 -- url     : https://prove2.me/theorems/86cd3080-f3bb-5d8d-96cc-785ec5eaf819

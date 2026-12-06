@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1c.Thm_GlobalTheory_SymCob_step
 -- name    : GlobalTheory.SymCob.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:53.892172+00:00
 -- url     : https://prove2.me/theorems/cd1cfb74-c931-5d61-802c-b70d40a7c7d0

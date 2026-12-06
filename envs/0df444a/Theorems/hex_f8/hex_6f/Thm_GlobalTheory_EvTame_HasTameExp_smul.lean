@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6f.Thm_GlobalTheory_EvTame_HasTameExp_smul
 -- name    : GlobalTheory.EvTame.HasTameExp.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:34.624863+00:00
 -- url     : https://prove2.me/theorems/f86fc156-6aaf-524c-90ee-03cab03a4d8b

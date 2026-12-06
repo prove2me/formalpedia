@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_80.Thm_GlobalTheory_TrUnitLat_stab_torEmb_iff
 -- name    : GlobalTheory.TrUnitLat.stab_torEmb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:14.723478+00:00
 -- url     : https://prove2.me/theorems/4b80bd32-4275-55e3-8176-4990ca71c624

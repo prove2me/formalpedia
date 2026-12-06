@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_82.Thm_GlobalTheory_SeeConjGroup_Bwd_tab_loc
 -- name    : GlobalTheory.SeeConjGroup.Bwd.tab_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:52:21.320914+00:00
 -- url     : https://prove2.me/theorems/c9825c2b-56f7-5a1c-aa73-edc89606b48a

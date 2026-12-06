@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_73.Thm_GlobalTheory_UnitaryClasses_one_of
 -- name    : GlobalTheory.UnitaryClasses.one_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:57.652486+00:00
 -- url     : https://prove2.me/theorems/ad735dab-a106-5842-96a1-3dfda1d1998f

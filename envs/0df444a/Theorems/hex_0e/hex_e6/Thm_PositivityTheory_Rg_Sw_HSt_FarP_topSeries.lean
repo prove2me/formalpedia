@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e6.Thm_PositivityTheory_Rg_Sw_HSt_FarP_topSeries
 -- name    : PositivityTheory.Rg.Sw.HSt.FarP.topSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:02:13.955354+00:00
 -- url     : https://prove2.me/theorems/0ee6cc13-4642-5e60-80d4-75c236cd9bd6

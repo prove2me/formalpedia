@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4b.Thm_UpperTheory_V_Z_Kato_Sym_kumUn
 -- name    : UpperTheory.V.Z.Kato.Sym.kumUn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:45:52.477852+00:00
 -- url     : https://prove2.me/theorems/384b221e-04ad-53d7-a43a-c73188685896

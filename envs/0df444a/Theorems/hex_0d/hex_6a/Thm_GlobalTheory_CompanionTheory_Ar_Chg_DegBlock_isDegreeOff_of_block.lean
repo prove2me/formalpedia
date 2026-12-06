@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6a.Thm_GlobalTheory_CompanionTheory_Ar_Chg_DegBlock_isDegreeOff_of_block
 -- name    : GlobalTheory.CompanionTheory.Ar.Chg.DegBlock.isDegreeOff_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:01:26.036207+00:00
 -- url     : https://prove2.me/theorems/0d6ac3eb-49b9-5982-a8bc-012cff9a62d7

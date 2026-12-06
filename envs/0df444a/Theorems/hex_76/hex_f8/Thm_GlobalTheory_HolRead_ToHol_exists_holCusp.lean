@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f8.Thm_GlobalTheory_HolRead_ToHol_exists_holCusp
 -- name    : GlobalTheory.HolRead.ToHol.exists_holCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:52:06.959194+00:00
 -- url     : https://prove2.me/theorems/76f81359-4125-55ff-81c3-bb266d7e6e59

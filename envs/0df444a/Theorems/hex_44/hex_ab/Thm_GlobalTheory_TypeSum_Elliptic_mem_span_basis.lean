@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ab.Thm_GlobalTheory_TypeSum_Elliptic_mem_span_basis
 -- name    : GlobalTheory.TypeSum.Elliptic.mem_span_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:33.321731+00:00
 -- url     : https://prove2.me/theorems/44abe335-550b-5b94-819b-18b044b33efb

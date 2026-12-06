@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_82.Thm_Formalism_L2_KerInert_be_props_at
 -- name    : Formalism.L2.KerInert.be_props_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T23:26:57.955582+00:00
 -- url     : https://prove2.me/theorems/4882ff98-ff28-5718-b696-93b2eeaf5981

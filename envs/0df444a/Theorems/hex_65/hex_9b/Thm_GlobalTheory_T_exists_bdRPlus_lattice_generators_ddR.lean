@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9b.Thm_GlobalTheory_T_exists_bdRPlus_lattice_generators_ddR
 -- name    : GlobalTheory.T.exists_bdRPlus_lattice_generators_ddR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:08:45.5217+00:00
 -- url     : https://prove2.me/theorems/659b0985-a128-5930-aa59-13bedfe60299

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bd.Thm_GlobalTheory_CompanionTheory_SphLine_locAlg_sphOne
 -- name    : GlobalTheory.CompanionTheory.SphLine.locAlg_sphOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:16:09.166463+00:00
 -- url     : https://prove2.me/theorems/6ebd7543-fab8-50e4-a145-3e75739b418b

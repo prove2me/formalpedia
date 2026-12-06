@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_00.Thm_PositivityTheory_RgEis_So_sgOne_of_parts
 -- name    : PositivityTheory.RgEis.So.sgOne_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:52.31149+00:00
 -- url     : https://prove2.me/theorems/5800de3f-2456-524d-9c1a-87b2e6b4cbbb

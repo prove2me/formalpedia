@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_70.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_ScaleFib_mass_scalT
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.ScaleFib.mass_scalT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:22:58.648307+00:00
 -- url     : https://prove2.me/theorems/4970c508-84c0-50ce-a348-cb00ff7f743f

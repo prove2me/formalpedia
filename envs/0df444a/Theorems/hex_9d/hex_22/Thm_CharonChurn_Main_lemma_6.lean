@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_22.Thm_CharonChurn_Main_lemma_6
 -- name    : CharonChurn.Main.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:55:11.677538+00:00
 -- url     : https://prove2.me/theorems/9d22a2b1-fbcf-4da6-b902-dd80d3e5109f

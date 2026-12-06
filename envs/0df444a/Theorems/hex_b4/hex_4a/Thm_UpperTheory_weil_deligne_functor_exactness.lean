@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4a.Thm_UpperTheory_weil_deligne_functor_exactness
 -- name    : UpperTheory.weil_deligne_functor_exactness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:51.331114+00:00
 -- url     : https://prove2.me/theorems/b44ad796-dc3c-53c8-928c-7f38768f1207

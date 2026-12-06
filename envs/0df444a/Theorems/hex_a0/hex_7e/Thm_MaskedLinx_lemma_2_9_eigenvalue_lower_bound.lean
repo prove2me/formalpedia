@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7e.Thm_MaskedLinx_lemma_2_9_eigenvalue_lower_bound
 -- name    : MaskedLinx.lemma_2_9_eigenvalue_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:41:48.287749+00:00
 -- url     : https://prove2.me/theorems/a07e9367-273b-4599-93d9-13b935bd07bc

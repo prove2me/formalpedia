@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bd.Thm_GlobalTheory_EvAdm_isOpen_scaledInt
 -- name    : GlobalTheory.EvAdm.isOpen_scaledInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:33:29.675482+00:00
 -- url     : https://prove2.me/theorems/e4bd5530-07d2-550d-ace3-2d949153fd2f

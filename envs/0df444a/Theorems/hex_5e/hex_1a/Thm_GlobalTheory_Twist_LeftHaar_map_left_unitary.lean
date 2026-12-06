@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1a.Thm_GlobalTheory_Twist_LeftHaar_map_left_unitary
 -- name    : GlobalTheory.Twist.LeftHaar.map_left_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:47.320725+00:00
 -- url     : https://prove2.me/theorems/5e1a8a51-f647-59e9-885b-f74cc0b16fa7

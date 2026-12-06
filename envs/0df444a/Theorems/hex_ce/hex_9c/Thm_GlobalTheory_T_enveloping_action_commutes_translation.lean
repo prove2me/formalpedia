@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9c.Thm_GlobalTheory_T_enveloping_action_commutes_translation
 -- name    : GlobalTheory.T.enveloping_action_commutes_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:24:24.323634+00:00
 -- url     : https://prove2.me/theorems/ce9c782c-afef-5093-8ecc-3b1d953005c0

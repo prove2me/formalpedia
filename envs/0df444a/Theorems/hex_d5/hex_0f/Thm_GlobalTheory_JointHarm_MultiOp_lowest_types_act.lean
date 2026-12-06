@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0f.Thm_GlobalTheory_JointHarm_MultiOp_lowest_types_act
 -- name    : GlobalTheory.JointHarm.MultiOp.lowest_types_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:09:48.986351+00:00
 -- url     : https://prove2.me/theorems/d50f7db2-0e91-571d-a351-b5519550a1d9

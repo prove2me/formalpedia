@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_46.Thm_GlobalTheory_EulerTw_GamInert_main
 -- name    : GlobalTheory.EulerTw.GamInert.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:12.384631+00:00
 -- url     : https://prove2.me/theorems/6c464d2f-cb86-5eb5-b40b-ac3078c611a5

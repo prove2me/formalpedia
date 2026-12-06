@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4a.Thm_GlobalTheory_ArchUniq_Coord_evI_realAd
 -- name    : GlobalTheory.ArchUniq.Coord.evI_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:43:06.034552+00:00
 -- url     : https://prove2.me/theorems/0c4a2688-119e-5940-a0f9-2d6f8298e181

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cf.Thm_GlobalTheory_St_G_Stabk_carry
 -- name    : GlobalTheory.St.G.Stabk.carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:19:55.265491+00:00
 -- url     : https://prove2.me/theorems/d6cf8e9e-cfed-580a-a31a-eceeffb7f918

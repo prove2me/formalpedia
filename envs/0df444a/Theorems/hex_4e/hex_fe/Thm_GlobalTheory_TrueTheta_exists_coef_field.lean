@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_fe.Thm_GlobalTheory_TrueTheta_exists_coef_field
 -- name    : GlobalTheory.TrueTheta.exists_coef_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:11.58666+00:00
 -- url     : https://prove2.me/theorems/4efe5948-ed60-5e09-a711-470adb6a1007

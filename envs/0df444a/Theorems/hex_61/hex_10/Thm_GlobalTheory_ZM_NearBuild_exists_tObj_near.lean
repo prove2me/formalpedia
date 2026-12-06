@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_10.Thm_GlobalTheory_ZM_NearBuild_exists_tObj_near
 -- name    : GlobalTheory.ZM.NearBuild.exists_tObj_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T22:53:48.047692+00:00
 -- url     : https://prove2.me/theorems/61105ea0-c350-5c31-aba1-67508bdff2ac

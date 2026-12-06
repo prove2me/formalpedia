@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ee.Thm_GlobalTheory_TwLatMul_col_eq
 -- name    : GlobalTheory.TwLatMul.col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:08.920181+00:00
 -- url     : https://prove2.me/theorems/c3eed577-70c0-5098-990c-928431b51c3b

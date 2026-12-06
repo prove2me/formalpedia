@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_85.Thm_GlobalTheory_VolumeIndep_isometryTransport
 -- name    : GlobalTheory.VolumeIndep.isometryTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:41.964361+00:00
 -- url     : https://prove2.me/theorems/388595c2-3336-58d5-ae2a-83ffe3ea1943

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_be.Thm_GlobalTheory_UnfoldLoss_MovedChosen_moved_loss
 -- name    : GlobalTheory.UnfoldLoss.MovedChosen.moved_loss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:35:26.69133+00:00
 -- url     : https://prove2.me/theorems/22be05f9-b7c5-5200-b510-75595da52a7b

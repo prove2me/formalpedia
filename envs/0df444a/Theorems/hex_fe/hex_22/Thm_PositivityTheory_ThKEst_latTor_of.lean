@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_22.Thm_PositivityTheory_ThKEst_latTor_of
 -- name    : PositivityTheory.ThKEst.latTor_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:02:07.877914+00:00
 -- url     : https://prove2.me/theorems/fe222047-f250-56ee-9f42-4ec3a5caed44

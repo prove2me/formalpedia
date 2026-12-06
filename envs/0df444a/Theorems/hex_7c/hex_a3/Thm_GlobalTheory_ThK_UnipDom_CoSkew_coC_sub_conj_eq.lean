@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a3.Thm_GlobalTheory_ThK_UnipDom_CoSkew_coC_sub_conj_eq
 -- name    : GlobalTheory.ThK.UnipDom.CoSkew.coC_sub_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:40:56.748332+00:00
 -- url     : https://prove2.me/theorems/7ca33951-0146-5510-9cca-c4958f3a4ecc

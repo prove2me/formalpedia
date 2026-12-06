@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9d.Thm_GlobalTheory_Hk3_StepX_at_It
 -- name    : GlobalTheory.Hk3.StepX.at_It
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:41:52.235872+00:00
 -- url     : https://prove2.me/theorems/079d986d-53cc-5cf9-8cf4-9022caf2d365

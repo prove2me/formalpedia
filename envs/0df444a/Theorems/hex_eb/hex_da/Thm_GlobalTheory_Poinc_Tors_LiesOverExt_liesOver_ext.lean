@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_da.Thm_GlobalTheory_Poinc_Tors_LiesOverExt_liesOver_ext
 -- name    : GlobalTheory.Poinc.Tors.LiesOverExt.liesOver_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:36:45.8843+00:00
 -- url     : https://prove2.me/theorems/ebda3c57-411b-593f-acee-27d434f79bdf

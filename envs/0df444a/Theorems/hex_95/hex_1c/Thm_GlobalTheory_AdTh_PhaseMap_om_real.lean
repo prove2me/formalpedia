@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1c.Thm_GlobalTheory_AdTh_PhaseMap_om_real
 -- name    : GlobalTheory.AdTh.PhaseMap.om_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:12.446496+00:00
 -- url     : https://prove2.me/theorems/951c99ce-cbb1-5f6e-abb3-0818f4685c22

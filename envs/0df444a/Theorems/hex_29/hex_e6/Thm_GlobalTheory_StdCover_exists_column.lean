@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e6.Thm_GlobalTheory_StdCover_exists_column
 -- name    : GlobalTheory.StdCover.exists_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:19:31.942834+00:00
 -- url     : https://prove2.me/theorems/29e611ed-98cb-588a-bdc5-2221c060fa8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_50.Thm_GlobalTheory_ThK_Dbl_offOpen
 -- name    : GlobalTheory.ThK.Dbl.offOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:50.479006+00:00
 -- url     : https://prove2.me/theorems/9d50858d-faf2-5056-a388-1c89fb229ebf

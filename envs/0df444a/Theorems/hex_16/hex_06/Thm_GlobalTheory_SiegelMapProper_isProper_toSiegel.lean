@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_06.Thm_GlobalTheory_SiegelMapProper_isProper_toSiegel
 -- name    : GlobalTheory.SiegelMapProper.isProper_toSiegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:58:15.22336+00:00
 -- url     : https://prove2.me/theorems/16061a27-1665-502a-b93f-fd90db83d05d

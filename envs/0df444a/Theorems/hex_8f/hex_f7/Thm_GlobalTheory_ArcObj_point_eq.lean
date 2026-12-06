@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f7.Thm_GlobalTheory_ArcObj_point_eq
 -- name    : GlobalTheory.ArcObj.point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:14:11.154513+00:00
 -- url     : https://prove2.me/theorems/8ff7db69-d8c1-5f31-a28f-0c13783eb3cf

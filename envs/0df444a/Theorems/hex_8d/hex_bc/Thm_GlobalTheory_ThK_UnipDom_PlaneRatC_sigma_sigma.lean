@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bc.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_sigma_sigma
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:28.736213+00:00
 -- url     : https://prove2.me/theorems/8dbc50ec-af44-545f-80fe-507650d9a8fd

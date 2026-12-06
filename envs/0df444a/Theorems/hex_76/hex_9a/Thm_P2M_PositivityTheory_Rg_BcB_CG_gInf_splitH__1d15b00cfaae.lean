@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9a.Thm_P2M_PositivityTheory_Rg_BcB_CG_gInf_splitH__1d15b00cfaae
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_gInf_splitH__1d15b00cfaae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:48.129553+00:00
 -- url     : https://prove2.me/theorems/769afce0-1225-5616-b9b4-b0f1a5dc9e69

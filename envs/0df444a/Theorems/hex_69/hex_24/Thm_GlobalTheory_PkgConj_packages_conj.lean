@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_24.Thm_GlobalTheory_PkgConj_packages_conj
 -- name    : GlobalTheory.PkgConj.packages_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:11:17.300517+00:00
 -- url     : https://prove2.me/theorems/69244bb6-cd32-5411-95b2-474151b270b4

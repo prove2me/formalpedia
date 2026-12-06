@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_48.Thm_P2M_GlobalTheory_LocalBlockEntries_mapBlocks_snd__8dffc456f57a
 -- name    : P2M_GlobalTheory_LocalBlockEntries_mapBlocks_snd__8dffc456f57a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:47:06.997342+00:00
 -- url     : https://prove2.me/theorems/0548b8c4-1547-560a-99c1-6e1a0516550f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a2.Thm_GlobalTheory_SysFin_ptSys_finite
 -- name    : GlobalTheory.SysFin.ptSys_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:24:06.275493+00:00
 -- url     : https://prove2.me/theorems/e0a29896-90ec-59ca-b258-d6d565ce51d2

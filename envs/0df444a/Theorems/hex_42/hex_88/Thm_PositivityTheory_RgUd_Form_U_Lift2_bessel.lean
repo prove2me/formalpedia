@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_88.Thm_PositivityTheory_RgUd_Form_U_Lift2_bessel
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:26:21.656185+00:00
 -- url     : https://prove2.me/theorems/42888f02-b5d3-5934-9b9e-03092ea21289

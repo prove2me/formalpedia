@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3f.Thm_GlobalTheory_Eis_SimplePoleModel_hypotheses_hold
 -- name    : GlobalTheory.Eis.SimplePoleModel.hypotheses_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:51.932881+00:00
 -- url     : https://prove2.me/theorems/9d3f82ce-4727-5193-9d29-f9984a190d74

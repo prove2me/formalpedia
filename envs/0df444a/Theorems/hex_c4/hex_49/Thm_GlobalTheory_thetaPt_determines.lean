@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_49.Thm_GlobalTheory_thetaPt_determines
 -- name    : GlobalTheory.thetaPt_determines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:38:46.700442+00:00
 -- url     : https://prove2.me/theorems/c4491638-d4df-5dd4-838f-c1cec998e1bb

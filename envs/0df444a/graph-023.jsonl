@@ -16489,15 +16489,15 @@
 {"parent": "MasekPaterson_Necessity_example", "child": "MasekPaterson_Necessity_editPaths", "via": ["statement"]}
 {"parent": "MasekPaterson_Necessity_example", "child": "MasekPaterson_Shared_editDist", "via": ["statement"]}
 {"parent": "MasekPaterson_Shared_steps", "child": "MasekPaterson_Shared_editDist", "via": ["statement"]}
-{"parent": "MaskedLinx.corollary_3_7_finite_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
+{"parent": "MaskedLinx.corollary_3_7_finite_optimal_scaling", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
 {"parent": "MaskedLinx.lemma_2_3_diagonal_monotone_concave", "child": "MaskedLinx_linxObjective", "via": ["statement"]}
-{"parent": "MaskedLinx.lemma_2_9_eigenvalue_lower_bound", "child": "MaskedLinx_linx", "via": ["statement"]}
+{"parent": "MaskedLinx.lemma_2_9_eigenvalue_lower_bound", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
 {"parent": "MaskedLinx.proposition_1_1_binary_optimal_scaling", "child": "MaskedLinx_IsOptimalSolution", "via": ["statement"]}
 {"parent": "MaskedLinx.proposition_1_1_binary_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
 {"parent": "MaskedLinx.proposition_3_1_diagonal_optimal_scaling", "child": "MaskedLinx_IsOptimalSolution", "via": ["statement"]}
 {"parent": "MaskedLinx.proposition_3_1_diagonal_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
 {"parent": "MaskedLinx.theorem_2_8_diagonal_optimal_solution", "child": "MaskedLinx_IsOptimalSolution", "via": ["statement"]}
-{"parent": "MaskedLinx.theorem_3_6_limits", "child": "MaskedLinx_linx", "via": ["statement"]}
+{"parent": "MaskedLinx.theorem_3_6_limits", "child": "MaskedLinx_linx", "via": ["solution", "statement"]}
 {"parent": "MaskedLinx.theorem_4_1_linear_gap_optimal_scaling", "child": "MaskedLinx_linx", "via": ["statement"]}
 {"parent": "MaskedLinx_IsOptimalSolution", "child": "MaskedLinx_feasibleSet", "via": ["statement"]}
 {"parent": "MaskedLinx_IsOptimalSolution", "child": "MaskedLinx_linxObjective", "via": ["statement"]}
@@ -27509,14 +27509,14 @@
 {"parent": "MatroidSensOracle.Supplement.theorem_9_9", "child": "MatroidSensOracle_MatroidOracle", "via": ["statement"]}
 {"parent": "MatroidSensOracle.Supplement.theorem_9_9", "child": "MatroidSensOracle_Supplement_OracleModels", "via": ["statement"]}
 {"parent": "MatroidSensOracle.Supplement.theorem_9_9", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
-{"parent": "MatroidSensOracle.lemma_2_1", "child": "MatroidSensOracle_CostMultigraph", "via": ["statement"]}
+{"parent": "MatroidSensOracle.lemma_2_1", "child": "MatroidSensOracle_CostMultigraph", "via": ["solution", "statement"]}
 {"parent": "MatroidSensOracle.lemma_2_2", "child": "MatroidSensOracle_AlgRAM", "via": ["statement"]}
 {"parent": "MatroidSensOracle.lemma_2_2", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
 {"parent": "MatroidSensOracle.lemma_2_4", "child": "MatroidSensOracle_LinearMatroid", "via": ["solution", "statement"]}
 {"parent": "MatroidSensOracle.lemma_3_4", "child": "MatroidSensOracle_LinearMatroid", "via": ["statement"]}
 {"parent": "MatroidSensOracle.lemma_3_6", "child": "MatroidSensOracle_LinearMatroid", "via": ["statement"]}
 {"parent": "MatroidSensOracle.lemma_5_1", "child": "MatroidSensOracle_Gadget", "via": ["statement"]}
-{"parent": "MatroidSensOracle.lemma_5_3", "child": "MatroidSensOracle_InputGraph", "via": ["statement"]}
+{"parent": "MatroidSensOracle.lemma_5_3", "child": "MatroidSensOracle_InputGraph", "via": ["solution", "statement"]}
 {"parent": "MatroidSensOracle.lemma_5_4", "child": "MatroidSensOracle_InputGraph", "via": ["statement"]}
 {"parent": "MatroidSensOracle.theorem_2_12", "child": "MatroidSensOracle_LinearMatroid", "via": ["statement"]}
 {"parent": "MatroidSensOracle.theorem_3_5", "child": "MatroidSensOracle_MatroidOracle", "via": ["statement"]}
@@ -27742,8 +27742,8 @@
 {"parent": "MaxCompForest.lemma_3_5", "child": "MaxCompForest_ratFeat", "via": ["statement"]}
 {"parent": "MaxCompForest.lemma_3_5", "child": "MaxCompForest_timeBound", "via": ["statement"]}
 {"parent": "MaxCompForest.lemma_3_5", "child": "OnlineCRS_Combine_Sym", "via": ["statement"]}
-{"parent": "MaxCompForest.lemma_4_1", "child": "MaxCompForest_condLoss", "via": ["statement"]}
-{"parent": "MaxCompForest.lemma_4_1", "child": "MaxCompForest_onLabels", "via": ["statement"]}
+{"parent": "MaxCompForest.lemma_4_1", "child": "MaxCompForest_condLoss", "via": ["solution", "statement"]}
+{"parent": "MaxCompForest.lemma_4_1", "child": "MaxCompForest_onLabels", "via": ["solution", "statement"]}
 {"parent": "MaxCompForest.lemma_C_1", "child": "CFLOutliers_OutputsWithin", "via": ["statement"]}
 {"parent": "MaxCompForest.lemma_C_1", "child": "MaxCompForest_encIndices", "via": ["statement"]}
 {"parent": "MaxCompForest.lemma_C_1", "child": "MaxCompForest_encRowIn", "via": ["statement"]}
@@ -47083,11 +47083,11 @@
 {"parent": "MetaSearch.Heyting.lemma_3_3", "child": "MetaSearch_Heyting_Machine", "via": ["statement"]}
 {"parent": "MetaSearch.Heyting.lemma_3_3", "child": "MetaSearch_Heyting_Refutation", "via": ["statement"]}
 {"parent": "MetaSearch.Heyting.lemma_3_3", "child": "MetaSearch_Heyting_SearchProblem", "via": ["statement"]}
-{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_Ideal", "via": ["statement"]}
-{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_JoinMeet", "via": ["statement"]}
-{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_Machine", "via": ["statement"]}
-{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_Refutation", "via": ["statement"]}
-{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_SearchProblem", "via": ["statement"]}
+{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_Ideal", "via": ["solution", "statement"]}
+{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_JoinMeet", "via": ["solution", "statement"]}
+{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_Machine", "via": ["solution", "statement"]}
+{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_Refutation", "via": ["solution", "statement"]}
+{"parent": "MetaSearch.Heyting.lemma_3_4", "child": "MetaSearch_Heyting_SearchProblem", "via": ["solution", "statement"]}
 {"parent": "MetaSearch.Heyting.lemma_3_5", "child": "MetaSearch_Heyting_Ideal", "via": ["statement"]}
 {"parent": "MetaSearch.Heyting.lemma_3_5", "child": "MetaSearch_Heyting_JoinMeet", "via": ["statement"]}
 {"parent": "MetaSearch.Heyting.lemma_3_5", "child": "MetaSearch_Heyting_Machine", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_42.Thm_UpperTheory_V_Lev_ssMove
 -- name    : UpperTheory.V.Lev.ssMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:22.723616+00:00
 -- url     : https://prove2.me/theorems/c0427057-8b9e-5dfb-b1fd-116166daa138

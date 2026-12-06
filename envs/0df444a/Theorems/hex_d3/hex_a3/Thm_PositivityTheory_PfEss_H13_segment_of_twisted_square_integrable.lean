@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a3.Thm_PositivityTheory_PfEss_H13_segment_of_twisted_square_integrable
 -- name    : PositivityTheory.PfEss.H13.segment_of_twisted_square_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:50:25.839826+00:00
 -- url     : https://prove2.me/theorems/d3a378af-de98-574c-91eb-0326ee8a934d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b6.Thm_GlobalTheory_AboveL_Model_existsUnique_restricts
 -- name    : GlobalTheory.AboveL.Model.existsUnique_restricts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:51:46.815036+00:00
 -- url     : https://prove2.me/theorems/c4b663e3-aa27-5484-931d-170c3e828278

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b7.Thm_GlobalTheory_WtInterlaceC_strictInterlace_of_good
 -- name    : GlobalTheory.WtInterlaceC.strictInterlace_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:54:42.246176+00:00
 -- url     : https://prove2.me/theorems/ccb7c25f-6cb6-51e5-8231-801e3e112d8f

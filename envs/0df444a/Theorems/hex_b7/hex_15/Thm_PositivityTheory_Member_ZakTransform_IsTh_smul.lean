@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_15.Thm_PositivityTheory_Member_ZakTransform_IsTh_smul
 -- name    : PositivityTheory.Member.ZakTransform.IsTh.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:36.720381+00:00
 -- url     : https://prove2.me/theorems/b7158508-ebec-51fa-8133-88d086d28f4f

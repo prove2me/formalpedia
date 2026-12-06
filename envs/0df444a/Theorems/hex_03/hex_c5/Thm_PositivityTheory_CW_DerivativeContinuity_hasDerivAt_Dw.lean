@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c5.Thm_PositivityTheory_CW_DerivativeContinuity_hasDerivAt_Dw
 -- name    : PositivityTheory.CW.DerivativeContinuity.hasDerivAt_Dw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T13:48:00.009565+00:00
 -- url     : https://prove2.me/theorems/03c5801b-2da5-5207-9236-2d9c699c0073

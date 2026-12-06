@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_78.Thm_Formalism_CohomologicalDescent_LR_real_of_skeleton
 -- name    : Formalism.CohomologicalDescent.LR.real_of_skeleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:14:05.43929+00:00
 -- url     : https://prove2.me/theorems/80788bd2-9eaf-592f-8bd0-9256419e26fc

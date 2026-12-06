@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_43.Thm_GlobalTheory_WachTensor_unitSumTensorDual
 -- name    : GlobalTheory.WachTensor.unitSumTensorDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:20:18.79195+00:00
 -- url     : https://prove2.me/theorems/a7437473-19b2-532f-9dd4-7155e2f2bc64

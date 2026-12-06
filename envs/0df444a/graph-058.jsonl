@@ -68127,17 +68127,17 @@
 {"parent": "PositivityTheory.HtPt.Gf.trivflag_mono", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GfMono", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Gf.trivflag_mono", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_IsPolLatticePlane", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Gf.trivflag_mono", "child": "Development_AutomorphicSpectrum_Statements_AlgebraStatements_HodgeTateNormComparison", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_WeilIsGrpPullbackOfCommute", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_WeilPairingBaseChangeUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GenWeil", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_PolBaseChangeOfRelAmpleLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PullCub", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHTFormOver", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_WeilIsGrpPullbackOfCommute", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_WeilPairingBaseChangeUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GenWeil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_PolBaseChangeOfRelAmpleLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_ThetaMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PullCub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHTFormOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.weilIs_fieldExt", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalTwistInjectiveStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalTwistInjectiveStatement", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ZelevinskyJacquet_FineJacquetModules_SegDefs", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalTwistInjectiveStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalTwistInjective", "via": ["statement"]}

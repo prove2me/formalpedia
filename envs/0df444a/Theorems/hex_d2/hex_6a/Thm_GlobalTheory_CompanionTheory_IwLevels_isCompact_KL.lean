@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_GlobalTheory_CompanionTheory_IwLevels_isCompact_KL
 -- name    : GlobalTheory.CompanionTheory.IwLevels.isCompact_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:55:51.95737+00:00
 -- url     : https://prove2.me/theorems/d26a1a5e-9b7f-58f2-bd20-0a39d38c8712

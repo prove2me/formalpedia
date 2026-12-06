@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_GlobalTheory_ThKLocSS_le_socleOver
 -- name    : GlobalTheory.ThKLocSS.le_socleOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:01.097973+00:00
 -- url     : https://prove2.me/theorems/d0277e0b-5e68-582b-8bd8-fbbcb8c592ab

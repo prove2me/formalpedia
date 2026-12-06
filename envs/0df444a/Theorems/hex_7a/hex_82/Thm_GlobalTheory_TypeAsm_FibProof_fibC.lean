@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_82.Thm_GlobalTheory_TypeAsm_FibProof_fibC
 -- name    : GlobalTheory.TypeAsm.FibProof.fibC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:45:35.712164+00:00
 -- url     : https://prove2.me/theorems/7a82e47b-fc1a-5216-9b9e-f18dde9f97bc

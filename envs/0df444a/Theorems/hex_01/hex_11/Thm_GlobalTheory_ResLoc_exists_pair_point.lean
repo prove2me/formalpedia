@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_11.Thm_GlobalTheory_ResLoc_exists_pair_point
 -- name    : GlobalTheory.ResLoc.exists_pair_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:20:09.614599+00:00
 -- url     : https://prove2.me/theorems/01111f38-0b24-5c51-9fcb-da427808962f

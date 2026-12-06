@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d4.Thm_GlobalTheory_resultant_ne_zero_of_separable_mul
 -- name    : GlobalTheory.resultant_ne_zero_of_separable_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:57.296872+00:00
 -- url     : https://prove2.me/theorems/98d4cf24-ac87-5d1b-acc6-a27330b8072e

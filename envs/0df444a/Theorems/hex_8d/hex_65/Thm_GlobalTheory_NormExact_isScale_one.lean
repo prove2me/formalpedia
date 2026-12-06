@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_65.Thm_GlobalTheory_NormExact_isScale_one
 -- name    : GlobalTheory.NormExact.isScale_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:36.550076+00:00
 -- url     : https://prove2.me/theorems/8d6556a4-c4cc-5c3f-9865-dcd317ee2883

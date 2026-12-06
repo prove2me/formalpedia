@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_45.Thm_GlobalTheory_GoodThetaBound_exists_ext
 -- name    : GlobalTheory.GoodThetaBound.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:37:09.772988+00:00
 -- url     : https://prove2.me/theorems/0445d9ac-639d-551f-b0a5-35137bad740c

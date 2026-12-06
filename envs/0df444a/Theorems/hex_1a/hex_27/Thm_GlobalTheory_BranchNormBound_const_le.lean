@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_27.Thm_GlobalTheory_BranchNormBound_const_le
 -- name    : GlobalTheory.BranchNormBound.const_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:23:08.996487+00:00
 -- url     : https://prove2.me/theorems/1a272e1c-d263-59ea-8154-c3839fa20ae0

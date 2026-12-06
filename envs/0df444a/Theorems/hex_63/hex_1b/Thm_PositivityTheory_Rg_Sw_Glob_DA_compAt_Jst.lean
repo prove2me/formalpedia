@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1b.Thm_PositivityTheory_Rg_Sw_Glob_DA_compAt_Jst
 -- name    : PositivityTheory.Rg.Sw.Glob.DA.compAt_Jst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:25.058099+00:00
 -- url     : https://prove2.me/theorems/631b5a63-b55f-5974-a9dd-1b8ae038bf8c

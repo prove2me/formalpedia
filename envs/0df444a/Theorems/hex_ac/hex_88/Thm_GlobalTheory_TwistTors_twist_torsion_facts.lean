@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_88.Thm_GlobalTheory_TwistTors_twist_torsion_facts
 -- name    : GlobalTheory.TwistTors.twist_torsion_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:48.054528+00:00
 -- url     : https://prove2.me/theorems/ac88aa60-ec62-5e84-969b-8760b666914f

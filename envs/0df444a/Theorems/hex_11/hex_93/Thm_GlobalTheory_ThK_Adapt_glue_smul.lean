@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_93.Thm_GlobalTheory_ThK_Adapt_glue_smul
 -- name    : GlobalTheory.ThK.Adapt.glue_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:45:11.750139+00:00
 -- url     : https://prove2.me/theorems/119377dd-5d29-5567-a564-9b55d1cbfd0d

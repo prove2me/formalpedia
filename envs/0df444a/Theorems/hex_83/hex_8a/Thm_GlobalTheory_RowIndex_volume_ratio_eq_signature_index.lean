@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8a.Thm_GlobalTheory_RowIndex_volume_ratio_eq_signature_index
 -- name    : GlobalTheory.RowIndex.volume_ratio_eq_signature_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:19:31.184487+00:00
 -- url     : https://prove2.me/theorems/838a320e-3ec4-583a-8b72-2ff0f6b6ef8e

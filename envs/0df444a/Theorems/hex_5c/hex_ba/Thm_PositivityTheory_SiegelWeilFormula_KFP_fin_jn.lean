@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ba.Thm_PositivityTheory_SiegelWeilFormula_KFP_fin_jn
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.fin_jn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:30.400639+00:00
 -- url     : https://prove2.me/theorems/5cbad91e-ffc2-5716-ba3f-f669ac36db42

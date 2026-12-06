@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ec.Thm_GlobalTheory_HL_StIntLat_stMat_int_iff
 -- name    : GlobalTheory.HL.StIntLat.stMat_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:03:05.612292+00:00
 -- url     : https://prove2.me/theorems/a8ecc0d6-5a2f-5b7e-8c6e-56e707492329

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8b.Thm_GlobalTheory_TrEll_cls_conj_torus
 -- name    : GlobalTheory.TrEll.cls_conj_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:34:17.974641+00:00
 -- url     : https://prove2.me/theorems/558beaf3-145c-53f1-ad92-9c5b99a8f24a

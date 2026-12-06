@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_88.Thm_GroundTheory_Automorphic_GJGlobal_thetaPairing_eq
 -- name    : GroundTheory.Automorphic.GJGlobal.thetaPairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:30.216104+00:00
 -- url     : https://prove2.me/theorems/3d88f941-efe8-5480-9fa5-391599e76194

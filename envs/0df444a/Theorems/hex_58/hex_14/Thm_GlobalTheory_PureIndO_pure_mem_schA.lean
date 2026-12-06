@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_14.Thm_GlobalTheory_PureIndO_pure_mem_schA
 -- name    : GlobalTheory.PureIndO.pure_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:49.713013+00:00
 -- url     : https://prove2.me/theorems/5814b2b5-2443-56e8-94dc-ba077e5e1056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_73.Thm_GlobalTheory_DownLift_SplitGen_mem_latDown
 -- name    : GlobalTheory.DownLift.SplitGen.mem_latDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:44.47809+00:00
 -- url     : https://prove2.me/theorems/ce736227-eb1a-51a2-9093-2424df6c944e

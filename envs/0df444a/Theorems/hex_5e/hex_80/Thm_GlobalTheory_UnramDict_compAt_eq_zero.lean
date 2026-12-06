@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_80.Thm_GlobalTheory_UnramDict_compAt_eq_zero
 -- name    : GlobalTheory.UnramDict.compAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:03.349479+00:00
 -- url     : https://prove2.me/theorems/5e80dcc9-cb8a-56ed-b508-fb793115d791

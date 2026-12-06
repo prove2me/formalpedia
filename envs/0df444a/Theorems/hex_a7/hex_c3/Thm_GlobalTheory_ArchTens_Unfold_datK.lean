@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c3.Thm_GlobalTheory_ArchTens_Unfold_datK
 -- name    : GlobalTheory.ArchTens.Unfold.datK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:35:33.363819+00:00
 -- url     : https://prove2.me/theorems/a7c38e7a-5090-5c8a-b188-24c3a8c85582

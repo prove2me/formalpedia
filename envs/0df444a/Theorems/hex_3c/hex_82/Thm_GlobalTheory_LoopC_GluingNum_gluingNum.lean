@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_82.Thm_GlobalTheory_LoopC_GluingNum_gluingNum
 -- name    : GlobalTheory.LoopC.GluingNum.gluingNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:14:48.623781+00:00
 -- url     : https://prove2.me/theorems/3c828aa9-ee31-5d71-9129-e20f1ae44e5b

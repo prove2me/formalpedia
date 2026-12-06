@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b2.Thm_GlobalTheory_VolOnto_homLat_le_span
 -- name    : GlobalTheory.VolOnto.homLat_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:04.187922+00:00
 -- url     : https://prove2.me/theorems/f2b269b6-0617-59fd-95a1-8d1d617ce589

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_cd.Thm_GlobalTheory_cayOp_pow_cayDet_pow
 -- name    : GlobalTheory.cayOp_pow_cayDet_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:20.924781+00:00
 -- url     : https://prove2.me/theorems/48cde2d7-d567-5fb7-8b8d-a32d43a5d7f3

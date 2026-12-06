@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_45.Thm_GlobalTheory_TowerSpaces_exists_tow
 -- name    : GlobalTheory.TowerSpaces.exists_tow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:50.610083+00:00
 -- url     : https://prove2.me/theorems/75459a26-c72d-5bee-af82-3cd2cdb14edb

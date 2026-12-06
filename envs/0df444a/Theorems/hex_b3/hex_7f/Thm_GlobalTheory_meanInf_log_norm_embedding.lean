@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7f.Thm_GlobalTheory_meanInf_log_norm_embedding
 -- name    : GlobalTheory.meanInf_log_norm_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:15:26.007487+00:00
 -- url     : https://prove2.me/theorems/b37fff14-5d07-588b-a5c7-35be774603bf

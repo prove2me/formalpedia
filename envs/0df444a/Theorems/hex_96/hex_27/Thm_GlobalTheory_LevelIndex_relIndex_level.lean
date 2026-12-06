@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_27.Thm_GlobalTheory_LevelIndex_relIndex_level
 -- name    : GlobalTheory.LevelIndex.relIndex_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:46:44.443851+00:00
 -- url     : https://prove2.me/theorems/962740d7-9d7e-5768-be5c-5c1c6dbc105c

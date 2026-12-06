@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_99.Thm_GlobalTheory_WildCycGen_main
 -- name    : GlobalTheory.WildCycGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:20:34.040619+00:00
 -- url     : https://prove2.me/theorems/fd993160-fb5a-5a5e-9995-7cf84422c3c7

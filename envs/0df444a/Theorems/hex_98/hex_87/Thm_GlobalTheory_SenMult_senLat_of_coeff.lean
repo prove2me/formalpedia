@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_87.Thm_GlobalTheory_SenMult_senLat_of_coeff
 -- name    : GlobalTheory.SenMult.senLat_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:43.868528+00:00
 -- url     : https://prove2.me/theorems/9887c159-e096-59c7-9b4a-c71b3e10adb6

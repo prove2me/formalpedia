@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b1.Thm_PositivityTheory_ThKF_good_std
 -- name    : PositivityTheory.ThKF.good_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:36.794438+00:00
 -- url     : https://prove2.me/theorems/e3b1c39e-af89-5473-8a85-ffb3b762e749

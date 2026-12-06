@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ef.Thm_PositivityTheory_Rg_BcB_G8_Fin_unitAE_holds
 -- name    : PositivityTheory.Rg.BcB.G8.Fin.unitAE_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:09:33.247617+00:00
 -- url     : https://prove2.me/theorems/73efc25a-6109-544c-add5-e0d10211ec2f

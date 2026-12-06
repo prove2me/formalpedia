@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_27.Thm_PositivityTheory_RgUd_TP_Nil_Fib2_fibre_quotient_holds
 -- name    : PositivityTheory.RgUd.TP.Nil.Fib2.fibre_quotient_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:51:04.929593+00:00
 -- url     : https://prove2.me/theorems/7d27e6d8-c9aa-5234-810c-634c96d00eef

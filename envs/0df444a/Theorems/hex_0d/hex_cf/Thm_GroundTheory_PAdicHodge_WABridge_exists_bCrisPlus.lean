@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cf.Thm_GroundTheory_PAdicHodge_WABridge_exists_bCrisPlus
 -- name    : GroundTheory.PAdicHodge.WABridge.exists_bCrisPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:42:01.0033+00:00
 -- url     : https://prove2.me/theorems/0dcfcd73-90f8-5f87-92da-c20e51f1f3dd

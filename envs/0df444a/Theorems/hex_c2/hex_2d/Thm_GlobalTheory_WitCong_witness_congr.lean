@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2d.Thm_GlobalTheory_WitCong_witness_congr
 -- name    : GlobalTheory.WitCong.witness_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:07.948853+00:00
 -- url     : https://prove2.me/theorems/c22de42e-0e32-58c8-99a9-472dcd887a3f

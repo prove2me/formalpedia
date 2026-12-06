@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_71.Thm_GlobalTheory_doubleCoset_finite_of_compactSupport
 -- name    : GlobalTheory.doubleCoset_finite_of_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:19.515605+00:00
 -- url     : https://prove2.me/theorems/dd71879e-42bd-510c-bbdd-b24842753364

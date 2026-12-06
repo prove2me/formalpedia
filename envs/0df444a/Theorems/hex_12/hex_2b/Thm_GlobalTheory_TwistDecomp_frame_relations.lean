@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2b.Thm_GlobalTheory_TwistDecomp_frame_relations
 -- name    : GlobalTheory.TwistDecomp.frame_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:25.781603+00:00
 -- url     : https://prove2.me/theorems/122b4c6e-0536-55e2-86bf-457ccd510394

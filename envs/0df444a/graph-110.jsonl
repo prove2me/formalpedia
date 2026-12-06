@@ -25853,7 +25853,7 @@
 {"parent": "GlobalTheory.Hk3.ConjMatch.match_conj", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsStepWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.ConjMatch.match_conj", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaVacuaMatchingConjugatePrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.ConjMatch.match_conj", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Hk3.ConjMatch.match_conj", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
+{"parent": "GlobalTheory.Hk3.ConjMatch.match_conj", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Hk3.ConjMatch.match_conj", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.LR.real_nondegenerate", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_DividedPowerZeroZeroVector", "via": ["solution", "statement"]}
 {"parent": "Formalism.CohomologicalDescent.LR.real_nondegenerate", "child": "Formalism_PieriBlockIdeals_StatementLR", "via": ["solution", "statement"]}
@@ -50210,23 +50210,23 @@
 {"parent": "GlobalTheory.HeckeTieCompare.exists_family", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RationalHeckeScalars", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeTieCompare.exists_family", "child": "Formalism.L2.Host.Frame.conj", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendByZeroSchwartzBruhatMap", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationValuesIntOfAdmissibleBaseStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfUnifOfSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TxCosetCriterionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesOfExpansionLawsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaConstantsEqDegenerationSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegraStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationDataTorsionStructureAlgClosedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationTorsionIdentificationWithPairingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FamiliesValuesCorrespondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaCoordinatesExistUniqueSeparatePointsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsProperOfThetaUnitInEveryCoset", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralDegenerationValues", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusTorsionPointsCorrespondValuesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasThetaConstantsIffOfThetaLevelPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsMulEquivOfIsGrpPullback", "via": ["statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationValuesIntOfAdmissibleBaseStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfUnifOfSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TxCosetCriterionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesOfExpansionLawsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaConstantsEqDegenerationSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianPartValuesTorsionPairingSeparationIntegraStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_HomExtSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationDataTorsionStructureAlgClosedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationTorsionIdentificationWithPairingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FamiliesValuesCorrespondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaCoordinatesExistUniqueSeparatePointsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsProperOfThetaUnitInEveryCoset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralDegenerationValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusTorsionPointsCorrespondValuesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasThetaConstantsIffOfThetaLevelPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CosetGood.subsingleton_lattice", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsMulEquivOfIsGrpPullback", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsNormalFormArcDatumFramedPointRootOfUnity", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsNormalFormArcDatumFramedPointRootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsIntegralElemOfIsAlgebraicInt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsNormalFormArcDatumFramedPointRootOfUnity", "child": "GlobalTheory.ConstTan.snd_dualMapR", "via": ["statement"]}
@@ -58647,27 +58647,27 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElementStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIdempotentComponentOfGroupElementStatement", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConstMemBddAut", "via": ["statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_UTorsSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UniformisedModelTorsionPointsGroupPairingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UniformisedModelValuationDataStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_UTorsSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UniformisedModelTorsionPointsGroupPairingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UniformisedModelValuationDataStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SymmetricLiftNormalisedPullbackThetaSmulStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsThetaPtOverMove", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralBasisCombinationOfIntegralFamily", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SymmetricLiftNormalisedPullbackThetaSmulStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsThetaPtOverMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIntegralBasisCombinationOfIntegralFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsFibreSectionLinearCombIffExpansionSumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FibreSectionLinearCombExistsUniqueThetaActionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBC", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_AllDV", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExistsRosatiGen", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsFibreSectionLinearCombIffExpansionSumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_FibreSectionLinearCombExistsUniqueThetaActionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_TwistBC", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_AllDV", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ExistsRosatiGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PeriodicValuation", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsNormPull", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PeriodicValuation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsNormPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuationNonnegIffSpanMultiplicationTranslatesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuationNonnegIffSpanMultiplicationTranslatesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviTensor.evMap_equivariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContractsTensorProductChain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LeviTensor.evMap_equivariant", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_SegmentRepresentation", "via": ["solution", "statement"]}

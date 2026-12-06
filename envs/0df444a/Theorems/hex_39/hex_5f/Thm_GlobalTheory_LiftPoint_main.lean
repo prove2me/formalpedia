@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5f.Thm_GlobalTheory_LiftPoint_main
 -- name    : GlobalTheory.LiftPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T09:52:26.436324+00:00
 -- url     : https://prove2.me/theorems/395f5e9d-ad60-5eef-835c-14b496fe687b

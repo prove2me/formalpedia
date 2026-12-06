@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b9.Thm_GlobalTheory_UnboxQk_exists_isBoxQk_toA
 -- name    : GlobalTheory.UnboxQk.exists_isBoxQk_toA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T11:47:53.506545+00:00
 -- url     : https://prove2.me/theorems/bcb9d2fb-6c84-5ac4-9775-6f6e55375f3d

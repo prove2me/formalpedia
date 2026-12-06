@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5d.Thm_GlobalTheory_EvTame_pureA_smul
 -- name    : GlobalTheory.EvTame.pureA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:30.171833+00:00
 -- url     : https://prove2.me/theorems/175dd154-3b3e-5783-a178-e5996db4f122

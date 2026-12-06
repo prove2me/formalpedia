@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_PB_SqAt_pts_eq_polar
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.SqAt.pts_eq_polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:08:52.858967+00:00
 -- url     : https://prove2.me/theorems/710c1488-1bdd-5603-be1b-4a089b48080b

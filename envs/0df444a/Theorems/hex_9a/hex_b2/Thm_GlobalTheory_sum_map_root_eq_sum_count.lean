@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b2.Thm_GlobalTheory_sum_map_root_eq_sum_count
 -- name    : GlobalTheory.sum_map_root_eq_sum_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:55.190815+00:00
 -- url     : https://prove2.me/theorems/9ab29083-6b24-5649-b432-585057c9c93c

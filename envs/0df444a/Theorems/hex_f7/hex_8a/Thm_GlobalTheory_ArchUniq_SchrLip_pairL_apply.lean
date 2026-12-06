@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8a.Thm_GlobalTheory_ArchUniq_SchrLip_pairL_apply
 -- name    : GlobalTheory.ArchUniq.SchrLip.pairL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:40.902078+00:00
 -- url     : https://prove2.me/theorems/f78af3f0-fabd-569a-9159-0219f77e51d7

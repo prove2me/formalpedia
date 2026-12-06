@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_20.Thm_GlobalTheory_Mem_SJ_Read_ofTie_spec
 -- name    : GlobalTheory.Mem.SJ.Read.ofTie_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:16:24.599482+00:00
 -- url     : https://prove2.me/theorems/11208f31-9f41-5a6b-acbf-3ed3f331a70f

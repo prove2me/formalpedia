@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1a.Thm_GlobalTheory_UnipChart_Hyp_iy
 -- name    : GlobalTheory.UnipChart.Hyp.iy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:52.231707+00:00
 -- url     : https://prove2.me/theorems/af1aef6b-9b3c-5cd2-8b64-cdfa1b288bc6

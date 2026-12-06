@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0a.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_logNorm_mass_lt_top
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.logNorm_mass_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:21:30.704247+00:00
 -- url     : https://prove2.me/theorems/9d0a3e55-19fd-5790-b8c7-bdba7d763fe5

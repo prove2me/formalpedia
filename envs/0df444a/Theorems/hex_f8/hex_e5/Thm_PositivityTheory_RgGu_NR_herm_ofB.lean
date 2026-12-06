@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e5.Thm_PositivityTheory_RgGu_NR_herm_ofB
 -- name    : PositivityTheory.RgGu.NR.herm_ofB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:25.841019+00:00
 -- url     : https://prove2.me/theorems/f8e5755c-a150-51d1-b57c-f601f52364aa

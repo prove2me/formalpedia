@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8c.Thm_GlobalTheory_BCT_TrKer_phiFun_apply
 -- name    : GlobalTheory.BCT.TrKer.phiFun_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:25.901242+00:00
 -- url     : https://prove2.me/theorems/798c25e5-3859-5956-ada5-8b15e2062d58

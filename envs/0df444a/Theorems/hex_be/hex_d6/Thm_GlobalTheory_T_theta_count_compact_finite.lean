@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d6.Thm_GlobalTheory_T_theta_count_compact_finite
 -- name    : GlobalTheory.T.theta_count_compact_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:50:45.138282+00:00
 -- url     : https://prove2.me/theorems/bed66f8f-b13d-51ee-b360-844f7bc006cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_26.Thm_GlobalTheory_AboveL_Model_irr_one
 -- name    : GlobalTheory.AboveL.Model.irr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:51:40.332148+00:00
 -- url     : https://prove2.me/theorems/4f2649b4-34bc-5f98-aa1e-1d19551a3def

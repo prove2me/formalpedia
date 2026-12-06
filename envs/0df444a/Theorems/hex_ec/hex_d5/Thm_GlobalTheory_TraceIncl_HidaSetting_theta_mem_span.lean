@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d5.Thm_GlobalTheory_TraceIncl_HidaSetting_theta_mem_span
 -- name    : GlobalTheory.TraceIncl.HidaSetting.theta_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:09.51718+00:00
 -- url     : https://prove2.me/theorems/ecd5be34-cfe2-5b54-b2ff-a143d64f1b3a

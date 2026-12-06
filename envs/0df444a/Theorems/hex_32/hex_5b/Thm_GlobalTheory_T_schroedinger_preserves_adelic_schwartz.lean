@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5b.Thm_GlobalTheory_T_schroedinger_preserves_adelic_schwartz
 -- name    : GlobalTheory.T.schroedinger_preserves_adelic_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:20.632581+00:00
 -- url     : https://prove2.me/theorems/325b8d00-f953-559d-b647-97690c88f065

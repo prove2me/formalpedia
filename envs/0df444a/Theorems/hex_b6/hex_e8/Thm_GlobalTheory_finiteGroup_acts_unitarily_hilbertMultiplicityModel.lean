@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e8.Thm_GlobalTheory_finiteGroup_acts_unitarily_hilbertMultiplicityModel
 -- name    : GlobalTheory.finiteGroup_acts_unitarily_hilbertMultiplicityModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:15:00.557154+00:00
 -- url     : https://prove2.me/theorems/b6e844c6-40ff-588d-aa03-3d2ca0a184ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7a.Thm_PositivityTheory_Member_ZakTransform_ep_mul
 -- name    : PositivityTheory.Member.ZakTransform.ep_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:01.898479+00:00
 -- url     : https://prove2.me/theorems/647a525d-9514-5c91-aced-092745ee8b27

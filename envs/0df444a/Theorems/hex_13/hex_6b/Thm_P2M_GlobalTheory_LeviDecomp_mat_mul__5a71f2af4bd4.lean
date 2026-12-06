@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6b.Thm_P2M_GlobalTheory_LeviDecomp_mat_mul__5a71f2af4bd4
 -- name    : P2M_GlobalTheory_LeviDecomp_mat_mul__5a71f2af4bd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:58.945414+00:00
 -- url     : https://prove2.me/theorems/136b2707-3e27-550c-a8db-0dde2e82b841

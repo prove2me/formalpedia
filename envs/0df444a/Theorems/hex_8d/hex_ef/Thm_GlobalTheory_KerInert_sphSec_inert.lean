@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ef.Thm_GlobalTheory_KerInert_sphSec_inert
 -- name    : GlobalTheory.KerInert.sphSec_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:28:20.556141+00:00
 -- url     : https://prove2.me/theorems/8def6e41-3940-50b2-b40f-75e6ea4d4c31

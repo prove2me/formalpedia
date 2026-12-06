@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2d.Thm_GlobalTheory_UnipCocptForm_incV_mulVec
 -- name    : GlobalTheory.UnipCocptForm.incV_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:12.069198+00:00
 -- url     : https://prove2.me/theorems/6c2d6e94-b03f-5c9e-9bbb-df626c406887

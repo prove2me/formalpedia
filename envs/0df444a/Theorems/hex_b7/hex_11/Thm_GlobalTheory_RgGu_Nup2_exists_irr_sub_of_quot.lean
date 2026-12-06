@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_11.Thm_GlobalTheory_RgGu_Nup2_exists_irr_sub_of_quot
 -- name    : GlobalTheory.RgGu.Nup2.exists_irr_sub_of_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:30:56.365494+00:00
 -- url     : https://prove2.me/theorems/b711d521-b5b3-58c7-aafc-b9bfdb95afea

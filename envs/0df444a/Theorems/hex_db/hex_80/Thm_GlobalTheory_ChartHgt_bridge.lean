@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_80.Thm_GlobalTheory_ChartHgt_bridge
 -- name    : GlobalTheory.ChartHgt.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:58.603106+00:00
 -- url     : https://prove2.me/theorems/db80cce3-3782-5feb-b88d-936d95cbca1f

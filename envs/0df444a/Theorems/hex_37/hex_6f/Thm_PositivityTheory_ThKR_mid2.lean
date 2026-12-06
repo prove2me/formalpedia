@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6f.Thm_PositivityTheory_ThKR_mid2
 -- name    : PositivityTheory.ThKR.mid2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:15:17.806291+00:00
 -- url     : https://prove2.me/theorems/376f5294-9af0-5651-a17e-0705ee32a24b

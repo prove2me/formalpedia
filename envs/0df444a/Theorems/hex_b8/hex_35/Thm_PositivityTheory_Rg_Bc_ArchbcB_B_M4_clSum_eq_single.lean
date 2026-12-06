@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_35.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_clSum_eq_single
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.clSum_eq_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:20:55.918259+00:00
 -- url     : https://prove2.me/theorems/b83561d7-0beb-443d-a535-53e4b1830f9c

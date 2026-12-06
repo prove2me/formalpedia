@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5a.Thm_WeakCosmicCensorship_momentum_of_codazzi
 -- name    : WeakCosmicCensorship.momentum_of_codazzi
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:24:51.220225+00:00
 -- url     : https://prove2.me/theorems/255adced-3158-5c1c-a466-226def8c5891

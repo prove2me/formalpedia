@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bb.Thm_P2M_PositivityTheory_Rg_BcB_CG_gInf_splitH__c62436ffce8f
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_gInf_splitH__c62436ffce8f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:39.981494+00:00
 -- url     : https://prove2.me/theorems/02bb33ff-aa92-5996-8e14-3f86e61a8db3

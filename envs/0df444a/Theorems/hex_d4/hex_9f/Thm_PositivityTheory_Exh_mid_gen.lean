@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9f.Thm_PositivityTheory_Exh_mid_gen
 -- name    : PositivityTheory.Exh.mid_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:32.683493+00:00
 -- url     : https://prove2.me/theorems/d49f3558-2b3a-5a01-8e9c-738b7c74be84

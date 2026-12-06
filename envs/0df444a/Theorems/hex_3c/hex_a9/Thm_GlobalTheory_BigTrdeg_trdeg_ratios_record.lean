@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a9.Thm_GlobalTheory_BigTrdeg_trdeg_ratios_record
 -- name    : GlobalTheory.BigTrdeg.trdeg_ratios_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:43:01.749618+00:00
 -- url     : https://prove2.me/theorems/3ca91a88-1118-54c9-b865-f050e02b7021

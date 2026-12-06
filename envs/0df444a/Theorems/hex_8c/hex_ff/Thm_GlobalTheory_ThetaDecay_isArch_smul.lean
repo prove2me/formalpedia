@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ff.Thm_GlobalTheory_ThetaDecay_isArch_smul
 -- name    : GlobalTheory.ThetaDecay.isArch_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:46:46.719791+00:00
 -- url     : https://prove2.me/theorems/8cffc63c-895b-5904-b42f-68613d8d5c08

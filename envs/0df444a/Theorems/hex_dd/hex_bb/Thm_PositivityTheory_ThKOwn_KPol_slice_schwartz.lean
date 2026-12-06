@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_bb.Thm_PositivityTheory_ThKOwn_KPol_slice_schwartz
 -- name    : PositivityTheory.ThKOwn.KPol.slice_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:13:59.230982+00:00
 -- url     : https://prove2.me/theorems/ddbb6500-a87e-52b8-b491-93d3ec93546c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_35.Thm_GlobalTheory_Mem_Col2_TC_twLevJ_exists_chi_off
 -- name    : GlobalTheory.Mem.Col2.TC.twLevJ_exists_chi_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:47:00.111322+00:00
 -- url     : https://prove2.me/theorems/7035764e-f010-5c35-9fee-a3ae133d83f5

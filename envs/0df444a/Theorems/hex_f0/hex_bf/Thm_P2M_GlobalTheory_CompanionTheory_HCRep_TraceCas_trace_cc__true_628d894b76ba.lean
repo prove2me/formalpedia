@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bf.Thm_P2M_GlobalTheory_CompanionTheory_HCRep_TraceCas_trace_cc__true_628d894b76ba
 -- name    : P2M_GlobalTheory_CompanionTheory_HCRep_TraceCas_trace_cc__true_628d894b76ba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:18.828075+00:00
 -- url     : https://prove2.me/theorems/f0bf312f-821b-5dcd-af57-a4701b51e44d

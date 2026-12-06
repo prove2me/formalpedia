@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_P2M_GlobalTheory_UnitaryClasses_cT_units__2c960b97f0dd
 -- name    : P2M_GlobalTheory_UnitaryClasses_cT_units__2c960b97f0dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:14:21.56518+00:00
 -- url     : https://prove2.me/theorems/c5426c0f-cf0e-5c71-a4fa-77c7fb59ca5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0c.Thm_GlobalTheory_CompanionTheory_RmHol_Rm_mul
 -- name    : GlobalTheory.CompanionTheory.RmHol.Rm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:31.453736+00:00
 -- url     : https://prove2.me/theorems/cb0c4d7f-1d81-5ee5-a4c0-06453701d452

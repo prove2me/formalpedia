@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_47.Thm_GlobalTheory_TrEll_RealClasses_exists_perm
 -- name    : GlobalTheory.TrEll.RealClasses.exists_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:20.700815+00:00
 -- url     : https://prove2.me/theorems/684750fb-6dea-543c-8aab-68d6982e3140

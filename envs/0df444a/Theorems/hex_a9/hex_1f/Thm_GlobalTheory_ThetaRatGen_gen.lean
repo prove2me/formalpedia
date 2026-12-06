@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1f.Thm_GlobalTheory_ThetaRatGen_gen
 -- name    : GlobalTheory.ThetaRatGen.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T11:03:08.98228+00:00
 -- url     : https://prove2.me/theorems/a91f0136-8f41-5fb4-87ce-21a18ec8b6f5

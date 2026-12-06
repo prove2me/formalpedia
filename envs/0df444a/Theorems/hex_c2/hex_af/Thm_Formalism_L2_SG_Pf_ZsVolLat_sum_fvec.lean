@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_af.Thm_Formalism_L2_SG_Pf_ZsVolLat_sum_fvec
 -- name    : Formalism.L2.SG.Pf.ZsVolLat.sum_fvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:35.491032+00:00
 -- url     : https://prove2.me/theorems/c2af90f9-ac78-5ad9-b943-b627f74e8edd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d6.Thm_P2M_ChowFormHeightComparison__CF_D_gaussAbs_eq_7c447eb147bb
 -- name    : P2M_ChowFormHeightComparison__CF_D_gaussAbs_eq_7c447eb147bb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:36.958426+00:00
 -- url     : https://prove2.me/theorems/55d6b638-1515-578a-8d7b-ad663f455897

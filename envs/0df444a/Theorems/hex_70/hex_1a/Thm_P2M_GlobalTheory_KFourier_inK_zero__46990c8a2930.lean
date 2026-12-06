@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1a.Thm_P2M_GlobalTheory_KFourier_inK_zero__46990c8a2930
 -- name    : P2M_GlobalTheory_KFourier_inK_zero__46990c8a2930
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:59.955147+00:00
 -- url     : https://prove2.me/theorems/701aa9c2-4860-52eb-b7ec-a2739c6fd467

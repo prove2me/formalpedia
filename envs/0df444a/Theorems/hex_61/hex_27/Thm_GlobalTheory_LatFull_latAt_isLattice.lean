@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_27.Thm_GlobalTheory_LatFull_latAt_isLattice
 -- name    : GlobalTheory.LatFull.latAt_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:44:38.444509+00:00
 -- url     : https://prove2.me/theorems/6127438a-a517-55bd-9a0a-956009e74ac5

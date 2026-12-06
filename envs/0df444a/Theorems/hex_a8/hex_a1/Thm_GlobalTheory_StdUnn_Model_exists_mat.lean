@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a1.Thm_GlobalTheory_StdUnn_Model_exists_mat
 -- name    : GlobalTheory.StdUnn.Model.exists_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:43.13933+00:00
 -- url     : https://prove2.me/theorems/a8a15ea2-906a-53a0-bcff-7ac9e06d9ea5

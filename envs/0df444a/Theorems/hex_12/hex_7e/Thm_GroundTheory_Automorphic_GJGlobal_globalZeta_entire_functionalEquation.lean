@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7e.Thm_GroundTheory_Automorphic_GJGlobal_globalZeta_entire_functionalEquation
 -- name    : GroundTheory.Automorphic.GJGlobal.globalZeta_entire_functionalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:14:33.976773+00:00
 -- url     : https://prove2.me/theorems/127ed4a3-47c7-50b7-a070-c0033c286914

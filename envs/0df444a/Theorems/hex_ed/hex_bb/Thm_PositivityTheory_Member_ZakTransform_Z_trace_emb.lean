@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bb.Thm_PositivityTheory_Member_ZakTransform_Z_trace_emb
 -- name    : PositivityTheory.Member.ZakTransform.Z.trace_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:40.842482+00:00
 -- url     : https://prove2.me/theorems/edbbb8dc-0732-5f3e-9842-600a4e59698a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c1.Thm_GlobalTheory_ArchUniq_Coord_gram_apply
 -- name    : GlobalTheory.ArchUniq.Coord.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:51.43229+00:00
 -- url     : https://prove2.me/theorems/d1c1bb51-df29-57b3-bc9d-d8e2dd9bc964

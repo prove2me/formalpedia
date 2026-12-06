@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_14.Thm_GlobalTheory_T_iwahori_and_maximal_compact_criteria
 -- name    : GlobalTheory.T.iwahori_and_maximal_compact_criteria
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:07:05.432948+00:00
 -- url     : https://prove2.me/theorems/7114fd5d-8c41-5852-afb0-3ff3b515f826

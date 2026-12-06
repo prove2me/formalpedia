@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3d.Thm_GlobalTheory_T_exists_integral_auxiliary_cuspForms_supBound
 -- name    : GlobalTheory.T.exists_integral_auxiliary_cuspForms_supBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:32:48.206825+00:00
 -- url     : https://prove2.me/theorems/703d7e0d-7756-5b8f-a215-a84e9fa06904

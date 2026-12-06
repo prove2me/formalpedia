@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3c.Thm_GlobalTheory_CharPeriod_pow_mul_logValue
 -- name    : GlobalTheory.CharPeriod.pow_mul_logValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:35:00.612466+00:00
 -- url     : https://prove2.me/theorems/063ce419-7613-53cb-aff3-9ee75dae9880

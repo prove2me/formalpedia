@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_GlobalTheory_QLog_RedO_main
 -- name    : GlobalTheory.QLog.RedO.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:56:17.945486+00:00
 -- url     : https://prove2.me/theorems/7dc14285-d1cb-5de7-adca-20df468d2778

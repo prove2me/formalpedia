@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_28.Thm_UpperTheory_V_GradeZeroInterpolatingElement_shaEq
 -- name    : UpperTheory.V.GradeZeroInterpolatingElement.shaEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:15:11.707222+00:00
 -- url     : https://prove2.me/theorems/bb2859eb-992a-5430-88b0-cf1594ce8a47

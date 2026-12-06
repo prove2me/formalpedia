@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1f.Thm_GlobalTheory_IwLine_matHom_ofGAd_symm
 -- name    : GlobalTheory.IwLine.matHom_ofGAd_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:49.062092+00:00
 -- url     : https://prove2.me/theorems/741f3a5d-8c2b-5d9d-93c9-1f807a5ca8f7

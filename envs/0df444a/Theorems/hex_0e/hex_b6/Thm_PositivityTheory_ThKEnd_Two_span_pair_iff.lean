@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b6.Thm_PositivityTheory_ThKEnd_Two_span_pair_iff
 -- name    : PositivityTheory.ThKEnd.Two.span_pair_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:32.055562+00:00
 -- url     : https://prove2.me/theorems/0eb6ffcb-f1e3-5506-b2f3-53d7c4e81677

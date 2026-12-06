@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bb.Thm_GlobalTheory_CompanionTheory_SphLine_isCompact_KL
 -- name    : GlobalTheory.CompanionTheory.SphLine.isCompact_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:14:56.002395+00:00
 -- url     : https://prove2.me/theorems/7dbbd023-6e18-5cb7-a2f9-36c14f3b407f

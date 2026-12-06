@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ed.Thm_GlobalTheory_scalConj_base_facts
 -- name    : GlobalTheory.scalConj_base_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:42.626682+00:00
 -- url     : https://prove2.me/theorems/64ed7bd3-1a59-523b-a4a8-632724793db6

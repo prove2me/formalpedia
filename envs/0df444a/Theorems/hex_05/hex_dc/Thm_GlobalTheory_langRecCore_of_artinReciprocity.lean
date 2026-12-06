@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_05.hex_dc.Thm_GlobalTheory_langRecCore_of_artinReciprocity
+-- name    : GlobalTheory.langRecCore_of_artinReciprocity
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-06T02:23:40.461879+00:00
+-- url     : https://prove2.me/theorems/05dc476b-ed96-5bad-a3cb-fea44d271be6
+-- title:
+--   Global Theory: lang Rec Core of artin Reciprocity
+-- statement:
+--   The Global Theory construction uses the lang Rec Core of artin Reciprocity property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalDualityClassFieldFactsOfArtinTateEuler.lean#L21-L35
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalDualityClassFieldFactsOfArtinTateEuler.lean#L21-L35
+
+import Mathlib
+import Definitions.hex_ed.hex_ca.Def_ReciprocityTheory_ReductiveGroups_TraceFormulas_LatDefs
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_83.hex_40.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DecompositionGroupEquivLocalGaloisGroupStatement
+import Definitions.hex_7c.hex_20.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_InvIsoOfLocalTateDualityStatement
+import Definitions.hex_55.hex_52.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinIsoDualLatticeOfLocalTateDualityStatement
+import Definitions.hex_f0.hex_79.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RationalLocalDualityOfLocalTateDualityStatement
+import Definitions.hex_e9.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegralLocalDualityOfLocalTateDualityStatement
+import Definitions.hex_cc.hex_35.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanOfLocalCohomologyShapeStatement
+import Definitions.hex_b9.hex_af.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NatInvIsoOfLocalTateDualityCyclotomicTwistStatement
+import Definitions.hex_52.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CohomologyShapeOfTateDualityEulerStatement
+import Definitions.hex_ba.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GaloisHomModuloUnramifiedShapeOfLocalDualityStatement
+import Definitions.hex_fc.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedPadicDecompositionHomExistsStatement
+import Definitions.hex_b8.hex_92.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedGaloisHomsBoundedClassNumberOfArtinRecStatement
+import Definitions.hex_41.hex_71.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DvrFiniteOverPadicTopologiesExistStatement
+import Definitions.hex_f3.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalCohomologySevenElementaryFactsStatement
+import Definitions.hex_ba.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalDualityClassFieldFactsOfArtinTateEuler
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory
+
+theorem GlobalTheory.langRecCore_of_artinReciprocity (hA : GlobalTheory.Published.GlobalArtinReciprocity) (hT : Formalism.GaloisCohomology.LocalTateDualityK)
+    (hE : Formalism.GaloisCohomology.LocalEulerCharK) : ReciprocityTheory.ChartRestriction.T2.Core := by sorry

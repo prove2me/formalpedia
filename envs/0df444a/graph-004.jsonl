@@ -93269,7 +93269,7 @@
 {"parent": "CyclotomicRankTwoSVP.Main.short_scalar_separation", "child": "CyclotomicRankTwoSVP_Main_Counting", "via": ["statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.sparse_multiplicity", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.sparse_representatives", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["statement"]}
-{"parent": "CyclotomicRankTwoSVP.Main.syndrome_coset_gap", "child": "CyclotomicRankTwoSVP_Main_Counting", "via": ["statement"]}
+{"parent": "CyclotomicRankTwoSVP.Main.syndrome_coset_gap", "child": "CyclotomicRankTwoSVP_Main_Counting", "via": ["solution", "statement"]}
 {"parent": "CyclotomicRankTwoSVP.Main.uniform_binary_count", "child": "CyclotomicRankTwoSVP_Main_Counting", "via": ["statement"]}
 {"parent": "CyclotomicRankTwoSVP_Main_Checker", "child": "CyclotomicRankTwoSVP_Main_Counting", "via": ["statement"]}
 {"parent": "CyclotomicRankTwoSVP_Main_Counting", "child": "CyclotomicRankTwoSVP_Main_Arithmetic", "via": ["statement"]}

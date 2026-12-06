@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5a.Thm_GlobalTheory_Ex_OneLevel_exists_full_theta
 -- name    : GlobalTheory.Ex.OneLevel.exists_full_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T20:07:23.682195+00:00
 -- url     : https://prove2.me/theorems/e85abb0a-392b-5a21-b464-78e6199bcc95

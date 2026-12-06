@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_50.Thm_P2M_GlobalTheory_ThK_PlaneCo_Rat_cA_inclR__b57ebf128c17
 -- name    : P2M_GlobalTheory_ThK_PlaneCo_Rat_cA_inclR__b57ebf128c17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:03.44629+00:00
 -- url     : https://prove2.me/theorems/945059ab-b6b3-5c75-85e5-48d57aa649eb

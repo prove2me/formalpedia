@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f7.Thm_UpperTheory_ConvolutionTheory_R2_M_iwDens
 -- name    : UpperTheory.ConvolutionTheory.R2.M.iwDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:50.327492+00:00
 -- url     : https://prove2.me/theorems/4bf7f0e0-22ef-5447-b2ae-2ccfc087adc0

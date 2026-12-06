@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fe.Thm_PositivityTheory_LocInh_IsFrac_hom_ext
 -- name    : PositivityTheory.LocInh.IsFrac.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:18.082869+00:00
 -- url     : https://prove2.me/theorems/01fe8f2c-3422-59e7-9bca-cdf88cff74d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f9.Thm_GlobalTheory_CosetOrbital_coset_orbital_form
 -- name    : GlobalTheory.CosetOrbital.coset_orbital_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:31:36.781615+00:00
 -- url     : https://prove2.me/theorems/18f9ecdb-7deb-5080-b2d7-9ab5b3470681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_1d.Thm_GlobalTheory_TwistValues_xiVal
 -- name    : GlobalTheory.TwistValues.xiVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T19:17:43.633374+00:00
 -- url     : https://prove2.me/theorems/a91de7e2-9e6c-5c77-a1ca-f6309bce6595

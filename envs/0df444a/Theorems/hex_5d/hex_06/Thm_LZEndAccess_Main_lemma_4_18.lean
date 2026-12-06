@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_06.Thm_LZEndAccess_Main_lemma_4_18
 -- name    : LZEndAccess.Main.lemma_4_18
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:34:49.758211+00:00
 -- url     : https://prove2.me/theorems/5d067461-147c-4523-a3df-62c81d10ab78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_96.Thm_GlobalTheory_pspace_integral_dim_proj_smooth
 -- name    : GlobalTheory.pspace_integral_dim_proj_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:50.618969+00:00
 -- url     : https://prove2.me/theorems/9d96ecb2-68dd-5cbe-a37f-2d1bece68aaf

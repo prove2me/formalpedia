@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_98.Thm_GlobalTheory_Mem_Col2_MemChart_stM_range
 -- name    : GlobalTheory.Mem.Col2.MemChart.stM_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:43.431635+00:00
 -- url     : https://prove2.me/theorems/4c988752-b2c6-5499-bca6-44000151d7ca

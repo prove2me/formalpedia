@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cc.Thm_GlobalTheory_CompanionTheory_IwLevels_iwGL_le_KGL
 -- name    : GlobalTheory.CompanionTheory.IwLevels.iwGL_le_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:56:31.560207+00:00
 -- url     : https://prove2.me/theorems/e5ccfa47-b158-540e-9e05-e5417284fd75

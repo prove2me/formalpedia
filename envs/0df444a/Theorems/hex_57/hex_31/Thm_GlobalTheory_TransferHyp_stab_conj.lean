@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_31.Thm_GlobalTheory_TransferHyp_stab_conj
 -- name    : GlobalTheory.TransferHyp.stab_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:13.732399+00:00
 -- url     : https://prove2.me/theorems/5731afe9-fc93-5ea5-9700-b1030e3cce13

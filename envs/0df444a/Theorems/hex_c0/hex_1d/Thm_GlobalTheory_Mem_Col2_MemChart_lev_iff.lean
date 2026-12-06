@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1d.Thm_GlobalTheory_Mem_Col2_MemChart_lev_iff
 -- name    : GlobalTheory.Mem.Col2.MemChart.lev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:35.481031+00:00
 -- url     : https://prove2.me/theorems/c01d5830-f630-58b0-ae99-955adfd0d779

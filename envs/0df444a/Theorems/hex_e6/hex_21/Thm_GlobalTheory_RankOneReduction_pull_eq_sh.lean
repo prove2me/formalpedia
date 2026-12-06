@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_21.Thm_GlobalTheory_RankOneReduction_pull_eq_sh
 -- name    : GlobalTheory.RankOneReduction.pull_eq_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:12.182258+00:00
 -- url     : https://prove2.me/theorems/e6217116-8b29-5db9-9cb5-f6b9e4e6b38a

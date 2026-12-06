@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bf.Thm_WeakCosmicCensorship_inducedMetric_linear_eq
 -- name    : WeakCosmicCensorship.inducedMetric_linear_eq
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:54.159478+00:00
 -- url     : https://prove2.me/theorems/afbf5df6-906f-5933-bca7-83a1eabcf7c1

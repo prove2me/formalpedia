@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ae.Thm_GroundTheory_Automorphic_GJStandardL_differentiable_detPow
 -- name    : GroundTheory.Automorphic.GJStandardL.differentiable_detPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T17:50:00.611981+00:00
 -- url     : https://prove2.me/theorems/2baefe00-712d-5d5d-b9e6-633b09de62ed

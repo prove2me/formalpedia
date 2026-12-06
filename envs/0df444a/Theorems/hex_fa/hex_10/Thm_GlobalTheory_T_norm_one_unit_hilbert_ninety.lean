@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_10.Thm_GlobalTheory_T_norm_one_unit_hilbert_ninety
 -- name    : GlobalTheory.T.norm_one_unit_hilbert_ninety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:15:58.224006+00:00
 -- url     : https://prove2.me/theorems/fa10efea-3cc7-503a-818f-96e55604d36d

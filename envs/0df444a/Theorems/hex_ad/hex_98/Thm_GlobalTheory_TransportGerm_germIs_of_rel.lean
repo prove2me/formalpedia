@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_98.Thm_GlobalTheory_TransportGerm_germIs_of_rel
 -- name    : GlobalTheory.TransportGerm.germIs_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:29.398363+00:00
 -- url     : https://prove2.me/theorems/ad983e23-304d-547b-a6e5-c1ddf66ca068

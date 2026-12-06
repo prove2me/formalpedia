@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_56.Thm_GlobalTheory_RepEqAt_repExS
 -- name    : GlobalTheory.RepEqAt.repExS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:34.977614+00:00
 -- url     : https://prove2.me/theorems/e6561c6a-8e94-5be9-8d37-9119536a9b18

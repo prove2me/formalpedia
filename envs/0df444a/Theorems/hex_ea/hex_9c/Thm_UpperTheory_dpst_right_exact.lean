@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9c.Thm_UpperTheory_dpst_right_exact
 -- name    : UpperTheory.dpst_right_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:20:35.315351+00:00
 -- url     : https://prove2.me/theorems/ea9c894f-1b8b-5dc8-be78-25b111afa47e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d3.Thm_GlobalTheory_T_exists_vacuum_transverseLagrangian_localField
 -- name    : GlobalTheory.T.exists_vacuum_transverseLagrangian_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:09:49.325488+00:00
 -- url     : https://prove2.me/theorems/c1d3e237-d06e-5dd2-9c35-be844c351928

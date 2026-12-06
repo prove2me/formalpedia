@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_63.Thm_GlobalTheory_TwV_Xc_sum_alt_sign_range
 -- name    : GlobalTheory.TwV.Xc.sum_alt_sign_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:13.804484+00:00
 -- url     : https://prove2.me/theorems/c06355e4-467c-5fa6-8334-650d31730954

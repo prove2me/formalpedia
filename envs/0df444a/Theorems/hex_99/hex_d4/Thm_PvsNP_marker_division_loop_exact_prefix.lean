@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d4.Thm_PvsNP_marker_division_loop_exact_prefix
 -- name    : PvsNP.marker_division_loop_exact_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @Jie Luo
 -- created : 2026-12-05T23:50:16.617502+00:00
 -- url     : https://prove2.me/theorems/99d4ec3b-717a-59cf-962e-09564c428e1c

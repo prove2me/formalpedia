@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_16.Thm_GlobalTheory_VacStab_actO_one_left
 -- name    : GlobalTheory.VacStab.actO_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:33.305191+00:00
 -- url     : https://prove2.me/theorems/4c1613e6-f8dc-5b1e-a009-d315faf9538e

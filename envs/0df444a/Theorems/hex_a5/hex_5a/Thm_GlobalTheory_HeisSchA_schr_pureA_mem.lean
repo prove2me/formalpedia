@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5a.Thm_GlobalTheory_HeisSchA_schr_pureA_mem
 -- name    : GlobalTheory.HeisSchA.schr_pureA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:15:06.441939+00:00
 -- url     : https://prove2.me/theorems/a55a388f-5cb4-53d5-b4e7-1f076233efa8

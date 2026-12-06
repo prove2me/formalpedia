@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_89.Thm_PositivityTheory_SiegelWeilFormula_kunf_psi_moves
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.psi_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:06:51.59314+00:00
 -- url     : https://prove2.me/theorems/6889572f-7b13-57a1-aacb-ab83bd835c86

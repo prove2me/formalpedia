@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ed.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_UnitA_exists_locUnit
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.UnitA.exists_locUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:58:23.453063+00:00
 -- url     : https://prove2.me/theorems/79ed4fae-ed05-513d-b9eb-0039643652dc

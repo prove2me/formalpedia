@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9a.Thm_GlobalTheory_QLog_KLift_lift_quasiLog
 -- name    : GlobalTheory.QLog.KLift.lift_quasiLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T01:56:21.151957+00:00
 -- url     : https://prove2.me/theorems/d99ab1df-32c5-594b-870a-f7d7d1173614

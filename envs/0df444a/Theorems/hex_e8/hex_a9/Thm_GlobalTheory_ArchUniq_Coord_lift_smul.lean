@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a9.Thm_GlobalTheory_ArchUniq_Coord_lift_smul
 -- name    : GlobalTheory.ArchUniq.Coord.lift_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:14.784537+00:00
 -- url     : https://prove2.me/theorems/e8a9bdc6-b40c-5013-8261-8e94b21b3442

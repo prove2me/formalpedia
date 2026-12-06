@@ -59040,10 +59040,10 @@
 {"parent": "UpperTheory.V.AlgebraTools.vr_hom", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AlgebraTools_InvAlg", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.AlgebraTools.vr_hom", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AlgebraTools_ThetaDiag", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.AlgebraTools.vr_hom", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AlgebraTools_UnitsBasic", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_eq_le", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_eq_le", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_eq_le", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_TwistedPieces_FiniteDimensionalDescent_ClosedOrbitPieces_IdemNilZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_eq_le", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_TwistedPieces_FiniteDimensionalDescent_ClosedOrbitPieces_TefFinrank", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_eq_le", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
+{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_eq_le", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "SourceProof_aee8581456b597e1b13f09e0", "child": "BrownianMotion_Choquet_Debut_F000", "via": ["statement"]}
 {"parent": "SourceProof_aee8581456b597e1b13f09e0", "child": "BrownianMotion_Choquet_Debut_F003", "via": ["statement"]}
 {"parent": "SourceProof_aee8581456b597e1b13f09e0", "child": "SourceProof_ed430cc1ffd0c6ae4f0ca989", "via": ["statement"]}

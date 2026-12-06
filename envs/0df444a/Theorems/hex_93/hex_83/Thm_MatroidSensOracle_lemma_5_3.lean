@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_83.Thm_MatroidSensOracle_lemma_5_3
 -- name    : MatroidSensOracle.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:50:50.051577+00:00
 -- url     : https://prove2.me/theorems/9383842d-b3cc-4a2d-b6a7-faf595bd3753

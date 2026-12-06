@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e5.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_mem_ker_conj_diagonal
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.mem_ker_conj_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:23.77681+00:00
 -- url     : https://prove2.me/theorems/a2e5f096-39af-5a18-8546-6d14763ad603

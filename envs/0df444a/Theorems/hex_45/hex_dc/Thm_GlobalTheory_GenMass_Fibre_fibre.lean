@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_dc.Thm_GlobalTheory_GenMass_Fibre_fibre
 -- name    : GlobalTheory.GenMass.Fibre.fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:06:52.014546+00:00
 -- url     : https://prove2.me/theorems/45dc1c7c-35e9-550e-a1ce-198c3cec1495

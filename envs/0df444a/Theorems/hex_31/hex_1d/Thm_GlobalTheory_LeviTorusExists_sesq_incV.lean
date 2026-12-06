@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1d.Thm_GlobalTheory_LeviTorusExists_sesq_incV
 -- name    : GlobalTheory.LeviTorusExists.sesq_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:04:50.726745+00:00
 -- url     : https://prove2.me/theorems/311d1acb-32e0-58c4-b44f-588e82da442c

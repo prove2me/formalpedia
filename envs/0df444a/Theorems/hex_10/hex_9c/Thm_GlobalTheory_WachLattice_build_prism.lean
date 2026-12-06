@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9c.Thm_GlobalTheory_WachLattice_build_prism
 -- name    : GlobalTheory.WachLattice.build_prism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:55:40.792788+00:00
 -- url     : https://prove2.me/theorems/109cab98-7eac-55b0-8369-378140b06cfb

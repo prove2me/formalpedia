@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9c.Thm_GlobalTheory_BCT_ThBasic_thL_mem_KGL
 -- name    : GlobalTheory.BCT.ThBasic.thL_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:55:12.805567+00:00
 -- url     : https://prove2.me/theorems/aa9c7342-e208-58de-a6e6-f7c5e2061fb8

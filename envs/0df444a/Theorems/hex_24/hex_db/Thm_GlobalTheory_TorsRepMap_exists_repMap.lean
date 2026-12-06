@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_db.Thm_GlobalTheory_TorsRepMap_exists_repMap
 -- name    : GlobalTheory.TorsRepMap.exists_repMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:03.292844+00:00
 -- url     : https://prove2.me/theorems/24db0211-18a6-5c80-9da3-7a6a67d97f2b

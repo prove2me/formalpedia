@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2e.Thm_GlobalTheory_finprod_eq_finprod_mem_fibres_of_section
 -- name    : GlobalTheory.finprod_eq_finprod_mem_fibres_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:11:40.822613+00:00
 -- url     : https://prove2.me/theorems/6c2e5296-df8d-538f-9dfc-83320632ac82

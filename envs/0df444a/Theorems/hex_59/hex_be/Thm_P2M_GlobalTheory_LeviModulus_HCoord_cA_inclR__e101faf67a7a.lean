@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_be.Thm_P2M_GlobalTheory_LeviModulus_HCoord_cA_inclR__e101faf67a7a
 -- name    : P2M_GlobalTheory_LeviModulus_HCoord_cA_inclR__e101faf67a7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:21.733077+00:00
 -- url     : https://prove2.me/theorems/59be7d68-02f7-5434-a08e-fb3eea07124f

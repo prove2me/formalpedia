@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_57.Thm_PositivityTheory_Exh_words_of_subq
 -- name    : PositivityTheory.Exh.words_of_subq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:40:37.995491+00:00
 -- url     : https://prove2.me/theorems/bc57a239-2021-5028-8e11-9c98cdacfe8b

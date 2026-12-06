@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_aa.Thm_GlobalTheory_semilinear_symm_fixes_unit
 -- name    : GlobalTheory.semilinear_symm_fixes_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:40.727608+00:00
 -- url     : https://prove2.me/theorems/09aa3381-bb54-5c52-8410-d2875ba6a350

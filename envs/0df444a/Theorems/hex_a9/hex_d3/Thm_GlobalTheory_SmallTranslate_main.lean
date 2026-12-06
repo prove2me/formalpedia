@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d3.Thm_GlobalTheory_SmallTranslate_main
 -- name    : GlobalTheory.SmallTranslate.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:15:06.938506+00:00
 -- url     : https://prove2.me/theorems/a9d3afb8-c783-57cc-8f21-57376f4c8487

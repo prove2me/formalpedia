@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_25.Thm_GlobalTheory_ConnConstSplit_exists_isSum_conn_const
 -- name    : GlobalTheory.ConnConstSplit.exists_isSum_conn_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:15:33.072114+00:00
 -- url     : https://prove2.me/theorems/7825dec1-ca2d-59b0-8d40-5841c16ad97e

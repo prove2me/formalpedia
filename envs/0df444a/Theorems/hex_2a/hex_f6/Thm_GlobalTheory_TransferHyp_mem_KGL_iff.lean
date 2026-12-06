@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f6.Thm_GlobalTheory_TransferHyp_mem_KGL_iff
 -- name    : GlobalTheory.TransferHyp.mem_KGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:46.405753+00:00
 -- url     : https://prove2.me/theorems/2af6d472-a1fe-52f0-b137-e0b8363a8126

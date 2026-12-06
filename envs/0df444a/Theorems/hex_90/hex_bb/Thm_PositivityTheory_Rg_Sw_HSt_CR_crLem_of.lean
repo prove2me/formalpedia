@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bb.Thm_PositivityTheory_Rg_Sw_HSt_CR_crLem_of
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.crLem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:01:51.86449+00:00
 -- url     : https://prove2.me/theorems/90bb9dbd-24e1-5ced-9869-9cddf513ec4d

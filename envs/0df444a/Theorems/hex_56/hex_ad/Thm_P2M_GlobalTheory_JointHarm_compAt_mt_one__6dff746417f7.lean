@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ad.Thm_P2M_GlobalTheory_JointHarm_compAt_mt_one__6dff746417f7
 -- name    : P2M_GlobalTheory_JointHarm_compAt_mt_one__6dff746417f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:17.482506+00:00
 -- url     : https://prove2.me/theorems/56ad1152-4556-51bb-a0ad-77bc5b48b2d3

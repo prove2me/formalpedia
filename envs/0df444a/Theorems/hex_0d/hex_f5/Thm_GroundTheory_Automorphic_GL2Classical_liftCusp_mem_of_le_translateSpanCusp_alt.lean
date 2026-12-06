@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f5.Thm_GroundTheory_Automorphic_GL2Classical_liftCusp_mem_of_le_translateSpanCusp_alt
 -- name    : GroundTheory.Automorphic.GL2Classical.liftCusp_mem_of_le_translateSpanCusp_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T08:51:00.858655+00:00
 -- url     : https://prove2.me/theorems/0df51446-85e7-549f-ba7d-4ccffe5dbfa5

@@ -15006,7 +15006,7 @@
 {"parent": "ShorAdditivityEquiv.lemma_3", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "ShorAdditivityEquiv.minOutputAdditive_imp_formationAdditive", "child": "ShorAdditivityEquiv_FormationAdditive", "via": ["statement"]}
 {"parent": "ShorAdditivityEquiv.minOutputAdditive_imp_formationAdditive", "child": "ShorAdditivityEquiv_MinOutputEntropyAdditive", "via": ["statement"]}
-{"parent": "ShorAdditivityEquiv.msw_converse", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "ShorAdditivityEquiv.msw_converse", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "ShorAdditivityEquiv.msw_correspondence", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "ShorAdditivityEquiv.msw_correspondence", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
 {"parent": "ShorAdditivityEquiv.msw_correspondence", "child": "QAlgorithms_Papers_Independent_Information100_P08", "via": ["statement"]}
@@ -70558,8 +70558,8 @@
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.forestwidth_characterisation", "child": "SymmetricDepthHierarchy_ConstantDepth_Support", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Forestwidth", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_forestwidth", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}
-{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Richness", "via": ["statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["solution", "statement"]}
+{"parent": "SymmetricDepthHierarchy.ConstantDepth.full_tree_richness", "child": "SymmetricDepthHierarchy_ConstantDepth_Richness", "via": ["solution", "statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.modified_cfi_hom", "child": "SymmetricDepthHierarchy_ConstantDepth_CFI", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.modified_cfi_hom", "child": "SymmetricDepthHierarchy_ConstantDepth_Oddomorphism", "via": ["statement"]}
 {"parent": "SymmetricDepthHierarchy.ConstantDepth.modified_cfi_hom", "child": "SymmetricDepthHierarchy_ConstantDepth_Pattern", "via": ["statement"]}

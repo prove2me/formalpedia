@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d4.Thm_P2M_PositivityTheory_Rg_BcB_CG_Slice_continuous__A_407569701a38
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_Slice_continuous__A_407569701a38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:30.912556+00:00
 -- url     : https://prove2.me/theorems/a2d4e3e6-7b99-5124-9501-b132eac8be41

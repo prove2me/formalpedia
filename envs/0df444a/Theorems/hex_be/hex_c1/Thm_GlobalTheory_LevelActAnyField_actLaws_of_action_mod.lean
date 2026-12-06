@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c1.Thm_GlobalTheory_LevelActAnyField_actLaws_of_action_mod
 -- name    : GlobalTheory.LevelActAnyField.actLaws_of_action_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T18:20:02.91929+00:00
 -- url     : https://prove2.me/theorems/bec15390-c3d6-558b-8f12-857a7e5933a3

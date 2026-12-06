@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_64.Thm_GlobalTheory_ChiGridModel_exists_gridData
 -- name    : GlobalTheory.ChiGridModel.exists_gridData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:45.556691+00:00
 -- url     : https://prove2.me/theorems/8b64fb8f-56aa-5a36-ae7c-88c46b4401b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_da.Thm_P2M_GlobalTheory_LocOver_InnerDual_exists_inner_lattice_vector_anisotropic__1e3497670e3c
 -- name    : P2M_GlobalTheory_LocOver_InnerDual_exists_inner_lattice_vector_anisotropic__1e3497670e3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:16.178502+00:00
 -- url     : https://prove2.me/theorems/92da896c-6422-588f-8abd-57dc8aa7d728

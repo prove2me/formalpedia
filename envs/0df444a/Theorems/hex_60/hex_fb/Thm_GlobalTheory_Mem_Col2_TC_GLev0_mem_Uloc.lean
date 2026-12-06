@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fb.Thm_GlobalTheory_Mem_Col2_TC_GLev0_mem_Uloc
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.mem_Uloc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:17:01.176676+00:00
 -- url     : https://prove2.me/theorems/60fb8b95-08a0-5d58-9389-c07c17a1e5f4

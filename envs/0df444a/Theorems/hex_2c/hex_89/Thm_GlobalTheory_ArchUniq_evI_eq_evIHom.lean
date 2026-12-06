@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_89.Thm_GlobalTheory_ArchUniq_evI_eq_evIHom
 -- name    : GlobalTheory.ArchUniq.evI_eq_evIHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:13.867538+00:00
 -- url     : https://prove2.me/theorems/2c89999e-29b4-5312-8321-c4f02e5a51c4

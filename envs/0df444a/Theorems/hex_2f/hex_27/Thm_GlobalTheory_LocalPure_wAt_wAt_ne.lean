@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_27.Thm_GlobalTheory_LocalPure_wAt_wAt_ne
 -- name    : GlobalTheory.LocalPure.wAt_wAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:45.69629+00:00
 -- url     : https://prove2.me/theorems/2f278b31-d02c-5d12-980f-888886c0d248

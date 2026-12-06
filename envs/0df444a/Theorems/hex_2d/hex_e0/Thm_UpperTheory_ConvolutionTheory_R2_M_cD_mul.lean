@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e0.Thm_UpperTheory_ConvolutionTheory_R2_M_cD_mul
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cD_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:54:43.066255+00:00
 -- url     : https://prove2.me/theorems/2de08288-5426-5c82-b9c6-409c6f3d9b47

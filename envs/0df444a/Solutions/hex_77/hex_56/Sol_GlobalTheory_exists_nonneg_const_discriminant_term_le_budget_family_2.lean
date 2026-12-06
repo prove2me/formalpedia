@@ -1,0 +1,40 @@
+-- Prove2me | solution 2 for GlobalTheory.exists_nonneg_const_discriminant_term_le_budget_family
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T01:35:25.739292+00:00
+-- url     : https://prove2.me/submissions/df7c0424-3597-4a73-9480-e2a8b0f29ff1
+
+import Definitions.hex_17.hex_4c.Def_Formalism_SharpRestriction_Divisibility_WeightDegreeSizes
+import Definitions.hex_26.hex_05.Def_Formalism_SharpRestriction_SmoothDesignExistence_DGamSmooth
+import Definitions.hex_1a.hex_f4.Def_Formalism_SharpRestriction_GlobalSchurBounds_ProductFirstZerothParts
+import Definitions.hex_a8.hex_7b.Def_Formalism_SharpRestriction_AdmissibleParameterJoins_DIVfromGLbud
+import Definitions.hex_5d.hex_70.Def_Formalism_LocalToGlobal_GlobalTheory_PlacesP
+import Definitions.hex_ba.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNonnegConstDiscriminantTermLeBudgetFamilyA
+import Theorems.hex_a3.hex_da.Thm_Formalism_LFunctionChainParameters_PrimeWindowSizeBounds_Facts_x1__a3dada
+import Theorems.hex_ec.hex_35.Thm_Formalism_MainNotions_J_factDGam_mono
+import Theorems.hex_98.hex_bf.Thm_Formalism_MainNotions_J_gammaDiscriminant_budget_of_sizes
+import Theorems.hex_35.hex_53.Thm_Formalism_MainNotions_J_numsL_wtsL_fam
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.DV Formalism.MainNotions NumberField Classical
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : ∀ {eps : ℝ} (Fm : FamP eps), 0 < eps → eps < 1 / 52 → TuSize Fm → DGamSize Fm →
+    ∃ C x0 : ℝ, 0 ≤ C ∧ ∀ x, x0 ≤ x → ∀ hx : Fm.x1 < x, ∀ i : Fm.Ix x,
+      Formalism.MainNotions.WeightDegreeSizes.StabiliserLogBound (Fm.D x i) (Fm.L x i) C := by
+  intro eps Fm _ _ hT hG
+  obtain ⟨Cn, hN⟩ := J.numsL_wtsL_fam Fm hT (Formalism.L2.GlobalTheoryTheory.Places.dlSize eps Fm)
+  obtain ⟨x0, hN⟩ := hN Cn le_rfl 3 le_rfl
+  obtain ⟨CG, x1, hG⟩ := hG
+  refine ⟨4 * max CG 0, max x0 x1, by positivity, fun x hx _ i => ?_⟩
+  exact J.gammaDiscriminant_budget_of_sizes (by norm_num) (le_max_right _ _) (hN x (le_trans (le_max_left _ _) hx) i).1
+      (J.factDGam_mono (hG x (le_trans (le_max_right _ _) hx) i) (le_max_left _ _))
+end GlobalTheory

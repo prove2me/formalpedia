@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_69.Thm_GlobalTheory_OneMapRef_FinDatum_thetaVector_eq_sum_translates
 -- name    : GlobalTheory.OneMapRef.FinDatum.thetaVector_eq_sum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:37:23.281493+00:00
 -- url     : https://prove2.me/theorems/cf691cb8-cf36-5593-87c8-fceed96e2270

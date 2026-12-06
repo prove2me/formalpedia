@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_67.Thm_GlobalTheory_PartDims_finrank_eq_of_multEq
 -- name    : GlobalTheory.PartDims.finrank_eq_of_multEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:33:16.549353+00:00
 -- url     : https://prove2.me/theorems/7a678e74-a5c4-57d1-aa9b-f35b0fec7f3e

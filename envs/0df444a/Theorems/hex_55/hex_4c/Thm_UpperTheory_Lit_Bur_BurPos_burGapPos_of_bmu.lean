@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4c.Thm_UpperTheory_Lit_Bur_BurPos_burGapPos_of_bmu
 -- name    : UpperTheory.Lit.Bur.BurPos.burGapPos_of_bmu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:25:21.807035+00:00
 -- url     : https://prove2.me/theorems/554cf294-86f1-5d54-a36b-b73de9cff009

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_86.Thm_DirKECC1549_Main_Supplement_claim_3
 -- name    : DirKECC1549.Main.Supplement.claim_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:22:25.373941+00:00
 -- url     : https://prove2.me/theorems/c886443e-f625-4691-84d8-b47c9ccb1890

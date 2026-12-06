@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f1.Thm_PositivityTheory_SiegelWeilFormula_Kdil_Tb_cpt
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.Tb.cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:27:26.579993+00:00
 -- url     : https://prove2.me/theorems/17f1c210-c6b8-54f4-8eae-fba35db55b2e

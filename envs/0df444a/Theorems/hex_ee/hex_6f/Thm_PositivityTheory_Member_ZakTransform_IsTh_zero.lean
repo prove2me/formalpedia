@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6f.Thm_PositivityTheory_Member_ZakTransform_IsTh_zero
 -- name    : PositivityTheory.Member.ZakTransform.IsTh.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:20.269738+00:00
 -- url     : https://prove2.me/theorems/ee6f0c94-8227-5740-9a54-f93722ad4e91

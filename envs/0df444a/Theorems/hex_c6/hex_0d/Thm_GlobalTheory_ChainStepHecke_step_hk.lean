@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0d.Thm_GlobalTheory_ChainStepHecke_step_hk
 -- name    : GlobalTheory.ChainStepHecke.step_hk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:50:31.650055+00:00
 -- url     : https://prove2.me/theorems/c60db4d9-3e12-5363-a29b-0458dbc464a3

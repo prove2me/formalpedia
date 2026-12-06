@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ce.Thm_GlobalTheory_DoublingEvLaw_elim_dot
 -- name    : GlobalTheory.DoublingEvLaw.elim_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:49.985149+00:00
 -- url     : https://prove2.me/theorems/95ce8cce-8276-544d-a295-337c45a56d5c

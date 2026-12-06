@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_67.Thm_GlobalTheory_EvTame_pureA_zero
 -- name    : GlobalTheory.EvTame.pureA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:49.540947+00:00
 -- url     : https://prove2.me/theorems/5467536a-d10c-5d7d-b0aa-21870e118ee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_40.Thm_GlobalTheory_CharPair_chSt_pair
 -- name    : GlobalTheory.CharPair.chSt_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:00:31.440462+00:00
 -- url     : https://prove2.me/theorems/2540e82d-a387-51fe-b7b6-a0b509c5e024

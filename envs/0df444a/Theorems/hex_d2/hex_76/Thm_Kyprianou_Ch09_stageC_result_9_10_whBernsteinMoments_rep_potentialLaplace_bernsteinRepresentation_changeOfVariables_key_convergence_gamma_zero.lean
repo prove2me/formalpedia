@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_76.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables_key_convergence_gamma_zero
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_potentialLaplace_bernsteinRepresentation_changeOfVariables_key_convergence_gamma_zero
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-05T23:11:27.622324+00:00
 -- url     : https://prove2.me/theorems/d2769122-67c3-51bb-8810-ccd540f99fcf

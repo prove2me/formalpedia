@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_6a.Thm_GlobalTheory_ThK_Dbl_Box_Gs_same
 -- name    : GlobalTheory.ThK.Dbl.Box.Gs.same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:18:50.966274+00:00
 -- url     : https://prove2.me/theorems/9e6ae851-3d26-5d41-beed-291786f0f1c1

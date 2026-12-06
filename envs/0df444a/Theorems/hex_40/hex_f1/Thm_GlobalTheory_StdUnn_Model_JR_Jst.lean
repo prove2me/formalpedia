@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f1.Thm_GlobalTheory_StdUnn_Model_JR_Jst
 -- name    : GlobalTheory.StdUnn.Model.JR_Jst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:38.160567+00:00
 -- url     : https://prove2.me/theorems/40f1b53d-5e34-5266-b5d9-5ce681baee0f

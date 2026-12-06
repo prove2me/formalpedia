@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e8.Thm_PositivityTheory_ThKR_inv_mem_minimal_parabolic
 -- name    : PositivityTheory.ThKR.inv_mem_minimal_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:05.901263+00:00
 -- url     : https://prove2.me/theorems/b8e87282-7909-552e-af32-e4153508b233

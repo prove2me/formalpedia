@@ -102,7 +102,7 @@
 {"parent": "ConstRegretMatch.Upper.theta_uniform_bounds", "child": "ConstRegretMatch_Upper_Network", "via": ["solution", "statement"]}
 {"parent": "ConstRegretMatch.Upper.theta_uniform_bounds", "child": "ConstRegretMatch_Upper_SPP", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4891", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s81", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s81", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Plinko.sampler_multinomial", "child": "Plinko", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4139", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0961", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -357,7 +357,7 @@
 {"parent": "Plinko.perm_compose_uniform", "child": "Plinko", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k1088", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp03_k0639", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s62", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_s62", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CityEM.main", "child": "CityEM", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_s37", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_s02", "child": "GoldbachSieve", "via": ["statement"]}
@@ -17174,12 +17174,12 @@
 {"parent": "GlobalTheory.T.etaleCechAugmentation_equiv_of_section", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCechAugmentationEquivOfSection", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.SmoothApproximationInternal.tendsto_fderiv_smoothUnitBallExtensionApprox_pointwise", "child": "DeGiorgi_BallExtension_ApproximationControl", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.SmoothApproximationInternal.tendsto_fderiv_smoothUnitBallExtensionApprox_pointwise", "child": "DeGiorgi_BallExtension_SmoothCore", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxesCompactExhaustStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFiniteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_UnitaryGroupFiniteVolume", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxLatticeCountRatioStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CountingVectorsBoundedLargeRadius", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxesCompactExhaustStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFiniteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_UnitaryGroupFiniteVolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxLatticeCountRatioStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CountingVectorsBoundedLargeRadius", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LineBC", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EtaleComparisonMapOfFacts", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LineBC", "child": "P2M_UpperTheory_Reformulated_B_Yhc2_le_span_singleton_of_forall_mem_eq__73902d423e3a", "via": ["statement"]}
 {"parent": "P2M_UpperTheory_Reformulated_B_DYra4_main__79c04d8152d7", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsBisTail", "via": ["solution", "statement"]}
@@ -54571,14 +54571,14 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cusp.DictMeas.measurable_ballDens", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BallAutomorphismInverseExists", "via": ["solution", "statement"]}
 {"parent": "Besicovitch.Example.jumpHeight_le_cellLength", "child": "Besicovitch_Example_Graph", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k1524", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EquivalenceGeneratedTorusRelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetEqOneUnitaryPrincipalCongruenceLevelThreeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeRealSpecialUnitaryEqFlagDomainMassStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryFramesStrongApproximationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MassBoundOfTamagawaUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryDetIsTAStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaTermTsumLeTwo", "via": ["statement"]}
-{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InstMeasurableSpaceRealSU", "via": ["statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EquivalenceGeneratedTorusRelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetEqOneUnitaryPrincipalCongruenceLevelThreeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CovolumeRealSpecialUnitaryEqFlagDomainMassStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryFramesStrongApproximationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MassBoundOfTamagawaUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryDetIsTAStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaTermTsumLeTwo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UCls.massBound_of_tamagawa", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InstMeasurableSpaceRealSU", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_residual_seven_mod32_mod8589934592_certificate_remainder_343000", "child": "syracuseSevenMod32New30Step14Wave27Chunk152Classes", "via": ["statement"]}
 {"parent": "syracuse_descent_residual_seven_mod32_mod8589934592_certificate_remainder_343000", "child": "syracuseSevenMod32New32Step18Wave84Chunk964Classes", "via": ["statement"]}
 {"parent": "syracuse_descent_residual_seven_mod32_mod8589934592_certificate_remainder_343000", "child": "syracuseSevenMod32New30Step14Wave22Chunk49Classes", "via": ["statement"]}
@@ -55356,9 +55356,9 @@
 {"parent": "GlobalTheory.T.truncated_log_multiplicative", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TruncatedLogMultiplicativeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.truncated_log_multiplicative", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_ConeSectionRestriction_Precomp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k3096", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis", "child": "Formalism_LocalToGlobal_Columns_TiedValBwG", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis", "child": "Formalism_LocalToGlobal_Columns_TiedValBwG", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis", "child": "Formalism_LocalToGlobal_Columns_TiedValLatG", "via": ["statement"]}
+{"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis", "child": "Formalism_LocalToGlobal_Columns_TiedValLatG", "via": ["solution", "statement"]}
 {"parent": "AesGcmAllKenc256.Stage2Seg.out_v3_e256", "child": "Kd256B000", "via": ["statement"]}
 {"parent": "AesGcmAllKenc256.Stage2Seg.out_v3_e256", "child": "AesGcmDebianAll_Spec", "via": ["solution", "statement"]}
 {"parent": "AesGcmAllKenc256.Stage2Seg.out_v3_e256", "child": "Kd256B001", "via": ["statement"]}
@@ -65695,16 +65695,16 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k2458", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SmoothAmbEq.Gaussian.appendix_E_pi_hat_eq_pi_star", "child": "SmoothAmbEq_Gaussian_Candidate", "via": ["solution", "statement"]}
 {"parent": "SmoothAmbEq.Gaussian.appendix_E_pi_hat_eq_pi_star", "child": "SmoothAmbEq_Gaussian_Model", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxesCompactExhaustStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CountingRationalVectorsBoxBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_UnitaryGroupFiniteVolume", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeInductionCompactSumStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RationalGramAdelicCompactFiniteStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelesLocallyCompactSecondCountable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicBoxesCompactExhaustStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_TensorLocallyCompactRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_AdelicUnitaryGroupLocallyCompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_CountingRationalVectorsBoxBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_UnitaryGroupFiniteVolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_FiniteVolumeInductionCompactSumStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_RationalGramAdelicCompactFiniteStatement", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.HasDerivAt.deriv_eq_zero_of_zero_and_not_isolated", "child": "DeGiorgi_StampacchiaTruncation", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.HasDerivAt.deriv_eq_zero_of_zero_and_not_isolated", "child": "DeGiorgi_SobolevChainRule", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.HasDerivAt.deriv_eq_zero_of_zero_and_not_isolated", "child": "DeGiorgi_Common", "via": ["solution", "statement"]}

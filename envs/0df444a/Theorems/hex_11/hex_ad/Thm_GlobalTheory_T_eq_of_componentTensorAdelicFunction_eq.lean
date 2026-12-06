@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ad.Thm_GlobalTheory_T_eq_of_componentTensorAdelicFunction_eq
 -- name    : GlobalTheory.T.eq_of_componentTensorAdelicFunction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:56:02.352931+00:00
 -- url     : https://prove2.me/theorems/11ad6732-74fd-587e-b7f6-6c8d3813a0cb

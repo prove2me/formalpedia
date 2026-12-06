@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5e.Thm_GlobalTheory_UnrPer_exists_period_unramified
 -- name    : GlobalTheory.UnrPer.exists_period_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:04.48098+00:00
 -- url     : https://prove2.me/theorems/825e4b9a-a8ac-5ec4-9aba-a2b085a31274

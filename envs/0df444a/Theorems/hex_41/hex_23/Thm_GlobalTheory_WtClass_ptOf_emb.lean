@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_23.Thm_GlobalTheory_WtClass_ptOf_emb
 -- name    : GlobalTheory.WtClass.ptOf_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:27.156338+00:00
 -- url     : https://prove2.me/theorems/4123b9f0-a55a-5258-a56d-456effa21018

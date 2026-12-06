@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e5.Thm_GlobalTheory_RankOneReduction_main_QN
 -- name    : GlobalTheory.RankOneReduction.main_QN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:57:50.576714+00:00
 -- url     : https://prove2.me/theorems/e8e547fd-126d-585e-8e99-6d9482aec73e

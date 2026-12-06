@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_AbQ_exists_abQuot
 -- name    : GlobalTheory.CompanionTheory.Ar.AbQ.exists_abQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:49:28.419041+00:00
 -- url     : https://prove2.me/theorems/fd90a9b8-bd26-5ef8-95bc-5810b79bcf94

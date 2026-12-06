@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_df.Thm_Kyprianou_Ch09_Games_sourceLowPutGameWithExplicitTerminalV1
 -- name    : Kyprianou.Ch09.Games.sourceLowPutGameWithExplicitTerminalV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T21:24:19.363757+00:00
 -- url     : https://prove2.me/theorems/dcdf3c8e-3cbb-537e-8bdc-163f744020de

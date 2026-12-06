@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2b.Thm_GlobalTheory_RealVacPow_vacuum_det_power
 -- name    : GlobalTheory.RealVacPow.vacuum_det_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:02.221113+00:00
 -- url     : https://prove2.me/theorems/2b2bf376-a421-5acd-81a3-28906769d0a5

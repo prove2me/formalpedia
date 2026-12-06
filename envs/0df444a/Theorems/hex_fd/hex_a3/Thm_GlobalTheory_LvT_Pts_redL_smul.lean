@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a3.Thm_GlobalTheory_LvT_Pts_redL_smul
 -- name    : GlobalTheory.LvT.Pts.redL_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:58:34.361341+00:00
 -- url     : https://prove2.me/theorems/fda33c37-a7ca-590c-836c-f793845629e4

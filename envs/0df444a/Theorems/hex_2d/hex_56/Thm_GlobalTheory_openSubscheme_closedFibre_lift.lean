@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_56.Thm_GlobalTheory_openSubscheme_closedFibre_lift
 -- name    : GlobalTheory.openSubscheme_closedFibre_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:17.788018+00:00
 -- url     : https://prove2.me/theorems/2d56a172-cb6a-54dd-bdc7-664b8ce27c90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_89.Thm_GlobalTheory_BCT_ThBasic_twist_basic
 -- name    : GlobalTheory.BCT.ThBasic.twist_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:54:42.181872+00:00
 -- url     : https://prove2.me/theorems/1089b930-24c7-51a2-8271-fea806a65374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_15.Thm_GlobalTheory_ArchUniq_Coord_omega_coordI
 -- name    : GlobalTheory.ArchUniq.Coord.omega_coordI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:31.764397+00:00
 -- url     : https://prove2.me/theorems/6e15267a-2e8b-558b-8e6a-19030b3c0d2f

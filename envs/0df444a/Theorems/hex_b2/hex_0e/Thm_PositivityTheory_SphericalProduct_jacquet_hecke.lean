@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_b2.hex_0e.Thm_PositivityTheory_SphericalProduct_jacquet_hecke
+-- name    : PositivityTheory.SphericalProduct.jacquet_hecke
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-06T02:35:07.601486+00:00
+-- url     : https://prove2.me/theorems/b20e5e69-d2cb-50a3-8b45-1a1b7fa49bad
+-- title:
+--   Spherical Product: jacquet hecke
+-- statement:
+--   The Spherical Product construction uses the jacquet hecke property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/IwahoriFactorisation/StrictDominance/JointGeneralisedEigenvectors/JacquetLemma.lean#L19-L20
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/IwahoriFactorisation/StrictDominance/JointGeneralisedEigenvectors/JacquetLemma.lean#L19-L20
+
+import Definitions.hex_17.hex_ea.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_StrictDominance_JointGeneralisedEigenvectors_CasselmanStrictlyDominantExample
+import Definitions.hex_12.hex_53.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CasselmanFirstPropertyStatement
+import Definitions.hex_16.hex_67.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetProjectionHeckeHoldsStatement
+import Mathlib
+import Definitions.hex_d9.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NilpotentOfProjectionZero
+import Definitions.hex_0c.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetLemmaHoldsStatement
+import Definitions.hex_de.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantHeckeOperatorsCommute
+import Definitions.hex_af.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwahoriGlCasselmanDatum
+import Definitions.hex_75.hex_e6.Def_Development_WeilBound_RepresentationTheoryGL_GaloisPermutationReps_SubquotientEquivalence_CechDescentTests_A6
+import Definitions.hex_de.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ApplyMemTwKerOfNormalizer
+import Definitions.hex_ad.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LongWConjApply
+import Definitions.hex_f6.hex_1d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwahoriUnipotentDatumStatement
+import Definitions.hex_97.hex_91.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantUnipotentContractionStatement
+import Definitions.hex_6f.hex_7e.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_StrictDominance_JointGeneralisedEigenvectors_JacquetLemma
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.SphericalProduct
+
+theorem PositivityTheory.SphericalProduct.jacquet_hecke (G : Type) [Group G] [TopologicalSpace G] [IsTopologicalGroup G] : A2 G := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f0.Thm_GlobalTheory_IntTerm_Term_Rep_relevant_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.relevant_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:28.877189+00:00
 -- url     : https://prove2.me/theorems/caf0f3b1-6a3d-5e34-bb77-1a7f86c05f62

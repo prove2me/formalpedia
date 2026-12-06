@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_be.Thm_GlobalTheory_IndLine_fockDeg_mono
 -- name    : GlobalTheory.IndLine.fockDeg_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:30.881652+00:00
 -- url     : https://prove2.me/theorems/96be8add-00f7-5ffb-988f-f653bf611d22

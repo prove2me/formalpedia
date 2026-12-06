@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2d.Thm_GlobalTheory_DatumFourier_vec_eq_sum_roots
 -- name    : GlobalTheory.DatumFourier.vec_eq_sum_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:51:58.664549+00:00
 -- url     : https://prove2.me/theorems/e62d4fa5-e83d-546b-8f8c-274cac80c7b2

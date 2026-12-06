@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9c.Thm_GlobalTheory_CompanionTheory_Front_discreteSeriesHermitianUnique
 -- name    : GlobalTheory.CompanionTheory.Front.discreteSeriesHermitianUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:03.709809+00:00
 -- url     : https://prove2.me/theorems/d79c8bca-22fc-5a19-87ce-769369ad05c2

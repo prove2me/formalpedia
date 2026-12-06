@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7a.Thm_GlobalTheory_TransUnit_germ_read
 -- name    : GlobalTheory.TransUnit.germ_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:45:15.466471+00:00
 -- url     : https://prove2.me/theorems/7a7a67ff-bc75-5eed-8dc2-fe66000387bf

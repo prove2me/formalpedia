@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ef.Thm_GlobalTheory_BKReal_PiSys_iD_ofA
 -- name    : GlobalTheory.BKReal.PiSys.iD_ofA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:35.307304+00:00
 -- url     : https://prove2.me/theorems/e3efcfcc-1e43-5349-b580-c94f61c84c5a

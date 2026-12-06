@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_db.Thm_PositivityTheory_SiegelWeilFormula_GReal_realLow_of
 -- name    : PositivityTheory.SiegelWeilFormula.GReal.realLow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:06.94538+00:00
 -- url     : https://prove2.me/theorems/94dbe003-f98b-5085-8f0d-33365fb353a1

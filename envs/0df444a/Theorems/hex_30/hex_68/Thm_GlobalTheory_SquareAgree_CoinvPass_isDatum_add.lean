@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_68.Thm_GlobalTheory_SquareAgree_CoinvPass_isDatum_add
 -- name    : GlobalTheory.SquareAgree.CoinvPass.isDatum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:55:12.609343+00:00
 -- url     : https://prove2.me/theorems/30688c40-352b-5600-8234-b08a6263a213

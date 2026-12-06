@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_81.Thm_GlobalTheory_ExpImage_PosWeight_formula_pos
 -- name    : GlobalTheory.ExpImage.PosWeight.formula_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:46:33.767843+00:00
 -- url     : https://prove2.me/theorems/2781109e-a013-540d-ad69-7620c66cba43

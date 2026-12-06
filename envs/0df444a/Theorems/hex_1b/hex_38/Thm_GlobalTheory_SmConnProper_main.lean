@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_38.Thm_GlobalTheory_SmConnProper_main
 -- name    : GlobalTheory.SmConnProper.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:43.928844+00:00
 -- url     : https://prove2.me/theorems/1b384cd5-caf5-5f28-b249-55be088d6cd6

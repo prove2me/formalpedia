@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c1.Thm_GlobalTheory_UU_Weight_weight_structure
 -- name    : GlobalTheory.UU.Weight.weight_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:42.270861+00:00
 -- url     : https://prove2.me/theorems/88c105ae-3ded-5285-b658-31717cd6665c

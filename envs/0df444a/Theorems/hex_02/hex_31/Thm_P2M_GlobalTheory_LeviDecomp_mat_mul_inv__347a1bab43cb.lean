@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_31.Thm_P2M_GlobalTheory_LeviDecomp_mat_mul_inv__347a1bab43cb
 -- name    : P2M_GlobalTheory_LeviDecomp_mat_mul_inv__347a1bab43cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:48.491179+00:00
 -- url     : https://prove2.me/theorems/0231c8f4-a1b1-56d1-be13-a58763288c2a

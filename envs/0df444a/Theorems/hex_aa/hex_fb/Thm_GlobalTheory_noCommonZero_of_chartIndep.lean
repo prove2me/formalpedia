@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_fb.Thm_GlobalTheory_noCommonZero_of_chartIndep
 -- name    : GlobalTheory.noCommonZero_of_chartIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:20:16.921707+00:00
 -- url     : https://prove2.me/theorems/aafbe033-f4a1-5023-97d5-2302d290dd65

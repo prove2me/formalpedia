@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_cd.Thm_PositivityTheory_Pf1_CLGD_K_conjugate_place_norm_under
 -- name    : PositivityTheory.Pf1.CLGD.K.conjugate_place_norm_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:02:56.954452+00:00
 -- url     : https://prove2.me/theorems/01cde27e-949a-5ac1-905c-01295f284527

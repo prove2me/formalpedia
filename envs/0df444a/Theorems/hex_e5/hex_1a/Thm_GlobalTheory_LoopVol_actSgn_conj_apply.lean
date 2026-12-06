@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1a.Thm_GlobalTheory_LoopVol_actSgn_conj_apply
 -- name    : GlobalTheory.LoopVol.actSgn_conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:50.231961+00:00
 -- url     : https://prove2.me/theorems/e51aa234-93f4-52b1-9005-ad6d383cc226

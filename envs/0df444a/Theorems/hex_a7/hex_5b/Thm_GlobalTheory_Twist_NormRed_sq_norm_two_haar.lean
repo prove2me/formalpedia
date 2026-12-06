@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5b.Thm_GlobalTheory_Twist_NormRed_sq_norm_two_haar
 -- name    : GlobalTheory.Twist.NormRed.sq_norm_two_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:28.630203+00:00
 -- url     : https://prove2.me/theorems/a75b9c48-879e-5454-b89c-b170a1a525d0

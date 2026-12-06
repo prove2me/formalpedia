@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9b.Thm_GlobalTheory_LeviTorusH_vecMul_incM
 -- name    : GlobalTheory.LeviTorusH.vecMul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:44:21.493181+00:00
 -- url     : https://prove2.me/theorems/ea9b18ac-c975-581f-a926-806aa7999a00

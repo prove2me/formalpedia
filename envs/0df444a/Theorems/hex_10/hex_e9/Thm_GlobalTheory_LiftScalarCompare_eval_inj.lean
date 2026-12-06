@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e9.Thm_GlobalTheory_LiftScalarCompare_eval_inj
 -- name    : GlobalTheory.LiftScalarCompare.eval_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:16.061485+00:00
 -- url     : https://prove2.me/theorems/10e96f47-bc9d-5e7c-9422-53762524de52

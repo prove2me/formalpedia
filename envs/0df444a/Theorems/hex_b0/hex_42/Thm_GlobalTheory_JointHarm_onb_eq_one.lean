@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_42.Thm_GlobalTheory_JointHarm_onb_eq_one
 -- name    : GlobalTheory.JointHarm.onb_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:38.843252+00:00
 -- url     : https://prove2.me/theorems/b042813b-bb00-5889-a4c0-e0dede8b6edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_36.Thm_GlobalTheory_exists_letter_vector_exact_degree
 -- name    : GlobalTheory.exists_letter_vector_exact_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:51.252462+00:00
 -- url     : https://prove2.me/theorems/cb3696cd-8e43-5aa9-a6d2-f0e300f15a0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_50.Thm_PositivityTheory_Member_ZakTransform_hasSig_det
 -- name    : PositivityTheory.Member.ZakTransform.hasSig_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:34.318624+00:00
 -- url     : https://prove2.me/theorems/8950b0dc-e941-50b2-ad56-5b25284a0688

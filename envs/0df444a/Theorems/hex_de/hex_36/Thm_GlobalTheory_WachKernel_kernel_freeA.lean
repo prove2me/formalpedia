@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_36.Thm_GlobalTheory_WachKernel_kernel_freeA
 -- name    : GlobalTheory.WachKernel.kernel_freeA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:13.590489+00:00
 -- url     : https://prove2.me/theorems/de36e9e3-6572-5881-9a5c-23b1feaae6a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6d.Thm_GlobalTheory_SymBridge_LastStepProof_topAgree
 -- name    : GlobalTheory.SymBridge.LastStepProof.topAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:42.671716+00:00
 -- url     : https://prove2.me/theorems/f56de45b-4635-5093-8aa4-d0277b686657

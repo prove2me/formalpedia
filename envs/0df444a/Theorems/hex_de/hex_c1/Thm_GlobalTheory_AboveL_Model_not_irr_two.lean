@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c1.Thm_GlobalTheory_AboveL_Model_not_irr_two
 -- name    : GlobalTheory.AboveL.Model.not_irr_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:51:40.040777+00:00
 -- url     : https://prove2.me/theorems/dec13e1d-48df-51fa-94d0-d42db05c29f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_70.Thm_GlobalTheory_ModuLR_smul_map_lr
 -- name    : GlobalTheory.ModuLR.smul_map_lr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:50:18.638848+00:00
 -- url     : https://prove2.me/theorems/9670ba5c-9aa0-5fa0-9063-e6fe41edddfa

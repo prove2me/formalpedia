@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ce.Thm_GlobalTheory_AmpTKGapOne_oneBesselTor_of_gapHyp
 -- name    : GlobalTheory.AmpTKGapOne.oneBesselTor_of_gapHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:33:00.592735+00:00
 -- url     : https://prove2.me/theorems/abce5bb8-5d93-5a20-8f74-b7facee33a1d

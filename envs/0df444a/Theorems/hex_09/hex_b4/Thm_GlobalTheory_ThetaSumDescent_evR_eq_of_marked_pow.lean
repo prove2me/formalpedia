@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b4.Thm_GlobalTheory_ThetaSumDescent_evR_eq_of_marked_pow
 -- name    : GlobalTheory.ThetaSumDescent.evR_eq_of_marked_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:54:50.679812+00:00
 -- url     : https://prove2.me/theorems/09b411b2-d12a-5562-a09d-7c03a0b51a4e

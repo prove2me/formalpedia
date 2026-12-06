@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_88.Thm_GlobalTheory_HkIntegral_exists_hkWith_of_hkRelFr
 -- name    : GlobalTheory.HkIntegral.exists_hkWith_of_hkRelFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:28:59.095212+00:00
 -- url     : https://prove2.me/theorems/d888a766-6553-5aba-8d64-addda20514b8

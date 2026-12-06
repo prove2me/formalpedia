@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f8.Thm_GlobalTheory_arcWit_point_eq_of_iso
 -- name    : GlobalTheory.arcWit_point_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:15:26.028043+00:00
 -- url     : https://prove2.me/theorems/7cf840bb-13f5-50a6-bcce-97216883babc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d9.Thm_GlobalTheory_CompanionTheory_LocExponent_locNonPosGlue_holds
 -- name    : GlobalTheory.CompanionTheory.LocExponent.locNonPosGlue_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:47:45.732705+00:00
 -- url     : https://prove2.me/theorems/48d950a5-3c4b-53b5-8756-df04243189f8

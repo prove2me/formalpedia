@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ee.Thm_GlobalTheory_CompactFockAction_cart_isCartanInv
 -- name    : GlobalTheory.CompactFockAction.cart_isCartanInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:49:12.410081+00:00
 -- url     : https://prove2.me/theorems/3dee466a-7984-58b9-a270-2a12998ee6e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e7.Thm_GlobalTheory_AdTh_ShortSeriesTw_moved_datum_tw
 -- name    : GlobalTheory.AdTh.ShortSeriesTw.moved_datum_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:10:03.232483+00:00
 -- url     : https://prove2.me/theorems/d5e7d9a2-c3d0-5045-95c3-3070cb1cff3f

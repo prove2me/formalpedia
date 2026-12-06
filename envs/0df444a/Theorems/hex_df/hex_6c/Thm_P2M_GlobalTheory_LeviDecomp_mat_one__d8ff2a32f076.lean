@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6c.Thm_P2M_GlobalTheory_LeviDecomp_mat_one__d8ff2a32f076
 -- name    : P2M_GlobalTheory_LeviDecomp_mat_one__d8ff2a32f076
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:21.174741+00:00
 -- url     : https://prove2.me/theorems/df6c2fd6-525f-555e-9954-60d0de41e5cd

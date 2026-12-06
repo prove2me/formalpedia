@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f0.Thm_P2M_Formalism_IndefR_Fin_facts_at_e__4562ef9b9ae2
 -- name    : P2M_Formalism_IndefR_Fin_facts_at_e__4562ef9b9ae2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:41.838968+00:00
 -- url     : https://prove2.me/theorems/87f05397-90ad-5958-9230-51d489a23a3c

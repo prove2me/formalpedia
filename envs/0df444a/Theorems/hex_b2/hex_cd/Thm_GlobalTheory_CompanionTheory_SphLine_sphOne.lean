@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cd.Thm_GlobalTheory_CompanionTheory_SphLine_sphOne
 -- name    : GlobalTheory.CompanionTheory.SphLine.sphOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:18:33.606629+00:00
 -- url     : https://prove2.me/theorems/b2cdeaa0-0ec4-530f-a2f3-df34ba7ef740

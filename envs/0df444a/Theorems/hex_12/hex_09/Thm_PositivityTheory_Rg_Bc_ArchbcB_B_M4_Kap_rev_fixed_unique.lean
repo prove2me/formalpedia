@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_09.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_rev_fixed_unique
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.rev_fixed_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:29.31057+00:00
 -- url     : https://prove2.me/theorems/120989dd-511f-5668-94b2-05060eae35af

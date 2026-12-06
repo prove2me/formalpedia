@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a9.Thm_GlobalTheory_ThetaMove_thInd_eq
 -- name    : GlobalTheory.ThetaMove.thInd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:42:37.448743+00:00
 -- url     : https://prove2.me/theorems/fea9ecf1-aa70-50a7-b658-d01d8e7e8353

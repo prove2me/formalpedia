@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_68.Thm_GlobalTheory_Mem_SRe_TrPt_exists_trans
 -- name    : GlobalTheory.Mem.SRe.TrPt.exists_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:48:47.84585+00:00
 -- url     : https://prove2.me/theorems/176856d7-1281-5948-a836-698eee021e61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_85.Thm_Gp91_GlobalTheory_DualStepBound_dual_step_bound
 -- name    : Gp91.GlobalTheory.DualStepBound.dual_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:56:17.28657+00:00
 -- url     : https://prove2.me/theorems/ed852591-66e9-5e4f-b444-f30280138b45

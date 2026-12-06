@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7a.Thm_GlobalTheory_CtTyp_norm_twAbs
 -- name    : GlobalTheory.CtTyp.norm_twAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:57:53.720584+00:00
 -- url     : https://prove2.me/theorems/c17add0e-bdeb-5fcc-bdec-958a6fc463f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b0.Thm_GlobalTheory_CrisPeriods_periods_over_Acris_sst
 -- name    : GlobalTheory.CrisPeriods.periods_over_Acris_sst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:35:33.901546+00:00
 -- url     : https://prove2.me/theorems/18b00ad0-4d70-5171-bf08-e685e573e1b6

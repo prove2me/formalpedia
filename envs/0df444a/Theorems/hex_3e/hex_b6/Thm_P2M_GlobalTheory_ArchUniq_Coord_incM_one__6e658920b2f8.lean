@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b6.Thm_P2M_GlobalTheory_ArchUniq_Coord_incM_one__6e658920b2f8
 -- name    : P2M_GlobalTheory_ArchUniq_Coord_incM_one__6e658920b2f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:49.124318+00:00
 -- url     : https://prove2.me/theorems/3eb6e292-ccb9-5179-bc0a-3cca71f99a45

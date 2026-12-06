@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_41.Thm_GlobalTheory_UpInj_kr_mem_iff
 -- name    : GlobalTheory.UpInj.kr_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:28.102571+00:00
 -- url     : https://prove2.me/theorems/d241ef14-f553-5d3e-b791-2f7b625323cc

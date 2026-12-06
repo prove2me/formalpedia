@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_45.Thm_GlobalTheory_FockDensity_fockDense
 -- name    : GlobalTheory.FockDensity.fockDense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:13.963292+00:00
 -- url     : https://prove2.me/theorems/54454f89-51a1-5f5b-9257-8ce7521af601

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_90.Thm_GlobalTheory_ZH_GoodOut_immersedBy_comb
 -- name    : GlobalTheory.ZH.GoodOut.immersedBy_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:49.553874+00:00
 -- url     : https://prove2.me/theorems/4990b2e1-ded7-5ca1-9134-0118052a9ceb

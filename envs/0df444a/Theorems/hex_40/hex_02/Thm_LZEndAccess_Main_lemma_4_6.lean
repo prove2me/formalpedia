@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_02.Thm_LZEndAccess_Main_lemma_4_6
 -- name    : LZEndAccess.Main.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:33:57.795365+00:00
 -- url     : https://prove2.me/theorems/4002b7e0-b91e-4d4c-b4cf-b44878e8d988

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ed.Thm_Formalism_CohomologicalDescent_LR_expL_real
 -- name    : Formalism.CohomologicalDescent.LR.expL_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:41:03.750547+00:00
 -- url     : https://prove2.me/theorems/4fed1bd5-2293-5397-99b2-911603efcb3c

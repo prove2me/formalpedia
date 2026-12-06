@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c4.Thm_GlobalTheory_T_pow_mul_sub_mem_pow_of_eval_mem_pow
 -- name    : GlobalTheory.T.pow_mul_sub_mem_pow_of_eval_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:45:41.861813+00:00
 -- url     : https://prove2.me/theorems/59c4458d-eb51-573b-b140-caeac24d676c

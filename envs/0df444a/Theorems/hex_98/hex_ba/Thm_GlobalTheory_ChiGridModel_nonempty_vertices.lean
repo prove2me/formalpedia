@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ba.Thm_GlobalTheory_ChiGridModel_nonempty_vertices
 -- name    : GlobalTheory.ChiGridModel.nonempty_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:53:23.145247+00:00
 -- url     : https://prove2.me/theorems/98bab167-eb66-5c8d-b926-f2add5f9f8b4

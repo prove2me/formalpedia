@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ae.Thm_GlobalTheory_KerLaw_thC_left_stab
 -- name    : GlobalTheory.KerLaw.thC_left_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:53:15.603504+00:00
 -- url     : https://prove2.me/theorems/aeae03c0-c198-54bd-a748-ff708f279a40

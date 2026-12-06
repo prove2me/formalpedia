@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_48.Thm_GlobalTheory_LeviHom_isLevi_mul
 -- name    : GlobalTheory.LeviHom.isLevi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:57.110993+00:00
 -- url     : https://prove2.me/theorems/e5483076-df65-5a5d-ac74-dcadc0ac45d6

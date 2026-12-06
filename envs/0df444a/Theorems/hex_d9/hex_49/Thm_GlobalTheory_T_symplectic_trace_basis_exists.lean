@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_49.Thm_GlobalTheory_T_symplectic_trace_basis_exists
 -- name    : GlobalTheory.T.symplectic_trace_basis_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:36:08.396365+00:00
 -- url     : https://prove2.me/theorems/d94947af-ca61-5ceb-a325-8cd6c69eb263

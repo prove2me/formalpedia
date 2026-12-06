@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_87.Thm_P2M_GlobalTheory_HypAdapt_exists_frame_hyp__990d3d46eaf9
 -- name    : P2M_GlobalTheory_HypAdapt_exists_frame_hyp__990d3d46eaf9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:21:00.139498+00:00
 -- url     : https://prove2.me/theorems/13875032-d256-51ac-90d9-e5e5e1ff306d

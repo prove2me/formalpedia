@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4b.Thm_P2M_GlobalTheory_CarHyp_Model_caraianiLocalGlobal_of_dual__8f015431f6db
 -- name    : P2M_GlobalTheory_CarHyp_Model_caraianiLocalGlobal_of_dual__8f015431f6db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:19:45.201183+00:00
 -- url     : https://prove2.me/theorems/064b2b13-b29a-5064-91cb-0b0983b2dd4c

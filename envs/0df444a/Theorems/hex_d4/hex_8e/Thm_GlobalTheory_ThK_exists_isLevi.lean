@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8e.Thm_GlobalTheory_ThK_exists_isLevi
 -- name    : GlobalTheory.ThK.exists_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:15.078656+00:00
 -- url     : https://prove2.me/theorems/d48e84fb-c168-5b1d-a462-47a6d90b6efa

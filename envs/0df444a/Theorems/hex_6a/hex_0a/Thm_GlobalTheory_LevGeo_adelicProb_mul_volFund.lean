@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0a.Thm_GlobalTheory_LevGeo_adelicProb_mul_volFund
 -- name    : GlobalTheory.LevGeo.adelicProb_mul_volFund
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:10:24.065953+00:00
 -- url     : https://prove2.me/theorems/6a0a5bfa-e10e-57a3-b3ec-c1069439e07d

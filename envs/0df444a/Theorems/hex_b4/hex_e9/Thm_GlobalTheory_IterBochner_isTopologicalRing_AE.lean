@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e9.Thm_GlobalTheory_IterBochner_isTopologicalRing_AE
 -- name    : GlobalTheory.IterBochner.isTopologicalRing_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:31.322481+00:00
 -- url     : https://prove2.me/theorems/b4e9102e-34cd-5b7a-8453-3cde7514c05e

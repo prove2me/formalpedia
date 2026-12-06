@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_da.Thm_GlobalTheory_LevelHecke_commensurable_at_level
 -- name    : GlobalTheory.LevelHecke.commensurable_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:23:28.905947+00:00
 -- url     : https://prove2.me/theorems/ccda86d0-a1df-51a7-82c8-a12e6b58a851

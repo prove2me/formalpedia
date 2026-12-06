@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_31.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_param_hadamard
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.param_hadamard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:07:08.163791+00:00
 -- url     : https://prove2.me/theorems/ae3166e7-93a3-5427-bee1-dd9421e982f2

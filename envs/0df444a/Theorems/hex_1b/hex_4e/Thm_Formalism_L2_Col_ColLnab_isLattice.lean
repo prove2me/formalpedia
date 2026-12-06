@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4e.Thm_Formalism_L2_Col_ColLnab_isLattice
 -- name    : Formalism.L2.Col.ColLnab_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:00:57.945418+00:00
 -- url     : https://prove2.me/theorems/1b4e80c1-7434-50f7-955d-29d1f1ef533c

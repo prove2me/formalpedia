@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_f4.hex_bf.Thm_PositivityTheory_RgEis_MG_mirGen
+-- name    : PositivityTheory.RgEis.MG.mirGen
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-06T02:36:26.299629+00:00
+-- url     : https://prove2.me/theorems/f4bf51a9-9c53-5f64-9bca-691b372eb0e2
+-- title:
+--   MG: mir Gen
+-- statement:
+--   The MG construction uses the mir Gen property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/MirabolicGenerators/MirGen.lean#L22-L28
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/MirabolicGenerators/MirGen.lean#L22-L28
+
+import Definitions.hex_f0.hex_c1.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_MirabolicGenerators_SideUnfold
+import Definitions.hex_0f.hex_14.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageMembershipStatement
+import Definitions.hex_38.hex_54.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageInvarianceStatement
+import Definitions.hex_42.hex_81.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingOfAverageStatement
+import Definitions.hex_9e.hex_63.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiagonalTermGoodStatement
+import Definitions.hex_c8.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeightTermGoodStatement
+import Definitions.hex_76.hex_b6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BoundaryTermGoodStatement
+import Definitions.hex_8a.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MasterIdentityStatement
+import Definitions.hex_ff.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SideTermIdentityStatement
+import Definitions.hex_bd.hex_1b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RatVSmulStatement
+import Definitions.hex_79.hex_1a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VecKapMulStatement
+import Definitions.hex_6c.hex_79.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaIntegralOfEpsteinConvStatement
+import Definitions.hex_91.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SideTermUnfoldingStatement
+import Definitions.hex_66.hex_47.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SideTermConvergenceStatement
+import Definitions.hex_a8.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TestFunctionSphericalKStatement
+import Definitions.hex_b0.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaValueAtOneStatement
+import Definitions.hex_ce.hex_1e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PrincipalIdentityAssemblyStatement
+import Definitions.hex_d2.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MirabolicGenerationStatement
+import Definitions.hex_93.hex_91.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_MirabolicGenerators_MirGen
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgEis PositivityTheory.RgEis.MG
+
+theorem PositivityTheory.RgEis.MG.mirGen : SecLaw → StdGood → BdetLaw → EpConv → EpMain → TestFun → TestSph → MirGen := by sorry

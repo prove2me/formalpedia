@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8f.Thm_GlobalTheory_TypeAsm_InjProof_injC
 -- name    : GlobalTheory.TypeAsm.InjProof.injC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:41.559144+00:00
 -- url     : https://prove2.me/theorems/1c8fefb9-b96d-55ad-aa18-633cdc913779

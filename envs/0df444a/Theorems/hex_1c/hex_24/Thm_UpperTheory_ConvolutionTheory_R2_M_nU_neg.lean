@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_24.Thm_UpperTheory_ConvolutionTheory_R2_M_nU_neg
 -- name    : UpperTheory.ConvolutionTheory.R2.M.nU_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:54.446742+00:00
 -- url     : https://prove2.me/theorems/1c249b18-093c-51e6-83b9-67e472c081f6

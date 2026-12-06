@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fa.Thm_PositivityTheory_SiegelWeilFormula_Kdil_thetaBdd_of
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.thetaBdd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:27:26.526117+00:00
 -- url     : https://prove2.me/theorems/bdfa3bd3-9d32-53fc-9f77-b203bf340d5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_P2M_LevelTowerAlt_Comparison__core_4c2bf7e6e955
 -- name    : P2M_LevelTowerAlt_Comparison__core_4c2bf7e6e955
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:00:06.025459+00:00
 -- url     : https://prove2.me/theorems/84b01cec-cb6f-5dc2-8768-df064bb16686

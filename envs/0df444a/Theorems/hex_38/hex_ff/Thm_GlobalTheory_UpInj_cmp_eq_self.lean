@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ff.Thm_GlobalTheory_UpInj_cmp_eq_self
 -- name    : GlobalTheory.UpInj.cmp_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:21.162147+00:00
 -- url     : https://prove2.me/theorems/38ff4850-3330-527e-89fe-a0d5f2459a74

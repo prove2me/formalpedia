@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c6.Thm_PositivityTheory_Rg_Rs_dict_holds
 -- name    : PositivityTheory.Rg.Rs.dict_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T18:47:36.48227+00:00
 -- url     : https://prove2.me/theorems/69c6fee4-5e0b-54d8-bd5c-cef0b10f94a1

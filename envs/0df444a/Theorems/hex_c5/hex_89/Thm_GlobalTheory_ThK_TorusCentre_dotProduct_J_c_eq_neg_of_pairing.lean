@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_89.Thm_GlobalTheory_ThK_TorusCentre_dotProduct_J_c_eq_neg_of_pairing
 -- name    : GlobalTheory.ThK.TorusCentre.dotProduct_J_c_eq_neg_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:09:23.598351+00:00
 -- url     : https://prove2.me/theorems/c5890b5c-f380-521f-ac74-9e82ee1212f4

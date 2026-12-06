@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_92.Thm_GlobalTheory_ThK_EvNeZero_exists_ne_zero
 -- name    : GlobalTheory.ThK.EvNeZero.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:44:56.439689+00:00
 -- url     : https://prove2.me/theorems/de924dcc-22c2-5e29-bfd2-47de1d9c04e1

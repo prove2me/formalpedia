@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_55.Thm_GlobalTheory_T_irreducible_restriction_mirabolic
 -- name    : GlobalTheory.T.irreducible_restriction_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:35:18.620238+00:00
 -- url     : https://prove2.me/theorems/1155a1df-86ad-5f24-925b-1c5e8ceffdac

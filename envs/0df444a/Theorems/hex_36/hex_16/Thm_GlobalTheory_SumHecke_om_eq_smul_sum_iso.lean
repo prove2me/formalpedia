@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_16.Thm_GlobalTheory_SumHecke_om_eq_smul_sum_iso
 -- name    : GlobalTheory.SumHecke.om_eq_smul_sum_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:22:31.78761+00:00
 -- url     : https://prove2.me/theorems/36167419-0bc1-5a2b-8ecb-3ffaa3d829d3

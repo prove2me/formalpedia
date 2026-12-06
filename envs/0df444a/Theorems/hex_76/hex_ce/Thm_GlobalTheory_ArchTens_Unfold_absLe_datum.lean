@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ce.Thm_GlobalTheory_ArchTens_Unfold_absLe_datum
 -- name    : GlobalTheory.ArchTens.Unfold.absLe_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T17:31:55.124588+00:00
 -- url     : https://prove2.me/theorems/76ceb4b1-3b61-5cc3-abef-d4e2cb361df9

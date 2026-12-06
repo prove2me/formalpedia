@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d3.Thm_UpperTheory_Lit_Cas_coeffLp_of_heckeWeak
 -- name    : UpperTheory.Lit.Cas.coeffLp_of_heckeWeak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:38.473607+00:00
 -- url     : https://prove2.me/theorems/9cd3f56a-97b3-5d1b-b0bf-f1fff10ab6c2

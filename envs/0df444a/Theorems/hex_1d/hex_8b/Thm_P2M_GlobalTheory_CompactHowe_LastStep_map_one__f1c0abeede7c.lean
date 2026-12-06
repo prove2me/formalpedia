@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8b.Thm_P2M_GlobalTheory_CompactHowe_LastStep_map_one__f1c0abeede7c
 -- name    : P2M_GlobalTheory_CompactHowe_LastStep_map_one__f1c0abeede7c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:12:51.855852+00:00
 -- url     : https://prove2.me/theorems/1d8b200f-5483-5830-95cb-dd64d5c32cbc

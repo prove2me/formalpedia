@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f6.Thm_LeblSCV_Holomorphic_locally_uniform_limit_holomorphic
 -- name    : LeblSCV.Holomorphic.locally_uniform_limit_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:10:41.8884+00:00
 -- url     : https://prove2.me/theorems/57f68643-1b07-4080-b9eb-e5d14be88603

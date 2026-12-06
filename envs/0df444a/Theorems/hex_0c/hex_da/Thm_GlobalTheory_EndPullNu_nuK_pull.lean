@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_da.Thm_GlobalTheory_EndPullNu_nuK_pull
 -- name    : GlobalTheory.EndPullNu.nuK_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:22:11.850389+00:00
 -- url     : https://prove2.me/theorems/0cda7ff4-ddd0-5770-83f1-5ed2b4701bb5

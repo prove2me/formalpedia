@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e7.Thm_GlobalTheory_HeisSchA_finS_mem
 -- name    : GlobalTheory.HeisSchA.finS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:00:13.445609+00:00
 -- url     : https://prove2.me/theorems/07e7d3de-4400-546d-ae1b-6f132293a87b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_57.Thm_GlobalTheory_TermRow_termC_holds
 -- name    : GlobalTheory.TermRow.termC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:40:40.651+00:00
 -- url     : https://prove2.me/theorems/935702e2-6a2f-50dc-9b8b-7c4f09050bc3

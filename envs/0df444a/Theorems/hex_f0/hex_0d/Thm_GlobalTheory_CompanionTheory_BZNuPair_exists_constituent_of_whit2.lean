@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0d.Thm_GlobalTheory_CompanionTheory_BZNuPair_exists_constituent_of_whit2
 -- name    : GlobalTheory.CompanionTheory.BZNuPair.exists_constituent_of_whit2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T17:33:51.534392+00:00
 -- url     : https://prove2.me/theorems/f00d5aa2-9036-53ae-889d-0dda31c12b93

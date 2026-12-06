@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_81.Thm_GlobalTheory_HatNF_MirrorLift_polyLift_rhv
 -- name    : GlobalTheory.HatNF.MirrorLift.polyLift_rhv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:12:15.498113+00:00
 -- url     : https://prove2.me/theorems/8f81240f-7b2f-5f00-9cf4-c54b48ae938d

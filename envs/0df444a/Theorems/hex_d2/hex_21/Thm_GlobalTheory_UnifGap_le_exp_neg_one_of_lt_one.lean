@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_21.Thm_GlobalTheory_UnifGap_le_exp_neg_one_of_lt_one
 -- name    : GlobalTheory.UnifGap.le_exp_neg_one_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:12.004901+00:00
 -- url     : https://prove2.me/theorems/d221a08b-d47a-5eae-9410-028443aaf3e3

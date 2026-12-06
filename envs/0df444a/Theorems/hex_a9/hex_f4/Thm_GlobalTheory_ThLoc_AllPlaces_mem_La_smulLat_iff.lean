@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f4.Thm_GlobalTheory_ThLoc_AllPlaces_mem_La_smulLat_iff
 -- name    : GlobalTheory.ThLoc.AllPlaces.mem_La_smulLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:14:37.280047+00:00
 -- url     : https://prove2.me/theorems/a9f42840-2360-51b3-b822-2a95166b8136

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8f.Thm_WeakCosmicCensorship_hamiltonian_of_gauss
 -- name    : WeakCosmicCensorship.hamiltonian_of_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:25:04.260175+00:00
 -- url     : https://prove2.me/theorems/c78f4a36-8f7d-53c4-a6c0-44d944c14d6e

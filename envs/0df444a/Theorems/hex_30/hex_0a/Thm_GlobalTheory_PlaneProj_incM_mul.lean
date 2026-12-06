@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0a.Thm_GlobalTheory_PlaneProj_incM_mul
 -- name    : GlobalTheory.PlaneProj.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:35.407562+00:00
 -- url     : https://prove2.me/theorems/300a940f-1960-5bb1-9ca8-45eefef1390f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_97.Thm_GlobalTheory_PlaceInt_TermBound_term_bound
 -- name    : GlobalTheory.PlaceInt.TermBound.term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:43:47.881356+00:00
 -- url     : https://prove2.me/theorems/56970fc7-06ae-5b86-a84e-5fa48bf30c68

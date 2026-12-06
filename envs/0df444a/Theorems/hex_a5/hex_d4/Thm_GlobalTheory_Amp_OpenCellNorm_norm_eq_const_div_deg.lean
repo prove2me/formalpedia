@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d4.Thm_GlobalTheory_Amp_OpenCellNorm_norm_eq_const_div_deg
 -- name    : GlobalTheory.Amp.OpenCellNorm.norm_eq_const_div_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:17:33.688578+00:00
 -- url     : https://prove2.me/theorems/a5d486c5-9749-597a-83b3-8a8560f24183

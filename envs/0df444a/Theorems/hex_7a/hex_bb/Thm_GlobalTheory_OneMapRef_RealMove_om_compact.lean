@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bb.Thm_GlobalTheory_OneMapRef_RealMove_om_compact
 -- name    : GlobalTheory.OneMapRef.RealMove.om_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:48:27.250485+00:00
 -- url     : https://prove2.me/theorems/7abbe7cc-6fe5-55ea-995e-e964963517df

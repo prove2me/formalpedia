@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0e.Thm_PositivityTheory_SiegelWeilFormula_Act_CL_measN
 -- name    : PositivityTheory.SiegelWeilFormula.Act.CL.measN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:04.183213+00:00
 -- url     : https://prove2.me/theorems/b30e5b45-766e-5a75-b9fd-2b18425fc457

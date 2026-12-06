@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6d.Thm_PositivityTheory_Member_ZakTransform_evalPoints_add
 -- name    : PositivityTheory.Member.ZakTransform.evalPoints_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:27.600502+00:00
 -- url     : https://prove2.me/theorems/e56d36c9-c8cf-5bc5-ab93-6fe6cbceabdf

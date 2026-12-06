@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6b.Thm_P2M_GlobalTheory_KFourier_inK_add___291490538276
 -- name    : P2M_GlobalTheory_KFourier_inK_add___291490538276
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:46.617593+00:00
 -- url     : https://prove2.me/theorems/de6bf945-f451-5c05-bc5d-8790e4bb49cf

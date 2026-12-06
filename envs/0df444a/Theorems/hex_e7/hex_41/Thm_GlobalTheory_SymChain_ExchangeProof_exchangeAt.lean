@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_41.Thm_GlobalTheory_SymChain_ExchangeProof_exchangeAt
 -- name    : GlobalTheory.SymChain.ExchangeProof.exchangeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:22:25.15702+00:00
 -- url     : https://prove2.me/theorems/e741c083-5310-5865-a8cb-a0d65b2b1384

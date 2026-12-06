@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1c.Thm_P2M_GlobalTheory_NonlocalTrait_spMap_comp__89d7759a21e0
 -- name    : P2M_GlobalTheory_NonlocalTrait_spMap_comp__89d7759a21e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:32:54.730503+00:00
 -- url     : https://prove2.me/theorems/fb1c899f-4ffb-51cf-8c0a-72f703bac6f3

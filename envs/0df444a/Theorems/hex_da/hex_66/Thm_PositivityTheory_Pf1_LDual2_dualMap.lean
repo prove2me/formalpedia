@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_66.Thm_PositivityTheory_Pf1_LDual2_dualMap
 -- name    : PositivityTheory.Pf1.LDual2.dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:02.131428+00:00
 -- url     : https://prove2.me/theorems/da6649b2-f1ee-5867-b487-a37b49efae35

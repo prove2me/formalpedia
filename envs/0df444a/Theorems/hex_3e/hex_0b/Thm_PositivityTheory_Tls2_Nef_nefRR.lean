@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_0b.Thm_PositivityTheory_Tls2_Nef_nefRR
 -- name    : PositivityTheory.Tls2.Nef.nefRR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:28:29.615646+00:00
 -- url     : https://prove2.me/theorems/3e0b786e-02cf-51e2-b28e-b4cd4f757437

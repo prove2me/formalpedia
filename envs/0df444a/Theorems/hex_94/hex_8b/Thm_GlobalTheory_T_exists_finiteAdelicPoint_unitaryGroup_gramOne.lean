@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8b.Thm_GlobalTheory_T_exists_finiteAdelicPoint_unitaryGroup_gramOne
 -- name    : GlobalTheory.T.exists_finiteAdelicPoint_unitaryGroup_gramOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:42:15.588478+00:00
 -- url     : https://prove2.me/theorems/948bff7f-6909-538d-9d62-ec43b8e5d536

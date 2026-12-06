@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e4.Thm_UpperTheory_V_GradeZeroInterpolatingElement_arith
 -- name    : UpperTheory.V.GradeZeroInterpolatingElement.arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:15:03.725863+00:00
 -- url     : https://prove2.me/theorems/c3e42a5e-10f5-56f3-a4d9-7aa62f4db78e

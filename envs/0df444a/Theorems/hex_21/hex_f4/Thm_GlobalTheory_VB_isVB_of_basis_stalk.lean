@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f4.Thm_GlobalTheory_VB_isVB_of_basis_stalk
 -- name    : GlobalTheory.VB.isVB_of_basis_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:10:30.688105+00:00
 -- url     : https://prove2.me/theorems/21f4b1d8-b4c4-5196-876c-e55582cfafea

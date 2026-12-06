@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_de.Thm_UpperTheory_deRham_rational_of_extension_by_character
 -- name    : UpperTheory.deRham_rational_of_extension_by_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:36.943235+00:00
 -- url     : https://prove2.me/theorems/21de88d6-5d40-5676-b50b-9d683e47d3d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f4.Thm_GlobalTheory_ConjVecLow_conjModel_of_gap
 -- name    : GlobalTheory.ConjVecLow.conjModel_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:23:51.666956+00:00
 -- url     : https://prove2.me/theorems/dbf45b1e-d1e1-5bf1-b892-bbb4593cac68

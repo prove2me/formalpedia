@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2f.Thm_GlobalTheory_QLogPeriod_hasPeriod_hodgeTate
 -- name    : GlobalTheory.QLogPeriod.hasPeriod_hodgeTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:20:23.670831+00:00
 -- url     : https://prove2.me/theorems/6c2f94e4-5476-5a2d-bd80-8cb8efe95a3d

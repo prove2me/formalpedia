@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b0.Thm_P2M_Formalism_L2_SG_Pf_GeneratorChange_h_smul_right__710f0acba855
 -- name    : P2M_Formalism_L2_SG_Pf_GeneratorChange_h_smul_right__710f0acba855
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:14:05.07349+00:00
 -- url     : https://prove2.me/theorems/0ab071e5-1a12-5d50-8a8c-ebdf662b933f

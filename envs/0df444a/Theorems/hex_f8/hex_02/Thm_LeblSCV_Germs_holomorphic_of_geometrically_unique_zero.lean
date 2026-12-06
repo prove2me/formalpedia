@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_02.Thm_LeblSCV_Germs_holomorphic_of_geometrically_unique_zero
 -- name    : LeblSCV.Germs.holomorphic_of_geometrically_unique_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T10:09:36.719261+00:00
 -- url     : https://prove2.me/theorems/f802fac1-c141-4f92-9f92-230388bdf187

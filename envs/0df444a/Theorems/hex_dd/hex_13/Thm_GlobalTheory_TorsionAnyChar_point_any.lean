@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_13.Thm_GlobalTheory_TorsionAnyChar_point_any
 -- name    : GlobalTheory.TorsionAnyChar.point_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:35.710487+00:00
 -- url     : https://prove2.me/theorems/dd13adea-3599-5dac-ad63-d0fb83871dca

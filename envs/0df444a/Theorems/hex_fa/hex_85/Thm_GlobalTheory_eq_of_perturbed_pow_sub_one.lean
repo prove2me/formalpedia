@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_85.Thm_GlobalTheory_eq_of_perturbed_pow_sub_one
 -- name    : GlobalTheory.eq_of_perturbed_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:59.118088+00:00
 -- url     : https://prove2.me/theorems/fa85b8b2-efa8-5cef-9eb6-6d401c6963d3

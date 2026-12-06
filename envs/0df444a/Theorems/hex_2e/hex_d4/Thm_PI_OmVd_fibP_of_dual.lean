@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d4.Thm_PI_OmVd_fibP_of_dual
 -- name    : PI.OmVd.fibP_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:54:52.751074+00:00
 -- url     : https://prove2.me/theorems/2ed49c7e-c990-535e-b901-ebde6cf4d1eb

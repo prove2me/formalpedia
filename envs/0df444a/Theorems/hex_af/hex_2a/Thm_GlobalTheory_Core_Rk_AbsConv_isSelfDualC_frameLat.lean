@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2a.Thm_GlobalTheory_Core_Rk_AbsConv_isSelfDualC_frameLat
 -- name    : GlobalTheory.Core.Rk.AbsConv.isSelfDualC_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:10.601655+00:00
 -- url     : https://prove2.me/theorems/af2ab95b-4e7c-57cc-a85c-b60e38b2ea2d

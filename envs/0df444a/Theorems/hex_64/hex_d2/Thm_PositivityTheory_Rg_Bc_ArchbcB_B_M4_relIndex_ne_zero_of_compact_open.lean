@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d2.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_relIndex_ne_zero_of_compact_open
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.relIndex_ne_zero_of_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:41.638551+00:00
 -- url     : https://prove2.me/theorems/64d29157-37d2-58bf-9ebc-ae2268d529c0

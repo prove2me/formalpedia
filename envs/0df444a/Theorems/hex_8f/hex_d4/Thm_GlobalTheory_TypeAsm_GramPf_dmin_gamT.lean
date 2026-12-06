@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d4.Thm_GlobalTheory_TypeAsm_GramPf_dmin_gamT
 -- name    : GlobalTheory.TypeAsm.GramPf.dmin_gamT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:53:27.272932+00:00
 -- url     : https://prove2.me/theorems/8fd4cd33-552a-5dfb-a388-33b615abe931

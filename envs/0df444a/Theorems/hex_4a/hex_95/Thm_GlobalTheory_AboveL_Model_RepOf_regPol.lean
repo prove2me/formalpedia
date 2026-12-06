@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_95.Thm_GlobalTheory_AboveL_Model_RepOf_regPol
 -- name    : GlobalTheory.AboveL.Model.RepOf.regPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:51:46.793389+00:00
 -- url     : https://prove2.me/theorems/4a957079-dd62-5f19-9796-72324f88a954

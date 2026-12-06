@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_45.Thm_GlobalTheory_TwistRead_twist_dual_mult
 -- name    : GlobalTheory.TwistRead.twist_dual_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:32.126319+00:00
 -- url     : https://prove2.me/theorems/3f45e0bd-2f2c-5bfe-95e4-90748700ae32

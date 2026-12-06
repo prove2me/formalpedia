@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ab.Thm_GlobalTheory_Twist_Periodize_integral_eq_setIntegral_tsum
 -- name    : GlobalTheory.Twist.Periodize.integral_eq_setIntegral_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:29.946195+00:00
 -- url     : https://prove2.me/theorems/dbab26f4-d53f-5db1-b683-15ce02ec07be

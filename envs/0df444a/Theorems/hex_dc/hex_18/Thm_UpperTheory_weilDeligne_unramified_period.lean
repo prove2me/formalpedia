@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_18.Thm_UpperTheory_weilDeligne_unramified_period
 -- name    : UpperTheory.weilDeligne_unramified_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:20:05.786653+00:00
 -- url     : https://prove2.me/theorems/dc187d5a-fcc5-55b7-8e5f-41db8eb2a0b5

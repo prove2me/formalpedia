@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1b.Thm_PositivityTheory_ThKEst_siegelAll_of
 -- name    : PositivityTheory.ThKEst.siegelAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:02:44.802322+00:00
 -- url     : https://prove2.me/theorems/f01b500c-0b6d-5310-901d-4c533ffa30e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a4.Thm_GlobalTheory_LeviUniqueCartan_det_ne_zero_of_isCartan
 -- name    : GlobalTheory.LeviUniqueCartan.det_ne_zero_of_isCartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:42.249246+00:00
 -- url     : https://prove2.me/theorems/a4a46da1-bae5-59a5-936a-511bcb83fad6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_da.Thm_GlobalTheory_Twist_SeeIsoRow_seeIso_row
 -- name    : GlobalTheory.Twist.SeeIsoRow.seeIso_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T23:30:03.453638+00:00
 -- url     : https://prove2.me/theorems/42daebd6-303b-5e4f-a906-bc0cc48d3383

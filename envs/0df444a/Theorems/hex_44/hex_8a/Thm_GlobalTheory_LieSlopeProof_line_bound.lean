@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8a.Thm_GlobalTheory_LieSlopeProof_line_bound
 -- name    : GlobalTheory.LieSlopeProof.line_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:22.613738+00:00
 -- url     : https://prove2.me/theorems/448a0c85-373c-50c4-8b25-92ef033e3bb5

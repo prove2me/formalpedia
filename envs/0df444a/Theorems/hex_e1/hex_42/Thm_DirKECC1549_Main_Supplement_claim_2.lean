@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_42.Thm_DirKECC1549_Main_Supplement_claim_2
 -- name    : DirKECC1549.Main.Supplement.claim_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:21:54.984048+00:00
 -- url     : https://prove2.me/theorems/e14214fd-de58-4f8a-bbf2-be667cd8f209

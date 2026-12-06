@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8f.Thm_GlobalTheory_UpInj_cf_orth
 -- name    : GlobalTheory.UpInj.cf_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:30.490855+00:00
 -- url     : https://prove2.me/theorems/048f8536-7dd0-5cbb-9e52-b97365482578

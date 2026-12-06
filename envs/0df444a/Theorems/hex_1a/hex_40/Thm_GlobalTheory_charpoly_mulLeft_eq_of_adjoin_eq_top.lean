@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_40.Thm_GlobalTheory_charpoly_mulLeft_eq_of_adjoin_eq_top
 -- name    : GlobalTheory.charpoly_mulLeft_eq_of_adjoin_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:14:10.984238+00:00
 -- url     : https://prove2.me/theorems/1a409c2d-b071-5ee5-87b0-9106a346ef53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a7.Thm_GlobalTheory_LatUniq_transfer
 -- name    : GlobalTheory.LatUniq.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:44.062686+00:00
 -- url     : https://prove2.me/theorems/23a7dfa5-d70d-5375-ad8d-28e7b2a598fb

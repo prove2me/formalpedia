@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a7.Thm_GlobalTheory_CompanionTheory_IwLevels_iwU_le_KL
 -- name    : GlobalTheory.CompanionTheory.IwLevels.iwU_le_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:56:42.082576+00:00
 -- url     : https://prove2.me/theorems/4ba7bf49-f2c0-5dee-a303-4de06076d79e

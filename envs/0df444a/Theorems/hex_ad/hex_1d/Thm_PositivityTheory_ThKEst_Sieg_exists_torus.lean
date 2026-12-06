@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1d.Thm_PositivityTheory_ThKEst_Sieg_exists_torus
 -- name    : PositivityTheory.ThKEst.Sieg.exists_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:28:50.610338+00:00
 -- url     : https://prove2.me/theorems/ad1d7611-31ac-52f8-b356-b962a923d77f

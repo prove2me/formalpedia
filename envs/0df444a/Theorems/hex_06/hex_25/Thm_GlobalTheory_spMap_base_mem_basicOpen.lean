@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_25.Thm_GlobalTheory_spMap_base_mem_basicOpen
 -- name    : GlobalTheory.spMap_base_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:12:37.969418+00:00
 -- url     : https://prove2.me/theorems/0625aebc-ef74-58f8-aaa6-e137840fd2b5

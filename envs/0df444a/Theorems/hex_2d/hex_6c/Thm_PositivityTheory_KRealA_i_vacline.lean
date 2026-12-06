@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6c.Thm_PositivityTheory_KRealA_i_vacline
 -- name    : PositivityTheory.KRealA.i_vacline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:38:35.847154+00:00
 -- url     : https://prove2.me/theorems/2d6c68ff-4a52-51dd-b889-10a9335eef34

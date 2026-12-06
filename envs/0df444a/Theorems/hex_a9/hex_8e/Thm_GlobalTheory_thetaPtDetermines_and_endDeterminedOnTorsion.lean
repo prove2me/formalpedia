@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8e.Thm_GlobalTheory_thetaPtDetermines_and_endDeterminedOnTorsion
 -- name    : GlobalTheory.thetaPtDetermines_and_endDeterminedOnTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T16:32:59.331577+00:00
 -- url     : https://prove2.me/theorems/a98e8ed3-028d-5723-ab47-fd5de9d56087

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b8.Thm_GlobalTheory_CosCount_supp_subsingleton
 -- name    : GlobalTheory.CosCount.supp_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:35:44.432658+00:00
 -- url     : https://prove2.me/theorems/89b8ca35-624c-52f1-a126-5bc1ad3bb85d

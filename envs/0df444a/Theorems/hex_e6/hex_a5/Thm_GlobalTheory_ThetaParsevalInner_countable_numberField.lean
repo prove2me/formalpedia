@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a5.Thm_GlobalTheory_ThetaParsevalInner_countable_numberField
 -- name    : GlobalTheory.ThetaParsevalInner.countable_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:13.20929+00:00
 -- url     : https://prove2.me/theorems/e6a5b9ed-d0a6-5a35-9b79-7a0051e36a52

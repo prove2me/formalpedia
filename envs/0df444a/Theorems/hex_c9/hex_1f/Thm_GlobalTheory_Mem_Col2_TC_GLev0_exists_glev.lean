@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1f.Thm_GlobalTheory_Mem_Col2_TC_GLev0_exists_glev
 -- name    : GlobalTheory.Mem.Col2.TC.GLev0.exists_glev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:17:29.437926+00:00
 -- url     : https://prove2.me/theorems/c91f7302-0dd0-536a-a9a3-903c76a6fc3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_36.Thm_GlobalTheory_LevQuot_exists_level_quotient
 -- name    : GlobalTheory.LevQuot.exists_level_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:41:00.81329+00:00
 -- url     : https://prove2.me/theorems/2436a011-490a-401e-8088-7e69448d7120

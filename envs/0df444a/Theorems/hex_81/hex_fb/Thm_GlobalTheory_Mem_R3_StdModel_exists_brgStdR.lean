@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fb.Thm_GlobalTheory_Mem_R3_StdModel_exists_brgStdR
 -- name    : GlobalTheory.Mem.R3.StdModel.exists_brgStdR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:03.798776+00:00
 -- url     : https://prove2.me/theorems/81fb6683-e0b7-5a1b-bfa9-00118c7fddd1

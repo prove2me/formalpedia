@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b3.Thm_LeblSCV_CR_restriction_holomorphic_isCR
 -- name    : LeblSCV.CR.restriction_holomorphic_isCR
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T07:58:52.041983+00:00
 -- url     : https://prove2.me/theorems/ebb3d8c8-7f82-4883-928f-97229d4dff08

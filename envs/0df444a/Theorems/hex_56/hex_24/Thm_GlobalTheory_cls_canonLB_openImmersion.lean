@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_24.Thm_GlobalTheory_cls_canonLB_openImmersion
 -- name    : GlobalTheory.cls_canonLB_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:43.391589+00:00
 -- url     : https://prove2.me/theorems/562428c0-ef2b-5ec4-a006-fdfcd7ab20ed

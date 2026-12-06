@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3b.Thm_PositivityTheory_UnitarySelfGeneration_lie_model_transport_isomorphism
 -- name    : PositivityTheory.UnitarySelfGeneration.lie_model_transport_isomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:56:55.818156+00:00
 -- url     : https://prove2.me/theorems/8a3b666f-87d9-5054-bf53-be7f24e8667e

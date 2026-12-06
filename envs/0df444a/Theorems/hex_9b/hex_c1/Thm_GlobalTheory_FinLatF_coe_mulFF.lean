@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c1.Thm_GlobalTheory_FinLatF_coe_mulFF
 -- name    : GlobalTheory.FinLatF.coe_mulFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:33.020375+00:00
 -- url     : https://prove2.me/theorems/9bc16c1f-1a67-5690-9583-b369968dcb4e

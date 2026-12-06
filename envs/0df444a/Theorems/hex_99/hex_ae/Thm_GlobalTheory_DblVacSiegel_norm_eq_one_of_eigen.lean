@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ae.Thm_GlobalTheory_DblVacSiegel_norm_eq_one_of_eigen
 -- name    : GlobalTheory.DblVacSiegel.norm_eq_one_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:28.492715+00:00
 -- url     : https://prove2.me/theorems/99ae52f8-0264-4dd6-8d5f-9782da6a850d

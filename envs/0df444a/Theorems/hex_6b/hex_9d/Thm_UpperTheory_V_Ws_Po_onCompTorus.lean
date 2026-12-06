@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9d.Thm_UpperTheory_V_Ws_Po_onCompTorus
 -- name    : UpperTheory.V.Ws.Po.onCompTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:15.446991+00:00
 -- url     : https://prove2.me/theorems/6b9d6e42-3cea-5f79-b27d-979425289f8c

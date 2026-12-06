@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0b.Thm_GlobalTheory_GeoLevel_evR_normUn_move
 -- name    : GlobalTheory.GeoLevel.evR_normUn_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:59:38.870948+00:00
 -- url     : https://prove2.me/theorems/2d0b6274-7689-5ef7-99f1-5be504239cbe

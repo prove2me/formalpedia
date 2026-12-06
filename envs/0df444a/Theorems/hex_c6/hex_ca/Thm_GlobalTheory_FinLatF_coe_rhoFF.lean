@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ca.Thm_GlobalTheory_FinLatF_coe_rhoFF
 -- name    : GlobalTheory.FinLatF.coe_rhoFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:20.031744+00:00
 -- url     : https://prove2.me/theorems/c6ca3220-ba5b-5004-ad07-68be7a0493c0

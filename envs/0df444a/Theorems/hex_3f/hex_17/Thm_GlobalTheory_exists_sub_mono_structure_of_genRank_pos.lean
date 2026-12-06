@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_17.Thm_GlobalTheory_exists_sub_mono_structure_of_genRank_pos
 -- name    : GlobalTheory.exists_sub_mono_structure_of_genRank_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:15.875554+00:00
 -- url     : https://prove2.me/theorems/3f17440f-7c4c-5c87-a1f5-9d6cbc500bd2

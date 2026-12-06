@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_10.Thm_UpperTheory_V_Ws_Po_onCompClosed
 -- name    : UpperTheory.V.Ws.Po.onCompClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:00.619962+00:00
 -- url     : https://prove2.me/theorems/53100301-3f6c-510a-838d-b845d234ecdc

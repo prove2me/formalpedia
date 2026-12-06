@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dd.Thm_GlobalTheory_UnboxQk_exists_unbox
 -- name    : GlobalTheory.UnboxQk.exists_unbox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:47:23.627184+00:00
 -- url     : https://prove2.me/theorems/cfdde22c-44de-544b-8fab-1c2b02db4873

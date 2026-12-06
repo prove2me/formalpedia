@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d8.Thm_GlobalTheory_Unfold_rhs_eq
 -- name    : GlobalTheory.Unfold.rhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:26.490247+00:00
 -- url     : https://prove2.me/theorems/cdd8b4c8-9fb3-570b-abbb-a03c8352e2ad

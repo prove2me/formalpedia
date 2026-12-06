@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6e.Thm_GlobalTheory_CompanionTheory_GodementH_key_bound
 -- name    : GlobalTheory.CompanionTheory.GodementH.key_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:18:39.001103+00:00
 -- url     : https://prove2.me/theorems/396ecf0b-c7af-5692-b490-90977abbbac6

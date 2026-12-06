@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e4.Thm_GlobalTheory_SquareAgree_isDatum_add
 -- name    : GlobalTheory.SquareAgree.isDatum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:57:56.880874+00:00
 -- url     : https://prove2.me/theorems/c5e40a71-5a91-5c15-b1a3-0af34ae6a0a2

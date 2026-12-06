@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ab.Thm_GlobalTheory_VMetric_log_det_dualGram
 -- name    : GlobalTheory.VMetric.log_det_dualGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:47.074635+00:00
 -- url     : https://prove2.me/theorems/84abd504-f167-5021-9bf0-5638d513cb36

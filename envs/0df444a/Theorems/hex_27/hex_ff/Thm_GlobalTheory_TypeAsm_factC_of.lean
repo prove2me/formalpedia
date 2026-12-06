@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ff.Thm_GlobalTheory_TypeAsm_factC_of
 -- name    : GlobalTheory.TypeAsm.factC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:19.97905+00:00
 -- url     : https://prove2.me/theorems/27ff6afd-3481-501f-b844-0f68425af158

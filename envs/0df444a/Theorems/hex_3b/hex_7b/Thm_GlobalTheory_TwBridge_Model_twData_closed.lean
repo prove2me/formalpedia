@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7b.Thm_GlobalTheory_TwBridge_Model_twData_closed
 -- name    : GlobalTheory.TwBridge.Model.twData_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:19:30.253307+00:00
 -- url     : https://prove2.me/theorems/3b7bbda3-36b7-50c8-8c09-58d5d50b7a71

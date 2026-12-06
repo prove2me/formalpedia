@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_45.Thm_GlobalTheory_monic_dvd_integral_factor_bezout
 -- name    : GlobalTheory.monic_dvd_integral_factor_bezout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:54.274995+00:00
 -- url     : https://prove2.me/theorems/5545af2f-7f99-5e9b-9d14-7a9d72a95b65

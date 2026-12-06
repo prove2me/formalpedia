@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7f.Thm_GlobalTheory_LeviModulus_HCoord_hA_mat
 -- name    : GlobalTheory.LeviModulus.HCoord.hA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:58.926177+00:00
 -- url     : https://prove2.me/theorems/287f131a-0685-57d0-a467-3c1a714e35e9

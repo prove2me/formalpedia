@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_72.Thm_GlobalTheory_WeilSchrodingerSkew_skew_to_herm
 -- name    : GlobalTheory.WeilSchrodingerSkew.skew_to_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:58:10.405149+00:00
 -- url     : https://prove2.me/theorems/7972af25-5610-5e86-862c-91222079aea6

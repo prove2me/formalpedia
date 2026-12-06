@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_17.Thm_IsotropicSpin_eq_16
 -- name    : IsotropicSpin.eq_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:26:16.101435+00:00
 -- url     : https://prove2.me/theorems/dc174980-1bb6-49e5-86c1-f02de7b952fa

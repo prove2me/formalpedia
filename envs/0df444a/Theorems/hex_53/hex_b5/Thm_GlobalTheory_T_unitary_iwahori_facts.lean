@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b5.Thm_GlobalTheory_T_unitary_iwahori_facts
 -- name    : GlobalTheory.T.unitary_iwahori_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:07.331645+00:00
 -- url     : https://prove2.me/theorems/53b55e63-2509-5f5b-a2a4-1885154faf8a

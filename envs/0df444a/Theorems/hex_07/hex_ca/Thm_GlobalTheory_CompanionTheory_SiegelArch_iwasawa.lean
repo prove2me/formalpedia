@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ca.Thm_GlobalTheory_CompanionTheory_SiegelArch_iwasawa
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.iwasawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:12:50.552253+00:00
 -- url     : https://prove2.me/theorems/07cae4a1-f90a-5bd3-bec2-453e1189ccfa

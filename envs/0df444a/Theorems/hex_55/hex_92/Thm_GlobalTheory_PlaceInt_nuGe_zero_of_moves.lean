@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_92.Thm_GlobalTheory_PlaceInt_nuGe_zero_of_moves
 -- name    : GlobalTheory.PlaceInt.nuGe_zero_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:59.505175+00:00
 -- url     : https://prove2.me/theorems/55921c32-20ad-57ca-bc5e-b4d2cfa4a3c5

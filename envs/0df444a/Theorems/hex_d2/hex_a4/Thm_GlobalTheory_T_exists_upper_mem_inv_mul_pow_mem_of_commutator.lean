@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a4.Thm_GlobalTheory_T_exists_upper_mem_inv_mul_pow_mem_of_commutator
 -- name    : GlobalTheory.T.exists_upper_mem_inv_mul_pow_mem_of_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:08:48.533222+00:00
 -- url     : https://prove2.me/theorems/d2a4c605-0739-513f-be4a-08ec30cc34c3

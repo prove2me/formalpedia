@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_96.Thm_UpperTheory_V_Loc_spLiftL
 -- name    : UpperTheory.V.Loc.spLiftL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:44.626489+00:00
 -- url     : https://prove2.me/theorems/6f966c24-4284-599c-ba03-e4ff0b9b2d15

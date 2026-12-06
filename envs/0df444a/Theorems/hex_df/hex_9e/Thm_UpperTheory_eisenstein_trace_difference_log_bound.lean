@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9e.Thm_UpperTheory_eisenstein_trace_difference_log_bound
 -- name    : UpperTheory.eisenstein_trace_difference_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:18.218487+00:00
 -- url     : https://prove2.me/theorems/df9ee3ee-7fae-5b8c-8037-479b121f97ec

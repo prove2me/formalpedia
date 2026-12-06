@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_15.Thm_GlobalTheory_GoodFactor_irr_one_ne_zero
 -- name    : GlobalTheory.GoodFactor.irr_one_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:59:27.253639+00:00
 -- url     : https://prove2.me/theorems/d1158486-c65a-5c8f-98d7-cafd624a4f69

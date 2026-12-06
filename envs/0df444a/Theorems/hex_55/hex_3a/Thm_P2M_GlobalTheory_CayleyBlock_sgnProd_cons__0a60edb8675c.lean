@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3a.Thm_P2M_GlobalTheory_CayleyBlock_sgnProd_cons__0a60edb8675c
 -- name    : P2M_GlobalTheory_CayleyBlock_sgnProd_cons__0a60edb8675c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:33.355356+00:00
 -- url     : https://prove2.me/theorems/553ad183-9cd7-5665-b082-182c8a7ca0b1

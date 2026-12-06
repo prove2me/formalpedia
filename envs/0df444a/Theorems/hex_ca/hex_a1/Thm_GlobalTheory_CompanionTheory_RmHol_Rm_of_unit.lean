@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a1.Thm_GlobalTheory_CompanionTheory_RmHol_Rm_of_unit
 -- name    : GlobalTheory.CompanionTheory.RmHol.Rm_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:31.380294+00:00
 -- url     : https://prove2.me/theorems/caa1bd74-4811-50b3-9f85-d128825d5b95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9f.Thm_GlobalTheory_BKReal_PiSys_iB_of_mem
 -- name    : GlobalTheory.BKReal.PiSys.iB_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:33:31.128007+00:00
 -- url     : https://prove2.me/theorems/5f9f1cce-2950-5dcd-a3bc-c181226714e1

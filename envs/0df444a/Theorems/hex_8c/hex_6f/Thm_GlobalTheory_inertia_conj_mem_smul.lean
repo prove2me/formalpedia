@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_GlobalTheory_inertia_conj_mem_smul
 -- name    : GlobalTheory.inertia_conj_mem_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:38.285658+00:00
 -- url     : https://prove2.me/theorems/8c6fc9d1-305a-5f0b-a269-1b2f19ea77bd

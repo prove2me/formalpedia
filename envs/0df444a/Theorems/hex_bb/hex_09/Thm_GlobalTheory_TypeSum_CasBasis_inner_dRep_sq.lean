@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_09.Thm_GlobalTheory_TypeSum_CasBasis_inner_dRep_sq
 -- name    : GlobalTheory.TypeSum.CasBasis.inner_dRep_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:48:03.316428+00:00
 -- url     : https://prove2.me/theorems/bb0915a1-82b3-548a-95a4-004c1d6c0351

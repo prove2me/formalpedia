@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_34.Thm_GlobalTheory_BKReal_PiSys_iHat_ofA
 -- name    : GlobalTheory.BKReal.PiSys.iHat_ofA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:43:14.397689+00:00
 -- url     : https://prove2.me/theorems/4234219a-36c0-5c81-8d96-18f78a9b4d2c

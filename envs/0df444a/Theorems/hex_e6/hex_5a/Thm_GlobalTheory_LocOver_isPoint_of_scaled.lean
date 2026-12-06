@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5a.Thm_GlobalTheory_LocOver_isPoint_of_scaled
 -- name    : GlobalTheory.LocOver.isPoint_of_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:38:20.508483+00:00
 -- url     : https://prove2.me/theorems/e65ad302-fdcb-54c5-ba0f-7a67be6c5679

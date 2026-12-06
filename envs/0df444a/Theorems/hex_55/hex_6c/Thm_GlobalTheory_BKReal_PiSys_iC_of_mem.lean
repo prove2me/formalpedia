@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6c.Thm_GlobalTheory_BKReal_PiSys_iC_of_mem
 -- name    : GlobalTheory.BKReal.PiSys.iC_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:34:18.735181+00:00
 -- url     : https://prove2.me/theorems/556cf90f-0c68-51ed-a894-98af60200164

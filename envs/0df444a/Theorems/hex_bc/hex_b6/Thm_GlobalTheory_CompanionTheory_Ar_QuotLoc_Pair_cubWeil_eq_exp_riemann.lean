@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b6.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Pair_cubWeil_eq_exp_riemann
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Pair.cubWeil_eq_exp_riemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:49:43.005888+00:00
 -- url     : https://prove2.me/theorems/bcb69cfa-4a03-54cf-83dd-8790d93b426e

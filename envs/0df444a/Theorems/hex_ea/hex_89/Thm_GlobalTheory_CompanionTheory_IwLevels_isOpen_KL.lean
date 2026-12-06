@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_89.Thm_GlobalTheory_CompanionTheory_IwLevels_isOpen_KL
 -- name    : GlobalTheory.CompanionTheory.IwLevels.isOpen_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:56:56.15121+00:00
 -- url     : https://prove2.me/theorems/ea89f5d8-048f-514c-a11e-73ed17336e41

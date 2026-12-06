@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ff.Thm_GlobalTheory_T_schwartz_bruhat_integrable_any_haar
 -- name    : GlobalTheory.T.schwartz_bruhat_integrable_any_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T16:16:41.282306+00:00
 -- url     : https://prove2.me/theorems/26ffdc17-d795-5dbd-ba36-921ac58a9af3

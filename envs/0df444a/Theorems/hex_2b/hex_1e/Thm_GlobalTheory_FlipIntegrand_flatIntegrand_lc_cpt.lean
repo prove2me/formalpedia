@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1e.Thm_GlobalTheory_FlipIntegrand_flatIntegrand_lc_cpt
 -- name    : GlobalTheory.FlipIntegrand.flatIntegrand_lc_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:39:24.585835+00:00
 -- url     : https://prove2.me/theorems/2b1e0cdc-e224-5777-9c6c-101bd00179f4

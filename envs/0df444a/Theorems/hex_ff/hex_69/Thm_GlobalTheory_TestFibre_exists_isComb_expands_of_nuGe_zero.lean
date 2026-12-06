@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_69.Thm_GlobalTheory_TestFibre_exists_isComb_expands_of_nuGe_zero
 -- name    : GlobalTheory.TestFibre.exists_isComb_expands_of_nuGe_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:49.619662+00:00
 -- url     : https://prove2.me/theorems/ff69050a-0414-503a-9c04-8c062bb3e77f

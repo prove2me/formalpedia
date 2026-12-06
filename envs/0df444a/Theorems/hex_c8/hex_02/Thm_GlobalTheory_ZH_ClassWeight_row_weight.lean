@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_02.Thm_GlobalTheory_ZH_ClassWeight_row_weight
 -- name    : GlobalTheory.ZH.ClassWeight.row_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T22:54:19.090242+00:00
 -- url     : https://prove2.me/theorems/c8024720-b6a6-5588-a35b-927038dd14a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_95.Thm_GlobalTheory_ArInt_nefFib_pull
 -- name    : GlobalTheory.ArInt.nefFib_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:20:20.447357+00:00
 -- url     : https://prove2.me/theorems/5a95d983-3412-513f-96df-fb3b29ab64fa

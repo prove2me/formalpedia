@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_11.Thm_PositivityTheory_ThKR_PFr_inv_coef
 -- name    : PositivityTheory.ThKR.PFr.inv_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:55:22.079545+00:00
 -- url     : https://prove2.me/theorems/1911fd41-f2f7-5836-a328-e2a6090dfc41

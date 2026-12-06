@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_03.Thm_GlobalTheory_ResLoc_exists_point
 -- name    : GlobalTheory.ResLoc.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:19:51.25158+00:00
 -- url     : https://prove2.me/theorems/0303c806-2d89-5121-b88a-a256b4e55494

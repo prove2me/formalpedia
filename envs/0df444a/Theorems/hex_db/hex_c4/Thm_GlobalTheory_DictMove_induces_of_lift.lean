@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c4.Thm_GlobalTheory_DictMove_induces_of_lift
 -- name    : GlobalTheory.DictMove.induces_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:01:42.748291+00:00
 -- url     : https://prove2.me/theorems/dbc40eb3-c418-5a09-9cae-891bb83ddcca

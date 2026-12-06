@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b0.Thm_Formalism_FourierDecayAlt_P_SliceIntegralLemmas_side0Pos_of
 -- name    : Formalism.FourierDecayAlt.P.SliceIntegralLemmas.side0Pos_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:40:53.401523+00:00
 -- url     : https://prove2.me/theorems/96b0dabe-3116-52b5-8e3d-ec2b35ef0227

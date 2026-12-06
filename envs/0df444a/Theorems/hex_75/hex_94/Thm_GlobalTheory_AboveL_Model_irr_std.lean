@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_94.Thm_GlobalTheory_AboveL_Model_irr_std
 -- name    : GlobalTheory.AboveL.Model.irr_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:40.156662+00:00
 -- url     : https://prove2.me/theorems/75948fcc-5645-5fd1-a7cb-04b69bd5cd8e

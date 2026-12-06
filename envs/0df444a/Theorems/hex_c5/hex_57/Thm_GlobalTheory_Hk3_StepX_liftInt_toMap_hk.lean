@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_57.Thm_GlobalTheory_Hk3_StepX_liftInt_toMap_hk
 -- name    : GlobalTheory.Hk3.StepX.liftInt_toMap_hk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:42:59.772932+00:00
 -- url     : https://prove2.me/theorems/c557835e-c048-52b0-8771-62fd52ae3322

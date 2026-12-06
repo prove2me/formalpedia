@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4f.Thm_GlobalTheory_ArchimedeanUnitaryL2_opensMeasurable
 -- name    : GlobalTheory.ArchimedeanUnitaryL2.opensMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:40.811214+00:00
 -- url     : https://prove2.me/theorems/644fa770-b5a1-534f-8e81-e2f0e8e02444

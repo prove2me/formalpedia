@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_92.Thm_PositivityTheory_Member_ZakTransform_evalEmbedding_smul
 -- name    : PositivityTheory.Member.ZakTransform.evalEmbedding_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:46.185487+00:00
 -- url     : https://prove2.me/theorems/ba926739-5881-50d5-8362-6c79442dc4e0

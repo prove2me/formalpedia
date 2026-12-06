@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_00.Thm_P2M_GlobalTheory_LeviDecomp_mat_inv_mul__a1db26120a94
 -- name    : P2M_GlobalTheory_LeviDecomp_mat_inv_mul__a1db26120a94
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:11.280901+00:00
 -- url     : https://prove2.me/theorems/c100c0e0-f971-51f7-aab0-cd90d436ee1b

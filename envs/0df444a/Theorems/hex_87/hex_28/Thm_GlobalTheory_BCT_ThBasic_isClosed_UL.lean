@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_28.Thm_GlobalTheory_BCT_ThBasic_isClosed_UL
 -- name    : GlobalTheory.BCT.ThBasic.isClosed_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:58:04.837369+00:00
 -- url     : https://prove2.me/theorems/8728ce45-859f-5f74-949c-29b378fa1479

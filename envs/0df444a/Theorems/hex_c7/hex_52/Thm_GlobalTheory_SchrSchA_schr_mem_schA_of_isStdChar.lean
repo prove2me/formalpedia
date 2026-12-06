@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_52.Thm_GlobalTheory_SchrSchA_schr_mem_schA_of_isStdChar
 -- name    : GlobalTheory.SchrSchA.schr_mem_schA_of_isStdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:05:20.838806+00:00
 -- url     : https://prove2.me/theorems/c752f2da-a847-56df-9c03-304ce8a35fed

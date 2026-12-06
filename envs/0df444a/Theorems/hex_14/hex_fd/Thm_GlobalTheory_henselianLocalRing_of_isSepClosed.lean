@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fd.Thm_GlobalTheory_henselianLocalRing_of_isSepClosed
 -- name    : GlobalTheory.henselianLocalRing_of_isSepClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:13:38.224289+00:00
 -- url     : https://prove2.me/theorems/14fd1b06-d113-52f6-bf54-9fa09be87ff1

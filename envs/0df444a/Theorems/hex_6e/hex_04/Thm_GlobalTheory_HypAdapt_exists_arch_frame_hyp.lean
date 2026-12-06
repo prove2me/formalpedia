@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_04.Thm_GlobalTheory_HypAdapt_exists_arch_frame_hyp
 -- name    : GlobalTheory.HypAdapt.exists_arch_frame_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:22:25.587207+00:00
 -- url     : https://prove2.me/theorems/6e043dd0-8268-5877-8336-57a105863a67

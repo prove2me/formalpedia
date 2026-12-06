@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_48.Thm_GlobalTheory_T_runScalars_nonzero_bounded_supBound
 -- name    : GlobalTheory.T.runScalars_nonzero_bounded_supBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:36:30.677767+00:00
 -- url     : https://prove2.me/theorems/6148a549-e18e-5de6-bfa7-13a46c923b8a

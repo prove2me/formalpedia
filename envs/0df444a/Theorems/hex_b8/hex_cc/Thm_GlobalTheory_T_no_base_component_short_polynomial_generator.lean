@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cc.Thm_GlobalTheory_T_no_base_component_short_polynomial_generator
 -- name    : GlobalTheory.T.no_base_component_short_polynomial_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:05.661275+00:00
 -- url     : https://prove2.me/theorems/b8cc46fc-cbb6-58b9-ac91-55f2ff031769

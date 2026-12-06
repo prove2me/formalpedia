@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_32.Thm_UpperTheory_V_Z_Kato_Sym_pCoc
 -- name    : UpperTheory.V.Z.Kato.Sym.pCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T16:46:32.459569+00:00
 -- url     : https://prove2.me/theorems/ab32e793-2bbe-5a8f-82e4-5616239f8c5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2b.Thm_PositivityTheory_ThKEnd_Two_mem_pair
 -- name    : PositivityTheory.ThKEnd.Two.mem_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:51.727101+00:00
 -- url     : https://prove2.me/theorems/052b21eb-92cb-5f61-ae79-7c5f987061b3

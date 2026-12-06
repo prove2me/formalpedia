@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_66.Thm_WeakCosmicCensorship_jac34_linear
 -- name    : WeakCosmicCensorship.jac34_linear
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:44.676885+00:00
 -- url     : https://prove2.me/theorems/9666cc85-8431-5a94-ab9f-5d68a3992bb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_95.Thm_P2M_PositivityTheory_SiegelWeilFormula_KLI_LocHyp_mM__8b57ea81d79a
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KLI_LocHyp_mM__8b57ea81d79a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:46.603314+00:00
 -- url     : https://prove2.me/theorems/df95ac1d-beea-5897-bed4-ee42e17876ed

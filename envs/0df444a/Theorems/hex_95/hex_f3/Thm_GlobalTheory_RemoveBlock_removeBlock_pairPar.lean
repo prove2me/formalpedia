@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f3.Thm_GlobalTheory_RemoveBlock_removeBlock_pairPar
 -- name    : GlobalTheory.RemoveBlock.removeBlock_pairPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:42:55.470381+00:00
 -- url     : https://prove2.me/theorems/95f3b7ac-a2c1-5eea-8e39-252832dca620

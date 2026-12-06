@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7c.Thm_GlobalTheory_UnipChart_Hyp_fxy
 -- name    : GlobalTheory.UnipChart.Hyp.fxy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:43.155668+00:00
 -- url     : https://prove2.me/theorems/5e7c9cfe-4148-513b-afbc-6d9b479d9edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6d.Thm_GlobalTheory_CompactHowe_LastStep_inFr_one
 -- name    : GlobalTheory.CompactHowe.LastStep.inFr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:59.296579+00:00
 -- url     : https://prove2.me/theorems/786d93df-c073-5e51-a868-e8566dbab16d

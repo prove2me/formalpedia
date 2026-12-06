@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_GlobalTheory_T_eigen_intertwiner_extension
 -- name    : GlobalTheory.T.eigen_intertwiner_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:34.458357+00:00
 -- url     : https://prove2.me/theorems/dc312755-55fb-5164-b5ee-786a15df6e04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_83.Thm_GlobalTheory_CompanionTheory_IntDec_iwasawa_sum
 -- name    : GlobalTheory.CompanionTheory.IntDec.iwasawa_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:07:18.386791+00:00
 -- url     : https://prove2.me/theorems/9b83c804-b59d-5c9c-a2cf-33b4ee3ab2c9

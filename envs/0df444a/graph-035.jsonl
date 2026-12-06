@@ -23909,11 +23909,11 @@
 {"parent": "ParityCubes.Supplement.theorem_I_1", "child": "ParityCubes_Supplement_OBP", "via": ["statement"]}
 {"parent": "ParityCubes.Supplement.theorem_I_1", "child": "ParityCubes_cubeSum", "via": ["statement"]}
 {"parent": "ParityCubes.Supplement.theorem_I_1", "child": "TrulySubcubicAPSP_WordRAM", "via": ["statement"]}
-{"parent": "ParityCubes.complement_input", "child": "ParityCubes_cubeSum", "via": ["statement"]}
-{"parent": "ParityCubes.eq_2", "child": "ParityCubes_cubeSum", "via": ["statement"]}
-{"parent": "ParityCubes.eq_2", "child": "ParityCubes_selectorFormula", "via": ["statement"]}
-{"parent": "ParityCubes.lemma_2_1", "child": "ParityCubes_anfCoeff", "via": ["statement"]}
-{"parent": "ParityCubes.lemma_2_1", "child": "ParityCubes_cubeSum", "via": ["statement"]}
+{"parent": "ParityCubes.complement_input", "child": "ParityCubes_cubeSum", "via": ["solution", "statement"]}
+{"parent": "ParityCubes.eq_2", "child": "ParityCubes_cubeSum", "via": ["solution", "statement"]}
+{"parent": "ParityCubes.eq_2", "child": "ParityCubes_selectorFormula", "via": ["solution", "statement"]}
+{"parent": "ParityCubes.lemma_2_1", "child": "ParityCubes_anfCoeff", "via": ["solution", "statement"]}
+{"parent": "ParityCubes.lemma_2_1", "child": "ParityCubes_cubeSum", "via": ["solution", "statement"]}
 {"parent": "ParityCubes_Supplement_OBP", "child": "ParityCubes_cubeSum", "via": ["statement"]}
 {"parent": "ParityCubes_Supplement_OBP", "child": "TrulySubcubicAPSP_WordRAM", "via": ["statement"]}
 {"parent": "ParityCubes_anfCoeff", "child": "ParityCubes_cubeSum", "via": ["statement"]}
@@ -34969,7 +34969,7 @@
 {"parent": "PfisterCEP_phaseSum", "child": "PfisterCEP_phaseQuad", "via": ["statement"]}
 {"parent": "PharmaEPR.Welfare.region_optima", "child": "PharmaEPR_Welfare_Model", "via": ["statement"]}
 {"parent": "PharmaEPR.Welfare.sr_replication", "child": "PharmaEPR_Welfare_Model", "via": ["statement"]}
-{"parent": "PhaseCut.Stable.Vpar_isMin14", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
+{"parent": "PhaseCut.Stable.Vpar_isMin14", "child": "PhaseCut_Stable_Defs", "via": ["solution", "statement"]}
 {"parent": "PhaseCut.Stable.eq_21", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
 {"parent": "PhaseCut.Stable.eq_22", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
 {"parent": "PhaseCut.Stable.lemma_4_1", "child": "PhaseCut_Stable_Defs", "via": ["statement"]}
@@ -39538,10 +39538,10 @@
 {"parent": "PlanarDFVS.SingleExp.Supplement.lemma_3_7", "child": "PlanarDFVS_SingleExp_Supplement_Exact", "via": ["statement"]}
 {"parent": "PlanarDFVS.SingleExp.Supplement.theorem_4_1", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
 {"parent": "PlanarDFVS.SingleExp.circular_face_identity", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
-{"parent": "PlanarDFVS.SingleExp.consistent_corners_even", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
+{"parent": "PlanarDFVS.SingleExp.consistent_corners_even", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["solution", "statement"]}
 {"parent": "PlanarDFVS.SingleExp.deterministic_algorithm", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
 {"parent": "PlanarDFVS.SingleExp.dfvs_weight_bound", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
-{"parent": "PlanarDFVS.SingleExp.loop_preprocessing", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
+{"parent": "PlanarDFVS.SingleExp.loop_preprocessing", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["solution", "statement"]}
 {"parent": "PlanarDFVS.SingleExp.main_theorem", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
 {"parent": "PlanarDFVS.SingleExp.protected_bimodal_solver", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
 {"parent": "PlanarDFVS.SingleExp.randomized_algorithm", "child": "PlanarDFVS_SingleExp_Interfaces", "via": ["statement"]}
@@ -88518,10 +88518,10 @@
 {"parent": "ProdMixedTomo.corollary_3_3", "child": "ProdMixedTomo_States", "via": ["statement"]}
 {"parent": "ProdMixedTomo.corollary_3_3", "child": "ProdMixedTomo_TraceDistance", "via": ["statement"]}
 {"parent": "ProdMixedTomo.fact_2_3", "child": "ProdMixedTomo_Corruption", "via": ["statement"]}
-{"parent": "ProdMixedTomo.lemma_3_4", "child": "ProdMixedTomo_States", "via": ["statement"]}
-{"parent": "ProdMixedTomo.lemma_3_4", "child": "ProdMixedTomo_TraceDistance", "via": ["statement"]}
-{"parent": "ProdMixedTomo.lemma_3_5", "child": "ProdMixedTomo_Fidelity", "via": ["statement"]}
-{"parent": "ProdMixedTomo.lemma_3_5", "child": "ProdMixedTomo_States", "via": ["statement"]}
+{"parent": "ProdMixedTomo.lemma_3_4", "child": "ProdMixedTomo_States", "via": ["solution", "statement"]}
+{"parent": "ProdMixedTomo.lemma_3_4", "child": "ProdMixedTomo_TraceDistance", "via": ["solution", "statement"]}
+{"parent": "ProdMixedTomo.lemma_3_5", "child": "ProdMixedTomo_Fidelity", "via": ["solution", "statement"]}
+{"parent": "ProdMixedTomo.lemma_3_5", "child": "ProdMixedTomo_States", "via": ["solution", "statement"]}
 {"parent": "ProdMixedTomo.lemma_4_10", "child": "ProdMixedTomo_BinaryProduct", "via": ["solution", "statement"]}
 {"parent": "ProdMixedTomo.lemma_4_10", "child": "ProdMixedTomo_TestNorms", "via": ["solution", "statement"]}
 {"parent": "ProdMixedTomo.lemma_4_12", "child": "ProdMixedTomo_BinaryProduct", "via": ["statement"]}
@@ -88546,8 +88546,8 @@
 {"parent": "ProdMixedTomo.lemma_4_19", "child": "ProdMixedTomo_Rates", "via": ["statement"]}
 {"parent": "ProdMixedTomo.lemma_4_19", "child": "ProdMixedTomo_Weights", "via": ["statement"]}
 {"parent": "ProdMixedTomo.lemma_4_4", "child": "ProdMixedTomo_Weights", "via": ["solution", "statement"]}
-{"parent": "ProdMixedTomo.lemma_4_9", "child": "ProdMixedTomo_BinaryProduct", "via": ["statement"]}
-{"parent": "ProdMixedTomo.lemma_4_9", "child": "ProdMixedTomo_TestNorms", "via": ["statement"]}
+{"parent": "ProdMixedTomo.lemma_4_9", "child": "ProdMixedTomo_BinaryProduct", "via": ["solution", "statement"]}
+{"parent": "ProdMixedTomo.lemma_4_9", "child": "ProdMixedTomo_TestNorms", "via": ["solution", "statement"]}
 {"parent": "ProdMixedTomo.theorem_1_8", "child": "ProdMixedTomo_BinaryProduct", "via": ["statement"]}
 {"parent": "ProdMixedTomo.theorem_1_8", "child": "ProdMixedTomo_Machine", "via": ["statement"]}
 {"parent": "ProdMixedTomo.theorem_1_8", "child": "ProdMixedTomo_Rates", "via": ["statement"]}

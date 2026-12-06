@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_61.Thm_GlobalTheory_ThetaComb_exists_integral_theta_nonzero_on_components
 -- name    : GlobalTheory.ThetaComb.exists_integral_theta_nonzero_on_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:09.344473+00:00
 -- url     : https://prove2.me/theorems/2561a2b7-5602-513c-bcb0-dc8d013f065c

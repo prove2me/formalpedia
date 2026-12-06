@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_47.Thm_GlobalTheory_VacStab_actO_actO_inv
 -- name    : GlobalTheory.VacStab.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:03.418526+00:00
 -- url     : https://prove2.me/theorems/d7475e8d-7da7-5a09-ad09-352b7779fd6c

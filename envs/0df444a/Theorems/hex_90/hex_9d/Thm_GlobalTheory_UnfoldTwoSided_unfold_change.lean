@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9d.Thm_GlobalTheory_UnfoldTwoSided_unfold_change
 -- name    : GlobalTheory.UnfoldTwoSided.unfold_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:00.813374+00:00
 -- url     : https://prove2.me/theorems/909d05c5-1a04-550c-9f00-a85bdbafb3bf

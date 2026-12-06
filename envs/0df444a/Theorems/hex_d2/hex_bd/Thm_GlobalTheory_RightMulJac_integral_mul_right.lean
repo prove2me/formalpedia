@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bd.Thm_GlobalTheory_RightMulJac_integral_mul_right
 -- name    : GlobalTheory.RightMulJac.integral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:04:51.709648+00:00
 -- url     : https://prove2.me/theorems/d2bd60ca-2c40-50a9-84e9-8a2f189f2961

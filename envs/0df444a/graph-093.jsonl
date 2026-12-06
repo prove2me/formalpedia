@@ -88815,9 +88815,9 @@
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.gId_lc", "child": "BuildAid_D3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.gId_lc", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EtaleComparisonMapOfFacts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FNatProof.gId_lc", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeomPtGeomMap", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.theta_count_compact_finite", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_count_compact_finite", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_count_compact_finite", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFiniteStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.theta_count_compact_finite", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_count_compact_finite", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_HypJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_count_compact_finite", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ThetaCountCompactFiniteStatement", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave52_chunk336", "child": "syracuseSevenMod32New32Step18Wave52Chunk336Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave52_chunk336", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.BB.PullCoord.lintegral_thetaMeas_coord", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_SiegelMeanValueNonnegativeStatement", "via": ["solution", "statement"]}

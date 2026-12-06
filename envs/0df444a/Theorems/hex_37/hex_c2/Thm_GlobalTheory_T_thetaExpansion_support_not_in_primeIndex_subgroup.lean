@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c2.Thm_GlobalTheory_T_thetaExpansion_support_not_in_primeIndex_subgroup
 -- name    : GlobalTheory.T.thetaExpansion_support_not_in_primeIndex_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T20:10:46.73867+00:00
 -- url     : https://prove2.me/theorems/37c241a3-003f-5ed9-b177-f0551a41b028

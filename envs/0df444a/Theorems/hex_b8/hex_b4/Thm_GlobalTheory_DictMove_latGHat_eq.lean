@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b4.Thm_GlobalTheory_DictMove_latGHat_eq
 -- name    : GlobalTheory.DictMove.latGHat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:39:39.71148+00:00
 -- url     : https://prove2.me/theorems/b8b4252d-3e7a-58d5-a269-f7844dea86cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0e.Thm_GlobalTheory_VB_sum_smul_frame_mem_ofStalks_iff
 -- name    : GlobalTheory.VB.sum_smul_frame_mem_ofStalks_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:15.952876+00:00
 -- url     : https://prove2.me/theorems/990ec7d9-aed4-5b62-965e-790ba9f82e14

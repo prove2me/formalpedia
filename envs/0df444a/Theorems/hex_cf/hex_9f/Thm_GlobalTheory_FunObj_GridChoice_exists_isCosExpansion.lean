@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9f.Thm_GlobalTheory_FunObj_GridChoice_exists_isCosExpansion
 -- name    : GlobalTheory.FunObj.GridChoice.exists_isCosExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:18:59.092626+00:00
 -- url     : https://prove2.me/theorems/cf9f3a64-20dd-5252-ba5c-2a705862275c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_11.Thm_GlobalTheory_PeriodExists_main
 -- name    : GlobalTheory.PeriodExists.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:57:20.005106+00:00
 -- url     : https://prove2.me/theorems/6111c440-a48d-5b36-9dfe-3e4617b94128

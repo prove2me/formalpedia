@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e0.Thm_GlobalTheory_WordWeight_step
 -- name    : GlobalTheory.WordWeight.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:05.571522+00:00
 -- url     : https://prove2.me/theorems/c4e07d85-1149-569e-933d-cbeaa7b91997

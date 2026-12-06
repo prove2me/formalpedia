@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_30.Thm_ABHS2004V2_corollary_2_22
 -- name    : ABHS2004V2.corollary_2_22
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:21:15.691959+00:00
 -- url     : https://prove2.me/theorems/b330b39f-a07c-45f0-9ebf-89095ecd30e6

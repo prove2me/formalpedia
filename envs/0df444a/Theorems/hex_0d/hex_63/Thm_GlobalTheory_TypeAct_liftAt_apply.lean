@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_63.Thm_GlobalTheory_TypeAct_liftAt_apply
 -- name    : GlobalTheory.TypeAct.liftAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:35.646466+00:00
 -- url     : https://prove2.me/theorems/0d63483d-4774-5b75-94e7-08265b74eda3

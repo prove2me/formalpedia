@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2f.Thm_GlobalTheory_LieSlopeProof_lieSlope
 -- name    : GlobalTheory.LieSlopeProof.lieSlope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:39:05.818571+00:00
 -- url     : https://prove2.me/theorems/1e2f0770-a8bc-5806-a52a-fcd5f882e9c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3c.Thm_GlobalTheory_CompanionTheory_LocalSignInert_vecT_tmul
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.vecT_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:38.612144+00:00
 -- url     : https://prove2.me/theorems/de3c8770-78b0-5ef1-80ba-a6e28c4eec7e

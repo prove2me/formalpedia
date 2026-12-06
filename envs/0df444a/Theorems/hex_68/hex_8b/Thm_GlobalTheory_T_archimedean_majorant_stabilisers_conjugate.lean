@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8b.Thm_GlobalTheory_T_archimedean_majorant_stabilisers_conjugate
 -- name    : GlobalTheory.T.archimedean_majorant_stabilisers_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:38.968215+00:00
 -- url     : https://prove2.me/theorems/688b9a8d-361d-50ce-a5ca-649e4613b532

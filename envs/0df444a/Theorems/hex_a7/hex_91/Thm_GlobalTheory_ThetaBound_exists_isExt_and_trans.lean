@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_GlobalTheory_ThetaBound_exists_isExt_and_trans
 -- name    : GlobalTheory.ThetaBound.exists_isExt_and_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T21:24:47.400537+00:00
 -- url     : https://prove2.me/theorems/a791a02e-ea6d-5ec8-8a05-d64ec76b4aa1

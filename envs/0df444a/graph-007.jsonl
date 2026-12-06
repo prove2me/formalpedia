@@ -51905,8 +51905,8 @@
 {"parent": "FASTournament.fasMengerian_of_strong_components", "child": "FASTournament_FASMengerian", "via": ["statement"]}
 {"parent": "FASTournament.fasMengerian_of_strong_components", "child": "FASTournament_IsTournament", "via": ["statement"]}
 {"parent": "FASTournament.fasMengerian_of_strong_components", "child": "FASTournament_induce", "via": ["statement"]}
-{"parent": "FASTournament.lemma_2_11", "child": "FASTournament_InQ", "via": ["statement"]}
-{"parent": "FASTournament.lemma_2_11", "child": "FASTournament_MobiusFree", "via": ["statement"]}
+{"parent": "FASTournament.lemma_2_11", "child": "FASTournament_InQ", "via": ["solution", "statement"]}
+{"parent": "FASTournament.lemma_2_11", "child": "FASTournament_MobiusFree", "via": ["solution", "statement"]}
 {"parent": "FASTournament.lemma_2_2", "child": "FASTournament_IsOneSum", "via": ["statement"]}
 {"parent": "FASTournament.lemma_2_2", "child": "FASTournament_IsStrong", "via": ["statement"]}
 {"parent": "FASTournament.lemma_2_2", "child": "FASTournament_IsTournament", "via": ["statement"]}
@@ -67461,7 +67461,7 @@
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.theorem_5_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_UpperTester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.Supplement.theorem_6_1", "child": "FiniteGroupTesting_LinearQuery_Supplement_TranscriptModel", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.corollary_2_4", "child": "FiniteGroupTesting_LinearQuery_RandomCayley", "via": ["statement"]}
-{"parent": "FiniteGroupTesting.LinearQuery.lemma_2_2", "child": "FiniteGroupTesting_LinearQuery_StoredActions", "via": ["statement"]}
+{"parent": "FiniteGroupTesting.LinearQuery.lemma_2_2", "child": "FiniteGroupTesting_LinearQuery_StoredActions", "via": ["solution", "statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.lemma_3_10", "child": "FiniteGroupTesting_LinearQuery_Tester", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.lemma_3_2", "child": "FiniteGroupTesting_LinearQuery_ActionAssertions", "via": ["statement"]}
 {"parent": "FiniteGroupTesting.LinearQuery.lemma_3_3", "child": "FiniteGroupTesting_LinearQuery_ActionAssertions", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_68.Thm_GlobalTheory_CosetGood_isProper_of_unit_in_cosets
 -- name    : GlobalTheory.CosetGood.isProper_of_unit_in_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:06:08.450562+00:00
 -- url     : https://prove2.me/theorems/376834ee-0d69-553d-90e9-a294af2de9c0

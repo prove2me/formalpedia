@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_49.Thm_GlobalTheory_congrFiltration_detectingCharacters_coboundary
 -- name    : GlobalTheory.congrFiltration_detectingCharacters_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:53:13.985204+00:00
 -- url     : https://prove2.me/theorems/a84984b1-5cbc-569d-8bbb-76a3e066c1ba

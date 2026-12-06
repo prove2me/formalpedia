@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ba.Thm_GlobalTheory_SumHecke_om_eq_sum_idemSum
 -- name    : GlobalTheory.SumHecke.om_eq_sum_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:19:56.3966+00:00
 -- url     : https://prove2.me/theorems/32ba530e-207b-5a6d-8e36-aca48ee8f303

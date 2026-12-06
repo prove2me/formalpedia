@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_37.Thm_GlobalTheory_BKReal_crisToOD_toOCr
 -- name    : GlobalTheory.BKReal.crisToOD_toOCr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:50.918972+00:00
 -- url     : https://prove2.me/theorems/7e374cf6-94c7-5e09-91d0-ecdf612f844f

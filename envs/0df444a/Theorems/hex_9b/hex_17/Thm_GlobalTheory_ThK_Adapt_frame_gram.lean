@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_17.Thm_GlobalTheory_ThK_Adapt_frame_gram
 -- name    : GlobalTheory.ThK.Adapt.frame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:56:06.471489+00:00
 -- url     : https://prove2.me/theorems/9b1701d9-d30f-549c-80a4-7eb9497b49cb

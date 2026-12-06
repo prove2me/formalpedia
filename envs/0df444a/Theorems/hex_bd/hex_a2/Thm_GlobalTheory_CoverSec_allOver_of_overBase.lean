@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a2.Thm_GlobalTheory_CoverSec_allOver_of_overBase
 -- name    : GlobalTheory.CoverSec.allOver_of_overBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:29.808927+00:00
 -- url     : https://prove2.me/theorems/bda2a121-fd76-5e53-80c4-a61204e71487

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_50.Thm_GlobalTheory_WachTensor_unitSumTensorDual_of_crys
 -- name    : GlobalTheory.WachTensor.unitSumTensorDual_of_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:53:42.756024+00:00
 -- url     : https://prove2.me/theorems/6150ee72-3850-55cf-8c99-eed1f1ebc55b

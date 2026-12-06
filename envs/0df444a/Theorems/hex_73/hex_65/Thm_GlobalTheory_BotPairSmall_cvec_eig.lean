@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_65.Thm_GlobalTheory_BotPairSmall_cvec_eig
 -- name    : GlobalTheory.BotPairSmall.cvec_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:55:13.225048+00:00
 -- url     : https://prove2.me/theorems/73656f25-66e7-5ef7-82ea-a310909beefd

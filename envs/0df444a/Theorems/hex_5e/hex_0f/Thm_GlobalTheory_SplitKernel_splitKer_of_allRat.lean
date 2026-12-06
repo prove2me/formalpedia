@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0f.Thm_GlobalTheory_SplitKernel_splitKer_of_allRat
 -- name    : GlobalTheory.SplitKernel.splitKer_of_allRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:15:50.182658+00:00
 -- url     : https://prove2.me/theorems/5e0fc944-7573-5c90-9fcb-b154f81e3045

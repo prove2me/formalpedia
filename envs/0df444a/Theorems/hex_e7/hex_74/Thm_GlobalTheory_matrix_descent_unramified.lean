@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_74.Thm_GlobalTheory_matrix_descent_unramified
 -- name    : GlobalTheory.matrix_descent_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:49:43.951622+00:00
 -- url     : https://prove2.me/theorems/e7743fba-c38c-5081-9c73-437228a84f50

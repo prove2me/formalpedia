@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cc.Thm_PositivityTheory_RL_Up_main
 -- name    : PositivityTheory.RL.Up.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:50:49.026935+00:00
 -- url     : https://prove2.me/theorems/4dcc6e95-1454-50af-bb0a-f93af4546318

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5d.Thm_GlobalTheory_CompanionTheory_SiegelArch_exists_kInf
 -- name    : GlobalTheory.CompanionTheory.SiegelArch.exists_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:09:57.614532+00:00
 -- url     : https://prove2.me/theorems/925dd1de-500a-546d-aaf5-eb8415d5569e

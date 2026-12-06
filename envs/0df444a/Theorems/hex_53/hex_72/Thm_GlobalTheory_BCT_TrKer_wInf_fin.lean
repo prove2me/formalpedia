@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_72.Thm_GlobalTheory_BCT_TrKer_wInf_fin
 -- name    : GlobalTheory.BCT.TrKer.wInf_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:37.032407+00:00
 -- url     : https://prove2.me/theorems/53729e71-cef3-5a70-b43e-74260baf709e

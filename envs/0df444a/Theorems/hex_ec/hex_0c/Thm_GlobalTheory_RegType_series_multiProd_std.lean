@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0c.Thm_GlobalTheory_RegType_series_multiProd_std
 -- name    : GlobalTheory.RegType.series_multiProd_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:30.135331+00:00
 -- url     : https://prove2.me/theorems/ec0cfe85-0464-53e5-8ed7-02908fdf07b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f7.Thm_PositivityTheory_Rg_Sw_HSt_HolTPf_holomorphic_translation_levi
 -- name    : PositivityTheory.Rg.Sw.HSt.HolTPf.holomorphic_translation_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:01:27.555182+00:00
 -- url     : https://prove2.me/theorems/06f70582-2811-5499-8061-f0d1a24a54d7

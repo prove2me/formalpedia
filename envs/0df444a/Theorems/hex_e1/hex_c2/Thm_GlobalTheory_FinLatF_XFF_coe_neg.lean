@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c2.Thm_GlobalTheory_FinLatF_XFF_coe_neg
 -- name    : GlobalTheory.FinLatF.XFF.coe_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:20.015504+00:00
 -- url     : https://prove2.me/theorems/e1c2c519-c71c-5335-95c6-ebdad900be4f

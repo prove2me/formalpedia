@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_fb.Thm_GlobalTheory_AdmReadBridge_main
 -- name    : GlobalTheory.AdmReadBridge.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T10:08:04.039332+00:00
 -- url     : https://prove2.me/theorems/b1fbf317-dcbc-5c4b-be6f-164dfb798d48

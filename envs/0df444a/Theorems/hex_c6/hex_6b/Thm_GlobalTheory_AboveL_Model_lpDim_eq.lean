@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6b.Thm_GlobalTheory_AboveL_Model_lpDim_eq
 -- name    : GlobalTheory.AboveL.Model.lpDim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:45.529569+00:00
 -- url     : https://prove2.me/theorems/c66b95b5-93b8-50e4-b9d7-38778dc7275e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_P2M_GlobalTheory_DoubledPlaneEmb_mul_vecMulVec__e03458c67f6e
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_mul_vecMulVec__e03458c67f6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:59.149269+00:00
 -- url     : https://prove2.me/theorems/c9923ea6-d483-54ee-9968-b0d7c3d42832

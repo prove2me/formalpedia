@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_StratOpen_strat_open
 -- name    : GlobalTheory.CompanionTheory.Ar.StratOpen.strat_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:38.685575+00:00
 -- url     : https://prove2.me/theorems/1f0c5509-a7d2-51cb-a52c-cfd21d204d56

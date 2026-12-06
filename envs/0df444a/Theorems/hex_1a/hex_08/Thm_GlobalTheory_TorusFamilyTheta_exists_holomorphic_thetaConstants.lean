@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_08.Thm_GlobalTheory_TorusFamilyTheta_exists_holomorphic_thetaConstants
 -- name    : GlobalTheory.TorusFamilyTheta.exists_holomorphic_thetaConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:19:49.916454+00:00
 -- url     : https://prove2.me/theorems/1a087d1d-9abd-5218-9df0-88e0bbb0a907

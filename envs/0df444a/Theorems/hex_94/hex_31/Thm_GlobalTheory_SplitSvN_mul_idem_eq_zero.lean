@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_31.Thm_GlobalTheory_SplitSvN_mul_idem_eq_zero
 -- name    : GlobalTheory.SplitSvN.mul_idem_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:12.372019+00:00
 -- url     : https://prove2.me/theorems/9431ce3b-ff2a-58dc-8220-fb88f44e06e9

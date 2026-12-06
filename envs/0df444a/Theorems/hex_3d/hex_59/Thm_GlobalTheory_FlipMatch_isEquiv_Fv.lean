@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_59.Thm_GlobalTheory_FlipMatch_isEquiv_Fv
 -- name    : GlobalTheory.FlipMatch.isEquiv_Fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:33.896011+00:00
 -- url     : https://prove2.me/theorems/3d591fae-c369-5cb3-827d-9f045831ebe8

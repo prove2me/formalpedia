@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_51.Thm_GlobalTheory_AdelicPlaneLevi_lev_orth
 -- name    : GlobalTheory.AdelicPlaneLevi.lev_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:48.706712+00:00
 -- url     : https://prove2.me/theorems/2a51cfab-bb7f-54c2-81f4-40ca5e1b0bab

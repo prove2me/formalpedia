@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1a.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_exists_eigvec
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.exists_eigvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:35.335497+00:00
 -- url     : https://prove2.me/theorems/461a481d-5b78-5048-a30b-9bb6e8bec989

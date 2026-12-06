@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0d.Thm_GlobalTheory_SuppLev_supp_level
 -- name    : GlobalTheory.SuppLev.supp_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:22:08.620241+00:00
 -- url     : https://prove2.me/theorems/f20dc426-3e1a-5b2f-9372-121a53a2b140

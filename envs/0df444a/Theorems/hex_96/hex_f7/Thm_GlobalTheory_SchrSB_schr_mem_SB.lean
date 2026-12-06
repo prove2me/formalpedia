@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f7.Thm_GlobalTheory_SchrSB_schr_mem_SB
 -- name    : GlobalTheory.SchrSB.schr_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:59:43.035182+00:00
 -- url     : https://prove2.me/theorems/96f73555-097a-5d92-a104-63cdacc0c813

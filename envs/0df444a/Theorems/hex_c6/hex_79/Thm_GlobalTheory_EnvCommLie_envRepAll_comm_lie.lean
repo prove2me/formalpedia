@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_79.Thm_GlobalTheory_EnvCommLie_envRepAll_comm_lie
 -- name    : GlobalTheory.EnvCommLie.envRepAll_comm_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:50:57.972429+00:00
 -- url     : https://prove2.me/theorems/c679ffee-2f9a-5c7d-b5bd-6d0f020cc12b

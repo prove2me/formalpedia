@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_20.Thm_PositivityTheory_ThKF0_hTens_fr
 -- name    : PositivityTheory.ThKF0.hTens_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:21:32.244978+00:00
 -- url     : https://prove2.me/theorems/d6204664-f5f6-527c-a14c-b4677de5e787

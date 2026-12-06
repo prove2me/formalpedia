@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_14.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_ind_levi
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.ind_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:47:21.471853+00:00
 -- url     : https://prove2.me/theorems/d1149a30-6c24-5eb7-9766-3792c8ea9e24

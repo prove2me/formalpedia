@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_57.Thm_GlobalTheory_CompactHowe_LastStep_rep_one
 -- name    : GlobalTheory.CompactHowe.LastStep.rep_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:01:44.35648+00:00
 -- url     : https://prove2.me/theorems/8757d6d5-b62d-572f-a68b-8d3920399651

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_83.Thm_GlobalTheory_Unfold_ratCls_agree
 -- name    : GlobalTheory.Unfold.ratCls_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:16:39.448243+00:00
 -- url     : https://prove2.me/theorems/518327f6-6555-542e-82d0-bedb2976af49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d1.Thm_GlobalTheory_ThetaIntegralWeights_familyHypothesesI4_recPJ_of_supBound_thInt
 -- name    : GlobalTheory.ThetaIntegralWeights.familyHypothesesI4_recPJ_of_supBound_thInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:44:36.928903+00:00
 -- url     : https://prove2.me/theorems/17d1e71c-3e83-5b2d-bcde-5fec0c4f6e3f

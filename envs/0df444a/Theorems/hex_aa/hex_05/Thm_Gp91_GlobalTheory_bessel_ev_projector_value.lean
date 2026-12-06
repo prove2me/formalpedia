@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_05.Thm_Gp91_GlobalTheory_bessel_ev_projector_value
 -- name    : Gp91.GlobalTheory.bessel_ev_projector_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:49:52.216514+00:00
 -- url     : https://prove2.me/theorems/aa0503b7-285f-51da-8252-945fabaa99eb

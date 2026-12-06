@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_54.Thm_GlobalTheory_SphTheta_TorusFirst_value_torus_first
 -- name    : GlobalTheory.SphTheta.TorusFirst.value_torus_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:02:19.581534+00:00
 -- url     : https://prove2.me/theorems/76547abb-7a5c-56af-9994-0ceaa6cf8fc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_17.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_sigma_sigma
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:58.573303+00:00
 -- url     : https://prove2.me/theorems/2d179ef5-9496-5b56-af07-c84c541de800

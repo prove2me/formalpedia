@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_51.Thm_GlobalTheory_FunObj_prodLev_inf_UA
 -- name    : GlobalTheory.FunObj.prodLev_inf_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:04:27.028841+00:00
 -- url     : https://prove2.me/theorems/6351f3bf-6cc5-5909-97f1-260c9b9af74d

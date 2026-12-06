@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3b.Thm_GlobalTheory_HolDict_ZDecay_zCusp_of_rapidDecay
 -- name    : GlobalTheory.HolDict.ZDecay.zCusp_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:17:31.782092+00:00
 -- url     : https://prove2.me/theorems/853b9e4b-9937-51ec-9128-59edbefed93c

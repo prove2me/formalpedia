@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_17.Thm_GlobalTheory_UnipClosed_isClosed_unip
 -- name    : GlobalTheory.UnipClosed.isClosed_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:19.890672+00:00
 -- url     : https://prove2.me/theorems/f517bfac-29ac-5e48-b71f-faf40a1d9f80

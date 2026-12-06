@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3d.Thm_GlobalTheory_EtaVal_phiC_le_nval_of_lies
 -- name    : GlobalTheory.EtaVal.phiC_le_nval_of_lies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:23:37.902513+00:00
 -- url     : https://prove2.me/theorems/283d76d6-3339-59d4-b3d7-613c8559a254

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_78.Thm_GlobalTheory_PlaceTensorHeis_isPure_heisO
 -- name    : GlobalTheory.PlaceTensorHeis.isPure_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:21:04.270744+00:00
 -- url     : https://prove2.me/theorems/8b784aa6-677f-5ca7-bbaf-f46c151e41b3

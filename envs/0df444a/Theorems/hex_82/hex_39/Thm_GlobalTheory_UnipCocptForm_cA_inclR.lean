@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_39.Thm_GlobalTheory_UnipCocptForm_cA_inclR
 -- name    : GlobalTheory.UnipCocptForm.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:42.836321+00:00
 -- url     : https://prove2.me/theorems/8239ce96-3742-5f06-b1d0-643f0459b84d

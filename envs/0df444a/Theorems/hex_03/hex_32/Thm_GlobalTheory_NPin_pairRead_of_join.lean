@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_32.Thm_GlobalTheory_NPin_pairRead_of_join
 -- name    : GlobalTheory.NPin.pairRead_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T06:13:38.480237+00:00
 -- url     : https://prove2.me/theorems/033264f6-29d6-5f91-968a-d22bb0097245

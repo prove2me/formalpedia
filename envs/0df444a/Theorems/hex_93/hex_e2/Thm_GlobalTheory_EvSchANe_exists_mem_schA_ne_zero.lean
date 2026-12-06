@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e2.Thm_GlobalTheory_EvSchANe_exists_mem_schA_ne_zero
 -- name    : GlobalTheory.EvSchANe.exists_mem_schA_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:25.191424+00:00
 -- url     : https://prove2.me/theorems/93e2fcbe-361f-51c3-bac7-4e798b4698c5

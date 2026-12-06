@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4a.Thm_GlobalTheory_TwoLattices_exists_form
 -- name    : GlobalTheory.TwoLattices.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:42:35.641484+00:00
 -- url     : https://prove2.me/theorems/344a9d86-ca00-5b48-a062-b84a078781de

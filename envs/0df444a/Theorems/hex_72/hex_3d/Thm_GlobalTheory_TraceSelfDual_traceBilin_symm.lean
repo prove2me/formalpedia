@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3d.Thm_GlobalTheory_TraceSelfDual_traceBilin_symm
 -- name    : GlobalTheory.TraceSelfDual.traceBilin_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:46.945463+00:00
 -- url     : https://prove2.me/theorems/723d3c86-f268-5893-9da3-79c739ef4eb2

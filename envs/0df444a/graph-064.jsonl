@@ -9846,19 +9846,19 @@
 {"parent": "PositivityTheory.Rg.Sw.FFTSteps.CA.mom_R_subR", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GaussianPlaneIntegrals_CycAvg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.FFTSteps.CA.mom_R_subR", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GaussianPlaneIntegrals_CycAvgA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.FFTSteps.CA.mom_R_subR", "child": "Formalism_RealPlaceAnalysis_SmoothOnGVIff", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RemainderTermSummableStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagDegreePowerSumMulZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_Imports", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestPolynomialRemainderBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "GroundTheory_HeightsAndTheta_Heights_Antisymmetric_Statements", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_HeckeSectionsIsotropicCommutatorPairingPower", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_RestAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RemainderTermSummableStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagDegreePowerSumMulZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_Imports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestPolynomialRemainderBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "GroundTheory_HeightsAndTheta_Heights_Antisymmetric_Statements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_HeckeSectionsIsotropicCommutatorPairingPower", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_RestAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestPolynomialShiftTotalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestPolynomialShiftTotalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.finite_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.nrm_intertwiner_comb", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NotIsCompactUnivFv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.nrm_intertwiner_comb", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsOrthogonalIdempotentsAdeleUnitCombinationStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.nrm_intertwiner_comb", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms", "via": ["solution", "statement"]}
@@ -16277,10 +16277,10 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p6_c41", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScalRelRepFree.e_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarRelationReflexive_MapMemSupThree", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScalRelRepFree.e_eq", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarRelationReflexive_IsScalarRefl", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
+{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_TwistedPieces_FiniteDimensionalDescent_ClosedOrbitPieces_IdemNilZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_TwistedPieces_FiniteDimensionalDescent_ClosedOrbitPieces_TefFinrank", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
+{"parent": "PositivityTheory.RgUd.TP.Desc.Piece.PDich.dim_le", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CM.LieChar.isLieComb_one_iff", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_ExistsIsThetaDegOfIsLocalModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CM.LieChar.isLieComb_one_iff", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_IsLieBasisIffIsUnitDet", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CM.LieChar.isLieComb_one_iff", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CmCurveLieCharacterOfAdjoinGenerator", "via": ["solution", "statement"]}

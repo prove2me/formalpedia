@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cc.Thm_PositivityTheory_Rg_Sw_HSt_CR_raiseR_smul
 -- name    : PositivityTheory.Rg.Sw.HSt.CR.raiseR_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:58:30.763846+00:00
 -- url     : https://prove2.me/theorems/e0ccda20-1682-5adb-9616-dbf3465dba1d

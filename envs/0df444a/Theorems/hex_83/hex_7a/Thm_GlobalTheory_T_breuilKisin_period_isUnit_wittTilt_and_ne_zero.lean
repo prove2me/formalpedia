@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7a.Thm_GlobalTheory_T_breuilKisin_period_isUnit_wittTilt_and_ne_zero
 -- name    : GlobalTheory.T.breuilKisin_period_isUnit_wittTilt_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:43:31.609545+00:00
 -- url     : https://prove2.me/theorems/837a1ed5-12e0-5d1a-9103-16b354e23d56

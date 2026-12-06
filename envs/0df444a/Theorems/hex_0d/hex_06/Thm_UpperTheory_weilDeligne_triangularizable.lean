@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_06.Thm_UpperTheory_weilDeligne_triangularizable
 -- name    : UpperTheory.weilDeligne_triangularizable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:47:38.146799+00:00
 -- url     : https://prove2.me/theorems/0d062862-d5b9-59e0-8f51-2e99b73f07e8

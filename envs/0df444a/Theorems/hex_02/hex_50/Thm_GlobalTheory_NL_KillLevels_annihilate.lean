@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_50.Thm_GlobalTheory_NL_KillLevels_annihilate
 -- name    : GlobalTheory.NL.KillLevels.annihilate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:24:13.941299+00:00
 -- url     : https://prove2.me/theorems/025053ad-e1d9-5696-90ad-6eea776d228d

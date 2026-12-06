@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c0.Thm_GlobalTheory_UnitaryClasses_unit_of_form
 -- name    : GlobalTheory.UnitaryClasses.unit_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:58.957574+00:00
 -- url     : https://prove2.me/theorems/f0c0420c-3c1f-5815-8616-cfdae460c70e

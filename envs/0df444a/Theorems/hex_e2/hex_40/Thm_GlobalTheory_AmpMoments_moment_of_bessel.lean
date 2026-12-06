@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_40.Thm_GlobalTheory_AmpMoments_moment_of_bessel
 -- name    : GlobalTheory.AmpMoments.moment_of_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T14:59:54.726133+00:00
 -- url     : https://prove2.me/theorems/e240df0c-5fc9-5a1c-89f6-99dca883bb48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_68.Thm_GlobalTheory_ThK_EvZeroFinLoc_eq_of_tens_eq_of_ne_zero
 -- name    : GlobalTheory.ThK.EvZeroFinLoc.eq_of_tens_eq_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:09.434168+00:00
 -- url     : https://prove2.me/theorems/8468e59b-fd67-5938-ae5a-64f57cb4de6c

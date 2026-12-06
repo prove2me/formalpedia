@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_34.Thm_GlobalTheory_CompanionTheory_NefLower_lower_of_pos
 -- name    : GlobalTheory.CompanionTheory.NefLower.lower_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T02:56:24.114883+00:00
 -- url     : https://prove2.me/theorems/0b342ace-fd17-5bad-8225-eaa6426e2b9d

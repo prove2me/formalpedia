@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c8.Thm_UpperTheory_V_X_Kato_resAway
 -- name    : UpperTheory.V.X.Kato.resAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:40.948083+00:00
 -- url     : https://prove2.me/theorems/4ec82eb5-99c8-5a64-9c1f-e7d13728a974

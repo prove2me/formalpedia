@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b3.Thm_UpperTheory_weilDeligne_character_twist_period
 -- name    : UpperTheory.weilDeligne_character_twist_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:00.067076+00:00
 -- url     : https://prove2.me/theorems/64b37057-8c18-525c-9603-5b321c5995f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_62.Thm_GlobalTheory_LevelHecke_Main_uop_inj
 -- name    : GlobalTheory.LevelHecke.Main.uop_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:06:56.703546+00:00
 -- url     : https://prove2.me/theorems/e16278e1-57ff-5bb8-99a8-7f3810f7e28b

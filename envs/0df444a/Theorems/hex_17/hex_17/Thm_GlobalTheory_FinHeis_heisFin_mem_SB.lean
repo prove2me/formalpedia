@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_17.Thm_GlobalTheory_FinHeis_heisFin_mem_SB
 -- name    : GlobalTheory.FinHeis.heisFin_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:59:06.308819+00:00
 -- url     : https://prove2.me/theorems/17178020-d138-58a3-aa42-bf1aad37e4d1

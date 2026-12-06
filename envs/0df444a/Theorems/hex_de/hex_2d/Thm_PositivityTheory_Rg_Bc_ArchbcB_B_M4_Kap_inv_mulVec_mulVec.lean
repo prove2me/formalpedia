@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2d.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_inv_mulVec_mulVec
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.inv_mulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:37.881933+00:00
 -- url     : https://prove2.me/theorems/de2d4bcd-0ee1-5f21-a2de-58fd99f06003

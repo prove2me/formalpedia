@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f5.Thm_GlobalTheory_VolBr_finrank_span_finset_le_of_indep
 -- name    : GlobalTheory.VolBr.finrank_span_finset_le_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:45.245666+00:00
 -- url     : https://prove2.me/theorems/b5f59cc7-3e48-57cb-8793-f5d16be7842e

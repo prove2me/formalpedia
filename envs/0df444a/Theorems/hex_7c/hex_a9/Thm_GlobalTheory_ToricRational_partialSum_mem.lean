@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a9.Thm_GlobalTheory_ToricRational_partialSum_mem
 -- name    : GlobalTheory.ToricRational.partialSum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:45:17.044246+00:00
 -- url     : https://prove2.me/theorems/7ca9e902-ee6a-5c78-919b-98857b8b7a3a

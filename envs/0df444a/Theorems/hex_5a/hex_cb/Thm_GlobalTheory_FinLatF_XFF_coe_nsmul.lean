@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_cb.Thm_GlobalTheory_FinLatF_XFF_coe_nsmul
 -- name    : GlobalTheory.FinLatF.XFF.coe_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:26.350933+00:00
 -- url     : https://prove2.me/theorems/5acb5422-d17e-5b1e-974b-68e7f77f0346

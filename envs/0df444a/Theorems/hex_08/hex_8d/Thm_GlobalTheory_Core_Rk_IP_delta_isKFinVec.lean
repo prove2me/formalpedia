@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8d.Thm_GlobalTheory_Core_Rk_IP_delta_isKFinVec
 -- name    : GlobalTheory.Core.Rk.IP.delta_isKFinVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:54:03.960344+00:00
 -- url     : https://prove2.me/theorems/088d9d32-4513-5154-b9c4-841c65e5b0b1

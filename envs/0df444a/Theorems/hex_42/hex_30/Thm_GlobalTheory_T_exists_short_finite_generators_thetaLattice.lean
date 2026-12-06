@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_30.Thm_GlobalTheory_T_exists_short_finite_generators_thetaLattice
 -- name    : GlobalTheory.T.exists_short_finite_generators_thetaLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:47:05.662835+00:00
 -- url     : https://prove2.me/theorems/42306959-0b38-5219-bb81-fc6453e3a523

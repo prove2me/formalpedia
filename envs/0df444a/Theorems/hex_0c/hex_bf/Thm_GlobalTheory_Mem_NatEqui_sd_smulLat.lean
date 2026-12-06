@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bf.Thm_GlobalTheory_Mem_NatEqui_sd_smulLat
 -- name    : GlobalTheory.Mem.NatEqui.sd_smulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:50:15.964163+00:00
 -- url     : https://prove2.me/theorems/0cbff9db-4a5d-561a-acbb-42613334d9d5

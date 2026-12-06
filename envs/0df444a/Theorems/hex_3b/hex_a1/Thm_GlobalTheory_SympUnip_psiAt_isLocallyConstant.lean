@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a1.Thm_GlobalTheory_SympUnip_psiAt_isLocallyConstant
 -- name    : GlobalTheory.SympUnip.psiAt_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:48:21.638349+00:00
 -- url     : https://prove2.me/theorems/3ba1235c-33e3-5894-9d1f-ea69e6b315e9

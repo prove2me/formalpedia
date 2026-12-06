@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_GlobalTheory_punctured_line_open_cofinite
 -- name    : GlobalTheory.punctured_line_open_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:29.572103+00:00
 -- url     : https://prove2.me/theorems/25ed4a78-142a-55d7-9699-9a22174c9274

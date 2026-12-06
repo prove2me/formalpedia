@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ed.Thm_GlobalTheory_ArchUniq_Coord_evI_eq
 -- name    : GlobalTheory.ArchUniq.Coord.evI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:26.673786+00:00
 -- url     : https://prove2.me/theorems/a7edff78-1ca4-51cc-bc10-54f581e4b3ff

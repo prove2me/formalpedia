@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_39.Thm_GlobalTheory_CtTyp_log_absE_eq_zero
 -- name    : GlobalTheory.CtTyp.log_absE_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:57:48.583439+00:00
 -- url     : https://prove2.me/theorems/98399a99-f0e2-569f-923e-b9b92208e851

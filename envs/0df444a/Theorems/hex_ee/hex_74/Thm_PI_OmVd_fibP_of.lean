@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_74.Thm_PI_OmVd_fibP_of
 -- name    : PI.OmVd.fibP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:54:48.187891+00:00
 -- url     : https://prove2.me/theorems/ee743c01-e7d3-5d61-b267-5d2a052e8ff5

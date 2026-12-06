@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6f.Thm_GlobalTheory_RunIn_Check_exists_lawsCore_gamAt
 -- name    : GlobalTheory.RunIn.Check.exists_lawsCore_gamAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T12:20:47.212481+00:00
 -- url     : https://prove2.me/theorems/266f9159-ae87-5b40-9f0b-e855dee07e57

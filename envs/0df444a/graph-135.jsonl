@@ -360,12 +360,12 @@
 {"parent": "GlobalTheory.Mem.Th.isWeilOn_both_zero", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Th.isWeilOn_both_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCmAdeleUnitCharacterReadingHeckeChar", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Th.isWeilOn_both_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnramifiedHeckeCharHalfExponentRestrictQua", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ProjectiveOfFg", "via": ["statement"]}
-{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HalfOneAddSqrtNegIsIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_IntegralJetsPairing", "via": ["statement"]}
+{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ProjectiveOfFg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HalfOneAddSqrtNegIsIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_IntegralJetsPairing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "GlobalTheory.DescentPairing.exists_triv", "via": ["statement"]}
-{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StandardLatticesGL3", "via": ["statement"]}
-{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsTriv", "via": ["statement"]}
+{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Formalism_SharpRestriction_GlobalSchurBounds_StandardLatticesGL3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RepEqAt.exists_triv", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsTriv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NatCastMemPlaceAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KurValue.kurC_value_residue", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_HeckePrimeDetection", "via": ["solution", "statement"]}

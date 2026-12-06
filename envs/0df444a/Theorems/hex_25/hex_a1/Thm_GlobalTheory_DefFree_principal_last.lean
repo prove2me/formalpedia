@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a1.Thm_GlobalTheory_DefFree_principal_last
 -- name    : GlobalTheory.DefFree.principal_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:53:25.808499+00:00
 -- url     : https://prove2.me/theorems/25a1e5e4-3d7e-5f59-8657-c8779dd66f94

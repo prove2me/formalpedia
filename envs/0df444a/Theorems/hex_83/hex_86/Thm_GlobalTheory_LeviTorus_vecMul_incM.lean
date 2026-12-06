@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_86.Thm_GlobalTheory_LeviTorus_vecMul_incM
 -- name    : GlobalTheory.LeviTorus.vecMul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:52:34.220897+00:00
 -- url     : https://prove2.me/theorems/83860321-673a-5f4b-bfb3-0f677dec85bc

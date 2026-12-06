@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fe.Thm_GlobalTheory_CompanionTheory_SphLine_conv_comm_inert
 -- name    : GlobalTheory.CompanionTheory.SphLine.conv_comm_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:17:34.700907+00:00
 -- url     : https://prove2.me/theorems/affedc26-34e8-585a-b568-a3c0ff77a8c0

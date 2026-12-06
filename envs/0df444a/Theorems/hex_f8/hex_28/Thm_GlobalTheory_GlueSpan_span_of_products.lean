@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_28.Thm_GlobalTheory_GlueSpan_span_of_products
 -- name    : GlobalTheory.GlueSpan.span_of_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:03:46.050568+00:00
 -- url     : https://prove2.me/theorems/f8286a85-2d2c-5a37-a8a8-5ed2500c958f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f1.Thm_GlobalTheory_RapidDecay_cuspRapidDecay
 -- name    : GlobalTheory.RapidDecay.cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:41.408761+00:00
 -- url     : https://prove2.me/theorems/cef191a5-1862-58b3-82d1-cd83c5c05b6b

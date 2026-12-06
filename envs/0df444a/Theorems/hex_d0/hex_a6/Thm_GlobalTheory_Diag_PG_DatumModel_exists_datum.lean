@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a6.Thm_GlobalTheory_Diag_PG_DatumModel_exists_datum
 -- name    : GlobalTheory.Diag.PG.DatumModel.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T14:38:13.126486+00:00
 -- url     : https://prove2.me/theorems/d0a6fc06-420d-51d1-8814-dd55a9fcf1f0

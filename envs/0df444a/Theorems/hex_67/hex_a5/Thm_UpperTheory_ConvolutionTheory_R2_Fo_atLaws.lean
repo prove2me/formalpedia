@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a5.Thm_UpperTheory_ConvolutionTheory_R2_Fo_atLaws
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.atLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:55.422392+00:00
 -- url     : https://prove2.me/theorems/67a565ec-2988-5bd7-863d-eac3841298fc

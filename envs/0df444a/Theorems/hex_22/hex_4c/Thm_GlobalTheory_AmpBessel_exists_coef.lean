@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4c.Thm_GlobalTheory_AmpBessel_exists_coef
 -- name    : GlobalTheory.AmpBessel.exists_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:23:00.966004+00:00
 -- url     : https://prove2.me/theorems/224cbe74-9104-5560-935d-cd385b12799c

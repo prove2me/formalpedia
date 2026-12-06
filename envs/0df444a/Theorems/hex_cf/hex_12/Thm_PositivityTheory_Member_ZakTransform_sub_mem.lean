@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_12.Thm_PositivityTheory_Member_ZakTransform_sub_mem
 -- name    : PositivityTheory.Member.ZakTransform.sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:33.993204+00:00
 -- url     : https://prove2.me/theorems/cf128809-a67f-598e-8edd-1a13c1ea9987

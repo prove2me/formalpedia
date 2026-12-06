@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_59.Thm_GlobalTheory_LamT_CMMetric_exists_isMetric
 -- name    : GlobalTheory.LamT.CMMetric.exists_isMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T03:21:31.888174+00:00
 -- url     : https://prove2.me/theorems/6959e640-4bbc-5923-bb28-7f1f87474125

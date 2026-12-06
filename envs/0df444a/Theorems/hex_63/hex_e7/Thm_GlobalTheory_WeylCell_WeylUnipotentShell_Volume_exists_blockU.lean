@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e7.Thm_GlobalTheory_WeylCell_WeylUnipotentShell_Volume_exists_blockU
 -- name    : GlobalTheory.WeylCell.WeylUnipotentShell.Volume.exists_blockU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:29.945339+00:00
 -- url     : https://prove2.me/theorems/63e7b893-f7c5-538b-bb91-a5a3da5dfbec

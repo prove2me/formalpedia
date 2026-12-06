@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_18.Thm_GlobalTheory_TypeSum_EigenSpan_exists_orthonormal_eigen
 -- name    : GlobalTheory.TypeSum.EigenSpan.exists_orthonormal_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:47:13.787432+00:00
 -- url     : https://prove2.me/theorems/9f183b78-cb01-5946-8bb1-3300d101a02d

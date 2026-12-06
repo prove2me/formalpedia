@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_93.Thm_GlobalTheory_CosCount_cosFam_apply_eq_of_mem_supp
 -- name    : GlobalTheory.CosCount.cosFam_apply_eq_of_mem_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:36:24.846566+00:00
 -- url     : https://prove2.me/theorems/639339d7-95d9-59b0-a9c7-c751e4fb2582

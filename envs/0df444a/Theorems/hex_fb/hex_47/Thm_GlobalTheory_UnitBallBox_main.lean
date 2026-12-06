@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_47.Thm_GlobalTheory_UnitBallBox_main
 -- name    : GlobalTheory.UnitBallBox.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:59:43.343161+00:00
 -- url     : https://prove2.me/theorems/fb470ede-d871-52f9-876f-22aed8e0cff8

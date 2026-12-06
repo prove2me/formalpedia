@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e9.Thm_GlobalTheory_LeviTorus_form_incl
 -- name    : GlobalTheory.LeviTorus.form_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:41:01.822145+00:00
 -- url     : https://prove2.me/theorems/32e9773e-90d4-5554-a560-3b75e2146715

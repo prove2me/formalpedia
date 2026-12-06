@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_25.Thm_GlobalTheory_iSup_measure_apply_eq_zero
 -- name    : GlobalTheory.iSup_measure_apply_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:11.833119+00:00
 -- url     : https://prove2.me/theorems/f1257252-2532-59bb-aefe-576652110712

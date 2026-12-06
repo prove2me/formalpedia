@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_15.Thm_PositivityTheory_Member_ZakTransform_psv_apply
 -- name    : PositivityTheory.Member.ZakTransform.psv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:50.626532+00:00
 -- url     : https://prove2.me/theorems/4c1513ef-14be-59ce-8334-10766c4ca043

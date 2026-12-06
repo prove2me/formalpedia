@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a2.Thm_PositivityTheory_Rg_Sw_HSt_asmH
 -- name    : PositivityTheory.Rg.Sw.HSt.asmH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:24:52.078755+00:00
 -- url     : https://prove2.me/theorems/36a232b7-33e8-5a30-a327-accb648afef0

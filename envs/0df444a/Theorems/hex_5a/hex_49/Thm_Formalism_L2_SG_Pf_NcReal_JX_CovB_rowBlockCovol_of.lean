@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_49.Thm_Formalism_L2_SG_Pf_NcReal_JX_CovB_rowBlockCovol_of
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.CovB.rowBlockCovol_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:15:27.001032+00:00
 -- url     : https://prove2.me/theorems/5a497c5e-9707-4c10-9fce-960125ae8926

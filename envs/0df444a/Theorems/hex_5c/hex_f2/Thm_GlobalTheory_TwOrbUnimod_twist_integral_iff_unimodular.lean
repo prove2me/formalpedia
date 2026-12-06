@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f2.Thm_GlobalTheory_TwOrbUnimod_twist_integral_iff_unimodular
 -- name    : GlobalTheory.TwOrbUnimod.twist_integral_iff_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:04:04.818294+00:00
 -- url     : https://prove2.me/theorems/5cf213fb-0019-504a-bb25-e9dcbc288b12

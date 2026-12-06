@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_76.Thm_GlobalTheory_MomT_UnitTr_moments_unit_translate
 -- name    : GlobalTheory.MomT.UnitTr.moments_unit_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:04.212708+00:00
 -- url     : https://prove2.me/theorems/c77672a9-e469-592b-aa53-3f626b8f895b

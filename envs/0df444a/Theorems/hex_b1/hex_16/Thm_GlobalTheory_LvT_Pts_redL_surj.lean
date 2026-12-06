@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_16.Thm_GlobalTheory_LvT_Pts_redL_surj
 -- name    : GlobalTheory.LvT.Pts.redL_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:58:06.03627+00:00
 -- url     : https://prove2.me/theorems/b11627fc-ff03-5bf3-8d13-a814ef9dacad

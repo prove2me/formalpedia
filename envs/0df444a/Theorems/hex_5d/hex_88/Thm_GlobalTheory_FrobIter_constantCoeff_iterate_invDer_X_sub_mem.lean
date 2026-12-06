@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_88.Thm_GlobalTheory_FrobIter_constantCoeff_iterate_invDer_X_sub_mem
 -- name    : GlobalTheory.FrobIter.constantCoeff_iterate_invDer_X_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:43:29.338722+00:00
 -- url     : https://prove2.me/theorems/5d88fbce-cf3e-5889-811a-61c115a01f4f

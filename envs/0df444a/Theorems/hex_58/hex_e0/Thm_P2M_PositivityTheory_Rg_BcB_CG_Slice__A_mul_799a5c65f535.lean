@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e0.Thm_P2M_PositivityTheory_Rg_BcB_CG_Slice__A_mul_799a5c65f535
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_Slice__A_mul_799a5c65f535
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:08.633499+00:00
 -- url     : https://prove2.me/theorems/58e0a26c-34d5-5764-8cb4-edaf7ead0e15

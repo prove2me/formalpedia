@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e1.Thm_GlobalTheory_T_siegelHeightFinitePlace_doublingEmbedding_le_one
 -- name    : GlobalTheory.T.siegelHeightFinitePlace_doublingEmbedding_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:00:55.522074+00:00
 -- url     : https://prove2.me/theorems/5de14c91-364a-5086-af4e-5c912fb396ee

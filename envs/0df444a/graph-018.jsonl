@@ -20085,7 +20085,7 @@
 {"parent": "HunterPDE.HeatFourier.heat_schwartz_ivp", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["statement"]}
 {"parent": "HunterPDE.HeatFourier.schrodinger_Hs_conservation", "child": "HunterPDE_HeatFourier_FourierTransform", "via": ["solution", "statement"]}
 {"parent": "HunterPDE.HeatFourier.schrodinger_Hs_conservation", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["solution", "statement"]}
-{"parent": "HunterPDE.HeatFourier.schrodinger_dispersive_estimate", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["statement"]}
+{"parent": "HunterPDE.HeatFourier.schrodinger_dispersive_estimate", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["solution", "statement"]}
 {"parent": "HunterPDE.HeatFourier.schrodinger_schwartz_ivp", "child": "HunterPDE_HeatFourier_FourierTransform", "via": ["statement"]}
 {"parent": "HunterPDE.HeatFourier.schrodinger_schwartz_ivp", "child": "HunterPDE_HeatFourier_HeatKernel", "via": ["statement"]}
 {"parent": "HunterPDE.HeatFourier.schrodinger_schwartz_ivp", "child": "HunterPDE_HeatFourier_SchwartzCurve", "via": ["statement"]}
@@ -42513,13 +42513,13 @@
 {"parent": "IsotropicSpin.eq_11", "child": "IsotropicSpin_isotropicChannel", "via": ["solution", "statement"]}
 {"parent": "IsotropicSpin.eq_11", "child": "IsotropicSpin_spinHalf", "via": ["solution", "statement"]}
 {"parent": "IsotropicSpin.eq_11", "child": "IsotropicSpin_timeReversal", "via": ["solution", "statement"]}
-{"parent": "IsotropicSpin.eq_14", "child": "IsotropicSpin_isotropicChannel", "via": ["statement"]}
-{"parent": "IsotropicSpin.eq_14", "child": "IsotropicSpin_spinOne", "via": ["statement"]}
-{"parent": "IsotropicSpin.eq_14", "child": "WHAdditivity_Renyi_Model", "via": ["statement"]}
+{"parent": "IsotropicSpin.eq_14", "child": "IsotropicSpin_isotropicChannel", "via": ["solution", "statement"]}
+{"parent": "IsotropicSpin.eq_14", "child": "IsotropicSpin_spinOne", "via": ["solution", "statement"]}
+{"parent": "IsotropicSpin.eq_14", "child": "WHAdditivity_Renyi_Model", "via": ["solution", "statement"]}
 {"parent": "IsotropicSpin.eq_15", "child": "WHAdditivity_Renyi_Model", "via": ["solution", "statement"]}
-{"parent": "IsotropicSpin.eq_16", "child": "IsotropicSpin_omega", "via": ["statement"]}
-{"parent": "IsotropicSpin.eq_16", "child": "IsotropicSpin_spinOne", "via": ["statement"]}
-{"parent": "IsotropicSpin.eq_16", "child": "WHAdditivity_Renyi_Model", "via": ["statement"]}
+{"parent": "IsotropicSpin.eq_16", "child": "IsotropicSpin_omega", "via": ["solution", "statement"]}
+{"parent": "IsotropicSpin.eq_16", "child": "IsotropicSpin_spinOne", "via": ["solution", "statement"]}
+{"parent": "IsotropicSpin.eq_16", "child": "WHAdditivity_Renyi_Model", "via": ["solution", "statement"]}
 {"parent": "IsotropicSpin.eq_17", "child": "IsotropicSpin_omega", "via": ["solution", "statement"]}
 {"parent": "IsotropicSpin.eq_17", "child": "IsotropicSpin_spinOne", "via": ["solution", "statement"]}
 {"parent": "IsotropicSpin.eq_17", "child": "IsotropicSpin_yMat", "via": ["solution", "statement"]}
@@ -78650,12 +78650,12 @@
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_1_i", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_1_ii", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_1_iii", "child": "Kyprianou_Ch09_SourceMcKean", "via": ["statement"]}
-{"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_i", "child": "Kyprianou_Ch09_SourceReflected", "via": ["statement"]}
+{"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_i", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_ii", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_part_exercise_9_2_iii", "child": "Kyprianou_Ch09_SourceReflected", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_1", "child": "Kyprianou_Ch09_SourceVerification", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_10", "child": "Kyprianou_Ch09_SourceAppell", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch09.stageC_result_9_11", "child": "Kyprianou_Ch09_SourceReflected", "via": ["statement"]}
+{"parent": "Kyprianou.Ch09.stageC_result_9_11", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_12", "child": "Kyprianou_Ch09_SourceReflected", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_13", "child": "Kyprianou_Ch09_SourceVerification", "via": ["statement"]}
 {"parent": "Kyprianou.Ch09.stageC_result_9_14", "child": "Kyprianou_Ch09_SourceGame", "via": ["statement"]}

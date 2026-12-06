@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d1.Thm_GlobalTheory_HeightCounting_nRhoTied_withLoc
 -- name    : GlobalTheory.HeightCounting.nRhoTied_withLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:13:44.463302+00:00
 -- url     : https://prove2.me/theorems/c7d179be-3bef-5051-83f9-0a82f2115e0d

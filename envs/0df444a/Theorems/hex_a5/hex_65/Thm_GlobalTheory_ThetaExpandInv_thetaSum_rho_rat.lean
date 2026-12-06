@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_65.Thm_GlobalTheory_ThetaExpandInv_thetaSum_rho_rat
 -- name    : GlobalTheory.ThetaExpandInv.thetaSum_rho_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:25.100805+00:00
 -- url     : https://prove2.me/theorems/a56501ea-ec16-5d93-9c66-412f015ee1b2

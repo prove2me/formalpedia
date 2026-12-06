@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4d.Thm_GlobalTheory_EvNonzero_exists_mem_schA_ev_ne_zero
 -- name    : GlobalTheory.EvNonzero.exists_mem_schA_ev_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:36:34.965429+00:00
 -- url     : https://prove2.me/theorems/fa4d65df-2089-5b77-8174-8aba2c6ba13e

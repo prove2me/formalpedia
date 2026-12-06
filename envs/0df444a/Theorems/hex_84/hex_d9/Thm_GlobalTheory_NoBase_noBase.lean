@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d9.Thm_GlobalTheory_NoBase_noBase
 -- name    : GlobalTheory.NoBase.noBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:21:09.609669+00:00
 -- url     : https://prove2.me/theorems/84d9dd56-15b4-5149-b79c-307b74748d6a

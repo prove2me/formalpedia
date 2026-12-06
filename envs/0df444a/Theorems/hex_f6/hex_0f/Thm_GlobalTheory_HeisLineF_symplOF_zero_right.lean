@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0f.Thm_GlobalTheory_HeisLineF_symplOF_zero_right
 -- name    : GlobalTheory.HeisLineF.symplOF_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:39:44.513564+00:00
 -- url     : https://prove2.me/theorems/f60f0470-2502-5eb8-aa96-3069fba55c69

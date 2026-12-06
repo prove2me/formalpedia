@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9d.Thm_GlobalTheory_TraceSimilitude_exists_gl_of_trace_similitude
 -- name    : GlobalTheory.TraceSimilitude.exists_gl_of_trace_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:44:36.102559+00:00
 -- url     : https://prove2.me/theorems/a39d2cf4-66f0-550a-a7d6-636184864f7d

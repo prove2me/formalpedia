@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cc.Thm_GlobalTheory_localization_away_descent_range
 -- name    : GlobalTheory.localization_away_descent_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:14:39.62048+00:00
 -- url     : https://prove2.me/theorems/b8cca7ee-e598-58d8-b002-9ae8f29eacaa

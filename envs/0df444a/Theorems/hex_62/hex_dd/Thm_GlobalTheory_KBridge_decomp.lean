@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_dd.Thm_GlobalTheory_KBridge_decomp
 -- name    : GlobalTheory.KBridge.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:18.403765+00:00
 -- url     : https://prove2.me/theorems/62dd52ea-c06f-5547-83dd-042b44c46673

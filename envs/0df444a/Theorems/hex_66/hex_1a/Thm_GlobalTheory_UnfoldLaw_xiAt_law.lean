@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1a.Thm_GlobalTheory_UnfoldLaw_xiAt_law
 -- name    : GlobalTheory.UnfoldLaw.xiAt_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T15:44:23.830153+00:00
 -- url     : https://prove2.me/theorems/661a65e1-cb66-5a57-8e05-ef6b91a9cbf0

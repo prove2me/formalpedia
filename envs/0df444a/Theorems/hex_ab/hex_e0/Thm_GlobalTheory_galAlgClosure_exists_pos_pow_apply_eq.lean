@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e0.Thm_GlobalTheory_galAlgClosure_exists_pos_pow_apply_eq
 -- name    : GlobalTheory.galAlgClosure_exists_pos_pow_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:17.891811+00:00
 -- url     : https://prove2.me/theorems/abe0580b-84a8-563f-b28c-52569515315f

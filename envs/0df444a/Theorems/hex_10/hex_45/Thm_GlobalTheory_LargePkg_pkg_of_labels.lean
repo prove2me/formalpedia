@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_45.Thm_GlobalTheory_LargePkg_pkg_of_labels
 -- name    : GlobalTheory.LargePkg.pkg_of_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:08:57.429177+00:00
 -- url     : https://prove2.me/theorems/10450089-230f-5cb7-a48e-8123c45d2b0a

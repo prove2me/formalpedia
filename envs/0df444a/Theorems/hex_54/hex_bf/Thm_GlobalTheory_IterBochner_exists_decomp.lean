@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bf.Thm_GlobalTheory_IterBochner_exists_decomp
 -- name    : GlobalTheory.IterBochner.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:45.681579+00:00
 -- url     : https://prove2.me/theorems/54bf4d4d-db85-58f3-90c4-0120478ede93

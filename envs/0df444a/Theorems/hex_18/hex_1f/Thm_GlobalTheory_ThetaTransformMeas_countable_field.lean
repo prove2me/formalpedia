@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1f.Thm_GlobalTheory_ThetaTransformMeas_countable_field
 -- name    : GlobalTheory.ThetaTransformMeas.countable_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:47.269575+00:00
 -- url     : https://prove2.me/theorems/181f3dec-2e52-50bb-af80-cdbe791d0706

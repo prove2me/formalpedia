@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_af.Thm_GlobalTheory_StdInfChar_genInfChar_of_isFactor
 -- name    : GlobalTheory.StdInfChar.genInfChar_of_isFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:21:38.342103+00:00
 -- url     : https://prove2.me/theorems/39af5bb5-3a8a-577b-be86-8d1bf2030e28

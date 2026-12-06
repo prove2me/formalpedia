@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c6.Thm_GlobalTheory_CompanionTheory_Ar_Sl_IntTors_exists_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.IntTors.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:05:39.193881+00:00
 -- url     : https://prove2.me/theorems/e2c6a324-7855-52c4-913c-eab8c9c653eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cf.Thm_P2M_PositivityTheory_Rg_Sw_HSt_HolTPf_zOf_surj_bdd__07701fb1cd5e
 -- name    : P2M_PositivityTheory_Rg_Sw_HSt_HolTPf_zOf_surj_bdd__07701fb1cd5e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:32.944607+00:00
 -- url     : https://prove2.me/theorems/c7cffbe6-72f0-5929-9655-1444f2284395

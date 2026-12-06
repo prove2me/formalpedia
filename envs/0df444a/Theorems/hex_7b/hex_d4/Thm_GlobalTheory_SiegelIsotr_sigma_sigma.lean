@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_SiegelIsotr_sigma_sigma
 -- name    : GlobalTheory.SiegelIsotr.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:33.432707+00:00
 -- url     : https://prove2.me/theorems/7bd4cef9-af65-538a-8f23-ffb89c0e8c33

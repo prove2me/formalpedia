@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f9.Thm_GlobalTheory_LeviModulus_HCoord_hA_smul_l
 -- name    : GlobalTheory.LeviModulus.HCoord.hA_smul_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:37.823898+00:00
 -- url     : https://prove2.me/theorems/62f9418c-ac58-58a3-b5f2-0ced472ae655

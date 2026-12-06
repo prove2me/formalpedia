@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5c.Thm_GlobalTheory_T_thetaGenerators_noCommonZero_of_chartIndependence
 -- name    : GlobalTheory.T.thetaGenerators_noCommonZero_of_chartIndependence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:41:05.530087+00:00
 -- url     : https://prove2.me/theorems/aa5cab1a-7154-5539-9889-696bd5ca017b

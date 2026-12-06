@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c5.Thm_GlobalTheory_TypeSum_coefBound_two_finSum
 -- name    : GlobalTheory.TypeSum.coefBound_two_finSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:28.61803+00:00
 -- url     : https://prove2.me/theorems/7ac5fcc0-5f9e-54f8-aedc-fe2f0cbfe0a1

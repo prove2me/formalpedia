@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b2.Thm_GlobalTheory_ArchUniq_Coord_eq_zero_of_trace
 -- name    : GlobalTheory.ArchUniq.Coord.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:52.113793+00:00
 -- url     : https://prove2.me/theorems/edb2248a-2040-5e05-a6a1-897bb32fe777

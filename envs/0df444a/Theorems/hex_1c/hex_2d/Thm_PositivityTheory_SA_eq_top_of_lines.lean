@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2d.Thm_PositivityTheory_SA_eq_top_of_lines
 -- name    : PositivityTheory.SA.eq_top_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:00:07.686929+00:00
 -- url     : https://prove2.me/theorems/1c2d7a3b-73f4-5b99-929a-8b75c1164bd4

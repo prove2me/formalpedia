@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6d.Thm_GlobalTheory_HeightCounting_FormsStep_sig_of_fg
 -- name    : GlobalTheory.HeightCounting.FormsStep.sig_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:26:03.111001+00:00
 -- url     : https://prove2.me/theorems/626dddba-1db9-5830-927f-463ff52b1816

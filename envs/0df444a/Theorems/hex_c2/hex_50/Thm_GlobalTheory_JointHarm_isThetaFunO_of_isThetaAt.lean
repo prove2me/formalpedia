@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_50.Thm_GlobalTheory_JointHarm_isThetaFunO_of_isThetaAt
 -- name    : GlobalTheory.JointHarm.isThetaFunO_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:18.61394+00:00
 -- url     : https://prove2.me/theorems/c2502443-29ef-5b9c-81c1-9a7bc313b8d3

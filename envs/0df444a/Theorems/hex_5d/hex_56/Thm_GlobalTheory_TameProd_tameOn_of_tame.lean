@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_56.Thm_GlobalTheory_TameProd_tameOn_of_tame
 -- name    : GlobalTheory.TameProd.tameOn_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T21:26:53.951164+00:00
 -- url     : https://prove2.me/theorems/5d569b2d-6ea1-57df-8328-c7200461c305

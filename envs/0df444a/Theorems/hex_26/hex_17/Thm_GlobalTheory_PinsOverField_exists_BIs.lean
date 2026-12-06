@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_17.Thm_GlobalTheory_PinsOverField_exists_BIs
 -- name    : GlobalTheory.PinsOverField.exists_BIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T06:18:09.337315+00:00
 -- url     : https://prove2.me/theorems/261796d0-c258-5a31-9713-1d60065a37a0

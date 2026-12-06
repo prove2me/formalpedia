@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_41.Thm_PositivityTheory_ThKF_polCount_of_derEx
 -- name    : PositivityTheory.ThKF.polCount_of_derEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:27:27.997346+00:00
 -- url     : https://prove2.me/theorems/19415b44-6a5b-5400-a07b-87a47e298da4

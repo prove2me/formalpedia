@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ba.Thm_GlobalTheory_DoublingEv_evDbl_apply
 -- name    : GlobalTheory.DoublingEv.evDbl_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:43:12.290479+00:00
 -- url     : https://prove2.me/theorems/86ba001d-1d8e-57a6-bd34-cdbc3feb475f

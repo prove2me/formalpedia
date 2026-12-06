@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_74.Thm_GlobalTheory_TwistParamAbove_wdPst_twist_one_field
 -- name    : GlobalTheory.TwistParamAbove.wdPst_twist_one_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T08:19:07.957699+00:00
 -- url     : https://prove2.me/theorems/3b74b255-86d4-55d1-b441-cbca5b76635c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_99.Thm_GlobalTheory_leading_minor_univGL_ne_zero
 -- name    : GlobalTheory.leading_minor_univGL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:19.886364+00:00
 -- url     : https://prove2.me/theorems/53992e2e-3e2b-5336-8a0b-a137b0464177

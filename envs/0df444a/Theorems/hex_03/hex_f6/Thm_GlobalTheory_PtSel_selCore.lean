@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f6.Thm_GlobalTheory_PtSel_selCore
 -- name    : GlobalTheory.PtSel.selCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:26.480888+00:00
 -- url     : https://prove2.me/theorems/03f60008-fd05-55e7-a626-4e8aaaf95d8f

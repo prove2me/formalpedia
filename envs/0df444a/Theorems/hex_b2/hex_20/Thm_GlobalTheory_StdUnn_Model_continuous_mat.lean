@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_20.Thm_GlobalTheory_StdUnn_Model_continuous_mat
 -- name    : GlobalTheory.StdUnn.Model.continuous_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:44.944718+00:00
 -- url     : https://prove2.me/theorems/b2209326-1eaa-53aa-9ffb-9d04b6dc1442

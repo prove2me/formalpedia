@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b2.Thm_GlobalTheory_ArchUniq_Coord_isPairing_trP
 -- name    : GlobalTheory.ArchUniq.Coord.isPairing_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:49.049485+00:00
 -- url     : https://prove2.me/theorems/44b2443b-8919-5720-a5fb-35b561e799e6

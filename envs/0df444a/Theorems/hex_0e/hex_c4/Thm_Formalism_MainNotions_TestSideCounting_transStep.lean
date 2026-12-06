@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c4.Thm_Formalism_MainNotions_TestSideCounting_transStep
 -- name    : Formalism.MainNotions.TestSideCounting.transStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:10:57.854067+00:00
 -- url     : https://prove2.me/theorems/0ec42abf-e40c-45fc-bf4a-7ca80b8911e9

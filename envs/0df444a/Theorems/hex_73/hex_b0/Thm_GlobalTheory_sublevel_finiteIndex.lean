@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b0.Thm_GlobalTheory_sublevel_finiteIndex
 -- name    : GlobalTheory.sublevel_finiteIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:53:05.406097+00:00
 -- url     : https://prove2.me/theorems/73b00abf-2ef4-5b60-9315-920dd22c6620

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ae.Thm_GlobalTheory_ThetaBound_Prep_exists_good_chart_ext
 -- name    : GlobalTheory.ThetaBound.Prep.exists_good_chart_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:58:53.758777+00:00
 -- url     : https://prove2.me/theorems/fdae958e-d5f7-5b6d-a942-1ced5f5738f8

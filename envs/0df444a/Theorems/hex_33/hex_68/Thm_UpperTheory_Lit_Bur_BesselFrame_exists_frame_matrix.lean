@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_68.Thm_UpperTheory_Lit_Bur_BesselFrame_exists_frame_matrix
 -- name    : UpperTheory.Lit.Bur.BesselFrame.exists_frame_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T20:43:07.45925+00:00
 -- url     : https://prove2.me/theorems/3368d233-86fe-5152-852c-ec1709c6b333

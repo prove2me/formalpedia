@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_99.Thm_GlobalTheory_VolOnto_homLat_le_span_YYl
 -- name    : GlobalTheory.VolOnto.homLat_le_span_YYl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:50:56.10098+00:00
 -- url     : https://prove2.me/theorems/3599749c-1d78-54fa-ad8d-238220686755

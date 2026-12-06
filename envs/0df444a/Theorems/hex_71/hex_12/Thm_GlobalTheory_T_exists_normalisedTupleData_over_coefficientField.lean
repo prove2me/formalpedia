@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_12.Thm_GlobalTheory_T_exists_normalisedTupleData_over_coefficientField
 -- name    : GlobalTheory.T.exists_normalisedTupleData_over_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:12.899319+00:00
 -- url     : https://prove2.me/theorems/711221a6-16d0-5eb1-b781-2638269877c6

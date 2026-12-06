@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3d.Thm_GlobalTheory_T_thetaGenerator_pointwise_bound_orthonormal_frame
 -- name    : GlobalTheory.T.thetaGenerator_pointwise_bound_orthonormal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:29.954688+00:00
 -- url     : https://prove2.me/theorems/143da8c9-c726-5d03-9d91-07e90e480205

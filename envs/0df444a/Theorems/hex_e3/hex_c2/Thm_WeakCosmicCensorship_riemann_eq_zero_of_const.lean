@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c2.Thm_WeakCosmicCensorship_riemann_eq_zero_of_const
 -- name    : WeakCosmicCensorship.riemann_eq_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:42.427586+00:00
 -- url     : https://prove2.me/theorems/e3c23d70-3619-5309-b771-9a5a6e2d2924

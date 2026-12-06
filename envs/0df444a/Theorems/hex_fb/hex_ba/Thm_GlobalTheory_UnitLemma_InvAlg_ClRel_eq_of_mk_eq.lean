@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ba.Thm_GlobalTheory_UnitLemma_InvAlg_ClRel_eq_of_mk_eq
 -- name    : GlobalTheory.UnitLemma.InvAlg.ClRel.eq_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:25.693652+00:00
 -- url     : https://prove2.me/theorems/fbbae5ce-393c-5a89-aff3-a6d6a3880c1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_75.Thm_GlobalTheory_AutQuot_f_sph
 -- name    : GlobalTheory.AutQuot.f_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:14:48.678135+00:00
 -- url     : https://prove2.me/theorems/8b759125-e36e-5550-8fb2-1f3d6b28b6a9

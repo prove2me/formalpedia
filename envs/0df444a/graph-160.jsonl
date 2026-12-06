@@ -40226,8 +40226,8 @@
 {"parent": "RomanivSagan2026.a3_witness", "child": "RomanivSagan2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Hlawka290.bridge_mixed_scoped_344_345_350_351_356_357_151d50_61d20", "child": "Hlawka290RealMissionGeometry", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp10_k4568", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ErdosHajnal.prime_six_leaffree_classification", "child": "ErdosHajnal_Prime", "via": ["statement"]}
-{"parent": "ErdosHajnal.prime_six_leaffree_classification", "child": "ErdosHajnal_SixGraphs", "via": ["statement"]}
+{"parent": "ErdosHajnal.prime_six_leaffree_classification", "child": "ErdosHajnal_Prime", "via": ["solution", "statement"]}
+{"parent": "ErdosHajnal.prime_six_leaffree_classification", "child": "ErdosHajnal_SixGraphs", "via": ["solution", "statement"]}
 {"parent": "Hlawka290.bridge_double_small_93_96_97_104_111_136", "child": "Hlawka290RealMissionGeometry", "via": ["statement"]}
 {"parent": "Hlawka290.bridge_double_small_72_74_75_77_80_81", "child": "Hlawka290RealMissionGeometry", "via": ["statement"]}
 {"parent": "Hlawka290.bridge_positive_noncyclic_box_05", "child": "Hlawka300BridgePositiveStationaryCommon", "via": ["statement"]}

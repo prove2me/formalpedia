@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9c.Thm_GlobalTheory_exists_isShortGen_of_short_span
 -- name    : GlobalTheory.exists_isShortGen_of_short_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:49.837696+00:00
 -- url     : https://prove2.me/theorems/369c6229-3f5e-5663-a4be-570aba9599f2

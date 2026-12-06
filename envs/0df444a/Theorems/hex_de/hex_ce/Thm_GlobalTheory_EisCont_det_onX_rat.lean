@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ce.Thm_GlobalTheory_EisCont_det_onX_rat
 -- name    : GlobalTheory.EisCont.det_onX_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:24:57.997791+00:00
 -- url     : https://prove2.me/theorems/dece506d-536f-5c4b-a9cb-a441c013e88f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_08.Thm_GlobalTheory_CompanionTheory_DiagCoset_fU_diag
 -- name    : GlobalTheory.CompanionTheory.DiagCoset.fU_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:08:24.901858+00:00
 -- url     : https://prove2.me/theorems/7f08a4e9-c37f-5258-a382-7c34af169083

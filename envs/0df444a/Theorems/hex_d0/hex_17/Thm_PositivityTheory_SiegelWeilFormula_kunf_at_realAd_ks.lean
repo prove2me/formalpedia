@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_17.Thm_PositivityTheory_SiegelWeilFormula_kunf_at_realAd_ks
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.at_realAd_ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:11.494695+00:00
 -- url     : https://prove2.me/theorems/d0175e7e-9184-5b97-afcc-e1506a5ebeb3

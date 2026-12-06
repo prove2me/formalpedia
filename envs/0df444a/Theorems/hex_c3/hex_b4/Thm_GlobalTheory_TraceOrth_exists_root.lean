@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b4.Thm_GlobalTheory_TraceOrth_exists_root
 -- name    : GlobalTheory.TraceOrth.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:42:48.554884+00:00
 -- url     : https://prove2.me/theorems/c3b449f7-439f-5a2c-9a9b-13e3fdd28dfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_55.Thm_GlobalTheory_DownLift_GenSplit_SupportBound_level_and_support
 -- name    : GlobalTheory.DownLift.GenSplit.SupportBound.level_and_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:06:36.800645+00:00
 -- url     : https://prove2.me/theorems/9555e36c-893d-57e2-ae4a-0c0cc8bbf3f5

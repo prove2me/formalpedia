@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3b.Thm_GlobalTheory_RunIn_exists_tiedW_rec
 -- name    : GlobalTheory.RunIn.exists_tiedW_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:46:36.48734+00:00
 -- url     : https://prove2.me/theorems/a63b85ca-8d76-5805-8598-32aaf05bcbb8

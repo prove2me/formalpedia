@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2d.Thm_GlobalTheory_UpInj_kr_finite
 -- name    : GlobalTheory.UpInj.kr_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:08.474306+00:00
 -- url     : https://prove2.me/theorems/a32d2244-3512-58e2-add5-393860f4bf0c

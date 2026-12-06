@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_df.Thm_PI_AprimeInfW_blockHaarV_of
 -- name    : PI.AprimeInfW.blockHaarV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:05:08.251699+00:00
 -- url     : https://prove2.me/theorems/f5df5ac9-a4dc-5cf0-8ca5-b90aa0b8c84f

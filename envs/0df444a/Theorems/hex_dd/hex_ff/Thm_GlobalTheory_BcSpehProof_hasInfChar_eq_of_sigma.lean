@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ff.Thm_GlobalTheory_BcSpehProof_hasInfChar_eq_of_sigma
 -- name    : GlobalTheory.BcSpehProof.hasInfChar_eq_of_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:06.146305+00:00
 -- url     : https://prove2.me/theorems/ddff2dae-372f-569c-abad-c11cfacbf664

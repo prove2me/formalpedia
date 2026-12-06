@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_78.Thm_GlobalTheory_RunIn_log_sup_short_generator_le
 -- name    : GlobalTheory.RunIn.log_sup_short_generator_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:34.91062+00:00
 -- url     : https://prove2.me/theorems/2778a08a-94bf-586a-ab2c-c610fbfe7852

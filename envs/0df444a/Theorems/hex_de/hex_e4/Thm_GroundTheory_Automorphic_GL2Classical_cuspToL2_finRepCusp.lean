@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e4.Thm_GroundTheory_Automorphic_GL2Classical_cuspToL2_finRepCusp
 -- name    : GroundTheory.Automorphic.GL2Classical.cuspToL2_finRepCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T08:49:46.04804+00:00
 -- url     : https://prove2.me/theorems/dee49214-ca8d-5849-85a1-2845580cea55

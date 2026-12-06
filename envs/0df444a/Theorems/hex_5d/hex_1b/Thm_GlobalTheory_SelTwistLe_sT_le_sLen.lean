@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1b.Thm_GlobalTheory_SelTwistLe_sT_le_sLen
 -- name    : GlobalTheory.SelTwistLe.sT_le_sLen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:10.920685+00:00
 -- url     : https://prove2.me/theorems/5d1b6998-9ead-5d92-9c2a-407a5dd8be7a

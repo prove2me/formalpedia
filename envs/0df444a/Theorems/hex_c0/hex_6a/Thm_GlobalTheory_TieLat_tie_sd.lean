@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6a.Thm_GlobalTheory_TieLat_tie_sd
 -- name    : GlobalTheory.TieLat.tie_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:43:56.751475+00:00
 -- url     : https://prove2.me/theorems/c06a48ba-501b-52d6-82cc-3520809acc9d

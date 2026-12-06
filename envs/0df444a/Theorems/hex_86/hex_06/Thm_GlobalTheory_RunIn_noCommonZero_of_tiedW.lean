@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_06.Thm_GlobalTheory_RunIn_noCommonZero_of_tiedW
 -- name    : GlobalTheory.RunIn.noCommonZero_of_tiedW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:43:36.097817+00:00
 -- url     : https://prove2.me/theorems/860648ee-5313-5d9c-9b31-80892f53b7e3

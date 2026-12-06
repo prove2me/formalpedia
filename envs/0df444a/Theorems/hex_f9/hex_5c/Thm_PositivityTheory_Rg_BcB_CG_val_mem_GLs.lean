@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5c.Thm_PositivityTheory_Rg_BcB_CG_val_mem_GLs
 -- name    : PositivityTheory.Rg.BcB.CG.val_mem_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:16.421371+00:00
 -- url     : https://prove2.me/theorems/f95c0953-84bd-5803-8d2f-9ba1e206cb55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5f.Thm_GlobalTheory_T_exists_finite_spanning_short_generators_small_supNorm
 -- name    : GlobalTheory.T.exists_finite_spanning_short_generators_small_supNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:29:48.948937+00:00
 -- url     : https://prove2.me/theorems/1f5fff2e-7eec-582d-8f56-a4ae0b42c898

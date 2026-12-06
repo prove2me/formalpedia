@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_09.Thm_GlobalTheory_CharPeriod_hasPeriod_formalLog_char
 -- name    : GlobalTheory.CharPeriod.hasPeriod_formalLog_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T20:34:27.041852+00:00
 -- url     : https://prove2.me/theorems/2909576c-8b45-5683-b728-8508b6f64653

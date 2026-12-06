@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ca.Thm_GlobalTheory_Mem_GelfParts_gelf_by_parts
 -- name    : GlobalTheory.Mem.GelfParts.gelf_by_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:22:41.186279+00:00
 -- url     : https://prove2.me/theorems/36ca72d0-5532-555d-ac3d-364e56c863d5

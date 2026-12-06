@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ab.Thm_GlobalTheory_TwBridgeInhab_exists_twData
 -- name    : GlobalTheory.TwBridgeInhab.exists_twData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:38.542391+00:00
 -- url     : https://prove2.me/theorems/11ab84b4-ac9e-5e50-b963-c4bd7fd776fd

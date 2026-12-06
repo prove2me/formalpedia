@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d1.Thm_GlobalTheory_ChrWLocal_valuation_eq_one_iff
 -- name    : GlobalTheory.ChrWLocal.valuation_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:00.341387+00:00
 -- url     : https://prove2.me/theorems/5ad1fc66-af92-5dda-a53a-fee23005f5ab

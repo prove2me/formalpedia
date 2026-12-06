@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4c.Thm_GlobalTheory_ClassSumLevel_classSum_le_normAt_sq
 -- name    : GlobalTheory.ClassSumLevel.classSum_le_normAt_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:01:25.125079+00:00
 -- url     : https://prove2.me/theorems/274cb49e-069c-528c-9aec-134df07671ba

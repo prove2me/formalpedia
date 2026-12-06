@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_08.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_sum_rev_parity
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.sum_rev_parity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:02.009411+00:00
 -- url     : https://prove2.me/theorems/680875df-e2c7-59e2-a2a6-173d3173330e

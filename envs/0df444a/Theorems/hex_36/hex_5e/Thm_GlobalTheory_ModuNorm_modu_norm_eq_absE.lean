@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5e.Thm_GlobalTheory_ModuNorm_modu_norm_eq_absE
 -- name    : GlobalTheory.ModuNorm.modu_norm_eq_absE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:55:10.253575+00:00
 -- url     : https://prove2.me/theorems/365e0b70-7565-5d24-b6ee-fc562ee014bd

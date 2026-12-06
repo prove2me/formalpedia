@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_finCoefK
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.finCoefK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:57:39.886117+00:00
 -- url     : https://prove2.me/theorems/f341dddd-2cf1-5c91-a833-439d9ef83390

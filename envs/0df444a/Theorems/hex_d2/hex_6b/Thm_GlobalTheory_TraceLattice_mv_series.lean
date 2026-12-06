@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6b.Thm_GlobalTheory_TraceLattice_mv_series
 -- name    : GlobalTheory.TraceLattice.mv_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:40:45.046991+00:00
 -- url     : https://prove2.me/theorems/d26b61ca-f831-5888-9390-395ee29cbb66

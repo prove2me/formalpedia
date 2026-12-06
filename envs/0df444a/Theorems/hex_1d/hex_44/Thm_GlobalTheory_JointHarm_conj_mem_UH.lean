@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_44.Thm_GlobalTheory_JointHarm_conj_mem_UH
 -- name    : GlobalTheory.JointHarm.conj_mem_UH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:46:10.283006+00:00
 -- url     : https://prove2.me/theorems/1d443242-3dd5-5a40-a0cf-50f00e60b9fc

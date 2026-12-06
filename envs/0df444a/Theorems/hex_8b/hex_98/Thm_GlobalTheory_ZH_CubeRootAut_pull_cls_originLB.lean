@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_98.Thm_GlobalTheory_ZH_CubeRootAut_pull_cls_originLB
 -- name    : GlobalTheory.ZH.CubeRootAut.pull_cls_originLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:45:54.309245+00:00
 -- url     : https://prove2.me/theorems/8b986985-74a5-5476-88fb-18c190c53693

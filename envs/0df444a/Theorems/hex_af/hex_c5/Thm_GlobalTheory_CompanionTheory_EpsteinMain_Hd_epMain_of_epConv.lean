@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c5.Thm_GlobalTheory_CompanionTheory_EpsteinMain_Hd_epMain_of_epConv
 -- name    : GlobalTheory.CompanionTheory.EpsteinMain.Hd.epMain_of_epConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:23:27.0485+00:00
 -- url     : https://prove2.me/theorems/afc592af-dd84-5f40-93f3-2acfb9b67544

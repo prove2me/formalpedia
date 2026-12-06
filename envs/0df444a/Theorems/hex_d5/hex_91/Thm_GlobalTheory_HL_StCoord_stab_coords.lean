@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_91.Thm_GlobalTheory_HL_StCoord_stab_coords
 -- name    : GlobalTheory.HL.StCoord.stab_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:11:49.442331+00:00
 -- url     : https://prove2.me/theorems/d5916082-fa41-50e9-9394-2ea5d9799947

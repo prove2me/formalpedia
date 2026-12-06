@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ce.Thm_GlobalTheory_levelPrime_size
 -- name    : GlobalTheory.levelPrime_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:18.032478+00:00
 -- url     : https://prove2.me/theorems/a9ce8d96-b14e-5569-9518-3bac50d21636

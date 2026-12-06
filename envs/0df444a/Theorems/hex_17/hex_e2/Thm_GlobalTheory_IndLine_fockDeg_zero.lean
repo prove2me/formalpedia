@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e2.Thm_GlobalTheory_IndLine_fockDeg_zero
 -- name    : GlobalTheory.IndLine.fockDeg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:50.811247+00:00
 -- url     : https://prove2.me/theorems/17e2346a-5046-51db-b44b-fe362d4fb712

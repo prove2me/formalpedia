@@ -1,0 +1,188 @@
+-- Prove2me | Definitions.hex_1a.hex_d1.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_TiltedDrinfeld_CoeUntiltIterateLFlat
+-- name    : Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_TiltedDrinfeld_CoeUntiltIterateLFlat
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T04:11:15.264669+00:00
+-- url     : https://prove2.me/theorems/1ad1bdcc-540b-5d9e-8b88-c80a43674c48
+-- title:
+--   Coe Untilt Iterate LFlat
+-- statement:
+--   Definitions and structural lemmas for Coe Untilt Iterate LFlat, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/TiltedDrinfeld/CoeUntiltIterateLFlat.lean
+
+import Definitions.hex_07.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LocalPrimeGaloisActionPeriodT
+import Definitions.hex_74.hex_ee.Def_Development_WeilBound_CoreStatements_CrystallinePeriodRings_MaximalIdealEqSpanT
+import Definitions.hex_79.hex_3a.Def_GroundTheory_PAdicHodge_WAKummerEps
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_94.hex_9f.Thm_GlobalTheory_Pst_actSt_C
+import Theorems.hex_85.hex_d2.Thm_GlobalTheory_Pst_actSt_X
+import Theorems.hex_6d.hex_f5.Thm_GlobalTheory_Pst_monSt_apply
+import Theorems.hex_de.hex_d6.Thm_GlobalTheory_Pst_phiSt_C
+import Theorems.hex_b7.hex_e2.Thm_GlobalTheory_Pst_phiSt_X
+import Theorems.hex_2e.hex_33.Thm_GlobalTheory_RingIface_X_le
+import Theorems.hex_e8.hex_aa.Thm_GlobalTheory_WeilDeligne_WD_lpChar_mk
+import Theorems.hex_39.hex_25.Thm_GlobalTheory_WeilDeligne_WD_lpDim_lpSp
+import Theorems.hex_4c.hex_20.Thm_GlobalTheory_WeilDeligne_WD_lpDim_mk
+import Theorems.hex_3c.hex_d9.Thm_GlobalTheory_WeilDeligne_WD_lpDual_mk
+import Theorems.hex_e5.hex_23.Thm_GlobalTheory_WeilDeligne_WD_lpSum_mk
+import Theorems.hex_4e.hex_e9.Thm_GlobalTheory_WeilDeligne_WD_unr_mk
+import Theorems.hex_d3.hex_52.Thm_GlobalTheory_WeilDeligne_coe_qPow
+import Theorems.hex_35.hex_23.Thm_GlobalTheory_WeilDeligne_deg_ineIncl
+import Theorems.hex_d8.hex_27.Thm_GlobalTheory_WeilDeligne_qPow_zero
+import Theorems.hex_c7.hex_c3.Thm_GlobalTheory_WeilDeligne_unrChar_apply
+import Theorems.hex_89.hex_cb.Thm_GroundTheory_PAdicHodge_IsPerfectoidField_untilt_ofCompatible
+import Theorems.hex_fe.hex_e8.Thm_GroundTheory_PAdicHodge_IsRegular_coe_basisOfIsAdmissible
+import Theorems.hex_b9.hex_be.Thm_GroundTheory_PAdicHodge_coe_toInvariantRing
+import Theorems.hex_42.hex_12.Thm_GroundTheory_PAdicHodge_normTrace_zero
+import Theorems.hex_74.hex_4e.Thm_GroundTheory_PAdicHodge_seriesEval_X
+import Theorems.hex_9d.hex_7b.Thm_GroundTheory_PAdicHodge_tiltMap_algebraMap
+import Theorems.hex_3a.hex_ed.Thm_P2M_GroundTheory_PAdicHodge_normTraceF__apply_b99e2e848285
+import Theorems.hex_ad.hex_46.Thm_P2M_GroundTheory_PAdicHodge_normTrace__apply_81a03c79b867
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_30.hex_e8.Thm_Reformulated_AutPerF_BcrisPlus_liftFracWitt_algebraMap
+import Theorems.hex_aa.hex_eb.Thm_Reformulated_AutPerF_BcrisPlus_theta_algebraMap
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_cc.hex_11.Thm_Reformulated_AutPerF_Bcris_toBdR_algebraMap_padic
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_81.hex_a5.Thm_Reformulated_AutPerF_Bst_monodromy_u
+import Theorems.hex_a7.hex_f0.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_C
+import Theorems.hex_93.hex_32.Thm_Reformulated_AutPerF_Bst_polynomialEquiv_X
+import Theorems.hex_1c.hex_d6.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap
+import Theorems.hex_9e.hex_63.Thm_Reformulated_AutPerF_Bst_toBdR_algebraMap_padic
+import Theorems.hex_1b.hex_8b.Thm_Reformulated_AutPerF_Bst_toBdR_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_b4.hex_18.Thm_Reformulated_AutPerF_PFlat_div_self
+import Theorems.hex_e4.hex_d8.Thm_Reformulated_AutPerF_PFlat_twist_div
+import Theorems.hex_e5.hex_ba.Thm_Reformulated_AutPerF_PFlat_twist_div_self
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_0e.hex_48.Thm_Reformulated_AutPerF_thetaC_algClToBdRPlus
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] GlobalTheory.Pst.actSt_C
+attribute [local simp] GlobalTheory.Pst.actSt_X
+attribute [local simp] GlobalTheory.Pst.monSt_apply
+attribute [local simp] GlobalTheory.Pst.phiSt_C
+attribute [local simp] GlobalTheory.Pst.phiSt_X
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpChar_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_lpSp
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDim_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpDual_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.lpSum_mk
+attribute [local simp] GlobalTheory.WeilDeligne.WD.unr_mk
+attribute [local simp] GlobalTheory.WeilDeligne.coe_qPow
+attribute [local simp] GlobalTheory.WeilDeligne.deg_ineIncl
+attribute [local simp] GlobalTheory.WeilDeligne.qPow_zero
+attribute [local simp] GlobalTheory.WeilDeligne.unrChar_apply
+attribute [local simp] GroundTheory.PAdicHodge.IsRegular.coe_basisOfIsAdmissible
+attribute [local simp] GroundTheory.PAdicHodge.coe_toInvariantRing
+attribute [local simp] GroundTheory.PAdicHodge.normTrace_zero
+attribute [local simp] GroundTheory.PAdicHodge.seriesEval_X
+attribute [local simp] GroundTheory.PAdicHodge.tiltMap_algebraMap
+attribute [local simp] P2M_GroundTheory_PAdicHodge_normTraceF__apply_b99e2e848285
+attribute [local simp] P2M_GroundTheory_PAdicHodge_normTrace__apply_81a03c79b867
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.Bcris.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.BcrisPlus.theta_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_u
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_C
+attribute [local simp] Reformulated.AutPerF.Bst.polynomialEquiv_X
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.toBdR_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.PFlat.div_self
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div
+attribute [local simp] Reformulated.AutPerF.PFlat.twist_div_self
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_algClToBdRPlus
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+set_option autoImplicit false
+noncomputable section
+open GroundTheory.PAdicHodge
+namespace UpperTheory.Lit.Drps.Kum
+variable {l : ℕ} [Fact l.Prime]
+local notation "𝒪" => normInteger ℂ_[l]
+local notation "𝒪♭" => PreTilt (normInteger ℂ_[l]) l
+local notation "φi" => RingEquiv.symm (_root_.frobeniusEquiv (PreTilt (normInteger ℂ_[l]) l) l)
+variable {P : Formalism.BasicNotions.LocPrime l} (AI : Formalism.BasicNotions.LocAinf l P)
+def zeta (n : ℕ) : 𝒪 := Formalism.Per6.intEquiv l (AI.ζ n)
+theorem zeta_succ (n : ℕ) : zeta AI (n + 1) ^ l = zeta AI n := by
+  rw [zeta, ← map_pow, AI.ζ_succ]; rfl
+def epsT : 𝒪♭ := IsPerfectoidField.ofCompatible l (zeta AI) (zeta_succ AI)
+theorem untilt_epsT : PreTilt.untilt (epsT AI) = 1 := by
+  rw [epsT, IsPerfectoidField.untilt_ofCompatible, zeta, AI.ζ_zero, map_one]
+theorem coe_pow' (x : PadicAlgCl l) (n : ℕ) : ((x ^ n : PadicAlgCl l) : ℂ_[l]) = (x : ℂ_[l]) ^ n :=
+  map_pow (UniformSpace.Completion.coeRingHom (α := PadicAlgCl l)) x n
+theorem norm_lRoot_le (m : ℕ) : ‖((GlobalTheory.Pst.lRoot l m : PadicAlgCl l) : ℂ_[l])‖ ≤ 1 := by
+  have h : ‖((GlobalTheory.Pst.lRoot l m : PadicAlgCl l) : ℂ_[l])‖ ^ (l ^ m) = ‖(((l : PadicAlgCl l)) : ℂ_[l])‖ := by
+    rw [← norm_pow, ← coe_pow', GlobalTheory.Pst.lRoot_pow l m]
+  have hl : ‖(((l : PadicAlgCl l)) : ℂ_[l])‖ ≤ 1 := by
+    have := (IsPerfectoidField.norm_natCast_integer_lt_one (K := ℂ_[l]) (p := l)).le
+    simpa using this
+  rw [← h] at hl
+  by_contra hlt
+  push_neg at hlt
+  exact absurd hl (not_le.2 (one_lt_pow₀ hlt (pow_ne_zero _ (Fact.out : l.Prime).ne_zero)))
+def lRootInt (m : ℕ) : 𝒪 := ⟨((GlobalTheory.Pst.lRoot l m : PadicAlgCl l) : ℂ_[l]), mem_normInteger.2 (norm_lRoot_le m)⟩
+theorem lRootInt_succ (m : ℕ) : lRootInt (l := l) (m + 1) ^ l = lRootInt m :=
+  Subtype.ext (by
+    show ((GlobalTheory.Pst.lRoot l (m + 1) : PadicAlgCl l) : ℂ_[l]) ^ l = ((GlobalTheory.Pst.lRoot l m : PadicAlgCl l) : ℂ_[l])
+    rw [← GlobalTheory.Pst.lRoot_succ l m, coe_pow'])
+variable (l) in
+
+def lFlat : 𝒪♭ := IsPerfectoidField.ofCompatible l lRootInt lRootInt_succ
+local notation "ε₀" => epsilon l
+end UpperTheory.Lit.Drps.Kum
+
+

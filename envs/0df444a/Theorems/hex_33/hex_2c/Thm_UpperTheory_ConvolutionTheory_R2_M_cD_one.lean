@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2c.Thm_UpperTheory_ConvolutionTheory_R2_M_cD_one
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cD_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:54:51.287148+00:00
 -- url     : https://prove2.me/theorems/332c9894-15f9-510d-b521-55801145d838

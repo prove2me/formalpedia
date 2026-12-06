@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e4.Thm_PositivityTheory_Rg_Sw_HSt_zOf_c
 -- name    : PositivityTheory.Rg.Sw.HSt.zOf_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:59:23.42896+00:00
 -- url     : https://prove2.me/theorems/10e453b0-06d5-5c69-87a2-79da67878123

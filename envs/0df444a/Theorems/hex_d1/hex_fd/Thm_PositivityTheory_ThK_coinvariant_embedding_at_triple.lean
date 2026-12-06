@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_PositivityTheory_ThK_coinvariant_embedding_at_triple
 -- name    : PositivityTheory.ThK.coinvariant_embedding_at_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:26:18.680128+00:00
 -- url     : https://prove2.me/theorems/d1fdae16-bda1-55d7-b399-e4137f792861

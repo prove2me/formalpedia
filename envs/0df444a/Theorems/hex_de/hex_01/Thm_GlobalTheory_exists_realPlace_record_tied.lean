@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_01.Thm_GlobalTheory_exists_realPlace_record_tied
 -- name    : GlobalTheory.exists_realPlace_record_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:43.307852+00:00
 -- url     : https://prove2.me/theorems/de0176b2-98c7-5b49-bbd1-47b221440e0d

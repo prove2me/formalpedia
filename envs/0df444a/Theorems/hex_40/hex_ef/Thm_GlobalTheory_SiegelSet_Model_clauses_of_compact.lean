@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ef.Thm_GlobalTheory_SiegelSet_Model_clauses_of_compact
 -- name    : GlobalTheory.SiegelSet.Model.clauses_of_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:20:05.704778+00:00
 -- url     : https://prove2.me/theorems/40ef9492-3b5f-5830-bbf4-bbb2fe38f256

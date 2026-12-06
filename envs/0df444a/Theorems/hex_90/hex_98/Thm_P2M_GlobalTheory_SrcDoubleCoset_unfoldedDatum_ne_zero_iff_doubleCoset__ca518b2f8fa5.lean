@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_98.Thm_P2M_GlobalTheory_SrcDoubleCoset_unfoldedDatum_ne_zero_iff_doubleCoset__ca518b2f8fa5
 -- name    : P2M_GlobalTheory_SrcDoubleCoset_unfoldedDatum_ne_zero_iff_doubleCoset__ca518b2f8fa5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:44.333686+00:00
 -- url     : https://prove2.me/theorems/9098347c-b21c-5f85-81a1-448dab7ff5e0

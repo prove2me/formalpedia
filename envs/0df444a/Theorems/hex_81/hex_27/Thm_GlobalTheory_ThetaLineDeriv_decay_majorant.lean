@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_27.Thm_GlobalTheory_ThetaLineDeriv_decay_majorant
 -- name    : GlobalTheory.ThetaLineDeriv.decay_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:20:34.299322+00:00
 -- url     : https://prove2.me/theorems/812781b7-48e3-5751-82c5-635764952489

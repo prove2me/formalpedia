@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e0.Thm_GlobalTheory_CompanionTheory_UnitaryContraction_diagT_mem_iwGL
 -- name    : GlobalTheory.CompanionTheory.UnitaryContraction.diagT_mem_iwGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:00:43.625412+00:00
 -- url     : https://prove2.me/theorems/0fe0232f-0f50-5e8d-98bf-34625bc0d151

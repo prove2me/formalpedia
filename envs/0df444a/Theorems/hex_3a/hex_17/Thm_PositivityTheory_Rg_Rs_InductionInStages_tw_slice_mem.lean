@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_17.Thm_PositivityTheory_Rg_Rs_InductionInStages_tw_slice_mem
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.tw_slice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:51.35973+00:00
 -- url     : https://prove2.me/theorems/3a1705f9-b59e-59c8-9426-2bd43ca6a319

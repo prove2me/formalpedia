@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f8.Thm_DirKECC1549_Main_Supplement_sec5_2_fact_2
 -- name    : DirKECC1549.Main.Supplement.sec5_2_fact_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:19:04.529925+00:00
 -- url     : https://prove2.me/theorems/b6f89593-666b-4dbd-81e4-e4c96424ee0e

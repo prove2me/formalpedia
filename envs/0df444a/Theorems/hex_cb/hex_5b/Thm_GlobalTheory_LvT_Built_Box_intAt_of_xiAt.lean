@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5b.Thm_GlobalTheory_LvT_Built_Box_intAt_of_xiAt
 -- name    : GlobalTheory.LvT.Built.Box.intAt_of_xiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T06:27:08.729758+00:00
 -- url     : https://prove2.me/theorems/cb5babf3-9208-5001-837e-b8ee7d00a4e5

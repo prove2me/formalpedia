@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ef.Thm_GlobalTheory_finite_image_of_map_eq_one_on_inf_finiteIndex
 -- name    : GlobalTheory.finite_image_of_map_eq_one_on_inf_finiteIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:32.408771+00:00
 -- url     : https://prove2.me/theorems/d4ef35c4-12c0-507a-b0eb-1a801f31887a

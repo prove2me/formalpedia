@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_08.Thm_P2M_GlobalTheory_SrcDoubleCoset_unfold_change__b7c417526197
 -- name    : P2M_GlobalTheory_SrcDoubleCoset_unfold_change__b7c417526197
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:44.327882+00:00
 -- url     : https://prove2.me/theorems/6a0864db-1cec-5b1d-9975-11fc8ba87a60

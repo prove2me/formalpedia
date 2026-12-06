@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0f.Thm_GlobalTheory_LvT_Pts_redL_coe
 -- name    : GlobalTheory.LvT.Pts.redL_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:53:35.601478+00:00
 -- url     : https://prove2.me/theorems/c30f7206-9bcf-57da-9e43-921306ed8438

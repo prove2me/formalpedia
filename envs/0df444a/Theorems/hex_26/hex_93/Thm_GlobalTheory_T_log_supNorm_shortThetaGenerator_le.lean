@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_93.Thm_GlobalTheory_T_log_supNorm_shortThetaGenerator_le
 -- name    : GlobalTheory.T.log_supNorm_shortThetaGenerator_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:41:00.471182+00:00
 -- url     : https://prove2.me/theorems/2693e5ae-ce58-5cb3-8589-e33215be9c93

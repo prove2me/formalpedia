@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_05.Thm_GlobalTheory_ThetaOrth_orth
 -- name    : GlobalTheory.ThetaOrth.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T13:56:16.716843+00:00
 -- url     : https://prove2.me/theorems/6805f0db-1ec7-5835-a708-910ff34804ae

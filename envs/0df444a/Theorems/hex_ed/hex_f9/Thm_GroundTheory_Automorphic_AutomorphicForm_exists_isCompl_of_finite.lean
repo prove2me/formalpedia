@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f9.Thm_GroundTheory_Automorphic_AutomorphicForm_exists_isCompl_of_finite
 -- name    : GroundTheory.Automorphic.AutomorphicForm.exists_isCompl_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:48:47.707645+00:00
 -- url     : https://prove2.me/theorems/edf9bc05-60da-5c9c-af1b-76de8c0ae82f

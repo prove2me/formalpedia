@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a3.Thm_GlobalTheory_ThK_TorusCentre_orth_alt
 -- name    : GlobalTheory.ThK.TorusCentre.orth_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:05.104553+00:00
 -- url     : https://prove2.me/theorems/7ea33e7d-1483-5c95-8f7a-ba750124d54f

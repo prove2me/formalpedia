@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_36.Thm_PositivityTheory_Rg_Sw_Glob_DA_compAt_conjT
 -- name    : PositivityTheory.Rg.Sw.Glob.DA.compAt_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:08.974678+00:00
 -- url     : https://prove2.me/theorems/ea360cf4-94c5-5179-b2e0-782b51d56362

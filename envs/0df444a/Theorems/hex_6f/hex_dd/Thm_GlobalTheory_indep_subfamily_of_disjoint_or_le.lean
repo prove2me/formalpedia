@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_dd.Thm_GlobalTheory_indep_subfamily_of_disjoint_or_le
 -- name    : GlobalTheory.indep_subfamily_of_disjoint_or_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:04.857233+00:00
 -- url     : https://prove2.me/theorems/6fdd6f38-0744-55d9-b2e9-c3c835108d41

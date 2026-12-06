@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1d.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_inf_map_conj_le_cptPart
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.inf_map_conj_le_cptPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:41.206633+00:00
 -- url     : https://prove2.me/theorems/011dde89-65e5-5a28-8049-a68c6504f772

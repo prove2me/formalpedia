@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b9.Thm_GlobalTheory_TwistFactorCompare_frame_iff_const
 -- name    : GlobalTheory.TwistFactorCompare.frame_iff_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:45:48.964745+00:00
 -- url     : https://prove2.me/theorems/28b98abf-63f3-578f-90e4-42e2a197a1e4

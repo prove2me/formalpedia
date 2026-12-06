@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1c.Thm_GlobalTheory_isHilbertSchmidt_of_ae_bounded
 -- name    : GlobalTheory.isHilbertSchmidt_of_ae_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:57.174864+00:00
 -- url     : https://prove2.me/theorems/6e1ccb80-9f74-594c-934f-71fee6b0bdf5

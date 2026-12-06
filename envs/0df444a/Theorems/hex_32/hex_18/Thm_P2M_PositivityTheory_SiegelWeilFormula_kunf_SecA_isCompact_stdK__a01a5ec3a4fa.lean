@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_18.Thm_P2M_PositivityTheory_SiegelWeilFormula_kunf_SecA_isCompact_stdK__a01a5ec3a4fa
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_kunf_SecA_isCompact_stdK__a01a5ec3a4fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T23:23:36.139142+00:00
 -- url     : https://prove2.me/theorems/3218f4ab-e1b9-5f90-8a13-73739e2eb21e

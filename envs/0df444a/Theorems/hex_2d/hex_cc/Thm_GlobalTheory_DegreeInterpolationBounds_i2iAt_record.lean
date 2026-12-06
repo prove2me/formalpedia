@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cc.Thm_GlobalTheory_DegreeInterpolationBounds_i2iAt_record
 -- name    : GlobalTheory.DegreeInterpolationBounds.i2iAt_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:59:58.059302+00:00
 -- url     : https://prove2.me/theorems/2dcc51dc-6bc1-55ab-86b5-117d1bddab0b

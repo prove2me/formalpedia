@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0c.Thm_ParityCubes_complement_input
 -- name    : ParityCubes.complement_input
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T10:15:54.78841+00:00
 -- url     : https://prove2.me/theorems/d30c3092-a247-4fb3-82de-58f00ef06ea9

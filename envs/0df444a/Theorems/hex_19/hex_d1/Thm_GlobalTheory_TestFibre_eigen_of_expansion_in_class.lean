@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d1.Thm_GlobalTheory_TestFibre_eigen_of_expansion_in_class
 -- name    : GlobalTheory.TestFibre.eigen_of_expansion_in_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:51:12.721777+00:00
 -- url     : https://prove2.me/theorems/19d13659-cb6b-5558-99f3-c1ed49249d22

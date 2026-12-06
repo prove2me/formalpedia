@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_60.Thm_GlobalTheory_CompanionTheory_WhitFree_pureN_isSchwartzBruhat
 -- name    : GlobalTheory.CompanionTheory.WhitFree.pureN_isSchwartzBruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:55:53.859705+00:00
 -- url     : https://prove2.me/theorems/d660b9b9-3838-5756-80db-a8079f41414b

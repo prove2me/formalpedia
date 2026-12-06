@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e5.Thm_GlobalTheory_TraceSelfDual_eq_zero_of_traceBilin
 -- name    : GlobalTheory.TraceSelfDual.eq_zero_of_traceBilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:00.296497+00:00
 -- url     : https://prove2.me/theorems/26e595c0-7529-55d5-be50-079d00f2d39e

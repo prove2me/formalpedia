@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_47.Thm_GlobalTheory_DefFree_principal_count
 -- name    : GlobalTheory.DefFree.principal_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:53:02.479173+00:00
 -- url     : https://prove2.me/theorems/ad4777dc-f53d-57d8-95b6-357c6140043b

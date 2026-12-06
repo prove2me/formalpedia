@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_19.Thm_GlobalTheory_AboveL_Model_not_restricts_sp
 -- name    : GlobalTheory.AboveL.Model.not_restricts_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:50:02.626391+00:00
 -- url     : https://prove2.me/theorems/d01959b5-4b9e-5979-8c61-c04010a3730a

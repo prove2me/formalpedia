@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a8.Thm_GlobalTheory_WeilAdm_pureA_fixed_fin
 -- name    : GlobalTheory.WeilAdm.pureA_fixed_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:28.86124+00:00
 -- url     : https://prove2.me/theorems/e9a82ac6-cead-5174-8dd0-62fdc2da3880

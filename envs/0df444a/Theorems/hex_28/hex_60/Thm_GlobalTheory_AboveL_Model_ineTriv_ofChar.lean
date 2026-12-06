@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_60.Thm_GlobalTheory_AboveL_Model_ineTriv_ofChar
 -- name    : GlobalTheory.AboveL.Model.ineTriv_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:51:46.81528+00:00
 -- url     : https://prove2.me/theorems/28600f13-4fb6-5b53-b866-8eb4a76a83fb

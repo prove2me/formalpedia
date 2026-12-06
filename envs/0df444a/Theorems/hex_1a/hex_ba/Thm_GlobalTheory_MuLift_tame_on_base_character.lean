@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ba.Thm_GlobalTheory_MuLift_tame_on_base_character
 -- name    : GlobalTheory.MuLift.tame_on_base_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:53:12.039482+00:00
 -- url     : https://prove2.me/theorems/1aba2785-24b6-52c4-af2e-a3722ba24b69

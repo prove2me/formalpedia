@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3f.Thm_GlobalTheory_ThetaGLCover_layer_cover
 -- name    : GlobalTheory.ThetaGLCover.layer_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:10:51.171548+00:00
 -- url     : https://prove2.me/theorems/c03f4875-5ec9-56ae-aa7d-3f26a37f8a76

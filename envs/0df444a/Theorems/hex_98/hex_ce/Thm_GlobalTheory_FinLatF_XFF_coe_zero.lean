@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ce.Thm_GlobalTheory_FinLatF_XFF_coe_zero
 -- name    : GlobalTheory.FinLatF.XFF.coe_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:30.229166+00:00
 -- url     : https://prove2.me/theorems/98ce7dde-499a-55bc-96c6-514e7676dc1f

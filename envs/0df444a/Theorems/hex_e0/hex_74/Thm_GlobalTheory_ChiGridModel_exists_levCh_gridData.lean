@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_74.Thm_GlobalTheory_ChiGridModel_exists_levCh_gridData
 -- name    : GlobalTheory.ChiGridModel.exists_levCh_gridData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T00:04:45.27193+00:00
 -- url     : https://prove2.me/theorems/e074fb64-05c5-559a-91f4-e32cd94da3e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_24.Thm_GlobalTheory_veryAmpleBy_linChange
 -- name    : GlobalTheory.veryAmpleBy_linChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:56.123007+00:00
 -- url     : https://prove2.me/theorems/f224d423-5c51-52c6-8937-e80f58f6423f

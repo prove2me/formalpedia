@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_60.Thm_GlobalTheory_FlagMeas_LeviCompact_volume_range
 -- name    : GlobalTheory.FlagMeas.LeviCompact.volume_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:46:59.091477+00:00
 -- url     : https://prove2.me/theorems/d160a526-f811-5b1d-97b4-7b821863ef3c

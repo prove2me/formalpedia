@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8c.Thm_GlobalTheory_Mem_R3_StdModel_exists_brgStdV
 -- name    : GlobalTheory.Mem.R3.StdModel.exists_brgStdV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T13:46:14.410143+00:00
 -- url     : https://prove2.me/theorems/608c93ea-f926-5168-a702-4a5ef1846a8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_29.Thm_GlobalTheory_HeckeLiftN_heckeLift
 -- name    : GlobalTheory.HeckeLiftN.heckeLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:11:58.000371+00:00
 -- url     : https://prove2.me/theorems/1c297070-8237-51e7-b712-ee4635fe11b4

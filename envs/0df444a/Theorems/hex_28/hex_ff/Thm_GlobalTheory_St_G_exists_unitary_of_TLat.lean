@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ff.Thm_GlobalTheory_St_G_exists_unitary_of_TLat
 -- name    : GlobalTheory.St.G.exists_unitary_of_TLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:18:23.406375+00:00
 -- url     : https://prove2.me/theorems/28ff1a91-ed5c-5f25-8e03-fd3aa734c740

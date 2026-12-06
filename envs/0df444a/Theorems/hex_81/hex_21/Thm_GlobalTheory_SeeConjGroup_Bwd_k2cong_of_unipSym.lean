@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_21.Thm_GlobalTheory_SeeConjGroup_Bwd_k2cong_of_unipSym
 -- name    : GlobalTheory.SeeConjGroup.Bwd.k2cong_of_unipSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:53:43.129051+00:00
 -- url     : https://prove2.me/theorems/8121620d-3e46-55c9-b594-466804dd1773

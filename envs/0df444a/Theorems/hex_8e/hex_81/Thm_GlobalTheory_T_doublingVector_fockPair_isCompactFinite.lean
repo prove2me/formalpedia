@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_81.Thm_GlobalTheory_T_doublingVector_fockPair_isCompactFinite
 -- name    : GlobalTheory.T.doublingVector_fockPair_isCompactFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:55:22.144602+00:00
 -- url     : https://prove2.me/theorems/8e81eda6-7005-586a-b88f-f7260d707843

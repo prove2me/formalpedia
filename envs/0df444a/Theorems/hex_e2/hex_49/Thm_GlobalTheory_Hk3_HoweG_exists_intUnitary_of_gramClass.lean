@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_49.Thm_GlobalTheory_Hk3_HoweG_exists_intUnitary_of_gramClass
 -- name    : GlobalTheory.Hk3.HoweG.exists_intUnitary_of_gramClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:44:47.933601+00:00
 -- url     : https://prove2.me/theorems/e2493a66-d6af-5c82-b9e6-3a865dbdff05

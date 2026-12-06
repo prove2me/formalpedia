@@ -72000,13 +72000,13 @@
 {"parent": "GlobalTheory.Up.DivInFFPf.ae_exists_ne", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasurablePhi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Up.DivInFFPf.ae_exists_ne", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_OfRealRpowNegLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Up.DivInFFPf.ae_exists_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_SumNormSqWPos", "via": ["statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_IsOpenSaturation", "via": ["statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralBallLtTopOfLocalInverse", "via": ["statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralFundSetInterLe", "via": ["statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasurablePhi", "via": ["statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_OfRealRpowNegLe", "via": ["statement"]}
-{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf", "via": ["statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_SumNormSqWPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_IsOpenSaturation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralBallLtTopOfLocalInverse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralFundSetInterLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MeasurablePhi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_OfRealRpowNegLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Up.DivInFFPf.divInFF_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Up.DivInFFPf.local_int", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_SumNormSqWPos", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Up.DivInFFPf.local_int", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_IsOpenSaturation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Up.DivInFFPf.local_int", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_LintegralBallLtTopOfLocalInverse", "via": ["solution", "statement"]}

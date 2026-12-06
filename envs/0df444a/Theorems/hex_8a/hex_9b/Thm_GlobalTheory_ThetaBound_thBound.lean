@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9b.Thm_GlobalTheory_ThetaBound_thBound
 -- name    : GlobalTheory.ThetaBound.thBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:37:26.658961+00:00
 -- url     : https://prove2.me/theorems/8a9b42bb-105c-5ae0-8d4c-02377b2b0dc7

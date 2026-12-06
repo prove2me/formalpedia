@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_af.Thm_GlobalTheory_T_symmetric_lift_acts_root_of_unity_on_expansions
 -- name    : GlobalTheory.T.symmetric_lift_acts_root_of_unity_on_expansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:14:22.222829+00:00
 -- url     : https://prove2.me/theorems/ecafa13e-44b7-5a6e-9319-341b6b5d350d

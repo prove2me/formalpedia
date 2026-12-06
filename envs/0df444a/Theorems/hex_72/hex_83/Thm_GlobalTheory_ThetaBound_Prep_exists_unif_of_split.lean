@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_83.Thm_GlobalTheory_ThetaBound_Prep_exists_unif_of_split
 -- name    : GlobalTheory.ThetaBound.Prep.exists_unif_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:03.667385+00:00
 -- url     : https://prove2.me/theorems/72836048-837d-5173-9714-3bc3d182e06b

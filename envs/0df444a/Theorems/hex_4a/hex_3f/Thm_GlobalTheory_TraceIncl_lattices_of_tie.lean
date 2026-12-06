@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3f.Thm_GlobalTheory_TraceIncl_lattices_of_tie
 -- name    : GlobalTheory.TraceIncl.lattices_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:45:56.254758+00:00
 -- url     : https://prove2.me/theorems/4a3fd095-7ebc-5f7c-8c18-9b025bd80507

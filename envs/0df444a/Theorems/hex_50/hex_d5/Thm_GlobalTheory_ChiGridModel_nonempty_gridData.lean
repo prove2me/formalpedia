@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d5.Thm_GlobalTheory_ChiGridModel_nonempty_gridData
 -- name    : GlobalTheory.ChiGridModel.nonempty_gridData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T20:49:31.019826+00:00
 -- url     : https://prove2.me/theorems/50d5ce9d-00a9-5236-8912-a6c09b13d693

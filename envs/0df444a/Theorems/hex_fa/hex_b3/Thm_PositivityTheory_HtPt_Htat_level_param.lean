@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b3.Thm_PositivityTheory_HtPt_Htat_level_param
 -- name    : PositivityTheory.HtPt.Htat.level_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:05:33.601182+00:00
 -- url     : https://prove2.me/theorems/fab31120-183f-59c1-8055-8e1b8fd3ed22

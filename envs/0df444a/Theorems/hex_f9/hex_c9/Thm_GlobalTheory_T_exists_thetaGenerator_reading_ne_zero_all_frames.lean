@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c9.Thm_GlobalTheory_T_exists_thetaGenerator_reading_ne_zero_all_frames
 -- name    : GlobalTheory.T.exists_thetaGenerator_reading_ne_zero_all_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:39.340172+00:00
 -- url     : https://prove2.me/theorems/f9c9dbc0-5dfd-5815-9bdf-c33118bb4ed4

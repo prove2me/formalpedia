@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_63.Thm_GlobalTheory_Mem_Col2_MemChart_cls_bij
 -- name    : GlobalTheory.Mem.Col2.MemChart.cls_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:48:03.815838+00:00
 -- url     : https://prove2.me/theorems/d863f41a-ba3f-560d-90b3-62339060e24f

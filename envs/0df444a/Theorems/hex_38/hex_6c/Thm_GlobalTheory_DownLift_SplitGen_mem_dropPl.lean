@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6c.Thm_GlobalTheory_DownLift_SplitGen_mem_dropPl
 -- name    : GlobalTheory.DownLift.SplitGen.mem_dropPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:18.570579+00:00
 -- url     : https://prove2.me/theorems/386c62c1-51ad-5347-bfb0-93357351e85b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_65.Thm_GlobalTheory_T_exists_integral_basis_combination_of_integral_family
 -- name    : GlobalTheory.T.exists_integral_basis_combination_of_integral_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:31:11.142726+00:00
 -- url     : https://prove2.me/theorems/65653555-2dbe-54c9-949d-4a1182bce7b1

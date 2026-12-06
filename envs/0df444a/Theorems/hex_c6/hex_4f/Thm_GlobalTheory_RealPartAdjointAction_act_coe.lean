@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4f.Thm_GlobalTheory_RealPartAdjointAction_act_coe
 -- name    : GlobalTheory.RealPartAdjointAction.act_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:15.66248+00:00
 -- url     : https://prove2.me/theorems/c64f3d74-53c8-5604-bb5c-c5a55dd28fd5

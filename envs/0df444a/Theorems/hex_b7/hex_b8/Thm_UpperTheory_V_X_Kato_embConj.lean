@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b8.Thm_UpperTheory_V_X_Kato_embConj
 -- name    : UpperTheory.V.X.Kato.embConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:58.952374+00:00
 -- url     : https://prove2.me/theorems/b7b82005-3eb6-510b-8d1b-47977a077ff7

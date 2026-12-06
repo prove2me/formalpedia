@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c8.Thm_PositivityTheory_ThKR_sympl_of_mem
 -- name    : PositivityTheory.ThKR.sympl_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:15:25.864395+00:00
 -- url     : https://prove2.me/theorems/e5c89d60-cb3a-54e0-8008-093afff03858

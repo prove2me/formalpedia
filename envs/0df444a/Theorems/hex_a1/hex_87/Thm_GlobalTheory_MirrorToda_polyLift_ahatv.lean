@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_87.Thm_GlobalTheory_MirrorToda_polyLift_ahatv
 -- name    : GlobalTheory.MirrorToda.polyLift_ahatv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:51:50.065592+00:00
 -- url     : https://prove2.me/theorems/a187147b-6315-55bd-88ed-0250325c9aab

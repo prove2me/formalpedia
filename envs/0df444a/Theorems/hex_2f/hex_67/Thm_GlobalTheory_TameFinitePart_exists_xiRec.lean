@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_67.Thm_GlobalTheory_TameFinitePart_exists_xiRec
 -- name    : GlobalTheory.TameFinitePart.exists_xiRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:18.97796+00:00
 -- url     : https://prove2.me/theorems/2f67edc4-5242-5386-8f2a-40c2f564bade

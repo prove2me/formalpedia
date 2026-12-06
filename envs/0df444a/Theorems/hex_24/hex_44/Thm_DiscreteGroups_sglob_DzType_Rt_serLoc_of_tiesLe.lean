@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_44.Thm_DiscreteGroups_sglob_DzType_Rt_serLoc_of_tiesLe
 -- name    : DiscreteGroups.sglob.DzType.Rt.serLoc_of_tiesLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:43.494812+00:00
 -- url     : https://prove2.me/theorems/24441eef-fee8-5b2f-a441-d4f05c3e5724

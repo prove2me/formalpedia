@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_51.Thm_GlobalTheory_classPres_subLevel
 -- name    : GlobalTheory.classPres_subLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:00.596478+00:00
 -- url     : https://prove2.me/theorems/b851561a-b126-56a9-a62f-19d627d96172

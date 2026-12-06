@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b0.Thm_GlobalTheory_Cyc_ExpBound_norm_expStar_le
 -- name    : GlobalTheory.Cyc.ExpBound.norm_expStar_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:30:26.653027+00:00
 -- url     : https://prove2.me/theorems/1db03212-03bf-5f74-8fcd-d512e66aede4

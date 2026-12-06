@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fc.Thm_GlobalTheory_BCT_TrKer_cEmb_fin
 -- name    : GlobalTheory.BCT.TrKer.cEmb_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:43:22.928882+00:00
 -- url     : https://prove2.me/theorems/7cfc09e7-a20d-592a-8a6d-6001ae578f45

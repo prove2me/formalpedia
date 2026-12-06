@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_05.Thm_GlobalTheory_AdelicSvNQuad_mulQ_pureA
 -- name    : GlobalTheory.AdelicSvNQuad.mulQ_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:55:18.986354+00:00
 -- url     : https://prove2.me/theorems/3e059371-d8c9-5528-b73d-b06601bb8568

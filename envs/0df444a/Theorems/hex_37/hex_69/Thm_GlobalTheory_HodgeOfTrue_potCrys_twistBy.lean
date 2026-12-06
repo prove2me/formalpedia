@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_69.Thm_GlobalTheory_HodgeOfTrue_potCrys_twistBy
 -- name    : GlobalTheory.HodgeOfTrue.potCrys_twistBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:44:05.244483+00:00
 -- url     : https://prove2.me/theorems/3769d34d-18df-5694-a06d-7a8402a425b9

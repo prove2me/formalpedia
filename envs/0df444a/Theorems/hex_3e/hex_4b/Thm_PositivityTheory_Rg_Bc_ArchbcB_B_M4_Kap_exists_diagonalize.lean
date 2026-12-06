@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4b.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_exists_diagonalize
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.exists_diagonalize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:05.016182+00:00
 -- url     : https://prove2.me/theorems/3e4b9c74-c3ae-576e-bc0d-31dd17231244

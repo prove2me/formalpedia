@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0f.Thm_GlobalTheory_BcSpehProof_spehInf_eq
 -- name    : GlobalTheory.BcSpehProof.spehInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:58.08186+00:00
 -- url     : https://prove2.me/theorems/200f5658-2a27-525c-ba44-9d4bd68f5b25

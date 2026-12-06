@@ -60156,11 +60156,11 @@
 {"parent": "LZCBorelCaratheodory.real_part_le_boundaryRealSup_closedBall", "child": "LZCBorelCaratheodory.real_part_le_boundaryRealSup", "via": ["solution"]}
 {"parent": "LZEndAccess.Main.claim_4_14", "child": "LZEndAccess_Main_LZEnd", "via": ["statement"]}
 {"parent": "LZEndAccess.Main.claim_4_14", "child": "LZEndAccess_Main_NaiveJumping", "via": ["statement"]}
-{"parent": "LZEndAccess.Main.lemma_4_18", "child": "LZEndAccess_Main_LZEnd", "via": ["statement"]}
-{"parent": "LZEndAccess.Main.lemma_4_18", "child": "LZEndAccess_Main_NaiveJumping", "via": ["statement"]}
+{"parent": "LZEndAccess.Main.lemma_4_18", "child": "LZEndAccess_Main_LZEnd", "via": ["solution", "statement"]}
+{"parent": "LZEndAccess.Main.lemma_4_18", "child": "LZEndAccess_Main_NaiveJumping", "via": ["solution", "statement"]}
 {"parent": "LZEndAccess.Main.lemma_4_23", "child": "LZEndAccess_Main_LZEnd", "via": ["statement"]}
 {"parent": "LZEndAccess.Main.lemma_4_23", "child": "LZEndAccess_Main_NaiveJumping", "via": ["statement"]}
-{"parent": "LZEndAccess.Main.lemma_4_6", "child": "LZEndAccess_Main_LZEnd", "via": ["statement"]}
+{"parent": "LZEndAccess.Main.lemma_4_6", "child": "LZEndAccess_Main_LZEnd", "via": ["solution", "statement"]}
 {"parent": "LZEndAccess.Main.lemma_5_14", "child": "LZEndAccess_Main_LZEnd", "via": ["statement"]}
 {"parent": "LZEndAccess.Main.lemma_5_14", "child": "LZEndAccess_Main_StablePart", "via": ["statement"]}
 {"parent": "LZEndAccess.Main.lemma_5_15", "child": "LZEndAccess_Main_LZEnd", "via": ["statement"]}
@@ -97202,7 +97202,7 @@
 {"parent": "LeblSCV.BallPolydisc.no_proper_holomorphic_map_from_product", "child": "LeblSCV_BallPolydisc_ContainsNoAnalyticDiscs", "via": ["statement"]}
 {"parent": "LeblSCV.BallPolydisc.no_proper_holomorphic_map_from_product", "child": "LeblSCV_BallPolydisc_IsProperMapOn", "via": ["statement"]}
 {"parent": "LeblSCV.BallPolydisc.proper_iff_cluster_points_in_frontier", "child": "LeblSCV_BallPolydisc_IsProperMapOn", "via": ["solution", "statement"]}
-{"parent": "LeblSCV.BallPolydisc.riemann_extension", "child": "LeblSCV_BallPolydisc_IsLocallyBoundedIn", "via": ["statement"]}
+{"parent": "LeblSCV.BallPolydisc.riemann_extension", "child": "LeblSCV_BallPolydisc_IsLocallyBoundedIn", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.BallPolydisc.rothstein", "child": "LeblSCV_BallPolydisc_IsProperMapOn", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.BallPolydisc.rothstein", "child": "LeblSCV_BallPolydisc_unitBall", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.BallPolydisc.rothstein", "child": "LeblSCV_BallPolydisc_unitPolydisc", "via": ["solution", "statement"]}
@@ -97227,17 +97227,17 @@
 {"parent": "LeblSCV.CR.eqOn_of_eqOn_diagonal", "child": "LeblSCV_CR_realEmbed", "via": ["solution"]}
 {"parent": "LeblSCV.CR.eqOn_of_eqOn_real", "child": "LeblSCV_CR_realEmbed", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.CR.real_analytic_hypersurface_normal_form", "child": "LeblSCV_CR_IsRealAnalyticHypersurface", "via": ["statement"]}
-{"parent": "LeblSCV.CR.restriction_holomorphic_isCR", "child": "LeblSCV_CR_IsRealAnalyticHypersurface", "via": ["statement"]}
-{"parent": "LeblSCV.CR.restriction_holomorphic_isCR", "child": "LeblSCV_CR_IsSmoothCRFunction", "via": ["statement"]}
+{"parent": "LeblSCV.CR.restriction_holomorphic_isCR", "child": "LeblSCV_CR_IsRealAnalyticHypersurface", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.CR.restriction_holomorphic_isCR", "child": "LeblSCV_CR_IsSmoothCRFunction", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.CR.severi", "child": "LeblSCV.CR.complexification_local", "via": ["solution"]}
 {"parent": "LeblSCV.CR.severi", "child": "LeblSCV.CR.eqOn_of_eqOn_real", "via": ["solution"]}
 {"parent": "LeblSCV.CR.severi", "child": "LeblSCV_CR_IsRealAnalyticHypersurface", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.CR.severi", "child": "LeblSCV_CR_IsSmoothCRFunction", "via": ["solution", "statement"]}
-{"parent": "LeblSCV.Dolbeault.cousin_I_of_dolbeault", "child": "LeblSCV_Dolbeault_DolbeaultVanishes", "via": ["statement"]}
-{"parent": "LeblSCV.Dolbeault.cousin_I_of_dolbeault", "child": "LeblSCV_Dolbeault_IsCousinISolvable", "via": ["statement"]}
-{"parent": "LeblSCV.Dolbeault.cousin_I_polydisc", "child": "LeblSCV_Dolbeault_IsCousinISolvable", "via": ["statement"]}
-{"parent": "LeblSCV.Dolbeault.cousin_I_polydisc", "child": "LeblSCV_Dolbeault_IsPossiblyUnboundedPolydisc", "via": ["statement"]}
-{"parent": "LeblSCV.Dolbeault.dbar_solution_disc", "child": "LeblSCV_Shared_dbar", "via": ["statement"]}
+{"parent": "LeblSCV.Dolbeault.cousin_I_of_dolbeault", "child": "LeblSCV_Dolbeault_DolbeaultVanishes", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Dolbeault.cousin_I_of_dolbeault", "child": "LeblSCV_Dolbeault_IsCousinISolvable", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Dolbeault.cousin_I_polydisc", "child": "LeblSCV_Dolbeault_IsCousinISolvable", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Dolbeault.cousin_I_polydisc", "child": "LeblSCV_Dolbeault_IsPossiblyUnboundedPolydisc", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Dolbeault.dbar_solution_disc", "child": "LeblSCV_Shared_dbar", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Dolbeault.dolbeault_grothendieck", "child": "LeblSCV_Dolbeault_DolbeaultVanishes", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Dolbeault.dolbeault_grothendieck", "child": "LeblSCV_Shared_polydisc", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Dolbeault.dolbeault_grothendieck", "child": "LeblSCV_Shared_wirtingerBar", "via": ["solution"]}
@@ -97279,7 +97279,7 @@
 {"parent": "LeblSCV.Germs.weierstrass_preparation", "child": "LeblSCV_Shared_polydisc", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Hartogs.cauchy_pompeiu_disc", "child": "LeblSCV_Shared_dbar", "via": ["statement"]}
 {"parent": "LeblSCV.Hartogs.compactly_supported_dbar", "child": "LeblSCV_Shared_wirtingerBar", "via": ["solution", "statement"]}
-{"parent": "LeblSCV.Hartogs.dbar_solution_disc", "child": "LeblSCV_Shared_dbar", "via": ["statement"]}
+{"parent": "LeblSCV.Hartogs.dbar_solution_disc", "child": "LeblSCV_Shared_dbar", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Hartogs.hartogs_phenomenon", "child": "LeblSCV.Hartogs.compactly_supported_dbar", "via": ["solution"]}
 {"parent": "LeblSCV.Hartogs.hartogs_phenomenon", "child": "LeblSCV.Holomorphic.holomorphic_contDiff_and_wirtinger_holomorphic", "via": ["solution"]}
 {"parent": "LeblSCV.Hartogs.hartogs_phenomenon", "child": "LeblSCV_Holomorphic_IsHolomorphicOn", "via": ["solution"]}
@@ -97305,8 +97305,8 @@
 {"parent": "LeblSCV.Holomorphic.holomorphic_contDiff_and_wirtinger_holomorphic", "child": "LeblSCV_Holomorphic_wirtingerIter", "via": ["solution"]}
 {"parent": "LeblSCV.Holomorphic.holomorphic_contDiff_and_wirtinger_holomorphic", "child": "LeblSCV_Shared_polydisc", "via": ["solution"]}
 {"parent": "LeblSCV.Holomorphic.identity_theorem", "child": "LeblSCV_Holomorphic_IsHolomorphicOn", "via": ["solution", "statement"]}
-{"parent": "LeblSCV.Holomorphic.locally_uniform_limit_holomorphic", "child": "LeblSCV_Holomorphic_IsHolomorphicOn", "via": ["statement"]}
-{"parent": "LeblSCV.Holomorphic.locally_uniform_limit_holomorphic", "child": "LeblSCV_Holomorphic_wirtingerIter", "via": ["statement"]}
+{"parent": "LeblSCV.Holomorphic.locally_uniform_limit_holomorphic", "child": "LeblSCV_Holomorphic_IsHolomorphicOn", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Holomorphic.locally_uniform_limit_holomorphic", "child": "LeblSCV_Holomorphic_wirtingerIter", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Holomorphic.maximum_principle", "child": "LeblSCV_Holomorphic_IsHolomorphicOn", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Holomorphic.power_series_on_polydisc", "child": "LeblSCV_Holomorphic_IsHolomorphicOn", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Holomorphic.power_series_on_polydisc", "child": "LeblSCV_Holomorphic_powerSeriesTerm", "via": ["solution", "statement"]}
@@ -97337,9 +97337,9 @@
 {"parent": "LeblSCV.Pseudoconvex.cartan_thullen", "child": "LeblSCV_Pseudoconvex_IsHolomorphicallyConvex", "via": ["statement"]}
 {"parent": "LeblSCV.Pseudoconvex.cartan_thullen", "child": "LeblSCV_Pseudoconvex_IsRelCompactIn", "via": ["statement"]}
 {"parent": "LeblSCV.Pseudoconvex.cartan_thullen", "child": "LeblSCV_Pseudoconvex_holomorphicHull", "via": ["statement"]}
-{"parent": "LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex", "child": "LeblSCV_Pseudoconvex_IsConvexWrt", "via": ["statement"]}
-{"parent": "LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex", "child": "LeblSCV_Pseudoconvex_IsPlurisubharmonicOn", "via": ["statement"]}
-{"parent": "LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex", "child": "LeblSCV_Pseudoconvex_SatisfiesContinuityPrinciple", "via": ["statement"]}
+{"parent": "LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex", "child": "LeblSCV_Pseudoconvex_IsConvexWrt", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex", "child": "LeblSCV_Pseudoconvex_IsPlurisubharmonicOn", "via": ["solution", "statement"]}
+{"parent": "LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex", "child": "LeblSCV_Pseudoconvex_SatisfiesContinuityPrinciple", "via": ["solution", "statement"]}
 {"parent": "LeblSCV.Pseudoconvex.hartogs_pseudoconvex_local", "child": "LeblSCV_Pseudoconvex_IsHartogsPseudoconvex", "via": ["statement"]}
 {"parent": "LeblSCV.Pseudoconvex.hartogs_pseudoconvex_tfae", "child": "LeblSCV_Pseudoconvex_IsClosedAnalyticDisc", "via": ["solution"]}
 {"parent": "LeblSCV.Pseudoconvex.hartogs_pseudoconvex_tfae", "child": "LeblSCV_Pseudoconvex_IsConvexWrt", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0c.Thm_GlobalTheory_ThetaAllChar_schur
 -- name    : GlobalTheory.ThetaAllChar.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:32:31.454588+00:00
 -- url     : https://prove2.me/theorems/f40cff5e-f9de-57d3-9c3b-ff2939da5205

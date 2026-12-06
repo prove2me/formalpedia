@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dd.Thm_GlobalTheory_SeqDim_h1f_finrank
 -- name    : GlobalTheory.SeqDim.h1f_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:21:03.068331+00:00
 -- url     : https://prove2.me/theorems/8fdd1c21-eefc-5845-ab7b-c7b5c026777d

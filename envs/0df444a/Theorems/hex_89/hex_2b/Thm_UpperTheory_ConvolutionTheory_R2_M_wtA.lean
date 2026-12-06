@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2b.Thm_UpperTheory_ConvolutionTheory_R2_M_wtA
 -- name    : UpperTheory.ConvolutionTheory.R2.M.wtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:11:54.26262+00:00
 -- url     : https://prove2.me/theorems/892b67c1-663c-57d6-b82d-cbf7d4a736a4

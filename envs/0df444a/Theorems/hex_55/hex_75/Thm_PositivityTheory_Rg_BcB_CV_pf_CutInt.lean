@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_75.Thm_PositivityTheory_Rg_BcB_CV_pf_CutInt
 -- name    : PositivityTheory.Rg.BcB.CV.pf_CutInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:00:36.100333+00:00
 -- url     : https://prove2.me/theorems/55758534-9091-5b28-9ce6-514c0a8b907e

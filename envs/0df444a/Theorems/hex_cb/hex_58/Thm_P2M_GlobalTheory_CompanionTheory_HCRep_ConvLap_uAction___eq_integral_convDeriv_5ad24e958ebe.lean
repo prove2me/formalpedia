@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_58.Thm_P2M_GlobalTheory_CompanionTheory_HCRep_ConvLap_uAction___eq_integral_convDeriv_5ad24e958ebe
 -- name    : P2M_GlobalTheory_CompanionTheory_HCRep_ConvLap_uAction___eq_integral_convDeriv_5ad24e958ebe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:48:31.683563+00:00
 -- url     : https://prove2.me/theorems/cb581e21-e7c9-5c13-a36c-11f23da5421c

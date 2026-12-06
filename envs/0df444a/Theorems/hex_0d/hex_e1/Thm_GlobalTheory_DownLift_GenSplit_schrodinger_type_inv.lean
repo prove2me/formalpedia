@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e1.Thm_GlobalTheory_DownLift_GenSplit_schrodinger_type_inv
 -- name    : GlobalTheory.DownLift.GenSplit.schrodinger_type_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:07:56.932488+00:00
 -- url     : https://prove2.me/theorems/0de12f0b-f23f-5cc3-95ff-31617a9181ff

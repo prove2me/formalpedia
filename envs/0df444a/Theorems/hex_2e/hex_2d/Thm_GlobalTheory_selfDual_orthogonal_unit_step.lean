@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2d.Thm_GlobalTheory_selfDual_orthogonal_unit_step
 -- name    : GlobalTheory.selfDual_orthogonal_unit_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:52.203538+00:00
 -- url     : https://prove2.me/theorems/2e2d6ccf-6ea2-525b-a8b2-4e679a240f4b

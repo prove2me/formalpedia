@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fc.Thm_GlobalTheory_AboveL_Model_restricts_iff_wdRel
 -- name    : GlobalTheory.AboveL.Model.restricts_iff_wdRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:51:40.195448+00:00
 -- url     : https://prove2.me/theorems/5efc3068-0b85-5af7-b2ae-a172b73bf3c4

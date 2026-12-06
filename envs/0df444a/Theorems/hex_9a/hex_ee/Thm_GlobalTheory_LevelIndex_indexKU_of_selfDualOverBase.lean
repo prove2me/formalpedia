@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ee.Thm_GlobalTheory_LevelIndex_indexKU_of_selfDualOverBase
 -- name    : GlobalTheory.LevelIndex.indexKU_of_selfDualOverBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:24:38.405757+00:00
 -- url     : https://prove2.me/theorems/9aee3ff1-d94c-5271-8a62-c5908ee57f20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_GlobalTheory_TwLatInj_dlt_twConj_iff
 -- name    : GlobalTheory.TwLatInj.dlt_twConj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:05:21.638661+00:00
 -- url     : https://prove2.me/theorems/5de9a100-4c7a-5b82-b92f-2e038b30867e

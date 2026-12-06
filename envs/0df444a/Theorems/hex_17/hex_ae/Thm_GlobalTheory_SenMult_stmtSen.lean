@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_GlobalTheory_SenMult_stmtSen
 -- name    : GlobalTheory.SenMult.stmtSen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:51:30.94655+00:00
 -- url     : https://prove2.me/theorems/17ae3af7-eb76-58a7-8ef5-e1223f96831c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8e.Thm_GlobalTheory_T_norm_short_generator_eval_le_orthonormal_frame
 -- name    : GlobalTheory.T.norm_short_generator_eval_le_orthonormal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:40:50.613654+00:00
 -- url     : https://prove2.me/theorems/d68ecf19-6299-50ff-8c7b-6106fb4e2e52

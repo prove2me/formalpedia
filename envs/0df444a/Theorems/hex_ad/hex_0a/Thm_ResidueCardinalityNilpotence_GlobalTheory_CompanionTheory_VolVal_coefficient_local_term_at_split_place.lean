@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0a.Thm_ResidueCardinalityNilpotence_GlobalTheory_CompanionTheory_VolVal_coefficient_local_term_at_split_place
 -- name    : ResidueCardinalityNilpotence.GlobalTheory.CompanionTheory.VolVal.coefficient_local_term_at_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:55:14.957811+00:00
 -- url     : https://prove2.me/theorems/ad0a7764-2283-58c7-8622-5dbc56adc530

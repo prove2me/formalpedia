@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e7.Thm_GlobalTheory_descentLocInj
 -- name    : GlobalTheory.descentLocInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:43.69447+00:00
 -- url     : https://prove2.me/theorems/63e7ef5a-9aed-502b-8268-4cf5775a01b2

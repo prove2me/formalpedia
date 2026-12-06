@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_72.Thm_GlobalTheory_PlaneProj_incV_vecMul
 -- name    : GlobalTheory.PlaneProj.incV_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:48.190651+00:00
 -- url     : https://prove2.me/theorems/ba727df9-d5b0-54fc-82dc-0e89fdec0a35

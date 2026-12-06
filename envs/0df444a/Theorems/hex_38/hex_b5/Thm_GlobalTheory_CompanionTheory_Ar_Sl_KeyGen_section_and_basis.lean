@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KeyGen_section_and_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KeyGen.section_and_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:18:03.985644+00:00
 -- url     : https://prove2.me/theorems/38b5b5d1-2615-5c52-abc7-d01268bf598b

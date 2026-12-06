@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ee.Thm_GlobalTheory_StabNormal_mat_mul
 -- name    : GlobalTheory.StabNormal.mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:38.204031+00:00
 -- url     : https://prove2.me/theorems/0eee6bf9-9a08-5624-abc9-fd577f4c6ec6

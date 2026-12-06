@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b0.Thm_GlobalTheory_ArchPure_mk_snd
 -- name    : GlobalTheory.ArchPure.mk_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:39.490099+00:00
 -- url     : https://prove2.me/theorems/dbb064cd-b6cb-53e9-8771-086d69eaa46d

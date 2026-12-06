@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_25.Thm_GlobalTheory_ArchimedeanUnitaryL2_snd_eq_zero
 -- name    : GlobalTheory.ArchimedeanUnitaryL2.snd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:04.761378+00:00
 -- url     : https://prove2.me/theorems/69253f65-0927-551b-96cd-ce5114a7b63c

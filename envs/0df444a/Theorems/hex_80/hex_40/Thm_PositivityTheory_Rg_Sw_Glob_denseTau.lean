@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_40.Thm_PositivityTheory_Rg_Sw_Glob_denseTau
 -- name    : PositivityTheory.Rg.Sw.Glob.denseTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T18:06:34.570993+00:00
 -- url     : https://prove2.me/theorems/80406f22-ddab-5a9e-86f1-46ba002b52b4

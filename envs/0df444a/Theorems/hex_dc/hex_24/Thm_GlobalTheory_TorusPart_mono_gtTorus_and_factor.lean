@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_24.Thm_GlobalTheory_TorusPart_mono_gtTorus_and_factor
 -- name    : GlobalTheory.TorusPart.mono_gtTorus_and_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:38.814382+00:00
 -- url     : https://prove2.me/theorems/dc2449b4-2174-51a2-9f27-5999e6b6f716

@@ -47963,13 +47963,13 @@
 {"parent": "DirKECC1549.Asm.sortPerm_mono", "child": "DirKECC1549_Impl_LayComb", "via": ["solution", "statement"]}
 {"parent": "DirKECC1549.Asm.sum_odeg", "child": "DirKECC1549_Impl_SccDfs", "via": ["solution", "statement"]}
 {"parent": "DirKECC1549.Main.CostAux.induced_scc_sc", "child": "DirKECC1549_Impl_GraphAux", "via": ["solution", "statement"]}
-{"parent": "DirKECC1549.Main.Supplement.claim_2", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["statement"]}
-{"parent": "DirKECC1549.Main.Supplement.claim_3", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["statement"]}
-{"parent": "DirKECC1549.Main.Supplement.lemma_8", "child": "DirKECC1549_Main_Supplement_VertexConn", "via": ["statement"]}
-{"parent": "DirKECC1549.Main.Supplement.sec5_2_fact_1", "child": "DirKECC1549_Main_Supplement_VertexConn", "via": ["statement"]}
-{"parent": "DirKECC1549.Main.Supplement.sec5_2_fact_2", "child": "DirKECC1549_Main_Supplement_VertexConn", "via": ["statement"]}
-{"parent": "DirKECC1549.Main.Supplement.theorem_10", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["statement"]}
-{"parent": "DirKECC1549.Main.Supplement.theorem_9", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["statement"]}
+{"parent": "DirKECC1549.Main.Supplement.claim_2", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["solution", "statement"]}
+{"parent": "DirKECC1549.Main.Supplement.claim_3", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["solution", "statement"]}
+{"parent": "DirKECC1549.Main.Supplement.lemma_8", "child": "DirKECC1549_Main_Supplement_VertexConn", "via": ["solution", "statement"]}
+{"parent": "DirKECC1549.Main.Supplement.sec5_2_fact_1", "child": "DirKECC1549_Main_Supplement_VertexConn", "via": ["solution", "statement"]}
+{"parent": "DirKECC1549.Main.Supplement.sec5_2_fact_2", "child": "DirKECC1549_Main_Supplement_VertexConn", "via": ["solution", "statement"]}
+{"parent": "DirKECC1549.Main.Supplement.theorem_10", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["solution", "statement"]}
+{"parent": "DirKECC1549.Main.Supplement.theorem_9", "child": "DirKECC1549_Main_Supplement_Undirected", "via": ["solution", "statement"]}
 {"parent": "DirKECC1549.Main.claim_1", "child": "DirKECC1549.Main.scc_disjoint_paths", "via": ["solution"]}
 {"parent": "DirKECC1549.Main.claim_1", "child": "DirKECC1549_Main_Graph", "via": ["statement"]}
 {"parent": "DirKECC1549.Main.disjoint_paths_trans", "child": "DirKECC1549.Main.edge_menger_avoid", "via": ["solution"]}

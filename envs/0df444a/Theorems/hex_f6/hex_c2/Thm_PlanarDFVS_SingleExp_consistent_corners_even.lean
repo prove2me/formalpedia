@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c2.Thm_PlanarDFVS_SingleExp_consistent_corners_even
 -- name    : PlanarDFVS.SingleExp.consistent_corners_even
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:08:45.062344+00:00
 -- url     : https://prove2.me/theorems/f6c2c3f8-6332-438d-973e-845740ac4c52

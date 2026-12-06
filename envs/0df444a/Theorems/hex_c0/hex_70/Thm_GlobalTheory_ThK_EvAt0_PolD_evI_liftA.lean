@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_70.Thm_GlobalTheory_ThK_EvAt0_PolD_evI_liftA
 -- name    : GlobalTheory.ThK.EvAt0.PolD.evI_liftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:29.722555+00:00
 -- url     : https://prove2.me/theorems/c0700c8a-b5a5-50a1-973c-45e836e99bf1

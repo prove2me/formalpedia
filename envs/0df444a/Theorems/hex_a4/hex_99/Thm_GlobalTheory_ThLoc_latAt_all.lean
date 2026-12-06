@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_99.Thm_GlobalTheory_ThLoc_latAt_all
 -- name    : GlobalTheory.ThLoc.latAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:34.916676+00:00
 -- url     : https://prove2.me/theorems/a499d764-9d1b-529f-80a7-a14f03a2080c

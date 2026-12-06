@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7f.Thm_GlobalTheory_VolAt_mem_closure_iff_map_mem_homLat
 -- name    : GlobalTheory.VolAt.mem_closure_iff_map_mem_homLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:42:40.240977+00:00
 -- url     : https://prove2.me/theorems/3f7f128d-c0e6-52cb-ad3e-1ba8da84e68f

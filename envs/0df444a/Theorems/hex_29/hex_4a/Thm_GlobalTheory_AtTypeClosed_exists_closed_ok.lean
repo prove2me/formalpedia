@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4a.Thm_GlobalTheory_AtTypeClosed_exists_closed_ok
 -- name    : GlobalTheory.AtTypeClosed.exists_closed_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:55:05.285229+00:00
 -- url     : https://prove2.me/theorems/294a75c7-e483-5e74-ae9d-6da20e6c077b

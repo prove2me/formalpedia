@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3a.Thm_GlobalTheory_ThK_Adapt_hTens_plane_left
 -- name    : GlobalTheory.ThK.Adapt.hTens_plane_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:01.406284+00:00
 -- url     : https://prove2.me/theorems/953aa7f1-05cc-5cf5-82be-cdd5b8aaa3a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f2.Thm_GlobalTheory_RowIndex_vol_ratio_rows
 -- name    : GlobalTheory.RowIndex.vol_ratio_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:16.993629+00:00
 -- url     : https://prove2.me/theorems/39f218df-bd14-5a1f-9548-b780250be32a

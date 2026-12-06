@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f8.Thm_GlobalTheory_T_page_hypotheses_at_cusp
 -- name    : GlobalTheory.T.page_hypotheses_at_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:37:30.173306+00:00
 -- url     : https://prove2.me/theorems/06f89380-4c9b-56eb-84b7-7a4a613a08b8

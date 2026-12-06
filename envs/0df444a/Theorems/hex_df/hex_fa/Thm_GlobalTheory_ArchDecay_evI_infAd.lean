@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fa.Thm_GlobalTheory_ArchDecay_evI_infAd
 -- name    : GlobalTheory.ArchDecay.evI_infAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:30:10.129877+00:00
 -- url     : https://prove2.me/theorems/dffa1313-e43e-5e39-ac51-3065a1e140cc

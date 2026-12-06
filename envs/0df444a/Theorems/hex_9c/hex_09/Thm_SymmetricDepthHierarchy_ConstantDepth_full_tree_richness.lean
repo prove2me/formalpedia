@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_09.Thm_SymmetricDepthHierarchy_ConstantDepth_full_tree_richness
 -- name    : SymmetricDepthHierarchy.ConstantDepth.full_tree_richness
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:31:45.340506+00:00
 -- url     : https://prove2.me/theorems/9c093769-0f1c-4760-83de-3faaccbb57ac

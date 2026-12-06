@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_45.Thm_GlobalTheory_TwLat_Lv_level_iff
 -- name    : GlobalTheory.TwLat.Lv.level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:41:05.116804+00:00
 -- url     : https://prove2.me/theorems/8845b0df-5e81-50d9-be9d-6e5bafce5fe0

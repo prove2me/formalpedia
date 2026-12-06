@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f7.Thm_PositivityTheory_ThKR_scalar_lie
 -- name    : PositivityTheory.ThKR.scalar_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:15:26.123039+00:00
 -- url     : https://prove2.me/theorems/32f78028-4173-5596-a4c9-ce3032574caf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9e.Thm_PositivityTheory_Rg_BcB_CG_mult_continuous
 -- name    : PositivityTheory.Rg.BcB.CG.mult_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:10.715484+00:00
 -- url     : https://prove2.me/theorems/949eb11f-1b13-5355-a6b7-f4bbd15ebd7b

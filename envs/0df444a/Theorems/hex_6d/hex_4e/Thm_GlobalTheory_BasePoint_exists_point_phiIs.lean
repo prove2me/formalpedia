@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4e.Thm_GlobalTheory_BasePoint_exists_point_phiIs
 -- name    : GlobalTheory.BasePoint.exists_point_phiIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:18:14.797484+00:00
 -- url     : https://prove2.me/theorems/6d4e005a-7589-548d-8fcc-262d31b05fbd

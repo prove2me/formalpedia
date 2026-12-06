@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ba.Thm_GlobalTheory_RepSmooth_isContRep_of_ae
 -- name    : GlobalTheory.RepSmooth.isContRep_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:02.601247+00:00
 -- url     : https://prove2.me/theorems/67ba4861-8e98-5590-9de6-5ea25bbb0423

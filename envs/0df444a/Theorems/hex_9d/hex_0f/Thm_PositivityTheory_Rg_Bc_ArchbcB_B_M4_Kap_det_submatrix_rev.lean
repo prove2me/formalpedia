@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0f.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_det_submatrix_rev
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.det_submatrix_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:04.162095+00:00
 -- url     : https://prove2.me/theorems/9d0f2e44-11b3-543c-aa29-0bf6401da57b

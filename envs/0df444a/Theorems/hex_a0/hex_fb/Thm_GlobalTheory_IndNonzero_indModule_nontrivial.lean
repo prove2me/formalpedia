@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fb.Thm_GlobalTheory_IndNonzero_indModule_nontrivial
 -- name    : GlobalTheory.IndNonzero.indModule_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:11:13.972666+00:00
 -- url     : https://prove2.me/theorems/a0fb1050-8ec7-5444-9097-7ac4a74aa39a

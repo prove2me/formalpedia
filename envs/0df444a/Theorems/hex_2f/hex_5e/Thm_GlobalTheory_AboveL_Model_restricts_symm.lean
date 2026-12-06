@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5e.Thm_GlobalTheory_AboveL_Model_restricts_symm
 -- name    : GlobalTheory.AboveL.Model.restricts_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:50:49.915255+00:00
 -- url     : https://prove2.me/theorems/2f5efd15-e7b5-5f3f-b093-b7ce3cff2f2d

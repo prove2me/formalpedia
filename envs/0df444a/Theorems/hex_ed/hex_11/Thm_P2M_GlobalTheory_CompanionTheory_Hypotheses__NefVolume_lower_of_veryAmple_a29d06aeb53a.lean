@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_11.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_lower_of_veryAmple_a29d06aeb53a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_lower_of_veryAmple_a29d06aeb53a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:39.772547+00:00
 -- url     : https://prove2.me/theorems/ed119aa9-8190-5123-9241-7efa7d1ff7cc

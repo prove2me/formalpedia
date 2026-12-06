@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_48.Thm_GlobalTheory_Containment_division_all
 -- name    : GlobalTheory.Containment.division_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:25:23.316065+00:00
 -- url     : https://prove2.me/theorems/5648f891-5669-5736-a9c4-5246dab6eb99

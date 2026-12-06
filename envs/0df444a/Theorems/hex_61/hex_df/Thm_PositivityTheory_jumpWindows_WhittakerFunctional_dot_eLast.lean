@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_df.Thm_PositivityTheory_jumpWindows_WhittakerFunctional_dot_eLast
 -- name    : PositivityTheory.jumpWindows.WhittakerFunctional.dot_eLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:14:43.528217+00:00
 -- url     : https://prove2.me/theorems/61dfc016-11fb-536e-86e1-e44f94aab4c8

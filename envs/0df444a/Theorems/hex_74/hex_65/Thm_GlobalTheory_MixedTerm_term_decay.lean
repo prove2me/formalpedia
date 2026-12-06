@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_65.Thm_GlobalTheory_MixedTerm_term_decay
 -- name    : GlobalTheory.MixedTerm.term_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:41.212817+00:00
 -- url     : https://prove2.me/theorems/74655573-a612-54fb-a108-d7590763dd95

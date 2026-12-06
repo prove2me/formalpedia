@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f9.Thm_GlobalTheory_TameProd_val_sub_lt_one
 -- name    : GlobalTheory.TameProd.val_sub_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:39:13.432619+00:00
 -- url     : https://prove2.me/theorems/8df9aee9-8864-596d-9e45-ef23edcdf4ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_de.Thm_GlobalTheory_TwLat_betaSym_trace_sigma
 -- name    : GlobalTheory.TwLat.betaSym_trace_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:36.596584+00:00
 -- url     : https://prove2.me/theorems/3fdec24b-3f76-5cd4-b92b-05cbf45dd260

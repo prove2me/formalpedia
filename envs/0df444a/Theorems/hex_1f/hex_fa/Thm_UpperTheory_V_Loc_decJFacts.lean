@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_fa.Thm_UpperTheory_V_Loc_decJFacts
 -- name    : UpperTheory.V.Loc.decJFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:29.729849+00:00
 -- url     : https://prove2.me/theorems/1ffad02d-aa7d-54f7-a2cb-a71155226fee

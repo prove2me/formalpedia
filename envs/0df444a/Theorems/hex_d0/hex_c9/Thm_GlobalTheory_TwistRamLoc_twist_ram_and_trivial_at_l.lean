@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c9.Thm_GlobalTheory_TwistRamLoc_twist_ram_and_trivial_at_l
 -- name    : GlobalTheory.TwistRamLoc.twist_ram_and_trivial_at_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:11.975326+00:00
 -- url     : https://prove2.me/theorems/d0c956fc-95ed-5fad-b7d0-3ea24adc5a6b

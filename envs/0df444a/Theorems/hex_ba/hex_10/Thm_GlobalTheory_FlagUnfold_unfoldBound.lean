@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_10.Thm_GlobalTheory_FlagUnfold_unfoldBound
 -- name    : GlobalTheory.FlagUnfold.unfoldBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:44:55.053436+00:00
 -- url     : https://prove2.me/theorems/ba102f93-5ddf-5fda-aeae-688f06e52342

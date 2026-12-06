@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_de.Thm_PositivityTheory_Member_ZakTransform_rest_zero
 -- name    : PositivityTheory.Member.ZakTransform.rest_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:04.698473+00:00
 -- url     : https://prove2.me/theorems/7bde2b95-0343-5617-8421-2f2ee7577959

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ee.Thm_GlobalTheory_StdUnn_Model_isCompact_K
 -- name    : GlobalTheory.StdUnn.Model.isCompact_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:45.189484+00:00
 -- url     : https://prove2.me/theorems/3aee16b1-1e52-5ff0-b9bb-66eb5c9ab6db

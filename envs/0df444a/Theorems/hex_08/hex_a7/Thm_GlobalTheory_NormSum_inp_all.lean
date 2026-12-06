@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a7.Thm_GlobalTheory_NormSum_inp_all
 -- name    : GlobalTheory.NormSum.inp_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:10:01.744866+00:00
 -- url     : https://prove2.me/theorems/08a75bd8-b2df-59b2-b26a-4077ca8ce2b9

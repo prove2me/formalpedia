@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f3.Thm_GlobalTheory_TransT_isAdmissible_flagPair_of_unitriangular_right_automorphism
 -- name    : GlobalTheory.TransT.isAdmissible_flagPair_of_unitriangular_right_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:45:35.384647+00:00
 -- url     : https://prove2.me/theorems/cbf3f69f-fb6d-538f-b3af-59ec5c2964b3

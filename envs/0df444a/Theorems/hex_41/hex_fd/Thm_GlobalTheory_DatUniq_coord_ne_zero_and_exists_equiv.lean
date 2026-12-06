@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fd.Thm_GlobalTheory_DatUniq_coord_ne_zero_and_exists_equiv
 -- name    : GlobalTheory.DatUniq.coord_ne_zero_and_exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T07:27:56.300228+00:00
 -- url     : https://prove2.me/theorems/41fdc196-690a-5fcd-9ce8-74c7dd3518d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_38.Thm_GlobalTheory_MixedPlane_det_ne_of_sig
 -- name    : GlobalTheory.MixedPlane.det_ne_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:40.231575+00:00
 -- url     : https://prove2.me/theorems/d0381ca8-3e73-5059-bf00-f0fd8cae5705

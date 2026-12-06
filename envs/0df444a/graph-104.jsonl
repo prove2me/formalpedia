@@ -17184,45 +17184,45 @@
 {"parent": "GlobalTheory.T.im_neg_of_frame_period_vector", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ImNegOfFramePeriodVector", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.im_neg_of_frame_period_vector", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_RigFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.im_neg_of_frame_period_vector", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ImNegOfFramePeriodVectorStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsometryLift", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSemiAbelianDescentTameQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoNormalizationPullbackOfToIntegralClosure", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSemiAbelianTripleOfFiniteQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsCmTripleMapDescendGroupQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDomainAndIsIntegrallyClosedAtPrimeOfSmoothOfCo", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabDescentOfFieldExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPartDenseProOpen", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_AuxiliaryInertOddPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsIsometryLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSemiAbelianDescentTameQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoNormalizationPullbackOfToIntegralClosure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSemiAbelianTripleOfFiniteQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsCmTripleMapDescendGroupQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDomainAndIsIntegrallyClosedAtPrimeOfSmoothOfCo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabDescentOfFieldExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_GenericPartDenseProOpen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.ThetaUnit.IsPullTerm.unique", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_RangeSubsetAbLocusOfIsProper", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UnitOnInjectiveOfCommRing", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompEqIdOfTwists", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_SabMapOfIsoOfExtendGen", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_RangeSubsetAbLocusOfIsProper", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UnitOnInjectiveOfCommRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompEqIdOfTwists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_SabMapOfIsoOfExtendGen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_CubePullbacks_CubePull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.ConstFam.IsFETranslate.unique", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TateIsoDifferBySimilitude", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueLiftOfDensePart", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabMapOfLbIso", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_BlockTheory_CMModuli_LevelActionTransitions", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_DominatesLiftUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_IsPullbackOfFpqcLeft", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_TateIsoDifferBySimilitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsUniqueLiftOfDensePart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabMapOfLbIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_BlockTheory_CMModuli_LevelActionTransitions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_DominatesLiftUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_IsPullbackOfFpqcLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.Cartier.SecMaps.unique", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsObjTwistBySimilitude", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsIntegralOfSmoothFieldOfConnectedSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PushInvertibleIffOfIsReduced", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.IndefiniteRowSideFullHecke.LevelActionTransitions.exists_sends", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_IsQProjOverOfIsProjOver", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjRigidClosed", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsObjTwistBySimilitude", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsIntegralOfSmoothFieldOfConnectedSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PushInvertibleIffOfIsReduced", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.IndefiniteRowSideFullHecke.LevelActionTransitions.exists_sends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_IsQProjOverOfIsProjOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjRigidClosed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.ConstFam.SecThrough.unique", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLineBundleGeneratorExtendingDensePart", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsIsoStalkMapOfFlatOfSurjectiveOnStalks", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLineBundleGeneratorExtendingDensePart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsIsoStalkMapOfFlatOfSurjectiveOnStalks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.IsHilbertPoly.unique", "via": ["statement"]}
 {"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "GlobalTheory.UU.CubWeil.unique", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsSchemeTheoreticallyDominantSpecOfInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsReducedIsNormalSchemeIsLocallyNoetherianOfSmoo", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsSchemeTheoreticallyDominantSpecOfInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelRelCompare.Moves.unique", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsReducedIsNormalSchemeIsLocallyNoetherianOfSmoo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GrTens.single_mem_map", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_BasisB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GrTens.single_mem_map", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GrTens.single_mem_map", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GradedSplittingTensorFiltration", "via": ["solution", "statement"]}
@@ -40846,8 +40846,8 @@
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.En.cV_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CutEnCVLocal", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.En.cV_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HasFDerivAtFsvOther", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.CutMP.En.cV_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OperatorPreservesFusionForms", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.LR.expL_real", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_XiOfDepth2", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.LR.expL_real", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_LrjTransposeLift", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.LR.expL_real", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_XiOfDepth2", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.LR.expL_real", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_LrjTransposeLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KerUniq.integrable_avg", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KerUniq.integrable_avg", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WaveKernelUniqueness", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KerUniq.integrable_avg", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IntegralConjInnerMulInnerOfIsEmptyEquiv", "via": ["solution", "statement"]}

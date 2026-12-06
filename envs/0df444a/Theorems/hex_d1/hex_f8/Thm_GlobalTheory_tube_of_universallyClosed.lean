@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f8.Thm_GlobalTheory_tube_of_universallyClosed
 -- name    : GlobalTheory.tube_of_universallyClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:30.094808+00:00
 -- url     : https://prove2.me/theorems/d1f8165a-5bdf-5e46-a672-516016283a92

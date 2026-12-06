@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_41.Thm_GlobalTheory_Mem_TypePrimes_exists_gLoc_idG_chiTied
 -- name    : GlobalTheory.Mem.TypePrimes.exists_gLoc_idG_chiTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:54:09.612942+00:00
 -- url     : https://prove2.me/theorems/55411493-a693-5970-82cd-80f3e5ce9ec8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e1.Thm_GlobalTheory_CombAtGood_exists_comb_translates_mem_So
 -- name    : GlobalTheory.CombAtGood.exists_comb_translates_mem_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T13:55:51.734889+00:00
 -- url     : https://prove2.me/theorems/d3e1d5f3-dcc0-5142-b152-3337aaaea0c9

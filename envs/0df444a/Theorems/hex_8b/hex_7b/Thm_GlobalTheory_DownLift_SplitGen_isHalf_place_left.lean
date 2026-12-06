@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7b.Thm_GlobalTheory_DownLift_SplitGen_isHalf_place_left
 -- name    : GlobalTheory.DownLift.SplitGen.isHalf_place_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:45.232316+00:00
 -- url     : https://prove2.me/theorems/8b7b0640-bccc-5012-8aa8-da78bdfe7471

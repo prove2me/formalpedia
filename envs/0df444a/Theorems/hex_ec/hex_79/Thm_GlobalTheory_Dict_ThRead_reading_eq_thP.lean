@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_79.Thm_GlobalTheory_Dict_ThRead_reading_eq_thP
 -- name    : GlobalTheory.Dict.ThRead.reading_eq_thP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:35:08.49222+00:00
 -- url     : https://prove2.me/theorems/ec79a704-af55-5061-a133-64e5a3a8a440

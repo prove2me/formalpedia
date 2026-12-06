@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_50.Thm_GlobalTheory_SphSupport_inSupport_mul_unrChar_of_KO_eigen
 -- name    : GlobalTheory.SphSupport.inSupport_mul_unrChar_of_KO_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:02:13.04468+00:00
 -- url     : https://prove2.me/theorems/1850da92-ea16-5476-b088-f9ed9b415cca

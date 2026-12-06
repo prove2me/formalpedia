@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d8.Thm_GlobalTheory_UnitaryClasses_locPt_val
 -- name    : GlobalTheory.UnitaryClasses.locPt_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:47:29.958806+00:00
 -- url     : https://prove2.me/theorems/f9d8bbea-bacb-5dea-9ab8-10555a43d2c1

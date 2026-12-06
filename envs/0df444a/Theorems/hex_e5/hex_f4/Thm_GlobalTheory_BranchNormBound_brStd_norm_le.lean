@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f4.Thm_GlobalTheory_BranchNormBound_brStd_norm_le
 -- name    : GlobalTheory.BranchNormBound.brStd_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:22:58.045563+00:00
 -- url     : https://prove2.me/theorems/e5f4b18f-85ad-5f0c-a19f-58ac0693ac5e

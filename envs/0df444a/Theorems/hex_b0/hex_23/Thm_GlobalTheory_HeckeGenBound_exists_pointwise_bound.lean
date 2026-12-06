@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_23.Thm_GlobalTheory_HeckeGenBound_exists_pointwise_bound
 -- name    : GlobalTheory.HeckeGenBound.exists_pointwise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:28:32.673812+00:00
 -- url     : https://prove2.me/theorems/b0230ecd-6056-569c-aef0-d684f4bfca0b

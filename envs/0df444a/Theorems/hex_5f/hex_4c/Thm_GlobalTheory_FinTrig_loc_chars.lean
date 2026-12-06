@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4c.Thm_GlobalTheory_FinTrig_loc_chars
 -- name    : GlobalTheory.FinTrig.loc_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:49:55.169388+00:00
 -- url     : https://prove2.me/theorems/5f4cffe6-e8d1-5246-801e-cd58ac8f980d

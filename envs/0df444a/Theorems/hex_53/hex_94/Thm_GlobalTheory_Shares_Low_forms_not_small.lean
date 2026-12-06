@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_94.Thm_GlobalTheory_Shares_Low_forms_not_small
 -- name    : GlobalTheory.Shares.Low.forms_not_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:55:41.647131+00:00
 -- url     : https://prove2.me/theorems/5394871e-70e8-5c58-a827-d4dfbd369891

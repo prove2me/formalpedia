@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_62.Thm_GlobalTheory_TrueTheta_exists_moves_of_selfDual
 -- name    : GlobalTheory.TrueTheta.exists_moves_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T21:13:26.500978+00:00
 -- url     : https://prove2.me/theorems/596287cd-b223-5bfa-862b-42f87b72cd16

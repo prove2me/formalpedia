@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_65.Thm_GlobalTheory_HeisLineDiffF_symplOHF_zero_right
 -- name    : GlobalTheory.HeisLineDiffF.symplOHF_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:36:07.612493+00:00
 -- url     : https://prove2.me/theorems/27655ab9-c389-590b-9c98-b9936253e784

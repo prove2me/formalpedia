@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ef.Thm_GlobalTheory_PullGraph_pulled_graph_iff
 -- name    : GlobalTheory.PullGraph.pulled_graph_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:53:35.17559+00:00
 -- url     : https://prove2.me/theorems/eaef4d20-cc41-5f38-afc3-d02fabf24d49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c2.Thm_GlobalTheory_AdelicSvNQuad_mulQ_mem
 -- name    : GlobalTheory.AdelicSvNQuad.mulQ_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:55:48.562327+00:00
 -- url     : https://prove2.me/theorems/d0c2c482-984a-5d24-937d-a141cb995525

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_23.Thm_P2M_PositivityTheory_SiegelWeilFormula_Avac_q_split__26e1f64b86d0
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Avac_q_split__26e1f64b86d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:44:09.035341+00:00
 -- url     : https://prove2.me/theorems/a323146d-4ba6-5dab-88cc-347010f6d385

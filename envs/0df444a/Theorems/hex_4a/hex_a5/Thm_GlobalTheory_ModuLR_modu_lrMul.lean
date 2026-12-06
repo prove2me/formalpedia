@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a5.Thm_GlobalTheory_ModuLR_modu_lrMul
 -- name    : GlobalTheory.ModuLR.modu_lrMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:05:43.101632+00:00
 -- url     : https://prove2.me/theorems/4aa502c5-97b0-5eab-80d6-e3feb1ea2acc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a0.Thm_P2M_GlobalTheory_LeviDesc_CptLevi_isClosed_parP__97d80abcbf92
 -- name    : P2M_GlobalTheory_LeviDesc_CptLevi_isClosed_parP__97d80abcbf92
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:27.861555+00:00
 -- url     : https://prove2.me/theorems/24a07667-0ac9-5d94-a875-07da63787bf8

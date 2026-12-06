@@ -13980,35 +13980,35 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionNormSqExtension_eventually_differentiableAt_c9bf42f6effb", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_SectionNormSquares_EventuallyDifferentiableAt", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionNormSqExtension_eventually_differentiableAt_c9bf42f6effb", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_SectionNormSquares_ExistsFormOfMemChartRingZ", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k2174", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeMIdealOverGraph", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiubOf", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsShiftSectionBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankLeAddOfMem", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_Imports", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsLinearIndependentOfGenerates", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefPlusAmpleDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PCutRegular", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuaNum", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuKodaira", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalChartLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsFujitaOne", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNefSectionsAsymptotic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLiftBirationalNef", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistSubEqChartSecOver", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeSegreLift", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_RelDimMIdealOverEqTrdeg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KleimanInputUniverseZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfWeight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__NefRR_f3eaf21d18fd7df8", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSegreBase", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankChartLatQMono", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_AmpleSt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeMIdealOverGraph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiubOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsShiftSectionBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankLeAddOfMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_Imports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsLinearIndependentOfGenerates", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefPlusAmpleDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PCutRegular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuaNum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuKodaira", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalChartLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsFujitaOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNefSectionsAsymptotic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLiftBirationalNef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistSubEqChartSecOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeSegreLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_RelDimMIdealOverEqTrdeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KleimanInputUniverseZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfWeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__NefRR_f3eaf21d18fd7df8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSegreBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankChartLatQMono", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.nef_sections_lower", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_AmpleSt", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0181", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k1599", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Hlawka310.mixed_cases_Split369B1S4_Split369B2S0_Split369B3S0", "child": "HlawkaSchatten_DiagonalCutoff6_Localization", "via": ["solution", "statement"]}
@@ -35541,35 +35541,35 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0652", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.Pol_one", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_LetterB", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.G.Model.Pol_one", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_FlatModels_PolynomialThetaProduct", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeMIdealOverGraph", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiubOf", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsShiftSectionBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankLeAddOfMem", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_Imports", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsLinearIndependentOfGenerates", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefPlusAmpleDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PCutRegular", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuaNum", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuKodaira", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalChartLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsFujitaOne", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNefSectionsAsymptotic", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLiftBirationalNef", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistSubEqChartSecOver", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeSegreLift", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_RelDimMIdealOverEqTrdeg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KleimanInputUniverseZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfWeight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__NefRR_f3eaf21d18fd7df8", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSegreBase", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankChartLatQMono", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_AmpleSt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeMIdealOverGraph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiubOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsShiftSectionBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankLeAddOfMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_Imports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsLinearIndependentOfGenerates", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefPlusAmpleDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PCutRegular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuaNum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_SiuKodaira", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteDimensionalChartLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsFujitaOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KTwins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNefSectionsAsymptotic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLiftBirationalNef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistSubEqChartSecOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeSegreLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_RelDimMIdealOverEqTrdeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_KleimanInputUniverseZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ExistsNeZeroOfWeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__NefRR_f3eaf21d18fd7df8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSegreBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinrankChartLatQMono", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.NefLower.lower_of_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_AmpleSt", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k0079", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3644", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k4027", "child": "GoldbachSieve", "via": ["solution", "statement"]}

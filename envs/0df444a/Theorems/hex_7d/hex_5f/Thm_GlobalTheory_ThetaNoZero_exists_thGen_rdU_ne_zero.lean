@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5f.Thm_GlobalTheory_ThetaNoZero_exists_thGen_rdU_ne_zero
 -- name    : GlobalTheory.ThetaNoZero.exists_thGen_rdU_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:46:02.857867+00:00
 -- url     : https://prove2.me/theorems/7d5f686a-6d6c-5c1c-9506-b3ee9332c737

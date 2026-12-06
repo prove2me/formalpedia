@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_81.Thm_GlobalTheory_CompanionTheory_GunrInert_mem_integers_iff
 -- name    : GlobalTheory.CompanionTheory.GunrInert.mem_integers_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:13.326051+00:00
 -- url     : https://prove2.me/theorems/6e81a8c2-6868-57b5-9f61-4100a73cd375

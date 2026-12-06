@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ff.Thm_GlobalTheory_MomT_HalfIncl_half_inclusions
 -- name    : GlobalTheory.MomT.HalfIncl.half_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:07:11.359518+00:00
 -- url     : https://prove2.me/theorems/6dff4fcf-ddd7-5b51-827d-165883d04f1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_30.Thm_GlobalTheory_TypeAsm_PerRow_sum_clsOm_le_datBd
 -- name    : GlobalTheory.TypeAsm.PerRow.sum_clsOm_le_datBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:47:29.320478+00:00
 -- url     : https://prove2.me/theorems/67301c75-5a70-57c6-9bcf-b90190f2f852

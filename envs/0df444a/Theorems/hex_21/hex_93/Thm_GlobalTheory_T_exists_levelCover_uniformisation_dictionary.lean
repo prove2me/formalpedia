@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_93.Thm_GlobalTheory_T_exists_levelCover_uniformisation_dictionary
 -- name    : GlobalTheory.T.exists_levelCover_uniformisation_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:29:49.233488+00:00
 -- url     : https://prove2.me/theorems/2193a9c8-9b5d-51be-a6b2-27443e80950b

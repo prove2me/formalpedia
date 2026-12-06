@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_92.Thm_GlobalTheory_UnitaryOrth_aeval_mulVec_mem_of_stable
 -- name    : GlobalTheory.UnitaryOrth.aeval_mulVec_mem_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:28.410478+00:00
 -- url     : https://prove2.me/theorems/fd924b20-04e4-574f-9018-a0c114784dd7

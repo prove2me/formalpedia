@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c4.Thm_GlobalTheory_LeftEndJacquet_isIrreducible
 -- name    : GlobalTheory.LeftEndJacquet.isIrreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T02:58:50.422802+00:00
 -- url     : https://prove2.me/theorems/c8c430c0-d282-59d9-9a4e-84bcccd7c9f5

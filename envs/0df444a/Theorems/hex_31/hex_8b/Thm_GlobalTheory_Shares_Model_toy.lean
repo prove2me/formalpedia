@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8b.Thm_GlobalTheory_Shares_Model_toy
 -- name    : GlobalTheory.Shares.Model.toy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T20:44:32.10423+00:00
 -- url     : https://prove2.me/theorems/318b9c6c-4c75-5ca4-b395-165db7a0cd58

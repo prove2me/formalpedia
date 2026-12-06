@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_56.Thm_GlobalTheory_StdUnn_Model_isClosed_P
 -- name    : GlobalTheory.StdUnn.Model.isClosed_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:14.654053+00:00
 -- url     : https://prove2.me/theorems/cf569b37-e1ba-51e0-8abd-b4a9d1183760

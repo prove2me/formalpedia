@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d5.Thm_PI_AprimeInfW_wittLin_holds
 -- name    : PI.AprimeInfW.wittLin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:54:54.370493+00:00
 -- url     : https://prove2.me/theorems/44d52635-09f9-5eb4-97a2-753aed293b11

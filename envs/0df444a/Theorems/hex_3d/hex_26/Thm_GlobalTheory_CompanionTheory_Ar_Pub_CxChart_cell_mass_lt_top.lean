@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Pub_CxChart_cell_mass_lt_top
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.CxChart.cell_mass_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T13:21:30.433792+00:00
 -- url     : https://prove2.me/theorems/3d2669d8-b2e2-57c3-86ae-0a6ccb1d0002

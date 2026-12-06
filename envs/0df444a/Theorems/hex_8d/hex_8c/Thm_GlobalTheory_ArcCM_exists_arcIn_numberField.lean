@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8c.Thm_GlobalTheory_ArcCM_exists_arcIn_numberField
 -- name    : GlobalTheory.ArcCM.exists_arcIn_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T22:57:22.585288+00:00
 -- url     : https://prove2.me/theorems/8d8c1a39-5e32-5dcc-9b97-1652b9d7f226

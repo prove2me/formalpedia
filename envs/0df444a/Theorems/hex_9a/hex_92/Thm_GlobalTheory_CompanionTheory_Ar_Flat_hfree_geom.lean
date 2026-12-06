@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hfree_geom
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hfree_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T04:08:00.588631+00:00
 -- url     : https://prove2.me/theorems/9a9290f1-16be-5247-8dae-68683ca3631a

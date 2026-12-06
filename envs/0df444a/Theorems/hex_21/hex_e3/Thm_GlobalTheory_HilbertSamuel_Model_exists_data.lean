@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e3.Thm_GlobalTheory_HilbertSamuel_Model_exists_data
 -- name    : GlobalTheory.HilbertSamuel.Model.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T23:19:14.95068+00:00
 -- url     : https://prove2.me/theorems/21e3859b-dd5a-573d-b2ce-7a51e544e3c2

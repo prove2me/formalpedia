@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_25.Thm_GlobalTheory_Hk3_GramConv_gramEq_of_gram_bounds
 -- name    : GlobalTheory.Hk3.GramConv.gramEq_of_gram_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:27:45.161506+00:00
 -- url     : https://prove2.me/theorems/c3254429-676b-579b-bdce-ac8242c834e8

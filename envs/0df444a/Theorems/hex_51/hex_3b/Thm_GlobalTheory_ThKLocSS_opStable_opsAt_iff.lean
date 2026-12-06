@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3b.Thm_GlobalTheory_ThKLocSS_opStable_opsAt_iff
 -- name    : GlobalTheory.ThKLocSS.opStable_opsAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:17.206572+00:00
 -- url     : https://prove2.me/theorems/513be968-ad89-5925-b17e-871bd0a6d570

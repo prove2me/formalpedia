@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_42.Thm_GlobalTheory_SrcDoubleCoset_unfoldedDatum_ne_zero_of_doubleCoset_source
 -- name    : GlobalTheory.SrcDoubleCoset.unfoldedDatum_ne_zero_of_doubleCoset_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:16:23.710764+00:00
 -- url     : https://prove2.me/theorems/0a42cd38-11ca-5446-9e4f-206fc49f0e10

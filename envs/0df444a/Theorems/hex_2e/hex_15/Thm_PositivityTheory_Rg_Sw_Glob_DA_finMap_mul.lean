@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_15.Thm_PositivityTheory_Rg_Sw_Glob_DA_finMap_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.DA.finMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:42.442595+00:00
 -- url     : https://prove2.me/theorems/2e1546a9-1e69-52c7-9ab7-c87377f5e869

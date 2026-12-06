@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6f.Thm_GlobalTheory_VB_exists_isFrame_sub_of_vanishing
 -- name    : GlobalTheory.VB.exists_isFrame_sub_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:53.68961+00:00
 -- url     : https://prove2.me/theorems/d26f1d3d-070e-5653-9f58-a51a3c75a25b

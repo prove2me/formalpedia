@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_18.Thm_UpperTheory_frobenius_trace_norm_nonzero_log_bound
 -- name    : UpperTheory.frobenius_trace_norm_nonzero_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:05:45.594477+00:00
 -- url     : https://prove2.me/theorems/ea18e8f7-e497-54c9-844c-ba638d87db3a

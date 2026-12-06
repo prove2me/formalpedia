@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c6.Thm_Formalism_L2_GlobalTheoryTheory_Br_stab_restrict
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stab_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T18:18:27.185497+00:00
 -- url     : https://prove2.me/theorems/b6c6be3d-94b9-5f0b-a917-660a13a1d443

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9e.Thm_GlobalTheory_SymCob_maint
 -- name    : GlobalTheory.SymCob.maint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:40.966485+00:00
 -- url     : https://prove2.me/theorems/cf9e4b51-9588-5a04-92c2-81dfba161cca

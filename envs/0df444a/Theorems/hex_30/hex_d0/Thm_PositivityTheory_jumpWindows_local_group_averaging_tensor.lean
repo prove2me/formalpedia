@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d0.Thm_PositivityTheory_jumpWindows_local_group_averaging_tensor
 -- name    : PositivityTheory.jumpWindows.local_group_averaging_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:15:07.207119+00:00
 -- url     : https://prove2.me/theorems/30d0166a-d53d-5240-800e-a6fe4c4f2bc0

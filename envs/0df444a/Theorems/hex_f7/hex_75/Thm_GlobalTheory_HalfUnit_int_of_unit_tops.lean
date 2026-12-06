@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_75.Thm_GlobalTheory_HalfUnit_int_of_unit_tops
 -- name    : GlobalTheory.HalfUnit.int_of_unit_tops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:09:56.682992+00:00
 -- url     : https://prove2.me/theorems/f7756821-0ae4-5583-89e2-e37b2c425dc5

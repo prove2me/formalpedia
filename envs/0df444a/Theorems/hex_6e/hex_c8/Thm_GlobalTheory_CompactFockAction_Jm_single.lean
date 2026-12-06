@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c8.Thm_GlobalTheory_CompactFockAction_Jm_single
 -- name    : GlobalTheory.CompactFockAction.Jm_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:37.369869+00:00
 -- url     : https://prove2.me/theorems/6ec8db74-69d7-5f38-ba09-7a19b86d1871

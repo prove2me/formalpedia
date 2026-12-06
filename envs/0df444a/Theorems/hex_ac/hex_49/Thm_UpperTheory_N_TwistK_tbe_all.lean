@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_49.Thm_UpperTheory_N_TwistK_tbe_all
 -- name    : UpperTheory.N.TwistK.tbe_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T12:28:20.952124+00:00
 -- url     : https://prove2.me/theorems/ac49cfe6-f51b-5a0f-a9e8-0a03b41f480e

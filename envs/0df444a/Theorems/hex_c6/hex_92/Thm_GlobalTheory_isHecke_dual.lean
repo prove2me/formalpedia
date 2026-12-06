@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_92.Thm_GlobalTheory_isHecke_dual
 -- name    : GlobalTheory.isHecke_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:51:14.532549+00:00
 -- url     : https://prove2.me/theorems/c692cf55-1a8b-5758-9504-77e3cdc9a895

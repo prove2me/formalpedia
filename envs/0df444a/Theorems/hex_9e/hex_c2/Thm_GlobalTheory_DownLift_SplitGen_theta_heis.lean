@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c2.Thm_GlobalTheory_DownLift_SplitGen_theta_heis
 -- name    : GlobalTheory.DownLift.SplitGen.theta_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:51.777515+00:00
 -- url     : https://prove2.me/theorems/9ec23843-63c1-50ee-a683-a426f4158d6e

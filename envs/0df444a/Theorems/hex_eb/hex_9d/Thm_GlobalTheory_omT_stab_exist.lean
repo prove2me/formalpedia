@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9d.Thm_GlobalTheory_omT_stab_exist
 -- name    : GlobalTheory.omT_stab_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:17.198773+00:00
 -- url     : https://prove2.me/theorems/eb9d28ed-37fa-526f-a617-be9c0668517b

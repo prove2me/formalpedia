@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3c.Thm_GlobalTheory_ThetaDecay_dH_realAd_smul
 -- name    : GlobalTheory.ThetaDecay.dH_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:07:30.266489+00:00
 -- url     : https://prove2.me/theorems/143ce273-891f-5d7b-aeea-3c98663e62a9

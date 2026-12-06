@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a7.Thm_GlobalTheory_BotFrames_isThetaAt_stdSnd_move
 -- name    : GlobalTheory.BotFrames.isThetaAt_stdSnd_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:10:38.590583+00:00
 -- url     : https://prove2.me/theorems/7ca7d97f-b0d9-5573-a5ec-c6f413cda5fc

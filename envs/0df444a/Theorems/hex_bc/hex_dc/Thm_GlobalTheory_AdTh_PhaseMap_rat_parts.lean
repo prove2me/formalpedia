@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dc.Thm_GlobalTheory_AdTh_PhaseMap_rat_parts
 -- name    : GlobalTheory.AdTh.PhaseMap.rat_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:23:53.698404+00:00
 -- url     : https://prove2.me/theorems/bcdc6d79-2439-5abe-82df-1e4e66a2e9e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_69.Thm_PositivityTheory_jumpWindows_smooth_vectors_regular_representation
 -- name    : PositivityTheory.jumpWindows.smooth_vectors_regular_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:10.64148+00:00
 -- url     : https://prove2.me/theorems/2069f7b9-a66b-5b7c-8ced-fbbd49d1165d

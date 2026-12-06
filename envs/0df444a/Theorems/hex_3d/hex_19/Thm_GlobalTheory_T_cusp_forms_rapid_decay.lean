@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_19.Thm_GlobalTheory_T_cusp_forms_rapid_decay
 -- name    : GlobalTheory.T.cusp_forms_rapid_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:37.059699+00:00
 -- url     : https://prove2.me/theorems/3d192373-bbea-55d9-b92c-2493176dd6a2

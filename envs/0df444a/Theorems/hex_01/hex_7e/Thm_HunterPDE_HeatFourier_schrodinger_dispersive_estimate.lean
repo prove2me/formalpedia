@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7e.Thm_HunterPDE_HeatFourier_schrodinger_dispersive_estimate
 -- name    : HunterPDE.HeatFourier.schrodinger_dispersive_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T00:04:12.245401+00:00
 -- url     : https://prove2.me/theorems/017e1be1-1e65-4c1f-9049-7d31125bc7b8

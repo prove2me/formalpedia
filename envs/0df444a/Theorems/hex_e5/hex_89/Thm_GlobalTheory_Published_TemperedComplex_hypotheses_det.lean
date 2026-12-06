@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_89.Thm_GlobalTheory_Published_TemperedComplex_hypotheses_det
 -- name    : GlobalTheory.Published.TemperedComplex.hypotheses_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:14:53.826482+00:00
 -- url     : https://prove2.me/theorems/e5895631-3510-550a-89c8-524ac3116104

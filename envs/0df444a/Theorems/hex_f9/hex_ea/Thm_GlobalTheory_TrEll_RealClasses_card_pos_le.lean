@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ea.Thm_GlobalTheory_TrEll_RealClasses_card_pos_le
 -- name    : GlobalTheory.TrEll.RealClasses.card_pos_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:27.991487+00:00
 -- url     : https://prove2.me/theorems/f9ea82dd-12dc-5c82-8261-1cdd7110c3fc

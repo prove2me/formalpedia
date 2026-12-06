@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e2.Thm_GlobalTheory_BKReal_PiSys_iSD_of_mem
 -- name    : GlobalTheory.BKReal.PiSys.iSD_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:22.062382+00:00
 -- url     : https://prove2.me/theorems/69e21a58-feea-5c11-aa5c-268926c9f19b

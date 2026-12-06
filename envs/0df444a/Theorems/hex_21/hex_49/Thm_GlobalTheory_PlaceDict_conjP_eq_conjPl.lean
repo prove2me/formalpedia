@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_49.Thm_GlobalTheory_PlaceDict_conjP_eq_conjPl
 -- name    : GlobalTheory.PlaceDict.conjP_eq_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:15.966205+00:00
 -- url     : https://prove2.me/theorems/2149cde5-3f60-5cec-a248-d64d9c1797b8

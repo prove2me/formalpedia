@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_75.Thm_GlobalTheory_KerT_RatLaw_muAtT_eq
 -- name    : GlobalTheory.KerT.RatLaw.muAtT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:20:38.082552+00:00
 -- url     : https://prove2.me/theorems/42758405-b3e8-53b8-85d8-2e157bb11d25

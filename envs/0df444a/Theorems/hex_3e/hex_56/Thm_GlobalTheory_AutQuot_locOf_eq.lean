@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_56.Thm_GlobalTheory_AutQuot_locOf_eq
 -- name    : GlobalTheory.AutQuot.locOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:57:55.412796+00:00
 -- url     : https://prove2.me/theorems/3e564776-19dc-5a2b-a76d-f9191c20bd4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f4.Thm_GlobalTheory_spec_fraction_field_isPullback_of_unramified
 -- name    : GlobalTheory.spec_fraction_field_isPullback_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:10.039298+00:00
 -- url     : https://prove2.me/theorems/faf4f62e-0248-585b-a086-c5d5483a5f08

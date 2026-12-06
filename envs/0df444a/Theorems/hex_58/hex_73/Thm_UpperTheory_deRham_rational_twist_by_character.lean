@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_73.Thm_UpperTheory_deRham_rational_twist_by_character
 -- name    : UpperTheory.deRham_rational_twist_by_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T20:33:52.734051+00:00
 -- url     : https://prove2.me/theorems/5873535c-2c6f-5551-9377-4972deeacd35

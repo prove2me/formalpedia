@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1c.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_kapSign_eq_one_of_vals
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.kapSign_eq_one_of_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:19:57.793158+00:00
 -- url     : https://prove2.me/theorems/d41c7e5b-4a6b-5a9a-8ae3-779b679bb986

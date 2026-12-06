@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_83.Thm_PositivityTheory_RgUd_Form_U_Lift2_integrable_re
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.integrable_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T19:27:46.831864+00:00
 -- url     : https://prove2.me/theorems/8c83ae1b-3f21-529c-8170-d2e30d49473c

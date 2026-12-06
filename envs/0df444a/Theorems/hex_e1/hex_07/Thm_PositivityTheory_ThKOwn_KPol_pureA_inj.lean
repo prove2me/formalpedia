@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_07.Thm_PositivityTheory_ThKOwn_KPol_pureA_inj
 -- name    : PositivityTheory.ThKOwn.KPol.pureA_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:12:45.323617+00:00
 -- url     : https://prove2.me/theorems/e107f340-b5b5-5a1e-a44f-d93c09e45d88

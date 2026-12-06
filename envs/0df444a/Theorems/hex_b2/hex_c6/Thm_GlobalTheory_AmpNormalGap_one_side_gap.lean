@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c6.Thm_GlobalTheory_AmpNormalGap_one_side_gap
 -- name    : GlobalTheory.AmpNormalGap.one_side_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:11:09.474998+00:00
 -- url     : https://prove2.me/theorems/b2c6ecd1-b51c-5ff1-bf7b-f2d42c644151

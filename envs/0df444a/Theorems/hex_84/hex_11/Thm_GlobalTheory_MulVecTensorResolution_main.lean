@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_11.Thm_GlobalTheory_MulVecTensorResolution_main
 -- name    : GlobalTheory.MulVecTensorResolution.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:02.550607+00:00
 -- url     : https://prove2.me/theorems/8411c24a-13f2-5ac6-8d30-ea28a849bc8a

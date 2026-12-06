@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0f.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_cptPart_le_comap_conj
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.cptPart_le_comap_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:38.949347+00:00
 -- url     : https://prove2.me/theorems/510f4878-5d8e-53d4-9d3b-e51255f366ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a5.Thm_GlobalTheory_JointHarm_mem_KC_of_K
 -- name    : GlobalTheory.JointHarm.mem_KC_of_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:46:27.303485+00:00
 -- url     : https://prove2.me/theorems/afa55667-5305-53e7-a4f4-65e15233365d

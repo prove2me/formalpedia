@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c1.Thm_PositivityTheory_ResPlug_BlowupCentre_gCentre
 -- name    : PositivityTheory.ResPlug.BlowupCentre.gCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:28:36.481738+00:00
 -- url     : https://prove2.me/theorems/23c1b828-005d-581f-9e0b-e7588ab215d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1e.Thm_GlobalTheory_BKReal_dpow_zero
 -- name    : GlobalTheory.BKReal.dpow_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:45:03.923216+00:00
 -- url     : https://prove2.me/theorems/6d1e73ae-50e7-5b02-8b54-82846cea072d

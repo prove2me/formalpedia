@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9c.Thm_GlobalTheory_AboveL_Model_ineTriv_sp
 -- name    : GlobalTheory.AboveL.Model.ineTriv_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:43.775176+00:00
 -- url     : https://prove2.me/theorems/ef9c37c5-c077-5e01-b2f7-88bcc7497684

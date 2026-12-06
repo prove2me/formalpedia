@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d7.Thm_GlobalTheory_ZH_EvRoot_ev_eq_root_mul_th
 -- name    : GlobalTheory.ZH.EvRoot.ev_eq_root_mul_th
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:47:56.955523+00:00
 -- url     : https://prove2.me/theorems/37d7b4b6-a2cf-5160-a0e5-52ae7ec7f37f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_32.Thm_GlobalTheory_T_schrodinger_preserves_schwartz_bruhat
 -- name    : GlobalTheory.T.schrodinger_preserves_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:56:59.398139+00:00
 -- url     : https://prove2.me/theorems/25328a94-37d6-5094-a488-835ab745d5c3

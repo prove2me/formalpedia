@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_76.Thm_PositivityTheory_jumpWindows_WhittakerFunctional_good_rt
 -- name    : PositivityTheory.jumpWindows.WhittakerFunctional.good_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:15:02.791111+00:00
 -- url     : https://prove2.me/theorems/de760fdd-3a77-5706-b9a5-e9816da96041

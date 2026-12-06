@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_GlobalTheory_WeilCoeff_heis_coeff_eq
 -- name    : GlobalTheory.WeilCoeff.heis_coeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:23.008272+00:00
 -- url     : https://prove2.me/theorems/76acd795-f73a-5b98-b24f-ce63eb64bd45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7d.Thm_GlobalTheory_Shares_exists_inBasis_shares_inContain
 -- name    : GlobalTheory.Shares.exists_inBasis_shares_inContain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:55:40.567567+00:00
 -- url     : https://prove2.me/theorems/d27d80d8-ec5e-5acb-98e5-4e2cd09d2ed1

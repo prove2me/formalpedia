@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_56.Thm_GlobalTheory_LargePkg_pkgZero
 -- name    : GlobalTheory.LargePkg.pkgZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T15:09:42.505702+00:00
 -- url     : https://prove2.me/theorems/61562ea8-a5ca-550b-bba8-7f1f767612c8

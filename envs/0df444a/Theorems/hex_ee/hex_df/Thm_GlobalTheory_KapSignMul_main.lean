@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_GlobalTheory_KapSignMul_main
 -- name    : GlobalTheory.KapSignMul.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:08.37158+00:00
 -- url     : https://prove2.me/theorems/eedf7ed9-aba8-5f0c-b71b-ad1896144b1f

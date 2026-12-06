@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e0.Thm_GlobalTheory_TwistedZeta_lower_eigen
 -- name    : GlobalTheory.TwistedZeta.lower_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:26.235514+00:00
 -- url     : https://prove2.me/theorems/63e0498d-1061-5cf4-9989-0313385ccb89

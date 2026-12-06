@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3d.Thm_GlobalTheory_ZH_ZHPre_nonempty_out
 -- name    : GlobalTheory.ZH.ZHPre.nonempty_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T05:40:37.69177+00:00
 -- url     : https://prove2.me/theorems/fa3d813b-98b7-574b-bda6-26d5a21bd6d6

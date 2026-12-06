@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_69.Thm_GlobalTheory_FinLatF_symplOHF_add_self
 -- name    : GlobalTheory.FinLatF.symplOHF_add_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:10.479598+00:00
 -- url     : https://prove2.me/theorems/3b69c38c-7c04-55f4-b547-b582fce9e389

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_05.Thm_GlobalTheory_FullRankCoinv_LeftScale_comp_mem_fullRk
 -- name    : GlobalTheory.FullRankCoinv.LeftScale.comp_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:29.848484+00:00
 -- url     : https://prove2.me/theorems/6c05444f-f60b-5ddf-b128-0ac9982361a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f9.Thm_GlobalTheory_LeviUnitary_incM_conj
 -- name    : GlobalTheory.LeviUnitary.incM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:12.464906+00:00
 -- url     : https://prove2.me/theorems/11f92449-f120-5431-ba2a-ed830ec6a316

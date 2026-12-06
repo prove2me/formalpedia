@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6f.Thm_GlobalTheory_BesselSchur_exists_mass_eq
 -- name    : GlobalTheory.BesselSchur.exists_mass_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:58:24.123899+00:00
 -- url     : https://prove2.me/theorems/e16f23ab-0a52-5b7a-a299-8746f9255d6f

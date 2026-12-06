@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_46.Thm_GlobalTheory_PtSel_sel_at
 -- name    : GlobalTheory.PtSel.sel_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:00:12.6537+00:00
 -- url     : https://prove2.me/theorems/7b46c2a5-edf4-5537-abb5-03d7f09a5666

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b1.Thm_PositivityTheory_RgGu_NR_redCl_ofC
 -- name    : PositivityTheory.RgGu.NR.redCl_ofC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:43:58.900092+00:00
 -- url     : https://prove2.me/theorems/7bb1e815-370c-5622-b02b-7091ba48814f

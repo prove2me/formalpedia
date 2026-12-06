@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_45.Thm_PositivityTheory_Rg_Rs_JDict_lat_eq
 -- name    : PositivityTheory.Rg.Rs.JDict.lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:18.318387+00:00
 -- url     : https://prove2.me/theorems/2d45c93a-d6c5-5c4f-9f3a-db93b6b07d23

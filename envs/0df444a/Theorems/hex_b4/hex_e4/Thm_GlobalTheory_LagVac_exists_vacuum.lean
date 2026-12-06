@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e4.Thm_GlobalTheory_LagVac_exists_vacuum
 -- name    : GlobalTheory.LagVac.exists_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:48:12.192628+00:00
 -- url     : https://prove2.me/theorems/b4e4e1a3-074b-579c-b31e-203daea013af

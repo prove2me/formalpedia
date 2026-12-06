@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_PositivityTheory_SiegelWeilFormula_Afc_fcConj_of
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.fcConj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:57:46.886498+00:00
 -- url     : https://prove2.me/theorems/3ed3d569-e1f0-5d94-be5a-5b5da481d3b7

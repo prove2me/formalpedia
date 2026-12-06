@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a3.Thm_GlobalTheory_GenSecFibre_isGenSec_of_fibres
 -- name    : GlobalTheory.GenSecFibre.isGenSec_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:03:21.698385+00:00
 -- url     : https://prove2.me/theorems/8da3ee38-d30e-553e-939e-dfa4f1cec810

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ed.Thm_GlobalTheory_RunJoin_exists_nonZeroComp_and_ne_zero
 -- name    : GlobalTheory.RunJoin.exists_nonZeroComp_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:47:16.94503+00:00
 -- url     : https://prove2.me/theorems/83ed52a3-f4b8-549f-b6ad-bbfb56eb08b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c3.Thm_GlobalTheory_boxTup_of_columns
 -- name    : GlobalTheory.boxTup_of_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:54:44.354526+00:00
 -- url     : https://prove2.me/theorems/c1c377f7-d3bf-5b91-8a7f-ec43a205d098

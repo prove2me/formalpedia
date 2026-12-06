@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d8.Thm_Formalism_FourierDecayAlt_P_lift_local_compact_support_route
 -- name    : Formalism.FourierDecayAlt.P.lift_local_compact_support_route
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:05:27.117067+00:00
 -- url     : https://prove2.me/theorems/05d8f933-3f15-5713-bc21-6950bf4b49f8

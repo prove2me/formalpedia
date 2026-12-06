@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_41.Thm_GlobalTheory_StdUnn_Model_adelicConjTranspose_blockMatrixTwoByTwoFin
 -- name    : GlobalTheory.StdUnn.Model.adelicConjTranspose_blockMatrixTwoByTwoFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:32.560484+00:00
 -- url     : https://prove2.me/theorems/fa41b11e-bf0f-53d4-8069-4a617dad9551

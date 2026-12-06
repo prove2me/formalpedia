@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_00.Thm_GlobalTheory_BKReal_dpow_one
 -- name    : GlobalTheory.BKReal.dpow_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:26:48.646041+00:00
 -- url     : https://prove2.me/theorems/a3001743-3774-5719-ada8-bcd94c9e4762

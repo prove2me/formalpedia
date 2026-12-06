@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_PI_OmVg_local_gram_matrix_corank_one
 -- name    : PI.OmVg.local_gram_matrix_corank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:54:12.130429+00:00
 -- url     : https://prove2.me/theorems/8eec73ef-a3a1-5a4e-b850-46c0fdadaa27

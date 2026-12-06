@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4f.Thm_PlanarDFVS_SingleExp_loop_preprocessing
 -- name    : PlanarDFVS.SingleExp.loop_preprocessing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:08:42.352818+00:00
 -- url     : https://prove2.me/theorems/694facc8-e0b8-4b83-9157-e393b5e98ebc

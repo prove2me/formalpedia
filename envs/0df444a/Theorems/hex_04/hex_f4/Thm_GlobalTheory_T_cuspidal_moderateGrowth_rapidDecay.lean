@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f4.Thm_GlobalTheory_T_cuspidal_moderateGrowth_rapidDecay
 -- name    : GlobalTheory.T.cuspidal_moderateGrowth_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:07:22.904825+00:00
 -- url     : https://prove2.me/theorems/04f49481-55ab-5ec5-9151-65a58eeeeea3

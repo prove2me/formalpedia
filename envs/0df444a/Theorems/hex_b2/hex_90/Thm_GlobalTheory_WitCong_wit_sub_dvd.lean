@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_90.Thm_GlobalTheory_WitCong_wit_sub_dvd
 -- name    : GlobalTheory.WitCong.wit_sub_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:53:23.035704+00:00
 -- url     : https://prove2.me/theorems/b2908c36-b061-5e38-90ea-f9c74fd7f876

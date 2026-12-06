@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_11.Thm_GlobalTheory_ThK_Adapt_glue_zero
 -- name    : GlobalTheory.ThK.Adapt.glue_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:39:12.081707+00:00
 -- url     : https://prove2.me/theorems/be118780-6748-5056-bedb-d109644d5371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_55.Thm_LeblSCV_Dolbeault_cousin_I_of_dolbeault
 -- name    : LeblSCV.Dolbeault.cousin_I_of_dolbeault
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T20:36:18.803171+00:00
 -- url     : https://prove2.me/theorems/7b55f4d8-a68a-469c-8cbe-1e8d8f47cbdb

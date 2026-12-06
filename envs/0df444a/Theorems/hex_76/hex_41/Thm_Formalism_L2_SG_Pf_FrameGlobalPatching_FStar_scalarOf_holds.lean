@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_41.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_scalarOf_holds
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.scalarOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:19:22.604355+00:00
 -- url     : https://prove2.me/theorems/76410af6-47bb-5685-b185-8fe5e720c5c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_21.Thm_PositivityTheory_Rg_Rs_stages_of
 -- name    : PositivityTheory.Rg.Rs.stages_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:08:49.09286+00:00
 -- url     : https://prove2.me/theorems/ff21803a-8312-5535-9b42-f0082bb216dd

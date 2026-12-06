@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_68.Thm_PositivityTheory_KRealA_i_fockex
 -- name    : PositivityTheory.KRealA.i_fockex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T17:38:57.827512+00:00
 -- url     : https://prove2.me/theorems/ed6840f8-c443-554c-a56e-378ffc3788a5

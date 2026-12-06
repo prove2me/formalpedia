@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fd.Thm_GlobalTheory_HodgeOfTrue_isSSRep_twistBy
 -- name    : GlobalTheory.HodgeOfTrue.isSSRep_twistBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:31.479405+00:00
 -- url     : https://prove2.me/theorems/41fd544d-cfa4-5ee2-97bc-f424c3f8f6b1

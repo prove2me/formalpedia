@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f7.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_finrank_veryAmple_85a1cf74810c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__NefVolume_tendsto_finrank_veryAmple_85a1cf74810c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:05:17.076542+00:00
 -- url     : https://prove2.me/theorems/b2f7cda4-9029-59d3-a7c1-e0cfbbbdca43

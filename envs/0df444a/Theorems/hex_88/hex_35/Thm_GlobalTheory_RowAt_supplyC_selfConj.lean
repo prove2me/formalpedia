@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_35.Thm_GlobalTheory_RowAt_supplyC_selfConj
 -- name    : GlobalTheory.RowAt.supplyC_selfConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T14:41:17.070414+00:00
 -- url     : https://prove2.me/theorems/8835f44a-1b9d-5e44-aa21-578627a805e5

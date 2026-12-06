@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_88.Thm_GlobalTheory_HolomorphicArc_main
 -- name    : GlobalTheory.HolomorphicArc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:18:29.083484+00:00
 -- url     : https://prove2.me/theorems/9c88be10-fa6d-56b0-914b-b5b5e7c23bee

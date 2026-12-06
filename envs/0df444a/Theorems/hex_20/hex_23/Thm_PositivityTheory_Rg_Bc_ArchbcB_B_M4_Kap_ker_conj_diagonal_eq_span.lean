@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_23.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_ker_conj_diagonal_eq_span
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.ker_conj_diagonal_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:29.459845+00:00
 -- url     : https://prove2.me/theorems/2023a598-981a-5a40-80a7-9c19d29b816d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_aa.Thm_GlobalTheory_Up_DivInFFPf_divInFF_of
 -- name    : GlobalTheory.Up.DivInFFPf.divInFF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T15:53:49.882802+00:00
 -- url     : https://prove2.me/theorems/b7aab596-c9ef-4610-9883-72e0f003f53c

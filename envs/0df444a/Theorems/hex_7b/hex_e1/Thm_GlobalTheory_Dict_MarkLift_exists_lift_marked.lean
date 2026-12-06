@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e1.Thm_GlobalTheory_Dict_MarkLift_exists_lift_marked
 -- name    : GlobalTheory.Dict.MarkLift.exists_lift_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:12:10.26729+00:00
 -- url     : https://prove2.me/theorems/7be13282-77f1-511f-97b9-3d7d25404038

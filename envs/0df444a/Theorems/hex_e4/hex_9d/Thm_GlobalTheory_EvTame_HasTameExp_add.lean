@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9d.Thm_GlobalTheory_EvTame_HasTameExp_add
 -- name    : GlobalTheory.EvTame.HasTameExp.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:31:17.057349+00:00
 -- url     : https://prove2.me/theorems/e49d90d3-b6a5-5f8b-bcf8-efc0541b44e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c9.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_trPair_conj
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.trPair_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:14:01.771651+00:00
 -- url     : https://prove2.me/theorems/ffc9f1cf-ed28-57d4-84d6-724a84c24fad

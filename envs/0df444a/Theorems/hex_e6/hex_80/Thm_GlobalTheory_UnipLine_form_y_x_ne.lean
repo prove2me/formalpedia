@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_80.Thm_GlobalTheory_UnipLine_form_y_x_ne
 -- name    : GlobalTheory.UnipLine.form_y_x_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:00.743087+00:00
 -- url     : https://prove2.me/theorems/e68023e8-6326-5d48-bac9-f5761c3f42e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d5.Thm_GlobalTheory_AboveL_Model_restricts_diag
 -- name    : GlobalTheory.AboveL.Model.restricts_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:50:24.276477+00:00
 -- url     : https://prove2.me/theorems/75d5a5fc-7d15-5d5b-bf1b-3899531aecc5

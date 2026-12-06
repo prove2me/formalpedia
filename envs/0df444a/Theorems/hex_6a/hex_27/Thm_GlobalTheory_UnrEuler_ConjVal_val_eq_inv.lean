@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_27.Thm_GlobalTheory_UnrEuler_ConjVal_val_eq_inv
 -- name    : GlobalTheory.UnrEuler.ConjVal.val_eq_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:53.725152+00:00
 -- url     : https://prove2.me/theorems/6a277106-67a6-58ea-8d0c-f30d5b2446b9

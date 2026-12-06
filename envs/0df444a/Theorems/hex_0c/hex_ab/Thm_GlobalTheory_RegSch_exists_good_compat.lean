@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ab.Thm_GlobalTheory_RegSch_exists_good_compat
 -- name    : GlobalTheory.RegSch.exists_good_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:15:09.78766+00:00
 -- url     : https://prove2.me/theorems/0cab1315-9d08-5127-90d4-de22de1d0a8b

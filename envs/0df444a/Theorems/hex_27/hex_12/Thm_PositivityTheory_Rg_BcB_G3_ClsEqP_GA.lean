@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_12.Thm_PositivityTheory_Rg_BcB_G3_ClsEqP_GA
 -- name    : PositivityTheory.Rg.BcB.G3.ClsEqP.GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:46.328487+00:00
 -- url     : https://prove2.me/theorems/2712186a-882b-56e5-8595-660470102fe9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_44.Thm_GlobalTheory_ThetaIntHecke_liftInt_hk
 -- name    : GlobalTheory.ThetaIntHecke.liftInt_hk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T21:43:23.314378+00:00
 -- url     : https://prove2.me/theorems/d844b275-1553-5f2c-b28e-1c7b0c56ad9e

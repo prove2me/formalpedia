@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d6.Thm_GlobalTheory_DefFree_definiteFree
 -- name    : GlobalTheory.DefFree.definiteFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:53:22.063406+00:00
 -- url     : https://prove2.me/theorems/92d62d0a-2e62-5f32-bff1-9bfdcbd2c3f5

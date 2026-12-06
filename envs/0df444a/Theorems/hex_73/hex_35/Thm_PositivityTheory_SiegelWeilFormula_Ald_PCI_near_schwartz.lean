@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_35.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_near_schwartz
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.near_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:06:46.558487+00:00
 -- url     : https://prove2.me/theorems/73350726-0b5e-5839-8708-633067e8ca6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7f.Thm_GlobalTheory_RunIn_exists_theta_ne_zero_record
 -- name    : GlobalTheory.RunIn.exists_theta_ne_zero_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:45:22.657256+00:00
 -- url     : https://prove2.me/theorems/bb7f1979-e7c9-5e37-8f3b-2a102bc656ef

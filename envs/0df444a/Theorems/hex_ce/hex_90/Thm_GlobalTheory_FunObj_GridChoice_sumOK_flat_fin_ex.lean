@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_90.Thm_GlobalTheory_FunObj_GridChoice_sumOK_flat_fin_ex
 -- name    : GlobalTheory.FunObj.GridChoice.sumOK_flat_fin_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:19:55.078611+00:00
 -- url     : https://prove2.me/theorems/ce909127-55a4-562c-827d-6b3ebb1bd3cc

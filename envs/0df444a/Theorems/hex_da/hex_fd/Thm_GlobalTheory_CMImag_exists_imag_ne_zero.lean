@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fd.Thm_GlobalTheory_CMImag_exists_imag_ne_zero
 -- name    : GlobalTheory.CMImag.exists_imag_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:17.278703+00:00
 -- url     : https://prove2.me/theorems/dafdb482-af52-5d64-bf7f-35f8f9c721e5

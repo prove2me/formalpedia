@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c0.Thm_GlobalTheory_kerProj_goodL
 -- name    : GlobalTheory.kerProj_goodL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:12.777115+00:00
 -- url     : https://prove2.me/theorems/84c043f1-bc85-5270-97b9-e2ff5b965895

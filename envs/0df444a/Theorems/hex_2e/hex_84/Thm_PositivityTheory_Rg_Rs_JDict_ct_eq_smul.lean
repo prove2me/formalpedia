@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_84.Thm_PositivityTheory_Rg_Rs_JDict_ct_eq_smul
 -- name    : PositivityTheory.Rg.Rs.JDict.ct_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:53.582926+00:00
 -- url     : https://prove2.me/theorems/2e84a287-67d1-51bb-81c8-e231e1d7bb7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e9.Thm_CrystallineSemistableComparison_Pb_mu_red
 -- name    : CrystallineSemistableComparison.Pb.mu_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:52:03.333485+00:00
 -- url     : https://prove2.me/theorems/26e9706b-d1fa-5ce5-a51e-545f3aa6b7b5

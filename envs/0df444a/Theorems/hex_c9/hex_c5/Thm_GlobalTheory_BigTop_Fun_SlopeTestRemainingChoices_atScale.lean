@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c5.Thm_GlobalTheory_BigTop_Fun_SlopeTestRemainingChoices_atScale
 -- name    : GlobalTheory.BigTop.Fun.SlopeTestRemainingChoices.atScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:02.077333+00:00
 -- url     : https://prove2.me/theorems/c9c5a097-3965-5099-baa9-2e1b3ef5c4ed

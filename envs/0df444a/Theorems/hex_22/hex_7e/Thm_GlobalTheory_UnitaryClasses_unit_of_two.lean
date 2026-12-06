@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7e.Thm_GlobalTheory_UnitaryClasses_unit_of_two
 -- name    : GlobalTheory.UnitaryClasses.unit_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:08.721564+00:00
 -- url     : https://prove2.me/theorems/227ee208-59f5-57e4-b80c-c27d96a767d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_63.Thm_GlobalTheory_ThK_Adapt_cA_cA
 -- name    : GlobalTheory.ThK.Adapt.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:36:42.999867+00:00
 -- url     : https://prove2.me/theorems/54637855-072f-551a-af38-1070bd0725aa

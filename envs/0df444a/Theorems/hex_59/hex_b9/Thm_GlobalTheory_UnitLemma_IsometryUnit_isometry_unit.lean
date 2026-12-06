@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b9.Thm_GlobalTheory_UnitLemma_IsometryUnit_isometry_unit
 -- name    : GlobalTheory.UnitLemma.IsometryUnit.isometry_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:15.13676+00:00
 -- url     : https://prove2.me/theorems/59b98498-0bc0-5f77-9fa9-9d7a7a32dd59

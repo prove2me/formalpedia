@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1b.Thm_GlobalTheory_T_shortGenerator_mem_span_small_supNorm_shortGenerators
 -- name    : GlobalTheory.T.shortGenerator_mem_span_small_supNorm_shortGenerators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:36:39.391211+00:00
 -- url     : https://prove2.me/theorems/c71b90be-76c6-550e-9e92-84f85b0916bd

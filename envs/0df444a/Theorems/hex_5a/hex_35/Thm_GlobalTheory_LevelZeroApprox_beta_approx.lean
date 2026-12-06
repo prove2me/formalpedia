@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_35.Thm_GlobalTheory_LevelZeroApprox_beta_approx
 -- name    : GlobalTheory.LevelZeroApprox.beta_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T03:38:05.924492+00:00
 -- url     : https://prove2.me/theorems/5a354f88-b164-5b4b-b721-715af36eb164

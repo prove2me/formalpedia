@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4e.Thm_GlobalTheory_DownLift_SplitGen_lat_facts
 -- name    : GlobalTheory.DownLift.SplitGen.lat_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:26.455234+00:00
 -- url     : https://prove2.me/theorems/244e328d-2aa9-554b-914e-e97220154898

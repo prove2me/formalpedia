@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_30.Thm_Kyprianou_Ch09_stageC_result_9_10_noReturn
 -- name    : Kyprianou.Ch09.stageC_result_9_10_noReturn
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-02T22:22:49.379315+00:00
 -- url     : https://prove2.me/theorems/4430472c-c421-53c3-b9fa-57b1ab1793a6

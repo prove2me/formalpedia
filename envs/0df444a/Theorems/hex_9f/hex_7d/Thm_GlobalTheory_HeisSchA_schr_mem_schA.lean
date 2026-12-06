@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7d.Thm_GlobalTheory_HeisSchA_schr_mem_schA
 -- name    : GlobalTheory.HeisSchA.schr_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:58:56.465376+00:00
 -- url     : https://prove2.me/theorems/9f7d8e19-4108-5851-a3f6-5eddc323371d

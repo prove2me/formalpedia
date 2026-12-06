@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2b.Thm_P2M_GlobalTheory_CayleyBlock_cayMono_eq_dList__69b9d06624ec
 -- name    : P2M_GlobalTheory_CayleyBlock_cayMono_eq_dList__69b9d06624ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:23.035564+00:00
 -- url     : https://prove2.me/theorems/c72b4013-bd8c-5d70-a4eb-58f53f7d6d9d

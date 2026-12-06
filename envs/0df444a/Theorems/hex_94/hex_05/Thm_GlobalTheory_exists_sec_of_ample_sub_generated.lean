@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_05.Thm_GlobalTheory_exists_sec_of_ample_sub_generated
 -- name    : GlobalTheory.exists_sec_of_ample_sub_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:16:28.950498+00:00
 -- url     : https://prove2.me/theorems/94053102-0cfc-5ad0-98bf-1e6db432edbb

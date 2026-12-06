@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_03.Thm_GlobalTheory_CompanionTheory_GodementH_count
 -- name    : GlobalTheory.CompanionTheory.GodementH.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:18:29.529625+00:00
 -- url     : https://prove2.me/theorems/19033507-ccc8-584e-994c-5089ef32b58d

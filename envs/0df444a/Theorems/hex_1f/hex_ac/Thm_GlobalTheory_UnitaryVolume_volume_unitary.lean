@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ac.Thm_GlobalTheory_UnitaryVolume_volume_unitary
 -- name    : GlobalTheory.UnitaryVolume.volume_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:48:55.214013+00:00
 -- url     : https://prove2.me/theorems/1faceb4c-0ffc-5ebd-a04a-460e2d81f48c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7e.Thm_GlobalTheory_StabUnfold_exists_closedEmbedding_unitary_orthogonal
 -- name    : GlobalTheory.StabUnfold.exists_closedEmbedding_unitary_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:17:31.314839+00:00
 -- url     : https://prove2.me/theorems/4d7e34b4-4e52-5238-9551-10b2ffe7fbd5

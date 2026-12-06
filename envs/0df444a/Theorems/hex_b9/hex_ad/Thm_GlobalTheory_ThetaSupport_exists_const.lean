@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ad.Thm_GlobalTheory_ThetaSupport_exists_const
 -- name    : GlobalTheory.ThetaSupport.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:09:43.761215+00:00
 -- url     : https://prove2.me/theorems/b9ad5530-e5c4-515c-b8a6-9ed8313fe117

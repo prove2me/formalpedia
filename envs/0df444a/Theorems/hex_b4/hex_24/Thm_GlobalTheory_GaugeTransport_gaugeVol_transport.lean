@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_24.Thm_GlobalTheory_GaugeTransport_gaugeVol_transport
 -- name    : GlobalTheory.GaugeTransport.gaugeVol_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:59:37.580147+00:00
 -- url     : https://prove2.me/theorems/b424cc53-d0cd-5e69-af5c-72b4ad8303d8

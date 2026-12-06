@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d3.Thm_ProdMixedTomo_lemma_4_9
 -- name    : ProdMixedTomo.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:17:53.652232+00:00
 -- url     : https://prove2.me/theorems/72d3e8f3-d297-4c5c-b972-ae1e6d5edb62

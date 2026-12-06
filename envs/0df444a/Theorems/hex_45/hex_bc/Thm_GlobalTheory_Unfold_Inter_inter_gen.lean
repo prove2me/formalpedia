@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bc.Thm_GlobalTheory_Unfold_Inter_inter_gen
 -- name    : GlobalTheory.Unfold.Inter.inter_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:49:55.427212+00:00
 -- url     : https://prove2.me/theorems/45bcb440-f46a-58c6-8834-d90f74c91ea9

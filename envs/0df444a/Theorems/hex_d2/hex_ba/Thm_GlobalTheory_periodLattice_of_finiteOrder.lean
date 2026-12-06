@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ba.Thm_GlobalTheory_periodLattice_of_finiteOrder
 -- name    : GlobalTheory.periodLattice_of_finiteOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:05.34934+00:00
 -- url     : https://prove2.me/theorems/d2ba7f1a-3ae3-5989-8bd5-6274d6da4689

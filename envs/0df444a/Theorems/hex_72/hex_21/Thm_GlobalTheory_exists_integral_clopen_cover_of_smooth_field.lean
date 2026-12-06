@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_21.Thm_GlobalTheory_exists_integral_clopen_cover_of_smooth_field
 -- name    : GlobalTheory.exists_integral_clopen_cover_of_smooth_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:23.319266+00:00
 -- url     : https://prove2.me/theorems/7221d4d8-b071-5d31-bb4e-38c197a656f7

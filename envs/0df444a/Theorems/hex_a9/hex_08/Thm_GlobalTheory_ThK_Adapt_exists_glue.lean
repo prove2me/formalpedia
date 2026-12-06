@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_08.Thm_GlobalTheory_ThK_Adapt_exists_glue
 -- name    : GlobalTheory.ThK.Adapt.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:57:10.947739+00:00
 -- url     : https://prove2.me/theorems/a9089b13-6646-5d56-9fb9-05dc8429e9da

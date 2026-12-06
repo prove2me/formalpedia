@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_40.Thm_GlobalTheory_TraceLattice_exists_const
 -- name    : GlobalTheory.TraceLattice.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T00:41:33.906515+00:00
 -- url     : https://prove2.me/theorems/e5404a97-70e1-5c6c-b0c7-baf23685a8be

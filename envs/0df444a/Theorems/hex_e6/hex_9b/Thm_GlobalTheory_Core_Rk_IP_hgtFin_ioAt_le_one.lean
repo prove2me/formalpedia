@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9b.Thm_GlobalTheory_Core_Rk_IP_hgtFin_ioAt_le_one
 -- name    : GlobalTheory.Core.Rk.IP.hgtFin_ioAt_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:32:17.434939+00:00
 -- url     : https://prove2.me/theorems/e69b0ead-9715-5eb4-83e3-59b979425fd5

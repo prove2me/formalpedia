@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2e.Thm_GlobalTheory_PreUnif_exists_preU
 -- name    : GlobalTheory.PreUnif.exists_preU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T23:07:55.281438+00:00
 -- url     : https://prove2.me/theorems/8f2e0d4f-b6c5-5945-8308-a8bbedb1d914

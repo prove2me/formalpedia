@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_db.Thm_GlobalTheory_SymChain_ExchangeProof_opE_step
 -- name    : GlobalTheory.SymChain.ExchangeProof.opE_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:21:25.867184+00:00
 -- url     : https://prove2.me/theorems/10db0082-06d9-5af6-8e08-d4a2e6c74f55

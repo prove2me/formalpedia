@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_95.Thm_GlobalTheory_Mem_Col2_TC_twLevJ_chi_off
 -- name    : GlobalTheory.Mem.Col2.TC.twLevJ_chi_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:40:21.443582+00:00
 -- url     : https://prove2.me/theorems/8f956e36-01d4-53a9-94ac-7954ce0aa3ae

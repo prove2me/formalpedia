@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a8.Thm_GlobalTheory_TypeAsm_GramPf_zhat_gamT
 -- name    : GlobalTheory.TypeAsm.GramPf.zhat_gamT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:46:52.968633+00:00
 -- url     : https://prove2.me/theorems/1fa8d87e-1ccb-5671-8444-3196f1833ed4

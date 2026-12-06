@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_71.Thm_GlobalTheory_split_quotient_finsum_regroup
 -- name    : GlobalTheory.split_quotient_finsum_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:38.083591+00:00
 -- url     : https://prove2.me/theorems/23712873-d7e5-5827-a626-8ee58504f61a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_80.Thm_GlobalTheory_PlaceOrbit_exists_locId
 -- name    : GlobalTheory.PlaceOrbit.exists_locId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T10:10:35.015334+00:00
 -- url     : https://prove2.me/theorems/89803c1f-18ab-574e-a38b-9f5929724624

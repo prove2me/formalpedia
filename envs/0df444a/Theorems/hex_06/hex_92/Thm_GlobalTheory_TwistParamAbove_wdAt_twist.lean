@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_92.Thm_GlobalTheory_TwistParamAbove_wdAt_twist
 -- name    : GlobalTheory.TwistParamAbove.wdAt_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:19:12.718048+00:00
 -- url     : https://prove2.me/theorems/0692a17d-6b53-5a0c-a402-c5252ec9b5af

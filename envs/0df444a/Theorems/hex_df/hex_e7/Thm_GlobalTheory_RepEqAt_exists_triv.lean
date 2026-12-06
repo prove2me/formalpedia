@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e7.Thm_GlobalTheory_RepEqAt_exists_triv
 -- name    : GlobalTheory.RepEqAt.exists_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:27.624403+00:00
 -- url     : https://prove2.me/theorems/dfe7a982-e67e-5ac0-b5d8-e2657a3a8c06

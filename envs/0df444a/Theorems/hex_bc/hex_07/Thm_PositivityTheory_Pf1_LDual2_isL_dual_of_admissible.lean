@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_07.Thm_PositivityTheory_Pf1_LDual2_isL_dual_of_admissible
 -- name    : PositivityTheory.Pf1.LDual2.isL_dual_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:02.141644+00:00
 -- url     : https://prove2.me/theorems/bc07911b-0fbf-5bdc-8fc0-38fa07f6748b

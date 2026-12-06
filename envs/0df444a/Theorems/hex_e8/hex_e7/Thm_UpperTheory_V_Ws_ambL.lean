@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e7.Thm_UpperTheory_V_Ws_ambL
 -- name    : UpperTheory.V.Ws.ambL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:57.4027+00:00
 -- url     : https://prove2.me/theorems/e8e765bb-5aec-5ab3-a3f0-ac943d6505dc

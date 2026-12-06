@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7c.Thm_GlobalTheory_CompanionTheory_UnitNormLocal_exists_unit_norm_eq
 -- name    : GlobalTheory.CompanionTheory.UnitNormLocal.exists_unit_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:07.62266+00:00
 -- url     : https://prove2.me/theorems/ac7cabf9-0ce3-55b3-bff1-cc158135e904

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2a.Thm_GlobalTheory_EvZeroInf_eq_of_pure_eq
 -- name    : GlobalTheory.EvZeroInf.eq_of_pure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:40:37.051024+00:00
 -- url     : https://prove2.me/theorems/4b2a029d-858c-5ccf-b0b8-d2ebe66e902c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_42.Thm_GlobalTheory_TwoSidedMomentsGap_inv_moment_of_bessel_gap
 -- name    : GlobalTheory.TwoSidedMomentsGap.inv_moment_of_bessel_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:19:18.566983+00:00
 -- url     : https://prove2.me/theorems/e042572c-70b2-5f92-bfd2-fb493196e6e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0c.Thm_GlobalTheory_UnipCocptForm_form_smul
 -- name    : GlobalTheory.UnipCocptForm.form_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:20.199941+00:00
 -- url     : https://prove2.me/theorems/640cff35-ec2e-5c27-a252-4229becd61cc

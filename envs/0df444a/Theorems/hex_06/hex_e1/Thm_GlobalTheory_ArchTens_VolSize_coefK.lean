@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e1.Thm_GlobalTheory_ArchTens_VolSize_coefK
 -- name    : GlobalTheory.ArchTens.VolSize.coefK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:34:40.013727+00:00
 -- url     : https://prove2.me/theorems/06e11b28-74c8-569d-882c-00e139a7d36e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a4.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_rep_mk_eq
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.rep_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:32.161267+00:00
 -- url     : https://prove2.me/theorems/26a4d5a6-90a1-5fdb-a3ef-89695a071079

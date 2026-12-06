@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_16.Thm_GlobalTheory_TwLat_isIntegral_of_charpoly_intGL
 -- name    : GlobalTheory.TwLat.isIntegral_of_charpoly_intGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:02.016564+00:00
 -- url     : https://prove2.me/theorems/f91619d5-539b-56c9-84e8-f9f7aecd9f15

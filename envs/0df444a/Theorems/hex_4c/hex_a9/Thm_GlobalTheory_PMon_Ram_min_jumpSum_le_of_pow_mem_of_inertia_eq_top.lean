@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a9.Thm_GlobalTheory_PMon_Ram_min_jumpSum_le_of_pow_mem_of_inertia_eq_top
 -- name    : GlobalTheory.PMon.Ram.min_jumpSum_le_of_pow_mem_of_inertia_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:46:34.009102+00:00
 -- url     : https://prove2.me/theorems/4ca96f4b-afe8-5c4d-87c5-fc6b9e68f0ea

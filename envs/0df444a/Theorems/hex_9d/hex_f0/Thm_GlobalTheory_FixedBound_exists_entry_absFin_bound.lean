@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f0.Thm_GlobalTheory_FixedBound_exists_entry_absFin_bound
 -- name    : GlobalTheory.FixedBound.exists_entry_absFin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:48.506612+00:00
 -- url     : https://prove2.me/theorems/9df00138-0229-5167-97e8-ac26a4d52450

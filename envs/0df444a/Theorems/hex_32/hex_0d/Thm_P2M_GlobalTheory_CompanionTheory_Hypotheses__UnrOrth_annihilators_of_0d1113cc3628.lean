@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_annihilators_of_0d1113cc3628
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_annihilators_of_0d1113cc3628
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:29.279103+00:00
 -- url     : https://prove2.me/theorems/320d9bdf-aab0-5fff-9df6-d32e2f7ed376

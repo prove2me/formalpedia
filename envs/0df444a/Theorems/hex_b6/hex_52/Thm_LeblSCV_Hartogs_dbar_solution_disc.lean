@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_52.Thm_LeblSCV_Hartogs_dbar_solution_disc
 -- name    : LeblSCV.Hartogs.dbar_solution_disc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T08:47:26.925258+00:00
 -- url     : https://prove2.me/theorems/b652062d-e2b0-488a-8829-a6c5d1cf6525

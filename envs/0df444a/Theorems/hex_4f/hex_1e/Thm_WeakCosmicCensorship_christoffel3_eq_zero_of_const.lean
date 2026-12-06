@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1e.Thm_WeakCosmicCensorship_christoffel3_eq_zero_of_const
 -- name    : WeakCosmicCensorship.christoffel3_eq_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:52.392523+00:00
 -- url     : https://prove2.me/theorems/4f1e4549-dbf3-5d3c-bb6b-986074eb8b7c

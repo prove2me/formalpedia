@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2d.Thm_UpperTheory_Lit_Cas_casselmanSuffTemp
 -- name    : UpperTheory.Lit.Cas.casselmanSuffTemp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T19:13:55.47783+00:00
 -- url     : https://prove2.me/theorems/212d7009-e264-535c-93ec-aaae0f77f382

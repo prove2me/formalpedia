@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_94.Thm_GroundTheory_PAdicHodge_ACris_thetaField_iotaPlus_iterate_eq_zero
 -- name    : GroundTheory.PAdicHodge.ACris.thetaField_iotaPlus_iterate_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T14:31:58.3568+00:00
 -- url     : https://prove2.me/theorems/7a9465ed-fea9-5996-9309-97f93952c802

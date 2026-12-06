@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_84.Thm_GlobalTheory_ConstantFamily_exists_pelUnif_powerSeries
 -- name    : GlobalTheory.ConstantFamily.exists_pelUnif_powerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:31:07.107484+00:00
 -- url     : https://prove2.me/theorems/29841f61-62cf-573e-9726-85aafe560908

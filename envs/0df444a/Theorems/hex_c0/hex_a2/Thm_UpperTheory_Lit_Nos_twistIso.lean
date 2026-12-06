@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a2.Thm_UpperTheory_Lit_Nos_twistIso
 -- name    : UpperTheory.Lit.Nos.twistIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:54.011864+00:00
 -- url     : https://prove2.me/theorems/c0a2dd74-0d69-5575-a9b1-458fbc8bb2f3

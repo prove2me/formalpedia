@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_81.Thm_GlobalTheory_ThetaBound_Prep_exists_ext_all_models_uniformised
 -- name    : GlobalTheory.ThetaBound.Prep.exists_ext_all_models_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:43:22.659286+00:00
 -- url     : https://prove2.me/theorems/9a81a9e3-79a4-5b6b-9e65-2479852dbd35

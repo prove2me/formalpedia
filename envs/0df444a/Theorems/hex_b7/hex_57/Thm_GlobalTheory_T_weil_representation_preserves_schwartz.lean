@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_57.Thm_GlobalTheory_T_weil_representation_preserves_schwartz
 -- name    : GlobalTheory.T.weil_representation_preserves_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:56:03.026487+00:00
 -- url     : https://prove2.me/theorems/b757321d-8781-5b49-a89e-04d5f4fcd860

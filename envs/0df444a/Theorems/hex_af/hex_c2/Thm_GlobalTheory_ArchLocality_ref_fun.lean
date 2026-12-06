@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c2.Thm_GlobalTheory_ArchLocality_ref_fun
 -- name    : GlobalTheory.ArchLocality.ref_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:39:20.433029+00:00
 -- url     : https://prove2.me/theorems/afc2a5ae-7cf0-5db7-b866-4340d50fe410

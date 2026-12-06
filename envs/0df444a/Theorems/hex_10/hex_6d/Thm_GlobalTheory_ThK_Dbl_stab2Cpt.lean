@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6d.Thm_GlobalTheory_ThK_Dbl_stab2Cpt
 -- name    : GlobalTheory.ThK.Dbl.stab2Cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:04:32.379506+00:00
 -- url     : https://prove2.me/theorems/106db591-56d3-5bfa-bba6-d7a1a2f36847

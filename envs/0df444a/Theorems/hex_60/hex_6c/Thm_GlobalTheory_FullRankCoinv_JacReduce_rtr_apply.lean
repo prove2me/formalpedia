@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6c.Thm_GlobalTheory_FullRankCoinv_JacReduce_rtr_apply
 -- name    : GlobalTheory.FullRankCoinv.JacReduce.rtr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:07.626472+00:00
 -- url     : https://prove2.me/theorems/606c780e-3e8a-5ae5-b115-8045079c06b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ac.Thm_MetaSearch_Heyting_lemma_3_4
 -- name    : MetaSearch.Heyting.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:23:47.921409+00:00
 -- url     : https://prove2.me/theorems/29ac871c-5150-4850-b69a-1a27c4399f4a

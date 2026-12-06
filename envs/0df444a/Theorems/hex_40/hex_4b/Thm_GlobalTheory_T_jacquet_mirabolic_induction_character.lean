@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_4b.Thm_GlobalTheory_T_jacquet_mirabolic_induction_character
 -- name    : GlobalTheory.T.jacquet_mirabolic_induction_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:37:38.552684+00:00
 -- url     : https://prove2.me/theorems/404b76c8-c009-58db-a13a-09b023b1b6af

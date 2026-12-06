@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4c.Thm_Formalism_L2_SG_Pf_NcReal_JX_coordCovol_of_cut
 -- name    : Formalism.L2.SG.Pf.NcReal.JX.coordCovol_of_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T02:50:26.053468+00:00
 -- url     : https://prove2.me/theorems/f84cec8a-fc1c-551d-9524-e99b5ecca238

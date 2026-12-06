@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_eb.Thm_UpperTheory_V_Z_Kato_Sym_PC_dgPt
 -- name    : UpperTheory.V.Z.Kato.Sym.PC.dgPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:34:54.682605+00:00
 -- url     : https://prove2.me/theorems/a8eb0a21-0490-5d0c-9763-d33b35e07682

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_42.Thm_GlobalTheory_SiegelIsotr_incM_mul
 -- name    : GlobalTheory.SiegelIsotr.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:35.892615+00:00
 -- url     : https://prove2.me/theorems/cf424d1a-dfc8-52e6-8927-9f1e3d0a4e6b

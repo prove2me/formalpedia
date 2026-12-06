@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2e.Thm_GlobalTheory_MixedTerm_mixed_terms_bound
 -- name    : GlobalTheory.MixedTerm.mixed_terms_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T15:22:12.876722+00:00
 -- url     : https://prove2.me/theorems/772e5d3f-d2cd-55c8-8ae8-1497ac730c00

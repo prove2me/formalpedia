@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ca.Thm_PositivityTheory_HtPt_Ge_TwDer_omega_open
 -- name    : PositivityTheory.HtPt.Ge.TwDer.omega_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:57:55.8753+00:00
 -- url     : https://prove2.me/theorems/7dcad0d1-37eb-56c6-bc1f-d63914644ca5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6b.Thm_GlobalTheory_T_spherical_one_of_local_algebra
 -- name    : GlobalTheory.T.spherical_one_of_local_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:06:25.827253+00:00
 -- url     : https://prove2.me/theorems/bf6bf8d5-7729-56a0-85fa-0e406071b705

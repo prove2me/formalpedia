@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c8.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_ratio_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.ratio_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:56.385246+00:00
 -- url     : https://prove2.me/theorems/46c845d7-1d90-5925-a90d-f11b7f44f67c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_82.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_Shell_shellP_core
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.Shell.shellP_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:15:45.463131+00:00
 -- url     : https://prove2.me/theorems/5b82e918-77df-5a5b-9b74-d84579bfe687

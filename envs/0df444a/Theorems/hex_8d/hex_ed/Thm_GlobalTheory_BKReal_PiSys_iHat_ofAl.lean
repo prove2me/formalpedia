@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ed.Thm_GlobalTheory_BKReal_PiSys_iHat_ofAl
 -- name    : GlobalTheory.BKReal.PiSys.iHat_ofAl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:37.578505+00:00
 -- url     : https://prove2.me/theorems/8ded5d04-ea86-5199-bf0d-1d44ad617fc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2c.Thm_GroundTheory_Automorphic_GJGlobal_setIntegral_mul_tsum_det_eq_zero
 -- name    : GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_det_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:20.370797+00:00
 -- url     : https://prove2.me/theorems/702c0ec1-72f4-5e73-960c-8533e31abd59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9f.Thm_GlobalTheory_StdUnn_Model_block_matrix_one
 -- name    : GlobalTheory.StdUnn.Model.block_matrix_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:31:53.951351+00:00
 -- url     : https://prove2.me/theorems/c49f264d-7d0a-5a21-9580-bd5108246939

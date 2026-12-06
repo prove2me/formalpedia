@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f0.Thm_GlobalTheory_UU_Weight_main
 -- name    : GlobalTheory.UU.Weight.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T06:41:40.331968+00:00
 -- url     : https://prove2.me/theorems/3bf0bf63-97d5-5e4d-8847-1cb5cdcff2e7

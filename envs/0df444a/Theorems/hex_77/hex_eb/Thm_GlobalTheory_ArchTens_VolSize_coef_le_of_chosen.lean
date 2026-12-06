@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_eb.Thm_GlobalTheory_ArchTens_VolSize_coef_le_of_chosen
 -- name    : GlobalTheory.ArchTens.VolSize.coef_le_of_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:32:33.453107+00:00
 -- url     : https://prove2.me/theorems/77eb7584-b640-50f0-92a7-3423fd0de4dc

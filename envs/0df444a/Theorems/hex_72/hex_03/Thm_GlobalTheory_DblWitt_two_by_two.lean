@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_03.Thm_GlobalTheory_DblWitt_two_by_two
 -- name    : GlobalTheory.DblWitt.two_by_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:41.33462+00:00
 -- url     : https://prove2.me/theorems/7203f4c0-eb72-5735-926c-a10ed86571ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4d.Thm_GlobalTheory_NormVal_norm_mem_and_le
 -- name    : GlobalTheory.NormVal.norm_mem_and_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:25:46.754417+00:00
 -- url     : https://prove2.me/theorems/084d3681-f9da-52d1-8976-c8e795fb32de

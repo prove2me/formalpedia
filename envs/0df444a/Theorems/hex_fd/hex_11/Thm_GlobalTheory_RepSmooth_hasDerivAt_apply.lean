@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_11.Thm_GlobalTheory_RepSmooth_hasDerivAt_apply
 -- name    : GlobalTheory.RepSmooth.hasDerivAt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:13.846337+00:00
 -- url     : https://prove2.me/theorems/fd11fd5a-f3cc-5fe2-a2cb-8b3f81b77f1b

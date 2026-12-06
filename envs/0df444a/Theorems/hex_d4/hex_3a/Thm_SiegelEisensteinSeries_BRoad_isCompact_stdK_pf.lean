@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_3a.Thm_SiegelEisensteinSeries_BRoad_isCompact_stdK_pf
 -- name    : SiegelEisensteinSeries.BRoad.isCompact_stdK_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:19:32.548539+00:00
 -- url     : https://prove2.me/theorems/d43aaa96-02bc-5f3a-97c1-586457185469

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c0.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_conj_pow
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.conj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:01.072132+00:00
 -- url     : https://prove2.me/theorems/cec008f3-0f6b-5950-bd90-1c1a7c87fa6c

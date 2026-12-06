@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d6.Thm_GlobalTheory_MixedPlane_gram_entry
 -- name    : GlobalTheory.MixedPlane.gram_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:37.456711+00:00
 -- url     : https://prove2.me/theorems/b1d6c4ac-e06b-59c5-9786-f7bdf2d97c77

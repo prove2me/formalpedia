@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6f.Thm_GlobalTheory_prim_rows_surjective
 -- name    : GlobalTheory.prim_rows_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:49.021663+00:00
 -- url     : https://prove2.me/theorems/af6f63cb-5c7c-56f1-bc93-b034a4c52efe

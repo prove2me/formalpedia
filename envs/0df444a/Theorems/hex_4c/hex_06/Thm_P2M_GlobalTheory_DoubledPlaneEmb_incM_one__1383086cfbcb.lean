@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_one__1383086cfbcb
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_one__1383086cfbcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:13.843348+00:00
 -- url     : https://prove2.me/theorems/4c069f4d-3edd-5e74-a0b4-42da0a323d48

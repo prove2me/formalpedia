@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_09.Thm_GlobalTheory_CoverSec_exists_frOver_below
 -- name    : GlobalTheory.CoverSec.exists_frOver_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:30.266864+00:00
 -- url     : https://prove2.me/theorems/bc09cd51-eeb7-55c9-a1fb-63168e0f719c

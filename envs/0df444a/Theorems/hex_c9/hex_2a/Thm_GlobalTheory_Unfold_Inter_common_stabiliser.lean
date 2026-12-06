@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2a.Thm_GlobalTheory_Unfold_Inter_common_stabiliser
 -- name    : GlobalTheory.Unfold.Inter.common_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:07.989062+00:00
 -- url     : https://prove2.me/theorems/c92ac486-e838-578f-b1b3-b092733b7d81

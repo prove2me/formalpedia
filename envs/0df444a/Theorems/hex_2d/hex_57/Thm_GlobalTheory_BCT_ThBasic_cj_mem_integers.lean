@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_57.Thm_GlobalTheory_BCT_ThBasic_cj_mem_integers
 -- name    : GlobalTheory.BCT.ThBasic.cj_mem_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:57:48.106854+00:00
 -- url     : https://prove2.me/theorems/2d57db41-2de4-5369-9dc7-b9298093778c

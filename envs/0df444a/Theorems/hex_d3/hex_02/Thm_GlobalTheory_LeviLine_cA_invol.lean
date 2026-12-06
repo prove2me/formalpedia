@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_02.Thm_GlobalTheory_LeviLine_cA_invol
 -- name    : GlobalTheory.LeviLine.cA_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:38:20.773867+00:00
 -- url     : https://prove2.me/theorems/d3022aa0-1a37-5110-8691-7ff074f0b170

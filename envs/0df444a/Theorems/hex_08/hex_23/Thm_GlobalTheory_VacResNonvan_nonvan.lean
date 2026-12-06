@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_23.Thm_GlobalTheory_VacResNonvan_nonvan
 -- name    : GlobalTheory.VacResNonvan.nonvan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:50:54.779824+00:00
 -- url     : https://prove2.me/theorems/0823311e-b0fa-512e-8507-bc3b69192dd8

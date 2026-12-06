@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_38.Thm_PositivityTheory_ThKF0_exists_modelS
 -- name    : PositivityTheory.ThKF0.exists_modelS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:16:54.60352+00:00
 -- url     : https://prove2.me/theorems/0638e1b4-97f8-5296-9c41-60b3992bc784

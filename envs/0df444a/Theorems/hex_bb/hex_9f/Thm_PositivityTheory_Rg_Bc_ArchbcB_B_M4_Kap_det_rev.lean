@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9f.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_det_rev
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.det_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:10.616306+00:00
 -- url     : https://prove2.me/theorems/bb9fe537-955a-5bfa-a85f-faed8d62e855

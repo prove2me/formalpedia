@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_76.Thm_GlobalTheory_CompanionTheory_Ar_RT_Lie_piInf_inclR
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Lie.piInf_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:46:18.304735+00:00
 -- url     : https://prove2.me/theorems/1e76eed4-d862-57a2-aca9-4fb2f26abf46

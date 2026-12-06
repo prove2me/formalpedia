@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bd.Thm_PositivityTheory_RgUd_TP_Desc_Piece_Final_pieceGood
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.Final.pieceGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:02:29.232242+00:00
 -- url     : https://prove2.me/theorems/89bd3534-2632-533c-b8c7-d1f7282d53e3

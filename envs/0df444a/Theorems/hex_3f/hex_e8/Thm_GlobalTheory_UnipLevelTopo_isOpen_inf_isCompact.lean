@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e8.Thm_GlobalTheory_UnipLevelTopo_isOpen_inf_isCompact
 -- name    : GlobalTheory.UnipLevelTopo.isOpen_inf_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:01:57.557483+00:00
 -- url     : https://prove2.me/theorems/3fe83717-930a-57b1-8895-1f15abb2bc5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d8.Thm_GlobalTheory_TrEll_RealClasses_mk_eq_iff_sign
 -- name    : GlobalTheory.TrEll.RealClasses.mk_eq_iff_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:41:54.02873+00:00
 -- url     : https://prove2.me/theorems/21d8550a-f40f-59bf-a0a1-5aeeec1b3f69

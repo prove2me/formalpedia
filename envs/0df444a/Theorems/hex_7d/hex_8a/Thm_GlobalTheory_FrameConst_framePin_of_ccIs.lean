@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8a.Thm_GlobalTheory_FrameConst_framePin_of_ccIs
 -- name    : GlobalTheory.FrameConst.framePin_of_ccIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T17:07:28.144081+00:00
 -- url     : https://prove2.me/theorems/7d8a2851-a26d-5b60-8fe7-45b8690e7f45

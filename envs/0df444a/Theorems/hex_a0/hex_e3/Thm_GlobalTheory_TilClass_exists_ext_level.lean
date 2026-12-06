@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e3.Thm_GlobalTheory_TilClass_exists_ext_level
 -- name    : GlobalTheory.TilClass.exists_ext_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:31.414464+00:00
 -- url     : https://prove2.me/theorems/a0e3ab5b-648f-5fd6-b8f6-b68d93361a03

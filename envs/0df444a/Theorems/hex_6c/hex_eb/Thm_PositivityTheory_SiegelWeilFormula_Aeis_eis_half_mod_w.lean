@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_eb.Thm_PositivityTheory_SiegelWeilFormula_Aeis_eis_half_mod_w
 -- name    : PositivityTheory.SiegelWeilFormula.Aeis.eis_half_mod_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:16.693721+00:00
 -- url     : https://prove2.me/theorems/6ceb4970-d307-508e-a38b-a9353b97df54

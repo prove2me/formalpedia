@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d8.Thm_GlobalTheory_HodgeTateCochar_mem_closure_of_jumps
 -- name    : GlobalTheory.HodgeTateCochar.mem_closure_of_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T02:29:32.912113+00:00
 -- url     : https://prove2.me/theorems/58d8a991-a65e-5cb9-987c-b18f0e73a6e4

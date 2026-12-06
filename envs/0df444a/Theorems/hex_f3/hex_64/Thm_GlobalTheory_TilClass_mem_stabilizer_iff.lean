@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_64.Thm_GlobalTheory_TilClass_mem_stabilizer_iff
 -- name    : GlobalTheory.TilClass.mem_stabilizer_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T23:52:41.760591+00:00
 -- url     : https://prove2.me/theorems/f36464a6-29c2-5d81-bf6b-335c99619725

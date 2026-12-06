@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_40.Thm_GlobalTheory_Mass_RowMean_main
 -- name    : GlobalTheory.Mass.RowMean.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T18:23:03.880988+00:00
 -- url     : https://prove2.me/theorems/50407a8f-c125-5d49-944c-9a18c82c1ced

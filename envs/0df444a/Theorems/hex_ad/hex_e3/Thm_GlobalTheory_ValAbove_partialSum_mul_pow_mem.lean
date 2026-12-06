@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e3.Thm_GlobalTheory_ValAbove_partialSum_mul_pow_mem
 -- name    : GlobalTheory.ValAbove.partialSum_mul_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:00.100842+00:00
 -- url     : https://prove2.me/theorems/ade3dde8-ceff-5c2c-8df5-21be652370c4

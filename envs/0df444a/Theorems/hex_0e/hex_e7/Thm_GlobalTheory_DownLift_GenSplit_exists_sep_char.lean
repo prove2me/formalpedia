@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e7.Thm_GlobalTheory_DownLift_GenSplit_exists_sep_char
 -- name    : GlobalTheory.DownLift.GenSplit.exists_sep_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:01:05.102495+00:00
 -- url     : https://prove2.me/theorems/0ee75fa7-f0a9-5a04-9ad1-8d8da21ce41a

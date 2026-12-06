@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f2.Thm_PositivityTheory_RgUd_Form_U_Lift2_integrable_Df
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.integrable_Df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T19:25:54.282561+00:00
 -- url     : https://prove2.me/theorems/6bf2b459-7afa-5160-86a6-ba4a03fc1e05

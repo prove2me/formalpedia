@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1e.Thm_GlobalTheory_HolDict_inner_reg_eq_coef_extremal
 -- name    : GlobalTheory.HolDict.inner_reg_eq_coef_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:46:49.374946+00:00
 -- url     : https://prove2.me/theorems/db1e9a39-d7b4-51dc-936a-a8f0c39406a8

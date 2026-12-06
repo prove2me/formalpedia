@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e1.Thm_WeakCosmicCensorship_secondFundForm_linear_zero
 -- name    : WeakCosmicCensorship.secondFundForm_linear_zero
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:48.041003+00:00
 -- url     : https://prove2.me/theorems/08e1e7e6-be13-5327-82dd-bf3c435f96a7

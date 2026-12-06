@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fa.Thm_PositivityTheory_ThKR_continuous_Bm
 -- name    : PositivityTheory.ThKR.continuous_Bm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:46:29.035237+00:00
 -- url     : https://prove2.me/theorems/73faacde-5d22-5a6b-97b1-457cc08d0bf2

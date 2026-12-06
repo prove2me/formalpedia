@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6d.Thm_GlobalTheory_CoverSec_eq_of_geometric
 -- name    : GlobalTheory.CoverSec.eq_of_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:03.384975+00:00
 -- url     : https://prove2.me/theorems/bc6d8cbe-434b-5492-82b8-03d42ededcae

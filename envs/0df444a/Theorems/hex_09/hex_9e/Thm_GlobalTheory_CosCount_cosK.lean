@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9e.Thm_GlobalTheory_CosCount_cosK
 -- name    : GlobalTheory.CosCount.cosK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T17:33:58.631781+00:00
 -- url     : https://prove2.me/theorems/099ee1e9-4f20-5a47-a8e2-7f3ed4511724

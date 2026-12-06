@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_be.Thm_PositivityTheory_Mix_T_exists_adapted_basis_hermitian
 -- name    : PositivityTheory.Mix.T.exists_adapted_basis_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:50.909985+00:00
 -- url     : https://prove2.me/theorems/dabe8770-94f4-59be-a319-73b1b65fa202

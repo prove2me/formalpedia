@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b1.Thm_GlobalTheory_Mem_SingleQ_stepAt_one
 -- name    : GlobalTheory.Mem.SingleQ.stepAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T04:17:27.848484+00:00
 -- url     : https://prove2.me/theorems/e3b1be9a-abfb-55fc-8d23-5dd1a25029d0

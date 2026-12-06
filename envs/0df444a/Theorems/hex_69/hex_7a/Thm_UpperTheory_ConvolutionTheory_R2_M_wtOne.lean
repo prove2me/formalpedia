@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7a.Thm_UpperTheory_ConvolutionTheory_R2_M_wtOne
 -- name    : UpperTheory.ConvolutionTheory.R2.M.wtOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:28.075612+00:00
 -- url     : https://prove2.me/theorems/697aa4ab-c13e-5ad9-a9d7-bf7ef5068026

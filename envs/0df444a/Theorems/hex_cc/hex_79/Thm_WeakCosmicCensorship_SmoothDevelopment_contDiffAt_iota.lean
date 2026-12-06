@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_79.Thm_WeakCosmicCensorship_SmoothDevelopment_contDiffAt_iota
 -- name    : WeakCosmicCensorship.SmoothDevelopment.contDiffAt_iota
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:28:47.89207+00:00
 -- url     : https://prove2.me/theorems/cc79a17f-df21-55f4-b291-548de030e065

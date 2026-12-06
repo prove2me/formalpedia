@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c5.Thm_PositivityTheory_HtPt_Ppic_isPrincipal_tB_of
 -- name    : PositivityTheory.HtPt.Ppic.isPrincipal_tB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:15:18.80361+00:00
 -- url     : https://prove2.me/theorems/4bc55024-538f-507d-8163-f3abd0d4438e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_cd.Thm_GlobalTheory_QuotNoMax_no_localMax
 -- name    : GlobalTheory.QuotNoMax.no_localMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T00:04:26.07855+00:00
 -- url     : https://prove2.me/theorems/2dcd8c8a-48c2-59ad-a57f-b5208c6ab9c6

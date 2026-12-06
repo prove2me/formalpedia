@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f0.Thm_GlobalTheory_T_hol_unif_period_matrix_middle
 -- name    : GlobalTheory.T.hol_unif_period_matrix_middle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T00:38:26.246304+00:00
 -- url     : https://prove2.me/theorems/b9f08d6a-5b9f-5732-ae70-f73fe0033645

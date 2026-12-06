@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8e.Thm_GlobalTheory_TypeAsm_PerRow_sum_pairs_le_classes_pf
 -- name    : GlobalTheory.TypeAsm.PerRow.sum_pairs_le_classes_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:48:16.046979+00:00
 -- url     : https://prove2.me/theorems/528e740b-8bfb-595c-b78a-b40185167218

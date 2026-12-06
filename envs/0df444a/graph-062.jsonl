@@ -97322,17 +97322,17 @@
 {"parent": "Formalism.L2.Th1.D.OneLetterGaussEvery_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_OneLetterGaussFinalOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.D.OneLetterGaussEvery_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_OneLetterGaussEvery", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.D.OneLetterGaussEvery_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_OneLetterGaussEveryOf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ArcWitMemRangeJKOfMemRangeJ", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjPull", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DataRigidTorsionOfDataRigid", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsOpenImmersionJKPowerSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AgreeOfCore", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPullCubicalOfIso", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ArcWitPointEqOfIso", "via": ["statement"]}
-{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ArcWitMemRangeJKOfMemRangeJ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ObjPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DataRigidTorsionOfDataRigid", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsOpenImmersionJKPowerSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AgreeOfCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsPullCubicalOfIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ArcWitPointEqOfIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ArcObj.point_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_NormCountBounded_liminf_le_limsup_of_le_cf5c6937eaf9", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBirationalCoordinates", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_NormCountBounded_liminf_le_limsup_of_le_cf5c6937eaf9", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_NormCountBounded_liminf_le_limsup_of_le_cf5c6937eaf9", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_CharacterNondegenerate", "via": ["solution", "statement"]}

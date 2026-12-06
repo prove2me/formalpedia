@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ab.Thm_GlobalTheory_CompHS_FunDer_lift_eq
 -- name    : GlobalTheory.CompHS.FunDer.lift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:44:58.098639+00:00
 -- url     : https://prove2.me/theorems/c8ab20ff-f56f-5a36-b333-21e4055846a7

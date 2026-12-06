@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c1.Thm_Kyprianou_Ch09_Games_twoPenaltyRegimesExplicitTerminalV1
 -- name    : Kyprianou.Ch09.Games.twoPenaltyRegimesExplicitTerminalV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T21:23:40.572485+00:00
 -- url     : https://prove2.me/theorems/44c1eb6a-9f34-5783-83fb-e7e9f6cac3b0

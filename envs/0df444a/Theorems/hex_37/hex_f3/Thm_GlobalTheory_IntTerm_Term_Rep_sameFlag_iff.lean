@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f3.Thm_GlobalTheory_IntTerm_Term_Rep_sameFlag_iff
 -- name    : GlobalTheory.IntTerm.Term.Rep.sameFlag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:11.02169+00:00
 -- url     : https://prove2.me/theorems/37f3e662-f4b6-5524-9cd1-072b115816b4

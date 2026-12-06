@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1a.Thm_GlobalTheory_bigCell_density_eq
 -- name    : GlobalTheory.bigCell_density_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:42.03595+00:00
 -- url     : https://prove2.me/theorems/e91a0931-36f1-5e55-b941-08ea5f9af5a4

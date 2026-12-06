@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b9.Thm_Kyprianou_Ch09_Games_sourceLowPutThresholdV1
 -- name    : Kyprianou.Ch09.Games.sourceLowPutThresholdV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T21:23:05.397809+00:00
 -- url     : https://prove2.me/theorems/04b96a92-a85c-5cf4-b269-58de844ef326

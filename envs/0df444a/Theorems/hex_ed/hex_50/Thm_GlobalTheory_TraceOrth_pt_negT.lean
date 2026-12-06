@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_50.Thm_GlobalTheory_TraceOrth_pt_negT
 -- name    : GlobalTheory.TraceOrth.pt_negT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:43:37.582067+00:00
 -- url     : https://prove2.me/theorems/ed5054dc-8d50-5367-9492-06b1ce804eef

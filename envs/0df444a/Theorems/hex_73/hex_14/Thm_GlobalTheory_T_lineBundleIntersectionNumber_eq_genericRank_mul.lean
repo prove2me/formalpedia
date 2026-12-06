@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_14.Thm_GlobalTheory_T_lineBundleIntersectionNumber_eq_genericRank_mul
 -- name    : GlobalTheory.T.lineBundleIntersectionNumber_eq_genericRank_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T22:57:41.016744+00:00
 -- url     : https://prove2.me/theorems/73142c70-d26f-5b73-a77d-a2a356659a02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_23.Thm_GlobalTheory_cls_canonLB_baseChange
 -- name    : GlobalTheory.cls_canonLB_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:18.198551+00:00
 -- url     : https://prove2.me/theorems/6223e6de-2727-56cb-999d-6aaf0a35094f

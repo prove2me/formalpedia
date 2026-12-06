@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1b.Thm_PositivityTheory_ThKEnd_Two_uniq_sub
 -- name    : PositivityTheory.ThKEnd.Two.uniq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:56.389647+00:00
 -- url     : https://prove2.me/theorems/c71b6fbc-7299-5ff4-b40c-70e3e2697fdb

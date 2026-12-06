@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_22.Thm_GlobalTheory_UnitaryDense_generic_vanish
 -- name    : GlobalTheory.UnitaryDense.generic_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:41.57306+00:00
 -- url     : https://prove2.me/theorems/8c225f79-1c59-526c-af3b-bf59340773bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d9.Thm_PositivityTheory_Rg_Rs_InductionInStages_mem_indForms_of_slices
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.mem_indForms_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:48.869831+00:00
 -- url     : https://prove2.me/theorems/96d930c2-9776-5238-8dad-19ea96a098d6

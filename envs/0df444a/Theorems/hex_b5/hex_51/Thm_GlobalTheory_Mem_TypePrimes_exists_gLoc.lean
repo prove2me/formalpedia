@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_51.Thm_GlobalTheory_Mem_TypePrimes_exists_gLoc
 -- name    : GlobalTheory.Mem.TypePrimes.exists_gLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:02:21.76364+00:00
 -- url     : https://prove2.me/theorems/b5515131-cb80-5275-90d5-b238adfa41df

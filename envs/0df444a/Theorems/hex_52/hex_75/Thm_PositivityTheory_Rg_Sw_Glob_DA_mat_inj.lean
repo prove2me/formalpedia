@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_75.Thm_PositivityTheory_Rg_Sw_Glob_DA_mat_inj
 -- name    : PositivityTheory.Rg.Sw.Glob.DA.mat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:07.441222+00:00
 -- url     : https://prove2.me/theorems/52757a7b-7f38-5fcc-92ac-01fb285ec77d

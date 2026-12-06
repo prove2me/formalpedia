@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c0.Thm_PositivityTheory_RgUd_Form_U_Lift2_locB
 -- name    : PositivityTheory.RgUd.Form.U.Lift2.locB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:04:55.99622+00:00
 -- url     : https://prove2.me/theorems/98c02270-306a-5743-9378-9b58ca96ea58

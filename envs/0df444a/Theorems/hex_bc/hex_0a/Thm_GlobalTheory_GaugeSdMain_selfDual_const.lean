@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0a.Thm_GlobalTheory_GaugeSdMain_selfDual_const
 -- name    : GlobalTheory.GaugeSdMain.selfDual_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:27:07.136832+00:00
 -- url     : https://prove2.me/theorems/bc0a6047-ae3e-5464-a01b-a196c4602995

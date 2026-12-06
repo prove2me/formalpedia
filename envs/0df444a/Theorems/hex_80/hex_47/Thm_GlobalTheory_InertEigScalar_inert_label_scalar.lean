@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_47.Thm_GlobalTheory_InertEigScalar_inert_label_scalar
 -- name    : GlobalTheory.InertEigScalar.inert_label_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:56:15.640206+00:00
 -- url     : https://prove2.me/theorems/804738bf-de13-5ba2-909c-d9ea6f4761e0

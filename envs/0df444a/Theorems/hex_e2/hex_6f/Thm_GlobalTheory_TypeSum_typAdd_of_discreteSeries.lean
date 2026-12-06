@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6f.Thm_GlobalTheory_TypeSum_typAdd_of_discreteSeries
 -- name    : GlobalTheory.TypeSum.typAdd_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:38.073866+00:00
 -- url     : https://prove2.me/theorems/e26fe970-cf8b-578d-8cc5-1d453147ceac

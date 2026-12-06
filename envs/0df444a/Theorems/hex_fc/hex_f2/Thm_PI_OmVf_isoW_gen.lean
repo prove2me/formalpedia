@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f2.Thm_PI_OmVf_isoW_gen
 -- name    : PI.OmVf.isoW_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:57:48.011486+00:00
 -- url     : https://prove2.me/theorems/fcf2c377-bc32-5352-af37-deb1f50d629d

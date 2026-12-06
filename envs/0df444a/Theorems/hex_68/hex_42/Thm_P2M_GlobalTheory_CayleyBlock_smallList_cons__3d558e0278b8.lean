@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_42.Thm_P2M_GlobalTheory_CayleyBlock_smallList_cons__3d558e0278b8
 -- name    : P2M_GlobalTheory_CayleyBlock_smallList_cons__3d558e0278b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:03.182547+00:00
 -- url     : https://prove2.me/theorems/68420450-20d1-5894-be5f-da36f1ed8f0a

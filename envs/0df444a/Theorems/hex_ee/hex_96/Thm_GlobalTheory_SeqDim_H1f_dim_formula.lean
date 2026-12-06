@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_96.Thm_GlobalTheory_SeqDim_H1f_dim_formula
 -- name    : GlobalTheory.SeqDim.H1f_dim_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:52:24.850596+00:00
 -- url     : https://prove2.me/theorems/ee962c3e-43df-5a68-9cef-c83f13c30843

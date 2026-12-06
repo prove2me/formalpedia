@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c3.Thm_PositivityTheory_Rg_Sw_HSt_farId_of
 -- name    : PositivityTheory.Rg.Sw.HSt.farId_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:28.075358+00:00
 -- url     : https://prove2.me/theorems/dbc31450-fb46-5759-b7f4-fe4b648ed039

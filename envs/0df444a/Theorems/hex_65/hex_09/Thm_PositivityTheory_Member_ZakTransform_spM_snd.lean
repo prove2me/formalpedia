@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_09.Thm_PositivityTheory_Member_ZakTransform_spM_snd
 -- name    : PositivityTheory.Member.ZakTransform.spM_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:18.595112+00:00
 -- url     : https://prove2.me/theorems/6509a39b-270f-50c1-be0b-522b67cab793

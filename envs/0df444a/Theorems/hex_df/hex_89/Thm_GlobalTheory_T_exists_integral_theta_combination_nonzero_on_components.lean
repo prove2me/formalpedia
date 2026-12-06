@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_89.Thm_GlobalTheory_T_exists_integral_theta_combination_nonzero_on_components
 -- name    : GlobalTheory.T.exists_integral_theta_combination_nonzero_on_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:31:16.563197+00:00
 -- url     : https://prove2.me/theorems/df890499-4124-5675-b748-836bab976dad

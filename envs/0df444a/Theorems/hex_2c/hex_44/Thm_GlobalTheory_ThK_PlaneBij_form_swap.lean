@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_44.Thm_GlobalTheory_ThK_PlaneBij_form_swap
 -- name    : GlobalTheory.ThK.PlaneBij.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:22.381647+00:00
 -- url     : https://prove2.me/theorems/2c44c9ab-4bd8-5f58-897c-4df036a06329

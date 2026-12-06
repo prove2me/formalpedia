@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_07.Thm_GlobalTheory_DblEval_ConjLoc_conj_mem_SB
 -- name    : GlobalTheory.DblEval.ConjLoc.conj_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:08.963099+00:00
 -- url     : https://prove2.me/theorems/a807070f-e6f5-5485-9502-f60bdc17044c

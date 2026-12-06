@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_36.Thm_GlobalTheory_AboveL_Model_restricts_sp
 -- name    : GlobalTheory.AboveL.Model.restricts_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:50:14.773101+00:00
 -- url     : https://prove2.me/theorems/1d36ce4a-d809-52b6-a4bf-447cb708f9e1

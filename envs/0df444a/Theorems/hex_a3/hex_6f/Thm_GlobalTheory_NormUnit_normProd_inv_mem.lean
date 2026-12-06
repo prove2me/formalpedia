@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6f.Thm_GlobalTheory_NormUnit_normProd_inv_mem
 -- name    : GlobalTheory.NormUnit.normProd_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:05:10.875631+00:00
 -- url     : https://prove2.me/theorems/a36f7702-aea3-5cc9-9bc5-9e25e520ef0b

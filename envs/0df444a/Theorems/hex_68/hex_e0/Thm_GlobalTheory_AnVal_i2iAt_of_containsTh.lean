@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e0.Thm_GlobalTheory_AnVal_i2iAt_of_containsTh
 -- name    : GlobalTheory.AnVal.i2iAt_of_containsTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T02:10:15.148482+00:00
 -- url     : https://prove2.me/theorems/68e0b894-d8ee-57a3-9027-4b588c7a43c8

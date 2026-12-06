@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4d.Thm_GlobalTheory_CompanionTheory_UnitaryWitt_unitary_hyperbolic_basis
 -- name    : GlobalTheory.CompanionTheory.UnitaryWitt.unitary_hyperbolic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:47:19.547483+00:00
 -- url     : https://prove2.me/theorems/6b4d41d3-2467-5209-a691-d9fee3a990b0

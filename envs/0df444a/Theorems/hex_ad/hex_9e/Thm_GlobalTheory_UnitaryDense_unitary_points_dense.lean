@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9e.Thm_GlobalTheory_UnitaryDense_unitary_points_dense
 -- name    : GlobalTheory.UnitaryDense.unitary_points_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:13.380618+00:00
 -- url     : https://prove2.me/theorems/ad9e731f-5d58-5dc7-9045-f4332f59e0d5

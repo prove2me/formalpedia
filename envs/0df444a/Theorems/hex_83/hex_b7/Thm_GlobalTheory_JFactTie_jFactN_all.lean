@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b7.Thm_GlobalTheory_JFactTie_jFactN_all
 -- name    : GlobalTheory.JFactTie.jFactN_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:28:48.830944+00:00
 -- url     : https://prove2.me/theorems/83b7a416-5444-57c7-a704-8412f68c7ec2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_88.Thm_GlobalTheory_Hk3_HoweG_gramClass_sum_mem_span_selfDual_vac
 -- name    : GlobalTheory.Hk3.HoweG.gramClass_sum_mem_span_selfDual_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T07:14:49.790615+00:00
 -- url     : https://prove2.me/theorems/ef88c826-3e4f-5d14-a2ef-64b7ad42cde0

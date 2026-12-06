@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0b.Thm_GlobalTheory_CompanionTheory_RmHol_Rm_one
 -- name    : GlobalTheory.CompanionTheory.RmHol.Rm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:11.524195+00:00
 -- url     : https://prove2.me/theorems/e70bea95-e049-5015-9704-1019ed8dd58a

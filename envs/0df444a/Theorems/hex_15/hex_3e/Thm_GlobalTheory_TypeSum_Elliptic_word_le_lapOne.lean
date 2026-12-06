@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3e.Thm_GlobalTheory_TypeSum_Elliptic_word_le_lapOne
 -- name    : GlobalTheory.TypeSum.Elliptic.word_le_lapOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:52.586392+00:00
 -- url     : https://prove2.me/theorems/153e43c1-1dd8-5df6-9bc2-9002c9922559

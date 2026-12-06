@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d1.Thm_GlobalTheory_hasDSComp_of_trace_ne_zero
 -- name    : GlobalTheory.hasDSComp_of_trace_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T17:26:33.736576+00:00
 -- url     : https://prove2.me/theorems/81d1a4b4-ba66-5b17-9648-70c434d95af9

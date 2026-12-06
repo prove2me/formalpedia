@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9a.Thm_GlobalTheory_ModelRelCompare_move_unique
 -- name    : GlobalTheory.ModelRelCompare.move_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:39:14.19083+00:00
 -- url     : https://prove2.me/theorems/f49a2c02-2412-570f-a9fc-238ca047422b

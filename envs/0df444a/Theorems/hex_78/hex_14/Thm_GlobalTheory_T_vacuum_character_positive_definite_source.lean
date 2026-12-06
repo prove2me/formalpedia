@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_14.Thm_GlobalTheory_T_vacuum_character_positive_definite_source
 -- name    : GlobalTheory.T.vacuum_character_positive_definite_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:45.898397+00:00
 -- url     : https://prove2.me/theorems/78146617-56e4-588f-b171-a0bf5f384f10

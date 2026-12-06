@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_14.Thm_PositivityTheory_Rg_Sw_Glob_DA_compAt_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.DA.compAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:59.684359+00:00
 -- url     : https://prove2.me/theorems/d4142e55-1eba-5061-b6f9-1ae047620983

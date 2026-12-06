@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_16.Thm_Kyprianou_Ch09_sourceSpectrallyNegativeModelToChapterEightV1
 -- name    : Kyprianou.Ch09.sourceSpectrallyNegativeModelToChapterEightV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T19:55:08.43496+00:00
 -- url     : https://prove2.me/theorems/e1166fa7-ee54-5deb-bda0-2c2815c2a2f6

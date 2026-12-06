@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_68.Thm_UpperTheory_nonempty_localWeilData_decompositionGroup_of_mem_place
 -- name    : UpperTheory.nonempty_localWeilData_decompositionGroup_of_mem_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:14:25.717771+00:00
 -- url     : https://prove2.me/theorems/aa6887e1-3a95-598c-818f-e58fd1e6bc0f

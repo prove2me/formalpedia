@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3c.Thm_GlobalTheory_DimFull_evC_single
 -- name    : GlobalTheory.DimFull.evC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:11.653342+00:00
 -- url     : https://prove2.me/theorems/9d3ce362-2b2e-5833-a4d9-5e14761b7f8d

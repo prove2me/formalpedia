@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a4.Thm_GlobalTheory_TwU_map_mem_homLat_of_mem_YYl
 -- name    : GlobalTheory.TwU.map_mem_homLat_of_mem_YYl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:50.665624+00:00
 -- url     : https://prove2.me/theorems/32a4dfc8-d31a-5dcc-9e7a-75a0a3294663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_38.Thm_PvsNP_bounded_positive_values_with_fixed_outside_factorizations
 -- name    : PvsNP.bounded_positive_values_with_fixed_outside_factorizations
--- status  : Open
+-- status  : Proved
 -- author  : @Jie Luo
 -- created : 2026-12-05T23:47:00.843592+00:00
 -- url     : https://prove2.me/theorems/0838671f-0d4e-5c4d-b98c-6ad5e166acdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2f.Thm_Formalism_L2_GlobalTheoryTheory_Br_stabiliser_bijective_self_dual
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.stabiliser_bijective_self_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T21:04:28.974567+00:00
 -- url     : https://prove2.me/theorems/c72f7eb5-70e3-57a3-8660-0ccca483e101

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_db.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_Scale_sw_free_scale
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.Scale.sw_free_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:53:21.293254+00:00
 -- url     : https://prove2.me/theorems/b9db1935-fa6e-5650-a36c-39eb96c222ba

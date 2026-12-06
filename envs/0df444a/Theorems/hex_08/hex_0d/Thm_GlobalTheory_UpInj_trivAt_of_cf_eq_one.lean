@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0d.Thm_GlobalTheory_UpInj_trivAt_of_cf_eq_one
 -- name    : GlobalTheory.UpInj.trivAt_of_cf_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:53.092205+00:00
 -- url     : https://prove2.me/theorems/080d997e-4942-59b6-8815-3207e22b3ec2

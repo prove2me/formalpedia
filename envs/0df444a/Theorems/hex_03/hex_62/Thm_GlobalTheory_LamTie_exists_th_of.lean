@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_62.Thm_GlobalTheory_LamTie_exists_th_of
 -- name    : GlobalTheory.LamTie.exists_th_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T03:22:02.693482+00:00
 -- url     : https://prove2.me/theorems/03627ff0-3cb9-5ff7-8f58-4f2c07f6ec41

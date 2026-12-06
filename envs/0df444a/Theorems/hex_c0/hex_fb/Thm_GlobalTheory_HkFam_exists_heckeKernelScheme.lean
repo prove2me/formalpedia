@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fb.Thm_GlobalTheory_HkFam_exists_heckeKernelScheme
 -- name    : GlobalTheory.HkFam.exists_heckeKernelScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T02:25:07.745583+00:00
 -- url     : https://prove2.me/theorems/c0fb4d97-57e2-5140-8a9f-63d5956c0fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a0.Thm_GlobalTheory_AdTh_MovedDatumCore_moved_datum_core
 -- name    : GlobalTheory.AdTh.MovedDatumCore.moved_datum_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T14:19:37.773396+00:00
 -- url     : https://prove2.me/theorems/32a0986a-0229-53ae-870e-1bf25369abd4

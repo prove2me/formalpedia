@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a3.Thm_GlobalTheory_T_unfoldedDatum_ne_zero_iff_doubleCoset
 -- name    : GlobalTheory.T.unfoldedDatum_ne_zero_iff_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T00:18:35.532861+00:00
 -- url     : https://prove2.me/theorems/32a3971f-9a0a-5192-b087-d29ee3b1eda5

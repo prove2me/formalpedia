@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fc.Thm_GlobalTheory_RecPkg_exists_package
 -- name    : GlobalTheory.RecPkg.exists_package
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:02:48.547783+00:00
 -- url     : https://prove2.me/theorems/2ffcd673-906c-5899-99b8-35e6c75628f1

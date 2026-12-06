@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ee.Thm_GlobalTheory_LevelRigid_halfToFullTorsion
 -- name    : GlobalTheory.LevelRigid.halfToFullTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:23:14.635063+00:00
 -- url     : https://prove2.me/theorems/ffee159f-8dc4-5836-ad1f-7dc2d2780221

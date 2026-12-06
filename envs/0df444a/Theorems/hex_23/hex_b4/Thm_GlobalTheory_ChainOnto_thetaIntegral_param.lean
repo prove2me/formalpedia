@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b4.Thm_GlobalTheory_ChainOnto_thetaIntegral_param
 -- name    : GlobalTheory.ChainOnto.thetaIntegral_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T18:19:14.412618+00:00
 -- url     : https://prove2.me/theorems/23b40d14-8c7c-51e3-b2ce-ace27f337e98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e7.Thm_GlobalTheory_ampAt_record_of_inputs
 -- name    : GlobalTheory.ampAt_record_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:09.212401+00:00
 -- url     : https://prove2.me/theorems/ece7071d-aa28-52b4-bcbc-40df442c7933

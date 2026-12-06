@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d9.Thm_GlobalTheory_FlipMatch_piW_tmul
 -- name    : GlobalTheory.FlipMatch.piW_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:58.184861+00:00
 -- url     : https://prove2.me/theorems/b1d9339a-8af4-51c5-9cb9-1282eb7f9edb

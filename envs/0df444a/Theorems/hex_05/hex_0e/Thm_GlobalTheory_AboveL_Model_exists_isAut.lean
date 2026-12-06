@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0e.Thm_GlobalTheory_AboveL_Model_exists_isAut
 -- name    : GlobalTheory.AboveL.Model.exists_isAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:51:46.820613+00:00
 -- url     : https://prove2.me/theorems/050e23e4-504e-516e-9ec0-68e5b60b012b

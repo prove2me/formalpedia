@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_98.Thm_Gp91_GlobalTheory_T_dual_tensor_bessel_moment
 -- name    : Gp91.GlobalTheory.T.dual_tensor_bessel_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:06.811343+00:00
 -- url     : https://prove2.me/theorems/cc983a25-9862-50a2-afca-9b6cbb78b1fc

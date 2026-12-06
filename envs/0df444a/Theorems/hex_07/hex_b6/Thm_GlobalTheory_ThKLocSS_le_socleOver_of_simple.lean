@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b6.Thm_GlobalTheory_ThKLocSS_le_socleOver_of_simple
 -- name    : GlobalTheory.ThKLocSS.le_socleOver_of_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:40.256714+00:00
 -- url     : https://prove2.me/theorems/07b69926-b863-5ed0-85c6-d405527d21b0

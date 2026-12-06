@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1f.Thm_UpperTheory_V_AlgRepEndIrreducible_alphaAbs
 -- name    : UpperTheory.V.AlgRepEndIrreducible.alphaAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T13:08:59.134314+00:00
 -- url     : https://prove2.me/theorems/a71fe274-259a-59c8-a895-f298e5c7786d

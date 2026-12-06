@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_11.Thm_GlobalTheory_SenMult_senLat_of_tie
 -- name    : GlobalTheory.SenMult.senLat_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:51:53.24641+00:00
 -- url     : https://prove2.me/theorems/541146d1-44da-529e-9c8b-9dfda518ef9d

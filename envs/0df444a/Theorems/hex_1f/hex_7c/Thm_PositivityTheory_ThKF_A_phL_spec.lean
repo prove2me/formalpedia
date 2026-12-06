@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7c.Thm_PositivityTheory_ThKF_A_phL_spec
 -- name    : PositivityTheory.ThKF.A.phL_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:43:58.303338+00:00
 -- url     : https://prove2.me/theorems/1f7c24ac-a0f8-573d-a0eb-cb13e2edb7fe

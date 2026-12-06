@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_GlobalTheory_zhGeo_of_semistableReduction
 -- name    : GlobalTheory.zhGeo_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T08:52:04.484909+00:00
 -- url     : https://prove2.me/theorems/e17e954a-7727-5ef8-8d24-d114a5156335

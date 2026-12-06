@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_33.Thm_GlobalTheory_VB_interNum_of_genRank_eq
 -- name    : GlobalTheory.VB.interNum_of_genRank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:27.381523+00:00
 -- url     : https://prove2.me/theorems/6233d9fe-1f66-5c88-b6c4-7de599ff7ea9

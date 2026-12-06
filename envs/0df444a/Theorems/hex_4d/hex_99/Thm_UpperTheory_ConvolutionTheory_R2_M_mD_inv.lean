@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_99.Thm_UpperTheory_ConvolutionTheory_R2_M_mD_inv
 -- name    : UpperTheory.ConvolutionTheory.R2.M.mD_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:55:50.662541+00:00
 -- url     : https://prove2.me/theorems/4d99a002-2128-5836-9bf8-33dc82b0633c

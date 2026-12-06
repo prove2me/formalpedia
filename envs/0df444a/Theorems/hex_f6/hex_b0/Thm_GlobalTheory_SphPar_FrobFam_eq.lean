@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b0.Thm_GlobalTheory_SphPar_FrobFam_eq
 -- name    : GlobalTheory.SphPar.FrobFam.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T01:33:25.924353+00:00
 -- url     : https://prove2.me/theorems/f6b012de-3567-5736-b160-5adad669adfb

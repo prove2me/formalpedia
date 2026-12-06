@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6f.Thm_GlobalTheory_AutQuot_f_true
 -- name    : GlobalTheory.AutQuot.f_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:15.788014+00:00
 -- url     : https://prove2.me/theorems/0a6f4c1c-b7ec-58f1-87e9-fb5c2fb4b001

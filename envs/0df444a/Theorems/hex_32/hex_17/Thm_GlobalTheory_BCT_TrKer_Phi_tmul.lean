@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_17.Thm_GlobalTheory_BCT_TrKer_Phi_tmul
 -- name    : GlobalTheory.BCT.TrKer.Phi_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:31.436572+00:00
 -- url     : https://prove2.me/theorems/3217f32e-7aba-54da-90b7-0f8cd8fe6c8d

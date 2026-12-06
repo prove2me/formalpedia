@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9f.Thm_P2M_UpperTheory_ConvolutionTheory_R2_M_gl_cD__eb502aeaf2f2
 -- name    : P2M_UpperTheory_ConvolutionTheory_R2_M_gl_cD__eb502aeaf2f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:05:49.644756+00:00
 -- url     : https://prove2.me/theorems/f69fd080-3133-5126-875c-efe700797ad3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7f.Thm_PositivityTheory_Member_ZakTransform_Z_lev
 -- name    : PositivityTheory.Member.ZakTransform.Z.lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:22.842199+00:00
 -- url     : https://prove2.me/theorems/7d7f9cc2-7e4e-58ce-8caf-830049fb7f12

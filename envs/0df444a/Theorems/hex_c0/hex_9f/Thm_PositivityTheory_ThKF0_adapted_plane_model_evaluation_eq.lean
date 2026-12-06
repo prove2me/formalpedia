@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9f.Thm_PositivityTheory_ThKF0_adapted_plane_model_evaluation_eq
 -- name    : PositivityTheory.ThKF0.adapted_plane_model_evaluation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:25.348115+00:00
 -- url     : https://prove2.me/theorems/c09f17a8-61d4-5676-a73c-f7d45b23e19e

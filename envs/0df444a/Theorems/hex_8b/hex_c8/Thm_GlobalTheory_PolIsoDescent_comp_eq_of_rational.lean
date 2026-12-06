@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c8.Thm_GlobalTheory_PolIsoDescent_comp_eq_of_rational
 -- name    : GlobalTheory.PolIsoDescent.comp_eq_of_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:21:06.185146+00:00
 -- url     : https://prove2.me/theorems/8bc8d349-2394-5b04-924f-42bf37bb9bf0

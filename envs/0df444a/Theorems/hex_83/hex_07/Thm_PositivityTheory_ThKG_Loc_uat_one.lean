@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_07.Thm_PositivityTheory_ThKG_Loc_uat_one
 -- name    : PositivityTheory.ThKG.Loc.uat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:22.748377+00:00
 -- url     : https://prove2.me/theorems/8307f99b-0517-55b9-801d-4cd7dfce960f

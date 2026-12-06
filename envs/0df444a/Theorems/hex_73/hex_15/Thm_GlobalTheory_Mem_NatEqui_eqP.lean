@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_15.Thm_GlobalTheory_Mem_NatEqui_eqP
 -- name    : GlobalTheory.Mem.NatEqui.eqP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T23:38:36.529624+00:00
 -- url     : https://prove2.me/theorems/73158449-b4cc-5778-a631-0ce4a1bd9ec9

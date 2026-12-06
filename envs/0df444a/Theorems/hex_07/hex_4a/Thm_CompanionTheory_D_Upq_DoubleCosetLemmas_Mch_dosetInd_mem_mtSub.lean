@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4a.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_dosetInd_mem_mtSub
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.dosetInd_mem_mtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:48:38.899856+00:00
 -- url     : https://prove2.me/theorems/074aacae-ae87-5d03-810e-9ab1fedb6b3c

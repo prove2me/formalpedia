@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a6.Thm_P2M_Formalism_FourierDecayAlt_P_WirtingerOperators_forall__ofFn_e5dd56514bfd
 -- name    : P2M_Formalism_FourierDecayAlt_P_WirtingerOperators_forall__ofFn_e5dd56514bfd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:49:20.23038+00:00
 -- url     : https://prove2.me/theorems/e1a6a06f-5d7c-5d27-8df4-146300aa9dc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b0.Thm_PositivityTheory_SA_cut_rat
 -- name    : PositivityTheory.SA.cut_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:58:55.99148+00:00
 -- url     : https://prove2.me/theorems/20b0a24e-aac5-5bc4-ad2a-fab2bdfdb028

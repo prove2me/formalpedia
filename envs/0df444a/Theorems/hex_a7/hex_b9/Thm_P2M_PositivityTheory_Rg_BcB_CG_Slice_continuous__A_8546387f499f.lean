@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b9.Thm_P2M_PositivityTheory_Rg_BcB_CG_Slice_continuous__A_8546387f499f
 -- name    : P2M_PositivityTheory_Rg_BcB_CG_Slice_continuous__A_8546387f499f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:26.489893+00:00
 -- url     : https://prove2.me/theorems/a7b93156-2836-50b4-99be-b663ed23d535

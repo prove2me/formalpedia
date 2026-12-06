@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d4.Thm_PositivityTheory_RgGu_SRC_SrPerm_exists_perm_of_cell
 -- name    : PositivityTheory.RgGu.SRC.SrPerm.exists_perm_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:14:04.588486+00:00
 -- url     : https://prove2.me/theorems/62d4482e-2728-57a4-ba7d-f51ac9bef6a4

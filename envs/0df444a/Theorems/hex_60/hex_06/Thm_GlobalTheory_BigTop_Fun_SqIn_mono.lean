@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_06.Thm_GlobalTheory_BigTop_Fun_SqIn_mono
 -- name    : GlobalTheory.BigTop.Fun.SqIn.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:29.119578+00:00
 -- url     : https://prove2.me/theorems/60060227-ac71-5879-9ee5-b67e38e0b1b7

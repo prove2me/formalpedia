@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bf.Thm_PositivityTheory_Mix_Adapt_exists_model
 -- name    : PositivityTheory.Mix.Adapt.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T21:02:30.476123+00:00
 -- url     : https://prove2.me/theorems/6bbfe619-5b9e-56e0-a12f-858ba3cf3b52

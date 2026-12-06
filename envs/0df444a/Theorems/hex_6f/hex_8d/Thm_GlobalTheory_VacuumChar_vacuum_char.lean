@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_8d.Thm_GlobalTheory_VacuumChar_vacuum_char
 -- name    : GlobalTheory.VacuumChar.vacuum_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:16:34.099+00:00
 -- url     : https://prove2.me/theorems/6f8dba44-2607-57dc-a27c-66b3a9d5d2d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3c.Thm_GlobalTheory_BCT_TrKer_splitFin_mul
 -- name    : GlobalTheory.BCT.TrKer.splitFin_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:38.148277+00:00
 -- url     : https://prove2.me/theorems/553cf54c-a5e1-5bf3-b59b-e2fb986ac26e

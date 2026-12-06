@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5e.Thm_GlobalTheory_BSP_ApproxRoot_sub_mem_pow
 -- name    : GlobalTheory.BSP.ApproxRoot.sub_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:17:07.690804+00:00
 -- url     : https://prove2.me/theorems/665eea4e-032a-5985-a81b-f6fe0d7f95bc

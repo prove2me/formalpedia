@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_86.Thm_UpperTheory_V_Z_Kato_Sym_PC_eqv
 -- name    : UpperTheory.V.Z.Kato.Sym.PC.eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T16:12:29.181912+00:00
 -- url     : https://prove2.me/theorems/2186416c-b0bf-5db5-b1c0-371a654c166c

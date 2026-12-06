@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_19.Thm_GlobalTheory_TensorContraction_eq_of_contrL
 -- name    : GlobalTheory.TensorContraction.eq_of_contrL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:09.443789+00:00
 -- url     : https://prove2.me/theorems/2e198659-2d81-5e2d-957e-d2666e58cbf6

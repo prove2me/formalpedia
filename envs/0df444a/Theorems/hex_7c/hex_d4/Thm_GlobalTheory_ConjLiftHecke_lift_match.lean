@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d4.Thm_GlobalTheory_ConjLiftHecke_lift_match
 -- name    : GlobalTheory.ConjLiftHecke.lift_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:47:05.791144+00:00
 -- url     : https://prove2.me/theorems/7cd443da-503c-58d5-a11b-2c445309fcdf

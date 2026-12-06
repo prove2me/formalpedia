@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_dd.Thm_UpperTheory_ConvolutionTheory_R2_M_cD_sq
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cD_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:38.649936+00:00
 -- url     : https://prove2.me/theorems/dddd4b9b-e1a1-53b2-be59-3ed3d6776925

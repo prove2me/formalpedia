@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5c.Thm_GlobalTheory_ZH_GoodOut_endo_and_isoExt
 -- name    : GlobalTheory.ZH.GoodOut.endo_and_isoExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:07.942699+00:00
 -- url     : https://prove2.me/theorems/fc5cebb5-9be5-5fa9-bbc3-9d9bc44cbf15

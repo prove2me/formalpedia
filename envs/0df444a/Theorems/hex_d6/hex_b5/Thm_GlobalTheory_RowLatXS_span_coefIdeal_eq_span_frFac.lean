@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_GlobalTheory_RowLatXS_span_coefIdeal_eq_span_frFac
 -- name    : GlobalTheory.RowLatXS.span_coefIdeal_eq_span_frFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T07:24:58.196566+00:00
 -- url     : https://prove2.me/theorems/d6b50b5f-474f-5353-bd53-9b93a5f9ff3c

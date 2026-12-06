@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_64.Thm_PhaseCut_Stable_Vpar_isMin14
 -- name    : PhaseCut.Stable.Vpar_isMin14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:39:16.151685+00:00
 -- url     : https://prove2.me/theorems/c464d8a1-85b5-47b6-a29c-d51deed9a0b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f6.Thm_GlobalTheory_CrisPeriods_periods_over_Acris
 -- name    : GlobalTheory.CrisPeriods.periods_over_Acris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:23:47.118702+00:00
 -- url     : https://prove2.me/theorems/45f6229f-c806-5d11-af19-7db05070eeb0

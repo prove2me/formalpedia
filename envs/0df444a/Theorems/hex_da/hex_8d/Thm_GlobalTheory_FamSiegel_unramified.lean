@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8d.Thm_GlobalTheory_FamSiegel_unramified
 -- name    : GlobalTheory.FamSiegel.unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:10:06.393966+00:00
 -- url     : https://prove2.me/theorems/da8d6052-ac9a-5f99-a0ea-e918459e2c86

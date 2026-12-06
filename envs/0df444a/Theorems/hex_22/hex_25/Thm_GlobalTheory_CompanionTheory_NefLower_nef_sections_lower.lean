@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_25.Thm_GlobalTheory_CompanionTheory_NefLower_nef_sections_lower
 -- name    : GlobalTheory.CompanionTheory.NefLower.nef_sections_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T02:56:23.005571+00:00
 -- url     : https://prove2.me/theorems/222567ae-02f6-5bdd-b7ef-6eabbfd4ab91

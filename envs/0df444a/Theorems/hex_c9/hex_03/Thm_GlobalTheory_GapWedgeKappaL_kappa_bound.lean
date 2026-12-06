@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_03.Thm_GlobalTheory_GapWedgeKappaL_kappa_bound
 -- name    : GlobalTheory.GapWedgeKappaL.kappa_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T03:18:41.790488+00:00
 -- url     : https://prove2.me/theorems/c903a8d4-cec3-523b-aa19-fe9fa49459d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_1b.Thm_GlobalTheory_pow_mul_sub_mem_of_roots_mod_pow
 -- name    : GlobalTheory.pow_mul_sub_mem_of_roots_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:17.572155+00:00
 -- url     : https://prove2.me/theorems/e31b44c3-f9ba-59f8-85a4-2d311f0e5f4c

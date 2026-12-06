@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_Kyprianou_Ch09_Games_sourceHighPutGameV1
 -- name    : Kyprianou.Ch09.Games.sourceHighPutGameV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T21:22:48.58038+00:00
 -- url     : https://prove2.me/theorems/44344f11-8540-52f5-8949-cb6a21ffd45f

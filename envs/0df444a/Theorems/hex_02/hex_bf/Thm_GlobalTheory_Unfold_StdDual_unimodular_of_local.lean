@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bf.Thm_GlobalTheory_Unfold_StdDual_unimodular_of_local
 -- name    : GlobalTheory.Unfold.StdDual.unimodular_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:50:25.077651+00:00
 -- url     : https://prove2.me/theorems/02bfbf08-7a84-5904-b0dd-21b7930af577

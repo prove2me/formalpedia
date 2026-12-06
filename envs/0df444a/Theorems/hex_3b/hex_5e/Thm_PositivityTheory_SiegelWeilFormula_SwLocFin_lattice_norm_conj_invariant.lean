@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5e.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_lattice_norm_conj_invariant
 -- name    : PositivityTheory.SiegelWeilFormula.SwLocFin.lattice_norm_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T18:00:40.197242+00:00
 -- url     : https://prove2.me/theorems/3b5efc76-68f5-52ff-a35e-a3b997e5b1b5

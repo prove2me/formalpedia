@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_18.Thm_GlobalTheory_ThetaParsevalInner_setIntegral_eq_zero_of_twist
 -- name    : GlobalTheory.ThetaParsevalInner.setIntegral_eq_zero_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:15.451946+00:00
 -- url     : https://prove2.me/theorems/1318641a-ac00-5c8f-b5bb-702e47e8cc0f

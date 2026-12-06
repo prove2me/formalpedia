@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9c.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_arch_part
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.arch_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:37.139639+00:00
 -- url     : https://prove2.me/theorems/c39c3ad3-96c7-5954-a97e-b5c2d06a98bd

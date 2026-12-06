@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_dc.Thm_GlobalTheory_SupFull_bdd_mem_span_shortGen
 -- name    : GlobalTheory.SupFull.bdd_mem_span_shortGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:22:00.423077+00:00
 -- url     : https://prove2.me/theorems/fbdcc5c2-6ff1-51c7-8fee-0d1870a9d5b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1c.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_cf_one
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.cf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:42.500862+00:00
 -- url     : https://prove2.me/theorems/7e1c4778-23f5-500b-820a-79cdb736f486

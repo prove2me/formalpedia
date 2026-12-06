@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7a.Thm_GlobalTheory_StdUnn_Model_blockMatrixTwoByTwoFin_injective
 -- name    : GlobalTheory.StdUnn.Model.blockMatrixTwoByTwoFin_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:32:41.881541+00:00
 -- url     : https://prove2.me/theorems/977a7e4c-e2bf-500e-9117-42a9eabae726

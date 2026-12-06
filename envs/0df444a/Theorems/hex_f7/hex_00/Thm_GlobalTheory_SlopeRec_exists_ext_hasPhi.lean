@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_00.Thm_GlobalTheory_SlopeRec_exists_ext_hasPhi
 -- name    : GlobalTheory.SlopeRec.exists_ext_hasPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:41:34.645485+00:00
 -- url     : https://prove2.me/theorems/f7002a2b-e0ea-5377-a86b-9ad5b0c9f366

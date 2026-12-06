@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_10.Thm_GroundTheory_Automorphic_GJStandardL_exists_archBump
 -- name    : GroundTheory.Automorphic.GJStandardL.exists_archBump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T22:53:38.534938+00:00
 -- url     : https://prove2.me/theorems/8a10e0f7-15bf-5f11-8a7b-17f112b0150a

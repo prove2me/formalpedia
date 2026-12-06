@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_97.Thm_GlobalTheory_HeisLineF_symplOHF_add_left
 -- name    : GlobalTheory.HeisLineF.symplOHF_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:35:11.711149+00:00
 -- url     : https://prove2.me/theorems/8e971ca0-f9e8-535c-aa12-f94df20a0634

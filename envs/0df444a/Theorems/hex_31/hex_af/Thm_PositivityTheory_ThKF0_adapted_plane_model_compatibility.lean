@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_af.Thm_PositivityTheory_ThKF0_adapted_plane_model_compatibility
 -- name    : PositivityTheory.ThKF0.adapted_plane_model_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:29.379082+00:00
 -- url     : https://prove2.me/theorems/31afcbc9-e3e8-58b0-8935-4ad5feddb255

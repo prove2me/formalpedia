@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_dc.Thm_PositivityTheory_KCo_nu_statement
 -- name    : PositivityTheory.KCo.nu_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:09:03.041639+00:00
 -- url     : https://prove2.me/theorems/fedc04d4-70da-5652-89ea-7cf153797b11

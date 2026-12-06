@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f6.Thm_GlobalTheory_PullExpansion_expands_pull_of_four_le
 -- name    : GlobalTheory.PullExpansion.expands_pull_of_four_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:11:09.823006+00:00
 -- url     : https://prove2.me/theorems/68f644da-334e-5e16-8a5d-8911ed9ecf43

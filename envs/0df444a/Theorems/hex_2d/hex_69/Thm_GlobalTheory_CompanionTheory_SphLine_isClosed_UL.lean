@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_69.Thm_GlobalTheory_CompanionTheory_SphLine_isClosed_UL
 -- name    : GlobalTheory.CompanionTheory.SphLine.isClosed_UL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:32.452897+00:00
 -- url     : https://prove2.me/theorems/2d697a62-c635-50ec-ad16-a0ca0bb541ba

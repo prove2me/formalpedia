@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8a.Thm_OAI_Computability_BorderVNP_ProvedStretch_hasProfileShortening_iff_paid
 -- name    : OAI.Computability.BorderVNP.ProvedStretch.hasProfileShortening_iff_paid
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-12-05T19:37:57.860945+00:00
 -- url     : https://prove2.me/theorems/6e8a5319-1912-5489-b9a1-54f7fef9437f

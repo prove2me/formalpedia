@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ce.Thm_GlobalTheory_CompanionTheory_NefSections_finrank_secOver_nsmul_le
 -- name    : GlobalTheory.CompanionTheory.NefSections.finrank_secOver_nsmul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:47:01.666049+00:00
 -- url     : https://prove2.me/theorems/37cec4b7-9393-5897-b3de-de3b327648a6

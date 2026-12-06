@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e7.Thm_GlobalTheory_SplitHomOnto_honto
 -- name    : GlobalTheory.SplitHomOnto.honto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T11:15:12.200152+00:00
 -- url     : https://prove2.me/theorems/4ce79b15-241b-5df7-a9cd-6150eee62ab4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_15.Thm_PositivityTheory_Rg_Rs_InductionInStages_tw_unip_inv
 -- name    : PositivityTheory.Rg.Rs.InductionInStages.tw_unip_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:40.12667+00:00
 -- url     : https://prove2.me/theorems/c2153dcc-b837-58a7-be47-afa0c9ea51f5

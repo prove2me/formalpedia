@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e0.Thm_GlobalTheory_TrEllMeas_exists_equiv
 -- name    : GlobalTheory.TrEllMeas.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T11:44:49.596139+00:00
 -- url     : https://prove2.me/theorems/efe0c91d-e525-51f3-9280-d8a9537f912e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e0.Thm_GlobalTheory_WeilConj_exists_conj_weilDatum
 -- name    : GlobalTheory.WeilConj.exists_conj_weilDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:15:28.061991+00:00
 -- url     : https://prove2.me/theorems/06e05487-8da7-5b11-b10c-66c8084a2a0d

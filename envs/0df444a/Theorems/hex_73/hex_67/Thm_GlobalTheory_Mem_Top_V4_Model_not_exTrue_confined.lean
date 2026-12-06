@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_67.Thm_GlobalTheory_Mem_Top_V4_Model_not_exTrue_confined
 -- name    : GlobalTheory.Mem.Top.V4.Model.not_exTrue_confined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:18:46.679217+00:00
 -- url     : https://prove2.me/theorems/7367f3ba-04a6-5a42-afc7-1b07f18cc582

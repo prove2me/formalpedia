@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_31.Thm_GlobalTheory_HeisSchA_rho_mem_schA
 -- name    : GlobalTheory.HeisSchA.rho_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:59:54.449891+00:00
 -- url     : https://prove2.me/theorems/28312373-9591-5955-8449-b2fa893e61cd

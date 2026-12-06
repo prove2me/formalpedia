@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c8.Thm_GlobalTheory_curve_baseChange_two_points
 -- name    : GlobalTheory.curve_baseChange_two_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:53.284018+00:00
 -- url     : https://prove2.me/theorems/2ac8cb6e-6d80-5733-a187-49a4b0319e48

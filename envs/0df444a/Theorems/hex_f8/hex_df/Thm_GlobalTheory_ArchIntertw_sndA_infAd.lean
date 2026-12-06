@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_df.Thm_GlobalTheory_ArchIntertw_sndA_infAd
 -- name    : GlobalTheory.ArchIntertw.sndA_infAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:31.51188+00:00
 -- url     : https://prove2.me/theorems/f8df70a5-697b-5fbb-8ff7-566854bdec42

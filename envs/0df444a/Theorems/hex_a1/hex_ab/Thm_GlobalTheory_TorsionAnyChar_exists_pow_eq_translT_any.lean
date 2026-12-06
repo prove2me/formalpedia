@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ab.Thm_GlobalTheory_TorsionAnyChar_exists_pow_eq_translT_any
 -- name    : GlobalTheory.TorsionAnyChar.exists_pow_eq_translT_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:45:43.455647+00:00
 -- url     : https://prove2.me/theorems/a1aba2ff-4e1f-51d3-b8a2-48c607df052f

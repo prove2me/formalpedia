@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_fa.Thm_GlobalTheory_FinLatF_coe_opFF
 -- name    : GlobalTheory.FinLatF.coe_opFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:11.561665+00:00
 -- url     : https://prove2.me/theorems/cbfae2fd-28b9-5a08-9704-195a63633291

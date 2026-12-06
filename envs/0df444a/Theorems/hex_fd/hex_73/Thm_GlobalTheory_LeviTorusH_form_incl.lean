@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_73.Thm_GlobalTheory_LeviTorusH_form_incl
 -- name    : GlobalTheory.LeviTorusH.form_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:42:28.886757+00:00
 -- url     : https://prove2.me/theorems/fd73a35c-728d-507e-abff-1519808782a4

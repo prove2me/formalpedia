@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8b.Thm_P2M_GlobalTheory_CayleyBlock_dList_append__11eb0fe8a5cb
 -- name    : P2M_GlobalTheory_CayleyBlock_dList_append__11eb0fe8a5cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:06.616017+00:00
 -- url     : https://prove2.me/theorems/f28b8a44-60b8-54f5-b0ba-8fa9193f3ecc

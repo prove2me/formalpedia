@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1e.Thm_GlobalTheory_exists_roots_fixed_of_mem_Ine
 -- name    : GlobalTheory.exists_roots_fixed_of_mem_Ine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:01.730138+00:00
 -- url     : https://prove2.me/theorems/c01e9b60-994f-5d68-bb27-b8f260b723d3

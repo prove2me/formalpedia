@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2c.Thm_PositivityTheory_Member_ZakTransform_ep_smul
 -- name    : PositivityTheory.Member.ZakTransform.ep_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:06.365482+00:00
 -- url     : https://prove2.me/theorems/8d2c9e17-a55d-5fbf-b966-3479bf5ac6e5

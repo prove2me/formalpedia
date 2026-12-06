@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_79.hex_27.Thm_P2M_GlobalTheory_FockCompactW_evI_mul__d48164056ad5
+-- name    : P2M_GlobalTheory_FockCompactW_evI_mul__d48164056ad5
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T03:51:41.07204+00:00
+-- url     : https://prove2.me/theorems/7927b1ae-9674-51bc-abdf-d003d903e3ba
+-- title:
+--   P2 M Global Theory Fock Compact W ev I mul  d48164056ad5: P2 M Global Theory Fock Compact W ev I mul  d48164056ad5
+-- statement:
+--   The P2 M Global Theory Fock Compact W ev I mul  d48164056ad5 construction uses the P2 M Global Theory Fock Compact W ev I mul  d48164056ad5 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/CompactUnitaryPreservesPolynomialFock.lean#L40-L41
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/CompactUnitaryPreservesPolynomialFock.lean#L40-L41
+
+import Mathlib
+import Definitions.hex_27.hex_c3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HoweDualityReal_e92bbcc59ed05d18
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_38.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicSchwartzSpaceTranslateMemOfMem
+import Definitions.hex_f1.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchActionReadingsCompatible
+import Definitions.hex_fa.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchHeisenbergDerivativesExistStatement
+import Definitions.hex_a3.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergCommutingOperatorBlindToArchimedeanFibStatement
+import Definitions.hex_17.hex_08.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSchwartzArchimedeanSliceAdelicSchwartz
+import Definitions.hex_ea.hex_68.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFiniteWeightComplementaryArchimedeanSchwar
+import Definitions.hex_42.hex_68.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompactUnitaryPreservesPolynomialFock
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+noncomputable section
+open GlobalTheory GlobalTheory.FockCompactW
+open GlobalTheory.RealLift
+open scoped Classical
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {σ : E →ₐ[F] E}
+
+theorem P2M_GlobalTheory_FockCompactW_evI_mul__d48164056ad5 (a b : AF F) : evI F (a * b) = evI F a * evI F b := by sorry
+
+alias «GlobalTheory».«FockCompactW».«evI_mul'» := P2M_GlobalTheory_FockCompactW_evI_mul__d48164056ad5

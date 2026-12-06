@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_42.Thm_GlobalTheory_LeviLine_sf_inc
 -- name    : GlobalTheory.LeviLine.sf_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:44:03.703358+00:00
 -- url     : https://prove2.me/theorems/7c420fad-1105-53e2-9f32-54824e350dde

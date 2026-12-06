@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_74.Thm_GlobalTheory_ValAbove_isIntegral_of_mul_pow_mem
 -- name    : GlobalTheory.ValAbove.isIntegral_of_mul_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:58.795151+00:00
 -- url     : https://prove2.me/theorems/9b740482-c2c4-55a9-b7ea-3e05b11d0dbb

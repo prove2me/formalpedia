@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_Formalism_L2_Col_max_slope_summand_of_fock
 -- name    : Formalism.L2.Col.max_slope_summand_of_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:03:59.19053+00:00
 -- url     : https://prove2.me/theorems/0e4821fb-1549-570a-9e75-c65fe868e439

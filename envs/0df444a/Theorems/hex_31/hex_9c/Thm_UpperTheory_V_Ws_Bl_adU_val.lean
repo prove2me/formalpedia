@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9c.Thm_UpperTheory_V_Ws_Bl_adU_val
 -- name    : UpperTheory.V.Ws.Bl.adU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:13:44.660626+00:00
 -- url     : https://prove2.me/theorems/319c86b7-607a-5588-8584-871c2575ae3d

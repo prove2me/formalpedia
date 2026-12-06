@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c0.Thm_GlobalTheory_TraceLevel_twTr_level
 -- name    : GlobalTheory.TraceLevel.twTr_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:44:29.50367+00:00
 -- url     : https://prove2.me/theorems/d1c0856d-c485-5cbf-8a80-bf81052fd399

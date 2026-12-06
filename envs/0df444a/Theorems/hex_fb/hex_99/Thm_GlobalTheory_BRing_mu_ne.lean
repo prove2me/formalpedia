@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_99.Thm_GlobalTheory_BRing_mu_ne
 -- name    : GlobalTheory.BRing.mu_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:39.952363+00:00
 -- url     : https://prove2.me/theorems/fb995342-60f9-5d32-8dfd-1e914351ec5b

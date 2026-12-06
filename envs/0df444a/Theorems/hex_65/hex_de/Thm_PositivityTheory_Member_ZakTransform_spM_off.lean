@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_de.Thm_PositivityTheory_Member_ZakTransform_spM_off
 -- name    : PositivityTheory.Member.ZakTransform.spM_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:54.365476+00:00
 -- url     : https://prove2.me/theorems/65de9fac-a6c0-5a2b-88ba-acf2618542f0

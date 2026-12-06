@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f7.Thm_GlobalTheory_UU_Weight_structure_of_acts
 -- name    : GlobalTheory.UU.Weight.structure_of_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:43:38.123967+00:00
 -- url     : https://prove2.me/theorems/88f7d872-7f3e-53fb-968c-1f47bb0d931b

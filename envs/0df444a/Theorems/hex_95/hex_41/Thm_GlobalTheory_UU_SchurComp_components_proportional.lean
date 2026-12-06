@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_41.Thm_GlobalTheory_UU_SchurComp_components_proportional
 -- name    : GlobalTheory.UU.SchurComp.components_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T22:50:36.012334+00:00
 -- url     : https://prove2.me/theorems/954178e6-423b-5f55-b159-c33a086d147b

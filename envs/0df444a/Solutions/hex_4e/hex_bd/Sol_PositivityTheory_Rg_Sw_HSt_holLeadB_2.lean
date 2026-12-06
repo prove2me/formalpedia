@@ -1,0 +1,35 @@
+-- Prove2me | solution 2 for PositivityTheory.Rg.Sw.HSt.holLeadB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T03:55:20.848689+00:00
+-- url     : https://prove2.me/submissions/2756616a-cb67-49e0-85e2-eb1def10b675
+
+import Definitions.hex_1c.hex_35.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_SphericalSectionConjugationSwap
+import Definitions.hex_a0.hex_17.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_InverseFirstBlockEqAdjoint
+import Definitions.hex_c6.hex_b0.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_CrLem
+import Definitions.hex_53.hex_50.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_LocTau
+import Definitions.hex_f9.hex_b4.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_AsmH
+import Definitions.hex_2e.hex_15.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_HolLeadB
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_c9.hex_9d.Thm_Formalism_L2_Host_Frame_conj
+import Theorems.hex_36.hex_a2.Thm_PositivityTheory_Rg_Sw_HSt_asmH
+import Theorems.hex_10.hex_d2.Thm_PositivityTheory_Rg_Sw_HSt_conj
+import Theorems.hex_40.hex_5c.Thm_PositivityTheory_Rg_Sw_HSt_crLem
+import Theorems.hex_41.hex_16.Thm_PositivityTheory_Rg_Sw_HSt_locTau
+import Theorems.hex_97.hex_cc.Thm_PositivityTheory_Rg_Sw_HSt_secFz
+import Theorems.hex_94.hex_86.Thm_ReciprocityTheory_L2DbarEstimates_Ck_conj
+import Theorems.hex_4a.hex_ec.Thm_ReciprocityTheory_L2DbarEstimates_Smooth_conj
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.HSt
+namespace PositivityTheory.Rg.Sw.HSt
+theorem _root_.solution : PositivityTheory.SiegelWeilFormula.HolLead := conj (asmH locTau secFz crLem)
+end PositivityTheory.Rg.Sw.HSt

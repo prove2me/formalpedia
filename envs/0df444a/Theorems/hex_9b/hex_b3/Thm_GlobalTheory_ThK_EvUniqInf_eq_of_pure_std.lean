@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b3.Thm_GlobalTheory_ThK_EvUniqInf_eq_of_pure_std
 -- name    : GlobalTheory.ThK.EvUniqInf.eq_of_pure_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:53.936321+00:00
 -- url     : https://prove2.me/theorems/9bb32f32-f76d-57a7-a364-eae1bf76ed6e

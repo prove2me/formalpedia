@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ea.Thm_GlobalTheory_WachTensor_dualFor
 -- name    : GlobalTheory.WachTensor.dualFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:52:52.503569+00:00
 -- url     : https://prove2.me/theorems/23eadb8b-5e8d-5b9e-b61a-85388a86880e

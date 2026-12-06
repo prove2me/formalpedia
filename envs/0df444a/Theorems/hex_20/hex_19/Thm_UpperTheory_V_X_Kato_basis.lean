@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_19.Thm_UpperTheory_V_X_Kato_basis
 -- name    : UpperTheory.V.X.Kato.basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:38.180482+00:00
 -- url     : https://prove2.me/theorems/20193d3d-8beb-5247-bba4-0a1672dc6c40

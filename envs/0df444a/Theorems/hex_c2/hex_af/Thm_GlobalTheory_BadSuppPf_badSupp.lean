@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_af.Thm_GlobalTheory_BadSuppPf_badSupp
 -- name    : GlobalTheory.BadSuppPf.badSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T18:55:42.655198+00:00
 -- url     : https://prove2.me/theorems/c2af5426-bb66-52ff-a7fb-3c0c960a7515

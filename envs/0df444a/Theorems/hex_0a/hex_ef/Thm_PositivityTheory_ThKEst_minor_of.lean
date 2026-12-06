@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ef.Thm_PositivityTheory_ThKEst_minor_of
 -- name    : PositivityTheory.ThKEst.minor_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:13:16.00596+00:00
 -- url     : https://prove2.me/theorems/0aef91c6-95db-5ef7-8baf-0f915658fedd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fe.Thm_GroundTheory_Automorphic_GJGlobal_setIntegral_mul_tsum_eq_tsum_GL
 -- name    : GroundTheory.Automorphic.GJGlobal.setIntegral_mul_tsum_eq_tsum_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T09:33:21.261739+00:00
 -- url     : https://prove2.me/theorems/8afee0aa-b540-5cf8-be12-6fca87c33417

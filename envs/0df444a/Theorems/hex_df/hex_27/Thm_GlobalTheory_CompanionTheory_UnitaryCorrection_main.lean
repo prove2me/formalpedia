@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_27.Thm_GlobalTheory_CompanionTheory_UnitaryCorrection_main
 -- name    : GlobalTheory.CompanionTheory.UnitaryCorrection.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:18.490893+00:00
 -- url     : https://prove2.me/theorems/df27826b-4ac0-5073-a2eb-f35fd38c26c0

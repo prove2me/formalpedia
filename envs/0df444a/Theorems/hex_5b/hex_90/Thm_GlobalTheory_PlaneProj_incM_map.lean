@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_90.Thm_GlobalTheory_PlaneProj_incM_map
 -- name    : GlobalTheory.PlaneProj.incM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:35.24028+00:00
 -- url     : https://prove2.me/theorems/5b907a21-4a88-5924-a093-a959def3bc11

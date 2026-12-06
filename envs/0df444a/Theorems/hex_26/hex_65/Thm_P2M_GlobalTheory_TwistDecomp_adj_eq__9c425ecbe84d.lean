@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_65.Thm_P2M_GlobalTheory_TwistDecomp_adj_eq__9c425ecbe84d
 -- name    : P2M_GlobalTheory_TwistDecomp_adj_eq__9c425ecbe84d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:03.014186+00:00
 -- url     : https://prove2.me/theorems/2665280c-0c42-5723-a60d-56140593e3ca

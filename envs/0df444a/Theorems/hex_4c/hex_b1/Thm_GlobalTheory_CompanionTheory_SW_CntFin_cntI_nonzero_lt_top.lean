@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b1.Thm_GlobalTheory_CompanionTheory_SW_CntFin_cntI_nonzero_lt_top
 -- name    : GlobalTheory.CompanionTheory.SW.CntFin.cntI_nonzero_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T14:49:38.254016+00:00
 -- url     : https://prove2.me/theorems/4cb173f2-07ee-5fc3-9782-58a688effdef

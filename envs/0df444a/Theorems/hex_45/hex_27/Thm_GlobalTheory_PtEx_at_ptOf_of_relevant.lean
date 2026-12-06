@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_27.Thm_GlobalTheory_PtEx_at_ptOf_of_relevant
 -- name    : GlobalTheory.PtEx.at_ptOf_of_relevant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:23:15.829507+00:00
 -- url     : https://prove2.me/theorems/45274c96-69e2-5351-8986-185eecd9858d

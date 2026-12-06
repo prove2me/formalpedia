@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_74.Thm_GlobalTheory_PullEveryLevel_expands_pull_every_level
 -- name    : GlobalTheory.PullEveryLevel.expands_pull_every_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T15:33:19.976295+00:00
 -- url     : https://prove2.me/theorems/c6744492-0518-5424-bc5c-89fbf46392fa

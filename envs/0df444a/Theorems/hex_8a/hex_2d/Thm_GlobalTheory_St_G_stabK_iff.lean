@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2d.Thm_GlobalTheory_St_G_stabK_iff
 -- name    : GlobalTheory.St.G.stabK_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:24:12.078725+00:00
 -- url     : https://prove2.me/theorems/8a2d45d4-36aa-5df6-becf-d35cf80fdc68

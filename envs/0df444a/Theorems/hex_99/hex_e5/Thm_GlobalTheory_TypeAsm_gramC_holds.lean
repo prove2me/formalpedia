@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e5.Thm_GlobalTheory_TypeAsm_gramC_holds
 -- name    : GlobalTheory.TypeAsm.gramC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:46:58.046711+00:00
 -- url     : https://prove2.me/theorems/99e5ed97-8eec-5148-9629-9b2d5dbabc58

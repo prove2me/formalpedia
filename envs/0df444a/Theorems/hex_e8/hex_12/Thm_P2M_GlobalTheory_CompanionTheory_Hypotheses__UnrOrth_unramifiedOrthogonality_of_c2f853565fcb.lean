@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_12.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_unramifiedOrthogonality_of_c2f853565fcb
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__UnrOrth_unramifiedOrthogonality_of_c2f853565fcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:03:56.462385+00:00
 -- url     : https://prove2.me/theorems/e8123ae9-2c8f-59fe-8a9e-c0b641fc4987

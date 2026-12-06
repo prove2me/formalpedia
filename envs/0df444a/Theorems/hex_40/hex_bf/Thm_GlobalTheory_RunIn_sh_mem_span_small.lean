@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bf.Thm_GlobalTheory_RunIn_sh_mem_span_small
 -- name    : GlobalTheory.RunIn.sh_mem_span_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:44:02.60376+00:00
 -- url     : https://prove2.me/theorems/40bffece-fb34-5409-ae96-113802676adb

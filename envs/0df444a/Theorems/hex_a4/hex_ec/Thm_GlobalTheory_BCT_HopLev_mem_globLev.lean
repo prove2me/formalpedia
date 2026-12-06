@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ec.Thm_GlobalTheory_BCT_HopLev_mem_globLev
 -- name    : GlobalTheory.BCT.HopLev.mem_globLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:57.626573+00:00
 -- url     : https://prove2.me/theorems/a4ec052f-4828-5270-b165-341772c6e3aa

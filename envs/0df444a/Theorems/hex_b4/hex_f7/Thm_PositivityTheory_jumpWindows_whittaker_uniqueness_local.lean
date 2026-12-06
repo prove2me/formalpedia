@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f7.Thm_PositivityTheory_jumpWindows_whittaker_uniqueness_local
 -- name    : PositivityTheory.jumpWindows.whittaker_uniqueness_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T19:04:14.274135+00:00
 -- url     : https://prove2.me/theorems/b4f72a44-78a0-54ef-be1f-b1bf59070d97

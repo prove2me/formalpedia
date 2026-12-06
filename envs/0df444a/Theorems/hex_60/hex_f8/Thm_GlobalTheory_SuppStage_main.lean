@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f8.Thm_GlobalTheory_SuppStage_main
 -- name    : GlobalTheory.SuppStage.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:16:54.093991+00:00
 -- url     : https://prove2.me/theorems/60f82760-a57d-57e4-a26e-f6ac600d62bd

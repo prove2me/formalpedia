@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_22.Thm_LeblSCV_BallPolydisc_riemann_extension
 -- name    : LeblSCV.BallPolydisc.riemann_extension
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:24:22.618007+00:00
 -- url     : https://prove2.me/theorems/ba22645f-8977-48e6-b6b6-e5bf6dabcbcc

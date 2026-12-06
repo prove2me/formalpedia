@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fa.Thm_GlobalTheory_TowerSmooth_clm_eq_sum
 -- name    : GlobalTheory.TowerSmooth.clm_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:31.991083+00:00
 -- url     : https://prove2.me/theorems/32fa1b1f-2e7f-5bca-9a6b-b58e91fc912c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_73.Thm_GlobalTheory_JointHarm_one_mem_K
 -- name    : GlobalTheory.JointHarm.one_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:17.827238+00:00
 -- url     : https://prove2.me/theorems/7773e0d9-3dac-505d-8a48-8fc4c73222dc

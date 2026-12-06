@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_aa.Thm_FiniteGroupTesting_LinearQuery_lemma_2_2
 -- name    : FiniteGroupTesting.LinearQuery.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:55.439496+00:00
 -- url     : https://prove2.me/theorems/2faa1603-83d7-40a1-a80e-68ebd4cc7c3b

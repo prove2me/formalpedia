@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6d.Thm_GlobalTheory_AboveL_Model_not_repOf_cyc
 -- name    : GlobalTheory.AboveL.Model.not_repOf_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T17:50:34.581003+00:00
 -- url     : https://prove2.me/theorems/cb6d0f31-7f29-516d-9932-93bb2dbc96fd

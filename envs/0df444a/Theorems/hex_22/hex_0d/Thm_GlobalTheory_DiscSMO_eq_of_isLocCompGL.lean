@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0d.Thm_GlobalTheory_DiscSMO_eq_of_isLocCompGL
 -- name    : GlobalTheory.DiscSMO.eq_of_isLocCompGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T09:34:28.03081+00:00
 -- url     : https://prove2.me/theorems/220dbcfe-0d96-54ec-9134-a608b9b4c991

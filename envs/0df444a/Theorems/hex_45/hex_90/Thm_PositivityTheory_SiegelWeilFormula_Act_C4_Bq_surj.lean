@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_90.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_Bq_surj
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.Bq.surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:06:17.667896+00:00
 -- url     : https://prove2.me/theorems/4590917d-8cdf-5adb-831e-ed5206939ef9

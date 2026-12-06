@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b2.Thm_P2M_GlobalTheory_ConstAffineLine_spMap_id__91cbe66356ac
 -- name    : P2M_GlobalTheory_ConstAffineLine_spMap_id__91cbe66356ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:00.904069+00:00
 -- url     : https://prove2.me/theorems/4bb20a10-e916-5d59-82a1-c6306e8182fb

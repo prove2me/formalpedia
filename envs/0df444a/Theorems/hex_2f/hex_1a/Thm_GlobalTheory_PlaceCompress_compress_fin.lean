@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1a.Thm_GlobalTheory_PlaceCompress_compress_fin
 -- name    : GlobalTheory.PlaceCompress.compress_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T21:08:05.663206+00:00
 -- url     : https://prove2.me/theorems/2f1a8552-7064-5980-8bbd-d0714002a53b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a4.Thm_GlobalTheory_ArchSch_mixedTracePairing_apply
 -- name    : GlobalTheory.ArchSch.mixedTracePairing_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:37.092689+00:00
 -- url     : https://prove2.me/theorems/8fa4654a-9a83-5003-90f0-9d00e1f8ee4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_84.Thm_GlobalTheory_T_weilDatum_realPlaces_fockVacuum_character
 -- name    : GlobalTheory.T.weilDatum_realPlaces_fockVacuum_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:47:48.989479+00:00
 -- url     : https://prove2.me/theorems/24842dfa-cccd-5fbf-b98e-d1b1da3fff38

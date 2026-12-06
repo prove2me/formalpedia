@@ -1,0 +1,38 @@
+-- Prove2me | solution 2 for GlobalTheory.PsCo.Pc3.stTrAd
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T03:08:10.480279+00:00
+-- url     : https://prove2.me/submissions/488c0afe-4b0d-4530-95dc-2a3a9f4501b0
+
+import Mathlib
+import Definitions.hex_91.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape
+import Definitions.hex_f5.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTraceSmul
+import Definitions.hex_fb.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PseudoCoeffShapeSmoothCompactSupport
+import Definitions.hex_bb.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CutoffPolynomialConjugationDerivMemShapeSpan
+import Definitions.hex_cd.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolyCoeffVectorsLieInFiniteDimensionalSmooth
+import Definitions.hex_25.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShapeIntegratedOperatorRangesPolynomial
+import Definitions.hex_97.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTraceSumInnerOfRangeLe
+import Definitions.hex_72.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumInnerMulInnerProj
+import Definitions.hex_e8.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StTrAd
+import Theorems.hex_51.hex_87.Thm_GlobalTheory_OpTrace_hasTrace_sum_inner_of_range_le
+import Theorems.hex_d2.hex_83.Thm_GlobalTheory_Pc3_conjDeriv
+import Theorems.hex_4d.hex_5a.Thm_GlobalTheory_PsCo_Pc1_B_cutoffPolynomial_conjugation_deriv_mem_shapeSpan
+import Theorems.hex_76.hex_9f.Thm_GlobalTheory_PsCo_Pc3_rangeShape
+import Theorems.hex_f8.hex_75.Thm_GlobalTheory_PsCo_Pc3_stTrAd_of
+import Theorems.hex_ff.hex_6f.Thm_GlobalTheory_PsCo_Pc3_uFin
+import Theorems.hex_e5.hex_0e.Thm_GlobalTheory_ShapeSmoothFinite_stShape
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.PsCo GlobalTheory.PsCo.Pc3
+namespace GlobalTheory.PsCo.Pc3
+theorem _root_.solution : GlobalTheory.PsCo.Pc1.StTrAd :=
+  @GlobalTheory.PsCo.Pc3.stTrAd_of @GlobalTheory.ShapeSmoothFinite.stShape @GlobalTheory.PsCo.Pc1.B.cutoffPolynomial_conjugation_deriv_mem_shapeSpan @GlobalTheory.PsCo.Pc3.uFin @GlobalTheory.PsCo.Pc3.rangeShape @GlobalTheory.OpTrace.hasTrace_sum_inner_of_range_le @GlobalTheory.Pc3.conjDeriv
+end GlobalTheory.PsCo.Pc3

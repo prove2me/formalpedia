@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8b.Thm_GlobalTheory_ThK_Adapt_glue_add
 -- name    : GlobalTheory.ThK.Adapt.glue_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:37:40.198516+00:00
 -- url     : https://prove2.me/theorems/ab8bf127-fdc5-54dc-b290-8409e008fa04

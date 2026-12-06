@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d0.Thm_GlobalTheory_CosetGood_subsingleton_lattice
 -- name    : GlobalTheory.CosetGood.subsingleton_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T10:17:53.713345+00:00
 -- url     : https://prove2.me/theorems/dfd048b4-e43d-573f-bca9-1d00f9c61999

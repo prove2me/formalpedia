@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7f.Thm_GlobalTheory_RowEvalHH_conj_eval_mem_HH
 -- name    : GlobalTheory.RowEvalHH.conj_eval_mem_HH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:44:22.321265+00:00
 -- url     : https://prove2.me/theorems/c87ffe35-abf2-5c44-8e22-e27541dfec96

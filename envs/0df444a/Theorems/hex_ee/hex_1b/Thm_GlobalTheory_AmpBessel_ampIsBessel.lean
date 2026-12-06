@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1b.Thm_GlobalTheory_AmpBessel_ampIsBessel
 -- name    : GlobalTheory.AmpBessel.ampIsBessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T15:23:22.914539+00:00
 -- url     : https://prove2.me/theorems/ee1b4d79-c9fc-5b5c-80da-0f69e58a9267

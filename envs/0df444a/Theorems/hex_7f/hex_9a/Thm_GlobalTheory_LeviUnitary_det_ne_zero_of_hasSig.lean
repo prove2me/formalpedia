@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9a.Thm_GlobalTheory_LeviUnitary_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.LeviUnitary.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:22.977281+00:00
 -- url     : https://prove2.me/theorems/7f9a3efa-4907-5884-bad6-436cd81015b7

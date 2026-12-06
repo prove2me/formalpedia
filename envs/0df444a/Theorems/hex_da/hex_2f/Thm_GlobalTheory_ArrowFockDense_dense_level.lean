@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2f.Thm_GlobalTheory_ArrowFockDense_dense_level
 -- name    : GlobalTheory.ArrowFockDense.dense_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T16:38:23.053175+00:00
 -- url     : https://prove2.me/theorems/da2f5982-a9b0-5640-8ea2-3ee6f25a1a99

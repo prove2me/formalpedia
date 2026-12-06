@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_23.Thm_GlobalTheory_LeviTorusExists_cA_cA
 -- name    : GlobalTheory.LeviTorusExists.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:35:28.096381+00:00
 -- url     : https://prove2.me/theorems/bf23f97f-d2d1-5412-8c59-4b4ca1af3fe1

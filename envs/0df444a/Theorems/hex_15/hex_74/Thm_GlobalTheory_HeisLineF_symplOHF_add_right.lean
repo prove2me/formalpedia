@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_74.Thm_GlobalTheory_HeisLineF_symplOHF_add_right
 -- name    : GlobalTheory.HeisLineF.symplOHF_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:34:29.929204+00:00
 -- url     : https://prove2.me/theorems/15744232-dfae-5f25-9c45-2f3f562d24b0

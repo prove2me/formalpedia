@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_89.Thm_PositivityTheory_RgGu_SRC_constituents_jac_sub
 -- name    : PositivityTheory.RgGu.SRC.constituents_jac_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:49:41.10948+00:00
 -- url     : https://prove2.me/theorems/c5890228-f18a-52d3-9fd0-0dd9934b3c42

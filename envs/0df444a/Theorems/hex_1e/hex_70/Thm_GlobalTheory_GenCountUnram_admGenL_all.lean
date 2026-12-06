@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_70.Thm_GlobalTheory_GenCountUnram_admGenL_all
 -- name    : GlobalTheory.GenCountUnram.admGenL_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:55:02.574265+00:00
 -- url     : https://prove2.me/theorems/1e700934-58f6-580c-9f7a-91ad4d6b0aa1

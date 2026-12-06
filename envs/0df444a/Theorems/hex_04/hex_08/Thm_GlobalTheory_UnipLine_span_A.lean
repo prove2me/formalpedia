@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_08.Thm_GlobalTheory_UnipLine_span_A
 -- name    : GlobalTheory.UnipLine.span_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:34:48.724052+00:00
 -- url     : https://prove2.me/theorems/04081b22-fbdc-5563-91cc-520340ade79d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7f.Thm_GlobalTheory_LeviUnitary_exists_proj
 -- name    : GlobalTheory.LeviUnitary.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:05.67637+00:00
 -- url     : https://prove2.me/theorems/177fdbcc-04b1-5584-8cab-51d05d285a40

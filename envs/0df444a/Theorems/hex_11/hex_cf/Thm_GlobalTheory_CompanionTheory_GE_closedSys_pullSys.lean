@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_cf.Thm_GlobalTheory_CompanionTheory_GE_closedSys_pullSys
 -- name    : GlobalTheory.CompanionTheory.GE.closedSys_pullSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T22:57:51.684679+00:00
 -- url     : https://prove2.me/theorems/11cf006b-5f4b-5cf9-a6ef-612db6c7519f

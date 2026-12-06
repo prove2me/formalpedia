@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3d.Thm_PositivityTheory_Mix_exists_adapted_index_hermitian
 -- name    : PositivityTheory.Mix.exists_adapted_index_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:26:06.764581+00:00
 -- url     : https://prove2.me/theorems/873d4f4d-c61e-5296-9249-594185ad61bd

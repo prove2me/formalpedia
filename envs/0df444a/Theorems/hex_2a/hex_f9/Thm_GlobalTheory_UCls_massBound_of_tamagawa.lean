@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f9.Thm_GlobalTheory_UCls_massBound_of_tamagawa
 -- name    : GlobalTheory.UCls.massBound_of_tamagawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T13:38:19.77217+00:00
 -- url     : https://prove2.me/theorems/2af9f982-9efe-509c-ae87-d65e986a5710

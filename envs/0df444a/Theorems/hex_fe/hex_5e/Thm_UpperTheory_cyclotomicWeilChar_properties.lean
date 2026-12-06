@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5e.Thm_UpperTheory_cyclotomicWeilChar_properties
 -- name    : UpperTheory.cyclotomicWeilChar_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:47:38.223347+00:00
 -- url     : https://prove2.me/theorems/fe5e4c41-4824-5692-9eee-58b5085fdcec

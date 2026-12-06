@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_db.Thm_GlobalTheory_Unfold_lhs_eq
 -- name    : GlobalTheory.Unfold.lhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:36.588149+00:00
 -- url     : https://prove2.me/theorems/e8dbc6df-967a-514c-8c46-e03df9a55d72

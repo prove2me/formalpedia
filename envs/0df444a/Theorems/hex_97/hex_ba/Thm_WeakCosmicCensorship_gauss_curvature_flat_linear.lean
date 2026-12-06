@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ba.Thm_WeakCosmicCensorship_gauss_curvature_flat_linear
 -- name    : WeakCosmicCensorship.gauss_curvature_flat_linear
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-06T01:27:49.37394+00:00
 -- url     : https://prove2.me/theorems/97ba1ce4-c5f7-5d52-8299-2f743f9b8f6c

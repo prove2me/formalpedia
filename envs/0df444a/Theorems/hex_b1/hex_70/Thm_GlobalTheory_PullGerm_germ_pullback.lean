@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_70.Thm_GlobalTheory_PullGerm_germ_pullback
 -- name    : GlobalTheory.PullGerm.germ_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T06:43:11.680845+00:00
 -- url     : https://prove2.me/theorems/b170966d-4d2f-541d-aaf1-567a12129d35

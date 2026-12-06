@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_89.Thm_GlobalTheory_UJGrowth_growth
 -- name    : GlobalTheory.UJGrowth.growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:27.645928+00:00
 -- url     : https://prove2.me/theorems/d6898ef7-6df0-5ea7-8623-43fdfa058d9f

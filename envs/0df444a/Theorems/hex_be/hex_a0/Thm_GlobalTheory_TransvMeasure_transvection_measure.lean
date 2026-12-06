@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a0.Thm_GlobalTheory_TransvMeasure_transvection_measure
 -- name    : GlobalTheory.TransvMeasure.transvection_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T15:41:36.32357+00:00
 -- url     : https://prove2.me/theorems/bea07e1a-3b17-5a33-8418-ed7b8a39eec3

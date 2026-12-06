@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_db.Thm_GlobalTheory_IntertwiningDense_intertwining_values_dense
 -- name    : GlobalTheory.IntertwiningDense.intertwining_values_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:40:42.485189+00:00
 -- url     : https://prove2.me/theorems/56db20d2-120f-59d8-889c-9459d85f9b24

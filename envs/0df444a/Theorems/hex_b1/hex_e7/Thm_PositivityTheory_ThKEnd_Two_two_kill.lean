@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e7.Thm_PositivityTheory_ThKEnd_Two_two_kill
 -- name    : PositivityTheory.ThKEnd.Two.two_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:39.176172+00:00
 -- url     : https://prove2.me/theorems/b1e7ffa6-20cc-5419-8be5-1a5c040508e6

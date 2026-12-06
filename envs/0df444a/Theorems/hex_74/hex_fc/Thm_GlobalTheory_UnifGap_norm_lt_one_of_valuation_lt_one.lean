@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fc.Thm_GlobalTheory_UnifGap_norm_lt_one_of_valuation_lt_one
 -- name    : GlobalTheory.UnifGap.norm_lt_one_of_valuation_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:15.592059+00:00
 -- url     : https://prove2.me/theorems/74fc0d46-ee74-518a-a268-bfc28bad7597

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_da.Thm_PositivityTheory_Exh_juxtP
 -- name    : PositivityTheory.Exh.juxtP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:15:14.282669+00:00
 -- url     : https://prove2.me/theorems/9cda6d2d-d7d1-50eb-9e72-0f649aca5e3f

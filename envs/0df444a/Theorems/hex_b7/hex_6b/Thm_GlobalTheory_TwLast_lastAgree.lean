@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6b.Thm_GlobalTheory_TwLast_lastAgree
 -- name    : GlobalTheory.TwLast.lastAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:43:18.558076+00:00
 -- url     : https://prove2.me/theorems/b76b7cd1-9323-51f1-b3cf-513c8a3d189d

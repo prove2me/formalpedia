@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_20.Thm_GlobalTheory_ThK_Adapt_conj_pair
 -- name    : GlobalTheory.ThK.Adapt.conj_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:44:45.400486+00:00
 -- url     : https://prove2.me/theorems/16209f1e-7d5f-5391-b2e6-915eea45113a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_28.Thm_PositivityTheory_Rg_Sw_HSt_Conv_smoothX
 -- name    : PositivityTheory.Rg.Sw.HSt.Conv.smoothX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:59:03.582773+00:00
 -- url     : https://prove2.me/theorems/7e283146-7a70-56fb-81c6-1584de385305

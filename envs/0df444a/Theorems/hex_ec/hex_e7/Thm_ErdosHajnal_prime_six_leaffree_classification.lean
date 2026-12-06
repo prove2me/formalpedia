@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e7.Thm_ErdosHajnal_prime_six_leaffree_classification
 -- name    : ErdosHajnal.prime_six_leaffree_classification
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-12-05T01:48:36.06139+00:00
 -- url     : https://prove2.me/theorems/ece7661b-39c9-5932-81da-8300d33d7c7b

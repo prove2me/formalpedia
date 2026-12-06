@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1f.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_SBInt_integrable_isSchwartzBruhat_tuple
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.SBInt.integrable_isSchwartzBruhat_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T16:01:55.115561+00:00
 -- url     : https://prove2.me/theorems/d91f797d-d3ce-522d-b590-db6d92390eb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_36.Thm_GlobalTheory_FrameEquiv_canTheta_anFib
 -- name    : GlobalTheory.FrameEquiv.canTheta_anFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T01:54:47.29513+00:00
 -- url     : https://prove2.me/theorems/5b36a451-8cf7-504d-ad37-6ae46418a89a

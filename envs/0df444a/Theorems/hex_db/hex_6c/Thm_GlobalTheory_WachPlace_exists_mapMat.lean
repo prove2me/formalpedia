@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6c.Thm_GlobalTheory_WachPlace_exists_mapMat
 -- name    : GlobalTheory.WachPlace.exists_mapMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:37.325943+00:00
 -- url     : https://prove2.me/theorems/db6c9278-5538-5b4c-96a7-09547f6d30d6

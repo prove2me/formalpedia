@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cc.Thm_GlobalTheory_TwFour_coef_level
 -- name    : GlobalTheory.TwFour.coef_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:55:41.763863+00:00
 -- url     : https://prove2.me/theorems/3ecc2f18-5022-5367-b2d9-0a5f61bdd157

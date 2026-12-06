@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_80.Thm_GlobalTheory_TilClass_exists_ext_frame
 -- name    : GlobalTheory.TilClass.exists_ext_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:43:30.555408+00:00
 -- url     : https://prove2.me/theorems/0b8022e1-830b-5830-b9e0-9b7139e4d0fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ba.Thm_GlobalTheory_UnitaryTwist_exists_pow_mul_isUnitary
 -- name    : GlobalTheory.UnitaryTwist.exists_pow_mul_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:12.237617+00:00
 -- url     : https://prove2.me/theorems/abbacc73-1fbf-507b-be3f-788d36e0c28b

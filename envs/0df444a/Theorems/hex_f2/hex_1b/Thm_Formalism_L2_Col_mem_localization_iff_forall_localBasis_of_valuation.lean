@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1b.Thm_Formalism_L2_Col_mem_localization_iff_forall_localBasis_of_valuation
 -- name    : Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:41:56.959057+00:00
 -- url     : https://prove2.me/theorems/f21bbdee-2b4c-5960-b132-b243175ec515

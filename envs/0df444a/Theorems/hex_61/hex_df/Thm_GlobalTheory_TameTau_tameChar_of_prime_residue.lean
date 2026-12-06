@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_df.Thm_GlobalTheory_TameTau_tameChar_of_prime_residue
 -- name    : GlobalTheory.TameTau.tameChar_of_prime_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:40:04.280272+00:00
 -- url     : https://prove2.me/theorems/61df864e-05db-5a23-88e7-aa700e61cd82

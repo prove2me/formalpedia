@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_ThK_Adapt_frame_mulVec
 -- name    : GlobalTheory.ThK.Adapt.frame_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:46.97043+00:00
 -- url     : https://prove2.me/theorems/ec40ac9d-60fc-59e3-aa4a-3e7d64c98cc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_PositivityTheory_Rg_Sw_Glob_VacD_dR_neg
 -- name    : PositivityTheory.Rg.Sw.Glob.VacD.dR_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:59.746187+00:00
 -- url     : https://prove2.me/theorems/156fc266-e861-53b2-8e0a-6b3b254290b4

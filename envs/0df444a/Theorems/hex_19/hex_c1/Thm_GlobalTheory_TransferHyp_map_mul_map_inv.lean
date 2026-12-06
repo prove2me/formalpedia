@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c1.Thm_GlobalTheory_TransferHyp_map_mul_map_inv
 -- name    : GlobalTheory.TransferHyp.map_mul_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:13:03.878262+00:00
 -- url     : https://prove2.me/theorems/19c1d93d-4437-5996-8bbc-e6176db7007b

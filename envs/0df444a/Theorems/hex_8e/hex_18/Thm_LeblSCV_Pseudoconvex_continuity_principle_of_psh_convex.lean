@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_18.Thm_LeblSCV_Pseudoconvex_continuity_principle_of_psh_convex
 -- name    : LeblSCV.Pseudoconvex.continuity_principle_of_psh_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T05:39:41.503983+00:00
 -- url     : https://prove2.me/theorems/8e18bd81-09a5-4d50-bea4-610bf566ce58

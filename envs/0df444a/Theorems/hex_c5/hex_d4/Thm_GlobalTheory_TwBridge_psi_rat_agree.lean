@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d4.Thm_GlobalTheory_TwBridge_psi_rat_agree
 -- name    : GlobalTheory.TwBridge.psi_rat_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:42:13.716505+00:00
 -- url     : https://prove2.me/theorems/c5d47a04-73bc-5ba2-9c68-30717d864e52

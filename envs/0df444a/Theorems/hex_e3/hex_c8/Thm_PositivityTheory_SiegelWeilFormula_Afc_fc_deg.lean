@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c8.Thm_PositivityTheory_SiegelWeilFormula_Afc_fc_deg
 -- name    : PositivityTheory.SiegelWeilFormula.Afc.fc_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T12:02:32.707388+00:00
 -- url     : https://prove2.me/theorems/e3c82684-6a2d-5847-9bab-bc7ed40707e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c4.Thm_P2M_GlobalTheory_DownLift_GenFinite_TypeSpan_levChi_mul__4a9a6607e318
 -- name    : P2M_GlobalTheory_DownLift_GenFinite_TypeSpan_levChi_mul__4a9a6607e318
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:13:00.627893+00:00
 -- url     : https://prove2.me/theorems/6ec4b803-859f-5c0d-a58f-8b0d7908ef36

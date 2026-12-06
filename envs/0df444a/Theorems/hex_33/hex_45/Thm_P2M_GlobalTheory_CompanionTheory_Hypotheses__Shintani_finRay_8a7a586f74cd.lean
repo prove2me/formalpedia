@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_45.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_finRay_8a7a586f74cd
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Shintani_finRay_8a7a586f74cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:44.973118+00:00
 -- url     : https://prove2.me/theorems/334580c3-a73a-519b-a6ba-499964ce1188

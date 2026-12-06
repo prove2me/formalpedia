@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_14.Thm_GlobalTheory_PsiTriv_exists_nat_trivial
 -- name    : GlobalTheory.PsiTriv.exists_nat_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:55.530433+00:00
 -- url     : https://prove2.me/theorems/68148da0-cbf5-592a-b4ad-5f9d6fbc98a2

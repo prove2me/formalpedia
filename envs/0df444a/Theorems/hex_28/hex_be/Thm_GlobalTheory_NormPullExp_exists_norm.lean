@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_GlobalTheory_NormPullExp_exists_norm
 -- name    : GlobalTheory.NormPullExp.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:49:36.725487+00:00
 -- url     : https://prove2.me/theorems/28be0b61-d6f8-57a8-ad82-aaccc166e039

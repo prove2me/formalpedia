@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e0.Thm_PositivityTheory_RgGu_SRC_exists_perm_of_isSubquotient_jac
 -- name    : PositivityTheory.RgGu.SRC.exists_perm_of_isSubquotient_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:08:23.641793+00:00
 -- url     : https://prove2.me/theorems/b5e07cfa-25ec-5b4d-8faa-e147338d992a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_22.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Kap_aeval_conj
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Kap.aeval_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:10.822589+00:00
 -- url     : https://prove2.me/theorems/0622aa0d-7bf3-580a-a6fe-8772267d3a20

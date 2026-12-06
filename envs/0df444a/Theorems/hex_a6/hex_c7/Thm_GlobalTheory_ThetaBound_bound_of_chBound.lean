@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c7.Thm_GlobalTheory_ThetaBound_bound_of_chBound
 -- name    : GlobalTheory.ThetaBound.bound_of_chBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T20:18:26.36751+00:00
 -- url     : https://prove2.me/theorems/a6c7ae92-dbf1-55b1-9873-9a01b03f5fa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_92.Thm_GlobalTheory_UnitaryDense_vanish_good
 -- name    : GlobalTheory.UnitaryDense.vanish_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:46.947594+00:00
 -- url     : https://prove2.me/theorems/4e925256-3e9f-5953-b1bd-7a66f48a55d8

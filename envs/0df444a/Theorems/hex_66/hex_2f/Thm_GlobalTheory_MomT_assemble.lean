@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2f.Thm_GlobalTheory_MomT_assemble
 -- name    : GlobalTheory.MomT.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T04:18:41.205889+00:00
 -- url     : https://prove2.me/theorems/662fc61b-326e-540a-b17a-afbe2b070763

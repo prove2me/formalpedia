@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_41.Thm_GlobalTheory_CompanionTheory_SW_CntLarge_cnt_large
 -- name    : GlobalTheory.CompanionTheory.SW.CntLarge.cnt_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T14:54:32.417425+00:00
 -- url     : https://prove2.me/theorems/0141865c-7603-5858-a25d-82721c1ed422

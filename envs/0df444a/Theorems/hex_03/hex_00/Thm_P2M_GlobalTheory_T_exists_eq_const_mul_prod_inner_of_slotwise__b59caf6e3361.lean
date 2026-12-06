@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_00.Thm_P2M_GlobalTheory_T_exists_eq_const_mul_prod_inner_of_slotwise__b59caf6e3361
 -- name    : P2M_GlobalTheory_T_exists_eq_const_mul_prod_inner_of_slotwise__b59caf6e3361
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:48.376973+00:00
 -- url     : https://prove2.me/theorems/03004759-459e-5fd2-948d-db5c117ad965

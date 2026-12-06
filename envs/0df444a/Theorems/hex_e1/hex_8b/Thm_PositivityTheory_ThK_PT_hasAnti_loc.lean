@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8b.Thm_PositivityTheory_ThK_PT_hasAnti_loc
 -- name    : PositivityTheory.ThK.PT.hasAnti_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:19:17.27222+00:00
 -- url     : https://prove2.me/theorems/e18b52ad-1743-5695-ad55-69d76245333f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6c.Thm_GlobalTheory_Core_Rk_IP_isOpen_openOff
 -- name    : GlobalTheory.Core.Rk.IP.isOpen_openOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:51.177976+00:00
 -- url     : https://prove2.me/theorems/916c4588-c451-5a35-90f4-17b098862618

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_64.Thm_GlobalTheory_ThetaBound_Prep_exists_good_chart_allRat
 -- name    : GlobalTheory.ThetaBound.Prep.exists_good_chart_allRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T10:05:23.171484+00:00
 -- url     : https://prove2.me/theorems/146476f6-2812-5e6c-ba80-77fee2f06408

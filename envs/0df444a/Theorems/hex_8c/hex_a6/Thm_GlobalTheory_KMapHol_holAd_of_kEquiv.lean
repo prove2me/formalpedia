@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a6.Thm_GlobalTheory_KMapHol_holAd_of_kEquiv
 -- name    : GlobalTheory.KMapHol.holAd_of_kEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:52:00.490788+00:00
 -- url     : https://prove2.me/theorems/8ca62d31-04a4-4b7e-bc6b-1a6dd9ce9d30

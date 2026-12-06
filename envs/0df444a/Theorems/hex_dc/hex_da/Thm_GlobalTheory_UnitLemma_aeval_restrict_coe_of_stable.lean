@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_da.Thm_GlobalTheory_UnitLemma_aeval_restrict_coe_of_stable
 -- name    : GlobalTheory.UnitLemma.aeval_restrict_coe_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:56.856273+00:00
 -- url     : https://prove2.me/theorems/dcda4cea-29ab-57b8-bf0a-4f13023aa4b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7c.Thm_ShorAdditivityEquiv_msw_converse
 -- name    : ShorAdditivityEquiv.msw_converse
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T15:28:28.863646+00:00
 -- url     : https://prove2.me/theorems/127c9bf5-e89b-4595-bca5-c8964a27d5da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b7.Thm_GlobalTheory_UnitLemma_UQ_norm_of_fixed_unit
 -- name    : GlobalTheory.UnitLemma.UQ.norm_of_fixed_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:30.315931+00:00
 -- url     : https://prove2.me/theorems/64b7b1a6-b6a7-54a1-8cd6-193da86f6a7d

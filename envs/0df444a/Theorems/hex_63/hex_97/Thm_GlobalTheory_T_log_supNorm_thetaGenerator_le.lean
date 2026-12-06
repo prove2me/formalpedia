@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_97.Thm_GlobalTheory_T_log_supNorm_thetaGenerator_le
 -- name    : GlobalTheory.T.log_supNorm_thetaGenerator_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T00:54:19.017399+00:00
 -- url     : https://prove2.me/theorems/6397069b-7ff6-5198-ba0d-424d66ce96b2

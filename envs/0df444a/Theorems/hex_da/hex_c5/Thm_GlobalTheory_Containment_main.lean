@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c5.Thm_GlobalTheory_Containment_main
 -- name    : GlobalTheory.Containment.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T23:26:12.474909+00:00
 -- url     : https://prove2.me/theorems/dac50827-00a4-571c-b109-bd3c5b2bfcc8

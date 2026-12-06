@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_5d.Thm_GlobalTheory_IdeleDecay_decay_nonneg
 -- name    : GlobalTheory.IdeleDecay.decay_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:04:38.71409+00:00
 -- url     : https://prove2.me/theorems/225d2c67-5ee2-5d75-88cf-f564bac462ca

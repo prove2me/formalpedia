@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_be.Thm_GlobalTheory_poly_eq_C_of_eq_aeval_invSelf
 -- name    : GlobalTheory.poly_eq_C_of_eq_aeval_invSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:55.961924+00:00
 -- url     : https://prove2.me/theorems/e6be3108-d218-58d3-b4e2-77865581b00d

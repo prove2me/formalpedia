@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_GlobalTheory_ConjVecLow_exists_conj_intertwiner_of_gap
 -- name    : GlobalTheory.ConjVecLow.exists_conj_intertwiner_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T01:23:05.368064+00:00
 -- url     : https://prove2.me/theorems/e2c46950-c5e8-5331-b2f5-463c8058271a

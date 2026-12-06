@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4c.Thm_P2M_GlobalTheory_UnitaryClasses_cT_units_left__8994e0466948
 -- name    : P2M_GlobalTheory_UnitaryClasses_cT_units_left__8994e0466948
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:47:32.146106+00:00
 -- url     : https://prove2.me/theorems/054c62de-4e45-5996-a4d0-e886513eee40

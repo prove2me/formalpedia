@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_61.Thm_GlobalTheory_GenericFrames_dictionary
 -- name    : GlobalTheory.GenericFrames.dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:53:10.110455+00:00
 -- url     : https://prove2.me/theorems/fd6137de-68bd-562a-9cad-9cdc87c7a701

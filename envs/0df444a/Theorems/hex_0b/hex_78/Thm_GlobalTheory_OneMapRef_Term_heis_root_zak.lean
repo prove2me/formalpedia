@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_78.Thm_GlobalTheory_OneMapRef_Term_heis_root_zak
 -- name    : GlobalTheory.OneMapRef.Term.heis_root_zak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T15:46:09.116691+00:00
 -- url     : https://prove2.me/theorems/0b785e48-4fb4-5e8b-899f-39069056236f

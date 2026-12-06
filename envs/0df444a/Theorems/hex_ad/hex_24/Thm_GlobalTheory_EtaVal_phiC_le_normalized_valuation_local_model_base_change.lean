@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_24.Thm_GlobalTheory_EtaVal_phiC_le_normalized_valuation_local_model_base_change
 -- name    : GlobalTheory.EtaVal.phiC_le_normalized_valuation_local_model_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T07:23:38.815936+00:00
 -- url     : https://prove2.me/theorems/ad24132b-965e-5b84-be4e-7b6250bc755d

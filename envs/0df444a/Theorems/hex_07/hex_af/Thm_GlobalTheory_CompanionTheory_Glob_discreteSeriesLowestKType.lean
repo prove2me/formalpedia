@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_af.Thm_GlobalTheory_CompanionTheory_Glob_discreteSeriesLowestKType
 -- name    : GlobalTheory.CompanionTheory.Glob.discreteSeriesLowestKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:12:28.737466+00:00
 -- url     : https://prove2.me/theorems/07af9e7e-ef34-5af0-9af7-d5949212b3e6

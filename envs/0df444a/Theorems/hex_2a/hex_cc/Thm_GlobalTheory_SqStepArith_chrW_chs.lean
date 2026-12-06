@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_cc.Thm_GlobalTheory_SqStepArith_chrW_chs
 -- name    : GlobalTheory.SqStepArith.chrW_chs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:24.011013+00:00
 -- url     : https://prove2.me/theorems/2acc2c44-5b7a-5972-a853-deb42d140ae6

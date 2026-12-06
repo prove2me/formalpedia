@@ -650,7 +650,7 @@
 {"parent": "ABHS2004.theorem_2_25", "child": "ABHS2004_TermSystem", "via": ["statement"]}
 {"parent": "ABHS2004.theorem_4_7", "child": "ABHS2004_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004.theorem_4_9", "child": "ABHS2004_Realizability", "via": ["statement"]}
-{"parent": "ABHS2004V2.corollary_2_22", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
+{"parent": "ABHS2004V2.corollary_2_22", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
 {"parent": "ABHS2004V2.corollary_4_11", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004V2.corollary_4_8", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004V2.lemma_2_11", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}

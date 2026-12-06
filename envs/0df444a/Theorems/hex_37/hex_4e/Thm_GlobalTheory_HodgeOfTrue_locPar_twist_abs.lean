@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4e.Thm_GlobalTheory_HodgeOfTrue_locPar_twist_abs
 -- name    : GlobalTheory.HodgeOfTrue.locPar_twist_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:03:14.568356+00:00
 -- url     : https://prove2.me/theorems/374e0856-d155-5257-a7ef-60f2ab256d2c

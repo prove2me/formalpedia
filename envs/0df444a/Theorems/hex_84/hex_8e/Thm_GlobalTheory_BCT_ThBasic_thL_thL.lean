@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8e.Thm_GlobalTheory_BCT_ThBasic_thL_thL
 -- name    : GlobalTheory.BCT.ThBasic.thL_thL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:56:53.350537+00:00
 -- url     : https://prove2.me/theorems/848e4864-dcd3-5727-89c5-ac702ff64045

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6a.Thm_GlobalTheory_MomT_assemble_phi
 -- name    : GlobalTheory.MomT.assemble_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:23:31.036464+00:00
 -- url     : https://prove2.me/theorems/e46a8781-131c-547b-9ece-63a49f04084e

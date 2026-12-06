@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f4.Thm_PositivityTheory_RgUd_TP_Desc_Piece_PDich_dich
 -- name    : PositivityTheory.RgUd.TP.Desc.Piece.PDich.dich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:50:11.669494+00:00
 -- url     : https://prove2.me/theorems/f9f49f79-013a-5e43-b064-913e1fac5c87

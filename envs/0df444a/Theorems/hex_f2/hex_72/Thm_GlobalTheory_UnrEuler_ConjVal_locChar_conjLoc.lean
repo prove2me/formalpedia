@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_72.Thm_GlobalTheory_UnrEuler_ConjVal_locChar_conjLoc
 -- name    : GlobalTheory.UnrEuler.ConjVal.locChar_conjLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T23:15:39.678176+00:00
 -- url     : https://prove2.me/theorems/f272c5f2-6b59-57c9-94fc-f1c07b842fda

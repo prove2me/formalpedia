@@ -10753,16 +10753,16 @@
 {"parent": "RamanujanNested_UnboundedChain", "child": "RamanujanNested_IdentityChain", "via": ["statement"]}
 {"parent": "RamanujanNested_UnboundedChain", "child": "RamanujanNested_Monotone", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_10_1", "child": "RamanujanNotebooks_shared_hypPFQTerm", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_11_13", "child": "RamanujanNotebooks_shared_hyp2F1", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_11_13", "child": "RamanujanNotebooks_shared_hypPFQ", "via": ["statement"]}
+{"parent": "RamanujanNotebooks.entry_11_13", "child": "RamanujanNotebooks_shared_hyp2F1", "via": ["solution", "statement"]}
+{"parent": "RamanujanNotebooks.entry_11_13", "child": "RamanujanNotebooks_shared_hypPFQ", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_12_25", "child": "RamanujanNotebooks_shared_cfDen", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_12_25", "child": "RamanujanNotebooks_shared_cfNum", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_15_12_i", "child": "RamanujanNotebooks_shared_eisQ", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_15_12_i", "child": "RamanujanNotebooks_shared_eisR", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_15_12_i", "child": "RamanujanNotebooks_shared_eulerF", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_15_12_i", "child": "RamanujanNotebooks_shared_qPochInf", "via": ["solution", "statement"]}
-{"parent": "RamanujanNotebooks.entry_16_17", "child": "RamanujanNotebooks_shared_qPoch", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_16_17", "child": "RamanujanNotebooks_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanNotebooks.entry_16_17", "child": "RamanujanNotebooks_shared_qPoch", "via": ["solution", "statement"]}
+{"parent": "RamanujanNotebooks.entry_16_17", "child": "RamanujanNotebooks_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_16_19", "child": "RamanujanNotebooks_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_16_19", "child": "RamanujanNotebooks_shared_ramanujanTheta", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_17_6", "child": "RamanujanNotebooks_shared_ellipticNome", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7e.Thm_LeblSCV_Dolbeault_cousin_I_polydisc
 -- name    : LeblSCV.Dolbeault.cousin_I_polydisc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T20:40:32.872858+00:00
 -- url     : https://prove2.me/theorems/937e5ce5-115d-4ea3-aac8-aae6b5a97e5a

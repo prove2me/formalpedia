@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9f.Thm_PositivityTheory_RgGu_SRC_isIrreducible_segTensor
 -- name    : PositivityTheory.RgGu.SRC.isIrreducible_segTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:14:56.736863+00:00
 -- url     : https://prove2.me/theorems/cc9fc42f-5875-50c6-a82e-8d3290f01721

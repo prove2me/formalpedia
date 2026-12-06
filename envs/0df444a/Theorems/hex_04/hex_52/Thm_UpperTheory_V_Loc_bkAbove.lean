@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_52.Thm_UpperTheory_V_Loc_bkAbove
 -- name    : UpperTheory.V.Loc.bkAbove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:18:12.75166+00:00
 -- url     : https://prove2.me/theorems/0452fc0c-a96a-5850-898d-e0bf97b8880b

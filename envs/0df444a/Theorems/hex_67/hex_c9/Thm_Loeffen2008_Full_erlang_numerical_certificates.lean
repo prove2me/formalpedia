@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c9.Thm_Loeffen2008_Full_erlang_numerical_certificates
 -- name    : Loeffen2008.Full.erlang_numerical_certificates
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:01:27.928958+00:00
 -- url     : https://prove2.me/theorems/67c9955b-e080-591b-a1f0-99d21c5f21be

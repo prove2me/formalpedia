@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_28.Thm_GlobalTheory_BCT_ThBasic_continuous_thL
 -- name    : GlobalTheory.BCT.ThBasic.continuous_thL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:05:45.484723+00:00
 -- url     : https://prove2.me/theorems/bd28417f-533a-5fe8-8b8c-ded01dbaf7b1

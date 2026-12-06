@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ca.Thm_ErdosHajnal_prime_five_classification
 -- name    : ErdosHajnal.prime_five_classification
--- status  : Open
+-- status  : Proved
 -- author  : @nirsi_math
 -- created : 2026-12-04T21:26:55.093605+00:00
 -- url     : https://prove2.me/theorems/94caa440-3dec-5f70-b36d-debc97fb1c2a

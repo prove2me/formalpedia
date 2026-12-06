@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_71.Thm_GlobalTheory_TwBridge_PsiRat_char_scalar
 -- name    : GlobalTheory.TwBridge.PsiRat.char_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:18.298426+00:00
 -- url     : https://prove2.me/theorems/1471b786-8a5b-5f70-81ba-83ae57347996

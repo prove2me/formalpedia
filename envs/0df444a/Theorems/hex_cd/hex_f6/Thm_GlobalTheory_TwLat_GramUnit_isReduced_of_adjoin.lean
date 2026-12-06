@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f6.Thm_GlobalTheory_TwLat_GramUnit_isReduced_of_adjoin
 -- name    : GlobalTheory.TwLat.GramUnit.isReduced_of_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:26.806581+00:00
 -- url     : https://prove2.me/theorems/cdf61de3-dc91-5219-9c39-e69fb88d22ff

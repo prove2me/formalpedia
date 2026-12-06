@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3e.Thm_PositivityTheory_SA_cut_place
 -- name    : PositivityTheory.SA.cut_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T12:00:09.608367+00:00
 -- url     : https://prove2.me/theorems/273e7bf2-a2ff-5118-83e6-f10f7a1e87d2

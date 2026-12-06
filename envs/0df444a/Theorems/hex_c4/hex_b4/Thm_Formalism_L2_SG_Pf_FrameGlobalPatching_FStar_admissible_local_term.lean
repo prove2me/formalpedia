@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b4.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_admissible_local_term
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.admissible_local_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:27:14.21503+00:00
 -- url     : https://prove2.me/theorems/c4b4263a-b2f2-52c3-bd2d-25fce0d0121f

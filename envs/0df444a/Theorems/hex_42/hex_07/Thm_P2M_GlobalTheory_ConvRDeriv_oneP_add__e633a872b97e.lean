@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_P2M_GlobalTheory_ConvRDeriv_oneP_add__e633a872b97e
 -- name    : P2M_GlobalTheory_ConvRDeriv_oneP_add__e633a872b97e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:20.132896+00:00
 -- url     : https://prove2.me/theorems/4207ffc4-1741-5c74-9727-5face6c5ef02

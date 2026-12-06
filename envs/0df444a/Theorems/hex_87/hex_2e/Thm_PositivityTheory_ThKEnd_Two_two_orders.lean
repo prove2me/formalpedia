@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2e.Thm_PositivityTheory_ThKEnd_Two_two_orders
 -- name    : PositivityTheory.ThKEnd.Two.two_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:05.824104+00:00
 -- url     : https://prove2.me/theorems/872e3515-afe9-5e86-8713-5f189c382d8b

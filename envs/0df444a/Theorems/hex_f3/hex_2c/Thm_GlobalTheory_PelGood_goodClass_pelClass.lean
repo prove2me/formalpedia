@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2c.Thm_GlobalTheory_PelGood_goodClass_pelClass
 -- name    : GlobalTheory.PelGood.goodClass_pelClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:21:11.059632+00:00
 -- url     : https://prove2.me/theorems/f32cb8a1-0bfc-50f8-8838-f87b16928a2b

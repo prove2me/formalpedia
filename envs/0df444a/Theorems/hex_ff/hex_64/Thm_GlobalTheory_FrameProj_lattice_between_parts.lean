@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_64.Thm_GlobalTheory_FrameProj_lattice_between_parts
 -- name    : GlobalTheory.FrameProj.lattice_between_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:04:36.708281+00:00
 -- url     : https://prove2.me/theorems/ff64c661-e110-5ff3-a650-0a35ef5216cc

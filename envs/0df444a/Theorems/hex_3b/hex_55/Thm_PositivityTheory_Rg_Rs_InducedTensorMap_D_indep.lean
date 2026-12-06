@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_55.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_D_indep
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.D.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:04.298476+00:00
 -- url     : https://prove2.me/theorems/3b55ee49-b508-56bb-b54f-05acb6fdafe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_69.Thm_GlobalTheory_ThetaOrth_pairing_charSpan
 -- name    : GlobalTheory.ThetaOrth.pairing_charSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T13:56:25.82024+00:00
 -- url     : https://prove2.me/theorems/4169ab4e-eda2-534d-8cae-6a56b1045bca

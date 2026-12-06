@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b0.Thm_GlobalTheory_AboveL_Model_resTo_resTo
 -- name    : GlobalTheory.AboveL.Model.resTo_resTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:49:52.074+00:00
 -- url     : https://prove2.me/theorems/17b0b086-b40e-5cc5-9c3f-27856895f8a2

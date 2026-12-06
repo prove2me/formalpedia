@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a4.Thm_GlobalTheory_Mem_Top_V4_Model_exTrue_mono
 -- name    : GlobalTheory.Mem.Top.V4.Model.exTrue_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:16:35.383186+00:00
 -- url     : https://prove2.me/theorems/5fa4077d-e22a-5d51-aa7b-9e00b0841273

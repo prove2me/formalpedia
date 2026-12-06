@@ -81512,9 +81512,9 @@
 {"parent": "Auto.aux_betterInduction.A_nonneg", "child": "LeanNct_Auto_MainArgument_MainInduction", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_betterInduction.A_nonneg", "child": "LeanNct_Auto_MainArgument_MultipliersHLN", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_betterInduction.A_nonneg", "child": "LeanNct_Auto_MainArgument_GaussianDomination", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.erlang_numerical_certificates", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.erlang_numerical_certificates", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.erlang_numerical_certificates", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.erlang_numerical_certificates", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.erlang_numerical_certificates", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.erlang_numerical_certificates", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.isAddFundamentalDomain_image_add", "child": "GroundTheory_GlobalFields_TateThesis_AdelicCharDual", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.isAddFundamentalDomain_image_add", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_Series", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.isAddFundamentalDomain_image_add", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_IsAddFundamentalDomainImageOfMapVecLattice", "via": ["solution", "statement"]}

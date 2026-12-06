@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3d.Thm_GlobalTheory_T_localTwist_continuous_involution_integral_properties
 -- name    : GlobalTheory.T.localTwist_continuous_involution_integral_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:43.00689+00:00
 -- url     : https://prove2.me/theorems/af3d49db-217c-5763-b166-7496f13bd59b

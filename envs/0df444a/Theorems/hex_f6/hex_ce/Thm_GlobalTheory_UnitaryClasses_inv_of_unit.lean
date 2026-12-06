@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ce.Thm_GlobalTheory_UnitaryClasses_inv_of_unit
 -- name    : GlobalTheory.UnitaryClasses.inv_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:47:54.43948+00:00
 -- url     : https://prove2.me/theorems/f6ce7d10-e493-56f6-8515-f4f9da76d0aa

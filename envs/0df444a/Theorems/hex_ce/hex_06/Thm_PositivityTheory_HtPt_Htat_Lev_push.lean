@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_06.Thm_PositivityTheory_HtPt_Htat_Lev_push
 -- name    : PositivityTheory.HtPt.Htat.Lev.push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:47:34.698635+00:00
 -- url     : https://prove2.me/theorems/ce06ebca-b989-5e5f-a175-584275e3d9ed

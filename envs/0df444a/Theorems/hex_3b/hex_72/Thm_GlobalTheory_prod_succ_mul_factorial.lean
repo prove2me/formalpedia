@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_72.Thm_GlobalTheory_prod_succ_mul_factorial
 -- name    : GlobalTheory.prod_succ_mul_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:14.251488+00:00
 -- url     : https://prove2.me/theorems/3b721cf9-6f95-5406-bcba-fa30ced26889

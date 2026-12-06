@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6a.Thm_GlobalTheory_CompanionTheory_FineProd_CellMulti_jhMult_cell_eq_zero
 -- name    : GlobalTheory.CompanionTheory.FineProd.CellMulti.jhMult_cell_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T22:57:46.608051+00:00
 -- url     : https://prove2.me/theorems/0a6af572-e455-5bed-9048-e06ec78120c3

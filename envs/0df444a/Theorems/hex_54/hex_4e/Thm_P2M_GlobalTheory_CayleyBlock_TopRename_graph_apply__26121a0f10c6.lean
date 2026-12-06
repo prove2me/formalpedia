@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4e.Thm_P2M_GlobalTheory_CayleyBlock_TopRename_graph_apply__26121a0f10c6
 -- name    : P2M_GlobalTheory_CayleyBlock_TopRename_graph_apply__26121a0f10c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:08.641734+00:00
 -- url     : https://prove2.me/theorems/544edeaa-6f8f-5d36-8001-a100aecd8a13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_19.Thm_GlobalTheory_AdTh_isPair_pow
 -- name    : GlobalTheory.AdTh.isPair_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:19:00.954264+00:00
 -- url     : https://prove2.me/theorems/d1197c78-07d0-5f88-912a-c55dce7a699c
